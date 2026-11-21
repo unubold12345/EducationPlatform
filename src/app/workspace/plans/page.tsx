@@ -2,15 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getSession } from "@/lib/session";
 import { getDb } from "@/lib/db";
-import { pricedPlans } from "@/modules/subscriptions/prices";
-import { currentPicks } from "@/modules/subscriptions/mock-access";
+import { pricedPlans, type PricedPlan } from "@/modules/subscriptions/prices";
+import { findAnyPlan, legacyPlans, planCovers, termLabel, type ExamKey, type PlanTerm } from "@/modules/subscriptions/plans";
 import { examDefinitions } from "@/modules/exams/definitions";
 import { entranceTotal } from "@/modules/exams/entrance/catalog";
 import { jlptMocks } from "@/modules/exams/jlpt/catalog";
 import { hskMocks } from "@/modules/exams/hsk/catalog";
 import { toeflMocks } from "@/modules/exams/toefl/catalog";
 import { topikMocks } from "@/modules/exams/topik/catalog";
-import { freeMocks } from "@/modules/exams/free/catalog";
+import { freeMocksOf } from "@/modules/exams/free/catalog";
+import type { ExamProgram } from "@/modules/exams/types";
 import { MOCK_PRICE_LABEL, MOCK_PRICE_TERM, MOCK_PURCHASE_DAYS } from "@/modules/exams/pricing";
 import { mockPilotPaymentsEnabled } from "@/lib/local-pilot";
 import { creditAllowances, creditSummary } from "@/modules/credits/service";
@@ -21,63 +22,99 @@ import { VOCABULARY_LIMITS } from "@/modules/vocabulary/contracts";
 import { MY_EXAM_LIMITS } from "@/modules/my-exams/contracts";
 import { READING_LIMITS } from "@/modules/reading-lab/contracts";
 import { EXPERT_LIMITS } from "@/modules/writing-lab/expert";
+import { ScrollActiveTab } from "./tab-scroll";
 import "./plans.css";
 
-export const metadata: Metadata = { title: "Сарын багцууд" };
+export const metadata: Metadata = { title: "Багцууд" };
 
 const count = (program: string) => examDefinitions.filter(exam => exam.program === program).length;
-// Mocks each plan family opens (owner rule 2026-11-19): Англи хэл SAT, IELTS, TOEFL; Ази хэл JLPT, HSK, TOPIK.
-const englishMocks = count("sat") + count("ielts") + toeflMocks.length;
-const asianMocks = jlptMocks.length + hskMocks.length + topikMocks.length;
-const family = (program: string) => program.startsWith("english") ? "english" : program.startsWith("asian") ? "asian" : "entrance";
-const MOCKS = { entrance: entranceTotal, english: englishMocks, asian: asianMocks };
-const badges: Record<string, string> = Object.fromEntries((["entrance", "english_basic", "english_pro", "asian_basic", "asian_pro"] as const)
-  .map(program => [program, `${MOCKS[family(program)]} MOCK · ХЯЗГААРГҮЙ`]));
+/** The exam tabs (owner rule 2026-11-20: every exam has its own plan), in the order of the exams hub. */
+const EXAMS: { key: ExamKey; name: string; symbol: string; mocks: number; workshop: string }[] = [
+  { key: "entrance", name: "ЭЕШ", symbol: "∑", mocks: entranceTotal, workshop: "—" },
+  { key: "sat", name: "SAT", symbol: "x²", mocks: count("sat"), workshop: "—" },
+  { key: "ielts", name: "IELTS", symbol: "Aa", mocks: count("ielts"), workshop: "Лаб, Writing & Speaking" },
+  { key: "toefl", name: "TOEFL", symbol: "iBT", mocks: toeflMocks.length, workshop: "Сонсгол, уншлага, ярих, бичих" },
+  { key: "jlpt", name: "JLPT", symbol: "あ", mocks: jlptMocks.length, workshop: "Үг, ханз, кана, унших" },
+  { key: "hsk", name: "HSK", symbol: "汉", mocks: hskMocks.length, workshop: "Үг, pinyin, унших, бичих" },
+  { key: "topik", name: "TOPIK", symbol: "한", mocks: topikMocks.length, workshop: "Үг, хангыль, унших, бичих" },
+];
+const findTab = (value: unknown) => EXAMS.find(exam => exam.key === value);
 
-// Five plans (owner rules 2026-11-13, 2026-11-17 and 2026-11-19): ЭЕШ, Англи хэл Basic / Pro and Ази хэл Basic / Pro, beside the
-// free account. The plans page moved from /plans into the
-// Workspace on 2026-11-08; /plans redirects here. Guests can still compare plans.
-export default async function PlansPage() {
+const money = (value: number) => "₮" + value.toLocaleString("en-US");
+const words = (value: number) => value.toLocaleString("en-US");
+
+// /workspace/plans?exam=<exam>&term=3 (owner pick 2026-11-20, "pick exam, then tier"): exam tabs, a 1 / 3 month switch, then
+// the free account beside that exam's Basic and Pro, and that exam's comparison. Guests can compare plans too; every price,
+// order and access decision is made again on the server.
+export default async function PlansPage({ searchParams }: { searchParams: Promise<{ exam?: string; term?: string }> }) {
   // Credit amounts and the pack are admin-editable; a database without those tables falls back to the code defaults.
-  const [session, plans, allowances, packs] = await Promise.all([getSession(), pricedPlans(), creditAllowances().catch(() => defaultAllowances()), creditPacks().catch(() => DEFAULT_CREDIT_PACKS.map(item => ({ ...item })))]);
+  const [session, plans, allowances, packs, query] = await Promise.all([getSession(), pricedPlans(), creditAllowances().catch(() => defaultAllowances()), creditPacks().catch(() => DEFAULT_CREDIT_PACKS.map(item => ({ ...item }))), searchParams]);
   const now = new Date();
-  const active = session ? await getDb().subscription.findMany({ where: { userId: session.user.id, startsAt: { lte: now }, endsAt: { gt: now } }, select: { program: true, endsAt: true } }) : [];
+  const active = session ? await getDb().subscription.findMany({ where: { userId: session.user.id, startsAt: { lte: now }, endsAt: { gt: now } }, orderBy: { endsAt: "asc" }, select: { program: true, endsAt: true } }) : [];
   const owned = new Map(active.map(item => [item.program, item]));
   // The credit tables may be missing on a database that has not run the latest migration; the page still renders.
-  const [credits, picks] = session ? await Promise.all([creditSummary(session.user.id, now).catch(() => null), currentPicks(session.user.id, now).catch(() => null)]) : [null, null];
+  const credits = session ? await creditSummary(session.user.id, now).catch(() => null) : null;
   const date = new Intl.DateTimeFormat("mn-MN", { timeZone: "Asia/Ulaanbaatar", dateStyle: "medium" });
-  const words = (value: number) => value.toLocaleString("en-US");
-  // What every verified account gets without a plan. The numbers are the ones the server enforces.
+
+  const months: PlanTerm = query.term === "3" ? 3 : 1;
+  // The asked exam, else the exam of the student's first active plan, else ЭЕШ.
+  const ownedExam = active.map(row => findAnyPlan(row.program)?.exams).find(exams => exams?.length === 1)?.[0];
+  const exam = findTab(query.exam) ?? findTab(ownedExam) ?? EXAMS[0];
+  const href = (key: string, length: PlanTerm) => `/workspace/plans?exam=${key}${length === 1 ? "" : "&term=" + length}`;
+  const opens = (key: ExamKey) => active.some(row => { const plan = findAnyPlan(row.program); return plan ? planCovers(plan, key) : false; });
+  const tiers = plans.filter(plan => plan.exams.length === 1 && plan.exams[0] === exam.key).sort((a, b) => a.amountMnt - b.amountMnt);
+  const legacy = active.filter(row => legacyPlans.some(plan => plan.program === row.program));
+  // The three-month saving shown on the switch: the largest among this exam's plans.
+  const saving = Math.max(0, ...tiers.map(plan => { const [month, quarter] = plan.terms; return Math.round((1 - quarter.amountMnt / (month.amountMnt * 3)) * 100); }));
+
+  const free = freeMocksOf(exam.key as ExamProgram).length;
   const freeFeatures = [
-    `${freeMocks.length} үнэгүй хагас mock: SAT, IELTS, ЭЕШ-ийн 5 хичээл, JLPT, HSK`,
+    free ? `${exam.name}-ийн ${free} үнэгүй хагас mock` : `${exam.name}-д одоогоор үнэгүй mock байхгүй`,
     "Workspace: AI туслах, үгсийн сан, файлаас шалгалт",
     `Үгсийн санд ${words(VOCABULARY_LIMITS.freeWords)} үг, файлаас ${MY_EXAM_LIMITS.freeExams} шалгалт`,
     `Бүтэн mock-ийг нэг бүрчлэн ${MOCK_PRICE_LABEL}-өөр ${MOCK_PURCHASE_DAYS} хоногоор авна`,
   ];
-  // Columns: the free account first, then the plans in their card order.
-  const mocksCell = (program: string) => ({ entrance: `${entranceTotal} ЭЕШ mock`, english: `${englishMocks} mock (SAT, IELTS, TOEFL)`, asian: `${asianMocks} mock (JLPT, HSK, TOPIK)` })[family(program)] + ", хязгааргүй";
-  const workshopCell = (program: string) => ({ entrance: "—", english: "IELTS, TOEFL", asian: "JLPT, HSK, TOPIK" })[family(program)];
+  const termOf = (plan: PricedPlan) => plan.terms.find(item => item.months === months) ?? plan.terms[0];
   const freeExpert = EXPERT_LIMITS.freeReviews ? `${EXPERT_LIMITS.freeReviews} удаа` : "—";
+  const hasPro = tiers.some(plan => plan.coaching?.length);
   const comparison: { label: string; values: string[] }[] = [
-    { label: "Үнэгүй хагас mock", values: [String(freeMocks.length), ...plans.map(() => String(freeMocks.length))] },
-    { label: "Бүтэн mock", values: [`${MOCK_PRICE_TERM} / mock`, ...plans.map(plan => mocksCell(plan.program))] },
-    { label: "Цаггүй дадлага + AI туслах", values: ["Авсан, үнэгүй mock-д", ...plans.map(plan => plan.mockPicks ? "Сонгосон mock-д" : "✓")] },
-    { label: "Workshop", values: ["IELTS лабын жишээ", ...plans.map(plan => plan.workshops ? workshopCell(plan.program) : "—")] },
-    { label: "AI кредит / сар", values: [formatCredits(allowances.free), ...plans.map(plan => "+" + formatCredits(allowances[plan.program]))] },
-    { label: "Үгсийн сан", values: [VOCABULARY_LIMITS.freeWords, ...plans.map(plan => plan.vocabularyWords)].map(value => `${words(value)} үг`) },
-    { label: "Файлаас шалгалт хадгалах", values: [MY_EXAM_LIMITS.freeExams, ...plans.map(plan => plan.savedExams)].map(String) },
-    { label: "Reading Lab дасгал хадгалах", values: [READING_LIMITS.freePractices, ...plans.map(plan => plan.readingPractices)].map(String) },
-    { label: "Шинжээчийн эссэ үнэлгээ", values: [freeExpert, ...plans.map(plan => plan.expertReviews ? `${plan.expertReviews} / сар` : freeExpert)] },
-    { label: "Хадгалсан явц, үр дүн", values: ["✓", ...plans.map(() => "✓")] },
+    { label: "Үнэгүй хагас mock", values: [String(free), ...tiers.map(() => String(free))] },
+    { label: "Бүтэн mock", values: [`${MOCK_PRICE_TERM} / mock`, ...tiers.map(() => `${exam.mocks} mock, хязгааргүй`)] },
+    { label: "Цаггүй дадлага + AI туслах", values: ["Авсан, үнэгүй mock-д", ...tiers.map(plan => plan.mockPicks ? "Сонгосон mock-д" : "✓")] },
+    { label: "Workshop", values: ["—", ...tiers.map(plan => plan.workshops ? exam.workshop : "—")] },
+    ...(hasPro ? [{ label: "Онооны таамаг, сул талын төлөвлөгөө", values: ["—", ...tiers.map(plan => plan.coaching?.length ? "✓" : "—")] }] : []),
+    { label: "AI кредит / сар", values: [formatCredits(allowances.free), ...tiers.map(plan => "+" + formatCredits(allowances[plan.program]))] },
+    { label: "Үгсийн сан", values: [VOCABULARY_LIMITS.freeWords, ...tiers.map(plan => plan.vocabularyWords)].map(value => `${words(value)} үг`) },
+    { label: "Файлаас шалгалт хадгалах", values: [MY_EXAM_LIMITS.freeExams, ...tiers.map(plan => plan.savedExams)].map(String) },
+    { label: "Reading Lab дасгал хадгалах", values: [READING_LIMITS.freePractices, ...tiers.map(plan => plan.readingPractices)].map(String) },
+    ...(tiers.some(plan => plan.expertReviews) ? [{ label: "Шинжээчийн эссэ үнэлгээ", values: [freeExpert, ...tiers.map(plan => plan.expertReviews ? `${plan.expertReviews} / сар` : freeExpert)] }] : []),
+    { label: "Хадгалсан явц, үр дүн", values: ["✓", ...tiers.map(() => "✓")] },
   ];
   const normal = credits ? Math.max(0, credits.balance - credits.yellow) : 0;
   return <div className="container page-space pricing-page">
     <h1 className="sr-only">Багцууд</h1>
 
+    <div className="pricing-bar">
+      <nav className="pricing-exams" id="pricing-exams" aria-label="Шалгалт">
+        {EXAMS.map(item => <Link key={item.key} href={href(item.key, months)} scroll={false} aria-current={item.key === exam.key ? "page" : undefined} data-owned={opens(item.key) ? "" : undefined} data-exam={item.key}>
+          <span className="pricing-exam-symbol" aria-hidden="true">{item.symbol}</span>
+          <span className="pricing-exam-name">{item.name}</span>
+          {opens(item.key) ? <span className="sr-only"> (идэвхтэй)</span> : null}
+        </Link>)}
+      </nav>
+      <ScrollActiveTab navId="pricing-exams" active={exam.key} />
+      <nav className="pricing-length" aria-label="Хугацаа">
+        {([1, 3] as const).map(length => <Link key={length} href={href(exam.key, length)} scroll={false} aria-current={length === months ? "page" : undefined} data-term={length}>
+          {termLabel(length)}{length === 3 && saving > 0 ? <small>−{saving}%</small> : null}
+        </Link>)}
+      </nav>
+    </div>
+
+    {legacy.length ? <p className="pricing-legacy">{legacy.map(row => { const plan = findAnyPlan(row.program); return <span key={row.program}>Таны хуучин {plan?.shortTitle ?? row.program} багц {date.format(row.endsAt)} хүртэл {plan?.exams.map(key => findTab(key)?.name ?? key).join(", ")}-ийг нээнэ. </span>; })}</p> : null}
 
     <section className="pricing-plans" id="plans" aria-labelledby="pricing-plans-heading">
-      <h2 className="sr-only" id="pricing-plans-heading">Үнэгүй ба сарын эрх</h2>
-      <div className="pricing-grid">
+      <h2 className="sr-only" id="pricing-plans-heading">{exam.name}: үнэгүй ба багцууд</h2>
+      <div className="pricing-grid" data-count={tiers.length + 1}>
         {/* The free account is not a purchase: every verified account has it, with or without a plan. */}
         <article className="pricing-card" data-program="free" data-active={session ? "" : undefined}>
           <header className="pricing-card-top">
@@ -89,22 +126,23 @@ export default async function PlansPage() {
           <p className="pricing-credits"><Bolt /><strong>{formatCredits(allowances.free)}</strong> AI кредит / сар</p>
           <ul className="pricing-features">{freeFeatures.map(feature => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
           <div className="pricing-card-foot">
-            <Link className="button secondary" href={session ? "/exams" : "/register"}>{session ? "Үнэгүй mock үзэх" : "Үнэгүй бүртгүүлэх"} <span aria-hidden="true">→</span></Link>
+            <Link className="button secondary" href={session ? "/exams/" + (exam.key === "entrance" ? "eesh" : exam.key) : "/register"}>{session ? "Үнэгүй mock үзэх" : "Үнэгүй бүртгүүлэх"} <span aria-hidden="true">→</span></Link>
           </div>
         </article>
-        {plans.map(plan => {
-          const current = owned.get(plan.program);
-          const month = plan.mockPicks && picks?.program === plan.program ? picks : null;
-          return <article key={plan.program} className="pricing-card" data-program={plan.program} data-featured={plan.program === "entrance" ? "" : undefined} data-active={current ? "" : undefined}>
+        {tiers.map(plan => {
+          const current = owned.get(plan.program), term = termOf(plan);
+          const perMonth = Math.round(term.amountMnt / term.months / 100) * 100;
+          return <article key={plan.program} className="pricing-card" data-program={plan.program} data-tier={plan.tier} data-featured={plan.tier === "pro" ? "" : undefined} data-active={current ? "" : undefined}>
             <header className="pricing-card-top">
               <span className="pricing-symbol" aria-hidden="true">{plan.symbol}</span>
-              <span className={current ? "status access-unlocked" : "status"}>{current ? "✓ Идэвхтэй" : badges[plan.program]}</span>
+              <span className={current ? "status access-unlocked" : "status"}>{current ? "✓ Идэвхтэй" : plan.tier === "pro" ? "PRO" : `${exam.mocks} MOCK · ХЯЗГААРГҮЙ`}</span>
             </header>
             <h3>{plan.title}</h3>
-            <div className="pricing-price" data-sale={plan.onSale ? "" : undefined}>
-              {plan.onSale ? <s aria-label="Энгийн үнэ">₮{plan.regularMnt.toLocaleString("en-US")}</s> : null}
-              <strong>₮{plan.amountMnt.toLocaleString("en-US")}</strong><span>/ сар</span>
-              {plan.onSale ? <p className="pricing-sale-note">Хямдарсан үнэ{plan.saleEndsAt ? ` · ${date.format(plan.saleEndsAt)} хүртэл` : ""}</p> : null}
+            <div className="pricing-price" data-sale={term.onSale ? "" : undefined}>
+              {term.onSale ? <s aria-label="Энгийн үнэ">{money(term.regularMnt)}</s> : null}
+              <strong>{money(term.amountMnt)}</strong><span>/ {term.months === 1 ? "сар" : termLabel(term.months)}</span>
+              {term.months > 1 ? <p className="pricing-term-note">Сард {money(perMonth)}</p> : null}
+              {term.onSale ? <p className="pricing-sale-note">Хямдарсан үнэ{term.saleEndsAt ? ` · ${date.format(term.saleEndsAt)} хүртэл` : ""}</p> : null}
             </div>
             <p className="pricing-credits"><Bolt /><strong>{formatCredits(allowances[plan.program])}</strong> AI кредит / сар</p>
             <ul className="pricing-features">
@@ -112,10 +150,9 @@ export default async function PlansPage() {
               {plan.vocabularyWords > VOCABULARY_LIMITS.freeWords || plan.savedExams > MY_EXAM_LIMITS.freeExams
                 ? <li><span aria-hidden="true">✓</span>Үгсийн санд {words(plan.vocabularyWords)} үг, файлаас {plan.savedExams} шалгалт</li> : null}
             </ul>
-            {month ? <p className="pricing-picks" data-full={month.slugs.length >= month.limit ? "" : undefined}>Энэ сар {month.slugs.length}/{month.limit} mock сонгосон · {date.format(new Date(month.end))}-нд шинэчлэгдэнэ</p> : null}
             <div className="pricing-card-foot">
               {current ? <p className="pricing-expiry">{date.format(current.endsAt)} хүртэл</p> : null}
-              <Link className="button" href={"/subscribe/" + plan.program}>{current ? "Багцаа сунгах" : "Багц сонгох"} <span aria-hidden="true">→</span></Link>
+              <Link className="button" href={"/subscribe/" + plan.program + (term.months === 1 ? "" : "?term=" + term.months)}>{current ? `${termLabel(term.months)} сунгах` : "Багц сонгох"} <span aria-hidden="true">→</span></Link>
             </div>
           </article>;
         })}
@@ -123,13 +160,13 @@ export default async function PlansPage() {
     </section>
 
     <section className="pricing-compare" aria-labelledby="pricing-compare-heading">
-      <div className="pricing-section-head"><h2 id="pricing-compare-heading">Харьцуулалт</h2></div>
+      <div className="pricing-section-head"><h2 id="pricing-compare-heading">{exam.name}: харьцуулалт</h2></div>
       <div className="pricing-table-wrap">
-        <table className="pricing-table">
-          <caption className="sr-only">Үнэгүй бүртгэл болон ЭЕШ, Англи хэл, Ази хэл багцуудын харьцуулалт</caption>
-          <thead><tr><th scope="col">Багц</th><th scope="col">Үнэгүй</th>{plans.map(plan => <th scope="col" key={plan.program}>{plan.shortTitle}</th>)}</tr></thead>
+        <table className="pricing-table" data-count={tiers.length + 1}>
+          <caption className="sr-only">Үнэгүй бүртгэл болон {exam.name}-ийн багцуудын харьцуулалт</caption>
+          <thead><tr><th scope="col">Багц</th><th scope="col">Үнэгүй</th>{tiers.map(plan => <th scope="col" key={plan.program}>{plan.shortTitle}</th>)}</tr></thead>
           <tbody>{comparison.map(row => <tr key={row.label}><th scope="row">{row.label}</th>{row.values.map((value, index) => <td key={index} data-out={value === "—" ? "" : undefined}>{value === "✓" ? <span className="pricing-check" aria-label="Багтсан">✓</span> : value}</td>)}</tr>)}</tbody>
-          <tfoot><tr><th scope="row">Сарын үнэ</th><td><strong>₮0</strong></td>{plans.map(plan => <td key={plan.program}>{plan.onSale ? <s className="plan-was">₮{plan.regularMnt.toLocaleString("en-US")}</s> : null} <strong>₮{plan.amountMnt.toLocaleString("en-US")}</strong></td>)}</tr></tfoot>
+          <tfoot><tr><th scope="row">Үнэ / {months === 1 ? "сар" : termLabel(months)}</th><td><strong>₮0</strong></td>{tiers.map(plan => { const term = termOf(plan); return <td key={plan.program}>{term.onSale ? <s className="plan-was">{money(term.regularMnt)}</s> : null} <strong>{money(term.amountMnt)}</strong></td>; })}</tr></tfoot>
         </table>
       </div>
     </section>

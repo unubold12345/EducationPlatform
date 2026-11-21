@@ -238,7 +238,7 @@ export function ImportPanel({ userId, decks, room, full, onSaved, onClose, confi
     </div>
     {error ? <p className={styles.error} role="alert">{error}</p> : null}
     <div className={styles.importFoot}>
-      <p className={styles.hint}><Icon name="info" size={15} /><span>Файлд өөрийн орчуулга байвал түүнийг ашиглана. Бусад үгийг AI орчуулах тул хадгалахаасаа өмнө шалгаарай. Хугацаатай шалгалтын үеэр хаалттай.</span></p>
+      <p className={styles.hint}><Icon name="info" size={15} /><span>Файлд өөрийн орчуулга байвал түүнийг ашиглана. Бусад үгийг AI орчуулах тул хадгалахаасаа өмнө шалгана уу. Хугацаатай шалгалтын үеэр хаалттай.</span></p>
       <div className={styles.importAction}>
         {full ? null : <CreditCost action="vocabulary-import" cost={vocabularyImportHold(wanted)} upTo />}
         <button type="button" className={styles.primary} onClick={() => void scan()} disabled={!picked || pending || material.preparing || full} aria-busy={pending}>

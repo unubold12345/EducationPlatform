@@ -14,7 +14,7 @@ export type GoalExamMeta = {
 };
 
 export const GOAL_EXAMS: GoalExamMeta[] = [
-  { id: "sat", label: "SAT", levelLabel: "Хувилбар", tone: "blue", hub: "/exams/sat", workshop: null,
+  { id: "sat", label: "SAT", levelLabel: "Хувилбар", tone: "blue", hub: "/exams/sat", workshop: "/workspace/workshop?exam=sat",
     levels: [{ id: "digital", label: "Digital SAT", onSite: true, slugPrefix: "sat-" }] },
   { id: "ielts", label: "IELTS", levelLabel: "Төрөл", tone: "violet", hub: "/exams/ielts", workshop: "/workspace/workshop?exam=ielts",
     levels: [

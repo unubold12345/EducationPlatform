@@ -1,49 +1,98 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { subscriptionPlans,legacyPlans,allPlans,findSubscriptionPlan,findAnyPlan,planCovers,salePlanFor,planMonth,addCalendarMonth,formatBillingDate,chargedPrice,validSalePrice,saleEndFromDate,planHomeHref,planWorkshopFor,workshopPlansFor,PRO_OF } from "../src/modules/subscriptions/plans.ts";
+import { subscriptionPlans,legacyPlans,allPlans,findSubscriptionPlan,findAnyPlan,planCovers,salePlanFor,examPlans,planMonth,addCalendarMonth,addCalendarMonths,formatBillingDate,chargedPrice,validSalePrice,saleEndFromDate,planHomeHref,planWorkshopFor,workshopPlansFor,PRO_OF,PLAN_TERMS,isPlanTerm,priceKey,parsePriceKey,defaultTermPrice } from "../src/modules/subscriptions/plans.ts";
 import { MOCK_PURCHASE_DAYS,MOCK_PURCHASE_MS,MOCK_PRICE_TERM } from "../src/modules/exams/pricing.ts";
 import { DEFAULT_CREDIT_PACKS,validCreditPacks } from "../src/modules/credits/pricing.ts";
 const text=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
-test("five plans: ЭЕШ, Англи хэл Basic / Pro and Ази хэл Basic / Pro (owner rule 2026-11-19); Гадаад хэл, IELTS and SAT are retired",()=>{
-  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt]),[["entrance","ЭЕШ",29900],["english_basic","Англи хэл Basic",29900],["english_pro","Англи хэл Pro",59900],["asian_basic","Ази хэл Basic",29900],["asian_pro","Ази хэл Pro",59900]]);
-  // What each plan includes: monthly AI credits, bank size, saved file exams (the same Basic and Pro limits as Гадаад хэл had).
-  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.aiCredits,p.vocabularyWords,p.savedExams]),[["entrance",1200,500,5],["english_basic",1200,1500,5],["english_pro",3000,3000,15],["asian_basic",1200,1500,5],["asian_pro",3000,3000,15]]);
+test("one plan per exam (owner rule 2026-11-20): ЭЕШ, SAT, IELTS, TOEFL, JLPT, HSK, TOPIK, and Pro for SAT, IELTS, TOEFL; the family plans are retired",()=>{
+  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",29900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",59900,"pro"],["ielts_basic","IELTS Basic",29900,"basic"],["ielts_pro","IELTS Pro",59900,"pro"],["toefl_basic","TOEFL Basic",29900,"basic"],["toefl_pro","TOEFL Pro",59900,"pro"],["jlpt_basic","JLPT",29900,"basic"],["hsk_basic","HSK",29900,"basic"],["topik_basic","TOPIK",29900,"basic"]]);
+  // Only SAT, IELTS and TOEFL have a Pro for now.
+  assert.deepEqual(subscriptionPlans.filter(p=>p.tier==="pro").map(p=>p.exams[0]),["sat","ielts","toefl"]);
+  // What each plan includes: monthly AI credits, bank size, saved file exams (Basic and Pro limits as before).
+  for(const plan of subscriptionPlans){
+    const want=plan.tier==="pro"?[3000,3000,15]:[1200,plan.program==="entrance"?500:1500,5];
+    assert.deepEqual([plan.aiCredits,plan.vocabularyWords,plan.savedExams],want,plan.program);
+    assert.equal(plan.exams.length,1,plan.program+" covers one exam");
+  }
   assert.equal(findSubscriptionPlan("all"),undefined);
   assert.equal(findSubscriptionPlan("../../language"),undefined);
   // Retired plans are not sold or renewed, but a subscription bought before the change is still recognised.
-  for(const program of ["language_basic","language","ielts","sat"]){assert.equal(findSubscriptionPlan(program),undefined,program);assert.equal(findAnyPlan(program)?.program,program);}
-  assert.deepEqual(legacyPlans.map(p=>p.program),["language_basic","language","ielts","sat"]);
-  // Every program a row may name is allowed by the latest CHECK constraint.
-  const migration=text("prisma/migrations/20261119120000_english_asian_plans/migration.sql");
+  const retired=["english_basic","english_pro","asian_basic","asian_pro","language_basic","language","ielts","sat"];
+  for(const program of retired){assert.equal(findSubscriptionPlan(program),undefined,program);assert.equal(findAnyPlan(program)?.program,program);}
+  assert.deepEqual(legacyPlans.map(p=>p.program),retired);
+  // Every program a row may name is allowed by the latest CHECK constraint, and orders gain a "months" column.
+  const migration=text("prisma/migrations/20261120200000_exam_plans_and_terms/migration.sql");
   for(const plan of allPlans)assert.match(migration,new RegExp(`'${plan.program}'.*'${plan.program}'`,"s"),plan.program);
+  assert.match(migration,/ALTER TABLE "SubscriptionOrder" ADD COLUMN "months" INTEGER NOT NULL DEFAULT 1;/);
+  assert.match(migration,/CHECK \("months" IN \(1, 3\)\)/);
+  assert.doesNotMatch(migration,/DROP TABLE|DROP COLUMN|DELETE FROM|UPDATE "/,"additive only");
 });
-test("ЭЕШ opens every ЭЕШ mock; Англи хэл SAT, IELTS and TOEFL, Ази хэл JLPT, HSK and TOPIK, each with its workshops and no monthly picks",()=>{
+test("each exam's plan opens that exam's mocks and workshops only, with no monthly picks; retired family plans keep their three exams",()=>{
   const entrance=findSubscriptionPlan("entrance");
   assert.equal(entrance.mockPicks,null);assert.deepEqual(entrance.exams,["entrance"]);assert.equal(entrance.workshops,false);
-  for(const [family,exams,others] of [["english",["sat","ielts","toefl"],["jlpt","hsk","topik"]],["asian",["jlpt","hsk","topik"],["sat","ielts","toefl"]]])for(const tier of ["basic","pro"]){
-    const plan=findSubscriptionPlan(family+"_"+tier);
-    assert.equal(plan.mockPicks,null);assert.equal(plan.workshops,true);assert.deepEqual(plan.exams,exams);
-    for(const exam of exams){assert.ok(planCovers(plan,exam),exam);assert.ok(planWorkshopFor(plan,exam),exam);}
-    for(const exam of [...others,"entrance"]){assert.ok(!planCovers(plan,exam),plan.program+" "+exam);assert.ok(!planWorkshopFor(plan,exam),plan.program+" "+exam);}
-    assert.equal(planHomeHref(plan.program),"/exams");
+  const all=["entrance","sat","ielts","toefl","jlpt","hsk","topik"];
+  for(const plan of subscriptionPlans){
+    const [exam]=plan.exams;
+    assert.equal(plan.mockPicks,null,plan.program);
+    assert.ok(planCovers(plan,exam),plan.program);
+    for(const other of all.filter(item=>item!==exam)){assert.ok(!planCovers(plan,other),plan.program+" "+other);assert.ok(!planWorkshopFor(plan,other),plan.program+" "+other);}
+    assert.equal(planHomeHref(plan.program),exam==="entrance"?"/programs/entrance":"/exams/"+exam);
   }
-  // The "or take the plan" link offers the cheapest plan that covers the programme.
-  for(const exam of ["sat","ielts","toefl"])assert.equal(salePlanFor(exam)?.program,"english_basic",exam);
-  for(const exam of ["jlpt","hsk","topik"])assert.equal(salePlanFor(exam)?.program,"asian_basic",exam);
-  assert.deepEqual(workshopPlansFor("jlpt").map(p=>p.program),["asian_basic","asian_pro"]);
-  assert.deepEqual(workshopPlansFor("toefl").map(p=>p.program),["english_basic","english_pro"]);
+  // Workshops: IELTS and TOEFL labs, SAT labs and lessons (2026-11-20), JLPT/HSK/TOPIK decks; ЭЕШ's Workshop is open to all.
+  for(const exam of ["ielts","toefl","sat","jlpt","hsk","topik"])assert.ok(workshopPlansFor(exam).length>0,exam);
+  assert.deepEqual(workshopPlansFor("jlpt").map(p=>p.program),["jlpt_basic"]);
+  assert.deepEqual(workshopPlansFor("toefl").map(p=>p.program),["toefl_basic","toefl_pro"]);
+  assert.deepEqual(workshopPlansFor("sat").map(p=>p.program),["sat_basic","sat_pro"]);
   assert.deepEqual(workshopPlansFor("entrance"),[]);
-  // A retired Гадаад хэл plan keeps every mock and workshop until it ends; the retired IELTS plan only IELTS.
+  // The "or take the plan" link offers the exam's own Basic; examPlans lists Basic then Pro.
+  for(const exam of ["sat","ielts","toefl","jlpt","hsk","topik"])assert.equal(salePlanFor(exam)?.program,exam+"_basic",exam);
+  assert.deepEqual(examPlans("ielts").map(p=>p.program),["ielts_basic","ielts_pro"]);
+  assert.deepEqual(examPlans("hsk").map(p=>p.program),["hsk_basic"]);
+  // Retired family plans keep every mock and workshop of their family until they end; Гадаад хэл every exam but ЭЕШ.
+  for(const [program,exams] of [["english_basic",["sat","ielts","toefl"]],["english_pro",["sat","ielts","toefl"]],["asian_basic",["jlpt","hsk","topik"]],["asian_pro",["jlpt","hsk","topik"]]]){
+    assert.deepEqual(findAnyPlan(program).exams,exams,program);
+    for(const exam of exams)assert.ok(planCovers(findAnyPlan(program),exam),program+" "+exam);
+    assert.equal(planHomeHref(program),"/exams");
+  }
   for(const program of ["language_basic","language"])for(const exam of ["sat","ielts","toefl","jlpt","hsk","topik"])assert.ok(planWorkshopFor(findAnyPlan(program),exam),program+" "+exam);
   assert.ok(planWorkshopFor(findAnyPlan("ielts"),"ielts"));assert.ok(!planWorkshopFor(findAnyPlan("ielts"),"toefl"));assert.ok(!planWorkshopFor(findAnyPlan("sat"),"sat"));
   assert.ok(!planWorkshopFor(undefined,"ielts"));
   assert.equal(planHomeHref("entrance"),"/programs/entrance");assert.equal(planHomeHref("language"),"/exams");assert.equal(planHomeHref("language_basic"),"/exams");
   assert.equal(salePlanFor("entrance")?.program,"entrance");
   assert.equal(salePlanFor("unknown"),undefined);
-  // The retired plans keep their old rule: every mock of their own programme, no picks.
+  // The retired IELTS and SAT plans keep their old rule: every mock of their own programme, no picks.
   assert.deepEqual([findAnyPlan("ielts").exams,findAnyPlan("ielts").mockPicks,findAnyPlan("ielts").workshops],[["ielts"],null,true]);
   assert.deepEqual([findAnyPlan("sat").exams,findAnyPlan("sat").mockPicks],[["sat"],null]);
+});
+test("every plan is sold for 1 or 3 billing months; the 3-month price is its own price row and adds three calendar steps",()=>{
+  assert.deepEqual([...PLAN_TERMS],[1,3]);
+  for(const ok of [1,3])assert.ok(isPlanTerm(ok));
+  for(const bad of [0,2,4,12,"3",null,undefined,1.5])assert.ok(!isPlanTerm(bad),String(bad));
+  // Default three-month prices: about 11% below three months (owner answer 2026-11-20); every plan has one.
+  for(const plan of subscriptionPlans){
+    assert.equal(plan.quarterMnt,plan.tier==="pro"?159900:79900,plan.program);
+    assert.ok(plan.quarterMnt<plan.amountMnt*3,plan.program);
+    assert.equal(defaultTermPrice(plan,1),plan.amountMnt);assert.equal(defaultTermPrice(plan,3),plan.quarterMnt);
+  }
+  // Price keys: the one-month row keeps the plan's own key (rows admins already saved), three months add ":3m".
+  assert.equal(priceKey("ielts_pro",1),"ielts_pro");assert.equal(priceKey("ielts_pro",3),"ielts_pro:3m");
+  assert.deepEqual([parsePriceKey("ielts_pro:3m")?.plan.program,parsePriceKey("ielts_pro:3m")?.months],["ielts_pro",3]);
+  assert.deepEqual([parsePriceKey("entrance")?.plan.program,parsePriceKey("entrance")?.months],["entrance",1]);
+  for(const bad of ["ielts_pro:2m","ielts_pro:1m","ielts_pro:3","english_pro","english_pro:3m","language:3m","x:3m","",null,42,"a".repeat(50)])assert.equal(parsePriceKey(bad),undefined,String(bad));
+  // Three months are three billing-calendar steps (the same steps plan months and credits count).
+  const start=new Date("2026-01-30T02:00:00Z");
+  assert.equal(addCalendarMonths(start,1).getTime(),addCalendarMonth(start).getTime());
+  assert.equal(addCalendarMonths(start,3).getTime(),addCalendarMonth(addCalendarMonth(addCalendarMonth(start))).getTime());
+  assert.equal(addCalendarMonths(start,3).toISOString(),"2026-04-28T02:00:00.000Z","30 January -> 28 February -> 28 March -> 28 April");
+  // The order API takes { program } or { program, months }; the server prices the length and adds its months on payment.
+  const route=text("src/app/api/subscriptions/orders/route.ts"),service=text("src/modules/subscriptions/service.ts");
+  assert.match(route,/if\(keys\.some\(key=>key!=="program"&&key!=="months"\)\)throw new ApiError\(400/);
+  assert.match(route,/if\(!isPlanTerm\(months\)\)throw new ApiError\(400/);
+  assert.match(service,/const priced=await pricedTerm\(program,months\);if\(!priced\)throw new ApiError\(404/);
+  assert.match(service,/const end=addCalendarMonths\(start,priced\.term\.months\);/);
+  assert.match(service,/const openKey=\(userId:string,program:string,months:PlanTerm\)=>userId\+":"\+program\+\(months===1\?"":":"\+months\+"m"\);/);
+  assert.match(text("prisma/schema.prisma"),/months Int @default\(1\)/);
 });
 test("a plan month is the subscription's billing month, renewals included, and ends with the plan",()=>{
   const at=text=>Date.parse(text);
@@ -154,14 +203,14 @@ test("a plan sale charges the lower price until it ends, and never raises a pric
   for(const bad of ["2026-11-19","2026-13-01","30.11.2026","",null,undefined,5])assert.equal(saleEndFromDate(bad,now),null,String(bad));
   // The server prices every order and checks it again when it is confirmed; the page never sends a price.
   assert.match(text("src/modules/subscriptions/prices.ts"),/const amountMnt = chargedPrice\(regularMnt, row, now\);/);
-  assert.match(text("src/modules/subscriptions/service.ts"),/order\.amountMnt!==plan\.amountMnt/);
+  assert.match(text("src/modules/subscriptions/service.ts"),/order\.amountMnt!==priced\.term\.amountMnt/);
   const admin=text("src/modules/admin/service.ts");
   assert.match(admin,/"set-price","set-sale",/);
   assert.match(admin,/if\(amount!==null&&!validSalePrice\(amount,regular\)\)throw new ApiError\(400/);
   assert.match(admin,/dropSale/,"a regular price at or below the sale clears the sale");
 });
-test("Basic is not sold on top of an active Pro of its family or the retired Гадаад хэл Pro",()=>{
-  assert.deepEqual(PRO_OF,{english_basic:["english_pro","language"],asian_basic:["asian_pro","language"]});
+test("a Basic is not sold on top of an active Pro of its exam, or a retired family Pro that covers it",()=>{
+  assert.deepEqual(PRO_OF,{sat_basic:["sat_pro","english_pro","language"],ielts_basic:["ielts_pro","english_pro","language"],toefl_basic:["toefl_pro","english_pro","language"]});
   assert.match(text("src/modules/subscriptions/service.ts"),/for\(const pro of PRO_OF\[plan\.program\]\?\?\[\]\)if\(await hasSubscription\(userId,pro\)\)throw new ApiError\(409/);
 });
 test("credit packs are a list of 1-12 different sizes with a default set",()=>{

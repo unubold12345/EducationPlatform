@@ -123,9 +123,10 @@ export async function currentPicks(userId: string, now = new Date()) {
 }
 
 /**
- * Whether an active plan opens an exam's workshops (owner rule 2026-11-19): a plan with workshops that covers the exam.
- * IELTS and TOEFL: Англи хэл Basic / Pro; JLPT, HSK, TOPIK: Ази хэл Basic / Pro. The retired Гадаад хэл plans cover every
- * exam and the retired IELTS plan IELTS, until they end. A free account and the other family's plans get none.
+ * Whether an active plan opens an exam's workshops: a plan with workshops that covers the exam. Owner rule 2026-11-20: each
+ * exam's own plan (IELTS Basic / Pro, TOEFL Basic / Pro, JLPT, HSK, TOPIK). The retired Англи хэл / Ази хэл plans cover their
+ * three exams, the retired Гадаад хэл plans every exam and the retired IELTS plan IELTS, until they end. A free account and
+ * other exams' plans get none.
  */
 export async function hasExamWorkshop(userId: string, exam: string, now = new Date()) {
   const rows = await getDb().subscription.findMany({ where: { userId, startsAt: { lte: now }, endsAt: { gt: now } }, select: { program: true } });

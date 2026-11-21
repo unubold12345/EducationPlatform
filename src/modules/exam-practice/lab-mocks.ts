@@ -13,7 +13,7 @@ import { sectionSkill, type LabSkill } from "./skills";
 
 // The mocks a Workshop lab lists for one skill (owner request 2026-11-19), with what the student may open and how far
 // they got. Display only: the lab mock page checks access, the open sitting and the plan again.
-export type LabExam = "ielts" | "toefl" | "jlpt" | "hsk" | "topik";
+export type LabExam = "ielts" | "toefl" | "sat" | "jlpt" | "hsk" | "topik";
 export type LabMock = {
   slug: string; title: string; theme?: string; href: string;
   /** Whether the student can open it now (free, bought or in a plan); otherwise `href` is the mock's briefing. */
@@ -24,6 +24,7 @@ export type LabMock = {
 const catalogs: Record<LabExam, () => { slug: string; title: string; theme?: string }[]> = {
   ielts: () => examDefinitions.filter(exam => exam.program === "ielts").map(exam => ({ slug: exam.slug, title: exam.title })),
   toefl: () => toeflMocks.map(mock => ({ slug: mock.slug, title: mock.title, theme: mock.theme })),
+  sat: () => examDefinitions.filter(exam => exam.program === "sat").map(exam => ({ slug: exam.slug, title: exam.title })),
   jlpt: () => jlptMocks.map(mock => ({ slug: mock.slug, title: mock.title, theme: mock.theme })),
   hsk: () => hskMocks.map(mock => ({ slug: mock.slug, title: mock.title, theme: mock.theme })),
   topik: () => topikMocks.map(mock => ({ slug: mock.slug, title: mock.title, theme: mock.theme })),

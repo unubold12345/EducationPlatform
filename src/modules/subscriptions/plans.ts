@@ -1,13 +1,16 @@
-// Monthly plans (owner rules 2026-11-13, 2026-11-17 and 2026-11-19): the free account plus five plans.
-// - entrance (ЭЕШ, 29,900): every ЭЕШ mock and its practice mode, no limit.
-// - english_basic / english_pro (Англи хэл Basic 29,900 / Pro 59,900): every SAT, IELTS and TOEFL mock, no limit, and the
-//   IELTS and TOEFL workshops.
-// - asian_basic / asian_pro (Ази хэл Basic 29,900 / Pro 59,900): every JLPT, HSK and TOPIK mock, no limit, and their
-//   workshops (word decks, kana/pinyin/hangul, reading and writing).
-// Basic and Pro differ only in limits: 1,200 / 3,000 AI credits, a 1,500 / 3,000-word bank, 5 / 15 saved file exams.
-// On 2026-11-19 the owner split Гадаад хэл Basic / Pro (`language_basic` / `language`, every non-ЭЕШ mock) into the two
-// families; those two are retired like the IELTS and SAT plans before them: no longer sold or renewed, and a subscription
-// bought before the change keeps every mock and workshop it opened, its AI credits and limits until it ends (`legacyPlans`).
+// Plans (owner rule 2026-11-20, after 2026-11-13, 2026-11-17 and 2026-11-19): the free account plus one plan per exam.
+// - entrance (ЭЕШ), sat_basic, ielts_basic, toefl_basic, jlpt_basic, hsk_basic, topik_basic: every mock of that one exam and its
+//   practice mode, no limit, and that exam's workshops (IELTS and TOEFL labs; SAT labs, rules and tools since 2026-11-20;
+//   JLPT, HSK and TOPIK decks, reading and writing). ЭЕШ's Workshop is open to everyone and uses mock access instead.
+//   Placeholder price 29,900 a month for every one of them.
+// - sat_pro, ielts_pro, toefl_pro: the same exam, plus Pro coaching for it (score forecast, progress report, weak-spot plan;
+//   SAT Pro also the SAT skill drills) and the larger limits. Only these three
+//   exams have a Pro for now.
+// Every plan is sold for one billing month or for three (`PLAN_TERMS`); the three-month price is its own admin-editable row.
+// Basic and Pro differ only in coaching and limits: 1,200 / 3,000 AI credits, a 1,500 / 3,000-word bank, 5 / 15 saved file exams.
+// The family plans of 2026-11-19 (Англи хэл Basic / Pro for SAT, IELTS, TOEFL; Ази хэл Basic / Pro for JLPT, HSK, TOPIK) and the
+// Гадаад хэл, IELTS and SAT plans before them are retired: no longer sold or renewed, and a subscription bought before the change
+// keeps every mock and workshop it opened, its AI credits and limits until it ends (`legacyPlans`).
 //
 // aiCredits: monthly AI credits the plan adds to the free allowance (see src/modules/credits/pricing.ts).
 // vocabularyWords: the vocabulary bank size while the plan is active; the largest active plan wins and the
@@ -18,52 +21,94 @@
 // largest active plan wins and a free account keeps READING_LIMITS.freePractices (see reading-lab/state.ts).
 // expertReviews: Essay Studio expert reviews by Claude Opus a plan month (owner rule 2026-11-17, revised the same day: Basic 2,
 // Pro 5); 0 means the plan adds none, and an account without one gets EXPERT_LIMITS.freeReviews (now 0; see writing-lab/expert.ts).
-// The Essay Studio is English, so only the English plans add reviews.
+// The Essay Studio is IELTS and TOEFL writing, so only those plans add reviews.
 // exams: the exam programmes whose mocks the plan opens. mockPicks: mocks a student may pick per plan month,
-// null when every covered mock is open. workshops: the plan opens the workshops of the exams it covers (IELTS and TOEFL
-// labs and guided tasks; JLPT, HSK and TOPIK decks, reading and writing); see `planWorkshopFor`.
-export type SubscriptionProgram = "entrance" | "english_basic" | "english_pro" | "asian_basic" | "asian_pro" | "language" | "language_basic" | "ielts" | "sat";
+// null when every covered mock is open. workshops: the plan opens the workshops of the exams it covers; see `planWorkshopFor`.
+// quarterMnt: the default price of three billing months (admins can change it, like the monthly price).
+/** SAT, IELTS, TOEFL (english) or JLPT, HSK, TOPIK (asian): how the progress pages group exams. ЭЕШ has no coaching. */
+export type CoachingFamily = "english" | "asian";
+export type SubscriptionProgram = "entrance" | "sat_basic" | "sat_pro" | "ielts_basic" | "ielts_pro" | "toefl_basic" | "toefl_pro" | "jlpt_basic" | "hsk_basic" | "topik_basic"
+  | "english_basic" | "english_pro" | "asian_basic" | "asian_pro" | "language" | "language_basic" | "ielts" | "sat";
 export type ExamKey = "sat" | "ielts" | "entrance" | "jlpt" | "hsk" | "toefl" | "topik";
+/** An exam with Pro coaching: every exam but ЭЕШ. */
+export type CoachingExam = Exclude<ExamKey, "entrance">;
+export type PlanTier = "basic" | "pro";
 export type PlanDefinition = {
-  program: SubscriptionProgram; title: string; shortTitle: string; amountMnt: number; aiCredits: number;
+  program: SubscriptionProgram; title: string; shortTitle: string; amountMnt: number; quarterMnt: number; tier: PlanTier; aiCredits: number;
   vocabularyWords: number; savedExams: number; readingPractices: number; expertReviews: number; symbol: string; description: string; features: readonly string[];
   exams: readonly ExamKey[]; mockPicks: number | null; workshops: boolean;
+  /** Pro coaching (owner rules 2026-11-20): the exams whose score forecast, progress report and weak-spot plan this plan opens;
+   * "sat" also opens the SAT drills. */
+  coaching?: readonly CoachingExam[];
 };
 export const ENGLISH_EXAMS = ["sat", "ielts", "toefl"] as const satisfies readonly ExamKey[];
 export const ASIAN_EXAMS = ["jlpt", "hsk", "topik"] as const satisfies readonly ExamKey[];
 
+/** Placeholder prices (owner rule 2026-11-20: "for now" 29,900 for every exam's plan); admins change them in the Prices tab. */
+const BASIC = { amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, mockPicks:null } as const;
+const PRO = { amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, mockPicks:null } as const;
+const PRO_FEATURES = ["Онооны таамаг, сарын ахицын тайлан", "Сул талын төлөвлөгөө"] as const;
+/** SAT Workshop (owner request 2026-11-20): seven workshops, see src/modules/sat-workshop/catalog.ts. */
+const SAT_WORKSHOP_FEATURE = "SAT workshop: R&W, Math лаб, дүрэм, шилжилт, Desmos, цаг, оноо";
+
 export const subscriptionPlans = [
-  { program:"entrance", title:"ЭЕШ", shortTitle:"ЭЕШ", amountMnt:29900, aiCredits:1200, vocabularyWords:500, savedExams:5, readingPractices:5, expertReviews:0, symbol:"∑", exams:["entrance"], mockPicks:null, workshops:false,
+  { program:"entrance", title:"ЭЕШ", shortTitle:"ЭЕШ", ...BASIC, vocabularyWords:500, expertReviews:0, symbol:"∑", exams:["entrance"], workshops:false,
     description:"ЭЕШ-ийн бүх хичээлийн бүтэн mock шалгалт, дадлага хязгааргүй.",
     features:["Бүх 194 ЭЕШ mock: математик 55, физик 60, хими 18, биологи 21, англи 40", "Хязгааргүй өгөх, цаггүй дадлага", "AI туслах, тайлбартай үр дүн", "Хадгалсан явц, дахин өгөх боломж"] },
-  { program:"english_basic", title:"Англи хэл Basic", shortTitle:"Англи хэл Basic", amountMnt:29900, aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:2, symbol:"En", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true,
-    description:"SAT, IELTS, TOEFL-ийн бүх mock, IELTS ба TOEFL workshop. Үндсэн багц.",
-    features:["SAT, IELTS, TOEFL-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "IELTS, TOEFL workshop: mock-ийн сонсгол, уншлага", "Шинжээчийн эссэ үнэлгээ: сард 2", "AI туслах, тайлбартай үр дүн"] },
-  { program:"english_pro", title:"Англи хэл Pro", shortTitle:"Англи хэл Pro", amountMnt:59900, aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"En+", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true,
-    description:"Англи хэл Basic-ийн бүх боломж, нэмээд 3,000 AI кредит, 3,000 үгийн сан, 15 файлаас шалгалт.",
-    features:["SAT, IELTS, TOEFL-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "IELTS, TOEFL workshop: mock-ийн сонсгол, уншлага", "Шинжээчийн эссэ үнэлгээ: сард 5", "AI туслах, тайлбартай үр дүн"] },
-  { program:"asian_basic", title:"Ази хэл Basic", shortTitle:"Ази хэл Basic", amountMnt:29900, aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:0, symbol:"あ", exams:ASIAN_EXAMS, mockPicks:null, workshops:true,
-    description:"JLPT, HSK, TOPIK-ийн бүх mock, үгсийн сан, унших, бичих workshop. Үндсэн багц.",
-    features:["JLPT, HSK, TOPIK-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "Үгсийн сан, хирагана, pinyin, хангыль", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
-  { program:"asian_pro", title:"Ази хэл Pro", shortTitle:"Ази хэл Pro", amountMnt:59900, aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:0, symbol:"あ+", exams:ASIAN_EXAMS, mockPicks:null, workshops:true,
-    description:"Ази хэл Basic-ийн бүх боломж, нэмээд 3,000 AI кредит, 3,000 үгийн сан, 15 файлаас шалгалт.",
-    features:["JLPT, HSK, TOPIK-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "Үгсийн сан, хирагана, pinyin, хангыль", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
+  { program:"sat_basic", title:"SAT Basic", shortTitle:"SAT Basic", ...BASIC, expertReviews:0, symbol:"x²", exams:["sat"], workshops:true,
+    description:"Digital SAT-ийн бүх бүтэн mock, SAT workshop, цаггүй дадлага хязгааргүй.",
+    features:["SAT-ийн бүх бүтэн mock", "Хязгааргүй өгөх, цаггүй дадлага", SAT_WORKSHOP_FEATURE, "AI туслах, тайлбартай үр дүн"] },
+  { program:"sat_pro", title:"SAT Pro", shortTitle:"SAT Pro", ...PRO, expertReviews:0, symbol:"x²+", exams:["sat"], workshops:true, coaching:["sat"],
+    description:"SAT Basic-ийн бүх боломж, нэмээд албан бус онооны таамаг, сул талын төлөвлөгөө, SAT сэдвийн дасгал.",
+    features:["SAT-ийн бүх бүтэн mock", "Хязгааргүй өгөх, цаггүй дадлага", SAT_WORKSHOP_FEATURE, ...PRO_FEATURES, "SAT сэдвийн 10 асуултын дасгал", "AI туслах, тайлбартай үр дүн"] },
+  { program:"ielts_basic", title:"IELTS Basic", shortTitle:"IELTS Basic", ...BASIC, expertReviews:2, symbol:"Aa", exams:["ielts"], workshops:true,
+    description:"IELTS Academic-ийн бүх mock, IELTS workshop, сард 2 шинжээчийн эссэ үнэлгээ.",
+    features:["IELTS Academic-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "IELTS workshop: сонсгол, уншлага, Writing & Speaking", "Шинжээчийн эссэ үнэлгээ: сард 2", "AI туслах, тайлбартай үр дүн"] },
+  { program:"ielts_pro", title:"IELTS Pro", shortTitle:"IELTS Pro", ...PRO, expertReviews:5, symbol:"Aa+", exams:["ielts"], workshops:true, coaching:["ielts"],
+    description:"IELTS Basic-ийн бүх боломж, нэмээд band-ийн таамаг, сул талын төлөвлөгөө, сард 5 эссэ үнэлгээ.",
+    features:["IELTS Academic-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", ...PRO_FEATURES, "IELTS workshop: сонсгол, уншлага, Writing & Speaking", "Шинжээчийн эссэ үнэлгээ: сард 5", "AI туслах, тайлбартай үр дүн"] },
+  { program:"toefl_basic", title:"TOEFL Basic", shortTitle:"TOEFL Basic", ...BASIC, expertReviews:2, symbol:"iBT", exams:["toefl"], workshops:true,
+    description:"TOEFL iBT-ийн бүх mock, TOEFL workshop, сард 2 шинжээчийн эссэ үнэлгээ.",
+    features:["TOEFL iBT-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "TOEFL workshop: сонсгол, уншлага, ярих, бичих", "Шинжээчийн эссэ үнэлгээ: сард 2", "AI туслах, тайлбартай үр дүн"] },
+  { program:"toefl_pro", title:"TOEFL Pro", shortTitle:"TOEFL Pro", ...PRO, expertReviews:5, symbol:"iBT+", exams:["toefl"], workshops:true, coaching:["toefl"],
+    description:"TOEFL Basic-ийн бүх боломж, нэмээд онооны таамаг, сул талын төлөвлөгөө, сард 5 эссэ үнэлгээ.",
+    features:["TOEFL iBT-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", ...PRO_FEATURES, "TOEFL workshop: сонсгол, уншлага, ярих, бичих", "Шинжээчийн эссэ үнэлгээ: сард 5", "AI туслах, тайлбартай үр дүн"] },
+  { program:"jlpt_basic", title:"JLPT", shortTitle:"JLPT", ...BASIC, expertReviews:0, symbol:"あ", exams:["jlpt"], workshops:true,
+    description:"JLPT N5, N4-ийн бүх mock, үг, ханзны сан, кана, унших workshop.",
+    features:["JLPT N5, N4-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "N5, N4 үг, ханзны сан, хирагана, катакана", "Унших workshop", "AI туслах, тайлбартай үр дүн"] },
+  { program:"hsk_basic", title:"HSK", shortTitle:"HSK", ...BASIC, expertReviews:0, symbol:"汉", exams:["hsk"], workshops:true,
+    description:"HSK 1, 2-ын бүх mock, үгсийн сан, pinyin, унших, бичих workshop.",
+    features:["HSK 1, 2-ын бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "HSK 1, 2 үгсийн сан, pinyin", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
+  { program:"topik_basic", title:"TOPIK", shortTitle:"TOPIK", ...BASIC, expertReviews:0, symbol:"한", exams:["topik"], workshops:true,
+    description:"TOPIK Ⅰ, Ⅱ-ын бүх mock, үгсийн сан, хангыль, унших, бичих workshop.",
+    features:["TOPIK Ⅰ, Ⅱ-ын бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "TOPIK Ⅰ, Ⅱ үгсийн сан, хангыль", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
 ] as const satisfies readonly PlanDefinition[];
 
-/** Pro covers everything its Basic does, so Basic is not sold beside an active Pro of the same family (or the retired Pro). */
+/**
+ * Plans that already cover everything a plan opens: it is not sold while one of them is active (409), since it would only
+ * waste the student's money. An exam's Pro covers its Basic; the retired family Pro plans cover their exams' Basic until they end.
+ */
 export const PRO_OF: Partial<Record<SubscriptionProgram, readonly SubscriptionProgram[]>> = {
-  english_basic: ["english_pro", "language"], asian_basic: ["asian_pro", "language"],
+  sat_basic: ["sat_pro", "english_pro", "language"], ielts_basic: ["ielts_pro", "english_pro", "language"], toefl_basic: ["toefl_pro", "english_pro", "language"],
 };
 
 /** Retired: not sold or renewed; active subscriptions keep these rules until they end. */
 export const legacyPlans = [
-  { program:"language_basic", title:"Гадаад хэл Basic (хуучин багц)", shortTitle:"Гадаад хэл Basic", amountMnt:29900, aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:2, symbol:"Aa", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true,
+  { program:"english_basic", title:"Англи хэл Basic (хуучин багц)", shortTitle:"Англи хэл Basic", amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:2, symbol:"En", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true,
+    description:"Хуучин Англи хэл Basic багц: хугацаа дуустал SAT, IELTS, TOEFL-ийн бүх mock, workshop нээлттэй.", features:["SAT, IELTS, TOEFL-ийн бүх mock", "IELTS, TOEFL workshop"] },
+  { program:"english_pro", title:"Англи хэл Pro (хуучин багц)", shortTitle:"Англи хэл Pro", amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"En+", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true, coaching:ENGLISH_EXAMS,
+    description:"Хуучин Англи хэл Pro багц: хугацаа дуустал SAT, IELTS, TOEFL-ийн бүх mock, workshop, Pro боломжууд нээлттэй.", features:["SAT, IELTS, TOEFL-ийн бүх mock", "IELTS, TOEFL workshop", "Онооны таамаг, сул талын төлөвлөгөө"] },
+  { program:"asian_basic", title:"Ази хэл Basic (хуучин багц)", shortTitle:"Ази хэл Basic", amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:0, symbol:"あ", exams:ASIAN_EXAMS, mockPicks:null, workshops:true,
+    description:"Хуучин Ази хэл Basic багц: хугацаа дуустал JLPT, HSK, TOPIK-ийн бүх mock, workshop нээлттэй.", features:["JLPT, HSK, TOPIK-ийн бүх mock", "JLPT, HSK, TOPIK workshop"] },
+  { program:"asian_pro", title:"Ази хэл Pro (хуучин багц)", shortTitle:"Ази хэл Pro", amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:0, symbol:"あ+", exams:ASIAN_EXAMS, mockPicks:null, workshops:true, coaching:ASIAN_EXAMS,
+    description:"Хуучин Ази хэл Pro багц: хугацаа дуустал JLPT, HSK, TOPIK-ийн бүх mock, workshop, Pro боломжууд нээлттэй.", features:["JLPT, HSK, TOPIK-ийн бүх mock", "JLPT, HSK, TOPIK workshop", "Онооны таамаг, сул талын төлөвлөгөө"] },
+  { program:"language_basic", title:"Гадаад хэл Basic (хуучин багц)", shortTitle:"Гадаад хэл Basic", amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:2, symbol:"Aa", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true,
     description:"Хуучин Гадаад хэл Basic багц: хугацаа дуустал ЭЕШ-ээс бусад бүх mock, workshop нээлттэй.", features:["SAT, IELTS, TOEFL, JLPT, HSK, TOPIK-ийн бүх mock", "Бүх workshop"] },
-  { program:"language", title:"Гадаад хэл Pro (хуучин багц)", shortTitle:"Гадаад хэл Pro", amountMnt:59900, aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa+", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true,
+  { program:"language", title:"Гадаад хэл Pro (хуучин багц)", shortTitle:"Гадаад хэл Pro", amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa+", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true, coaching:["sat","ielts","toefl","jlpt","hsk","topik"],
     description:"Хуучин Гадаад хэл Pro багц: хугацаа дуустал ЭЕШ-ээс бусад бүх mock, workshop нээлттэй.", features:["SAT, IELTS, TOEFL, JLPT, HSK, TOPIK-ийн бүх mock", "Бүх workshop"] },
-  { program:"ielts", title:"IELTS (хуучин багц)", shortTitle:"IELTS", amountMnt:60000, aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa", exams:["ielts"], mockPicks:null, workshops:true,
+  { program:"ielts", title:"IELTS (хуучин багц)", shortTitle:"IELTS", amountMnt:60000, quarterMnt:180000, tier:"basic", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa", exams:["ielts"], mockPicks:null, workshops:true,
     description:"Хуучин IELTS багц: хугацаа дуустал IELTS mock, workshop нээлттэй.", features:["12 бүтэн IELTS Academic mock", "4 Writing & Speaking workshop"] },
-  { program:"sat", title:"SAT (хуучин багц)", shortTitle:"SAT", amountMnt:60000, aiCredits:2000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:0, symbol:"x²", exams:["sat"], mockPicks:null, workshops:false,
+  { program:"sat", title:"SAT (хуучин багц)", shortTitle:"SAT", amountMnt:60000, quarterMnt:180000, tier:"basic", aiCredits:2000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:0, symbol:"x²", exams:["sat"], mockPicks:null, workshops:false,
     description:"Хуучин SAT багц: хугацаа дуустал SAT mock нээлттэй.", features:["6 бүтэн Digital SAT mock"] },
 ] as const satisfies readonly PlanDefinition[];
 
@@ -75,22 +120,59 @@ export type SalePlan = (typeof subscriptionPlans)[number];
 export function findSubscriptionPlan(program:unknown) { return subscriptionPlans.find(plan=>plan.program===program); }
 /** Any plan a stored subscription can name, retired ones included (access, credits, limits, titles). */
 export function findAnyPlan(program:unknown): PlanDefinition | undefined { return allPlans.find(plan=>plan.program===program); }
+/** Plans whose active subscription opens Pro coaching (the retired family Pro plans keep theirs until they end). */
+export const COACHING_PROGRAMS: readonly string[] = allPlans.filter(plan=>plan.coaching?.length).map(plan=>plan.program);
+/** The exams whose coaching a plan opens; none for a plan without coaching. */
+export const coachingExams = (program: string): readonly CoachingExam[] => allPlans.find(plan=>plan.program===program)?.coaching ?? [];
+/** The Pro plans on sale with coaching for one of these exams, for "take Pro" links; empty when none has a Pro yet. */
+export const coachingPlansFor = (exams: readonly string[]) => (subscriptionPlans as readonly PlanDefinition[]).filter(plan => plan.coaching?.some(exam => exams.includes(exam)));
 /** Whether a plan opens mocks of an exam programme (picked or not). */
 export function planCovers(plan:Pick<PlanDefinition,"exams">, examProgram:string) { return (plan.exams as readonly string[]).includes(examProgram); }
-/** The cheapest plan on sale that opens an exam programme's mocks, for "or take the plan" links. */
-export function salePlanFor(examProgram:string) { return subscriptionPlans.filter(plan=>planCovers(plan,examProgram)).sort((a,b)=>a.amountMnt-b.amountMnt)[0]; }
-/** Where a student goes to use a plan: the ЭЕШ programme page, or the exams hub for the language plans. */
-export function planHomeHref(program:string) { return program==="entrance"||program==="ielts"||program==="sat" ? "/programs/"+program : "/exams"; }
+/** The plans on sale for one exam, cheapest (Basic) first. */
+export function examPlans(examProgram:string) { return subscriptionPlans.filter(plan=>planCovers(plan,examProgram)).sort((a,b)=>a.amountMnt-b.amountMnt); }
+/** The cheapest plan on sale that opens an exam programme's mocks (its Basic), for "or take the plan" links. */
+export function salePlanFor(examProgram:string) { return examPlans(examProgram)[0]; }
+/** Where a student goes to use a plan: the programme page for ЭЕШ and the retired IELTS / SAT plans, else that exam's hub. */
+export function planHomeHref(program:string) {
+  if(program==="entrance"||program==="ielts"||program==="sat")return "/programs/"+program;
+  const exams=findAnyPlan(program)?.exams??[];
+  return exams.length===1 ? "/exams/"+exams[0] : "/exams";
+}
 /** Whether a plan opens the workshops of an exam: it has workshops and covers that exam's mocks. */
 export function planWorkshopFor(plan:Pick<PlanDefinition,"exams"|"workshops">|undefined, exam:string) { return Boolean(plan?.workshops&&planCovers(plan,exam)); }
 /** The plans on sale whose workshops include an exam, for "in the plan" notes on locked tiles. */
 export function workshopPlansFor(exam:string) { return subscriptionPlans.filter(plan=>planWorkshopFor(plan,exam)); }
+
+// ---------- Plan lengths (owner rule 2026-11-20): one billing month, or three for one price.
+export const PLAN_TERMS = [1, 3] as const;
+export type PlanTerm = (typeof PLAN_TERMS)[number];
+export const isPlanTerm = (value: unknown): value is PlanTerm => value === 1 || value === 3;
+/** The PlanPrice row of one plan length: the plan's program for a month (the rows admins already set), "<program>:3m" for three. */
+export const priceKey = (program: string, months: PlanTerm) => months === 1 ? program : `${program}:${months}m`;
+/** A PlanPrice key back to its plan on sale and length; undefined for a retired plan or anything else. */
+export function parsePriceKey(key: unknown): { plan: SalePlan; months: PlanTerm } | undefined {
+  if (typeof key !== "string" || key.length > 40) return undefined;
+  const match = /^([a-z_]+?)(?::(\d+)m)?$/.exec(key);
+  const plan = match ? findSubscriptionPlan(match[1]) : undefined;
+  const months = match?.[2] === undefined ? 1 : Number(match[2]);
+  return plan && isPlanTerm(months) && priceKey(plan.program, months) === key ? { plan, months } : undefined;
+}
+/** A plan length's code default: the monthly price, or the plan's three-month price. */
+export const defaultTermPrice = (plan: Pick<PlanDefinition, "amountMnt" | "quarterMnt">, months: PlanTerm) => months === 1 ? plan.amountMnt : plan.quarterMnt;
+/** Plan names for an upgrade hint: "A", "A эсвэл B", "A, B эсвэл C". */
+export const orList = (items: readonly string[]) => items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} эсвэл ${items[items.length - 1]}`;
+/** "1 сар" / "3 сар". */
+export const termLabel = (months: PlanTerm) => `${months} сар`;
 
 export function addCalendarMonth(value:Date) {
   if(!Number.isFinite(value.getTime()))throw new RangeError("Invalid date");
   // Billing calendar follows Ulaanbaatar (UTC+08), preserving local day/time.
   const offset=8*60*60*1000;const next=new Date(value.getTime()+offset);const day=next.getUTCDate();next.setUTCDate(1);next.setUTCMonth(next.getUTCMonth()+1);
   const last=new Date(Date.UTC(next.getUTCFullYear(),next.getUTCMonth()+1,0)).getUTCDate();next.setUTCDate(Math.min(day,last));return new Date(next.getTime()-offset);
+}
+/** `months` billing months after `value`, one calendar step at a time: the same steps the plan months and credits count. */
+export function addCalendarMonths(value:Date, months:number) {
+  let next=value;for(let step=0;step<months;step++)next=addCalendarMonth(next);return next;
 }
 /** A guard against a malformed subscription row; 20 years of months. */
 const MAX_PLAN_MONTHS = 240;

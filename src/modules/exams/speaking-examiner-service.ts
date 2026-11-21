@@ -41,7 +41,7 @@ export async function examinerVoice(id:string,userId:string,body:unknown) {
  if(stage.id!==body.stageId)throw new ApiError(409,"Энэ хэсэг дууссан байна.");
  // The examiner is one of the Lab's fixed partners (checked above); the words still come only from the script.
  const voice=body.voice??EXAMINER_VOICE,text=examinerSpeech(stage,body.say,voice);
- if(!text)throw new ApiError(400,"Шалгагчийн ийм мөр алга.");
+ if(!text)throw new ApiError(400,"Шалгагчийн ийм мөр олдсонгүй.");
  return speakingVoiceStream(userId,{text,voice,speed:EXAMINER_SPEED},async()=>{});
 }
 
@@ -62,7 +62,7 @@ export async function mockSpeakingReport(id:string,userId:string,body:unknown) {
  if(state.definition.program!=="ielts")throw new ApiError(404,"Speaking тайлан зөвхөн IELTS mock-д гарна.");
  if(!state.finishedAt)throw new ApiError(409,"Шалгалт дууссаны дараа тайлан авна уу.");
  const {turns,answers}=mockSpeakingTurns(state.definition.stages,state.responses);
- if(!answers)throw new ApiError(400,"AI шалгагчийн бичвэрлэсэн Speaking хариулт алга.");
+ if(!answers)throw new ApiError(400,"AI шалгагчийн бичвэрлэсэн Speaking хариулт олдсонгүй.");
  return speakingCompletion(userId,"speaking-report",{
   messages:mockReportMessages(body,turns),maxTokens:reportTokens(body.language),temperature:0.3,timeoutMs:80000,
   read:json=>{const report=normalizeSpeakingReply(json,"report")?.report;return report?{report}:null;},

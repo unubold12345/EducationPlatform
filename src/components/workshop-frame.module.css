@@ -1,0 +1,11 @@
+/* Workshop tool pages (ЭЕШ, SAT pacing and score; 2026-11-21): the head of the TOEFL and JLPT reading Workshop pages the
+   owner named as the model. Wider than the shared .wsp-page cap (doubled class wins). The page is the size container the
+   tools' @container rules read. */
+.frame.frame { width: min(1180px, 100%); }
+.frame { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; min-width: 0; container-type: inline-size; }
+.back { width: fit-content; color: var(--wsp-muted); font-size: 14px; font-weight: 600; text-decoration: none; }
+.back:hover { color: var(--wsp-ink); }
+.head { display: grid; gap: 6px; }
+.eyebrow { margin: 0; color: var(--wsp-accent); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.head h1 { margin: 0; color: var(--wsp-ink); font-size: clamp(26px, 4vw, 34px); line-height: 1.15; letter-spacing: -.02em; }
+.head > p:not(.eyebrow) { max-width: 720px; margin: 0; color: var(--wsp-text); font-size: 15px; }

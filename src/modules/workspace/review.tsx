@@ -128,7 +128,7 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
       <section className="wsp-review-main" aria-labelledby="questions-heading">
         <div className="wsp-section-head"><h2 id="questions-heading">Асуулт бүрийн задаргаа</h2></div>
         <div className="wsp-filter" role="group" aria-label="Хариу шүүх">{filterLabels.filter(([name]) => name === "all" || counts[name]).map(([name, label]) => <button key={name} type="button" aria-pressed={filter === name} onClick={() => setFilter(name)}>{name === "pending" ? pendingLabel : label} · {counts[name]}</button>)}</div>
-        {!visible.length ? <p className="wsp-muted">Энэ шүүлтэд асуулт алга.</p> : null}
+        {!visible.length ? <p className="wsp-muted">Энэ шүүлтэд асуулт байхгүй байна.</p> : null}
         <ol className="wsp-questions">{visible.map(review => {
           const status = statusOf(review);
           const index = reviews.indexOf(review);
@@ -236,7 +236,7 @@ function ReviewCoach({ attemptId, review, number, kind, open, onClose, turns, se
       {review ? <>
         <div className="wsp-coach-question" lang={kind === "ja" ? "ja" : kind === "math" ? "mn" : "en"}>{review.prompt ? review.prompt.slice(0, 220) + (review.prompt.length > 220 ? "…" : "") : review.domain}</div>
         <div ref={log} className="wsp-coach-log" role="log" aria-live="polite" aria-label="AI багштай ярилцсан түүх">
-          {!turns.length ? <p className="wsp-coach-hint">{status === "correct" ? "Зөв хариулсан ч өөр арга, төстэй дасгал асууж болно." : status === "pending" ? "Энэ даалгаврын хариунд санал, сайжруулах зөвлөгөө аваарай." : "Яагаад буруу болсныг, зөв аргыг алхам алхмаар асуугаарай."}</p> : null}
+          {!turns.length ? <p className="wsp-coach-hint">{status === "correct" ? "Зөв хариулсан ч өөр арга, төстэй дасгал асууж болно." : status === "pending" ? "Энэ даалгаврын хариунд санал, сайжруулах зөвлөгөө авна уу." : "Яагаад буруу болсныг, зөв аргыг алхам алхмаар асууна уу."}</p> : null}
           {turns.map((turn, index) => turn.role === "user"
             ? <div key={index} className={"wsp-msg user" + (turn.images?.length ? " has-images" : "")}><SentImages urls={turn.images} /><div className="wsp-bubble"><p>{turn.content}</p></div></div>
             : <div key={index} className="wsp-msg assistant"><div className="wsp-answer"><Markdown text={turn.content} /></div></div>)}

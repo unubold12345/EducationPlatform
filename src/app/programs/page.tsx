@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Хөтөлбөрүүд" };
 
 const steps = [
   { title: "Хөтөлбөрөө сонго", copy: "Зорилгодоо тохирох шалгалтаа сонго. Хөтөлбөр бүр өөр өөрийн замтай." },
-  { title: "Бүтэн шалгалт өг", copy: "Бодит хугацаатай шалгалт. Хариу чинь хадгалагдаж, орхисон газраасаа үргэлжилнэ." },
+  { title: "Бүтэн шалгалт өг", copy: "Бодит хугацаатай шалгалт. Хариулт тань хадгалагдаж, орхисон газраасаа үргэлжилнэ." },
   { title: "Дүнгээ шинжил", copy: "Алдсан асуултаа хараад, дараагийн шалгалтаа илүү сайн өг." },
 ];
 
@@ -26,7 +26,7 @@ export default function ProgramsPage() {
     <p className="fine-print">Мөн нэг шалгалтын эрхээр: <Link className="text-link" href="/exams/jlpt">JLPT N5 / N4 · {jlptMocks.length} mock</Link> · <Link className="text-link" href="/exams/hsk">HSK 1–2 · {hskMocks.length} mock</Link></p>
 
     <section className="programs-steps" aria-labelledby="programs-steps-heading">
-      <div><p className="eyebrow">ХЭРХЭН БЭЛДЭХ ВЭ</p><h2 id="programs-steps-heading">Нэг алхамаас<br />эхэл. Дараа нь<br />өдөр бүр.</h2></div>
+      <div><p className="eyebrow">ХЭРХЭН БЭЛДЭХ ВЭ</p><h2 id="programs-steps-heading">Нэг алхмаас<br />эхэл. Дараа нь<br />өдөр бүр.</h2></div>
       <ol>{steps.map((step, index) => <li key={step.title}><span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><div><h3>{step.title}</h3><p>{step.copy}</p></div></li>)}</ol>
     </section>
 

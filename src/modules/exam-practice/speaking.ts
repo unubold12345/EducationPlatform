@@ -29,7 +29,7 @@ export async function practiceExaminerVoice(userId: string, slug: string, body: 
   const stage = definition.stages.find(item => item.id === body.stageId && item.kind === "speaking");
   if (!stage) throw new ApiError(404, "Speaking хэсэг олдсонгүй.");
   const voice = body.voice ?? EXAMINER_VOICE, text = examinerSpeech(stage, body.say, voice);
-  if (!text) throw new ApiError(400, "Шалгагчийн ийм мөр алга.");
+  if (!text) throw new ApiError(400, "Шалгагчийн ийм мөр олдсонгүй.");
   return speakingVoiceStream(userId, { text, voice, speed: EXAMINER_SPEED }, async () => {});
 }
 
@@ -46,7 +46,7 @@ export async function practiceSpeakingReport(userId: string, slug: string, body:
   if (!validMockReportInput(body)) throw new ApiError(400, "Тайлангийн хүсэлтийн бүтэц буруу байна.");
   const definition = await practiceSpeaking(userId, slug);
   const { turns, answers } = mockSpeakingTurns(definition.stages, await practiceResponses(userId, slug));
-  if (!answers) throw new ApiError(400, "AI шалгагчийн бичвэрлэсэн Speaking хариулт алга.");
+  if (!answers) throw new ApiError(400, "AI шалгагчийн бичвэрлэсэн Speaking хариулт олдсонгүй.");
   return speakingCompletion(userId, "speaking-report", {
     messages: mockReportMessages(body, turns), maxTokens: reportTokens(body.language), temperature: 0.3, timeoutMs: 80000,
     read: json => { const report = normalizeSpeakingReply(json, "report")?.report; return report ? { report } : null; },

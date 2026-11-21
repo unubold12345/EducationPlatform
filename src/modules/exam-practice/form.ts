@@ -26,7 +26,7 @@ const hints = {
   questions: "Хариугаа сонгоод «Шалгах» дарна уу. Тайлбар нь шууд гарна.",
   listening: "Бичлэгийг хэдэн ч удаа сонсож, зогсоож болно. Хариугаа шалгасны дараа тухайн хэсгийн текст нээгдэнэ.",
   writing: "Бичих даалгаврыг автоматаар дүгнэхгүй. Зөвлөмж болон AI туслахын саналаар бичвэрээ сайжруулаарай.",
-  speaking: "Чанга хариулж дасгал хийгээрэй. Энд бичлэг хадгалахгүй. Санаа, тэмдэглэлээ бичиж, AI туслахаас зөвлөгөө аваарай.",
+  speaking: "Чанга хариулж дасгал хийнэ үү. Энд бичлэг хадгалахгүй. Санаа, тэмдэглэлээ бичиж, AI туслахаас зөвлөгөө авна уу.",
 } as const;
 const subjectOf = (definition: ExamDefinition): PracticeSubject => {
   if (definition.program !== "entrance") return definition.program;
@@ -139,7 +139,7 @@ export function mockPractice(definition: ExamDefinition): PracticeSource {
       const kind = stage.kind === "listening" ? "listening" : stage.kind === "writing" ? "writing" : stage.kind === "speaking" ? "speaking" : "questions";
       const first = inGroup[0].number, last = inGroup.at(-1)!.number;
       sections.push({ id: group.id, title: `${moduleNames[part] ?? stage.title} · ${group.title} ${first === last ? first : first + "–" + last}`, kind, math: false,
-        hint: kind === "listening" ? "Бичлэгийг хэдэн ч удаа сонсож болно. Хариугаа шалгасны дараа текст нээгдэнэ." : kind === "speaking" ? "Бичлэгийг сонсоод чанга хариулж дасгал хийгээрэй. Энд бичлэг хадгалахгүй; шалгавал жишиг хариу гарна." : "" });
+        hint: kind === "listening" ? "Бичлэгийг хэдэн ч удаа сонсож болно. Хариугаа шалгасны дараа текст нээгдэнэ." : kind === "speaking" ? "Бичлэгийг сонсоод чанга хариулж дасгал хийнэ үү. Энд бичлэг хадгалахгүй; шалгавал жишиг хариу гарна." : "" });
       const byId = new Map(inGroup.map(question => [question.id, question]));
       const toeflGroup = group.toefl?.layout === "words" ? { ...group.toefl, segments: group.toefl.segments.map(part => typeof part === "string" ? part : { q: part.q, prefix: byId.get(part.q)?.toefl?.gap?.prefix, missing: byId.get(part.q)?.toefl?.gap?.missing }) } : group.toefl;
       for (const question of inGroup) {

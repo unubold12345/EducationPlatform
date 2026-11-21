@@ -20,6 +20,7 @@ const groups = {
   hsk: ["hsk"],
   toefl: ["toefl"],
   topik: ["topik"],
+  sat: ["sat_workshop"],
   practice: ["exam_practice"],
   admin: ["admin", "publishing"],
   billing: ["payments", "subscriptions"],

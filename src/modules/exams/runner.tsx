@@ -97,7 +97,7 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
       if(!response.ok)throw Error("network");
       const data=await response.json() as PublicExamAttempt;
       accept(data.stageUnchanged?{...data,stage:current.stage}:data,mode==="save"?snapshot:undefined,force);if(!paused.current)setError("");
-    }catch(reason){setStatus("Хадгалагдаагүй");setError(reason instanceof Error&&reason.message==="conflict"?"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.":"Холболт тасарсан байна. Энэ хуудсыг нээлттэй байлгаж дахин хадгална уу. Шалгалтын цаг үргэлжилж байгаа.");}
+    }catch(reason){setStatus("Хадгалагдаагүй");setError(reason instanceof Error&&reason.message==="conflict"?"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.":"Холболт тасарсан байна. Энэ хуудсыг нээлттэй байлгаж дахин хадгална уу. Шалгалтын цаг үргэлжилж байна.");}
     finally{busy.current=false;if(generation.current!==savedGeneration.current&&!paused.current&&!latest.current.finishedAt){clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),1500);}}
   }
   // Stopping the sitting: autosave halts and leaving the page asks nothing (the answers are discarded anyway).
@@ -148,7 +148,7 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
     try{
       const response=await fetch(endpoint+"/recordings/"+stageId,{method:"PUT",headers:{"Content-Type":blob.type},body:blob,signal:AbortSignal.timeout(60000)});
       if(!response.ok)throw Error("upload");setRecoveries(current=>current.filter(item=>item.url!==url));URL.revokeObjectURL(url);setTimeout(()=>void worker.current("sync"),1000);
-    }catch{setRecoveries(current=>current.map(item=>item.url===url?{...item,error:"Бичлэг илгээгдсэнгүй. Алдахгүйн тулд татаж аваарай."}:item));}
+    }catch{setRecoveries(current=>current.map(item=>item.url===url?{...item,error:"Бичлэг илгээгдсэнгүй. Алдахгүйн тулд татаж авна уу."}:item));}
   }
   // ЭЕШ Mathematics is in Mongolian; every other mock's questions are in English.
   const questionLang:string="en";

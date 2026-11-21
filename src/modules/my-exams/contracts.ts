@@ -1,7 +1,7 @@
 // Exam from a file: limits, the generation prompt, the tolerant JSON reader, grading and the saved-exam shapes.
 // Pure, so the rules can be tested without a PDF parser, a database or a provider.
 import { PAGE_IMAGES_RULE, withImages, type MessageContent } from "../ai-images/contracts.ts";
-import { allPlans, subscriptionPlans } from "../subscriptions/plans.ts";
+import { allPlans, orList, subscriptionPlans } from "../subscriptions/plans.ts";
 import { answerArrangement, arrangementAnswer, boardOf, isArrangedAnswer } from "./arrange.ts";
 
 export const MY_EXAM_LIMITS = {
@@ -208,7 +208,7 @@ export function examUpgrade() {
 /** The readable "no room for another exam" message, with the upgrade path while one exists. */
 export function examsFullMessage(limit: number) {
   const upgrade = examUpgrade();
-  const more = limit < upgrade.exams && upgrade.plans.length ? ` ${upgrade.plans.join(" эсвэл ")} багцтай бол ${upgrade.exams} шалгалт хадгална.` : "";
+  const more = limit < upgrade.exams && upgrade.plans.length ? ` ${orList(upgrade.plans)} багцтай бол ${upgrade.exams} шалгалт хадгална.` : "";
   return `Хадгалах ${limit} шалгалтын хязгаарт хүрсэн. Шинийг үүсгэхийн өмнө нэг шалгалтаа устгана уу.${more}`;
 }
 

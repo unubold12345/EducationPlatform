@@ -174,12 +174,11 @@ test('practice lists both routes, keeps keys server-side and shows transcripts a
  assert.ok(reveal.transcript.length>40);assert.ok(listening.options.includes(reveal.answerValue));
 });
 
-test('Basic and Pro plans open TOEFL; the workspace and review lists know the programme',()=>{
- // Англи хэл Basic and Pro (owner rule 2026-11-19); Ази хэл does not open TOEFL.
- const english=subscriptionPlans.filter(item=>item.program.startsWith('english_'));
- assert.equal(english.length,2);
- for(const plan of english)assert.ok(planCovers(plan,'toefl'),plan.program);
- for(const plan of subscriptionPlans.filter(item=>item.program.startsWith('asian_')))assert.ok(!planCovers(plan,'toefl'),plan.program);
+test('TOEFL Basic and Pro open TOEFL; the workspace and review lists know the programme',()=>{
+ // One plan per exam (owner rule 2026-11-20): TOEFL Basic and Pro; no other plan on sale opens TOEFL.
+ const toefl=subscriptionPlans.filter(item=>planCovers(item,'toefl'));
+ assert.deepEqual(toefl.map(plan=>plan.program),['toefl_basic','toefl_pro']);
+ for(const plan of subscriptionPlans.filter(item=>!item.program.startsWith('toefl_')))assert.ok(!planCovers(plan,'toefl'),plan.program);
  assert.ok(!planCovers(subscriptionPlans.find(item=>item.program==='entrance'),'toefl'));
  assert.equal(programOf('toefl-03'),'toefl');
 });

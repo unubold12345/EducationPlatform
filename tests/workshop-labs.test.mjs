@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { allExamSlugs, findExam } from "../src/modules/exams/definitions.ts";
 import { mockPractice } from "../src/modules/exam-practice/form.ts";
-import { isLabSkill, labFor, labView, sectionSkill } from "../src/modules/exam-practice/skills.ts";
+import { byLevel, isLabSkill, labFor, labView, mockLevel, sectionSkill } from "../src/modules/exam-practice/skills.ts";
 import { inWorkspace, workspaceTab } from "../src/modules/workspace/paths.ts";
 
 const text = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
@@ -17,7 +17,7 @@ const skillCounts = slug => {
   return counts;
 };
 
-test("a mock's sections split by skill: the labs open listening, reading and (HSK, TOPIK) writing, nothing of SAT or ЭЕШ", () => {
+test("a mock's sections split by skill: the labs open listening, reading, (HSK, TOPIK) writing and SAT R&W / Math, nothing of ЭЕШ", () => {
   // Owner request 2026-11-19: the mocks' listening and reading in the Listening and Reading labs; JLPT/HSK/TOPIK reading and
   // writing in their own workshops.
   const slugs = allExamSlugs();
@@ -32,7 +32,9 @@ test("a mock's sections split by skill: the labs open listening, reading and (HS
     // Writing: HSK 2's 书写 and TOPIK Ⅱ's 쓰기 only; JLPT has no writing paper.
     assert.equal(counts.writing ?? 0, /^hsk2-/.test(slug) ? 10 : /^topik2-/.test(slug) ? 4 : 0, slug);
   }
-  for (const slug of slugs.filter(slug => /^sat-/.test(slug))) assert.deepEqual(Object.keys(skillCounts(slug)), ["other"], slug);
+  // SAT (owner request 2026-11-20): Module 1 and both routes of Module 2 of each section; the free mock has Module 1 only.
+  for (const slug of slugs.filter(slug => /^sat-full-\d\d$/.test(slug))) assert.deepEqual(skillCounts(slug), { rw: 81, math: 66 }, slug);
+  assert.deepEqual(skillCounts("sat-free"), { rw: 27, math: 22 });
   assert.equal(sectionSkill("eesh-english", { id: "x", title: "Reading", kind: "questions" }), null);
 });
 
@@ -41,7 +43,11 @@ test("each lab opens only its exams' skills, and the lab view keeps the student'
   assert.deepEqual(labFor("reading", "toefl"), { title: "TOEFL уншлага", href: "/labs/toefl-reading", asian: false });
   assert.deepEqual(labFor("reading", "hsk"), { title: "Унших workshop", href: "/labs/reading/hsk", asian: true });
   assert.deepEqual(labFor("writing", "topik"), { title: "Бичих workshop", href: "/labs/writing/topik", asian: true });
-  for (const [skill, subject] of [["writing", "jlpt"], ["listening", "jlpt"], ["listening", "hsk"], ["reading", "sat"], ["writing", "ielts"], ["writing", "toefl"], ["reading", "eesh-english"]]) {
+  assert.deepEqual(labFor("rw", "sat"), { title: "SAT Reading & Writing", href: "/labs/sat-rw", asian: false });
+  assert.deepEqual(labFor("math", "sat"), { title: "SAT Math", href: "/labs/sat-math", asian: false });
+  // JLPT 聴解, HSK 听力, TOPIK 듣기 (owner request 2026-11-21): their own listening workshop behind the exam's plan.
+  for (const subject of ["jlpt", "hsk", "topik"]) assert.deepEqual(labFor("listening", subject), { title: "Сонсох workshop", href: "/labs/listening/" + subject, asian: true });
+  for (const [skill, subject] of [["writing", "jlpt"], ["listening", "sat"], ["listening", "eesh-english"], ["reading", "sat"], ["writing", "ielts"], ["writing", "toefl"], ["reading", "eesh-english"], ["rw", "ielts"], ["math", "eesh-math"], ["math", "toefl"]]) {
     assert.equal(labFor(skill, subject), null, skill + " " + subject);
   }
   assert.ok(isLabSkill("listening") && !isLabSkill("speaking") && !isLabSkill("toString"));
@@ -53,6 +59,8 @@ test("each lab opens only its exams' skills, and the lab view keeps the student'
   assert.equal(reading.responses, view.responses);
   assert.equal(reading.flags, view.flags);
   assert.equal(labView({ ...view, form: mockPractice(findExam("sat-full-01")).form }, "reading"), null);
+  const math = labView({ ...view, form: mockPractice(findExam("sat-full-01")).form }, "math");
+  assert.deepEqual(math.form.sections.map(section => section.id), ["sat-math-1", "sat-math-2:lower", "sat-math-2:higher"]);
 });
 
 test("the lab mock page is practice mode narrowed to a skill: the same access, sitting block and, for JLPT/HSK/TOPIK, the plan", () => {
@@ -81,10 +89,30 @@ test("the lab mock page is practice mode narrowed to a skill: the same access, s
   // Inside the reading page's own column, under the AI texts.
   assert.match(text("src/app/labs/reading/[exam]/page.tsx"), /<LanguageReading userId=\{user\.id\} exam=\{exam\}><LabMockSection title="Mock-ийн уншлага" mocks=\{await labMocks\(user\.id, exam, "reading"\)\} \/><\/LanguageReading>/);
   for (const skill of ["listening", "reading"]) assert.match(text(`src/app/labs/toefl-${skill}/page.tsx`), new RegExp(`labMocks\\(session\\?\\.user\\.id, "toefl", "${skill}"\\)`));
+  // The JLPT/HSK/TOPIK listening workshop: the plan and the sitting gate before the list, own keys only (no /toString page).
+  const listening = text("src/app/labs/listening/[exam]/page.tsx");
+  assert.match(listening, /const gate = await studyGate\(user\.id, exam, page\.title\);\n\s*if \(gate\) return gate;\n\s*return <LabMockPage[^\n]*groups=\{byLevel\(await labMocks\(user\.id, exam, "listening"\)\)\}/);
+  assert.match(listening, /Object\.hasOwn\(LISTENING, value\)/);
+  assert.match(listening, /if \(!isListeningExam\(exam\)\) notFound\(\);/);
+  assert.ok(listening.indexOf("requireUser(") < listening.indexOf("studyGate("), "sign-in before the plan");
+});
+
+test("the listening workshop groups the mocks by level, free mock first, and every JLPT/HSK/TOPIK mock has listening per question", () => {
+  assert.deepEqual(["jlpt-n5-free", "jlpt-n4-01", "hsk1-free", "hsk2-mock-06", "topik1-mock-01", "topik2-mock-03", "toefl-01"].map(mockLevel),
+    ["JLPT N5", "JLPT N4", "HSK 1", "HSK 2", "TOPIK Ⅰ", "TOPIK Ⅱ", null]);
+  const groups = byLevel(["jlpt-n5-free", "jlpt-n4-free", "jlpt-n5-01", "jlpt-n5-02", "jlpt-n4-01"].map(slug => ({ slug })));
+  assert.deepEqual(groups.map(group => [group.title, group.mocks.map(mock => mock.slug)]),
+    [["JLPT N5", ["jlpt-n5-free", "jlpt-n5-01", "jlpt-n5-02"]], ["JLPT N4", ["jlpt-n4-free", "jlpt-n4-01"]]]);
+  // Each listening question carries its audio part, so practice mode can play its own slice of the recording.
+  for (const slug of allExamSlugs().filter(slug => /^(jlpt-n[45]|hsk[12]|topik[12])-/.test(slug))) {
+    const view = labView({ form: mockPractice(findExam(slug)).form, responses: {}, flags: [], reveals: {} }, "listening");
+    assert.ok(view && view.form.questions.length >= 10, slug);
+    assert.ok(view.form.questions.every(question => question.audioPart), slug);
+  }
 });
 
 test("the new lab pages sit in the Workspace under the Workshop tab", () => {
-  for (const path of ["/labs/toefl-listening", "/labs/toefl-reading", "/labs/writing/hsk", "/labs/mock/listening/ielts-academic-01", "/labs/mock/reading/toefl-01"]) {
+  for (const path of ["/labs/toefl-listening", "/labs/toefl-reading", "/labs/writing/hsk", "/labs/listening/jlpt", "/labs/mock/listening/topik2-mock-01", "/labs/mock/listening/ielts-academic-01", "/labs/mock/reading/toefl-01", "/labs/mock/rw/sat-full-01", "/labs/sat-grammar"]) {
     assert.equal(inWorkspace(path), true, path);
     assert.equal(workspaceTab(path), "workshop", path);
   }

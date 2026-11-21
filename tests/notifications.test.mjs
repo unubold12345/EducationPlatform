@@ -102,7 +102,7 @@ test("the inbox is the student's own, and every write is checked on the server",
 });
 
 test("a purchase is reported once, by the request that marks it paid", () => {
-  assert.match(text("src/modules/subscriptions/service.ts"), /if\(changed\.count\) \{[\s\S]*await notify\(tx,userId,planPaidNotice\(plan\.title,end,Boolean\(active\),id\)\);\s*\}/);
+  assert.match(text("src/modules/subscriptions/service.ts"), /if\(changed\.count\) \{[\s\S]*await notify\(tx,userId,planPaidNotice\(priced\.plan\.title,end,Boolean\(active\),id\)\);\s*\}/);
   assert.match(text("src/modules/credits/purchase.ts"), /if \(changed\.count\) await notify\(tx, userId, creditsPaidNotice\(order\.credits, id\)\);/);
   assert.match(text("src/modules/exams/payments.ts"), /if \(decision==="success"&&changed\.count\) await notify\(tx,userId,mockPaidNotice\(/);
   assert.match(text("src/modules/admin/service.ts"), /if\(action==="grant-month"\)await notify\(tx,target,planGrantedNotice\(/);

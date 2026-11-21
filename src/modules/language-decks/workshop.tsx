@@ -21,6 +21,12 @@ const READING: Record<LanguageExam, { art: string[]; text: string }> = {
   hsk: { art: ["读", "书", "字"], text: "AI-ийн бичсэн богино текстийг pinyin, орчуулгатай уншина. Mock-уудын 阅读 хэсгийг асуулттай нь ажиллана." },
   topik: { art: ["읽", "기", "글"], text: "AI-ийн бичсэн богино текстийг romanization, орчуулгатай уншина. Mock-уудын 읽기 хэсгийг асуулттай нь ажиллана." },
 };
+// Сонсох (2026-11-21): the mocks' listening, per question, without a clock.
+const LISTENING: Record<LanguageExam, { art: string[]; text: string }> = {
+  jlpt: { art: ["聴", "解", "耳"], text: "Mock-уудын 聴解 хэсэг цаггүй: 課題理解, ポイント理解, 発話表現, 即時応答. Бичлэгийг давтан сонсоод, шалгасны дараа текстийг нь уншина." },
+  hsk: { art: ["听", "力", "耳"], text: "HSK 1, 2 mock-уудын 听力 хэсэг цаггүй: бичлэгийг давтан сонсоод, шалгасны дараа pinyin-тэй текстийг нь уншина." },
+  topik: { art: ["듣", "기", "귀"], text: "TOPIK Ⅰ, Ⅱ mock-уудын 듣기 хэсэг цаггүй: бичлэгийг давтан сонсоод, шалгасны дараа текстийг нь уншина." },
+};
 // Бичих (2026-11-19): the mocks' writing items; JLPT has no writing paper.
 const WRITING: Partial<Record<LanguageExam, { art: string[]; text: string }>> = {
   hsk: { art: ["写", "汉", "字"], text: "HSK 2 mock-уудын 书写 хэсэг: ханзны бүрэлдэхүүн сонгох, pinyin-аар ханз бичих." },
@@ -60,6 +66,15 @@ export function LanguageWorkshop({ exam, decks, open, plans }: { exam: LanguageE
           <h2>Унших дасгал</h2>
           <p>{READING[exam].text}</p>
           <span className="text-link">{open ? "Уншиж эхлэх ↗" : `${plans.join(", ")} багцад багтана →`}</span>
+        </div>
+      </Link>
+      <Link className="workshop-tile" href={open ? "/labs/listening/" + exam : "/workspace/plans"} prefetch={false}>
+        <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={exam === "jlpt" ? "ja" : exam === "hsk" ? "zh" : "ko"}>{LISTENING[exam].art.map(glyph => <span key={glyph}>{glyph}</span>)}</div>
+        <div className="workshop-tile-body">
+          <span className="wsp-tag tone-blue">Сонсох · mock</span>
+          <h2>Сонсох дасгал</h2>
+          <p>{LISTENING[exam].text}</p>
+          <span className="text-link">{open ? "Сонсож эхлэх ↗" : `${plans.join(", ")} багцад багтана →`}</span>
         </div>
       </Link>
       {WRITING[exam] ? <Link className="workshop-tile" href={open ? "/labs/writing/" + exam : "/workspace/plans"} prefetch={false}>

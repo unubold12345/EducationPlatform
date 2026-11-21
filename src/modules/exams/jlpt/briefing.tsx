@@ -11,7 +11,7 @@ export function JlptBriefing({exam,gate,loggedIn}:{exam:ExamDefinition;gate:Brie
  const recordedMinutes=Math.ceil(listeningParts(exam.slug).reduce((sum,seconds)=>sum+seconds,0)/60);
  return <div className="container page-space jlpt-hub">
   <Link className="text-link" href={'/exams/jlpt?level='+level}>← JLPT {level}</Link>
-  <header className="jlpt-hub-head"><p className="eyebrow">日本語 · {level} · {gate.free?'ҮНЭГҮЙ ХАГАС MOCK':'БҮТЭН MOCK'}</p><h1>{exam.title}</h1><p>Үгийн сан → хэлзүй, унших → сонсох. Албан бүтцээр бэлдэж, алдсан чадвараа цаггүй горимд давтаарай.</p></header>
+  <header className="jlpt-hub-head"><p className="eyebrow">日本語 · {level} · {gate.free?'ҮНЭГҮЙ ХАГАС MOCK':'БҮТЭН MOCK'}</p><h1>{exam.title}</h1><p>Үгийн сан → хэлзүй, унших → сонсох. Албан бүтцээр бэлдэж, алдсан чадвараа цаггүй горимд давтана уу.</p></header>
   <div className="exam-briefing-layout"><section><h2>Хэсэг ба хугацаа</h2><ol className="exam-stage-plan">{exam.stages.map(stage=><li key={stage.id}><strong>{stage.title}</strong><span>{stage.questions.length} асуулт · {stage.seconds/60} мин</span></li>)}</ol>
    <h2>Богино, төвлөрсөн дадлага</h2><p>Нэг чадвараа сонгоно. Хариугаа шалгаад тайлбар үзнэ. Алдсан / тэмдэгтэй асуултаа шүүж, дахин ажиллана. Унших эх, холбогдох асуултууд нэг дор; ханзын нэмэлт уншлагыг нууж болно.</p>
    <p className="jlpt-note">Listening: {listeningParts(exam.slug).length} бүлэг, ойролцоогоор {recordedMinutes} минутын япон хиймэл audio. Цагтай горимд нэг удаа; үлдсэн хугацаанд хариугаа шалгана. Refresh хийвэл серверийн байрлалаас үргэлжилнэ. Дадлагад тухайн асуултын эхнээс дахин сонсож, шалгасны дараа текстийг харна. Зургийн оронд нөхцөлийн текст ашигласан.</p>

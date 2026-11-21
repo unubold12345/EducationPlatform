@@ -12,9 +12,9 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Workshop · Mock", robots: { index: false, follow: false } };
 
 // One skill of a mock inside a Workshop lab (owner request 2026-11-19): the listening or reading of an IELTS or TOEFL mock,
-// the reading or writing of a JLPT, HSK or TOPIK mock. It is practice mode narrowed to that skill, so access (free mock,
+// the listening, reading or writing of a JLPT, HSK or TOPIK mock. It is practice mode narrowed to that skill, so access (free mock,
 // purchase or a covering plan), the open-sitting block, saving, checks, audio and the assistant are the practice routes'
-// own. JLPT/HSK/TOPIK labs also need the Ази хэл plan, like the rest of their workshops.
+// own. JLPT/HSK/TOPIK labs also need that exam's plan, like the rest of their workshops.
 export default async function LabMockPage({ params }: { params: Promise<{ skill: string; slug: string }> }) {
   const { skill, slug } = await params;
   if (!isLabSkill(skill)) notFound();

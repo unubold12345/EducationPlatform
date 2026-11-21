@@ -56,7 +56,7 @@ export function MockEssayReviews({ attemptId }: { attemptId: string }) {
       setData(current => current && { ...current, quota: body.quota ?? current.quota, reviews: [saved, ...current.reviews.filter(entry => entry.id !== saved.id)] });
       setOpen(saved);
     } catch (reason) {
-      setError(reason instanceof Error && reason.name !== "TimeoutError" && reason.name !== "AbortError" ? reason.message : "Үнэлгээ хэт удлаа. Хуудсаа дахин ачаалж шалгана уу.");
+      setError(reason instanceof Error && reason.name !== "TimeoutError" && reason.name !== "AbortError" ? reason.message : "Үнэлгээний хугацаа хэтэрлээ. Хуудсаа дахин ачаалж шалгана уу.");
     } finally { setBusy(null); }
   }
 
@@ -64,7 +64,7 @@ export function MockEssayReviews({ attemptId }: { attemptId: string }) {
     <ProcessingOverlay open={busy !== null} title={busy === "expert" ? "Шинжээч бичвэрийг уншиж байна…" : "Бичвэрийг нарийвчлан үнэлж байна…"}
       detail="Шалгуур бүрийн тайлбар, догол мөрийн зөвлөгөө, засвар, жишээ хариулт бичиж байна. 1–3 минут орно." />
     <h3 id="essay-review-title">Writing-ийн дэлгэрэнгүй тайлан</h3>
-    <p className={styles.lead}>Дээрх нь зөвхөн оноо, товч тайлбар. Шалгуур бүрийн тайлбар, догол мөрийн зөвлөгөө, засвар, band 8+ жишээ хариултыг Бичгийн студийн тайлангаар аваарай.</p>
+    <p className={styles.lead}>Дээрх нь зөвхөн оноо, товч тайлбар. Шалгуур бүрийн тайлбар, догол мөрийн зөвлөгөө, засвар, band 8+ жишээ хариултыг Бичгийн студийн тайлангаар авна уу.</p>
     {error ? <p className={styles.failed} role="alert">{error}</p> : null}
     <ul className={styles.essays}>{data.items.map(item => {
       const strongShort = item.words < data.minWords.strong, expertShort = item.words < data.minWords.expert;

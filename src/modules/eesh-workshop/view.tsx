@@ -1,16 +1,22 @@
 import Link from "next/link";
-import { ENTRANCE_SUBJECT_ORDER, entranceSubjectLabels } from "../exams/entrance/subjects";
+import type { CSSProperties } from "react";
+import { BookHero, bookButton } from "@/components/book-page";
+import bookStyles from "@/components/book-page.module.css";
+import { Icon } from "@/modules/workspace/icons";
 import { domainTrends, drillChoices, drillHref, formatRuns, weakest, yearSpan, type EeshInsights, type EeshProgress } from "./contracts";
 import { EeshDrill } from "./drill";
+import { EeshFrame, EeshWorkshopList } from "./frame";
 import styles from "./eesh.module.css";
 
 const signed = (value: number) => (value > 0 ? "+" : value < 0 ? "−" : "±") + Math.abs(value);
 const pct = (correct: number, checked: number) => Math.round((correct / checked) * 100);
 const plural = (subject: EeshInsights["subject"]) => subject === "english" ? { part1: "асуулт", part2: "асуулт" } : { part1: "сонгох", part2: subject === "math" || subject === "physics" ? "бодлого" : "бүтээх даалгавар" };
 
-/** One ЭЕШ subject: how the paper changed by year, which topics recur, the student's weak topics, and the way into the
- * drill page (each «Дасгал» opens it on that topic). */
-export function EeshSubjectView({ insights, progress, signedIn, open }: { insights: EeshInsights; progress: EeshProgress | null; signedIn: boolean; open: number }) {
+/** One ЭЕШ subject's overview, laid out like the JLPT/HSK/TOPIK deck page (owner 2026-11-21: those workshops are "really
+ * well designed so simple and good layout"): a hero with the paper's numbers, the topic drill and the forecast, and the
+ * student's share of right answers; the subject's workshops as cards; the recurring topics beside the student's weak
+ * topics (each «Дасгал» opens the drill page on that topic); the points by year; the format table folded away. */
+export function EeshSubjectView({ insights, progress, signedIn }: { insights: EeshInsights; progress: EeshProgress | null; signedIn: boolean; open: number }) {
   const { subject, label, years } = insights;
   const runs = formatRuns(insights), trends = domainTrends(insights), span = yearSpan(years);
   const latest = insights.formats.at(-1)!, words = plural(subject);
@@ -20,6 +26,9 @@ export function EeshSubjectView({ insights, progress, signedIn, open }: { insigh
   const max = Math.max(...insights.domains.flatMap(domain => Object.values(domain.points)));
   const shade = (value: number) => value ? { background: `color-mix(in srgb, var(--wsp-accent) ${Math.round(6 + 36 * value / max)}%, transparent)` } : undefined;
   const weakTopics = progress ? weakest(progress.topics) : [], weakDomains = progress ? weakest(progress.domains) : [];
+  // Every checked answer counts once in its domain, so the domains add up to the student's right answers.
+  const right = progress ? progress.domains.reduce((sum, domain) => sum + domain.correct, 0) : 0;
+  const checked = progress?.checked ?? 0, share = checked ? right / checked : 0;
   const topicRow = (topic: EeshInsights["topics"][number], index: number) => <li key={topic.id} className={styles.topic}>
     <span className={styles.rank}>{index + 1}</span>
     <div className={styles.topicMain}>
@@ -37,45 +46,63 @@ export function EeshSubjectView({ insights, progress, signedIn, open }: { insigh
     </div>
   </li>;
 
-  // wsp-page: centred with the Workspace's page padding, like the other Workshop pages.
-  return <div className={`wsp-page ${styles.page}`}>
-    <Link className={styles.back} href="/workspace/workshop?exam=eesh" prefetch={false}>← Workshop · ЭЕШ</Link>
-    <header className={styles.head}>
-      <p className={styles.eyebrow}>ЭЕШ · {label} · {years[0]}–{years.at(-1)}</p>
-      <h1>{label}: жилээс жилд юу өөрчлөгдсөн бэ?</h1>
-      <p>{years.length} жилийн {insights.papers} mock-ийн бүтэц, сэдвийн оноо, хамгийн их давтагддаг даалгавар. Доор нь бүх жилийн асуултаас сэдвээр 10 асуултын дасгал.</p>
-    </header>
-    <nav className={styles.subjects} aria-label="Хичээл">
-      {ENTRANCE_SUBJECT_ORDER.map(item => <Link key={item} href={"/labs/eesh/" + item} aria-current={item === subject ? "page" : undefined} prefetch={false}>{entranceSubjectLabels[item]}</Link>)}
-    </nav>
+  const hero = <BookHero eyebrow={`ЭЕШ · ${years[0]}–${years.at(-1)}`} title={label}
+    lead={`${years.length} жилийн ${insights.papers} mock-ийн бүтэц, сэдвийн оноо, хамгийн их давтагддаг даалгавар.`}
+    stats={[
+      { label: `${years.at(-1)} он`, value: `${latest.part1.count} ${words.part1} · ${latest.part2.count} ${words.part2}` },
+      { label: "Хугацаа", value: `${latest.minutes} мин` },
+      { label: "Mock", value: insights.papers },
+      ...(checked ? [{ label: "Шалгасан", value: checked }] : []),
+    ]}
+    actions={<>
+      <Link className={bookButton.primary} href={drillHref(subject)} prefetch={false}><Icon name="bolt" size={17} />Сэдвээр дасгал</Link>
+      <Link className={bookButton.secondary} href={`/labs/eesh/${subject}/forecast`} prefetch={false}>{years.at(-1)! + 1} оны таамаг</Link>
+    </>}
+    ring={checked ? <div className={bookStyles.heroRing} style={{ "--share": `${share * 360}deg` } as CSSProperties} role="img" aria-label={`Шалгасан ${checked} хариултын ${Math.round(share * 100)}% зөв`}>
+      <span><strong>{Math.round(share * 100)}%</strong><small>зөв хариулсан</small></span>
+    </div> : undefined} />;
 
-    <dl className={styles.facts}>
-      <div className={styles.fact}><dt>{years.at(-1)} оны бүтэц</dt><dd>{latest.part1.count} {words.part1} · {latest.part2.count} {words.part2}</dd><small>{latest.minutes} минут · {latest.points} оноо</small></div>
-      <div className={styles.fact}><dt>Хамгийн их өссөн</dt><dd>{riser ? `${riser.name} ${signed(riser.delta)}` : "—"}</dd><small>{riser ? `${span.early} → ${span.late}, нэг mock-д` : "Сэдвийн хуваарь тогтмол"}</small></div>
-      <div className={styles.fact}><dt>Хамгийн их буурсан</dt><dd>{faller ? `${faller.name} ${signed(faller.delta)}` : "—"}</dd><small>{faller ? `${span.early} → ${span.late}, нэг mock-д` : "Сэдвийн хуваарь тогтмол"}</small></div>
-      <div className={styles.fact}><dt>Жил бүр гардаг</dt><dd>{everyYear} сэдэв</dd><small>{years.length} жилийн бүгдэд нь</small></div>
-    </dl>
-    <div className={styles.forecastLink}>
-      <div><strong>{years.at(-1)! + 1} оны таамаг</strong><p>Аль сэдэв гарах магадлалтай, сэдэв бүрээс хэдэн асуулт, ямар төрлийн даалгавар ирж болох вэ. {years.length} жилийн mock-оос тооцсон, алдаатай байж болно.</p></div>
-      <Link className="button" href={`/labs/eesh/${subject}/forecast`} prefetch={false}>Таамаг үзэх →</Link>
+  const formatTable = <div className={styles.scroll}><table className={styles.table}>
+    <thead><tr><th scope="col">Он</th><th scope="col">I хэсэг</th><th scope="col">II хэсэг</th><th scope="col">Хугацаа</th><th scope="col">Өөрчлөлт</th></tr></thead>
+    <tbody>{runs.map(run => <tr key={run.from}>
+      <th scope="row" className={styles.year}>{run.from === run.to ? run.from : `${run.from}–${run.to}`}{run.missing.length ? <small>{run.missing.join(", ")} оны mock байхгүй</small> : null}</th>
+      <td>{run.format.part1.count} {words.part1} · {run.format.part1.points} оноо{run.format.listening ? ` · сонсгол ${run.format.listening} оноо` : ""}</td>
+      <td>{run.format.part2.count} {words.part2} · {run.format.part2.points} оноо</td>
+      <td>{run.format.minutes} мин</td>
+      <td>{run.notes.length ? <span className={styles.chips}>{run.notes.map(note => <span key={note} className={styles.chip}>{note}</span>)}</span> : <span className={styles.none}>{run === runs[0] ? "Эхлэл" : "—"}</span>}</td>
+    </tr>)}</tbody>
+  </table></div>;
+  return <EeshFrame insights={insights} current="overview" hero={hero}
+    note="Тоо баримт энэ сайтын ЭЕШ mock-уудаас: тэдгээр нь тухайн оны албан ёсны хувилбарын бүтэц, сэдвийн дарааллаар зохиогдсон. Албан ёсны статистик биш.">
+    <EeshWorkshopList insights={insights} />
+
+    <div className={styles.overview} data-side={signedIn ? "" : undefined}>
+      <section className={styles.section} aria-labelledby="eesh-topics">
+        <div className={styles.sectionHead}><h2 id="eesh-topics">Хамгийн их давтагддаг даалгавар</h2>
+          <p>Цэг бүр нэг он: {everyYear} сэдэв {years.length} жилийн бүгдэд нь гарсан. Оноо нь сүүлийн 3 жилийн дундаж.</p></div>
+        <ol className={styles.topics}>{insights.topics.slice(0, 8).map(topicRow)}</ol>
+        {insights.topics.length > 8 ? <details className={styles.more}><summary>Бусад {insights.topics.length - 8} сэдэв</summary><ol className={styles.topics} start={9}>{insights.topics.slice(8).map((topic, i) => topicRow(topic, i + 8))}</ol></details> : null}
+      </section>
+      {signedIn ? <aside className={styles.overviewSide} aria-labelledby="eesh-weak">
+        <section className={styles.sideCard}>
+          <h2 id="eesh-weak">Таны сул сэдэв</h2>
+          {weakTopics.length || weakDomains.length ? <ul className={styles.weak}>{(weakTopics.length ? weakTopics.map(item => ({ key: item.id, name: item.label, href: drillHref(subject, "topic:" + item.id), ...item }))
+            : weakDomains.map(item => ({ key: item.name, href: drillHref(subject, "domain:" + item.name), ...item }))).map(item => <li key={item.key} className={styles.weakCard}>
+              <strong>{item.name}</strong>
+              <div className={styles.bar} role="img" aria-label={`${pct(item.correct, item.checked)}% зөв`}><span style={{ width: pct(item.correct, item.checked) + "%" }} /></div>
+              <div className={styles.weakFoot}><span>{item.correct}/{item.checked} зөв · {pct(item.correct, item.checked)}%</span><Link className={styles.drillLink} href={item.href} prefetch={false}>Дасгал</Link></div>
+            </li>)}</ul>
+            : <p className={styles.access}>{checked ? `Одоогоор ${checked} хариулт шалгасан. Нэг сэдэвт 3-аас дээш хариулт шалгавал энд гарна.` : `${label} хичээлийн mock-ийн дадлага эсвэл сэдвээр дасгалд хариулт шалгах тусам сэдэв бүрийн гүйцэтгэл энд гарна.`}</p>}
+        </section>
+      </aside> : null}
     </div>
-
-    <section className={styles.section} aria-labelledby="eesh-format">
-      <div className={styles.sectionHead}><h2 id="eesh-format">Бүтэц жилээр</h2><p>Асуултын тоо, оноо, хугацаа. Ижил бүтэцтэй жилүүдийг нэг мөрөнд нэгтгэсэн.</p></div>
-      <div className={styles.scroll}><table className={styles.table}>
-        <thead><tr><th scope="col">Он</th><th scope="col">I хэсэг</th><th scope="col">II хэсэг</th><th scope="col">Хугацаа</th><th scope="col">Өөрчлөлт</th></tr></thead>
-        <tbody>{runs.map(run => <tr key={run.from}>
-          <th scope="row" className={styles.year}>{run.from === run.to ? run.from : `${run.from}–${run.to}`}{run.missing.length ? <small>{run.missing.join(", ")} оны mock байхгүй</small> : null}</th>
-          <td>{run.format.part1.count} {words.part1} · {run.format.part1.points} оноо{run.format.listening ? ` · сонсгол ${run.format.listening} оноо` : ""}</td>
-          <td>{run.format.part2.count} {words.part2} · {run.format.part2.points} оноо</td>
-          <td>{run.format.minutes} мин</td>
-          <td>{run.notes.length ? <span className={styles.chips}>{run.notes.map(note => <span key={note} className={styles.chip}>{note}</span>)}</span> : <span className={styles.none}>{run === runs[0] ? "Эхлэл" : "—"}</span>}</td>
-        </tr>)}</tbody>
-      </table></div>
-    </section>
 
     <section className={styles.section} aria-labelledby="eesh-domains">
       <div className={styles.sectionHead}><h2 id="eesh-domains">Сэдвийн оноо жилээр</h2><p>Нэг mock-д тухайн чиглэлээс дунджаар хэдэн оноо ирсэн бэ (100 онооноос). Сүүлийн багана: эхний 3 жил ба сүүлийн 3 жилийн дунджийн зөрүү.</p></div>
+      {riser || faller ? <ul className={styles.trendChips} aria-label={`${span.early} → ${span.late}, нэг mock-д`}>
+        {riser ? <li>Хамгийн их өссөн: <b>{riser.name}</b> <span className={styles.up}>{signed(riser.delta)}</span></li> : null}
+        {faller ? <li>Хамгийн их буурсан: <b>{faller.name}</b> <span className={styles.down}>{signed(faller.delta)}</span></li> : null}
+      </ul> : null}
       <div className={styles.scroll}><table className={`${styles.table} ${styles.heat}`}>
         <thead><tr><th scope="col">Чиглэл</th>{years.map(year => <th key={year} scope="col" className={styles.cellHead}>{year}</th>)}<th scope="col">{span.early} → {span.late}</th></tr></thead>
         <tbody>{insights.domains.map(domain => {
@@ -90,35 +117,11 @@ export function EeshSubjectView({ insights, progress, signedIn, open }: { insigh
       <p className={styles.note}>{insights.note}</p>
     </section>
 
-    <section className={styles.section} aria-labelledby="eesh-topics">
-      <div className={styles.sectionHead}><h2 id="eesh-topics">Хамгийн их давтагддаг даалгавар</h2>
-        <p>Жил бүрийн хувилбарт хэдэн удаа гарсан, сүүлийн 3 жилд дунджаар хэдэн оноо авсан. Цэг бүр нэг он.</p></div>
-      <ol className={styles.topics}>{insights.topics.slice(0, 10).map(topicRow)}</ol>
-      {insights.topics.length > 10 ? <details className={styles.more}><summary>Бусад {insights.topics.length - 10} сэдэв</summary><ol className={styles.topics} start={11}>{insights.topics.slice(10).map((topic, i) => topicRow(topic, i + 10))}</ol></details> : null}
-    </section>
-
-    {signedIn ? <section className={styles.section} aria-labelledby="eesh-weak">
-      <div className={styles.sectionHead}><h2 id="eesh-weak">Таны сул сэдэв</h2><p>{label} хичээлийн mock-уудын дадлага болон энэ дасгалд шалгасан хариултаас. Хамгийн бага хувьтай нь эхэнд.</p></div>
-      {weakTopics.length || weakDomains.length ? <ul className={styles.weak}>{(weakTopics.length ? weakTopics.map(item => ({ key: item.id, name: item.label, href: drillHref(subject, "topic:" + item.id), ...item }))
-        : weakDomains.map(item => ({ key: item.name, href: drillHref(subject, "domain:" + item.name), ...item }))).map(item => <li key={item.key} className={styles.weakCard}>
-          <strong>{item.name}</strong>
-          <div className={styles.bar} role="img" aria-label={`${pct(item.correct, item.checked)}% зөв`}><span style={{ width: pct(item.correct, item.checked) + "%" }} /></div>
-          <div className={styles.weakFoot}><span>{item.correct}/{item.checked} зөв · {pct(item.correct, item.checked)}%</span><Link className={styles.drillLink} href={item.href} prefetch={false}>Дасгал</Link></div>
-        </li>)}</ul>
-        : <p className={styles.empty}>{progress?.checked ? `Одоогоор ${progress.checked} хариулт шалгасан. Нэг сэдэвт 3-аас дээш хариулт шалгавал энд гарна.` : "Mock-ийн дадлага эсвэл доорх дасгалд хариулт шалгах тусам таны сэдэв бүрийн гүйцэтгэл энд гарна."}</p>}
-    </section> : null}
-
-    <section className={styles.section} aria-labelledby="eesh-drill">
-      <div className={styles.sectionHead}><h2 id="eesh-drill">Сэдвээр дасгал</h2><p>Нэг сэдвийн 10 асуулт өөр өөр оны mock-оос. Хариу бүрийг шалгаад тайлбарыг нь уншина; хариулт тухайн mock-ийн дадлагад хадгалагдана.</p></div>
-      <div className={styles.launch}>
-        <p className={styles.access}>{!signedIn ? "Нэвтэрч орсны дараа дасгал хийнэ. Үнэгүй бүртгэлд үнэгүй туршилтын асуултаас чиглэлээр дасгал нээлттэй."
-          : open ? `Таны нээлттэй ${open}/${insights.papers} mock-оос сэдэв сонгож 10 асуулт авна. Шалгасан асуулт дахин гарахгүй.`
-            : `Үнэгүй туршилтаас чиглэлээр. Бүх ${insights.papers} mock-оос сэдвээр дасгал хийхэд ЭЕШ багц эсвэл тухайн mock-ийн эрх хэрэгтэй.`}</p>
-        <Link className="button" href={drillHref(subject)} prefetch={false}>Дасгал нээх →</Link>
-      </div>
-    </section>
-    <p className={styles.note}>Тоо баримт энэ сайтын ЭЕШ mock-уудаас: тэдгээр нь тухайн оны албан ёсны хувилбарын бүтэц, сэдвийн дарааллаар зохиогдсон. Албан ёсны статистик биш.</p>
-  </div>;
+    <details className={styles.fold}>
+      <summary><span>Бүтэц жилээр</span><small>Асуултын тоо, оноо, хугацаа; ижил бүтэцтэй жилүүдийг нэг мөрөнд нэгтгэсэн</small></summary>
+      {formatTable}
+    </details>
+  </EeshFrame>;
 }
 
 /** The drill page (/labs/eesh/<subject>/drill, owner request 2026-11-20: «Дасгал» opens its own page): the topic or area
@@ -131,24 +134,19 @@ export function EeshDrillView({ insights, signedIn, open, initial }: { insights:
   const locked = Boolean(signedIn && chosen && !(open ? chosen.count : chosen.free));
   const topic = chosen && initial?.startsWith("topic:") ? insights.topics.find(item => "topic:" + item.id === initial) : undefined;
   const title = !chosen || locked ? "Сэдвээр дасгал" : topic ? topic.label : chosen.value.slice("domain:".length);
-  return <div className={`wsp-page ${styles.page}`}>
-    <Link className={styles.back} href={"/labs/eesh/" + subject} prefetch={false}>← {label} · ЭЕШ</Link>
-    <header className={styles.head}>
-      <p className={styles.eyebrow}>ЭЕШ · {label} · Сэдвээр дасгал</p>
-      <h1>{title}</h1>
-      {topic && !locked ? <div className={styles.topicMeta}>
-        <span>{topic.domain}</span>
-        <span className={styles.dots} aria-hidden="true">{years.map(year => <i key={year} className={styles.dot} data-on={topic.years.includes(year) ? "" : undefined} title={String(year)} />)}</span>
-        <span>{topic.years.length}/{years.length} жил гарсан · сүүлийн 3 жилд ≈ {topic.recent} оноо</span>
-        <span>{topic.drill} асуулт дасгалд</span>
-      </div> : null}
-      <p>Нэг сэдвийн 10 асуулт өөр өөр оны mock-оос. Хариу бүрийг шалгаад тайлбарыг нь уншина; хариулт тухайн mock-ийн дадлагад хадгалагдана.</p>
-    </header>
+  return <EeshFrame insights={insights} current="drill" eyebrow={`ЭЕШ · ${label} · Сэдвээр дасгал`} title={title}
+    lead="Нэг сэдвийн 10 асуулт өөр өөр оны mock-оос, хариу бүр тайлбартай."
+    head={topic && !locked ? <div className={styles.topicMeta}>
+      <span>{topic.domain}</span>
+      <span className={styles.dots} aria-hidden="true">{years.map(year => <i key={year} className={styles.dot} data-on={topic.years.includes(year) ? "" : undefined} title={String(year)} />)}</span>
+      <span>{topic.years.length}/{years.length} жил гарсан · сүүлийн 3 жилд ≈ {topic.recent} оноо</span>
+      <span>{topic.drill} асуулт дасгалд</span>
+    </div> : null}
+    note="Асуулт бүр энэ сайтын ЭЕШ mock-оос; хариу, тайлбар нь тухайн mock-ийн дадлагынхтай ижил, хариулт тэр дадлагад хадгалагдана.">
     {locked && chosen ? <p className={styles.notice}>«{chosen.label}» сэдвээр дасгал хийхэд <Link href="/workspace/plans">ЭЕШ багц</Link> эсвэл тухайн mock-ийн эрх хэрэгтэй. Үнэгүй туршилтаас доорх чиглэлээр дасгал хийж болно.</p> : null}
     <section id="drill" className={styles.section} aria-label="Дасгал">
       {/* Keyed by the address: another topic is a client navigation to this page, so a new value remounts the drill and loads it. */}
       <EeshDrill key={initial ?? ""} subject={subject} choices={choices} signedIn={signedIn} open={open} total={insights.papers} initial={initial} />
     </section>
-    <p className={styles.note}>Асуулт бүр энэ сайтын ЭЕШ mock-оос; хариу, тайлбар нь тухайн mock-ийн дадлагынхтай ижил.</p>
-  </div>;
+  </EeshFrame>;
 }

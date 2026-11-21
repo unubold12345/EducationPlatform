@@ -13,7 +13,8 @@ Full text of the known problems and provider notes summarised in [OPERATIONS.md]
   write, has no retention setting, and our app does not use it; each `check:all` adds about 60 MB. Above about 1 GB: stop the
   database, move that folder elsewhere and start again; Prisma recreates it. Moved aside 2026-11-05 at 2.8 GB with identical row counts;
   the old copy is `Data/durable-streams-log-backup-2026-11-05`, for the owner to delete. Moved again 2026-11-18 at 8.7 GB
-  (identical row counts) to `Data/durable-streams-log-backup-20261118-endmock`, also for the owner to delete.
+  (identical row counts) to `Data/durable-streams-log-backup-20261118-endmock`, also for the owner to delete. Moved again 2026-11-20
+  at 1.9 GB (identical row counts in all 57 tables) to `Data/durable-streams-log-backup-20261120-examplans`, for the owner to delete.
 - **Only one app on the local database.** PGlite uses one connection, so stop other previews before running suites.
   2026-11-19: it also dropped the connection after any failed statement (`select 1/0` then `select 1` → ECONNRESET), so
   code that catches a unique-key error and reads again (a repeated recording upload) answered 503 and `exams_smoke` failed

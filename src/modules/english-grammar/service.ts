@@ -1,0 +1,92 @@
+import "server-only";
+import { ApiError } from "@/lib/api";
+import { getDb } from "@/lib/db";
+import { practiceDuringMockAllowed } from "@/lib/local-pilot";
+import { activeTimedSitting } from "@/modules/exams/active-sitting";
+import { isFreeMock } from "@/modules/exams/free/catalog";
+import { requirePractice, TimedSittingOpen } from "@/modules/exam-practice/service";
+import type { PracticeQuestion, PracticeReveal } from "@/modules/exam-practice/types";
+import { checkItem } from "@/modules/sat-workshop/lessons";
+import { hubAccess } from "@/modules/subscriptions/mock-access";
+import { examPlans, findAnyPlan, planCovers, planWorkshopFor, workshopPlansFor } from "@/modules/subscriptions/plans";
+import { findHandbookTopic, freeHandbookTopic, HANDBOOK_BOOK } from "./handbook";
+import { MOCK_EXAMS, mockItems, topicHasRef, type MockCounts, type MockExam } from "./mock-index";
+
+// The English grammar handbook on the server (owner request 2026-11-21). Every rule here is checked again on each request;
+// pages only show what these functions decide.
+
+const WORKSHOP_EXAMS = ["ielts", "toefl", "sat"] as const;
+/**
+ * Whether an active plan opens the whole handbook: any English plan. IELTS, TOEFL or SAT (their Workshop rule: Basic or Pro,
+ * or a retired English / Гадаад хэл / IELTS / SAT plan until it ends) or the ЭЕШ plan (no workshop flag; it covers `entrance`).
+ */
+export async function hasEnglishPlan(userId: string, now = new Date()) {
+  const rows = await getDb().subscription.findMany({ where: { userId, startsAt: { lte: now }, endsAt: { gt: now } }, select: { program: true } });
+  return rows.some(row => {
+    const plan = findAnyPlan(row.program);
+    return Boolean(plan && (WORKSHOP_EXAMS.some(exam => planWorkshopFor(plan, exam)) || planCovers(plan, "entrance")));
+  });
+}
+/** The cheapest plan on sale per exam that opens the handbook, for the locked-topic note. */
+export function handbookPlans() {
+  const cheapest = (plans: { title: string; amountMnt: number }[]) => [...plans].sort((a, b) => a.amountMnt - b.amountMnt)[0];
+  return [...WORKSHOP_EXAMS.map(exam => cheapest(workshopPlansFor(exam))), cheapest(examPlans("entrance"))].filter(Boolean).map(plan => plan.title);
+}
+
+/** A timed sitting closes the rule sheets, like the SAT lessons and the word decks. Null when nothing blocks. */
+export async function grammarSitting(userId: string) {
+  return practiceDuringMockAllowed() ? null : await activeTimedSitting(userId);
+}
+
+/** Grades one handbook item ({ book: "grammar", topic, item, response }). The first topic of each group is open to everyone signed in. */
+export async function checkHandbookItem(userId: string, body: unknown) {
+  const input = body && typeof body === "object" ? body as Record<string, unknown> : {};
+  const found = input.book === HANDBOOK_BOOK ? findHandbookTopic(input.topic) : undefined;
+  if (!found) throw new ApiError(400, "Сэдэв олдсонгүй.");
+  if (!freeHandbookTopic(found.topic.id) && !await hasEnglishPlan(userId)) throw new ApiError(403, `Энэ сэдэв англи хэлний багцад багтана: ${handbookPlans().join(", ")}.`);
+  const sitting = await grammarSitting(userId);
+  if (sitting) throw new TimedSittingOpen(sitting.href);
+  const result = checkItem(found.topic, input.item, input.response);
+  if (!result) throw new ApiError(400, "Хариултын бүтэц буруу байна.");
+  return result;
+}
+
+// ---------- The mocks' own questions on a topic. They follow each mock's access (free, bought or in a plan) and its
+// practice mode: a check here is the same check as in the mock's practice, saved with it.
+
+const PROGRAM: Record<MockExam, string> = { eesh: "entrance", sat: "sat", toefl: "toefl" };
+export type MockEntry = { exam: MockExam; slug: string; id: string; source: string; state: "correct" | "wrong" | "review" | null };
+export type TopicMocks = { entries: MockEntry[]; locked: MockCounts };
+
+/** The topic's mock questions this student may practise (one per distinct item), and how many sit in mocks they have not opened. */
+export async function topicMocks(userId: string | undefined, topic: string): Promise<TopicMocks> {
+  const items = mockItems(topic), locked: MockCounts = { eesh: 0, sat: 0, toefl: 0 };
+  if (!items.length) return { entries: [], locked };
+  const slugs = (exam: MockExam) => [...new Set(items.filter(item => item.exam === exam).flatMap(item => item.refs.map(ref => ref.slug)))];
+  const access = Object.fromEntries(await Promise.all(MOCK_EXAMS.map(async exam => [exam, await hubAccess(userId, slugs(exam), PROGRAM[exam])] as const)));
+  const opens = (exam: MockExam, slug: string) => Boolean(userId) && (isFreeMock(slug) || access[exam].practice(slug));
+  const chosen = items.map(item => ({ item, ref: item.refs.find(ref => opens(item.exam, ref.slug)) }));
+  const openSlugs = [...new Set(chosen.flatMap(({ ref }) => ref ? [ref.slug] : []))];
+  const rows = userId && openSlugs.length ? await getDb().practiceSession.findMany({ where: { userId, slug: { in: openSlugs } }, select: { slug: true, results: true } }) : [];
+  const results = new Map(rows.map(row => [row.slug, (row.results ?? {}) as Record<string, { correct: boolean | null }>]));
+  const entries: MockEntry[] = [];
+  for (const { item, ref } of chosen) {
+    if (!ref) { locked[item.exam]++; continue; }
+    const result = results.get(ref.slug)?.[ref.id];
+    entries.push({ exam: item.exam, slug: ref.slug, id: ref.id, source: `${ref.title} · ${ref.label}`,
+      state: !result ? null : result.correct === null ? "review" : result.correct ? "correct" : "wrong" });
+  }
+  return { entries, locked };
+}
+
+export type MockQuestionView = { slug: string; title: string; question: PracticeQuestion; response: string; reveal: PracticeReveal | null };
+/** One of the topic's mock questions, key-free until checked; the mock's own access and the open-sitting block apply. */
+export async function topicMockQuestion(userId: string, topic: unknown, slug: unknown, id: unknown): Promise<MockQuestionView> {
+  if (typeof topic !== "string" || typeof slug !== "string" || typeof id !== "string" || !topicHasRef(topic, slug, id)) throw new ApiError(404, "Асуулт олдсонгүй.");
+  const source = await requirePractice(userId, slug);
+  const question = source.form.questions.find(entry => entry.id === id);
+  if (!question) throw new ApiError(404, "Асуулт олдсонгүй.");
+  const row = await getDb().practiceSession.findUnique({ where: { userId_slug: { userId, slug } }, select: { responses: true, results: true } });
+  const result = ((row?.results ?? {}) as Record<string, { correct: boolean | null }>)[id];
+  return { slug, title: source.form.title, question, response: ((row?.responses ?? {}) as Record<string, string>)[id] ?? "", reveal: result ? source.reveal(id, result) : null };
+}

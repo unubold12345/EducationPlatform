@@ -144,7 +144,7 @@ export function MyExams({ userKey, limit: planLimit, initialExams }: { userKey: 
       }
       if (cancelled) return;
       setMoveNote([
-        overflow ? `Бүртгэл дүүрсэн тул ${overflow} шалгалт энэ хөтөчид үлдлээ. Нэг шалгалтаа устгаад хуудсаа дахин нээхэд шилжинэ.` : "",
+        overflow ? `Бүртгэл дүүрсэн тул ${overflow} шалгалт энэ хөтөч дээр үлдлээ. Нэг шалгалтаа устгаад хуудсаа дахин нээхэд шилжинэ.` : "",
         waiting ? `${waiting} шалгалтыг бүртгэл рүү шилжүүлж чадсангүй. Хуудсаа дараа дахин нээхэд шилжинэ.` : "",
         unreadable ? `${unreadable} хуучин шалгалтын түлхүүр хүчингүй болсон тул шилжүүлээгүй.` : "",
       ].filter(Boolean).join(" "));
@@ -209,7 +209,7 @@ export function MyExams({ userKey, limit: planLimit, initialExams }: { userKey: 
       setView({ kind: "brief", id: exam.id });
       if (fromTopic) setTopic(""); else material.clear();
     } catch (reason) {
-      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Шалгалт үүсгэхэд хэт удлаа. Дахин оролдоно уу.");
+      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Шалгалт үүсгэх хугацаа хэтэрлээ. Дахин оролдоно уу.");
     } finally { setPending(false); }
   }
   function open(exam: SavedExam) {
@@ -258,7 +258,7 @@ export function MyExams({ userKey, limit: planLimit, initialExams }: { userKey: 
       put(next);
       setView({ kind: "brief", id: next.id });
     } catch (reason) {
-      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Шинэ асуулт үүсгэхэд хэт удлаа. Дахин оролдоно уу.");
+      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Шинэ асуулт үүсгэх хугацаа хэтэрлээ. Дахин оролдоно уу.");
     } finally { setBusy(false); setRenewing(null); }
   }
   async function remove(exam: SavedExam) {
@@ -312,7 +312,7 @@ export function MyExams({ userKey, limit: planLimit, initialExams }: { userKey: 
         <div className={styles.topicIdeas} role="group" aria-label="Сэдвийн санаа">
           {TOPIC_SAMPLES[language].map(idea => <button key={idea} type="button" className={styles.kindChip} onClick={() => setTopic(idea)} disabled={pending}>{idea}</button>)}
         </div>
-        <p id="mx-topic-hint" className={styles.topicHint}>Файлгүйгээр AI өөрийн мэдлэгээр асуулт бичнэ. Хоосон үлдээвэл санамсаргүй хичээлийн сэдэв сонгоно. Чухал шалгалтын өмнө хариултыг сурах бичигтэйгээ тулгаж үзээрэй.</p>
+        <p id="mx-topic-hint" className={styles.topicHint}>Файлгүйгээр AI өөрийн мэдлэгээр асуулт бичнэ. Хоосон үлдээвэл санамсаргүй хичээлийн сэдэв сонгоно. Чухал шалгалтын өмнө хариултыг сурах бичигтэйгээ тулгаж үзнэ үү.</p>
       </div> : <div className={`${styles.drop} ${dragging ? styles.dropActive : ""}`}
         onDragEnter={event => { event.preventDefault(); if (!pending) setDragging(true); }}
         onDragOver={event => event.preventDefault()}
@@ -386,7 +386,7 @@ export function MyExams({ userKey, limit: planLimit, initialExams }: { userKey: 
         <button type="button" className={styles.examDelete} onClick={() => void remove(exam)} disabled={busy} aria-label={`${exam.title} шалгалтыг устгах`} title="Устгах"><Icon name="trash" size={17} /></button>
       </article>)}</div> : <div className={styles.empty}>
         <span className={styles.emptyMark} aria-hidden="true"><Icon name="fileExam" size={30} /></span>
-        <h3>Одоогоор шалгалт алга</h3>
+        <h3>Одоогоор шалгалт байхгүй</h3>
       </div>}
     </section>
   </div>;
@@ -816,7 +816,7 @@ function Result({ exam, result, busy, error, onBack, onRetake, onDelete, renewin
           </ul>}
           {item ? <div className={styles.explain}><span>Тайлбар</span><p><MathText text={item.explanation} /></p></div> : null}
         </article>;
-      })}</div> : <div className={styles.empty}><h3>Энэ шүүлтэд асуулт алга</h3><p>Бүгд гэсэн шүүлтээр бүх асуултаа харна уу.</p></div>}
+      })}</div> : <div className={styles.empty}><h3>Энэ шүүлтэд асуулт байхгүй</h3><p>Бүгд гэсэн шүүлтээр бүх асуултаа харна уу.</p></div>}
     </section>
 
     <p className={styles.fine}>AI үүсгэсэн шалгалт: хариулт, тайлбарыг багш хянаагүй.</p>

@@ -83,7 +83,7 @@ export function SpeakingExaminer({base,recordId,stage,remaining=Infinity,answers
   :status==="blocked"?"Дуу тоглуулахын тулд доорх товчийг дарна уу"
   :status==="voicing"?""
   :status==="speaking"?`${name} ярьж байна`
-  :listening?(view.hearing?"Сонсож байна…":view.long?"Бэлэн болмогцоо ярьж эхлээрэй":"Хариулна уу — сонсож байна")
+  :listening?(view.hearing?"Сонсож байна…":view.long?"Бэлэн болмогц ярьж эхэлнэ үү":"Хариулна уу — сонсож байна")
   :status==="transcribing"?"Хариуг тань бичиж авч байна"
   :status==="preparing"?"Нэг минут бэлдээрэй. Тэмдэглэл хийж болно."
   :status==="paused"?"Түр зогссон"

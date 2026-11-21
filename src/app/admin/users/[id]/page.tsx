@@ -74,7 +74,7 @@ export default async function AdminUserPage({ params, searchParams }: { params: 
           <div><dt>Сүүлд нэвтэрсэн</dt><dd>{lastEvent ? adminDate(lastEvent.createdAt) : "—"}</dd></div>
           <div><dt>Нэвтрэх арга</dt><dd>{providers.join(", ") || "—"}</dd></div>
           <div><dt>Төлсөн нийт</dt><dd>{money((paidOrders._sum.amountMnt ?? 0) + (paidPurchases._sum.amountMnt ?? 0) + (paidCredits._sum.amountMnt ?? 0))}<small>{paidOrders._count + paidPurchases._count + paidCredits._count} гүйлгээ{declined ? ` · ${declined} амжилтгүй` : ""}</small></dd></div>
-          <div><dt>Идэвхтэй эрх</dt><dd>{active.length ? active.map(plan => `${plan.program.toUpperCase()} → ${adminDate(plan.endsAt)}`).join(", ") : "Алга"}</dd></div>
+          <div><dt>Идэвхтэй эрх</dt><dd>{active.length ? active.map(plan => `${plan.program.toUpperCase()} → ${adminDate(plan.endsAt)}`).join(", ") : "Байхгүй"}</dd></div>
           <div><dt>ID</dt><dd><code>{user.id}</code></dd></div>
           <div className="admin-fact-wide"><dt>AI кредит</dt><dd>{credits ? <>{formatCredits(credits.balance)} / {formatCredits(credits.allowance)} үлдсэн<small>энэ сар: үнэгүй {formatCredits(credits.free)}{credits.bonus ? ` + урамшуулал ${formatCredits(credits.bonus)}` : ""}, {formatCredits(credits.monthLeft)} үлдсэн{credits.plans.map(plan => ` · ${plan.title}: ${formatCredits(plan.left)} / ${formatCredits(plan.credits)} (${adminDate(new Date(plan.endsAt))} хүртэл)`).join("")}{credits.purchased ? ` · худалдаж авсан ${formatCredits(credits.purchased)}` : ""}</small></> : "—"}</dd></div>
         </dl>
@@ -91,13 +91,13 @@ export default async function AdminUserPage({ params, searchParams }: { params: 
         </section>
         <section className="ws-card">
           <h3>Тэмдэглэл</h3>
-          {notes.length ? <ul className="admin-log">{notes.map(note => <li key={note.id}>{note.text}<small>{adminDate(note.createdAt)} · {note.authorId === session.user.id ? "Та" : note.authorId}</small></li>)}</ul> : <p className="admin-help">Тэмдэглэл алга.</p>}
+          {notes.length ? <ul className="admin-log">{notes.map(note => <li key={note.id}>{note.text}<small>{adminDate(note.createdAt)} · {note.authorId === session.user.id ? "Та" : note.authorId}</small></li>)}</ul> : <p className="admin-help">Тэмдэглэл байхгүй байна.</p>}
         </section>
       </div>
     </div>;
   } else if (view === "activity") {
     const rows = await db.userEvent.findMany({ where: { userId: id }, orderBy: [{ createdAt: "desc" }, { id: "desc" }], skip: info.skip, take: info.size });
-    body = <Table head={["Огноо", "Үйлдэл", "IP хаяг", "Төхөөрөмж"]} empty="Бүртгэгдсэн үйлдэл алга. Шинэчлэлтээс хойшхи нэвтрэлт энд харагдана." rows={rows.map(row => cells(adminDate(row.createdAt), <><strong>{eventLabel(row.type)}</strong><small>{(row.details as { path?: string } | null)?.path ?? ""}</small></>, <code>{row.ipAddress ?? "—"}</code>, <span title={row.userAgent ?? ""}>{device(row.userAgent)}</span>))}/>;
+    body = <Table head={["Огноо", "Үйлдэл", "IP хаяг", "Төхөөрөмж"]} empty="Бүртгэгдсэн үйлдэл байхгүй байна. Шинэчлэлтээс хойших нэвтрэлт энд харагдана." rows={rows.map(row => cells(adminDate(row.createdAt), <><strong>{eventLabel(row.type)}</strong><small>{(row.details as { path?: string } | null)?.path ?? ""}</small></>, <code>{row.ipAddress ?? "—"}</code>, <span title={row.userAgent ?? ""}>{device(row.userAgent)}</span>))}/>;
   } else if (view === "payments") {
     // Orders and single-exam purchases are merged by date; fetch enough of each to fill this page.
     const take = info.skip + info.size;
@@ -110,7 +110,7 @@ export default async function AdminUserPage({ params, searchParams }: { params: 
       ...purchases.map(row => ({ id: row.id, at: row.createdAt, label: `Нэг шалгалт · ${findExam(row.examSlug)?.title ?? row.examSlug}`, extra: "", amount: row.amountMnt, status: row.status, provider: row.provider, paidAt: row.paidAt })),
       ...creditOrders.map(row => ({ id: row.id, at: row.createdAt, label: `AI кредит · ${formatCredits(row.credits)}`, extra: "", amount: row.amountMnt, status: row.status, provider: row.provider, paidAt: row.paidAt }))]
       .sort((a, b) => b.at.getTime() - a.at.getTime()).slice(info.skip, info.skip + info.size);
-    body = <Table head={["Огноо", "Бүтээгдэхүүн", "Дүн / төлөв", "Баримт"]} empty="Төлбөр алга." rows={rows.map(row => cells(adminDate(row.at), <>{row.label}<small>{row.extra}</small></>, <><strong>{money(row.amount)}</strong><small><StatusPill status={row.status}/>{row.paidAt ? " " + adminDate(row.paidAt) : ""}</small></>, <><code>{row.id}</code><small>{row.provider}</small></>))}/>;
+    body = <Table head={["Огноо", "Бүтээгдэхүүн", "Дүн / төлөв", "Баримт"]} empty="Төлбөрийн бүртгэл байхгүй байна." rows={rows.map(row => cells(adminDate(row.at), <>{row.label}<small>{row.extra}</small></>, <><strong>{money(row.amount)}</strong><small><StatusPill status={row.status}/>{row.paidAt ? " " + adminDate(row.paidAt) : ""}</small></>, <><code>{row.id}</code><small>{row.provider}</small></>))}/>;
   } else if (view === "attempts") {
     const take = info.skip + info.size;
     const [mocks, papers] = await Promise.all([
@@ -120,16 +120,16 @@ export default async function AdminUserPage({ params, searchParams }: { params: 
     const rows = [...mocks.map(row => ({ id: row.id, at: row.createdAt, updated: row.updatedAt, label: "Mock · " + (findExam(row.slug)?.title ?? row.slug), status: row.status, result: row.subscriptionAccess ? "Сарын эрхээр" : "Нэг удаагийн эрхээр" })),
       ...papers.map(row => ({ id: row.id, at: row.createdAt, updated: row.updatedAt, label: "Хасагдсан албан материал · " + row.slug, status: row.status, result: "" }))]
       .sort((a, b) => b.at.getTime() - a.at.getTime()).slice(info.skip, info.skip + info.size);
-    body = <Table head={["Эхэлсэн", "Материал", "Төлөв / оноо", "Сүүлд"]} empty="Оролдлого алга." rows={rows.map(row => cells(adminDate(row.at), <>{row.label}<small><code>{row.id}</code></small></>, <><StatusPill status={row.status}/><small>{row.result}</small></>, adminDate(row.updated)))}/>;
+    body = <Table head={["Эхэлсэн", "Материал", "Төлөв / оноо", "Сүүлд"]} empty="Шалгалтын оролдлого байхгүй байна." rows={rows.map(row => cells(adminDate(row.at), <>{row.label}<small><code>{row.id}</code></small></>, <><StatusPill status={row.status}/><small>{row.result}</small></>, adminDate(row.updated)))}/>;
   } else if (view === "credits") {
     const rows = await db.creditCharge.findMany({ where: { userId: id }, orderBy: [{ createdAt: "desc" }, { id: "desc" }], skip: info.skip, take: info.size, select: { id: true, action: true, period: true, credits: true, status: true, promptTokens: true, cachedTokens: true, completionTokens: true, costMicroUsd: true, createdAt: true } });
-    body = <Table head={["Огноо", "Үйлдэл", "Кредит / төлөв", "Токен / бодит зардал"]} empty="AI үйлдэл алга." rows={rows.map(row => cells(<>{adminDate(row.createdAt)}<small>{row.period}</small></>, isAiAction(row.action) ? <>{AI_ACTIONS[row.action].label}<small>{AI_ACTIONS[row.action].area}</small></> : row.action, <><strong>{row.status === "REFUNDED" ? "0" : "−" + row.credits}</strong><small>{row.status === "SPENT" ? "Зарцуулсан" : row.status === "REFUNDED" ? "Буцаасан" : "Боловсруулж байна"}</small></>, <>{formatCredits(row.promptTokens)} → {formatCredits(row.completionTokens)}<small>{row.cachedTokens ? formatCredits(row.cachedTokens) + " кэш · " : ""}{formatUsd(row.costMicroUsd)}</small></>))}/>;
+    body = <Table head={["Огноо", "Үйлдэл", "Кредит / төлөв", "Токен / бодит зардал"]} empty="AI үйлдэл хийгдээгүй байна." rows={rows.map(row => cells(<>{adminDate(row.createdAt)}<small>{row.period}</small></>, isAiAction(row.action) ? <>{AI_ACTIONS[row.action].label}<small>{AI_ACTIONS[row.action].area}</small></> : row.action, <><strong>{row.status === "REFUNDED" ? "0" : "−" + row.credits}</strong><small>{row.status === "SPENT" ? "Зарцуулсан" : row.status === "REFUNDED" ? "Буцаасан" : "Боловсруулж байна"}</small></>, <>{formatCredits(row.promptTokens)} → {formatCredits(row.completionTokens)}<small>{row.cachedTokens ? formatCredits(row.cachedTokens) + " кэш · " : ""}{formatUsd(row.costMicroUsd)}</small></>))}/>;
   } else if (view === "sessions") {
     const rows = await db.session.findMany({ where: { userId: id }, orderBy: [{ updatedAt: "desc" }, { id: "desc" }], skip: info.skip, take: info.size, select: { id: true, createdAt: true, updatedAt: true, expiresAt: true, ipAddress: true, userAgent: true } });
-    body = <Table head={["Нэвтэрсэн", "Сүүлд идэвхтэй", "IP хаяг", "Төхөөрөмж"]} empty="Идэвхтэй сесс алга." rows={rows.map(row => cells(adminDate(row.createdAt), <>{adminDate(row.updatedAt)}<small>Дуусах: {adminDate(row.expiresAt)}</small></>, <code>{row.ipAddress ?? "—"}</code>, <span title={row.userAgent ?? ""}>{device(row.userAgent)}</span>))}/>;
+    body = <Table head={["Нэвтэрсэн", "Сүүлд идэвхтэй", "IP хаяг", "Төхөөрөмж"]} empty="Идэвхтэй сесс байхгүй байна." rows={rows.map(row => cells(adminDate(row.createdAt), <>{adminDate(row.updatedAt)}<small>Дуусах: {adminDate(row.expiresAt)}</small></>, <code>{row.ipAddress ?? "—"}</code>, <span title={row.userAgent ?? ""}>{device(row.userAgent)}</span>))}/>;
   } else {
     const rows = await db.adminAudit.findMany({ where: { target: id }, orderBy: [{ createdAt: "desc" }, { id: "desc" }], skip: info.skip, take: info.size });
-    body = <Table head={["Огноо", "Үйлдэл", "Шалтгаан", "Админ"]} empty="Админы үйлдэл алга." rows={rows.map(row => cells(adminDate(row.createdAt), <><strong>{auditLabel(row.action)}</strong><small>{row.action}</small></>, <>{row.reason}<details><summary>Дэлгэрэнгүй</summary><pre>{JSON.stringify(row.details, null, 2)}</pre></details></>, <code>{row.actorId}</code>))}/>;
+    body = <Table head={["Огноо", "Үйлдэл", "Шалтгаан", "Админ"]} empty="Админы үйлдэл байхгүй байна." rows={rows.map(row => cells(adminDate(row.createdAt), <><strong>{auditLabel(row.action)}</strong><small>{row.action}</small></>, <>{row.reason}<details><summary>Дэлгэрэнгүй</summary><pre>{JSON.stringify(row.details, null, 2)}</pre></details></>, <code>{row.actorId}</code>))}/>;
   }
 
   return <AdminShell tab="users" title={user.name} name={session.user.name} actions={<Link href="/admin?tab=users" className="text-link">← Бүх хэрэглэгч</Link>}>

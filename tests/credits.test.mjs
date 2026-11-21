@@ -274,9 +274,10 @@ test("feature actions map to their price list entries", () => {
 });
 
 test("every plan carries monthly credits on top of the free ones", () => {
-  // Five plans on sale (owner rule 2026-11-19); the retired Гадаад хэл, IELTS and SAT plans keep their credits until they end.
-  assert.deepEqual(subscriptionPlans.map(plan => [plan.program, plan.aiCredits]), [["entrance", 1200], ["english_basic", 1200], ["english_pro", 3000], ["asian_basic", 1200], ["asian_pro", 3000]]);
-  assert.deepEqual(allPlans.map(plan => [plan.program, plan.aiCredits]), [["entrance", 1200], ["english_basic", 1200], ["english_pro", 3000], ["asian_basic", 1200], ["asian_pro", 3000], ["language_basic", 1200], ["language", 3000], ["ielts", 3000], ["sat", 2000]]);
+  // One plan per exam on sale (owner rule 2026-11-20): Basic 1,200, Pro 3,000; the retired family, Гадаад хэл, IELTS and SAT plans
+  // keep their credits until they end.
+  assert.deepEqual(subscriptionPlans.map(plan => [plan.program, plan.aiCredits]), [["entrance", 1200], ["sat_basic", 1200], ["sat_pro", 3000], ["ielts_basic", 1200], ["ielts_pro", 3000], ["toefl_basic", 1200], ["toefl_pro", 3000], ["jlpt_basic", 1200], ["hsk_basic", 1200], ["topik_basic", 1200]]);
+  assert.deepEqual(allPlans.map(plan => [plan.program, plan.aiCredits]), [["entrance", 1200], ["sat_basic", 1200], ["sat_pro", 3000], ["ielts_basic", 1200], ["ielts_pro", 3000], ["toefl_basic", 1200], ["toefl_pro", 3000], ["jlpt_basic", 1200], ["hsk_basic", 1200], ["topik_basic", 1200], ["english_basic", 1200], ["english_pro", 3000], ["asian_basic", 1200], ["asian_pro", 3000], ["language_basic", 1200], ["language", 3000], ["ielts", 3000], ["sat", 2000]]);
   assert.equal(FREE_MONTHLY_CREDITS, 100);
 });
 
@@ -363,8 +364,8 @@ test("the credit packs have admin-editable sizes and prices within bounds", () =
 
 test("admin-set amounts replace the defaults and stay within their limits", () => {
   // Retired plans keep a key so a subscription bought before 2026-11-13 still gets its credits until it ends.
-  assert.deepEqual(ALLOWANCE_KEYS, ["free", "entrance", "english_basic", "english_pro", "asian_basic", "asian_pro", "language_basic", "language", "ielts", "sat"]);
-  assert.deepEqual(defaultAllowances(), { free: 100, entrance: 1200, english_basic: 1200, english_pro: 3000, asian_basic: 1200, asian_pro: 3000, language_basic: 1200, language: 3000, ielts: 3000, sat: 2000 });
+  assert.deepEqual(ALLOWANCE_KEYS, ["free", "entrance", "sat_basic", "sat_pro", "ielts_basic", "ielts_pro", "toefl_basic", "toefl_pro", "jlpt_basic", "hsk_basic", "topik_basic", "english_basic", "english_pro", "asian_basic", "asian_pro", "language_basic", "language", "ielts", "sat"]);
+  assert.deepEqual(defaultAllowances(), { free: 100, entrance: 1200, sat_basic: 1200, sat_pro: 3000, ielts_basic: 1200, ielts_pro: 3000, toefl_basic: 1200, toefl_pro: 3000, jlpt_basic: 1200, hsk_basic: 1200, topik_basic: 1200, english_basic: 1200, english_pro: 3000, asian_basic: 1200, asian_pro: 3000, language_basic: 1200, language: 3000, ielts: 3000, sat: 2000 });
   assert.ok(isAllowanceKey("free") && isAllowanceKey("language") && isAllowanceKey("sat") && !isAllowanceKey("toString") && !isAllowanceKey("jlpt"));
   assert.deepEqual([CREDIT_ALLOWANCE_LIMITS.min, CREDIT_ALLOWANCE_LIMITS.max, CREDIT_GRANT_LIMITS.min, CREDIT_GRANT_LIMITS.max], [0, 100000, 1, 10000]);
   for (const ok of [0, 1, 1500, 100000]) assert.ok(validAllowance(ok), String(ok));

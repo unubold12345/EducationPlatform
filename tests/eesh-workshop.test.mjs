@@ -10,6 +10,17 @@ import { inWorkspace, workspaceTab } from "../src/modules/workspace/paths.ts";
 import { mocksFor } from "../src/modules/exams/entrance/catalog.ts";
 import { findExam } from "../src/modules/exams/definitions.ts";
 import { mockPractice } from "../src/modules/exam-practice/form.ts";
+import katex from "katex";
+import { READING_DOMAINS, READING_TIPS, TASK_SKIP_MAX, paperTasks, pickTask, readSkip, taskCounts, taskFilter, taskItem, taskKey, taskKindFor } from "../src/modules/eesh-workshop/tasks.ts";
+import { clockText, paceSummary, paceTarget, scorePlan } from "../src/modules/eesh-workshop/plan.ts";
+import { ChemError, balance, molarMass, parseFormula, subscripts } from "../src/modules/eesh-workshop/chem.ts";
+import { ELEMENTS } from "../src/modules/eesh-workshop/elements.ts";
+import { UNIT_TEMPLATES, checkUnit, formatNumber, parseNumber, unitTask } from "../src/modules/eesh-workshop/units.ts";
+import { GeneticsError, cross, ratio } from "../src/modules/eesh-workshop/genetics.ts";
+import { IDIOMS, PHRASAL_VERBS, WORD_FORMS, spelling } from "../src/modules/eesh-workshop/english-data.ts";
+import { EESH_FORMULAS } from "../src/modules/eesh-workshop/formulas-data.ts";
+import { workshopPages } from "../src/modules/eesh-workshop/pages.ts";
+import { VOCABULARY_LIMITS, readBulkRequest } from "../src/modules/vocabulary/contracts.ts";
 
 const text = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const SUBJECTS = ["math", "physics", "chemistry", "biology", "english"];
@@ -197,8 +208,8 @@ test("«Дасгал» opens the drill page at the topic or area's own address, 
   assert.ok(drillChoices(math).every(choice => choice.count > 0 || choice.free > 0));
   assert.match(text("src/modules/eesh-workshop/view.tsx"), /href=\{drillHref\(subject, "topic:" \+ topic\.id\)\}/);
   assert.match(text("src/app/labs/eesh/[subject]/page.tsx"), /redirect\(drillHref\(insights\.subject, value\)\)/);
-  // Sign-in may return only to the five exact drill paths (return-path.ts is server-only, so its text is checked).
-  assert.ok(text("src/lib/return-path.ts").includes(String.raw`/^\/labs\/eesh\/(math|physics|chemistry|biology|english)\/drill$/.test(value)`));
+  // Sign-in may return only to the exact Workshop pages of the five subjects (return-path.ts is server-only, so its text is checked).
+  assert.ok(text("src/lib/return-path.ts").includes(String.raw`/^\/labs\/eesh\/(math|physics|chemistry|biology|english)\/(drill|part2|reading|figures|years|pace|plan|tools)$/.test(value)`));
 });
 
 test("the 2027 forecast follows the latest paper, adds up, and names only known topics and areas", () => {
@@ -251,4 +262,252 @@ test("the forecast page is public, shows no provider name, and the subject page 
   assert.match(page, /notFound\(\)/);
   assert.ok(text("src/modules/eesh-workshop/view.tsx").includes("href={`/labs/eesh/${subject}/forecast`}"), "the subject page links to its forecast");
   assert.equal(eeshForecast("history"), undefined);
+});
+
+// 2026-11-20 Workshop pages (owner request: "do all the workshops you suggested").
+const taskPapersOf = subject => mocksFor(subject).map(meta => {
+  const form = mockPractice(findExam(meta.slug)).form;
+  return { slug: meta.slug, year: meta.year, form: meta.form, questions: form.questions, passages: form.passages, topics: topicsOf(eeshTopicIndex, subject, meta.slug, meta.year), checked: new Set() };
+});
+const drillPapersOf = subject => taskPapersOf(subject).map(({ passages, ...paper }) => paper);
+
+test("the whole-task page serves Part II tasks and English texts whole, unworked ones first", () => {
+  const math = taskPapersOf("math"), latest = math.at(-1);
+  const tasks = paperTasks(latest, "part2");
+  assert.equal(tasks.length, eeshInsights("math").formats.at(-1).part2.count, "one task per Part II position");
+  assert.ok(tasks.every(questions => questions.length && questions.every(question => question.task === questions[0].task)));
+  const item = pickTask(math, "part2", { all: true }, new Set(), seeded(3));
+  assert.ok(item && item.questions.length && item.points === item.questions.reduce((sum, question) => sum + question.points, 0));
+  assert.ok(item.questions.every(question => !("answers" in question) && !("explanation" in question) && !("answerDisplay" in question)), "no answers leave the server");
+  // A task shown in this visit is skipped; checked parts decide the order: fresh, then partly worked, then nothing.
+  const key = taskKey(item);
+  for (let seed = 1; seed < 20; seed++) { const next = pickTask(math, "part2", { all: true }, new Set([key]), seeded(seed)); assert.notEqual(taskKey(next), key); }
+  const ids = list => list.map(question => question.id);
+  const partly = { ...latest, checked: new Set([...ids(tasks[0]), ...ids(tasks[1]).slice(0, 1)]) };
+  for (let seed = 1; seed < 20; seed++) assert.ok([tasks[2][0].task, tasks[3][0].task].includes(pickTask([partly], "part2", { all: true }, new Set(), seeded(seed)).title));
+  const onlyPartly = { ...latest, checked: new Set([...ids(tasks[0]), ...ids(tasks[2]), ...ids(tasks[3]), ...ids(tasks[1]).slice(0, 1)]) };
+  const resumed = pickTask([onlyPartly], "part2", { all: true }, new Set(), seeded(1));
+  assert.equal(resumed.title, tasks[1][0].task);
+  assert.equal(resumed.questions[0].checked, true);
+  assert.equal(pickTask([{ ...latest, checked: new Set(tasks.flat().map(question => question.id)) }], "part2", { all: true }), null);
+  // English texts come with their passage, and every text area has tips.
+  const english = taskPapersOf("english");
+  const reading = pickTask(english, "reading", { domain: "Уншиж ойлгох" }, new Set(), seeded(4));
+  assert.ok(reading.passage?.text.length > 200, "a reading task carries its text");
+  // Every text task that names a passage carries it in full; the others (sentence completions, definitions, short gapped
+  // contexts, dialogues) have their text in the context, the word bank or each question.
+  for (const paper of english) for (const questions of paperTasks(paper, "reading")) {
+    const item = taskItem(paper, questions), named = questions.find(question => question.passage)?.passage;
+    if (named) assert.equal(item.passage?.text, paper.passages.find(passage => passage.title === named)?.text ?? named, paper.slug + " " + item.title);
+    else assert.ok(item.context || item.wordBank?.length || questions.every(question => question.prompt), paper.slug + " " + item.title + " has its text");
+  }
+  for (const domain of READING_DOMAINS) assert.ok(READING_TIPS[domain]?.length);
+  // English papers repeat titles across sections (a dialogue «Task 1», a reading «Task 1»): skipping one keeps the other.
+  const englishLatest = english.find(paper => { const titles = paperTasks(paper, "reading").map(questions => questions[0].task); return new Set(titles).size < titles.length; });
+  assert.ok(englishLatest, "an English paper repeats a task title");
+  const textTasks = paperTasks(englishLatest, "reading");
+  const dialogue = textTasks.find(questions => textTasks.some(other => other !== questions && other[0].task === questions[0].task));
+  const twin = textTasks.find(questions => questions !== dialogue && questions[0].task === dialogue[0].task);
+  const twinKeys = new Set([taskKey({ slug: englishLatest.slug, questions: dialogue }), taskKey({ slug: englishLatest.slug, questions: twin })]);
+  assert.equal(twinKeys.size, 2, "the two tasks have different keys");
+  const sameTitle = pickTask([englishLatest], "reading", { domain: twin[0].domain }, new Set([taskKey({ slug: englishLatest.slug, questions: dialogue })]), seeded(1));
+  assert.ok(sameTitle && sameTitle.domain === twin[0].domain, "the twin is still offered");
+  assert.equal(readSkip([...twinKeys].join(",")).size, 2, "the keys pass ?skip= validation");
+  const counts = taskCounts(english, "reading");
+  assert.equal(Object.values(counts.domains).reduce((sum, value) => sum + value, 0), english.reduce((sum, paper) => sum + paperTasks(paper, "reading").length, 0));
+  // The kind follows the subject; the filter and the skip list are checked.
+  assert.equal(taskKindFor("english", "part2"), null);
+  assert.equal(taskKindFor("math", "reading"), null);
+  assert.equal(taskKindFor("english", "reading"), "reading");
+  const params = query => new URLSearchParams(query);
+  assert.deepEqual(taskFilter(eeshInsights("math"), params("all=1")), { all: true });
+  assert.equal(taskFilter(eeshInsights("math"), params("topic=equilibrium")), null);
+  assert.equal(readSkip(key).size, 1);
+  assert.equal(readSkip("x"), null);
+  assert.equal(readSkip(Array.from({ length: TASK_SKIP_MAX + 1 }, (_, i) => latest.slug + "|" + i).join(",")), null);
+});
+
+test("the figures and year-by-year pages use the drill's own rules", () => {
+  const physics = drillPapersOf("physics");
+  const figures = pickDrill(physics, { all: true }, false, EESH_DRILL_SIZE, seeded(9), "figures");
+  assert.equal(figures.length, EESH_DRILL_SIZE);
+  assert.ok(figures.every(item => item.figure));
+  const math = drillPapersOf("math"), insights = eeshInsights("math");
+  const free = { slug: insights.free.slug, year: null, form: "Үнэгүй", questions: practiceOf(insights.free.slug), topics: {}, checked: new Set() };
+  const years = pickDrill([...math, free], { topic: "logarithm" }, false, EESH_DRILL_SIZE, seeded(2), "years");
+  const list = years.map(item => item.year);
+  assert.ok(list.every(year => year !== null), "the free paper has no year");
+  assert.deepEqual(list, [...new Set(list)].sort(), "one question per year, oldest first");
+  assert.ok(list.length >= 5);
+  assert.deepEqual(drillFilter(insights, new URLSearchParams("all=1")), { all: true });
+  // The drill API takes a mixed set only for the pacing trainer and figures, and the year-by-year set for one topic.
+  const route = text("src/app/api/labs/eesh-drill/route.ts");
+  assert.match(route, /"all" in filter && mode !== "pace" && mode !== "figures"/);
+  assert.match(route, /mode === "years" && !\("topic" in filter\)/);
+});
+
+test("the pacing trainer's target follows the latest paper, and its summary reads the times", () => {
+  assert.equal(paceTarget(eeshInsights("math").formats.at(-1)), 120);
+  for (const subject of SUBJECTS) assert.ok(paceTarget(eeshInsights(subject).formats.at(-1)) >= 40);
+  const slow = paceSummary(Array.from({ length: 10 }, () => ({ seconds: 200, answered: true, correct: false })), 120);
+  assert.equal(slow.slow, 10);
+  assert.equal(slow.slowWrong, 10);
+  assert.match(slow.advice[0], /удаан/);
+  const fast = paceSummary(Array.from({ length: 10 }, (_, i) => ({ seconds: 20, answered: i > 0, correct: i > 5 })), 120);
+  assert.equal(fast.skipped, 1);
+  assert.equal(fast.fastWrong, 5);
+  assert.equal(fast.correct, 4);
+  assert.equal(clockText(125), "2:05");
+  // The clock runs in the browser only: the answers go to the practice check API.
+  assert.match(text("src/modules/eesh-workshop/pace.tsx"), /\/api\/exam-practice\/\$\{item\.slug\}\/check/);
+});
+
+test("the score planner ranks topics by the points they can add and reaches the target", () => {
+  const forecast = eeshForecast("math"), total = forecast.format.points;
+  const topics = forecast.topics.map(({ id, label, domain, points, p, drill }) => ({ id, label, domain, points, p, drill }));
+  const blind = scorePlan({ total, topics, progress: null, target: 70 });
+  assert.ok(Math.abs(blind.estimate - total * 0.5) < 0.01, "50% when nothing is known");
+  assert.ok(blind.rows.every((row, i) => i === 0 || blind.rows[i - 1].gain >= row.gain));
+  assert.ok(blind.reachable);
+  const reached = blind.estimate + blind.rows.filter(row => blind.focus.includes(row.id)).reduce((sum, row) => sum + row.gain, 0);
+  assert.ok(reached >= 70);
+  assert.deepEqual(scorePlan({ total, topics, progress: null, target: 0 }).focus, []);
+  const top = blind.rows[0];
+  const progress = { checked: 4, topics: [{ id: top.id, label: top.label, checked: 4, correct: 4 }], domains: [{ name: top.domain, checked: 4, correct: 4 }] };
+  const known = scorePlan({ total, topics, progress, target: 70 }).rows.find(row => row.id === top.id);
+  assert.equal(known.known, "topic");
+  assert.equal(known.gain, 0, "a topic at 100% adds nothing");
+  assert.ok(forecast.topics.reduce((sum, topic) => sum + topic.points, 0) <= total + 0.5);
+});
+
+test("the chemistry tools balance equations exactly and read formulas", () => {
+  assert.equal(balance("Fe + O2 = Fe2O3").text, "4Fe + 3O2 → 2Fe2O3");
+  assert.equal(balance("C3H8 + O2 -> CO2 + H2O").text, "C3H8 + 5O2 → 3CO2 + 4H2O");
+  const coefficients = equation => { const result = balance(equation); return [...result.reactants, ...result.products].map(item => item.coefficient); };
+  assert.deepEqual(coefficients("KMnO4 + HCl = KCl + MnCl2 + Cl2 + H2O"), [2, 16, 2, 2, 5, 8]);
+  assert.deepEqual(coefficients("Cu + HNO3 = Cu(NO3)2 + NO + H2O"), [3, 8, 3, 2, 4]);
+  assert.deepEqual(coefficients("2Al + 3H2SO4 = Al2(SO4)3 + H2"), [2, 3, 1, 3], "typed coefficients are ignored");
+  assert.throws(() => balance("H2 + O2 = NaCl"), ChemError);
+  assert.throws(() => balance("H2 + O2"), ChemError);
+  assert.throws(() => parseFormula("Xy2"), ChemError);
+  assert.deepEqual(Object.fromEntries(parseFormula("Ca(OH)2")), { Ca: 1, O: 2, H: 2 });
+  assert.deepEqual(Object.fromEntries(parseFormula("CO")), { C: 1, O: 1 });
+  assert.deepEqual(Object.fromEntries(parseFormula("Co")), { Co: 1 });
+  assert.deepEqual(Object.fromEntries(parseFormula("CuSO4·5H2O")), { Cu: 1, S: 1, O: 9, H: 10 });
+  assert.ok(Math.abs(molarMass("CuSO4*5H2O").total - 249.68) < 0.1);
+  assert.ok(Math.abs(molarMass("H2SO4").total - 98.07) < 0.05);
+  assert.equal(subscripts("Al2(SO4)3"), "Al₂(SO₄)₃");
+  assert.equal(ELEMENTS.length, 88);
+  assert.equal(new Set(ELEMENTS.map(element => element.symbol)).size, ELEMENTS.length);
+  assert.ok(ELEMENTS.every((element, i) => element.mn && element.mass > 0 && element.period >= 1 && element.period <= 7 && (i === 0 || element.z > ELEMENTS[i - 1].z)));
+  assert.ok(ELEMENTS.filter(element => element.common).length >= 30);
+});
+
+test("the unit drills read every way of writing a number and check each conversion", () => {
+  assert.equal(parseNumber("3.6·10^6"), 3.6e6);
+  assert.equal(parseNumber("3,6×10⁻⁶"), 3.6e-6);
+  assert.equal(parseNumber("2.5e-3"), 2.5e-3);
+  assert.equal(parseNumber("10^5"), 1e5);
+  assert.equal(parseNumber(" 20 "), 20);
+  assert.equal(parseNumber("abc"), null);
+  assert.equal(formatNumber(3600000), "3.6·10⁶");
+  assert.equal(formatNumber(0.0001), "1·10⁻⁴");
+  for (const template of UNIT_TEMPLATES) {
+    const task = unitTask(seeded(4), template.id);
+    assert.equal(task.id, template.id);
+    assert.equal(checkUnit(task, String(task.answer)), true, template.id);
+    assert.equal(checkUnit(task, formatNumber(task.answer)), true, template.id + " in its own display form");
+    assert.equal(checkUnit(task, String(task.answer * 1.2 + 5)), false, template.id);
+  }
+  assert.equal(unitTask(seeded(1), "kmh-ms").answer, unitTask(seeded(1), "kmh-ms").value / 3.6);
+});
+
+test("the Punnett square gives the textbook ratios", () => {
+  const mono = cross("Aa", "Aa");
+  assert.deepEqual(mono.genotypes.map(item => [item.genotype, item.count]).sort(), [["AA", 1], ["Aa", 2], ["aa", 1]]);
+  assert.equal(ratio(mono.phenotypes.map(item => item.count)), "3 : 1");
+  const di = cross("AaBb", "AaBb");
+  assert.equal(di.total, 16);
+  assert.equal(ratio(di.phenotypes.map(item => item.count)), "9 : 3 : 3 : 1");
+  assert.equal(di.phenotypes[0].phenotype, "A_B_");
+  assert.deepEqual(cross("AA", "aa").grid, [["Aa"]], "a homozygous parent gives one gamete");
+  assert.equal(ratio(cross("AaBb", "aabb").phenotypes.map(item => item.count)), "1 : 1 : 1 : 1");
+  assert.equal(cross("AaBbCc", "AaBbCc").total, 64);
+  assert.throws(() => cross("Aab", "Aa"), GeneticsError);
+  assert.throws(() => cross("Ab", "Ab"), GeneticsError);
+  assert.throws(() => cross("Aa", "Bb"), GeneticsError);
+  assert.throws(() => cross("AaBbCcDd", "AaBbCcDd"), GeneticsError);
+});
+
+test("the English drills are complete and their words fit the vocabulary bank", () => {
+  assert.ok(WORD_FORMS.length >= 80 && PHRASAL_VERBS.length >= 60 && IDIOMS.length >= 30);
+  for (const item of WORD_FORMS) assert.equal(item.sentence.split("___").length, 2, item.answer);
+  for (const list of [WORD_FORMS.map(item => item.answer), PHRASAL_VERBS.map(item => item.term), IDIOMS.map(item => item.term)]) assert.equal(new Set(list).size, list.length);
+  assert.equal(spelling("Modernize"), spelling("modernise"));
+  assert.equal(spelling("color "), spelling("colour"));
+  assert.equal(spelling("traveled"), spelling("travelled"));
+  assert.notEqual(spelling("modern"), spelling("modernise"));
+  // What «Үгийн санд хадгалах» sends passes the bank's own validation, in each of the tool's decks.
+  const tools = text("src/modules/eesh-workshop/tools.tsx");
+  const decks = [...tools.matchAll(/deck(?:Name)?[:=] ?"(ЭЕШ: [^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(decks.sort(), ["ЭЕШ: phrasal verbs", "ЭЕШ: үгийн хэлбэр", "ЭЕШ: хэлц үг"].sort());
+  const words = [
+    ...WORD_FORMS.map(item => ({ term: item.answer, translation: item.mn, example: item.sentence.replace("___", item.answer) })),
+    ...[...PHRASAL_VERBS, ...IDIOMS].map(item => ({ term: item.term, translation: item.mn, example: item.example })),
+  ];
+  for (let start = 0; start < words.length; start += VOCABULARY_LIMITS.importWords) {
+    for (const deckName of decks) assert.ok(readBulkRequest({ action: "add", words: words.slice(start, start + VOCABULARY_LIMITS.importWords), deckId: null, deckName, sourceName: "ЭЕШ Workshop" }));
+  }
+  assert.match(tools, /fetch\("\/api\/workspace\/vocabulary\/words"/);
+  assert.doesNotMatch(tools, /fetch\("\/api\/(?!workspace\/vocabulary\/words)/, "the tools call no other API");
+});
+
+test("every formula sheet renders in KaTeX and follows the subject's topics", () => {
+  for (const [subject, sections] of Object.entries(EESH_FORMULAS)) {
+    const topics = new Set(eeshInsights(subject).topics.map(topic => topic.id));
+    assert.ok(sections.length >= 10, subject);
+    for (const section of sections) {
+      assert.ok(topics.has(section.topic), subject + ": " + section.topic);
+      assert.ok(section.items.length >= 2 && section.items.length <= 8, section.topic);
+      for (const item of section.items) {
+        assert.doesNotMatch(item.tex, /[Ѐ-ӿ]/, "Mongolian goes in the note: " + item.tex);
+        assert.doesNotThrow(() => katex.renderToString(item.tex, { throwOnError: true, strict: "error" }), item.tex);
+        // Formal register: no «алга» and no «-аарай» endings (as whole words; «салгагдах» is fine).
+        if (item.note) assert.ok(item.note.length <= 140 && !/(?<![а-яөү])алга(?![а-яөү])|(аарай|ээрэй|оорой|өөрэй)(?![а-яөү])/i.test(item.note), item.note);
+      }
+    }
+  }
+  assert.equal(EESH_FORMULAS.english, undefined);
+});
+
+test("each subject gets its Workshop pages, and every page keeps the checks on the server", () => {
+  const ids = subject => workshopPages(subject).map(page => page.id);
+  assert.deepEqual(ids("math"), ["part2", "figures", "years", "pace", "plan", "formulas"]);
+  assert.deepEqual(ids("english"), ["reading", "grammar", "years", "pace", "plan", "tools"]);
+  for (const subject of ["physics", "chemistry", "biology"]) assert.deepEqual(ids(subject), ["part2", "figures", "years", "pace", "plan", "formulas", "tools"]);
+  const all = ["part2", "reading", "grammar", "figures", "years", "pace", "plan", "formulas", "tools"];
+  for (const id of all) {
+    const page = text(`src/app/labs/eesh/[subject]/${id}/page.tsx`);
+    assert.match(page, new RegExp(`eeshPageInsights\\(\\(await params\\)\\.subject, "${id}"\\)`), id);
+    assert.match(page, /notFound\(\)/, id);
+    assert.match(page, /robots|eeshPageMetadata/, id);
+    assert.doesNotMatch(page, /answerDisplay|\.explanation|\.answers\b/, id);
+  }
+  assert.match(text("src/modules/eesh-workshop/page-access.ts"), /robots: \{ index: false, follow: false \}/);
+  // Whole tasks: signed in, a known kind and filter, the paper checked again, answers through the practice check.
+  const route = text("src/app/api/labs/eesh-task/route.ts"), service = text("src/modules/eesh-workshop/service.ts");
+  assert.match(route, /apiUser\(request\)/);
+  assert.match(route, /taskFilter\(insights, params\)/);
+  assert.match(route, /readSkip\(params\.get\("skip"\)\)/);
+  assert.match(service, /if \(task\) await requirePractice\(userId, task\.slug\)/);
+  assert.match(text("src/modules/eesh-workshop/task.tsx"), /\/api\/exam-practice\/\$\{task\.slug\}\/check/);
+  // The client pieces get names, counts and their own data only.
+  for (const file of ["task.tsx", "pace.tsx", "plan-view.tsx", "tools.tsx"]) assert.doesNotMatch(text("src/modules/eesh-workshop/" + file), /insights|service|topic-index|catalog/, file);
+  // No links to the other workshops on a workshop page (owner request 2026-11-21): the overview lists the subject's
+  // Workshop pages, every other page links back to the overview.
+  const frame = text("src/modules/eesh-workshop/frame.tsx");
+  assert.match(frame, /workshopPages\(subject\)\.map\(page => <li key=\{page\.id\}><Link className=\{styles\.hubCard\} href=\{workshopHref\(subject, page\.id\)\}/);
+  assert.match(frame, /href: "\/labs\/eesh\/" \+ insights\.subject/);
+  assert.match(text("src/modules/eesh-workshop/view.tsx"), /<EeshWorkshopList insights=\{insights\} \/>/);
+  for (const file of ["view.tsx", "pages-view.tsx", "forecast-view.tsx"]) assert.match(text("src/modules/eesh-workshop/" + file), /<EeshFrame /, file);
 });

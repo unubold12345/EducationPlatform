@@ -39,8 +39,7 @@ export function mockBriefingSummary(exam: ExamDefinition): MockBriefingSummary {
   const breakSeconds = exam.stages.filter(stage => stage.kind === "break").reduce((sum, stage) => sum + stage.seconds, 0);
   const activeSeconds = totalSeconds - breakSeconds;
 
-  // A free half mock is open to every signed-in account; other mocks come with the plan family that covers them
-  // (ЭЕШ, Англи хэл or Ази хэл).
+  // A free half mock is open to every signed-in account; other mocks come with their exam's own plan (owner rule 2026-11-20).
   const free = isFreeMock(exam.slug);
   const family = salePlanFor(exam.program)?.shortTitle.replace(/ Basic$/, "");
   const priceNote = free ? "Үнэгүй · бүртгэлтэй бүх хүнд" : `${MOCK_PRICE_TERM} эсвэл ${family ?? "сарын"} багц`;

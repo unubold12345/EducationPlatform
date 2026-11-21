@@ -31,7 +31,7 @@ export default async function ReviewList({ searchParams }: { searchParams: Promi
     return "/workspace/review" + (text ? "?" + text : "");
   };
   return <div className="wsp-page wsp-review-list">
-    <header className="wsp-page-head"><div><h1 className="sr-only">Миний үр дүн</h1><p>Дууссан mock бүрийн оноо, алдсан асуулт, тайлбарыг эргэн хараад AI багшаас асуугаарай.</p></div></header>
+    <header className="wsp-page-head"><div><h1 className="sr-only">Миний үр дүн</h1><p>Дууссан mock бүрийн оноо, алдсан асуулт, тайлбарыг эргэн хараад AI багшаас асууна уу.</p></div></header>
 
     {query.ended === "1" ? <p className="wsp-notice" role="status">Шалгалтыг зогсоолоо. Энэ удаагийн хариу, оноо хадгалагдаагүй.</p> : null}
 
@@ -60,7 +60,7 @@ export default async function ReviewList({ searchParams }: { searchParams: Promi
         {item.program ? <span className="wsp-tag">{programLabels[item.program]}</span> : null}
         <span className="wsp-row-cta">Review<Icon name="arrow" size={16} /></span>
       </Link>)}</div>
-        : <div className="wsp-empty"><p>{program ? programLabels[program] + " шалгалт алга" : "Дууссан шалгалт алга"}</p><h3>Mock дуусмагц энд оноо, алдаа бүрийн тайлбар гарна.</h3><Link className="wsp-primary" href="/exams">Шалгалт сонгох <Icon name="arrow" size={18} /></Link></div>}
+        : <div className="wsp-empty"><p>{program ? programLabels[program] + " шалгалт байхгүй байна" : "Дууссан шалгалт байхгүй байна"}</p><h3>Mock дуусмагц энд оноо, алдаа бүрийн тайлбар гарна.</h3><Link className="wsp-primary" href="/exams">Шалгалт сонгох <Icon name="arrow" size={18} /></Link></div>}
       {pages > 1 ? <nav className="wsp-pager" aria-label="Хуудаслалт">
         {page > 1 ? <Link href={href({ program, page: page - 1 })}><Icon name="back" size={16} />Өмнөх</Link> : <span />}
         <span>{page} / {pages}</span>

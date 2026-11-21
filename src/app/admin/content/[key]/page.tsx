@@ -33,7 +33,7 @@ export default async function ContentPreview({params,searchParams}:{params:Promi
     <dl className="admin-facts admin-facts-strip">
       <div><dt>Төрөл</dt><dd>{item?`${item.program.toUpperCase()} · ${item.kind}`:"—"}</dd></div>
       <div><dt>Нийтлэгдсэн</dt><dd>v{versions[0]?.version??1}</dd></div>
-      <div><dt>Ноорог</dt><dd>{draft?statusLabel(draft.status):"Алга"}</dd></div>
+      <div><dt>Ноорог</dt><dd>{draft?statusLabel(draft.status):"Байхгүй"}</dd></div>
       <div><dt>Хяналт</dt><dd>{statusLabel(review?.status??"PENDING")}</dd></div>
       <div><dt>Асуулт</dt><dd>{questions.length||"—"}</dd></div>
       <div><dt>Үзэх</dt><dd><Link href={item?.href??"/"} target="_blank">Суралцагчийн хуудас ↗</Link></dd></div>

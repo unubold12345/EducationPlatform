@@ -75,7 +75,7 @@ async function withReadingSlot<T>(userId: string, work: () => Promise<T>): Promi
 
 /**
  * One reading text for the signed-in student: the request is checked (exam, level, length, topic), then the plan (the
- * exam's Workshop: Ази хэл Basic or Pro) and that no timed sitting is open. The price of the chosen length is held,
+ * exam's Workshop: that exam's plan) and that no timed sitting is open. The price of the chosen length is held,
  * DeepSeek writes the text, and the reply is checked against the level's script rules; a reply that breaks them gets one
  * retry told what to fix, and a second failure refunds the hold. Nothing is stored on the server: the page keeps the
  * text in the browser.

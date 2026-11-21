@@ -1,5 +1,5 @@
-"""JLPT/HSK word decks in Workshop: exam tabs (remembered), paid-only access (Ази хэл Basic/Pro; free accounts and the
-Англи хэл plans get no level, only the IELTS and TOEFL tabs), the deck page (lessons, furigana/pinyin toggle, examples, cards, quiz), progress saved on the account, API
+"""JLPT/HSK word decks in Workshop: exam tabs (remembered), paid-only access (that exam's own plan, owner rule 2026-11-20; free
+accounts and other exams' plans get no level), the deck page (lessons, furigana/pinyin toggle, examples, cards, quiz), progress saved on the account, API
 guards, and the phone layout. Real page, real server code, real database; no AI call.
 """
 import json,os,re
@@ -66,26 +66,26 @@ with sync_playwright() as p:
  expect(tabs.get_by_role('link',name='JLPT')).to_have_attribute('aria-current','page')
  expect(fp.get_by_role('heading',name='N5 үгсийн сан')).to_be_visible();expect(fp.get_by_role('heading',name='N4 үгсийн сан')).to_be_visible()
  assert fp.get_by_text('Сонсгол лаб').count()==0 and fp.get_by_text('IELTS даалгавар').count()==0,'JLPT tab shows only JLPT'
- expect(fp.locator('.workshop-tile').first).to_contain_text('Ази хэл Basic, Ази хэл Pro багцад багтана')
+ expect(fp.locator('.workshop-tile').first).to_contain_text('JLPT багцад багтана')
  expect(fp.locator('.workshop-tile').first).to_have_attribute('href','/workspace/plans')
  # The last tab is remembered.
  fp.goto(BASE+'/workspace/workshop');expect(tabs.get_by_role('link',name='JLPT')).to_have_attribute('aria-current','page')
  fp.goto(BASE+'/labs/words/jlpt-n5');expect(fp.get_by_role('heading',name='JLPT N5 үгсийн сан')).to_be_visible()
- expect(fp.get_by_text('Ази хэл Basic, Ази хэл Pro багцад багтана')).to_be_visible();assert fp.get_by_text('おはよう').count()==0
+ expect(fp.get_by_text('JLPT багцад багтана').first).to_be_visible();assert fp.get_by_text('おはよう').count()==0
  assert free.request.post(REVIEW.format('jlpt-n5'),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403
  fp.goto(BASE+'/workspace/workshop?exam=jlpt');expect(fp.locator('.workshop-tile').first).to_contain_text('Үсгийн хүснэгт')
- for path,title in [('/labs/kana','Хирагана · Катакана'),('/labs/pinyin','Pinyin · аялгуу')]:
+ for path,title,plan in [('/labs/kana','Хирагана · Катакана','JLPT'),('/labs/pinyin','Pinyin · аялгуу','HSK'),('/labs/hangul','Хангыль · 한글','TOPIK')]:
   fp.goto(BASE+path);expect(fp.get_by_role('heading',name=title)).to_be_visible()
-  expect(fp.get_by_text('Ази хэл Basic, Ази хэл Pro багцад багтана')).to_be_visible();assert fp.locator('table').count()==0,path
+  expect(fp.get_by_text(plan+' багцад багтана').first).to_be_visible();assert fp.locator('table').count()==0,path
  assert free.request.post(REVIEW.format('kana-hiragana'),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403
  fp.goto(BASE+'/labs/words/jlpt-kanji-n5');expect(fp.get_by_role('heading',name='JLPT N5 ханз')).to_be_visible()
- expect(fp.get_by_text('Ази хэл Basic, Ази хэл Pro багцад багтана')).to_be_visible();assert fp.get_by_text('イチ').count()==0
+ expect(fp.get_by_text('JLPT багцад багтана').first).to_be_visible();assert fp.get_by_text('イチ').count()==0
  assert free.request.post(REVIEW.format('jlpt-kanji-n5'),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403
  # The TOEFL tab (owner requests 2026-11-19): speaking and writing practice, and the nine mocks' listening and reading labs,
  # open to every account to browse, in the IELTS tab's order.
  fp.goto(BASE+'/workspace/workshop?exam=toefl');expect(tabs.get_by_role('link',name='TOEFL')).to_have_attribute('aria-current','page')
- expect(fp.locator('.workshop-tile')).to_have_count(4)
- for index,href in enumerate(['/labs/toefl-speaking','/labs/toefl-writing','/labs/toefl-listening','/labs/toefl-reading']):expect(fp.locator('.workshop-tile').nth(index)).to_have_attribute('href',href)
+ expect(fp.locator('.workshop-tile')).to_have_count(5)
+ for index,href in enumerate(['/labs/toefl-speaking','/labs/toefl-writing','/labs/toefl-listening','/labs/toefl-reading','/labs/grammar?exam=toefl']):expect(fp.locator('.workshop-tile').nth(index)).to_have_attribute('href',href)
  assert fp.get_by_text('N5 үгсийн сан').count()==0 and fp.get_by_text('Speaking Lab').count()==0,'TOEFL tab shows only TOEFL'
  fp.screenshot(path=str(ART/'workshop-toefl-tab.png'),full_page=True)
  # TOEFL Speaking: five Listen and Repeat scenes (no AI) and six interview topics, under the Workshop tab.
@@ -105,19 +105,24 @@ with sync_playwright() as p:
  assert fp.locator('a[href^="/labs/mock/"]').count()==0,'a locked mock links to its briefing'
  free.close()
 
- # Англи хэл Basic: the IELTS and TOEFL tabs, never the JLPT/HSK/TOPIK decks (owner rule 2026-11-19).
- english=browser.new_context(viewport={'width':1280,'height':900});signup(english,'English Decks');subscribe(english,'english_basic')
+ # IELTS Basic: the IELTS workshops only, never the JLPT/HSK/TOPIK decks or the TOEFL mocks' labs (owner rule 2026-11-20).
+ english=browser.new_context(viewport={'width':1280,'height':900});signup(english,'English Decks');subscribe(english,'ielts_basic')
  ep=english.new_page();ep.on('pageerror',lambda e:errors.append(str(e)))
- ep.goto(BASE+'/workspace/workshop?exam=hsk');expect(ep.locator('.workshop-tile').nth(1)).to_contain_text('Ази хэл Basic, Ази хэл Pro багцад багтана')
+ ep.goto(BASE+'/workspace/workshop?exam=hsk');expect(ep.locator('.workshop-tile').nth(1)).to_contain_text('HSK багцад багтана')
  expect(ep.locator('.workshop-tile').nth(1)).to_have_attribute('href','/workspace/plans')
- ep.goto(BASE+'/labs/words/hsk-1');expect(ep.get_by_text('Ази хэл Basic, Ази хэл Pro багцад багтана')).to_be_visible()
+ ep.goto(BASE+'/labs/words/hsk-1');expect(ep.get_by_text('HSK багцад багтана').first).to_be_visible()
  for deck in ['hsk-1','jlpt-n5','kana-hiragana']:
   assert english.request.post(REVIEW.format(deck),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403,deck
- ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[href^="/labs/mock/reading/toefl-"]')).to_have_count(9)
+ ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[data-mock^="toefl-"]')).to_have_count(9)
+ assert ep.locator('a[href^="/labs/mock/"]').count()==0,'IELTS Basic does not open the TOEFL mocks'
+ ep.goto(BASE+'/labs/ielts-reading');expect(ep.locator('a[href^="/labs/mock/reading/ielts-"]').first).to_be_visible()
  english.close()
 
  # Basic: decks open; the page, cards, quiz and saved progress.
- basic=browser.new_context(viewport={'width':1280,'height':900});signup(basic,'Basic Decks');subscribe(basic,'asian_basic')
+ # One exam's plan opens that exam's decks only: JLPT first leaves HSK locked, then the HSK plan opens it too.
+ basic=browser.new_context(viewport={'width':1280,'height':900});signup(basic,'Basic Decks');subscribe(basic,'jlpt_basic')
+ assert basic.request.post(REVIEW.format('hsk-1'),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403,'JLPT does not open HSK'
+ subscribe(basic,'hsk_basic')
  page=basic.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(BASE+'/workspace/workshop?exam=hsk');expect(page.get_by_role('heading',name='HSK 1 үгсийн сан')).to_be_visible()
  expect(page.locator('.workshop-tile').first).to_have_attribute('href','/labs/pinyin')

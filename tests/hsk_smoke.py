@@ -38,8 +38,8 @@ with sync_playwright() as p:
     page.on('pageerror',lambda error:errors.append(str(error)))
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.hsk')).to_be_visible()
-    # Each programme is one full-width row at every width (owner request 2026-11-15).
-    assert columns(page)==1
+    # Exam tickets (owner request 2026-11-20): two across on a wide canvas, one per line from a 900px canvas down.
+    assert columns(page)==2
     page.set_viewport_size({'width':1024,'height':950});assert columns(page)==1
     page.set_viewport_size({'width':390,'height':950});assert columns(page)==1
     fits(page,'library',(1440,1280,390,320))

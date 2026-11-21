@@ -7,7 +7,7 @@ import { AnswerOptions } from "@/modules/exams/session-tools";
 import { RichText } from "@/modules/exams/rich-text";
 import { ExamFigureView } from "@/modules/exams/figure";
 import type { PracticeReveal } from "@/modules/exam-practice/types";
-import { drillHref, type DrillChoice, type DrillItem } from "./contracts";
+import { drillHref, drillQuery, type DrillChoice, type DrillItem, type DrillMode, type EeshPage } from "./contracts";
 import styles from "./eesh.module.css";
 
 const MathText = dynamic(() => import("@/modules/exams/math-text").then(module => module.MathText));
@@ -18,7 +18,8 @@ type Problem = { kind: "login" | "plan" | "sitting" | "other"; message: string; 
 // The Workshop's ЭЕШ drill page (/labs/eesh/<subject>/drill): ten questions of one topic from different years. The server
 // picks unchecked questions from the papers this student may practise; each answer is checked by the practice API and stays
 // in that mock's practice record. `initial` is the picker value the page address names (topic:<id> or domain:<name>).
-export function EeshDrill({ subject, choices, signedIn, open, total, initial }: { subject: string; choices: DrillChoice[]; signedIn: boolean; open: number; total: number; initial?: string }) {
+// `mode` (2026-11-20 workshops): figures (questions with a drawing, /figures) or years (one per year, oldest first, /years).
+export function EeshDrill({ subject, choices, signedIn, open, total, initial, mode = "topic", page = "drill" }: { subject: string; choices: DrillChoice[]; signedIn: boolean; open: number; total: number; initial?: string; mode?: DrillMode; page?: EeshPage }) {
   const usable = choices.filter(choice => open ? choice.count > 0 : choice.free > 0);
   const start = usable.find(choice => choice.value === initial) ?? usable[0];
   const router = useRouter();
@@ -38,9 +39,8 @@ export function EeshDrill({ subject, choices, signedIn, open, total, initial }: 
   async function load(value = choice) {
     if (!value) return;
     setLoading(true); setProblem(null);
-    const [kind, ...rest] = value.split(":");
     try {
-      const response = await fetch(`/api/labs/eesh-drill?subject=${subject}&${kind === "topic" ? "topic" : "domain"}=${encodeURIComponent(rest.join(":"))}`, { cache: "no-store" });
+      const response = await fetch(`/api/labs/eesh-drill?subject=${subject}&${drillQuery(value)}${mode === "topic" ? "" : "&mode=" + mode}`, { cache: "no-store" });
       const body = await response.json().catch(() => ({}));
       if (!response.ok) {
         setItems(null);
@@ -85,29 +85,38 @@ export function EeshDrill({ subject, choices, signedIn, open, total, initial }: 
   const prompt = (text: string) => math ? <MathText text={text} /> : english ? <RichText text={text} /> : text;
   const option = (text: string) => subject === "math" ? <MathFormula text={text} /> : english ? <RichText text={text} /> : text;
   // Sign-in returns to this drill page (an exact path in return-path.ts; the query does not survive).
-  const login = "/login?next=" + encodeURIComponent(drillHref(subject));
+  const login = "/login?next=" + encodeURIComponent(drillHref(subject, undefined, page));
   // Another topic gets its own address (the page heading follows it); the page remounts this drill and loads it.
-  const start10 = () => { if (choice === initial) void load(); else { setLoading(true); router.push(drillHref(subject, choice)); } };
+  const start10 = () => { if (choice === initial) void load(); else { setLoading(true); router.push(drillHref(subject, choice, page)); } };
+  const years = mode === "years";
+  const fetchLabel = years ? (items ? "Өөр асуултууд" : "Жил бүрээс асуулт авах") : items ? "Шинэ 10 асуулт" : "10 асуулт авах";
 
   if (!signedIn) return <div className={styles.drill}><p className={styles.access}><Link href={login}>Нэвтэрч</Link> орсны дараа дасгал хийнэ. Үнэгүй бүртгэлд үнэгүй туршилтын асуултаас чиглэлээр дасгал нээлттэй.</p></div>;
-  return <div className={styles.drill}>
+  // The JLPT reading page's layout (owner 2026-11-21): the questions on the left, the settings in a card on the right; the
+  // settings come first on a narrow page.
+  return <div className={styles.split}>
+    <div className={styles.splitSide}>
+    <h2 className={styles.sideTitle}>Шинэ дасгал</h2>
     <div className={styles.picker}>
       {/* A label beside the select (not around it), so the select is named «Сэдэв» alone. */}
       <div className={styles.field}><label htmlFor={selectId}>Сэдэв</label><select id={selectId} value={choice} onChange={event => setChoice(event.target.value)}>
         {groups.map(group => <optgroup key={group} label={group}>{usable.filter(item => item.group === group).map(item => <option key={item.value} value={item.value}>{item.label} · {open ? item.count : item.free}</option>)}</optgroup>)}
       </select></div>
-      <button type="button" className="button" disabled={loading || !choice} onClick={start10}>{loading ? "Ачаалж байна…" : items ? "Шинэ 10 асуулт" : "10 асуулт авах"}</button>
+      <button type="button" className="button" disabled={loading || !choice} onClick={start10}>{loading ? "Ачаалж байна…" : fetchLabel}</button>
     </div>
     <p className={styles.access}>{open ? `Таны нээлттэй ${open}/${total} mock-оос сонгоно. Шалгасан асуулт дахин гарахгүй.` : <>Үнэгүй туршилтаас зөвхөн чиглэлээр. Бүх {total} mock-оос сэдвээр дасгал хийхэд <Link href="/workspace/plans">ЭЕШ багц</Link> эсвэл тухайн mock-ийн эрх хэрэгтэй.</>}</p>
     {problem ? <p className={styles.error} role="alert">{problem.message}{" "}
       {problem.kind === "login" ? <Link href={login}>Нэвтрэх →</Link> : problem.kind === "plan" ? <Link href="/workspace/plans">Багц харах →</Link> : problem.kind === "sitting" && problem.href ? <Link href={problem.href}>Шалгалт руу буцах →</Link> : null}</p> : null}
+    {items?.length ? <div className={styles.status} role="status"><span><strong>{checked}/{items.length}</strong> шалгасан · <strong>{correct.length}</strong> зөв · {earned}/{possible} оноо</span><span className={styles.progress}><span style={{ width: (checked / items.length) * 100 + "%" }} /></span></div> : null}
+    </div>
+    <div className={styles.splitMain}>
     {items && !items.length ? <p className={styles.empty}>Энэ сэдвийн нээлттэй асуултыг бүгдийг нь шалгасан байна. Өөр сэдэв сонгох эсвэл mock-ийн дадлагад «дахин ажиллах»-аар нээнэ үү.</p> : null}
+    {!items ? <div className={styles.placeholder} role={loading ? "status" : undefined}><h2>{loading ? "Асуултуудыг ачаалж байна…" : "Сэдвээ сонгоно уу"}</h2>{loading ? null : <p>«{fetchLabel}» товчийг дарахад асуултууд энд гарна.</p>}</div> : null}
     {items?.length ? <>
-      <div className={styles.status} role="status"><span><strong>{checked}/{items.length}</strong> шалгасан · <strong>{correct.length}</strong> зөв · {earned}/{possible} оноо</span><span className={styles.progress}><span style={{ width: (checked / items.length) * 100 + "%" }} /></span></div>
       <ol className={styles.items}>{items.map((item, index) => {
         const key = keyOf(item), reveal = reveals[key], value = responses[key] ?? "";
-        return <li key={key} className={styles.item} data-result={reveal ? (reveal.correct ? "correct" : "wrong") : undefined} aria-labelledby={"drill-" + index}>
-          <div className={styles.itemHead}><strong id={"drill-" + index}>{index + 1}. {item.year ?? "Үнэгүй туршилт"} · {item.form} · №{item.label}</strong><span>{item.domain} · {item.points} оноо</span></div>
+        return <li key={key} className={styles.item} data-result={reveal ? (reveal.correct ? "correct" : "wrong") : undefined} data-short={item.options.every(text => text.length <= 30) ? "" : undefined} aria-labelledby={"drill-" + index}>
+          <div className={styles.itemHead}><strong id={"drill-" + index}>{years ? <span className={styles.yearTag}>{item.year}</span> : `${index + 1}. ${item.year ?? "Үнэгүй туршилт"} · `}{years ? " " : ""}{item.form} · №{item.label}</strong><span>{item.domain} · {item.points} оноо</span></div>
           {item.instructions ? <div className={styles.task} lang="en"><RichText text={item.instructions} /></div> : null}
           {item.prompt ? <div className={styles.prompt} lang={lang}>{prompt(item.prompt)}</div> : null}
           {item.figure ? <ExamFigureView figure={item.figure} /> : null}
@@ -126,7 +135,8 @@ export function EeshDrill({ subject, choices, signedIn, open, total, initial }: 
           </div>
         </li>;
       })}</ol>
-      {checked === items.length ? <div className={styles.done}><p><strong>{correct.length}/{items.length} зөв</strong> · {earned}/{possible} оноо</p><button type="button" className="button" disabled={loading} onClick={start10}>Шинэ 10 асуулт</button></div> : null}
+      {checked === items.length ? <div className={styles.done}><p><strong>{correct.length}/{items.length} зөв</strong> · {earned}/{possible} оноо</p><button type="button" className="button" disabled={loading} onClick={start10}>{years ? "Өөр асуултууд" : "Шинэ 10 асуулт"}</button></div> : null}
     </> : null}
+    </div>
   </div>;
 }

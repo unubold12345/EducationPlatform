@@ -1,6 +1,6 @@
 // Essay Studio examiner reviews (owner requests 2026-11-17). One prompt and one report in two kinds:
 // - "strong": DeepSeek with thinking, paid with credits like the other checks (the studio's "Бүрэн үнэлгээ");
-// - "expert": Claude Opus 5.5, counted against the plan: none for free accounts, Англи хэл Basic 2 and Pro 5 a plan month (the retired Гадаад хэл plans too).
+// - "expert": Claude Opus 5.5, counted against the plan: none for free accounts, IELTS / TOEFL Basic 2 and Pro 5 a plan month (the retired Англи хэл and Гадаад хэл plans too).
 // Since 2026-11-19 both review TOEFL iBT texts too (an email or an academic discussion post) on the ETS 0-5 scale.
 // Pure, dependency-free contracts: Node's test runner imports this file directly, so keep it erasable TypeScript only.
 import {
@@ -91,10 +91,10 @@ const planReviews=(program:string)=>subscriptionPlans.find(plan=>plan.program===
 
 /** The refusal shown when no Claude review is left (or a free account never had one). */
 export function expertSpentMessage(quota:ExpertQuota) {
- const basic=planReviews("english_basic"),pro=planReviews("english_pro");
+ const basic=planReviews("ielts_basic"),pro=planReviews("ielts_pro");
  if(quota.plan===null)return quota.limit>0
-  ?`Үнэгүй ${quota.limit} удаагийн шинжээчийн үнэлгээгээ ашигласан. Англи хэл Basic багц сард ${basic}, Pro багц сард ${pro} үнэлгээ өгнө.`
-  :`Шинжээчийн үнэлгээ Англи хэл Basic (сард ${basic}), Pro (сард ${pro}) багцад багтана. Бүрэн үнэлгээг кредитээр хэдийд ч авч болно.`;
+  ?`Үнэгүй ${quota.limit} удаагийн шинжээчийн үнэлгээгээ ашигласан. IELTS, TOEFL Basic багц сард ${basic}, Pro багц сард ${pro} үнэлгээ өгнө.`
+  :`Шинжээчийн үнэлгээ IELTS, TOEFL Basic (сард ${basic}), Pro (сард ${pro}) багцад багтана. Бүрэн үнэлгээг кредитээр хэдийд ч авч болно.`;
  const when=quota.resetsAt&&!quota.planEnds?` ${new Date(quota.resetsAt).toLocaleDateString("en-CA",{timeZone:"Asia/Ulaanbaatar"})}-нд шинэчлэгдэнэ.`:"";
  const more=quota.limit<pro?` Pro багц сард ${pro} үнэлгээ өгнө.`:"";
  return `Энэ сарын ${quota.limit} шинжээчийн үнэлгээ дууссан.${when}${more}`;

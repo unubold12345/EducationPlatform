@@ -7,21 +7,25 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
 - **Layout since 2026-11-20** (owner: "change the layout, remove the typing title, add more details, keep the colours and
   background"; three wireframes were turned down with "think different", so the concept was chosen by the agent).
   `src/app/page.tsx` renders `HomeSheet` (`src/components/home-sheet.tsx`, styles in `src/app/home-sheet.css`), top to bottom:
-  - **Hero**: the dark card (graph-paper texture, blue glows; dark in both themes) holds a still two-sentence headline, the
-    total of full mocks, two links and the free-account facts on the left, and **a sample question to answer** on the right
-    (`home-try.tsx`, client): one tab per exam (SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK), answer bubbles like the mocks'
+  - **Hero**: the dark card (graph-paper texture, blue glows; dark in both themes) holds **a sample question to answer** on the
+    left (`home-try.tsx`, client) and a still two-sentence headline, the total of full mocks, two links and the free-account
+    facts on the right (owner, 2026-11-20: swap them). The copy stays first in the source so the h1 leads; grid placement swaps
+    the two only while the card has two columns, so phones show the headline first: one tab per exam (SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK), answer bubbles like the mocks'
     answer sheet, an instant verdict with the explanation and a link to that exam's hub. The seven items were written for the
     homepage only, are not mock content, and their keys sit in the client on purpose: nothing is saved or scored. The seven
     exam links with mock counts run along the card's bottom edge (`.launch-panel`, used by `theme_smoke`).
   - **Structure** (`#programs`, rows `#program-<program>`, so old `#program-entrance` links still land): every level's
     sections drawn to scale on one 0–180 minute axis, shaded by skill in tints of the one blue, with total time, question
-    detail, full mocks and free half mocks. Counts, questions and the TOEFL range come from the catalogues; the section
+    detail, full mocks and free half mocks. Section labels are Mongolian, or the English section names SAT/IELTS/TOEFL use;
+    never Japanese, Chinese or Korean (owner: not everyone reads them). Under each multi-section bar a list names every
+    section with its minutes, so a label too long for its segment is hidden instead of cut (`labelHidden` in
+    `home-sheet.tsx`). JLPT, HSK and TOPIK levels carry a plain stage (Анхан шат…) under the level name. Counts, questions and the TOEFL range come from the catalogues; the section
     minutes are a table in `src/components/home-data.ts` (taken from each programme's first mock on 2026-11-20), so a format
     change in a mock builder needs that table updated.
   - **Films** (`#demos`): the three product loops in order, each with its captions as a numbered step list.
-  - **Workspace** (`#workspace`, `#workshop`): the sticky Workshop photo, six Workspace tools and six Workshop links.
-  - **Plans by goal** (`#plans`): Mongolian university (ЭЕШ), universities abroad (Англи хэл Basic/Pro) and Asian languages
-    (Ази хэл Basic/Pro) with server-read prices and photos, then free and single-mock rows and a folding limits table
+  - **Workspace** (`#workspace`, `#workshop`): the sticky Workshop photo, four Workspace tools (dashboard and notifications left out by owner request: common to any app) and six Workshop links.
+  - **Plans by goal** (`#plans`): Mongolian university (ЭЕШ), universities abroad (SAT, IELTS, TOEFL Basic) and Asian languages
+    (JLPT, HSK, TOPIK), one plan per exam (2026-11-20), with server-read prices and photos, then free and single-mock rows and a folding limits table
     (credits, word bank, saved file exams, expert reviews from the plan definitions).
   - FAQ (`#questions`), a dark closing band and the Lexlab link.
   Restore the 2026-11-16 page: `artifacts/design-backup-2026-11-20-home/restore.ps1` (old page files and the two browser

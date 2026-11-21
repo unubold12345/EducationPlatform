@@ -99,12 +99,12 @@ export async function AiUsagePanel({ params }: { params: Record<string, string |
         <td>{formatCredits(row.calls)}</td>
         <td><strong style={ONE_LINE}>{formatUsd(row.costMicroUsd)}</strong></td>
         <td>{formatCredits(row.promptTokens)} → {formatCredits(row.completionTokens)}</td>
-      </tr>), "Энэ хугацаанд бодит AI дуудлага алга.")}</section>
-      <section className="admin-block"><h3>Өдрөөр (Улаанбаатар)</h3>{table(["Өдөр", "Дуудлага", "Зардал"], report.byDay.map(row => <tr key={row.day}><td>{row.day}</td><td>{formatCredits(row.calls)}</td><td><strong style={ONE_LINE}>{formatUsd(row.cost)}</strong></td></tr>), "Өгөгдөл алга.")}</section>
+      </tr>), "Энэ хугацаанд бодит AI дуудлага хийгдээгүй байна.")}</section>
+      <section className="admin-block"><h3>Өдрөөр (Улаанбаатар)</h3>{table(["Өдөр", "Дуудлага", "Зардал"], report.byDay.map(row => <tr key={row.day}><td>{row.day}</td><td>{formatCredits(row.calls)}</td><td><strong style={ONE_LINE}>{formatUsd(row.cost)}</strong></td></tr>), "Өгөгдөл байхгүй байна.")}</section>
     </div>
     <div className="admin-split admin-split-wide">
-      <section className="admin-block"><h3>Хэрэглэгчээр</h3>{table(["Хэрэглэгч", "Дуудлага", "Зардал"], report.byUser.map(row => <tr key={row.userId}><td>{person(row.user, row.userId)}</td><td>{formatCredits(row.calls)}</td><td><strong style={ONE_LINE}>{formatUsd(row.costMicroUsd)}</strong></td></tr>), "Хэрэглэгчийн дуудлага алга.")}</section>
-      <section className="admin-block"><h3>Үйлчилгээ, загвар</h3>{table(["Үйлчилгээ", "Дуудлага", "Зардал"], report.byProvider.map(row => <tr key={row.provider + row.model}><td>{PROVIDER_LABELS[row.provider] ?? row.provider}<small>{row.model || "—"}</small></td><td>{formatCredits(row.calls)}</td><td><strong style={ONE_LINE}>{formatUsd(row.costMicroUsd)}</strong></td></tr>), "Алга.")}</section>
+      <section className="admin-block"><h3>Хэрэглэгчээр</h3>{table(["Хэрэглэгч", "Дуудлага", "Зардал"], report.byUser.map(row => <tr key={row.userId}><td>{person(row.user, row.userId)}</td><td>{formatCredits(row.calls)}</td><td><strong style={ONE_LINE}>{formatUsd(row.costMicroUsd)}</strong></td></tr>), "Хэрэглэгчийн дуудлага байхгүй байна.")}</section>
+      <section className="admin-block"><h3>Үйлчилгээ, загвар</h3>{table(["Үйлчилгээ", "Дуудлага", "Зардал"], report.byProvider.map(row => <tr key={row.provider + row.model}><td>{PROVIDER_LABELS[row.provider] ?? row.provider}<small>{row.model || "—"}</small></td><td>{formatCredits(row.calls)}</td><td><strong style={ONE_LINE}>{formatUsd(row.costMicroUsd)}</strong></td></tr>), "Байхгүй байна.")}</section>
     </div>
     <div className="admin-split admin-split-wide">
       <section className="admin-block"><h3>DeepSeek үлдэгдэлтэй тулгалт</h3>{table(["Хугацаа", "Үлдэгдлээс гарсан", "Бүртгэсэн", "Зөрүү"], balance.segments.slice(0, 12).map(segment => <tr key={segment.from.toISOString()}>

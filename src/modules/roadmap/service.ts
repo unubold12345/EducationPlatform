@@ -263,7 +263,7 @@ export async function toggleRoadmapTask(userId: string, body: unknown, now = Dat
   const row = await db.studyPlan.findUnique({ where: { userId }, select: planSelect });
   if (!row) throw new ApiError(404, "Төлөвлөгөө олдсонгүй.");
   const roadmap = await roadmapFor(userId, row, now);
-  if (!roadmap || !taskIds(roadmap).has(toggle.task)) throw new ApiError(404, "Ийм даалгавар төлөвлөгөөнд алга.");
+  if (!roadmap || !taskIds(roadmap).has(toggle.task)) throw new ApiError(404, "Ийм даалгавар төлөвлөгөөнд олдсонгүй.");
   const current = readDone(row.done).filter(id => id !== toggle.task);
   const done = toggle.done ? [...current, toggle.task] : current;
   // Only ids the plan still has are kept, so the list cannot grow past the plan.

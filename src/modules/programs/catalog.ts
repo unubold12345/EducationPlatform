@@ -8,7 +8,7 @@ export type Program = {
 export const programs: Program[] = [
   {
     slug: "sat", title: "SAT", subtitle: "Унших, бичих ба математик",
-    description: "Бүтэн Digital SAT mock-оор хугацаатай бэлдэж, хариугаа тайлбартай нь шалгаарай.",
+    description: "Бүтэн Digital SAT mock-оор хугацаатай бэлдэж, хариугаа тайлбартай нь шалгах боломжтой.",
     color: "blue", symbol: "x²", status: "9 бүтэн mock",
     audience: "Гадаад их сургуульд орох бол",
     highlights: ["9 бүтэн Digital SAT mock", "Reading & Writing + Math", "Хариу, тайлбартай үр дүн"],
@@ -17,7 +17,7 @@ export const programs: Program[] = [
   },
   {
     slug: "ielts", title: "IELTS", subtitle: "Англи хэлний бэлтгэл",
-    description: "Бүтэн Academic mock, бичих болон ярих workshop-оор бэлдээрэй.",
+    description: "Бүтэн Academic mock, бичих болон ярих workshop-оор бэлтгэх боломжтой.",
     color: "purple", symbol: "Aa", status: "12 бүтэн mock + 4 workshop",
     audience: "Гадаадад суралцах, цагаачлах бол",
     highlights: ["12 бүтэн Academic mock", "Writing, Speaking workshop", "Listening, Reading, Writing, Speaking"],

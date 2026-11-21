@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "TOEFL уншлага · Workshop", robots: { index: false, follow: false } };
 
 // Workshop → TOEFL (owner request 2026-11-19): the reading of the nine TOEFL mocks, each opened in the lab mock page
-// (practice mode narrowed to reading). Guests see the list; a mock opens with the usual access (purchase or Англи хэл plan).
+// (practice mode narrowed to reading). Guests see the list; a mock opens with the usual access (purchase or the TOEFL plan).
 export default async function ToeflReadingPage() {
   if (!readingLabEnabled()) notFound();
   const session = await getSession();

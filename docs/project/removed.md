@@ -2,6 +2,17 @@
 
 Part of the [project guide](../PROJECT.md) (was PROJECT.md section 2, 3, 7). "Section N" in the text means that old numbering; the guide maps it to files.
 
+### Removed: Workspace Library («Номын сан») and students' own books
+
+Owner request 2026-11-22. Both were built on 2026-11-20/21 and never committed or deployed. Removed: the `/workspace/library`
+pages (graded classics `/workspace/library/<book>`, own-book reader `/workspace/library/books/<id>`), `POST /api/workspace/library/check`,
+`/api/books/**` (upload in parts, data by range, cover, position, delete), `src/modules/books`, `src/modules/pro-perks/library` and
+`reader.tsx`, the rail tab and sign-in return path, the «Түвшинчилсэн англи номын сан» line on SAT/IELTS/TOEFL Pro, the locked-page
+variant, the `books` check group and suite, `pdfjs-dist` with its `public/pdfjs/` copy, and the `Book`/`BookPart` models. The migration
+`20261121120000_student_books` was deleted and the two tables dropped from the local database (owner choice); no hosted database had them.
+Copies of the removed files: ignored `artifacts/removed-library-2026-11-22.tar`. `tests/pro-perks.test.mjs` guards against their return.
+The Reading Lab, the vocabulary word bank and the `/exams` exam library are different features and stay.
+
 ### Removed: practice exercises
 
 The owner removed practice sets, the free `/practice` sample and saved exercise attempts on 2026-11-05. Their

@@ -2,35 +2,55 @@
 
 Part of the [project guide](../PROJECT.md) (was PROJECT.md section 4). "Section N" in the text means that old numbering; the guide maps it to files.
 
-Owner rule 2026-11-19 (after 2026-11-13 and 2026-11-17): the free account and five plans — ЭЕШ, Англи хэл Basic / Pro (SAT, IELTS,
-TOEFL) and Ази хэл Basic / Pro (JLPT, HSK, TOPIK). Гадаад хэл Basic / Pro, which covered both families, are retired.
+Pro coaching (owner rule 2026-11-20): per exam — SAT Pro (plus the SAT drills), IELTS Pro and TOEFL Pro each coach their own exam; the retired Англи хэл / Ази хэл / Гадаад хэл Pro keep theirs until they end: [pro-perks](./pro-perks.md).
 
-| Item | Price | Access rule |
+Owner rule 2026-11-20 (after 2026-11-13, 2026-11-17 and 2026-11-19): the free account and **one plan per exam** — ЭЕШ, SAT, IELTS, TOEFL,
+JLPT, HSK, TOPIK — each sold for one or three billing months. Only SAT, IELTS and TOEFL have a Pro "for now". Every price below is a
+placeholder ("for now just put all of them in example 29900"): Basic 29,900 a month, Pro 59,900 (owner answer), three months about 11% off
+(79,900 / 159,900, owner answer). The Англи хэл and Ази хэл family plans of 2026-11-19 are retired.
+
+| Item | Price (1 month / 3 months) | Access rule |
 | --- | --- | --- |
 | Free account | 0 | The ten free half-length mocks, Workspace tools with 100 AI credits a month, a 100-word vocabulary bank and 5 saved file exams; full mocks by per-exam purchase |
-| ЭЕШ (`entrance`) | 29,900 MNT/month | All 194 ЭЕШ papers, sittings and practice, no limit; 1,200 AI credits a month, a 500-word bank, 5 saved file exams |
-| Англи хэл Basic (`english_basic`) | 29,900 MNT/month | Every SAT, IELTS and TOEFL mock, sittings and practice, no limit; the IELTS and TOEFL Workshop tabs; 2 Essay Studio expert reviews a month; 1,200 AI credits a month, a 1,500-word bank, 5 saved file exams |
-| Англи хэл Pro (`english_pro`) | 59,900 MNT/month | The same mocks and workshops as Англи хэл Basic; 5 expert reviews a month; 3,000 AI credits a month, a 3,000-word bank, 15 saved file exams |
-| Ази хэл Basic (`asian_basic`) | 29,900 MNT/month | Every JLPT, HSK and TOPIK mock, sittings and practice, no limit; the JLPT/HSK/TOPIK Workshop tabs (decks, kana/pinyin/hangul, reading and writing workshops); no expert reviews; 1,200 AI credits, a 1,500-word bank, 5 saved file exams |
-| Ази хэл Pro (`asian_pro`) | 59,900 MNT/month | The same mocks and workshops as Ази хэл Basic; 3,000 AI credits a month, a 3,000-word bank, 15 saved file exams |
+| ЭЕШ (`entrance`) | 29,900 / 79,900 MNT | All 194 ЭЕШ papers, sittings and practice, no limit; 1,200 AI credits a month, a 500-word bank, 5 saved file exams |
+| SAT Basic (`sat_basic`) | 29,900 / 79,900 MNT | Every SAT mock, sittings and practice, no limit; the SAT Workshop tab (R&W and Math labs, grammar, transitions and Desmos lessons, pacing trainer; [sat-workshop](./sat-workshop.md)); 1,200 AI credits a month, a 1,500-word bank, 5 saved file exams |
+| SAT Pro (`sat_pro`) | 59,900 / 159,900 MNT | SAT Basic plus SAT coaching (forecast and monthly report with the unofficial 200–800 estimate, weak-spot plan, SAT skill drills); 3,000 AI credits, a 3,000-word bank, 15 saved file exams |
+| IELTS Basic (`ielts_basic`) | 29,900 / 79,900 MNT | Every IELTS mock and practice; the IELTS Workshop tab (labs, Writing & Speaking workshops); 2 Essay Studio expert reviews a plan month; Basic limits |
+| IELTS Pro (`ielts_pro`) | 59,900 / 159,900 MNT | IELTS Basic plus IELTS coaching; 5 expert reviews a plan month; Pro limits |
+| TOEFL Basic (`toefl_basic`) | 29,900 / 79,900 MNT | Every TOEFL mock and practice; the TOEFL Workshop tab (speaking, writing, the mocks' listening/reading labs); 2 expert reviews; Basic limits |
+| TOEFL Pro (`toefl_pro`) | 59,900 / 159,900 MNT | TOEFL Basic plus TOEFL coaching; 5 expert reviews; Pro limits |
+| JLPT (`jlpt_basic`), HSK (`hsk_basic`), TOPIK (`topik_basic`) | 29,900 / 79,900 MNT each | Every mock of that exam and practice; that exam's Workshop tab only (decks, kana / pinyin / hangul, reading and writing workshops); no expert reviews; Basic limits |
 | Full mock | 10,000 MNT per 7 days | One-time purchase of any paid mock: sittings (retakes too) and practice for 7 days from payment, then it is bought again; free mocks are never sold |
 | Yellow credit packs | 200 credits 3,000 MNT, 500 credits 6,000 MNT, 1,000 credits 12,000 MNT (owner rule 2026-11-20: 12 MNT a credit from 500 up, no discount for larger packs; was 5 MNT a credit, 200–5,000) | An admin-edited list of 1–12 packs; purchased ("yellow") credits never expire. A list an admin saved in the Prices tab overrides these defaults until it is reset there |
 | Vocabulary space | 200 yellow credits per 100 words | Permanent bank space, yellow credits only (owner rule 2026-11-13; code constant `VOCABULARY_SPACE`) |
 
-Monthly plan prices and the credit packs above are the defaults; admins can change them in `/admin?tab=pricing`. Each plan also adds
+Plan prices (each length) and the credit packs above are the defaults; admins can change them in `/admin?tab=pricing`. Each plan also adds
 AI credits for every month of the plan (ЭЕШ 1,200, each Basic 1,200, each Pro 3,000), kept until the plan ends, on top of 100 free credits a month;
-see "AI credits" in section 7. Migration `20261117100000_basic_plan_sales_and_pack_list` moves any admin-set ЭЕШ / Pro price or ЭЕШ credit
-row to the new figures (rows that do not exist follow the code defaults).
+see "AI credits" in section 7. A three-month plan adds them at the start of each of its three plan months, like three renewals. Migration
+`20261117100000_basic_plan_sales_and_pack_list` moves any admin-set ЭЕШ / Pro price or ЭЕШ credit row to the new figures (rows that do not exist
+follow the code defaults).
 
-- **Families** (`subscriptions/plans.ts`, `ENGLISH_EXAMS` / `ASIAN_EXAMS`): a plan opens the mocks of its `exams` and, with `workshops`, the
-  Workshop of those exams only (`planWorkshopFor`, `hasExamWorkshop` in `mock-access.ts`). Free, ЭЕШ and Англи хэл accounts see the JLPT/HSK/TOPIK
-  tabs locked (decks, reading and writing pages and their routes refuse with 403); Ази хэл never opens SAT, IELTS or TOEFL. Migration
-  `20261119120000_english_asian_plans` re-creates the `program` CHECK constraints of `Subscription` and `SubscriptionOrder` with the four new
-  programs (additive: the old ones stay allowed).
+- **One plan per exam** (`subscriptions/plans.ts`): every plan on sale has one exam in `exams` and opens that exam's mocks and, with `workshops`,
+  its Workshop tab only (`planWorkshopFor`, `hasExamWorkshop` in `mock-access.ts`); `tier` is `basic` or `pro`. `examPlans(exam)` lists an
+  exam's plans Basic first; `salePlanFor` (the "or take the plan" links) is that exam's Basic; `planHomeHref` sends a one-exam plan to
+  `/exams/<exam>`. Migration `20261120200000_exam_plans_and_terms` re-creates the `program` CHECK constraints of `Subscription` and
+  `SubscriptionOrder` with the ten new programs (additive: every older program stays allowed) and adds `SubscriptionOrder.months`.
 - **Basic and Pro** share one rule: no picks. Until 2026-11-17 Гадаад хэл opened 15 picked mocks a month; the pick
   machinery (`mockPicks`, `MockPick`, `/api/mock-picks`, `pick-client.tsx`) stays but no plan on sale sets it, so `mockAccess` returns
-  `plan` for every covered mock and picking an open mock is a no-op. Limits take the largest active plan. A Basic is not sold while the Pro of its family or
-  a retired Гадаад хэл Pro is active (`PRO_OF`, 409 in `createSubscriptionOrder`); the other family's Basic still is; the cheapest plan covering a programme (`salePlanFor`) is the one the "or take the plan" links offer.
+  `plan` for every covered mock and picking an open mock is a no-op. Limits take the largest active plan (plans never stack). A Basic is
+  not sold while its exam's Pro, or a retired family Pro covering that exam (Англи хэл Pro, Гадаад хэл Pro), is active (`PRO_OF`, 409 in
+  `createSubscriptionOrder`, for either length); other exams' plans still are.
+- **Plan lengths** (`PLAN_TERMS = [1, 3]`). `POST /api/subscriptions/orders` takes `{ program }` or `{ program, months: 1 | 3 }` (anything else
+  400); the server prices the length. Each length has its own `PlanPrice` row and sale: the plan's own key for a month (the rows admins had
+  already saved) and `<program>:3m` for three months (`priceKey` / `parsePriceKey`; admin `set-price` / `set-sale` take either key, audited
+  with `months`). The one open order per student is per plan and length (`userId:program`, `userId:program:3m`); paying adds
+  `addCalendarMonths(start, months)` — three billing-calendar steps, the same steps plan months and credits count — once, idempotently.
+  `/subscribe/<program>?term=3` switches the checkout; the plans page keeps `?exam=<exam>&term=3`.
+- **Plans page** (`/workspace/plans`, owner pick "pick exam, then tier"): seven exam tabs (a dot marks an exam an active plan opens) and a
+  1 / 3 month switch (showing the largest saving), then the free account beside that exam's Basic (and Pro) and that exam's comparison
+  table; a retired plan still running gets a one-line note. Links only, so it stays server-rendered. A signed-in student starts on the exam
+  of their plan; anything else falls back to ЭЕШ for one month. On phones the tabs are one row that scrolls sideways and the paid cards come
+  before the free one. The old layout is kept in `artifacts/design-backup-2026-11-20-plans` (`restore.ps1`).
 - **Plan sales.** `PlanPrice.saleAmountMnt` / `saleEndsAt`: an admin sets a sale price below the regular one (whole hundreds) and an optional last
   day (end of that day in Ulaanbaatar); `chargedPrice` returns the sale price while it runs, never a higher one. `pricedPlans()` / `pricedPlan()`
   return `amountMnt` (what is charged), `regularMnt` and `onSale`; orders store the charged amount and confirmation compares it again (a sale
@@ -43,12 +63,14 @@ row to the new figures (rows that do not exist follow the code defaults).
   finished and reviewed after the 7 days; new sittings and practice close. The profile lists the end and a "Дахин авах" link. The mobile
   routes `api/mobile/billing/checkout/*` and `api/mobile/profile` still read `status === "PAID"` and are not yet expiry-aware.
 
-- **Retired plans.** Гадаад хэл Basic / Pro (since 2026-11-19) and the IELTS and SAT plans (60,000 each, since 2026-11-13) are no longer
-  sold, renewed or granted (`legacyPlans` in `subscriptions/plans.ts`; `/subscribe/language|language_basic|ielts|sat` 404). A subscription
-  bought before the change keeps its old rule until it ends: Гадаад хэл every non-ЭЕШ mock and every Workshop tab with its credits, bank,
-  saved exams and expert reviews; IELTS / SAT every mock of the programme, 3,000 / 2,000 credits, a 3,000-word bank, 15 saved exams and, for
-  IELTS, the workshops. Admins can still end one (`expire-plan`); the profile links «Шинэ багц сонгох» to `/workspace/plans` instead of
-  renewal. No data was migrated.
+- **Retired plans.** Англи хэл Basic / Pro and Ази хэл Basic / Pro (since 2026-11-20), Гадаад хэл Basic / Pro (since 2026-11-19) and the
+  IELTS and SAT plans (60,000 each, since 2026-11-13) are no longer sold, renewed, priced or granted (`legacyPlans` in `subscriptions/plans.ts`;
+  their `/subscribe/…` pages 404). A subscription bought before the change keeps its old rule until it ends: Англи хэл every SAT, IELTS and
+  TOEFL mock and Workshop (Pro: coaching for all three), Ази хэл every JLPT, HSK and TOPIK mock and Workshop, Гадаад хэл every non-ЭЕШ mock
+  and Workshop tab, with their credits, bank, saved exams and expert reviews; IELTS / SAT every mock of the programme, 3,000 / 2,000 credits,
+  a 3,000-word bank, 15 saved exams and, for IELTS, the workshops. Admins can still end one (`expire-plan`; the grant and end forms list them
+  as «хуучин, зөвхөн дуусгах»); the profile links «Шинэ багц сонгох» to `/workspace/plans`, which names the old plan and the exams it still
+  opens. No data was migrated.
 - **Picks (dormant since 2026-11-17).** `MockPick` (migration `20261113190000_mock_picks_and_vocabulary_space`; `20261113200000_language_plan_program` adds
   `language` to the `program` CHECK constraints of `Subscription` and `SubscriptionOrder`) records each pick with its plan month: the
   subscription's start stepped by billing months (`planMonth`, the same steps a renewal adds), ending at the next step or when the plan

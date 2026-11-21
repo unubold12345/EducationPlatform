@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { findSubscriptionPlan } from "@/modules/subscriptions/plans";
-// The workshop gate: IELTS Writing & Speaking workshops come with the Англи хэл plans, Basic and Pro (and a retired IELTS or
+// The workshop gate: IELTS Writing & Speaking workshops come with the IELTS plans, Basic and Pro (and a retired IELTS, Англи хэл or
 // Гадаад хэл plan until it ends).
 export function ProgramGate({program,title}:{program:string;title:string}) {
   const plan=findSubscriptionPlan(program)!;

@@ -154,10 +154,10 @@ test("HSK decks hold the HSK 3.0 syllabus (300 + 198 entries) that the HSK 3.0 m
   for (const form of Object.values(report.forms)) assert.deepEqual(form.errors, []);
 });
 
-test("only plans with workshops and the exam open a deck: Ази хэл Basic and Pro (and the retired Гадаад хэл until it ends), not free, ЭЕШ, Англи хэл or the old IELTS plan", () => {
+test("only plans with workshops and the exam open a deck: that exam's own plan (and the retired Ази хэл and Гадаад хэл until they end), not free, ЭЕШ, other exams' plans or the old IELTS plan", () => {
   const opens = (plan, exam) => Boolean(plan.workshops && plan.exams.includes(exam));
   for (const exam of ["jlpt", "hsk", "topik"]) {
-    assert.deepEqual([...subscriptionPlans, ...legacyPlans].filter(plan => opens(plan, exam)).map(plan => plan.program), ["asian_basic", "asian_pro", "language_basic", "language"]);
+    assert.deepEqual([...subscriptionPlans, ...legacyPlans].filter(plan => opens(plan, exam)).map(plan => plan.program), [exam + "_basic", "asian_basic", "asian_pro", "language_basic", "language"]);
   }
   const service = text("src/modules/language-decks/service.ts");
   assert.match(service, /export async function hasLanguageStudy[^}]*return hasExamWorkshop\(userId, exam, now\);/);
@@ -190,7 +190,7 @@ test("only plans with workshops and the exam open a deck: Ази хэл Basic an
 });
 
 test("Workshop shows one exam at a time, and the shared Vocabulary page has no JLPT/HSK tab", () => {
-  assert.deepEqual(WORKSHOP_EXAMS.map(exam => exam.id), ["ielts", "toefl", "jlpt", "hsk", "topik", "eesh"]);
+  assert.deepEqual(WORKSHOP_EXAMS.map(exam => exam.id), ["ielts", "toefl", "sat", "jlpt", "hsk", "topik", "eesh"]);
   // Deck pages sit inside the Workspace frame, under the Workshop tab.
   assert.equal(inWorkspace("/labs/words/jlpt-n5"), true);
   assert.equal(workspaceTab("/labs/words/hsk-1"), "workshop");

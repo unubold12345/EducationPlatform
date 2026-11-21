@@ -596,6 +596,8 @@ model SubscriptionOrder {
   userId String
   user User @relation(fields:[userId], references:[id], onDelete:Cascade)
   program String
+  // Billing months bought: 1, or 3 for the three-month price (owner rule 2026-11-20).
+  months Int @default(1)
   amountMnt Int
   currency String @default("MNT")
   provider String @default("MOCK")

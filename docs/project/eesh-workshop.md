@@ -1,4 +1,4 @@
-# ЭЕШ Workshop: year-by-year changes, recurring topics, topic drill, 2027 forecast
+# ЭЕШ Workshop: year-by-year changes, recurring topics, topic drill, 2027 forecast, eight practice pages
 
 Part of the [project guide](../PROJECT.md).
 
@@ -9,24 +9,27 @@ Part of the [project guide](../PROJECT.md).
   (`WORKSHOP_EXAMS`), with one tile per subject. Each tile's art is that subject's topic points by year, drawn from the data
   (`tile-chart.tsx`). The tiles open `/labs/eesh/<subject>`, which renders in the Workspace under the Workshop tab
   (`workspace/paths.ts`).
-- Each subject page shows:
-  - Four facts: the latest format, the biggest rise and fall in topic points (first three years against the last three)
-    and the number of topics that appear every year.
-  - **Бүтэц жилээр**: years with the same format share one row, and years with no paper are listed in that row.
+- Each subject page shows (layout 2026-11-21, owner: the IELTS, TOEFL, JLPT, HSK and TOPIK workshops are "really well
+  designed so simple and good layout"; the deck hero from `components/book-page.tsx`):
+  - A hero: the years covered, the latest format (part I · part II), minutes and papers, and for a signed-in student the
+    answers checked with a ring of the share right; buttons «Сэдвээр дасгал» (the drill page) and «2027 оны таамаг».
+  - **Workshop**: the subject's pages as cards (below).
+  - **Хамгийн их давтагддаг даалгавар**: topics ranked by the years they appeared and their points in the last three years.
+    One dot stands for each year, and a «Дасгал» link opens the drill page on that topic. The head counts the topics that
+    appear every year. Beside it, signed-in only, **Таны сул сэдэв** in a 330 px side card (from 860 px).
+  - **Сэдвийн оноо жилээр**: a heat table of points per paper by domain and year, with the biggest rise and fall in topic
+    points (first three years against the last three) as chips above it.
+  - **Бүтэц жилээр**, folded: years with the same format share one row, and years with no paper are listed in that row.
     Changes are shown as chips, for example physics 2017 «I хэсгийн оноо 80 → 76», biology 2026 «Сонгох асуулт 50 → 46» and
     English 2020 «Хасагдсан: Сонсож ойлгох».
-  - **Сэдвийн оноо жилээр**: a heat table of points per paper by domain and year.
-  - **Хамгийн их давтагддаг даалгавар**: topics ranked by the years they appeared and their points in the last three years.
-    One dot stands for each year, and a «Дасгал» link opens the drill page on that topic.
-  - **Таны сул сэдэв**: signed-in only.
-  - **Сэдвээр дасгал**: a card that opens the drill page.
   - The charts are public, since they hold no question text.
 - The extra features, chosen because they suit ЭЕШ students:
   - **Topic drill**: ten questions of one topic from different years' mocks, on its own page (owner follow-up
     2026-11-20): `/labs/eesh/<subject>/drill?topic=<id>` or `?domain=<name>`.
     - The heading and the topic's facts follow the address. Picking another topic opens its address, and an older
       `?topic=` link on the subject page is sent on to the drill page.
-    - Sign-in returns to the drill page (five exact paths in `src/lib/return-path.ts`; the query is dropped).
+    - Sign-in returns to the drill page (exact paths per subject and page in `src/lib/return-path.ts`, which also
+      lists the 2026-11-20 pages below; the query is dropped).
     - A topic a free account cannot drill shows a plan notice and the areas it can drill.
     - Exam figures are styled by `entrance.css` on exam pages only, so the drill frames them itself and scales them to
       the column (`eesh.module.css`; 640–900 px figures had overflowed a phone).
@@ -80,13 +83,16 @@ Part of the [project guide](../PROJECT.md).
 - **Tests**:
   - `tests/eesh-workshop.test.mjs`: build current, no question text, format facts, sums to 100, index coverage, drill rule
     and counts, spread, no repeats, filters, progress.
-  - `tests/eesh_workshop_smoke.py` (check group `entrance`): tab and tiles, pages, free versus plan drill, guards, sitting
-    block, the drill page (addresses, old links, sign-in return, free-account notice), 390 px with figures loaded.
+  - `tests/eesh_workshop_smoke.py` (check group `entrance`): tab and tiles, the overview hero and folded format table,
+    pages, free versus plan drill, guards, sitting block, the drill page (addresses, old links, sign-in return, free-account
+    notice), 390 px with figures loaded. 2026-11-21 on `next dev` 3011: 4 of 6 runs passed; 2 stopped at the pacing
+    trainer's «Алгасах →» (Playwright: "element is not stable" for 30 s). 70 more pace clicks (3 isolated runs, 4 instrumented runs)
+    did not repeat it; cause not found. 2026-11-22 it passed in `npm run check:all` on a production build.
 
 ### 2027 forecast (`/labs/eesh/<subject>/forecast`, owner request 2026-11-20)
 
-- The owner asked for a predicted 2027 mock "with what exercises can be in", accurate or not. Each subject page has a
-  «2027 оны таамаг» card under the facts. The forecast page is public like the charts: topic names, chances, points and
+- The owner asked for a predicted 2027 mock "with what exercises can be in", accurate or not. Each subject page's hero has a
+  «2027 оны таамаг» button. The forecast page is public like the charts: topic names, chances, points and
   exercise-type labels only.
 - **Page**:
   - Facts: the predicted format (the latest paper's, with how many years it has held), the backtest score, the number of
@@ -135,3 +141,59 @@ Part of the [project guide](../PROJECT.md).
     account data and names no provider.
   - Smoke: the link from the subject page, the sections, a make-up summing to 40, the physics (skipped-year note, backtest rows) and biology variants, 404, and
     390 px.
+
+### Eight more pages (owner request 2026-11-20: "do all the workshops you suggested")
+
+- The subject page has the **Workshop** cards (`EeshWorkshopList` in `frame.tsx`, from `pages.ts` → `workshopPages`; the
+  TOEFL card grid's look). The tool pages (drill, Part II and text tasks, figures, years, pacing, plan) use the JLPT reading
+  page's layout since 2026-11-21: the picker or settings in a 330 px side card on the right (sticky; first on a narrow page),
+  the questions on the left in an empty card until they load; answers as the deck quiz's choice cards, options of at most 30
+  characters two to a row above 520 px. Since
+  2026-11-21 (owner: "remove other workshops routes in workshops pages") no page links the other workshops or subjects: the
+  overview links back to Workshop → ЭЕШ, every other page links back to its subject's overview (`EeshFrame` on
+  `components/workshop-frame.tsx`). Pages a subject does not have are 404: English has «Текст ба даалгавар» instead of Part II and has no figures
+  or formulas; maths has no tools. Every page is `noindex` (`page-access.ts`).
+- **Англи хэлний дүрэм** (`/grammar`, English only, 2026-11-21): the English grammar handbook filtered to ЭЕШ (95 topics, the
+  papers' grammar questions per topic) in the word-deck layout, tabs Дүрэм / Дасгал / Mock-ийн асуулт. See [english-grammar](./english-grammar.md).
+- **II хэсгийн даалгавар** (`/part2`, not English) and **Текст ба даалгавар** (`/reading`, English only): one whole task at a
+  time with all its sub-questions, its statement, drawing, context, passage or word bank (`tasks.ts`, `task.tsx`).
+  - `GET /api/labs/eesh-task?subject=&kind=part2|reading&topic=|domain=|all=1&skip=` (signed in). The kind must match the
+    subject, the topic or area must be the subject's, and `skip` (tasks shown this visit as `slug|first question id`, since English papers repeat titles such as «Task 1» across sections; at most 40) is
+    validated. Papers load eight at a time in a random order until a task with no checked part turns up; then a partly
+    worked one; a fully checked one never comes back. The chosen paper is checked again by `requirePractice`.
+  - Each sub-question goes through the practice check API like the drill. English text tasks show tips per task type
+    (`READING_TIPS`); listening tasks show the script without audio and say so.
+  - Free accounts get the free paper's tasks (2 per science subject, 5 English texts).
+- **Зураг, график** (`/figures`, not English): the drill limited to questions with a figure, by topic, area or all
+  (`pickDrill` mode `figures`). Counts come from the built papers (`catalog.ts`, memoised per server).
+- **Жилээр харьцуулах** (`/years`): one unchecked question of a topic from each year, oldest first (mode `years`; the free
+  paper has no year, so free accounts get a plan notice). Topics with drill questions in 3+ years.
+- **Цагийн менежмент** (`/pace`): ten drill questions one at a time against the latest paper's pace (`paceTarget`: the
+  minutes split between the parts by points, Part I's share over its questions; maths 120 s). The clock runs only in the
+  browser and grades nothing; at the end each answer goes through the practice check, then times, slow and rushed
+  questions and advice (`paceSummary`).
+- **Онооны төлөвлөгөө** (`/plan`): a target slider over the forecast's points per topic times the student's accuracy (topic
+  with 3+ checked, else its area with 3+, else all answers with 5+, else 50%). Topics are ranked by the points reaching
+  90% would add, and the biggest gains are marked «Эхлээд» until the target is reached (`scorePlan`). An estimate, as the
+  page says; guests see it at 50%.
+- **Томьёоны хуудас** (`/formulas`, not English): `formulas-data.ts`, 83 sections and 563 formulas (maths 30/229, physics
+  15/114, chemistry 26/166, biology 12/54), ranked by the topic order of the insights, each linking its drill. Drafted by a
+  subagent; not teacher-reviewed, and the page says so. Hardy–Weinberg sits under `genetics` (where the packs tag it),
+  trigonometry uses `tg`/`arctg`, physics uses N for mechanical and P for electric power.
+- **Subject tools** (`/tools`, not maths), browser-only on the site's own data, nothing stored:
+  - Chemistry (`chem.ts`, `elements.ts` with 88 elements): balancing with the student's own coefficients and an atom table
+    (exact rational row reduction, so no rounding), molar mass with each element's share (standard atomic weights; the page
+    notes school values such as Cl = 35.5), and a symbol ↔ name quiz with period, A/B group and kind.
+  - Physics (`units.ts`): 19 conversions with random values, 1–2% tolerance, any number notation (`3.6·10^6`, `3,6×10⁻⁶`).
+  - Biology (`genetics.ts`): Punnett squares for up to three genes with distinct gametes and genotype/phenotype ratios.
+  - English (`english-data.ts`, 90 word forms, 70 phrasal verbs, 35 idioms; written for the site by a subagent, not
+    teacher-reviewed):
+    British and American spellings both count (`spelling`). Missed words can be saved to the vocabulary bank through the
+    normal bulk add (`/api/workspace/vocabulary/words`) in the decks «ЭЕШ: үгийн хэлбэр», «ЭЕШ: phrasal verbs» and «ЭЕШ: хэлц
+    үг»; the bank's own limits and validation apply.
+- **Tests**: unit (whole tasks: one per Part II position, fresh first, skip, no answers; figures and years modes; pace target
+  and summary; planner; balancing, formulas, molar mass and elements; number reading and every conversion; Punnett ratios;
+  English data against the bank's validation; every formula through KaTeX with `strict: "error"`; pages, 404s, sign-in
+  return and server checks). Smoke: the grid, 404s, guest sign-in links and API 401, the formula sheet typeset, the planner,
+  each tool, free-account tasks and guards, a Part II task checked and saved then the next one, an English text with tips,
+  figures and years, a full pacing run, a saved vocabulary word, the open-sitting block and 390 px for the new pages.

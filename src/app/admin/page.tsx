@@ -10,7 +10,7 @@ import type { Prisma } from "@/generated/prisma/client";
 import { getSession } from "@/lib/session";
 import { getDb } from "@/lib/db";
 import { isAdmin,contentCatalog,databaseLatency } from "@/modules/admin/service";
-import { allPlans, findAnyPlan, subscriptionPlans } from "@/modules/subscriptions/plans";
+import { allPlans, defaultTermPrice, findAnyPlan, parsePriceKey, PLAN_TERMS, priceKey, subscriptionPlans, termLabel } from "@/modules/subscriptions/plans";
 import { planPrices, planSales } from "@/modules/subscriptions/prices";
 import { pageInfo,parsePage } from "@/modules/admin/paging";
 import { AdminShell,How,Metrics,Pager,StatusPill,SubTabs,adminTabInfo,adminTabs,auditActions,auditLabel,adminDate as date,money,statusLabel,type AdminTab } from "@/modules/admin/ui";
@@ -97,8 +97,8 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
       {ai&&<Link className="admin-ai-strip" href={"/admin?tab=credits"+data}><span>AI · энэ сар</span><strong>{formatCredits(ai.spentCredits)} кредит</strong><span>{ai.spentCount} үйлдэл · {ai.users} хэрэглэгч</span><span>Бодит DeepSeek зардал {formatUsd(ai.costMicroUsd)}</span><em>Дэлгэрэнгүй →</em></Link>}
       <div className="admin-board">
         <section className="ws-card"><div className="ws-card-head"><h3>Анхаарах зүйл</h3></div><ul className="admin-attention">{attention.map(([label,count,href])=><li key={label}><Link className={count?"has-items":""} href={href}><strong>{count}</strong><span>{label}</span></Link></li>)}</ul></section>
-        <section className="ws-card"><div className="ws-card-head"><h3>Шинэ хэрэглэгчид</h3><Link className="text-link" href={"/admin?tab=users"+data}>Бүгд</Link></div>{recentUsers.length?<ul className="admin-log">{recentUsers.map(user=><li key={user.id}>{userLink(user)}<small>{date(user.createdAt)}</small></li>)}</ul>:empty("Хэрэглэгч алга.")}</section>
-        <section className="ws-card"><div className="ws-card-head"><h3>Сүүлийн админ үйлдэл</h3><Link className="text-link" href="/admin?tab=audit">Бүгд</Link></div>{audits.length?<ul className="admin-log">{audits.map(row=><li key={row.id}><strong>{auditLabel(row.action)}</strong><span>{row.reason}</span><small>{date(row.createdAt)}</small></li>)}</ul>:none("Үйлдэл алга.")}</section>
+        <section className="ws-card"><div className="ws-card-head"><h3>Шинэ хэрэглэгчид</h3><Link className="text-link" href={"/admin?tab=users"+data}>Бүгд</Link></div>{recentUsers.length?<ul className="admin-log">{recentUsers.map(user=><li key={user.id}>{userLink(user)}<small>{date(user.createdAt)}</small></li>)}</ul>:empty("Хэрэглэгч байхгүй байна.")}</section>
+        <section className="ws-card"><div className="ws-card-head"><h3>Сүүлийн админ үйлдэл</h3><Link className="text-link" href="/admin?tab=audit">Бүгд</Link></div>{audits.length?<ul className="admin-log">{audits.map(row=><li key={row.id}><strong>{auditLabel(row.action)}</strong><span>{row.reason}</span><small>{date(row.createdAt)}</small></li>)}</ul>:none("Үйлдэл хийгдээгүй байна.")}</section>
       </div>
     </>);
   }
@@ -194,7 +194,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
     const [reached,read]=rows.length?await Promise.all([db.notification.groupBy({by:["dedupeKey"],where:{dedupeKey:{in:keys}},_count:{_all:true}}),db.notification.groupBy({by:["dedupeKey"],where:{dedupeKey:{in:keys},readAt:{not:null}},_count:{_all:true}})]):[[],[]];
     const count=(list:typeof reached,id:string)=>list.find(row=>row.dedupeKey===announcementKey(id))?._count._all??0;
     return frame(<>{tabs}
-      {table(["Огноо","Мэдэгдэл","Хүрсэн / уншсан",""],rows.map(row=><tr key={row.id}><td>{date(row.createdAt)}</td><td><strong>{row.title}</strong><small>{row.body}</small>{row.href&&<small><code>{row.href}</code></small>}</td><td>{count(reached,row.id)} / {count(read,row.id)}<small><code>{row.authorId}</code></small></td><td><AdminAnnouncementWithdraw id={row.id} title={row.title}/></td></tr>),<p className="admin-empty">Бүгдэд илгээсэн мэдэгдэл алга. <Link href={link({kind:""})}>Шинэ мэдэгдэл илгээх →</Link></p>)}
+      {table(["Огноо","Мэдэгдэл","Хүрсэн / уншсан",""],rows.map(row=><tr key={row.id}><td>{date(row.createdAt)}</td><td><strong>{row.title}</strong><small>{row.body}</small>{row.href&&<small><code>{row.href}</code></small>}</td><td>{count(reached,row.id)} / {count(read,row.id)}<small><code>{row.authorId}</code></small></td><td><AdminAnnouncementWithdraw id={row.id} title={row.title}/></td></tr>),<p className="admin-empty">Бүгдэд илгээсэн мэдэгдэл байхгүй байна. <Link href={link({kind:""})}>Шинэ мэдэгдэл илгээх →</Link></p>)}
       <Pager info={info} href={page=>link({page})} label="мэдэгдэл"/>
     </>);
   }
@@ -225,7 +225,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
     const tabs=<SubTabs items={views} current={current} href={key=>link({kind:key,q:"",filter:""})}/>;
     // The four kinds of price change, described the same way in the History tab and under each list.
     const changeKinds:Record<string,string>={"set-price":"Багцын үнэ","set-sale":"Хямдрал","set-credits":"AI кредит","set-credit-packs":"Кредит багц","set-credit-pack":"Кредит багц"};
-    const planName=(program:unknown)=>findAnyPlan(program)?.title??String(program??"—");
+    const planName=(program:unknown)=>{const term=parsePriceKey(program);return term&&term.months!==1?`${term.plan.title} · ${termLabel(term.months)}`:findAnyPlan(program)?.title??String(program??"—");};
     const packText=(value:unknown)=>{const pack=value as {credits?:number;amountMnt?:number}|null;return `${formatCredits(pack?.credits??0)} кредит · ${money(pack?.amountMnt??0)}`;};
     const packList=(value:unknown)=>Array.isArray(value)?value.map(item=>`${formatCredits((item as {credits?:number}).credits??0)} / ${money((item as {amountMnt?:number}).amountMnt??0)}`).join(", "):value==="default"?"анхны багцууд":"—";
     const change=(row:{action:string;details:unknown}):[what:string,text:string]=>{
@@ -248,7 +248,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
       return frame(<>{tabs}
         <ul className="admin-rows">
           <li className="admin-row-head" aria-hidden="true"><span>Багц</span><span>Одоогийн үнэ</span><span>Хямдрал</span><span/></li>
-          {subscriptionPlans.map(plan=><AdminPriceForm key={plan.program} program={plan.program} title={plan.title} amount={prices[plan.program]} fallback={plan.amountMnt} sale={saleCell(plan.program)}/>)}
+          {subscriptionPlans.flatMap(plan=>PLAN_TERMS.map(months=>{const key=priceKey(plan.program,months);return <AdminPriceForm key={key} program={key} title={months===1?plan.title:`${plan.title} · ${termLabel(months)}`} unit={months===1?"сар":termLabel(months)} amount={prices[key]} fallback={defaultTermPrice(plan,months)} sale={saleCell(key)}/>;}))}
           <li className="admin-row"><div className="admin-row-main"><strong className="admin-cell-title">Нэг mock шалгалт</strong><span className="admin-cell" data-label="Одоогийн үнэ"><b>{MOCK_PRICE_LABEL}</b> / {MOCK_PURCHASE_DAYS} хоног</span><span className="admin-cell" data-label="Хямдрал">—</span><span className="admin-row-locked">Кодонд тогтмол</span></div></li>
         </ul>
         {last}
@@ -261,7 +261,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
       return frame(<>{tabs}
         <ul className="admin-rows">
           <li className="admin-row-head" aria-hidden="true"><span>Багц</span><span>Энгийн үнэ</span><span>Хямдрал</span><span/></li>
-          {subscriptionPlans.map(plan=><AdminSaleForm key={plan.program} program={plan.program} title={plan.title} regular={prices[plan.program]} sale={sales[plan.program]?.saleAmountMnt??null} saleEndsAt={sales[plan.program]?.saleEndsAt?.toISOString()??null} ended={Boolean(sales[plan.program]?.saleEndsAt&&sales[plan.program]!.saleEndsAt!.getTime()<=now.getTime())}/>)}
+          {subscriptionPlans.flatMap(plan=>PLAN_TERMS.map(months=>{const key=priceKey(plan.program,months),sale=sales[key];return <AdminSaleForm key={key} program={key} title={months===1?plan.title:`${plan.title} · ${termLabel(months)}`} regular={prices[key]} sale={sale?.saleAmountMnt??null} saleEndsAt={sale?.saleEndsAt?.toISOString()??null} ended={Boolean(sale?.saleEndsAt&&sale.saleEndsAt.getTime()<=now.getTime())}/>;}))}
         </ul>
         {last}
         <How><p>Хямдралтай үнийг Багцууд хуудас, шалгалтын хуудас, нүүр хуудсанд энгийн үнийн хажууд (зураастай) харуулж, шинэ захиалгад хямдралтай үнээр авна.</p><p>Дуусах өдрийг (Улаанбаатарын цагаар, тэр өдрийн төгсгөл хүртэл) заавал өгөх албагүй; өгөөгүй бол «Хямдрал цуцлах» хүртэл үргэлжилнэ. Төлөгдсөн захиалга анхны дүнгээрээ үлдэнэ.</p></How>
@@ -298,7 +298,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
     const rows=await db.adminAudit.findMany({where,skip:info.skip,take:info.size,orderBy:[{createdAt:"desc"},{id:"desc"}]});
     return frame(<>{tabs}
       {toolbar("Шалтгаанаар хайх…",{filters:{name:"filter",value:picked,options:[["","Бүх өөрчлөлт"],...types]}})}
-      {table(["Огноо","Төрөл","Юу","Өмнө → дараа","Шалтгаан"],rows.map(row=>{const [what,text]=change(row);return <tr key={row.id}><td>{date(row.createdAt)}</td><td><span className="ws-pill">{changeKinds[row.action]}</span></td><td>{what}</td><td>{text}</td><td>{row.reason}<small><code>{row.actorId}</code></small></td></tr>;}),none("Өөрчлөлт алга. Анхны утгууд үйлчилж байна."))}
+      {table(["Огноо","Төрөл","Юу","Өмнө → дараа","Шалтгаан"],rows.map(row=>{const [what,text]=change(row);return <tr key={row.id}><td>{date(row.createdAt)}</td><td><span className="ws-pill">{changeKinds[row.action]}</span></td><td>{what}</td><td>{text}</td><td>{row.reason}<small><code>{row.actorId}</code></small></td></tr>;}),none("Өөрчлөлт байхгүй байна. Анхны утгууд үйлчилж байна."))}
       <Pager info={info} href={page=>link({page})} label="өөрчлөлт"/>
     </>);
   }
@@ -322,8 +322,8 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
           ["Буцаасан",formatCredits(usage.refundedCredits),`${usage.refundedCount} амжилтгүй үйлдэл${usage.heldCount?` · ${usage.heldCount} боловсруулж байна`:""}`],
         ]}/>
         <div className="admin-split admin-split-wide">
-          <section className="admin-block"><h3>Үйлдлээр</h3>{usage.byAction.length?table(["Үйлдэл","Тоо","Кредит","Бодит зардал"],usage.byAction.map(row=><tr key={row.action}><td><Link href={link({view:"ledger",action:row.action,page:1})}><strong>{AI_ACTIONS[row.action].label}</strong><small>{AI_ACTIONS[row.action].area} · {creditRangeLabel(row.action)} кредит</small></Link></td><td>{row.spent}{row.refunded?<small>{row.refunded} буцаасан</small>:null}</td><td>{formatCredits(row.credits)}</td><td>{formatUsd(row.costMicroUsd)}<small>{row.spent?"дунджаар "+formatUsd(Math.round(row.costMicroUsd/(row.spent+row.refunded)))+" / үйлдэл":""}</small></td></tr>),null):<div className="admin-table-wrap">{none("Энэ сард AI үйлдэл алга.")}</div>}</section>
-          <section className="admin-block"><h3>Хамгийн их зарцуулсан</h3><div className="ws-card">{usage.top.length?<ul className="admin-log">{usage.top.map(row=><li key={row.userId}>{userLink({id:row.userId,email:row.email,name:row.name})}<span>{formatCredits(row.credits)} кредит · {row.actions} үйлдэл</span><small>{formatUsd(row.costMicroUsd)}</small></li>)}</ul>:none("Хэрэглэгч алга.")}</div></section>
+          <section className="admin-block"><h3>Үйлдлээр</h3>{usage.byAction.length?table(["Үйлдэл","Тоо","Кредит","Бодит зардал"],usage.byAction.map(row=><tr key={row.action}><td><Link href={link({view:"ledger",action:row.action,page:1})}><strong>{AI_ACTIONS[row.action].label}</strong><small>{AI_ACTIONS[row.action].area} · {creditRangeLabel(row.action)} кредит</small></Link></td><td>{row.spent}{row.refunded?<small>{row.refunded} буцаасан</small>:null}</td><td>{formatCredits(row.credits)}</td><td>{formatUsd(row.costMicroUsd)}<small>{row.spent?"дунджаар "+formatUsd(Math.round(row.costMicroUsd/(row.spent+row.refunded)))+" / үйлдэл":""}</small></td></tr>),null):<div className="admin-table-wrap">{none("Энэ сард AI үйлдэл хийгдээгүй байна.")}</div>}</section>
+          <section className="admin-block"><h3>Хамгийн их зарцуулсан</h3><div className="ws-card">{usage.top.length?<ul className="admin-log">{usage.top.map(row=><li key={row.userId}>{userLink({id:row.userId,email:row.email,name:row.name})}<span>{formatCredits(row.credits)} кредит · {row.actions} үйлдэл</span><small>{formatUsd(row.costMicroUsd)}</small></li>)}</ul>:none("Хэрэглэгч бүртгэгдээгүй байна.")}</div></section>
         </div>
         <How title="Кредитийн үнэ"><p>1 кредит = ${CREDIT_USD} ({DEEPSEEK_PRICE.model}, оргил цагийн үнэ: оролт ${DEEPSEEK_PRICE.inputCacheMiss}, гаралт ${DEEPSEEK_PRICE.output} / 1M токен, {DEEPSEEK_PRICE.checkedOn}). Сарын хэмжээг <Link href="/admin?tab=pricing&kind=credits">Үнэ › AI кредит</Link> хэсэгт, нэг хэрэглэгчид урамшууллыг түүний хуудаснаас олгоно.</p></How>
       </>,picker);
@@ -351,7 +351,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
     const audits=await db.adminAudit.findMany({where,skip:info.skip,take:info.size,orderBy:[{createdAt:"desc"},{id:"desc"}]});
     return frame(<>
       {toolbar("Зорилт, шалтгаан эсвэл админы ID…",{filters:{name:"filter",value:filter,options:[["","Бүх үйлдэл"],...auditActions]},exportKind:"audit",exportLabel:"үйлдлийн түүх"})}
-      {table(["Огноо","Үйлдэл","Шалтгаан","Гүйцэтгэгч"],audits.map(row=><tr key={row.id}><td>{date(row.createdAt)}</td><td><strong>{auditLabel(row.action)}</strong><small>{row.target}</small></td><td>{row.reason}<details><summary>Өөрчлөлтийн мэдээлэл</summary><pre>{JSON.stringify(row.details,null,2)}</pre></details></td><td><code>{row.actorId}</code></td></tr>),none("Бүртгэгдсэн үйлдэл алга."))}
+      {table(["Огноо","Үйлдэл","Шалтгаан","Гүйцэтгэгч"],audits.map(row=><tr key={row.id}><td>{date(row.createdAt)}</td><td><strong>{auditLabel(row.action)}</strong><small>{row.target}</small></td><td>{row.reason}<details><summary>Өөрчлөлтийн мэдээлэл</summary><pre>{JSON.stringify(row.details,null,2)}</pre></details></td><td><code>{row.actorId}</code></td></tr>),none("Бүртгэгдсэн үйлдэл байхгүй байна."))}
       <Pager info={info} href={page=>link({page})} label="үйлдэл"/>
     </>);
   }

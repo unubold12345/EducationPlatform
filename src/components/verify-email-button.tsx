@@ -9,7 +9,7 @@ export function VerifyEmailButton({ email }: { email: string }) {
     setPending(true); setMessage("");
     try {
       const result = await authClient.sendVerificationEmail({ email, callbackURL: "/workspace/profile" });
-      setMessage(result.error ? "Илгээж чадсангүй. Түр хүлээгээд дахин оролдоно уу." : "Ирсэн имэйл болон spam хавтсаа шалгаарай.");
+      setMessage(result.error ? "Илгээж чадсангүй. Түр хүлээгээд дахин оролдоно уу." : "Ирсэн имэйл болон спам хавтсаа шалгана уу.");
     } catch { setMessage("Холболт тасарлаа. Дахин оролдоно уу."); }
     finally { setPending(false); }
   }

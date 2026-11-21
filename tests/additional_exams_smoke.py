@@ -174,17 +174,20 @@ with sync_playwright() as p:
             page.goto(BASE+"/exams/attempts/"+attempt_id)
             expect(page.locator(".wsp-review")).to_be_visible()
             print(slug+": lifecycle, access, save/resume, exact report and media passed",flush=True)
-    # The retired SAT, IELTS and Гадаад хэл plans are not sold. Англи хэл Pro opens every SAT and IELTS mock with no picking.
-    for program in ["sat","ielts","language","language_basic"]:
+    # The retired SAT, IELTS, Гадаад хэл, Англи хэл and Ази хэл plans are not sold. Each exam has its own plan (owner rule
+    # 2026-11-20): SAT Pro opens every SAT mock and IELTS Basic every IELTS mock, with no picking.
+    for program in ["sat","ielts","language","language_basic","english_basic","english_pro","asian_basic","asian_pro"]:
         assert other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program}).status==404
     assert other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-02"}).status==402,"a plan mock opens only with the plan"
-    order=other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"english_pro"})
-    assert order.status==200 and order.json()["amountMnt"]==59900,order.text()
-    assert other.request.post(BASE+"/api/subscriptions/orders/"+order.json()["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).status==200
+    for program,amount in [("sat_pro",59900),("ielts_basic",29900)]:
+        order=other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program})
+        assert order.status==200 and order.json()["amountMnt"]==amount,order.text()
+        assert other.request.post(BASE+"/api/subscriptions/orders/"+order.json()["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).status==200
     def pick(slug):
         return other.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":slug})
-    assert pick("eesh-math-2024-m1").status==402,"Англи хэл never opens ЭЕШ"
-    assert pick("jlpt-n5-01").status==402,"Англи хэл never opens JLPT"
+    assert pick("eesh-math-2024-m1").status==402,"SAT and IELTS plans never open ЭЕШ"
+    assert pick("jlpt-n5-01").status==402,"SAT and IELTS plans never open JLPT"
+    assert pick("toefl-01").status==402,"SAT and IELTS plans never open TOEFL"
     opened=[f"sat-full-{n:02}" for n in range(2,LAST["sat"]+1)]+[f"ielts-academic-{n:02}" for n in range(2,13)]
     for slug in opened:
         chosen=pick(slug)

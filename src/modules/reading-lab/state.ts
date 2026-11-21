@@ -7,7 +7,7 @@ import {
   READING_LIMITS, allQuestions, choiceCount, gradeReading, inPassage, isReadingLanguage, passageWords, validAnswerFor,
   type FullGroup, type FullQuestion, type PublicGroup, type ReadingAnswers, type ReadingGrade, type ReadingLanguage,
 } from "./contracts.ts";
-import { allPlans, subscriptionPlans } from "../subscriptions/plans.ts";
+import { allPlans, orList, subscriptionPlans } from "../subscriptions/plans.ts";
 
 export type PracticeState = {
   answers: ReadingAnswers;
@@ -51,7 +51,7 @@ export function practiceUpgrade() {
 /** "No room for another practice", with the upgrade path while one exists. */
 export function practicesFullMessage(limit: number) {
   const upgrade = practiceUpgrade();
-  const more = limit < upgrade.practices && upgrade.plans.length ? ` ${upgrade.plans.join(" эсвэл ")} багцтай бол ${upgrade.practices} дасгал хадгална.` : "";
+  const more = limit < upgrade.practices && upgrade.plans.length ? ` ${orList(upgrade.plans)} багцтай бол ${upgrade.practices} дасгал хадгална.` : "";
   return `Хадгалах ${limit} дасгалын хязгаарт хүрсэн. Шинэ дасгал үүсгэхийн өмнө нэгийг нь устгана уу.${more}`;
 }
 const ATTEMPTS_MAX = 9999;

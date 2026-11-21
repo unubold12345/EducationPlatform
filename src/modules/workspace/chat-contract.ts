@@ -52,12 +52,12 @@ export const subjectLabels: Record<ChatSubject, string> = {
   topik: "TOPIK · Солонгос хэл",
 };
 export const modeLabels: Record<ChatMode, { label: string; placeholder: string }> = {
-  ask: { label: "Асуух", placeholder: "Юу ч асуугаарай: хичээл, шалгалтын бүтэц, сурах арга…" },
-  solve: { label: "Бодлого бодох", placeholder: "Бодлогоо бичээрэй. Алхам алхмаар хамт бодъё." },
+  ask: { label: "Асуух", placeholder: "Асуултаа бичнэ үү: хичээл, шалгалтын бүтэц, сурах арга…" },
+  solve: { label: "Бодлого бодох", placeholder: "Бодлогоо бичнэ үү. Алхам алхмаар хамт бодъё." },
   explain: { label: "Ойлголт тайлбарлах", placeholder: "Ямар сэдэв, ойлголтыг тайлбарлуулах вэ?" },
   quiz: { label: "Дасгал үүсгэх", placeholder: "Ямар сэдвээр дасгал асуулт хэрэгтэй вэ?" },
   writing: { label: "Бичвэр шалгах", placeholder: "Эссэ, захидал эсвэл догол мөрөө энд буулгаарай." },
-  vocab: { label: "Үгийн сан", placeholder: "Сэдвээ бичээрэй: environment, 食べ物, хурдатгал…" },
+  vocab: { label: "Үгийн сан", placeholder: "Сэдвээ бичнэ үү: environment, 食べ物, хурдатгал…" },
 };
 /** What an image-only message asks for in each mode, so the thread shows a readable request. */
 export const imageOnlyPrompts: Record<ChatMode, string> = {

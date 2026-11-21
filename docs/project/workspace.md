@@ -20,7 +20,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   uses the Workspace's Exams tab. Guided `/workshops/<slug>` tasks and all three `/labs/ielts-*` studios use the Workshop
   tab; their existing URLs, pilot switches and server access checks stay in place. The Workshop page no longer lists the four
   guided tasks (owner request 2026-11-19); their pages stay, reached from the programme pages.
-- Workshop tabs (2026-11-19): IELTS, TOEFL, JLPT, HSK, TOPIK (`WORKSHOP_EXAMS`). The TOEFL tab has four tiles: `/labs/toefl-speaking` and
+- Workshop tabs (2026-11-19; SAT added 2026-11-20): IELTS, TOEFL, SAT, JLPT, HSK, TOPIK, ЭЕШ (`WORKSHOP_EXAMS`). The TOEFL tab has four tiles: `/labs/toefl-speaking` and
   `/labs/toefl-writing` (TOEFL tasks on the Speaking Lab and Essay Studio, [labs](./speaking-writing-labs.md)), then
   `/labs/toefl-listening` and `/labs/toefl-reading`, lists of the nine TOEFL mocks' listening or reading; JLPT/HSK/TOPIK tabs add the reading tile (AI texts plus the
   mocks' reading) and, for HSK and TOPIK, a writing tile (`/labs/writing/<exam>`). A lab card opens `/labs/mock/<skill>/<slug>`, the
@@ -29,6 +29,8 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   [product-surface](./product-surface.md).
 - ЭЕШ tab (2026-11-20): five subject tiles to `/labs/eesh/<subject>` (format and topic changes by year, recurring topics,
   weak topics, topic drill, 2027 forecast), under the Workshop tab; see [eesh-workshop](./eesh-workshop.md).
+- SAT tab (2026-11-20): seven tiles to `/labs/sat-*` (R&W and Math labs, grammar, transitions, Desmos, pacing, score
+  planner) and the SAT Pro drill tile; see [sat-workshop](./sat-workshop.md).
 - The shell is `src/modules/workspace/shell.tsx` (client) behind `frame.tsx` (server: name, email, active plans). The
   shell omits guest chrome on Home, AI chat, Review and Profile while their server-side sign-in redirect resolves,
   so no sidebar is streamed before login. Guest-readable library, plans and Workshop pages keep their shell.

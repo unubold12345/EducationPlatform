@@ -8,7 +8,8 @@ export const isLanguageExam = (value: unknown): value is LanguageExam => LANGUAG
 /** Workshop's exam tabs (owner rule 2026-11-18: each exam shows only its own labs). */
 // TOEFL joined on 2026-11-19 (owner request: the Workshop is for IELTS and TOEFL, and JLPT/HSK/TOPIK have their own tabs).
 // ЭЕШ joined on 2026-11-20 (owner request): each subject's paper year by year, recurring topics and a topic drill.
-export const WORKSHOP_EXAMS = [{ id: "ielts", label: "IELTS" }, { id: "toefl", label: "TOEFL" }, { id: "jlpt", label: "JLPT" }, { id: "hsk", label: "HSK" }, { id: "topik", label: "TOPIK" }, { id: "eesh", label: "ЭЕШ" }] as const;
+// SAT joined on 2026-11-20 (owner request: "not a single workshop for SAT, make at least 6"): src/modules/sat-workshop.
+export const WORKSHOP_EXAMS = [{ id: "ielts", label: "IELTS" }, { id: "toefl", label: "TOEFL" }, { id: "sat", label: "SAT" }, { id: "jlpt", label: "JLPT" }, { id: "hsk", label: "HSK" }, { id: "topik", label: "TOPIK" }, { id: "eesh", label: "ЭЕШ" }] as const;
 export type WorkshopExam = (typeof WORKSHOP_EXAMS)[number]["id"];
 export const WORKSHOP_EXAM_COOKIE = "workshop-exam";
 

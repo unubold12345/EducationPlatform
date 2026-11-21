@@ -175,7 +175,7 @@ with sync_playwright() as p:
     expect(page.locator(".wsp-nav a[href='/workspace/my-exams']")).to_have_attribute("aria-current", "page")
     expect(page.locator(".site-header")).to_be_hidden()
     expect(page.locator(".site-footer")).to_be_hidden()
-    expect(page.get_by_text("Одоогоор шалгалт алга")).to_be_visible()
+    expect(page.get_by_text("Одоогоор шалгалт байхгүй")).to_be_visible()
     expect(page.get_by_text("0 / 5 · бүртгэлд")).to_be_visible()
     page.screenshot(path=str(ART / "my-exams-list-desktop.png"), full_page=True)
 
@@ -466,7 +466,7 @@ with sync_playwright() as p:
     page.get_by_role("button", name="Алдсан · 7").click()
     assert page.locator("article[class*='review']").count() == 7, "wrong filter"
     page.get_by_role("button", name="Хариулаагүй · 0").click()
-    expect(page.get_by_text("Энэ шүүлтэд асуулт алга")).to_be_visible()
+    expect(page.get_by_text("Энэ шүүлтэд асуулт байхгүй")).to_be_visible()
     page.get_by_role("button", name="Бүгд · 10").click()
     assert page.locator("article[class*='review']").count() == 10
 
@@ -529,14 +529,14 @@ with sync_playwright() as p:
     clock_page.screenshot(path=str(ART / "my-exams-limit-desktop.png"), full_page=True)
     full = upload(clock_context.request)
     assert full.status == 409, full.status
-    assert "5 шалгалтын хязгаарт" in full.json()["error"] and "Англи хэл Pro эсвэл Ази хэл Pro багцтай бол 15" in full.json()["error"], full.json()
+    assert "5 шалгалтын хязгаарт" in full.json()["error"] and "SAT Pro, IELTS Pro эсвэл TOEFL Pro багцтай бол 15" in full.json()["error"], full.json()
     # Clearing the browser changes nothing: the exams and the limit are on the account.
     clock_page.evaluate("() => { localStorage.clear(); sessionStorage.clear(); }")
     clock_page.reload(wait_until="domcontentloaded")
     expect(clock_page.get_by_text("5 / 5 · бүртгэлд")).to_be_visible()
     assert upload(clock_context.request).status == 409, "a cleared browser is still full"
-    # A Pro plan (here Ази хэл Pro) raises the limit to fifteen, on the page and on the server.
-    order = clock_context.request.post(BASE + "/api/subscriptions/orders", headers=ORIGIN, data={"program": "asian_pro"}).json()
+    # A Pro plan (here TOEFL Pro) raises the limit to fifteen, on the page and on the server.
+    order = clock_context.request.post(BASE + "/api/subscriptions/orders", headers=ORIGIN, data={"program": "toefl_pro"}).json()
     assert clock_context.request.post(BASE + "/api/subscriptions/orders/" + order["id"] + "/confirm", headers=ORIGIN, data={"decision": "success"}).ok
     clock_page.reload(wait_until="domcontentloaded")
     expect(clock_page.get_by_text("5 / 15 · бүртгэлд")).to_be_visible()
@@ -690,10 +690,10 @@ with sync_playwright() as p:
     assert deleted.value.status == 200, deleted.value.status
     expect(page.get_by_text("1 / 5 · бүртгэлд")).to_be_visible()
     page.get_by_role("button", name=re.compile("Cell biology exam шалгалтыг устгах")).click()
-    expect(page.get_by_text("Одоогоор шалгалт алга")).to_be_visible()
+    expect(page.get_by_text("Одоогоор шалгалт байхгүй")).to_be_visible()
     page.reload(wait_until="domcontentloaded")
     expect(page.get_by_text("0 / 5 · бүртгэлд")).to_be_visible()
-    expect(page.get_by_text("Одоогоор шалгалт алга")).to_be_visible()
+    expect(page.get_by_text("Одоогоор шалгалт байхгүй")).to_be_visible()
     assert not errors, errors
     browser.close()
 print("PASS: my-exams guest redirect, signed-in/origin/multipart/file/count 5-40/structure/language/Office/oversize generation guards and the stale-page refusal (no provider call), session/origin/shape/ownership guards on grade, sitting, delete and import, a browser exam moved to the account once with its claimed score re-graded from the sealed key, an expired token moved, question-count slider up to 40 and per-question price badge, retry guards (session, origin, empty body, ownership, no kept material) and the retry button with only the server reply mocked, the whole-page processing screen while that reply is held (modal, covers the rail, Escape and scroll blocked, released by the reply), generation UI with only the provider reply mocked, briefing, the PDF sheet without the key before a sitting and with it after, timed runner, keyboard answers, flag, answer sheet, autosave to the account, reload and second-device resume, server grading from the stored key, result stats/review filters, score persistence, untimed retake saved on leaving, timed auto-submit on a fake clock, free 5 and IELTS 15 saved-exam limits counted on the account (cleared browser still full), 20-exam account ceiling, mobile drawer and no horizontal scroll, question formats (format guard, chips sent, a mixed exam's briefing count, format tags, true/false keys 1–2, list prompts, grading, review tags, paper labels, 390/320 without sideways scroll), client file checks, delete from the account; no DeepSeek request made.")

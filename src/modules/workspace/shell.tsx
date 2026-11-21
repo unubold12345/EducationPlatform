@@ -19,6 +19,7 @@ const tabs: { id: WorkspaceTab; href: string; label: string; icon: IconName }[] 
   { id: "myexams", href: "/workspace/my-exams", label: "Файлаас шалгалт", icon: "fileExam" },
   { id: "exams", href: "/exams", label: "Шалгалтууд", icon: "exam" },
   { id: "review", href: "/workspace/review", label: "Миний үр дүн", icon: "review" },
+  { id: "progress", href: "/workspace/progress", label: "Ахиц ба таамаг", icon: "trend" },
   { id: "workshop", href: "/workspace/workshop", label: "Workshop", icon: "workshop" },
   { id: "plans", href: "/workspace/plans", label: "Багцууд", icon: "plans" },
 ];

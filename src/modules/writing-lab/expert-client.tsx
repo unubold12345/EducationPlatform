@@ -8,8 +8,8 @@ import styles from "./expert.module.css";
 import {subscriptionPlans} from "@/modules/subscriptions/plans";
 
 const API="/api/labs/ielts-writing/expert";
-const basicReviews=subscriptionPlans.find(plan=>plan.program==="english_basic")?.expertReviews??0;
-const proReviews=subscriptionPlans.find(plan=>plan.program==="english_pro")?.expertReviews??0;
+const basicReviews=subscriptionPlans.find(plan=>plan.program==="ielts_basic")?.expertReviews??0;
+const proReviews=subscriptionPlans.find(plan=>plan.program==="ielts_pro")?.expertReviews??0;
 const KIND_LABEL:Record<WritingKind,string>={grammar:"Дүрэм",spelling:"Үсэг",punctuation:"Цэг тэмдэг",vocabulary:"Үг",style:"Найруулга"};
 // Students see the kind of review, never the provider or model name (owner rule 2026-11-18).
 const modelLabel=(kind:EssayReviewKind)=>kind==="strong"?"Бүрэн үнэлгээ":"Шинжээчийн үнэлгээ";
@@ -72,7 +72,7 @@ export function ExpertPanel({exam="ielts",signedIn,initial,latest=null,draft,onA
    setReviews(list=>[listed(saved),...list.filter(item=>item.id!==saved.id)].slice(0,EXPERT_LIMITS.history));
    show(saved);
   }catch(reason){
-   setError(reason instanceof Error&&reason.name!=="TimeoutError"&&reason.name!=="AbortError"?reason.message:"Шинжээчийн үнэлгээ хэт удлаа. Хуудсаа дахин ачаалж, доорх жагсаалтаас шалгана уу.");
+   setError(reason instanceof Error&&reason.name!=="TimeoutError"&&reason.name!=="AbortError"?reason.message:"Шинжээчийн үнэлгээний хугацаа хэтэрлээ. Хуудсаа дахин ачаалж, доорх жагсаалтаас шалгана уу.");
   }finally{setBusy(null);}
  }
 
@@ -122,7 +122,7 @@ export function ExpertPanel({exam="ielts",signedIn,initial,latest=null,draft,onA
   </ol>}
 
   <div ref={report}>{open&&<ExpertReport saved={open} currentEssay={draft.essay} onApply={onApply} onClose={()=>setOpen(null)}/>}</div>
-  <p className={styles.fine}>Илгээхэд даалгавар, бичвэр тань AI үйлчилгээ рүү очно. {toefl?"Оноо нь албан ёсны TOEFL оноо биш, дадлагын тооцоо.":"Band нь албан ёсны IELTS үнэлгээ биш, дадлагын тооцоо."} Үнэлгээ бүр таны бүртгэлд хадгалагдана. Алдаа, татгалзал, хугацаа хэтэрсэн тохиолдолд үнэлгээ, кредит хасагдахгүй. Шинжээчийн үнэлгээ: Англи хэл Basic сард {basicReviews}, Pro сард {proReviews}, IELTS ба TOEFL-д нийтдээ.</p>
+  <p className={styles.fine}>Илгээхэд даалгавар, бичвэр тань AI үйлчилгээ рүү очно. {toefl?"Оноо нь албан ёсны TOEFL оноо биш, дадлагын тооцоо.":"Band нь албан ёсны IELTS үнэлгээ биш, дадлагын тооцоо."} Үнэлгээ бүр таны бүртгэлд хадгалагдана. Алдаа, татгалзал, хугацаа хэтэрсэн тохиолдолд үнэлгээ, кредит хасагдахгүй. Шинжээчийн үнэлгээ: IELTS, TOEFL Basic сард {basicReviews}, Pro сард {proReviews}, IELTS ба TOEFL-д нийтдээ.</p>
  </section>;
 }
 

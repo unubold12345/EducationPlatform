@@ -69,7 +69,7 @@ export function MathScratchpad({ attemptId }: { attemptId: string }) {
       <span aria-hidden="true">✎</span> Ноорог цаас <span aria-hidden="true">{open ? "−" : "+"}</span>
     </button>
     <div id={panelId} hidden={!open} className="scratch-panel">
-      <div className="scratch-heading"><div><h2>Бодолтоо энд хийгээрэй</h2><p>Хулгана, үзэг эсвэл хуруугаар зурж болно. Ноорог үнэлгээнд орохгүй. Шалгалтын цаг үргэлжилнэ.</p></div>
+      <div className="scratch-heading"><div><h2>Бодолтоо энд хийнэ үү</h2><p>Хулгана, үзэг эсвэл хуруугаар зурж болно. Ноорог үнэлгээнд орохгүй. Шалгалтын цаг үргэлжилнэ.</p></div>
         <div className="scratch-actions"><button type="button" className="admin-small-button" disabled={!draft.strokes.length} onClick={()=>save({...draft, strokes:draft.strokes.slice(0,-1)})}>Сүүлийн зураасыг буцаах</button>
           <button type="button" className="admin-small-button" disabled={!draft.strokes.length&&!draft.notes} onClick={()=>setConfirmClear(true)}>Цэвэрлэх</button></div></div>
       {confirmClear && <div className="scratch-confirm" role="group" aria-label="Ноорог цэвэрлэх баталгаажуулалт"><p>Бүх зураг, тэмдэглэлийг арилгах уу?</p><button type="button" className="admin-small-button" onClick={()=>{save(empty());setConfirmClear(false);}}>Тийм, арилгах</button><button type="button" className="admin-small-button" onClick={()=>setConfirmClear(false)}>Болих</button></div>}

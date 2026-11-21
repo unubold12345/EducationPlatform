@@ -186,7 +186,7 @@ function ListenRepeat({mic,saved}:{mic:boolean;saved:Saved}) {
    if(mine!==round.current)audio.cancel();
   }catch(reason){
    status_("idle");
-   setError(reason instanceof DOMException&&reason.name==="NotAllowedError"?"Микрофоны зөвшөөрөл хаалттай байна. Хөтчийн тохиргооноос зөвшөөрнө үү, эсвэл сонссоноо бичээрэй.":"Микрофон асаж чадсангүй. Холбогдсон эсэхийг шалгана уу.");
+   setError(reason instanceof DOMException&&reason.name==="NotAllowedError"?"Микрофоны зөвшөөрөл хаалттай байна. Хөтчийн тохиргооноос зөвшөөрнө үү, эсвэл сонссоноо бичнэ үү.":"Микрофон асаж чадсангүй. Холбогдсон эсэхийг шалгана уу.");
   }
  }
  async function stopListening(index:number,mine=round.current) {
@@ -199,7 +199,7 @@ function ListenRepeat({mic,saved}:{mic:boolean;saved:Saved}) {
    const text=await audio.transcribe(recording);
    if(mine!==round.current)return;
    status_("idle");
-   if(!text){setNotice("Үг танигдсангүй. Дахин, арай чанга хэлээд үзээрэй.");return;}
+   if(!text){setNotice("Үг танигдсангүй. Дахин, арай чанга хэлээд үзнэ үү.");return;}
    score(index,text);
   }catch(reason){if(mine===round.current){status_("idle");setError(failure(reason,"Бичлэгийг текст болгоход удаан байна.")+" Дахин оролдоно уу.");}}
  }
@@ -249,7 +249,7 @@ function ListenRepeat({mic,saved}:{mic:boolean;saved:Saved}) {
     </form>:null}
     <div className={styles.actions}>
      {status==="listening"?<>
-      <span className={styles.live}><Meter level={level}/>Давтаж хэлээрэй…</span>
+      <span className={styles.live}><Meter level={level}/>Давтаж хэлнэ үү…</span>
       <button type="button" className="button secondary" onClick={()=>void stopListening(at)}>Дууслаа</button>
      </>:status==="transcribing"?<span className={styles.live}>Шалгаж байна…</span>
      :status==="playing"?<span className={styles.live}>Сонсож байна…</span>
@@ -331,7 +331,7 @@ function TakeInterview({mic,saved}:{mic:boolean;saved:Saved}) {
    setRecordingKey(handle.startedAt);
   }catch(reason){
    status_("idle");
-   setError(reason instanceof DOMException&&reason.name==="NotAllowedError"?"Микрофоны зөвшөөрөл хаалттай байна. Хөтчийн тохиргооноос зөвшөөрнө үү, эсвэл хариултаа бичээрэй.":"Микрофон асаж чадсангүй. Холбогдсон эсэхийг шалгана уу.");
+   setError(reason instanceof DOMException&&reason.name==="NotAllowedError"?"Микрофоны зөвшөөрөл хаалттай байна. Хөтчийн тохиргооноос зөвшөөрнө үү, эсвэл хариултаа бичнэ үү.":"Микрофон асаж чадсангүй. Холбогдсон эсэхийг шалгана уу.");
   }
  }
  async function stopAnswer(index:number,mine=round.current) {
@@ -344,7 +344,7 @@ function TakeInterview({mic,saved}:{mic:boolean;saved:Saved}) {
    const text=(await audio.transcribe(recording)).slice(0,TRANSCRIPT_LIMIT);
    if(mine!==round.current)return;
    status_("idle");
-   if(!text){setNotice("Үг танигдсангүй. Дахин, арай чанга хариулаад үзээрэй.");return;}
+   if(!text){setNotice("Үг танигдсангүй. Дахин, арай чанга хариулаад үзнэ үү.");return;}
    setAnswers(current=>({...current,[index+1]:{question:index+1,transcript:text,seconds:Math.min(120,Math.round(recording.seconds))}}));
   }catch(reason){if(mine===round.current){status_("idle");setError(failure(reason,"Бичлэгийг текст болгоход удаан байна.")+" Дахин оролдоно уу.");}}
  }

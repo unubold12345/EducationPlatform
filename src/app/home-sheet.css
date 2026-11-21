@@ -10,9 +10,10 @@
 .home-note { max-width: 105ch; margin: 20px 0 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
 :is(.home-structure, .home-films, .home-tools, .home-paths, .home-faq) { padding: 72px 0; border-top: 1px solid var(--line); }
 
-/* ── Hero: copy and a sample question on the dark card, the seven exams along its bottom edge ── */
+/* ── Hero: the sample question on the left, the copy on the right, the seven exams along the card's bottom edge.
+   The copy stays first in the source (the h1 leads); placement swaps only while the card has two columns. ── */
 .home-hero { padding: 26px 0 44px; }
-.home-hero-card { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); align-items: start; gap: 0 48px; padding: 58px 56px 0; overflow: hidden; border-radius: 28px; background: var(--navy); color: #fff; }
+.home-hero-card { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); align-items: center; gap: 0 56px; padding: 58px 56px 0; overflow: hidden; border-radius: 28px; background: var(--navy); color: #fff; }
 /* Graph paper and two blue glows: an exam sheet, in the site's colours. */
 .home-hero-card::before, .home-close::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background:
@@ -20,7 +21,8 @@
     radial-gradient(520px 360px at -4% 104%, #2f7bff26, transparent 70%),
     linear-gradient(#ffffff09 1px, transparent 1px) 0 0 / 30px 30px,
     linear-gradient(90deg, #ffffff09 1px, transparent 1px) 0 0 / 30px 30px; }
-.home-hero-copy { min-width: 0; padding: 18px 0 56px; }
+.home-hero-copy { grid-column: 2; grid-row: 1; min-width: 0; padding: 0 0 48px; }
+.home-hero-card > .home-try { grid-column: 1; grid-row: 1; }
 .home-hero h1 { margin: 0; color: #fff; font-size: clamp(34px, 3.4vw, 48px); font-weight: 750; line-height: 1.12; letter-spacing: -.045em; }
 .home-hero h1 > span { display: block; }
 .home-hero-lead { max-width: 46ch; margin: 24px 0 0; color: #ffffffc2; font-size: 16px; line-height: 1.75; }
@@ -101,7 +103,13 @@
 .home-exam-levels { display: grid; gap: 16px; min-width: 0; padding-top: 4px; }
 .home-level { display: grid; grid-template-columns: var(--lname) minmax(0, 1fr) var(--time); align-items: center; gap: 6px 16px; }
 .home-level-name { font-size: 13px; font-weight: 650; line-height: 1.35; }
+.home-level-name small { display: block; color: var(--muted); font-size: 11px; font-weight: 500; }
 .home-level-time { font-size: 13px; font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Every section by name and length under its bar, so short segments (breaks, Speaking) are named too. */
+.home-level-parts { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 2px 0 0; padding: 0; list-style: none; color: var(--ink); font-size: 12px; line-height: 1.5; }
+.home-level-parts li { display: inline-flex; align-items: center; gap: 6px; }
+.home-level-parts i { width: 9px; height: 9px; border-radius: 3px; background: var(--seg); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 10%, transparent); }
+.home-level-parts b { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
 .home-level-detail { grid-column: 2 / -1; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .home-bar { display: flex; height: 30px; margin: 0; padding: 0; overflow: hidden; border-radius: 8px; list-style: none;
   background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ink) 9%, transparent) 0 1px, transparent 1px 16.6667%), color-mix(in srgb, var(--paper) 80%, transparent); }
@@ -208,7 +216,7 @@
 .home-close :is(a, button):focus-visible { outline-color: var(--on-navy); }
 
 @media (max-width: 1100px) {
-  .home-hero-card { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 0 36px; padding: 46px 40px 0; }
+  .home-hero-card { grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 0 36px; padding: 46px 40px 0; }
   .home-hero-card > .launch-panel { margin-inline: -40px; }
   .home-hero-card > .launch-panel a { padding: 14px 12px; column-gap: 8px; }
   .home-launch-symbol { width: 30px; height: 30px; font-size: 14px; }
@@ -216,8 +224,9 @@
   .home-tools { gap: 36px; }
 }
 @media (max-width: 960px) {
-  .home-hero-card { grid-template-columns: minmax(0, 1fr); }
-  .home-hero-copy { padding-bottom: 36px; }
+  .home-hero-card { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .home-hero-copy, .home-hero-card > .home-try { grid-column: auto; grid-row: auto; }
+  .home-hero-copy { padding: 18px 0 36px; }
   .home-hero-free { margin-top: 32px; }
   .home-try { max-width: 560px; }
   .home-try-panel { min-height: 0; }
@@ -236,7 +245,7 @@
   .home-exam-count strong { font-size: 22px; }
   .home-level { grid-template-columns: minmax(0, 1fr) auto; }
   .home-level .home-bar { grid-column: 1 / -1; grid-row: 2; }
-  .home-level-detail { grid-column: 1 / -1; }
+  .home-level-parts, .home-level-detail { grid-column: 1 / -1; }
   .home-film { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .home-tools { grid-template-columns: minmax(0, 1fr); }
   .home-workshop-photo { position: relative; top: 0; min-height: 360px; }

@@ -47,7 +47,7 @@ function Recordings({ attempt, stages, label }: { attempt: PublicExamAttempt; st
       <h3>{label(recording.stageId)}</h3>
       <audio controls preload="none" src={endpoint + recording.stageId} />
       <a className="text-link" download={recording.stageId + (recording.mime.includes("mp4") ? ".m4a" : ".webm")} href={endpoint + recording.stageId}>Татах ↓</a>
-    </div>)}</div> : <p className="wsp-muted">Хадгалсан бичлэг одоогоор алга. Илгээж буй бичлэг байвал дуусмагц шинэчилнэ.</p>}
+    </div>)}</div> : <p className="wsp-muted">Хадгалсан бичлэг одоогоор байхгүй байна. Илгээж буй бичлэг байвал дуусмагц шинэчилнэ.</p>}
   </section>;
 }
 

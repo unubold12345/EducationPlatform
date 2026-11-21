@@ -69,7 +69,7 @@ async function gradeMockNow(id:string,userId:string,body:unknown):Promise<GradeV
  const part=(body&&typeof body==="object"&&!Array.isArray(body)&&Object.keys(body).length===1?(body as {part?:unknown}).part:null) as GradePart;
  if(!GRADE_PARTS.includes(part))throw new ApiError(400,"Үнэлэх хэсгээ зөв сонгоно уу.");
  const state=await finishedMock(id,userId);
- if(!gradableParts(state).includes(part))throw new ApiError(404,"Энэ шалгалтад AI-аар үнэлэх ийм хэсэг алга.");
+ if(!gradableParts(state).includes(part))throw new ApiError(404,"Энэ шалгалтад AI-аар үнэлэх ийм хэсэг байхгүй.");
  const db=getDb(),now=Date.now();
  // Like every AI help: not while a timed sitting is open (another mock may be in progress in another tab).
  if(await db.mockAttempt.findFirst({where:{userId,status:"IN_PROGRESS"},select:{id:true}}))throw new ApiError(409,"Нээлттэй байгаа шалгалтаа дуусгасны дараа AI үнэлгээ гарна.");
@@ -124,7 +124,7 @@ async function ask<T>(messages:Message[],read:(json:unknown)=>T|null,usage:Usage
     body:JSON.stringify({model:process.env.DEEPSEEK_MODEL||"deepseek-flash",thinking:{type:"enabled"},max_tokens:GRADE_LIMITS.maxTokens,response_format:{type:"json_object"},stream:false,messages}),
     signal:AbortSignal.timeout(GRADE_LIMITS.timeoutMs)});
   }catch(error){
-   throw new ApiError(503,error instanceof Error&&error.name==="TimeoutError"?"AI үнэлгээ хэт удлаа. Дахин оролдоно уу.":"AI-тай холбогдож чадсангүй. Дахин оролдоно уу.");
+   throw new ApiError(503,error instanceof Error&&error.name==="TimeoutError"?"AI үнэлгээний хугацаа хэтэрлээ. Дахин оролдоно уу.":"AI-тай холбогдож чадсангүй. Дахин оролдоно уу.");
   }
   // Never echo a provider error body: it can carry request or credential details.
   if(!response.ok){void response.body?.cancel().catch(()=>{});throw new ApiError(503,response.status===429?"AI ачаалалтай байна. Түр хүлээгээд дахин оролдоно уу.":FAILED);}

@@ -50,7 +50,7 @@ with sync_playwright() as p:
     expect(page.locator(".mock-checkout-actions .error-message")).to_contain_text("Эрх нээгдээгүй")
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-01"}).status==402
     page.screenshot(path=str(ART/"mock-checkout-declined.png"),full_page=True)
-    page.get_by_role("link",name="Одоохондоо болих",exact=False).click()
+    page.get_by_role("link",name="Цуцлах",exact=False).click()
     expect(page.locator(".exam-purchase-gate")).to_be_visible()
     # Another account cannot confirm or receive the first account's order/access.
     other=browser.new_context()

@@ -1,7 +1,7 @@
 // Vocabulary: limits, input validation, the import prompt and the tolerant JSON reader. Pure, so
 // the rules can be tested without an upload, a database or a provider. This file is imported by
 // both the server and the browser, so it must stay free of server-only modules.
-import { allPlans, subscriptionPlans } from "../subscriptions/plans.ts";
+import { allPlans, orList, subscriptionPlans } from "../subscriptions/plans.ts";
 import { isStudyGrade, type StudyGrade } from "./study.ts";
 import { PAGE_IMAGES_RULE, withImages, type MessageContent } from "../ai-images/contracts.ts";
 
@@ -122,7 +122,7 @@ export function vocabularyUpgrade() {
 export function bankFullMessage(limit: number) {
   const upgrade = vocabularyUpgrade();
   const more = limit < upgrade.words && upgrade.plans.length
-    ? ` ${upgrade.plans.join(" эсвэл ")} багцтай бол ${upgrade.words.toLocaleString("en-US")} үг хадгална.`
+    ? ` ${orList(upgrade.plans)} багцтай бол ${upgrade.words.toLocaleString("en-US")} үг хадгална.`
     : "";
   const space = limit < VOCABULARY_LIMITS.maxWords
     ? ` Кредитээр байнгын багтаамж нэмж болно: ${VOCABULARY_SPACE.words} үг = ${VOCABULARY_SPACE.credits} кредит.`

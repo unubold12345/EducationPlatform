@@ -239,7 +239,7 @@ export function LanguageReading({ userId, exam, children }: { userId: string; ex
       setNotice(receipt ? `Текст бэлэн боллоо. ${receipt.spent} кредит зарцууллаа.` : "Текст бэлэн боллоо.");
       requestAnimationFrame(() => document.getElementById("reading-title")?.scrollIntoView({ behavior: "smooth", block: "center" }));
     } catch (reason) {
-      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Текст үүсгэхэд хэт удлаа. Дахин оролдоно уу.");
+      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Текст үүсгэх хугацаа хэтэрлээ. Дахин оролдоно уу.");
     } finally { setPending(false); }
   }
   function remove(id: string) {
@@ -263,11 +263,11 @@ export function LanguageReading({ userId, exam, children }: { userId: string; ex
     <div className={styles.layout} data-empty={current ? undefined : ""}>
       <div className={styles.main}>
         {current ? <Reader key={current.id} text={current} aids={aids} setAids={setAids} voiced={voiced} onNew={startNew} />
-          : <section className={styles.empty} aria-label="Текст алга">
+          : <section className={styles.empty} aria-label="Текст байхгүй">
             <h2>Эхний текстээ үүсгээрэй</h2>
             <p>Түвшин, сэдэв, уртаа сонгоод «Текст үүсгэх» дарна уу. Текст {languageReadingCredits("short")}–{languageReadingCredits("long")} кредит.</p>
           </section>}
-        {any && !voiced ? <p className={styles.fine}>Энэ хөтөчид {exam === "jlpt" ? "япон" : exam === "hsk" ? "хятад" : "солонгос"} хэлний дуу хоолой алга тул сонсох товч харагдахгүй.</p> : null}
+        {any && !voiced ? <p className={styles.fine}>Энэ хөтөч дээр {exam === "jlpt" ? "япон" : exam === "hsk" ? "хятад" : "солонгос"} хэлний дуу хоолой байхгүй тул сонсох товч харагдахгүй.</p> : null}
       </div>
       <aside className={styles.aside}>
         <section className={styles.setup} aria-labelledby="reading-setup-heading" ref={setup}>

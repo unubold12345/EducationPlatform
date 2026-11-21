@@ -4,7 +4,8 @@ import { useRouter } from "next/navigation";
 import { AdminRow } from "./admin-row";
 
 /** One plan's monthly price as a list row; the editor opens inside the row. Saved with a reason and audited. */
-export function AdminPriceForm({ program, title, amount, fallback, sale }: { program: string; title: string; amount: number; fallback: number; sale: ReactNode }) {
+/** `program` is the price key (the plan for a month, "<plan>:3m" for three months); `unit` the length after the price. */
+export function AdminPriceForm({ program, title, amount, fallback, sale, unit = "сар" }: { program: string; title: string; amount: number; fallback: number; sale: ReactNode; unit?: string }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -12,7 +13,7 @@ export function AdminPriceForm({ program, title, amount, fallback, sale }: { pro
   const format = (value: number) => value.toLocaleString("en-US");
   return <AdminRow open={open} onToggle={() => { setOpen(!open); setMessage(""); }} cells={<>
     <strong className="admin-cell-title">{title}</strong>
-    <span className="admin-cell" data-label="Одоогийн үнэ"><b>₮{format(amount)}</b> / сар{amount !== fallback ? <small>анхны ₮{format(fallback)}</small> : null}</span>
+    <span className="admin-cell" data-label="Одоогийн үнэ"><b>₮{format(amount)}</b> / {unit}{amount !== fallback ? <small>анхны ₮{format(fallback)}</small> : null}</span>
     <span className="admin-cell" data-label="Хямдрал">{sale}</span>
   </>}>
     <form className="admin-row-form" onSubmit={async event => {

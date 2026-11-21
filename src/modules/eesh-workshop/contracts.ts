@@ -34,13 +34,26 @@ export function drillEligible(question: PracticeQuestion, english: boolean) {
   return !question.task;
 }
 
-export type DrillFilter = { topic: string } | { domain: string };
-/** Reads ?topic= or ?domain= against the subject's insights; anything else is refused. */
+export type DrillFilter = { topic: string } | { domain: string } | { all: true };
+/**
+ * How the drill picks (2026-11-20 workshops): `topic` ten of one topic or area; `figures` only questions with a drawing,
+ * graph or table; `years` one question per year, oldest first (the same skill across the years); `pace` ten for the
+ * pacing trainer (`all` mixes every area).
+ */
+export type DrillMode = "topic" | "figures" | "years" | "pace";
+export const DRILL_MODES: readonly DrillMode[] = ["topic", "figures", "years", "pace"];
+export const isDrillMode = (value: unknown): value is DrillMode => (DRILL_MODES as readonly unknown[]).includes(value);
+/** Reads ?topic=, ?domain= or ?all=1 against the subject's insights; anything else is refused. */
 export function drillFilter(insights: EeshInsights, params: URLSearchParams): DrillFilter | null {
-  const topic = params.get("topic"), domain = params.get("domain");
-  if (topic && !domain) return insights.topics.some(item => item.id === topic && item.drill > 0) ? { topic } : null;
-  if (domain && !topic) return insights.domains.some(item => item.name === domain && (item.drill > 0 || (insights.free.domains[domain] ?? 0) > 0)) ? { domain } : null;
+  const topic = params.get("topic"), domain = params.get("domain"), all = params.get("all");
+  if (all === "1" && !topic && !domain) return { all: true };
+  if (topic && !domain && !all) return insights.topics.some(item => item.id === topic && item.drill > 0) ? { topic } : null;
+  if (domain && !topic && !all) return insights.domains.some(item => item.name === domain && (item.drill > 0 || (insights.free.domains[domain] ?? 0) > 0)) ? { domain } : null;
   return null;
+}
+/** Does a question belong to the filter? (`all` takes every area.) */
+export function inFilter(filter: DrillFilter, topic: string | undefined, domain: string) {
+  return "all" in filter ? true : "topic" in filter ? topic === filter.topic : domain === filter.domain;
 }
 /** One option of the drill's topic picker: a topic (`topic:<id>`) or a whole area (`domain:<name>`), with its drillable
  * questions across all papers (`count`) and in the subject's free paper (`free`). */
@@ -51,16 +64,23 @@ export function drillChoices(insights: EeshInsights): DrillChoice[] {
     ...insights.domains.filter(domain => domain.drill > 0 || insights.free.domains[domain.name]).map(domain => ({ value: "domain:" + domain.name, label: domain.name + " (бүх сэдэв)", group: "Чиглэлээр", count: domain.drill, free: insights.free.domains[domain.name] ?? 0 })),
   ];
 }
-/** The drill page (2026-11-20, owner request: the drill opens on its own page) for a picker value, or the bare page. */
-export function drillHref(subject: string, value?: string) {
-  const base = `/labs/eesh/${subject}/drill`;
+/** The Workshop pages under /labs/eesh/<subject>/ that take a picker value in their address. */
+export type EeshPage = "drill" | "figures" | "years" | "pace" | "part2" | "reading";
+/** A workshop page (2026-11-20, owner request: the drill opens on its own page) for a picker value, or the bare page. */
+export function drillHref(subject: string, value?: string, page: EeshPage = "drill") {
+  const base = `/labs/eesh/${subject}/${page}`;
   if (!value) return base;
-  const [kind, ...rest] = value.split(":");
-  return `${base}?${kind === "topic" ? "topic" : "domain"}=${encodeURIComponent(rest.join(":"))}`;
+  return base + "?" + drillQuery(value);
 }
-/** The picker value a drill page address asks for (`?topic=` before `?domain=`). */
-export function drillValue(query: { topic?: unknown; domain?: unknown }) {
-  return typeof query.topic === "string" && query.topic ? "topic:" + query.topic : typeof query.domain === "string" && query.domain ? "domain:" + query.domain : undefined;
+/** The picker value a page address asks for (`?topic=` before `?domain=`, then `?all=1`). */
+export function drillValue(query: { topic?: unknown; domain?: unknown; all?: unknown }) {
+  return typeof query.topic === "string" && query.topic ? "topic:" + query.topic : typeof query.domain === "string" && query.domain ? "domain:" + query.domain : query.all === "1" ? "all" : undefined;
+}
+/** The address query for a picker value (`topic=…`, `domain=…` or `all=1`). */
+export function drillQuery(value: string) {
+  if (value === "all") return "all=1";
+  const [kind, ...rest] = value.split(":");
+  return `${kind === "topic" ? "topic" : "domain"}=${encodeURIComponent(rest.join(":"))}`;
 }
 
 export function topicsOf(index: EeshTopicIndex, subject: string, slug: string, year: number | null): Record<string, string> {
@@ -95,15 +115,23 @@ export function drillItem(paper: DrillPaper, question: PracticeQuestion, english
 /**
  * Up to `size` unchecked questions of one topic or domain, spread over the years: one year at a time in a random order,
  * and never the same question number twice in a year (the forms of a year are parallel versions of one item).
+ * `figures` keeps only questions with a drawing; `years` takes one question per year, oldest first (the free paper has no
+ * year, so it never joins).
  */
-export function pickDrill(papers: readonly DrillPaper[], filter: DrillFilter, english: boolean, size = EESH_DRILL_SIZE, random: () => number = Math.random): DrillItem[] {
+export function pickDrill(papers: readonly DrillPaper[], filter: DrillFilter, english: boolean, size = EESH_DRILL_SIZE, random: () => number = Math.random, mode: DrillMode = "topic"): DrillItem[] {
   const buckets = new Map<string, { paper: DrillPaper; question: PracticeQuestion }[]>();
   for (const paper of papers) for (const question of paper.questions) {
     if (!drillEligible(question, english) || paper.checked.has(question.id)) continue;
-    if ("topic" in filter ? paper.topics[question.label] !== filter.topic : question.domain !== filter.domain) continue;
+    if (!inFilter(filter, paper.topics[question.label], question.domain)) continue;
+    if (mode === "figures" && !question.figure) continue;
+    if (mode === "years" && paper.year === null) continue;
     const key = paper.year === null ? "free" : String(paper.year);
     (buckets.get(key) ?? buckets.set(key, []).get(key)!).push({ paper, question });
   }
+  if (mode === "years") return [...buckets.keys()].sort().map(key => {
+    const { paper, question } = shuffled(buckets.get(key)!, random)[0];
+    return drillItem(paper, question, english);
+  });
   const queues = shuffled([...buckets.keys()], random).map(key => ({ key, list: shuffled(buckets.get(key)!, random) }));
   const used = new Set<string>(), picked: DrillItem[] = [];
   while (picked.length < size && queues.some(queue => queue.list.length)) {

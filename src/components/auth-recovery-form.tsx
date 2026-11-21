@@ -30,7 +30,7 @@ export function AuthRecoveryForm({ mode, enabled, token = "", email = "", verifi
     finally { setPending(false); }
   }
   return <div className="auth-recovery">
-    {verified ? <p className="form-success" role="status">Имэйл дэх холбоосоо нээсэн бол нэвтэрч үргэлжлүүлээрэй.</p> : done ? <p className="form-success" role="status">{mode === "reset" ? "Нууц үг шинэчлэгдлээ. Бусад төхөөрөмжийн нэвтрэлт хаагдсан. Шинэ нууц үгээрээ нэвтрээрэй." : "Энэ хаягаар хүсэлт илгээх боломжтой бол холбоос очно. Ирсэн имэйл болон spam хавтсаа шалгаарай."}</p> : <>
+    {verified ? <p className="form-success" role="status">Имэйл дэх холбоосоо нээсэн бол нэвтэрч үргэлжлүүлнэ үү.</p> : done ? <p className="form-success" role="status">{mode === "reset" ? "Нууц үг шинэчлэгдлээ. Бусад төхөөрөмжийн нэвтрэлт хаагдсан. Шинэ нууц үгээрээ нэвтэрнэ үү." : "Энэ хаягаар хүсэлт илгээх боломжтой бол холбоос очно. Ирсэн имэйл болон спам хавтсаа шалгана уу."}</p> : <>
       {!enabled && <p className="fine-print">Имэйлээр {mode === "verify" ? "баталгаажуулах" : "нууц үг сэргээх"} үйлчилгээ хараахан идэвхжээгүй байна.</p>}
       <form className="auth-form" onSubmit={submit}><fieldset disabled={pending || !enabled || (mode === "reset" && !token)}>
         {mode === "reset" ? <><label>Шинэ нууц үг<input name="password" type="password" minLength={12} maxLength={128} autoComplete="new-password" required /></label><label>Шинэ нууц үг давтах<input name="confirmPassword" type="password" minLength={12} maxLength={128} autoComplete="new-password" required /></label><p className="fine-print">12–128 тэмдэгт ашиглана уу.</p></> : <label>Имэйл<input name="email" type="email" autoComplete="email" defaultValue={email} maxLength={254} required /></label>}

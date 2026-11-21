@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { ENTRANCE_SUBJECT_ORDER, entranceSubjectLabels } from "../exams/entrance/subjects";
 import { drillHref, type EeshInsights } from "./contracts";
 import type { EeshForecast, ForecastPosition, ForecastTopic } from "./forecast";
+import { EeshFrame } from "./frame";
 import styles from "./eesh.module.css";
 
 const percent = (p: number) => Math.min(99, Math.max(1, Math.round(p * 100))) + "%";
@@ -65,16 +65,8 @@ export function EeshForecastView({ forecast, insights }: { forecast: EeshForecas
     </li>;
   };
 
-  return <div className={`wsp-page ${styles.page}`}>
-    <Link className={styles.back} href={"/labs/eesh/" + subject} prefetch={false}>← {label} · ЭЕШ</Link>
-    <header className={styles.head}>
-      <p className={styles.eyebrow}>ЭЕШ · {label} · {target} оны таамаг</p>
-      <h1>{target} оны ЭЕШ: {label} хичээлд юу гарч болох вэ?</h1>
-      <p>{forecast.from}–{to} оны {forecast.years} жилийн {forecast.papers} mock-оос тооцсон таамаг. Албан ёсны мэдээлэл биш, алдаатай байж болно: давтах сэдвээ сонгох, бэлтгэлээ төлөвлөхөд ашиглаарай.</p>
-    </header>
-    <nav className={styles.subjects} aria-label="Хичээл">
-      {ENTRANCE_SUBJECT_ORDER.map(item => <Link key={item} href={`/labs/eesh/${item}/forecast`} aria-current={item === subject ? "page" : undefined} prefetch={false}>{entranceSubjectLabels[item]}</Link>)}
-    </nav>
+  return <EeshFrame insights={insights} current="forecast" eyebrow={`ЭЕШ · ${label} · ${target} оны таамаг`} title={`${target} оны ЭЕШ: ${label} хичээлд юу гарч болох вэ?`}
+    lead={`${forecast.from}–${to} оны ${forecast.years} жилийн ${forecast.papers} mock-оос тооцсон таамаг. Албан ёсны мэдээлэл биш, алдаатай байж болно: давтах сэдвээ сонгох, бэлтгэлээ төлөвлөхөд ашиглаарай.`}>
 
     <dl className={styles.facts}>
       <div className={styles.fact}><dt>{target} оны бүтэц</dt><dd>{format.part1.count} {w.part1} · {format.part2.count} {w.part2}</dd><small>{format.minutes} минут · {format.points} оноо · {stableText}</small></div>
@@ -159,5 +151,5 @@ export function EeshForecastView({ forecast, insights }: { forecast: EeshForecas
         <li>Шинэ бүтэц, шинэ сэдэв гарвал таамаг үүнийг урьдчилан мэдэхгүй.</li>
       </ul>
     </section>
-  </div>;
+  </EeshFrame>;
 }

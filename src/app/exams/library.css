@@ -1,58 +1,94 @@
-/* Deployed exam-card presentation, scoped to the current library items. */
-/* The grid follows the canvas width (the Workspace rail can be open or collapsed), not the window. */
-.library-page { padding-top: 34px; container-type: inline-size; }
-.library-topline { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
-/* One row per programme (owner request 2026-11-15): the name and what it covers, how a sitting runs, then the price
-   and the way in. The extra classes outrank the shared .exam-card look, which the hubs and briefings keep. */
-.library-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 22px; }
-.library-list .exam-card.library-row {
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) 200px; align-items: center; gap: 14px 30px;
-  padding: 20px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: none;
+/* Exam tickets (2026-11-20, page.tsx). Every programme is a boarding pass: body (destination, exam code, time, sections)
+   and a torn-off stub in its shade of the one blue (mock count, price, the way in). Two notches cut by a mask mark the
+   perforation. The layout follows the canvas width (the Workspace rail can be open or collapsed), not the window.
+   Restore the previous row layout: artifacts/design-backup-2026-11-20-exams/restore.ps1. */
+.library-page { padding-top: 34px; container: library / inline-size; --navy: #0b1220; --on-navy: #6db3ff; }
+.library-head { align-items: flex-end; }
+
+.library-list.tickets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 4px; }
+
+/* The extra classes outrank the shared .exam-card look, which the hubs and briefings keep. */
+.library-list .ticket { --stub: 150px; --notch: 11px; --tone: color-mix(in srgb, var(--blue) calc(100% - var(--i, 0) * 8%), #0b1220);
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--stub); min-height: 210px; margin: 0; padding: 0; overflow: visible;
+  border: 0; border-radius: 18px; background: none; box-shadow: none; transition: transform .2s;
+  -webkit-mask: radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+  mask: radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at calc(100% - var(--stub)) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat; }
+.library-list .exam-card.ticket::after { display: none; }
+.library-list .ticket:hover { transform: translateY(-3px); box-shadow: none; }
+.library-list .ticket:has(a:focus-visible) { outline: none; }
+
+.ticket-body { position: relative; display: flex; flex-direction: column; min-width: 0; padding: 22px 26px 20px; border: 1px solid var(--line); border-right: 0;
+  border-radius: 18px 0 0 18px; background: var(--surface); }
+.library-page .ticket-to { display: grid; gap: 2px; margin: 0; padding-right: 48px; color: var(--ink); font-size: 13px; font-weight: 600; line-height: 1.35; }
+.ticket-to span { color: var(--muted); font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.library-page .ticket h2.ticket-code { margin: 14px 0 0; font-size: clamp(40px, 5.4cqi, 58px); font-weight: 800; line-height: 1; letter-spacing: -.045em; }
+.ticket-code a { color: var(--ink); }
+/* The whole ticket is the link. */
+.ticket-code a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 18px; }
+.ticket-code a:focus-visible { outline: none; }
+.ticket-code a:focus-visible::after { outline: 2px solid var(--blue); outline-offset: -4px; }
+.ticket:hover .ticket-code a { color: var(--blue); }
+.ticket-symbol { position: absolute; top: 20px; right: 22px; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: var(--sky); color: var(--blue); font-size: 17px; }
+.ticket-fields { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 26px; margin: auto 0 0; padding-top: 18px; }
+.ticket-fields div { display: contents; }
+.ticket-fields dt { color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; line-height: 1.6; }
+.ticket-fields dd { margin: 0; color: var(--ink); font-size: 12.5px; font-weight: 600; line-height: 1.6; white-space: pre-wrap; }
+
+/* The stub, behind a dashed perforation. */
+.ticket-stub { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 22px 20px 20px; border-left: 2px dashed color-mix(in srgb, #fff 45%, var(--tone));
+  border-radius: 0 18px 18px 0; background: var(--tone); color: #fff; }
+.library-page .ticket-count { display: grid; margin: 0; color: #ffffffcc; font-size: 11.5px; line-height: 1.3; }
+.ticket-count strong { color: #fff; font-size: 40px; font-weight: 800; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.ticket-count small { margin-top: 4px; color: #fff; font-size: 11px; font-weight: 650; }
+.library-list .ticket-stub .exam-price { display: grid; gap: 1px; margin: 0; padding: 0; border: 0; }
+.library-list .ticket-stub .exam-price strong { color: #fff; font-size: 15px; font-weight: 750; letter-spacing: -.01em; }
+.library-list .ticket-stub .exam-price span { max-width: none; color: #ffffffb3; font-family: inherit; font-size: 10.5px; letter-spacing: 0; line-height: 1.4; text-align: left; }
+.ticket-go { margin-top: auto; padding: 7px 12px; border-radius: 999px; background: #ffffff26; color: #fff; font-size: 12.5px; font-weight: 700; transition: background .15s; }
+.ticket:hover .ticket-go { background: #fff; color: var(--tone); }
+
+/* The eighth ticket: the monthly plans, on navy. */
+.library-list .ticket-plans .ticket-body { border-color: transparent; background: var(--navy); }
+.library-list .ticket-plans :is(.ticket-to, .ticket-code a) { color: #fff; }
+.ticket-plans .ticket-to span { color: #ffffff8c; }
+.library-page .ticket-plans-copy { max-width: 40ch; margin: auto 0 0; padding-top: 16px; color: #ffffffb3; font-size: 12.5px; line-height: 1.6; }
+.ticket-plans .ticket-stub { background: #16233b; border-left-color: #ffffff38; }
+.ticket-plans .ticket-go { color: #fff; }
+.ticket-plans:hover .ticket-go { color: var(--navy); }
+
+/* One ticket per line on a medium canvas; on a narrow one the stub tears off at the bottom. */
+@container library (max-width: 900px) {
+  .library-list.tickets { grid-template-columns: minmax(0, 1fr); }
 }
-.library-list .exam-card.library-row:hover { transform: none; border-color: color-mix(in srgb, var(--blue) 50%, var(--line)); box-shadow: none; }
-.library-list .exam-card.library-row::after { display: none; }
-.library-row-name, .library-row-plan, .library-row-buy { min-width: 0; }
-.library-page .library-list .exam-card.library-row h2 { margin: 0; font-size: 22px; font-weight: 720; line-height: 1.2; letter-spacing: -.02em; }
-.library-row-count { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 4px 0 0; font-size: 12.5px; line-height: 1.5; }
-.library-row-count strong { color: var(--blue); font-weight: 650; }
-.library-row-count span { color: var(--muted); }
-.library-row-copy { max-width: 52ch; margin: 8px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
-
-/* The parts of a sitting, in the order they run. */
-.library-steps { display: flex; flex-wrap: wrap; gap: 6px 0; margin: 0; padding: 0; list-style: none; }
-.library-steps li { display: inline-flex; align-items: center; color: var(--ink); font-size: 13px; font-weight: 600; white-space: nowrap; }
-.library-steps li + li::before { content: ""; width: 14px; height: 1px; margin: 0 9px; background: color-mix(in srgb, var(--ink) 30%, transparent); }
-.library-row-facts { display: grid; gap: 4px; margin: 12px 0 0; }
-.library-row-facts > div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; align-items: baseline; }
-.library-row-facts dt { color: var(--muted); font-size: 12px; }
-.library-row-facts dd { margin: 0; color: var(--ink); font-size: 12.5px; line-height: 1.5; }
-
-.library-row-buy { display: grid; gap: 10px; }
-.library-list .library-row .exam-price { display: grid; gap: 2px; margin: 0; padding: 0; border: 0; }
-.library-list .library-row .exam-price strong { font-size: 21px; font-weight: 700; letter-spacing: -.02em; }
-.library-list .library-row .exam-price span { max-width: none; color: var(--muted); font-family: inherit; font-size: 11.5px; letter-spacing: 0; line-height: 1.45; text-align: left; }
-.library-row-buy .button { width: 100%; min-height: 42px; padding: 9px 16px; justify-content: space-between; font-size: 13.5px; }
-
-/* Narrower canvases: the price moves up beside the name, then everything stacks. */
-@container (max-width: 880px) {
-  .library-list .exam-card.library-row { grid-template-columns: minmax(0, 1fr) 190px; grid-template-areas: "name buy" "plan plan"; align-items: start; }
-  .library-row-name { grid-area: name; }
-  .library-row-buy { grid-area: buy; }
-  .library-row-plan { grid-area: plan; padding-top: 14px; border-top: 1px solid var(--line); }
-}
-@container (max-width: 540px) {
-  .library-list .exam-card.library-row { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "plan" "buy"; padding: 18px; }
-  .library-steps li { white-space: normal; }
+@container library (max-width: 520px) {
+  .library-list .ticket { --stub: 76px; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto var(--stub); min-height: 0;
+    -webkit-mask: radial-gradient(circle var(--notch) at 0 calc(100% - var(--stub)), #0000 98%, #000) left / 51% 100% no-repeat,
+      radial-gradient(circle var(--notch) at 100% calc(100% - var(--stub)), #0000 98%, #000) right / 51% 100% no-repeat;
+    mask: radial-gradient(circle var(--notch) at 0 calc(100% - var(--stub)), #0000 98%, #000) left / 51% 100% no-repeat,
+      radial-gradient(circle var(--notch) at 100% calc(100% - var(--stub)), #0000 98%, #000) right / 51% 100% no-repeat; }
+  .ticket-body { padding: 18px 20px 18px; border-right: 1px solid var(--line); border-bottom: 0; border-radius: 18px 18px 0 0; }
+  .ticket-stub { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 16px; padding: 16px 20px;
+    border-left: 0; border-top: 2px dashed color-mix(in srgb, #fff 45%, var(--tone)); border-radius: 0 0 18px 18px; }
+  .ticket-plans .ticket-stub { grid-template-columns: auto minmax(0, 1fr); border-top-color: #ffffff38; }
+  .library-page .ticket-count { grid-template-columns: auto auto; align-items: center; column-gap: 8px; }
+  .ticket-count strong { grid-row: span 2; font-size: 32px; }
+  .ticket-count small { margin-top: 0; }
+  .ticket-go { margin: 0; justify-self: end; }
+  .ticket-fields { gap: 4px 18px; }
+  .library-head { flex-direction: column; align-items: flex-start; gap: 12px; }
 }
 
-/* ЭЕШ subjects as compact chips (name + count) in the place the other rows show their parts. */
-.library-subjects { display: flex; flex-wrap: wrap; gap: 6px; }
-.library-subjects a { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--paper) 32%, transparent); }
-.library-subjects a:hover { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 7%, transparent); }
-.library-subjects span { font-size: 12px; font-weight: 600; }
-.library-subjects strong { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--blue); }
+@container library (max-width: 360px) {
+  .library-list .ticket-stub .exam-price span { display: none; }
+}
 
-.library-note { display: flex; align-items: flex-start; justify-content: space-between; gap: 34px; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); }
+@media (prefers-reduced-motion: reduce) {
+  .library-list .ticket, .ticket-go { transition: none; }
+  .library-list .ticket:hover { transform: none; }
+}
+
+.library-note { display: flex; align-items: flex-start; justify-content: space-between; gap: 34px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); }
 .library-note p { max-width: 76ch; margin: 0; font-size: 10.5px; line-height: 1.8; color: var(--muted); }
 .library-note > div { display: flex; flex-wrap: wrap; gap: 14px 22px; flex-shrink: 0; }
 .library-note .text-link { font-size: 11px; }

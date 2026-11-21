@@ -23,20 +23,20 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
   if (!program) notFound();
   const workshops = await Promise.all(guidedTasks.map(task => getWorkshop(task.slug).then(value => value!)));
   const mockCount = slug === "entrance" ? entranceTotal : examDefinitions.filter(exam => exam.program === slug).length;
-  // SAT and IELTS come with the Англи хэл plans (Basic is shown, the cheapest); ЭЕШ has its own plan.
+  // Each exam has its own plan (SAT Basic, IELTS Basic and ЭЕШ are shown, the cheapest of each).
   const plan = (await pricedPlan(salePlanFor(slug)?.program))!;
   const mock = slug === "sat" ? {
     eyebrow: "БҮТЭН ШАЛГАЛТ · DIGITAL SAT",
     title: "98 асуулт. Бодит хугацаа.",
     copy: "Reading & Writing 2 модуль, Math 2 модуль. Серверийн цаг, хадгалагдах хариулт, эцсийн дүн.",
-    facts: ["98 асуулт", "2ц 14м + 10м завсарлага", "₮10,000 / 7 хоног эсвэл Англи хэл багц"],
+    facts: ["98 асуулт", "2ц 14м + 10м завсарлага", "₮10,000 / 7 хоног эсвэл SAT багц"],
     href: "/exams/sat",
     cta: "Бүтэн шалгалт үзэх",
   } : slug === "ielts" ? {
     eyebrow: "БҮТЭН ШАЛГАЛТ · IELTS ACADEMIC",
     title: "Дөрвөн чадвар. Нэг бүтэн оролдлого.",
     copy: "Listening, Reading, Writing, Speaking. Бүтэн Academic mock, серверийн цаг, хадгалагдах хариулт.",
-    facts: ["4 чадвар", "Listening 40 · Reading 40", "₮10,000 / 7 хоног эсвэл Англи хэл багц"],
+    facts: ["4 чадвар", "Listening 40 · Reading 40", "₮10,000 / 7 хоног эсвэл IELTS багц"],
     href: "/exams/ielts",
     cta: "Бүтэн шалгалт үзэх",
   } : null;
@@ -58,7 +58,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
       </div>
       <span className="program-hero-mark" aria-hidden="true">{program.symbol}</span>
       <aside className="program-facts" aria-label="Хөтөлбөрийн товч мэдээлэл">
-        <div className="program-facts-head"><span className="eyebrow">НЭГ ХАРААСАЙ</span><span className="status">{program.status}</span></div>
+        <div className="program-facts-head"><span className="eyebrow">ТОЙМ</span><span className="status">{program.status}</span></div>
         <dl>
           <div><dt>Бүтэн mock</dt><dd>{mockCount}</dd></div>
           {slug === "ielts" ? <div><dt>Workshop</dt><dd>{workshops.length}</dd></div> : null}

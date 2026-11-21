@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: deck ? `${deck.title}${deck.kind === "kanji" ? "" : " үгс"} · Workshop` : "Workshop", robots: { index: false, follow: false } };
 }
 
-// A JLPT/HSK/TOPIK word deck or a JLPT kanji deck (Workshop → JLPT / HSK / TOPIK). Paid only (Ази хэл Basic or Pro) and closed during a timed sitting;
+// A JLPT/HSK/TOPIK word deck or a JLPT kanji deck (Workshop → JLPT / HSK / TOPIK). Paid only (that exam's plan) and closed during a timed sitting;
 // the review route checks both again. The kana charts have their own page (/labs/kana).
 export default async function LanguageDeckPage({ params }: Props) {
   const { deck: id } = await params;

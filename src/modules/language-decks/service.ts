@@ -15,9 +15,9 @@ export const DECK_REVIEW_BODY_BYTES = 8 * 1024;
 
 /**
  * Whether the student may study an exam's word decks: an active plan that includes workshops and that exam's mocks
- * (Ази хэл Basic or Pro, owner rule 2026-11-19; no free level, not even N5 or HSK 1, owner rule 2026-11-18). The English
- * plans and the retired IELTS plan have workshops but not these exams, so they do not open them; the retired Гадаад хэл
- * plans do until they end.
+ * (that exam's own plan, owner rule 2026-11-20: the JLPT plan opens only the JLPT decks; no free level, not even N5 or HSK 1,
+ * owner rule 2026-11-18). Other exams' plans have workshops but not this exam, so they do not open it; the retired Ази хэл and
+ * Гадаад хэл plans do until they end.
  */
 export async function hasLanguageStudy(userId: string, exam: LanguageExam, now = new Date()) {
   return hasExamWorkshop(userId, exam, now);

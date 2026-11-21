@@ -104,6 +104,17 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
 - Both pages are the practice routes narrowed to one skill (see [product-surface](./product-surface.md)), behind the same Ази хэл
   plan and open-sitting gate (`studyGate`).
 
+### Listening workshop (owner request 2026-11-21)
+
+- The Workshop's «Сонсох дасгал» tile (after Унших дасгал) opens `/labs/listening/jlpt|hsk|topik`
+  (`src/app/labs/listening/[exam]/page.tsx`): the mocks' listening, JLPT 聴解 (課題理解, ポイント理解, 発話表現, 即時応答), HSK 听力
+  and TOPIK 듣기, grouped by level (`byLevel`/`mockLevel` in `exam-practice/skills.ts`; the free mock first in its level).
+  JLPT 14 cards (N5 24 questions, N4 28, free 11/14), HSK 13 (HSK 1 20, HSK 2 25, free 10), TOPIK 6 (Ⅰ 30, Ⅱ 50).
+- Same gates as the reading and writing pages: signed in, the exam's plan and no timed sitting (`studyGate`), own keys only
+  (`/labs/listening/toString` is a 404). A card opens `/labs/mock/listening/<slug>` (`labFor` → «Сонсох workshop»): practice
+  mode narrowed to listening, with each question's own slice of the part's recording, speed and 5 s back, and the transcript
+  (HSK with pinyin) after a check. The mock's own access (`mayUseMock`) is checked again there.
+
 ### Price
 
 The price follows the length: short 8, medium 10, long 13 (action `language-reading`, sold with a margin). How it is worked

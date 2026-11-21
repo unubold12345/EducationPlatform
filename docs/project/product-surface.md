@@ -12,7 +12,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 2). "Section 
 | Free mocks | Ten free half-length mocks, one per exam (ЭЕШ ×5, SAT, IELTS, JLPT N5/N4, HSK 1), open to every signed-in account (section 3, "Free half-length mocks") |
 | Practice mode | Untimed practice on every mock, with instant checks and a DeepSeek assistant |
 | Accounts | Better Auth email/password, profile, Google OAuth, verification and password recovery |
-| Plans and payments | Five plans (2026-11-19): the free account, ЭЕШ, Англи хэл Basic / Pro (SAT, IELTS, TOEFL) and Ази хэл Basic / Pro (JLPT, HSK, TOPIK), every covered mock with no limit, plus per-mock simulated purchases and purchased "yellow" credits ([pricing-access](./pricing-access.md)) |
+| Plans and payments | One plan per exam (2026-11-20): the free account, ЭЕШ, SAT, IELTS, TOEFL (Basic and Pro), JLPT, HSK, TOPIK, each for one or three months, every mock of that exam with no limit, plus per-mock simulated purchases and purchased "yellow" credits ([pricing-access](./pricing-access.md)) |
 | Admin | Protected overview, members, subscriptions, payments, monitoring, content and audits |
 | AI tutor | DeepSeek math hints, explanations and mistake review; students can attach photos of a problem or their working (section 7) |
 | Speaking Lab | Isolated IELTS speaking studio at `/labs/ielts-speaking` |
@@ -25,8 +25,8 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 2). "Section 
 | Exam from file | Upload a PDF, Word, PowerPoint or text file, or up to four page photos, and get an AI multiple-choice exam of 5–40 questions at `/workspace/my-exams` (5 saved exams free, 15 with IELTS or SAT), with a half-price retry that writes new questions from the kept text; exams, sittings and scores are saved on the account and follow the student between devices |
 | Study tools | Light/dark theme and a browser-only mathematics scratchpad |
 
-Workshops follow the plan family (2026-11-19): the IELTS and TOEFL tabs with Англи хэл Basic / Pro, the JLPT, HSK and TOPIK tabs with
-Ази хэл Basic / Pro (and a retired Гадаад хэл or IELTS plan until it ends). Full mocks open with a free mock, a prior per-exam purchase
+Workshops follow the exam's own plan (2026-11-20): each Workshop tab opens with that exam's Basic or Pro (and a retired Англи хэл, Ази хэл,
+Гадаад хэл or IELTS plan covering it until it ends). Full mocks open with a free mock, a prior per-exam purchase
 or a plan that covers the programme (section 4). Subscription- and
 pick-backed sittings keep continuation and review access after the plan or month ends, but new starts remain gated.
 Existing purchases and LEGACY grants are preserved.
@@ -35,24 +35,30 @@ Existing purchases and LEGACY grants are preserved.
 («IELTS mock-ийн сонсгол»), the Reading Lab the IELTS mocks' reading («Mock-ийн уншлага»), and the Workshop's TOEFL tab has two list pages,
 `/labs/toefl-listening` and `/labs/toefl-reading`, for the nine TOEFL mocks, after its speaking and writing practice pages
 (`/labs/toefl-speaking`, `/labs/toefl-writing`; [labs](./speaking-writing-labs.md)). JLPT, HSK and TOPIK get the mocks' reading under the AI
-reading texts (`/labs/reading/<exam>`) and, for HSK 2 and TOPIK Ⅱ, a writing page `/labs/writing/hsk|topik` (JLPT has no writing paper).
+reading texts (`/labs/reading/<exam>`), the mocks' listening by level (`/labs/listening/<exam>`, 2026-11-21) and, for HSK 2 and TOPIK Ⅱ, a writing page `/labs/writing/hsk|topik` (JLPT has no writing paper).
 A card opens `/labs/mock/<skill>/<slug>`: practice mode narrowed to that skill's sections (`exam-practice/skills.ts`: `sectionSkill`,
 `labView`, `labFor`), so access (`mayUseMock`), the open-sitting block, saves, checks, audio and the assistant are the practice routes'
-own; the JLPT/HSK/TOPIK pages also need an Ази хэл plan (`studyGate`). The lists (`exam-practice/lab-mocks.ts`) read access from the hub
+own; the JLPT/HSK/TOPIK pages also need that exam's plan (`studyGate`). The lists (`exam-practice/lab-mocks.ts`) read access from the hub
 rule and send a locked mock to its briefing. In a lab, «Дахин эхлэх» retries only the questions shown, never the whole practice session.
 TOPIK writing and HSK sentence writing get AI feedback from the practice assistant's «Бичсэнд минь санал өг» on essay tasks.
 
 The mathematics tutor is offered when reviewing a submitted SAT Math mock. Every mock also has
 practice mode at `/exams/<slug>/practice`, with its own assistant (section 7).
 
-The `/exams` library has five categories: SAT, IELTS, ЭЕШ, JLPT and HSK, three per row on a desktop canvas (a container query on
-`.library-page`, so it follows the Workspace rail: 3 columns from 900px of canvas, 2 from 640px, then 1). `/exams/sat` and `/exams/ielts` collect
+The `/exams` library is a set of **exam tickets** (2026-11-20, owner: "think different, no plain rows on desktop", after a
+book-shelf version was "too much"; `src/app/exams/page.tsx`, server only): each programme is a boarding pass whose destination is
+who the exam is for, with the exam name as the big code, time per level and the skills (ЭЕШ: its five subjects), and a torn-off
+stub in its shade of the one blue with the full and free mock counts, the price and «Сонгох →». The whole ticket links to the hub;
+an eighth navy ticket links to the monthly plans. Notches are cut with a CSS mask. A container query on `.library-page` follows
+the Workspace rail: two tickets across above 900px of canvas, one below, and under 520px the stub tears off at the bottom.
+Counts and section lengths come from `src/components/home-data.ts`, like the homepage chart. The tickets keep
+`.library-list .exam-card.<programme>` and `.exam-price` for the browser suites. Restore the row layout:
+`artifacts/design-backup-2026-11-20-exams/restore.ps1`. `/exams/sat` and `/exams/ielts` collect
 their six mocks. `/exams/eesh` is the ЭЕШ hub: subject tabs (`?subject=math|physics|english`) and dense
 year rows with five variants per year. The retired `/exams/eesh-math` route and the first four Mathematics
 mocks (`eesh-math-01`–`04`) return 404; their files are kept unserved in `reference/retired-site-mocks/eesh-math/`.
 Homepage and program links open the hub; individual mock briefings link back to their subject tab. Existing
-saved attempts and purchases remain readable. The library itself uses four programme cards with a compact
-index (counts, timings, included parts and direct entry); the ЭЕШ row links to the three subject tabs.
+saved attempts and purchases remain readable.
 `/workspace/plans` (moved from `/plans`, which redirects) is a comparison-first pricing page inside the Workspace that guests
 can read: a free-account card (2026-11-12: ₮0, the monthly free credits, 100 vocabulary words, 5 saved file exams) and three plan
 cards, a feature table with a free column, the per-mock option and month terms. Both pages use scoped CSS
@@ -60,3 +66,12 @@ cards, a feature table with a free column, the per-mock option and month terms. 
 Collection URLs cannot be purchased or started as exams. The library, collections, hubs, briefings, timed sittings
 (`/exams/attempts/*`), results and practice (`/exams/*/practice`) all render inside the Workspace shell
 (`src/app/exams/layout.tsx`); the exam clock stays below the Workspace toolbar on phones.
+
+## Interface wording (2026-11-20)
+
+Mongolian interface text uses the polite, formal register. Instructions end in «-на уу / -нэ үү» (шалгана уу, авна уу,
+бичнэ үү), not «-аарай / -ээрэй». Empty states say «байхгүй (байна)», missing records in API errors «олдсонгүй», and
+timeouts «… хугацаа хэтэрлээ», never «алга» or «хэт удлаа». Write «хөтөч дээр», not «хөтөчид». Hero headlines may keep a
+short imperative (Алхам бүрээ хадгалаарай, Эхэлснээ үргэлжлүүл). Mock exam content is out of scope. Antigravity started the
+pass and Claude Code finished it. Not yet converted: `src/modules/dashboard/**` (Pro perks claim) and the mobile briefing API
+(`src/app/api/mobile/exams/briefing`, «давтаарай»).

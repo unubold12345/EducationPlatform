@@ -4,7 +4,7 @@ import styles from "./lab-mocks.module.css";
 
 /** The mocks of a Workshop lab as cards: progress on the ones the student may open, the price on locked ones. */
 export function LabMockList({ mocks, unit = "асуулт" }: { mocks: LabMock[]; unit?: string }) {
-  if (!mocks.length) return <p className={styles.empty}>Одоогоор mock алга.</p>;
+  if (!mocks.length) return <p className={styles.empty}>Одоогоор mock байхгүй байна.</p>;
   return <ul className={styles.list}>{mocks.map(mock => <li key={mock.slug}>
     <Link className={styles.card} href={mock.href} prefetch={false} data-locked={mock.open ? undefined : ""} data-mock={mock.slug}>
       <span className={styles.top}><strong>{mock.title.replace(/ · Free Half Mock$/, " · үнэгүй")}</strong><span className={styles.tag}>{mock.note}</span></span>

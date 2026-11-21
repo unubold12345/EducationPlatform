@@ -46,7 +46,7 @@ export async function reviewMockEssay(id:string,userId:string,body:unknown) {
  if(!input||Object.keys(input).length!==2||typeof input.questionId!=="string"||(kind!=="strong"&&kind!=="expert"))throw new ApiError(400,"Үнэлгээний хүсэлт буруу байна.");
  const state=await finishedIelts(id,userId);
  const item=writingItems(state).find(entry=>entry.id===input.questionId);
- if(!item)throw new ApiError(404,"Энэ шалгалтад ийм Writing даалгавар алга.");
+ if(!item)throw new ApiError(404,"Энэ шалгалтад ийм Writing даалгавар олдсонгүй.");
  const min=kind==="strong"?STRONG_LIMITS.minWords:EXPERT_LIMITS.minWords;
  if(item.words<min)throw new ApiError(400,`Энэ үнэлгээнд дор хаяж ${min} үг хэрэгтэй. Таны хариулт ${item.words} үгтэй.`);
  if(item.response.length>ESSAY_LIMIT)throw new ApiError(400,`Бичвэр ${ESSAY_LIMIT} тэмдэгтээс урт тул дэлгэрэнгүй үнэлгээнд илгээх боломжгүй.`);

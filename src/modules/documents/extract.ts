@@ -57,7 +57,7 @@ async function pdfDocument(bytes: Uint8Array): Promise<ExtractedDocument> {
     if (pdf.numPages < 1) throw new ApiError(422, "PDF хоосон байна.");
     if (pdf.numPages > DOCUMENT_LIMITS.pdfPages) throw new ApiError(422, `PDF нь ${DOCUMENT_LIMITS.pdfPages}-аас олон хуудастай байна. Эхний ${DOCUMENT_LIMITS.pdfPages} хуудсаа салгаж оруулна уу.`);
     const timeout = new Promise<never>((_, reject) => {
-      timer = setTimeout(() => reject(new ApiError(504, "PDF уншихад хэт удлаа. Файлаа жижигрүүлээд дахин оролдоно уу.")), PDF_MS);
+      timer = setTimeout(() => reject(new ApiError(504, "PDF унших хугацаа хэтэрлээ. Файлаа жижигрүүлээд дахин оролдоно уу.")), PDF_MS);
     });
     const result = await Promise.race([extractText(pdf, { mergePages: true }), timeout]);
     const text = Array.isArray(result.text) ? result.text.join("\n\n") : result.text;

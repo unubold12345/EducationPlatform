@@ -34,7 +34,7 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
 
   const profilePanel = <section className="ws-card">
     <h2>Хувийн мэдээлэл</h2>
-    {sharedDemo ? <p className="profile-note">Нийтийн туршилтын бүртгэл. Нэр, нууц үг өөрчлөхгүй; хувийн мэдээлэл бүү оруулаарай.</p> : <ProfileForm name={user.name}/>}
+    {sharedDemo ? <p className="profile-note">Нийтийн туршилтын бүртгэл. Нэр, нууц үг өөрчлөхгүй; хувийн мэдээлэл оруулахгүй байна уу.</p> : <ProfileForm name={user.name}/>}
     <dl className="profile-facts">
       <div className="profile-email">
         <dt>Имэйл</dt>

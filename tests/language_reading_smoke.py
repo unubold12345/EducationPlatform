@@ -1,4 +1,4 @@
-"""Workshop → JLPT/HSK/TOPIK → Унших дасгал: paid only (Ази хэл Basic/Pro; a free account gets a locked tile, a locked
+"""Workshop → JLPT/HSK/TOPIK → Унших дасгал: paid only (that exam's own plan; a free account gets a locked tile, a locked
 page and 403), guest sign-in redirect and 401, request checks that charge nothing, one real AI text per exam through the
 page (8 credits each, shown on the rail meter), the reading aids (furigana/pinyin/romanization, romaji, word gaps, a
 translation per sentence or for all, sizes, and the voice with a stubbed speechSynthesis), texts kept in this browser after
@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parent.parent;ART=ROOT/'artifacts';ART.mkdir(exist_ok=True)
 BASE=os.environ.get('TEST_BASE_URL','http://localhost:3001').rstrip('/');ORIGIN={'Origin':BASE}
 API=BASE+'/api/labs/reading'
-PLANS=re.compile('Ази хэл Basic.*багцад багтана')
+PLANS=lambda title:re.compile(title+' багцад багтана')
 CYRILLIC=re.compile('[А-Яа-яӨөҮүЁё]')
 PRICE=8  # a short text
 # The browser's voices are stubbed: every utterance is recorded and "ends" after a short pause, so the page's player
@@ -89,14 +89,15 @@ with sync_playwright() as p:
  free=browser.new_context(viewport={'width':1280,'height':900});signup(free,'Free Reading');fp=free.new_page();fp.on('pageerror',lambda e:errors.append(str(e)))
  for exam,title,level in [('jlpt','JLPT','n5-kanji'),('hsk','HSK','hsk-1'),('topik','TOPIK','topik-1')]:
   fp.goto(BASE+'/workspace/workshop?exam='+exam);tile=fp.locator('.workshop-tile').filter(has_text='Унших дасгал')
-  expect(tile).to_have_attribute('href','/workspace/plans');expect(tile).to_contain_text(PLANS)
+  expect(tile).to_have_attribute('href','/workspace/plans');expect(tile).to_contain_text(PLANS(title))
   fp.goto(BASE+'/labs/reading/'+exam);expect(fp.get_by_role('heading',name=title+' · Унших дасгал')).to_be_visible()
-  expect(fp.locator('main, .wsp-content').get_by_text(PLANS).first).to_be_visible();assert fp.get_by_role('button',name=re.compile('^Текст үүсгэх')).count()==0
-  denied=free.request.post(API,headers=ORIGIN,data=body(exam=exam,level=level));assert denied.status==403 and 'Basic' in denied.json()['error'],denied.text()
+  expect(fp.locator('main, .wsp-content').get_by_text(PLANS(title)).first).to_be_visible();assert fp.get_by_role('button',name=re.compile('^Текст үүсгэх')).count()==0
+  denied=free.request.post(API,headers=ORIGIN,data=body(exam=exam,level=level));assert denied.status==403 and title+' багцад' in denied.json()['error'],denied.text()
  free.close()
 
  # Basic: the tile opens the page; request checks charge nothing.
- basic=browser.new_context(viewport={'width':1280,'height':900});signup(basic,'Basic Reading');subscribe(basic,'asian_basic')
+ basic=browser.new_context(viewport={'width':1280,'height':900});signup(basic,'Basic Reading')
+ for program in ['jlpt_basic','hsk_basic','topik_basic']:subscribe(basic,program)
  basic.add_init_script(SPEECH)
  page=basic.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(BASE+'/workspace/workshop?exam=jlpt');tile=page.locator('.workshop-tile').filter(has_text='Унших дасгал')

@@ -189,7 +189,7 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
       }
       if (cancelled) return;
       setMoveNote([
-        overflow ? `Бүртгэл дүүрсэн тул ${overflow} дасгал энэ хөтөчид үлдлээ. Нэг дасгалаа устгаад хуудсаа дахин нээхэд шилжинэ.` : "",
+        overflow ? `Бүртгэл дүүрсэн тул ${overflow} дасгал энэ хөтөч дээр үлдлээ. Нэг дасгалаа устгаад хуудсаа дахин нээхэд шилжинэ.` : "",
         waiting ? `${waiting} дасгалыг бүртгэл рүү шилжүүлж чадсангүй. Хуудсаа дараа дахин нээхэд шилжинэ.` : "",
         unreadable ? `${unreadable} хуучин дасгалын мэдээлэл хүчингүй болсон тул шилжүүлээгүй.` : "",
       ].filter(Boolean).join(" "));
@@ -262,7 +262,7 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
     </header>
 
     <section className={styles.section} aria-labelledby="rl-samples">
-      <div className={styles.sectionHead}><h2 id="rl-samples">Жишээ дасгалууд</h2><span>Үнэгүй · амар хэцүүгийн дарааллаар{signedIn ? "" : " · явц энэ хөтөчид"}</span></div>
+      <div className={styles.sectionHead}><h2 id="rl-samples">Жишээ дасгалууд</h2><span>Үнэгүй · амар хэцүүгийн дарааллаар{signedIn ? "" : " · явц энэ хөтөч дээр"}</span></div>
       <div className={styles.samples}>
         {readingSamples.map((sample, index) => {
           const state = samples[sample.id];
@@ -378,7 +378,7 @@ function Creator({ full, limit, onCreated }: { full: boolean; limit: number; onC
       const receipt = readReceipt(data);
       onCreated(practice, receipt ? `Дасгал бэлэн боллоо. ${receipt.spent} кредит зарцууллаа${receipt.spent < hold ? ` (хамгийн ихдээ ${hold} кредит барьж, үлдсэнийг буцаалаа)` : ""}.` : "Дасгал бэлэн боллоо.");
     } catch (reason) {
-      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Дасгал үүсгэхэд хэт удлаа. Дахин оролдоно уу.");
+      setError(reason instanceof Error && reason.name !== "TimeoutError" ? reason.message : "Дасгал үүсгэх хугацаа хэтэрлээ. Дахин оролдоно уу.");
     } finally { setPending(false); }
   }
 
@@ -669,7 +669,7 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
       </div>
     </header>
     {notice && !checked ? <p className={styles.notice} role="status">{notice}</p> : null}
-    {timing && left < 0 ? <p className={styles.overtime} role="status">{READING_LIMITS.minutes} минут дууслаа. Шалгалтад энэ үед дараагийн текст рүү шилжинэ. Хариултаа шалгаарай.</p> : null}
+    {timing && left < 0 ? <p className={styles.overtime} role="status">{READING_LIMITS.minutes} минут дууслаа. Шалгалтад энэ үед дараагийн текст рүү шилжинэ. Хариултаа шалгана уу.</p> : null}
     {error ? <p className={styles.error} role="alert">{error}</p> : null}
     {saveStatus === "stale" ? <p className={styles.overtime} role="status">Энэ дасгал өөр цонх эсвэл төхөөрөмж дээр өөрчлөгдсөн тул энд хийсэн өөрчлөлт хадгалагдсангүй. Хуудсаа дахин ачаална уу.</p>
       : saveStatus === "failed" ? <p className={styles.overtime} role="status">Хариулт бүртгэлд хадгалагдсангүй. Холболтоо шалгана уу; дахин оролдож байна.</p> : null}

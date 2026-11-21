@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 // Workshop → JLPT / HSK / TOPIK → Унших дасгал (owner request 2026-11-19): AI-written short texts to read with furigana,
-// pinyin or romanization and a Mongolian translation, no questions. Paid like the decks (Ази хэл Basic or Pro) and
+// pinyin or romanization and a Mongolian translation, no questions. Paid like the decks (that exam's plan: JLPT, HSK or TOPIK) and
 // closed during a timed sitting; the generate route checks both again and charges credits. Under it, the reading
 // sections of the exam's mocks open in the lab mock page (owner request 2026-11-19: their own reading workshop).
 export default async function LanguageReadingPage({ params }: Props) {

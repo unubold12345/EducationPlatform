@@ -138,7 +138,7 @@ export function NotifyPanel({ inbox, onClose, openers }: { inbox: Inbox; onClose
       </li>;
     })}</ul>
       : <p className="wsp-notify-empty" role="status">
-        {failed ? <>Мэдэгдлийг уншиж чадсангүй. <button type="button" onClick={load}>Дахин оролдох</button></> : items ? "Мэдэгдэл алга." : "Уншиж байна…"}
+        {failed ? <>Мэдэгдлийг уншиж чадсангүй. <button type="button" onClick={load}>Дахин оролдох</button></> : items ? "Мэдэгдэл байхгүй байна." : "Уншиж байна…"}
       </p>}
   </section>;
 }

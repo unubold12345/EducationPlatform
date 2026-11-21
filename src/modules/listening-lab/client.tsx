@@ -192,7 +192,7 @@ export function ListeningLab({mocks=[]}:{mocks?:LabMock[]}) {
       </select>
      </div>}
     </div>
-    {exam&&<p className={styles.note} role="status">{used&&!playing?"Бичлэг дууслаа. Хариултаа бөглөөд шалгана уу.":playing?"Бичлэг тоглож байна. Шалгалтын горимд зогсоох, буцаах боломжгүй.":"Шалгалтын горим: бичлэг нэг л удаа тоглоно. Асуулт унших хугацаа бичлэг дотроо байгаа."}</p>}
+    {exam&&<p className={styles.note} role="status">{used&&!playing?"Бичлэг дууслаа. Хариултаа бөглөөд шалгана уу.":playing?"Бичлэг тоглож байна. Шалгалтын горимд зогсоох, буцаах боломжгүй.":"Шалгалтын горим: бичлэг нэг л удаа тоглоно. Асуулт унших хугацаа бичлэгт багтсан байна."}</p>}
 
     <div className={styles.questions}>
      {drill.groups.map((group,g)=>{
@@ -233,7 +233,7 @@ export function ListeningLab({mocks=[]}:{mocks?:LabMock[]}) {
         </button>
        </li>)}
       </ol>
-     </>:<p className={styles.muted}>{lab.mode==="exam"?"Текст хариултаа шалгасны дараа гарна.":"Эхлээд текстгүйгээр сонсож үзээрэй."}</p>}
+     </>:<p className={styles.muted}>{lab.mode==="exam"?"Текст хариултаа шалгасны дараа гарна.":"Эхлээд текстгүйгээр сонсож үзнэ үү."}</p>}
     </div>
    </section>
   </div>

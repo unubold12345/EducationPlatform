@@ -45,7 +45,7 @@ export function LawTestRecommendation({ detailed = false }: { detailed?: boolean
         <div className="lawtest-heading">
           <p className="eyebrow">Хуулийн шалгалтын бэлтгэл</p>
           <h2 id="lawtest-title">Lexlab</h2>
-          <p>Хуульчийн шалгалтын бэлтгэлээ Lexlab дээр үргэлжлүүлээрэй. Сорилго, шалгалт, хариулт, түүхээ нэг дор удирдана.</p>
+          <p>Хуульчийн шалгалтын бэлтгэлээ Lexlab дээр үргэлжлүүлнэ үү. Сорилго, шалгалт, хариулт, түүхээ нэг дор удирдана.</p>
         </div>
       </div>
       <div className="lawtest-cta">
@@ -71,7 +71,7 @@ export function LawTestRecommendation({ detailed = false }: { detailed?: boolean
   return <aside className="lawtest" aria-labelledby="lawtest-title">
     <LexlabLogo />
     <div><p className="eyebrow">Хуулийн шалгалтын бэлтгэл</p><h2 id="lawtest-title">Lexlab</h2>
-    <p>Хуульчийн шалгалтын бэлтгэлээ Lexlab дээр үргэлжлүүлээрэй.</p></div>
+    <p>Хуульчийн шалгалтын бэлтгэлээ Lexlab дээр үргэлжлүүлнэ үү.</p></div>
     <PlanLink />
   </aside>;
 }

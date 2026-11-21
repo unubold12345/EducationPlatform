@@ -35,3 +35,13 @@
 @media (max-width: 760px) {
   .subscribe-page .checkout-pay { font-size: 14px; }
 }
+
+/* Plan length (owner rule 2026-11-20): two links, one per length, the chosen one outlined in the accent colour. */
+.subscribe-page .subscribe-terms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 4px 0 18px; }
+.subscribe-page .subscribe-terms a { display: grid; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); text-decoration: none; }
+.subscribe-page .subscribe-terms a:hover { border-color: var(--blue); }
+.subscribe-page .subscribe-terms a[aria-current="page"] { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); background: var(--surface); }
+.subscribe-page .subscribe-terms strong { font-size: 14px; font-weight: 700; }
+.subscribe-page .subscribe-terms span { font-size: 15px; font-weight: 600; }
+.subscribe-page .subscribe-terms s { color: var(--muted); font-weight: 400; font-size: 13px; }
+.subscribe-page .subscribe-terms small { color: var(--muted); font-size: 12px; }

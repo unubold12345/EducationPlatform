@@ -168,6 +168,14 @@ main, .site-footer { position: relative; z-index: 1; }
 .header-inner nav a[aria-current="page"] { background: var(--surface-hover); color: var(--ink); }
 
 .header-actions { gap: 8px; }
+/* The header's content edges match .container (1160px + 2 x 32px padding; 24px and 18px gutters below are unchanged),
+   and the nav sits on the page's centre line whatever the widths of the brand and the actions. */
+@media (min-width: 761px) {
+  .header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); max-width: 1224px; }
+  .header-inner > .brand { justify-self: start; }
+  .header-inner nav { margin-inline: 0; }
+  .header-inner > .header-actions { justify-self: end; margin-left: 0; }
+}
 .theme-toggle {
   width: 40px;
   height: 40px;

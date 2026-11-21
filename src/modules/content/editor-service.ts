@@ -26,7 +26,7 @@ export async function editContent(actorId:string,key:string,input:unknown) {
       if(!draft||!validateContentShape(base,draft.body)||!validateAnswerKeys(draft.body))throw new ApiError(400,"Хүчинтэй ноорог эхлээд хадгална уу.");
       // Owner policy: one admin may publish a saved draft directly; review stays optional.
       if(action==="publish"&&draft.status==="PUBLISHED")throw new ApiError(409,"Энэ ноорог аль хэдийн нийтлэгдсэн.");
-      if(action==="review"&&draft.status!=="DRAFT")throw new ApiError(409,"Зөвхөн хадгалсан ноорогийг хянана.");
+      if(action==="review"&&draft.status!=="DRAFT")throw new ApiError(409,"Зөвхөн хадгалсан нооргийг хянана.");
       const reviewer=draft.reviewerId??actorId;
       const changed=await tx.contentDraft.updateMany({where:{key,revision:draft.revision,status:draft.status},data:{status:action==="review"?"REVIEWED":"PUBLISHED",reviewerId:action==="review"?actorId:reviewer,revision:{increment:1}}});
       if(!changed.count)throw new ApiError(409,"Ноорог өөрчлөгдсөн байна.");
@@ -64,7 +64,7 @@ async function fixQuestion(actorId:string,key:string,base:unknown,input:Record<s
     const next=applyQuestionFix(current,path,patch);
     if(!next||!validateContentShape(base,next)||!validateAnswerKeys(next))throw new ApiError(400,"Засвар буруу байна. Сонголтын тоо, ID өөрчлөгдөхгүй; зөв хариу сонголтуудын нэг байх ёстой.");
     const changes=fixChanges(current,next,path as (string|number)[]);
-    if(!Object.keys(changes).length)throw new ApiError(400,"Өөрчлөлт алга.");
+    if(!Object.keys(changes).length)throw new ApiError(400,"Өөрчлөлт байхгүй байна.");
     const provenance="Асуултын засвар: "+reason.trim();
     const version=await publishVersion(tx,key,json(next) as Prisma.JsonValue,provenance,actorId,actorId);
     await tx.contentDraft.upsert({where:{key},create:{key,body:json(next),provenance,editorId:actorId,reviewerId:actorId,status:"PUBLISHED"},update:{body:json(next),provenance,editorId:actorId,reviewerId:actorId,status:"PUBLISHED",revision:{increment:1}}});

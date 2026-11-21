@@ -132,7 +132,7 @@ export function Quiz({ userId, words, decks, launch, now, onExit, onStudied, onS
   }
   function start(from: VocabularyWord[] = pool, smart = scope === "smart" || scope === "due") {
     if (words.length < QUIZ_MIN_WORDS) { setError(`Quiz барихад дор хаяж ${QUIZ_MIN_WORDS} өөр үг хэрэгтэй. Дахин үг нэмээд оролдоно уу.`); return; }
-    if (!from.length) { setError("Энэ сонголтод үг алга. Өөр хүрээ эсвэл багц сонгоно уу."); return; }
+    if (!from.length) { setError("Энэ сонголтод үг байхгүй байна. Өөр хүрээ эсвэл багц сонгоно уу."); return; }
     const built = makeRun(from, words, { ...settings, kinds: kinds.length ? kinds : ["choice"], count: Math.min(count, from.length) }, smart, canSpeak);
     if (!built) { setError("Эдгээр үгээр асуулт барьж чадсангүй. Өөр хэлбэр эсвэл чиглэл сонгоно уу."); return; }
     setError(""); setRun(built); setDone(null); setSaved(null); setSaveError(""); setStarred(false); setStreak(0); setBest(0);
@@ -291,7 +291,7 @@ export function Quiz({ userId, words, decks, launch, now, onExit, onStudied, onS
         <div className={styles.kindGrid}>{QUIZ_KINDS.map(kind => {
           const on = settings.kinds.includes(kind) && available[kind];
           return <button key={kind} type="button" data-kind={kind} aria-pressed={on} disabled={!available[kind]} onClick={() => toggleKind(kind)}>
-            <Glyph name={KIND_GLYPH[kind]} size={18} /><span><strong>{KIND_LABEL[kind]}</strong><small>{available[kind] ? KIND_NOTE[kind] : kind === "listening" ? "Энэ хөтөч дуудаж чадахгүй" : "Жишээ өгүүлбэртэй үг алга"}</small></span>
+            <Glyph name={KIND_GLYPH[kind]} size={18} /><span><strong>{KIND_LABEL[kind]}</strong><small>{available[kind] ? KIND_NOTE[kind] : kind === "listening" ? "Энэ хөтөч дуудаж чадахгүй" : "Жишээ өгүүлбэртэй үг байхгүй"}</small></span>
           </button>;
         })}</div>
         <small>Хэд хэдийг сонговол үгийн түвшинд тааруулж холино: шинэ үгэнд хялбар, танил үгэнд хэцүү хэлбэр.</small>
@@ -440,7 +440,7 @@ export function Quiz({ userId, words, decks, launch, now, onExit, onStudied, onS
           {!right(outcome) || outcome?.result === "close" ? <p>Зөв хариулт: <b>{correctText}</b></p> : null}
           <p className={styles.feedbackPair}><span>{question.term}{question.reading && question.reading !== question.term ? <small> {question.reading}</small> : null}</span><i aria-hidden="true">→</i><span>{question.translation}</span></p>
           {question.example ? <p className={styles.feedbackExample}>“{question.example}”</p> : null}
-        </> : <p className={styles.feedbackHint}>{question.kind === "card" ? "Хариуг санаад, дараа нь шалгаарай." : question.kind === "typing" ? "Хариултаа бичээд Enter дарна уу." : "Хариултаа сонгоно уу."}</p>}
+        </> : <p className={styles.feedbackHint}>{question.kind === "card" ? "Хариуг санаад, дараа нь шалгана уу." : question.kind === "typing" ? "Хариултаа бичээд Enter дарна уу." : "Хариултаа сонгоно уу."}</p>}
       </div>
       <div className={styles.quizFoot}>
         <span className={styles.footTools}>

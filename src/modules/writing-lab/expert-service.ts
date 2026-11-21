@@ -94,7 +94,7 @@ function providerFailure(error:unknown):never {
  if(error instanceof ApiError)throw error;
  if(error instanceof Anthropic.RateLimitError||(error instanceof Anthropic.APIError&&error.status===529))throw new ApiError(503,"Шинжээч одоогоор ачаалалтай байна. Хэдэн минутын дараа дахин оролдоно уу. Үнэлгээ хасагдаагүй.");
  if(error instanceof Anthropic.AuthenticationError||error instanceof Anthropic.PermissionDeniedError)throw new ApiError(503,"Шинжээчийн үнэлгээ одоогоор холбогдоогүй байна.");
- if(error instanceof Anthropic.APIConnectionTimeoutError)throw new ApiError(504,"Шинжээчийн үнэлгээ хэт удлаа. Дахин оролдоно уу. Үнэлгээ хасагдаагүй.");
+ if(error instanceof Anthropic.APIConnectionTimeoutError)throw new ApiError(504,"Шинжээчийн үнэлгээний хугацаа хэтэрлээ. Дахин оролдоно уу. Үнэлгээ хасагдаагүй.");
  throw new ApiError(503,"Шинжээчтэй холбогдож чадсангүй. Дахин оролдоно уу. Үнэлгээ хасагдаагүй.");
 }
 
@@ -207,7 +207,7 @@ export async function strongReview(userId:string,body:ReviewSubject) {
       response_format:{type:"json_object"},stream:false,messages:[{role:"system",content:strongSystem(body.language,reviewExam(body.task))},{role:"user",content:reviewUser(body)}]}),
      signal:AbortSignal.timeout(STRONG_TIMEOUT_MS)});
    }catch(error){
-    throw new ApiError(error instanceof Error&&error.name==="TimeoutError"?504:503,error instanceof Error&&error.name==="TimeoutError"?"Үнэлгээ хэт удлаа. Дахин оролдоно уу. Кредит хасагдаагүй.":"AI туслахтай холбогдож чадсангүй. Кредит хасагдаагүй.");
+    throw new ApiError(error instanceof Error&&error.name==="TimeoutError"?504:503,error instanceof Error&&error.name==="TimeoutError"?"Үнэлгээний хугацаа хэтэрлээ. Дахин оролдоно уу. Кредит хасагдаагүй.":"AI туслахтай холбогдож чадсангүй. Кредит хасагдаагүй.");
    }
    // Never echo a provider error body: it can carry request or credential details.
    if(!response.ok)throw new ApiError(503,response.status===429?"AI туслах ачаалалтай байна. Түр хүлээгээд дахин оролдоно уу. Кредит хасагдаагүй.":"AI туслах түр ажиллахгүй байна. Дахин оролдоно уу. Кредит хасагдаагүй.");

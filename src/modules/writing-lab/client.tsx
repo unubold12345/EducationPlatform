@@ -123,7 +123,7 @@ export function WritingStudio({signedIn,expert=null,exam="ielts"}:{signedIn:bool
    });
    setActive(null);coachBody.current?.scrollTo({top:0});
    if(action!=="ideas"&&result.fixes.length)setView("marks");
-  }catch(reason){setError(reason instanceof Error&&reason.name==="TimeoutError"?"Үнэлгээ хэт удлаа. Доорх хадгалсан үнэлгээнүүдээс шалгаад дахин оролдоно уу.":"Сүлжээний алдаа гарлаа. Бичвэр тань хадгалагдсан хэвээр байна.");}
+  }catch(reason){setError(reason instanceof Error&&reason.name==="TimeoutError"?"Үнэлгээний хугацаа хэтэрлээ. Доорх хадгалсан үнэлгээнүүдээс шалгаад дахин оролдоно уу.":"Сүлжээний алдаа гарлаа. Бичвэр тань хадгалагдсан хэвээр байна.");}
   finally{setBusy(null);}
  }
 
@@ -180,7 +180,7 @@ export function WritingStudio({signedIn,expert=null,exam="ielts"}:{signedIn:bool
      ?<SpellEditor value={draft.essay} onChange={essay=>edit({essay})} dialect={studio.spelling} words={studio.words} onCount={setSpellCount}
        onAddWord={word=>updateStudio(s=>({...s,words:[...s.words.filter(w=>w.toLowerCase()!==word.toLowerCase()),word].slice(-300)}))}
        editorRef={editor} disabled={!!busy&&busy!=="ideas"} label="Таны бичвэр"
-       placeholder={task==="letter"?"Dear Sir or Madam,\n\nI am writing to…":task==="email"?`Dear ${prompt?.to??"…"},\n\nI am writing to…`:task==="discussion"?"In my opinion, …":"Эндээс бичиж эхлээрэй. Бичвэр тань энэ төхөөрөмж дээр автоматаар хадгалагдана."}
+       placeholder={task==="letter"?"Dear Sir or Madam,\n\nI am writing to…":task==="email"?`Dear ${prompt?.to??"…"},\n\nI am writing to…`:task==="discussion"?"In my opinion, …":"Эндээс бичиж эхэлнэ үү. Бичвэр тань энэ төхөөрөмж дээр автоматаар хадгалагдана."}
        onKeyDown={event=>{if(event.key==="Enter"&&(event.ctrlKey||event.metaKey)){event.preventDefault();void run("feedback");}}}/>
      :<div className={styles.marked} aria-label="Засвар тэмдэглэсэн бичвэр">{segments(draft.essay,open).map((part,i)=>part.index===null?<span key={i}>{part.text}</span>:<mark key={i} data-kind={reply!.fixes[part.index].kind} data-active={active===part.index?"":undefined} onClick={()=>{const at=part.index!;setActive(at);reveal(at);}}>{part.text}</mark>)}</div>}
     <footer className={styles.meter}>

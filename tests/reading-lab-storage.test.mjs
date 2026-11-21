@@ -215,11 +215,11 @@ test("the plan sets how many practices are kept (free and Basic 5, Pro 15), and 
   assert.equal(READING_LIMITS.freePractices, 5);
   assert.match(PRACTICES_FULL, /20 дасгал/);
   // Owner rule 2026-11-17: the largest active plan wins; retired IELTS/SAT plans keep 15 until they end.
-  assert.deepEqual(subscriptionPlans.map(plan => [plan.program, plan.readingPractices]), [["entrance", 5], ["english_basic", 5], ["english_pro", 15], ["asian_basic", 5], ["asian_pro", 15]]);
+  assert.deepEqual(subscriptionPlans.map(plan => [plan.program, plan.readingPractices]), [["entrance", 5], ["sat_basic", 5], ["sat_pro", 15], ["ielts_basic", 5], ["ielts_pro", 15], ["toefl_basic", 5], ["toefl_pro", 15], ["jlpt_basic", 5], ["hsk_basic", 5], ["topik_basic", 5]]);
   assert.deepEqual([[], ["entrance"], ["language_basic"], ["language"], ["language_basic", "language"], ["ielts"], ["sat"], ["unknown"]].map(practiceCapacity), [5, 5, 5, 15, 15, 15, 15, 5]);
-  assert.deepEqual(practiceUpgrade(), { practices: 15, plans: ["Англи хэл Pro", "Ази хэл Pro"] });
-  assert.deepEqual([["english_basic"], ["english_pro"], ["asian_pro"]].map(practiceCapacity), [5, 15, 15]);
-  assert.equal(practicesFullMessage(5), "Хадгалах 5 дасгалын хязгаарт хүрсэн. Шинэ дасгал үүсгэхийн өмнө нэгийг нь устгана уу. Англи хэл Pro эсвэл Ази хэл Pro багцтай бол 15 дасгал хадгална.");
+  assert.deepEqual(practiceUpgrade(), { practices: 15, plans: ["SAT Pro", "IELTS Pro", "TOEFL Pro"] });
+  assert.deepEqual([["english_basic"], ["english_pro"], ["asian_pro"], ["ielts_basic"], ["toefl_pro"]].map(practiceCapacity), [5, 15, 15, 5, 15]);
+  assert.equal(practicesFullMessage(5), "Хадгалах 5 дасгалын хязгаарт хүрсэн. Шинэ дасгал үүсгэхийн өмнө нэгийг нь устгана уу. SAT Pro, IELTS Pro эсвэл TOEFL Pro багцтай бол 15 дасгал хадгална.");
   assert.equal(practicesFullMessage(15), "Хадгалах 15 дасгалын хязгаарт хүрсэн. Шинэ дасгал үүсгэхийн өмнө нэгийг нь устгана уу.");
   const service = text("src/modules/reading-lab/service.ts");
   const full = "const limit = await readingPracticeLimit(userId);\n  const saved = await db.readingPractice.count({ where: { userId } });\n  if (saved >= limit) throw new ApiError(409, practicesFullMessage(limit));";

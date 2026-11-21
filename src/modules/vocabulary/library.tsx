@@ -267,14 +267,14 @@ export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport 
         {!words.length ? <div className={styles.empty}>
           <span className={styles.emptyMark} aria-hidden="true"><Icon name="book" size={30} /></span>
           <h3>Үгсийн сан хоосон байна</h3>
-          <p>Эхний үгээ гараар нэмэх эсвэл хичээлийн файл, хуудасны зургаас AI-аар түүж аваарай.</p>
+          <p>Эхний үгээ гараар нэмэх эсвэл хичээлийн файл, хуудасны зургаас AI-аар түүж авна уу.</p>
           <div className={styles.emptyActions}>
             <button type="button" className={styles.primary} onClick={onAdd} aria-haspopup="dialog"><Icon name="plus" size={16} />Үг нэмэх</button>
             <button type="button" className={styles.ghost} onClick={onImport} aria-haspopup="dialog"><Glyph name="upload" size={16} />Файлаас оруулах</button>
           </div>
         </div> : !filtered.length ? <div className={styles.empty}>
           <span className={styles.emptyMark} aria-hidden="true"><Icon name="search" size={28} /></span>
-          <h3>{narrowed ? "Шүүлтэд тохирох үг алга" : "Энд үг алга"}</h3>
+          <h3>{narrowed ? "Шүүлтэд тохирох үг байхгүй" : "Энд үг байхгүй"}</h3>
           <p>{narrowed ? "Өөр үгээр хайх эсвэл шүүлтийг цэвэрлээрэй." : scope === "starred" ? "Үгийн одыг дарж онцлоорой." : "Үгээ сонгоод “Багц руу зөөх” цэсээр энд оруулна."}</p>
           {narrowed ? <button type="button" className={styles.ghost} onClick={() => reframe(() => { setQuery(""); setStatus("all"); })}>Шүүлт цэвэрлэх</button> : null}
         </div> : <>

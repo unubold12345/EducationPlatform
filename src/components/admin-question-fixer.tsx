@@ -69,7 +69,7 @@ function FixForm({ contentKey, item, revision, onDone }: { contentKey: string; i
     const list = answers.split("\n").map(line => line.trim()).filter(Boolean);
     if (item.answers && JSON.stringify(list) !== JSON.stringify(item.answers)) patch.answers = list;
     if (item.explanation !== undefined && explanation !== item.explanation) patch.explanation = explanation;
-    if (!Object.keys(patch).length) { setMessage("Өөрчлөлт алга."); return; }
+    if (!Object.keys(patch).length) { setMessage("Өөрчлөлт байхгүй байна."); return; }
     if (reason.trim().length < 5) { setMessage("Засварын шалтгааныг 5-аас доошгүй тэмдэгтээр бичнэ үү."); return; }
     if (!window.confirm("Засварыг шинэ хувилбар болгон нийтлэх үү? Шинэ оролдлогууд энэ хувилбарыг ашиглана; өмнөх оролдлого хуучин хувилбараараа үлдэнэ.")) return;
     setBusy(true); setMessage("");

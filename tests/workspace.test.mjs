@@ -127,7 +127,7 @@ test("profile and plans live in the Workspace; the site header links to neither"
   assert.match(text("src/app/workspace/profile/page.tsx"), /requireUser\("\/workspace\/profile"\)/);
   const returnPath = text("src/lib/return-path.ts");
   assert.match(returnPath, /"\/workspace\/chat", "\/workspace\/vocabulary", "\/workspace\/my-exams", "\/workspace\/review"/);
-  assert.match(returnPath, /"\/workspace\/profile", "\/workspace\/plans"\]/);
+  assert.match(returnPath, /"\/workspace\/profile", "\/workspace\/plans", "\/workspace\/progress"\]/);
   assert.doesNotMatch(returnPath, /"\/(profile|plans)"/);
   const nav = text("src/components/main-navigation.tsx");
   assert.doesNotMatch(nav, /href="\/(exams|plans|profile)"/);

@@ -68,12 +68,9 @@ export function TaskCarousel({ today, from, to, initial, ideas }: { today: strin
     }
   }
 
-  const todayTasks = byDay.get(today) ?? [];
-  const todayDone = todayTasks.filter(task => task.done).length;
-  return <section className={styles.section} aria-labelledby="dash-todo">
+  // The «Хийх зүйлс» heading and today's count were removed on owner request (2026-11-28); the day cards and arrows stay.
+  return <section className={styles.section} aria-label="Хийх зүйлс">
     <div className={styles.sectionHead}>
-      <h2 id="dash-todo"><Icon name="check" />Хийх зүйлс</h2>
-      <span className={styles.muted}>{todayTasks.length ? `Өнөөдөр ${todayDone}/${todayTasks.length} хийсэн` : "Өнөөдөр ажил бичээгүй"}</span>
       <div className={styles.carouselNav}>
         <button type="button" className={styles.iconButton} onClick={() => scroll(-1)} aria-label="Өмнөх өдрүүд"><Icon name="back" size={18} /></button>
         <button type="button" className={styles.todayButton} onClick={() => jumpToToday(true)}>Өнөөдөр</button>

@@ -3,7 +3,8 @@
 Uses the same setup as scripts/generate-ielts-audio.py (kokoro-onnx with kokoro-v1.0.onnx and voices-v1.0.bin).
 Run from the repo root:
   <env>/Scripts/python -I scripts/generate-listening-lab-audio.py <model-dir> [drill-id ...]
-Writes public/listening-lab/<id>.mp3 and src/modules/listening-lab/timings.json (line start times for the
+Writes assets/listening-lab/<id>.mp3 (served by the /listening-lab/[file] route, which keeps Tests 2-5
+for the IELTS Workshop plan) and src/modules/listening-lab/timings.json (line start times for the
 clickable transcript). Needs node and ffmpeg/ffprobe on PATH.
 """
 import json, os, subprocess, sys
@@ -15,12 +16,12 @@ VOICES = {"narrator": "bf_emma", "woman": "af_heart", "man": "am_michael", "tuto
 SPEED = 1.0
 LEAD, TURN_GAP, NARRATION_GAP = 0.5, 0.45, 1.0
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "public", "listening-lab")
+OUT = os.path.join(ROOT, "assets", "listening-lab")
 TIMINGS = os.path.join(ROOT, "src", "modules", "listening-lab", "timings.json")
 
 
 def load():
-    code = ("import {listeningDrills,recordingLines} from './src/modules/listening-lab/drills.ts';"
+    code = ("import {listeningDrills} from './src/modules/listening-lab/drill-data.ts';import {recordingLines} from './src/modules/listening-lab/drills.ts';"
             "import {drillAudioKey} from './src/modules/listening-lab/audio-key.ts';"
             "console.log(JSON.stringify(listeningDrills.map(d=>({id:d.id,key:drillAudioKey(d),lines:recordingLines(d)}))));")
     out = subprocess.run(["node", "--input-type=module", "-e", code], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", check=True)

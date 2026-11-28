@@ -1,0 +1,733 @@
+{
+  "listening": {
+    "3": {
+      "answers": [
+        "4:30",
+        "4.30",
+        "430",
+        "four thirty",
+        "4:30 pm",
+        "4.30 pm",
+        "4:30pm",
+        "4.30pm",
+        "16:30",
+        "16.30"
+      ]
+    },
+    "4": {
+      "answers": [
+        "168",
+        "£168"
+      ]
+    },
+    "5": {
+      "answers": [
+        "40",
+        "£40",
+        "forty"
+      ]
+    },
+    "6": {
+      "text": "Room type allocated: ____",
+      "answers": [
+        "single"
+      ],
+      "explanation": "The caller only asks for somewhere quiet; the administrator says what she will have. Evidence: “You’ll have a single room”"
+    },
+    "9": {
+      "text": "Bags can remain in the ____ after checkout"
+    },
+    "10": {
+      "text": "For the speaking activity, bring a ____ of a familiar place",
+      "answers": [
+        "photograph",
+        "photo"
+      ]
+    },
+    "11": {
+      "options": [
+        "Spare places are offered at the door",
+        "Can be visited after normal working hours",
+        "Part of it can only be reached by stairs",
+        "Visitors must bring their own materials",
+        "Entry requires a booking made beforehand",
+        "Visitors take part in a hands-on task",
+        "May be shut on the day for safety reasons"
+      ],
+      "answers": [
+        "Entry requires a booking made beforehand"
+      ],
+      "explanation": "Timed places must be reserved, and there is no queue for spare places at the door. Evidence: “you must reserve a timed place before the weekend. We won’t maintain a queue for spare places at the door”"
+    },
+    "12": {
+      "options": [
+        "Spare places are offered at the door",
+        "Can be visited after normal working hours",
+        "Part of it can only be reached by stairs",
+        "Visitors must bring their own materials",
+        "Entry requires a booking made beforehand",
+        "Visitors take part in a hands-on task",
+        "May be shut on the day for safety reasons"
+      ],
+      "answers": [
+        "Part of it can only be reached by stairs"
+      ],
+      "explanation": "The ground-floor display is open to all, but the workshop itself has no lift or ramp. Evidence: “a visit to the workshop itself involves stairs”"
+    },
+    "13": {
+      "options": [
+        "Spare places are offered at the door",
+        "Can be visited after normal working hours",
+        "Part of it can only be reached by stairs",
+        "Visitors must bring their own materials",
+        "Entry requires a booking made beforehand",
+        "Visitors take part in a hands-on task",
+        "May be shut on the day for safety reasons"
+      ],
+      "answers": [
+        "Visitors take part in a hands-on task"
+      ],
+      "explanation": "Visitors make a sound effect themselves, and the materials are supplied. Evidence: “visitors can try making a short sound effect under supervision”"
+    },
+    "14": {
+      "options": [
+        "Spare places are offered at the door",
+        "Can be visited after normal working hours",
+        "Part of it can only be reached by stairs",
+        "Visitors must bring their own materials",
+        "Entry requires a booking made beforehand",
+        "Visitors take part in a hands-on task",
+        "May be shut on the day for safety reasons"
+      ],
+      "answers": [
+        "May be shut on the day for safety reasons"
+      ],
+      "explanation": "Strong wind can close the upper platform, so visitors check the morning update. Evidence: “safety takes priority over keeping a promise printed weeks earlier”"
+    },
+    "15": {
+      "options": [
+        "Spare places are offered at the door",
+        "Can be visited after normal working hours",
+        "Part of it can only be reached by stairs",
+        "Visitors must bring their own materials",
+        "Entry requires a booking made beforehand",
+        "Visitors take part in a hands-on task",
+        "May be shut on the day for safety reasons"
+      ],
+      "answers": [
+        "Can be visited after normal working hours"
+      ],
+      "explanation": "The greenhouse is open until eight, which suits people who work during the day. Evidence: “until eight in the evening. That may help people who work during the day”"
+    },
+    "16": {
+      "text": "What is the purpose of the circular bus service?",
+      "options": [
+        "To let people visit every site in a single day",
+        "To make it easier to include more than one site",
+        "To replace walking between buildings close together"
+      ],
+      "answers": [
+        "To make it easier to include more than one site"
+      ],
+      "explanation": "Walking between nearby buildings is easy, and visitors are not expected to see every location in one day. Evidence: “The service is intended to make combinations possible, not to require visitors to see every location in one day”"
+    },
+    "17": {
+      "text": "What should visitors do if they arrive after their tour has started?",
+      "options": [
+        "Get in touch with the booking staff",
+        "Wait and join the next group to arrive",
+        "Go in through a side door and catch up"
+      ],
+      "answers": [
+        "Get in touch with the booking staff"
+      ],
+      "explanation": "The next group needs its own full visit, and joining through a side entrance is ruled out. Evidence: “If you miss a start, contact the booking desk rather than attempting to join through a side entrance”"
+    },
+    "18": {
+      "text": "What does the speaker say about photographing employees?",
+      "options": [
+        "It is fine as long as they are in public view",
+        "It is allowed only where a sign permits it",
+        "They must agree if they can be recognised"
+      ],
+      "answers": [
+        "They must agree if they can be recognised"
+      ],
+      "explanation": "Signs concern public displays, and being visible is not the same as agreeing to be photographed. Evidence: “Ask before taking an identifiable photograph of an employee”"
+    },
+    "19": {
+      "text": "What does the speaker say about the age guidance?",
+      "options": [
+        "It reflects how children have behaved on earlier tours",
+        "It depends on the conditions inside each building",
+        "It applies to the family routes shown in the leaflet"
+      ],
+      "answers": [
+        "It depends on the conditions inside each building"
+      ],
+      "explanation": "Children are welcome on the family routes; the guidance for other tours is not a judgement of behaviour. Evidence: “It’s information about what the organiser can provide safely and comfortably within that building”"
+    },
+    "20": {
+      "text": "What kind of suggestion are the organisers most hoping to receive?",
+      "options": [
+        "Things people wish to know about the work",
+        "Names of other buildings that could be opened",
+        "Comments on the staff who gave up their time"
+      ],
+      "answers": [
+        "Things people wish to know about the work"
+      ],
+      "explanation": "Requests to open more places are welcome but less useful than a specific question. Evidence: “We particularly want to know what you’d like to understand about the work done inside these buildings”"
+    },
+    "21": {
+      "text": "Why did the students change the focus of their feature?",
+      "options": [
+        "They had too few interviews to cover the topic",
+        "It covered too long a period of the service's history",
+        "It was little more than a timeline of events"
+      ],
+      "answers": [
+        "It was little more than a timeline of events"
+      ],
+      "explanation": "The history read as a list of dates; the three interviews are mentioned only as a caution about representativeness. Evidence: “It sounded too much like a list of dates”"
+    },
+    "22": {
+      "text": "What will the students do with the sound of the bus arriving?",
+      "options": [
+        "Use a brief recording of it on its own",
+        "Play it quietly beneath all of the interviews",
+        "Leave it out so that it does not distract listeners"
+      ],
+      "answers": [
+        "Use a brief recording of it on its own"
+      ],
+      "explanation": "The sound will set the scene but will not run under the speech. Evidence: “We could use a short arrival sound separately”"
+    },
+    "23": {
+      "text": "What does the tutor suggest regarding the passenger who wants to remain anonymous?",
+      "options": [
+        "Remove his name and any mention of his work",
+        "Leave his interview out of the feature",
+        "Offer to have someone else read part of it"
+      ],
+      "answers": [
+        "Offer to have someone else read part of it"
+      ],
+      "explanation": "His voice could still identify him even without his name or workplace, so the tutor proposes another speaker. Evidence: “offer an alternative, such as reading an agreed extract with another speaker”"
+    },
+    "24": {
+      "text": "What does the tutor advise about the official spokesperson's explanation?",
+      "options": [
+        "Leave it out because it may not be neutral",
+        "Test it against records and other sources",
+        "Give it priority because of the speaker's role"
+      ],
+      "answers": [
+        "Test it against records and other sources"
+      ],
+      "explanation": "The view will be included, but official status does not make it complete. Evidence: “Ask which records support the explanation, and compare it with other evidence”"
+    },
+    "25": {
+      "text": "What principle will guide the students' cuts?",
+      "options": [
+        "Keep what helps to answer their main question",
+        "Keep the anecdotes that they personally like best",
+        "Remove the parts that are easiest to cut"
+      ],
+      "answers": [
+        "Keep what helps to answer their main question"
+      ],
+      "explanation": "A favourite anecdote may have to go, and ease of removal is rejected as a guide. Evidence: “We need to return to the central question and select material that advances it”"
+    },
+    "26": {
+      "options": [
+        "Postpone the choice until editing is finished",
+        "Confirm it with the transport office",
+        "Try it out on a first-time listener",
+        "Treat it as finished",
+        "Improve how it is edited",
+        "Seek the speaker's agreement again",
+        "Take it out"
+      ],
+      "answers": [
+        "Try it out on a first-time listener"
+      ],
+      "explanation": "The draft opening will be revised if a new listener cannot identify the setting. Evidence: “we want to play it to someone who hasn’t heard the story”"
+    },
+    "27": {
+      "options": [
+        "Postpone the choice until editing is finished",
+        "Confirm it with the transport office",
+        "Try it out on a first-time listener",
+        "Treat it as finished",
+        "Improve how it is edited",
+        "Seek the speaker's agreement again",
+        "Take it out"
+      ],
+      "answers": [
+        "Seek the speaker's agreement again"
+      ],
+      "explanation": "Permission comes before polishing, since an unusable extract is not progress. Evidence: “We’ll contact him again before using anything”"
+    },
+    "28": {
+      "options": [
+        "Postpone the choice until editing is finished",
+        "Confirm it with the transport office",
+        "Try it out on a first-time listener",
+        "Treat it as finished",
+        "Improve how it is edited",
+        "Seek the speaker's agreement again",
+        "Take it out"
+      ],
+      "answers": [
+        "Treat it as finished"
+      ],
+      "explanation": "The change date has already been confirmed with the office. Evidence: “confirmed the change date with the office, so that part is complete”"
+    },
+    "29": {
+      "options": [
+        "Postpone the choice until editing is finished",
+        "Confirm it with the transport office",
+        "Try it out on a first-time listener",
+        "Treat it as finished",
+        "Improve how it is edited",
+        "Seek the speaker's agreement again",
+        "Take it out"
+      ],
+      "answers": [
+        "Take it out"
+      ],
+      "explanation": "Almost a minute is too long in an eight-minute programme. Evidence: “We’ll remove it and retain only a brief transition”"
+    },
+    "30": {
+      "options": [
+        "Postpone the choice until editing is finished",
+        "Confirm it with the transport office",
+        "Try it out on a first-time listener",
+        "Treat it as finished",
+        "Improve how it is edited",
+        "Seek the speaker's agreement again",
+        "Take it out"
+      ],
+      "answers": [
+        "Postpone the choice until editing is finished"
+      ],
+      "explanation": "They will keep a working title and pick the public one when they know what the piece emphasises. Evidence: “we’ll choose the public one after the edit”"
+    },
+    "31": {
+      "text": "Besides maps, useful dated sources include deeds and ____",
+      "answers": [
+        "directories"
+      ],
+      "explanation": "Maps are checked against other dated documents. Evidence: “Researchers compare maps with deeds, directories and other dated documents”"
+    },
+    "32": {
+      "text": "Older and newer forms of a name may ____ for a long time instead of one replacing the other",
+      "answers": [
+        "coexist",
+        "co-exist"
+      ],
+      "explanation": "The sequence of forms is not always a neat progression. Evidence: “Two spellings may coexist for many years”"
+    },
+    "33": {
+      "text": "How someone says a name may depend on their age, area and family ____",
+      "answers": [
+        "history"
+      ],
+      "explanation": "No single speaker represents a whole district. Evidence: “Age, neighbourhood and family history may all matter”"
+    },
+    "34": {
+      "text": "An appealing explanation of a name should not be accepted without historical and ____ evidence",
+      "answers": [
+        "linguistic"
+      ],
+      "explanation": "A resemblance to a modern word may be accidental. Evidence: “Researchers need historical and linguistic evidence before accepting the attractive explanation”"
+    },
+    "35": {
+      "text": "A description of neighbouring ____ can be more helpful than a large label on a map",
+      "answers": [
+        "properties"
+      ],
+      "explanation": "Documents may mean a different area from the modern boundary. Evidence: “Sometimes a description of adjoining properties is more useful than a bold label at the centre of a map”"
+    },
+    "36": {
+      "text": "After renaming, users such as schools, delivery staff and ____ may not all adopt the same form",
+      "answers": [
+        "newspapers"
+      ],
+      "explanation": "Everyday adoption of an official name is gradual and uneven. Evidence: “Delivery workers, schools and local newspapers may use different forms”"
+    },
+    "37": {
+      "text": "An origin story, once published, can have an effect on present-day ____",
+      "answers": [
+        "debates"
+      ],
+      "explanation": "Even purely historical work can matter to current discussion. Evidence: “Publishing an origin story can affect present debates”"
+    },
+    "38": {
+      "text": "A disputed interpretation should not appear settled simply because a display lacks ____",
+      "answers": [
+        "space"
+      ],
+      "explanation": "A neat label must not turn a dispute into an apparent fact. Evidence: “just because a display has limited space”"
+    },
+    "39": {
+      "text": "The catalogue keeps forms found in records separate from any suggested ____",
+      "answers": [
+        "meaning"
+      ],
+      "explanation": "Attested forms and proposed meanings are distinguished. Evidence: “It separates an attested form from a proposed meaning”"
+    },
+    "40": {
+      "text": "A story being easy to retell does not prove the ____ of its evidence",
+      "answers": [
+        "strength"
+      ],
+      "explanation": "Repetition should not be mistaken for good evidence. Evidence: “It is to prevent the ease of repeating a story from being mistaken for the strength of its evidence”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "Wider promotion of the online collection took for granted that residents had the necessary technology.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The publicity helped some readers but assumed connections and devices. Evidence: “That helped some readers but assumed access to reliable connections and suitable devices”"
+    },
+    "2": {
+      "text": "The time staff spent entering telephone and paper requests was included in the project's costs.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The extra work was budgeted rather than treated as free. Evidence: “This extra work was counted in the project budget rather than treated as free labour”"
+    },
+    "3": {
+      "text": "The majority of the library's books were transferred to the new collection points.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Only a small browsing selection was available locally. Evidence: “most of the stock remained at the central building”"
+    },
+    "4": {
+      "text": "Most of the questions asked at the collection point concerned local history.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Local history photographs are one of several kinds of question listed, with no indication of how common each was. Evidence: “People asked for help understanding forms, finding local history photographs and using audio books on a phone”"
+    },
+    "5": {
+      "text": "After consultation, both weekly sessions were moved to the evening.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Only one of the two openings was moved. Evidence: “One opening was moved to an evening after consultation with shop staff”"
+    },
+    "6": {
+      "text": "The room next to the shop was obtained in return for a small ____.",
+      "answers": [
+        "rent"
+      ],
+      "explanation": "The library paid for the adjoining room. Evidence: “The library paid a modest rent for the adjoining room”"
+    },
+    "7": {
+      "text": "A later ____ for requests was introduced for urgent study materials.",
+      "answers": [
+        "deadline"
+      ],
+      "explanation": "Urgent educational items could be requested later than other items. Evidence: “The team added a late request deadline for urgent educational materials”"
+    },
+    "8": {
+      "text": "Staff would not retain copies of residents' personal ____ papers.",
+      "answers": [
+        "financial"
+      ],
+      "explanation": "Boundaries were set on what staff would handle. Evidence: “The library did not collect copies of private financial documents”"
+    },
+    "9": {
+      "text": "A ____ made it less likely that other visitors would overhear conversations.",
+      "answers": [
+        "screen"
+      ],
+      "explanation": "Evidence: “A quiet screen allowed conversations to be less audible to other visitors”"
+    },
+    "10": {
+      "text": "As well as borrowing records, the evaluation drew on a brief ____ of households.",
+      "answers": [
+        "survey"
+      ],
+      "explanation": "Evidence: “the district compared borrowing records with a short household survey”"
+    },
+    "11": {
+      "text": "Why did the evaluation separate new users from existing library members?",
+      "options": [
+        "To show that existing members preferred the central building.",
+        "To find out why some residents could not attend either session.",
+        "To decide which group should be given priority for requests.",
+        "To avoid overstating the number of excluded people reached."
+      ],
+      "answers": [
+        "To avoid overstating the number of excluded people reached."
+      ],
+      "explanation": "Members who simply changed collection point were not new users. Evidence: “confusing them would exaggerate how many previously excluded people the experiment had reached”"
+    },
+    "12": {
+      "text": "What was Hale's view of the volunteers' offer to run additional points?",
+      "options": [
+        "It would slow down the expansion of the service.",
+        "It was the fastest route to dependable opening hours.",
+        "Volunteers could support staff but not take their place.",
+        "Volunteers should take charge of records and referrals."
+      ],
+      "answers": [
+        "Volunteers could support staff but not take their place."
+      ],
+      "explanation": "Volunteers helped with publicity and events while employees kept responsibility for records and referrals; a volunteer-only model would have been faster, not slower. Evidence: “a reliable public service could not depend entirely on whoever happened to be free”"
+    },
+    "13": {
+      "text": "What does the writer say about the central library in the final paragraph?",
+      "options": [
+        "Its importance declined as more points were opened.",
+        "Its resources continued to support the smaller points.",
+        "It was in competition with digital services for funding.",
+        "It needed fewer staff once the network had been established."
+      ],
+      "answers": [
+        "Its resources continued to support the smaller points."
+      ],
+      "explanation": "The central library was not made redundant and its collection and staff served the network. Evidence: “Its collection, professional expertise and specialist spaces supported the smaller points”"
+    },
+    "14": {
+      "text": "provision for participants who preferred traditional equipment",
+      "explanation": "Drop-in sessions helped people who used a camera and paper record. Evidence: “some residents preferred a camera and a paper record. The project offered monthly drop-in sessions”"
+    },
+    "15": {
+      "text": "a warning that a labelling rule could make results seem more exact than they were",
+      "explanation": "Forcing a definite stage for every image would hide disagreement. Evidence: “Requiring a definite answer for every image would create apparent precision by hiding genuine disagreement”"
+    },
+    "16": {
+      "text": "additions to the method that arose from doubts about earlier results",
+      "explanation": "The second phase added paired observations and pruning records. Evidence: “These additions emerged from uncertainty in the first phase”"
+    },
+    "17": {
+      "text": "benefits for participants that were assessed apart from the research findings",
+      "explanation": "Social outcomes were welcomed but kept separate from data quality. Evidence: “The team welcomed these outcomes but kept them separate from claims about the quality of the seasonal data”"
+    },
+    "18": {
+      "text": "made clear how much information each result was based on",
+      "explanation": "Evidence: “She tracked each tree separately and reported the number of observations behind each summary”"
+    },
+    "19": {
+      "text": "explained why a plain picture could be more useful than an attractive one",
+      "explanation": "Evidence: “He demonstrated why a less beautiful but consistent viewpoint was often more useful”"
+    },
+    "20": {
+      "text": "arranged for someone else to take a participant's photographs when they were away",
+      "explanation": "Evidence: “Reyes also arranged pairs so that a participant away from home could ask another person to photograph the same branch”"
+    },
+    "21": {
+      "text": "gave guidance on observations that fell between two stages",
+      "explanation": "Evidence: “She supplied examples of borderline stages and allowed an uncertain category”"
+    },
+    "22": {
+      "text": "Seasonal Streets set out to discover where in the country leaves appeared first.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The aim was to study local differences, not a national record. Evidence: “The project sought to understand local differences in seasonal events, not to identify the single earliest leaf in the country”"
+    },
+    "23": {
+      "text": "Trees beside well-used roads were photographed more often than those in quieter places.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Evidence: “Trees near busy routes attracted more photographs, while those at the end of quiet streets were often neglected”"
+    },
+    "24": {
+      "text": "The team accepted that factors other than temperature might explain differences between streets.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Species, age and management also varied. Evidence: “The team resisted attributing the entire difference to temperature because tree species, age and management also varied”"
+    },
+    "25": {
+      "text": "Pruning was recorded because it had damaged several of the trees in the first year.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The passage says what pruning could do to the photographs, not that it had damaged trees in the first year. Evidence: “It also recorded pruning, which could remove the photographed branch or change the exposure of the remaining leaves”"
+    },
+    "26": {
+      "text": "The project's main strength was the low cost of collecting pictures.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The writer says cheap collection was not the greatest strength. Evidence: “Their greatest strength was not that many people could collect pictures cheaply”"
+    },
+    "27": {
+      "options": [
+        "Booking a court outside opening hours",
+        "What informal exchanges quietly achieved",
+        "Making every confirmation step quicker",
+        "How a success figure can hide those who struggle",
+        "The case for bringing back staffed desks",
+        "When ease of use is one-sided",
+        "Setting-up effort and how often a service is used"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "How a success figure can hide those who struggle"
+      ],
+      "explanation": "Booking when the building is closed is only one detail; the paragraph shows an average of successful bookings leaving out failed attempts. Evidence: “Counting the average booking time among successful app users excludes these attempts by definition”"
+    },
+    "28": {
+      "options": [
+        "Booking a court outside opening hours",
+        "What informal exchanges quietly achieved",
+        "Making every confirmation step quicker",
+        "How a success figure can hide those who struggle",
+        "The case for bringing back staffed desks",
+        "When ease of use is one-sided",
+        "Setting-up effort and how often a service is used"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Setting-up effort and how often a service is used"
+      ],
+      "explanation": "The costs of desks are mentioned in passing; the main point is distinguishing initial from repeated effort. Evidence: “Initial effort and repeated effort should therefore be distinguished”"
+    },
+    "29": {
+      "options": [
+        "Booking a court outside opening hours",
+        "What informal exchanges quietly achieved",
+        "Making every confirmation step quicker",
+        "How a success figure can hide those who struggle",
+        "The case for bringing back staffed desks",
+        "When ease of use is one-sided",
+        "Setting-up effort and how often a service is used"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "What informal exchanges quietly achieved"
+      ],
+      "explanation": "Conversations at the desk performed checking that a form may omit. Evidence: “Automation can also remove small conversations that previously performed an unrecognised function”"
+    },
+    "30": {
+      "options": [
+        "Booking a court outside opening hours",
+        "What informal exchanges quietly achieved",
+        "Making every confirmation step quicker",
+        "How a success figure can hide those who struggle",
+        "The case for bringing back staffed desks",
+        "When ease of use is one-sided",
+        "Setting-up effort and how often a service is used"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "When ease of use is one-sided"
+      ],
+      "explanation": "Legitimate friction is a qualification; the paragraph is about convenience that serves the provider. Evidence: “A service that makes actions easy only when profitable offers a selective kind of convenience”"
+    },
+    "31": {
+      "text": "A change that suits a service's typical user may make it harder for others to use.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Evidence: “a service can become more convenient for its typical user while becoming harder for others to use”"
+    },
+    "32": {
+      "text": "Transferring a task from employees to customers removes the effort involved.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "The writer says the effort may simply move. Evidence: “A change may also move effort from a paid worker to the customer without making that effort disappear”"
+    },
+    "33": {
+      "text": "An exception route that is seldom used is probably not worth keeping.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "The writer says such a route can be essential however rarely it is used, like an emergency exit. Evidence: “This route may be used rarely and still be essential”"
+    },
+    "34": {
+      "text": "The writer accepts that keeping alternative channels can be expensive.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Evidence: “Organisations often reply that maintaining alternatives is expensive. Sometimes that is true, and resources are finite”"
+    },
+    "35": {
+      "text": "Few organisations record how many users give up before completing a task.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The writer says unsuccessful attempts should be visible in an evaluation, but gives no information about how many organisations record them. Evidence: “It should be evaluated with unsuccessful attempts visible, not only completed transactions”"
+    },
+    "36": {
+      "text": "How much friction is acceptable should depend on how much ____ a decision carries.",
+      "answers": [
+        "risk"
+      ],
+      "explanation": "Friction is justified by the decision's risk, not by the provider's benefit from delay. Evidence: “Its justification should depend on the decision's risk rather than on whether the provider benefits from delay”"
+    },
+    "37": {
+      "text": "Repeating the same ____ is unhelpful if they rest on false assumptions about the user.",
+      "answers": [
+        "instructions"
+      ],
+      "explanation": "Evidence: “repeating the same instructions is not useful when the instructions assume something false about the user”"
+    },
+    "38": {
+      "text": "An exception route lets a person explain a problem to someone with the ____ to solve it.",
+      "answers": [
+        "authority"
+      ],
+      "explanation": "Evidence: “An effective exception route allows a person to describe the problem to someone with authority to resolve it”"
+    },
+    "39": {
+      "text": "Cost comparisons should include the later costs of errors that are left ____.",
+      "answers": [
+        "unresolved"
+      ],
+      "explanation": "Evidence: “the cost comparison should include work displaced onto users and the later costs of unresolved errors”"
+    },
+    "40": {
+      "text": "A good system deals with unusual cases without long delays or ____.",
+      "answers": [
+        "humiliation"
+      ],
+      "explanation": "Evidence: “handle unusual cases without humiliation or excessive delay”"
+    }
+  }
+}

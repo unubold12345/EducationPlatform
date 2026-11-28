@@ -38,8 +38,15 @@ def fold_table(page):
 
 with sync_playwright() as p:
  browser=p.chromium.launch();errors=[]
- # Guest: the tab, the tiles and a subject page are public; the drill asks for sign-in and its API refuses.
+ # Guests never enter the Workspace (owner rule 2026-11-23): the tab and every subject page ask for sign-in and come
+ # back to the same page where sign-in knows it; the APIs refuse the guest below.
  guest=browser.new_context(viewport={'width':1440,'height':950});gp=guest.new_page();gp.on('pageerror',lambda e:errors.append(str(e)))
+ for path in ['/workspace/workshop?exam=eesh','/labs/eesh/math','/labs/eesh/math/drill?topic=logarithm','/labs/eesh/math/forecast','/labs/eesh/math/part2','/labs/eesh/math/pace',
+   '/labs/eesh/math/formulas','/labs/eesh/math/plan','/labs/eesh/chemistry/tools','/labs/eesh/english/tools','/labs/eesh/english/grammar','/labs/eesh/history']:
+  gp.goto(BASE+path);expect(gp).to_have_url(BASE+'/login?next='+quote(path,safe=''));assert gp.locator('.wsp-side').count()==0,path
+ gp.close()
+ # A free account reads the tab, the tiles and a subject page.
+ reader=browser.new_context(viewport={'width':1440,'height':950});signup(reader,'ЭЕШ Workshop reader');gp=reader.new_page();gp.on('pageerror',lambda e:errors.append(str(e)))
  gp.goto(BASE+'/workspace/workshop?exam=eesh');tabs=gp.get_by_role('navigation',name='Шалгалт')
  expect(tabs.get_by_role('link',name='ЭЕШ')).to_have_attribute('aria-current','page')
  tiles=gp.locator('.workshop-tile');expect(tiles).to_have_count(5)
@@ -51,18 +58,16 @@ with sync_playwright() as p:
  # points by year, and the format table folded under «Бүтэц жилээр».
  expect(gp.get_by_role('heading',level=1)).to_have_text('Математик')
  for name in ['Workshop','Хамгийн их давтагддаг даалгавар','Сэдвийн оноо жилээр']:expect(gp.get_by_role('heading',name=name,exact=True)).to_be_visible()
- expect(gp.get_by_role('heading',name='Таны сул сэдэв')).to_have_count(0)
  expect(gp.get_by_role('region',name='Сэдвийн оноо жилээр').locator('tbody tr')).to_have_count(6)
  fold=fold_table(gp);expect(fold).to_be_hidden();gp.locator('summary',has_text='Бүтэц жилээр').click();expect(fold).to_be_visible()
  expect(fold).to_contain_text('2015–2026');expect(fold).to_contain_text('2020 оны mock байхгүй')
  expect(gp.get_by_role('link',name='Сэдвээр дасгал',exact=True)).to_have_attribute('href','/labs/eesh/math/drill')
- # «Дасгал» opens the drill page on that topic; a guest is asked to sign in and comes back to the drill page.
+ # «Дасгал» opens the drill page on that topic.
  gp.locator('a[aria-label$=": дасгал хийх"]').first.click();expect(gp).to_have_url(re.compile(r'/labs/eesh/math/drill\?topic=[a-z-]+$'))
- expect(gp.locator('#drill').get_by_role('link',name='Нэвтэрч')).to_have_attribute('href','/login?next=%2Flabs%2Feesh%2Fmath%2Fdrill')
- # An older ?topic= link on the subject page goes on to the drill page.
- gp.goto(BASE+'/labs/eesh/math?topic=logarithm');expect(gp).to_have_url(BASE+'/labs/eesh/math/drill?topic=logarithm');expect(gp.get_by_role('heading',level=1)).to_have_text('Логарифм')
+ # An older ?topic= link on the subject page goes on to the drill page (a free account has no topic drill, so no topic title).
+ gp.goto(BASE+'/labs/eesh/math?topic=logarithm');expect(gp).to_have_url(BASE+'/labs/eesh/math/drill?topic=logarithm');expect(gp.get_by_role('heading',level=1)).to_have_text('Сэдвээр дасгал')
  assert gp.goto(BASE+'/labs/eesh/history/drill').status==404
- # The 2027 forecast: linked from the subject page, public, with the predicted make-up, chances and the backtest.
+ # The 2027 forecast: linked from the subject page, open to every account, with the predicted make-up, chances and the backtest.
  gp.goto(BASE+'/labs/eesh/math');gp.get_by_role('link',name='2027 оны таамаг',exact=True).click();expect(gp).to_have_url(BASE+'/labs/eesh/math/forecast')
  expect(gp.get_by_role('heading',level=1)).to_have_text('2027 оны ЭЕШ: Математик хичээлд юу гарч болох вэ?')
  for name in ['Таамагласан бүтэц','Гарч болох сэдэв ба даалгавар','Даалгавар бүрээр','Чиглэлийн оноо','Хэр найдвартай вэ?']:expect(gp.get_by_role('heading',name=name,exact=True)).to_be_visible()
@@ -100,15 +105,13 @@ with sync_playwright() as p:
  expect(tree.locator('a').first).to_have_attribute('href',re.compile(r'^/labs/eesh/english/grammar\?topic='))
  expect(gp.get_by_role('tab',name=re.compile('^Mock-ийн асуулт'))).to_be_visible()
  for path in ['/labs/eesh/math/tools','/labs/eesh/math/grammar','/labs/eesh/english/part2','/labs/eesh/english/figures','/labs/eesh/english/formulas','/labs/eesh/math/reading','/labs/eesh/history/part2']:assert gp.goto(BASE+path).status==404,path
- # Pages with exam questions ask a guest to sign in and come back to the same page; their APIs refuse.
- for page_id in ['part2','pace']:
-  gp.goto(BASE+'/labs/eesh/math/'+page_id);expect(gp.get_by_role('link',name='Нэвтэрч')).to_have_attribute('href','/login?next=%2Flabs%2Feesh%2Fmath%2F'+page_id)
+ # The exam-question APIs refuse a guest.
  assert guest.request.get(TASK+'?subject=math&kind=part2&all=1').status==401
- # Formula sheet: public, by topic, every formula typeset.
+ # Formula sheet: open to every account, by topic, every formula typeset.
  gp.goto(BASE+'/labs/eesh/math/formulas');expect(gp.get_by_role('heading',level=1)).to_have_text('Томьёоны хуудас')
  assert gp.locator('section[id^="f-"]').count()>=25 and gp.locator('.katex').count()>=200;expect(gp.locator('.katex-error')).to_have_count(0)
- # Score planner for a guest: the forecast's topics at 50%.
- gp.goto(BASE+'/labs/eesh/math/plan');expect(gp.locator('input[type=range]')).to_be_visible();expect(gp.get_by_text('Нэвтэрвэл таны хариултаас тооцно')).to_be_visible()
+ # Score planner for an account with no answers yet: the forecast's topics at 50%.
+ gp.goto(BASE+'/labs/eesh/math/plan');expect(gp.locator('input[type=range]')).to_be_visible()
  assert gp.locator('ol li').count()>=10
  # The tools run in the browser on the site's own data.
  gp.goto(BASE+'/labs/eesh/chemistry/tools');bal=gp.get_by_role('region',name='Тэгшитгэл тэнцүүлэх')
@@ -123,9 +126,8 @@ with sync_playwright() as p:
  expect(pun).to_contain_text('9 : 3 : 3 : 1');pun.get_by_role('button',name='Aa × Aa',exact=True).click();expect(pun).to_contain_text('3 : 1');expect(pun.locator('table tbody tr')).to_have_count(2)
  gp.goto(BASE+'/labs/eesh/english/tools');forms=gp.get_by_role('region',name='Үгийн хэлбэр')
  forms.get_by_label('Хариу',exact=True).fill('qqq');forms.get_by_role('button',name='Шалгах').click();expect(forms.get_by_role('status')).to_contain_text('Буруу.')
- expect(forms.get_by_role('link',name='Нэвтэрч')).to_have_attribute('href','/login?next=%2Flabs%2Feesh%2Fenglish%2Ftools')
  phrases=gp.get_by_role('region',name='Phrasal verb ба хэлц үг');phrases.locator('button:not([aria-pressed])').first.click();expect(phrases.get_by_role('button',name='Дараах →')).to_be_visible()
- guest.close()
+ guest.close();reader.close()
 
  # Free account: no topic drill; a domain drill comes from the free paper and is checked by the practice API.
  free=browser.new_context(viewport={'width':1440,'height':950});signup(free,'ЭЕШ Workshop free')
@@ -151,8 +153,9 @@ with sync_playwright() as p:
  assert body['freeOnly'] and body['task'] and body['task']['slug']=='eesh-math-free',body
  assert not KEYS&set().union(*[set(question) for question in body['task']['questions']])
  for query in ['?subject=math&kind=reading&all=1','?subject=english&kind=part2&all=1','?subject=math&kind=part2','?subject=math&kind=part2&all=1&skip=nope','?subject=math&kind=part2&topic=equilibrium']:assert free.request.get(TASK+query).status==400,query
- for query in ['?subject=math&all=1','?subject=math&all=1&mode=years','?subject=math&domain=Алгебр&mode=years','?subject=math&topic=logarithm&mode=nope']:assert free.request.get(DRILL+query).status==400,query
- assert free.request.get(DRILL+'?subject=math&all=1&mode=pace').ok
+ # mode=pace went with the old ten-question trainer (2026-11-24); Цагийн менежмент uses the shared pace API.
+ for query in ['?subject=math&all=1','?subject=math&all=1&mode=years','?subject=math&domain=Алгебр&mode=years','?subject=math&topic=logarithm&mode=nope','?subject=math&all=1&mode=pace']:assert free.request.get(DRILL+query).status==400,query
+ assert free.request.get(DRILL+'?subject=math&all=1&mode=figures').ok
  fp.goto(BASE+'/labs/eesh/math/years');expect(fp.get_by_text('Жилээр харьцуулахад бүх оны mock хэрэгтэй')).to_be_visible()
  free.close()
 
@@ -209,10 +212,14 @@ with sync_playwright() as p:
  for i in range(10):assert items.nth(i).locator('figure, svg').count()>0,i
  page.goto(BASE+'/labs/eesh/math/years?topic=quadratic');items=page.locator('li[aria-labelledby^="drill-"]');expect(items.first).to_be_visible()
  years=[int(year) for year in items.locator('strong > span').all_inner_texts()];assert len(years)>=5 and years==sorted(set(years)),years
- # Pacing trainer: ten questions one at a time, then times and advice.
- page.goto(BASE+'/labs/eesh/math/pace');page.get_by_role('button',name='10 асуулт эхлүүлэх').click();expect(page.get_by_role('timer')).to_be_visible()
- for i in range(10):page.get_by_role('button',name=re.compile(r'^(Алгасах →|Дараах →|Дуусгах)$')).click()
- expect(page.get_by_text('Нийт хугацаа')).to_be_visible();expect(page.locator('table tbody tr')).to_have_count(10);expect(page.get_by_role('button',name='Дахин эхлэх')).to_be_visible()
+ # Цагийн менежмент: the shared trainer (2026-11-24) — a whole paper on its printed time, marked at the end. The run has
+ # its own address, so the page's back link returns to the picker, not to the subject page.
+ page.goto(BASE+'/labs/eesh/math/pace');expect(page.get_by_role('heading',level=1)).to_have_text('Цагийн менежмент')
+ mock=page.locator('[data-pace-mock]:not([data-locked])').first;mock.locator('[data-pace-section]').first.click()
+ page.locator('[data-pace-start]').click();expect(page.get_by_role('timer')).to_be_visible();expect(page).to_have_url(re.compile(r'/labs/eesh/math/pace\?mock=eesh-math-'))
+ page.locator('.answer-option').first.click();page.once('dialog',lambda d:d.accept());page.locator('[data-pace-finish]').click()
+ expect(page.locator('[data-pace-row]').first).to_be_visible()
+ page.get_by_role('link',name='← Цагийн менежмент').click();expect(page).to_have_url(BASE+'/labs/eesh/math/pace');expect(page.locator('[data-pace-start]')).to_be_visible()
  # Score planner from this student's checked answers.
  page.goto(BASE+'/labs/eesh/math/plan');expect(page.get_by_text(re.compile(r'\d+ шалгасан хариултаас'))).to_be_visible()
  # A missed English word goes to the vocabulary bank in its own deck.

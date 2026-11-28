@@ -1,7 +1,7 @@
 /* TOEFL iBT hub, briefing, sitting, practice and results. Scoped under .toefl-*; one accent colour from the site tokens. */
 .toefl-hub,.toefl-work,.toefl-results,.toefl-practice{--toefl-accent:var(--blue);min-width:0}
 .toefl-hub-head{max-width:780px;margin:30px 0}.toefl-hub-head h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.toefl-hub-head>p{color:var(--muted);line-height:1.8}
-.toefl-format{color:var(--muted);font-size:14px;margin:0 0 18px;line-height:1.7}
+.toefl-trademark{margin:28px 0 0}
 .toefl-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .toefl-card{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--paper);min-width:0}
 .toefl-card h2{font-size:22px;margin:0}.toefl-card p{font-size:14px;color:var(--muted);line-height:1.7;margin:0}
@@ -26,7 +26,7 @@
 .toefl-questions{display:grid;gap:14px;min-width:0}
 .toefl-question{border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
 .toefl-question header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
-.toefl-question>p{margin:0 0 10px;line-height:1.6}
+.toefl-question>p{margin:0 0 10px;font-family:inherit;font-size:var(--qa-size);font-weight:var(--qa-weight);line-height:var(--qa-leading);letter-spacing:0}
 .toefl-flag{border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;padding:5px 9px;font-size:12px;cursor:pointer}
 .toefl-flag[aria-pressed=true]{border-color:var(--toefl-accent);color:var(--toefl-accent)}
 .toefl-next{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 0}.toefl-next span{color:var(--muted);font-size:13px}
@@ -82,3 +82,5 @@
 @media (max-width:560px){.toefl-cards{grid-template-columns:1fr}.toefl-words p{font-size:16px;padding:14px;line-height:2.4}.toefl-slot{min-width:64px}}
 .toefl-gap-other{font-weight:600;letter-spacing:.08em;white-space:nowrap}
 .toefl-practice{display:grid;gap:14px;margin:0 0 14px}.toefl-practice-audio p{margin:0 0 8px}
+/* The text stays in view while a long question list scrolls past it (owner 2026-11-28), as JLPT's passage does. */
+@media (min-width:901px){.toefl-split>.toefl-text{position:sticky;top:calc(var(--wsp-top,0px) + 16px);max-height:calc(100dvh - var(--wsp-top,0px) - 32px);overscroll-behavior:contain}}

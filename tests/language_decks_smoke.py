@@ -66,7 +66,7 @@ with sync_playwright() as p:
  expect(tabs.get_by_role('link',name='JLPT')).to_have_attribute('aria-current','page')
  expect(fp.get_by_role('heading',name='N5 үгсийн сан')).to_be_visible();expect(fp.get_by_role('heading',name='N4 үгсийн сан')).to_be_visible()
  assert fp.get_by_text('Сонсгол лаб').count()==0 and fp.get_by_text('IELTS даалгавар').count()==0,'JLPT tab shows only JLPT'
- expect(fp.locator('.workshop-tile').first).to_contain_text('JLPT багцад багтана')
+ expect(fp.locator('.workshop-note')).to_contain_text('JLPT багцад багтана')
  expect(fp.locator('.workshop-tile').first).to_have_attribute('href','/workspace/plans')
  # The last tab is remembered.
  fp.goto(BASE+'/workspace/workshop');expect(tabs.get_by_role('link',name='JLPT')).to_have_attribute('aria-current','page')
@@ -82,12 +82,56 @@ with sync_playwright() as p:
  expect(fp.get_by_text('JLPT багцад багтана').first).to_be_visible();assert fp.get_by_text('イチ').count()==0
  assert free.request.post(REVIEW.format('jlpt-kanji-n5'),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403
  # The TOEFL tab (owner requests 2026-11-19): speaking and writing practice, and the nine mocks' listening and reading labs,
- # open to every account to browse, in the IELTS tab's order.
+ # in the IELTS tab's order. Every account sees the tiles; speaking and writing open with the TOEFL plan (2026-11-23).
  fp.goto(BASE+'/workspace/workshop?exam=toefl');expect(tabs.get_by_role('link',name='TOEFL')).to_have_attribute('aria-current','page')
- expect(fp.locator('.workshop-tile')).to_have_count(5)
- for index,href in enumerate(['/labs/toefl-speaking','/labs/toefl-writing','/labs/toefl-listening','/labs/toefl-reading','/labs/grammar?exam=toefl']):expect(fp.locator('.workshop-tile').nth(index)).to_have_attribute('href',href)
+ # Then the English word decks (Академик үгс, 2026-11-28), Цагийн менежмент (every exam, 2026-11-24) and the Pro book library
+ # (Workshop → Номын сан, 2026-11-23).
+ expect(fp.locator('.workshop-tile')).to_have_count(9)
+ for index,href in enumerate(['/labs/toefl-speaking','/labs/toefl-writing','/labs/toefl-listening','/labs/toefl-reading','/labs/grammar?exam=toefl','/labs/english-words?exam=toefl','/labs/pace/toefl','/labs/library','/labs/progress?exam=toefl']):expect(fp.locator('.workshop-tile').nth(index)).to_have_attribute('href',href)
  assert fp.get_by_text('N5 үгсийн сан').count()==0 and fp.get_by_text('Speaking Lab').count()==0,'TOEFL tab shows only TOEFL'
  fp.screenshot(path=str(ART/'workshop-toefl-tab.png'),full_page=True)
+ # TOEFL speaking and writing need the TOEFL plan (owner 2026-11-23): a free account gets the locked panel, and the
+ # report and review routes refuse it before anything is held.
+ for path,title in [('/labs/toefl-speaking','TOEFL ярих дадлага'),('/labs/toefl-writing','TOEFL бичих студи')]:
+  fp.goto(BASE+path);expect(fp.get_by_role('heading',name=title)).to_be_visible()
+  expect(fp.get_by_text('TOEFL Basic, TOEFL Pro багцад багтана')).to_be_visible();assert fp.get_by_text('Listen and Repeat').count()==0 and fp.get_by_text('Build a Sentence').count()==0,path
+ interview={'topic':'commuting','language':'mn','answers':[{'question':1,'transcript':'I usually study at the library because it is quiet and I can focus on my work there for many hours every day.','seconds':30}]}
+ assert free.request.post(BASE+'/api/labs/toefl-speaking',headers=ORIGIN,data=interview).status==403
+ # IELTS listening and reading (owner 2026-11-23): only Test 1 and the first sample are free; the rest are listed, locked.
+ fp.goto(BASE+'/labs/ielts-listening');expect(fp.locator('[data-test]')).to_have_count(5);expect(fp.locator('[data-locked] [data-test]')).to_have_count(4)
+ fp.locator('[data-test="2"]').click();expect(fp.locator('[data-drill-locked]')).to_have_count(4);expect(fp.locator('[data-drill-locked]').first).to_have_attribute('href','/workspace/plans?exam=ielts')
+ assert 'Booking swimming lessons' in fp.content() and 'Westfield Leisure Centre' not in fp.content(),'a locked test sends its title, never its script'
+ # The recordings are not public files: Test 1 plays for anyone, Tests 2–5 need the plan even with the URL.
+ assert free.request.get(BASE+'/listening-lab/t1-breakfast.mp3').status==200
+ for drill in ['t2-chocolate','t3-garden','t4-cafe','t5-birds']:assert free.request.get(BASE+'/listening-lab/'+drill+'.mp3').status==403,drill
+ guest=browser.new_context();assert guest.request.get(BASE+'/listening-lab/t2-chocolate.mp3').status==401,'signed out';guest.close()
+ fp.goto(BASE+'/labs/ielts-reading');expect(fp.locator('button[data-sample]')).to_have_count(1);expect(fp.locator('a[data-sample-locked]')).to_have_count(4)
+ assert free.request.patch(BASE+'/api/labs/ielts-reading/samples/takhi',headers=ORIGIN,data={'action':'retry','attempts':0}).status==403
+ # A free account sees the mocks with their briefing links, not the lab pages.
+ fp.goto(BASE+'/labs/toefl-listening');expect(fp.locator('a[data-mock^="toefl-"]')).to_have_count(9)
+ assert fp.locator('a[href^="/labs/mock/"]').count()==0,'a locked mock links to its briefing'
+ free.close()
+
+ # IELTS Basic: the IELTS workshops only, never the JLPT/HSK/TOPIK decks or the TOEFL mocks' labs (owner rule 2026-11-20).
+ english=browser.new_context(viewport={'width':1280,'height':900});signup(english,'English Decks');subscribe(english,'ielts_basic')
+ ep=english.new_page();ep.on('pageerror',lambda e:errors.append(str(e)))
+ ep.goto(BASE+'/workspace/workshop?exam=hsk');expect(ep.locator('.workshop-note')).to_contain_text('HSK багцад багтана')
+ expect(ep.locator('.workshop-tile').nth(1)).to_have_attribute('href','/workspace/plans')
+ ep.goto(BASE+'/labs/words/hsk-1');expect(ep.get_by_text('HSK багцад багтана').first).to_be_visible()
+ for deck in ['hsk-1','jlpt-n5','kana-hiragana']:
+  assert english.request.post(REVIEW.format(deck),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403,deck
+ ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[data-mock^="toefl-"]')).to_have_count(9)
+ assert ep.locator('a[href^="/labs/mock/"]').count()==0,'IELTS Basic does not open the TOEFL mocks'
+ ep.goto(BASE+'/labs/ielts-reading');expect(ep.locator('a[href^="/labs/mock/reading/ielts-"]').first).to_be_visible()
+ expect(ep.locator('button[data-sample]')).to_have_count(5);expect(ep.locator('a[data-sample-locked]')).to_have_count(0)
+ ep.goto(BASE+'/labs/ielts-listening');expect(ep.locator('[data-locked] [data-test]')).to_have_count(0);ep.locator('[data-test="2"]').click();expect(ep.locator('[data-drill^="t2-"]')).to_have_count(4)
+ for drill in ['t2-chocolate','t5-birds']:
+  audio=english.request.get(BASE+'/listening-lab/'+drill+'.mp3');assert audio.status==200 and audio.headers['content-type']=='audio/mpeg',drill
+ english.close()
+
+ # TOEFL Basic opens the TOEFL speaking and writing studios (owner 2026-11-23).
+ toefl=browser.new_context(viewport={'width':1280,'height':900});signup(toefl,'TOEFL Decks');subscribe(toefl,'toefl_basic')
+ fp=toefl.new_page();fp.on('pageerror',lambda e:errors.append(str(e)))
  # TOEFL Speaking: five Listen and Repeat scenes (no AI) and six interview topics, under the Workshop tab.
  fp.goto(BASE+'/labs/toefl-speaking');expect(fp.get_by_role('heading',name='Listen and Repeat')).to_be_visible()
  expect(fp.get_by_role('tablist',name='Нөхцөл байдал').get_by_role('tab')).to_have_count(5)
@@ -100,23 +144,7 @@ with sync_playwright() as p:
  expect(fp.locator('.toefl-practice .toefl-build')).to_have_count(1)
  fp.get_by_role('tab',name='Discussion').click();expect(fp.locator('.toefl-task')).to_be_visible()
  fp.screenshot(path=str(ART/'toefl-writing-discussion.png'),full_page=True)
- # A free account sees the mocks with their briefing links, not the lab pages.
- fp.goto(BASE+'/labs/toefl-listening');expect(fp.locator('a[data-mock^="toefl-"]')).to_have_count(9)
- assert fp.locator('a[href^="/labs/mock/"]').count()==0,'a locked mock links to its briefing'
- free.close()
-
- # IELTS Basic: the IELTS workshops only, never the JLPT/HSK/TOPIK decks or the TOEFL mocks' labs (owner rule 2026-11-20).
- english=browser.new_context(viewport={'width':1280,'height':900});signup(english,'English Decks');subscribe(english,'ielts_basic')
- ep=english.new_page();ep.on('pageerror',lambda e:errors.append(str(e)))
- ep.goto(BASE+'/workspace/workshop?exam=hsk');expect(ep.locator('.workshop-tile').nth(1)).to_contain_text('HSK багцад багтана')
- expect(ep.locator('.workshop-tile').nth(1)).to_have_attribute('href','/workspace/plans')
- ep.goto(BASE+'/labs/words/hsk-1');expect(ep.get_by_text('HSK багцад багтана').first).to_be_visible()
- for deck in ['hsk-1','jlpt-n5','kana-hiragana']:
-  assert english.request.post(REVIEW.format(deck),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403,deck
- ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[data-mock^="toefl-"]')).to_have_count(9)
- assert ep.locator('a[href^="/labs/mock/"]').count()==0,'IELTS Basic does not open the TOEFL mocks'
- ep.goto(BASE+'/labs/ielts-reading');expect(ep.locator('a[href^="/labs/mock/reading/ielts-"]').first).to_be_visible()
- english.close()
+ toefl.close()
 
  # Basic: decks open; the page, cards, quiz and saved progress.
  # One exam's plan opens that exam's decks only: JLPT first leaves HSK locked, then the HSK plan opens it too.
@@ -126,7 +154,9 @@ with sync_playwright() as p:
  page=basic.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(BASE+'/workspace/workshop?exam=hsk');expect(page.get_by_role('heading',name='HSK 1 үгсийн сан')).to_be_visible()
  expect(page.locator('.workshop-tile').first).to_have_attribute('href','/labs/pinyin')
- expect(page.locator('.workshop-tile').nth(1)).to_have_attribute('href','/labs/words/hsk-1');expect(page.locator('.workshop-tile').nth(1)).to_contain_text('Суралцаж эхлэх')
+ expect(page.locator('.workshop-tile').nth(1)).to_have_attribute('href','/labs/words/hsk-1')
+ # Tiles carry no badge or link line (owner 2026-11-26); the whole tile is the link.
+ expect(page.locator('.workshop-tile :is(.wsp-tag, .text-link)')).to_have_count(0)
  page.goto(BASE+'/workspace/workshop?exam=jlpt');expect(page.locator('.workshop-tile').first).to_have_attribute('href','/labs/kana')
  page.locator('.workshop-tile').nth(1).click();expect(page).to_have_url(BASE+'/labs/words/jlpt-n5')
  expect(page.get_by_role('heading',name='JLPT N5',exact=True)).to_be_visible()

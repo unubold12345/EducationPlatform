@@ -78,18 +78,19 @@ def generate(page,exam,level,topic=None,custom=None):
 
 with sync_playwright() as p:
  browser=p.chromium.launch();errors=[]
- # Signed out: the page sends to sign-in, the route refuses; an unknown exam is not found.
+ # Signed out: every page sends to sign-in (owner rule 2026-11-23), the route refuses; an unknown exam is not found (below, signed in).
  guest=browser.new_context();gp=guest.new_page()
  gp.goto(BASE+'/labs/reading/jlpt');expect(gp).to_have_url(re.compile(r'/login\?next='))
  assert guest.request.post(API,headers=ORIGIN,data=body()).status==401
- assert gp.goto(BASE+'/labs/reading/ielts').status==404
+ gp.goto(BASE+'/labs/reading/ielts');expect(gp).to_have_url(re.compile(r'/login\?next='))
  guest.close()
 
  # Free account: locked tile on each exam tab, locked page, 403 from the route.
  free=browser.new_context(viewport={'width':1280,'height':900});signup(free,'Free Reading');fp=free.new_page();fp.on('pageerror',lambda e:errors.append(str(e)))
+ assert fp.goto(BASE+'/labs/reading/ielts').status==404
  for exam,title,level in [('jlpt','JLPT','n5-kanji'),('hsk','HSK','hsk-1'),('topik','TOPIK','topik-1')]:
   fp.goto(BASE+'/workspace/workshop?exam='+exam);tile=fp.locator('.workshop-tile').filter(has_text='Унших дасгал')
-  expect(tile).to_have_attribute('href','/workspace/plans');expect(tile).to_contain_text(PLANS(title))
+  expect(tile).to_have_attribute('href','/workspace/plans');expect(fp.locator('.workshop-note')).to_contain_text(PLANS(title))
   fp.goto(BASE+'/labs/reading/'+exam);expect(fp.get_by_role('heading',name=title+' · Унших дасгал')).to_be_visible()
   expect(fp.locator('main, .wsp-content').get_by_text(PLANS(title)).first).to_be_visible();assert fp.get_by_role('button',name=re.compile('^Текст үүсгэх')).count()==0
   denied=free.request.post(API,headers=ORIGIN,data=body(exam=exam,level=level));assert denied.status==403 and title+' багцад' in denied.json()['error'],denied.text()
@@ -101,7 +102,7 @@ with sync_playwright() as p:
  basic.add_init_script(SPEECH)
  page=basic.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(BASE+'/workspace/workshop?exam=jlpt');tile=page.locator('.workshop-tile').filter(has_text='Унших дасгал')
- expect(tile).to_have_attribute('href','/labs/reading/jlpt');expect(tile).to_contain_text('Уншиж эхлэх')
+ expect(tile).to_have_attribute('href','/labs/reading/jlpt')
  tile.click();expect(page).to_have_url(BASE+'/labs/reading/jlpt');expect(page.get_by_role('heading',name='Унших дасгал',exact=True)).to_be_visible()
  expect(page.get_by_role('navigation',name='Workspace цэс').get_by_role('link',name='Workshop')).to_have_attribute('aria-current','page')
  expect(page.get_by_text('Эхний текстээ үүсгээрэй')).to_be_visible()

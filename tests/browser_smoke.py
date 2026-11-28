@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
 
 BASE = os.environ.get("TEST_BASE_URL", "http://localhost:3001").rstrip("/")
@@ -14,7 +15,9 @@ with sync_playwright() as p:
     response = page.goto(BASE)
     assert response.status == 200
     page.wait_for_load_state("networkidle")
-    expect(page.get_by_role("heading", name="Жинхэнэ шалгалт шиг.")).to_be_visible()
+    # The hero states site details (owner 2026-11-26): the mock count, then one row each for mocks, results, ЭЕШ, Workspace.
+    expect(page.locator("h1#home-hero-title")).to_contain_text("бүтэн mock")
+    expect(page.locator(".home-hero-facts dt")).to_have_text(["Mock", "Дүн", "ЭЕШ", "Workspace"])
     assert page.locator("html").get_attribute("lang") == "mn"
     page.screenshot(path=str(artifacts / "homepage-desktop.png"), full_page=True)
     expect(page.get_by_role("link", name="Lexlab-ийн эрх үзэх")).to_have_attribute("href", "https://lexlab.site/plan")
@@ -47,11 +50,70 @@ with sync_playwright() as p:
     page.goto(BASE)
     expect(page.locator(".site-header nav a")).to_have_text(["Хөтөлбөрүүд", "Workspace"])
     expect(page.locator('.site-footer a[href="/plans"]')).to_have_count(0)
-    for path in ["/", "/programs", "/programs/sat", "/programs/ielts", "/programs/entrance", "/workspace/plans", "/exams"]:
+    for path in ["/", "/programs", "/programs/sat", "/programs/ielts", "/programs/entrance"]:
         page.goto(BASE + path)
         assert page.locator('a[href*="/practice"], a[href*="/exercises"], a[href*="/learn/"]').count() == 0, path
     page.goto(BASE + "/programs/ielts")
     expect(page.get_by_role("heading", name="Writing & Speaking workshop")).to_be_visible()
+    # Guests never enter the Workspace (owner rule 2026-11-23): every address inside it asks for sign-in and no rail
+    # is drawn, whether the homepage links to it or not.
+    for path in ["/workspace", "/workspace/plans", "/workspace/workshop", "/exams", "/exams/sat", "/exams/sat-full-01", "/labs/ielts-writing", "/labs/sat-rw",
+                 "/labs/eesh/math", "/labs/library", "/workshops/ielts-writing-data", "/subscribe/sat_basic", "/checkout/sat-full-01", "/workspace/no-such-page", "/labs/no-such-lab"]:
+        page.goto(BASE + path)
+        assert page.url.startswith(BASE + "/login"), path
+        assert page.locator(".wsp-side").count() == 0, path
+    page.goto(BASE + "/exams/sat")
+    expect(page).to_have_url(BASE + "/login?next=%2Fexams%2Fsat")
+    page.goto(BASE)
+    page.locator(".home-hero-actions a.button").click()
+    expect(page).to_have_url(BASE + "/login?next=%2Fworkspace")
+    # A session cookie that is not a session gets no further than the server's own check.
+    forged = browser.new_context()
+    forged.add_cookies([{"name": "education-platform.session_token", "value": "not-a-session.signature", "url": BASE}])
+    forged_page = forged.new_page()
+    forged_page.goto(BASE + "/exams/sat")
+    expect(forged_page).to_have_url(BASE + "/login?next=%2Fexams%2Fsat")
+    assert forged_page.locator(".wsp-side").count() == 0
+    forged.close()
+    # Signing in after a homepage link was turned away lands on that page at once: the form loads the page in full, so
+    # the router does not replay the guest's "go to sign-in" answer (a blank sign-in page, 2026-11-24).
+    returning = browser.new_context()
+    back = returning.new_page()
+    back.on("pageerror", lambda error: errors.append(str(error)))
+    back_email, back_password = "qa-browser-back-" + uuid4().hex[:12] + "@example.invalid", "Local-Test-" + uuid4().hex
+    assert returning.request.post(BASE + "/api/auth/sign-up/email", headers={"Origin": BASE}, data={"name": "Browser return QA", "email": back_email, "password": back_password}).ok
+    returning.clear_cookies()
+    back.goto(BASE)
+    back.wait_for_load_state("networkidle")
+    back.locator('.launch-panel a[href="/exams/sat"]').click()
+    expect(back).to_have_url(BASE + "/login?next=%2Fexams%2Fsat")
+    back.get_by_label("Имэйл", exact=True).fill(back_email)
+    back.get_by_label("Нууц үг", exact=True).fill(back_password)
+    back.get_by_role("button", name="Нэвтрэх", exact=True).click()
+    expect(back).to_have_url(BASE + "/exams/sat", timeout=20000)
+    expect(back.locator(".mock-card")).to_have_count(9)
+    expect(back.locator('.wsp-nav a[href="/exams"]')).to_have_attribute("aria-current", "page")
+    # Signing out is a full load too: the sign-in page shows, and the Workspace asks for sign-in again.
+    back.goto(BASE + "/workspace/profile")
+    back.get_by_role("button", name="Гарах", exact=True).click()
+    expect(back).to_have_url(BASE + "/login", timeout=20000)
+    expect(back.locator(".auth-card")).to_be_visible()
+    back.goto(BASE + "/exams/sat")
+    expect(back).to_have_url(BASE + "/login?next=%2Fexams%2Fsat")
+    returning.close()
+    # The rest is seen signed in; sign-in from a guarded address returns to it.
+    page.goto(BASE + "/exams/ielts")
+    expect(page).to_have_url(BASE + "/login?next=%2Fexams%2Fielts")
+    page.get_by_role("link", name="Бүртгүүлэх", exact=True).click()
+    page.mouse.move(0, 0)
+    page.get_by_label("Нэр", exact=True).fill("Browser QA")
+    page.get_by_label("Имэйл", exact=True).fill("qa-browser-" + uuid4().hex[:12] + "@example.invalid")
+    page.get_by_label("Нууц үг", exact=True).fill("Local-Test-" + uuid4().hex)
+    page.get_by_role("button", name="Бүртгүүлэх", exact=True).click()
+    expect(page).to_have_url(BASE + "/exams/ielts", timeout=20000)
+    for path in ["/workspace/plans", "/exams"]:
+        page.goto(BASE + path)
+        assert page.locator('a[href*="/practice"], a[href*="/exercises"], a[href*="/learn/"]').count() == 0, path
     # The library lists five categories (incl. HSK); SAT collects nine mocks and IELTS twelve.
     page.goto(BASE + "/exams")
     expect(page.locator(".library-list .exam-card")).to_have_count(7)  # SAT, IELTS, ЭЕШ, JLPT, HSK, TOEFL, TOPIK
@@ -66,7 +128,7 @@ with sync_playwright() as p:
     page.goto(BASE)
     page.keyboard.press("Tab")
     expect(page.get_by_role("link", name="Үндсэн агуулга руу")).to_be_focused()
-    # Every Workshop activity, including guest lab entry, lives inside the same Workspace.
+    # Every Workshop activity lives inside the same Workspace.
     for width in [1440, 390, 320]:
         page.set_viewport_size({"width": width, "height": 844})
         for theme in ["light", "dark"]:
@@ -95,7 +157,7 @@ with sync_playwright() as p:
             page.screenshot(path=str(artifacts / "homepage-mobile.png"), full_page=True)
     assert not errors, errors
     browser.close()
-    print("PASS: navigation, removed exercise routes and links, 404, keyboard skip link, desktop and mobile layouts; no browser page errors.")
+    print("PASS: navigation, removed exercise routes and links, guests sent to sign-in from every Workspace address (forged cookie too) and back after registering, 404, keyboard skip link, desktop and mobile layouts; no browser page errors.")
 
 
 

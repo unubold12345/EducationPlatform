@@ -22,7 +22,7 @@
   font: inherit; font-size: 14px; font-weight: 650; text-decoration: none; cursor: pointer; transition: transform .15s, background .15s, opacity .15s;
 }
 .primary { background: var(--btn-bg); color: var(--btn-ink); }
-.primary:hover:not(:disabled) { background: var(--btn-hover); transform: translateY(-1px); }
+.primary:hover:not(:disabled) { background: var(--btn-hover); }
 .primary:disabled, .secondary:disabled { opacity: .5; cursor: default; }
 .secondary { border-color: var(--line); background: transparent; color: var(--ink); padding: 8px 14px; font-size: 13px; }
 .secondary:hover:not(:disabled) { background: var(--soft); }
@@ -71,7 +71,7 @@
 .next strong { color: var(--good); }
 
 .block { margin-top: 22px; }
-.block h4 { margin: 0 0 10px; color: var(--muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.block h4 { margin: 0 0 10px; color: var(--muted); font-size: 12px; letter-spacing: 0; }
 .block h4 small { margin-left: 4px; color: var(--ink); }
 .priorities { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; counter-reset: step; }
 .priorities li {
@@ -92,7 +92,7 @@
 
 .fixes, .words { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
 .fixes li, .words li { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; }
-.kind { display: inline-block; margin-bottom: 4px; color: var(--bad); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.kind { display: inline-block; margin-bottom: 4px; color: var(--bad); font-size: 11px; font-weight: 700; letter-spacing: 0; }
 .kind[data-kind="vocabulary"], .kind[data-kind="style"] { color: var(--blue); }
 .kind[data-kind="punctuation"], .kind[data-kind="spelling"] { color: var(--warn); }
 .diff, .words p:first-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; margin: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }

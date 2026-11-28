@@ -37,11 +37,11 @@ export function drillEligible(question: PracticeQuestion, english: boolean) {
 export type DrillFilter = { topic: string } | { domain: string } | { all: true };
 /**
  * How the drill picks (2026-11-20 workshops): `topic` ten of one topic or area; `figures` only questions with a drawing,
- * graph or table; `years` one question per year, oldest first (the same skill across the years); `pace` ten for the
- * pacing trainer (`all` mixes every area).
+ * graph or table (`all` mixes every area); `years` one question per year, oldest first (the same skill across the years).
+ * (The ten-question `pace` set went when ЭЕШ moved to the shared time-management trainer, 2026-11-24.)
  */
-export type DrillMode = "topic" | "figures" | "years" | "pace";
-export const DRILL_MODES: readonly DrillMode[] = ["topic", "figures", "years", "pace"];
+export type DrillMode = "topic" | "figures" | "years";
+export const DRILL_MODES: readonly DrillMode[] = ["topic", "figures", "years"];
 export const isDrillMode = (value: unknown): value is DrillMode => (DRILL_MODES as readonly unknown[]).includes(value);
 /** Reads ?topic=, ?domain= or ?all=1 against the subject's insights; anything else is refused. */
 export function drillFilter(insights: EeshInsights, params: URLSearchParams): DrillFilter | null {
@@ -65,7 +65,7 @@ export function drillChoices(insights: EeshInsights): DrillChoice[] {
   ];
 }
 /** The Workshop pages under /labs/eesh/<subject>/ that take a picker value in their address. */
-export type EeshPage = "drill" | "figures" | "years" | "pace" | "part2" | "reading";
+export type EeshPage = "drill" | "figures" | "years" | "part2" | "reading";
 /** A workshop page (2026-11-20, owner request: the drill opens on its own page) for a picker value, or the bare page. */
 export function drillHref(subject: string, value?: string, page: EeshPage = "drill") {
   const base = `/labs/eesh/${subject}/${page}`;

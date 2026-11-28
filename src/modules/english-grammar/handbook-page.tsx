@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getSession } from "@/lib/session";
 import { lockedTopic, publicTopic } from "@/modules/sat-workshop/lessons";
 import { Icon } from "@/modules/workspace/icons";
-import { BookHero, BookPage, bookButton, Fine, LessonHead, LessonNav, RuleCards, SittingNotice, type BookStat } from "@/components/book-page";
+import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards, SittingNotice, type BookStat } from "@/components/book-page";
 import { BookDone, BookPath, BookRing, BookTabs, TabButton, type PathFilter, type PathTopic } from "@/components/book-client";
 import { findHandbookTopic, freeHandbookTopic, HANDBOOK, HANDBOOK_ITEMS, type HandbookTopic } from "./handbook";
 import { EXAM_NAMES, HANDBOOK_PROGRESS_STORE as STORE, usedIn, type HandbookExam, type TreeEntry } from "./handbook-shared";
@@ -109,6 +109,5 @@ export function HandbookBook({ data, back, eyebrow, lead, filterLink = true }: {
         lockedMocks={mocks.locked} signedIn={data.signedIn} loginHref={data.loginHref} plansHref={data.plansHref} exam={exam} /> },
     ]} />
     <LessonNav prev={data.prev} next={data.next} />
-    <Fine>Дүрэм, дасгалыг энэ сайтад зориулж бичсэн, багшийн хяналт хүлээж буй ноорог. Бүлэг бүрийн эхний сэдэв бүх хэрэглэгчид нээлттэй.</Fine>
   </BookPage>;
 }

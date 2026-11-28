@@ -18,6 +18,10 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 11). "Section
   transcript practice. No audio was synthesized for them.
 - Creating new catalog items and replacing content media are unfinished.
 - Content accuracy depends on manual review.
+- The pages no longer say that site-written content awaits teacher review (owner request, 2026-11-27): the English
+  grammar handbook, SAT lessons, the JLPT/HSK/TOPIK/TOEFL briefings, the HSK result note and the ЭЕШ formula, tools and
+  forecast pages. The review is still outstanding. The notes that AI-generated material is not teacher-checked (Reading
+  Lab, the Asian-language reading texts, exams from a file and their print sheet) were removed the same day; it still is not.
 - Local PGlite works with single-connection settings; broad production concurrency and scale are
   unverified.
 - AI and speech features depend on third-party models and local model caches; quality, latency and

@@ -79,7 +79,15 @@ export function BookPath({ label, topics, current, path, book, store, filters, f
 }) {
   const solved = useLessonStore(store);
   const [filter, setFilter] = useState(preset);
-  const list = useRef<HTMLDivElement>(null);
+  const list = useRef<HTMLDivElement>(null), nav = useRef<HTMLElement>(null), shownTopic = useRef(current);
+  useEffect(() => {
+    // Topic links keep the page where it is (owner 2026-11-24: switching topics jumped to the hero at the top). Only when
+    // the reader was already below the start of the path and lesson does the new topic open at that start, not mid-way.
+    if (shownTopic.current === current) return;
+    shownTopic.current = current;
+    const layout = nav.current?.parentElement;
+    if (layout && layout.getBoundingClientRect().top < 0) layout.scrollIntoView({ block: "start" });
+  }, [current]);
   useEffect(() => {
     // The current topic scrolls into the list's view (down the column, or along the strip on narrow screens); the page stays.
     const box = list.current, link = box?.querySelector<HTMLElement>('[aria-current="page"]');
@@ -96,7 +104,7 @@ export function BookPath({ label, topics, current, path, book, store, filters, f
   }
   const note = filters?.find(item => item.id === filter)?.note;
   const href = (id: string) => `${path}?topic=${id}${filterParam && filter !== "all" ? `&${filterParam}=${filter}` : ""}`;
-  return <nav className={styles.path} aria-label={label}>
+  return <nav ref={nav} className={styles.path} aria-label={label}>
     {filters?.length ? <div className={styles.filter} role="group" aria-label="Шалгалтаар шүүх">{filters.map(item => <button key={item.id} type="button"
       aria-pressed={filter === item.id} onClick={() => setFilter(item.id)}>{item.label}</button>)}</div> : null}
     {note ? <p className={styles.filterNote}>{note}: {shown.length} сэдэв</p> : null}
@@ -106,13 +114,13 @@ export function BookPath({ label, topics, current, path, book, store, filters, f
         <ol>{group.entries.map(({ topic, number }) => {
           const done = topic.open ? doneIn(solved, `${book}/${topic.id}/`) : 0;
           const complete = topic.open && topic.count > 0 && done >= topic.count;
-          return <li key={topic.id}><Link href={href(topic.id)} prefetch={false} aria-current={topic.id === current ? "page" : undefined}>
+          return <li key={topic.id}><Link href={href(topic.id)} prefetch={false} scroll={false} aria-current={topic.id === current ? "page" : undefined}>
             <span className={styles.node} style={ring(topic.count ? done / topic.count : 0)} data-complete={complete ? "true" : undefined}>
               <span>{complete ? <Icon name="check" size={16} /> : topic.open ? number : <Lock />}</span>
             </span>
             <span className={styles.nodeText}><strong>{topic.title}</strong>
-              <small>{topic.sub ? <span lang="en">{topic.sub}</span> : topic.open ? `${done} / ${topic.count} зөв` : "Багцад"}</small>
-              {topic.sub ? <span className="sr-only">{topic.open ? `, ${done} / ${topic.count} зөв` : ", багцад"}</span> : null}</span>
+              {topic.sub ? <small><span lang="en">{topic.sub}</span></small> : topic.open ? <small>{done} / {topic.count} зөв</small> : null}
+              {topic.sub || !topic.open ? <span className="sr-only">{topic.open ? `, ${done} / ${topic.count} зөв` : ", түгжээтэй"}</span> : null}</span>
           </Link></li>;
         })}</ol>
       </section>)}</div> : <p className={styles.empty}>Сэдэв олдсонгүй.</p>}

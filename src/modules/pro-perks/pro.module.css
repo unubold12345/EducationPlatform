@@ -16,6 +16,8 @@
   display: inline-flex; align-items: center; min-height: 26px; padding: 3px 11px; border-radius: 999px;
   background: var(--wsp-accent-soft); color: var(--wsp-accent); font-size: 12.5px; font-weight: 700; white-space: nowrap;
 }
+/* One badge per plan, wrapping: a joined list of three plans was wider than a phone. */
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
 .chips a {
   display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px; border: 1px solid var(--wsp-line); border-radius: 999px;
@@ -38,18 +40,24 @@
 .note { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--wsp-line); color: var(--wsp-muted); font-size: 12.5px; line-height: 1.5; }
 
 .parts, .monthGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 14px 0 0; }
+/* Four parts (IELTS, TOEFL) sit two by two instead of three and one. */
+.parts[data-count="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .parts > div, .monthGrid > div { padding: 10px 12px; border-radius: 12px; background: var(--wsp-chip); }
 .parts dt, .monthGrid dt { color: var(--wsp-muted); font-size: 12.5px; font-weight: 600; }
 .parts dd, .monthGrid dd { margin: 2px 0 0; font-size: 20px; font-weight: 720; font-variant-numeric: tabular-nums; }
 .parts dd small { color: var(--wsp-muted); font-size: 12.5px; font-weight: 600; }
 .parts dd.raw, .monthGrid dd.raw { font-size: 12px; font-weight: 550; }
+.parts + .raw { margin-top: 10px; }
 
 /* Trend: one series in the accent; recessive grid and axis text. */
 .trend { margin: 16px 0 0; }
 .trend svg { display: block; width: 100%; height: auto; margin-top: 6px; overflow: visible; }
 .gridLine { stroke: var(--wsp-line); stroke-width: 1; }
-.axis { fill: var(--wsp-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.axis { fill: var(--wsp-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .line { fill: none; stroke: var(--wsp-accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.trend .line { stroke-width: 2.5; }
+.area { fill: color-mix(in srgb, var(--wsp-accent) 13%, transparent); }
+.lastLabel { fill: var(--wsp-text); font-size: 13px; font-weight: 720; font-variant-numeric: tabular-nums; }
 .dot { fill: var(--wsp-accent); stroke: var(--wsp-card); stroke-width: 2; }
 .hit { fill: transparent; }
 .point:hover .dot { r: 7; }
@@ -62,7 +70,9 @@
 .weakList li { display: grid; gap: 8px; padding: 14px; border: 1px solid var(--wsp-line); border-radius: 14px; }
 .weakList p { margin: 0; font-size: 14px; line-height: 1.55; }
 .weakList :global(.button) { justify-self: start; }
-.weakHead { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 10px; font-size: 14.5px; }
+.weakHead { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px 10px; font-size: 14.5px; }
+.weakHead strong { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.rank { display: inline-grid; place-items: center; flex: none; width: 22px; height: 22px; border-radius: 999px; background: var(--wsp-accent-soft); color: var(--wsp-accent); font-size: 12px; font-weight: 720; }
 .weakHead span { color: var(--wsp-muted); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
 
 .allTypes { margin-top: 14px; font-size: 13.5px; }
@@ -72,6 +82,8 @@
 .allTypes thead th, .table thead th { color: var(--wsp-muted); font-size: 12px; font-weight: 650; }
 .allTypes td, .table td:last-child { font-variant-numeric: tabular-nums; }
 .table a { color: var(--wsp-text); }
+/* Long mock titles and pass notes break inside their cell, so the table never scrolls a 320 px phone sideways. */
+.table th, .table td { overflow-wrap: anywhere; }
 
 .stack { display: grid; gap: 16px; min-width: 0; }
 .change { color: var(--wsp-bad); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -85,19 +97,26 @@
 .goal { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 10px; border-radius: 999px; background: var(--wsp-amber-soft); color: var(--wsp-amber); font-size: 12.5px; font-weight: 650; white-space: nowrap; }
 .heroMeta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
 .facts { display: grid; gap: 6px; margin: 12px 0 0; padding: 12px 14px 12px 32px; border-radius: 12px; background: var(--wsp-accent-soft); font-size: 14px; line-height: 1.5; }
+.facts li:only-child { margin-left: -18px; list-style: none; }
 .refLine { stroke: var(--wsp-muted); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.7; }
+/* The gap to the next line: sentence, bar, the scale's start and the line's value under its ends. */
+.next { display: grid; gap: 8px; margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--wsp-accent-soft); }
+.next p { margin: 0; font-size: 14px; line-height: 1.5; }
+.next .meter { background: var(--wsp-card); }
+.nextEnds { display: flex; justify-content: space-between; color: var(--wsp-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
 
 /* ---------- Overview */
 .trackGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin: 0 0 16px; padding: 0; list-style: none; }
-.trackCard { display: grid; align-content: start; gap: 8px; min-width: 0; padding: 16px 18px; border: 1px solid var(--wsp-line); border-radius: 18px; background: var(--wsp-card); box-shadow: var(--wsp-shadow-card); }
+.trackCard { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 16px 18px; border: 1px solid var(--wsp-line); border-radius: 18px; background: var(--wsp-card); box-shadow: var(--wsp-shadow-card); }
 .trackCard h3 { margin: 0; font-size: 16px; font-weight: 720; }
 .trackValue { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; margin: 2px 0 0; }
 .trackValue strong { font-size: 32px; font-weight: 760; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .trackValue span { color: var(--wsp-muted); font-size: 13px; font-weight: 600; }
 .trackMeta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; color: var(--wsp-muted); font-size: 13px; font-weight: 600; }
 .spark { width: 96px; height: 30px; margin-left: auto; overflow: visible; }
-.more { justify-self: start; margin-top: 2px; color: var(--wsp-accent); font-size: 13.5px; font-weight: 650; text-decoration: none; }
+.more { align-self: flex-start; margin-top: auto; padding-top: 2px; color: var(--wsp-accent); font-size: 13.5px; font-weight: 650; text-decoration: none; }
 .more:hover { text-decoration: underline; }
+.card > .more { display: inline-block; margin-top: 14px; }
 
 .notStarted { margin: 0 0 16px; padding: 16px 18px; border: 1px dashed var(--wsp-line-strong); border-radius: 18px; }
 .notStarted h2 { margin: 0 0 4px; font-size: 16px; font-weight: 700; }
@@ -136,7 +155,7 @@
 .drillHead { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 10px; font-size: 13.5px; }
 .drillHead span { color: var(--wsp-muted); font-weight: 600; }
 .passage { margin: 0 0 10px; padding: 12px 14px; border-left: 3px solid var(--wsp-line-strong); background: var(--wsp-chip); font-size: 15px; line-height: 1.6; white-space: pre-line; }
-.prompt { margin: 0 0 12px; font-size: 15.5px; font-weight: 600; line-height: 1.5; white-space: pre-line; }
+.prompt { margin: 0 0 12px; font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; white-space: pre-line; }
 .numberField { display: grid; gap: 6px; max-width: 260px; font-size: 13px; font-weight: 600; color: var(--wsp-muted); }
 .numberField input { min-height: 40px; padding: 6px 10px; border: 1px solid var(--wsp-line-strong); border-radius: 10px; background: var(--wsp-card); color: var(--wsp-text); font-size: 16px; }
 .feedback { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: var(--wsp-chip); font-size: 14px; line-height: 1.55; }

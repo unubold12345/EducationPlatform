@@ -42,9 +42,7 @@ export function HomeSwitcher({ programs, labs }: { programs: HomeProgram[]; labs
     <div role="tabpanel" id={"home-panel-" + segment} aria-labelledby={"home-tab-" + segment} className="wsp-hero-panel">
       {segment === "ai" ? <>
         <Composer state={state} onChange={setState} onSubmit={submit} />
-        {error ? <p className="wsp-error" role="alert">{error}</p> : null}
-        <p className="wsp-fine">Илгээхэд таны мессеж, зураг AI руу очно. Чат таны бүртгэлд хадгалагдана.</p>
-      </> : segment === "exams" ? <div className="wsp-pick-grid">
+        {error ? <p className="wsp-error" role="alert">{error}</p> : null}      </> : segment === "exams" ? <div className="wsp-pick-grid">
         {programs.map(program => <Link key={program.href} href={program.href} className={"wsp-pick " + program.tone}><strong>{program.label}</strong><span>{program.detail}</span><Icon name="arrow" size={18} /></Link>)}
       </div> : <div className={"wsp-pick-grid is-three" + (labs.length === 4 ? " is-four" : "")}>
         {labs.length ? labs.map(lab => <Link key={lab.href} href={lab.href} prefetch={false} className="wsp-pick"><Icon name={lab.icon} size={22} /><strong>{lab.label}</strong><span>{lab.detail}</span></Link>)

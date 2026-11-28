@@ -15,8 +15,9 @@ export function EeshFrame({ insights, current, eyebrow, title, lead, head, hero,
   insights: EeshInsights; current: EeshFrameId; eyebrow?: string; title?: string; lead?: ReactNode; head?: ReactNode; hero?: ReactNode;
   note?: ReactNode; children: ReactNode;
 }) {
+  // The time-management page's back link returns to its picker while a run is open (owner 2026-11-24).
   const back = current === "overview" ? { href: "/workspace/workshop?exam=eesh", label: "Workshop · ЭЕШ" }
-    : { href: "/labs/eesh/" + insights.subject, label: `${insights.label} · ЭЕШ` };
+    : { href: "/labs/eesh/" + insights.subject, label: `${insights.label} · ЭЕШ`, ...(current === "pace" ? { run: "Цагийн менежмент" } : {}) };
   return <WorkshopFrame back={back} head={hero ?? <FrameHead eyebrow={eyebrow ?? `ЭЕШ · ${insights.label}`} title={title ?? insights.label} lead={lead}>{head}</FrameHead>}>
     {children}
     {note ? <p className={styles.note}>{note}</p> : null}

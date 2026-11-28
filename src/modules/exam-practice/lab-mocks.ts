@@ -30,6 +30,10 @@ const catalogs: Record<LabExam, () => { slug: string; title: string; theme?: str
   topik: () => topikMocks.map(mock => ({ slug: mock.slug, title: mock.title, theme: mock.theme })),
 };
 
+/** An exam's mocks in list order: its free mock first, then the catalogue (also the time-management trainer's list). */
+export const labCatalog = (exam: LabExam) =>
+  [...freeMocksOf(exam).map(mock => ({ slug: mock.slug, title: mock.title, theme: undefined as string | undefined })), ...catalogs[exam]()];
+
 // The question ids of a skill in a mock, from its source definition (the structure, which publishing never changes).
 const skillCache = new Map<string, string[]>();
 function skillQuestions(slug: string, skill: LabSkill) {
@@ -47,7 +51,7 @@ function skillQuestions(slug: string, skill: LabSkill) {
 }
 
 export async function labMocks(userId: string | undefined, exam: LabExam, skill: LabSkill): Promise<LabMock[]> {
-  const list = [...freeMocksOf(exam).map(mock => ({ slug: mock.slug, title: mock.title, theme: undefined as string | undefined })), ...catalogs[exam]()]
+  const list = labCatalog(exam)
     .map(mock => ({ ...mock, ids: skillQuestions(mock.slug, skill) })).filter(mock => mock.ids.length);
   const slugs = list.map(mock => mock.slug);
   const [access, rows] = await Promise.all([
@@ -64,7 +68,8 @@ export async function labMocks(userId: string | undefined, exam: LabExam, skill:
       slug: mock.slug, title: mock.title, ...(mock.theme ? { theme: mock.theme } : {}),
       open: kind !== "locked" && Boolean(userId), access: kind,
       href: kind !== "locked" && userId ? `/labs/mock/${skill}/${mock.slug}` : "/exams/" + mock.slug,
-      note: kind === "free" ? "Үнэгүй" : kind === "bought" ? "Нээлттэй" : kind === "plan" ? "Багцад" : MOCK_PRICE_LABEL,
+      // A mock the plan includes has no tag (owner 2026-11-25: remove the «Багцад» badge everywhere).
+      note: kind === "free" ? "Үнэгүй" : kind === "bought" ? "Нээлттэй" : kind === "plan" ? "" : MOCK_PRICE_LABEL,
       questions: mock.ids.length, checked: checked.length, correct: checked.filter(id => done[id].correct).length,
     };
   });

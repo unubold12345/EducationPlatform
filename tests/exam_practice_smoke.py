@@ -220,9 +220,17 @@ with sync_playwright() as p:
     # IELTS: replayable audio, the transcript after a check, writing and speaking help.
     slug="ielts-academic-02"
     page.goto(BASE+"/exams/"+slug+"/practice")
-    expect(page.locator(".practice-sections button")).to_have_count(6)
+    expect(page.locator('nav[aria-label="Хэсгүүд"] button')).to_have_count(6)
     expect(page.locator(":is(.exam-toolbar,.study-head,.sheet-head) h1")).to_contain_text("Listening")
     audio=page.locator("[data-practice-audio] audio")
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio?part=1")
+    # The four parts are chosen in the practice rail, like every other exam's sections (owner 2026-11-28).
+    parts=page.locator('.study-rail nav[aria-label="Listening parts"] button')
+    expect(parts).to_have_count(4)
+    parts.nth(1).click()
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio?part=2")
+    expect(parts.nth(1)).to_have_attribute("aria-current","true")
+    parts.nth(0).click()
     expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio?part=1")
     expect(page.locator("[data-practice-audio] input[type=range]")).to_be_enabled()
     expect(page.locator("[data-practice-audio]").get_by_role("button",name="Тоглуулах")).to_be_enabled()

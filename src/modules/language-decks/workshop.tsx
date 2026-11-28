@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { DeckSummary, LanguageExam } from "./catalog";
 import { READING_LABEL } from "./catalog";
+import { PACE_COPY, pacePath } from "../pace/catalog";
 
 // Workshop → JLPT / HSK / TOPIK: the script/sound basics tile (Kana, Pinyin or Hangul) first, then one tile per word deck. Server
 // component; each page and the review route check the plan again.
@@ -33,16 +34,19 @@ const WRITING: Partial<Record<LanguageExam, { art: string[]; text: string }>> = 
   topik: { art: ["쓰", "기", "글"], text: "TOPIK Ⅱ mock-уудын 쓰기 51–54: өгүүлбэр нөхөх, график тайлбарлах, эссэ бичих." },
 };
 
+// Цагийн менежмент (2026-11-24): a timed section of a mock, whole, against the real clock.
+const PACE_ART: Record<LanguageExam, string[]> = { jlpt: ["時", "間", "⏱"], hsk: ["时", "间", "⏱"], topik: ["시", "간", "⏱"] };
+
+// No badge or link line on a tile (owner request 2026-11-26); a locked tile opens the plans page, and the note under the
+// grid names the plans.
 export function LanguageWorkshop({ exam, decks, open, plans }: { exam: LanguageExam; decks: DeckSummary[]; open: boolean; plans: string[] }) {
   return <>
     <div className="workshop-index-grid wsp-workshop-grid">
       <Link className="workshop-tile" href={open ? BASICS[exam].href : "/workspace/plans"} prefetch={false}>
         <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={exam === "jlpt" ? "ja" : exam === "hsk" ? "zh-Latn" : "ko"}>{BASICS[exam].art.map(glyph => <span key={glyph}>{glyph}</span>)}</div>
         <div className="workshop-tile-body">
-          <span className="wsp-tag tone-blue">{BASICS[exam].tag}</span>
           <h2>{BASICS[exam].title}</h2>
           <p>{BASICS[exam].text}</p>
-          <span className="text-link">{open ? "Нээх ↗" : `${plans.join(", ")} багцад багтана →`}</span>
         </div>
       </Link>
       {decks.map(deck => {
@@ -51,41 +55,40 @@ export function LanguageWorkshop({ exam, decks, open, plans }: { exam: LanguageE
         return <Link key={deck.id} className="workshop-tile" href={open ? "/labs/words/" + deck.id : "/workspace/plans"} prefetch={false}>
           <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={deck.lang}>{(ART[deck.id] ?? []).map(glyph => <span key={glyph}>{glyph}</span>)}</div>
           <div className="workshop-tile-body">
-            <span className="wsp-tag tone-blue">{kanji ? `${exam.toUpperCase()} ${deck.level} · ${deck.words} ханз` : `${deck.title} · ${deck.words} үг`}</span>
             <h2>{deck.level} {kanji ? "ханз" : "үгсийн сан"}</h2>
             <p>{kanji ? `${deck.lessons} сэдэвт хичээл: on/kun уншлага, утга, жишээ үг, карт ба quiz.` : `${deck.lessons} сэдэвт хичээл: ${READING_LABEL[exam]}, дуудлага, жишээ өгүүлбэр, карт ба quiz.`}</p>
             {open && deck.started ? <p className="workshop-progress"><i aria-hidden="true"><b style={{ width: share + "%" }} /></i>{deck.mastered} цээжилсэн{deck.due ? ` · ${deck.due} давтах` : ""}</p> : null}
-            <span className="text-link">{open ? (deck.started ? "Үргэлжлүүлэх ↗" : "Суралцаж эхлэх ↗") : `${plans.join(", ")} багцад багтана →`}</span>
           </div>
         </Link>;
       })}
       <Link className="workshop-tile" href={open ? "/labs/reading/" + exam : "/workspace/plans"} prefetch={false}>
         <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={exam === "jlpt" ? "ja" : exam === "hsk" ? "zh" : "ko"}>{READING[exam].art.map(glyph => <span key={glyph}>{glyph}</span>)}</div>
         <div className="workshop-tile-body">
-          <span className="wsp-tag tone-blue">Унших · AI ба mock</span>
           <h2>Унших дасгал</h2>
           <p>{READING[exam].text}</p>
-          <span className="text-link">{open ? "Уншиж эхлэх ↗" : `${plans.join(", ")} багцад багтана →`}</span>
         </div>
       </Link>
       <Link className="workshop-tile" href={open ? "/labs/listening/" + exam : "/workspace/plans"} prefetch={false}>
         <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={exam === "jlpt" ? "ja" : exam === "hsk" ? "zh" : "ko"}>{LISTENING[exam].art.map(glyph => <span key={glyph}>{glyph}</span>)}</div>
         <div className="workshop-tile-body">
-          <span className="wsp-tag tone-blue">Сонсох · mock</span>
           <h2>Сонсох дасгал</h2>
           <p>{LISTENING[exam].text}</p>
-          <span className="text-link">{open ? "Сонсож эхлэх ↗" : `${plans.join(", ")} багцад багтана →`}</span>
         </div>
       </Link>
       {WRITING[exam] ? <Link className="workshop-tile" href={open ? "/labs/writing/" + exam : "/workspace/plans"} prefetch={false}>
         <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={exam === "hsk" ? "zh" : "ko"}>{WRITING[exam].art.map(glyph => <span key={glyph}>{glyph}</span>)}</div>
         <div className="workshop-tile-body">
-          <span className="wsp-tag tone-blue">Бичих · mock</span>
           <h2>Бичих дасгал</h2>
           <p>{WRITING[exam].text}</p>
-          <span className="text-link">{open ? "Бичиж эхлэх ↗" : `${plans.join(", ")} багцад багтана →`}</span>
         </div>
       </Link> : null}
+      <Link className="workshop-tile" href={open ? pacePath(exam) : "/workspace/plans"} prefetch={false} data-pace-tile={exam}>
+        <div className="workshop-tile-art workshop-glyphs" aria-hidden="true" lang={exam === "jlpt" ? "ja" : exam === "hsk" ? "zh" : "ko"}>{PACE_ART[exam].map(glyph => <span key={glyph}>{glyph}</span>)}</div>
+        <div className="workshop-tile-body">
+          <h2>Цагийн менежмент</h2>
+          <p>{PACE_COPY[exam].tile}</p>
+        </div>
+      </Link>
     </div>
     {!open ? <p className="wsp-muted workshop-note">{exam.toUpperCase()}-ийн хэсгүүд {plans.join(", ")} багцад багтана.</p> : null}
   </>;

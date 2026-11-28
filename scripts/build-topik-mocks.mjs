@@ -119,7 +119,7 @@ for (const level of ['I', 'II']) {
   const spec = structure[level];
   const levelDir = level === 'I' ? 'topik-i' : 'topik-ii';
   const levelNumber = level === 'I' ? 1 : 2;
-  for (const number of [1, 2, 3]) {
+  for (const number of [1, 2, 3, 4, 5, 6]) {
     const file = join(root, levelDir, `mock-0${number}.json`);
     if (!existsSync(file)) { console.warn(`skip ${file}: not written yet`); continue; }
     const form = JSON.parse(readFileSync(file, 'utf8'));

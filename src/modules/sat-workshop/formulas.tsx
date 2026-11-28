@@ -45,7 +45,7 @@ export function FormulaSheet() {
 /** The test's graphing calculator beside the Desmos lessons (the same embed the SAT mocks offer under Tools). */
 export function DesmosPanel() {
   return <div className={styles.desmos}>
-    <iframe title="Desmos graphing calculator" src="https://www.desmos.com/calculator?embed" loading="lazy" />
+    <iframe title="Desmos graphing calculator" src="https://www.desmos.com/calculator" loading="lazy" />
     <p>Desmos · интернет шаардлагатай. Шалгалтын Math хэсэгт яг ийм тооны машин нээлттэй.</p>
   </div>;
 }

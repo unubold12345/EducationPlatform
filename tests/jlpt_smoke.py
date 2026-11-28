@@ -30,6 +30,14 @@ with sync_playwright() as p:
     page=context.new_page()
     errors=[]
     page.on('pageerror',lambda error:errors.append(str(error)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): the hub asks for sign-in, so the rest is seen signed in.
+    page.goto(BASE+'/exams/jlpt')
+    expect(page).to_have_url(BASE+'/login?next=%2Fexams%2Fjlpt')
+    assert page.locator('.wsp-side').count()==0
+    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'jlpt-n5-01'}).status==401
+    email='qa-exam-jlpt-'+uuid4().hex[:12]+'@example.invalid'
+    password='Local-Test-'+uuid4().hex
+    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'JLPT QA','email':email,'password':password}).ok
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.jlpt')).to_be_visible()
     page.goto(BASE+'/exams/jlpt')
@@ -38,10 +46,6 @@ with sync_playwright() as p:
     page.get_by_role('link',name='N4 · Суурь шат',exact=True).click()
     expect(page.locator('.jlpt-cards')).to_contain_text('85')
     fits(page,'hub-n4')
-    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'jlpt-n5-01'}).status==401
-    email='qa-exam-jlpt-'+uuid4().hex[:12]+'@example.invalid'
-    password='Local-Test-'+uuid4().hex
-    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'JLPT QA','email':email,'password':password}).ok
     for level,count,stage_counts in [('N5',67,[21,22,24]),('N4',85,[28,29,28])]:
         slug='jlpt-'+level.lower()+'-01'
         practice=BASE+'/api/exam-practice/'+slug

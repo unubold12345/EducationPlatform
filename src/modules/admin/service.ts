@@ -12,8 +12,9 @@ import { guidedTasks } from "@/modules/workshops/guided";
 import { addCalendarMonth, defaultTermPrice, findAnyPlan, findSubscriptionPlan, parsePriceKey, PLAN_SALE_MIN, saleEndFromDate, validPlanPrice, validSalePrice } from "@/modules/subscriptions/plans";
 import { revalidatePath } from "next/cache";
 import { authFeatures, isDemoEmail } from "@/lib/auth-features";
-import { CREDIT_ALLOWANCE_LIMITS, CREDIT_GRANT_LIMITS, CREDIT_PACK_COUNT, CREDIT_PACK_LIMITS, creditPeriod, defaultAllowances, isAllowanceKey, validAllowance, validCreditPacks, validGrant } from "@/modules/credits/pricing";
+import { CREDIT_ALLOWANCE_LIMITS, CREDIT_GRANT_LIMITS, CREDIT_PACK_COUNT, CREDIT_PACK_LIMITS, defaultAllowances, isAllowanceKey, validAllowance, validCreditPacks, validGrant } from "@/modules/credits/pricing";
 import { creditPackKey, creditPacks } from "@/modules/credits/purchase";
+import { freeMonthRow } from "@/modules/credits/service";
 import { notify } from "@/modules/notifications/service";
 import { planGrantedNotice } from "@/modules/notifications/rules";
 
@@ -111,8 +112,8 @@ export async function adminMutation(actorId:string, input:unknown) {
         const note=await tx.adminNote.create({data:{userId:target,authorId:actorId,text:reason.trim()}});
         details={note:note.id};
       } else if(action==="grant-credits") {
-        // A bonus for the current Ulaanbaatar month only; it expires with the month like the allowance.
-        const period=creditPeriod(Date.now());
+        // A bonus for the student's current free-credit month only (counted from registration); it expires with it.
+        const period=await freeMonthRow(tx,target);
         const before=await tx.creditPeriod.findUnique({where:{userId_period:{userId:target,period}},select:{bonus:true}});
         const row=await tx.creditPeriod.upsert({where:{userId_period:{userId:target,period}},create:{userId:target,period,bonus:Number(amount)},update:{bonus:{increment:Number(amount)}},select:{bonus:true}});
         details={period,amount,bonusBefore:before?.bonus??0,bonusAfter:row.bonus};

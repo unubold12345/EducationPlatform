@@ -161,25 +161,25 @@ with sync_playwright() as p:
     page.locator(".admin-rows .admin-row").filter(has=page.locator(".admin-cell-title",has_text=re.compile(r"^IELTS Pro$"))).get_by_role("button",name="Засах").click()
     expect(page.locator(".admin-row-form input[name=amount]")).to_have_value("45500")
     page.goto(BASE+"/admin?tab=pricing&kind=history");expect(page.locator(".admin-table-wrap tbody tr").first).to_contain_text("₮45,500")
-    price(59900,"Local price restored after verification")
+    price(49900,"Local price restored after verification")
     # The three-month row: its own price on the page and in new three-month orders, the monthly one untouched.
     price(150000,"Local three-month price verification",target="ielts_pro:3m")
     page.goto(BASE+"/admin?tab=pricing")
     quarter_row=page.locator(".admin-rows .admin-row").filter(has=page.locator(".admin-cell-title",has_text=re.compile(r"^IELTS Pro · 3 сар$")))
-    expect(quarter_row).to_contain_text("₮150,000");expect(quarter_row).to_contain_text("/ 3 сар");expect(quarter_row).to_contain_text("анхны ₮159,900")
+    expect(quarter_row).to_contain_text("₮150,000");expect(quarter_row).to_contain_text("/ 3 сар");expect(quarter_row).to_contain_text("анхны ₮133,900")
     page.goto(BASE+"/admin?tab=pricing&kind=history");expect(page.locator(".admin-table-wrap tbody tr").first).to_contain_text("IELTS Pro · 3 сар")
     page.goto(BASE+"/workspace/plans?exam=ielts&term=3");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮150,000")
-    page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮59,900")
+    page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮49,900")
     quarter_order=student.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_pro","months":3})
     assert quarter_order.ok and quarter_order.json()["amountMnt"]==150000,quarter_order.text()
-    price(159900,"Local three-month price restored",target="ielts_pro:3m")
+    price(133900,"Local three-month price restored",target="ielts_pro:3m")
     stale_quarter=student.request.post(BASE+"/api/subscriptions/orders/"+quarter_order.json()["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"})
     assert stale_quarter.status==409,"an order priced before the change is refused, never charged the old price"
-    assert student.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_pro","months":3}).json()["amountMnt"]==159900
+    assert student.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_pro","months":3}).json()["amountMnt"]==133900
     # Sales: validated, audited, shown beside the regular price, charged on new orders, and cancelled again.
     def sale(amount,reason,target="ielts_pro",**extra):
         return admin.request.post(BASE+"/api/admin",headers=ORIGIN,data={"action":"set-sale","target":target,"amount":amount,"reason":reason,**extra})
-    for bad in [{"amount":59900},{"amount":60000},{"amount":39950},{"amount":999},{"amount":"39900"},{"amount":39900,"saleEndsAt":"2020-01-01"},{"amount":39900,"saleEndsAt":"soon"},{"amount":None,"saleEndsAt":"2099-01-01"},{"amount":39900,"extra":1}]:
+    for bad in [{"amount":49900},{"amount":50000},{"amount":39950},{"amount":999},{"amount":"39900"},{"amount":39900,"saleEndsAt":"2020-01-01"},{"amount":39900,"saleEndsAt":"soon"},{"amount":None,"saleEndsAt":"2099-01-01"},{"amount":39900,"extra":1}]:
         assert sale(reason="Invalid sale check",**bad).status==400,bad
     for retired in ["sat","english_pro","english_pro:3m"]:
         assert admin.request.post(BASE+"/api/admin",headers=ORIGIN,data={"action":"set-sale","target":retired,"amount":20000,"reason":"Retired plan sale"}).status==400,retired
@@ -187,7 +187,7 @@ with sync_playwright() as p:
     ok=sale(39900,"Local sale verification",saleEndsAt="2099-12-31");assert ok.ok,(ok.status,ok.text())
     page.goto(BASE+"/workspace/plans?exam=ielts")
     card=page.locator('.pricing-card[data-program="ielts_pro"]')
-    expect(card.locator(".pricing-price s")).to_have_text("₮59,900")
+    expect(card.locator(".pricing-price s")).to_have_text("₮49,900")
     expect(card.locator(".pricing-price strong")).to_have_text("₮39,900")
     expect(card.locator(".pricing-sale-note")).to_contain_text("Хямдарсан үнэ")
     expect(page.locator('.pricing-card[data-program="ielts_basic"] .pricing-price s')).to_have_count(0)
@@ -201,25 +201,25 @@ with sync_playwright() as p:
     assert sale_order.ok and sale_order.json()["amountMnt"]==39900,sale_order.text()
     assert sale(None,"Local sale cancelled after verification").ok
     page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price s')).to_have_count(0)
-    expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮59,900")
+    expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮49,900")
     stale=student.request.post(BASE+"/api/subscriptions/orders/"+sale_order.json()["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"})
     assert stale.status==409,stale.text()
     fresh_order=student.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_pro"}).json()
-    assert fresh_order["amountMnt"]==59900 and fresh_order["id"]==sale_order.json()["id"],fresh_order
+    assert fresh_order["amountMnt"]==49900 and fresh_order["id"]==sale_order.json()["id"],fresh_order
     student.request.post(BASE+"/api/subscriptions/orders/"+fresh_order["id"]+"/confirm",headers=ORIGIN,data={"decision":"decline"})
     page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]")).to_have_count(0)
     expect(page.locator("main")).to_contain_text("Хямдралын түүх")
     # A three-month sale shows on the three-month view only, and is cancelled again.
     assert sale(129900,"Local three-month sale verification",target="ielts_pro:3m").ok
     page.goto(BASE+"/workspace/plans?exam=ielts&term=3")
-    expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price s')).to_have_text("₮159,900")
+    expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price s')).to_have_text("₮133,900")
     expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮129,900")
     page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price s')).to_have_count(0)
     assert sale(None,"Local three-month sale cancelled",target="ielts_pro:3m").ok
     # A regular price at or below the sale clears the sale with it.
     assert sale(39900,"Local sale for the price change check").ok
     price(35000,"Local price below the sale");page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]")).to_have_count(0)
-    price(59900,"Local price restored after the sale check")
+    price(49900,"Local price restored after the sale check")
     # Credit packs: the whole list is validated and saved at once, shown on the plans page, and reset to the defaults.
     def packs(value,reason="Local credit pack list verification",target="packs"):
         return admin.request.post(BASE+"/api/admin",headers=ORIGIN,data={"action":"set-credit-packs","target":target,"packs":value,"reason":reason})
@@ -258,10 +258,10 @@ with sync_playwright() as p:
     credits(3500,"Local credit amount verification")
     page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-credits')).to_contain_text("3,500")
     page.goto(BASE+"/admin?tab=pricing&kind=credits");expect(page.locator('.admin-credit-allowances [data-credit-key="ielts_pro"]')).to_contain_text("3,500 кредит")
-    page.goto(BASE+"/admin?tab=pricing&kind=history&filter=set-price");expect(page.locator(".admin-table-wrap tbody tr").first).to_contain_text("₮59,900")
+    page.goto(BASE+"/admin?tab=pricing&kind=history&filter=set-price");expect(page.locator(".admin-table-wrap tbody tr").first).to_contain_text("₮49,900")
     credits(3000,"Local credit amount restored after verification")
     page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-credits')).to_contain_text("3,000")
-    expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮59,900")
+    expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮49,900")
     # Single-question fix publishes a new version through validation; invalid fixes are refused.
     detail=admin.request.get(BASE+"/api/admin/content/sat-full-01").json()
     revision=(detail["draft"] or {}).get("revision",0)
@@ -287,7 +287,7 @@ with sync_playwright() as p:
             page.goto(BASE+"/admin?tab=pricing");assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     page.set_viewport_size({"width":1440,"height":1000});page.evaluate("localStorage.setItem('education-theme','light')")
     page.goto(BASE+"/")
-    assert float(page.locator(".education-backdrop").evaluate("el=>getComputedStyle(el).opacity"))>=.4
+    expect(page.locator(".education-backdrop")).to_have_count(0)
     page.screenshot(path=str(ART/"background-vivid-light.png"),full_page=True)
     assert not errors,errors
     browser.close()

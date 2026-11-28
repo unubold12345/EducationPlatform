@@ -7,7 +7,7 @@ import { findReadingSample } from "../src/modules/reading-lab/samples.ts";
 import { subscriptionPlans } from "../src/modules/subscriptions/plans.ts";
 import {
   PRACTICES_FULL, practiceCapacity, practiceUpgrade, practicesFullMessage, answersFit, applyProgress, blankState, importedParagraphs, importedState, isBlank, legacyState, readGradeRequest,
-  readImportRequest, readProgressRequest, readSavedPractice, readState,
+  readImportRequest, readProgressRequest, readSampleState, readSavedPractice, readState,
 } from "../src/modules/reading-lab/state.ts";
 import { READING_TOKEN_TTL_MS, ReadingTokenError, openReading, readingImportKey, sealReading } from "../src/modules/reading-lab/token.ts";
 import { forgetLegacyPractice, forgetLegacySamples, legacyReading, setGuestSample, tidyLegacyReading } from "../src/modules/reading-lab/store.ts";
@@ -15,7 +15,12 @@ import { forgetLegacyPractice, forgetLegacySamples, legacyReading, setGuestSampl
 const text = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const SECRET_ENV = "BETTER_AUTH_SECRET";
 // The one sample with every question kind: matching, multiple choice, TRUE/FALSE/NOT GIVEN and gaps.
-const sample = findReadingSample("bird-navigation");
+const fullSample = findReadingSample("bird-navigation");
+const first = fullSample.sections[0];
+const sample = {
+  ...fullSample, paragraphs: fullSample.paragraphs.slice(0, first.paragraphCount),
+  groups: fullSample.groups.slice(0, first.groupCount),
+};
 const groups = sample.groups;
 const questions = allQuestions(groups);
 const total = questions.length;
@@ -79,6 +84,31 @@ test("stored progress is read back with the same bounds, and anything unusable r
   assert.equal(readSavedPractice({ ...practice, id: "../x" }), null);
 });
 
+test("full sample answers survive save, check and reload, including question 40", () => {
+  const answers = perfect(fullSample.groups);
+  const save = { action: "save", attempts: 0, answers, timerStartedAt: 1 };
+  assert.equal(readProgressRequest(save), null, "own practices retain their lower limit");
+  const request = readProgressRequest(save, 40);
+  assert.deepEqual(request, save);
+  assert.equal(readProgressRequest({ ...save, answers: { ...answers, q41: 0 } }, 40), null);
+  const saved = applyProgress(blankState(), request, fullSample.groups).state;
+  assert.deepEqual(readSampleState(saved), saved);
+  const check = readProgressRequest({ action: "check", attempts: 0, answers, finishedSeconds: 3450 }, 40);
+  const checked = applyProgress(saved, check, fullSample.groups).state;
+  assert.equal(checked.result.correct, 40);
+  assert.equal(checked.result.results.at(-1).id, "q40");
+  assert.deepEqual(readSampleState(checked), checked);
+  const retried = applyProgress(checked, { action: "retry", attempts: 1 }, fullSample.groups).state;
+  assert.equal(readSampleState(retried).best, 40);
+
+  const old = applyProgress(blankState(), { action: "check", attempts: 0, answers: perfect(groups), finishedSeconds: 800 }, groups).state;
+  const resumed = readSampleState(old);
+  assert.deepEqual(resumed, { ...old, result: null, best: null, finishedSeconds: null });
+  assert.ok(answersFit(fullSample.groups, fullSample.paragraphs.length, resumed.answers), "old answers still fit the original questions");
+  const match = fullSample.groups.find(group => group.labels === "paragraph");
+  assert.equal(answersFit(fullSample.groups, fullSample.paragraphs.length, { [match.questions[0].id]: match.paragraphCount }), false);
+});
+
 test("answers must name a question of the practice and fit it", () => {
   assert.ok(answersFit(groups, sample.paragraphs.length, perfect(groups)));
   assert.ok(answersFit(groups, sample.paragraphs.length, {}));
@@ -111,7 +141,7 @@ test("a check is marked from the key the caller holds, never from anything the b
   assert.match(service, /const outcome = applyProgress\(practice\.state, input, groups\);/);
   assert.match(service, /const input = readGradeRequest\(body\);/);
   // Samples are marked with the built-in key, the same rules a guest's browser uses.
-  assert.match(service, /applyProgress\(row \? readState\(row\.state\) : blankState\(\), input, sample\.groups\)/);
+  assert.match(service, /applyProgress\(readSampleState\(row\?\.state\), input, sample\.groups\)/);
   assert.match(service, /if \(record\(body\) && "token" in body\) throw new ApiError\(409, RELOAD\);/, "a page from before the move is told to reload");
 });
 
@@ -222,12 +252,13 @@ test("the plan sets how many practices are kept (free and Basic 5, Pro 15), and 
   assert.equal(practicesFullMessage(5), "Хадгалах 5 дасгалын хязгаарт хүрсэн. Шинэ дасгал үүсгэхийн өмнө нэгийг нь устгана уу. SAT Pro, IELTS Pro эсвэл TOEFL Pro багцтай бол 15 дасгал хадгална.");
   assert.equal(practicesFullMessage(15), "Хадгалах 15 дасгалын хязгаарт хүрсэн. Шинэ дасгал үүсгэхийн өмнө нэгийг нь устгана уу.");
   const service = text("src/modules/reading-lab/service.ts");
-  const full = "const limit = await readingPracticeLimit(userId);\n  const saved = await db.readingPractice.count({ where: { userId } });\n  if (saved >= limit) throw new ApiError(409, practicesFullMessage(limit));";
+  // Practices made from a book (2026-11-23) do not count toward the plan's library (`LIBRARY` = { bookId: null }).
+  const full = "const limit = await readingPracticeLimit(userId);\n  const saved = await getDb().readingPractice.count({ where: { userId, ...LIBRARY } });\n  if (saved >= limit) throw new ApiError(409, practicesFullMessage(limit));";
   assert.ok(service.includes(full));
   assert.ok(service.indexOf(full) < service.indexOf("return chargeCredits("), "the 409 comes before any credits are held");
   assert.ok(service.indexOf("await ensureNoTimedExam(userId);") < service.indexOf(full));
   // Counted again just before the practice is saved (a move from another tab may fill the last place); the hold is then refunded.
-  const again = service.indexOf("if (await db.readingPractice.count({ where: { userId } }) >= limit) throw new ApiError(409, practicesFullMessage(limit));");
+  const again = service.indexOf("if (target.kind === \"library\" && await db.readingPractice.count({ where: { userId, ...LIBRARY } }) >= target.limit) throw new ApiError(409, practicesFullMessage(target.limit));");
   assert.ok(again > service.indexOf("return chargeCredits(") && again < service.indexOf("await db.readingPractice.create("));
   // A page from before the move does not send `store` and is told to reload before credits are held.
   assert.ok(service.indexOf('if (form.get("store") !== "account") throw new ApiError(409, RELOAD);') < service.indexOf("return chargeCredits("));
@@ -241,8 +272,10 @@ test("the plan sets how many practices are kept (free and Basic 5, Pro 15), and 
   assert.match(service, /const where = \{ userId_sampleId: \{ userId, sampleId: sample\.id \} \};/);
 
   const client = text("src/modules/reading-lab/client.tsx");
-  assert.match(client, /<Creator full=\{practices\.length >= initialLimit\} limit=\{initialLimit\}/);
-  assert.match(text("src/app/labs/ielts-reading/page.tsx"), /initialLimit=\{library\?\.limit\}/, "the page passes the plan's size");
+  // One library for IELTS and TOEFL practices (2026-11-24): the page counts both against the plan's size.
+  assert.match(client, /<Creator exam=\{exam\} full=\{used >= initialLimit\} limit=\{initialLimit\}/);
+  assert.match(client, /const used = Math\.max\(0, \(initialUsed \?\? initialPractices\.length\) - initialPractices\.length\) \+ practices\.length;/);
+  assert.match(text("src/app/labs/ielts-reading/page.tsx"), /initialLimit=\{library\?\.limit\} initialUsed=\{library\?\.used\}/, "the page passes the plan's size");
   assert.match(client, /const ready = !full && /);
   assert.match(client, /form\.append\("store", "account"\);/);
   // Moving from the browser stops sending once the account is full, newest practice first.
@@ -267,11 +300,19 @@ test("the routes are same-origin, session-checked and bounded; the page reads th
   assert.ok(READING_LIMITS.progressBodyBytes <= 16 * 1024 && READING_LIMITS.importBodyBytes <= 320 * 1024);
   const page = text("src/app/labs/ielts-reading/page.tsx");
   assert.match(page, /if \(!readingLabEnabled\(\)\) notFound\(\);/);
-  assert.match(page, /const \[library, mocks\] = await Promise\.all\(\[userId \? readingLibrary\(userId\) : null, labMocks\(userId \?\? undefined, "ielts", "reading"\)\]\);/);
+  // A Pro student's own books are read in Workshop → Номын сан (/labs/library), not here (owner requests 2026-11-23).
+  assert.match(page, /const \[library, mocks, open\] = await Promise\.all\(\[userId \? readingLibrary\(userId\) : null, labMocks\(userId \?\? undefined, "ielts", "reading"\), userId \? hasExamWorkshop\(userId, "ielts"\) : false\]\);/);
+  assert.doesNotMatch(page, /bookLibrary/);
+  // Owner rule 2026-11-23: the first sample for everyone, all five with the IELTS Workshop plan; the rest go as cards only,
+  // and the sample route refuses them too (it serves the website and the mobile app).
+  assert.match(page, /const samples = readingSamples\.filter\(\(_, index\) => open \|\| index < FREE_READING_SAMPLES\);/);
+  assert.match(page, /const locked = readingSamples\.filter\(sample => !samples\.includes\(sample\)\)\.map\(lockedSample\);/);
+  assert.match(text("src/modules/reading-lab/service.ts"), /if \(!sample\) throw new ApiError\(404, "Энэ жишээ дасгал олдсонгүй\."\);\n[^\n]*\n  if \(!freeReadingSample\(sample\.id\)\) await requireExamWorkshop\(userId, "ielts", "Энэ жишээ дасгал"\);/);
   assert.match(page, /initialPractices=\{library\?\.practices \?\? \[\]\} initialSamples=\{library\?\.samples \?\? \{\}\}/);
   // The samples stay open during a timed mock; only generation (a new practice or a retry) checks for an open sitting.
   const service = text("src/modules/reading-lab/service.ts");
-  assert.equal(service.match(/await ensureNoTimedExam\(userId\)/g).length, 4);
+  // A new practice (before and after the call), a book practice (2026-11-23) and a retry.
+  assert.equal(service.match(/await ensureNoTimedExam\(userId\)/g).length, 5);
   // Nothing about a signed-in student's work is kept in the browser by the page itself.
   assert.doesNotMatch(text("src/modules/reading-lab/client.tsx"), /localStorage/);
 });
@@ -291,7 +332,7 @@ test("browser data moves once; only the signed-in student's own slot is removed,
     const legacy = legacyReading("user-1");
     assert.deepEqual(legacy.practices.map(item => item.id), ["new", "old"], "newest first; an unusable token is not sent");
     assert.deepEqual(legacy.practices[0].body, { kind: "practice", token: "t".repeat(60) + "new", paragraphs: ["p"], state: legacyState(answered) });
-    assert.deepEqual(legacy.samples, { takhi: legacyState(answered) });
+    assert.deepEqual(legacy.samples, { takhi: { ...legacyState(answered), checked: false, finishedSeconds: null } });
     assert.deepEqual(legacyReading("guest"), { practices: [], samples: null }, "the guest slot is not moved");
     assert.deepEqual(legacyReading("user-2"), { practices: [], samples: null });
 

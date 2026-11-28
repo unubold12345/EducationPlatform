@@ -3,7 +3,7 @@ import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
 import { Prisma } from "@/generated/prisma/client";
 import { isFreeMock } from "@/modules/exams/free/catalog";
-import { findAnyPlan, planCovers, planMonth, planWorkshopFor } from "./plans";
+import { findAnyPlan, planCovers, planMonth, planWorkshopFor, workshopPlansFor } from "./plans";
 
 /**
  * Who may sit or practise a mock, decided on the server for every start, read, save, check, audio and AI path.
@@ -132,6 +132,15 @@ export async function hasExamWorkshop(userId: string, exam: string, now = new Da
   const rows = await getDb().subscription.findMany({ where: { userId, startsAt: { lte: now }, endsAt: { gt: now } }, select: { program: true } });
   return rows.some(row => planWorkshopFor(findAnyPlan(row.program), exam));
 }
+/** The plans on sale that open an exam's Workshop, named on locked pages and refusals ("TOEFL Basic, TOEFL Pro"). */
+export const workshopPlanNames = (exam: string) => workshopPlansFor(exam).map(plan => plan.title).join(", ");
+/**
+ * Refuses (403) Workshop practice that needs the exam's plan (owner 2026-11-23): the TOEFL speaking and writing studios,
+ * and the IELTS Reading Lab samples after the first. `what` starts the message ("TOEFL бичих студи").
+ */
+export async function requireExamWorkshop(userId: string, exam: string, what: string, now = new Date()) {
+  if (!await hasExamWorkshop(userId, exam, now)) throw new ApiError(403, `${what} ${workshopPlanNames(exam)} багцад багтана.`);
+}
 /** Whether an active plan includes the IELTS Writing & Speaking workshops (the guided `/workshops/<slug>` tasks). */
 export async function hasWorkshops(userId: string, now = new Date()) {
   return hasExamWorkshop(userId, "ielts", now);
@@ -166,7 +175,12 @@ export async function hubAccess(userId: string | undefined, slugs: string[], exa
   const state = (slug: string): HubState => bought.has(slug) ? "bought" : unlimited ? "plan" : picked.has(slug) ? "picked" : left > 0 ? "pickable" : null;
   return { state, practice: (slug: string) => { const value = state(slug); return value === "bought" || value === "plan" || value === "picked"; } };
 }
-/** The hub's short label for a mock's access. */
+/** The hub's short label for a mock's access, as the mobile API sends it (`/api/mobile/exams`, the mobile agent's area). */
 export function hubLabel(state: HubState, price: string) {
   return state === "bought" ? "Нээлттэй" : state === "plan" ? "Багцад" : state === "picked" ? "Энэ сар сонгосон" : state === "pickable" ? "Багцаар сонгох" : price;
+}
+/** The website hub cards' «Эрх»: a mock the plan includes reads «Нээлттэй» like a bought one (owner 2026-11-25: remove the
+ *  «Багцад» badge everywhere). */
+export function hubCardLabel(state: HubState, price: string) {
+  return state === "plan" ? "Нээлттэй" : hubLabel(state, price);
 }

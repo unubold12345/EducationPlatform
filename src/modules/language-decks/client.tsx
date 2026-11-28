@@ -271,8 +271,9 @@ export function DeckStudy({ deck, initialProgress, now: initialNow }: {
           {currentIndex > 0 ? <button type="button" className={styles.secondary} onClick={() => goLesson(deck.lessons[currentIndex - 1].id)}>← Өмнөх хичээл</button> : <span />}
           {currentIndex < deck.lessons.length - 1 ? <button type="button" className={styles.secondary} onClick={() => goLesson(deck.lessons[currentIndex + 1].id)}>Дараах хичээл →</button> : null}
         </div>
-        <p className={styles.fine}>{kanji ? "Уншлага, утга AI-аар бэлтгэгдсэн, багшийн хяналт хүлээж буй ноорог. Жишээ үгс голдуу N5, N4 үгсийн сангаас."
-          : tab === "chars" ? "Энэ хичээлийн үгсэд анх гарч буй ханз. Pinyin, утга AI-аар бэлтгэгдсэн, багшийн хяналт хүлээж буй ноорог; ханзыг дарахад түүнтэй үгс гарна." : "Утга, жишээ өгүүлбэрүүд AI-аар бэлтгэгдсэн, багшийн хяналт хүлээж буй ноорог."}</p>
+        {/* The "AI-prepared draft awaiting teacher review" notes were removed on owner request (2026-11-26). */}
+        {kanji ? <p className={styles.fine}>Жишээ үгс голдуу N5, N4 үгсийн сангаас.</p>
+          : tab === "chars" ? <p className={styles.fine}>Энэ хичээлийн үгсэд анх гарч буй ханз; ханзыг дарахад түүнтэй үгс гарна.</p> : null}
       </main>
     </div>
   </div>;

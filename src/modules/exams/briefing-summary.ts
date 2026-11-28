@@ -48,7 +48,7 @@ export function mockBriefingSummary(exam: ExamDefinition): MockBriefingSummary {
     const modules = exam.stages.filter(stage => stage.kind === "questions").length;
     const pause = breakSeconds ? ` + ${breakSeconds / 60}м завсарлага` : "";
     return {
-      eyebrow: free ? "ҮНЭГҮЙ ХАГАС MOCK · DIGITAL SAT" : "FULL MOCK · DIGITAL SAT",
+      eyebrow: free ? "Үнэгүй хагас mock · Digital SAT" : "Бүтэн mock · Digital SAT",
       chips: [`${deliveredQuestions} асуулт`, `${modules} модуль`, `${formatExamDuration(activeSeconds)}${pause}`, "Raw оноо"],
       facts: [
         { label: "Асуулт", value: `${deliveredQuestions}` },
@@ -72,7 +72,7 @@ export function mockBriefingSummary(exam: ExamDefinition): MockBriefingSummary {
     const label = entranceSubjectLabels[subject].toUpperCase();
     const structure = subject === "english" ? "Part I + Part II" : `${choices} сонгох + ${tasks} ${subject === "math" || subject === "physics" ? "бодолт" : "бүтээх"}`;
     return {
-      eyebrow: `ЭЕШ · ${label} · MOCK`,
+      eyebrow: `ЭЕШ · ${label} · mock`,
       chips: [`${questions.length} хариулт`, structure, `${formatExamDuration(totalSeconds)}`, `${exam.points ?? 100} оноо`],
       facts: [
         { label: "Хариулт", value: `${questions.length}` },
@@ -92,7 +92,7 @@ export function mockBriefingSummary(exam: ExamDefinition): MockBriefingSummary {
   const writingTasks = exam.stages.filter(stage => stage.kind === "writing").reduce((sum, stage) => sum + stage.questions.length, 0);
   const speakingStages = exam.stages.filter(stage => stage.kind === "speaking").length;
   return {
-    eyebrow: free ? "ҮНЭГҮЙ ХАГАС MOCK · IELTS ACADEMIC" : "FULL MOCK · IELTS ACADEMIC",
+    eyebrow: free ? "Үнэгүй хагас mock · IELTS Academic" : "Бүтэн mock · IELTS Academic",
     chips: [`${readingListening} асуулт`, `${writingTasks} бичих даалгавар`, `${speakingStages} Speaking хэсэг`, "AI band"],
     facts: [
       { label: "Асуулт", value: `${readingListening} + ${writingTasks} даалгавар` },

@@ -133,7 +133,7 @@ export function SpeakingExaminer({base,recordId,stage,remaining=Infinity,answers
   <section className="sl-panel exam-examiner-side">
    {card||cardQuestion?<div className="sl-task">
     <div className="sl-task-head"><span className="sl-cue-label">Cue card · Part 2</span><span className="sl-task-go">{preparing?"Preparation · 1 minute":"Speak for one to two minutes"}</span></div>
-    {card?<><h3 lang="en">{card.title}</h3><p lang="en">You should say:</p><ul lang="en">{card.points.map(point=><li key={point}>{point}</li>)}</ul><p className="sl-cue-close" lang="en">{card.closing}</p></>:<h3 lang="en">{cardQuestion!.prompt}</h3>}
+    {card?<><h3 className="keep-case" lang="en">{card.title}</h3><p lang="en">You should say:</p><ul lang="en">{card.points.map(point=><li key={point}>{point}</li>)}</ul><p className="sl-cue-close" lang="en">{card.closing}</p></>:<h3 className="keep-case" lang="en">{cardQuestion!.prompt}</h3>}
     {preparing
      ?<label className="sl-notes">Тэмдэглэл (ярих үед харагдана)<textarea rows={4} lang="en" maxLength={4000} value={notes} disabled={disabled} onChange={event=>saveNotes(event.target.value)} placeholder="Key words: who · when · why it matters…"/></label>
      :notes.trim()?<div className="sl-notes">Таны тэмдэглэл<p className="exam-examiner-notes" lang="en">{notes}</p></div>:null}

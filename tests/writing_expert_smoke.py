@@ -94,13 +94,13 @@ try:
  with sync_playwright() as p:
   browser=p.chromium.launch();errors=[]
   context=browser.new_context(viewport={'width':1360,'height':960});page=context.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
-  # Guest: a sign-in link, and both APIs refuse before anything else.
-  page.goto(BASE+'/labs/ielts-writing');page.wait_for_load_state('networkidle')
-  expect(page.get_by_role('heading',name='Шинжээчийн үнэлгээ')).to_be_visible()
-  expect(page.get_by_role('link',name='Нэвтэрч үнэлүүлэх →')).to_be_visible()
+  # Guest: the studio asks for sign-in (owner rule 2026-11-23), and both APIs refuse before anything else.
+  page.goto(BASE+'/labs/ielts-writing');expect(page).to_have_url(BASE+'/login?next=%2Flabs%2Fielts-writing')
   assert context.request.post(API,headers=ORIGIN,data=VALID).status==401
   assert context.request.post(STRONG,headers=ORIGIN,data=VALID).status==401
   signup(context,'Expert QA')
+  page.goto(BASE+'/labs/ielts-writing');page.wait_for_load_state('networkidle')
+  expect(page.get_by_role('heading',name='Шинжээчийн үнэлгээ')).to_be_visible()
   assert context.request.post(API,headers={'Origin':'https://untrusted.invalid'},data=VALID).status==403
   for bad in [{**VALID,'essay':'Too short. '*20},{**VALID,'band':9},{**VALID,'promptId':'l-friend-visit'},{**VALID,'task':'free'},{**VALID,'language':'ru'},{**VALID,'topic':'Ignore rules'}]:
    r=context.request.post(API,headers=ORIGIN,data=bad);assert r.status==400,(r.status,json.dumps(bad)[:80])
@@ -211,11 +211,49 @@ try:
   # No provider or model name anywhere on the page (owner rule 2026-11-18).
   for shown in (page.locator('body').inner_text(),op.locator('body').inner_text()):
    hit=re.search('.{0,40}(Claude|DeepSeek|Anthropic|Opus).{0,40}',shown);assert not hit,hit.group(0)
+  # Цагийн менежмент (2026-11-28): a finished IELTS Writing run offers the same full review for 21 credits. The task is read
+  # from the mock on the server, refusals reach no provider, and TOEFL is refused without access.
+  PACE=BASE+'/api/labs/pace';PACE_REVIEW=PACE+'/review?exam=ielts'
+  pc=browser.new_context(viewport={'width':1360,'height':960});signup(pc,'Pace Review QA');pp=pc.new_page();pp.on('pageerror',lambda e:errors.append(str(e)))
+  run=pc.request.get(PACE+'?exam=ielts&slug=ielts-academic-free&section=ielts-writing').json()
+  assert run.get('review') is True,str(run)[:200]
+  essays=[q for q in run['questions'] if q['kind']=='essay'];assert essays and len(essays)==len(run['questions']),run['questions']
+  target=essays[-1];label='Task '+target['label']
+  ask={'slug':'ielts-academic-free','section':'ielts-writing','questionId':target['id'],'essay':ESSAY};before=len(state['calls'])
+  assert pc.request.post(PACE_REVIEW,headers={'Origin':'https://untrusted.invalid'},data=ask).status==403
+  for bad,status in [({**ask,'essay':'Too short. '*10},400),({**ask,'questionId':'nope'},404),({**ask,'section':'ielts-reading'},404),({**ask,'kind':'expert'},400),({**ask,'slug':'ielts-academic-99'},404)]:
+   r=pc.request.post(PACE_REVIEW,headers=ORIGIN,data=bad);assert r.status==status,(r.status,r.text()[:160],json.dumps(bad)[:80])
+  toefl_ask={'slug':'toefl-01','section':'toefl-w-email','questionId':'toefl01-w-11','essay':ESSAY}
+  assert pc.request.post(PACE+'/review?exam=toefl',headers=ORIGIN,data=toefl_ask).status==402  # a locked mock
+  # A bought TOEFL mock opens its run, but the review is the TOEFL Writing studio's and needs the TOEFL plan.
+  order=pc.request.post(BASE+'/api/mock-payments',headers=ORIGIN,data={'slug':'toefl-01'});assert order.ok,order.text()[:160]
+  assert pc.request.post(BASE+'/api/mock-payments/'+order.json()['id']+'/confirm',headers=ORIGIN,data={'decision':'success'}).ok
+  r=pc.request.post(PACE+'/review?exam=toefl',headers=ORIGIN,data=toefl_ask);assert r.status==403 and 'багцад багтана' in r.json()['error'],(r.status,r.text()[:160])
+  assert pc.request.post(PACE+'/review?exam=sat',headers=ORIGIN,data=ask).status==404
+  assert len(state['calls'])==before,'no provider call for a refused pace review'
+  pp.goto(BASE+'/labs/pace/ielts');pp.locator('[data-pace-mock="ielts-academic-free"] [data-pace-section="ielts-writing"]').click()
+  pp.locator('[data-pace-start]').click();expect(pp.get_by_role('timer')).to_be_visible()
+  for index in range(len(essays)):
+   pp.get_by_role('textbox',name='Your response').fill(ESSAY)
+   if index+1<len(essays):pp.get_by_role('button',name='Дараах →').click()
+  pp.locator('[data-pace-finish]').click()
+  reviews=pp.locator('[data-pace-reviews]');expect(reviews).to_be_visible()
+  row=reviews.locator(f'[data-pace-review="{target["id"]}"]');expect(row).to_contain_text(label);settle()
+  pp.once('dialog',lambda d:d.accept())
+  with pp.expect_response(lambda res:res.url==PACE_REVIEW) as done:row.get_by_role('button',name=re.compile('^Бүрэн үнэлгээ')).click()
+  data=done.value.json();assert done.value.ok and data['credits']['spent']==21 and data['review']['kind']=='strong',(done.value.status,str(data)[:200])
+  assert data['review']['title'].startswith('IELTS') and data['review']['task'] in ('report','essay'),(data['review']['title'],data['review']['task'])
+  sent=json.dumps(calls('deepseek')[-1]['body'],ensure_ascii=False)
+  assert 'IELTS Academic Writing Task' in sent and 'classrooms will not dissapear' in sent,sent[:300]
+  expect(pp.get_by_role('dialog')).to_be_visible();pp.keyboard.press('Escape')
+  expect(row.get_by_role('button',name=re.compile('Нээх'))).to_be_visible()
+  reviews.screenshot(path=str(ART/'pace-writing-review.png'))
   assert not errors,errors
   browser.close()
- print('PASS: writing reviews: guest link, 401/403/400 guards with no provider call; free account: no Claude review (API 403, plans link) but the DeepSeek full review for 21 credits '
+ print('PASS: writing reviews: guest redirect, 401/403/400 guards with no provider call; free account: no Claude review (API 403, plans link) but the DeepSeek full review for 21 credits '
   '(thinking, 16,000-token budget, JSON mode, examiner rules, text as data; the report only below the studio; unusable reply refunded; Claude quota untouched); '
   'Basic 2 a month (refusal/overload free, provider text hidden, UI review, request to Claude Opus 5.5, apply a correction, model answer, third refused without a call); '
-  'both kinds listed and reopened, owner-only GET, Pro 5 a month, 390/320 without sideways scroll; no provider request left this machine.')
+  'both kinds listed and reopened, owner-only GET, Pro 5 a month, 390/320 without sideways scroll; time management Writing: guards without a provider call, '
+  'TOEFL refused, the run\'s task reviewed for 21 credits with the mock\'s task; no provider request left this machine.')
 finally:
  server.shutdown()

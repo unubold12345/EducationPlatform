@@ -14,18 +14,22 @@ import { cleanSourceText, fallbackTitle } from "@/modules/documents/text";
 import { extractDocument } from "@/modules/documents/extract";
 import { readUploadedSource } from "@/modules/documents/upload";
 import {
-  READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, allQuestions, isReadingLanguage, nextQuestionStart, parseGeneratedQuestions, parseGeneratedReading, passageWords,
-  promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount,
-  type ChatMessage, type FullGroup, type ReadingLanguage,
+  READING_LIMITS, READING_SAMPLE, READING_TOPIC_IDEAS, TOEFL_TOPIC_IDEAS, allQuestions, examRetryCount, isReadingExam, isReadingLanguage, nextQuestionStart, parseGeneratedQuestions,
+  parseGeneratedReading, parseToeflQuestions, parseToeflReading, passageWords, promptKey, publicGroups, readReadingCount, readingCountRange, readingMessages,
+  readingQuestionMessages, toeflQuestionMessages, toeflReadingMessages,
+  type ChatMessage, type FullGroup, type ReadingExam, type ReadingLanguage,
 } from "./contracts";
-import { findReadingSample } from "./samples";
+import { findReadingSample, freeReadingSample } from "./samples";
+import { requireExamWorkshop } from "@/modules/subscriptions/mock-access";
 import {
   practiceCapacity, practicesFullMessage, answersFit, applyProgress, blankState, importedParagraphs, importedState, isBlank, isPracticeId, isSampleId,
-  readGradeRequest, readImportRequest, readParagraphs, readProgressRequest, readState,
+  readGradeRequest, readImportRequest, readParagraphs, readProgressRequest, readSampleState, readState,
   type PracticeState, type ProgressRequest, type SavedPractice,
 } from "./state";
 import { ReadingTokenError, openReading, readingImportKey, validGroups } from "./token";
 import { aiFetch } from "@/modules/ai-usage/server";
+import { requireBookPlan } from "./book-access";
+import type { BookPracticeMark } from "./books";
 
 const ACTION = "reading-practice" as const;
 const RETRY_ACTION = "reading-retry" as const;
@@ -53,12 +57,15 @@ export type ReadingReply = {
 export type ProgressReply = { state: PracticeState; updatedAt: number };
 
 const PRACTICE_SELECT = {
-  id: true, title: true, language: true, sourceName: true, sourceKind: true, paragraphs: true, questions: true, state: true, createdAt: true, updatedAt: true,
+  id: true, title: true, language: true, exam: true, sourceName: true, sourceKind: true, paragraphs: true, questions: true, state: true, createdAt: true, updatedAt: true,
+  bookId: true, bookPart: true,
 } as const;
 type PracticeRow = {
-  id: string; title: string; language: string; sourceName: string; sourceKind: string; paragraphs: unknown; questions: unknown; state: unknown;
-  createdAt: Date; updatedAt: Date;
+  id: string; title: string; language: string; exam: string; sourceName: string; sourceKind: string; paragraphs: unknown; questions: unknown; state: unknown;
+  createdAt: Date; updatedAt: Date; bookId: string | null; bookPart: number | null;
 };
+/** The plan's practice library holds the practices that are not from a book; book practices are counted per book part. */
+const LIBRARY = { bookId: null } as const;
 
 const record = (value: unknown): value is Record<string, unknown> => Boolean(value) && typeof value === "object" && !Array.isArray(value);
 const asJson = (value: unknown) => value as Prisma.InputJsonValue;
@@ -80,8 +87,9 @@ function storedPractice(row: PracticeRow): { practice: SavedPractice; groups: Fu
   return {
     groups,
     practice: {
-      id: row.id, title: row.title, paragraphs, groups: publicGroups(groups), language: row.language, sourceName: row.sourceName,
+      id: row.id, title: row.title, paragraphs, groups: publicGroups(groups), language: row.language, exam: isReadingExam(row.exam) ? row.exam : "ielts", sourceName: row.sourceName,
       sourceKind: row.sourceKind, createdAt: row.createdAt.getTime(), updatedAt: row.updatedAt.getTime(), state: readState(row.state),
+      ...(row.bookId && row.bookPart !== null ? { book: { id: row.bookId, part: row.bookPart } } : {}),
     },
   };
 }
@@ -105,22 +113,46 @@ export async function readingPracticeLimit(userId: string, now = new Date()) {
   const rows = await getDb().subscription.findMany({ where: { userId, startsAt: { lte: now }, endsAt: { gt: now } }, select: { program: true } });
   return practiceCapacity(rows.map(row => row.program));
 }
-/** The student's own practices, most recently changed first. */
-export async function listReadingPractices(userId: string): Promise<SavedPractice[]> {
-  const rows = await getDb().readingPractice.findMany({ where: { userId }, orderBy: { updatedAt: "desc" }, take: READING_LIMITS.practices, select: PRACTICE_SELECT });
+/** The student's own practices in one exam's format, most recently changed first. */
+export async function listReadingPractices(userId: string, exam: ReadingExam = "ielts"): Promise<SavedPractice[]> {
+  const rows = await getDb().readingPractice.findMany({ where: { userId, exam, ...LIBRARY }, orderBy: { updatedAt: "desc" }, take: READING_LIMITS.practices, select: PRACTICE_SELECT });
   return rows.flatMap(row => storedPractice(row)?.practice ?? []);
+}
+/**
+ * The library pages' marks for book practices (2026-11-23): which parts have one, the best score and the number of
+ * questions, read without the passages. One book's, or all of them.
+ */
+export async function listBookPracticeMarks(userId: string, bookId?: string): Promise<BookPracticeMark[]> {
+  const rows = await getDb().readingPractice.findMany({
+    where: { userId, bookId: bookId ?? { not: null } }, take: 2_000, select: { id: true, bookId: true, bookPart: true, questions: true, state: true },
+  });
+  return rows.flatMap(row => row.bookId && row.bookPart !== null ? [{
+    id: row.id, bookId: row.bookId, part: row.bookPart, best: readState(row.state).best,
+    total: Array.isArray(row.questions) ? row.questions.reduce((sum: number, group) => sum + (record(group) && Array.isArray(group.questions) ? group.questions.length : 0), 0) : 0,
+  }] : []);
+}
+/** The practice made from one part of the student's book, for the library's practice page; null when there is none. */
+export async function findBookPractice(userId: string, bookId: string, part: number): Promise<SavedPractice | null> {
+  const row = await getDb().readingPractice.findFirst({ where: { userId, bookId, bookPart: part }, select: PRACTICE_SELECT });
+  return row ? storedPractice(row)?.practice ?? null : null;
 }
 /** The student's progress on the built-in samples, keyed by sample id. */
 export async function listSampleStates(userId: string): Promise<Record<string, PracticeState>> {
   const rows = await getDb().readingSampleState.findMany({ where: { userId }, select: { sampleId: true, state: true } });
   const states: Record<string, PracticeState> = {};
-  for (const row of rows) if (findReadingSample(row.sampleId)) states[row.sampleId] = readState(row.state);
+  for (const row of rows) if (findReadingSample(row.sampleId)) states[row.sampleId] = readSampleState(row.state);
   return states;
 }
-/** The page's first read for a signed-in student. */
-export async function readingLibrary(userId: string) {
-  const [practices, samples, limit] = await Promise.all([listReadingPractices(userId), listSampleStates(userId), readingPracticeLimit(userId)]);
-  return { practices, samples, limit };
+/**
+ * The page's first read for a signed-in student: one exam's practices (the samples are IELTS's), the plan's library
+ * size and how much of it is used, IELTS and TOEFL practices together (one library, owner rule 2026-11-17).
+ */
+export async function readingLibrary(userId: string, exam: ReadingExam = "ielts") {
+  const [practices, samples, limit, used] = await Promise.all([
+    listReadingPractices(userId, exam), exam === "ielts" ? listSampleStates(userId) : {}, readingPracticeLimit(userId),
+    getDb().readingPractice.count({ where: { userId, ...LIBRARY } }),
+  ]);
+  return { practices, samples, limit, used };
 }
 
 type Source = { kind: "text"; text: string } | { kind: "topic"; topic: string } | Awaited<ReturnType<typeof readUploadedSource>>;
@@ -145,9 +177,10 @@ async function withGenerationSlot<T>(userId: string, work: () => Promise<T>): Pr
 
 /**
  * The upload form: pasted `text`, or one document or up to four page photos in `file`, plus the explanation
- * `language` and how many questions to write (`count`, 8–24; a page that does not send it gets the default).
+ * `language`, the `exam` whose format to follow ("ielts" when it is not sent) and how many questions to write (`count`:
+ * IELTS 8–24, TOEFL 15–24 with Complete the Words; a page that does not send it gets the default).
  */
-async function readSource(request: Request): Promise<{ source: Source; language: ReadingLanguage; count: number }> {
+async function readSource(request: Request): Promise<{ source: Source; language: ReadingLanguage; count: number; exam: ReadingExam }> {
   const contentType = request.headers.get("content-type")?.toLowerCase() ?? "";
   if (!contentType.startsWith("multipart/form-data")) throw new ApiError(415, "Файл эсвэл текст бүхий хүсэлт шаардлагатай.");
   const declared = Number(request.headers.get("content-length"));
@@ -156,21 +189,26 @@ async function readSource(request: Request): Promise<{ source: Source; language:
   let form: FormData;
   try { form = await request.formData(); }
   catch { throw new ApiError(400, "Хүсэлтийг уншиж чадсангүй. Дахин оролдоно уу."); }
-  for (const key of form.keys()) if (!["file", "text", "topic", "language", "store", "count"].includes(key)) throw new ApiError(400, BAD_SHAPE);
+  for (const key of form.keys()) if (!["file", "text", "topic", "language", "store", "count", "exam"].includes(key)) throw new ApiError(400, BAD_SHAPE);
   // A page loaded before practices moved to the account would keep the reply in its browser and lose the
   // practice; it does not send `store`, and is told to reload before any credits are held.
   if (form.get("store") !== "account") throw new ApiError(409, RELOAD);
   const language = form.get("language") ?? "mn";
   if (!isReadingLanguage(language)) throw new ApiError(400, "Тайлбарын хэл буруу байна.");
-  const count = form.getAll("count").length > 1 ? null : readReadingCount(form.get("count"));
-  if (count === null) throw new ApiError(400, `Асуултын тоо ${READING_COUNT.min}–${READING_COUNT.max} байна.`);
+  const exams = form.getAll("exam");
+  const exam = exams.length ? exams[0] : "ielts";
+  if (exams.length > 1 || !isReadingExam(exam)) throw new ApiError(400, "Шалгалтын төрөл буруу байна.");
+  const range = readingCountRange(exam);
+  const count = form.getAll("count").length > 1 ? null : readReadingCount(form.get("count"), exam);
+  if (count === null) throw new ApiError(400, `Асуултын тоо ${range.min}–${range.max} байна.`);
   // A practice from a topic has no material (owner request 2026-11-17): the student's request, or a random topic when empty.
   const topics = form.getAll("topic");
   if (topics.length) {
     if (topics.length > 1 || form.getAll("file").length || form.getAll("text").length || typeof topics[0] !== "string") throw new ApiError(400, "Файл, текст эсвэл сэдвийн аль нэгийг илгээнэ үү.");
     if (topics[0].length > READING_LIMITS.topicRequest) throw new ApiError(400, `Сэдэв ${READING_LIMITS.topicRequest} тэмдэгтээс ихгүй байна.`);
     const asked = topics[0].replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, "").replace(/\s+/g, " ").trim();
-    return { source: { kind: "topic", topic: asked || READING_TOPIC_IDEAS[randomInt(READING_TOPIC_IDEAS.length)] }, language, count };
+    const ideas = exam === "toefl" ? TOEFL_TOPIC_IDEAS : READING_TOPIC_IDEAS;
+    return { source: { kind: "topic", topic: asked || ideas[randomInt(ideas.length)] }, language, count, exam };
   }
   const texts = form.getAll("text");
   if (texts.length) {
@@ -178,10 +216,10 @@ async function readSource(request: Request): Promise<{ source: Source; language:
     const text = texts[0].trim();
     if (text.length > READING_LIMITS.textChars) throw new ApiError(413, `Текст хэт урт байна. ${READING_LIMITS.textChars.toLocaleString("en-US")} тэмдэгт хүртэл оруулна уу.`);
     if (text.length < READING_LIMITS.minSourceChars) throw new ApiError(422, `Текст хэт богино байна. Дор хаяж ${READING_LIMITS.minSourceChars.toLocaleString("en-US")} тэмдэгт (ойролцоогоор 170 үг) оруулна уу.`);
-    return { source: { kind: "text", text }, language, count };
+    return { source: { kind: "text", text }, language, count, exam };
   }
   // One document, or up to four page photos; their size and real kind are proven before credits are held.
-  return { source: await readUploadedSource(form, "Унших дасгал үүсгэх файл, зураг эсвэл текстээ оруулна уу."), language, count };
+  return { source: await readUploadedSource(form, "Унших дасгал үүсгэх файл, зураг эсвэл текстээ оруулна уу."), language, count, exam };
 }
 
 /**
@@ -190,13 +228,34 @@ async function readSource(request: Request): Promise<{ source: Source; language:
  */
 export async function createReadingPractice(userId: string, request: Request) {
   ensureEnabled();
-  const { source, language, count } = await readSource(request);
+  const { source, language, count, exam } = await readSource(request);
   await ensureNoTimedExam(userId);
-  const db = getDb();
   // Practices are counted on the account, whatever a browser holds. A full library is refused before any credits are held.
   const limit = await readingPracticeLimit(userId);
-  const saved = await db.readingPractice.count({ where: { userId } });
+  const saved = await getDb().readingPractice.count({ where: { userId, ...LIBRARY } });
   if (saved >= limit) throw new ApiError(409, practicesFullMessage(limit));
+  return generatePractice(userId, source, language, count, { kind: "library", limit }, exam);
+}
+
+const BOOK_PART_TAKEN = "Энэ бүлгээс дасгал аль хэдийн үүссэн байна. Дасгалаа нээгээд «Шинэ асуулт» дарж хямд үнээр шинэ асуулт авна уу.";
+/**
+ * A practice from one part of the student's own book (2026-11-23): the same generation, price and rules as a practice
+ * from pasted text, saved with the book and not counted in the plan's library. One per part: further question sets on
+ * it are the half-price retry. The caller (books-service) has checked Pro, the book's owner and the part.
+ */
+export async function createBookPractice(userId: string, input: { bookId: string; part: number; name: string; text: string; language: ReadingLanguage; count: number }) {
+  ensureEnabled();
+  await ensureNoTimedExam(userId);
+  if (await getDb().readingPractice.count({ where: { userId, bookId: input.bookId, bookPart: input.part } })) throw new ApiError(409, BOOK_PART_TAKEN);
+  const text = input.text.slice(0, READING_LIMITS.textChars);
+  if (text.length < READING_LIMITS.minSourceChars) throw new ApiError(422, `Энэ хэсэг хэт богино байна. Дор хаяж ${READING_LIMITS.minSourceChars.toLocaleString("en-US")} тэмдэгттэй бүлэг сонгоно уу.`);
+  return generatePractice(userId, { kind: "text", text }, input.language, input.count, { kind: "book", bookId: input.bookId, part: input.part, name: input.name });
+}
+
+type Target = { kind: "library"; limit: number } | { kind: "book"; bookId: string; part: number; name: string };
+
+async function generatePractice(userId: string, source: Source, language: ReadingLanguage, count: number, target: Target, exam: ReadingExam = "ielts") {
+  const db = getDb();
   if (!process.env.DEEPSEEK_API_KEY?.trim()) throw new ApiError(503, "AI дасгал үүсгэгч одоогоор холбогдоогүй байна.");
 
   // Priced by length: hold the most this material can cost with the questions asked for (pasted text and photos are
@@ -207,19 +266,25 @@ export async function createReadingPractice(userId: string, request: Request) {
   return chargeCredits(userId, ACTION, meter => withGenerationSlot(userId, async () => {
     let messages: ReturnType<typeof readingMessages>;
     let info: ReadingReply["source"];
+    // The TOEFL format (2026-11-24) asks for the same passage plus a Complete the Words paragraph and TOEFL question kinds.
+    const build = exam === "toefl" ? toeflReadingMessages : readingMessages;
     if (source.kind === "topic") {
       // No material: the model writes an original passage from its own knowledge of the topic.
-      messages = readingMessages({ topic: source.topic, language, truncated: false, count });
+      messages = build({ topic: source.topic, language, truncated: false, count });
       info = { name: topicName(source.topic), kind: "topic", pages: null, truncated: false, chars: source.topic.length };
     } else if (source.kind === "images") {
-      messages = readingMessages({ images: source.images, language, truncated: false, count });
+      messages = build({ images: source.images, language, truncated: false, count });
       info = { name: source.name, kind: "image", pages: source.images.length, truncated: false, chars: 0 };
     } else {
       const extracted = source.kind === "text" ? { kind: "text", text: source.text, pages: undefined } : await extractDocument(source.name, source.bytes);
       const cleaned = cleanSourceText(extracted.text);
       if (cleaned.text.length < READING_LIMITS.minSourceChars) throw new ApiError(422, "Унших дасгал хийх хангалттай текст олдсонгүй. Илүү урт материал оруулна уу.");
-      messages = readingMessages({ text: cleaned.text, language, truncated: cleaned.truncated, count });
-      info = { name: source.kind === "text" ? PASTED : source.name, kind: source.kind === "text" ? "pasted" : extracted.kind, pages: extracted.pages ?? null, truncated: cleaned.truncated, chars: cleaned.text.length };
+      messages = build({ text: cleaned.text, language, truncated: cleaned.truncated, count });
+      info = {
+        name: target.kind === "book" ? target.name : source.kind === "text" ? PASTED : source.name,
+        kind: target.kind === "book" ? "book" : source.kind === "text" ? "pasted" : extracted.kind,
+        pages: extracted.pages ?? null, truncated: cleaned.truncated, chars: cleaned.text.length,
+      };
     }
     const fallback = source.kind === "document" ? fallbackTitle(source.name, "Reading practice") : "Reading practice";
     const started = Date.now();
@@ -227,21 +292,31 @@ export async function createReadingPractice(userId: string, request: Request) {
     // One silent retry for a malformed or thin reply, only while the function still has time for it.
     for (let attempt = 0; attempt < 2 && !practice; attempt++) {
       if (attempt && Date.now() - started > RETRY_BEFORE_MS) break;
-      practice = parseGeneratedReading(await deepseekReading(messages, readingOutputTokens(count), meter), { fallbackTitle: fallback, count });
+      const raw = await deepseekReading(messages, readingOutputTokens(count), meter);
+      practice = exam === "toefl" ? parseToeflReading(raw, { fallbackTitle: fallback, count, language }) : parseGeneratedReading(raw, { fallbackTitle: fallback, count });
     }
     if (!practice) throw new ApiError(503, source.kind === "images" ? "Зурагнаас унших дасгал хийх хангалттай текст уншиж чадсангүй. Илүү тод, бүрэн хуудасны зураг оруулна уу." : "AI унших дасгал үүсгэж чадсангүй. Дахин оролдоно уу.");
     // Another tab may start a timed exam while the provider is answering.
     await ensureNoTimedExam(userId);
     // A practice moved from another tab's browser may have taken the last place meanwhile; the hold is then refunded.
-    if (await db.readingPractice.count({ where: { userId } }) >= limit) throw new ApiError(409, practicesFullMessage(limit));
-    // Saved with its key on the account. A failure here refunds the credits like any other.
-    const row = await db.readingPractice.create({
-      data: {
-        userId, title: practice.title.slice(0, 200), language, sourceName: info.name.slice(0, 200) || "Материал", sourceKind: info.kind.slice(0, 20),
-        paragraphs: asJson(practice.paragraphs), questions: asJson(practice.groups), state: asJson(blankState()),
-      },
-      select: PRACTICE_SELECT,
-    });
+    if (target.kind === "library" && await db.readingPractice.count({ where: { userId, ...LIBRARY } }) >= target.limit) throw new ApiError(409, practicesFullMessage(target.limit));
+    // Saved with its key on the account. A failure here refunds the credits like any other (a book part another tab took
+    // meanwhile hits the unique index, a book deleted meanwhile its foreign key).
+    let row: PracticeRow;
+    try {
+      row = await db.readingPractice.create({
+        data: {
+          userId, title: practice.title.slice(0, 200), language, exam, sourceName: info.name.slice(0, 200) || "Материал", sourceKind: info.kind.slice(0, 20),
+          paragraphs: asJson(practice.paragraphs), questions: asJson(practice.groups), state: asJson(blankState()),
+          ...(target.kind === "book" ? { bookId: target.bookId, bookPart: target.part } : {}),
+        },
+        select: PRACTICE_SELECT,
+      });
+    } catch (error) {
+      if (target.kind === "book" && duplicate(error)) throw new ApiError(409, BOOK_PART_TAKEN);
+      if (target.kind === "book" && (error as { code?: string }).code === "P2003") throw new ApiError(404, "Энэ ном олдсонгүй.");
+      throw error;
+    }
     const reply: ReadingReply = { practice: shown(row), source: info, provider: "DeepSeek" };
     return reply;
   }), {
@@ -263,16 +338,22 @@ export async function regenerateReadingPractice(userId: string, id: string, body
   ensureEnabled();
   if (!record(body) || Object.keys(body).length) throw new ApiError(400, BAD_SHAPE);
   const { row, groups, practice } = await ownPractice(userId, id);
+  // A book's practices are locked with the book while the student has no Pro plan.
+  if (row.bookId) await requireBookPlan(userId);
   await ensureNoTimedExam(userId);
   if (!process.env.DEEPSEEK_API_KEY?.trim()) throw new ApiError(503, "AI дасгал үүсгэгч одоогоор холбогдоогүй байна.");
 
   const old = allQuestions(groups);
-  const count = retryCount(old.length);
+  const toefl = practice.exam === "toefl";
+  // A TOEFL retry writes a new Complete the Words paragraph and passage questions: at least the TOEFL practice's smallest size.
+  const count = examRetryCount(practice.exam, old.length);
   const paragraphs = practice.paragraphs;
   const db = getDb();
   // The passage and the count are known, so the hold is the retry's price; it settles to the questions delivered.
   return chargeCredits(userId, RETRY_ACTION, meter => withGenerationSlot(userId, async () => {
-    const messages = readingQuestionMessages({ paragraphs, count, language: practice.language, avoid: old.map(question => question.prompt) });
+    // A TOEFL practice's Complete the Words prompts are pieces of a paragraph, not questions to avoid.
+    const avoid = old.flatMap(question => toefl && question.kind === "gap" ? [] : [question.prompt]);
+    const messages = toefl ? toeflQuestionMessages({ paragraphs, count, language: practice.language, avoid }) : readingQuestionMessages({ paragraphs, count, language: practice.language, avoid });
     const start = nextQuestionStart(old.map(question => question.id), count);
     const skip = new Set(old.map(question => promptKey(question.prompt)));
     const started = Date.now();
@@ -280,7 +361,8 @@ export async function regenerateReadingPractice(userId: string, id: string, body
     // One silent retry for a malformed or thin reply, only while the function still has time for it.
     for (let attempt = 0; attempt < 2 && !next; attempt++) {
       if (attempt && Date.now() - started > RETRY_BEFORE_MS) break;
-      next = parseGeneratedQuestions(await deepseekReading(messages, readingRetryOutputTokens(count), meter), paragraphs, { count, start, skip });
+      const raw = await deepseekReading(messages, readingRetryOutputTokens(count), meter);
+      next = toefl ? parseToeflQuestions(raw, paragraphs, { count, start, skip, language: practice.language }) : parseGeneratedQuestions(raw, paragraphs, { count, start, skip });
     }
     if (!next) throw new ApiError(503, "AI шинэ асуулт үүсгэж чадсангүй. Дахин оролдоно уу.");
     // Another tab may start a timed exam while the provider is answering.
@@ -362,14 +444,16 @@ export async function updateSampleProgress(userId: string, sampleId: string, bod
   ensureEnabled();
   const sample = isSampleId(sampleId) ? findReadingSample(sampleId) : null;
   if (!sample) throw new ApiError(404, "Энэ жишээ дасгал олдсонгүй.");
-  const input = readProgressRequest(body);
+  // Only the first sample is free (owner 2026-11-23); the others need a plan that opens the IELTS Workshop.
+  if (!freeReadingSample(sample.id)) await requireExamWorkshop(userId, "ielts", "Энэ жишээ дасгал");
+  const input = readProgressRequest(body, READING_SAMPLE.questions);
   if (!input) throw new ApiError(400, BAD_SHAPE);
   if (input.action !== "retry" && !answersFit(sample.groups, sample.paragraphs.length, input.answers)) throw new ApiError(400, "Хариулт энэ дасгалд хамаарахгүй байна.");
   const db = getDb();
   const where = { userId_sampleId: { userId, sampleId: sample.id } };
   for (let attempt = 0; attempt < 3; attempt++) {
     const row = await db.readingSampleState.findUnique({ where, select: { state: true, updatedAt: true } });
-    const outcome = applyProgress(row ? readState(row.state) : blankState(), input, sample.groups);
+    const outcome = applyProgress(readSampleState(row?.state), input, sample.groups);
     if ("stale" in outcome) throw new ApiError(409, STALE);
     if (!outcome.changed) return { state: outcome.state, updatedAt: row?.updatedAt.getTime() ?? Date.now() };
     try {
@@ -402,7 +486,8 @@ export async function importReading(userId: string, body: unknown): Promise<Prac
   if (input.kind === "samples") {
     const rows = Object.entries(input.samples).flatMap(([sampleId, value]) => {
       const sample = findReadingSample(sampleId);
-      const state = sample ? importedState(value, sample.groups, sample.paragraphs.length) : null;
+      // Pre-account sample states only covered the first passage.
+      const state = sample ? importedState(value, sample.groups, sample.paragraphs.length, false) : null;
       return sample && state && !isBlank(state) ? [{ userId, sampleId: sample.id, state: asJson(state) }] : [];
     });
     // Progress the account already has on a sample is kept; the browser's copy only fills the gaps.

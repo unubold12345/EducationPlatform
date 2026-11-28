@@ -24,6 +24,10 @@ model User {
   chatThreads ChatThread[]
   readingPractices ReadingPractice[]
   readingSampleStates ReadingSampleState[]
+  readingBooks ReadingBook[]
+  readingBookSlots ReadingBookSlot[]
+  readingBookSummaries ReadingBookSummary[]
+  readingBookHighlights ReadingBookHighlight[]
   essayReviews EssayReview[]
   languageDeckProgress LanguageDeckProgress[]
   examGoals ExamGoal[]
@@ -463,6 +467,10 @@ model CreditPlanTerm {
   program String
   termStart DateTime
   used Int @default(0)
+  // One-month carry-over cap (owner rule 2026-11-22): credits lapsed so far, and how many term months that is
+  // worked out through (credits/buckets.ts planTermCapacity; 0 = stored before the cap).
+  lapsed Int @default(0)
+  settledMonths Int @default(0)
   updatedAt DateTime @updatedAt
   @@unique([userId, program, termStart])
 }
@@ -669,6 +677,9 @@ model ReadingPractice {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
   title String
   language String
+  // The format (2026-11-24): "ielts" (T/F/NG, choice, completion) or "toefl" (Complete the Words and academic-passage
+  // questions). Each exam's Reading Lab page lists its own; the plan's library size counts both.
+  exam String @default("ielts")
   sourceName String
   sourceKind String
   paragraphs Json
@@ -677,10 +688,87 @@ model ReadingPractice {
   state Json?
   // SHA-256 of the sealed token of a practice moved here from browser storage, so it is imported once.
   importKey String?
+  // A practice made from one part of the student's own book (2026-11-23): at most one per part, deleted with the book.
+  // These do not count toward the plan's practice library.
+  bookId String?
+  book ReadingBook? @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  bookPart Int?
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
   @@unique([userId, importKey])
+  @@unique([bookId, bookPart])
   @@index([userId, updatedAt])
+}
+
+// A Pro student's own book in Reading Lab (2026-11-23, reading-lab/books.ts). Only the text extracted in the browser
+// is kept, gzip-compressed JSON of its parts (`content`), with the chapter index the page reads (`chapters`). Kept,
+// locked, while the student has no Pro plan; deleting it frees its slot.
+model ReadingBook {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title String
+  author String?
+  sourceKind String
+  script String
+  words Int
+  chars Int
+  chapters Json
+  content Bytes
+  // Credits paid for words above the free length (0 for most books); not refunded on delete.
+  extraCredits Int @default(0)
+  requestId String
+  createdAt DateTime @default(now())
+  practices ReadingPractice[]
+  summaries ReadingBookSummary[]
+  highlights ReadingBookHighlight[]
+  @@unique([userId, requestId])
+  @@index([userId, createdAt])
+}
+
+// A summary of one part of the student's own book (2026-11-26): written once by DeepSeek per part and language, paid
+// with credits (`book-summary`), then shown free on the part's page. Deleted with the book.
+model ReadingBookSummary {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bookId String
+  book ReadingBook @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  part Int
+  language String
+  text String
+  credits Int
+  createdAt DateTime @default(now())
+  @@unique([bookId, part, language])
+  @@index([userId, bookId])
+}
+
+// A passage the student highlighted in a part of their own book (2026-11-28), kept to work on later: positions in the
+// part's text (which never changes after upload) and the text itself, copied from the stored part. Free; deleted with the book.
+model ReadingBookHighlight {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bookId String
+  book ReadingBook @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  part Int
+  start Int
+  end Int
+  text String
+  createdAt DateTime @default(now())
+  @@index([userId, bookId, part])
+}
+
+// One book slot bought with purchased ("yellow") credits; permanent, at most BOOK_SLOTS.max - included per account.
+model ReadingBookSlot {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  requestId String
+  credits Int
+  createdAt DateTime @default(now())
+  @@unique([userId, requestId])
+  @@index([userId, createdAt])
 }
 // An Essay Studio expert review written by Claude Opus (2026-11-17). Kept on the account: the rows are also the quota
 // count (free once, plan reviews a plan month), so there is no delete. Token counts record what the review cost.

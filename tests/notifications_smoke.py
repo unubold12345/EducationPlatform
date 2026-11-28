@@ -98,7 +98,7 @@ with sync_playwright() as p:
 
     # Three more months bought before the first ends are a renewal.
     renewal = student.request.post(BASE + "/api/subscriptions/orders", headers=ORIGIN, data={"program": "ielts_pro", "months": 3}).json()
-    assert renewal["amountMnt"] == 159900, renewal
+    assert renewal["amountMnt"] == 133900, renewal
     assert renewal["id"] != order["id"]
     assert student.request.post(BASE + "/api/subscriptions/orders/" + renewal["id"] + "/confirm", headers=ORIGIN, data={"decision": "success"}).json()["status"] == "PAID"
     state = inbox(student)

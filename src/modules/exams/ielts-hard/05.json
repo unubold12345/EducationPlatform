@@ -1,0 +1,687 @@
+{
+  "listening": {
+    "1": {
+      "text": "Surname: ____",
+      "answers": [
+        "Collins"
+      ],
+      "explanation": "The receptionist nearly opened the Colton record, but the caller spells a different name. Evidence: “I'm Collins, C, O, L, L, I, N, S”"
+    },
+    "2": {
+      "text": "Rehearsal day: ____",
+      "answers": [
+        "Tuesday"
+      ],
+      "explanation": "The old Thursday evening is now used by a theatre group. Evidence: “We moved to Tuesday when the hall changed its bookings”"
+    },
+    "3": {
+      "text": "First regular rehearsal: ____ 12th",
+      "answers": [
+        "January"
+      ],
+      "explanation": "February is when the optional performance workshop starts. Evidence: “Regular rehearsals begin in January, on the twelfth”"
+    },
+    "4": {
+      "text": "Term fee: £____",
+      "answers": [
+        "seventy",
+        "70"
+      ],
+      "explanation": "Fifty pounds was the fee for a shorter term. Evidence: “It's seventy now”"
+    },
+    "5": {
+      "text": "Room: ____",
+      "answers": [
+        "Ash"
+      ],
+      "explanation": "The choir used to meet in Elm, but the piano has moved. Evidence: “the piano has been moved to Ash”"
+    },
+    "6": {
+      "text": "Item needed: a ____ for the printed music",
+      "answers": [
+        "folder"
+      ],
+      "explanation": "A microphone is not needed and a notebook is optional. Evidence: “What you will need is a folder to keep the music together”"
+    },
+    "7": {
+      "text": "Rehearsals open with: ____",
+      "answers": [
+        "breathing"
+      ],
+      "explanation": "The vocal warm-up comes second, and reading music is not the first activity. Evidence: “The conductor begins with breathing, then a short vocal warm-up”"
+    },
+    "8": {
+      "text": "Entrance to use in the evening: the ____",
+      "answers": [
+        "garden entrance",
+        "garden"
+      ],
+      "explanation": "The main street entrance closes with the office in the evening. Evidence: “Come through the garden entrance, where a volunteer will meet new members”"
+    },
+    "9": {
+      "text": "Pay at: the ____, before rehearsal",
+      "answers": [
+        "office"
+      ],
+      "explanation": "Money should not be left on the stage or handed to another singer. Evidence: “At the office before rehearsal”"
+    },
+    "10": {
+      "text": "Length of regular term: ____ weeks",
+      "answers": [
+        "nine",
+        "9"
+      ],
+      "explanation": "Two of the eleven dates on the website belong to a separate project. Evidence: “The regular term is nine weeks”"
+    },
+    "11": {
+      "text": "Use the ____ gate, not the one used by forestry vehicles",
+      "answers": [
+        "east"
+      ],
+      "explanation": "The gate on the opposite side is a working route, even if staff use it. Evidence: “Enter through the east gate whenever you visit”"
+    },
+    "12": {
+      "text": "Reception has maps and up-to-date ____ about conditions",
+      "answers": [
+        "notices"
+      ],
+      "explanation": "The car park maps only show the main routes, so the desk is the place for current information. Evidence: “the desk also has current notices about conditions”"
+    },
+    "13": {
+      "text": "Short circular path: surface of ____ (may shift after heavy rain)",
+      "answers": [
+        "gravel"
+      ],
+      "explanation": "The sand in the teaching area is a demonstration, not the path surface. Evidence: “The short circular path has a gravel surface”"
+    },
+    "14": {
+      "text": "Packed lunches: eat in the ____ beyond the main building",
+      "answers": [
+        "meadow"
+      ],
+      "explanation": "The workshop tables must stay clear for activities. Evidence: “For packed lunches, use the meadow beyond the building”"
+    },
+    "15": {
+      "text": "Pond session: visitors must wear ____",
+      "answers": [
+        "boots"
+      ],
+      "explanation": "Gloves are provided for the equipment but do not replace suitable footwear. Evidence: “The pond session requires boots”"
+    },
+    "16": {
+      "text": "Why is one trail closed at present?",
+      "options": [
+        "Repairs to the path are about to start",
+        "Birds are breeding close to the path",
+        "The animals there may be dangerous"
+      ],
+      "answers": [
+        "Birds are breeding close to the path"
+      ],
+      "explanation": "Path work is planned for later but is explicitly not the reason, and the animals are described as hard to see, not dangerous. Evidence: “One trail is temporarily closed because birds are nesting close to it. Work on the path is planned later, but that isn't the reason for the present restriction”"
+    },
+    "17": {
+      "text": "What does the speaker say about the demonstration plot?",
+      "options": [
+        "It represents the ideal way to manage woodland",
+        "Its labels name the plants found in each area",
+        "It shows the effects of different approaches"
+      ],
+      "answers": [
+        "It shows the effects of different approaches"
+      ],
+      "explanation": "The plot is not meant to show one ideal woodland, and the labels give the date of the work. Evidence: “Compare the effects of different choices on light, ground vegetation and access”"
+    },
+    "18": {
+      "text": "Experienced visitors on the afternoon walk should",
+      "options": [
+        "help the volunteer to check the route",
+        "avoid leading the group on ahead",
+        "keep an eye on children who stop"
+      ],
+      "answers": [
+        "avoid leading the group on ahead"
+      ],
+      "explanation": "The route has already been checked, and children are mentioned only as a reason for keeping the group together. Evidence: “Experienced visitors are welcome to ask questions, but should not take the group ahead independently”"
+    },
+    "19": {
+      "text": "What should visitors do if they find a damaged sign?",
+      "options": [
+        "Tell reception staff its location",
+        "Move it somewhere more visible",
+        "Put a temporary notice next to it"
+      ],
+      "answers": [
+        "Tell reception staff its location"
+      ],
+      "explanation": "Moving a sign could give wrong directions, and staff decide whether a temporary notice is needed. Evidence: “If you see a damaged sign, tell the reception team where it is”"
+    },
+    "20": {
+      "text": "What does the speaker say about fallen branches and leaves?",
+      "options": [
+        "Visitors should clear them from the paths",
+        "Dangerous ones should be carried to reception",
+        "Small creatures make use of them"
+      ],
+      "answers": [
+        "Small creatures make use of them"
+      ],
+      "explanation": "Visitors should not tidy them away, and anything dangerous should be reported rather than carried. Evidence: “Small animals use material that looks untidy to us”"
+    },
+    "21": {
+      "text": "Why does the tutor stress that both groups must practise for the same total time?",
+      "options": [
+        "So that both groups can share one room and instrument",
+        "So that extra playing time cannot explain the result",
+        "So that the session plan is simpler to follow"
+      ],
+      "answers": [
+        "So that extra playing time cannot explain the result"
+      ],
+      "explanation": "Using the same room and writing the timing into the plan are the students' own practical steps, not the tutor's reason. Evidence: “Otherwise an apparent scheduling effect might simply reflect one group playing for longer”"
+    },
+    "22": {
+      "text": "What does the tutor say about allocating participants at random?",
+      "options": [
+        "It works best if players choose their group first",
+        "It should be applied to the strongest players only",
+        "It may not make the groups fully comparable"
+      ],
+      "answers": [
+        "It may not make the groups fully comparable"
+      ],
+      "explanation": "Letting the strongest players choose first could bias the comparison, and allocation is done within every experience group. Evidence: “random allocation in a small sample doesn't guarantee perfect balance on every characteristic”"
+    },
+    "23": {
+      "text": "What does the tutor say about participants keeping the music?",
+      "options": [
+        "It is a different matter once the comparison is over",
+        "They may use it freely while the comparison runs",
+        "It might make them feel their ability is being judged"
+      ],
+      "answers": [
+        "It is a different matter once the comparison is over"
+      ],
+      "explanation": "Unrestricted use during the comparison is what the tutor distinguishes it from, and the point about personal worth is a separate one. Evidence: “Giving it to them afterwards is different from allowing unrestricted use during the comparison”"
+    },
+    "24": {
+      "text": "What does the tutor say about the timing of the delayed test?",
+      "options": [
+        "It should depend on the first set of scores",
+        "It should come after an extra practice session",
+        "It must be fixed before any scores are seen"
+      ],
+      "answers": [
+        "It must be fixed before any scores are seen"
+      ],
+      "explanation": "The student proposes returning a week later without further practice, and the tutor rules out choosing the interval after the results. Evidence: “Specify the interval now, rather than choosing it after you see the initial scores”"
+    },
+    "25": {
+      "text": "Why does the tutor object to the student's plan for assessing the recordings?",
+      "options": [
+        "The recordings have not yet been coded",
+        "Knowing each schedule could bias her",
+        "She would have to keep the code key herself"
+      ],
+      "answers": [
+        "Knowing each schedule could bias her"
+      ],
+      "explanation": "Coding the files is the solution the students then propose, and the code key is to be kept elsewhere. Evidence: “That's a reason to mask the schedule, not an advantage. An assessor's expectation can affect borderline judgments”"
+    },
+    "26": {
+      "text": "What will the students do if a scoring rule turns out to be unclear?",
+      "options": [
+        "Discuss it with the help of test recordings",
+        "Change the criteria for that participant",
+        "Judge how serious the error is while listening"
+      ],
+      "answers": [
+        "Discuss it with the help of test recordings"
+      ],
+      "explanation": "Deciding while listening is what the tutor rejects, and criteria are not to be adjusted for individuals. Evidence: “if a rule is unclear, we'll discuss it using trial recordings rather than adjusting the criteria differently for each participant”"
+    },
+    "27": {
+      "text": "What does the tutor say about practice at home?",
+      "options": [
+        "It should be banned while the study lasts",
+        "All groups should be asked about it equally",
+        "Only unexpected results need following up"
+      ],
+      "answers": [
+        "All groups should be asked about it equally"
+      ],
+      "explanation": "A ban may be impossible to enforce, so extra practice is recorded for everyone. Evidence: “Ask consistently across groups; don't investigate only the participants whose results surprise you”"
+    },
+    "28": {
+      "text": "What does the tutor say about participants who miss sessions?",
+      "options": [
+        "Their scores should simply be removed",
+        "They should be identified in the report",
+        "Leaving them out must be justified"
+      ],
+      "answers": [
+        "Leaving them out must be justified"
+      ],
+      "explanation": "Removing scores was the student's idea, and attendance is reported without identifying anyone. Evidence: “You may need more than one analysis, but exclusions must be explained”"
+    },
+    "29": {
+      "text": "What does the tutor advise about the conference presentation?",
+      "options": [
+        "Skip the recruitment details to save time",
+        "Give minor procedural details in a handout",
+        "Add colours to make complicated graphs clearer"
+      ],
+      "answers": [
+        "Give minor procedural details in a handout"
+      ],
+      "explanation": "The audience needs to know who took part, and more colours will not fix an unclear graph. Evidence: “You can put secondary procedural information in an accompanying handout”"
+    },
+    "30": {
+      "text": "What must the students do before recruiting participants?",
+      "options": [
+        "Bring the main recordings to the next meeting",
+        "Revise the scoring after collecting performances",
+        "Each score the same test recordings alone"
+      ],
+      "answers": [
+        "Each score the same test recordings alone"
+      ],
+      "explanation": "They bring their comparisons, not the main recordings, and revising the scoring afterwards would cause a new problem. Evidence: “First test the scoring rubric. Both of you should score the same trial recordings independently”"
+    },
+    "31": {
+      "text": "A 'natural' label does not mean that each ____ is the same",
+      "answers": [
+        "batch"
+      ],
+      "explanation": "The label also says nothing about safety or suitability for historic textiles. Evidence: “does not imply that every batch is identical”"
+    },
+    "32": {
+      "text": "The temperature and ____ of extraction affect which compounds dissolve",
+      "answers": [
+        "duration"
+      ],
+      "explanation": "Water is the usual medium, and two conditions control what passes into it. Evidence: “Temperature and duration influence which compounds move into it”"
+    },
+    "33": {
+      "text": "Observers may disagree because of lighting, viewing ____ or the state of the surface",
+      "answers": [
+        "angle"
+      ],
+      "explanation": "An apparent inconsistency between observers may come from how the textile was viewed. Evidence: “a difference in illumination, viewing angle or the condition of the surface”"
+    },
+    "34": {
+      "text": "The choice and ____ of a mordant need care when the textile is fragile",
+      "answers": [
+        "concentration"
+      ],
+      "explanation": "A method that works on modern fabric may be unsuitable for an older object. Evidence: “Choice and concentration require care, particularly when the underlying textile is fragile”"
+    },
+    "35": {
+      "text": "Good results on unrelated modern cloth give weaker ____ about aged textiles",
+      "answers": [
+        "evidence"
+      ],
+      "explanation": "Test pieces should resemble the material being treated as closely as practical. Evidence: “A beautiful result on an unrelated modern cloth is interesting, but provides weaker evidence for how an aged textile will respond”"
+    },
+    "36": {
+      "text": "Fading trials: a display ____ may not have the same effect as direct sunlight",
+      "answers": [
+        "lamp"
+      ],
+      "explanation": "The kind of exposure, not only its length, is part of the method. Evidence: “A display lamp and direct sunlight may not produce equivalent effects”"
+    },
+    "37": {
+      "text": "Liquids that look similar may behave differently in two ____",
+      "answers": [
+        "workshops"
+      ],
+      "explanation": "A difference in pH can change the colour obtained from the same plant. Evidence: “A similar-looking liquid may therefore behave differently in two workshops”"
+    },
+    "38": {
+      "text": "Possible purposes of an object: display, study or continued ____ use",
+      "answers": [
+        "ceremonial"
+      ],
+      "explanation": "Each purpose can make different demands on a treatment. Evidence: “display, study and continued ceremonial use may create different demands”"
+    },
+    "39": {
+      "text": "The treatment history should include quantities, preparation, ____ and any changes seen",
+      "answers": [
+        "testing"
+      ],
+      "explanation": "A label naming only the plant is not enough for future conservators. Evidence: “Quantities, preparation, testing and any observed changes belong with the treatment history”"
+    },
+    "40": {
+      "text": "Trials narrow the sensible choices but cannot guarantee ____",
+      "answers": [
+        "permanence"
+      ],
+      "explanation": "Even a successful trial leaves uncertainty about future conditions. Evidence: “Conservators use testing to narrow reasonable choices, not to promise permanence”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "Complete the sentence with ONE WORD from the passage: Some older maps relied on local reference ____ whose precise positions were unclear.",
+      "answers": [
+        "points"
+      ],
+      "explanation": "Paragraph B explains why older sheets were hard to align. Evidence: “Some older sheets used local reference points whose exact locations were uncertain”"
+    },
+    "2": {
+      "text": "Complete the sentence with ONE WORD from the passage: Researchers separated an alternative name that was documented from one that was merely an editorial ____.",
+      "answers": [
+        "guess"
+      ],
+      "explanation": "Paragraph C describes linking names to dated sources. Evidence: “distinguished a documented alternative from an editorial guess”"
+    },
+    "3": {
+      "text": "Complete the sentence with ONE WORD from the passage: In a small trial, some users wrongly took a shaded band to mark a ____ zone.",
+      "answers": [
+        "danger"
+      ],
+      "explanation": "Paragraph F reports the misunderstanding that led the team to revise the label. Evidence: “A small trial revealed that some users interpreted a shaded band as a danger zone”"
+    },
+    "4": {
+      "text": "Complete the sentence with ONE WORD from the passage: Keeping the record of changes to the atlas was built into the project's long-term ____ plan.",
+      "answers": [
+        "funding"
+      ],
+      "explanation": "Paragraph G ends with how the version record would be sustained. Evidence: “Maintaining this record became part of the project's long-term funding plan”"
+    },
+    "5": {
+      "text": "The researchers discovered that the maps shared a common purpose.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph A: The navigation chart, property survey and tourist map were each made for a different reason. Evidence: “Researchers soon found that the maps had been made for different purposes”"
+    },
+    "6": {
+      "text": "A single photograph might confirm that a path existed while leaving its course unclear.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph D says different sources support different parts of a claim. Evidence: “A photograph might establish the presence of a path at one moment without showing its full route”"
+    },
+    "7": {
+      "text": "Most of the interpretations put forward by residents were eventually accepted.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph E explains how contributions were reviewed but not how many were accepted. Evidence: “Contributions were not rejected merely because they came from non-specialists, nor accepted without review because a contributor felt certain”"
+    },
+    "8": {
+      "text": "the risk of wrongly dating a feature from the first map on which it appears",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Paragraph D warns that a path first shown on a later map may simply have been left off the earlier one. Evidence: “A later map showing the path therefore did not prove that it had just been built”"
+    },
+    "9": {
+      "text": "a technique that could make maps seem to agree while hiding real change",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B explains why the team refused to distort maps until their lines matched. Evidence: “Such a transformation might make an overlay look convincing while erasing the very differences under investigation”"
+    },
+    "10": {
+      "text": "a way of allowing readers to check the basis of earlier published claims",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Paragraph G says earlier versions stayed available to those who had cited them. Evidence: “Researchers citing an earlier version could still retrieve it… prevented a correction from silently changing the evidence behind a published argument”"
+    },
+    "11": {
+      "text": "a single name being used for different places over time",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Paragraph C notes that one name could refer to different features at different dates. Evidence: “the same name might refer to different features at different dates”"
+    },
+    "12": {
+      "text": "According to paragraph A, before measuring change the team had to",
+      "options": [
+        "arrange the maps in the order in which they were made",
+        "treat an omission on one map as a sign of change",
+        "concentrate on the maps that showed paths and viewpoints",
+        "understand what each mapmaker had intended to record"
+      ],
+      "answers": [
+        "understand what each mapmaker had intended to record"
+      ],
+      "explanation": "The sequence only seemed straightforward, an absence on one sheet proved nothing, and the tourist map was one of several. Evidence: “Before measuring change, the team had to understand what each mapmaker had tried to represent”"
+    },
+    "13": {
+      "text": "In paragraph H, the writer says that the new digital layers",
+      "options": [
+        "offer a transparent view of the past",
+        "are shaped by particular practices too",
+        "give every feature a single exact position",
+        "make comparison less demanding for readers"
+      ],
+      "answers": [
+        "are shaped by particular practices too"
+      ],
+      "explanation": "The atlas makes comparison more demanding and does not promise one exact location for every feature. Evidence: “their lines had been selected, measured and reproduced through particular practices. The same was true of the new digital layers”"
+    },
+    "14": {
+      "text": "Complete the sentence with ONE WORD from the passage: A returned tool might have a worn part, a fault nobody had noticed or a missing ____.",
+      "answers": [
+        "accessory"
+      ],
+      "explanation": "Paragraph A contrasts tools with books, which usually come back unchanged. Evidence: “A tool might return with a missing accessory, a worn component or a fault that the borrower had not noticed”"
+    },
+    "15": {
+      "text": "Complete the sentence with ONE WORD from the passage: A brief ____ went out with each tool, while a fuller maintenance record stayed at the library.",
+      "answers": [
+        "checklist"
+      ],
+      "explanation": "Paragraph B describes two records kept in different places. Evidence: “A simple checklist travelled with the object, while a fuller maintenance record remained at the library”"
+    },
+    "16": {
+      "text": "Complete the sentence with ONE WORD from the passage: The library's own guide highlighted important ____ but was not meant to take the place of the manufacturer's manual.",
+      "answers": [
+        "warnings"
+      ],
+      "explanation": "Paragraph C explains what the concise local guide did. Evidence: “The guide pointed to important warnings without claiming to replace the original manual”"
+    },
+    "17": {
+      "text": "Complete the sentence with ONE WORD from the passage: A donated tool of an unfamiliar type might mean buying spare ____ and providing extra training.",
+      "answers": [
+        "parts"
+      ],
+      "explanation": "Paragraph F describes the hidden costs of some donations. Evidence: “an unfamiliar model might require spare parts and additional training”"
+    },
+    "18": {
+      "text": "Before the collection opened, the library thought storage would be its biggest problem.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph A says the library expected bulky objects to be the main challenge. Evidence: “its library expected the main challenge to be storing bulky objects”"
+    },
+    "19": {
+      "text": "Keeping slots free for short-notice borrowing gave people who planned ahead more certainty.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D: The change reduced certainty for regular planners while widening access for others. Evidence: “This reduced certainty for habitual planners but widened access for others”"
+    },
+    "20": {
+      "text": "Most borrowers would otherwise have bought the tools they borrowed.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph E: The library asked about intended alternatives, but the passage does not report what borrowers said. Evidence: “a loan did not automatically replace a purchase… The library surveyed intended alternatives”"
+    },
+    "21": {
+      "text": "a reason why borrowers might keep quiet about a problem with a tool",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B explains why the policy separated ordinary wear from misuse. Evidence: “Without such a distinction, a borrower might hide a fault out of fear of being charged”"
+    },
+    "22": {
+      "text": "the awkwardness of turning down an offer that matters personally to someone",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Paragraph F describes refusing donations with personal meaning. Evidence: “Declining an unsuitable donation was sometimes difficult, especially when it carried personal meaning for the donor”"
+    },
+    "23": {
+      "text": "the exclusion of some equipment because staff could not reliably inspect it or teach its use",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Paragraph C says some items were left out of the collection for this reason. Evidence: “Some equipment was excluded because inspection or instruction would demand expertise the library could not reliably provide”"
+    },
+    "24": {
+      "text": "the possibility that lending leads people to take on jobs they would otherwise have avoided",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E explains why a loan is not always an avoided purchase. Evidence: “Someone might borrow a tool for a task they would otherwise not have attempted”"
+    },
+    "25": {
+      "text": "According to paragraph G, why was a high number of loans not enough to show success?",
+      "options": [
+        "It could come mainly from a small group of regular users",
+        "It left out tools borrowed through community organisations",
+        "It was lower than what the library had spent",
+        "It combined personal details with maintenance records"
+      ],
+      "answers": [
+        "It could come mainly from a small group of regular users"
+      ],
+      "explanation": "Outreach brought in new users, and personal information was kept apart from maintenance records. Evidence: “A small group of frequent users could produce an impressive circulation total while leaving other residents unaware of the collection”"
+    },
+    "26": {
+      "text": "How did Alderford change the way it presented the tool collection?",
+      "options": [
+        "It drew attention to the size of the collection",
+        "It stopped publishing its rules and exclusions",
+        "It promoted the scheme as a way to cut waste",
+        "It described lending as a supported service"
+      ],
+      "answers": [
+        "It described lending as a supported service"
+      ],
+      "explanation": "The library published its rules rather than hiding them, and success depended less on a large collection. Evidence: “It was no longer presented simply as a shelf of useful things waiting to be borrowed. It was a supported arrangement involving information, scheduling, inspection and repair”"
+    },
+    "27": {
+      "text": "Complete the sentence with ONE WORD from the passage: When a reading was missing, it was not replaced with an invented ____ unless the replacement was recorded.",
+      "answers": [
+        "value"
+      ],
+      "explanation": "Paragraph B describes how gaps in the observations were handled. Evidence: “A missing observation was not simply replaced by a guessed value without documentation”"
+    },
+    "28": {
+      "text": "Complete the sentence with ONE WORD from the passage: Forecasters read the pattern of model runs together with recent observations and local ____.",
+      "answers": [
+        "knowledge"
+      ],
+      "explanation": "Paragraph C says the runs were not interpreted on their own. Evidence: “Forecasters interpreted the pattern alongside local knowledge and recent observations”"
+    },
+    "29": {
+      "text": "Complete the sentence with ONE WORD from the passage: A rainfall probability applies to a particular place and ____, and does not say how much of the day will be wet.",
+      "answers": [
+        "period"
+      ],
+      "explanation": "Paragraph D corrects a common misunderstanding of probabilities. Evidence: “A probability attached to a defined place and period was not a statement that rain would fall for that fraction of the day”"
+    },
+    "30": {
+      "text": "Complete the sentence with ONE WORD from the passage: A farmer deciding when to cut ____ might care about even a small chance of rain.",
+      "answers": [
+        "hay"
+      ],
+      "explanation": "Paragraph E contrasts this user with a visitor deciding whether to carry a coat. Evidence: “A farmer deciding whether to cut hay might be sensitive to a small chance of rain”"
+    },
+    "31": {
+      "text": "The organisers of the outdoor event had planned it around the forecast.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph A: The passage mentions the shower and the residents' complaint, but not how the organisers planned the event. Evidence: “After a sudden shower disrupted an outdoor event, residents complained that the forecast had shown a sun symbol”"
+    },
+    "32": {
+      "text": "When judging its forecasts, the office used the latest update rather than the version first published.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph F: Verification kept the original issued forecast. Evidence: “The office retained the original issued version rather than evaluating a later update as if it had been available earlier”"
+    },
+    "33": {
+      "text": "Early messages about possible severe weather were kept distinct from later ones saying it was about to arrive.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph G describes two kinds of warning message. Evidence: “It distinguished an early notice of possible severe weather from a later statement that an event was imminent”"
+    },
+    "34": {
+      "text": "the limits of what one measuring site can reveal about its surroundings",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B says a station describes its own site, not every place nearby. Evidence: “A weather station can describe conditions at its site without capturing every nearby field”"
+    },
+    "35": {
+      "text": "a reason why calculations that agree might be sharing the same weaknesses",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Paragraph C says the model runs were not independent votes. Evidence: “Their errors could be related because they shared methods or data”"
+    },
+    "36": {
+      "text": "evidence that an image could outweigh the written qualification beside it",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E reports what interviews with users revealed about the display. Evidence: “Interviews revealed that an apparently reassuring symbol sometimes overrode a qualifying sentence”"
+    },
+    "37": {
+      "text": "a service that copes well with ordinary conditions but not with the events that matter most",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Paragraph F explains why rare but serious events were checked separately. Evidence: “A service could perform well on ordinary days yet provide inadequate warnings when the cost of error was greatest”"
+    },
+    "38": {
+      "text": "What does the writer say about judging the reliability of probability forecasts?",
+      "options": [
+        "It depends on whether rain falls on the day concerned",
+        "It matters less once probabilities are used",
+        "It must be judged across many forecasts",
+        "It is shown through examples rather than figures"
+      ],
+      "answers": [
+        "It must be judged across many forecasts"
+      ],
+      "explanation": "One dry day proves nothing, probabilistic wording is no excuse, and examples were only used to explain the idea. Evidence: “A single dry outcome did not by itself prove that a modest chance of rain had been wrong… Reliability had to be evaluated across a record”"
+    },
+    "39": {
+      "text": "Why did the office explain what had changed whenever it updated a warning?",
+      "options": [
+        "To admit that the first forecast had been careless",
+        "To let community groups test the language",
+        "To reach people through the channels they use",
+        "To show that a change reflected new information"
+      ],
+      "answers": [
+        "To show that a change reflected new information"
+      ],
+      "explanation": "Community groups tested timing and language separately, and the aim was to stop users assuming carelessness. Evidence: “Updates explained what had changed and why. This helped users understand revision as a response to new evidence”"
+    },
+    "40": {
+      "instruction": "",
+      "text": "Which statement best sums up the writer's view of Fenwick's forecast?",
+      "options": [
+        "It should be replaced by a detailed technical report",
+        "Its brevity is acceptable if its limits are made clear",
+        "Better models will eventually make it free of uncertainty",
+        "It should give all users the same advice on what to do"
+      ],
+      "answers": [
+        "Its brevity is acceptable if its limits are made clear"
+      ],
+      "explanation": "The office kept its concise forecast, accepted that uncertainty cannot be removed and avoided giving every user one response. Evidence: “A useful forecast therefore needed both a defensible prediction and an honest account of its limits”"
+    }
+  }
+}

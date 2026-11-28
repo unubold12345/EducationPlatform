@@ -59,8 +59,3 @@ export function taskChoices(insights: EeshInsights, kind: TaskKind): DrillChoice
   const counts = eeshCounts(insights);
   return choices(insights, counts.tasks[kind], counts.freeTasks[kind], true);
 }
-/** Every drillable question: the pacing trainer's «mixed» option, added to the drill's own choices. */
-export function paceChoices(insights: EeshInsights, base: DrillChoice[]): DrillChoice[] {
-  const domains = base.filter(choice => choice.value.startsWith("domain:"));
-  return [...base, { value: "all", label: "Бүх чиглэл холимог", group: "Чиглэлээр", count: domains.reduce((sum, item) => sum + item.count, 0), free: domains.reduce((sum, item) => sum + item.free, 0) }];
-}

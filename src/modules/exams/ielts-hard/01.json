@@ -1,0 +1,649 @@
+{
+  "listening": {
+    "3": {
+      "answers": [
+        "18 July",
+        "July 18",
+        "18th July",
+        "July 18th",
+        "eighteenth July",
+        "July eighteenth"
+      ]
+    },
+    "15": {
+      "answers": [
+        "10:30",
+        "10.30",
+        "1030",
+        "ten thirty",
+        "10:30 am",
+        "10.30 am",
+        "10:30am",
+        "10.30am"
+      ]
+    },
+    "16": {
+      "kind": "choice",
+      "text": "Where do people taking the guided walk meet?",
+      "options": [
+        "At the information building beside the main entrance",
+        "At a wooden building by the first lake",
+        "On the raised boardwalk through the reeds"
+      ],
+      "answers": [
+        "At a wooden building by the first lake"
+      ],
+      "explanation": "The meeting point is the boathouse, which the speaker distinguishes from the larger visitor centre. Evidence: “the meeting point is the boathouse. That is the small wooden building beside the first lake, not the larger visitor centre behind us”"
+    },
+    "17": {
+      "kind": "choice",
+      "text": "What does the speaker say about paying for the guided walk?",
+      "options": [
+        "It must be done before going to the meeting point",
+        "The guide collects the money when the group sets off",
+        "Children pay a lower price than adults do"
+      ],
+      "answers": [
+        "It must be done before going to the meeting point"
+      ],
+      "explanation": "Tickets are bought at reception first; the guide cannot take payments and accompanied children go free. Evidence: “Please buy your ticket before going to the boathouse, as the guide cannot take payments”"
+    },
+    "18": {
+      "kind": "choice",
+      "text": "Herons can be difficult to notice because they",
+      "options": [
+        "keep to the far side of the lake",
+        "are only active early in the day",
+        "often stay completely still"
+      ],
+      "answers": [
+        "often stay completely still"
+      ],
+      "explanation": "The speaker says they stand motionless and can look like vegetation. Evidence: “Herons often stand very still near the shallow edges, so at first they can look like part of the vegetation”"
+    },
+    "19": {
+      "kind": "choice",
+      "text": "Visitors who want to walk the full lake route are advised to",
+      "options": [
+        "set off before the guided walk begins",
+        "make sure they can be back at the entrance by closing time",
+        "leave their car outside the reserve"
+      ],
+      "answers": [
+        "make sure they can be back at the entrance by closing time"
+      ],
+      "explanation": "Paths close at five and distant areas are checked earlier. Evidence: “if you plan to do the full lake route, leave enough time to return to the east entrance”"
+    },
+    "20": {
+      "kind": "choice",
+      "text": "What is said about volunteering at the reserve?",
+      "options": [
+        "Volunteers must attend every week",
+        "The work is all done outdoors",
+        "The day of the next introductory meeting is undecided"
+      ],
+      "answers": [
+        "The day of the next introductory meeting is undecided"
+      ],
+      "explanation": "Only the month is known; weekly attendance is not required and there is indoor work too. Evidence: “We have not fixed the exact date yet, but February is the month to note”"
+    },
+    "21": {
+      "text": "Why did the students decide against transport as their topic?",
+      "options": [
+        "It would need information from off campus",
+        "Another group has already investigated it",
+        "It could not be completed in the time they have available"
+      ],
+      "answers": [
+        "It would need information from off campus"
+      ],
+      "explanation": "Recycling, not transport, was the topic another group had covered. Evidence: “Transport would require information outside campus, and recycling has already been investigated by another group”"
+    },
+    "22": {
+      "text": "What worried the students about relying on an online questionnaire?",
+      "options": [
+        "Too few people would complete it",
+        "The people answering might not be typical",
+        "The questions would be hard to word neutrally"
+      ],
+      "answers": [
+        "The people answering might not be typical"
+      ],
+      "explanation": "They expected replies mainly from people with strong opinions. Evidence: “we would probably hear mainly from people who already have strong views about the park”"
+    },
+    "23": {
+      "text": "What do the students think about photographing people in the park?",
+      "options": [
+        "It would make their counts more accurate",
+        "It is acceptable if the images are stored securely",
+        "It is not needed to answer their question"
+      ],
+      "answers": [
+        "It is not needed to answer their question"
+      ],
+      "explanation": "Secure storage is mentioned as a burden, not as a condition that makes photographs acceptable. Evidence: “We do not need to know who someone is in order to record whether an area is being used… Anonymous counts should be sufficient for our question”"
+    },
+    "24": {
+      "text": "What fault did a classmate find in the first draft of the questionnaire?",
+      "options": [
+        "One question took something for granted",
+        "The labels on the rating scale were unbalanced",
+        "It asked people to write too much"
+      ],
+      "answers": [
+        "One question took something for granted"
+      ],
+      "explanation": "The question assumed the park was peaceful; the balanced scale was added afterwards. Evidence: “asking whether people enjoyed the park's peaceful atmosphere assumed it was peaceful”"
+    },
+    "25": {
+      "text": "Why will some observations take place at weekends?",
+      "options": [
+        "The students have more free time then",
+        "The park may be used in other ways then",
+        "Weekday lunchtimes are too busy to record accurately"
+      ],
+      "answers": [
+        "The park may be used in other ways then"
+      ],
+      "explanation": "Evidence: “Weekend use may involve different activities and people… we can avoid treating one convenient period as typical of the whole week”"
+    },
+    "26": {
+      "text": "What limitation of the sound meter does Leah mention?",
+      "options": [
+        "It can only be borrowed for short periods",
+        "It is less consistent than personal judgement",
+        "It cannot show whether people like a sound"
+      ],
+      "answers": [
+        "It cannot show whether people like a sound"
+      ],
+      "explanation": "The meter gives consistent levels but says nothing about pleasantness. Evidence: “It will not tell us whether a sound is pleasant, but it gives us a consistent way to record sound levels”"
+    },
+    "27": {
+      "text": "Why will the students note the weather on each visit?",
+      "options": [
+        "To help readers judge how comparable two sessions are",
+        "To investigate how weather changes the way the park is used",
+        "To decide whether a visit should be postponed"
+      ],
+      "answers": [
+        "To help readers judge how comparable two sessions are"
+      ],
+      "explanation": "They say they have no time to study weather effects separately. Evidence: “at least the reader will know if two apparently comparable sessions took place under very different conditions”"
+    },
+    "28": {
+      "text": "The tutor suggests giving medians because",
+      "options": [
+        "they are simpler to show on a graph",
+        "they make notes about unusual events unnecessary",
+        "one extreme reading can make an average misleading"
+      ],
+      "answers": [
+        "one extreme reading can make an average misleading"
+      ],
+      "explanation": "Unusual events must still be described in the notes. Evidence: “A single very loud event, such as a delivery vehicle passing nearby, could make an average difficult to interpret”"
+    },
+    "29": {
+      "text": "Which job will the two students share?",
+      "options": [
+        "Producing the graphs",
+        "Carrying out the observations",
+        "Writing the descriptions of each site"
+      ],
+      "answers": [
+        "Carrying out the observations"
+      ],
+      "explanation": "Leah has the graphs and Tom the site descriptions. Evidence: “We will both do observations, and we will exchange sheets occasionally”"
+    },
+    "30": {
+      "text": "What may happen to the figures collected on the pilot visit?",
+      "options": [
+        "They may be kept out of the main comparison",
+        "They will be used to choose the sites",
+        "They will be shown to the tutor as a separate set of results"
+      ],
+      "answers": [
+        "They may be kept out of the main comparison"
+      ],
+      "explanation": "Evidence: “We will not include the pilot counts in the main comparison if the recording categories change”"
+    },
+    "31": {
+      "text": "In some traditional buildings, rooms open onto a courtyard instead of a closed ____ (ONE WORD)",
+      "answers": [
+        "corridor"
+      ],
+      "explanation": "Evidence: “rooms are arranged around an open courtyard rather than along a fully enclosed corridor”"
+    },
+    "32": {
+      "text": "Opening vents after dark must not cause problems with security, insects or ____ (ONE WORD)",
+      "answers": [
+        "noise"
+      ],
+      "explanation": "Evidence: “it must also be compatible with security, insects and outside noise”",
+      "maxWords": 1
+    },
+    "33": {
+      "text": "Thermal mass stores energy, whereas ____ slows the movement of heat (ONE WORD)",
+      "answers": [
+        "insulation"
+      ],
+      "explanation": "Evidence: “Insulation slows heat transfer; thermal mass stores energy”",
+      "maxWords": 1
+    },
+    "34": {
+      "text": "Air flow depends on inlets and outlets, wind direction and internal ____ (ONE WORD)",
+      "answers": [
+        "partitions"
+      ],
+      "explanation": "Evidence: “The positions of inlets and outlets, wind direction and internal partitions all matter”",
+      "maxWords": 1
+    },
+    "35": {
+      "text": "Cooling by evaporation is effective only where the air is ____ (ONE WORD)",
+      "answers": [
+        "dry"
+      ],
+      "explanation": "Evidence: “evaporation can be useful in dry air. In humid conditions… evaporation becomes less effective”",
+      "maxWords": 1
+    },
+    "36": {
+      "text": "A white roof reflects less sunlight once it is old or ____ (ONE WORD)",
+      "answers": [
+        "dirty"
+      ],
+      "explanation": "Evidence: “reflectivity may change as the surface becomes dirty or ages”",
+      "maxWords": 1
+    },
+    "37": {
+      "text": "Tree roots need enough water and ____ to develop (ONE WORD)",
+      "answers": [
+        "space"
+      ],
+      "explanation": "Evidence: “roots need sufficient space and water to develop”",
+      "maxWords": 1
+    },
+    "38": {
+      "text": "A system that is hard to ____ may work badly as time passes (ONE WORD)",
+      "answers": [
+        "inspect"
+      ],
+      "explanation": "Evidence: “A theoretically efficient system that is difficult to inspect may perform poorly over time”",
+      "maxWords": 1
+    },
+    "39": {
+      "text": "One reading taken on a mild ____ reveals little about the hottest week (ONE WORD)",
+      "answers": [
+        "afternoon"
+      ],
+      "explanation": "Evidence: “A single measurement on a mild afternoon tells us little about the hottest week of the year”",
+      "maxWords": 1
+    },
+    "40": {
+      "text": "Instructions for occupants should give the ____ of each action (ONE WORD)",
+      "answers": [
+        "purpose"
+      ],
+      "explanation": "Evidence: “Instructions should explain the purpose of actions, not merely prescribe a routine”",
+      "maxWords": 1
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "The organisers' first response to the early difficulties was to buy more equipment.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "They altered the welcome first. Evidence: “They changed the reception process before buying any additional equipment”"
+    },
+    "2": {
+      "text": "Visitors were warned in advance that replacement parts would have to be paid for.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Evidence: “Replacement components still had to be paid for, but this was stated before work began”"
+    },
+    "3": {
+      "text": "The organisers presented the rise in attendance as the result of opening on Saturdays.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Evidence: “The organisers therefore avoided using the attendance figures as proof of a single successful intervention”"
+    },
+    "4": {
+      "text": "Local employers helped to advertise the new Saturday session.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Employers were consulted and publicity improved, but the passage does not say who carried out the publicity."
+    },
+    "5": {
+      "text": "Complete the sentence with ONE WORD from the passage: The record of a repair that failed might show that a certain ____ was hard to get.",
+      "answers": [
+        "component"
+      ],
+      "explanation": "Evidence: “A failed repair could reveal that a particular component was difficult to obtain”",
+      "maxWords": 1
+    },
+    "6": {
+      "text": "Complete with NO MORE THAN TWO WORDS from the passage: Because visitors' ____ were held elsewhere, the history of a repair could be talked about openly.",
+      "answers": [
+        "personal details",
+        "details",
+        "contact information"
+      ],
+      "maxWords": 2,
+      "explanation": "Evidence: “Personal details were kept separately, so the technical record could be discussed without circulating a visitor's contact information”"
+    },
+    "7": {
+      "text": "Complete with ONE WORD from the passage: In comparison with a commercial workshop, the centre worked at a ____ pace.",
+      "answers": [
+        "slower"
+      ],
+      "explanation": "Evidence: “The pace was consequently slower than in a commercial workshop”",
+      "maxWords": 1
+    },
+    "8": {
+      "text": "Complete with NO MORE THAN TWO WORDS from the passage: A repair might be ruled out for want of a ____.",
+      "answers": [
+        "specialist part",
+        "part"
+      ],
+      "explanation": "Evidence: “a missing specialist part made a repair impractical”",
+      "maxWords": 2
+    },
+    "9": {
+      "text": "Complete with NO MORE THAN TWO WORDS from the passage: The organisers were able to use the depot at a ____.",
+      "answers": [
+        "reduced rent"
+      ],
+      "explanation": "Evidence: “The depot was provided at a reduced rent”",
+      "maxWords": 2
+    },
+    "10": {
+      "text": "What does the writer say records of unsuccessful repairs could do?",
+      "options": [
+        "Let the same volunteer pick up a job at a later date",
+        "Show which objects visitors should stop bringing",
+        "Point to a fault in the way a product was made",
+        "Keep a visitor's details together with the repair history"
+      ],
+      "answers": [
+        "Point to a fault in the way a product was made"
+      ],
+      "explanation": "Records helped a different volunteer continue, and personal details were kept apart. Evidence: “repeated damage to the same type of handle might suggest a design weakness”"
+    },
+    "11": {
+      "text": "The organisers accepted that work went more slowly because",
+      "options": [
+        "safety rules limited what visitors could touch",
+        "they valued what visitors gained from taking part",
+        "volunteers were less practised than paid technicians",
+        "they hoped visitors would go on to become technicians"
+      ],
+      "answers": [
+        "they valued what visitors gained from taking part"
+      ],
+      "explanation": "The centre explicitly did not expect visitors to become technicians. Evidence: “the organisers regarded the extra time as an investment”"
+    },
+    "12": {
+      "text": "What is said about the training provided for organisations?",
+      "options": [
+        "It became the centre's most reliable source of income",
+        "It was offered free to groups that had made donations",
+        "It was opposed by some of the residents who had supported the centre",
+        "It was arranged so that residents' access was not reduced"
+      ],
+      "answers": [
+        "It was arranged so that residents' access was not reduced"
+      ],
+      "explanation": "Evidence: “The training was delivered at separate times and was not allowed to displace public sessions”"
+    },
+    "13": {
+      "text": "What point is made about the report produced after a year?",
+      "options": [
+        "It showed how much waste the centre had prevented",
+        "It depended mainly on what visitors said they had learned",
+        "It argued that the centre's social role mattered most",
+        "It admitted what each of its measures could not show"
+      ],
+      "answers": [
+        "It admitted what each of its measures could not show"
+      ],
+      "explanation": "Evidence: “The report therefore presented several kinds of evidence and identified their limitations”"
+    },
+    "14": {
+      "text": "A weather station can report one air temperature for a shaded spot and an exposed spot close to it.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Evidence: “This difference can matter even when a conventional weather station records the same air temperature for both places”"
+    },
+    "15": {
+      "text": "The number of trees in a city's inventory indicates how much shade they provide.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Evidence: “A young tree and a mature tree each add one to a city's inventory, yet their canopies may differ greatly”"
+    },
+    "16": {
+      "text": "Exposure was repeatedly found to be high where pedestrians cross broad roads.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Evidence: “locations where exposure was consistently high, particularly at wide road crossings and unshaded waiting areas”"
+    },
+    "17": {
+      "text": "The twelve routes were chosen because many pedestrians used them.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The passage says twelve routes were walked at three times of day but not how they were selected."
+    },
+    "18": {
+      "text": "Complete with ONE WORD from the passage: On one route, a ____ stood between a park's dense trees and the pavement.",
+      "answers": [
+        "fence"
+      ],
+      "explanation": "Evidence: “dense trees in a small park were separated from the pavement by a fence”",
+      "maxWords": 1
+    },
+    "19": {
+      "text": "Complete with NO MORE THAN TWO WORDS from the passage: Even a well-chosen species may grow poorly in a narrow pit with ____ around it.",
+      "answers": [
+        "compacted ground"
+      ],
+      "explanation": "Evidence: “A narrow pit surrounded by compacted ground could limit growth even when a species was well suited to the climate”",
+      "maxWords": 2
+    },
+    "20": {
+      "text": "Complete with ONE WORD from the passage: Replacing dead young trees again and again can make a planting ____ seem to be making progress.",
+      "answers": [
+        "target"
+      ],
+      "explanation": "Evidence: “Replacing dead young trees repeatedly could make an ambitious planting target look active while producing little lasting shade”",
+      "maxWords": 1
+    },
+    "21": {
+      "text": "Complete with NO MORE THAN TWO WORDS from the passage: Planting was restricted at one bus stop by ____.",
+      "answers": [
+        "underground utilities",
+        "utilities"
+      ],
+      "explanation": "Evidence: “At a bus stop with underground utilities that restricted planting”",
+      "maxWords": 2
+    },
+    "22": {
+      "text": "Complete with ONE WORD from the passage: The ____ of the lightweight roof was altered once it had been observed in use.",
+      "answers": [
+        "orientation"
+      ],
+      "explanation": "Evidence: “Its orientation was adjusted after observations showed that the afternoon sun entered beneath one edge”",
+      "maxWords": 1
+    },
+    "23": {
+      "text": "What did the comparison of two routes in paragraph D show?",
+      "options": [
+        "Parks give denser shade than street trees",
+        "Walkers avoid routes that run beside fenced land",
+        "A short crossing matters less than the total length of a route",
+        "An overall figure for cover can hide gaps in shade"
+      ],
+      "answers": [
+        "An overall figure for cover can hide gaps in shade"
+      ],
+      "explanation": "Evidence: “The difference illustrated why an average could conceal interruptions that mattered to a walker”"
+    },
+    "24": {
+      "text": "The researchers' criticism of planting budgets was that they",
+      "options": [
+        "were spent on species unsuited to the climate",
+        "aimed to plant too few new trees",
+        "paid for replacing dead trees rather than for planting new ones",
+        "could leave out the cost of establishing young trees"
+      ],
+      "answers": [
+        "could leave out the cost of establishing young trees"
+      ],
+      "explanation": "Evidence: “budgets should include establishment and maintenance, not merely the purchase of a sapling”"
+    },
+    "25": {
+      "text": "How did the study regard the roof tested at a bus stop?",
+      "options": [
+        "As something to be used alongside planting",
+        "As proof that a structure can match a mature tree",
+        "As a measure to be removed when nearby trees mature",
+        "As unsuitable for sites above underground services"
+      ],
+      "answers": [
+        "As something to be used alongside planting"
+      ],
+      "explanation": "Evidence: “The study treated such structures as complements to planting rather than proof that trees were unnecessary”"
+    },
+    "26": {
+      "text": "According to paragraph G, planting wherever space is easiest to find would",
+      "options": [
+        "produce a ranking that residents would dispute",
+        "favour newer districts over older ones",
+        "risk missing the people who need shade most",
+        "make heat measurements unnecessary"
+      ],
+      "answers": [
+        "risk missing the people who need shade most"
+      ],
+      "explanation": "Evidence: “Simply planting where space was easiest to find would not necessarily direct resources toward the people with the greatest need”"
+    },
+    "27": {
+      "text": "A scanned document may survive as a file and yet be hard to make sense of.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Evidence: “A file can survive physically while becoming difficult to interpret”"
+    },
+    "28": {
+      "text": "Archivists should aim to produce a digital version that fully takes the place of the original notebook.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "Evidence: “The challenge is not to create a flawless substitute for the original”"
+    },
+    "29": {
+      "text": "Replacing every form of a name with one preferred term has a cost as well as a benefit.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Evidence: “Replacing every form with one preferred term can improve consistency but erase evidence of historical usage”"
+    },
+    "30": {
+      "text": "Most archives cannot afford to have machine-produced text checked by staff.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The writer discusses telling users which text has been checked, but says nothing about what archives can afford."
+    },
+    "31": {
+      "text": "Complete with ONE WORD from the passage: Character recognition copes badly with handwriting, damaged paper and any ____ that is unfamiliar.",
+      "answers": [
+        "typeface"
+      ],
+      "maxWords": 1,
+      "explanation": "Evidence: “badly on handwriting, damaged paper or an unfamiliar typeface”"
+    },
+    "32": {
+      "text": "Complete with NO MORE THAN TWO WORDS from the passage: A researcher can check an important passage if the ____ can still be consulted.",
+      "answers": [
+        "page images",
+        "images"
+      ],
+      "explanation": "Evidence: “retain access to the page images. This allows a researcher to check an important passage”",
+      "maxWords": 2
+    },
+    "33": {
+      "text": "Complete with ONE WORD from the passage: Keeping a file only in its first format may tie users to ____ that has stopped working.",
+      "answers": [
+        "software"
+      ],
+      "explanation": "Evidence: “can leave users dependent on software that no longer runs”",
+      "maxWords": 1
+    },
+    "34": {
+      "text": "Complete with ONE WORD from the passage: Holding original files as well as preservation copies adds to the cost of ____ and management.",
+      "answers": [
+        "storage"
+      ],
+      "explanation": "Evidence: “This creates additional storage and management costs”",
+      "maxWords": 1
+    },
+    "37": {
+      "text": "Why is a single error rate for text recognition not enough?",
+      "options": [
+        "It is worked out from printed pages only",
+        "Mistakes may cluster in material that researchers need",
+        "Users are seldom told how the figure has been calculated",
+        "It changes whenever the system is updated"
+      ],
+      "answers": [
+        "Mistakes may cluster in material that researchers need"
+      ],
+      "explanation": "Evidence: “Reporting error rates alone is insufficient when errors concentrate in particular groups of documents that researchers care about”"
+    },
+    "38": {
+      "text": "In paragraph E, the writer warns that an archive which lets users see the scanned pages",
+      "options": [
+        "no longer needs to publish confidence information",
+        "should check all of its text before release",
+        "may still ask too much of inexperienced users",
+        "will discourage researchers from using transcripts"
+      ],
+      "answers": [
+        "may still ask too much of inexperienced users"
+      ],
+      "explanation": "Evidence: “An archive that offers many functions without explaining them may be technically generous while still demanding knowledge that new users are unlikely to possess”"
+    },
+    "39": {
+      "text": "What does the writer think matters most about a shared standard?",
+      "options": [
+        "Whether it was designed for the largest collections",
+        "How quickly institutions can adopt it",
+        "Whether it does away with private habits",
+        "How it deals with material that does not fit"
+      ],
+      "answers": [
+        "How it deals with material that does not fit"
+      ],
+      "explanation": "Evidence: “The relevant question is not whether standards should exist, but which assumptions a standard makes and how exceptions are handled”"
+    },
+    "40": {
+      "text": "Which statement best sums up the writer's argument?",
+      "options": [
+        "An archive earns trust by showing how its decisions were reached and letting them be questioned",
+        "Digitisation projects should start by agreeing a comprehensive standard",
+        "Keeping original files matters more than widening access to them",
+        "Automated tools will in time remove the need for archivists' judgement"
+      ],
+      "answers": [
+        "An archive earns trust by showing how its decisions were reached and letting them be questioned"
+      ],
+      "explanation": "Evidence: “They make consequential decisions visible, preserve evidence that permits those decisions to be examined… The archive succeeds not by eliminating judgment, but by making judgment accountable”"
+    }
+  }
+}

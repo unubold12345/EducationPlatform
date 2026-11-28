@@ -111,7 +111,7 @@ export function expertCostUsd(inputTokens:number,outputTokens:number) {
  return (inputTokens*EXPERT_PRICE.input+outputTokens*EXPERT_PRICE.output)/1_000_000;
 }
 
-const TASK_NAME:Record<WritingTask,string>={
+export const TASK_NAME:Record<WritingTask,string>={
  essay:"IELTS Academic Writing Task 2 essay (at least 250 words, 40 minutes)",
  letter:"IELTS General Training Writing Task 1 letter (at least 150 words, 20 minutes)",
  free:"free writing on the student's own topic (no official word target)",

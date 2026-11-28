@@ -5,9 +5,9 @@
 .back { display: inline-flex; align-items: center; gap: 6px; width: fit-content; color: var(--wsp-muted); font-size: 14px; font-weight: 600; text-decoration: none; }
 .back:hover { color: var(--wsp-ink); }
 .backIcon { transform: scaleX(-1); }
-.eyebrow { margin: 0; color: var(--wsp-accent); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.eyebrow { margin: 0; color: var(--wsp-accent); font-size: 12px; font-weight: 800; letter-spacing: 0; }
 .primary, .secondary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 14px; font: inherit; font-size: 14px; font-weight: 750; cursor: pointer; }
-.primary { border: 0; background: var(--wsp-accent); color: #fff; box-shadow: 0 3px 0 color-mix(in srgb, var(--wsp-accent) 70%, #000); }
+.primary { border: 0; background: var(--wsp-primary); color: var(--wsp-primary-ink); box-shadow: 0 3px 0 color-mix(in srgb, var(--wsp-primary) 70%, #000); }
 .primary b { min-width: 22px; padding: 1px 7px; border-radius: 999px; background: rgb(255 255 255 / .25); font-size: 12px; }
 .primary:active { transform: translateY(2px); box-shadow: 0 1px 0 color-mix(in srgb, var(--wsp-accent) 70%, #000); }
 .secondary { border: 1px solid var(--wsp-line-strong); background: var(--wsp-card); color: var(--wsp-ink); }
@@ -39,7 +39,7 @@
 .path li button[aria-current="true"] { background: var(--wsp-accent-soft); }
 .node { flex: none; width: 42px; height: 42px; }
 .node > span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--wsp-card); color: var(--wsp-muted); font-size: 14px; font-weight: 800; }
-.path li button[aria-current="true"] .node > span { background: var(--wsp-accent); color: #fff; }
+.path li button[aria-current="true"] .node > span { background: var(--wsp-accent); color: var(--on-accent); }
 .node[data-complete="true"] > span { background: var(--wsp-good); color: #fff; }
 .nodeText { display: grid; gap: 1px; min-width: 0; }
 .nodeText strong { overflow: hidden; font-size: 14px; text-overflow: ellipsis; white-space: nowrap; }
@@ -56,7 +56,7 @@
 .tabs button { padding: 7px 18px; border: 0; border-radius: 10px; background: none; color: var(--wsp-muted); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .tabs button[aria-selected="true"] { background: var(--wsp-card); color: var(--wsp-ink); box-shadow: 0 1px 3px rgb(0 0 0 / .12); }
 .toggle { padding: 7px 14px; border: 0; border-radius: 10px; background: none; color: var(--wsp-muted); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
-.toggle[aria-pressed="true"] { background: var(--wsp-accent); color: #fff; }
+.toggle[aria-pressed="true"] { background: var(--wsp-accent); color: var(--on-accent); }
 
 .words ul { --gap: 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: var(--gap); margin: 0; padding: 0; list-style: none; }
 .words li { display: grid; grid-template-rows: 1fr auto; border: 1px solid var(--wsp-line); border-bottom-width: 3px; border-radius: 18px; background: var(--wsp-card); overflow: hidden; }
@@ -110,7 +110,7 @@
 .readingList { display: flex; flex-wrap: wrap; }
 .readingList > span { white-space: nowrap; }
 .readingList > span:not(:last-child)::after { content: "・"; }
-.kanjiReadings abbr { min-width: 26px; color: var(--wsp-muted); font-size: 11px; font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
+.kanjiReadings abbr { min-width: 26px; color: var(--wsp-muted); font-size: 11px; font-weight: 600; text-decoration: none;  letter-spacing: 0; }
 .words ul.kanjiExamples { --gap: 14px 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px 24px; margin: 0; padding: 0; list-style: none; }
 /* Not a card: no rounded corner clipping the first letter of the last line (2026-11-19). */
 .words .kanjiExamples li { display: grid; gap: 2px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }

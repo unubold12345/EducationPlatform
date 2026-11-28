@@ -312,7 +312,6 @@ export function LanguageReading({ userId, exam, children }: { userId: string; ex
           </li>)}</ul>
           <p className={styles.fine}>Сүүлийн {READING_LIMITS.kept} текст зөвхөн энэ хөтөч дээр хадгалагдана.</p>
         </section> : null}
-        <p className={styles.fine}>Текстийг AI бичдэг, багш хянаагүй: уншлага, орчуулгад алдаа байж болно.</p>
       </aside>
     </div>
     {children}

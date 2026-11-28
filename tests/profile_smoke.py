@@ -15,9 +15,7 @@ with sync_playwright() as p:
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(BASE)
-    expect(page.locator(".education-backdrop svg")).to_have_count(2)
-    expect(page.locator(".education-backdrop svg:visible")).to_have_count(1)
-    expect(page.locator(".education-backdrop img")).to_have_count(0)
+    expect(page.locator(".education-backdrop")).to_have_count(0)
     page.locator(".profile-link").click()
     expect(page).to_have_url(BASE + "/login")
     expect(page.locator(".account-entry")).to_have_text("Нэвтрэх")
@@ -33,21 +31,26 @@ with sync_playwright() as p:
     page.get_by_label("Нууц үг",exact=True).fill(password)
     page.get_by_role("button",name="Бүртгүүлэх",exact=True).click()
     expect(page).to_have_url(BASE + "/workspace/profile",timeout=20000)
-    expect(page.locator(".profile-counts dd")).to_have_text(["0"])
+    # Finished exams, active plans, open single-exam access.
+    expect(page.locator(".profile-counts dd")).to_have_text(["0","0","0"])
     expect(page.locator(".wsp-account")).to_have_attribute("aria-current","page")
     # Signed in, the site header has no profile button: the profile lives in the Workspace.
     page.goto(BASE)
     expect(page.locator(".site-header nav a")).to_have_text(["Хөтөлбөрүүд","Workspace"])
     expect(page.locator(".account-entry")).to_have_count(0)
     page.goto(BASE+"/workspace/profile")
+    # Each account row opens its own form under it; the forms start closed.
+    expect(page.get_by_label("Харагдах нэр")).to_be_hidden()
+    page.get_by_role("button",name="Засах",exact=True).click()
     page.get_by_label("Харагдах нэр").fill("Өүлэн Суралцагч")
     page.get_by_role("button",name="Өөрчлөлт хадгалах").click()
     expect(page.get_by_role("status")).to_have_text("Профайл хадгалагдлаа.")
     expect(page.locator(".identity-body h2")).to_have_text("Өүлэн Суралцагч")
     page.reload()
+    page.get_by_role("button",name="Засах",exact=True).click()
     expect(page.get_by_label("Харагдах нэр")).to_have_value("Өүлэн Суралцагч")
     page.screenshot(path=str(ART / "profile-desktop-dark.png"),full_page=True)
-    page.get_by_role("tab",name="Аюулгүй байдал",exact=True).click()
+    page.get_by_role("button",name="Солих",exact=True).click()
     # Current-password validation and confirmation prevent accidental changes.
     new_password = "Changed-Local-" + uuid4().hex
     page.get_by_label("Одоогийн нууц үг",exact=True).fill("wrong-password-123")

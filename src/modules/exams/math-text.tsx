@@ -1,10 +1,11 @@
 "use client";
 import { memo, useMemo } from "react";
-import { mathHtml, mathSegments, optionTex } from "./math-typesetting";
+import { mathHtml, mathParts, optionParts, optionTex } from "./math-typesetting";
 import "katex/dist/katex.min.css";
 import "./math-paper.css";
 
-export const MathFormula = memo(function MathFormula({ text, literal = false }: { text: string; literal?: boolean }) {
+/** One formula through KaTeX; if KaTeX refuses it, the source text. */
+const Katex = memo(function Katex({ text, literal }: { text: string; literal: boolean }) {
   const html = useMemo(() => {
     try { return mathHtml(literal ? text : optionTex(text)); } catch { return null; }
   }, [text, literal]);
@@ -12,27 +13,16 @@ export const MathFormula = memo(function MathFormula({ text, literal = false }: 
   return html ? <span className="math-inline" dangerouslySetInnerHTML={{ __html: html }} /> : <span>{text}</span>;
 });
 
-const cyrillic = /[А-Яа-яӨөҮүЁё]/;
-const formulaSignal = /[=√²³⁴⁵π^∞≤≥≠±×÷·−]/;
-/** A short line that is entirely a formula (no Mongolian prose) reads best through KaTeX. */
-function formulaOnly(text: string) {
-  return text.length <= 240 && !cyrillic.test(text) && formulaSignal.test(text) && !text.includes("$");
-}
-/** Many prompts start with a formula and add a Mongolian ending: ⁵√(√(49⁵))-ын утгыг ол. */
-function leadingMath(text: string) {
-  if (text.includes("$")) return null;
-  const firstCyrillic = text.search(cyrillic);
-  if (firstCyrillic <= 1) return null;
-  const prefix = text.slice(0, firstCyrillic);
-  const math = prefix.replace(/[-\s]+$/, "");
-  if (math.length < 2 || math.length > 90 || !formulaSignal.test(math) || math.startsWith("{")) return null;
-  return { math, rest: prefix.slice(math.length) + text.slice(firstCyrillic) };
-}
+/** A Mathematics option or answer: one formula, or Mongolian words with formulas between them (see optionParts). */
+export const MathFormula = memo(function MathFormula({ text, literal = false }: { text: string; literal?: boolean }) {
+  const parts = useMemo(() => literal ? null : optionParts(text), [text, literal]);
+  if (!parts || (parts.length === 1 && parts[0].math)) return <Katex text={text} literal={literal} />;
+  return <span className="math-text">{parts.map((part, index) => part.math ? <Katex key={index} text={part.text} literal={false} /> : <span key={index}>{part.text}</span>)}</span>;
+});
 
+/** A prompt or explanation: a whole formula, or prose with formulas inside (see mathParts for how it is split). */
 export const MathText = memo(function MathText({ text }: { text: string }) {
-  const segments = useMemo(() => mathSegments(text), [text]);
-  const lead = useMemo(() => leadingMath(text), [text]);
-  if (formulaOnly(text)) return <MathFormula text={text} />;
-  if (lead) return <span className="math-text"><MathFormula text={lead.math} /><span>{lead.rest}</span></span>;
-  return <span className="math-text">{segments.map((part, index) => part.math ? <MathFormula key={index} text={part.text} literal={!/^[-−]?\d+\/\d+$/.test(part.text)} /> : <span key={index}>{part.text}</span>)}</span>;
+  const parts = useMemo(() => mathParts(text), [text]);
+  if (parts.length === 1 && parts[0].math && !parts[0].literal && parts[0].text === text) return <Katex text={text} literal={false} />;
+  return <span className="math-text">{parts.map((part, index) => part.math ? <Katex key={index} text={part.text} literal={part.literal} /> : <span key={index}>{part.text}</span>)}</span>;
 });

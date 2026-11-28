@@ -2,8 +2,8 @@
 import {Fragment,useEffect,useMemo,useRef,useState,useSyncExternalStore,type CSSProperties} from "react";
 import Link from "next/link";
 import type {LabMock} from "@/modules/exam-practice/lab-mocks";
-import {evidenceOf,findListeningDrill,listeningDrills,numberedQuestions,questionCorrect,questionMarks,recordingLines,recordingPhases,totalMarks,type ListeningLine,type NumberedQuestion} from "./drills";
-import {blankDrillState,getLab,getServerLab,LISTENING_SPEEDS,subscribeLab,updateLab,type Answer,type DrillState,type ListeningMode} from "./progress";
+import {evidenceOf,numberedQuestions,questionCorrect,questionMarks,recordingLines,recordingPhases,totalMarks,type ListeningDrill,type ListeningLine,type LockedDrill,type NumberedQuestion} from "./drills";
+import {blankDrillState,getLab,getServerLab,LISTENING_SPEEDS,setLabDrills,subscribeLab,updateLab,type Answer,type DrillState,type ListeningMode} from "./progress";
 import timingData from "./timings.json";
 import styles from "./listening.module.css";
 
@@ -24,9 +24,14 @@ function evidenceParts(line:ListeningLine,items:NumberedQuestion[]) {
  return parts;
 }
 
-export function ListeningLab({mocks=[]}:{mocks?:LabMock[]}) {
+/**
+ * `drills` are the tests this student may open (sent by the server page: Test 1 for everyone, all five with a plan that
+ * opens the IELTS Workshop); `locked` lists the others by title only, each part linking to `lockedHref` (sign-in or plans).
+ */
+export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam=ielts",lockedNote="",mocks=[]}:{drills:ListeningDrill[];locked?:LockedDrill[];lockedHref?:string;lockedNote?:string;mocks?:LabMock[]}) {
+ setLabDrills(drills);
  const lab=useSyncExternalStore(subscribeLab,getLab,getServerLab);
- const drill=findListeningDrill(lab.drill)??listeningDrills[0],timing=timings[drill.id];
+ const drill=drills.find(d=>d.id===lab.drill)??drills[0],timing=timings[drill.id];
  const items=useMemo(()=>numberedQuestions(drill),[drill]),lines=useMemo(()=>recordingLines(drill),[drill]);
  const marks=totalMarks(drill);
  const state=lab.drills[drill.id]??blankDrillState();
@@ -125,8 +130,27 @@ export function ListeningLab({mocks=[]}:{mocks?:LabMock[]}) {
   <div className={styles.layout}>
    <nav className={styles.drills} aria-label="Сонсголын тестүүд">
     {/* One row per test; only the open test lists its four parts. */}
-    {[...new Set(listeningDrills.map(d=>d.test))].map(test=>{
-     const parts=listeningDrills.filter(d=>d.test===test),tried=parts.filter(d=>lab.drills[d.id]?.best!=null);
+    {[...new Set([...drills,...locked].map(d=>d.test))].sort((a,b)=>a-b).map(test=>{
+     const parts=drills.filter(d=>d.test===test),tried=parts.filter(d=>lab.drills[d.id]?.best!=null);
+     // A locked test (owner 2026-11-23: only Test 1 free): its parts by title, each a link to the plan or sign-in.
+     if(!parts.length){
+      const shut=locked.filter(d=>d.test===test),isOpen=test===openTest;
+      return <div key={test} className={styles.test} data-locked="">
+       <button type="button" className={styles.testHead} aria-expanded={isOpen} aria-controls={`listening-test-${test}`} data-test={test} onClick={()=>setOpen(isOpen?0:test)}>
+        <span className={styles.testNo} aria-hidden="true">{test}</span>
+        <span className={styles.testText}><strong>Test {test}</strong><small><span>{shut.length} хэсэг</span></small></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+       </button>
+       {isOpen&&<div className={styles.testParts} id={`listening-test-${test}`}>
+        {shut.map(d=><Link key={d.id} className={styles.mockRow} href={lockedHref} prefetch={false} data-locked="" data-drill-locked={d.id}>
+         <span className={styles.part}>Part {d.part}</span>
+         <strong>{d.title}</strong>
+         <small>{d.skill}</small>
+        </Link>)}
+        {lockedNote?<p className={styles.lockNote}>{lockedNote}</p>:null}
+       </div>}
+      </div>;
+     }
      const best=tried.reduce((n,d)=>n+(lab.drills[d.id].best??0),0),total=parts.reduce((n,d)=>n+totalMarks(d),0),isOpen=test===openTest;
      return <div key={test} className={styles.test}>
       <button type="button" className={styles.testHead} aria-expanded={isOpen} aria-controls={`listening-test-${test}`} data-test={test} data-current={test===drill.test?"":undefined} onClick={()=>setOpen(isOpen?0:test)}>

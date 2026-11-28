@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import {
   AI_ACTIONS, AI_ACTION_IDS, ALLOWANCE_KEYS, CREDIT_ALLOWANCE_LIMITS, CREDIT_COSTS, CREDIT_GRANT_LIMITS, CREDIT_PACK_LIMITS, CREDIT_USD, DEEPSEEK_PRICE,
-  DEFAULT_CREDIT_PACK, DEFAULT_CREDIT_PACKS, EXAM_PRICE, EXAM_RATE, FREE_MONTHLY_CREDITS, MARGIN_ACTIONS, READING_PRACTICE_RATE, RETRY_ACTIONS, RETRY_PRICE, UsageMeter, VOCABULARY_IMPORT_PRICE, VOCABULARY_IMPORT_RATE, costNanoUsd, creditCost, creditPeriod, creditRange, creditRangeLabel,
-  creditResetAt, creditValueMicroUsd, creditsForTokens,
+  DEFAULT_CREDIT_PACK, DEFAULT_CREDIT_PACKS, EXAM_PRICE, EXAM_RATE, FEE_ACTIONS, FREE_MONTHLY_CREDITS, MARGIN_ACTIONS, READING_PRACTICE_RATE, RETRY_ACTIONS, RETRY_PRICE, UsageMeter, VOCABULARY_IMPORT_PRICE, VOCABULARY_IMPORT_RATE, costNanoUsd, creditCost, creditPeriod, creditRange, creditRangeLabel,
+  creditResetAt, creditValueMicroUsd, creditsForTokens, freeCreditMonth,
   defaultAllowances, examCostNano, examCredits, examHold, examOutputTokens, examReplies, examRetryCredits, formatCredits, formatUsd, isAiAction, isAllowanceKey, readReceipt,
   readUsage, readingOutputTokens, readingPracticeCostNano, readingPracticeCredits, READING_PRICE, readingPracticeHold, readingRetryCredits, readingRetryOutputTokens, readingRetryPrice, speakingCreditAction, validAllowance, validCreditPack, validGrant, vocabularyImportCostNano, vocabularyImportCredits, vocabularyImportHold, writingCreditAction,
 } from "../src/modules/credits/pricing.ts";
 import {
-  allocateCredits, available, creditTotals, planTermCredits, returnParts, spendOrder, termMonthsStarted, totalsAfter,
+  allocateCredits, available, creditTotals, planTermCapacity, planTermCredits, returnParts, spendOrder, termMonthsStarted, totalsAfter,
 } from "../src/modules/credits/buckets.ts";
 import { addCalendarMonth } from "../src/modules/subscriptions/plans.ts";
 import { VOCABULARY_LIMITS } from "../src/modules/vocabulary/contracts.ts";
@@ -29,16 +29,19 @@ test("credit prices follow the DeepSeek peak list price", () => {
     "writing-ideas": 3, "writing-grammar": 5, "writing-feedback": 6, "writing-review": 21,
     "speaking-turn": 3, "speaking-report": 9,
     "vocabulary-import": 47, "exam": 80, "exam-retry": 40, "exam-10": 13, "exam-20": 17, "reading-practice": 48, "reading-retry": 24, "roadmap": 8,
-    "language-reading": 13,
+    "language-reading": 13, "book-extra-words": 250, "book-summary": 32, "book-passage": 5,
   });
+  assert.deepEqual(FEE_ACTIONS, ["book-extra-words"]);
   assert.deepEqual(RETRY_ACTIONS, ["exam-retry", "reading-retry"]);
-  assert.deepEqual(MARGIN_ACTIONS, ["vocabulary-import", "exam", "reading-practice", "language-reading"]);
+  assert.deepEqual(MARGIN_ACTIONS, ["vocabulary-import", "exam", "reading-practice", "language-reading", "book-summary", "book-passage"]);
   for (const action of AI_ACTION_IDS) {
     const { inputTokens, outputTokens } = AI_ACTIONS[action];
     const usd = (inputTokens * DEEPSEEK_PRICE.inputCacheMiss + outputTokens * DEEPSEEK_PRICE.output) / 1e6;
     assert.ok(Number.isSafeInteger(creditCost(action)) && creditCost(action) > 0, action);
     // A retry is a share of the first generation's price, not its budget's cost; its own test is below.
     if (RETRY_ACTIONS.includes(action)) continue;
+    // A fee calls no AI (a long Reading Lab book); its own rule is tested in reading-books.test.mjs.
+    if (FEE_ACTIONS.includes(action)) { assert.equal(inputTokens + outputTokens, 0, action); continue; }
     // The fixed charge always covers its whole token budget, and never by a full extra credit.
     assert.ok(creditCost(action) * CREDIT_USD >= usd - 1e-12, action);
     // An action sold with a margin costs at least twice its budget; every other action is priced at cost.
@@ -309,6 +312,39 @@ test("plan credits build up over a subscription term and only lapse when it ends
   assert.equal(planTermCredits(-5, start, end, start), 0);
 });
 
+test("plan credits carry over at most one month's worth (owner rule 2026-11-22)", () => {
+  // A three-month plan of 1,200 a month, bought 2026-11-25 10:00 Ulaanbaatar.
+  const start = at("2026-11-25T02:00:00Z"), m2 = addCalendarMonth(new Date(start)).getTime(), m3 = addCalendarMonth(new Date(m2)).getTime();
+  const end = addCalendarMonth(new Date(m3)).getTime();
+  const fresh = { lapsed: 0, settledMonths: 0 };
+  // Month 1: one month's credits.
+  let state = planTermCapacity(1200, start, end, start, 0, fresh);
+  assert.deepEqual(state, { capacity: 1200, lapse: { lapsed: 0, settledMonths: 1 } });
+  // Nothing used in month 1: all 1,200 carry into month 2 (two months' credits, the most a plan holds).
+  state = planTermCapacity(1200, start, end, m2, 0, state.lapse);
+  assert.deepEqual(state, { capacity: 2400, lapse: { lapsed: 0, settledMonths: 2 } });
+  // Still nothing used: in month 3 only one month carries; the other 1,200 lapse.
+  state = planTermCapacity(1200, start, end, m3, 0, state.lapse);
+  assert.deepEqual(state, { capacity: 2400, lapse: { lapsed: 1200, settledMonths: 3 } });
+  // Two boundaries passed with no hold in between settle the same as one at a time.
+  assert.deepEqual(planTermCapacity(1200, start, end, m3, 0, fresh), state);
+  // Used 1,500 by the start of month 3 (900 left of 2,400): all 900 carry, nothing lapses, 2,100 to spend.
+  const used = planTermCapacity(1200, start, end, m3, 1500, { lapsed: 0, settledMonths: 2 });
+  assert.equal(used.lapse.lapsed, 0);
+  assert.equal(used.capacity - 1500, 2100);
+  // Used 200 in month 1 and nothing after: 1,000 carry into month 2; at month 3, 2,200 left, 1,000 lapse.
+  const partial = planTermCapacity(1200, start, end, m2, 200, fresh);
+  assert.equal(partial.capacity - 200, 2200);
+  const later = planTermCapacity(1200, start, end, m3, 200, partial.lapse);
+  assert.equal(later.lapse.lapsed, 1000);
+  assert.equal(later.capacity - 200, 2400, "never more than two months' credits to spend");
+  // A one-month plan is unchanged; inside a month nothing lapses; a stored state is never undone; bad input holds nothing.
+  assert.equal(planTermCapacity(3000, start, m2, m2 - 1, 0, fresh).capacity, 3000);
+  assert.equal(planTermCapacity(1200, start, end, m3 + 86_400_000, 0, state.lapse).lapse.lapsed, 1200);
+  assert.equal(planTermCapacity(1200, start, end, start - 1, 0, fresh).capacity, 0);
+  assert.equal(planTermCapacity(-5, start, end, m3, 0, fresh).capacity, 0);
+});
+
 test("charges take the credits that lapse first and refunds return them to the same place", () => {
   const month = { kind: "month", period: "2026-11", capacity: 100, used: 90, endsAt: at("2026-11-30T16:00:00Z") };
   const ielts = { kind: "plan", id: "t-ielts", capacity: 3000, used: 2995, endsAt: at("2026-11-20T02:00:00Z") };
@@ -385,6 +421,35 @@ test("credit months follow the Ulaanbaatar calendar", () => {
   assert.equal(creditPeriod(creditResetAt(Date.parse("2026-12-20T04:00:00Z")).getTime()), "2027-01");
 });
 
+test("free credits run in billing months from registration, not calendar months (owner rule 2026-11-22)", () => {
+  // Registered 13:00 Ulaanbaatar on 2026-10-25: months start on the 25th at that time, in Ulaanbaatar.
+  const registered = Date.parse("2026-10-25T05:00:00Z");
+  const first = freeCreditMonth(registered, Date.parse("2026-11-01T04:00:00Z"));
+  assert.deepEqual(first, { key: "2026-10-25", start: registered, end: Date.parse("2026-11-25T05:00:00Z") }, "the 1st resets nothing");
+  const second = freeCreditMonth(registered, Date.parse("2026-11-25T05:00:00Z"));
+  assert.equal(second.key, "2026-11-25", "a new month begins exactly one billing month after registration");
+  assert.equal(second.end, Date.parse("2026-12-25T05:00:00Z"));
+  assert.equal(freeCreditMonth(registered, Date.parse("2026-11-25T04:59:59Z")).key, "2026-10-25");
+  // The key is the Ulaanbaatar day the month starts, even when that day is still the previous UTC day.
+  const lateEvening = Date.parse("2026-11-09T17:30:00Z");
+  assert.equal(freeCreditMonth(lateEvening, lateEvening).key, "2026-11-10");
+  // Short months clamp like a plan's: registered on the 31st, the next month starts on the last day of February.
+  const thirtyFirst = Date.parse("2027-01-31T02:00:00Z");
+  assert.equal(freeCreditMonth(thirtyFirst, Date.parse("2027-03-01T00:00:00Z")).key, "2027-02-28");
+  // Keys never collide with the calendar rows ("YYYY-MM") written before the change; a clock behind registration is the first month.
+  assert.match(first.key, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(freeCreditMonth(registered, registered - 60_000).start, registered);
+  assert.equal(freeCreditMonth(Number.NaN, registered).start, registered);
+});
+
+test("the free month's row is created with the switch month's carry-over and admin bonuses go into it", () => {
+  const service = readFileSync(new URL("../src/modules/credits/service.ts", import.meta.url), "utf8");
+  assert.match(service, /period = free\.key/, "the free bucket reads the registration month's row");
+  assert.match(service, /legacy\.updatedAt\.getTime\(\) >= free\.start \? legacy\.used : 0/, "old use carries over only inside the new month");
+  assert.match(service, /creditCharge\.create\(\{ data: \{ userId, period, action/, "charges keep the calendar month for reports");
+  assert.match(readFileSync(new URL("../src/modules/admin/service.ts", import.meta.url), "utf8"), /const period=await freeMonthRow\(tx,target\)/);
+});
+
 test("provider usage is read defensively and summed across retries", () => {
   assert.deepEqual(readUsage({ prompt_tokens: 1200, completion_tokens: 300, prompt_cache_hit_tokens: 200, prompt_cache_miss_tokens: 1000 }), { prompt: 1200, cached: 200, completion: 300 });
   assert.deepEqual(readUsage(undefined), { prompt: 0, cached: 0, completion: 0 });
@@ -430,6 +495,7 @@ test("every DeepSeek call is charged against credits, with its budget from the p
     "src/modules/reading-lab/service.ts": "\"reading-practice\"",
     "src/modules/roadmap/service.ts": "chargeCredits(userId, \"roadmap\",",
     "src/modules/language-reading/service.ts": "\"language-reading\"",
+    "src/modules/reading-lab/books-service.ts": "chargeCredits(userId, \"book-summary\",",
   };
   for (const [path, action] of Object.entries(charged)) {
     const source = text(path);
@@ -437,6 +503,10 @@ test("every DeepSeek call is charged against credits, with its budget from the p
     assert.ok(source.includes(action), path);
     assert.match(source, /meter/, path);
   }
+  // The book's second help, a passage answer, is charged in the same file, its reply budget from the price list.
+  const books = text("src/modules/reading-lab/books-service.ts");
+  assert.ok(books.includes("chargeCredits(userId, \"book-passage\","));
+  assert.ok(books.includes("BOOK_SUMMARY_RATE.outputTokens, meter") && books.includes("BOOK_PASSAGE_RATE.outputTokens, meter"));
   // Owner decision 2026-11-18: AI grading of a finished mock's Writing and Speaking is part of the mock's price, so it
   // charges no credits; it is bounded instead by tries per attempt and part and a daily cap per student.
   const included = { "src/modules/exams/ai-grading/service.ts": ["tries:{lt:GRADE_LIMITS.tries}", "count:{lt:GRADE_LIMITS.daily}"] };
@@ -473,7 +543,11 @@ test("credits are held atomically, refunded on failure and the schema change is 
   assert.match(service, /catch \(error\) \{ await refund\(hold, meter\); throw error; \}/);
   assert.match(service, /super\(402,/);
   // Plan credits come from the subscription term (keyed by its start), not from the calendar month.
-  assert.match(service, /planTermCredits\(table\[plan\.program\], plan\.startsAt\.getTime\(\), plan\.endsAt\.getTime\(\), now\.getTime\(\)\)/);
+  assert.match(service, /planTermCapacity\(table\[plan\.program\], plan\.startsAt\.getTime\(\), plan\.endsAt\.getTime\(\), now\.getTime\(\), term\?\.used \?\? 0,/);
+  // The carry-over cap is settled and stored under the student's lock before anything is spent.
+  assert.ok(service.indexOf("FOR UPDATE") < service.indexOf("tx.creditPlanTerm.update({ where: { id: bucket.id }, data: { lapsed: bucket.lapse.lapsed"));
+  assert.ok(service.indexOf("tx.creditPlanTerm.update({ where: { id: bucket.id }") < service.indexOf("allocateCredits(buckets"));
+  assert.match(text("prisma/migrations/20261122120000_plan_credit_carry_cap/migration.sql"), /ADD COLUMN "lapsed" INTEGER NOT NULL DEFAULT 0;[\s\S]*ADD COLUMN "settledMonths" INTEGER NOT NULL DEFAULT 0;/);
   assert.match(service, /termStart: plan\.startsAt/);
   const terms = text("prisma/migrations/20261109230000_credit_terms_and_packs/migration.sql");
   assert.match(terms, /ADD COLUMN\s+"parts" JSONB;/);

@@ -1,0 +1,674 @@
+{
+  "listening": {
+    "1": {
+      "text": "Surname: ____",
+      "explanation": "The caller gives his surname and spells it. Evidence: “The surname is Langford. L, A, N, G, F, O, R, D”"
+    },
+    "2": {
+      "text": "Day of the class: ____"
+    },
+    "3": {
+      "text": "Month the course starts: ____",
+      "explanation": "The August start was dropped when the tutor took on work overseas. Evidence: “We'll start in September, on the ninth”"
+    },
+    "4": {
+      "text": "Course fee: £____",
+      "answers": [
+        "eighty",
+        "80",
+        "£80",
+        "80 pounds",
+        "eighty pounds"
+      ],
+      "explanation": "Sixty pounds was an earlier offer. Evidence: “That was last year's introductory offer. It's eighty for this course”"
+    },
+    "5": {
+      "text": "Room used for the course: ____",
+      "answers": [
+        "Birch",
+        "Birch room"
+      ],
+      "explanation": "The Pine room has no blackout blinds, so the course uses another room. Evidence: “Photography will be in Birch, opposite the stairs”"
+    },
+    "6": {
+      "text": "Participants must bring their own ____ (even a basic one)",
+      "answers": [
+        "camera"
+      ],
+      "explanation": "Tripods are lent, and the instruction booklet is only an extra if he still has it. Evidence: “No, we lend those. Bring your camera, even if it's quite basic”"
+    },
+    "7": {
+      "text": "First practical topic: ____"
+    },
+    "8": {
+      "text": "Get off the bus at the ____"
+    },
+    "9": {
+      "text": "Pay at ____ before the first lesson",
+      "explanation": "The tutor does not handle money and the cafe takes payment for refreshments only. Evidence: “Go to reception a little early and give the staff your booking reference”"
+    },
+    "10": {
+      "text": "Number of taught sessions: ____",
+      "answers": [
+        "six",
+        "6"
+      ],
+      "explanation": "The summer course had eight meetings, and the exhibition evening is not a taught session. Evidence: “This term there are six. There's also an exhibition evening afterwards, but it isn't another taught session”"
+    },
+    "11": {
+      "text": "Before it became a museum, the main building was used as a ____",
+      "answers": [
+        "warehouse"
+      ],
+      "explanation": "The speaker says it was not a station; the old railway building is across the road. Evidence: “this building wasn't a station. It was a warehouse”"
+    },
+    "12": {
+      "text": "After lunch, visitors should come back in through the ____ entrance",
+      "answers": [
+        "south",
+        "south side",
+        "southern"
+      ],
+      "explanation": "The northern gate leads to the stores and must be kept clear. Evidence: “Please use the entrance on the south side when you return from lunch”"
+    },
+    "13": {
+      "text": "Large bags go in the ____, which are free to use",
+      "answers": [
+        "lockers"
+      ],
+      "explanation": "Small handbags can be kept, but bulky items are left outside the galleries. Evidence: “put large bags in the lockers beside the ticket desk. There isn't a charge”"
+    },
+    "14": {
+      "text": "In the family workshop, visitors handle ____ to learn how cargo was kept in place on a moving ship",
+      "answers": [
+        "rope"
+      ],
+      "explanation": "The wooden tools on the bench are for staff use only. Evidence: “You'll be working with rope, learning how sailors secured loads when the ship moved”"
+    },
+    "15": {
+      "text": "Before the eleven o'clock tour, the guide explains the route to the group in the ____",
+      "answers": [
+        "courtyard"
+      ],
+      "explanation": "Groups used to meet in the cafe, but it is now too crowded. Evidence: “Please gather in the courtyard five minutes beforehand. The guide will explain the route there”"
+    },
+    "16": {
+      "text": "The upstairs gallery is mainly organised around",
+      "options": [
+        "the history of how instruments were made",
+        "the difficulties crews had in finding their way",
+        "the contrast between old and modern equipment"
+      ],
+      "answers": [
+        "the difficulties crews had in finding their way"
+      ],
+      "explanation": "Instrument makers are mentioned and modern equipment is there only for comparison. Evidence: “It follows the problems a crew faced when choosing a route and establishing where they were”"
+    },
+    "17": {
+      "text": "Why is the boat room kept at a lower temperature?",
+      "options": [
+        "Changes in conditions could damage the boats",
+        "It recreates the conditions the boats faced at sea",
+        "It lets staff work there for longer in winter"
+      ],
+      "answers": [
+        "Changes in conditions could damage the boats"
+      ],
+      "explanation": "The speaker rejects the idea of reproducing conditions at sea, and staff actually work shorter shifts there in winter. Evidence: “Changes in heat and moisture can damage old wooden structures, so the room is kept within a carefully controlled range”"
+    },
+    "18": {
+      "text": "What does the speaker say about the repair area?",
+      "options": [
+        "Visitors can only watch it at certain times of day",
+        "Visitors can go inside with an ordinary ticket",
+        "Visitors can enter only in a group led by staff"
+      ],
+      "answers": [
+        "Visitors can enter only in a group led by staff"
+      ],
+      "explanation": "It can be watched whenever the museum is open, but general admission does not allow independent entry. Evidence: “We arrange short visits led by a member of staff… A general admission ticket doesn't let you enter independently”"
+    },
+    "19": {
+      "text": "What do children do at the end of the family trail?",
+      "options": [
+        "check their conclusions with a volunteer",
+        "buy the puzzle book sold in the shop",
+        "look for clues among the objects in several rooms"
+      ],
+      "answers": [
+        "check their conclusions with a volunteer"
+      ],
+      "explanation": "The puzzle book is optional and collecting clues comes earlier. Evidence: “There you'll work out where the objects would have been used and compare your choices with a volunteer. That is the final activity on the trail”"
+    },
+    "20": {
+      "text": "What does the speaker say about the temporary exhibition?",
+      "options": [
+        "It is included in the printed guide to the museum",
+        "Visitors need to join a guided tour to see it",
+        "Its room may shut for a time when exhibits change"
+      ],
+      "answers": [
+        "Its room may shut for a time when exhibits change"
+      ],
+      "explanation": "The printed guide covers only the permanent collection, and no tour is needed. Evidence: “The small room sometimes closes briefly while objects are changed”"
+    },
+    "21": {
+      "text": "Why did the students decide not to compare seed suppliers?",
+      "options": [
+        "Separate batches could vary in too many respects",
+        "There would be too little bench space for several groups",
+        "It would mean altering the main lighting system"
+      ],
+      "answers": [
+        "Separate batches could vary in too many respects"
+      ],
+      "explanation": "Screened compartments on one bench need no change to the main lighting. Evidence: “We thought about comparing suppliers, but batches might differ in too many ways”"
+    },
+    "22": {
+      "text": "According to the tutor, the students will need enough seeds to",
+      "options": [
+        "allow for seeds that fail to germinate",
+        "measure how much seeds within one group vary",
+        "compare their batch with other suppliers' seed"
+      ],
+      "answers": [
+        "measure how much seeds within one group vary"
+      ],
+      "explanation": "The student mentions that some seeds may fail, but the tutor's reason concerns variation within a group. Evidence: “you still need enough seeds to see how much variation remains within a group”"
+    },
+    "23": {
+      "text": "What extra advantage does the student see in drawing numbered slips?",
+      "options": [
+        "It would be quicker than mixing all the packets together",
+        "It would make the biggest seeds easier to measure",
+        "It would prevent second thoughts once seedlings appear"
+      ],
+      "answers": [
+        "It would prevent second thoughts once seedlings appear"
+      ],
+      "explanation": "Putting the biggest seeds in the brightest place was rejected, and mixing the packets is the tutor's own advice. Evidence: “That would also stop us changing our minds when we see the first shoots”"
+    },
+    "24": {
+      "text": "What does the tutor say about watering the brighter group?",
+      "options": [
+        "It may be given more water if it dries out faster",
+        "Its water should stay the same, with any drying noted",
+        "The design should be altered now to stop it drying out"
+      ],
+      "answers": [
+        "Its water should stay the same, with any drying noted"
+      ],
+      "explanation": "Extra water is ruled out, and the design is to be reconsidered only if water becomes a serious problem. Evidence: “For this trial keep the volume of water constant, and note signs of drying”"
+    },
+    "25": {
+      "text": "What does the tutor say should be written on each label?",
+      "options": [
+        "a code that does not reveal the treatment",
+        "the shelf on which that group is normally kept",
+        "the result the students expect to see"
+      ],
+      "answers": [
+        "a code that does not reveal the treatment"
+      ],
+      "explanation": "Positions may change when the bench is cleaned, and the expected result must not appear. Evidence: “Don't put a description of the expected result on it, though. Use codes, and keep the allocation list separately”"
+    },
+    "26": {
+      "text": "The tutor wants measurements taken at the same time each day because",
+      "options": [
+        "the two students have different free periods",
+        "readings must continue at weekends as well",
+        "plants may alter over the course of one day"
+      ],
+      "answers": [
+        "plants may alter over the course of one day"
+      ],
+      "explanation": "The different free periods are the difficulty, not the reason, and weekends are simply part of the agreed slot. Evidence: “Seedlings can change during a day, and differences in your schedules could become part of the apparent treatment effect”"
+    },
+    "27": {
+      "text": "What does the tutor say about pots in which no shoot appears?",
+      "options": [
+        "They should be cleared to make room",
+        "They form part of the trial's results",
+        "They should be listed with any spills"
+      ],
+      "answers": [
+        "They form part of the trial's results"
+      ],
+      "explanation": "Removing them is rejected, and accidental spills are to be described separately. Evidence: “They belong in the record too. Failure to germinate is an outcome, not a reason to delete the container”"
+    },
+    "28": {
+      "text": "The tutor says the pilot will show whether",
+      "options": [
+        "the two students measure plants consistently",
+        "one light condition works better than another",
+        "its results can be combined with the main run"
+      ],
+      "answers": [
+        "the two students measure plants consistently"
+      ],
+      "explanation": "Finding the best treatment is not its job, and pilot figures must not be merged with the main trial. Evidence: “See whether the labels survive watering and whether two people record height in the same way”"
+    },
+    "29": {
+      "text": "What is the tutor's view of showing the most successful seedling from each group?",
+      "options": [
+        "It would take too much time to prepare properly",
+        "It says nothing about how representative it is",
+        "It would make a clearer display than a graph"
+      ],
+      "answers": [
+        "It says nothing about how representative it is"
+      ],
+      "explanation": "The tutor wants the graph kept with its spread; preparation time was a concern about decorative drawings. Evidence: “A striking photograph can illustrate the setup; it cannot tell the audience how typical that plant was”"
+    },
+    "30": {
+      "text": "What does the tutor ask the students to do first?",
+      "options": [
+        "find out which trays the greenhouse already has",
+        "bring a draft of their talk to Thursday's meeting",
+        "send the tutor a written plan of their procedure"
+      ],
+      "answers": [
+        "send the tutor a written plan of their procedure"
+      ],
+      "explanation": "The trays are checked only once the protocol exists, and the Thursday draft is of the protocol, not the talk. Evidence: “First write the protocol, including allocation, watering and the daily recording schedule. Send that to me before you purchase anything”"
+    },
+    "31": {
+      "text": "How far grains travel depends on their size and the ____ content of the surface",
+      "answers": [
+        "moisture"
+      ],
+      "explanation": "Rain is mentioned only as changing how grains hold together. Evidence: “The distance depends on grain size and surface moisture”"
+    },
+    "32": {
+      "text": "Visitors notice a plant's ____ most, but these reveal little about the roots beneath",
+      "answers": [
+        "flowers"
+      ],
+      "explanation": "Leaves slow the air and roots bind the sand, but the most noticeable part says little about the roots. Evidence: “Flowers may be the most noticeable feature for a visitor, but they tell us relatively little about the strength of that underground network”"
+    },
+    "33": {
+      "text": "A stake that has itself been moved could give a false impression of fast ____",
+      "answers": [
+        "erosion"
+      ],
+      "explanation": "Evidence: “someone must check that the marker itself has not shifted. Otherwise a disturbed marker could be mistaken for rapid erosion”"
+    },
+    "34": {
+      "text": "Old ____ show how people saw the coast but are not suitable for exact comparison",
+      "answers": [
+        "paintings",
+        "historical paintings"
+      ],
+      "explanation": "Dated photographs from a recorded viewpoint are used for comparison instead. Evidence: “Historical paintings can help us understand how people viewed the coast, but usually lack the consistent geometry needed for this measurement”"
+    },
+    "35": {
+      "text": "Readings taken just after a ____ should not simply be compared with those from a settled period",
+      "answers": [
+        "storm"
+      ],
+      "explanation": "Evidence: “A reading taken after a storm is not directly comparable with one after a calm month unless that difference is considered”"
+    },
+    "36": {
+      "text": "Trampling does most damage where people take ____",
+      "answers": [
+        "shortcuts",
+        "short cuts",
+        "short-cuts"
+      ],
+      "explanation": "Evidence: “Repeated footsteps break vegetation and expose loose material, particularly where people take shortcuts”"
+    },
+    "37": {
+      "text": "A dune may lose sand in ____ and get some of it back later in the year",
+      "answers": [
+        "winter"
+      ],
+      "explanation": "A single summer survey, by contrast, could suggest little activity. Evidence: “A dune that loses sand during winter may recover some of it later”"
+    },
+    "38": {
+      "text": "Finding fewer insects on a cold ____ is not in itself proof that numbers are falling",
+      "answers": [
+        "morning"
+      ],
+      "explanation": "Evidence: “Finding fewer individuals on a cold morning does not by itself demonstrate a decline in the population”"
+    },
+    "39": {
+      "text": "Differences in colour between two images may simply be due to changes in ____",
+      "answers": [
+        "lighting"
+      ],
+      "explanation": "Camera position is a separate source of error. Evidence: “Colour differences between images often attract attention first, although changes in lighting can explain them”"
+    },
+    "40": {
+      "text": "A plan that treats all parts of the coast alike may overlook differences in exposure, ____ and public use",
+      "answers": [
+        "habitat"
+      ],
+      "explanation": "Evidence: “Treating every stretch of coast in exactly the same way may make a plan look consistent while ignoring differences in exposure, habitat and public use”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "Complete the sentence with ONE WORD from the passage: Disagreeing accounts were left in place, since soil, ____ and planting dates can differ from one garden to another.",
+      "answers": [
+        "shelter"
+      ],
+      "explanation": "Evidence: “Staff did not average away differences that might reflect meaningful variation in soil, shelter or the timing of planting”"
+    },
+    "2": {
+      "text": "Complete the sentence with ONE WORD from the passage: Because the drawers became warm beside a window, the packets were transferred to a ____ out of direct sunlight.",
+      "answers": [
+        "cupboard"
+      ],
+      "explanation": "Evidence: “The collection was moved to a cool cupboard away from direct light”"
+    },
+    "3": {
+      "text": "Complete the sentence with ONE WORD from the passage: Gardeners tried out the translated guides, since a technical ____ may be accurate and yet unfamiliar to non-specialists.",
+      "answers": [
+        "term"
+      ],
+      "explanation": "Evidence: “Staff asked gardeners to review the guides in practice, because a technically accurate term could still be unfamiliar outside a specialist setting”"
+    },
+    "4": {
+      "text": "Complete the sentence with ONE WORD from the passage: The storage equipment was paid for by a community ____ that was kept apart from the library budget.",
+      "answers": [
+        "grant"
+      ],
+      "explanation": "Evidence: “The organisers kept borrowing free and paid for storage equipment from a separate community grant”"
+    },
+    "5": {
+      "text": "At the start, the organisers expected the catalogue to be the most valuable part of their work.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph A: Evidence: “its organisers assumed that a catalogue would be their most useful contribution”"
+    },
+    "6": {
+      "text": "Most of the seeds borrowed in the first season were taken by experienced gardeners.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph A: The packets were collected from experienced gardeners, but the passage does not say who borrowed them."
+    },
+    "7": {
+      "text": "The printed guide took the place of the online instructions.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph E: Evidence: “Online instructions were retained, but they no longer served as the only explanation of the return process”"
+    },
+    "8": {
+      "text": "the reason for not combining conflicting reports into one",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Evidence: “When two accounts disagreed, both remained visible. Staff did not average away differences that might reflect meaningful variation”"
+    },
+    "9": {
+      "text": "how plant reproduction can make the contents of a packet misleading",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Evidence: “Some plants readily cross with neighbouring varieties… A packet could therefore carry a familiar name while containing offspring with different characteristics”"
+    },
+    "10": {
+      "text": "a reluctance to credit an improvement to a single cause",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Evidence: “The organisers resisted attributing this increase solely to the workshops, because the collection had also received wider publicity and the weather had been favourable”"
+    },
+    "11": {
+      "text": "a quality test that reduces the stock available to users",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Evidence: “These tests used seeds that could no longer be borrowed, so staff tested selectively”"
+    },
+    "12": {
+      "text": "According to paragraph D, the workshops",
+      "options": [
+        "promised saved seed would match its name",
+        "focused on plants that need two seasons to set seed",
+        "advised beginners to start with several crops at once",
+        "explained what collection conditions could reveal"
+      ],
+      "answers": [
+        "explained what collection conditions could reveal"
+      ],
+      "explanation": "The sessions did not promise purity, and beginners were advised to start with one straightforward crop. Evidence: “They explained what could reasonably be inferred from the conditions in which seed had been collected”"
+    },
+    "13": {
+      "text": "Why did the organisers decide not to sell popular varieties?",
+      "options": [
+        "It could have drawn attention away from unusual local seed",
+        "The money raised would not have covered storage costs",
+        "The body that paid for the storage equipment did not permit it",
+        "Volunteers had too little time to grow seed for sale"
+      ],
+      "answers": [
+        "It could have drawn attention away from unusual local seed"
+      ],
+      "explanation": "Sales might have brought extra income; the grant and volunteer time are mentioned for other reasons. Evidence: “it would also have introduced incentives to emphasise predictable products over unusual local material”"
+    },
+    "14": {
+      "text": "Complete the sentence with ONE WORD from the passage: A brief noise near a ____ at night may disturb people more than a longer, expected sound in the daytime.",
+      "answers": [
+        "bedroom"
+      ],
+      "explanation": "Evidence: “A short burst of sound outside a bedroom at night may matter more than a longer, predictable sound during the working day”"
+    },
+    "15": {
+      "text": "Complete the sentence with ONE WORD from the passage: Weather was noted because wind passing over a ____ could make readings unreliable.",
+      "answers": [
+        "microphone"
+      ],
+      "explanation": "Evidence: “They also noted weather conditions, because wind across a microphone can produce misleading measurements”"
+    },
+    "16": {
+      "text": "Complete the sentence with ONE WORD from the passage: On the street that residents found tiring, the daily average was lowered by lengthy calm ____.",
+      "answers": [
+        "intervals"
+      ],
+      "explanation": "Evidence: “Its daily average was held down by long quiet intervals”"
+    },
+    "17": {
+      "text": "Complete the sentence with ONE WORD from the passage: Because vehicles might now gather near other homes, the team also monitored a nearby road ____.",
+      "answers": [
+        "junction"
+      ],
+      "explanation": "Evidence: “A delivery window that helped one residential street could concentrate vehicle movements near another. Measurements were extended to the neighbouring junction”"
+    },
+    "18": {
+      "text": "The research team's first reaction was to doubt either its equipment or the residents' accounts.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph A: Evidence: “The research team did not assume that either the instruments or the residents must be wrong”"
+    },
+    "19": {
+      "text": "The diary form asked residents whether they had anticipated each disturbance.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph C: Evidence: “The form asked what they had been doing, when the interruption occurred and whether the sound had been expected”"
+    },
+    "20": {
+      "text": "The meetings with shopkeepers and drivers led to changes in delivery routes.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph E: Drivers mentioned that routes linked several districts and meetings were held, but the passage does not say whether any route was changed."
+    },
+    "21": {
+      "text": "the recognition that an exact-looking figure still involves uncertainty",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Evidence: “A reading that appeared precise on a screen was treated as a measurement with a method and uncertainty”"
+    },
+    "22": {
+      "text": "a choice to accept gaps in a record rather than risk inaccurate entries",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Evidence: “It did not ask them to identify a source when they were unsure… Guessing would have made the diary appear more complete while reducing its reliability”"
+    },
+    "23": {
+      "text": "a gain in one area that could create a problem nearby",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Evidence: “A delivery window that helped one residential street could concentrate vehicle movements near another”"
+    },
+    "24": {
+      "text": "a change in the way a visual tool was meant to be used",
+      "answers": [
+        "H"
+      ],
+      "explanation": "Evidence: “Merrow's experience changed the role of its sound maps. They became an entry point for questions”"
+    },
+    "25": {
+      "text": "What does the writer say about predictable sound in paragraph D?",
+      "options": [
+        "It was typical of the street with irregular night peaks",
+        "It helps explain why similar averages felt so different",
+        "It accounts for the equal averages on the two streets",
+        "It is less important than the time at which sound occurs"
+      ],
+      "answers": [
+        "It helps explain why similar averages felt so different"
+      ],
+      "explanation": "The steadier traffic was on the other street, and the writer does not rank predictability against time or activity. Evidence: “Predictability did not make loud sound harmless, but it helped explain why equal averages could coexist with different experiences”"
+    },
+    "26": {
+      "text": "Why did the report give separate results for returning participants?",
+      "options": [
+        "Newer respondents had complained more than earlier ones",
+        "Meter records covered only the original participants",
+        "A new mix of respondents might be mistaken for real change",
+        "Several original participants had moved out of the district"
+      ],
+      "answers": [
+        "A new mix of respondents might be mistaken for real change"
+      ],
+      "explanation": "Some participants were away, but the reason for separating the results is the risk of a false impression. Evidence: “A change in respondents can imitate a change in experience. The report therefore showed results for returning participants separately”"
+    },
+    "27": {
+      "text": "Complete the sentence with ONE WORD from the passage: The second team seemed to have the same apparatus, type of seed and nutrient ____ as the first.",
+      "answers": [
+        "solution"
+      ],
+      "explanation": "Evidence: “The equipment, seed variety and nutrient solution appeared unchanged”"
+    },
+    "28": {
+      "text": "Complete the sentence with ONE WORD from the passage: To avoid doubt about what was compared, height was taken between consistent ____ on every plant.",
+      "answers": [
+        "landmarks"
+      ],
+      "explanation": "Evidence: “The researchers marked a fixed point on each stem and measured between consistent landmarks”"
+    },
+    "29": {
+      "text": "Complete the sentence with ONE WORD from the passage: Basing the graph on the ____ alone would have overstated growth.",
+      "answers": [
+        "extremes"
+      ],
+      "explanation": "Evidence: “Choosing only the extremes would have exaggerated apparent growth”"
+    },
+    "30": {
+      "text": "Complete the sentence with ONE WORD from the passage: The article also described the initial ____ that had not succeeded.",
+      "answers": [
+        "replication"
+      ],
+      "explanation": "Evidence: “It also retained the first unsuccessful replication as part of the account”"
+    },
+    "31": {
+      "text": "The technician's observation established why the second set of results differed.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph A: Evidence: “The observation did not prove that timing explained the discrepancy, but it suggested a factor that the records had omitted”"
+    },
+    "32": {
+      "text": "Other laboratories have since adopted the measurement schedule described in the article.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph F: The article let other teams decide whether a similar comparison suited them, but the passage does not say whether any laboratory has used the schedule."
+    },
+    "33": {
+      "text": "Describing the assumptions in a routine can help the original researchers understand their own results better.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph H: Evidence: “It also gives the original team a clearer account of its own evidence”"
+    },
+    "34": {
+      "text": "a method that avoids confusing short-term and longer-term change",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Evidence: “An important distinction emerged between daily variation and change over successive days… The team plotted measurements at equivalent times across days, then examined within-day patterns separately”"
+    },
+    "35": {
+      "text": "a shortened schedule tested against a more complete set of data",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Evidence: “The reduced schedule was specified in advance and checked against a period of continuous recording”"
+    },
+    "36": {
+      "text": "a way of preventing a plant's place in a sequence from affecting its readings",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Evidence: “Without rotation, the last plants in a long sequence might always be observed under slightly different conditions from the first”"
+    },
+    "37": {
+      "text": "possible faults in equipment that records without a break",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Evidence: “A device might drift, a leaf might move outside its field of view, or a cable failure might create a gap”"
+    },
+    "38": {
+      "text": "What does the writer say about a plant's height in paragraph B?",
+      "options": [
+        "It is less informative than light and temperature",
+        "It should be measured from a new point each time",
+        "It stays the same all day if conditions are stable",
+        "It may partly reflect how the plant is holding itself"
+      ],
+      "answers": [
+        "It may partly reflect how the plant is holding itself"
+      ],
+      "explanation": "Light and temperature were recorded as well, and processes vary even under stable conditions. Evidence: “A measurement of visible height may therefore reflect both growth and posture”"
+    },
+    "39": {
+      "text": "What was the researchers' view of automatic sensors?",
+      "options": [
+        "They would make manual checks unnecessary",
+        "Their main value lay in the amount of data produced",
+        "They were unsuitable because cables might fail",
+        "They shifted, rather than removed, the risk of error"
+      ],
+      "answers": [
+        "They shifted, rather than removed, the risk of error"
+      ],
+      "explanation": "Manual checks were kept, and a larger data file was not accepted as more accurate. Evidence: “Automation changed where errors could enter the process; it did not remove the need to define a measurement”"
+    },
+    "40": {
+      "instruction": "",
+      "text": "Which statement best sums up the writer's argument?",
+      "options": [
+        "Most disagreements between laboratories come from the time of measurement",
+        "Making routine procedures explicit helps explain conflicting results",
+        "Sharing a full list of materials is enough to make a study repeatable",
+        "Continuous recording should replace observations at chosen times"
+      ],
+      "answers": [
+        "Making routine procedures explicit helps explain conflicting results"
+      ],
+      "explanation": "Timing was one testable source of uncertainty, not the explanation for all disagreement. Evidence: “reproducibility involves more than sharing a list of materials… Describing those assumptions helps another group distinguish a genuine disagreement from a difference in procedure”"
+    }
+  }
+}

@@ -73,6 +73,6 @@ export function EntranceBriefing({ exam, hasAccess, practice, free, loggedIn, ac
       </aside>
     </div>
 
-    <p className="fine-print eesh-brief-source">Энэ mock нь албан ёсны шалгалт эсвэл баталгаажсан оноо биш. {exam.sourceNote}</p>
+    {exam.sourceNote ? <p className="fine-print eesh-brief-source">{exam.sourceNote}</p> : null}
   </div>;
 }

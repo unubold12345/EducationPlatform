@@ -38,7 +38,7 @@ body:has(.admin-page) .header-inner { max-width: none; }
 
 /* Section captions inside the Workspace rail; hidden when the rail is collapsed to icons. */
 .admin-nav-section { display: flex; flex-direction: column; gap: 4px; }
-.admin-nav-caption { margin: 14px 12px 2px; color: var(--wsp-soft); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.admin-nav-caption { margin: 14px 12px 2px; color: var(--wsp-soft); font-size: 11px; font-weight: 600; letter-spacing: 0; }
 @media (min-width: 961px) {
   :root[data-ws-rail="collapsed"] .admin-nav-caption { display: none; }
 }
@@ -61,7 +61,7 @@ body:has(.admin-page) .header-inner { max-width: none; }
 .admin-page .admin-data-scope { display: inline-flex; flex-shrink: 0; gap: 2px; margin: 0; padding: 3px; border: 1px solid var(--ws-line); border-radius: 10px; background: var(--ws-card); }
 .admin-page .admin-data-scope > a { padding: 6px 14px; border: 0; border-radius: 7px; background: transparent; color: var(--muted); font-family: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0; }
 .admin-page .admin-data-scope > a:hover { color: var(--ink); }
-.admin-page .admin-data-scope > a[aria-current="page"] { background: var(--blue); border: 0; color: #fff; }
+.admin-page .admin-data-scope > a[aria-current="page"] { background: var(--blue); border: 0; color: var(--on-accent); }
 .admin-picker { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13.5px; font-weight: 500; }
 .admin-test-banner { margin: 0 0 14px; padding: 8px 14px; border-radius: 10px; background: var(--ws-warn-bg); color: var(--ws-warn); font-size: 13.5px; font-weight: 500; }
 
@@ -93,13 +93,13 @@ body:has(.admin-page) .header-inner { max-width: none; }
 .admin-page .admin-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 0 0 16px; border: 0; }
 .admin-page .admin-metrics-wide { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .admin-page .admin-metrics article { padding: 16px 18px; border: 1px solid var(--ws-line); border-radius: 14px; background: var(--ws-card); }
-.admin-page .admin-metrics p { margin: 0 0 8px; color: var(--muted); font-family: inherit; font-size: 12px; font-weight: 600; line-height: 1.35; letter-spacing: .06em; text-transform: uppercase; }
+.admin-page .admin-metrics p { margin: 0 0 8px; color: var(--muted); font-family: inherit; font-size: 12px; font-weight: 600; line-height: 1.35; letter-spacing: 0; }
 .admin-page .admin-metrics strong { display: block; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
 .admin-page .admin-metrics small { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; }
 
 /* Overview: this month's AI spending as one link row under the metrics. */
 .admin-ai-strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 0 0 16px; padding: 12px 18px; border: 1px solid var(--ws-line); border-radius: 14px; background: var(--ws-card); color: var(--muted); font-size: 13.5px; }
-.admin-ai-strip > span:first-child { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.admin-ai-strip > span:first-child { font-size: 12px; font-weight: 600; letter-spacing: 0; }
 .admin-ai-strip strong { color: var(--ink); font-size: 17px; font-variant-numeric: tabular-nums; }
 .admin-ai-strip em { margin-left: auto; color: var(--blue); font-style: normal; font-weight: 600; }
 .admin-ai-strip:hover { border-color: color-mix(in srgb, var(--blue) 40%, var(--ws-line)); }
@@ -121,7 +121,7 @@ body:has(.admin-page) .header-inner { max-width: none; }
 
 /* A caption with the block it names (a table or a card). */
 .admin-block { min-width: 0; margin: 0 0 16px; }
-.admin-page .admin-block > h3 { margin: 0 0 8px; color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.admin-page .admin-block > h3 { margin: 0 0 8px; color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 0; }
 .admin-block > .admin-table-wrap { margin-bottom: 0; }
 
 /* Two columns: the main block and a narrower side block. */

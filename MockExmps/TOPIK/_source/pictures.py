@@ -5,9 +5,12 @@
 Writes MockExmps/TOPIK/<topik-i|topik-ii>/mock-0N/l<NN>-<1..4>.svg (scripts/build-topik-mocks.mjs copies them to
 public/exam-assets/topik/<slug>/). --png also renders artifacts/topik-pictures/<slug>-l<NN>.png contact sheets with
 artifacts/resvg/resvg.exe so the four options can be checked side by side against the brief.
+Forms 01-03 are drawn below; forms 04-06 keep their drawings in their own module next to this file
+(pictures_topik<1|2>_0N.py with ITEMS = {item number: draw}), which may import this file's helpers.
 """
 from __future__ import annotations
 
+import importlib
 import json
 import os
 from pathlib import Path
@@ -566,6 +569,9 @@ FORMS = {
     'topik2-mock-02': ('topik-ii', 2, {1: ii02_l01, 2: ii02_l02}),
     'topik2-mock-03': ('topik-ii', 3, {1: ii03_l01, 2: ii03_l02}),
 }
+for _level, _folder in (('1', 'topik-i'), ('2', 'topik-ii')):
+    for _number in (4, 5, 6):
+        FORMS[f'topik{_level}-mock-0{_number}'] = (_folder, _number, f'pictures_topik{_level}_0{_number}')
 
 
 def main():
@@ -574,6 +580,12 @@ def main():
     for slug, (folder, number, items) in FORMS.items():
         if only and slug not in only:
             continue
+        if isinstance(items, str):  # a form 04-06 module: skipped until it is written
+            if not Path(__file__).with_name(items + '.py').exists() or not (TOPIK / folder / f'mock-0{number}.json').exists():
+                if only:
+                    raise SystemExit(f'{slug}: write {folder}/mock-0{number}.json and _source/{items}.py first')
+                continue
+            items = importlib.import_module(items).ITEMS
         form = json.loads((TOPIK / folder / f'mock-0{number}.json').read_text(encoding='utf-8'))
         out = TOPIK / folder / f'mock-0{number}'
         out.mkdir(exist_ok=True)

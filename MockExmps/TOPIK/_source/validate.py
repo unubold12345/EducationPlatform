@@ -269,7 +269,7 @@ def validate(path: Path) -> Report:
     if level not in LEVELS:
         r.err('form', 'level must be "I" or "II"')
         return r
-    if not re.fullmatch(rf'topik-{level.lower()}-0[1-3]', form.get('id', '')):
+    if not re.fullmatch(rf'topik-{level.lower()}-0[1-6]', form.get('id', '')):
         r.err('form', f'id must be topik-{level.lower()}-0N')
     for key in ('theme', 'themeMn'):
         if not isinstance(form.get(key), str) or not form[key].strip():
@@ -295,6 +295,12 @@ def validate(path: Path) -> Report:
         for k in (1, 2, 3, 4):
             if abs(counts.get(k, 0) - share) > max(2, share * 0.25):
                 r.err(section, f'answer {k} is used {counts.get(k, 0)} times; keep each position near {share:.1f}')
+        # Option length must not give the key away: on the forms so far the key is strictly the longest in 21-24%.
+        texty = [q for q in questions if isinstance(q.get('options'), list) and len(q['options']) == 4 and q.get('answer') in (1, 2, 3, 4)
+                 and q['options'] != CIRCLED and not str(q['options'][0]).startswith('(')]
+        longest = sum(len(q['options'][q['answer'] - 1]) > max(len(o) for i, o in enumerate(q['options']) if i != q['answer'] - 1) for q in texty)
+        if texty and longest > 0.3 * len(texty):
+            r.warn(section, f'the key is strictly the longest option in {longest} of {len(texty)} items; keep it near a quarter')
         run = 1
         for a, b in zip(answers, answers[1:]):
             run = run + 1 if a == b else 1

@@ -34,6 +34,20 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   connected scripts, with longer academic sections, rather than answer-announcing templates. Their three distinct Reading
   passages total about 2,200 words per form; each has a distinct essay, cue card and linked discussion.
   Full review and limits: [IELTS_MOCK_REVIEW.md](../IELTS_MOCK_REVIEW.md). Teacher review and learner calibration remain pending.
+- Harder-question revision (owner 2026-11-27, "make it harder like the real tests"): `src/modules/exams/ielts-hard.ts`
+  applies `ielts-hard/NN.json` to all twelve forms last in `definitions.ts`. Each file replaces Listening and Reading
+  question texts, options, keys and explanations by position (L1–L40, R1–R40); recordings, scripts and passages are
+  unchanged, so no audio revision. Keys are paraphrased, wrong options come from what the recording or paragraph
+  actually says, completion gaps target words said or written once, give-away and "central argument" items are gone,
+  and gaps with a second valid word were re-targeted. Typed answers also accept an article where the word limit leaves
+  room ("the library" under a two-word limit, not under ONE WORD ONLY; none before a name), and a keyed number below 100
+  as digits or words, with a pound sign where the note prints one. Revised forms are version 3 (01–06) and 2
+  (07–12) with scored IDs ending `-h3` / `-h2`; Writing and Speaking IDs are unchanged. A form with a published
+  admin version in `PublishedContent` keeps serving that version until it is republished. `tests/ielts-hard.test.mjs`
+  checks every key and quoted evidence against the scripts and passages. Each form was blind-solved key-free by a
+  Sonnet agent after the rewrite (80 of 80), then checked again on 2026-11-28 by reviewers holding the key (no wrong
+  key; about a dozen close distractors, gaps and explanations tightened). Not fixed here: ten inline `Student:` labels inside the 02–06 Part 3
+  scripts (in the released audio), the typed-character plans of 07 and 10, table-only Task 1 in 01–04 and 06.
 - Listening: 40 questions in about 30 minutes, plus 2 minutes checking, using four bundled synthetic
   recordings.
 - Reading: 40 questions over three passages (2,265 words) in 60 minutes.
@@ -283,7 +297,27 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   a slide-over answer sheet grouped by printed section, a per-question flag, a collapsible scratchpad
   for Mathematics and Physics, and a side passage pane for English reading. Stored SVG diagrams render
   as images, so their internal styles never leak into the page. KaTeX typesets short pure formulas and
-  all Mathematics options; longer Mongolian prose stays as text.
+  all Mathematics options; longer Mongolian prose stays as text, except powers and subscripts inside it (…талст
+  3×10^(−7) мг…, N_A, C_экв·U), which are typeset in place (powers 2026-11-25, subscripts 2026-11-26). The sources
+  write powers as `^( )`, `^2020` and subscripts as `_( )`, `_12`, `_max` or a Mongolian word (`C_экв`, `F_ү`);
+  `math-typesetting.ts` braces the whole group for display (a fraction in a power stays 1/4, word subscripts are set
+  upright), follows the papers' log notation (`log_58` is base 5, `log_√516` base √5, `log_10(20)` base 10), and maps
+  ∛ ∜ ′ ″ and π before a letter, which KaTeX used to reject. In prose, `_` counts only after one to three Latin or
+  Greek letters, so blanks and snake_case stay text; a bracket or `|` whose partner is in the prose stays there.
+  Numeric fractions stack whole (2026-11-26): a decimal stays on its side (6/0.4, 6.28/10, 90·0.9/1.8), a power stays
+  on the denominator (50/2.5², 3/10^(−7)), and a minus after a number stays outside the fraction (6 − 1/3); a comma
+  still separates ((0,99/2)). log, ln, lg, sin, cos, tan, cot, tg, ctg, arcsin, arccos, arctan and lim are upright
+  operators, unless they are part of a longer Latin word (limit, cosine).
+  Since 2026-11-26 KaTeX takes every ЭЕШ Mathematics and Physics text (209 used to show their source text). A root
+  over a bracket takes the whole bracket, nested ones included (√(3√(5√(3√(5…))))), a root over letters covers the run
+  (√x dx, 2√ab) and a bare √ is the radical sign; ½ ¼ ¾ are fractions, Ā and Ē barred letters, ∪ ∅ % TeX symbols.
+  Set braces ({2; 8/3}, A={1,…,101}) are escaped, so 180 texts whose braces KaTeX used to swallow now show them; a
+  text that already holds TeX commands keeps its braces as groups. A multiple of π stays whole on top (5π/6).
+  Mongolian words in an option or answer (Арифметик; d=9 · x=… эсвэл x=… · Шийдгүй) stay text beside the formulas
+  (`optionParts`).
+  Stored text and answers are unchanged; `tests/math-typesetting.test.mjs` fails if any ЭЕШ Mathematics or Physics
+  text shows a raw caret or underscore, a fraction split from its decimal or power, an italic function name, or a
+  formula KaTeX rejects.
 - English listening: the 2018 and 2019 writing packs include a script but no recording. Those papers
   show the script as a labelled text panel (“бичлэг оруулаагүй”). No fabricated audio is served.
 - Results: 100-point total, per-domain points and correct counts, a wrong/blank/correct filter and a
@@ -291,6 +325,10 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   explanations come from the paper snapshot, never from current definitions.
 - Access is ₮10,000 per paper or the ЭЕШ plan; the server checks it on start, read, save,
   check, audio and AI paths. Practice mode, the admin question fixer and versioned publishing work.
+  In practice mode a diagram keeps its natural size in the timed session's white frame and shrinks to the card on
+  narrower screens, with no height cap (some are three times as tall as wide); until 2026-11-26 `practice.css` had no
+  rule for it, so a 640 px physics diagram widened a 390 px page to 716 px. As in the timed session, the widest short
+  diagrams (chemistry 970×170, biology 900×160) come out small on a phone, with labels about 5 px tall.
 - `tests/entrance-mocks.test.mjs` checks all 194 papers: 5 forms per year (3 for Chemistry/Biology), unique IDs, five options,
   answer membership, answer spread, 100-point totals, diagram files, typed-answer equivalence and a
   full 100-mark report. `tests/entrance_mocks_smoke.py` covers the hub, access, a bought Mathematics
@@ -367,15 +405,16 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   transcription dropped sentence-initial words), listing recordings that differ from their script, ordinary words before
   name spellings; the pack's `AUDIO.md` is the index. Files hold speech only; pauses come from ADMINISTRATION.md.
 
-### TOPIK Ⅰ and Ⅱ (2026-11-18)
+### TOPIK Ⅰ and Ⅱ (2026-11-18; forms 04–06 2026-11-24)
 
-- Owner request: three mocks per level matching the official paper. `topik1-mock-01`–`03` and `topik2-mock-01`–`03` (program
-  `topik`) follow the paper-based TOPIK item by item: TOPIK Ⅰ 듣기 1–30 (40 min) and 읽기 31–70 (60 min); TOPIK Ⅱ 듣기 1–50
+- Owner requests: three mocks per level matching the official paper, then three more (2026-11-23). `topik1-mock-01`–`06` and
+  `topik2-mock-01`–`06` (program `topik`) follow the paper-based TOPIK item by item: TOPIK Ⅰ 듣기 1–30 (40 min) and 읽기 31–70 (60 min); TOPIK Ⅱ 듣기 1–50
   (60 min), 쓰기 51–54 (50 min) and 읽기 1–50 (70 min). Same blocks, printed Korean instructions, 보기 examples, paired sets and
   points as the released papers (52nd and 60th TOPIK Ⅰ points: 3 or 4 per item, 100 per section; TOPIK Ⅱ 2 per item). Hub
   `/exams/topik` (two level columns), `/exams` card, Гадаад хэл Basic/Pro or the usual per-mock purchase.
 - Pack `MockExmps/TOPIK` (never deployed): one JSON per form, `_source/structure.py` (the official structure),
-  `validate.py`, the picture kit, `README.md` and `SOURCES.md` (only structure was taken; every item is new).
+  `validate.py`, the picture kit (forms 04–06 keep their scenes in `_source/pictures_topik{1,2}_0N.py`, loaded by
+  `pictures.py`), `README.md` and `SOURCES.md` (only structure was taken; every item is new).
   `node scripts/build-topik-mocks.mjs [--only=…]` writes `assets/topik/<slug>.json` (server-only, with keys, scripts,
   explanations and writing models), the answer-free SVG pictures in `public/exam-assets/topik/<slug>/` (TOPIK Ⅰ L15–16 and
   TOPIK Ⅱ L1–2; TOPIK Ⅱ L3 and reading charts are drawn from data) and the client-safe `src/modules/exams/topik/catalog.json`.
@@ -392,13 +431,22 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   tracks per mock in `assets/topik-audio/` (48 kbps mono, provenance and hashes in `<slug>-audio.json`), timings in
   `src/modules/exams/topik/audio-catalog.json` for practice replay. Own routes `/audio/topik` (`audio-response-topik.ts`);
   in a sitting only the part playing now is served. A faster-whisper large-v3 round trip compared every clip with its
-  text; 15 bad lines got new seeds in `scripts/topik-audio-lines.json` and then passed. No person has listened to the tracks.
+  text; bad lines got new seeds in `scripts/topik-audio-lines.json` (15 in forms 01–03, 11 in forms 04–06) and then
+  passed. Whisper's known false positives: native numbers heard as digits, loanwords written in Latin letters, the 예요/에요
+  spelling, a dropped leading «네» and the shared «물이에요?» example. Run the generator with `-X utf8` when its output goes
+  to a file (the console code page cannot print Hangul). No person has listened to the tracks.
 - Practice mode, the practice assistant and the review coach (`topik` chat subject) get pictures and charts as text
   (`topik/describe.ts`). Tests: `tests/topik.test.mjs`, browser group `topik` (`tests/topik_smoke.py`).
-- Content: Claude Code (Opus 5.5) and Claude subagents. Each form is validated and was solved blind twice by a separate
-  checker from a key-free copy (last round: TOPIK Ⅰ 210/210, TOPIK Ⅱ 300/300); flagged items were fixed, and options were
-  rebalanced so length does not give the key away (key strictly the longest in 21–24% of items). Awaiting a Korean
-  teacher's review.
+- Content: Claude Code (Opus 5.5) and Claude subagents. Forms 01–03 were solved blind twice by a separate checker from a
+  key-free copy (last round: TOPIK Ⅰ 210/210, TOPIK Ⅱ 300/300). Forms 04–06 use new situation pools (TOPIK Ⅰ: a
+  foreigner's office life; seasons, holidays and Korean culture; friends, invitations and city services. TOPIK Ⅱ: city
+  life and housing; history, tradition and the Korean language; the mind, the body, nature and sport), were written from
+  one brief plus a digest of the earlier forms, and were solved blind once by a Sonnet checker (TOPIK Ⅰ 70/70 for all
+  three; TOPIK Ⅱ 100/100, 99/100, 100/100), scanned for near-duplicates of the other forms of the level (Hangul bigram
+  overlap; repeated grammar targets in TOPIK Ⅱ reading 1–4 were replaced), fact-checked by hand and scanned for blanks
+  whose following particle rules options out (one fixed, TOPIK Ⅰ 04 reading 35). Flagged items were fixed. `validate.py`
+  warns when the key is strictly the longest option in more than 30% of text-option items (all twelve forms: 4–26%).
+  Awaiting a Korean teacher's review.
 
 ### AI grading of Writing and Speaking (owner request 2026-11-18)
 
@@ -441,7 +489,7 @@ a confirm (`exams/admin-skip.tsx`). The attempt page passes `admin` from `isAdmi
   `skipStages` (engine) closes the stage now as if its time ran out (Module 2 routing from the answers, next stage with full
   time); "finish" closes every remaining stage. A stage whose time had already run out just expires and nothing is skipped.
 - Each closed stage is kept in the sitting's `state.skipped` with its time, and one `skip-mock-stage` row goes to the admin
-  audit (History tab: «Mock хэсэг алгассан (админ)»). The result (Review page) shows «Админ алгассан» with the closed parts.
+  audit (History tab: «Mock хэсэг алгассан (админ)»). The result (Review page) shows a small «Админ алгассан» tag; since 2026-11-28 (owner: remove texts) the closed parts are only in its tooltip.
 - Skipped sittings are ordinary `SUBMITTED` results otherwise: they show in «Миний үр дүн», and IELTS/TOEFL mock grading
   runs as after any finish. Checks: `tests/admin-skip.test.mjs`; live QA 2026-11-19 on dev 3011 (non-admin 403, JLPT
   skip then finish, IELTS free finish, ЭЕШ finish-only, audit rows).
@@ -474,11 +522,39 @@ SAT, IELTS, TOEFL, HSK and TOPIK sittings (as JLPT), study split for practice in
   1100 px it is a sticky top bar whose sheet opens on demand. The old toolbar, meta row, question map, footer, HSK part tabs,
   TOPIK side sheet and TOEFL page tabs are gone.
 - Practice (`exam-practice/workspace.tsx`, `practice.css`; `eesh-*` keep the old layout): left rail with form, score, save
-  state, parts with progress bars, filter, answer grid with legend, retry-wrong, ふりがな/Pinyin, calculator and links;
-  middle the question with prev/next; right panel with check, answer, explanation, transcript, retry and AI help. Under
-  1280 px the panel drops under the question; under 900 px everything stacks. IELTS Listening and the AI examiner use rail +
-  main only.
+  state, parts with progress bars, filter, answer grid with legend, retry-wrong, ふりがな/Pinyin, calculator, links and the
+  keyboard hints; right the question card with the answer, explanation, transcript and retry under it, and one action bar
+  at its foot (check, AI help, ← / →). Until 2026-11-24 the check had a third column; the owner found the three columns'
+  heights "so weird", so the rail and the question column now end on one line. From 901 px wide and 600 px tall that line
+  is the taller of the two contents, but no taller than the screen under the Workspace bar (`--study-h`); the shorter side
+  stretches to it. On 2026-11-25 the owner found tall screens mostly blank when both columns filled the whole screen
+  ("what are those?"), so they no longer do. A longer card or a passage beside it scrolls in its own pane with the action
+  bar kept in view, and the result scrolls into view after the check. The question pane shrinks to the room under the
+  heading but not below 480 px; if the blocks above it (scratchpad, calculator) leave less, the column scrolls as a whole
+  (`overflow-y:auto`, a fallback). Writing (`.is-essay`, TOPIK 53/54) lets the answer box take the card's spare height. A
+  passage sits beside the card when the split is 1090 px wide or more (`@container study`), else above it, and then the
+  column follows its content with the rail sticky. Under 900 px everything stacks and follows its content. IELTS Listening
+  and the AI examiner use rail + main only; IELTS Listening's Part 1–4 list is in the rail («Listening parts»,
+  `ListeningPartNav` in `listening-view.tsx`) since 2026-11-28, not a column of its own. TOEFL's rail groups its 55
+  sections by module (`section-groups.tsx`): one row per module, the current module open with its tasks, a task with several
+  sets shown as numbered chips. Measured on 3001 at 1767×1300, 1440, 1280, 1024 and 390 px (JLPT, IELTS
+  Reading and Writing, SAT R&W and Math, TOPIK writing).
 - Backup and restore script: `artifacts/design-backup-2026-11-19-sheet/`.
+- Sticky passages (2026-11-28): a TOEFL Reading text (`.toefl-split>.toefl-text`, from 901 px) and a SAT/IELTS passage
+  (`.sheet-main … .exam-passage`, sheet column 821 px or wider) stay under the Workspace bar while a long question list
+  scrolls, as JLPT's passage and ЭЕШ's already did. HSK and TOPIK print their text above the items, so nothing changed there.
+
+### Hubs, briefings and the start panel (owner request 2026-11-28)
+
+- Hubs: no intro paragraph or format line on the SAT, IELTS, JLPT, HSK, TOEFL and TOPIK hubs (TOEFL keeps one fine-print
+  trademark line). HSK 1 and HSK 2 are tabs (`/exams/hsk?level=2`), as JLPT's N5/N4; the free mock is on the HSK 1 tab and an
+  HSK 2 briefing links back to its tab.
+- Briefings: JLPT has no «Богино, төвлөрсөн дадлага» block; JLPT, HSK, TOPIK and TOEFL have no structure list («Бүтэц») or
+  grey listening/routing note. Their rail is `.exam-start-rail` (facts line, open-sitting button, start panel).
+- Start panel (`start-client.tsx`, `briefing.css`): one column of numbered checks (headphones, microphone for IELTS/TOEFL,
+  the IELTS AI examiner, the rules) that each turn into ✓, then one full-width start button. Class names the suites use
+  (`.equipment-check input`, `.exam-agreement input`) and the button text are unchanged.
+- Backup and restore script: `artifacts/design-backup-2026-11-28-exams/`.
 
 ### Stopping an open mock (owner request 2026-11-18)
 

@@ -1,15 +1,17 @@
-// Five original IELTS Academic-style reading practices for the Workshop Reading Lab. Written for this site, not
-// taken from any IELTS paper or from the mock exams. Each is one passage with 12–13 questions, ordered from the
-// easiest to the hardest. Answers, explanations and evidence ship with the page (like the Listening Lab drills):
-// these are self-study materials graded in the browser. Every `evidence` must be an exact quote from a paragraph;
-// tests/reading-lab.test.mjs checks that, and the answer keys, on every run.
-import { AI_GROUPS, type FullGroup, type FullQuestion, type Passage } from "./contracts.ts";
+// Five original IELTS Academic-style tests for the Workshop. The original passages are first so saved
+// answers keep their question IDs. Each test has three passages and 40 questions.
+import { AI_GROUPS, allQuestions, groupType, passageWords, type FullGroup, type FullQuestion, type Passage } from "./contracts.ts";
+import type { DraftPassage } from "./sample-content.ts";
+import { urbanHeatSections } from "./sample-sections/urban-heat.ts";
+import { takhiSections } from "./sample-sections/takhi.ts";
+import { sleepMemorySections } from "./sample-sections/sleep-memory.ts";
+import { paperSections } from "./sample-sections/paper.ts";
+import { birdNavigationSections } from "./sample-sections/bird-navigation.ts";
 
-export type ReadingSample = Passage & { id: string; topic: string; level: string; summary: string; groups: FullGroup[] };
-
-type Draft<T> = T extends unknown ? Omit<T, "id"> : never;
-type DraftGroup = Omit<FullGroup, "questions"> & { questions: Draft<FullQuestion>[] };
-type DraftSample = Omit<ReadingSample, "groups"> & { groups: DraftGroup[] };
+export type SampleSection = { title: string; paragraphCount: number; groupCount: number };
+type SampleCard = { id: string; topic: string; level: string; summary: string };
+export type ReadingSample = Passage & SampleCard & { groups: FullGroup[]; sections: SampleSection[] };
+type DraftSample = DraftPassage & SampleCard;
 
 const TFNG = AI_GROUPS.tfng;
 const CHOOSE = AI_GROUPS.choice;
@@ -17,9 +19,21 @@ const SENTENCES = AI_GROUPS.gap;
 const T = 0, F = 1, NG = 2;
 
 /** Numbers the questions q1, q2… in paper order. */
-function numbered(sample: DraftSample): ReadingSample {
+function numbered(sample: DraftSample, extra: DraftPassage[]): ReadingSample {
   let n = 0;
-  return { ...sample, groups: sample.groups.map(group => ({ ...group, questions: group.questions.map(question => ({ ...question, id: "q" + ++n }) as FullQuestion) })) };
+  const passages = [sample, ...extra];
+  return {
+    ...sample,
+    paragraphs: passages.flatMap(passage => passage.paragraphs),
+    groups: passages.flatMap(passage => passage.groups.map(group => ({
+      ...group,
+      ...(group.labels === "paragraph" ? { paragraphCount: passage.paragraphs.length } : {}),
+      questions: group.questions.map((question): FullQuestion => ({ ...question, id: "q" + ++n })),
+    }))),
+    sections: passages.map(passage => ({
+      title: passage.title, paragraphCount: passage.paragraphs.length, groupCount: passage.groups.length,
+    })),
+  };
 }
 
 const samples: DraftSample[] = [
@@ -270,7 +284,21 @@ const samples: DraftSample[] = [
   },
 ];
 
-export const readingSamples: ReadingSample[] = samples.map(numbered);
+const additionalSections: Record<string, DraftPassage[]> = {
+  "urban-heat": urbanHeatSections, takhi: takhiSections, "sleep-memory": sleepMemorySections,
+  paper: paperSections, "bird-navigation": birdNavigationSections,
+};
+export const readingSamples = samples.map(sample => numbered(sample, additionalSections[sample.id]));
 export function findReadingSample(id: unknown) {
   return readingSamples.find(sample => sample.id === id) ?? null;
+}
+
+/** Owner rule 2026-11-23: the first sample (the easiest) is open to everyone; the rest need the IELTS Workshop plan. */
+export const FREE_READING_SAMPLES = 1;
+export const freeReadingSample = (id: string) => readingSamples.slice(0, FREE_READING_SAMPLES).some(sample => sample.id === id);
+/** What the page shows of a sample it does not send: the card, never the passage or the questions. */
+export type LockedSample = Pick<ReadingSample, "id" | "title" | "topic" | "level" | "summary"> & { types: string[]; words: number; questions: number };
+export function lockedSample(sample: ReadingSample): LockedSample {
+  return { id: sample.id, title: sample.title, topic: sample.topic, level: sample.level, summary: sample.summary,
+    types: [...new Set(sample.groups.map(group => groupType(group)).filter(Boolean))], words: passageWords(sample.paragraphs), questions: allQuestions(sample.groups).length };
 }

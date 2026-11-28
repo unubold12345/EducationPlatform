@@ -16,5 +16,7 @@ export function ConnectGoogle({ linked }: { linked: boolean }) {
     } catch { setError("Холболт тасарлаа. Дахин оролдоно уу."); }
     setPending(false);
   }
-  return <div className="google-connection"><p>{linked ? "Холбогдсон." : "Холбоогүй."}</p>{!linked && <button className="button secondary" type="button" disabled={pending} onClick={connect}>{pending ? "Google рүү шилжиж байна…" : "Google холбох"}</button>}{error && <p className="error-message" role="alert">{error}</p>}</div>;
+  // The linked/not linked state is the profile row's value; this is only the row's action.
+  if (linked) return null;
+  return <div className="google-connection"><button className="button secondary small" type="button" disabled={pending} onClick={connect}>{pending ? "Google рүү шилжиж байна…" : "Google холбох"}</button>{error && <p className="error-message" role="alert">{error}</p>}</div>;
 }

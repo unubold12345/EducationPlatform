@@ -17,12 +17,30 @@ with sync_playwright() as p:
     context=browser.new_context(color_scheme="dark",viewport={"width":1440,"height":1000})
     page=context.new_page();errors=[]
     page.on("pageerror",lambda error:errors.append(str(error)))
-    # The old address leads to the plans page inside the Workspace, which guests can still read.
+    # Guests never enter the Workspace (owner rule 2026-11-23): the plans page, its old address and a plan's purchase
+    # page ask for sign-in; the plans page is then read with a free account.
+    page.goto(BASE+"/plans")
+    expect(page).to_have_url(BASE+"/login?next=%2Fworkspace%2Fplans")
+    page.goto(BASE+"/workshops/ielts-writing-data")
+    expect(page).to_have_url(BASE+"/login?next=%2Fworkshops%2Fielts-writing-data")
+    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==401
+    assert context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==401
+    # Registration from a plan's purchase page returns to it.
+    page.goto(BASE+"/subscribe/ielts_basic")
+    expect(page).to_have_url(BASE+"/login?next=%2Fsubscribe%2Fielts_basic")
+    page.get_by_role("link",name="Бүртгүүлэх",exact=True).click()
+    page.mouse.move(0, 0)
+    email="qa-sub-"+uuid4().hex[:12]+"@example.invalid"
+    page.get_by_label("Нэр",exact=True).fill("Subscription QA")
+    page.get_by_label("Имэйл",exact=True).fill(email)
+    page.get_by_label("Нууц үг",exact=True).fill("Local-Test-"+uuid4().hex)
+    page.get_by_role("button",name="Бүртгүүлэх",exact=True).click()
+    expect(page).to_have_url(BASE+"/subscribe/ielts_basic",timeout=20000)
     page.goto(BASE+"/plans");page.wait_for_load_state("networkidle")
     expect(page).to_have_url(BASE+"/workspace/plans")
     expect(page.locator('.wsp-nav a[href="/workspace/plans"]')).to_have_attribute("aria-current","page")
     # One plan per exam (owner rule 2026-11-20), exam first, then tier: seven exam tabs, a 1 / 3 month switch, then the free
-    # account beside that exam's Basic (and Pro for SAT, IELTS and TOEFL). A guest starts on ЭЕШ.
+    # account beside that exam's Basic (and Pro for SAT, IELTS and TOEFL). An account with no goal starts on ЭЕШ.
     expect(page.locator(".pricing-exams .pricing-exam-name")).to_have_text(["ЭЕШ","SAT","IELTS","TOEFL","JLPT","HSK","TOPIK"])
     expect(page.locator('.pricing-exams a[data-exam="entrance"]')).to_have_attribute("aria-current","page")
     expect(page.locator('.pricing-length a[data-term="1"]')).to_have_attribute("aria-current","page")
@@ -35,12 +53,12 @@ with sync_playwright() as p:
     expect(free).to_contain_text("AI кредит / сар")
     expect(free).to_contain_text("үнэгүй хагас mock")
     expect(free).to_contain_text("файлаас 5 шалгалт")
-    expect(free.get_by_role("link",name="Үнэгүй бүртгүүлэх",exact=False)).to_have_attribute("href","/register")
+    expect(free.get_by_role("link",name="Үнэгүй mock үзэх",exact=False)).to_have_attribute("href","/exams/eesh")
     page.locator('.pricing-exams a[data-exam="ielts"]').click()
     expect(page).to_have_url(BASE+"/workspace/plans?exam=ielts")
     expect(page.locator('.pricing-exams a[data-exam="ielts"]')).to_have_attribute("aria-current","page")
     expect(page.locator(".pricing-card h3")).to_have_text(["Үнэгүй","IELTS Basic","IELTS Pro"])
-    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮29,900","₮59,900"])
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮29,900","₮49,900"])
     basic=page.locator('.pricing-card[data-program="ielts_basic"]')
     expect(basic).to_have_attribute("data-tier","basic")
     expect(basic).to_contain_text("1,200")
@@ -66,11 +84,11 @@ with sync_playwright() as p:
     expect(page).to_have_url(BASE+"/workspace/plans?exam=ielts&term=3")
     expect(page.locator('.pricing-length a[data-term="3"]')).to_have_attribute("aria-current","page")
     expect(page.locator('.pricing-length a[data-term="3"]')).to_contain_text("−11%")
-    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮79,900","₮159,900"])
-    expect(page.locator(".pricing-term-note")).to_have_text(["Сард ₮26,600","Сард ₮53,300"])
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮79,900","₮133,900"])
+    expect(page.locator(".pricing-term-note")).to_have_text(["Сард ₮26,600","Сард ₮44,600"])
     expect(basic.get_by_role("link",name="Багц сонгох",exact=False)).to_have_attribute("href","/subscribe/ielts_basic?term=3")
     expect(page.locator(".pricing-table tfoot")).to_contain_text("Үнэ / 3 сар")
-    expect(page.locator(".pricing-table tfoot")).to_contain_text("₮159,900")
+    expect(page.locator(".pricing-table tfoot")).to_contain_text("₮133,900")
     page.screenshot(path=str(ART/"plans-desktop-dark-3m.png"),full_page=True)
     # The length stays when the exam changes; JLPT, HSK and TOPIK have one plan, no Pro, no coaching or expert rows.
     page.locator('.pricing-exams a[data-exam="jlpt"]').click()
@@ -96,8 +114,6 @@ with sync_playwright() as p:
     expect(page.locator('.pricing-length a[data-term="1"]')).to_have_attribute("aria-current","page")
     expect(page.locator("#credits")).to_contain_text("Кредит")
     expect(page.locator(".pricing-single").last).to_contain_text("7 хоног")
-    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==401
-    assert context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==401
     # The retired plans are not sold: their checkout pages are gone.
     for program in ["ielts","sat","language_basic","language","english_basic","english_pro","asian_basic","asian_pro"]:
         assert context.request.get(BASE+"/subscribe/"+program).status==404,program
@@ -109,14 +125,6 @@ with sync_playwright() as p:
     expect(page.locator(".site-header")).to_be_hidden()
     assert "Commuting in a fictional town" not in page.content()
     page.get_by_role("link",name="Сарын эрх нээх",exact=False).click()
-    expect(page).to_have_url(BASE+"/login?next=%2Fsubscribe%2Fielts_basic")
-    page.get_by_role("link",name="Бүртгүүлэх",exact=True).click()
-    page.mouse.move(0, 0)
-    email="qa-sub-"+uuid4().hex[:12]+"@example.invalid"
-    page.get_by_label("Нэр",exact=True).fill("Subscription QA")
-    page.get_by_label("Имэйл",exact=True).fill(email)
-    page.get_by_label("Нууц үг",exact=True).fill("Local-Test-"+uuid4().hex)
-    page.get_by_role("button",name="Бүртгүүлэх",exact=True).click()
     expect(page).to_have_url(BASE+"/subscribe/ielts_basic",timeout=20000)
     # Plan purchase opens inside the Workspace, under its Plans tab, without the site header.
     expect(page.locator('.wsp-nav a[href="/workspace/plans"]')).to_have_attribute("aria-current","page")
@@ -186,7 +194,7 @@ with sync_playwright() as p:
     assert context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"toefl-02"}).status==402,"TOEFL is not in IELTS"
     page.goto(BASE+"/exams/ielts-academic-01")
     expect(page.locator(".mock-pick")).to_have_count(0)
-    expect(page.locator(".exam-preflight .status")).to_contain_text("ЭРХ НЭЭЛТТЭЙ")
+    expect(page.locator(".exam-preflight .status")).to_contain_text("Эрх нээлттэй")
     expect(page.get_by_role("link",name="Дадлагын горим нээх",exact=False)).to_be_visible()
     page.screenshot(path=str(ART/"subscription-plan-briefing.png"),full_page=True)
     opened=context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"ielts-academic-01"}).json()
@@ -247,7 +255,6 @@ with sync_playwright() as p:
     open_sitting=context.request.get(BASE+"/api/exam-practice/eesh-physics-2024-p1")
     assert open_sitting.status==403 and "Хугацаатай шалгалт нээлттэй" in open_sitting.json()["error"],open_sitting.text()
     page.goto(BASE+"/workspace/profile")
-    page.get_by_role("tab",name="Багц ба эрх",exact=True).click()
     expect(page.locator(".subscription-row")).to_have_count(2)
     page.screenshot(path=str(ART/"profile-subscriptions.png"),full_page=True)
     fixture("expire",user_id,"ielts_basic")
@@ -267,7 +274,6 @@ with sync_playwright() as p:
     page.goto(BASE+"/workshops/ielts-writing-data")
     expect(page.locator(".workshop-response")).to_be_visible()
     page.goto(BASE+"/workspace/profile")
-    page.get_by_role("tab",name="Багц ба эрх",exact=True).click()
     legacy=page.locator(".subscription-row").filter(has_text="IELTS (хуучин багц)")
     expect(legacy.get_by_role("link",name="Шинэ багц сонгох",exact=True)).to_have_attribute("href","/workspace/plans")
     fixture("expire",user_id,"ielts")
@@ -281,20 +287,18 @@ with sync_playwright() as p:
     over_legacy=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic"})
     assert over_legacy.status==409 and "Гадаад хэл Pro" in over_legacy.json()["error"],over_legacy.text()
     page.goto(BASE+"/workspace/profile")
-    page.get_by_role("tab",name="Багц ба эрх",exact=True).click()
     old=page.locator(".subscription-row").filter(has_text="Гадаад хэл Pro (хуучин багц)")
     expect(old.get_by_role("link",name="Шинэ багц сонгох",exact=True)).to_have_attribute("href","/workspace/plans")
     fixture("expire",user_id,"language")
-    # A retired Англи хэл Basic (owner rule 2026-11-20) keeps SAT, IELTS and TOEFL until it ends; the plans page says so and marks
-    # those exams' tabs.
+    # A retired Англи хэл Basic (owner rule 2026-11-20) keeps SAT, IELTS and TOEFL until it ends; the plans page marks those
+    # exams' tabs (its written notice was removed on owner request, 2026-11-26).
     fixture("legacy",user_id,"english_basic")
     for slug in ["toefl-02","sat-full-03","ielts-academic-04"]:
         picked=context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":slug})
         assert picked.ok and picked.json()["kind"]=="plan",(slug,picked.text())
     assert context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"jlpt-n5-03"}).status==402,"Англи хэл never opened JLPT"
     page.goto(BASE+"/workspace/plans?exam=toefl")
-    expect(page.locator(".pricing-legacy")).to_contain_text("Англи хэл Basic")
-    expect(page.locator(".pricing-legacy")).to_contain_text("SAT, IELTS, TOEFL")
+    expect(page.locator(".pricing-legacy")).to_have_count(0)
     for exam in ["entrance","sat","ielts","toefl"]:
         expect(page.locator(f'.pricing-exams a[data-exam="{exam}"]')).to_have_attribute("data-owned","")
     expect(page.locator('.pricing-exams a[data-owned]')).to_have_count(4)
@@ -310,17 +314,17 @@ with sync_playwright() as p:
     page.locator('.subscribe-terms a[data-term="3"]').click()
     expect(page).to_have_url(BASE+"/subscribe/ielts_pro?term=3")
     expect(page.locator('.subscribe-terms a[data-term="3"]')).to_have_attribute("aria-current","page")
-    expect(page.locator('.subscribe-terms a[data-term="3"]')).to_contain_text("сард ₮53,300 · 11% хэмнэнэ")
+    expect(page.locator('.subscribe-terms a[data-term="3"]')).to_contain_text("сард ₮44,600 · 11% хэмнэнэ")
     expect(page.locator(".checkout-total")).to_contain_text("3 календарь сар")
-    expect(page.locator(".checkout-total")).to_contain_text("₮159,900")
+    expect(page.locator(".checkout-total")).to_contain_text("₮133,900")
     page.screenshot(path=str(ART/"subscribe-3-months.png"),full_page=True)
     with page.expect_response(lambda response:"/api/subscriptions/orders/" in response.url and response.url.endswith("/confirm")) as pro_paid:
-        page.get_by_role("button",name="3 сарын эрх нээх · ₮159,900",exact=True).click()
+        page.get_by_role("button",name="3 сарын эрх нээх · ₮133,900",exact=True).click()
     pro_receipt=pro_paid.value.json()
     expect(page.locator(".subscription-receipt h2")).to_have_text("3 сарын эрх нээгдлээ.")
-    expect(page.locator(".subscription-receipt")).to_contain_text("₮159,900")
+    expect(page.locator(".subscription-receipt")).to_contain_text("₮133,900")
     days=(datetime.fromisoformat(pro_receipt["periodEnd"].replace("Z","+00:00"))-datetime.fromisoformat(pro_receipt["periodStart"].replace("Z","+00:00"))).days
-    assert pro_receipt["amountMnt"]==159900 and 88<=days<=92,(pro_receipt,days)
+    assert pro_receipt["amountMnt"]==133900 and 88<=days<=92,(pro_receipt,days)
     # A Basic is not sold on top of an active Pro of its exam, for either length; other exams' plans are.
     for months in [1,3]:
         blocked=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic","months":months})

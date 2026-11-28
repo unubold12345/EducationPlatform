@@ -3,7 +3,7 @@
 .sheet-sit{--sheet-accent:var(--blue);display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:24px;align-items:start;padding:24px;max-width:1560px;margin:0 auto}
 .sheet-main{min-width:0;container-type:inline-size}
 .sheet-head{padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid var(--line)}
-.sheet-head .eyebrow{font-size:10px;margin-bottom:6px}
+.sheet-head .eyebrow{font-size: 12px;margin-bottom:6px}
 .sheet-head h1{font-size:24px;line-height:1.35;margin:0}
 .sheet-main>.exam-workspace,.wsp .sheet-main>.exam-workspace{max-width:none;width:auto;padding:0;margin:0}
 
@@ -19,12 +19,12 @@
 
 .exam-sheet-stages{list-style:none;display:grid;gap:4px;margin:14px 0 0;padding:0;font-size:12px;color:var(--muted)}
 .exam-sheet-stages li{display:flex;align-items:center;gap:8px;min-width:0}
-.exam-sheet-stages li>span{flex:0 0 20px;height:20px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:10px}
+.exam-sheet-stages li>span{flex:0 0 20px;height:20px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size: 12px}
 .exam-sheet-stages li[data-state=done]>span{background:var(--line)}
 .exam-sheet-stages li[data-state=current]{color:var(--ink,inherit);font-weight:600}
 .exam-sheet-stages li[data-state=current]>span{border-color:var(--sheet-accent);background:var(--sheet-accent);color:#fff}
 
-.exam-sheet-label{margin:18px 0 6px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.exam-sheet-label{margin:18px 0 6px;font-size: 12px;letter-spacing: 0;color:var(--muted)}
 .exam-sheet-group{margin-top:10px}
 .exam-sheet-group h3{font-size:11px;font-weight:600;color:var(--muted);margin:0 0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .exam-sheet .question-strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:5px;margin:0}
@@ -80,3 +80,5 @@
   .exam-sheet-stages{grid-auto-flow:row}
 }
 @media(max-width:400px){.exam-sheet-word{display:none}.exam-sheet-top>button{padding:6px 8px}}
+/* SAT and IELTS: the passage stays in view beside a question that runs longer than the screen (owner 2026-11-28). */
+@container (min-width:821px){.sheet-main .exam-question-layout.with-passage>.exam-passage{position:sticky;top:calc(var(--wsp-top,0px) + 16px);align-self:start;max-height:calc(100dvh - var(--wsp-top,0px) - 32px)}}

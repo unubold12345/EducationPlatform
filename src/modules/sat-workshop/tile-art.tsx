@@ -26,7 +26,7 @@ const ARTS: Record<string, { label: string; body: ReactNode }> = {
     <rect x="22" y="44" width="76" height="52" rx="10" className={styles.card} /><rect x="142" y="44" width="76" height="52" rx="10" className={styles.card} />
     {[0, 1, 2].map(i => <g key={i}><rect x="32" y={56 + i * 11} width={[54, 46, 34][i]} height="5" rx="2.5" className={styles.line} /><rect x="152" y={56 + i * 11} width={[52, 40, 48][i]} height="5" rx="2.5" className={styles.line} /></g>)}
     <path d="M100 70 H138" className={styles.stroke} /><path d="m130 63 8 7-8 7" className={styles.stroke} />
-    <rect x="84" y="102" width="72" height="20" rx="10" className={styles.accent} /><text x="120" y="116" textAnchor="middle" className={styles.label} style={{ fill: "#fff", fontSize: 11 }}>however</text>
+    <rect x="84" y="102" width="72" height="20" rx="10" className={styles.accent} /><text x="120" y="116" textAnchor="middle" className={styles.label} style={{ fill: "var(--on-accent)", fontSize: 11 }}>however</text>
     <circle cx="200" cy="30" r="20" className={styles.badge} /><text x="200" y="35" textAnchor="middle" className={styles.badgeInk}>→</text></> },
   desmos: { label: "График тооны машин дээр огтлолцох хоёр шулуун", body: <>
     <rect x="34" y="18" width="172" height="112" rx="12" className={styles.card} />
@@ -51,6 +51,24 @@ const ARTS: Record<string, { label: string; body: ReactNode }> = {
     {[44, 32, 20].map((r, i) => <circle key={r} cx="112" cy="76" r={r} className={i === 1 ? styles.soft : styles.card} style={i === 1 ? undefined : { strokeWidth: 2 }} />)}
     <circle cx="112" cy="76" r="8" className={styles.accent} /><path d="M176 30 L118 72" className={styles.stroke} /><path d="m118 72 4-12m-4 12 12-3" className={styles.stroke} />
     <circle cx="200" cy="30" r="20" className={styles.badge} /><text x="200" y="35" textAnchor="middle" className={styles.badgeInk} style={{ fontSize: 12 }}>Pro</text></> },
+  // Ахиц ба таамаг (IELTS, TOEFL and SAT tabs, 2026-11-23): mock scores rising towards a dashed target line.
+  progress: { label: "Mock-уудын онооны өсөх шугам ба зорилтот шугам", body: <>
+    <rect x="30" y="20" width="180" height="108" rx="12" className={styles.card} />
+    {[0, 1, 2].map(i => <line key={i} x1="44" y1={66 + i * 20} x2="196" y2={66 + i * 20} className={styles.grid} />)}
+    <line x1="44" y1="46" x2="170" y2="46" stroke="var(--ink)" strokeWidth="2" strokeDasharray="5 5" opacity=".45" />
+    <path d="M50 106 L80 96 L110 100 L140 76 L170 58 V114 H50 Z" className={styles.soft} />
+    <path d="M50 106 L80 96 L110 100 L140 76 L170 58" className={styles.curve} strokeLinejoin="round" />
+    {[[50, 106], [80, 96], [110, 100], [140, 76]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="4" className={styles.ink} />)}
+    <circle cx="170" cy="58" r="6" className={styles.accent} />
+    <circle cx="200" cy="30" r="20" className={styles.badge} /><path d="m191 36 7-8 4 4 7-9m-6 0h6v6" fill="none" stroke="var(--btn-ink)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></> },
+  // Академик үгс (2026-11-28), also in the IELTS and TOEFL tabs: a word card with its translation over a second card.
+  words: { label: "Англи үг ба монгол орчуулгатай үгийн карт", body: <>
+    <rect x="52" y="26" width="150" height="92" rx="12" className={styles.soft} transform="rotate(-5 127 72)" />
+    <rect x="38" y="32" width="152" height="94" rx="12" className={styles.card} />
+    <text x="56" y="66" className={styles.label} style={{ fontSize: 21 }}>lexicon</text>
+    <rect x="56" y="80" width="84" height="7" rx="3.5" className={styles.accent} />
+    <rect x="56" y="96" width="112" height="5" rx="2.5" className={styles.line} /><rect x="56" y="107" width="76" height="5" rx="2.5" className={styles.line} />
+    <circle cx="200" cy="30" r="20" className={styles.badge} /><text x="200" y="35" textAnchor="middle" className={styles.badgeInk}>Aa</text></> },
 };
 
 export function SatTileArt({ id }: { id: string }) {

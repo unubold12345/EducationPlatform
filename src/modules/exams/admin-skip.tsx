@@ -49,8 +49,11 @@ export async function requestSkip<T>(endpoint: string, mode: SkipMode, body: { r
   return data as T;
 }
 
-/** On a result: which parts an admin closed early, so a skipped sitting is never read as a real score. */
+/**
+ * On a result: a skipped sitting is marked so it is never read as a real score. Since 2026-11-28 (owner: "remove texts")
+ * it is one short tag; the closed parts are in its tooltip.
+ */
 export function SkippedNotice({ stages, className = "container" }: { stages?: string[]; className?: string }) {
   if (!stages?.length) return null;
-  return <div className={className + " " + styles.skipped} role="note"><strong>Админ алгассан</strong> · Эрт хаагдсан хэсэг: {stages.join(", ")}. Туршилтын оролдлого, бодит дүн биш.</div>;
+  return <div className={className + " " + styles.skipped} role="note" title={"Эрт хаагдсан хэсэг: " + stages.join(", ")}><strong>Админ алгассан</strong></div>;
 }

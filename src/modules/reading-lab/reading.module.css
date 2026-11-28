@@ -6,7 +6,7 @@
 /* ---------- Library ---------- */
 
 .head { margin-bottom: 30px; }
-.kicker { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; color: var(--wsp-accent); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.kicker { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; color: var(--wsp-accent); font-size: 12px; font-weight: 700; letter-spacing: 0; }
 .kicker a { color: inherit; text-decoration: none; }
 .kicker a:hover { text-decoration: underline; }
 .head h1 { margin: 0; font-size: clamp(32px, 5vw, 44px); font-weight: 740; line-height: 1.08; letter-spacing: -.04em; }
@@ -32,7 +32,7 @@
 .sampleTop { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
 .sampleNum { color: var(--wsp-soft); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
 .level { padding: 3px 9px; border-radius: 999px; background: var(--wsp-accent-soft); color: var(--wsp-accent); font-size: 11.5px; font-weight: 700; }
-.sample > strong { font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 600; line-height: 1.3; letter-spacing: -.005em; }
+.sample > strong { font-family: var(--font-ui), Arial, sans-serif; font-size: 19px; font-weight: 600; line-height: 1.3; letter-spacing: -.005em; }
 .topic { color: var(--wsp-accent); font-size: 12px; font-weight: 650; }
 .summary { color: var(--wsp-muted); font-size: 13.5px; line-height: 1.5; }
 .types { color: var(--wsp-soft); font-size: 11.5px; line-height: 1.45; }
@@ -40,6 +40,11 @@
 .sampleFoot em { padding: 2px 9px; border-radius: 999px; background: var(--wsp-chip); color: var(--wsp-ink); font-size: 12px; font-style: normal; font-weight: 700; }
 .sampleFoot em[data-full] { background: var(--wsp-good-soft); color: var(--wsp-good); }
 .go { display: inline-flex; align-items: center; gap: 4px; color: var(--wsp-accent); font-weight: 650; }
+/* Locked samples (owner 2026-11-23: only the first is free): a link card with a dashed edge (its «Багцад» tag went on
+   2026-11-25, owner). */
+.sample[data-locked] { border-style: dashed; background: transparent; box-shadow: none; text-decoration: none; }
+.sample[data-locked] > strong { color: var(--wsp-text); }
+.lockNote { margin: 12px 0 0; color: var(--wsp-muted); font-size: 13px; }
 
 .signin { display: flex; align-items: center; gap: 16px; padding: 20px; border: 1px solid var(--wsp-line); border-radius: 20px; background: linear-gradient(180deg, var(--wsp-card), color-mix(in srgb, var(--wsp-accent-soft) 45%, var(--wsp-card))); }
 .signinMark { display: grid; flex: none; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--wsp-accent-soft); color: var(--wsp-accent); }
@@ -112,9 +117,9 @@
 .will li::before { content: ""; position: absolute; top: .45em; left: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--wsp-accent); }
 .generate {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin-top: 4px; padding: 12px 16px;
-  border: 0; border-radius: 12px; background: var(--wsp-accent); color: var(--wsp-accent-ink); font: inherit; font-size: 14.5px; font-weight: 700; cursor: pointer;
+  border: 0; border-radius: 12px; background: var(--wsp-primary); color: var(--wsp-primary-ink); font: inherit; font-size: 14.5px; font-weight: 700; cursor: pointer;
 }
-.generate:hover:not(:disabled) { background: var(--wsp-accent-strong); }
+.generate:hover:not(:disabled) { background: var(--wsp-primary-hover); }
 .generate:disabled { opacity: .45; cursor: not-allowed; }
 .spinner { width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
@@ -144,8 +149,8 @@
   display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 16px; border-radius: 11px;
   font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer;
 }
-.primary { border: 0; background: var(--wsp-accent); color: var(--wsp-accent-ink); }
-.primary:hover:not(:disabled) { background: var(--wsp-accent-strong); }
+.primary { border: 0; background: var(--wsp-primary); color: var(--wsp-primary-ink); }
+.primary:hover:not(:disabled) { background: var(--wsp-primary-hover); }
 .primary:disabled { opacity: .45; cursor: not-allowed; }
 .secondary { border: 1px solid var(--wsp-line-strong); background: var(--wsp-card); color: var(--wsp-ink); }
 .secondary:hover { border-color: var(--wsp-accent); color: var(--wsp-accent); }
@@ -180,6 +185,16 @@
 .overtime { margin: -6px 0 14px; padding: 9px 12px; border-radius: 11px; background: var(--wsp-warn-soft); color: var(--wsp-warn); font-size: 13px; }
 .runnerPage > .error { margin: -6px 0 14px; }
 
+.passageNav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+.passageNav button {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 3px 8px;
+  min-height: 44px; padding: 6px; border: 1px solid var(--wsp-line); border-radius: 10px;
+  background: var(--wsp-card); color: var(--wsp-ink); font: inherit; font-size: 13px; font-weight: 650; cursor: pointer;
+}
+.passageNav button:hover { border-color: var(--wsp-accent); }
+.passageNav button[aria-pressed="true"] { color: var(--wsp-accent); border-color: var(--wsp-accent); background: var(--wsp-accent-soft); }
+.passageNav small { color: var(--wsp-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+
 .tabs { display: none; }
 .split { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 22px; align-items: start; }
 
@@ -190,15 +205,15 @@
   border: 1px solid var(--wsp-line); border-radius: 18px; background: var(--wsp-card); scrollbar-width: thin;
 }
 .meta { margin: 0 0 8px; color: var(--wsp-muted); font-size: 12px; font-weight: 600; }
-.passage h2 { margin: 0 0 18px; font-family: Georgia, "Times New Roman", serif; font-size: 25px; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+.passage h2 { margin: 0 0 18px; font-family: var(--font-ui), Arial, sans-serif; font-size: 25px; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
 .paragraph { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; }
 .letter { padding-top: .45em; color: var(--wsp-accent); font-size: 13px; font-weight: 800; }
-.paragraph p { margin: 0 0 1.05em; color: var(--wsp-text); font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.8; }
+.paragraph p { margin: 0 0 1.05em; color: var(--wsp-text); font-family: var(--font-ui), Arial, sans-serif; font-size: 17px; line-height: 1.8; }
 .passage[data-size="0"] .paragraph p { font-size: 15.5px; }
 .passage[data-size="2"] .paragraph p { font-size: 19px; }
 .paragraph mark { padding: 1px 2px; border-radius: 4px; background: color-mix(in srgb, var(--wsp-cta) 42%, transparent); color: inherit; transition: box-shadow .2s; }
 .paragraph mark[data-focus] { box-shadow: 0 0 0 2px var(--wsp-accent); background: color-mix(in srgb, var(--wsp-cta) 70%, transparent); }
-.paragraph sup { margin-right: 3px; color: var(--wsp-accent); font-family: var(--font-sans, inherit); font-size: 10px; font-weight: 800; }
+.paragraph sup { margin-right: 3px; color: var(--wsp-accent); font-family: var(--font-sans, inherit); font-size: 12px; font-weight: 800; }
 .markNote { margin: 6px 0 0; padding-top: 12px; border-top: 1px solid var(--wsp-line); color: var(--wsp-muted); font-size: 12.5px; }
 
 .questions { display: grid; gap: 16px; min-width: 0; }
@@ -270,6 +285,26 @@
 .item[data-result="bad"] .gap input { text-decoration: line-through; }
 .match { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding-top: 2px; }
 .match .select { margin: 0; }
+
+/* TOEFL Complete the Words (2026-11-24): one paragraph, each cut word followed by a box as wide as its missing letters. */
+.words { display: grid; gap: 10px; padding: 4px 8px 6px; }
+.words > p { margin: 0; color: var(--wsp-ink); font-size: 15.5px; line-height: 2.3; overflow-wrap: anywhere; }
+.wordGap { position: relative; display: inline-block; white-space: nowrap; }
+.wordGap sup { position: absolute; top: -.95em; left: 2px; color: var(--wsp-muted); font-size: 12px; font-weight: 750; line-height: 1; }
+.wordGap input {
+  max-width: 100%; margin: 0 1px; padding: 1px 5px; border: 0; border-bottom: 2px solid var(--wsp-line-strong); border-radius: 4px 4px 0 0;
+  background: var(--wsp-accent-soft); color: var(--wsp-ink); font: inherit; font-weight: 700; letter-spacing: .08em; line-height: 1.4;
+}
+.wordGap input::placeholder { color: color-mix(in srgb, var(--wsp-muted) 70%, transparent); letter-spacing: .12em; }
+.wordGap input:focus { outline: 2px solid color-mix(in srgb, var(--wsp-accent) 55%, transparent); outline-offset: 1px; border-bottom-color: var(--wsp-accent); }
+.wordGap[data-result="good"] input { border-bottom-color: var(--wsp-good); background: var(--wsp-good-soft); }
+.wordGap[data-result="bad"] input { border-bottom-color: var(--wsp-bad); background: var(--wsp-bad-soft); text-decoration: line-through; }
+.wordKey { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 13px; }
+.wordKey li { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border: 1px solid var(--wsp-line); border-radius: 999px; background: var(--wsp-card); }
+.wordKey b { display: grid; place-items: center; min-width: 20px; height: 20px; border-radius: 50%; background: var(--wsp-chip); font-size: 11px; }
+.wordKey li[data-result="good"] b { background: var(--wsp-good); color: #fff; }
+.wordKey li[data-result="bad"] b { background: var(--wsp-bad); color: #fff; }
+.wordKey span { color: var(--wsp-ink); font-weight: 650; }
 
 .feedback { display: grid; gap: 4px; margin-top: 10px; padding: 10px 12px; border: 1px solid var(--wsp-line); border-radius: 12px; background: var(--wsp-card); font-size: 13.5px; line-height: 1.55; }
 .feedback p { margin: 0; }

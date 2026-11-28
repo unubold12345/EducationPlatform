@@ -25,7 +25,7 @@ export function EntranceStart({ slug, hasAccess, loggedIn, activeAttemptId, free
     } finally { busy.current = false; setPending(false); }
   }
   if (!hasAccess && free) return <div className="eesh-gate">
-    <p className="eyebrow">ҮНЭГҮЙ ТУРШИЛТ</p>
+    <p className="eyebrow">Үнэгүй туршилт</p>
     <strong>₮0</strong>
     <p>Бүртгэлтэй бүх хүнд үнэгүй. Нэвтэрч ороод эхлүүлнэ.</p>
     <button type="button" className="button" onClick={() => router.push("/login?next=" + encodeURIComponent("/exams/" + slug))}>Нэвтэрч эхлэх →</button>

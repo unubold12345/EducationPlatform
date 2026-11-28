@@ -46,6 +46,31 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   material's known size and that count (pasted text by its length, photos by count, a document at 14 for 12 questions and 17 for
   24); the charge settles to what was read and written. The first live call (1,935 characters,
   351-word passage, 12 questions, $0.0027 real) now costs 6 instead of 15; a malformed-reply retry is not charged.
+- Workshop → Номын сан books (`/labs/library`, any Pro plan, 2026-11-23, first «Өөрийн ном» in the Reading Lab; [reading-lab](./reading-lab.md)): uploading, reading and progress use no
+  AI and are free up to 150,000 words. A book of 150,001–200,000 words costs `bookExtraCredits` once: `BOOK_EXTRA_PRICE` = 50
+  credits per started 10,000 words above 150,000 (160,000 words = 50, 200,000 = 250, the listed maximum; owner-approved
+  proposal). Owner choice: any credits pay it, in the usual order (month and plan credits first, purchased last). It is the
+  `book-extra-words` action, the one entry in `FEE_ACTIONS` (no token budget, no AI call), held through `chargeCredits` only
+  after the student confirms the price the preview showed, kept when the book is saved and refunded otherwise; deleting the
+  book later does not refund it. Book slots beyond Pro's 3 cost 300 purchased credits each (`BOOK_SLOTS.credits`, at most 2),
+  taken straight from the wallet like vocabulary space, not through the ledger. On a chapter, the AI actions keep their own
+  prices: questions are `reading-practice` (12 = 24 credits, new questions on it half price as `reading-retry`) and words are
+  `vocabulary-import` (20 words = 13–18). For a 77,000-word, 17-chapter novel that is about 408 + 221 = 629 credits for every
+  chapter, about 21% of Pro's 3,000 a month, at a DeepSeek cost near $0.15–0.3. Two book actions (owner pick 2026-11-26, both in
+  `MARGIN_ACTIONS`, at least twice the DeepSeek cost):
+  - `book-summary`, a part's summary in Mongolian or English. It is written once per part and language, kept in
+    `ReadingBookSummary` and shown free to every reader of that part. `bookSummaryCredits(chars, cjk)` prices it exactly up
+    front (hold = charge, no settle): 1,200 prompt tokens plus the part's text (2 characters a token; 1 for Japanese, Chinese
+    and Korean so it never undercounts) and 1,400 output tokens, ×2. A 1,000-character part costs 5; 10,000 = 8 (CJK 11);
+    45,000 = 18 (CJK 32, the `CREDIT_COSTS` maximum).
+  - `book-passage`, a fixed 5 credits per answer about a selected passage: 4,500 prompt + 900 output tokens is $0.00243, so
+    5 credits ($0.005) is just over twice that.
+  - Measured live 2026-11-26, both with no cache hits:
+    - Summary of a 4,587-word English chapter: 6,766 tokens in and 858 out cost $0.00306, against 12 credits ($0.012), about
+      3.9×. English ran about 3.7 characters a token, not the 2 the price assumes.
+    - Translation of one sentence: 486 tokens in and 341 out cost $0.00056, against 5 credits, about 9×. With the full
+      context and a follow-up an answer stays under about 2,000 tokens in, so it is still above 2×.
+    - The owner kept both prices after these figures (2026-11-27): do not lower English summaries toward 2×.
 - A JLPT/HSK/TOPIK reading text (Workshop → Унших дасгал, 2026-11-19; [language-reading](./language-reading.md)) is
   priced by the length chosen, at 2× the DeepSeek peak list cost of its budget, and `language-reading` is in `MARGIN_ACTIONS`.
   `languageReadingCredits` uses 5,000 prompt tokens and a reply of 300 + 240 tokens per sentence for the length's most
@@ -64,10 +89,18 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   to the questions delivered and is refunded on any failure. A retry is only ever priced and run by the server for the
   student's own row: an exam that still has its kept text, or a practice with its saved passage.
 - Where credits come from (owner rule 2026-11-09; pure rules in `credits/buckets.ts`):
-  - Free: 100 per Ulaanbaatar calendar month for every verified account, plus any admin bonus (`CreditPeriod`); they lapse on the 1st.
+  - Free: 100 per free-credit month for every verified account, plus any admin bonus (`CreditPeriod`). Since 2026-11-22 (owner rule) the
+    month is counted from registration (`User.createdAt`) in billing months, like a plan's (`freeCreditMonth` in `credits/pricing.ts`), and
+    the credits lapse when it ends, not on the 1st. Rows are keyed by the month's first Ulaanbaatar day (`YYYY-MM-DD`); older rows are calendar
+    months (`YYYY-MM`), and the switch month's calendar row carries over once (its bonus, and its use if written after the new month began).
+    `CreditCharge.period` stays the calendar month: the admin usage report and dashboard history are calendar months.
   - Plan: each active plan's `aiCredits` for its subscription term (`CreditPlanTerm`, keyed by `Subscription.startsAt`, which stays
-    fixed while a plan is renewed before it ends). Every billing month of the term adds the plan's credits when that month begins;
-    unused ones carry over and lapse only when the subscription ends. Nothing resets on the 1st. A plan bought again after it
+    fixed while a plan is renewed before it ends). Every billing month of the term adds the plan's credits when that month begins.
+    Unused ones carry over at most one month's worth (owner rule 2026-11-22, after comparing Runway, Midjourney, Adobe and
+    ElevenLabs; was full carry-over): when a month begins, what is left above one month's credits lapses, so a plan holds at most
+    two months' credits. `CreditPlanTerm.lapsed` / `settledMonths` store it; `planTermCapacity` settles each passed boundary on the
+    next hold, under the student's lock, against the `used` it had then. Everything left lapses when the subscription ends.
+    Nothing resets on the 1st. A plan bought again after it
     lapsed starts a new term with fresh credits. Plans stack; per-mock purchases add none.
   - Purchased ("yellow", 2026-11-13): the credit packs (default list since 2026-11-20: 200 credits ₮3,000, 500 ₮6,000, 1,000 ₮12,000, no discount above 500; was ₮5 a credit for 200–5,000; an admin saves the whole list, 1–12 packs, in the Prices tab and the student picks one on the plans page; one `CreditPack` row per pack, key `p<credits>`; simulated payment like the plans; `CreditOrder`,
     `CreditWallet`). They never lapse, are shown apart from the month's and plan's credits (a yellow chip in the rail meter, a yellow
@@ -88,15 +121,16 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   in micro-dollars, so real cost can be compared with credits charged. Daily request quotas stay as abuse limits.
 - Every AI reply carries a `credits` receipt (spent, balance, allowance). `credits/client.tsx` keeps the balance in the
   Workspace shell, shows it in the rail ("AI кредит", linking to `/workspace/plans#credits`) and renders `CreditCost`
-  badges beside each AI action with the remaining balance or a "хүрэлцэхгүй" warning. The meter's total is every available
-  credit; its maximum is the month's and the plan terms' credits plus unspent purchased credits. The plans page shows each
+  badges beside each AI action with the remaining balance or a "хүрэлцэхгүй" warning. The rail meter shows only the credits
+  left (owner, 2026-11-26: no "/ total" and no fill bar); its bolt turns amber below 15% of the month's and plan terms'
+  credits when no purchased credits remain. The plans page shows each
   plan's credits and one "AI кредит нэмэх" row (`#credits`): the balance, the pack and an inline simulated purchase. The price
   list, rules and charge history were removed from it at the owner's request (2026-11-09); every AI button still shows its cost.
 - Admin (2026-11-09): `/admin?tab=credits` shows a month's credits spent and refunded, the real DeepSeek list cost (failed calls
   included) against the credits' value, usage by action, the top students and every charge (search, status/action filters,
   CSV `kind=credits`); the overview has a one-line summary. On `/admin/users/[id]` the facts show this month's balance and an
   "AI кредит" view lists the student's charges (credit orders appear under payments and in the Payments tab's "AI кредит"
-  list); "AI кредит олгох" adds 1–10,000 bonus credits to the current month only
+  list); "AI кредит олгох" adds 1–10,000 bonus credits to the student's current free-credit month only
   (`CreditPeriod.bonus`, audited `grant-credits`). The Prices tab edits the free and per-plan monthly amounts (0–100,000,
   `CreditAllowance`, audited `set-credits`); missing rows fall back to the code defaults, and charging, the plans page and the
   user record read the same table. The hold's compare-and-set runs as one SQL statement that includes the bonus.

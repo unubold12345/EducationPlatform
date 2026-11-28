@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { practiceDuringMockAllowed } from "@/lib/local-pilot";
 import { getSession } from "@/lib/session";
 import { Icon } from "@/modules/workspace/icons";
-import { BookHero, BookPage, bookButton, Fine, LessonHead, LessonNav, RuleCards, SittingNotice } from "@/components/book-page";
+import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards, SittingNotice } from "@/components/book-page";
 import { BookDone, BookPath, BookRing, BookTabs, TabButton, type PathTopic } from "@/components/book-client";
 import { LessonRunner } from "@/components/lesson-runner";
 import styles from "@/components/book-page.module.css";
@@ -18,11 +18,12 @@ export const SAT_LESSON_STORE = "sat-lessons-v1";
  * A SAT lesson book on the server, laid out like the JLPT/HSK/TOPIK word decks (owner 2026-11-21: those workshops are "really
  * well designed so simple and good layout"): hero, numbered topic path, the topic with the tabs Арга (or Дүрэм) / Дасгал, the
  * previous and next topic, then `below` (the mocks' modules, the formula sheet). With `tool` (Desmos) the calculator sits
- * beside each question. Guests and every signed-in student see the first topic; the SAT plan opens the rest. Only open
- * topics' rules and questions reach the browser, never an answer. A timed sitting closes the page.
+ * beside each question, open at first unless `toolOpen` is false (then only after its button is clicked). Guests and every
+ * signed-in student see the first topic; the SAT plan opens the rest. Only open topics' rules and questions reach the
+ * browser, never an answer. A timed sitting closes the page.
  */
-export async function SatLessonPage({ book: bookId, path, topic: asked, tool, below, belowLabel }: {
-  book: LessonBookId; path: string; topic: unknown; tool?: ReactNode; below?: ReactNode; belowLabel?: string;
+export async function SatLessonPage({ book: bookId, path, topic: asked, tool, toolOpen, below, belowLabel }: {
+  book: LessonBookId; path: string; topic: unknown; tool?: ReactNode; toolOpen?: boolean; below?: ReactNode; belowLabel?: string;
 }) {
   const book = lessonBook(bookId), session = await getSession();
   const sitting = session && !practiceDuringMockAllowed() ? await activeTimedSitting(session.user.id) : null;
@@ -48,7 +49,7 @@ export async function SatLessonPage({ book: bookId, path, topic: asked, tool, be
     {session ? <Link className={bookButton.primary} href="/workspace/plans?exam=sat">Багц харах →</Link> : <Link className={bookButton.primary} href={loginHref}>Нэвтрэх →</Link>}</>;
   const runner = shown
     ? <LessonRunner key={chosen.id} book={bookId} topicId={chosen.id} items={shown.items} signedIn={Boolean(session)} loginHref={loginHref} checkUrl="/api/labs/sat-lessons"
-      store={SAT_LESSON_STORE} tool={tool} after={next ? <Link className={bookButton.primary} href={next.href} prefetch={false}>Дараах сэдэв →</Link> : undefined} />
+      store={SAT_LESSON_STORE} tool={tool} toolOpen={toolOpen} after={next ? <Link className={bookButton.primary} href={next.href} prefetch={false} scroll={false}>Дараах сэдэв →</Link> : undefined} />
     : <div className={styles.locked}>{lockedNote}</div>;
   const rulesLabel = bookId === "expression" ? "Дүрэм" : "Арга";
   return <BookPage back={back} hero={hero} below={below}
@@ -62,6 +63,5 @@ export async function SatLessonPage({ book: bookId, path, topic: asked, tool, be
       { id: "practice", label: "Дасгал", count: chosen.items.length, content: runner },
     ]} />
     <LessonNav prev={link(index - 1)} next={next} />
-    <Fine>2023 оноос хойшх Digital SAT-ийн practice test-ийн хэв маягаар энэ сайтад бичсэн дасгал, багшийн хяналт хүлээж буй ноорог. Эхний сэдэв бүх хэрэглэгчид нээлттэй.</Fine>
   </BookPage>;
 }

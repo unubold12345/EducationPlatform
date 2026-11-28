@@ -51,10 +51,11 @@ export function keepInView(box: HTMLElement | null) {
 const share = (value: number) => ({ "--share": `${Math.round(Math.min(1, value) * 360)}deg` }) as CSSProperties;
 
 /** The practice tab: a topic's items one at a time, the check, the explanation, the next item, the topic's score at the end.
- * `tool` (Desmos on the SAT Math pages) sits beside the question and can be hidden; `after` goes under the score. */
-export function LessonRunner({ book, topicId, items, signedIn, loginHref, checkUrl, store, numberLabel = "Хариу (бүхэл тоо, аравтын эсвэл энгийн бутархай)", tool, toolLabel = "Desmos", after }: {
+ * `tool` (Desmos on the SAT Math pages) sits beside the question behind its toggle, open at first unless `toolOpen` is false
+ * (the Math lab: owner 2026-11-23, Desmos only on a click); `after` goes under the score. */
+export function LessonRunner({ book, topicId, items, signedIn, loginHref, checkUrl, store, numberLabel = "Хариу (бүхэл тоо, аравтын эсвэл энгийн бутархай)", tool, toolLabel = "Desmos", toolOpen = true, after }: {
   book: string; topicId: string; items: PublicItem[]; signedIn: boolean; loginHref: string; checkUrl: string; store: string; numberLabel?: string;
-  tool?: ReactNode; toolLabel?: string; after?: ReactNode;
+  tool?: ReactNode; toolLabel?: string; toolOpen?: boolean; after?: ReactNode;
 }) {
   const solved = useLessonStore(store);
   const [at, setAt] = useState(0);
@@ -63,7 +64,7 @@ export function LessonRunner({ book, topicId, items, signedIn, loginHref, checkU
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [finished, setFinished] = useState(false);
-  const [toolOn, setToolOn] = useState(true);
+  const [toolOn, setToolOn] = useState(toolOpen);
   const box = useRef<HTMLElement>(null);
   const item = items[Math.min(at, items.length - 1)];
   const key = (id: string) => `${book}/${topicId}/${id}`;

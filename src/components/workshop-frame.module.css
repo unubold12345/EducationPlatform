@@ -6,6 +6,6 @@
 .back { width: fit-content; color: var(--wsp-muted); font-size: 14px; font-weight: 600; text-decoration: none; }
 .back:hover { color: var(--wsp-ink); }
 .head { display: grid; gap: 6px; }
-.eyebrow { margin: 0; color: var(--wsp-accent); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.eyebrow { margin: 0; color: var(--wsp-accent); font-size: 12px; font-weight: 800; letter-spacing: 0; }
 .head h1 { margin: 0; color: var(--wsp-ink); font-size: clamp(26px, 4vw, 34px); line-height: 1.15; letter-spacing: -.02em; }
 .head > p:not(.eyebrow) { max-width: 720px; margin: 0; color: var(--wsp-text); font-size: 15px; }

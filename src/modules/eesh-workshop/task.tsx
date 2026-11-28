@@ -88,7 +88,7 @@ export function EeshTask({ subject, kind, choices, signedIn, open, total, initia
   }
 
   const login = "/login?next=" + encodeURIComponent(drillHref(subject, undefined, page));
-  const startTask = () => { if (choice === initial) void load(); else { setLoading(true); router.push(drillHref(subject, choice, page)); } };
+  const startTask = () => { if (choice === initial) void load(); else { setLoading(true); router.push(drillHref(subject, choice, page), { scroll: false }); } };
   const groups = [...new Set(usable.map(item => item.group))];
   const noun = kind === "part2" ? "даалгавар" : "текст";
 

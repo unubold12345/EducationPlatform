@@ -36,6 +36,14 @@ with sync_playwright() as p:
     page=context.new_page()
     errors=[]
     page.on('pageerror',lambda error:errors.append(str(error)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): the hub asks for sign-in, so the rest is seen signed in.
+    page.goto(BASE+'/exams/hsk')
+    expect(page).to_have_url(BASE+'/login?next=%2Fexams%2Fhsk')
+    assert page.locator('.wsp-side').count()==0
+    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==401
+    email='qa-exam-hsk-'+uuid4().hex[:12]+'@example.invalid'
+    password='Local-Test-'+uuid4().hex
+    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'HSK QA','email':email,'password':password}).ok
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.hsk')).to_be_visible()
     # Exam tickets (owner request 2026-11-20): two across on a wide canvas, one per line from a 900px canvas down.
@@ -43,14 +51,18 @@ with sync_playwright() as p:
     page.set_viewport_size({'width':1024,'height':950});assert columns(page)==1
     page.set_viewport_size({'width':390,'height':950});assert columns(page)==1
     fits(page,'library',(1440,1280,390,320))
+    # One level per tab, as on the JLPT hub (owner 2026-11-28): HSK 1 by default, HSK 2 at ?level=2.
     page.goto(BASE+'/exams/hsk')
-    expect(page.locator('.hsk-card')).to_have_count(12)
-    expect(page.locator('.hsk-level')).to_have_count(2)
+    expect(page.locator('.hsk-levels a')).to_have_count(2)
+    expect(page.locator('.hsk-levels a[aria-current=page]')).to_have_text('HSK 1')
+    expect(page.locator('.hsk-card')).to_have_count(6)
+    expect(page.locator('.hsk-card .eyebrow',has_text='HSK 2')).to_have_count(0)
     fits(page,'hub')
-    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==401
-    email='qa-exam-hsk-'+uuid4().hex[:12]+'@example.invalid'
-    password='Local-Test-'+uuid4().hex
-    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'HSK QA','email':email,'password':password}).ok
+    page.locator('.hsk-levels a',has_text='HSK 2').click()
+    expect(page).to_have_url(BASE+'/exams/hsk?level=2')
+    expect(page.locator('.hsk-card')).to_have_count(6)
+    expect(page.locator('.hsk-card .eyebrow',has_text='HSK 1')).to_have_count(0)
+    fits(page,'hub-hsk2')
     practice=BASE+'/api/exam-practice/'+SLUG
     assert context.request.get(practice).status==402
     assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==402
@@ -181,7 +193,7 @@ with sync_playwright() as p:
     expect(page.locator('.hsk-blank-key')).to_contain_text('好')
     fits(page,'level2-practice-w2')
     page.goto(BASE+'/exams/'+slug2)
-    expect(page.get_by_text('HSK 2 · БҮТЭН MOCK',exact=False)).to_be_visible()
+    expect(page.get_by_text('HSK 2 · бүтэн mock',exact=False)).to_be_visible()
     fits(page,'level2-briefing')
     page.get_by_label('Дууг тод сонсож байна').check()
     page.locator('.exam-agreement input').check()

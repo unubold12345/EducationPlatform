@@ -1,9 +1,7 @@
 "use client";
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import { authClient } from "@/lib/auth-client";
 export function SignOut() {
-  const router = useRouter();
   const [pending, setPending] = useState(false);
   const [error, setError] = useState("");
   async function signOut() {
@@ -11,7 +9,8 @@ export function SignOut() {
     try {
       const result = await authClient.signOut();
       if (result.error) throw new Error("signout");
-      router.push("/login"); router.refresh();
+      // A full page load, so no Workspace page the router fetched while signed in is shown again.
+      window.location.assign("/login");
     } catch { setError("Гарч чадсангүй. Дахин оролдоно уу."); }
     finally { setPending(false); }
   }

@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { Inter } from "next/font/google";
+import { Manrope } from "next/font/google";
 import type { ReactNode } from "react";
 import { pageWindow, type pageInfo } from "./paging";
 import { AdminWorkspaceShell } from "./shell";
 
 // Same face as the Workspace; the root layout's variable is already taken by the marketing shell.
-const adminFont = Inter({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-wsp", display: "swap" });
+const adminFont = Manrope({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-wsp", display: "swap" });
 
 export const adminTabs = [
   ["overview", "Тойм"], ["users", "Хэрэглэгчид"], ["attempts", "Оролдлого"], ["announcements", "Мэдэгдэл"], ["subscriptions", "Сарын эрх"], ["payments", "Төлбөр"],

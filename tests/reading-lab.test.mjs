@@ -5,7 +5,7 @@ import {
   AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, inPassage, matchCount, nextQuestionStart, normaliseGap,
   parseGeneratedQuestions, parseGeneratedReading, passageWords, promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount, retryMinimum, wordCount,
 } from "../src/modules/reading-lab/contracts.ts";
-import { findReadingSample, readingSamples } from "../src/modules/reading-lab/samples.ts";
+import { findReadingSample, lockedSample, readingSamples } from "../src/modules/reading-lab/samples.ts";
 import { READING_TOKEN_TTL_MS, ReadingTokenError, openReading, sealReading, validGroups } from "../src/modules/reading-lab/token.ts";
 import { sealExam } from "../src/modules/my-exams/token.ts";
 import { creditCost, readingRetryPrice } from "../src/modules/credits/pricing.ts";
@@ -17,53 +17,73 @@ const SECRET_ENV = "BETTER_AUTH_SECRET";
 /** The answers a perfect student would give, from the key. */
 const perfect = groups => Object.fromEntries(allQuestions(groups).map(question => [question.id, question.kind === "gap" ? question.answers[0] : question.answer]));
 
-test("the five sample practices are complete, original-format IELTS passages", () => {
+test("the five sample tests each contain three passages and forty valid questions", () => {
   assert.equal(readingSamples.length, 5);
   assert.equal(new Set(readingSamples.map(sample => sample.id)).size, 5);
   const seenTfng = new Set();
+  const titles = new Set();
   for (const sample of readingSamples) {
     const where = sample.id;
     assert.equal(findReadingSample(sample.id), sample);
-    assert.equal(sample.paragraphs.length, 6, where);
+    assert.equal(sample.sections.length, 3, where);
     const words = passageWords(sample.paragraphs);
-    assert.ok(words >= 450 && words <= 750, `${where}: ${words} words`);
+    assert.ok(words >= 2150 && words <= 2750, `${where}: ${words} words`);
     const questions = allQuestions(sample.groups);
-    assert.ok(questions.length >= 12 && questions.length <= 13, `${where}: ${questions.length} questions`);
+    assert.equal(questions.length, 40, where);
+    assert.equal(lockedSample(sample).questions, 40, where);
     assert.deepEqual(questions.map(question => question.id), questions.map((_, index) => "q" + (index + 1)), where);
     assert.ok(new Set(sample.groups.map(group => groupType(group))).size >= 3, `${where} mixes at least three question types`);
     assert.equal(new Set(questions.map(question => question.prompt)).size, questions.length, `${where} has no duplicate prompts`);
-    for (const group of sample.groups) {
-      assert.ok(group.instruction.length > 10, where);
-      for (const question of group.questions) {
-        const label = `${where} ${question.id}`;
-        assert.ok(question.explanation.length >= 20, label);
-        if (question.kind === "tfng") {
-          assert.ok([0, 1, 2].includes(question.answer), label);
-          seenTfng.add(question.answer);
-          // NOT GIVEN has nothing to prove in the passage; every other answer quotes its proof.
-          if (question.answer === 2) assert.equal(question.evidence, undefined, label);
-        }
-        if (question.kind !== "tfng" || question.answer !== 2) {
-          assert.ok(question.evidence, `${label} has evidence`);
-          assert.ok(sample.paragraphs.some(paragraph => paragraph.includes(question.evidence)), `${label} evidence is an exact quote`);
-        }
-        if (question.kind === "choice") {
-          assert.equal(question.options.length, 4, label);
-          assert.ok(question.answer >= 0 && question.answer < 4, label);
-        }
-        if (question.kind === "match") {
-          assert.ok(question.answer >= 0 && question.answer < matchCount(group, sample.paragraphs.length), label);
-          if (group.labels === "roman") assert.match(question.prompt, /^Paragraph [B-F]$/, label);
-        }
-        if (question.kind === "gap") {
-          assert.equal(question.prompt.split(GAP).length, 2, `${label} has one gap`);
-          assert.match(group.limit ?? "", /NO MORE THAN TWO WORDS/, label);
-          // The first accepted answer is copied from the passage; later ones are spelling variants of it.
-          assert.ok(inPassage(sample.paragraphs, question.answers[0]), `${label} "${question.answers[0]}" is copied from the passage`);
-          for (const answer of question.answers) assert.ok(wordCount(answer) <= 2, `${label} "${answer}" fits the word limit`);
+    let groupStart = 0;
+    let paragraphStart = 0;
+    for (const section of sample.sections) {
+      assert.ok(!titles.has(section.title), section.title);
+      titles.add(section.title);
+      const paragraphs = sample.paragraphs.slice(paragraphStart, paragraphStart + section.paragraphCount);
+      const groups = sample.groups.slice(groupStart, groupStart + section.groupCount);
+      assert.equal(paragraphs.length, section.paragraphCount, section.title);
+      assert.ok(allQuestions(groups).length >= 12 && allQuestions(groups).length <= 14, section.title);
+      for (const group of groups) {
+        assert.ok(group.instruction.length > 10, where);
+        for (const question of group.questions) {
+          const label = `${where} ${question.id}`;
+          assert.ok(question.explanation.length >= 20, label);
+          if (question.kind === "tfng") {
+            assert.ok([0, 1, 2].includes(question.answer), label);
+            seenTfng.add(question.answer);
+            // NOT GIVEN has nothing to prove in the passage; every other answer quotes its proof.
+            if (question.answer === 2) assert.equal(question.evidence, undefined, label);
+          }
+          if (question.kind !== "tfng" || question.answer !== 2) {
+            assert.ok(question.evidence, `${label} has evidence`);
+            assert.ok(paragraphs.some(paragraph => paragraph.includes(question.evidence)), `${label} evidence is an exact quote from its own passage`);
+          }
+          if (question.kind === "choice") {
+            assert.equal(question.options.length, 4, label);
+            assert.ok(question.answer >= 0 && question.answer < 4, label);
+          }
+          if (question.kind === "match") {
+            assert.ok(question.answer >= 0 && question.answer < matchCount(group, paragraphs.length), label);
+            if (group.labels === "paragraph") {
+              assert.equal(group.paragraphCount, paragraphs.length, label);
+              assert.ok(paragraphs[question.answer].includes(question.evidence), label);
+            }
+            if (group.labels === "roman") assert.match(question.prompt, /^Paragraph [B-F]$/, label);
+          }
+          if (question.kind === "gap") {
+            assert.equal(question.prompt.split(GAP).length, 2, `${label} has one gap`);
+            assert.match(group.limit ?? "", /NO MORE THAN TWO WORDS/, label);
+            // The first accepted answer is copied from the passage; later ones are spelling variants of it.
+            assert.ok(inPassage(paragraphs, question.answers[0]), `${label} "${question.answers[0]}" is copied from the passage`);
+            for (const answer of question.answers) assert.ok(wordCount(answer) <= 2, `${label} "${answer}" fits the word limit`);
+          }
         }
       }
+      groupStart += section.groupCount;
+      paragraphStart += section.paragraphCount;
     }
+    assert.equal(groupStart, sample.groups.length, where);
+    assert.equal(paragraphStart, sample.paragraphs.length, where);
     // The key marks a perfect paper as perfect and an empty paper as zero.
     const full = gradeReading(sample.groups, perfect(sample.groups));
     assert.equal(full.correct, questions.length, where);
@@ -134,7 +154,13 @@ test("a generated practice is validated, grouped by type and numbered", () => {
   assert.deepEqual(questions.map(question => question.id), ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8"]);
   assert.deepEqual(questions.slice(0, 4).map(question => question.answer), [0, 1, 2, 0]);
   assert.equal(questions[2].evidence, undefined, "NOT GIVEN carries no evidence");
-  assert.equal(questions[5].answer, 2, "a letter answer is read");
+  assert.equal(questions[5].options[questions[5].answer], "how the bamboo is harvested.", "a letter answer is read");
+  // The app places the keys (2026-11-24): the same four options, the same correct one, each in its own position here.
+  for (const [index, source] of [[4, goodQuestions[4]], [5, goodQuestions[5]]]) {
+    assert.deepEqual([...questions[index].options].sort(), [...source.options].sort(), questions[index].prompt);
+  }
+  assert.equal(questions[4].options[questions[4].answer], "It is still used for tall buildings.");
+  assert.notEqual(questions[4].answer, questions[5].answer, "two keys in one round of A–D never share a letter");
   assert.deepEqual(questions[7].answers, ["bicycles"], "trailing punctuation is removed from a gap answer");
   assert.equal(questions[7].prompt, `Bamboo is also made into paper, textiles and ${GAP}.`, "any underscore run becomes the standard gap");
   for (const question of questions) if (question.evidence) assert.ok(passage.some(paragraph => paragraph.includes(question.evidence)), question.id);
@@ -209,6 +235,10 @@ test("a retry writes new questions for the saved passage and numbers them apart 
   assert.deepEqual(groups.map(group => group.instruction), [AI_GROUPS.tfng.instruction, AI_GROUPS.choice.instruction]);
   assert.ok(validGroups(groups, practice.paragraphs.length));
   assert.equal(gradeReading(groups, perfect(groups)).percent, 100);
+  // A retry's keys are placed too: the fixture's four choice keys are all B, the new set uses each letter once.
+  const choices = groups[1].questions;
+  assert.deepEqual(choices.map(question => question.answer).sort(), [0, 1, 2, 3]);
+  assert.ok(choices.every(question => question.options[question.answer] === "It is still used for tall buildings."));
   // Answers typed for the old questions name no new question, so they are refused rather than marked.
   assert.equal(answersFit(groups, practice.paragraphs.length, { q1: 0 }), false);
   assert.equal(answersFit(groups, practice.paragraphs.length, { q9: 0 }), true);
@@ -254,14 +284,16 @@ test("a retry is priced, validated and stored by the server from the account's o
   // Only the student's own practice: the passage, the count and the language come from its row.
   assert.match(retry, /const \{ row, groups, practice \} = await ownPractice\(userId, id\);/);
   assert.match(service, /readingPractice\.findFirst\(\{ where: \{ id, userId \}/);
-  assert.match(retry, /const count = retryCount\(old\.length\);/);
+  assert.match(retry, /const count = examRetryCount\(practice\.exam, old\.length\);/);
   assert.ok(retry.indexOf("await ensureNoTimedExam(userId);") < retry.indexOf("return chargeCredits("));
   // Charged as its own action at the retry price, which the page shows with the same function.
   assert.match(service, /const RETRY_ACTION = "reading-retry" as const;/);
   assert.match(retry, /chargeCredits\(userId, RETRY_ACTION, meter => withGenerationSlot\(userId,/);
   assert.match(retry, /hold: readingRetryPrice\(paragraphs, count\),\s+settle: reply => readingRetryPrice\(paragraphs, allQuestions\(reply\.practice\.groups\)\.length\),/);
   assert.match(retry, /readingRetryOutputTokens\(count\)/);
-  assert.match(retry, /avoid: old\.map\(question => question\.prompt\)/);
+  // Every replaced question is listed to avoid, except a TOEFL practice's Complete the Words pieces (2026-11-24).
+  assert.match(retry, /const avoid = old\.flatMap\(question => toefl && question\.kind === "gap" \? \[\] : \[question\.prompt\]\);/);
+  assert.match(retry, /readingQuestionMessages\(\{ paragraphs, count, language: practice\.language, avoid \}\)/);
   // Replaced in place on the student's own row; the progress starts again.
   assert.match(retry, /db\.readingPractice\.update\(\{\s+where: \{ id: row\.id, userId \}, data: \{ questions: asJson\(next\), state: asJson\(blankState\(\)\) \}, select: PRACTICE_SELECT,/);
   assert.equal(service.match(/withGenerationSlot\(userId,/g)?.length, 2, "a new practice and a retry share one daily budget and one request in flight");
@@ -269,7 +301,7 @@ test("a retry is priced, validated and stored by the server from the account's o
 
   const client = text("src/modules/reading-lab/client.tsx");
   assert.match(client, /fetch\(`\$\{API\}\/practices\/\$\{own\.id\}\/regenerate`, \{\s+method: "POST", headers: \{ "Content-Type": "application\/json" \}, body: "\{\}"/);
-  assert.match(client, /renew: \{ credits: readingRetryPrice\(own\.paragraphs, retryCount\(allQuestions\(own\.groups\)\.length\)\), run: \(\) => renew\(own\) \}/);
+  assert.match(client, /renew: \{ credits: readingRetryPrice\(own\.paragraphs, examRetryCount\(own\.exam, allQuestions\(own\.groups\)\.length\)\), run: \(\) => renew\(own\) \}/);
   assert.match(client, /<CreditCost action="reading-retry" cost=\{practice\.renew\.credits\} upTo compact \/>/);
   assert.match(client, /form\.append\("count", String\(count\)\);/);
 
@@ -304,7 +336,9 @@ test("the sealed key opens only for its student, intact and in time", () => {
   process.env[SECRET_ENV] = "reading-lab-test-secret-with-enough-length-0123456789";
   try {
     const sample = findReadingSample("takhi");
-    const sealed = { title: sample.title, language: "mn", paragraphs: sample.paragraphs.length, groups: sample.groups, sourceName: "notes.pdf", sourceKind: "pdf", createdAt: 1 };
+    const first = sample.sections[0];
+    const groups = sample.groups.slice(0, first.groupCount);
+    const sealed = { title: sample.title, language: "mn", paragraphs: first.paragraphCount, groups, sourceName: "notes.pdf", sourceKind: "pdf", createdAt: 1 };
     const token = sealReading("user-1", sealed, 1_000);
     assert.ok(token.startsWith("wxr1."));
     assert.doesNotMatch(token, /Paragraph|feral|dozen/, "the key is not readable");
@@ -317,8 +351,8 @@ test("the sealed key opens only for its student, intact and in time", () => {
     assert.equal(code(() => openReading(parts.join("."), "user-1", 2_000)), "invalid", "tampering is detected");
     const exam = sealExam("user-1", { title: "x", questions: [], language: "mn", sourceName: "a", sourceKind: "pdf", createdAt: 1 });
     assert.equal(code(() => openReading(exam, "user-1")), "invalid", "a file-to-exam token is not a reading token");
-    assert.ok(validGroups(sample.groups, 6));
-    assert.ok(!validGroups(sample.groups, 2), "a paragraph answer outside the passage is refused");
+    assert.ok(validGroups(groups, 6));
+    assert.ok(!validGroups(groups, 2), "a paragraph answer outside the passage is refused");
     delete process.env[SECRET_ENV];
     assert.equal(code(() => sealReading("user-1", sealed)), "config");
   } finally {
@@ -335,8 +369,8 @@ test("making a practice is a guarded, credit-charged server action; samples need
   assert.match(service, /max_tokens: Math\.min\(AI_ACTIONS\[ACTION\]\.outputTokens, maxTokens\)/, "the reply budget never passes the listed one");
   assert.match(service, /deepseekReading\(messages, readingOutputTokens\(count\), meter\)/);
   // The question count is read and bounded on the server before anything is held.
-  assert.match(service, /\["file", "text", "topic", "language", "store", "count"\]\.includes\(key\)/);
-  assert.match(service, /const count = form\.getAll\("count"\)\.length > 1 \? null : readReadingCount\(form\.get\("count"\)\);\s+if \(count === null\) throw new ApiError\(400,/);
+  assert.match(service, /\["file", "text", "topic", "language", "store", "count", "exam"\]\.includes\(key\)/);
+  assert.match(service, /const count = form\.getAll\("count"\)\.length > 1 \? null : readReadingCount\(form\.get\("count"\), exam\);\s+if \(count === null\) throw new ApiError\(400,/);
   // Priced by length: the most this material can cost is held, then the charge settles to what was read and written.
   assert.match(service, /readingPracticeHold\(source\.text\.length, 0, count\)/);
   assert.match(service, /readingPracticeHold\(READING_LIMITS\.textChars, 0, count\)/);
@@ -344,7 +378,7 @@ test("making a practice is a guarded, credit-charged server action; samples need
   assert.match(text("src/modules/reading-lab/client.tsx"), /<CreditCost action="reading-practice" cost=\{hold\} upTo \/>/);
   assert.match(service, /readingLabEnabled\(\)/);
   // The open-sitting rule runs before credits are held and again after the provider answers.
-  assert.equal(service.match(/await ensureNoTimedExam\(userId\)/g).length, 4, "for a new practice and for a retry");
+  assert.equal(service.match(/await ensureNoTimedExam\(userId\)/g).length, 5, "for a new practice (before and after), a book practice and a retry");
   assert.ok(service.indexOf("await ensureNoTimedExam(userId);") < service.indexOf("return chargeCredits("));
   assert.match(service, /count: \{ lt: READING_LIMITS\.daily \}/);
   assert.match(service, /readUploadedSource\(form,/);
@@ -363,7 +397,10 @@ test("making a practice is a guarded, credit-charged server action; samples need
   const client = text("src/modules/reading-lab/client.tsx");
   assert.match(client, /const API = "\/api\/labs\/ielts-reading";/);
   assert.match(client, /progress\(`\$\{API\}\/grade`, "POST", \{ id: own\.id, attempts: state\.attempts, answers: state\.answers, finishedSeconds \}/);
-  assert.match(client, /SAMPLE_GROUPS = new Map\(readingSamples\.map\(sample => \[sample\.id, publicGroups\(sample\.groups\)\]\)\)/);
+  assert.match(client, /const sampleGroups = useMemo\(\(\) => new Map\(openSamples\.map\(sample => \[sample\.id, publicGroups\(sample\.groups\)\]\)\), \[openSamples\]\);/);
+  // Only the samples the student may open reach the browser (owner 2026-11-23: the first for everyone); the bundle has none.
+  assert.doesNotMatch(client, /import \{[^}]*readingSamples[^}]*\} from "\.\/samples"/);
+  assert.match(client, /import type \{ LockedSample, ReadingSample, SampleSection \} from "\.\/samples";/);
 });
 
 test("the whole page waits behind the processing screen while a practice or new questions are made", () => {
@@ -392,9 +429,9 @@ test("a practice from a topic gets an original passage written from the model's 
   assert.ok(READING_TOPIC_IDEAS.length >= 20 && READING_TOPIC_IDEAS.every(topic => topic.length > 5 && topic.length <= 60));
   assert.equal(READING_LIMITS.topicRequest, 500);
   const service = text("src/modules/reading-lab/service.ts");
-  assert.match(service, /\["file", "text", "topic", "language", "store", "count"\]/);
+  assert.match(service, /\["file", "text", "topic", "language", "store", "count", "exam"\]/);
   assert.match(service, /form\.getAll\("file"\)\.length \|\| form\.getAll\("text"\)\.length/);
-  assert.match(service, /asked \|\| READING_TOPIC_IDEAS\[randomInt\(READING_TOPIC_IDEAS\.length\)\]/);
+  assert.match(service, /const ideas = exam === "toefl" \? TOEFL_TOPIC_IDEAS : READING_TOPIC_IDEAS;\s+return \{ source: \{ kind: "topic", topic: asked \|\| ideas\[randomInt\(ideas\.length\)\] \}/);
   assert.match(service, /source\.kind === "topic" \? readingPracticeHold\(source\.topic\.length, 0, count\)/);
   const client = text("src/modules/reading-lab/client.tsx");
   assert.match(client, /else if \(mode === "topic"\) form\.append\("topic", topic\.trim\(\)\);/);

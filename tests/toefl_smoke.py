@@ -3,6 +3,7 @@ a full timed sitting (Reading routed Upper, Listening routed Lower, answer windo
 a speaking upload) -> results. Only disposable qa-exam-* rows use the trusted deadline fixture.
 """
 import json
+import re
 import os
 from pathlib import Path
 import subprocess
@@ -39,15 +40,19 @@ with sync_playwright() as p:
     page=context.new_page()
     errors=[]
     page.on('pageerror',lambda error:errors.append(str(error)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): the hub asks for sign-in, so the rest is seen signed in.
+    page.goto(BASE+'/exams/toefl')
+    expect(page).to_have_url(BASE+'/login?next=%2Fexams%2Ftoefl')
+    assert page.locator('.wsp-side').count()==0
+    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==401
+    email='qa-exam-toefl-'+uuid4().hex[:12]+'@example.invalid'
+    password='Local-Test-'+uuid4().hex
+    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'TOEFL QA','email':email,'password':password}).ok
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.toefl')).to_be_visible()
     page.goto(BASE+'/exams/toefl')
     expect(page.locator('.toefl-card')).to_have_count(9)
     fits(page,'hub')
-    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==401
-    email='qa-exam-toefl-'+uuid4().hex[:12]+'@example.invalid'
-    password='Local-Test-'+uuid4().hex
-    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'TOEFL QA','email':email,'password':password}).ok
     practice=BASE+'/api/exam-practice/'+SLUG
     assert context.request.get(practice).status==402
     assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==402
@@ -66,6 +71,15 @@ with sync_playwright() as p:
     assert context.request.get(practice+'/audio/toefl?clip=..%2F..%2Fpackage.json').status in (400,404)
     assert context.request.get(practice+'/audio?part=1').status==404
     page.goto(BASE+'/exams/'+SLUG+'/practice?section=toefl01-r1-g1')
+    # The rail groups the 55 sections by module; only the current module lists its tasks (owner 2026-11-28).
+    heads=page.locator('.study-rail .practice-group-head')
+    expect(heads).to_have_count(8)
+    expect(page.locator('.study-rail .practice-group-head[aria-expanded=true]')).to_have_text(re.compile('^Reading 1'))
+    heads.filter(has_text='Listening 1').click()
+    expect(page.locator('.study-rail .practice-group-set',has_text='Listen and Choose a Response').locator('button')).to_have_count(12)
+    heads.filter(has_text='Listening 1').click()
+    expect(page.locator('.study-rail .practice-group-head[aria-expanded=true]')).to_have_count(0)
+    heads.filter(has_text='Reading 1').click()
     expect(page.locator('.toefl-words')).to_be_visible()
     first_box=page.locator('.toefl-gap-box').first
     expect(first_box).to_be_visible()

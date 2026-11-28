@@ -14,6 +14,7 @@ import {
  type EssayReviewKind,type ExpertQuota,type ExpertReview,type ExpertSummary,type ReviewSubject,type ReviewTask,type SavedExpertReview,
 } from "./expert";
 import {requireWritingLab} from "./service";
+import {requireExamWorkshop} from "@/modules/subscriptions/mock-access";
 import {aiFetch,recordAiCall} from "@/modules/ai-usage/server";
 
 /** One review in flight per student; a review takes up to about three minutes. */
@@ -107,6 +108,8 @@ export async function createExpertReview(userId:string,body:unknown) {
   const task=body&&typeof body==="object"&&typeof (body as {task?:unknown}).task==="string"&&isTask((body as {task:string}).task)?(body as {task:ReviewTask}).task:"essay";
   throw new ApiError(400,`Бичвэрийн хүсэлт буруу байна. Шинжээчийн үнэлгээнд дор хаяж ${expertMinWords(task)} үг, сэдэв хэрэгтэй.`);
  }
+ // The TOEFL studio needs the TOEFL plan (owner 2026-11-23); mock essays reach expertReview through their own access.
+ if(reviewExam(body.task)==="toefl")await requireExamWorkshop(userId,"toefl","TOEFL бичих студи");
  return expertReview(userId,subjectOf(body));
 }
 
@@ -181,8 +184,9 @@ const STRONG_LEASE_MS=230_000;
  * with credits. Credits are held first and returned if the provider, the reply or the exam check fails; one review is in
  * flight per student and the day has a cap. The review is saved with the Claude ones but never counts against their quota.
  */
-export function createStrongReview(userId:string,body:unknown) {
+export async function createStrongReview(userId:string,body:unknown) {
  if(!validExpertInput(body,STRONG_LIMITS.minWords))throw new ApiError(400,`Бичвэрийн хүсэлт буруу байна. Бүрэн үнэлгээнд дор хаяж ${STRONG_LIMITS.minWords} үг, сэдэв хэрэгтэй.`);
+ if(reviewExam(body.task)==="toefl")await requireExamWorkshop(userId,"toefl","TOEFL бичих студи");
  return strongReview(userId,subjectOf(body));
 }
 

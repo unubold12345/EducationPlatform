@@ -14,7 +14,7 @@ export function freeMockLabel(mock: FreeMock) {
  * mocks are listed (owner rule 2026-11-14: not on the /exams library). */
 export function FreeMockTile({ mock }: { mock: FreeMock }) {
   return <Link className={styles.tile} href={"/exams/" + mock.slug} data-free-mock={mock.slug}>
-    <span className={styles.badge}>ҮНЭГҮЙ · ХАГАС MOCK</span>
+    <span className={styles.badge}>Үнэгүй хагас mock</span>
     <strong>{freeMockLabel(mock)}</strong>
     <span className={styles.meta}>{mock.questions} асуулт · {mock.minutes} минут{mock.listening ? " · сонсох audio-той" : ""}</span>
     <span className={styles.go} aria-hidden="true">Эхлэх →</span>

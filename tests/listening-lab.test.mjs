@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {existsSync,readFileSync} from "node:fs";
-import {listeningDrills,numberedQuestions,totalMarks,recordingLines,recordingPhases,evidenceOf,gapCorrect,questionMarks,questionCorrect,normalizeListeningAnswer} from "../src/modules/listening-lab/drills.ts";
+import {numberedQuestions,totalMarks,recordingLines,recordingPhases,evidenceOf,gapCorrect,questionMarks,questionCorrect,normalizeListeningAnswer} from "../src/modules/listening-lab/drills.ts";
+import {listeningDrills} from "../src/modules/listening-lab/drill-data.ts";
 import {drillAudioKey} from "../src/modules/listening-lab/audio-key.ts";
 
 const timings=JSON.parse(readFileSync(new URL("../src/modules/listening-lab/timings.json",import.meta.url),"utf8"));
@@ -27,8 +28,18 @@ test("every recording is current and has a start time for each transcript line",
   assert.equal(timing.key,drillAudioKey(drill),`${drill.id}: script changed; regenerate its audio`);
   assert.equal(timing.starts.length,lines.length);
   assert.ok(timing.starts.every((s,i)=>i===0||s>timing.starts[i-1])&&timing.duration>timing.starts.at(-1));
-  assert.ok(existsSync(new URL(`../public/listening-lab/${drill.id}.mp3`,import.meta.url)));
+  assert.ok(existsSync(new URL(`../assets/listening-lab/${drill.id}.mp3`,import.meta.url)),`${drill.id}: recording missing from assets/listening-lab`);
  }
+});
+
+test("recordings are served by the checked route, never from public/ (Tests 2–5 need the IELTS plan)",()=>{
+ assert.ok(!existsSync(new URL("../public/listening-lab",import.meta.url)),"public/listening-lab would make every test's audio a free URL");
+ const handler=readFileSync(new URL("../src/modules/listening-lab/audio-response.ts",import.meta.url),"utf8");
+ assert.match(handler,/const drill = listeningDrills\.find\(item => item\.id \+ "\.mp3" === file\);\r?\n\s*if \(!drill\) throw new ApiError\(404/);
+ assert.match(handler,/if \(drill\.test !== FREE_LISTENING_TEST\) await requireExamWorkshop\(\(await apiUser\(request\)\)\.id, "ielts"/);
+ assert.match(handler,/path\.join\(process\.cwd\(\), "assets", "listening-lab", drill\.id \+ "\.mp3"\)/);
+ assert.match(readFileSync(new URL("../src/app/listening-lab/[file]/route.ts",import.meta.url),"utf8"),/return listeningLabAudio\(request,\(await params\)\.file\);/);
+ assert.match(readFileSync(new URL("../next.config.ts",import.meta.url),"utf8"),/"\/listening-lab\/\*":\["\.\/assets\/listening-lab\/\*\.mp3"\]/);
 });
 
 test("each question is answerable and its evidence appears once in the conversation",()=>{

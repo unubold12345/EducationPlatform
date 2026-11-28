@@ -28,7 +28,7 @@ export default function ExamsPage(){
   });
   return <div className="container page-space library-page">
     <header className="wsp-page-head library-head">
-      <div><h1>Бүтэн шалгалтууд</h1><p>{homeExams.length} шалгалт, {totalMocks} бүтэн mock. Хүрэх газраа сонго.</p></div>
+      <div><h1 className="sr-only">Бүтэн шалгалтууд</h1><p>{homeExams.length} шалгалт, {totalMocks} бүтэн mock. Хүрэх газраа сонго.</p></div>
       <Link className="wsp-link" href="/workspace/review">Миний үр дүн →</Link>
     </header>
 
@@ -61,7 +61,6 @@ export default function ExamsPage(){
     </section>
 
     <footer className="library-note">
-      <p>Бүх даалгаврыг энэ сайтад зориулж зохиосон; College Board, IELTS, ETS (TOEFL), JLPT, HSK, TOPIK, БҮТ-ийн албан материал биш. SAT, IELTS, TOEFL-ийн албан оноо, band тооцохгүй.</p>
       <div><Link className="text-link" href="/workspace/plans">Сарын багцууд →</Link><Link className="text-link" href="/programs">Хөтөлбөрүүд →</Link></div>
     </footer>
   </div>;

@@ -85,8 +85,8 @@ export function LockedNote({ children }: { children: ReactNode }) {
 export function LessonNav({ prev, next }: { prev?: PagerLink; next?: PagerLink }) {
   if (!prev && !next) return null;
   return <nav className={styles.lessonNav} aria-label="Сэдэв солих">
-    {prev ? <Link className={styles.secondary} href={prev.href} prefetch={false} title={prev.title}><span>← Өмнөх сэдэв</span></Link> : <span />}
-    {next ? <Link className={styles.secondary} href={next.href} prefetch={false} title={next.title}><span>Дараах сэдэв →</span></Link> : null}
+    {prev ? <Link className={styles.secondary} href={prev.href} prefetch={false} scroll={false} title={prev.title}><span>← Өмнөх сэдэв</span></Link> : <span />}
+    {next ? <Link className={styles.secondary} href={next.href} prefetch={false} scroll={false} title={next.title}><span>Дараах сэдэв →</span></Link> : null}
   </nav>;
 }
 

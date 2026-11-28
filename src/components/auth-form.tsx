@@ -44,7 +44,9 @@ export function AuthForm({ register, nextPath = "/workspace", demoAccounts = [],
         if (result.error.code === "ACCOUNT_SUSPENDED") { setError("Энэ бүртгэлийг түр хаасан байна. Дэмжлэгтэй холбогдоно уу."); return; }
         setError(result.error.status === 429 ? "Олон удаа оролдсон байна. Түр хүлээгээд дахин оролдоно уу." : register ? "Бүртгэл үүсгэж чадсангүй. Мэдээллээ шалгах эсвэл нэвтрэх хэсгийг ашиглана уу." : "Имэйл эсвэл нууц үг буруу байна.");
       } else if (register && verificationRequired) { router.push("/verify-email?email=" + encodeURIComponent(email)); }
-      else { router.push(nextPath); router.refresh(); }
+      // A full page load, not a router push: the browser's router may still hold what it fetched as a guest (a Workspace
+      // address answering "go to sign-in"), and replaying that left a blank sign-in page (2026-11-24).
+      else window.location.assign(nextPath);
     } catch { setError("Холболт тасарлаа. Дахин оролдоно уу."); }
     finally { setPending(false); }
   }

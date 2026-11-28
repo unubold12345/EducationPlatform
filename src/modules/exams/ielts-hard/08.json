@@ -1,0 +1,822 @@
+{
+  "listening": {
+    "4": {
+      "answers": [
+        "9:15",
+        "9.15",
+        "9:15 am",
+        "9.15 am",
+        "9:15am",
+        "9.15am",
+        "nine fifteen"
+      ],
+      "explanation": "The group gathers at 9:15 and sets off at 9:30. Evidence: “We gather at nine fifteen and leave at nine thirty”"
+    },
+    "5": {
+      "answers": [
+        "6",
+        "six"
+      ],
+      "explanation": "Four and eight kilometres are the caller's own figures; the route itself is six. Evidence: “This one is six kilometres”"
+    },
+    "6": {
+      "text": "Bring a waterproof: the weather ____ may change",
+      "answers": [
+        "forecast"
+      ],
+      "explanation": "A waterproof is needed because the forecast may turn out wrong. Evidence: “Please bring a waterproof, though. A forecast can change”"
+    },
+    "9": {
+      "answers": [
+        "dogs",
+        "dog"
+      ]
+    },
+    "10": {
+      "text": "If the walk is cancelled, a ____ is sent by 8 a.m.",
+      "answers": [
+        "text"
+      ],
+      "explanation": "Cancellations are sent as a text message by eight on the morning of the walk. Evidence: “We send a text by eight that morning if we cancel”"
+    },
+    "11": {
+      "options": [
+        "Provide the item you will work on",
+        "Take part alongside any child you bring",
+        "Book a place ahead of time",
+        "Have some skill in the activity already",
+        "Arrive earlier than in the past",
+        "Meet away from the main building"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Book a place ahead of time"
+      ],
+      "explanation": "Places must be reserved because the tutor prepares a pack for each person; the materials themselves are provided. Evidence: “we require a reservation because the tutor prepares a separate pack for each person”"
+    },
+    "12": {
+      "options": [
+        "Provide the item you will work on",
+        "Take part alongside any child you bring",
+        "Book a place ahead of time",
+        "Have some skill in the activity already",
+        "Arrive earlier than in the past",
+        "Meet away from the main building"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Meet away from the main building"
+      ],
+      "explanation": "The group meets in the covered market, and no drawing ability is expected. Evidence: “it’s held outside the centre, in the covered market across the road”"
+    },
+    "13": {
+      "options": [
+        "Provide the item you will work on",
+        "Take part alongside any child you bring",
+        "Book a place ahead of time",
+        "Have some skill in the activity already",
+        "Arrive earlier than in the past",
+        "Meet away from the main building"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Provide the item you will work on"
+      ],
+      "explanation": "Inks and tools are supplied, but participants bring the fabric item to print on. Evidence: “you should bring something of your own to print on”"
+    },
+    "14": {
+      "options": [
+        "Provide the item you will work on",
+        "Take part alongside any child you bring",
+        "Book a place ahead of time",
+        "Have some skill in the activity already",
+        "Arrive earlier than in the past",
+        "Meet away from the main building"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Arrive earlier than in the past"
+      ],
+      "explanation": "The session now starts at six instead of seven for the whole term. Evidence: “People used to arrive at seven on Wednesdays; it now begins at six”"
+    },
+    "15": {
+      "options": [
+        "Provide the item you will work on",
+        "Take part alongside any child you bring",
+        "Book a place ahead of time",
+        "Have some skill in the activity already",
+        "Arrive earlier than in the past",
+        "Meet away from the main building"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Take part alongside any child you bring"
+      ],
+      "explanation": "Children may come only if an adult also does the course; it is not a drop-off club. Evidence: “allows children to attend, provided an adult takes the course with them”"
+    },
+    "16": {
+      "text": "Why did the centre stop charging a single inclusive fee?",
+      "options": [
+        "The cost of maintaining the studio had risen",
+        "Some members were paying for others' materials",
+        "Members found the old price list too complicated"
+      ],
+      "answers": [
+        "Some members were paying for others' materials"
+      ],
+      "explanation": "Sketching students were helping to pay for clay; the new price list is in fact longer. Evidence: “We used to charge one inclusive fee, but someone taking only sketching was helping pay for expensive clay”"
+    },
+    "17": {
+      "text": "What does the director say about asking for work not to be displayed?",
+      "options": [
+        "It may reduce the amount of help a student receives",
+        "It is the choice most beginners make",
+        "It will not affect a student's future bookings"
+      ],
+      "answers": [
+        "It will not affect a student's future bookings"
+      ],
+      "explanation": "Opting out changes neither access to later courses nor the help given; some people share first attempts and others do not. Evidence: “That decision will have no effect on your access to future courses or the amount of help you receive”"
+    },
+    "18": {
+      "text": "Unfinished work must be labelled so that staff can",
+      "options": [
+        "tell whether its owner still wants it",
+        "throw it away when a course ends",
+        "return stored equipment to its owner"
+      ],
+      "answers": [
+        "tell whether its owner still wants it"
+      ],
+      "explanation": "Without a label staff cannot tell if a piece has been abandoned, and nothing is thrown away at once. Evidence: “Unlabelled work is difficult to store responsibly because staff can’t tell whether it has been abandoned”"
+    },
+    "19": {
+      "text": "Why does the director mention the café?",
+      "options": [
+        "Buying food there is part of being a member",
+        "Tutors can arrange food orders for their students",
+        "Many students like to socialise after class"
+      ],
+      "answers": [
+        "Many students like to socialise after class"
+      ],
+      "explanation": "Purchases are not part of membership and orders go to café staff, not tutors. Evidence: “We mention it because many students like to continue talking after class, not because a café purchase is part of membership”"
+    },
+    "20": {
+      "text": "What does the director say about asking for adjustments?",
+      "options": [
+        "A difficulty found in class can be raised at once",
+        "Requests must be made before a booking is confirmed",
+        "Changes can only be offered from the following term"
+      ],
+      "answers": [
+        "A difficulty found in class can be raised at once"
+      ],
+      "explanation": "Booking is the best time, but problems discovered later can be raised with the tutor straight away. Evidence: “if you discover a difficulty during a session, speak to the tutor then”"
+    },
+    "21": {
+      "text": "What is the tutor's concern about relying on the association's website?",
+      "options": [
+        "It would favour traders with more free time",
+        "Certain types of business would be left out",
+        "Former owners on it might refuse to take part"
+      ],
+      "answers": [
+        "Certain types of business would be left out"
+      ],
+      "explanation": "The list includes only members, so recently closed and new businesses would be left out. Evidence: “Shops that closed recently won’t appear, and new businesses may not have joined”"
+    },
+    "22": {
+      "text": "What does the tutor suggest about the association chair?",
+      "options": [
+        "She should sit in to put traders at ease",
+        "She should receive a copy of each trader's answers",
+        "She could pass the invitation on to traders"
+      ],
+      "answers": [
+        "She could pass the invitation on to traders"
+      ],
+      "explanation": "The tutor accepts that the chair can send round the invitation but rejects her presence and says statements will not go to her. Evidence: “She can circulate an invitation. I wouldn’t have her sitting in the interviews”"
+    },
+    "23": {
+      "text": "What problem do the students see in their original opening question?",
+      "options": [
+        "It takes a positive outcome for granted",
+        "It invites traders to give only negative examples",
+        "It asks traders to refer to their sales figures"
+      ],
+      "answers": [
+        "It takes a positive outcome for granted"
+      ],
+      "explanation": "The question assumes the pedestrian area helped; the revised version will invite both positive and negative examples. Evidence: “I can see now that assumes an improvement”"
+    },
+    "24": {
+      "text": "What does the tutor advise about traders' business records?",
+      "options": [
+        "They are more accurate than traders' memories",
+        "Taking part should not depend on sharing them",
+        "They must be seen before an interview is arranged"
+      ],
+      "answers": [
+        "Taking part should not depend on sharing them"
+      ],
+      "explanation": "Memories and records may differ, but the tutor does not rank them; records are optional. Evidence: “Ask whether records are available without making their participation depend on handing over private accounts”"
+    },
+    "25": {
+      "text": "What does the tutor say traders must be told about the recordings?",
+      "options": [
+        "Which extracts may appear on a public website",
+        "That everything they say will be written down",
+        "How long the audio will be kept, and where"
+      ],
+      "answers": [
+        "How long the audio will be kept, and where"
+      ],
+      "explanation": "Traders should hear where the file is stored and when it is deleted; nothing goes on a public website. Evidence: “Explain where the file will be kept and when it will be deleted”"
+    },
+    "26": {
+      "options": [
+        "Try it out on someone who will not be interviewed",
+        "Drop it altogether",
+        "Wait until some interviews have taken place",
+        "Circulate it once the tutorial is over",
+        "Stop working on it for now",
+        "Spend more time improving its appearance"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Circulate it once the tutorial is over"
+      ],
+      "explanation": "The students ask for approval and the tutor gives it, so the invitation can go out afterwards. Evidence: “Send it after this meeting”"
+    },
+    "27": {
+      "options": [
+        "Try it out on someone who will not be interviewed",
+        "Drop it altogether",
+        "Wait until some interviews have taken place",
+        "Circulate it once the tutorial is over",
+        "Stop working on it for now",
+        "Spend more time improving its appearance"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Try it out on someone who will not be interviewed"
+      ],
+      "explanation": "The schedule's wording and length should be trialled on a person outside the sample. Evidence: “Ask somebody outside the final sample to respond”"
+    },
+    "28": {
+      "options": [
+        "Try it out on someone who will not be interviewed",
+        "Drop it altogether",
+        "Wait until some interviews have taken place",
+        "Circulate it once the tutorial is over",
+        "Stop working on it for now",
+        "Spend more time improving its appearance"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Stop working on it for now"
+      ],
+      "explanation": "The map is treated as finished and the tutor advises against improving its colours. Evidence: “Fine, treat that as completed for now. Don’t spend another day improving its colours”"
+    },
+    "29": {
+      "options": [
+        "Try it out on someone who will not be interviewed",
+        "Drop it altogether",
+        "Wait until some interviews have taken place",
+        "Circulate it once the tutorial is over",
+        "Stop working on it for now",
+        "Spend more time improving its appearance"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Drop it altogether"
+      ],
+      "explanation": "The income question is not needed and the tutor agrees to its removal. Evidence: “so we intend to remove it”"
+    },
+    "30": {
+      "options": [
+        "Try it out on someone who will not be interviewed",
+        "Drop it altogether",
+        "Wait until some interviews have taken place",
+        "Circulate it once the tutorial is over",
+        "Stop working on it for now",
+        "Spend more time improving its appearance"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Wait until some interviews have taken place"
+      ],
+      "explanation": "The final categories will be fixed only after the first interviews, and the tutor agrees. Evidence: “We thought we’d wait until after the first interviews before deciding the final set”"
+    },
+    "31": {
+      "text": "Selling fabric and checking optical equipment do not need the same degree of ____",
+      "answers": [
+        "precision"
+      ],
+      "explanation": "Different tasks place different demands on a measuring system. Evidence: “That does not mean every task needs the same precision”"
+    },
+    "32": {
+      "text": "Besides length, a public reference object stood for ____",
+      "answers": [
+        "authority"
+      ],
+      "explanation": "Someone had to control inspection of the reference. Evidence: “The object represented authority as well as length”"
+    },
+    "33": {
+      "text": "Results from a copy could shift through wear, ____ or the way the comparison was made",
+      "answers": [
+        "damage"
+      ],
+      "explanation": "Wear, damage and the comparison method could all alter results. Evidence: “Wear, damage and the method of comparison could change the result”"
+    },
+    "34": {
+      "text": "Converting between two towns' systems meant using ____ or relying on experts",
+      "answers": [
+        "tables"
+      ],
+      "explanation": "Specialist knowledge is the alternative to the tables. Evidence: “Converting between systems required tables or specialist knowledge”"
+    },
+    "35": {
+      "text": "Opposition to shared measures was not necessarily a sign of ____",
+      "answers": [
+        "ignorance"
+      ],
+      "explanation": "Workers might resist because they bore the immediate costs. Evidence: “Resistance was not necessarily ignorance”"
+    },
+    "36": {
+      "text": "A workshop may keep using an imperfect instrument by allowing for its error with a ____",
+      "answers": [
+        "correction"
+      ],
+      "explanation": "The instrument need not be replaced at once. Evidence: “a workshop may apply a correction when using an instrument rather than replacing it immediately”"
+    },
+    "37": {
+      "text": "Even references that laboratories can reproduce depend on procedures and skilled ____",
+      "answers": [
+        "judgement",
+        "judgment"
+      ],
+      "explanation": "Reproducibility is not purely mechanical. Evidence: “reproducibility still requires procedures and trained judgement”"
+    },
+    "38": {
+      "text": "The instrument, the reference, the conditions and the date should all be identified on a ____",
+      "answers": [
+        "certificate"
+      ],
+      "explanation": "These details allow the chain of comparison to be checked. Evidence: “A certificate should identify the instrument, the reference, the conditions and the relevant date”"
+    },
+    "39": {
+      "text": "Parts from separate workshops may be found not to fit only at the stage of ____",
+      "answers": [
+        "assembly"
+      ],
+      "explanation": "Mismatches can stay hidden until the parts are put together. Evidence: “differences may not become visible until assembly”"
+    },
+    "40": {
+      "text": "Standards make cooperation possible by organising ____ between parties whose figures differ",
+      "answers": [
+        "disagreement"
+      ],
+      "explanation": "Differences can be traced back through evidence instead of being settled by authority. Evidence: “Standard measures make cooperation possible because they organise disagreement”"
+    }
+  },
+  "reading": {
+    "1": {
+      "options": [
+        "An early user with unexpected priorities",
+        "Assessing how much traffic was really removed",
+        "Adjusting collection times to suit other trades",
+        "A voluntary scheme instead of a vehicle ban",
+        "Why florists were the first businesses to join",
+        "Accepting that the service would not suit everything",
+        "Fitting routes and facilities to real street conditions"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "A voluntary scheme instead of a vehicle ban"
+      ],
+      "explanation": "Shopkeepers resisted keeping vans out, so the project began with an optional service. Evidence: “The eventual experiment began with a practical offer rather than a restriction”"
+    },
+    "2": {
+      "options": [
+        "An early user with unexpected priorities",
+        "Assessing how much traffic was really removed",
+        "Adjusting collection times to suit other trades",
+        "A voluntary scheme instead of a vehicle ban",
+        "Why florists were the first businesses to join",
+        "Accepting that the service would not suit everything",
+        "Fitting routes and facilities to real street conditions"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "An early user with unexpected priorities"
+      ],
+      "explanation": "A bakery rather than a shop selling light goods joined early, and it cared most about reliable timing. Evidence: “The bakery valued predictable arrival times more than the environmental message”"
+    },
+    "3": {
+      "options": [
+        "An early user with unexpected priorities",
+        "Assessing how much traffic was really removed",
+        "Adjusting collection times to suit other trades",
+        "A voluntary scheme instead of a vehicle ban",
+        "Why florists were the first businesses to join",
+        "Accepting that the service would not suit everything",
+        "Fitting routes and facilities to real street conditions"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Accepting that the service would not suit everything"
+      ],
+      "explanation": "Delicate flowers are only one example; the paragraph is about recording goods the cycles could not carry. Evidence: “The manager wanted a service that removed appropriate journeys, not a claim that one vehicle could replace every other vehicle”"
+    },
+    "4": {
+      "options": [
+        "An early user with unexpected priorities",
+        "Assessing how much traffic was really removed",
+        "Adjusting collection times to suit other trades",
+        "A voluntary scheme instead of a vehicle ban",
+        "Why florists were the first businesses to join",
+        "Accepting that the service would not suit everything",
+        "Fitting routes and facilities to real street conditions"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Adjusting collection times to suit other trades"
+      ],
+      "explanation": "The midday deadline did not suit restaurants, so a later collection was added. Evidence: “A later collection from suppliers was introduced on three nights each week”"
+    },
+    "5": {
+      "options": [
+        "An early user with unexpected priorities",
+        "Assessing how much traffic was really removed",
+        "Adjusting collection times to suit other trades",
+        "A voluntary scheme instead of a vehicle ban",
+        "Why florists were the first businesses to join",
+        "Accepting that the service would not suit everything",
+        "Fitting routes and facilities to real street conditions"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Fitting routes and facilities to real street conditions"
+      ],
+      "explanation": "Riders' knowledge of cobbles and steps shaped the routes, and loading stands were installed. Evidence: “Routes were planned with local knowledge as well as software”"
+    },
+    "6": {
+      "text": "A van serving several shops could still be needed after one of those shops joined the scheme.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Suppliers often combined several shops on one trip. Evidence: “Replacing one shop's parcel did not necessarily remove that trip”"
+    },
+    "7": {
+      "text": "Including journeys between suppliers and the warehouse made the scheme's traffic benefit appear greater.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "These journeys lowered the estimate but made it more credible. Evidence: “These additional movements reduced the estimated traffic benefit”"
+    },
+    "8": {
+      "text": "Most residents approved of the scheme's effect on the pavements.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The passage says the pavement became easier to use and that some residents objected, but not what proportion approved. Evidence: “However, some residents objected when cycles were parked across pedestrian routes”"
+    },
+    "9": {
+      "text": "The service needed more financial support once the trial had ended.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It continued with less subsidy, though over a smaller area. Evidence: “the service continued with fewer subsidies but a narrower delivery area”"
+    },
+    "10": {
+      "text": "Problems such as steps and steep cobbles were recorded by riders on a ____ that all of them could use.",
+      "answers": [
+        "map"
+      ],
+      "explanation": "The route planner was then updated. Evidence: “Riders marked these problems on a shared map”"
+    },
+    "11": {
+      "text": "Reducing the risk of leaving loaded cycles unattended mattered for ____ and for recruiting riders.",
+      "answers": [
+        "insurance"
+      ],
+      "explanation": "The stands were not mainly about speed. Evidence: “Reducing that risk mattered for insurance and for the willingness of riders to accept the work”"
+    },
+    "12": {
+      "text": "Early results may be unrepresentative because the first users were particularly keen to ____.",
+      "answers": [
+        "cooperate",
+        "co-operate"
+      ],
+      "explanation": "Later customers might behave differently. Evidence: “figures from the first months reflected volunteers who were particularly willing to cooperate”"
+    },
+    "13": {
+      "text": "Riders could not stay on their cycles in the most crowded pedestrian area; they had to ____.",
+      "answers": [
+        "dismount"
+      ],
+      "explanation": "The council added this rule along with marked stopping areas. Evidence: “required riders to dismount in the busiest pedestrian section”"
+    },
+    "14": {
+      "text": "a plan to upgrade comparable locations at staggered intervals",
+      "explanation": "Streets still awaiting new lamps acted as a comparison. Evidence: “Mehta proposed a staged trial in which matched streets received new fittings at different times”"
+    },
+    "15": {
+      "text": "reasons why some people may have kept their objections to themselves",
+      "explanation": "Residents might not know how to complain or might think complaining pointless. Evidence: “Residents might not know where to report concerns or might assume the decision was final”"
+    },
+    "16": {
+      "text": "an admission that a budget split was not the only justifiable option",
+      "explanation": "The division between ecological sites and general replacement was presented as a public choice. Evidence: “No claim was made that the chosen division was the only scientific answer”"
+    },
+    "17": {
+      "text": "a finding that an abrupt shift between areas worried people more than the darkness of one area",
+      "explanation": "Walkers hesitated where a bright entrance met a dim side street. Evidence: “Their concern involved sudden contrast rather than the side street's measured brightness alone”"
+    },
+    "18": {
+      "text": "proposed fitting covers to stop light spilling onto water",
+      "explanation": "Rowan recommended shields for the footbridge lamps. Evidence: “She recommended shields that limited the sideways beam”"
+    },
+    "19": {
+      "text": "asked for records of when premises actually closed",
+      "explanation": "Official hours would not reflect early closing or late events. Evidence: “Wu asked businesses to log actual closing times”"
+    },
+    "20": {
+      "text": "sought the views of people who chose not to go out on foot after dark",
+      "explanation": "Blake treated their absence as relevant behaviour. Evidence: “Blake also interviewed people who avoided evening walking entirely”"
+    },
+    "21": {
+      "text": "argued for prioritising the parts of the network that wasted most energy",
+      "explanation": "Rowan, by contrast, wanted the riverside section that used little electricity. Evidence: “Mehta favoured repairing the least efficient circuits”"
+    },
+    "22": {
+      "text": "A rise in insects near a lamp might show ____ rather than a growing local population.",
+      "answers": [
+        "attraction"
+      ],
+      "explanation": "Rowan warned against reading more insects as a healthier site. Evidence: “An increase near one lamp could represent attraction to the light rather than growth in the local insect population”"
+    },
+    "23": {
+      "text": "Lights for doors and steps stayed on, while ____ lighting, such as shop signs, could be switched off.",
+      "answers": [
+        "decorative"
+      ],
+      "explanation": "The council separated the two types of lighting. Evidence: “separated decorative lighting from the lights used for entrances and steps”"
+    },
+    "24": {
+      "text": "Blake revisited a number of ____ from which no reply had come.",
+      "answers": [
+        "households"
+      ],
+      "explanation": "She also used paper cards as well as an online form. Evidence: “returned to several households that had not replied”"
+    },
+    "25": {
+      "text": "The council chose not to merge all the measures into a single unexplained ____.",
+      "answers": [
+        "score"
+      ],
+      "explanation": "It published the trade-off instead. Evidence: “The council published the trade-off rather than combining every measure into an unexplained score”"
+    },
+    "26": {
+      "text": "Calder saw lighting as an ongoing ____ rather than something complete once installed.",
+      "answers": [
+        "service"
+      ],
+      "explanation": "Quality did not end with installation. Evidence: “The town treated lighting as an ongoing service to different users rather than as a product whose quality ended with installation”"
+    },
+    "27": {
+      "text": "The writer suggests that reproducing something can be a way of investigating how it was achieved.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Copying is presented as a form of inquiry. Evidence: “Reproduction can be a demanding way of asking how an achievement became possible”"
+    },
+    "28": {
+      "text": "The writer argues that the existence of deceptive copies shows that imitation has little value for learning.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "Condemning forgery says nothing about imitation in general. Evidence: “Condemning that deception does not establish that all imitation lacks educational value”"
+    },
+    "29": {
+      "text": "The students who rebuilt the stool later produced better designs than students who had not done the exercise.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The passage says what the students could later explain but makes no comparison with other students. Evidence: “When students later design their own stools, they can explain why a particular attractive shape will not fold safely”"
+    },
+    "30": {
+      "text": "The writer suggests that teaching can benefit the expert as well as the learner.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Watching a learner can show the expert what the instructions left out. Evidence: “The expert may then improve the instructions”"
+    },
+    "31": {
+      "text": "The writer disapproves of making exact digital copies.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "Duplication is often what a task requires; the point concerns what it teaches. Evidence: “This is not a criticism of duplication, which is often exactly what the task requires”"
+    },
+    "32": {
+      "text": "According to paragraph B, what makes a counterfeit objectionable?",
+      "options": [
+        "It demands less technical skill than a reconstruction.",
+        "It resembles the original more closely than a reconstruction.",
+        "It conceals what viewers need to know to judge it.",
+        "It is normally sold at a higher price than a copy."
+      ],
+      "answers": [
+        "It conceals what viewers need to know to judge it."
+      ],
+      "explanation": "The problem is hidden provenance, whatever the skill or resemblance involved. Evidence: “A counterfeit prevents it by concealing the distinction on which a fair judgement depends”"
+    },
+    "33": {
+      "text": "According to paragraph C, the students found rebuilding the stool harder than expected because",
+      "options": [
+        "some choices were not visible in the photographs.",
+        "the object was less familiar than they thought.",
+        "their measurements contained errors.",
+        "the design had to be attractive as well as safe."
+      ],
+      "answers": [
+        "some choices were not visible in the photographs."
+      ],
+      "explanation": "Clearance and assembly decisions could not be seen; the object was familiar, which is why they expected it to be easy. Evidence: “These matters are not obvious in a completed photograph”"
+    },
+    "34": {
+      "text": "Why does the writer recommend changing the conditions of a copying task?",
+      "options": [
+        "To give learners experience of a wider range of materials",
+        "To make learners' copies more accurate",
+        "To let learners choose which tools they use",
+        "To show whether learners understand their actions"
+      ],
+      "answers": [
+        "To show whether learners understand their actions"
+      ],
+      "explanation": "A new material or a limit on tools is the means, not the aim; successful, justified adaptation is the evidence sought. Evidence: “If the learner adapts successfully and can justify the adaptation, there is stronger evidence of understanding”"
+    },
+    "35": {
+      "text": "What point does the writer make about reproducing a historic tool with modern machinery?",
+      "options": [
+        "It has little value because past conditions cannot be recreated.",
+        "It should be reported with the changed conditions stated.",
+        "It reveals how much labour the original tool required.",
+        "It proves earlier makers could reach the same result."
+      ],
+      "answers": [
+        "It should be reported with the changed conditions stated."
+      ],
+      "explanation": "Such limits do not make the copy worthless, and success today proves nothing about the past. Evidence: “A responsible account states which conditions were replicated and which were changed”"
+    },
+    "36": {
+      "text": "Experts may not mention habits such as checking a surface with a ____.",
+      "answers": [
+        "fingertip"
+      ],
+      "explanation": "Such actions have become automatic. Evidence: “testing a surface with a fingertip”"
+    },
+    "37": {
+      "text": "Beginners need such cues to be put into words or ____.",
+      "answers": [
+        "demonstrated"
+      ],
+      "explanation": "Evidence: “A novice needs these cues named or demonstrated”"
+    },
+    "38": {
+      "text": "Inspecting only the finished object is risky if an assessment is meant to judge the maker's ____.",
+      "answers": [
+        "reasoning"
+      ],
+      "explanation": "Identical outputs can come from very different processes. Evidence: “if their stated purpose is to evaluate the maker's reasoning”"
+    },
+    "39": {
+      "text": "A copy can help someone innovate, test a description, keep work accessible or uncover a concealed ____.",
+      "answers": [
+        "technique"
+      ],
+      "explanation": "Evidence: “A copy may preserve access, reveal a hidden technique, test a description or prepare someone to innovate”"
+    },
+    "40": {
+      "text": "A copy should not be thought less valuable merely because of its ____ status.",
+      "answers": [
+        "secondary"
+      ],
+      "explanation": "The writer asks what a copy does before judging it. Evidence: “We should ask which of these things it does before deciding that its secondary status settles its worth”"
+    }
+  }
+}

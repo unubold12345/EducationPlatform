@@ -36,15 +36,15 @@ with sync_playwright() as p:
  browser=p.chromium.launch(headless=True,args=['--autoplay-policy=no-user-gesture-required','--enable-unsafe-swiftshader','--use-fake-ui-for-media-stream','--use-fake-device-for-media-stream','--use-file-for-fake-audio-capture='+str(MIC)])
  context=browser.new_context(viewport={'width':1440,'height':1000},color_scheme='dark',permissions=['microphone'])
  page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto(BASE+'/labs/ielts-speaking');page.wait_for_load_state('networkidle')
- expect(page.locator('.sl-signin')).to_be_visible()
- assert page.locator('meta[name="robots"]').get_attribute('content').find('noindex')>=0
+ # Guests never enter the Workspace (owner rule 2026-11-23): the lab asks for sign-in and its API refuses.
+ page.goto(BASE+'/labs/ielts-speaking');expect(page).to_have_url(BASE+'/login?next=%2Flabs%2Fielts-speaking')
  assert context.request.post(BASE+'/api/labs/ielts-speaking',headers=ORIGIN,data=START).status==401
  signup=context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'Speaking Lab QA','email':'qa-speaking-'+uuid4().hex[:12]+'@example.invalid','password':'Local-Test-'+uuid4().hex});assert signup.ok,signup.status
  # Signed-in pages warm the local models in the background. Cold downloads can
  # outlast networkidle's default timeout; wait for the partner drawing instead.
- page.reload(wait_until='domcontentloaded')
+ page.goto(BASE+'/labs/ielts-speaking',wait_until='domcontentloaded')
  page.wait_for_selector('.speaking-avatar[data-ready="true"]',timeout=30000)
+ assert page.locator('meta[name="robots"]').get_attribute('content').find('noindex')>=0
  expect(page.locator('.speaking-avatar canvas')).to_be_visible()
  # Partner picker: choosing a partner changes the drawing, name and voice preview.
  page.get_by_role('radio',name='Michael, American').click();expect(page.locator('.sl-stage-top strong')).to_have_text('Michael')

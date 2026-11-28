@@ -170,14 +170,14 @@
    let a chip shrink and wrap instead of pushing the page wider than a phone (390 px). */
 .item :global(.answer-options[data-compact] .answer-option) { flex: 0 1 auto; max-width: 100%; min-width: 0; }
 /* Answers as the choice cards of the JLPT/HSK/TOPIK deck quiz (the owner's model, 2026-11-21). */
-.item :global(.answer-option) { gap: 12px; min-height: 54px; padding: 10px 14px; border: 2px solid var(--wsp-line); border-bottom-width: 4px; border-radius: 16px; background: var(--wsp-card); color: var(--wsp-ink); font-size: 16px; line-height: 1.4; box-shadow: none; }
+.item :global(.answer-option) { gap: 12px; min-height: 54px; padding: 10px 14px; border: 2px solid var(--wsp-line); border-bottom-width: 4px; border-radius: 16px; background: var(--wsp-card); color: var(--wsp-ink); font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; box-shadow: none; }
 .item :global(.answer-options[data-compact] .answer-option) { min-height: 50px; padding: 8px 14px; }
 .item :global(.answer-option:hover) { background: var(--wsp-hover); }
 .item :global(.answer-option input[type="radio"]) { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; appearance: none; pointer-events: none; }
 .item :global(.answer-option:has(input:focus-visible)) { outline: 2px solid var(--wsp-accent); outline-offset: 2px; }
 .item :global(.option-letter) { display: grid; flex: none; place-items: center; width: 28px; height: 28px; border: 1px solid var(--wsp-line-strong); border-radius: 8px; color: var(--wsp-muted); font-family: inherit; font-size: 12.5px; font-weight: 800; }
 .item :global(.answer-option.selected) { border-color: var(--wsp-accent); background: var(--wsp-accent-soft); }
-.item :global(.answer-option.selected .option-letter) { border-color: var(--wsp-accent); background: var(--wsp-accent); color: #fff; }
+.item :global(.answer-option.selected .option-letter) { border-color: var(--wsp-accent); background: var(--wsp-accent); color: var(--on-accent); }
 .item :global(.answer-row[data-outcome="correct"] .answer-option) { border-color: var(--wsp-good); background: color-mix(in srgb, var(--wsp-good) 14%, var(--wsp-card)); }
 .item :global(.answer-row[data-outcome="wrong"] .answer-option) { border-color: var(--wsp-bad); background: var(--wsp-bad-soft); }
 .item :global(.answer-row[data-outcome="correct"] .option-letter) { border-color: var(--wsp-good); background: var(--wsp-good); color: #fff; }
@@ -187,7 +187,7 @@
 /* Short answers sit two to a row, like the deck quiz; one to a row on a narrow page. */
 .item[data-short] :global(.answer-options:not([data-compact])) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @container (max-width: 520px) { .item[data-short] :global(.answer-options:not([data-compact])) { grid-template-columns: minmax(0, 1fr); } }
-.prompt { margin: 0; color: var(--wsp-ink); font-size: 16.5px; font-weight: 600; line-height: 1.55; }
+.prompt { margin: 0; color: var(--wsp-ink); font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; }
 .task { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--wsp-chip); color: var(--wsp-text); font-size: 13.5px; }
 .itemActions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .feedback { display: grid; gap: 4px; padding: 12px 14px; border-radius: 14px; background: var(--wsp-chip); color: var(--wsp-text); font-size: 14px; }
@@ -236,7 +236,7 @@
 .answer label { color: var(--wsp-muted); font-size: 12.5px; font-weight: 650; }
 .answer input, .toolInput { box-sizing: border-box; width: 100%; min-width: 0; min-height: 40px; padding: 0 10px; border: 1px solid var(--wsp-line-strong); border-radius: 10px; background: var(--wsp-card); color: var(--wsp-ink); font: inherit; font-size: 15px; }
 .answer input:disabled { color: var(--wsp-muted); }
-.yearTag { display: inline-block; margin-right: 4px; padding: 0 8px; border-radius: 999px; background: var(--wsp-accent); color: #fff; font-variant-numeric: tabular-nums; }
+.yearTag { display: inline-block; margin-right: 4px; padding: 0 8px; border-radius: 999px; background: var(--wsp-accent); color: var(--on-accent); font-variant-numeric: tabular-nums; }
 
 /* Pacing trainer (pace.tsx). */
 .paceBar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; color: var(--wsp-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
@@ -256,7 +256,7 @@
 .planSlider input { flex: 1 1 auto; min-width: 0; accent-color: var(--wsp-accent); }
 .planSlider output { color: var(--wsp-muted); font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .planSlider output b { color: var(--wsp-ink); font-size: 22px; }
-.focusTag { margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: var(--wsp-accent); color: #fff; font-size: 11.5px; font-weight: 700; vertical-align: 2px; }
+.focusTag { margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: var(--wsp-accent); color: var(--on-accent); font-size: 11.5px; font-weight: 700; vertical-align: 2px; }
 .topic[data-focus] { background: color-mix(in srgb, var(--wsp-accent) 6%, transparent); }
 
 /* Formula sheet (pages-view.tsx). */

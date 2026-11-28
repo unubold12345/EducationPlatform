@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getSession } from "@/lib/session";
 import { getDb } from "@/lib/db";
 import { pricedPlans, type PricedPlan } from "@/modules/subscriptions/prices";
-import { findAnyPlan, legacyPlans, planCovers, termLabel, type ExamKey, type PlanTerm } from "@/modules/subscriptions/plans";
+import { findAnyPlan, planCovers, termLabel, type ExamKey, type PlanTerm } from "@/modules/subscriptions/plans";
 import { examDefinitions } from "@/modules/exams/definitions";
 import { entranceTotal } from "@/modules/exams/entrance/catalog";
 import { jlptMocks } from "@/modules/exams/jlpt/catalog";
@@ -63,7 +63,6 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
   const href = (key: string, length: PlanTerm) => `/workspace/plans?exam=${key}${length === 1 ? "" : "&term=" + length}`;
   const opens = (key: ExamKey) => active.some(row => { const plan = findAnyPlan(row.program); return plan ? planCovers(plan, key) : false; });
   const tiers = plans.filter(plan => plan.exams.length === 1 && plan.exams[0] === exam.key).sort((a, b) => a.amountMnt - b.amountMnt);
-  const legacy = active.filter(row => legacyPlans.some(plan => plan.program === row.program));
   // The three-month saving shown on the switch: the largest among this exam's plans.
   const saving = Math.max(0, ...tiers.map(plan => { const [month, quarter] = plan.terms; return Math.round((1 - quarter.amountMnt / (month.amountMnt * 3)) * 100); }));
 
@@ -109,8 +108,6 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
         </Link>)}
       </nav>
     </div>
-
-    {legacy.length ? <p className="pricing-legacy">{legacy.map(row => { const plan = findAnyPlan(row.program); return <span key={row.program}>Таны хуучин {plan?.shortTitle ?? row.program} багц {date.format(row.endsAt)} хүртэл {plan?.exams.map(key => findTab(key)?.name ?? key).join(", ")}-ийг нээнэ. </span>; })}</p> : null}
 
     <section className="pricing-plans" id="plans" aria-labelledby="pricing-plans-heading">
       <h2 className="sr-only" id="pricing-plans-heading">{exam.name}: үнэгүй ба багцууд</h2>

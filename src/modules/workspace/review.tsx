@@ -71,6 +71,15 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
   const [readings, setReadings] = useState(true);
   const pendingLabel = attempt.program === "topik" ? "Бичих" : statusLabels.pending;
   const visible = reviews.filter(review => filter === "all" || statusOf(review) === filter);
+  // The filtered questions under their sections, in paper order; a question no section claims goes under «Бусад».
+  const folds = [...report.sections.map((section, index) => ({ key: String(index), title: section.title, items: [] as Review[], wrong: 0 })),
+    { key: "other", title: "Бусад", items: [] as Review[], wrong: 0 }];
+  for (const review of visible) {
+    const fold = folds[review.section !== undefined && review.section < report.sections.length ? review.section : folds.length - 1];
+    fold.items.push(review);
+    if (statusOf(review) === "wrong") fold.wrong++;
+  }
+  const groups = folds.filter(fold => fold.items.length);
   const percent = report.points.total ? Math.round((report.points.earned / report.points.total) * 100) : null;
   const weakest = useMemo(() => {
     const domains = new Map<string, { correct: number; total: number; groupId?: string }>();
@@ -124,12 +133,21 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
       })}</div>
     </section> : null}
 
-    <div className="wsp-review-grid">
-      <section className="wsp-review-main" aria-labelledby="questions-heading">
-        <div className="wsp-section-head"><h2 id="questions-heading">Асуулт бүрийн задаргаа</h2></div>
+    {/* The heading and filter sit above both columns, so the AI coach starts on the first section's line (owner 2026-11-28). */}
+    <section className="wsp-review-questions" aria-labelledby="questions-heading">
+      <div className="wsp-section-head"><h2 id="questions-heading">Асуулт бүрийн задаргаа</h2></div>
         <div className="wsp-filter" role="group" aria-label="Хариу шүүх">{filterLabels.filter(([name]) => name === "all" || counts[name]).map(([name, label]) => <button key={name} type="button" aria-pressed={filter === name} onClick={() => setFilter(name)}>{name === "pending" ? pendingLabel : label} · {counts[name]}</button>)}</div>
+      <div className="wsp-review-grid">
+      <div className="wsp-review-main">
         {!visible.length ? <p className="wsp-muted">Энэ шүүлтэд асуулт байхгүй байна.</p> : null}
-        <ol className="wsp-questions">{visible.map(review => {
+        {/* One closed fold per section (owner 2026-11-26: no long scroll); opening one closes the others. */}
+        {groups.map(group => <details key={group.key} className="wsp-review-section" name="wsp-review-sections">
+          <summary>
+            <span className="wsp-review-section-title" lang={attempt.program === "jlpt" ? "ja" : undefined}>{group.title}</span>
+            <small>{group.items.length} асуулт{filter === "all" && group.wrong ? ` · ${group.wrong} алдсан` : ""}</small>
+            <Icon name="chevron" size={18} />
+          </summary>
+          <ol className="wsp-questions">{group.items.map(review => {
           const status = statusOf(review);
           const index = reviews.indexOf(review);
           const choices = options[review.id];
@@ -168,12 +186,14 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
             <div className="wsp-question-foot"><button type="button" className="wsp-ask" onClick={() => askAbout(review.id)} aria-pressed={active === review.id}><Icon name="spark" size={16} />AI-аас асуух</button></div>
           </li>;
         })}</ol>
+        </details>)}
         <p className="wsp-fine">{attempt.program === "entrance" ? "Хэвлэсэн онооны нийлбэр. Албан ЭЕШ-ийн жинлэсэн оноо биш." : attempt.program === "jlpt" ? "Raw зөв хариултын тоо. JLPT-ийн албан оноо, тэнцсэн эсэхийг тооцохгүй." : attempt.program === "toefl" ? "Reading, Listening, Build a Sentence-ийн raw зөв хариултын тоо; Writing, Speaking-ийн AI оноо (0–5) дээрх AI үнэлгээнд. TOEFL-ийн албан оноо биш." : attempt.program === "hsk" ? "Зөв хариултын тоо. Дадлагын хөрвүүлэлт нь зөв × 5 (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш." : attempt.program === "topik" ? "Сонсох, унших хэсгийн асуултын оноо (албан хуудасны адил 2–4). Бичих хэсгийг жишиг хариутай харьцуулж өөрөө үнэлнэ. Албан TOPIK оноо, түвшин биш." : attempt.program === "sat" ? "Raw оноо. 400–1600 SAT оноонд хөрвүүлэхгүй; pretest асуулт оноонд орохгүй." : "Listening, Reading-ийн raw оноо. Writing, Speaking-ийн AI band дээрх AI үнэлгээнд гарна."}</p>
-      </section>
+      </div>
       <ReviewCoach key={active ?? "none"} attemptId={attempt.id} review={activeReview} number={activeReview ? activeReview.number ?? String(activeIndex + 1) : ""} kind={kind}
         open={panelOpen} onClose={() => setPanelOpen(false)} turns={active ? conversations[active] ?? [] : []}
         setTurns={update => active && setConversations(current => ({ ...current, [active]: update(current[active] ?? []) }))} />
-    </div>
+      </div>
+    </section>
     <button type="button" className="wsp-coach-launch" onClick={() => setPanelOpen(true)}><Icon name="spark" size={18} />AI багш</button>
   </div>;
 }
@@ -253,7 +273,7 @@ function ReviewCoach({ attemptId, review, number, kind, open, onClose, turns, se
             onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); if (text.trim() || attachments.images.length) void ask("ask", text); } }} />
           <button type="submit" className="wsp-send is-round" disabled={pending || attachments.busy || (!text.trim() && !attachments.images.length)} aria-label="Илгээх"><Icon name="send" size={18} /></button>
         </form>
-        <p className="wsp-fine">Энэ асуулт, таны хариу, хавсаргасан зураг AI руу очно · Албан ёсны үнэлгээ биш <CreditCost action="review-coach" images={attachments.images.length} /></p>
+        <p className="wsp-fine"><CreditCost action="review-coach" images={attachments.images.length} /></p>
       </> : <div className="wsp-coach-empty"><Icon name="spark" size={28} /><p>Асуултын доорх <strong>AI-аас асуух</strong> товчийг дарж, алдаагаа задлаарай.</p></div>}
     </aside>
   </>;

@@ -77,11 +77,13 @@ export function StudyCard({ words, now, canSpeak, onStudied, onQuiz, reviewUrl =
         <button type="button" className={styles.ghost} onClick={() => { setError(""); pass(word.id); }}>Алгасах</button>
         <button type="button" className={styles.primary} onClick={() => setShown(word.id)}>Утгыг харах</button>
       </div>}
-    </> : <div className={styles.studyRest}>
-      <h3>{words.length ? "Өнөөдрийн үгс дууслаа" : "Энд таны үг карт болж гарна"}</h3>
-      <p>{!words.length ? "Доороос эхний үгээ нэмээрэй. Картыг эргүүлээд мэдсэн эсэхээ тэмдэглэхэд дараагийн давталтын өдөр товлогдоно."
-        : canQuiz ? "Давтах цаг нь болсон болон шинэ үг байхгүй байна. Хүсвэл бүх үгээрээ чөлөөт quiz хийж болно."
-          : `Давтах үг байхгүй байна. Дор хаяж ${QUIZ_MIN_WORDS} үг хадгалбал quiz нээгдэнэ.`}</p>
+    </> : words.length ? <div className={styles.studyRest}>
+      <h3>Өнөөдрийн үгс дууслаа</h3>
+      <p>{canQuiz ? "Давтах цаг нь болсон болон шинэ үг байхгүй байна. Хүсвэл бүх үгээрээ чөлөөт quiz хийж болно."
+        : `Давтах үг байхгүй байна. Дор хаяж ${QUIZ_MIN_WORDS} үг хадгалбал quiz нээгдэнэ.`}</p>
+    </div> : <div className={`${styles.studyRest} ${styles.studyEmpty}`} role="img" aria-label="Үг карт хоосон" data-study-empty="">
+      {/* No words yet: a big card icon instead of a heading and a note (owner, 2026-11-28). */}
+      <Icon name="cards" size={48} />
     </div>}
   </section>;
 }

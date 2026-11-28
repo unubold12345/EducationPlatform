@@ -26,7 +26,7 @@ export function HandbookPractice({ topicId, items, lockedCount, signedIn, loginH
   </div>;
   return <LessonRunner key={topicId} book="grammar" topicId={topicId} items={items} signedIn={signedIn} loginHref={loginHref} checkUrl="/api/labs/grammar-lessons" store={STORE}
     after={<><TabButton to="mock" className={styles.secondary}>Mock-ийн асуулт</TabButton>
-      {nextHref ? <Link className={styles.primary} href={nextHref} prefetch={false}>Дараах сэдэв →</Link> : null}</>} />;
+      {nextHref ? <Link className={styles.primary} href={nextHref} prefetch={false} scroll={false}>Дараах сэдэв →</Link> : null}</>} />;
 }
 
 type Loaded = { slug: string; title: string; question: PracticeQuestion; response: string; reveal: PracticeReveal | null };

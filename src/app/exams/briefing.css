@@ -12,12 +12,11 @@
   gap: 8px;
   margin: 0 0 16px;
   font-family: var(--font-mono);
-  font-size: 9px;
-  letter-spacing: .1em;
-  text-transform: uppercase;
+  font-size: 11.5px;
+  letter-spacing: 0;
   color: var(--muted);
 }
-.briefing-breadcrumb .text-link { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
+.briefing-breadcrumb .text-link { font-size: 11.5px; letter-spacing: 0; }
 
 .exam-briefing-hero {
   display: grid;
@@ -30,6 +29,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(310px, .75fr);
   grid-template-areas: "copy rail" "stages rail";
+  /* The rail spans both rows; a taller rail's extra height goes below the stages, not between copy and stages
+     (owner 2026-11-26: "close the left section's gap"). */
+  grid-template-rows: auto 1fr;
   align-items: start;
   gap: 18px;
   margin-bottom: 18px;
@@ -47,10 +49,10 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 26px;
-  background: radial-gradient(620px 280px at 92% 0%, color-mix(in srgb, var(--blue) 20%, transparent), transparent 70%), linear-gradient(155deg, color-mix(in srgb, var(--surface) 90%, var(--blue) 10%), var(--surface));
+  background: var(--surface);
 }
-.exam-briefing-copy.ielts { background: radial-gradient(620px 280px at 92% 0%, color-mix(in srgb, var(--blue) 18%, transparent), transparent 70%), linear-gradient(155deg, color-mix(in srgb, var(--surface) 92%, var(--blue) 8%), var(--surface)); }
-.exam-briefing-copy.entrance { background: radial-gradient(620px 280px at 92% 0%, color-mix(in srgb, var(--blue) 18%, transparent), transparent 70%), linear-gradient(155deg, color-mix(in srgb, var(--surface) 92%, var(--blue) 8%), var(--surface)); }
+.exam-briefing-copy.ielts { background: var(--surface); }
+.exam-briefing-copy.entrance { background: var(--surface); }
 .exam-briefing-copy h1 {
   margin: 6px 0 0;
   font-size: clamp(38px, 4.6vw, 58px);
@@ -74,9 +76,8 @@
   border: 1px solid var(--line);
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 8.5px;
-  letter-spacing: .06em;
-  text-transform: uppercase;
+  font-size: 11.5px;
+  letter-spacing: 0;
   color: var(--muted);
   background: color-mix(in srgb, var(--surface) 52%, transparent);
 }
@@ -91,31 +92,31 @@
   box-shadow: var(--ring);
 }
 .briefing-facts-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; margin-bottom: 4px; }
-.briefing-facts-head .eyebrow { margin: 0; font-size: 8.5px; }
+.briefing-facts-head .eyebrow { margin: 0; font-size: 11.5px; }
 .briefing-facts-head .status { max-width: 100%; padding: 3px 6px; font-size: 7.5px; line-height: 1.4; white-space: normal; }
 .briefing-facts dl { margin: 6px 0 12px; }
 .briefing-facts dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .briefing-facts dl > div:last-child { border-bottom: 0; }
-.briefing-facts dt { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.briefing-facts dt { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0;  color: var(--muted); }
 .briefing-facts dd { margin: 0; font-size: 13px; font-weight: 600; text-align: right; }
 .briefing-price { font-size: 12px; font-weight: 600; line-height: 1.6; }
-.briefing-price span { display: block; margin-top: 2px; font-size: 9px; font-weight: 400; color: var(--muted); }
+.briefing-price span { display: block; margin-top: 2px; font-size: 11.5px; font-weight: 400; color: var(--muted); }
 .briefing-resume {
   display: block;
   margin-top: 10px;
   padding: 9px 11px;
   border: 1px solid color-mix(in srgb, var(--blue) 32%, var(--line));
   border-radius: 12px;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--blue);
   text-decoration: none;
 }
 .briefing-resume:hover { border-color: color-mix(in srgb, var(--blue) 58%, var(--line)); }
-.briefing-resume-note { margin: 8px 0 0; font-size: 10px; line-height: 1.6; color: var(--muted); }
+.briefing-resume-note { margin: 8px 0 0; font-size: 12px; line-height: 1.6; color: var(--muted); }
 .briefing-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
 .briefing-actions .button { width: 100%; justify-content: center; font-size: 11px; }
-.briefing-payment-note { margin: 8px 0 0; font-size: 8.5px; }
+.briefing-payment-note { margin: 8px 0 0; font-size: 11.5px; }
 
 .briefing-start .exam-preflight {
   margin: 0;
@@ -133,8 +134,8 @@
 .briefing-start .equipment-check h3 { font-size: 15px; margin-bottom: 9px; }
 .briefing-start .equipment-check p { font-size: 11.5px; line-height: 1.7; margin-bottom: 12px; }
 .briefing-start .equipment-check audio { margin: 10px 0; }
-.briefing-start .exam-preflight > .fine-print { margin-top: 10px; font-size: 9.5px; }
-.briefing-start .subscription-alternative { margin-top: 10px; font-size: 10px; }
+.briefing-start .exam-preflight > .fine-print { margin-top: 10px; font-size: 11.5px; }
+.briefing-start .subscription-alternative { margin-top: 10px; font-size: 12px; }
 
 .exam-briefing-body,
 .official-briefing-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 16px; margin-top: 18px; }
@@ -146,17 +147,17 @@
   background: color-mix(in srgb, var(--surface) 66%, transparent);
 }
 .briefing-section-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
-.briefing-section-head > span { padding-top: 4px; font-family: var(--font-mono); font-size: 9px; letter-spacing: .12em; color: var(--blue); }
-.briefing-section-head .eyebrow { margin: 0 0 4px; font-size: 8.5px; }
+.briefing-section-head > span { padding-top: 4px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--blue); }
+.briefing-section-head .eyebrow { margin: 0 0 4px; font-size: 11.5px; }
 .briefing-section-head h2 { margin: 0; font-size: clamp(20px, 2vw, 26px); line-height: 1.2; letter-spacing: -.018em; }
 
 .exam-briefing-page .exam-stage-plan.briefing-timeline { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
 .briefing-timeline li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: start; gap: 12px; padding: 13px 0; border-top: 1px solid var(--line); }
 .briefing-timeline li:first-child { padding-top: 0; border-top: 0; }
-.briefing-timeline .timeline-index { padding-top: 2px; font-family: var(--font-mono); font-size: 9px; letter-spacing: .1em; color: var(--muted); }
+.briefing-timeline .timeline-index { padding-top: 2px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .1em; color: var(--muted); }
 .briefing-timeline strong { display: block; font-size: 13.5px; line-height: 1.4; letter-spacing: -.005em; }
-.briefing-timeline p { margin: 3px 0 0; font-size: 10.5px; line-height: 1.6; color: var(--muted); }
-.briefing-timeline .timeline-duration { padding-top: 1px; font-family: var(--font-mono); font-size: 9px; letter-spacing: .04em; color: var(--muted); white-space: nowrap; }
+.briefing-timeline p { margin: 3px 0 0; font-size: 12px; line-height: 1.6; color: var(--muted); }
+.briefing-timeline .timeline-duration { padding-top: 1px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .04em; color: var(--muted); white-space: nowrap; }
 .briefing-timeline li[data-kind="break"] { background: color-mix(in srgb, var(--paper) 45%, transparent); border-radius: 12px; padding-inline: 10px; }
 .briefing-timeline li[data-kind="break"] .timeline-index { color: var(--blue); }
 .briefing-timeline li[data-kind="break"] strong { color: var(--muted); }
@@ -166,16 +167,16 @@
 .briefing-rule-grid h3 { margin: 0 0 5px; font-size: 12px; letter-spacing: -.005em; }
 .briefing-rule-grid ul { margin: 0; padding-left: 16px; }
 .briefing-rule-grid li { margin: 4px 0; font-size: 11px; line-height: 1.75; color: var(--muted); }
-.briefing-caveat { margin: 15px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 10px; line-height: 1.7; color: var(--muted); }
+.briefing-caveat { margin: 15px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.7; color: var(--muted); }
 
 @media (min-width: 1001px) {
   .exam-briefing-page .exam-rules .briefing-rule-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 }
 
 .briefing-notes { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); }
-.briefing-notes summary { cursor: pointer; font-family: var(--font-mono); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.briefing-notes summary { cursor: pointer; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0;  color: var(--muted); }
 .briefing-notes summary:hover, .briefing-notes[open] summary { color: var(--ink); }
-.briefing-notes .fine-print { margin: 12px 0 0; font-size: 10px; line-height: 1.75; }
+.briefing-notes .fine-print { margin: 12px 0 0; font-size: 12px; line-height: 1.75; }
 .briefing-sources { display: grid; gap: 6px; margin-top: 12px; }
 .briefing-sources a { font-size: 11px; color: var(--blue); text-decoration: none; }
 .briefing-sources a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -185,7 +186,7 @@
 .official-briefing-page .official-facts { gap: 10px; margin: 0 0 18px; }
 .official-briefing-page .official-facts > div { padding: 16px 18px; border-radius: 16px; background: color-mix(in srgb, var(--surface) 66%, transparent); }
 .official-briefing-page .official-facts strong { font-size: 25px; letter-spacing: -.025em; }
-.official-briefing-page .official-facts span { margin-top: 5px; font-family: var(--font-mono); font-size: 8px; letter-spacing: .05em; line-height: 1.5; }
+.official-briefing-page .official-facts span { margin-top: 5px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .05em; line-height: 1.5; }
 
 .official-briefing-page .official-launch { padding: 22px; }
 .official-briefing-page .official-launch > h2 { font-size: 18px; }
@@ -194,13 +195,13 @@
 .official-score-split { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 14px; }
 .official-score-split > div { min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--paper) 48%, transparent); }
 .official-score-split strong { display: block; font-size: 21px; line-height: 1.1; letter-spacing: -.02em; }
-.official-score-split span { display: block; margin-top: 4px; font-family: var(--font-mono); font-size: 8px; letter-spacing: .04em; line-height: 1.4; color: var(--muted); }
-.official-limit { padding: 10px 12px; border: 1px solid color-mix(in srgb, var(--blue) 34%, var(--line)); border-radius: 12px; background: color-mix(in srgb, var(--blue) 8%, transparent); font-size: 10.5px !important; line-height: 1.7 !important; color: var(--ink) !important; }
+.official-score-split span { display: block; margin-top: 4px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .04em; line-height: 1.4; color: var(--muted); }
+.official-limit { padding: 10px 12px; border: 1px solid color-mix(in srgb, var(--blue) 34%, var(--line)); border-radius: 12px; background: color-mix(in srgb, var(--blue) 8%, transparent); font-size: 12px !important; line-height: 1.7 !important; color: var(--ink) !important; }
 .official-briefing-page .official-rules { align-self: start; }
 
 @media (max-width: 1000px) {
   .exam-briefing-hero { grid-template-columns: 1fr; }
-  .exam-briefing-layout { grid-template-columns: 1fr; grid-template-areas: "copy" "rail" "stages"; }
+  .exam-briefing-layout { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "copy" "rail" "stages"; }
   .exam-briefing-layout > .exam-briefing-rail { position: static; }
   .exam-briefing-body, .official-briefing-body { grid-template-columns: 1fr; }
   .exam-briefing-rail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 12px; }
@@ -233,3 +234,27 @@
 /* Access chips that carry more than a word (a Гадаад хэл pick and the month it lasts) wrap on phones instead of
    pushing the page sideways; the site's .status keeps nowrap elsewhere. */
 .exam-preflight > .status { max-width: 100%; white-space: normal; line-height: 1.5; text-align: left; }
+
+/* Start panel (owner 2026-11-28: "looks messy"): one column of numbered checks, each in its own row, then one
+   full-width start button. Shared by every briefing rail; the class names the suites use are kept. */
+.exam-preflight.preflight-ready { display: flex; flex-direction: column; gap: 16px; }
+.preflight-head > .status { max-width: 100%; white-space: normal; line-height: 1.5; text-align: left; }
+.exam-preflight .preflight-head h2 { margin: 12px 0 6px; font-size: 20px; }
+.preflight-head > p { margin: 0; font-size: 12.5px; line-height: 1.7; color: var(--muted); }
+.exam-preflight .preflight-steps { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; counter-reset: preflight; border: 0; border-radius: 0; background: none; }
+.preflight-steps > li { position: relative; min-width: 0; padding: 14px 14px 14px 50px; counter-increment: preflight; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--paper) 60%, transparent); }
+.preflight-steps > li::before { content: counter(preflight); position: absolute; top: 12px; left: 14px; display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid var(--line); border-radius: 50%; font-size: 12px; font-weight: 700; color: var(--muted); }
+.preflight-steps > li[data-done]::before { content: "✓"; border-color: var(--ink); background: var(--ink); color: var(--paper); }
+.exam-preflight .preflight-steps h3 { margin: 3px 0 10px; font-size: 14px; }
+.exam-preflight .preflight-steps audio { display: block; width: 100%; height: 40px; margin: 0 0 10px; }
+.exam-preflight .preflight-steps p { margin: 0 0 10px; font-size: 12.5px; line-height: 1.65; color: var(--muted); }
+.exam-preflight .preflight-steps label, .exam-preflight .preflight-steps .exam-agreement { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 0; border-radius: 0; background: none; font-size: 13px; line-height: 1.55; }
+.exam-preflight .preflight-steps input[type=checkbox] { margin-top: 2px; }
+.exam-preflight .preflight-steps .button { width: 100%; justify-content: center; }
+.exam-preflight .preflight-go { width: 100%; justify-content: center; margin: 0; }
+.exam-preflight .preflight-go:disabled { opacity: .55; }
+
+/* JLPT, HSK, TOPIK and TOEFL rails: the facts line and the open-sitting link above the start panel. */
+.exam-start-rail { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.exam-start-rail > .exam-start-facts { margin: 0; font-size: 12.5px; color: var(--muted); }
+.exam-start-rail > .button { width: 100%; justify-content: center; }

@@ -14,8 +14,8 @@ with sync_playwright() as p:
         page.add_init_script("window.motionLog=[];const animate=Element.prototype.animate;Element.prototype.animate=function(...args){window.motionLog.push({className:this.className,keyframes:args[0]});return animate.apply(this,args)}")
         page.route('**/api/labs/ielts-speaking/warm',lambda route:route.fulfill(status=200,body='{}'))
         page.goto(BASE);page.wait_for_load_state('networkidle')
-        expect(page.locator('.home-sketches').first).to_be_visible()
-        expect(page.locator('.education-backdrop svg:visible')).to_have_count(1)
+        # No sketches, aura or grid behind the page since 2026-11-25 (owner: no templated look).
+        expect(page.locator('.education-backdrop, .home-sketches, .home-atmosphere')).to_have_count(0)
         expect(page.locator('.home-exam')).to_have_count(7)
         expect(page.locator('.launch-panel a')).to_have_count(7)
         # One plan per exam (owner rule 2026-11-20): each goal lists its exams' own Basic plans.
@@ -25,17 +25,12 @@ with sync_playwright() as p:
         expect(page.locator('.home-path-plans .home-plan-link').first).to_have_attribute('href','/subscribe/entrance')
         expect(page.locator('#program-jlpt')).to_contain_text('N5')
         expect(page.locator('#program-entrance')).to_contain_text('Математик, физик, хими')
-        expect(page.locator('.home-lab-card')).to_have_count(6)
+        expect(page.locator('.home-lab-card')).to_have_count(8)
         expect(page.locator('.home-tool-list > li')).to_have_count(4)
         expect(page.locator('.home-path-photo img')).to_have_count(3)
-        expect(page.locator('.home-demo-screen video')).to_have_count(3)
+        # The product films, the hero's link to them and the plan-limits table were removed (owner 2026-11-27).
+        expect(page.locator('video, #demos, .home-films, .home-hero-watch, .home-compare')).to_have_count(0)
         expect(page.locator('.home-page')).to_have_class('container home-page home-art-editorial')
-        assert page.locator('.home-demo-screen video').evaluate_all("videos => videos.every(video => video.loop && video.muted && !video.controls && video.hasAttribute('playsinline') && video.tabIndex === -1)")
-        for video in page.locator('.home-demo-screen video').all():
-            video.scroll_into_view_if_needed()
-            page.wait_for_function("src => { const video = [...document.querySelectorAll('video')].find(v => v.querySelector('source').getAttribute('src') === src); return video && !video.paused && video.currentTime > .1 && video.videoWidth === 1440 && !video.error; }", arg=video.locator('source').get_attribute('src'))
-            video.evaluate("video => { video.currentTime = video.duration - .15; }")
-            page.wait_for_function("src => { const video = [...document.querySelectorAll('video')].find(v => v.querySelector('source').getAttribute('src') === src); return video && !video.paused && video.currentTime < 2; }", arg=video.locator('source').get_attribute('src'))
         expect(page.locator('.site-header nav a[href="/#programs"]')).to_be_visible()
         first_question=page.locator('.home-question-list details').first
         first_question.locator('summary').click()
@@ -56,14 +51,14 @@ with sync_playwright() as p:
         expect(page.locator('#program-jlpt a')).to_have_attribute('href','/exams/jlpt')
         section=page.locator('.home-lab-card[href="/labs/ielts-speaking"]')
         page.locator('.home-workshop-photo').scroll_into_view_if_needed()
-        page.wait_for_function("window.motionLog.some(event => event.className === 'home-workshop-photo' && event.keyframes[0].opacity === 0 && event.keyframes[1].opacity === 1)")
-        page.wait_for_function("document.querySelector('.home-workshop-photo').getAnimations().length === 0")
+        # Sections no longer fade and slide in on scroll (2026-11-25).
+        assert page.evaluate("window.motionLog.length") == 0
         expect(section).to_be_visible()
         page.evaluate('window.scrollTo(0,0)')
         page.screenshot(path=str(ART/f'home-polish-{theme}-desktop.png'),full_page=True)
         assert not errors, errors
-        section.click();expect(page).to_have_url(BASE+'/labs/ielts-speaking')
-        page.locator('.sl-signin a').click();expect(page).to_have_url(BASE+'/login?next=%2Flabs%2Fielts-speaking')
+        # Guests never enter the Workspace (owner rule 2026-11-23): the lab card leads to sign-in and back to the lab.
+        section.click();expect(page).to_have_url(BASE+'/login?next=%2Flabs%2Fielts-speaking')
         # Real local email sign-up: the successful redirect returns to Speaking, not dashboard.
         page.locator('.auth-switch a[href^="/register"]').click()
         page.get_by_label('Нэр',exact=True).fill('Homepage QA')
@@ -71,7 +66,7 @@ with sync_playwright() as p:
         page.get_by_label('Нууц үг',exact=True).fill('Homepage-Test-'+uuid4().hex)
         page.get_by_role('button',name='Бүртгүүлэх',exact=True).click()
         expect(page).to_have_url(BASE+'/labs/ielts-speaking',timeout=20000)
-        page.goto(BASE+'/workspace/profile');page.get_by_role('tab',name='Аюулгүй байдал',exact=True).click();expect(page.get_by_role('button',name='Google холбох',exact=True)).to_be_visible()
+        page.goto(BASE+'/workspace/profile');expect(page.get_by_role('button',name='Google холбох',exact=True)).to_be_visible()
         # UI failure recovery uses a mocked link response; OAuth policy has separate in-memory tests.
         page.route('**/api/auth/link-social',lambda route:route.fulfill(status=400,content_type='application/json',body=json.dumps({'message':'Unable to link','code':'TEST_FAILURE'})))
         page.get_by_role('button',name='Google холбох',exact=True).click()
@@ -87,9 +82,6 @@ with sync_playwright() as p:
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(theme,width,route)
                 if route=='/':
                     assert page.evaluate('document.getAnimations().length')==0
-                    assert page.locator('video').evaluate_all('videos => videos.every(video => video.paused && !video.autoplay)')
-                    page.locator('video').first.scroll_into_view_if_needed()
-                    assert page.locator('video').evaluate_all('videos => videos.every(video => video.paused)')
                     page.evaluate('window.scrollTo(0,0)')
                     page.screenshot(path=str(ART/f'home-polish-{theme}-{width}.png'),full_page=True)
                 if route=='/login?error=account_not_linked':
@@ -99,12 +91,10 @@ with sync_playwright() as p:
         context.close()
     context=browser.new_context(java_script_enabled=False)
     page=context.new_page();page.goto(BASE)
-    expect(page.locator('.home-hero h1')).to_be_visible();expect(page.locator('.home-lab-card[href="/labs/ielts-speaking"]')).to_be_visible()
-    expect(page.locator('.home-demo-screen video')).to_have_count(3)
-    page.locator('.home-compare summary').click()
-    expect(page.locator('.home-compare table')).to_be_visible()
+    expect(page.locator('.home-hero h1')).to_be_visible();expect(page.locator('.home-hero-facts')).to_be_visible();expect(page.locator('.home-lab-card[href="/labs/ielts-speaking"]')).to_be_visible()
+    expect(page.locator('video, .home-compare')).to_have_count(0)
     expect(page.locator('.home-exam')).to_have_count(7)
     expect(page.locator('.home-plan')).to_have_count(9)
     assert page.locator('[data-reveal]').count()>=8
     context.close();browser.close()
-print('PASS: homepage (sample question, exam structure, plans by goal), three automatic muted loops without controls, reduced motion/no JS, themes/mobile, Speaking discovery/login return and Google linking UI recovery (mocked failure).')
+print('PASS: homepage (sample question, exam structure, plans by goal; no films or limits table), reduced motion/no JS, themes/mobile, Speaking discovery/login return and Google linking UI recovery (mocked failure).')

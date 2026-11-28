@@ -372,7 +372,7 @@ function SinglePage({ question, group, answers, flags, conflict, subject, onChan
     <ContextBlock group={group} />
     {group?.figure ? <ExamFigureView figure={group.figure} /> : null}
     {question.figure ? <ExamFigureView figure={question.figure} /> : null}
-    <h2 ref={heading} tabIndex={-1} lang={langOf(subject)}>{math ? <MathText text={question.prompt} /> : <RichText text={question.prompt} />}</h2>
+    <h2 className="keep-case" ref={heading} tabIndex={-1} lang={langOf(subject)}>{math ? <MathText text={question.prompt} /> : <RichText text={question.prompt} />}</h2>
     {question.kind === "choice" ? <ChoiceList question={question} subject={subject} selected={answers[question.id]} disabled={conflict} onChange={value => onChange(question.id, value)} onFocus={() => onFocus(question.id)} /> : <AnswerInput question={question} subject={subject} value={answers[question.id] ?? ""} disabled={conflict} onChange={value => onChange(question.id, value)} onFocus={() => onFocus(question.id)} />}
   </section>;
 }

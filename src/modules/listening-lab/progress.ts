@@ -1,5 +1,7 @@
 // Per-browser answers and scores for the Listening Lab. Never sent to the server or the student's account.
-import {findListeningDrill,listeningDrills,type ListeningAnswer} from "./drills";
+// The page sends only the tests the student may open (Test 1 for everyone, all five with the IELTS Workshop plan), and
+// the lab hands them here with `setLabDrills` before reading the store.
+import type {ListeningAnswer,ListeningDrill} from "./drills";
 
 export type Answer=ListeningAnswer;
 export type DrillState={answers:Record<number,Answer>;checked:boolean;best:number|null;attempts:number};
@@ -8,28 +10,40 @@ export type Lab={drill:string;mode:ListeningMode;speed:number;drills:Record<stri
 
 const KEY="education-listening-lab-v2",SPEEDS=[0.75,0.9,1,1.15];
 export const LISTENING_SPEEDS=SPEEDS;
-const EMPTY:Lab={drill:listeningDrills[0].id,mode:"practice",speed:1,drills:{}};
 export const blankDrillState=():DrillState=>({answers:{},checked:false,best:null,attempts:0});
+let drills:ListeningDrill[]=[];
+let empty:Lab={drill:"",mode:"practice",speed:1,drills:{}};
 let cache:Lab|null=null;
 const listeners=new Set<()=>void>();
+const findDrill=(id:string)=>drills.find(d=>d.id===id);
+
+/** Sets the tests this page may open; a new list (another visit's props) reads the store again. */
+export function setLabDrills(list:ListeningDrill[]) {
+ if(list===drills)return;
+ drills=list;empty={drill:list[0]?.id??"",mode:"practice",speed:1,drills:{}};cache=null;current=null;
+}
 
 // Where a visit opens: the part being answered if one was left unfinished, otherwise the first part not yet checked.
 // (It used to reopen whichever part was clicked last, so one look at Test 2 made every visit start there.)
 let current:string|null=null;
-function startDrill(saved:unknown,drills:Lab["drills"]) {
- if(current&&findListeningDrill(current))return current;
- const left=typeof saved==="string"&&findListeningDrill(saved)?drills[saved]:undefined;
+function startDrill(saved:unknown,states:Lab["drills"]) {
+ if(current&&findDrill(current))return current;
+ const left=typeof saved==="string"&&findDrill(saved)?states[saved]:undefined;
  if(left&&!left.checked&&Object.keys(left.answers).length)return saved as string;
- return (listeningDrills.find(d=>drills[d.id]?.best==null)??listeningDrills[0]).id;
+ return (drills.find(d=>states[d.id]?.best==null)??drills[0])?.id??"";
 }
 
 function read():Lab {
  try {
   const raw=JSON.parse(localStorage.getItem(KEY)??"null");
-  if(!raw||typeof raw!=="object")return EMPTY;
-  const drills:Lab["drills"]={};
+  if(!raw||typeof raw!=="object")return empty;
+  const states:Lab["drills"]={};
   for(const [id,value] of Object.entries(raw.drills??{})){
-   const drill=findListeningDrill(id),state=value as DrillState;if(!drill||!state||typeof state!=="object")continue;
+   const state=value as DrillState;if(!state||typeof state!=="object"||id.length>40)continue;
+   const best=typeof state.best==="number"?state.best:null,attempts=Number.isInteger(state.attempts)?state.attempts:0;
+   const drill=findDrill(id);
+   // A test this page did not send (a plan that ended) keeps its score for later; its answers are not read.
+   if(!drill){states[id]={answers:{},checked:state.checked===true,best,attempts};continue;}
    const answers:Record<number,Answer>={},questions=drill.groups.flatMap(g=>g.questions.map(question=>({question,options:g.options?.length??0})));
    for(const [index,answer] of Object.entries(state.answers??{})){
     const item=questions[Number(index)];if(!item)continue;
@@ -39,13 +53,13 @@ function read():Lab {
     if(question.kind==="match"&&letter(answer,item.options))answers[Number(index)]=answer as number;
     if(question.kind==="two"&&Array.isArray(answer)&&answer.length<=2&&answer.every(v=>letter(v,question.options.length)))answers[Number(index)]=answer as number[];
    }
-   drills[id]={answers,checked:state.checked===true,best:typeof state.best==="number"?state.best:null,attempts:Number.isInteger(state.attempts)?state.attempts:0};
+   states[id]={answers,checked:state.checked===true,best,attempts};
   }
-  return {drill:startDrill(raw.drill,drills),mode:raw.mode==="exam"?"exam":"practice",speed:SPEEDS.includes(raw.speed)?raw.speed:1,drills};
- }catch{return EMPTY;}
+  return {drill:startDrill(raw.drill,states),mode:raw.mode==="exam"?"exam":"practice",speed:SPEEDS.includes(raw.speed)?raw.speed:1,drills:states};
+ }catch{return empty;}
 }
 export const getLab=()=>{cache??=read();current=cache.drill;return cache;};
-export const getServerLab=()=>EMPTY;
+export const getServerLab=()=>empty;
 export function subscribeLab(listener:()=>void) {
  listeners.add(listener);
  const onStorage=(event:StorageEvent)=>{if(event.key===KEY){cache=null;listener();}};

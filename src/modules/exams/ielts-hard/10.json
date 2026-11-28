@@ -1,0 +1,664 @@
+{
+  "listening": {
+    "2": {
+      "answers": [
+        "Monday",
+        "Mondays"
+      ]
+    },
+    "3": {
+      "answers": [
+        "12:30",
+        "12.30",
+        "1230",
+        "twelve thirty",
+        "12:30 pm",
+        "12.30 pm",
+        "12:30pm",
+        "12.30pm"
+      ]
+    },
+    "8": {
+      "text": "Heavy loads can be moved using a ____"
+    },
+    "9": {
+      "text": "For a locker, bring a ____"
+    },
+    "10": {
+      "text": "Report absence directly to the ____"
+    },
+    "16": {
+      "text": "Why has the centre changed how far ahead the outdoor court can be booked?",
+      "options": [
+        "Repairs to the court surface had disrupted bookings",
+        "Some members held several sessions at the same time",
+        "Places were often released too late to be useful"
+      ],
+      "answers": [
+        "Places were often released too late to be useful"
+      ],
+      "explanation": "Members booked weeks ahead and then cancelled just before playing; the resurfacing is ruled out and nobody is said to hold several sessions at once. Evidence: “some members reserved several weeks in advance and then cancelled shortly before playing, leaving little opportunity for others”"
+    },
+    "17": {
+      "text": "What should members do if they notice a fault in a borrowed item?",
+      "options": [
+        "Point it out to staff before using it",
+        "Mention it when they hand the item back",
+        "Pay towards the cost of repairing it"
+      ],
+      "answers": [
+        "Point it out to staff before using it"
+      ],
+      "explanation": "Showing the defect before play stops it being blamed on the borrower at the return desk; only lost items are charged. Evidence: “If you find a defect before playing, show staff so that it isn't attributed to you when you return the item”"
+    },
+    "18": {
+      "text": "What is the main aim of the new rule for introductory classes?",
+      "options": [
+        "To recover the cost of places that are left empty",
+        "To limit how many classes each member can book",
+        "To free places that would otherwise go unused"
+      ],
+      "answers": [
+        "To free places that would otherwise go unused"
+      ],
+      "explanation": "The speaker denies that the rule is about penalties, and the booking restriction is only the consequence of repeated absence. Evidence: “The aim is to release unused places, not collect penalties”"
+    },
+    "19": {
+      "text": "What must an adult do when leaving a child at a children’s class?",
+      "options": [
+        "Wait in the café until the class has finished",
+        "Make direct contact with the class leader",
+        "Stay in the building until the class has started"
+      ],
+      "answers": [
+        "Make direct contact with the class leader"
+      ],
+      "explanation": "Waiting in the café does not count as a handover, and recording a collection arrangement applies only to someone collecting for another family. Evidence: “An adult waiting in the café has not automatically completed that handover. Please speak to the class leader”"
+    },
+    "20": {
+      "text": "Why does the feedback form ask when people would be able to come?",
+      "options": [
+        "To check how crowded Saturday mornings become",
+        "To find out which activities are the most popular",
+        "To match demand to times the centre can staff"
+      ],
+      "answers": [
+        "To match demand to times the centre can staff"
+      ],
+      "explanation": "The centre already knows Saturday is busy, and a popular choice is useless if its supporters cannot attend when the room is staffed. Evidence: “A popular suggestion isn't useful if everyone who chooses it is unavailable when the room can actually be staffed”"
+    },
+    "21": {
+      "text": "What did the students notice when they watched the video of the first test?",
+      "options": [
+        "The beam bent before the joint began to separate",
+        "A joint shifted before any bending could be seen",
+        "The material was weaker than the drawing suggested"
+      ],
+      "answers": [
+        "A joint shifted before any bending could be seen"
+      ],
+      "explanation": "They had blamed the material at first, but the video showed the connection moving before the beam changed shape. Evidence: “Looking again at the video, we saw the connection moving before the beam changed shape”"
+    },
+    "22": {
+      "text": "Why do the students want to use a loading template?",
+      "options": [
+        "Results could depend on where the load was put",
+        "Their first diagram had recorded the wrong weights",
+        "One test had used more weights than the others"
+      ],
+      "answers": [
+        "Results could depend on where the load was put"
+      ],
+      "explanation": "In one test the weights were spread more widely rather than increased, and the diagram was imprecise about position. Evidence: “We need a loading template so that the comparison isn’t affected by where we happen to set them down”"
+    },
+    "23": {
+      "text": "What does the tutor say about a model that performs badly?",
+      "options": [
+        "It should be set aside so that one faulty joint does not mislead",
+        "It may reveal that the design is hard to make reliably",
+        "It should be rebuilt to the dimensions on the drawing"
+      ],
+      "answers": [
+        "It may reveal that the design is hard to make reliably"
+      ],
+      "explanation": "The tutor warns against discarding a weak model, because a poor result can show how hard the design is to build. Evidence: “Don’t quietly discard a model because it performs less well than you hoped. A poor result may be telling you something about how difficult the design is to build consistently”"
+    },
+    "24": {
+      "text": "Why will the students not change the material and the joint together?",
+      "options": [
+        "They would not know which change had made a difference",
+        "They would need further tests before making any claim",
+        "The dimensions shown in the drawing had to stay the same"
+      ],
+      "answers": [
+        "They would not know which change had made a difference"
+      ],
+      "explanation": "Keeping the dimensions is a control they choose, and the number of tests matters whichever change is made. Evidence: “We considered changing the material and the joint together, but then we’d be unable to tell which change mattered”"
+    },
+    "25": {
+      "text": "Why does the tutor approve of setting a deflection limit before testing?",
+      "options": [
+        "It is the limit that engineers apply to full-size bridges",
+        "It prevents them from changing what counts as success later",
+        "It means that total collapse no longer needs to be recorded"
+      ],
+      "answers": [
+        "It prevents them from changing what counts as success later"
+      ],
+      "explanation": "The report will still record collapse separately, and the limit is not said to match a full-size bridge. Evidence: “It also prevents you from redefining success after seeing which version looks best”"
+    },
+    "26": {
+      "options": [
+        "Leave it until the final models are built",
+        "Ask the technician to check it",
+        "Take it out of the report",
+        "Secure it without delay",
+        "Use photographs instead",
+        "Record it as done",
+        "Carry out a trial run first"
+      ],
+      "answers": [
+        "Secure it without delay"
+      ],
+      "explanation": "The sensor has to be booked from the engineering store, so they will not assume it is free. Evidence: “We should reserve that today rather than assume it will be there”"
+    },
+    "27": {
+      "options": [
+        "Leave it until the final models are built",
+        "Ask the technician to check it",
+        "Take it out of the report",
+        "Secure it without delay",
+        "Use photographs instead",
+        "Record it as done",
+        "Carry out a trial run first"
+      ],
+      "answers": [
+        "Carry out a trial run first"
+      ],
+      "explanation": "The cardboard template slides when weights are added, so a pilot version will be tried before the main test. Evidence: “That’s the piece we should try out before the main test”"
+    },
+    "28": {
+      "options": [
+        "Leave it until the final models are built",
+        "Ask the technician to check it",
+        "Take it out of the report",
+        "Secure it without delay",
+        "Use photographs instead",
+        "Record it as done",
+        "Carry out a trial run first"
+      ],
+      "answers": [
+        "Record it as done"
+      ],
+      "explanation": "The technician has already checked the screen and confirmed this in writing. Evidence: “We have written confirmation, so that item is complete”"
+    },
+    "29": {
+      "options": [
+        "Leave it until the final models are built",
+        "Ask the technician to check it",
+        "Take it out of the report",
+        "Secure it without delay",
+        "Use photographs instead",
+        "Record it as done",
+        "Carry out a trial run first"
+      ],
+      "answers": [
+        "Take it out of the report"
+      ],
+      "explanation": "The history uses most of the word allowance without explaining the experiment. Evidence: “We’ll remove that section and use the space for the joint design and testing procedure”"
+    },
+    "30": {
+      "options": [
+        "Leave it until the final models are built",
+        "Ask the technician to check it",
+        "Take it out of the report",
+        "Secure it without delay",
+        "Use photographs instead",
+        "Record it as done",
+        "Carry out a trial run first"
+      ],
+      "answers": [
+        "Leave it until the final models are built"
+      ],
+      "explanation": "The extra material used by the revised joint is unknown until the final models exist. Evidence: “We’ll calculate that after constructing the final models”"
+    },
+    "31": {
+      "text": "Unless sources are recorded separately, food waste produced by businesses could be ____ to homes by mistake",
+      "answers": [
+        "attributed"
+      ],
+      "explanation": "Mixing sources without a record could make households seem responsible for business food waste. Evidence: “a large quantity of food waste might be wrongly attributed to households when businesses produced much of it”"
+    },
+    "32": {
+      "text": "Measuring continuously in every location is seldom allowed by the ____",
+      "answers": [
+        "budget"
+      ],
+      "explanation": "Cost limits mean that dates are sampled rather than measured continuously. Evidence: “the budget rarely permits continuous measurement everywhere”"
+    },
+    "33": {
+      "text": "Using only households keen to cut waste might lead the team to ____ how much ordinary homes throw away",
+      "answers": [
+        "underestimate"
+      ],
+      "explanation": "Enthusiastic volunteers may already discard less than other households. Evidence: “A study based entirely on those volunteers could underestimate ordinary discarding”"
+    },
+    "34": {
+      "text": "Packaging is sorted according to the ____ it is made of, if this can be done reliably",
+      "answers": [
+        "material"
+      ],
+      "explanation": "Packaging is classified by what it is made of when sorters can do this consistently. Evidence: “Packaging is classified by material where this can be done consistently”"
+    },
+    "35": {
+      "text": "Each empty container is weighed so that its weight can later be ____ from the overall figure",
+      "answers": [
+        "subtracted"
+      ],
+      "explanation": "Without this step a heavy collection box would make a household look more wasteful. Evidence: “the weight of an empty container is recorded so it can be subtracted from the total”"
+    },
+    "36": {
+      "text": "Figures shown to many decimal places suggest ____ but cannot rescue a poorly defined measurement",
+      "answers": [
+        "precision"
+      ],
+      "explanation": "Detailed figures are no substitute for knowing what was weighed. Evidence: “Apparent numerical precision is not a substitute for knowing what entered the weighing process”"
+    },
+    "37": {
+      "text": "Nothing that could reveal who a household is gets ____ for promotional use",
+      "answers": [
+        "photographed"
+      ],
+      "explanation": "Identifiable material is kept out of publicity images. Evidence: “identifiable material is not photographed for publicity”"
+    },
+    "38": {
+      "text": "Since households differ in size, total weights are converted into a suitable ____",
+      "answers": [
+        "rate"
+      ],
+      "explanation": "The number of residents is recorded so that households of different sizes can be compared. Evidence: “the team records the number of residents and considers an appropriate rate”"
+    },
+    "39": {
+      "text": "Information from ____ adds context but may suffer from faulty memory",
+      "answers": [
+        "interviews"
+      ],
+      "explanation": "Interviews explain behaviour but introduce errors of recall. Evidence: “Interviews can add context but also introduce recall errors”"
+    },
+    "40": {
+      "text": "Whether a new collection arrangement reduces the targeted material is checked by ____ measurement",
+      "answers": [
+        "follow-up",
+        "followup"
+      ],
+      "explanation": "Later measurement shows whether the material really falls or simply moves into another stream. Evidence: “follow-up measurement can ask whether the targeted material actually declines”"
+    }
+  },
+  "reading": {
+    "1": {
+      "options": [
+        "Adjustable arrangements between users of the quay",
+        "Why the drains above the quay were left as they were",
+        "Letting people try the site before a decision was made",
+        "Concerns about noise from a new attraction",
+        "Accepting and planning for occasional closures",
+        "Being open about why a session was called off",
+        "Making entry to the water possible for more people"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Letting people try the site before a decision was made"
+      ],
+      "explanation": "Several objections are listed, noise being only one, and the paragraph leads to opening days that let people judge the site first. Evidence: “The proposal's supporters began with temporary opening days so that people could experience the site before deciding”"
+    },
+    "2": {
+      "options": [
+        "Adjustable arrangements between users of the quay",
+        "Why the drains above the quay were left as they were",
+        "Letting people try the site before a decision was made",
+        "Concerns about noise from a new attraction",
+        "Accepting and planning for occasional closures",
+        "Being open about why a session was called off",
+        "Making entry to the water possible for more people"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Being open about why a session was called off"
+      ],
+      "explanation": "The reason for the first cancellation was shown at the gate to protect visitors' trust. Evidence: “A disappointing first visit was less damaging to trust when the decision and its evidence were explained clearly”"
+    },
+    "3": {
+      "options": [
+        "Adjustable arrangements between users of the quay",
+        "Why the drains above the quay were left as they were",
+        "Letting people try the site before a decision was made",
+        "Concerns about noise from a new attraction",
+        "Accepting and planning for occasional closures",
+        "Being open about why a session was called off",
+        "Making entry to the water possible for more people"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Accepting and planning for occasional closures"
+      ],
+      "explanation": "The drainage survey is background; the paragraph is about admitting that closures will happen and keeping the deck usable when they do. Evidence: “It did not promise that the swimming area would always be open. Planners considered this uncertainty in the design”"
+    },
+    "4": {
+      "options": [
+        "Adjustable arrangements between users of the quay",
+        "Why the drains above the quay were left as they were",
+        "Letting people try the site before a decision was made",
+        "Concerns about noise from a new attraction",
+        "Accepting and planning for occasional closures",
+        "Being open about why a session was called off",
+        "Making entry to the water possible for more people"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Making entry to the water possible for more people"
+      ],
+      "explanation": "Steps and an assisted-entry area were added because a ladder suited only confident swimmers. Evidence: “An ordinary ladder suited confident swimmers but not everyone who wanted to enter”"
+    },
+    "5": {
+      "options": [
+        "Adjustable arrangements between users of the quay",
+        "Why the drains above the quay were left as they were",
+        "Letting people try the site before a decision was made",
+        "Concerns about noise from a new attraction",
+        "Accepting and planning for occasional closures",
+        "Being open about why a session was called off",
+        "Making entry to the water possible for more people"
+      ],
+      "optionLabels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "answers": [
+        "Adjustable arrangements between users of the quay"
+      ],
+      "explanation": "Removable barriers and weekly meetings let fishing crews and the public share the quay. Evidence: “The design depended on agreements that could be adjusted”"
+    },
+    "6": {
+      "text": "The first cancellation was announced online but not at the site itself.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The reason was displayed at the gate as well as online. Evidence: “Organisers displayed the cancellation reason at the gate rather than merely posting a notice online”"
+    },
+    "7": {
+      "text": "Conditions in the harbour after rain could differ from those recorded in dry weather.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Runoff after rain created conditions unlike those on dry days. Evidence: “Rain could carry contaminated runoff into the harbour, creating conditions that differed from those measured on dry days”"
+    },
+    "8": {
+      "text": "Harbour staff and facility managers continued to meet weekly after the first summer.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Weekly meetings are described only for the first summer; nothing is said about later years. Evidence: “Harbour staff and facility managers met each week during the first summer”"
+    },
+    "9": {
+      "text": "The café was permitted to set out its tables across the whole deck.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Its tables were limited to one marked area. Evidence: “its tables occupied only a marked section of the deck”"
+    },
+    "10": {
+      "text": "Decisions to shut the swimming area took account of test results and ____ conditions.",
+      "answers": [
+        "recent"
+      ],
+      "explanation": "The closure protocol combined testing with recent conditions. Evidence: “introduced a closure protocol based on tests and recent conditions”"
+    },
+    "11": {
+      "text": "Safety training took place in a ____ inside the former warehouse.",
+      "answers": [
+        "classroom"
+      ],
+      "explanation": "The warehouse held toilets and a room for safety sessions. Evidence: “The warehouse instead contained toilets and a classroom used for safety sessions”"
+    },
+    "12": {
+      "text": "For some residents, paying for ____ was a greater obstacle than the entry charge.",
+      "answers": [
+        "lessons"
+      ],
+      "explanation": "Some people Lena Moss spoke to were worried about the cost of tuition rather than admission. Evidence: “Others worried about the cost of lessons rather than admission”"
+    },
+    "13": {
+      "text": "Alongside the regular costs of upkeep, public reports included ____ figures.",
+      "answers": [
+        "attendance"
+      ],
+      "explanation": "Recurring maintenance costs were reported together with attendance. Evidence: “These recurring expenses were included in public reports alongside attendance”"
+    },
+    "14": {
+      "text": "a decision to keep the original readings as well as an edited version",
+      "explanation": "Ortiz kept the raw data so that later users could see how cleaning the display changed the picture. Evidence: “he retained the raw measurements so that later users could see how processing affected interpretation”"
+    },
+    "15": {
+      "text": "a justification for not investigating one area directly",
+      "explanation": "A fragile patch was spared because the current question could be answered in another place. Evidence: “A patch containing fragile deposits was left untouched because the immediate research question could be answered elsewhere”"
+    },
+    "16": {
+      "text": "documentary evidence suggesting that a feature was more recent than first hoped",
+      "explanation": "A map placed a much later livestock enclosure where the team hoped for an early building. Evidence: “A rectangular feature that excited the team as a possible early building appeared at the location of a much later livestock enclosure”"
+    },
+    "17": {
+      "text": "digging that bore out one expectation but not another",
+      "explanation": "One trench found a foundation, the other a drain where a promising signal had been interpreted. Evidence: “One confirmed a stone foundation, while the other exposed a modern drain where a promising linear signal had appeared”"
+    },
+    "18": {
+      "text": "noted the places where no features could be seen",
+      "explanation": "Bell recorded blank areas instead of outlining only the most striking marks. Evidence: “She also recorded blank areas, resisting the temptation to draw a site boundary around only the most attractive marks”"
+    },
+    "19": {
+      "text": "obtained results that confirmed only part of another specialist's findings",
+      "explanation": "Park's resistance data supported one magnetic feature but left another uncertain. Evidence: “Her results supported one of the magnetic features while leaving another uncertain”"
+    },
+    "20": {
+      "text": "made a note of how far people's memories could be relied on",
+      "explanation": "Rao recorded farmers' recollections with dates and qualifications. Evidence: “Their recollections were recorded with dates and qualifications rather than treated as either unquestionable truth or mere anecdote”"
+    },
+    "21": {
+      "text": "showed where unwanted signals occurred instead of removing them",
+      "explanation": "Ortiz mapped the interference from metal fragments rather than smoothing it away. Evidence: “Ortiz mapped these disturbances rather than simply smoothing them away”"
+    },
+    "22": {
+      "text": "Plants grew differently where buried features affected how much ____ was available to them.",
+      "answers": [
+        "moisture"
+      ],
+      "explanation": "Buried features changed the plants' access to moisture. Evidence: “Some patches of vegetation had grown differently where buried features altered access to moisture”"
+    },
+    "23": {
+      "text": "Soil that has been disturbed and certain materials that have been ____ can give unusual magnetic readings.",
+      "answers": [
+        "heated"
+      ],
+      "explanation": "Disturbed soil and some heated materials differ from the surrounding deposits. Evidence: “disturbed soil and some heated materials can differ from surrounding deposits”"
+    },
+    "24": {
+      "text": "Park's method works because the amount of water in soil affects the flow of electrical ____.",
+      "answers": [
+        "current"
+      ],
+      "explanation": "Moisture changes how easily current passes, so walls and ditches give different readings. Evidence: “Moisture affects how easily current passes through soil”"
+    },
+    "25": {
+      "text": "Trench records were connected to the survey ____, which also kept the interpretation that had failed.",
+      "answers": [
+        "archive"
+      ],
+      "explanation": "The unsuccessful interpretation stayed in the archive with the trench records. Evidence: “The trench records were linked to the survey archive, including the unsuccessful interpretation”"
+    },
+    "26": {
+      "text": "Good reports make uncertainty ____ instead of just adding a general caution.",
+      "answers": [
+        "usable"
+      ],
+      "explanation": "Reporting should let readers use the uncertainty rather than tack on a warning. Evidence: “Good reporting makes that uncertainty usable rather than merely adding a vague warning at the end”"
+    },
+    "27": {
+      "text": "Explaining an automated decision is essentially a courtesy that institutions may choose to offer.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "The writer says explanation only appears optional and may be needed to identify errors. Evidence: “explanation can appear to be an optional courtesy added after the result… Yet decisions allocate opportunities, and an explanation may be necessary for identifying an error or challenging an inappropriate rule”"
+    },
+    "28": {
+      "text": "Giving an applicant a report written for engineers may meet a formal obligation without actually helping them.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "The writer says technical completeness and practical usefulness are not the same thing. Evidence: “Providing the engineer's report to the applicant can satisfy a formal requirement while failing to help”"
+    },
+    "29": {
+      "text": "Applicants who have recently moved house are more likely than others to be placed in the wrong category.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The writer uses one applicant who moved as an example but makes no comparison of how often this happens. Evidence: “An applicant who recently moved is assigned to a better-resourced area using an old record”"
+    },
+    "30": {
+      "text": "Secrecy about how a system works can protect errors from being challenged.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "The writer accepts the manipulation risk but adds that secrecy can hide mistakes. Evidence: “Nevertheless, secrecy can also shield errors and arbitrary rules”"
+    },
+    "31": {
+      "text": "A confident explanation is preferable to admitting that a factor's influence cannot be separated out.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "The writer prefers the honest admission because it gives a reviewer a more accurate basis. Evidence: “That admission may be less satisfying than a confident narrative, but it gives a reviewer a more accurate basis”"
+    },
+    "32": {
+      "text": "What is the writer's main point in the scholarship example?",
+      "options": [
+        "Giving extra weight to certain areas is unfair to other applicants.",
+        "Applicants are responsible for keeping their own records up to date.",
+        "Neighbourhood data should not be used to rank scholarship applicants.",
+        "Explaining an error helps little unless the decision can be reviewed."
+      ],
+      "answers": [
+        "Explaining an error helps little unless the decision can be reviewed."
+      ],
+      "explanation": "Knowing which address was used matters only if the programme can review the decision after correction. Evidence: “Information without a responsive process may merely describe an injustice accurately while leaving its consequence unchanged”"
+    },
+    "33": {
+      "text": "According to paragraph D, why can a technical audit not settle a dispute about a rule?",
+      "options": [
+        "It shows that a rule was applied correctly, not that it is fair.",
+        "It is generally less reliable than an open public debate.",
+        "It cannot measure an applicant's distance from a training centre.",
+        "It relies on reasons that institutions are unwilling to give."
+      ],
+      "answers": [
+        "It shows that a rule was applied correctly, not that it is fair."
+      ],
+      "explanation": "Correct calculation and the legitimacy of the objective are separate questions. Evidence: “Technical auditing remains valuable, but it answers a narrower question than the legitimacy of the objective”"
+    },
+    "34": {
+      "text": "According to the writer, concern about manipulation is justified when",
+      "options": [
+        "applicants are told the reasons for a refusal before they appeal.",
+        "an outside firm regards its ranking method as commercially sensitive.",
+        "a known threshold can be met without serving the policy's aim.",
+        "an applicant can prove that a record held about them is false."
+      ],
+      "answers": [
+        "a known threshold can be met without serving the policy's aim."
+      ],
+      "explanation": "The risk is real when disclosure lets someone change a superficial signal. Evidence: “The concern is real when a disclosed threshold allows someone to alter a superficial signal without meeting the policy's purpose”"
+    },
+    "35": {
+      "text": "What concern does the writer raise about simple stories generated by a model?",
+      "options": [
+        "They are harder for reviewers to check than technical accounts.",
+        "Unchecked, they may be used to deter people from asking questions.",
+        "They lead reviewers to investigate more decisions than necessary.",
+        "They reveal too much about the factors that determined the output."
+      ],
+      "answers": [
+        "Unchecked, they may be used to deter people from asking questions."
+      ],
+      "explanation": "Unchecked stories turn explanation into a way of discouraging questions. Evidence: “If staff repeat such stories without checking them, explanation becomes a technique for discouraging questions”"
+    },
+    "36": {
+      "text": "Human review is frequently put forward as a ____, but the term may cover arrangements that differ greatly.",
+      "answers": [
+        "remedy"
+      ],
+      "explanation": "Human review is presented as a cure even though arrangements differ widely. Evidence: “Human review is often offered as a remedy, although the phrase can conceal very different arrangements”"
+    },
+    "37": {
+      "text": "As well as being able to alter the outcome, a reviewer must keep a ____ that explains the judgement reached.",
+      "answers": [
+        "record"
+      ],
+      "explanation": "Meaningful review needs both the power to change the result and a reasoned record. Evidence: “Meaningful review requires the ability to change it and a reasoned record of the judgement”"
+    },
+    "38": {
+      "text": "An outside ____ can contribute to the analysis but cannot take over the institution's duty to justify its service.",
+      "answers": [
+        "supplier"
+      ],
+      "explanation": "Responsibility stays with the public body even when another firm helps. Evidence: “A supplier may assist with analysis, but cannot absorb the public body's responsibility to justify the service it provides”"
+    },
+    "39": {
+      "text": "Explanations should tie facts, rules and ways of correcting errors together in ____ that suits the reader.",
+      "answers": [
+        "language"
+      ],
+      "explanation": "Explanations should be expressed in words suited to the person receiving them. Evidence: “Good explanations connect facts, rules and remedies in language suited to the recipient”"
+    },
+    "40": {
+      "text": "A decision is more accountable when the person affected can do more than be impressed by the ____ of the system.",
+      "answers": [
+        "sophistication"
+      ],
+      "explanation": "Admiring how complex the system is should not be all the person can do. Evidence: “A decision becomes more accountable when the person receiving it can do more than admire the sophistication of the machinery behind it”"
+    }
+  }
+}

@@ -18,9 +18,9 @@ with sync_playwright() as p:
     expect(page.locator(".account-entry")).to_have_text("Нэвтрэх")
     expect(page.locator(".account-entry")).to_have_attribute("href","/login")
     assert context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"sat-full-01"}).status==401
+    # Guests never enter the Workspace (owner rule 2026-11-23): the library and checkout ask for sign-in.
     page.goto(BASE+"/exams")
-    expect(page.locator(".library-list .exam-price strong")).to_have_text(["₮10,000"] * 7)  # one card per programme, TOPIK included
-    expect(page.locator(".library-list .exam-price span").first).to_contain_text("7 хоног")
+    expect(page).to_have_url(BASE+"/login?next=%2Fexams")
     page.goto(BASE+"/checkout/sat-full-01")
     expect(page).to_have_url(BASE+"/login?next=%2Fcheckout%2Fsat-full-01")
     page.get_by_role("link",name="Бүртгүүлэх",exact=True).click()
@@ -32,6 +32,10 @@ with sync_playwright() as p:
     page.get_by_label("Нууц үг",exact=True).fill(password)
     page.get_by_role("button",name="Бүртгүүлэх",exact=True).click()
     expect(page).to_have_url(BASE+"/checkout/sat-full-01",timeout=20000)
+    page.goto(BASE+"/exams")
+    expect(page.locator(".library-list .exam-price strong")).to_have_text(["₮10,000"] * 7)  # one card per programme, TOPIK included
+    expect(page.locator(".library-list .exam-price span").first).to_contain_text("7 хоног")
+    page.goto(BASE+"/checkout/sat-full-01")
     # Signed in, the site header shows no profile button; the profile is in the Workspace.
     expect(page.locator(".account-entry")).to_have_count(0)
     expect(page.locator(".mock-payment-notice")).to_contain_text("Бодит мөнгө суутгахгүй")
@@ -88,7 +92,6 @@ with sync_playwright() as p:
     page.get_by_role("button",name="Туршилтаар төлөх",exact=False).click()
     expect(page.locator(".checkout-success")).to_be_visible()
     page.goto(BASE+"/workspace/profile")
-    page.get_by_role("tab",name="Багц ба эрх",exact=True).click()
     expect(page.locator(".purchase-row")).to_have_count(2)
     expect(page.locator(".purchase-row").first).to_contain_text("хүртэл")
     page.screenshot(path=str(ART/"profile-exam-access.png"),full_page=True)
@@ -104,7 +107,7 @@ with sync_playwright() as p:
     assert context.request.get(BASE+"/api/exam-practice/ielts-academic-01").status==402,"nor practice"
     page.goto(BASE+"/exams/ielts-academic-01");expect(page.locator(".exam-purchase-gate")).to_be_visible()
     page.goto(BASE+"/checkout/ielts-academic-01");expect(page.get_by_role("button",name="Туршилтаар төлөх",exact=False)).to_be_visible()
-    page.goto(BASE+"/workspace/profile");page.get_by_role("tab",name="Багц ба эрх",exact=True).click()
+    page.goto(BASE+"/workspace/profile")
     expect(page.locator(".purchase-row").first).to_contain_text("Хугацаа дууссан")
     expire("sat-full-01")
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-01"}).json()["id"]==sat_id,"the sitting started inside the 7 days is still open"
@@ -117,7 +120,7 @@ with sync_playwright() as p:
     reopened=context.request.get(BASE+"/api/exam-practice/ielts-academic-01")
     assert reopened.status==403 and "Хугацаатай шалгалт нээлттэй" in reopened.json()["error"],"bought again: access passes, the open SAT sitting still closes practice"
     assert context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"ielts-academic-01"}).json()["id"]==again["id"] and context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"ielts-academic-01"}).json()["status"]=="PAID","an open purchase is not sold twice"
-    page.goto(BASE+"/workspace/profile");page.get_by_role("tab",name="Багц ба эрх",exact=True).click()
+    page.goto(BASE+"/workspace/profile")
     expect(page.locator(".purchase-row")).to_have_count(2)
     for route in ["/checkout/sat-full-01","/checkout/ielts-academic-01","/exams"]:
         for width in [1440,390,320]:

@@ -39,6 +39,15 @@ with sync_playwright() as p:
     page.on("dialog",lambda dialog:dialog.accept() if dialog.type=="beforeunload" else dialog.dismiss())
     errors=[]
     page.on("pageerror",lambda e:errors.append(str(e)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): the library asks for sign-in and no sitting starts.
+    page.goto(BASE+"/exams")
+    expect(page).to_have_url(BASE+"/login?next=%2Fexams")
+    for program,prefix in [("sat","sat-full"),("ielts","ielts-academic")]:
+        for n in range(2,LAST[program]+1):
+            assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":f"{prefix}-{n:02}"}).status==401
+    password="Local-Test-"+uuid4().hex
+    created=context.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Additional Exam QA","email":"qa-exam-more-"+uuid4().hex[:12]+"@example.invalid","password":password})
+    assert created.status==200,(created.status,"primary QA registration failed")
     page.goto(BASE+"/exams")
     expect(page.locator(".library-list .exam-card")).to_have_count(7)  # SAT, IELTS, ЭЕШ, JLPT, HSK, TOEFL, TOPIK
     for program,prefix in [("sat","sat-full"),("ielts","ielts-academic")]:
@@ -47,10 +56,6 @@ with sync_playwright() as p:
         for n in range(2,LAST[program]+1):
             slug=f"{prefix}-{n:02}"
             expect(page.locator(f'.mock-card:has(a.button[href="/exams/{slug}"]) h2')).to_have_text(f"Full Mock {n:02}")
-            assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":slug}).status==401
-    password="Local-Test-"+uuid4().hex
-    created=context.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Additional Exam QA","email":"qa-exam-more-"+uuid4().hex[:12]+"@example.invalid","password":password})
-    assert created.status==200,(created.status,"primary QA registration failed")
     other=browser.new_context()
     created=other.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Other Additional Exam QA","email":"qa-exam-other-more-"+uuid4().hex[:12]+"@example.invalid","password":password})
     assert created.status==200,(created.status,"secondary QA registration failed")
@@ -179,7 +184,7 @@ with sync_playwright() as p:
     for program in ["sat","ielts","language","language_basic","english_basic","english_pro","asian_basic","asian_pro"]:
         assert other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program}).status==404
     assert other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-02"}).status==402,"a plan mock opens only with the plan"
-    for program,amount in [("sat_pro",59900),("ielts_basic",29900)]:
+    for program,amount in [("sat_pro",49900),("ielts_basic",29900)]:
         order=other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program})
         assert order.status==200 and order.json()["amountMnt"]==amount,order.text()
         assert other.request.post(BASE+"/api/subscriptions/orders/"+order.json()["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).status==200

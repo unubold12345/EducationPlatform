@@ -72,9 +72,6 @@ export function MockGrades({ attempt }: { attempt: PublicExamAttempt }) {
     <h2 id="ai-grade-title">{attempt.program === "ielts" ? "Үр дүн ба AI үнэлгээ" : "AI үнэлгээ"}</h2>
     {attempt.program === "ielts" ? <IeltsTiles attempt={attempt} writing={writing} speaking={speaking} state={state} parts={parts} />
       : <ToeflTiles writing={writing} speaking={speaking} state={state} parts={parts} />}
-    <p className={styles.note}>{attempt.program === "ielts"
-      ? "Writing, Speaking-ийг AI албан шалгуураар (band descriptors) үнэлсэн; Listening, Reading-ийн band нь зөв хариултын тооноос хөрвүүлсэн. Дадлагын ойролцоо үнэлгээ, албан IELTS оноо биш."
-      : "Writing, Speaking-ийг AI ETS-ийн 0–5 шалгуураар үнэлсэн; Listen and Repeat-ийг давтсан үгсийн таарцаар тоолсон. Дадлагын ойролцоо үнэлгээ, албан TOEFL оноо биш."}</p>
     {writing ? <WritingDetails grade={writing} /> : null}
     {speaking ? <SpeakingDetails grade={speaking} /> : null}
     {attempt.program === "ielts" && parts.includes("writing") ? <MockEssayReviews attemptId={attempt.id} /> : null}

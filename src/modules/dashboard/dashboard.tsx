@@ -60,7 +60,7 @@ export function Dashboard({ name, today, goals: initialGoals, progress, tasks, r
     <header className={styles.head}>
       <div>
         <p className={styles.hello}>Сайн уу, {name.trim().slice(0, 60)}</p>
-        <h1>Хянах самбар</h1>
+        <h1 className="sr-only">Хянах самбар</h1>
       </div>
       <p className={styles.today}><Icon name="calendar" size={16} />{mnDate(today, true)}</p>
     </header>

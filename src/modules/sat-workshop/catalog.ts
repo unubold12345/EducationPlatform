@@ -7,7 +7,8 @@
  * - lab: exercise sets by official question type (the lessons rule below), then the SAT mocks' modules, each mock with its
  *   own access (the free mock, a purchase or the SAT plan).
  * - lessons: rules with short practice; the first topic is open to every signed-in student, the rest need the SAT plan.
- * - pace: questions from the mocks the student may practise, against the real module's time per question.
+ * - pace: one module of a mock the student may practise, whole, against the real module's time (the shared trainer,
+ *   /labs/pace/sat, since 2026-11-24).
  * - open: a calculator anyone can use.
  */
 export type SatWorkshopAccess = "lab" | "lessons" | "pace" | "open";
@@ -24,8 +25,8 @@ export const SAT_WORKSHOPS: readonly SatWorkshop[] = [
     text: "However, therefore, for example: шилжих үгийг логикоор нь сонгох, тэмдэглэлээс зорилгод тохирох өгүүлбэр сонгох арга." },
   { id: "desmos", href: "/labs/sat-desmos", title: "Desmos ба томьёо", tag: "Math · Desmos", tone: "blue", access: "lessons", cta: "Desmos нээх ↗",
     text: "Шалгалтын Desmos-оор систем, тэг, оройн цэг, параметр, регрессийг хэдхэн секундэд олох арга; томьёоны хуудас." },
-  { id: "pace", href: "/labs/sat-pace", title: "Цагийн менежмент", tag: "Pacing · 71 с / 95 с", tone: "amber", access: "pace", cta: "Цаг тавих ↗",
-    text: "Mock-ийн асуултыг нэг нэгээр нь бодоод асуулт бүрт зарцуулсан хугацаагаа шалгалтын хурдтай харьцуулна." },
+  { id: "pace", href: "/labs/pace/sat", title: "Цагийн менежмент", tag: "Pacing · 32 / 35 мин модуль", tone: "amber", access: "pace", cta: "Цаг тавих ↗",
+    text: "Mock-ийн R&W эсвэл Math модулийг бодит 32, 35 минутад нь бодоод асуулт бүрийн хугацаагаа шалгалтын хурдтай харьцуулна." },
   { id: "score", href: "/labs/sat-score", title: "Онооны төлөвлөгөө", tag: "Score · 400–1600", tone: "green", access: "open", cta: "Төлөвлөх ↗",
     text: "Зорилгын оноондоо хүрэхийн тулд хэсэг бүрт хэдэн асуулт зөв хариулах, Module 1-д хэдийг авч хүнд модуль руу орохыг тооцно." },
 ];
@@ -34,32 +35,10 @@ export const findSatWorkshop = (id: string) => SAT_WORKSHOPS.find(workshop => wo
 // ---------- The real test's modules (College Board: Reading and Writing 2 × 27 questions in 32 minutes, Math 2 × 22 in 35).
 
 export type SatSection = "rw" | "math";
-export const isSatSection = (value: unknown): value is SatSection => value === "rw" || value === "math";
 export const SAT_MODULES: Record<SatSection, { label: string; questions: number; seconds: number }> = {
   rw: { label: "Reading & Writing", questions: 27, seconds: 32 * 60 },
   math: { label: "Math", questions: 22, seconds: 35 * 60 },
 };
-/** Seconds per question at the real pace, rounded down: R&W 71, Math 95. */
-export const paceTarget = (section: SatSection) => Math.floor(SAT_MODULES[section].seconds / SAT_MODULES[section].questions);
-/** The pacing trainer's set sizes: a short set, ten, or a whole module. */
-export const paceSizes = (section: SatSection) => [5, 10, SAT_MODULES[section].questions] as const;
-export const isPaceSize = (section: SatSection, value: number) => (paceSizes(section) as readonly number[]).includes(value);
-
-/** "1:11" from seconds. */
-export function clockText(seconds: number) {
-  const whole = Math.max(0, Math.round(seconds));
-  return Math.floor(whole / 60) + ":" + String(whole % 60).padStart(2, "0");
-}
-/**
- * A pacing set's summary: total and mean time, how many questions went over the target and by how much the slowest did.
- * Pure, so the trainer and the tests share it.
- */
-export function paceSummary(times: readonly number[], target: number) {
-  const total = times.reduce((sum, time) => sum + time, 0);
-  const over = times.filter(time => time > target).length;
-  const slowest = times.length ? Math.max(...times) : 0;
-  return { total, mean: times.length ? total / times.length : 0, over, slowest, budget: target * times.length, onPace: total <= target * times.length };
-}
 
 // ---------- Score planner. On these mocks Module 2 is routed by Module 1 (engine.ts: right answers ≥ ceil(65% of the
 // scored questions) opens the harder route); the section score is the unofficial curve of the Pro progress page.

@@ -64,7 +64,6 @@ export function MockEssayReviews({ attemptId }: { attemptId: string }) {
     <ProcessingOverlay open={busy !== null} title={busy === "expert" ? "Шинжээч бичвэрийг уншиж байна…" : "Бичвэрийг нарийвчлан үнэлж байна…"}
       detail="Шалгуур бүрийн тайлбар, догол мөрийн зөвлөгөө, засвар, жишээ хариулт бичиж байна. 1–3 минут орно." />
     <h3 id="essay-review-title">Writing-ийн дэлгэрэнгүй тайлан</h3>
-    <p className={styles.lead}>Дээрх нь зөвхөн оноо, товч тайлбар. Шалгуур бүрийн тайлбар, догол мөрийн зөвлөгөө, засвар, band 8+ жишээ хариултыг Бичгийн студийн тайлангаар авна уу.</p>
     {error ? <p className={styles.failed} role="alert">{error}</p> : null}
     <ul className={styles.essays}>{data.items.map(item => {
       const strongShort = item.words < data.minWords.strong, expertShort = item.words < data.minWords.expert;
@@ -86,7 +85,6 @@ export function MockEssayReviews({ attemptId }: { attemptId: string }) {
       </li>;
     })}</ul>
     {quota && spent && !noPlan ? <p className={styles.fine} role="status">{expertSpentMessage(quota)}</p> : null}
-    <p className={styles.fine}>Тайлан таны Бичгийн студид мөн хадгалагдана. Алдаа, хугацаа хэтэрсэн тохиолдолд кредит, үнэлгээ хасагдахгүй.</p>
     {open ? <Modal labelledBy="essay-report-title" onClose={() => setOpen(null)}>
       <div className={styles.reportModal}><h2 id="essay-report-title" className={styles.hidden}>{KIND[open.kind]} · {open.title}</h2><ExpertReport saved={open} onClose={() => setOpen(null)} /></div>
     </Modal> : null}

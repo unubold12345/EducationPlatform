@@ -4,13 +4,14 @@
  * Pure module (no server or browser APIs): the server charges from it, pages show the same numbers,
  * and the unit tests import it directly.
  */
-import { allPlans, type SubscriptionProgram } from "../subscriptions/plans.ts";
+import { addCalendarMonth, allPlans, planMonth, type SubscriptionProgram } from "../subscriptions/plans.ts";
 import { VOCABULARY_LIMITS } from "../vocabulary/contracts.ts";
 import { AI_IMAGE_LIMITS } from "../ai-images/contracts.ts";
 import { READING_LIMITS, passageWords } from "../reading-lab/contracts.ts";
 import { MY_EXAM_LIMITS } from "../my-exams/contracts.ts";
 import { STRUCTURE_LIMITS } from "../roadmap/structure.ts";
 import { READING_LENGTHS, type ReadingLength } from "../language-reading/contracts.ts";
+import { BOOK_LIMITS } from "../reading-lab/books.ts";
 
 /**
  * DeepSeek list prices in USD per million tokens for the model every AI feature calls.
@@ -44,7 +45,18 @@ export type AiAction =
   | "writing-ideas" | "writing-grammar" | "writing-feedback" | "writing-review"
   | "speaking-turn" | "speaking-report"
   | "vocabulary-import" | "exam" | "exam-retry" | "exam-10" | "exam-20" | "reading-practice" | "reading-retry" | "roadmap"
-  | "language-reading";
+  | "language-reading" | "book-extra-words" | "book-summary" | "book-passage";
+
+/**
+ * Номын сан's two helps on a part of the student's own book (owner pick 2026-11-26). A summary reads the whole part
+ * (one token per two characters of a spaced language, per character of Japanese, Chinese or Korean) and writes at most
+ * `outputTokens`; a passage answer reads the passage, the text around it and the last answer. Both are sold at twice
+ * their DeepSeek peak list cost (`BOOK_HELP_PRICE`), and the part's length is known before the call, so each price is
+ * exact up front.
+ */
+export const BOOK_SUMMARY_RATE = { promptTokens: 1200, charsPerToken: 2, cjkCharsPerToken: 1, outputTokens: 1400 } as const;
+export const BOOK_PASSAGE_RATE = { promptTokens: 4500, outputTokens: 900 } as const;
+export const BOOK_HELP_PRICE = { floorMargin: 2 } as const;
 
 type ActionBudget = { label: string; area: string; inputTokens: number; outputTokens: number };
 
@@ -88,6 +100,12 @@ export const AI_ACTIONS: Record<AiAction, ActionBudget> = {
   // A JLPT/HSK/TOPIK reading text (Workshop → Унших дасгал; `languageReadingCredits` below): the rules, the allowed kanji or
   // HSK words and the sampled hints in, the longest text out (15 sentences, each word with its reading).
   "language-reading": { label: "Унших текст үүсгэх", area: "Унших дасгал (JLPT/HSK/TOPIK)", inputTokens: 5000, outputTokens: 300 + 240 * 15 },
+  // Not an AI call: the one-time fee for a Номын сан book above the free length (`bookExtraCredits` below, `FEE_ACTIONS`).
+  // It goes through the same hold-and-refund ledger, so it has an entry here with no token budget.
+  "book-extra-words": { label: "Урт номын нэмэлт үг", area: "Workshop · Номын сан", inputTokens: 0, outputTokens: 0 },
+  // The budget is the longest part in Japanese, Chinese or Korean (`bookSummaryCredits` below prices each part by its length).
+  "book-summary": { label: "Хэсгийн хураангуй", area: "Workshop · Номын сан", inputTokens: BOOK_SUMMARY_RATE.promptTokens + BOOK_LIMITS.partChars / BOOK_SUMMARY_RATE.cjkCharsPerToken, outputTokens: BOOK_SUMMARY_RATE.outputTokens },
+  "book-passage": { label: "Сонгосон хэсгийн тайлбар", area: "Workshop · Номын сан", inputTokens: BOOK_PASSAGE_RATE.promptTokens, outputTokens: BOOK_PASSAGE_RATE.outputTokens },
 };
 export const AI_ACTION_IDS = Object.keys(AI_ACTIONS) as AiAction[];
 
@@ -353,11 +371,39 @@ export function languageReadingCredits(length: ReadingLength) {
 }
 
 /**
+ * A Reading Lab book above the free length (owner rules 2026-11-23): uploads are free up to `BOOK_LIMITS.freeWords`
+ * (150,000 words); each started `perWords` (10,000) above it costs `credits` (50), so the most, at 200,000 words, is
+ * 250. Charged once, after the student confirms the price shown, from any credits in the usual order (owner choice:
+ * monthly and plan credits first, purchased last), and refunded if the book is not saved. Deleting the book later
+ * does not refund it. No AI is called.
+ */
+export const BOOK_EXTRA_PRICE = { perWords: 10_000, credits: 50 } as const;
+export function bookExtraCredits(words: number) {
+  const over = Number.isFinite(words) ? Math.min(BOOK_LIMITS.maxWords, Math.ceil(words)) - BOOK_LIMITS.freeWords : BOOK_LIMITS.maxWords - BOOK_LIMITS.freeWords;
+  return over > 0 ? Math.ceil(over / BOOK_EXTRA_PRICE.perWords) * BOOK_EXTRA_PRICE.credits : 0;
+}
+
+/**
+ * Credits for a summary of a book part of `chars` characters (`cjk`: Japanese, Chinese or Korean text): twice the
+ * DeepSeek peak list cost of reading it and writing the longest summary. A malformed length prices as the longest part.
+ */
+export function bookSummaryCredits(chars: number, cjk: boolean) {
+  const read = Math.ceil(bounded(chars, BOOK_LIMITS.partChars) / (cjk ? BOOK_SUMMARY_RATE.cjkCharsPerToken : BOOK_SUMMARY_RATE.charsPerToken));
+  return Math.max(1, Math.ceil(BOOK_HELP_PRICE.floorMargin * costNanoUsd(BOOK_SUMMARY_RATE.promptTokens + read, BOOK_SUMMARY_RATE.outputTokens) / NANO_PER_CREDIT));
+}
+/** Credits for one answer about a selected passage: twice the cost of its whole budget. */
+export function bookPassageCredits() {
+  return Math.ceil(BOOK_HELP_PRICE.floorMargin * costNanoUsd(BOOK_PASSAGE_RATE.promptTokens, BOOK_PASSAGE_RATE.outputTokens) / NANO_PER_CREDIT);
+}
+
+/**
  * Actions sold above their DeepSeek cost; every other action's price is its token budget's cost, except the two
  * retries (`RETRY_ACTIONS`), which are a share of the first generation's price.
  */
-export const MARGIN_ACTIONS: readonly AiAction[] = ["vocabulary-import", "exam", "reading-practice", "language-reading"];
+export const MARGIN_ACTIONS: readonly AiAction[] = ["vocabulary-import", "exam", "reading-practice", "language-reading", "book-summary", "book-passage"];
 export const RETRY_ACTIONS: readonly AiAction[] = ["exam-retry", "reading-retry"];
+/** Charges that call no AI and are priced by their own rule, not a token budget. */
+export const FEE_ACTIONS: readonly AiAction[] = ["book-extra-words"];
 /** The longest passage a stored practice can hold, in characters: what a Reading Lab retry reads at most. */
 const READING_PASSAGE_CHARS = READING_LIMITS.paragraphs.max * READING_LIMITS.paragraph;
 export const CREDIT_COSTS = {
@@ -368,6 +414,9 @@ export const CREDIT_COSTS = {
   "reading-practice": readingPracticeHold(READING_LIMITS.textChars),
   "reading-retry": readingRetryCredits(READING_PASSAGE_CHARS, READING_LIMITS.passageWords.max, READING_LIMITS.questions.max),
   "language-reading": languageReadingCredits("long"),
+  "book-extra-words": bookExtraCredits(BOOK_LIMITS.maxWords),
+  "book-summary": bookSummaryCredits(BOOK_LIMITS.partChars, true),
+  "book-passage": bookPassageCredits(),
 } as Record<AiAction, number>;
 /**
  * An image attached to a conversation is billed by DeepSeek as at most 1,024 more input tokens, and the reply
@@ -427,6 +476,8 @@ export function creditRange(action: AiAction) {
   if (action === "reading-retry") return { min: readingRetryCredits(READING_LIMITS.minSourceChars, READING_LIMITS.passageWords.min, READING_LIMITS.questions.min), max };
   if (action === "roadmap") return { min: roadmapCredits(1), max };
   if (action === "language-reading") return { min: languageReadingCredits("short"), max };
+  if (action === "book-extra-words") return { min: bookExtraCredits(BOOK_LIMITS.freeWords + 1), max };
+  if (action === "book-summary") return { min: bookSummaryCredits(0, false), max };
   return { min: max, max };
 }
 /** "5" for a fixed price, "1–17" for a priced-by-result action. */
@@ -500,12 +551,23 @@ export function defaultAllowances(): AllowanceTable {
   return Object.fromEntries([["free", FREE_MONTHLY_CREDITS], ...allPlans.map(plan => [plan.program, plan.aiCredits])]) as AllowanceTable;
 }
 const UB_OFFSET_MS = 8 * 3600_000;
-/** The Ulaanbaatar calendar month a charge belongs to (and the free credits' month), as "YYYY-MM". */
+/** The Ulaanbaatar calendar month a charge belongs to, as "YYYY-MM": the admin usage report and the dashboard history. */
 export function creditPeriod(now: number) { return new Date(now + UB_OFFSET_MS).toISOString().slice(0, 7); }
-/** When the next month's free credits start: 00:00 Ulaanbaatar on the 1st. Plan credits do not follow this. */
+/** 00:00 Ulaanbaatar on the 1st of the next calendar month. Before 2026-11-22 the free credits lapsed here. */
 export function creditResetAt(now: number) {
   const local = new Date(now + UB_OFFSET_MS);
   return new Date(Date.UTC(local.getUTCFullYear(), local.getUTCMonth() + 1, 1) - UB_OFFSET_MS);
+}
+/**
+ * The free credits' month (owner rule 2026-11-22): billing months counted from the account's registration, stepped
+ * like a plan's months (`planMonth`), not the calendar month. `key` is its CreditPeriod row: the month's first
+ * Ulaanbaatar day "YYYY-MM-DD", so it never collides with the calendar rows ("YYYY-MM") written before.
+ */
+export function freeCreditMonth(registeredAt: number, now: number): { key: string; start: number; end: number } {
+  const anchor = Number.isFinite(registeredAt) ? registeredAt : now;
+  // A clock behind the registration time counts as the first month.
+  const month = planMonth(anchor, Number.MAX_SAFE_INTEGER, now) ?? { start: anchor, end: addCalendarMonth(new Date(anchor)).getTime() };
+  return { key: new Date(month.start + UB_OFFSET_MS).toISOString().slice(0, 10), ...month };
 }
 
 export type TokenUsage = { prompt: number; cached: number; completion: number };

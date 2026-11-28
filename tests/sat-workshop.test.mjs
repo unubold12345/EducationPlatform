@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { SAT_WORKSHOPS, clockText, needTable, paceSizes, paceSummary, paceTarget, routeCut, sectionTotal, splitTarget, isPaceSize } from "../src/modules/sat-workshop/catalog.ts";
+import { SAT_WORKSHOPS, needTable, routeCut, sectionTotal, splitTarget } from "../src/modules/sat-workshop/catalog.ts";
 import { LESSON_BOOK_IDS, checkItem, findTopic, freeTopic, lessonBook, lockedTopic, numberValue, publicTopic } from "../src/modules/sat-workshop/lessons.ts";
 import { satSectionScore } from "../src/modules/pro-perks/scores.ts";
 import { findAnyPlan, findSubscriptionPlan, planWorkshopFor } from "../src/modules/subscriptions/plans.ts";
@@ -14,8 +14,9 @@ test("the SAT tab has at least six workshops, each a page under the Workshop tab
   assert.ok(SAT_WORKSHOPS.length >= 6);
   assert.equal(new Set(SAT_WORKSHOPS.map(workshop => workshop.id)).size, SAT_WORKSHOPS.length);
   for (const workshop of SAT_WORKSHOPS) {
-    assert.equal(workshop.href, "/labs/sat-" + workshop.id);
-    assert.ok(existsSync(new URL(`../src/app${workshop.href}/page.tsx`, import.meta.url)), workshop.href);
+    // Time management is the shared trainer of every exam since 2026-11-24 (/labs/pace/sat); /labs/sat-pace redirects there.
+    assert.equal(workshop.href, workshop.id === "pace" ? "/labs/pace/sat" : "/labs/sat-" + workshop.id);
+    assert.ok(existsSync(new URL(`../src/app${workshop.id === "pace" ? "/labs/pace/[exam]" : workshop.href}/page.tsx`, import.meta.url)), workshop.href);
     assert.ok(inWorkspace(workshop.href) && workspaceTab(workshop.href) === "workshop", workshop.href);
   }
   assert.ok(WORKSHOP_EXAMS.some(exam => exam.id === "sat"));
@@ -117,25 +118,10 @@ test("the lesson check is the server's: same origin, signed in, the plan after t
   }
 });
 
-test("the pacing set uses the practice rules: open mocks only, re-checked per mock, key-free", () => {
-  const service = text("src/modules/sat-workshop/service.ts");
-  const pace = service.slice(service.indexOf("export async function satPaceSet"));
-  assert.match(pace, /isPaceSize\(section, size\)/);
-  assert.match(pace, /hubAccess\(userId, slugs, "sat"\)/);
-  assert.match(pace, /isFreeMock\(slug\) \|\| access\.practice\(slug\)/);
-  assert.match(pace, /await requirePractice\(userId, slug\)/);
-  assert.doesNotMatch(pace, /answer|explanation|reveal/i);
-  const route = text("src/app/api/labs/sat-pace/route.ts");
-  assert.match(route, /apiUser\(request\)/);
-  assert.match(route, /isSatSection\(section\)/);
-  // The trainer checks answers through the practice check API, not its own key.
-  assert.match(text("src/modules/sat-workshop/pace.tsx"), /\/api\/exam-practice\/\$\{item\.slug\}\/check/);
-  assert.deepEqual([paceTarget("rw"), paceTarget("math")], [71, 95]);
-  assert.deepEqual([...paceSizes("rw")], [5, 10, 27]);
-  assert.deepEqual([...paceSizes("math")], [5, 10, 22]);
-  assert.ok(isPaceSize("math", 22) && !isPaceSize("math", 27) && !isPaceSize("rw", 11));
-  assert.deepEqual(paceSummary([60, 80, 70], 71), { total: 210, mean: 70, over: 1, slowest: 80, budget: 213, onPace: true });
-  assert.equal(clockText(95), "1:35");
+test("the old SAT pacing address sends students to the shared trainer (owner request 2026-11-24)", () => {
+  assert.match(text("src/app/labs/sat-pace/page.tsx"), /redirect\("\/labs\/pace\/sat"\)/);
+  assert.ok(!existsSync(new URL("../src/app/api/labs/sat-pace/route.ts", import.meta.url)));
+  assert.ok(!existsSync(new URL("../src/modules/sat-workshop/pace.tsx", import.meta.url)));
 });
 
 test("the score planner reads the progress page's curve: Module 1 cut, right answers per route, a capped easier route", () => {

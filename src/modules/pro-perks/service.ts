@@ -170,7 +170,7 @@ export async function progressReport(userId: string, exams: readonly CoachingExa
 
 /** SAT: the ten-question drill of that skill. The rest: the least-practised full mock's practice mode at that task. */
 function weakAction(track: Track, type: string, slugs: string[], checked: Map<string, number>): WeakSpot["action"] {
-  if (track === "sat") return { kind: "drill", href: "/workspace/progress/drill?type=" + encodeURIComponent(type), label: "10 асуултын дасгал" };
+  if (track === "sat") return { kind: "drill", href: "/labs/progress/drill?type=" + encodeURIComponent(type), label: "10 асуултын дасгал" };
   const candidates = slugs.filter(slug => trackOf(slug) === track).sort((a, b) => (checked.get(a) ?? 0) - (checked.get(b) ?? 0) || a.localeCompare(b, "en", { numeric: true }));
   for (const slug of candidates) {
     const definition = findExam(slug), section = definition ? sectionFor(definition, type) : null;

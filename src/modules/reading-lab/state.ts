@@ -4,8 +4,8 @@
 // still stays in the browser and follows the same rules there. No "server-only" and no "use client", so both
 // sides can import it and the rules can be unit tested.
 import {
-  READING_LIMITS, allQuestions, choiceCount, gradeReading, inPassage, isReadingLanguage, passageWords, validAnswerFor,
-  type FullGroup, type FullQuestion, type PublicGroup, type ReadingAnswers, type ReadingGrade, type ReadingLanguage,
+  MAX_GAP_LETTERS, READING_LIMITS, READING_SAMPLE, allQuestions, choiceCount, gradeReading, inPassage, isGroupFormat, isReadingExam, isReadingLanguage, passageWords, validAnswerFor,
+  type FullGroup, type FullQuestion, type PublicGroup, type ReadingAnswers, type ReadingExam, type ReadingGrade, type ReadingLanguage,
 } from "./contracts.ts";
 import { allPlans, orList, subscriptionPlans } from "../subscriptions/plans.ts";
 
@@ -28,11 +28,15 @@ export type SavedPractice = {
   paragraphs: string[];
   groups: PublicGroup[];
   language: ReadingLanguage;
+  /** The exam whose format it follows (TOEFL since 2026-11-24); each exam's page lists its own. */
+  exam: ReadingExam;
   sourceName: string;
   sourceKind: string;
   createdAt: number;
   updatedAt: number;
   state: PracticeState;
+  /** Set on a practice made from a part of the student's own book (2026-11-23). */
+  book?: { id: string; part: number };
 };
 
 /** The account ceiling's message (still read by the mobile app, which compares against `READING_LIMITS.practices`). */
@@ -74,37 +78,45 @@ export const isPracticeId = (value: unknown): value is string => typeof value ==
 export const isSampleId = (value: unknown): value is string => typeof value === "string" && /^[a-z0-9-]{1,40}$/.test(value);
 
 /** Stored answers, dropping anything out of bounds. */
-function readAnswers(value: unknown): ReadingAnswers {
+function readAnswers(value: unknown, maxQuestions: number = READING_LIMITS.questions.max): ReadingAnswers {
   const answers: ReadingAnswers = {};
   if (!record(value)) return answers;
-  for (const [id, answer] of Object.entries(value).slice(0, READING_LIMITS.questions.max)) {
+  for (const [id, answer] of Object.entries(value).slice(0, maxQuestions)) {
     if (questionId(id) && answerValue(answer)) answers[id] = answer as number | string;
   }
   return answers;
 }
-function readResult(value: unknown): ReadingGrade | null {
-  if (!record(value) || !Array.isArray(value.results) || !int(value.total, 1, READING_LIMITS.questions.max) || value.results.length !== value.total) return null;
+function readResult(value: unknown, maxQuestions: number): ReadingGrade | null {
+  if (!record(value) || !Array.isArray(value.results) || !int(value.total, 1, maxQuestions) || value.results.length !== value.total) return null;
   if (!int(value.correct, 0, value.total) || !int(value.percent, 0, 100)) return null;
   const ok = value.results.every(item => record(item) && typeof item.id === "string" && questionId(item.id) && typeof item.correct === "boolean"
     && text(item.answer, 100) && text(item.explanation, 1300) && optional(item.evidence, 600));
   return ok ? value as ReadingGrade : null;
 }
 /** A stored state with the same bounds the browser store has always used; anything unusable reads as blank. */
-export function readState(value: unknown): PracticeState {
+export function readState(value: unknown, maxQuestions: number = READING_LIMITS.questions.max): PracticeState {
   if (!record(value)) return blankState();
   return {
-    answers: readAnswers(value.answers),
-    result: readResult(value.result),
-    best: int(value.best, 0, READING_LIMITS.questions.max) ? value.best : null,
+    answers: readAnswers(value.answers, maxQuestions),
+    result: readResult(value.result, maxQuestions),
+    best: int(value.best, 0, maxQuestions) ? value.best : null,
     attempts: int(value.attempts, 0, ATTEMPTS_MAX) ? value.attempts : 0,
     timerStartedAt: finite(value.timerStartedAt) ? value.timerStartedAt : null,
     finishedSeconds: int(value.finishedSeconds, 0, SECONDS_MAX) ? value.finishedSeconds : null,
   };
 }
+/** A completed single-passage sample can continue as the first part of the full test. */
+export function readSampleState(value: unknown): PracticeState {
+  const state = readState(value, READING_SAMPLE.questions);
+  if (state.result && state.result.total !== READING_SAMPLE.questions) {
+    return { ...state, result: null, best: null, finishedSeconds: null };
+  }
+  return state;
+}
 /** Sample states keyed by sample id, as the account returns them. */
 export function readSampleStates(value: unknown): Record<string, PracticeState> {
   const states: Record<string, PracticeState> = {};
-  if (record(value)) for (const [id, state] of Object.entries(value).slice(0, 20)) if (isSampleId(id)) states[id] = readState(state);
+  if (record(value)) for (const [id, state] of Object.entries(value).slice(0, 20)) if (isSampleId(id)) states[id] = readSampleState(state);
   return states;
 }
 
@@ -113,13 +125,14 @@ export function validPublicGroups(value: unknown): value is PublicGroup[] {
   if (!Array.isArray(value) || !value.length || value.length > 6) return false;
   let count = 0;
   const ok = value.every(group => record(group) && text(group.instruction, 400) && optional(group.limit, 200) && optional(group.heading, 100)
-    && (group.labels === undefined || ["roman", "letter", "paragraph"].includes(group.labels as string))
+    && (group.labels === undefined || ["roman", "letter", "paragraph"].includes(group.labels as string)) && (group.format === undefined || isGroupFormat(group.format))
     && (group.options === undefined || (Array.isArray(group.options) && group.options.length <= 12 && group.options.every(option => text(option, 200))))
     && Array.isArray(group.questions) && group.questions.length > 0 && group.questions.every(question => {
       count++;
       if (!record(question) || typeof question.id !== "string" || !questionId(question.id) || !text(question.prompt, 600)) return false;
       if (question.kind === "choice") return Array.isArray(question.options) && question.options.length >= 2 && question.options.length <= 5 && question.options.every(option => text(option, 400));
-      return question.kind === "tfng" || question.kind === "gap" || question.kind === "match";
+      if (question.kind === "gap") return question.letters === undefined || (Number.isInteger(question.letters) && (question.letters as number) >= 1 && (question.letters as number) <= MAX_GAP_LETTERS);
+      return question.kind === "tfng" || question.kind === "match";
     }));
   return ok && count <= READING_LIMITS.questions.max;
 }
@@ -135,8 +148,9 @@ export function readSavedPractice(value: unknown): SavedPractice | null {
   const paragraphs = readParagraphs(value.paragraphs);
   if (!paragraphs || !validPublicGroups(value.groups)) return null;
   return {
-    id: value.id, title: value.title, paragraphs, groups: value.groups, language: value.language, sourceName: value.sourceName,
+    id: value.id, title: value.title, paragraphs, groups: value.groups, language: value.language, exam: isReadingExam(value.exam) ? value.exam : "ielts", sourceName: value.sourceName,
     sourceKind: value.sourceKind, createdAt: value.createdAt, updatedAt: value.updatedAt, state: readState(value.state),
+    ...(record(value.book) && typeof value.book.id === "string" && Number.isSafeInteger(value.book.part) ? { book: { id: value.book.id, part: value.book.part as number } } : {}),
   };
 }
 
@@ -165,19 +179,19 @@ export type ProgressRequest =
   | { action: "retry"; attempts: number };
 
 /** Answers in a request: refused, not trimmed, when anything is out of bounds. */
-function requestAnswers(value: unknown): ReadingAnswers | null {
+function requestAnswers(value: unknown, maxQuestions: number): ReadingAnswers | null {
   if (!record(value)) return null;
   const entries = Object.entries(value);
-  if (entries.length > READING_LIMITS.questions.max || !entries.every(([id, answer]) => questionId(id) && answerValue(answer))) return null;
+  if (entries.length > maxQuestions || !entries.every(([id, answer]) => questionId(id) && answerValue(answer))) return null;
   return Object.fromEntries(entries) as ReadingAnswers;
 }
 const seconds = (value: unknown) => value === null ? null : int(value, 0, SECONDS_MAX) ? value : undefined;
 
-export function readProgressRequest(value: unknown): ProgressRequest | null {
+export function readProgressRequest(value: unknown, maxQuestions: number = READING_LIMITS.questions.max): ProgressRequest | null {
   if (!record(value) || !int(value.attempts, 0, ATTEMPTS_MAX)) return null;
   const attempts = value.attempts;
   if (value.action === "retry") return onlyKeys(value, ["action", "attempts"]) ? { action: "retry", attempts } : null;
-  const answers = requestAnswers(value.answers);
+  const answers = requestAnswers(value.answers, maxQuestions);
   if (!answers) return null;
   if (value.action === "save") {
     if (!onlyKeys(value, ["action", "attempts", "answers", "timerStartedAt"]) || !(value.timerStartedAt === null || moment(value.timerStartedAt))) return null;
@@ -249,11 +263,11 @@ export function legacyState(state: PracticeState): LegacyState {
  * The progress a browser kept, rebuilt on the server: answers that do not fit the practice are dropped, and
  * checked answers are marked again from `groups`. A score the browser claims, including its best, is ignored.
  */
-export function importedState(value: unknown, groups: FullGroup[], paragraphs: number): PracticeState {
+export function importedState(value: unknown, groups: FullGroup[], paragraphs: number, restoreResult = true): PracticeState {
   if (!record(value)) return blankState();
   const answers = Object.fromEntries(Object.entries(readAnswers(value.answers)).filter(([id, answer]) => answersFit(groups, paragraphs, { [id]: answer })));
   const attempts = int(value.attempts, 0, ATTEMPTS_MAX) ? value.attempts : 0;
-  if (value.checked === true) {
+  if (restoreResult && value.checked === true) {
     const result = gradeReading(groups, answers);
     return { answers, result, best: result.correct, attempts: Math.max(1, attempts), timerStartedAt: null, finishedSeconds: seconds(value.finishedSeconds) ?? null };
   }

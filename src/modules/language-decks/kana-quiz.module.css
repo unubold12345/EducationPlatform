@@ -1,7 +1,7 @@
 /* The Kana test (2026-11-18): one kana, four romaji, a score. One accent colour; green and red only for right and wrong. */
 .page { display: grid; align-content: start; gap: 28px; width: min(560px, 100%); margin: 0 auto; padding-bottom: 32px; }
 .primary, .secondary { min-height: 46px; padding: 0 24px; border-radius: 14px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
-.primary { border: 0; background: var(--wsp-accent); color: #fff; }
+.primary { border: 0; background: var(--wsp-primary); color: var(--wsp-primary-ink); }
 .secondary { border: 1px solid var(--wsp-line-strong); background: var(--wsp-card); color: var(--wsp-ink); }
 .textButton { padding: 0; border: 0; background: none; color: var(--wsp-accent); font: inherit; font-weight: 650; cursor: pointer; }
 .error { margin: 0; color: var(--wsp-bad); font-size: 14px; }

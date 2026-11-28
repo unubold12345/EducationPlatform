@@ -57,16 +57,20 @@ with sync_playwright() as p:
     page=context.new_page()
     errors=[]
     page.on('pageerror',lambda error:errors.append(str(error)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): the hub asks for sign-in, so the rest is seen signed in.
+    page.goto(BASE+'/exams/topik')
+    expect(page).to_have_url(BASE+'/login?next=%2Fexams%2Ftopik')
+    assert page.locator('.wsp-side').count()==0
+    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==401
+    email='qa-exam-topik-'+uuid4().hex[:12]+'@example.invalid'
+    password='Local-Test-'+uuid4().hex
+    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'TOPIK QA','email':email,'password':password}).ok
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.topik')).to_be_visible()
     page.goto(BASE+'/exams/topik')
     expect(page.locator('.topik-card')).to_have_count(len(CATALOG))
     expect(page.locator('.topik-level')).to_have_count(2)
     fits(page,'hub')
-    assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==401
-    email='qa-exam-topik-'+uuid4().hex[:12]+'@example.invalid'
-    password='Local-Test-'+uuid4().hex
-    assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'TOPIK QA','email':email,'password':password}).ok
     practice=BASE+'/api/exam-practice/'+SLUG
     assert context.request.get(practice).status==402
     assert context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG}).status==402
@@ -98,7 +102,7 @@ with sync_playwright() as p:
     assert context.request.post(practice+'/check',headers=ORIGIN,data={'questionId':questions[0]['id'],'response':'⑤'}).status==400
     assert context.request.patch(practice,headers={'Origin':'https://untrusted.invalid'},data={'flags':[]}).status==403
     page.goto(BASE+'/exams/'+SLUG)
-    expect(page.get_by_text('TOPIK Ⅰ · БҮТЭН MOCK',exact=False)).to_be_visible()
+    expect(page.get_by_text('TOPIK Ⅰ · бүтэн mock',exact=False)).to_be_visible()
     fits(page,'briefing')
     page.get_by_label('Дууг тод сонсож байна').check()
     page.locator('.exam-agreement input').check()
@@ -165,7 +169,7 @@ with sync_playwright() as p:
     expect(page.locator('.topik-chart').first).to_be_visible()
     fits(page,'level2-practice-w53')
     page.goto(BASE+'/exams/'+SLUG2)
-    expect(page.get_by_text('TOPIK Ⅱ · БҮТЭН MOCK',exact=False)).to_be_visible()
+    expect(page.get_by_text('TOPIK Ⅱ · бүтэн mock',exact=False)).to_be_visible()
     started=context.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':SLUG2})
     assert started.ok,started.text()
     attempt2=started.json()['id']
@@ -188,6 +192,9 @@ with sync_playwright() as p:
     expect(page.locator('.topik-score-line')).to_contain_text('бичих')
     page.locator('.wsp-filter button',has_text='Бичих').click()
     expect(page.locator('.topik-writing-review')).to_have_count(4)
+    # Only the writing section has questions under this filter; its fold starts closed.
+    expect(page.locator('.wsp-review-section')).to_have_count(1)
+    page.locator('.wsp-review-section > summary').click()
     expect(page.locator('.topik-model').first).to_be_visible()
     fits(page,'level2-results')
     other=browser.new_context()

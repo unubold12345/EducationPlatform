@@ -64,8 +64,8 @@ function TrackCard({ data }: { data: TrackProgress }) {
       <div className={styles.trackMeta}><Change track={data.track} value={data.change} /><span>{data.count} mock</span><Sparkline sittings={data.sittings} /></div>
       {latest.score.status ? <Status status={latest.score.status} /> : null}
       {data.next ? <p className={styles.raw}>{data.forecast !== null ? "Таамгаар " : ""}{data.next.pass ? data.next.label : "дараагийн шат " + data.next.label} хүртэл {gapText(data.track, data.next.gap)} дутуу</p> : null}
-    </> : <p className={styles.raw}>Бүтэн mock хүлээгдэж байна · дадлагын хариултаар {data.stats.length} төрлийг тооцсон</p>}
-    <Link className={styles.more} href={"/workspace/progress?exam=" + data.track}>Дэлгэрэнгүй →</Link>
+    </> : <p className={styles.raw}>Бүтэн mock хүлээгдэж байна{data.stats.length ? ` · дадлагын хариултаар ${data.stats.length} төрлийг тооцсон` : ". Дадлагын хариулт цугларч байна."}</p>}
+    <Link className={styles.more} href={"/labs/progress?exam=" + data.track}>Дэлгэрэнгүй →</Link>
   </li>;
 }
 
@@ -119,7 +119,7 @@ function Overview({ report }: { report: ProgressReport }) {
 // ---------- One track
 
 function ScoreParts({ parts }: { parts: ScorePart[] }) {
-  return <dl className={styles.parts}>{parts.map(item => <div key={item.key}>
+  return <dl className={styles.parts} data-count={parts.length}>{parts.map(item => <div key={item.key}>
     <dt>{item.label}</dt>
     <dd>{partValue(item.format, item.value)}{withMax(item.format) ? <small> / {item.max}</small> : null}</dd>
     {item.raw ? <dd className={styles.raw}>{item.raw[0]}/{item.raw[1]} зөв{item.note ? " · " + item.note : ""}</dd> : item.note ? <dd className={styles.raw}>{item.note}</dd> : null}
@@ -140,7 +140,7 @@ function Trend({ track, sittings }: { track: Track; sittings: Sitting[] }) {
   // Keep the first pass mark in view, so a student below it sees the gap.
   if (pass) { low = Math.min(low, Math.max(info.min, pass.value - span * 0.05)); high = Math.max(high, Math.min(info.max, pass.value + span * 0.05)); }
   const lines = info.lines.filter(line => line.value > low && line.value < high);
-  const width = 640, height = 190, pad = { left: 44, right: 84, top: 14, bottom: 28 };
+  const width = 520, height = 200, pad = { left: 40, right: 76, top: 24, bottom: 30 };
   const x = (index: number) => pad.left + (index / (points.length - 1)) * (width - pad.left - pad.right);
   const y = (value: number) => pad.top + (1 - (value - low) / (high - low || 1)) * (height - pad.top - pad.bottom);
   // Axis labels on round numbers inside the plot: tens on the 100+ scales, the track's step otherwise.
@@ -151,7 +151,9 @@ function Trend({ track, sittings }: { track: Track; sittings: Sitting[] }) {
     <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={`Онооны явц: ${points.map(item => formatScore(track, item.score.headline)).join(", ")}`}>
       {ticks.map(tick => <g key={"t" + tick}><line className={styles.gridLine} x1={pad.left} x2={width - pad.right} y1={y(tick)} y2={y(tick)} /><text className={styles.axis} x={pad.left - 8} y={y(tick) + 4} textAnchor="end">{formatScore(track, tick)}</text></g>)}
       {lines.map(line => <g key={"l" + line.value}><line className={styles.refLine} x1={pad.left} x2={width - pad.right} y1={y(line.value)} y2={y(line.value)} /><text className={styles.axis} x={width - pad.right + 6} y={y(line.value) + 4}>{line.label}</text></g>)}
+      <polygon className={styles.area} points={`${x(0)},${y(low)} ${points.map((item, index) => `${x(index)},${y(item.score.headline!)}`).join(" ")} ${x(points.length - 1)},${y(low)}`} />
       <polyline className={styles.line} points={points.map((item, index) => `${x(index)},${y(item.score.headline!)}`).join(" ")} />
+      <text className={styles.lastLabel} x={x(points.length - 1)} y={y(values.at(-1)!) - 12} textAnchor="end">{formatScore(track, values.at(-1)!)}</text>
       {points.map((item, index) => <g key={item.id} className={styles.point}>
         <circle className={styles.hit} cx={x(index)} cy={y(item.score.headline!)} r={14} />
         <circle className={styles.dot} cx={x(index)} cy={y(item.score.headline!)} r={5} />
@@ -173,6 +175,17 @@ const NOTES: Record<string, string> = {
   topik: "Сонсох, Унших хэсгийн оноо асуулт бүрийн онооноос (2–4) нийлсэн. TOPIK Ⅱ-ын бичих хэсгийг өөрөө шалгадаг тул тооцоогүй: түвшин бодитоос бага гарч болно. Түвшний босго NIIED-ийн нийтэлснээр.",
 };
 
+/** The gap to the next pass mark, level or milestone: the sentence, and a bar from the scale's start to that line. */
+function NextStep({ data, value }: { data: TrackProgress; value: number | null }) {
+  if (!data.next || value === null) return null;
+  const info = meta(data.track), share = Math.max(0, Math.min(1, (value - info.min) / (data.next.value - info.min || 1)));
+  return <div className={styles.next}>
+    <p>{data.forecast !== null ? "Таамгаар " : ""}<strong>{data.next.pass ? data.next.label : "дараагийн шат " + data.next.label}</strong> хүртэл {gapText(data.track, data.next.gap)} оноо дутуу</p>
+    <span className={styles.meter} aria-hidden="true"><span style={{ width: pct(share) }} /></span>
+    <div className={styles.nextEnds} aria-hidden="true"><span>{formatScore(data.track, info.min)}</span><span>{formatScore(data.track, data.next.value)}</span></div>
+  </div>;
+}
+
 function Forecast({ data }: { data: TrackProgress }) {
   const latest = data.sittings.at(-1);
   if (!latest) return <section className={styles.card}><h2>Онооны таамаг</h2><p className={styles.muted}>Бүтэн {data.label} mock өгсний дараа энд таны тооцоолсон оноо гарна. Одоогоор зөвхөн дадлагын хариултаар сул талыг тооцлоо.</p></section>;
@@ -189,8 +202,8 @@ function Forecast({ data }: { data: TrackProgress }) {
       : "Таамаг гаргахад дор хаяж 2 бүтэн mock хэрэгтэй. Энэ нь сүүлийн mock-ийн оноо."}
       {data.change !== null && data.change !== 0 ? <> Эхний mock-оос хойш <Change track={data.track} value={data.change} />.</> : null}
       {data.best !== null && data.count > 1 ? ` Шилдэг оноо: ${formatScore(data.track, data.best)}.` : ""}</p>
-    {data.next || rate ? <ul className={styles.facts}>
-      {data.next ? <li>{data.forecast !== null ? "Таамгаар " : ""}<strong>{data.next.pass ? data.next.label : "дараагийн шат " + data.next.label}</strong> хүртэл {gapText(data.track, data.next.gap)} оноо дутуу</li> : null}
+    <NextStep data={data} value={value} />
+    {rate || (data.goal && data.goal.days >= 7) ? <ul className={styles.facts}>
       {rate ? <li>Сүүлийн {rate.total} mock-оос <strong>{rate.passed}</strong> нь тэнцэх оноотой{rate.total >= 3 ? (rate.passed === rate.total ? ": тогтвортой байна" : rate.passed === 0 ? ": одоогоор хүрээгүй" : ": тогтворжуулах хэрэгтэй") : ""}</li> : null}
       {data.goal && data.goal.days >= 7 ? <li>Шалгалт хүртэл <strong>{Math.floor(data.goal.days / 7)}</strong> долоо хоног: долоо хоног бүр нэг бүтэн mock өгвөл ахицаа хянах боломжтой</li> : null}
     </ul> : null}
@@ -239,12 +252,13 @@ function Monthly({ data, report }: { data: TrackProgress; report: ProgressReport
 function WeakSpots({ data }: { data: TrackProgress }) {
   return <section className={styles.card} aria-labelledby="weak-heading">
     <div className={styles.cardHead}><h2 id="weak-heading">Сул талын төлөвлөгөө</h2><span className={styles.muted}>Бүх mock ба дадлагын хариултаар</span></div>
-    {data.weak.length ? <ol className={styles.weakList}>{data.weak.map(spot => <li key={spot.type}>
-      <div className={styles.weakHead}><strong>{spot.type}</strong><span>{spot.correct}/{spot.total} зөв · {pct(spot.share)}</span></div>
+    {data.weak.length ? <ol className={styles.weakList}>{data.weak.map((spot, index) => <li key={spot.type}>
+      <div className={styles.weakHead}><strong><span className={styles.rank} aria-hidden="true">{index + 1}</span>{spot.type}</strong><span>{spot.correct}/{spot.total} зөв · {pct(spot.share)}</span></div>
       <span className={styles.meter} aria-hidden="true"><span style={{ width: pct(spot.share) }} /></span>
       <p>{spot.tip}</p>
-      <Link className="button" href={spot.action.href}>{spot.action.label} →</Link>
+      <Link className={"button small" + (index ? " secondary" : "")} href={spot.action.href}>{spot.action.label} →</Link>
     </li>)}</ol> : <p className={styles.muted}>{data.stats.length ? "Бүх төрлийн асуултад алдаагүй байна. Гайхалтай!" : "Төрөл бүрт дор хаяж 3 хариулт цугларсны дараа сул талыг тооцно."}</p>}
+    {data.track === "sat" ? <Link className={styles.more} href="/labs/progress/drill">Чадвараа сонгож 10 асуулт бодох →</Link> : null}
     {data.stats.length > data.weak.length ? <details className={styles.allTypes}><summary>Бүх төрөл ({data.stats.length})</summary>
       <table><thead><tr><th scope="col">Асуултын төрөл</th><th scope="col">Зөв</th><th scope="col">Хувь</th></tr></thead>
         <tbody>{data.stats.map(stat => <tr key={stat.type}><th scope="row">{stat.type}</th><td>{stat.correct}/{stat.total}</td><td>{pct(stat.share)}</td></tr>)}</tbody></table>
@@ -265,8 +279,8 @@ function Sittings({ data }: { data: TrackProgress }) {
 
 function TrackDetail({ data, report }: { data: TrackProgress; report: ProgressReport }) {
   return <div className={styles.grid}>
-    <div className={styles.stack}><Forecast data={data} /><Monthly data={data} report={report} /></div>
-    <div className={styles.stack}><Sections data={data} /><WeakSpots data={data} /><Sittings data={data} /></div>
+    <div className={styles.stack}><Forecast data={data} /><Monthly data={data} report={report} /><Sittings data={data} /></div>
+    <div className={styles.stack}><Sections data={data} /><WeakSpots data={data} /></div>
   </div>;
 }
 
@@ -282,8 +296,10 @@ function LockedNote({ exam }: { exam: string }) {
     : <>{name}-ийн Pro багц удахгүй нээгдэнэ.</>}</p>;
 }
 
-export function ProgressView({ report, exam }: { report: ProgressReport; exam?: string }) {
-  const locked = report.locked.map(exam => <LockedNote key={exam} exam={exam} />);
+export function ProgressView({ report, exam, covered }: { report: ProgressReport; exam?: string; covered: readonly string[] }) {
+  // A Workshop tile opens the page on its exam: when the plans do not cover that exam, say so instead of silently showing another.
+  const asked = exam && exam in EXAM_NAME && !covered.includes(exam) ? exam : null;
+  const locked = [...new Set([...(asked ? [asked] : []), ...report.locked])].map(exam => <LockedNote key={exam} exam={exam} />);
   if (!report.tracks.length) return <>
     <section className={styles.card}><h2>Эхлэхэд бэлэн</h2><p className={styles.muted}>Бүтэн mock өгөх, эсвэл дадлагын горимд асуулт шалгасны дараа энд таны онооны таамаг, хэсэг бүрийн явц, сул тал гарна.</p><Link className="button" href="/exams">Mock сонгох →</Link></section>
     <NotStarted report={report} />
@@ -294,8 +310,8 @@ export function ProgressView({ report, exam }: { report: ProgressReport; exam?: 
   const active = chosen ?? report.tracks[0];
   return <>
     {report.tracks.length > 1 || report.notStarted.length ? <nav className={styles.chips} aria-label="Шалгалт">
-      <Link href="/workspace/progress" aria-current={overview ? "page" : undefined}>Тойм</Link>
-      {report.tracks.map(item => <Link key={item.track} href={"/workspace/progress?exam=" + item.track} aria-current={!overview && item.track === active.track ? "page" : undefined}>{item.label}</Link>)}
+      <Link href="/labs/progress" aria-current={overview ? "page" : undefined}>Тойм</Link>
+      {report.tracks.map(item => <Link key={item.track} href={"/labs/progress?exam=" + item.track} aria-current={!overview && item.track === active.track ? "page" : undefined}>{item.label}</Link>)}
     </nav> : null}
     {overview ? <Overview report={report} /> : <TrackDetail data={active} report={report} />}
     {locked}

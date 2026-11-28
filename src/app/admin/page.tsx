@@ -277,7 +277,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
           {([["free","Үнэгүй (бүх бүртгэл)"],...subscriptionPlans.map(plan=>[plan.program,plan.title] as const)] as const).map(([key,label])=><AdminCreditForm key={key} allowanceKey={key} title={label} credits={allowances[key as keyof typeof allowances]} fallback={defaults[key as keyof typeof defaults]}/>)}
         </ul>
         {last}
-        <How><p>Үнэгүй кредит бүх баталгаажсан бүртгэлд сар бүрийн 1-нд шинэчлэгдэнэ. Багцын кредит багцын сар бүр нэмэгдэж, ашиглаагүй нь багц дуустал хадгалагдана; багц дуусахад тэглэгдэнэ.</p><p>Өөрчлөлт одоогийн үлдэгдэлд шууд нөлөөлнө; зарцуулсан кредит буцахгүй. Үйлдэл бүрийн кредитийн үнэ DeepSeek-ийн токены үнээр кодонд тогтмол (<Link href="/admin?tab=credits">AI кредит</Link>).</p></How>
+        <How><p>Үнэгүй кредит баталгаажсан бүртгэл бүрт бүртгүүлсэн өдрөөс нь тоолсон сар бүр шинэчлэгдэнэ (сарын 1-нд биш). Багцын кредит багцын сар бүр нэмэгдэнэ; ашиглаагүй нь зөвхөн нэг сарынх хүртэл дараагийн сард шилжинэ, илүү нь шатна (нэг багц хамгийн ихдээ хоёр сарын кредиттэй). Багц дуусахад тэглэгдэнэ.</p><p>Өөрчлөлт одоогийн үлдэгдэлд шууд нөлөөлнө; зарцуулсан кредит буцахгүй. Үйлдэл бүрийн кредитийн үнэ DeepSeek-ийн токены үнээр кодонд тогтмол (<Link href="/admin?tab=credits">AI кредит</Link>).</p></How>
       </>);
     }
 

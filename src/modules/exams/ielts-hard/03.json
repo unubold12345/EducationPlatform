@@ -1,0 +1,680 @@
+{
+  "listening": {
+    "1": {
+      "text": "Surname: ____",
+      "explanation": "Benson is the name his partner booked under last year. Evidence: “under the name Benson, but this booking is for me: Bennett”"
+    },
+    "2": {
+      "text": "Day of the introductory workshop: ____"
+    },
+    "3": {
+      "text": "Month of the workshop: ____"
+    },
+    "4": {
+      "text": "Fee: £____",
+      "answers": [
+        "forty",
+        "40",
+        "£40",
+        "40 pounds",
+        "forty pounds"
+      ]
+    },
+    "5": {
+      "text": "Room: ____",
+      "answers": [
+        "Maple",
+        "Maple room"
+      ]
+    },
+    "6": {
+      "text": "Participants should bring their own ____",
+      "answers": [
+        "bicycle",
+        "bike"
+      ],
+      "explanation": "No riding takes place, so a helmet is not the point, and stands and tools are supplied. Evidence: “Bring your bicycle, because the fittings on a demonstration model may differ from yours”"
+    },
+    "7": {
+      "text": "The first component that everyone works on: ____",
+      "answers": [
+        "brakes"
+      ],
+      "explanation": "He is most interested in gears, but the tutor starts with a basic safety check. Evidence: “Mention that to the tutor, but everyone begins with brakes”"
+    },
+    "8": {
+      "text": "Recommended parking: the ____ parking area",
+      "answers": [
+        "market"
+      ],
+      "explanation": "The station car park is cheaper for a whole day but a long way off. Evidence: “Use the market parking area for this visit. Its pedestrian exit is beside our workshop door”"
+    },
+    "9": {
+      "text": "Pay by ____ at the desk on the day",
+      "answers": [
+        "card"
+      ],
+      "explanation": "Cheques are no longer accepted. Evidence: “We've stopped accepting those. You can use a card at the desk on the day”"
+    },
+    "10": {
+      "text": "Maximum number in a group: ____",
+      "answers": [
+        "ten",
+        "10"
+      ],
+      "explanation": "The limit used to be twelve. Evidence: “We used to allow twelve, but the tutor found she couldn't check everyone's work properly. Now the maximum is ten”"
+    },
+    "11": {
+      "text": "Before the hub opened, the building was used as a ____",
+      "answers": [
+        "bakery"
+      ],
+      "explanation": "The speaker stresses that the hub is not a shop. Evidence: “Some of you know this building from years ago, when it was a bakery”"
+    },
+    "12": {
+      "text": "Visitors should come in through the ____ entrance",
+      "answers": [
+        "west"
+      ],
+      "explanation": "The doors on the other side lead into the delivery yard. Evidence: “Please come through the west entrance”"
+    },
+    "13": {
+      "text": "Empty containers should be left on the ____ close to where food is packed",
+      "answers": [
+        "shelves"
+      ],
+      "explanation": "They do not go in the freezers, even when the food collected must be kept cold. Evidence: “Empty reusable containers go on the shelves near the packing table”"
+    },
+    "14": {
+      "text": "If visitors forget their ____, the hub has a few spare ones, but these can run out",
+      "answers": [
+        "bags"
+      ],
+      "explanation": "Evidence: “Please bring bags. We have a small supply for people who arrive without them, but it can run out at busy sessions”"
+    },
+    "15": {
+      "text": "Up-to-date collection times are shown on the ____ in the middle of the hall",
+      "answers": [
+        "noticeboard",
+        "notice board",
+        "notice-board"
+      ],
+      "explanation": "Information is no longer put in the front window. Evidence: “Collection arrangements appear on the noticeboard in the centre of the hall”"
+    },
+    "16": {
+      "text": "The demonstration kitchen is mainly used to",
+      "options": [
+        "cook complete meals for local households to take away",
+        "show methods people can use in their own kitchens",
+        "let staff inspect food that donors have brought"
+      ],
+      "answers": [
+        "show methods people can use in their own kitchens"
+      ],
+      "explanation": "Complete meals are not prepared, and the inspection of donations is mentioned later for another reason. Evidence: “a volunteer shows a technique you can use at home, such as storing vegetables or using an unfamiliar ingredient”"
+    },
+    "17": {
+      "text": "According to the speaker, a fixed daily collection time would",
+      "options": [
+        "suit the volunteers better than the present system",
+        "make it unnecessary to inspect food before it is shared",
+        "sometimes mean people waited before any food was ready"
+      ],
+      "answers": [
+        "sometimes mean people waited before any food was ready"
+      ],
+      "explanation": "Changes are not made for volunteers' convenience, and donated food must still be inspected. Evidence: “We could advertise a fixed time, but that would sometimes leave visitors waiting with nothing ready”"
+    },
+    "18": {
+      "text": "What does the speaker say about ingredient information?",
+      "options": [
+        "Visitors may have to wait while a label is checked",
+        "It is given only to people who have registered",
+        "Volunteers can usually judge contents by appearance"
+      ],
+      "answers": [
+        "Visitors may have to wait while a label is checked"
+      ],
+      "explanation": "No registration or fee is needed, and appearance should not be relied on. Evidence: “A volunteer may need to consult the original label, so allow a moment rather than relying on how a product looks”"
+    },
+    "19": {
+      "text": "What does the speaker say about the hub's records?",
+      "options": [
+        "They help staff learn about people's shopping habits",
+        "They are used to set collection times",
+        "They give storage the same importance as quantity"
+      ],
+      "answers": [
+        "They give storage the same importance as quantity"
+      ],
+      "explanation": "The speaker says the records are not about private shopping habits. Evidence: “A large donation is not automatically useful if there is nowhere suitable to keep it until collection, so storage information matters alongside quantities”"
+    },
+    "20": {
+      "text": "Why are visitors asked to speak to the coordinator rather than leave a note?",
+      "options": [
+        "Notes on the wall are taken down after each session",
+        "A note might not be read until it is too late to help",
+        "The coordinator must approve any change to a collection"
+      ],
+      "answers": [
+        "A note might not be read until it is too late to help"
+      ],
+      "explanation": "Evidence: “A suggestion left on a wall might be read only after the session, when it is too late to help with your collection”"
+    },
+    "21": {
+      "text": "Why did the students change the focus of their project?",
+      "options": [
+        "People's memories of fares were inconsistent",
+        "Fares could already be found in documents",
+        "Interviews could not cover the whole timetable"
+      ],
+      "answers": [
+        "People's memories of fares were inconsistent"
+      ],
+      "explanation": "Prices will be checked in documents only if they become relevant. Evidence: “We began by trying to reconstruct exact fares, but people remember those differently”"
+    },
+    "22": {
+      "text": "Why will the students also approach several community groups?",
+      "options": [
+        "The tram club offered too few volunteers",
+        "They want to hear from people with varied experiences",
+        "They hope to cover a complete cross-section of the town"
+      ],
+      "answers": [
+        "They want to hear from people with varied experiences"
+      ],
+      "explanation": "The problem with the club is its members' shared interest, and a full cross-section is not claimed. Evidence: “That may bring in people who used the system for work and people who disliked it”"
+    },
+    "23": {
+      "text": "What does the tutor say about photographs that participants bring?",
+      "options": [
+        "They should be discouraged so every interview is the same",
+        "Memories they prompt are less reliable than unaided ones",
+        "The interviewer should note how they influence the answers"
+      ],
+      "answers": [
+        "The interviewer should note how they influence the answers"
+      ],
+      "explanation": "Both kinds of account are valuable, though different. Evidence: “record when an object enters the conversation and what it appears to prompt”"
+    },
+    "24": {
+      "text": "How will the students now begin each interview?",
+      "options": [
+        "by letting people recount a journey freely",
+        "by asking whether the old service was more reliable",
+        "by asking about details of a journey"
+      ],
+      "answers": [
+        "by letting people recount a journey freely"
+      ],
+      "explanation": "The original leading question is dropped, and detailed questions come afterwards. Evidence: “We could begin with an open invitation to describe a journey, then ask about particular details”"
+    },
+    "25": {
+      "text": "If a participant gives a date that conflicts with the history book, the students should",
+      "options": [
+        "correct it in the transcript to match the book",
+        "give both the recalled and the recorded date",
+        "treat the memory as unreliable on that point"
+      ],
+      "answers": [
+        "give both the recalled and the recorded date"
+      ],
+      "explanation": "The tutor rules out silently replacing the date and deciding what a discrepancy means without evidence. Evidence: “Don't silently replace it while transcribing… So we might report both the remembered sequence and the documentary date”"
+    },
+    "26": {
+      "text": "What does the tutor say about long pauses in the recordings?",
+      "options": [
+        "They usually show doubt about the facts",
+        "They should be cut to make the transcripts easier to read",
+        "They should stay where they affect the meaning"
+      ],
+      "answers": [
+        "They should stay where they affect the meaning"
+      ],
+      "explanation": "Cutting them was the students' idea, and a pause does not always mean doubt about facts. Evidence: “Retain them where they affect interpretation. A pause before an answer may change how a reader understands the exchange”"
+    },
+    "27": {
+      "text": "What does the tutor advise about two very different memories of the same route?",
+      "options": [
+        "check where and when each person travelled",
+        "leave both accounts out of the analysis",
+        "combine them into one agreed version of events"
+      ],
+      "answers": [
+        "check where and when each person travelled"
+      ],
+      "explanation": "The accounts need not be merged into one before they are worth discussing. Evidence: “Investigate the contrast. They may have travelled at different times or from different stops”"
+    },
+    "28": {
+      "text": "Before the recordings go online, the students must",
+      "options": [
+        "ask every participant for permission again",
+        "confirm that each speaker seemed happy to be recorded",
+        "check the record of what each person agreed to"
+      ],
+      "answers": [
+        "check the record of what each person agreed to"
+      ],
+      "explanation": "Participants are contacted only if a use is not covered, and an impression of happiness is not enough. Evidence: “Check the reviewed permission record first”"
+    },
+    "29": {
+      "text": "What is the tutor's view of having more than one interpretation of an interview?",
+      "options": [
+        "It suggests the interviews were badly conducted",
+        "It should be shown openly where it matters",
+        "Every difference should be listed in full"
+      ],
+      "answers": [
+        "It should be shown openly where it matters"
+      ],
+      "explanation": "The tutor says it need not be a weakness, but warns against cataloguing every minor difference. Evidence: “It may, and that needn't be a weakness. Present the disagreement clearly when it matters”"
+    },
+    "30": {
+      "text": "What will the students do before Friday?",
+      "options": [
+        "test the revised questions on a classmate",
+        "start recording the first interviews",
+        "send the tutor the consent wording on its own"
+      ],
+      "answers": [
+        "test the revised questions on a classmate"
+      ],
+      "explanation": "Recording must wait until the guide is revised, and the tutor wants the questions and consent wording together. Evidence: “We'll try them with a classmate, then bring the draft on Friday”"
+    },
+    "31": {
+      "text": "____ vessels are a useful point of comparison but raise other questions about how they were made and survived",
+      "answers": [
+        "glass"
+      ],
+      "explanation": "Evidence: “Glass vessels provide a useful comparison, but they raise different questions about manufacture and preservation”"
+    },
+    "32": {
+      "text": "Fragments should not be grouped simply by how attractive they would look on ____",
+      "answers": [
+        "display"
+      ],
+      "explanation": "Evidence: “rather than sorting them solely by how attractive they look in a display”"
+    },
+    "33": {
+      "text": "A ____ may show how a vessel was held but seldom gives its diameter",
+      "answers": [
+        "handle"
+      ],
+      "explanation": "The rim, not this feature, is used to estimate the size of the opening. Evidence: “A handle may suggest how the vessel was held, but usually cannot provide that diameter on its own”"
+    },
+    "34": {
+      "text": "Plenty of fragments could be the result of heavier ____, not of a greater number of vessels",
+      "answers": [
+        "breakage"
+      ],
+      "explanation": "Evidence: “A larger number of fragments may reflect more intensive breakage rather than more complete vessels”"
+    },
+    "35": {
+      "text": "A dark patch could be caused by conditions in the ____ rather than by the clay that was used",
+      "answers": [
+        "kiln"
+      ],
+      "explanation": "Evidence: “A dark patch may reflect conditions inside the kiln rather than a different raw ingredient or the later use of the vessel”"
+    },
+    "36": {
+      "text": "Notes on cleaning and ____ help to show whether a trace is ancient or more recent",
+      "answers": [
+        "handling"
+      ],
+      "explanation": "Evidence: “They also retain information about cleaning and handling, which can help distinguish an ancient trace from material introduced after excavation”"
+    },
+    "37": {
+      "text": "A fragment from a sealed ____ deposit means something different from one picked up loosely in a field",
+      "answers": [
+        "floor"
+      ],
+      "explanation": "Evidence: “A vessel fragment from a sealed floor deposit has a different evidential relationship from one collected loosely on a field surface”"
+    },
+    "38": {
+      "text": "Researchers sort pieces into categories according to form, material and ____",
+      "answers": [
+        "decoration"
+      ],
+      "explanation": "Evidence: “Researchers define categories using features such as shape, material and decoration”"
+    },
+    "39": {
+      "text": "Similar pottery at two sites might indicate trade, a common workshop or ____",
+      "answers": [
+        "imitation"
+      ],
+      "explanation": "Evidence: “Finding similar pottery at two sites may suggest exchange, shared production or imitation”"
+    },
+    "40": {
+      "text": "During burial, soil can get into ____ and leave chemical traces",
+      "answers": [
+        "cracks"
+      ],
+      "explanation": "Evidence: “Soil is one source of contamination. It can enter cracks during burial and leave chemical traces on the surface”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "Complete the sentence with ONE WORD from the passage: The timetable had hardly altered, although work, ____ and health care on the island had all changed.",
+      "answers": [
+        "schooling"
+      ],
+      "explanation": "Evidence: “Its timetable had changed little for years, despite changes in employment, schooling and medical services”"
+    },
+    "2": {
+      "text": "Complete the sentence with ONE WORD from the passage: Ticket data could not reveal a job ____ that someone gave up because their shift finished after the last boat home.",
+      "answers": [
+        "application"
+      ],
+      "explanation": "Evidence: “They did not show a job application abandoned because a shift ended after the last return boat”"
+    },
+    "3": {
+      "text": "Complete the sentence with ONE WORD from the passage: Passengers carrying shopping were given a marked ____ area where bags could be put down safely.",
+      "answers": [
+        "luggage"
+      ],
+      "explanation": "Evidence: “people carrying shopping needed a place to set bags down safely. The operator introduced a limited reservation option and marked a luggage area”"
+    },
+    "4": {
+      "text": "Complete the sentence with ONE WORD from the passage: Telephone booking was kept because unfamiliar online forms and poor ____ could stop some people from booking.",
+      "answers": [
+        "connectivity"
+      ],
+      "explanation": "Evidence: “because unreliable connectivity and unfamiliarity with online forms could otherwise become new barriers”"
+    },
+    "5": {
+      "text": "Participants were asked to estimate how often they would travel if the timetable suited them better.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph B: Evidence: “Participants were asked for specific recent cases rather than general predictions about how often they might travel in an ideal future”"
+    },
+    "6": {
+      "text": "There were fewer weather cancellations during the trial than in earlier years.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph D: The passage warns that a month with few cancellations could flatter a timetable, but it does not compare cancellations during the trial with earlier years."
+    },
+    "7": {
+      "text": "Some islanders said the new timetable had allowed them to take work they had previously turned down.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph E: Evidence: “Some residents reported accepting shifts they had previously refused”"
+    },
+    "8": {
+      "text": "a reason why sales figures could overstate the effect of a change",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Evidence: “Ticket sales rose, but some passengers had simply moved from an earlier boat to the new one”"
+    },
+    "9": {
+      "text": "the view that what travellers are told is part of what they are offered",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Evidence: “Staff were trained to communicate uncertainty about the next sailing… The quality of information was treated as part of the service”"
+    },
+    "10": {
+      "text": "a warning against making a value judgment look like a technical result",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Evidence: “Hiding those trade-offs inside a single claim of efficiency would have made a political choice look like an unavoidable numerical conclusion”"
+    },
+    "11": {
+      "text": "why a partly adopted schedule would be assessed again",
+      "answers": [
+        "H"
+      ],
+      "explanation": "Evidence: “Orwick retained part of the trial schedule and committed to reviewing it after a full year”"
+    },
+    "12": {
+      "text": "Why was the connection margin shown openly to passengers?",
+      "options": [
+        "so the bus company could change its departure times",
+        "to explain why a faster boat was not required",
+        "because the bus now left before the ferry arrived",
+        "so passengers could tell planned waits from failures"
+      ],
+      "answers": [
+        "so passengers could tell planned waits from failures"
+      ],
+      "explanation": "The bus leaving early was the original problem, and the faster boat is mentioned in another connection. Evidence: “The margin was displayed openly, so passengers could distinguish scheduled waiting from an unexplained failure to depart”"
+    },
+    "13": {
+      "text": "What does the writer say about a sailing that few people use?",
+      "options": [
+        "It may be worth keeping for essential journeys",
+        "It should be withdrawn whenever its costs are high",
+        "It must be kept if residents have asked for it",
+        "It costs more per crossing than a busier sailing"
+      ],
+      "answers": [
+        "It may be worth keeping for essential journeys"
+      ],
+      "explanation": "Cost still matters, but not every requested departure has to be provided. Evidence: “A lightly used sailing could still be important if it enabled essential journeys that no alternative served”"
+    },
+    "14": {
+      "text": "Complete the sentence with ONE WORD from the passage: Learners struggled when a bird was in motion against a bright ____.",
+      "answers": [
+        "sky"
+      ],
+      "explanation": "Evidence: “struggled when a moving bird appeared against a bright sky”"
+    },
+    "15": {
+      "text": "Complete the sentence with ONE WORD from the passage: In the first session, learners described a bird's body shape, how it flew and how its ____ related to its head.",
+      "answers": [
+        "beak"
+      ],
+      "explanation": "Evidence: “body shape, flight pattern and the relationship between beak and head”"
+    },
+    "16": {
+      "text": "Complete the sentence with ONE WORD from the passage: Learners who had heard only one clear recording might lose confidence when wind, ____ and other birds could also be heard.",
+      "answers": [
+        "traffic"
+      ],
+      "explanation": "Evidence: “Playing one clean recording repeatedly could produce confidence that disappeared amid wind, traffic and other birds”"
+    },
+    "17": {
+      "text": "Complete the sentence with ONE WORD from the passage: At the second site, tutors chose shared comparison ____ instead of expecting the same birds to be seen.",
+      "answers": [
+        "tasks"
+      ],
+      "explanation": "Evidence: “tutors selected common comparison tasks rather than expecting identical sightings”"
+    },
+    "18": {
+      "text": "Some learners were frustrated at first when they were not given a name after every sighting.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph B: Evidence: “This was initially frustrating for participants who expected a correct label after every sighting”"
+    },
+    "19": {
+      "text": "The tutors did not tell learners why the practice examples were arranged as they were.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph C: Evidence: “Tutors explained why examples were arranged this way”"
+    },
+    "20": {
+      "text": "Some participants disturbed birds while trying to get a better photograph.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph G: Participants were reminded not to disturb wildlife, but the passage does not say that anyone did."
+    },
+    "21": {
+      "text": "an attempt to rule out familiarity as an explanation for progress",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Evidence: “Familiarity with the first reserve might otherwise explain improved performance”"
+    },
+    "22": {
+      "text": "a comparison between what a device records and what a person hears",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Evidence: “recognising that a microphone and a human listener do not necessarily capture the same balance”"
+    },
+    "23": {
+      "text": "the risk of taking one image as typical of a species",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Evidence: “Without both kinds of variation, a learner might memorise one picture or assume that every difference indicated a different bird”"
+    },
+    "24": {
+      "text": "a recognition that results from two versions of a test cannot simply be compared",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Evidence: “Scores from the two quizzes were not treated as directly interchangeable, because the tasks and marking rules had changed”"
+    },
+    "25": {
+      "text": "What did the tutors do in the revised first session?",
+      "options": [
+        "named each bird before learners described it",
+        "said when a sighting fitted only a broad group",
+        "concentrated on identifying single species quickly",
+        "rewarded learners who gave the most precise names"
+      ],
+      "answers": [
+        "said when a sighting fitted only a broad group"
+      ],
+      "explanation": "Learners described features before consulting a name, and a precise-looking name was valued less than a careful description. Evidence: “Tutors modelled uncertainty, saying when a glimpse supported a broad group but not a species”"
+    },
+    "26": {
+      "text": "According to paragraph H, an expert is someone who",
+      "options": [
+        "relies on examples clearer than real life",
+        "makes a confident display of certainty",
+        "can name a bird faster than other observers",
+        "knows when a view gives too little evidence"
+      ],
+      "answers": [
+        "knows when a view gives too little evidence"
+      ],
+      "explanation": "Experts are described as more than people who name birds instantly. Evidence: “they were also people who knew when the available view was insufficient”"
+    },
+    "27": {
+      "text": "Complete the sentence with ONE WORD from the passage: It would have been dangerous to use the player's original ____.",
+      "answers": [
+        "battery"
+      ],
+      "explanation": "Evidence: “The original battery was unsafe”"
+    },
+    "28": {
+      "text": "Complete the sentence with ONE WORD from the passage: A former owner seems to have fitted a longer headphone cable so that the player could be used at a ____.",
+      "answers": [
+        "desk"
+      ],
+      "explanation": "Evidence: “A previous owner had replaced the headphone cable with a longer one, apparently to use the player at a desk”"
+    },
+    "29": {
+      "text": "Complete the sentence with ONE WORD from the passage: What visitors heard could be affected by modern headphones and ____ control.",
+      "answers": [
+        "volume"
+      ],
+      "explanation": "Evidence: “modern headphones and volume control could change what was perceived”"
+    },
+    "30": {
+      "text": "Complete the sentence with ONE WORD from the passage: Staff documented file formats, the behaviour of the ____ and the reasons for choosing each version.",
+      "answers": [
+        "interface"
+      ],
+      "explanation": "Evidence: “Staff recorded file formats, interface behaviour and the reasons for selecting each version”"
+    },
+    "31": {
+      "text": "The curators' first plan was to display the player as an object complete in itself.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph A: Evidence: “Curators initially planned to display the device as a self-contained object”"
+    },
+    "32": {
+      "text": "Fewer visitors mistook the replica for the original after the explanation was enlarged.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph E: The passage describes the changes the team made, but not their effect on visitors."
+    },
+    "33": {
+      "text": "Where no testimony existed, the team wrote accounts to fill the gaps.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph F: Evidence: “Expanding context did not justify inventing missing testimony”"
+    },
+    "34": {
+      "text": "a decision not to reverse a modification made by an owner",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Evidence: “Removing that alteration would have made the device look more like a factory example while erasing evidence of use. The museum retained it”"
+    },
+    "35": {
+      "text": "the recognition that two related duties need not be met in the same way",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Evidence: “Keeping an original medium safe and making its contents available were related responsibilities, but they did not have to be fulfilled by the same physical action”"
+    },
+    "36": {
+      "text": "a distinction between the kinds of fact that different sources can establish",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Evidence: “A memory could illuminate meaning without establishing a precise production date. Conversely, a specification sheet could establish technical features”"
+    },
+    "37": {
+      "text": "why the examples that remain may give a one-sided picture",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Evidence: “Broken, heavily used or inexpensive examples were less likely to survive. The player on display therefore could not represent every user's experience”"
+    },
+    "38": {
+      "text": "Why did the team enlarge the explanation beside the replica?",
+      "options": [
+        "mainly to avoid complaints from visitors",
+        "because the replica included some historic parts",
+        "to stop visitors drawing false conclusions",
+        "because visitors found the controls hard to use"
+      ],
+      "answers": [
+        "to stop visitors drawing false conclusions"
+      ],
+      "explanation": "The writer says complaints were not the main concern, and the replica had no historic parts. Evidence: “If visitors misunderstood which evidence they were encountering, the interactive feature could teach the wrong lesson about the object's condition”"
+    },
+    "39": {
+      "text": "What was the purpose of the transcript?",
+      "options": [
+        "to offer a limited alternative if the station failed",
+        "to reproduce the sound of the recordings more faithfully",
+        "to reduce the cost of replacement equipment",
+        "to replace the copies kept for preservation"
+      ],
+      "answers": [
+        "to offer a limited alternative if the station failed"
+      ],
+      "explanation": "The museum did not claim that it reproduced sound, and replacement equipment was budgeted for separately. Evidence: “A simple transcript supplied another route to the content if the station failed”"
+    },
+    "40": {
+      "instruction": "",
+      "text": "Which statement best summarises the passage?",
+      "options": [
+        "Replicas recreate how first owners used old devices",
+        "Objects should be returned to their original state before display",
+        "Former users' memories give the most reliable account of a device",
+        "Explaining its choices helps a museum show what has survived"
+      ],
+      "answers": [
+        "Explaining its choices helps a museum show what has survived"
+      ],
+      "explanation": "The writer presents preservation as a series of accountable choices rather than a return to an original state. Evidence: “Making those decisions visible allowed visitors to understand both what had survived and the work required to interpret it”"
+    }
+  }
+}

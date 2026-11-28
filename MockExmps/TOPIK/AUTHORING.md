@@ -90,6 +90,9 @@ question. Sets appear in number order.
   37–38 an educational programme (two speakers), 39–40 a talk that starts mid-discussion (so 39 asks what came before),
   41–42 lecture, 43–44 documentary narration, 45–46 lecture, 47–48 talk show, 49–50 lecture. Monologue blocks
   (33–36, 41–46, 49–50, and 3, 14, 15) have one speaker. From 31 on scripts run 400–700 characters.
+- No printed option or question may contain a whole spoken turn of 12 or more characters (`tests/topik.test.mjs`
+  checks that the page carries no script). When the key echoes a greeting (`네, 새해 복 많이 받으세요.`), let the
+  speaker add a name or a word (`유나 씨, 새해 복 많이 받으세요.`).
 
 ### Pictures and charts
 
@@ -120,7 +123,9 @@ question. Sets appear in number order.
   `"from"`, `"to"`. TOPIK Ⅱ 5–8 are short advertising or campaign copy (one or two lines, no product name that gives the
   answer away); the options are noun phrases (`식당`, `건강 관리`, `안전 수칙`, `상품 안내` …).
 - TOPIK Ⅰ 31–33: two short sentences; options are single nouns. 34–39: one or two sentences with `(    )`; 34 a particle,
-  35 a noun, 36 an adverb, 37 an adjective, 38–39 verbs (options in the same form). 40–42: three of the options match the
+  35 a noun, 36 an adverb, 37 an adjective, 38–39 verbs (options in the same form). When a particle follows the blank
+  (`(    )을`, `(    )를`, `(    )이/가`, `(    )은/는`, `(    )와/과`, `(    )(으)로`), every option must take that form, or
+  grammar rules options out (`(    )을 켰습니다` cannot offer 의자). 40–42: three of the options match the
   document and one does not (the key). 43–48: 2–3 sentence texts in the first person (저는 …); 46–48 options say what
   the writer thinks or wants. 49–70: 150–330 characters per text.
 - TOPIK Ⅱ 1–2 grammar blank in one sentence (options: four endings or connectives on the same stem); 3–4 an underlined

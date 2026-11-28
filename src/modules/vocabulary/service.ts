@@ -264,7 +264,8 @@ export async function deleteDeck(userId: string, id: string, withWords: boolean)
  * Save a reviewed list (a file scan's chosen words) in one go. Words already in the bank are skipped,
  * the bank size is enforced, and the words can go straight into an owned deck or a new one.
  */
-async function addWords(userId: string, input: { words: WordFields[]; deckId: string | null; deckName: string | null; sourceName: string | null }) {
+// Exported for the Workshop's English word decks (english-words/service.ts), which add server-side deck words.
+export async function addWords(userId: string, input: { words: WordFields[]; deckId: string | null; deckName: string | null; sourceName: string | null }) {
   const db = getDb();
   const [total, limit] = await Promise.all([db.vocabularyWord.count({ where: { userId } }), vocabularyLimit(userId)]);
   if (total >= limit) throw new ApiError(409, bankFullMessage(limit));
@@ -365,8 +366,21 @@ export async function importVocabulary(userId: string, request: Request): Promis
   const selectionRequest = cleanUserRequest(rawRequest);
   const requested = readImportCount(field(form, "count"));
   if (requested === null) throw new ApiError(400, `Үгийн тоо 1–${VOCABULARY_LIMITS.importWords} байна.`);
-  const language: ImportLanguage = languageValue;
-  const level: ImportLevel = levelValue, kind: ImportKind = kindValue;
+  return scanVocabulary(userId, upload, { language: languageValue, level: levelValue, kind: kindValue, request: selectionRequest, requested });
+}
+
+/**
+ * The same scan on text the server already holds: one part of the student's own Reading Lab book (2026-11-23). The
+ * caller has checked the plan and the book's owner; the price, the bank size and the review step are the import's.
+ */
+export function importVocabularyText(userId: string, input: { name: string; text: string; language: ImportLanguage; requested: number }): Promise<ImportReply> {
+  return scanVocabulary(userId, { kind: "text", name: input.name, text: input.text }, { language: input.language, level: "any", kind: "any", request: "", requested: input.requested });
+}
+
+type ScanSource = Awaited<ReturnType<typeof readUploadedSource>> | { kind: "text"; name: string; text: string };
+
+async function scanVocabulary(userId: string, upload: ScanSource, options: { language: ImportLanguage; level: ImportLevel; kind: ImportKind; request: string; requested: number }): Promise<ImportReply> {
+  const { language, level, kind, request: selectionRequest, requested } = options;
   const name = upload.name;
 
   await ensureNoTimedExam(userId);
@@ -400,7 +414,7 @@ export async function importVocabulary(userId: string, request: Request): Promis
       messages = vocabularyMessages({ images: upload.images, language, truncated: false, request: selectionRequest, limit: wanted, level, kind });
       source = { name, kind: "image", pages: pictures, truncated: false };
     } else {
-      const extracted = await extractDocument(name, upload.bytes);
+      const extracted = upload.kind === "text" ? { kind: "book", text: upload.text, pages: undefined } : await extractDocument(name, upload.bytes);
       const cleaned = cleanSourceText(extracted.text);
       if (cleaned.text.length < MIN_TEXT) throw new ApiError(422, "Файлаас үг оруулах хангалттай текст олдсонгүй. Илүү бүрэн файл оруулна уу.");
       readChars = cleaned.text.length;

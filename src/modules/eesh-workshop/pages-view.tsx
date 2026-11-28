@@ -5,7 +5,6 @@ import { drillHref, type DrillChoice, type EeshInsights, type EeshProgress } fro
 import { EeshDrill } from "./drill";
 import type { EeshForecast } from "./forecast";
 import type { FormulaSection } from "./formulas-data";
-import { EeshPace } from "./pace";
 import { EeshFrame } from "./frame";
 import { workshopPage, type WorkshopPageId } from "./pages";
 import { EeshPlan } from "./plan-view";
@@ -70,16 +69,6 @@ export function EeshYearsView({ insights, viewer, initial }: { insights: EeshIns
   </Frame>;
 }
 
-export function EeshPaceView({ insights, choices, viewer, target }: { insights: EeshInsights; choices: DrillChoice[]; viewer: Viewer; target: number }) {
-  const latest = insights.formats.at(-1)!;
-  return <Frame insights={insights} id="pace" lead={`${latest.year} оны ЭЕШ: ${latest.minutes} минутад ${latest.part1.count + latest.part2.count} асуулт, даалгавар. I хэсгийн нэг асуултад ойролцоогоор ${target} секунд; арван асуултаар хэмнэлээ шалгана.`}
-    note="Цаг хэмжигч зөвхөн таны хөтөч дээр ажиллана: хариуг хугацаанаас үл хамааран шалгаж, тухайн mock-ийн дадлагад хадгална. Бүтэн mock-ийн цагтай шалгалт тусдаа.">
-    <section className={styles.section} aria-label="Хэмнэлийн дасгал">
-      <EeshPace subject={insights.subject} choices={choices} signedIn={viewer.signedIn} open={viewer.open} total={insights.papers} target={target} />
-    </section>
-  </Frame>;
-}
-
 export function EeshPlanView({ insights, forecast, progress, viewer }: { insights: EeshInsights; forecast: EeshForecast; progress: EeshProgress | null; viewer: Viewer }) {
   const topics = forecast.topics.map(topic => ({ id: topic.id, label: topic.label, domain: topic.domain, points: topic.points, p: topic.p, drill: topic.drill }));
   return <Frame insights={insights} id="plan" lead={<>Зорилтот оноогоо тавихад {forecast.target} оны <Link href={`/labs/eesh/${insights.subject}/forecast`}>таамаг</Link> дахь сэдэв бүрийн оноо, таны тухайн сэдвийн гүйцэтгэлээр аль сэдэв хамгийн их оноо нэмэхийг эрэмбэлнэ. {viewer.signedIn ? "" : "Нэвтэрвэл таны шалгасан хариултаар тооцно."}</>}>
@@ -95,7 +84,7 @@ export function EeshFormulasView({ insights, sections }: { insights: EeshInsight
   const ordered = [...sections].filter(section => byTopic.has(section.topic)).sort((a, b) => rank.get(a.topic)! - rank.get(b.topic)!);
   const count = ordered.reduce((sum, section) => sum + section.items.length, 0);
   return <Frame insights={insights} id="formulas" lead={`${ordered.length} сэдвийн ${count} томьёо, ${insights.years.length} жилийн mock-д хамгийн их гарсан сэдвээс эхлэн. Сэдэв бүрээс шууд дасгал руу орно.`}
-    note="Томьёог энэ сайт бэлтгэсэн бөгөөд багш хараахан хянаагүй тул сурах бичигтэйгээ тулгаж хэрэглэнэ үү. Сэдвийн дараалал, оноо нь энэ сайтын ЭЕШ mock-уудаас.">
+    note="Сэдвийн дараалал, оноо нь энэ сайтын ЭЕШ mock-уудаас.">
     <nav className={styles.formulaNav} aria-label="Сэдвүүд">{ordered.map(section => <a key={section.topic} href={"#f-" + section.topic}>{byTopic.get(section.topic)!.label}</a>)}</nav>
     <div className={styles.formulaGrid}>{ordered.map(section => {
       const topic = byTopic.get(section.topic)!;
@@ -120,7 +109,7 @@ export function EeshToolsView({ insights, viewer }: { insights: EeshInsights; vi
     biology: "Удамшлын бодлогын Пеннетийн торыг гараар зурахын өмнө шалгах: гамет, генотип, фенотипийн харьцаа.",
     english: "Үгийн хэлбэр, phrasal verb, хэлц үгийн дасгал. Алдсан үгээ нэг товчоор үгийн сандаа хадгалж, давтана.",
   }[insights.subject as "chemistry" | "physics" | "biology" | "english"];
-  return <Frame insights={insights} id="tools" lead={lead} note="Дасгалын өгөгдлийг энэ сайт бэлтгэсэн (ЭЕШ-ийн асуулт биш) бөгөөд багш хараахан хянаагүй. Хариу, оноо хадгалагдахгүй; зөвхөн үгийн санд хадгалсан үг үлдэнэ.">
+  return <Frame insights={insights} id="tools" lead={lead} note="Хариу, оноо хадгалагдахгүй; зөвхөн үгийн санд хадгалсан үг үлдэнэ.">
     <EeshTools subject={insights.subject} signedIn={viewer.signedIn} />
   </Frame>;
 }

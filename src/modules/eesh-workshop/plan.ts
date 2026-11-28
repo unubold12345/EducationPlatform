@@ -1,33 +1,7 @@
-// ЭЕШ Workshop → pacing trainer and score planner (owner request 2026-11-20). Client-safe pure rules: the trainer's
-// per-question time target and summary, and the planner's estimate of where the student's points come from.
+// ЭЕШ Workshop → score planner (owner request 2026-11-20). Client-safe pure rules: the planner's estimate of where the
+// student's points come from. (The pacing trainer's own rules went with it to the shared trainer, 2026-11-24.)
 import type { EeshFormat, EeshProgress } from "./contracts.ts";
 
-/** Seconds per Part I question at ЭЕШ pace: the paper's minutes split between the parts by points, Part I's share spread
- * over its questions (maths 2026: 100 min, 72 of 100 points on 36 questions → 120 s). */
-export function paceTarget(format: Pick<EeshFormat, "minutes" | "points" | "part1">) {
-  const seconds = format.minutes * 60 * (format.part1.points / format.points);
-  return Math.max(20, Math.round(seconds / Math.max(1, format.part1.count)));
-}
-export type PaceRow = { seconds: number; answered: boolean; correct: boolean | null };
-export type PaceSummary = { total: number; budget: number; average: number; correct: number; slow: number; slowWrong: number; fastWrong: number; skipped: number; advice: string[] };
-/** A finished set against the target: slow is over 1.5× the target, fast under a third of it. */
-export function paceSummary(rows: readonly PaceRow[], target: number): PaceSummary {
-  const total = rows.reduce((sum, row) => sum + row.seconds, 0), budget = target * rows.length;
-  const slow = rows.filter(row => row.seconds > target * 1.5);
-  const slowWrong = slow.filter(row => row.answered && row.correct === false).length;
-  const fastWrong = rows.filter(row => row.seconds < target / 3 && row.answered && row.correct === false).length;
-  const skipped = rows.filter(row => !row.answered).length, correct = rows.filter(row => row.correct === true).length;
-  const average = rows.length ? Math.round(total / rows.length) : 0;
-  const advice: string[] = [];
-  if (total > budget * 1.1) advice.push(`Нэг асуултад дунджаар ${average} секунд зарцуулсан нь ЭЕШ-ийн хэмнэлээс (${target} сек) удаан байна. Бүтэн шалгалтад цаг хүрэхгүй байж болзошгүй.`);
-  else if (total < budget * 0.6 && correct < rows.length * 0.7) advice.push(`Хугацаа их үлдсэн ч ${rows.length - correct} асуулт алдсан байна. Хурдлахын оронд нөхцөлийг бүтэн уншиж, хариугаа шалгах цаг гаргана уу.`);
-  else advice.push(`Хэмнэл тохиромжтой: дунджаар ${average} секунд (зорилт ${target} сек).`);
-  if (slowWrong) advice.push(`Удаан бодоод буруу болсон ${slowWrong} асуулт байна. Шалгалтад ийм асуултыг тэмдэглээд алгасаж, бусдыг дуусгасны дараа эргэж ирнэ үү.`);
-  if (fastWrong) advice.push(`Хэт хурдан хариулж алдсан ${fastWrong} асуулт байна. Сонголтоо хийхийн өмнө нөхцөл, нэгжийг дахин харна уу.`);
-  if (skipped) advice.push(`Алгассан ${skipped} асуулт: эдгээрийн сэдвийг «Сэдвээр дасгал»-аар давтана уу.`);
-  return { total, budget, average, correct, slow: slow.length, slowWrong, fastWrong, skipped, advice };
-}
-export const clockText = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.round(seconds % 60)).padStart(2, "0")}`;
 
 /** A topic the forecast expects on the next paper, with its expected points. */
 export type PlanTopic = { id: string; label: string; domain: string; points: number; p: number | null; drill: number };

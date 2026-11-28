@@ -2,10 +2,12 @@
  * Where a student's AI credits come from and the order they are spent in. Pure module (no server or browser
  * APIs): the ledger in `service.ts` loads the rows and applies these rules, and the unit tests import it.
  *
- * - month: the free credits plus any admin bonus for this Ulaanbaatar month; they lapse on the 1st.
+ * - month: the free credits plus any admin bonus for the account's current free-credit month, counted in billing
+ *   months from its registration (`freeCreditMonth`, owner rule 2026-11-22); they lapse when that month ends.
  * - plan: one active plan's credits for its current subscription term. Each month of the term adds the
- *   plan's credits when that month begins; unused credits carry over while the plan is renewed and lapse
- *   only when the subscription ends (owner rule, 2026-11-09).
+ *   plan's credits when that month begins. Unused credits carry over at most one month's worth: when a new month
+ *   begins, whatever is left above one month's credits lapses, so a plan never holds more than two months' credits
+ *   (owner rule 2026-11-22; was full carry-over, 2026-11-09). Everything left lapses when the subscription ends.
  * - wallet: purchased ("yellow") credits; they never lapse. Only they buy permanent vocabulary space.
  *
  * Credits are taken from whatever lapses first, purchased credits last, and a refund returns them to the
@@ -40,9 +42,31 @@ export function termMonthsStarted(startsAt: number, endsAt: number, now: number)
   }
   return months;
 }
-/** A plan's credits so far in its current term: its monthly credits for every month that has begun. */
+/** A plan's credits granted so far in its current term: its monthly credits for every month that has begun. */
 export function planTermCredits(monthly: number, startsAt: number, endsAt: number, now: number) {
   return Math.max(0, monthly) * termMonthsStarted(startsAt, endsAt, now);
+}
+
+/** What a plan term has lost to the carry-over cap: credits lapsed so far, worked out through `settledMonths` months. */
+export type PlanLapse = { lapsed: number; settledMonths: number };
+/**
+ * A plan term's credits under the one-month carry-over cap (owner rule 2026-11-22). At each month boundary
+ * since the stored state was settled, the credits then left above one month's allowance lapse. `used` cannot have
+ * moved between those boundaries: every spend first settles the term (`holdCredits` stores the returned `lapse`), so
+ * it is exactly what was used when each of them passed. A term stored before the cap (0 settled months) is
+ * settled from its first month on. `capacity` is what the term holds now (granted minus lapsed); `lapse` is the
+ * state to store.
+ */
+export function planTermCapacity(monthly: number, startsAt: number, endsAt: number, now: number, used: number, stored: PlanLapse): { capacity: number; lapse: PlanLapse } {
+  const allowance = Math.max(0, monthly), months = termMonthsStarted(startsAt, endsAt, now);
+  const spent = Math.max(0, used);
+  let lapsed = Math.max(0, stored.lapsed);
+  const settled = Math.max(1, stored.settledMonths);
+  for (let month = settled; month < months; month++) {
+    const left = month * allowance - spent - lapsed;
+    if (left > allowance) lapsed += left - allowance;
+  }
+  return { capacity: Math.max(0, months * allowance - lapsed), lapse: { lapsed, settledMonths: Math.max(months, stored.settledMonths) } };
 }
 
 export function available(bucket: Bucket) { return Math.max(0, bucket.capacity - bucket.used); }

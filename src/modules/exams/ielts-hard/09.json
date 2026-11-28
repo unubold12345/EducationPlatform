@@ -1,0 +1,682 @@
+{
+  "listening": {
+    "3": {
+      "answers": [
+        "folding",
+        "folding bike"
+      ]
+    },
+    "5": {
+      "answers": [
+        "10:15",
+        "10.15",
+        "10:15 am",
+        "10.15 am",
+        "10:15am",
+        "10.15am",
+        "ten fifteen"
+      ],
+      "explanation": "Nine o'clock has gone, so the customer accepts the later slot. Evidence: “we can be there at ten fifteen”"
+    },
+    "6": {
+      "answers": [
+        "35",
+        "thirty-five",
+        "thirty five",
+        "35.00"
+      ],
+      "explanation": "The shorter twenty-pound check no longer includes a workplace visit. Evidence: “The inspection and call-out together are thirty-five pounds”"
+    },
+    "7": {
+      "text": "Route in: from the side lane, across the ____",
+      "answers": [
+        "courtyard"
+      ],
+      "explanation": "The customer will meet the mechanic there rather than at reception. Evidence: “Come through the courtyard from the side lane”"
+    },
+    "9": {
+      "text": "Customer to bring the ____ for the security lock",
+      "answers": [
+        "key"
+      ],
+      "explanation": "The customer usually leaves it at home. Evidence: “Yes. I’ll bring the key”"
+    },
+    "11": {
+      "text": "Why will the festival open later than first advertised?",
+      "options": [
+        "Stallholders must wait for road work to finish",
+        "Organisers expect fewer visitors in the morning",
+        "More small producers are taking part this year"
+      ],
+      "answers": [
+        "Stallholders must wait for road work to finish"
+      ],
+      "explanation": "The road crew needs access until eight and setting up takes time; lower attendance is explicitly not the reason. Evidence: “The main road is being resurfaced overnight, and the work crew needs access until eight. Stallholders then need time to set up safely”"
+    },
+    "12": {
+      "text": "What does the coordinator want volunteers to tell visitors about transport?",
+      "options": [
+        "That they will usually find a parking space",
+        "That the car park is kept for producers",
+        "That an extra bus runs from the station"
+      ],
+      "answers": [
+        "That an extra bus runs from the station"
+      ],
+      "explanation": "Only half the car park is reserved, and volunteers must not promise a space. Evidence: “Please direct people to that service rather than promising that a space will be free when they arrive by car”"
+    },
+    "13": {
+      "text": "If visitors ask about ingredients, volunteers should",
+      "options": [
+        "look the ingredients up on the fair's website",
+        "refer them to the person who runs the stall",
+        "answer only if a dish looks familiar"
+      ],
+      "answers": [
+        "refer them to the person who runs the stall"
+      ],
+      "explanation": "Written information exists, but only the producer can confirm it. Evidence: “If someone asks about ingredients, take them to the stallholder”"
+    },
+    "14": {
+      "text": "Why has the voucher system for returned cups been dropped?",
+      "options": [
+        "Many vouchers were never used",
+        "Return points were too far from the exits",
+        "The deposit was too small to interest people"
+      ],
+      "answers": [
+        "Many vouchers were never used"
+      ],
+      "explanation": "Vouchers were lost or never spent because people did not come back; return points are at both exits. Evidence: “Several visitors lost those vouchers last year, and others never attended another festival”"
+    },
+    "15": {
+      "text": "What should a volunteer do if an adult is looking for a lost child?",
+      "options": [
+        "Walk around the nearby stalls with them",
+        "Have the child's name read out",
+        "Direct them to the family point"
+      ],
+      "answers": [
+        "Direct them to the family point"
+      ],
+      "explanation": "Names are not announced and volunteers should not search the stalls with the adult. Evidence: “send the adult to the same point rather than taking them on an improvised tour of the stalls”"
+    },
+    "16": {
+      "options": [
+        "Attend a talk before the work begins",
+        "Keep their hands protected",
+        "Help with the cooking",
+        "Stay alongside another volunteer",
+        "Ask first before taking certain pictures",
+        "Start work in the afternoon"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Stay alongside another volunteer"
+      ],
+      "explanation": "The welcome team needs only a jacket; its main rule is working in pairs. Evidence: “Your key instruction is to remain in pairs”"
+    },
+    "17": {
+      "options": [
+        "Attend a talk before the work begins",
+        "Keep their hands protected",
+        "Help with the cooking",
+        "Stay alongside another volunteer",
+        "Ask first before taking certain pictures",
+        "Start work in the afternoon"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Attend a talk before the work begins"
+      ],
+      "explanation": "Tasting volunteers have a hygiene briefing but are not expected to cook. Evidence: “Before starting, you’ll attend a short hygiene briefing with the food coordinator”"
+    },
+    "18": {
+      "options": [
+        "Attend a talk before the work begins",
+        "Keep their hands protected",
+        "Help with the cooking",
+        "Stay alongside another volunteer",
+        "Ask first before taking certain pictures",
+        "Start work in the afternoon"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Start work in the afternoon"
+      ],
+      "explanation": "Morning arrivals cannot comment on the whole visit. Evidence: “Please wait until after lunch to begin”"
+    },
+    "19": {
+      "options": [
+        "Attend a talk before the work begins",
+        "Keep their hands protected",
+        "Help with the cooking",
+        "Stay alongside another volunteer",
+        "Ask first before taking certain pictures",
+        "Start work in the afternoon"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Keep their hands protected"
+      ],
+      "explanation": "Bins may contain broken items. Evidence: “Wear the protective gloves supplied in your kit”"
+    },
+    "20": {
+      "options": [
+        "Attend a talk before the work begins",
+        "Keep their hands protected",
+        "Help with the cooking",
+        "Stay alongside another volunteer",
+        "Ask first before taking certain pictures",
+        "Start work in the afternoon"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answers": [
+        "Ask first before taking certain pictures"
+      ],
+      "explanation": "Crowd shots are covered by a notice, but close-ups of a person need consent. Evidence: “must ask permission before taking an identifiable close-up of a visitor”"
+    },
+    "21": {
+      "text": "What do the students mainly want to find out?",
+      "options": [
+        "which of the two labels visitors find more appealing",
+        "whether opening with a question lengthens viewing time",
+        "how closely visitors read a straightforward description"
+      ],
+      "answers": [
+        "whether opening with a question lengthens viewing time"
+      ],
+      "explanation": "Asking about preference was the original plan, which they dropped. Evidence: “We’d like to know whether visitors look at the object for longer with the question version”"
+    },
+    "22": {
+      "text": "Why will the two versions of the label not be displayed side by side?",
+      "options": [
+        "It would be harder to record which version was read",
+        "The question version would appear larger",
+        "Visitors would judge one label against the other"
+      ],
+      "answers": [
+        "Visitors would judge one label against the other"
+      ],
+      "explanation": "The students will alternate the versions and record which is shown; the typeface stays the same. Evidence: “People would compare labels rather than use one naturally”"
+    },
+    "23": {
+      "text": "What is the advantage of using the museum's staff training video?",
+      "options": [
+        "Real visitors need not be filmed for a trial",
+        "It shows clearly where people's heads are turned",
+        "It will resolve the cases the definition leaves unclear"
+      ],
+      "answers": [
+        "Real visitors need not be filmed for a trial"
+      ],
+      "explanation": "The video is for practising the coding; uncertain cases still need discussion. Evidence: “We can use that rather than recording real visitors just to test our coding sheet”"
+    },
+    "24": {
+      "text": "Why will guided school parties be left out of the sample?",
+      "options": [
+        "They may stay longer than other groups",
+        "Their stops are decided by another person",
+        "Their group size would be hard to record"
+      ],
+      "answers": [
+        "Their stops are decided by another person"
+      ],
+      "explanation": "Group size will still be recorded for the families and adults who are included. Evidence: “The guide controls where a school group stops, so their viewing time isn’t comparable with independent visits”"
+    },
+    "25": {
+      "text": "What does the tutor warn the students about?",
+      "options": [
+        "Group size may matter more than the label itself",
+        "Attention cannot be observed reliably",
+        "Looking longer is not proof of learning"
+      ],
+      "answers": [
+        "Looking longer is not proof of learning"
+      ],
+      "explanation": "Rafi, not the tutor, raises group size, and the tutor accepts that looking may show attention. Evidence: “Longer looking may show attention, but it doesn’t prove better understanding”"
+    },
+    "26": {
+      "text": "Extra question on the object's use: explain that its ____ is limited",
+      "answers": [
+        "scope"
+      ],
+      "explanation": "It must not be presented as a full test of learning. Evidence: “It might add useful evidence, provided you explain its limited scope”"
+    },
+    "27": {
+      "text": "Avoid a famous object, which could cause a ____ effect",
+      "answers": [
+        "ceiling"
+      ],
+      "explanation": "Everyone might already understand a well-known object. Evidence: “A well-known object might produce a ceiling effect if everyone already understands it”"
+    },
+    "28": {
+      "text": "Instead of moving the box, record changes in the ____ going on nearby",
+      "answers": [
+        "activity"
+      ],
+      "explanation": "The box stays in its ordinary position. Evidence: “You can note changes in nearby activity instead of relocating the object”"
+    },
+    "29": {
+      "text": "Observation period: ____ days over two weeks",
+      "answers": [
+        "6",
+        "six"
+      ],
+      "explanation": "Ten days was the draft plan, which is too much once seminars start. Evidence: “Six days with careful records is better than ten days with exhausted observers missing entries”"
+    },
+    "30": {
+      "text": "Any changes to the plan must be kept in a ____",
+      "answers": [
+        "log"
+      ],
+      "explanation": "Evidence: “Keep a log of any departures from the plan”"
+    },
+    "31": {
+      "text": "Sorters judge whether clothes can be worn again by condition and ____, not only age",
+      "answers": [
+        "demand"
+      ],
+      "explanation": "A nearly new garment may be too damaged while an older coat is still serviceable. Evidence: “This stage requires judgement about condition and practical demand, not just age”"
+    },
+    "32": {
+      "text": "Adding reuse and recycling results into one ____ can conceal where clothing ends up",
+      "answers": [
+        "total"
+      ],
+      "explanation": "Evidence: “mixing their outputs in one impressive total can hide what actually happens to the collected clothing”"
+    },
+    "33": {
+      "text": "Composition can be checked with ____, but their readings must be interpreted",
+      "answers": [
+        "instruments"
+      ],
+      "explanation": "Labels are only a starting point. Evidence: “Some facilities use instruments to help identify composition, but readings still need to be interpreted”"
+    },
+    "34": {
+      "text": "Grouping garments by colour can mean less ____ is needed later",
+      "answers": [
+        "dyeing"
+      ],
+      "explanation": "Evidence: “Keeping similar colours together may reduce the need for later dyeing”"
+    },
+    "35": {
+      "text": "Buttons and metal parts are taken off because they could harm the ____",
+      "answers": [
+        "machinery"
+      ],
+      "explanation": "They could also leave fragments in the output. Evidence: “These can damage machinery or remain as unwanted fragments in the output”"
+    },
+    "36": {
+      "text": "A designer's choice of decorative ____ may raise later recycling costs",
+      "answers": [
+        "hardware"
+      ],
+      "explanation": "Removing such parts takes time. Evidence: “A designer choosing decorative hardware may therefore influence a future recycling cost”"
+    },
+    "37": {
+      "text": "Fibres that are too short are hard to spin into a strong ____",
+      "answers": [
+        "yarn"
+      ],
+      "explanation": "Mechanical opening shortens fibres. Evidence: “very short fibres can be difficult to spin into a strong new yarn”"
+    },
+    "38": {
+      "text": "There is no universal ____ for how much new fibre to add",
+      "answers": [
+        "recipe"
+      ],
+      "explanation": "It depends on the input and the product. Evidence: “The proportion is not a universal recipe: it varies with the input and product”"
+    },
+    "39": {
+      "text": "Samples should represent the whole batch, not just its least contaminated ____",
+      "answers": [
+        "corner"
+      ],
+      "explanation": "Evidence: “Sampling needs to represent a batch, not only its cleanest corner”"
+    },
+    "40": {
+      "text": "What can be recycled later depends on materials, the way a garment is made and accurate ____",
+      "answers": [
+        "labelling",
+        "labeling"
+      ],
+      "explanation": "Recycling begins before a garment is thrown away. Evidence: “Material choice, construction and accurate labelling affect later options”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "The cooperative focused on keeping cheese cool while it was being moved.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "It chose containers rather than a central cold store. Evidence: “The problem it chose to solve was movement between places, not storage at one fixed location”"
+    },
+    "2": {
+      "text": "The cooperative discarded the results of trials that went badly.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Disappointing humid-weather results were kept with the successful ones. Evidence: “The cooperative kept those records alongside successful tests instead of advertising only the largest temperature fall”"
+    },
+    "3": {
+      "text": "Daro's version of the pot was heavier than the original.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The passage describes a broad base and a strap but never compares the weight of the designs. Evidence: “She added a broad base and a fastening strap”"
+    },
+    "4": {
+      "text": "Daro's changes made the container less likely to be damaged on the way to market.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The changes helped handling rather than cooling. Evidence: “These changes did not improve the cooling mechanism directly, but they reduced spills and breakage”"
+    },
+    "5": {
+      "text": "Describing the device as passive referred to how little maintenance it needed.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The word referred to the absence of a powered compressor; routine checks were still necessary. Evidence: “Calling the device passive did not mean that it required no attention; it meant that cooling did not depend on a powered compressor”"
+    },
+    "6": {
+      "text": "Cooling happened through ____ as moisture left the outer pot.",
+      "answers": [
+        "evaporation"
+      ],
+      "explanation": "Evidence: “As moisture escaped from the outer surface, evaporation removed heat”"
+    },
+    "7": {
+      "text": "Putting the pot inside a closed ____ stopped the air from moving around it.",
+      "answers": [
+        "cupboard"
+      ],
+      "explanation": "The design depended on moving air. Evidence: “enclosing the pot in a sealed cupboard prevented the airflow on which its operation depended”"
+    },
+    "8": {
+      "text": "Daro gave the pot a wide base and a ____ to keep the lid secure on rough tracks.",
+      "answers": [
+        "strap"
+      ],
+      "explanation": "Evidence: “She added a broad base and a fastening strap”"
+    },
+    "9": {
+      "text": "A mark on a small ____ showed the lowest acceptable water level for a journey.",
+      "answers": [
+        "reservoir"
+      ],
+      "explanation": "The reservoir kept the sand damp. Evidence: “A mark on the reservoir indicated the minimum level before a journey”"
+    },
+    "10": {
+      "text": "During the comparison, the thermometer was read at regular ____.",
+      "answers": [
+        "intervals"
+      ],
+      "explanation": "Evidence: “A thermometer was read at fixed intervals”"
+    },
+    "11": {
+      "text": "According to paragraph F, what did the new departure arrangement achieve?",
+      "options": [
+        "The containers had to cope with greater demands.",
+        "Finished cheese spent less time waiting to leave.",
+        "The containers could be made more cheaply.",
+        "Markets were able to open earlier in the day."
+      ],
+      "answers": [
+        "Finished cheese spent less time waiting to leave."
+      ],
+      "explanation": "Two departure times cut the wait for neighbours and lowered, not raised, the demand on the containers, whose construction did not change. Evidence: “The cooperative organised two departure times, reducing that delay”"
+    },
+    "12": {
+      "text": "What does the writer say happened when electricity reached Orlen?",
+      "options": [
+        "Most members quickly stopped using the clay containers.",
+        "Powered storage removed the problem of exposed market stalls.",
+        "Some members gave up the pots after their journeys became shorter.",
+        "The cooperative presented the powered store as a replacement for the pots."
+      ],
+      "answers": [
+        "Some members gave up the pots after their journeys became shorter."
+      ],
+      "explanation": "The pots did not disappear at once, stalls were still exposed, and the cooperative stopped calling either system a replacement. Evidence: “others abandoned the pots because their routes had become shorter”"
+    },
+    "13": {
+      "text": "In paragraph H, the writer criticises histories of technology that",
+      "options": [
+        "give too much weight to the price paid for each device.",
+        "present progress as the addition of new options.",
+        "pay too little attention to how old a mechanism is.",
+        "judge devices as if conditions of use were identical."
+      ],
+      "answers": [
+        "judge devices as if conditions of use were identical."
+      ],
+      "explanation": "Progress as an extra option is the writer's own view, and the writer warns against focusing on a mechanism's age. Evidence: “A clay cooler looks inadequate beside a modern refrigerator if both are imagined in identical conditions”"
+    },
+    "14": {
+      "text": "doubts about whether an early finding would hold in more demanding settings",
+      "explanation": "Iven contrasts a quiet recall task with classroom problem solving. Evidence: “Recalling a short account under quiet conditions differed from solving a demanding problem in a busy classroom”"
+    },
+    "15": {
+      "text": "the effect of public marking on learners' willingness to try",
+      "explanation": "Evidence: “When practice attempts were publicly graded, hesitant students sometimes avoided attempting an answer at all”"
+    },
+    "16": {
+      "text": "a reason for not making the intervals between sessions as long as possible",
+      "explanation": "Evidence: “If a gap was so long that learners could recover nothing, frustration replaced useful effort”"
+    },
+    "17": {
+      "text": "an activity designed to make students aware of misplaced confidence",
+      "explanation": "Students predicted their performance and then checked it against results. Evidence: “The exercise made mistaken confidence visible”"
+    },
+    "18": {
+      "text": "allowed learners to make mistakes before anything counted towards a grade",
+      "explanation": "Evidence: “She introduced short private exercises with feedback before using any marks”"
+    },
+    "19": {
+      "text": "warned that publishing only the better set of scores would overstate a method's reach",
+      "explanation": "Evidence: “Reporting only the more flattering test would make the intervention look broader than the evidence justified”"
+    },
+    "20": {
+      "text": "treated learners' feelings of certainty as something needing explanation",
+      "explanation": "Evidence: “Her research treated confidence as something to explain, not as a direct measure of learning”"
+    },
+    "21": {
+      "text": "found that the kind of thinking required during practice affected results",
+      "explanation": "Evidence: “Performance depended partly on whether the practice required students to explain why the rule applied”"
+    },
+    "22": {
+      "text": "Vale pointed out that the group who reconstructed the accounts had also needed to read them first.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Evidence: “Vale cautioned that this comparison did not mean reading was unnecessary: both groups needed an initial explanation”"
+    },
+    "23": {
+      "text": "Spacing the practice meant that learners spent more time practising overall.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Both groups did the same amount; only its distribution differed. Evidence: “Learners completed the same amount of practice either in one session or across several days”"
+    },
+    "24": {
+      "text": "Learners said they preferred practising in a single session.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The paragraph compares the effects of spacing but reports no learner preferences about it. Evidence: “Learners completed the same amount of practice either in one session or across several days”"
+    },
+    "25": {
+      "text": "Scores were lower on Chen's reworded questions than on the repeated ones.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Evidence: “Scores fell compared with the identical-question test”"
+    },
+    "26": {
+      "text": "Students who began testing themselves voluntarily went on to achieve higher scores.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Some students took up self-testing, but their later results are not reported. Evidence: “Some students began using short self-tests voluntarily”"
+    },
+    "27": {
+      "text": "According to the writer, the quality of a product's materials is the main factor in how long it remains useful.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "Access, information and maintenance between manufacture and disposal decide how long a product serves. Evidence: “An object may contain excellent materials and still become unusable because a small component cannot be replaced”"
+    },
+    "28": {
+      "text": "The writer thinks that a label based on one visible feature may reassure buyers without the product lasting any longer.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Evidence: “Treating it as a single visible feature produces reassuring labels without necessarily extending useful life”"
+    },
+    "29": {
+      "text": "The writer believes the college should have chosen the more expensive lamp.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "The writer praises the college for publishing its assumptions but gives no view on which lamp it should have bought. Evidence: “A calculation is more informative when its uncertainty is visible than when one favourable estimate is presented as inevitable”"
+    },
+    "30": {
+      "text": "The writer regards manufacturers' concerns about safety as unfounded.",
+      "answers": [
+        "NO"
+      ],
+      "explanation": "The writer accepts the concerns but rejects a blanket appeal to danger. Evidence: “Manufacturers can reasonably raise safety concerns”"
+    },
+    "31": {
+      "text": "The writer suggests that continuing to use an old appliance is sometimes the wrong choice.",
+      "answers": [
+        "YES"
+      ],
+      "explanation": "Evidence: “Keeping every old appliance indefinitely is not necessarily sensible if use consumes far more resources than a replacement would”"
+    },
+    "32": {
+      "text": "Even a product that opens easily is hard to repair if its parts lack identifying ____.",
+      "answers": [
+        "marks"
+      ],
+      "explanation": "Evidence: “A product that can be opened easily may still be difficult to repair if its parts have no identifying marks”"
+    },
+    "33": {
+      "text": "The cheaper lamp's light unit could not be opened because it was ____.",
+      "answers": [
+        "sealed"
+      ],
+      "explanation": "The dearer lamp had a replaceable module instead. Evidence: “One was cheaper to purchase and had a sealed light unit”"
+    },
+    "34": {
+      "text": "Certain repairs call for specialist ____ rather than owners following instructions.",
+      "answers": [
+        "personnel"
+      ],
+      "explanation": "Evidence: “some repairs can be supported with clear instructions, while others require trained personnel”"
+    },
+    "35": {
+      "text": "If a replacement costs nearly as much as a new product, the official ____ of spare parts is of little help.",
+      "answers": [
+        "availability"
+      ],
+      "explanation": "Evidence: “If a replacement costs almost as much as a new object, formal availability gives little practical help”"
+    },
+    "36": {
+      "text": "Loan equipment and local collection points reduce the ____ that a repair causes.",
+      "answers": [
+        "disruption"
+      ],
+      "explanation": "Evidence: “Loan equipment, clear quotations and local collection points reduce the disruption involved”"
+    },
+    "37": {
+      "text": "Why did the college publish the assumptions behind its cost calculation?",
+      "options": [
+        "To prove that the more expensive lamp was better value",
+        "To allow suppliers to check their failure rates",
+        "To explain why invoice prices were not compared",
+        "To let readers see when the conclusion might change"
+      ],
+      "answers": [
+        "To let readers see when the conclusion might change"
+      ],
+      "explanation": "Readers could see the conditions in which the cheaper lamp stayed cheaper. Evidence: “They published those assumptions, allowing readers to see circumstances in which the cheaper lamp would remain cheaper”"
+    },
+    "38": {
+      "text": "What point does the writer make about consumers who replace rather than repair?",
+      "options": [
+        "They are usually indifferent to conservation.",
+        "Their decision may be rational in the circumstances.",
+        "Moral appeals influence them more than convenience.",
+        "They are mainly responsible for the waste."
+      ],
+      "answers": [
+        "Their decision may be rational in the circumstances."
+      ],
+      "explanation": "A slow, uncertain repair can make replacement sensible even for people who value conservation. Evidence: “may rationally choose the replacement even while valuing conservation”"
+    },
+    "39": {
+      "text": "What does the writer say about deciding whether to keep an old appliance?",
+      "options": [
+        "It should depend on the facts of the particular case.",
+        "It should be based mainly on how old the appliance is.",
+        "It matters less than the impact of making new products.",
+        "It shows that repairability is a weaker idea than it seems."
+      ],
+      "answers": [
+        "It should depend on the facts of the particular case."
+      ],
+      "explanation": "The balance varies by product, and the qualification does not defeat repairability. Evidence: “deciding whether to exercise it still requires judgement about the actual situation rather than automatic loyalty to oldness”"
+    },
+    "40": {
+      "text": "Which of the following is part of the serious repair policy the writer describes?",
+      "options": [
+        "Making consumers responsible for how products are designed",
+        "Slowing down the introduction of new technology",
+        "Showing buyers what support will be offered later",
+        "Persuading institutions to buy less equipment"
+      ],
+      "answers": [
+        "Showing buyers what support will be offered later"
+      ],
+      "explanation": "The writer rejects freezing technology and blaming consumers, and wants institutions to keep maintenance knowledge. Evidence: “It would make long-term support visible at the point of purchase”"
+    }
+  }
+}

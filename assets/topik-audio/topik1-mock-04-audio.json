@@ -1,0 +1,174 @@
+{
+  "slug": "topik1-mock-04",
+  "source": "Original synthetic Korean practice audio: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio; three designed voices cloned for every line.",
+  "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+  "voices": {
+    "narrator": "narrator-2ff565d1cdf9.wav",
+    "woman": "woman-86412f41828e.wav",
+    "man": "man-5bbc2d15cddc.wav"
+  },
+  "voiceDesign": {
+    "narrator": "A Korean woman in her thirties, a calm, clear and professional announcer voice, standard Seoul Korean, steady moderate pace, like a national exam listening test.",
+    "woman": "A Korean woman in her twenties, bright, natural and friendly conversational voice, standard Seoul Korean, natural pace.",
+    "man": "A Korean man in his thirties, warm and natural conversational voice, standard Seoul Korean, natural pace."
+  },
+  "pace": 0.94,
+  "steps": 10,
+  "answerScale": 1.0,
+  "formSha256": "d60242254cd21f036d600664ba7402cd96f6975d41d35ac37f6bf98af26e42cf",
+  "parts": [
+    {
+      "part": 1,
+      "file": "topik1-mock-04-part-1.mp3",
+      "seconds": 384.639,
+      "sha256": "a107281d1b27b7bc11bdbd44521be2080e975dbe0781da0f66385e1df98706cb",
+      "questions": {
+        "topik1-04-l01": {
+          "start": 6.859,
+          "end": 27.075
+        },
+        "topik1-04-l02": {
+          "start": 37.075,
+          "end": 44.39
+        },
+        "topik1-04-l03": {
+          "start": 54.39,
+          "end": 64.129
+        },
+        "topik1-04-l04": {
+          "start": 74.129,
+          "end": 81.507
+        },
+        "topik1-04-l05": {
+          "start": 91.507,
+          "end": 113.789
+        },
+        "topik1-04-l06": {
+          "start": 123.789,
+          "end": 131.492
+        },
+        "topik1-04-l07": {
+          "start": 141.492,
+          "end": 176.633
+        },
+        "topik1-04-l08": {
+          "start": 186.633,
+          "end": 204.153
+        },
+        "topik1-04-l09": {
+          "start": 214.153,
+          "end": 231.127
+        },
+        "topik1-04-l10": {
+          "start": 241.127,
+          "end": 258.897
+        },
+        "topik1-04-l11": {
+          "start": 268.897,
+          "end": 301.327
+        },
+        "topik1-04-l12": {
+          "start": 311.327,
+          "end": 323.48
+        },
+        "topik1-04-l13": {
+          "start": 333.48,
+          "end": 347.295
+        },
+        "topik1-04-l14": {
+          "start": 357.295,
+          "end": 374.639
+        }
+      }
+    },
+    {
+      "part": 2,
+      "file": "topik1-mock-04-part-2.mp3",
+      "seconds": 348.182,
+      "sha256": "99ffbeb8431d4390a11eb1f1f9b9e816dbb0417ce0ed646f235290a6f753f67d",
+      "questions": {
+        "topik1-04-l15": {
+          "start": 0.0,
+          "end": 31.677
+        },
+        "topik1-04-l16": {
+          "start": 44.677,
+          "end": 68.299
+        },
+        "topik1-04-l17": {
+          "start": 81.299,
+          "end": 136.843
+        },
+        "topik1-04-l18": {
+          "start": 149.843,
+          "end": 181.637
+        },
+        "topik1-04-l19": {
+          "start": 194.637,
+          "end": 230.263
+        },
+        "topik1-04-l20": {
+          "start": 243.263,
+          "end": 284.289
+        },
+        "topik1-04-l21": {
+          "start": 297.289,
+          "end": 335.182
+        }
+      }
+    },
+    {
+      "part": 3,
+      "file": "topik1-mock-04-part-3.mp3",
+      "seconds": 254.872,
+      "sha256": "0236dee27c590cf771705964911dfb9ccc4e5c79ecad036db9b63ef41f6bc191",
+      "questions": {
+        "topik1-04-l22": {
+          "start": 0.0,
+          "end": 43.647
+        },
+        "topik1-04-l23": {
+          "start": 56.647,
+          "end": 93.149
+        },
+        "topik1-04-l24": {
+          "start": 106.149,
+          "end": 145.12
+        },
+        "topik1-04-l25": {
+          "start": 158.12,
+          "end": 222.872
+        },
+        "topik1-04-l26": {
+          "start": 158.12,
+          "end": 222.872
+        }
+      }
+    },
+    {
+      "part": 4,
+      "file": "topik1-mock-04-part-4.mp3",
+      "seconds": 228.661,
+      "sha256": "2fe4a9e07deedd15276550673252244c832d515e9716c8857af9b026e6e3bf5b",
+      "questions": {
+        "topik1-04-l27": {
+          "start": 0.0,
+          "end": 67.063
+        },
+        "topik1-04-l28": {
+          "start": 0.0,
+          "end": 67.063
+        },
+        "topik1-04-l29": {
+          "start": 99.063,
+          "end": 192.232
+        },
+        "topik1-04-l30": {
+          "start": 99.063,
+          "end": 192.232
+        }
+      }
+    }
+  ],
+  "humanListeningReview": false
+}

@@ -87,7 +87,7 @@ export function EeshDrill({ subject, choices, signedIn, open, total, initial, mo
   // Sign-in returns to this drill page (an exact path in return-path.ts; the query does not survive).
   const login = "/login?next=" + encodeURIComponent(drillHref(subject, undefined, page));
   // Another topic gets its own address (the page heading follows it); the page remounts this drill and loads it.
-  const start10 = () => { if (choice === initial) void load(); else { setLoading(true); router.push(drillHref(subject, choice, page)); } };
+  const start10 = () => { if (choice === initial) void load(); else { setLoading(true); router.push(drillHref(subject, choice, page), { scroll: false }); } };
   const years = mode === "years";
   const fetchLabel = years ? (items ? "Өөр асуултууд" : "Жил бүрээс асуулт авах") : items ? "Шинэ 10 асуулт" : "10 асуулт авах";
 

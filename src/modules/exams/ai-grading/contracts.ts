@@ -57,7 +57,7 @@ export type WritingItem={id:string;kind:WritingKind;label:string;prompt:string;m
 const essays=(definition:ExamDefinition)=>definition.stages.filter(stage=>stage.kind==="writing").flatMap(stage=>stage.questions.filter(q=>q.kind==="essay").map(q=>({q,stage})));
 
 /** The Writing tasks of an IELTS or TOEFL mock with the student's answers, in paper order. */
-export function writingItems(state:ExamState):WritingItem[] {
+export function writingItems(state:Pick<ExamState,"definition"|"responses">):WritingItem[] {
  const {definition,responses}=state;
  if(definition.program==="ielts")return essays(definition).map(({q},index)=>{
   const task2=(q.minWords??0)>=250||index>0;

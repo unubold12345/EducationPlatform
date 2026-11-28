@@ -6,7 +6,7 @@ import { MOCK_PURCHASE_DAYS,MOCK_PURCHASE_MS,MOCK_PRICE_TERM } from "../src/modu
 import { DEFAULT_CREDIT_PACKS,validCreditPacks } from "../src/modules/credits/pricing.ts";
 const text=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
 test("one plan per exam (owner rule 2026-11-20): ЭЕШ, SAT, IELTS, TOEFL, JLPT, HSK, TOPIK, and Pro for SAT, IELTS, TOEFL; the family plans are retired",()=>{
-  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",29900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",59900,"pro"],["ielts_basic","IELTS Basic",29900,"basic"],["ielts_pro","IELTS Pro",59900,"pro"],["toefl_basic","TOEFL Basic",29900,"basic"],["toefl_pro","TOEFL Pro",59900,"pro"],["jlpt_basic","JLPT",29900,"basic"],["hsk_basic","HSK",29900,"basic"],["topik_basic","TOPIK",29900,"basic"]]);
+  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",29900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",49900,"pro"],["ielts_basic","IELTS Basic",29900,"basic"],["ielts_pro","IELTS Pro",49900,"pro"],["toefl_basic","TOEFL Basic",29900,"basic"],["toefl_pro","TOEFL Pro",49900,"pro"],["jlpt_basic","JLPT",29900,"basic"],["hsk_basic","HSK",29900,"basic"],["topik_basic","TOPIK",29900,"basic"]]);
   // Only SAT, IELTS and TOEFL have a Pro for now.
   assert.deepEqual(subscriptionPlans.filter(p=>p.tier==="pro").map(p=>p.exams[0]),["sat","ielts","toefl"]);
   // What each plan includes: monthly AI credits, bank size, saved file exams (Basic and Pro limits as before).
@@ -71,7 +71,7 @@ test("every plan is sold for 1 or 3 billing months; the 3-month price is its own
   for(const bad of [0,2,4,12,"3",null,undefined,1.5])assert.ok(!isPlanTerm(bad),String(bad));
   // Default three-month prices: about 11% below three months (owner answer 2026-11-20); every plan has one.
   for(const plan of subscriptionPlans){
-    assert.equal(plan.quarterMnt,plan.tier==="pro"?159900:79900,plan.program);
+    assert.equal(plan.quarterMnt,plan.tier==="pro"?133900:79900,plan.program);
     assert.ok(plan.quarterMnt<plan.amountMnt*3,plan.program);
     assert.equal(defaultTermPrice(plan,1),plan.amountMnt);assert.equal(defaultTermPrice(plan,3),plan.quarterMnt);
   }

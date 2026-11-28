@@ -26,14 +26,14 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
   // Each exam has its own plan (SAT Basic, IELTS Basic and ЭЕШ are shown, the cheapest of each).
   const plan = (await pricedPlan(salePlanFor(slug)?.program))!;
   const mock = slug === "sat" ? {
-    eyebrow: "БҮТЭН ШАЛГАЛТ · DIGITAL SAT",
+    eyebrow: "Бүтэн шалгалт · Digital SAT",
     title: "98 асуулт. Бодит хугацаа.",
     copy: "Reading & Writing 2 модуль, Math 2 модуль. Серверийн цаг, хадгалагдах хариулт, эцсийн дүн.",
     facts: ["98 асуулт", "2ц 14м + 10м завсарлага", "₮10,000 / 7 хоног эсвэл SAT багц"],
     href: "/exams/sat",
     cta: "Бүтэн шалгалт үзэх",
   } : slug === "ielts" ? {
-    eyebrow: "БҮТЭН ШАЛГАЛТ · IELTS ACADEMIC",
+    eyebrow: "Бүтэн шалгалт · IELTS Academic",
     title: "Дөрвөн чадвар. Нэг бүтэн оролдлого.",
     copy: "Listening, Reading, Writing, Speaking. Бүтэн Academic mock, серверийн цаг, хадгалагдах хариулт.",
     facts: ["4 чадвар", "Listening 40 · Reading 40", "₮10,000 / 7 хоног эсвэл IELTS багц"],
@@ -107,7 +107,6 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
           <span className="text-link">Шалгалтууд үзэх <span aria-hidden="true">→</span></span>
         </Link>)}
       </div>
-      <p className="fine-print source-note">Бүх даалгаврыг энэ сайтад зориулж зохиосон; БҮТ-ийн албан материал биш.</p>
     </section> : null}
 
     {slug === "sat" ? <p className="fine-print source-note">Сэдвийн ангилал: <a href="https://satsuite.collegeboard.org/sat/whats-on-the-test/math/overview" target="_blank" rel="noopener noreferrer">College Board — Math overview ↗</a>.</p> : null}

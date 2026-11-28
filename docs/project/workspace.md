@@ -6,7 +6,8 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
 
 - The owner asked for the dashboard, Workshop and exams to become one Workspace with its own look (left tabs, AI chat,
   review of finished mocks), modelled on solvely.ai's layout: a 260px light-grey tab rail (collapsible to icons, saved in
-  `education-workspace-rail`), a white canvas, one blue accent and Inter. Phones get a top bar and a slide-in menu.
+  `education-workspace-rail`), a canvas and cards in the site palette (stone rail and canvas, off-white cards, ink primary
+  actions, ballpoint-blue accent; see ui-homepage) and Manrope. Phones get a top bar and a slide-in menu.
 - Routes: `/workspace` (home: composer, resume, stats, programmes, recent results, practice), `/workspace/dashboard` (below), `/workspace/chat`,
   `/workspace/vocabulary`, `/workspace/my-exams`, `/workspace/review` and `/workspace/review/[id]`, `/workspace/workshop`, plus the exam
   library pages above. `/dashboard`
@@ -14,12 +15,26 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   (2026-11-08) replace `/profile` and `/plans`, which redirect (`/profile?error=` keeps its Google link error). The owner
   asked that the site header link only to Programmes and the Workspace: no Exams, Plans or profile button for members;
   guests still see Нэвтрэх. The rail's account row and the phone top-bar avatar open the profile; Plans is a rail tab.
+- Profile layout since 2026-11-26 (owner picked "overview board" over a settings list and a member card): one screen, no
+  tabs. A name strip (initials, name, email, role, join date, Удирдлагын төв and Гарах) with three counts: finished exams,
+  active plans, open single-exam access. Below, «Багц ба эрх» (plan rows, then «Нэг шалгалтын эрх» only when there are
+  purchases) beside «Бүртгэл»: name, email (verify button), password and Google rows, where Засах/Солих opens that row's
+  form under it (`components/profile-edit-row.tsx`). Shared demo accounts see the rows without edit buttons. One column
+  below 980 px. Restore the tabbed page: `artifacts/design-backup-2026-11-26-profile/restore.ps1`.
+- Home programme cards: each exam has its own drawing in `src/modules/workspace/art.tsx` (2026-11-23, owner request: cards reused
+  images): SAT answer sheet, IELTS four-skill band sheet, TOEFL headphones, ЭЕШ parabola, JLPT kana/kanji tiles, HSK 汉字 with pinyin
+  and tone marks, TOPIK ㅎ+ㅏ+ㄴ = 한. Colours and fonts are the `.wsp-art` rules in `workspace.css`.
   Since 2026-11-13 (owner request) the rail has no main-site link and no sign-out; signing out is on the profile page.
   Monthly plan purchase and renewal keep their `/subscribe/<program>` address but render inside the Workspace under the
   Plans tab (`src/app/subscribe/layout.tsx`, readable-scale tweaks in `subscribe.css`). Single-mock `/checkout/<slug>`
   uses the Workspace's Exams tab. Guided `/workshops/<slug>` tasks and all three `/labs/ielts-*` studios use the Workshop
   tab; their existing URLs, pilot switches and server access checks stay in place. The Workshop page no longer lists the four
   guided tasks (owner request 2026-11-19); their pages stay, reached from the programme pages.
+- Workshop tiles (owner request 2026-11-26) are art, title and one line of text, and the whole tile is the link: no lead
+  text above the exam tabs, no coloured badge and no "… ↗" link line. A locked JLPT/HSK/TOPIK tile opens the plans page,
+  and the note under the grid names the plans (`.workshop-note`); `tests/language_decks_smoke.py` checks there are no badges.
+  Tile titles (`.wsp .workshop-tile-body h2`) and the Workspace home's exam card titles (`.wsp-card > strong`) are weight
+  700 since 2026-11-27 (owner: "a little bit" heavier than 650).
 - Workshop tabs (2026-11-19; SAT added 2026-11-20): IELTS, TOEFL, SAT, JLPT, HSK, TOPIK, ЭЕШ (`WORKSHOP_EXAMS`). The TOEFL tab has four tiles: `/labs/toefl-speaking` and
   `/labs/toefl-writing` (TOEFL tasks on the Speaking Lab and Essay Studio, [labs](./speaking-writing-labs.md)), then
   `/labs/toefl-listening` and `/labs/toefl-reading`, lists of the nine TOEFL mocks' listening or reading; JLPT/HSK/TOPIK tabs add the reading tile (AI texts plus the
@@ -31,9 +46,25 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   weak topics, topic drill, 2027 forecast), under the Workshop tab; see [eesh-workshop](./eesh-workshop.md).
 - SAT tab (2026-11-20): seven tiles to `/labs/sat-*` (R&W and Math labs, grammar, transitions, Desmos, pacing, score
   planner) and the SAT Pro drill tile; see [sat-workshop](./sat-workshop.md).
-- The shell is `src/modules/workspace/shell.tsx` (client) behind `frame.tsx` (server: name, email, active plans). The
-  shell omits guest chrome on Home, AI chat, Review and Profile while their server-side sign-in redirect resolves,
-  so no sidebar is streamed before login. Guest-readable library, plans and Workshop pages keep their shell.
+- Book library (2026-11-23, owner request): the IELTS, TOEFL and SAT tabs end with a «Номын сан» tile («Pro · Өөрийн ном»), all
+  to `/labs/library`: a Pro student's own books, with a page per book and per part. It renders under the Workshop tab; there is
+  no rail tab. See [reading-lab](./reading-lab.md).
+- Академик үгс (2026-11-28, owner request): a tile in the IELTS, TOEFL and SAT tabs to `/labs/english-words`, the shared English
+  word decks (Basic 1,500 words, Pro 1,500 more) with an add-to-Vocabulary option. See [language-decks](./language-decks.md).
+- The shell is `src/modules/workspace/shell.tsx` (client) behind `frame.tsx` (server: name, email, active plans).
+- Signed-in only (owner rule 2026-11-23: guests never enter the Workspace, by any address). Everything inside the shell
+  (`/workspace/*`, `/exams/*`, `/labs/*`, `/checkout/*`, `/subscribe/*`, `/workshops/*`) sends a guest to
+  `/login?next=<address>`. Two checks: `src/proxy.ts` redirects any request without a session cookie (no database; its
+  `matcher` must list every layout that renders `WorkspaceFrame`), and `WorkspaceFrame` redirects when the session is
+  missing, suspended or unverified, returning to the address the proxy passed in `x-education-return-path`
+  (`src/lib/sign-in-gate.ts`). The login page keeps only addresses `safeReturnPath` knows (the exam library and hubs and
+  the Workshop exam tabs were added); others land on Workspace home. The homepage, `/programs`, sign-in pages and
+  Listening Lab Test 1 audio stay public. Pages keep their own `requireUser` and plan checks; the guest branches left in
+  the shell and in lab pages are no longer reached. A layout already open in a browser is not re-checked on in-app
+  navigation, so an account suspended mid-visit is stopped by the pages' and APIs' own checks until its next full load.
+  The sign-in form and the sign-out button load the next page in full (`window.location.assign`), never a router push:
+  the browser's router keeps a guest's "go to sign-in" answer for a Workspace address and replayed it after sign-in,
+  leaving a blank sign-in page (2026-11-24).
   The site header, footer and backdrop are hidden by CSS only while the shell is on the page (`body:has(.wsp)`), so 404s keep the
   site chrome. Embedded exam pages inherit the Workspace palette through the site tokens redefined on `.wsp`.
 - AI chat: `POST /api/workspace/chat` (same origin, verified session, text plus up to three images and their previews, `CHAT_BODY_BYTES`). Modes ask, solve, explain, quiz, writing
@@ -52,8 +83,23 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   browser key is removed. The list can be read during a timed sitting; only the AI is closed. Other tabs refresh when they regain focus.
 - Review: finished mocks with scores (12 per page, programme filter), then per-question review with the snapshot's answer,
   key, explanation, printed choices, figures and transcripts, weakest skills, and an AI coach beside it (explain, my mistake,
-  similar question, free questions). The server builds the coach's context from the student's own SUBMITTED snapshot via
+  similar question, free questions). Since 2026-11-26 (owner: no long scroll) the questions sit in one ruled fold per section
+  (`section` on each review, set by `makeReport` with the same rule as the section scores, pretest items included; «Бусад»
+  catches the rest). All folds start closed, opening one closes the others (`<details name>`), and the status filter applies
+  inside them, hiding a section with nothing left. The list's intro line, the AI chat's privacy lines and the mock
+  briefings' "not an official exam" line were removed the same day on owner request. Restore the flat list:
+  `artifacts/design-backup-2026-11-26-review-sections/restore.ps1`. The server builds the coach's context from the student's own SUBMITTED snapshot via
   `ownMock`; the page sends only the attempt and question ids. Replies render as a small Markdown subset through React text.
+  The coach panel (sticky right column from 1180px) has no fixed height since 2026-11-26 (owner: it ran the full window
+  height beside closed folds): empty, it is only as tall as its note; with a question it opens at 560px (or the window,
+  if smaller) and grows with the chat up to the window, then the log scrolls. Below 1180px it stays a full-height drawer.
+  At 420px and below only a wide `.wsp-send` fills its row; the round one (`is-round`) beside a coach's text box keeps 38px
+  (fixed 2026-11-26: it took the whole row and left the text box 0px wide on phones).
+  Since 2026-11-28 (owner): the «Асуулт бүрийн задаргаа» heading and filter sit above both columns
+  (`.wsp-review-questions`), so the coach's top meets the first section fold. The coach's privacy sentence (credit chip
+  kept), the IELTS/TOEFL grading note, and the essay-report lead and fine lines are gone. An empty «Speaking бичлэгүүд»
+  shows one large mic (`.wsp-recordings-empty`) instead of a sentence. Restore:
+  `artifacts/design-backup-2026-11-28-review/restore.ps1`.
 
 ### Student dashboard (2026-11-20)
 
@@ -68,6 +114,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   ten (own snapshots) and practice sessions.
 - To-do list (`StudyTask`): the student's own one-line tasks (120 characters, 20 a day) on days from 30 back to 365 ahead. The
   carousel loads a week back to three weeks ahead and opens on today; empty cards offer two quick-add ideas for the goal's exam.
+  Since 2026-11-28 (owner) it has no «Хийх зүйлс» heading or today's count; only its arrows and «Өнөөдөр» sit above the cards.
   Cards are one fixed height (owner request): a long list scrolls inside with edge shadows, and a new task scrolls into view.
   Self-study notes only; nothing grades or rewards them.
 - Activity grid: 53 Monday-first weeks counted per Ulaanbaatar day from rows the site already keeps (sittings started, practice

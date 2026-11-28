@@ -9,7 +9,7 @@ import styles from "./pro.module.css";
 
 type Problem = { message: string; href?: string; plan?: boolean };
 
-// SAT Pro → weak-spot plan → SAT skill drill (/workspace/progress/drill?type=<domain>). The server picks ten unchecked
+// SAT Pro → weak-spot plan → SAT skill drill (/labs/progress/drill?type=<domain>). The server picks ten unchecked
 // questions of the skill from different full mocks; each answer is checked by the practice API and stays in that mock's
 // practice record, so it also counts in the weak-spot plan.
 export function SatDrill({ domain, domains }: { domain: string; domains: readonly string[] }) {
@@ -62,7 +62,7 @@ export function SatDrill({ domain, domains }: { domain: string; domains: readonl
   const checked = items ? items.filter(item => reveals[keyOf(item)]).length : 0;
   const correct = items ? items.filter(item => reveals[keyOf(item)]?.correct === true).length : 0;
   return <div className={styles.drill}>
-    <nav className={styles.chips} aria-label="SAT чадвар">{domains.map(item => <Link key={item} href={"/workspace/progress/drill?type=" + encodeURIComponent(item)} aria-current={item === domain ? "page" : undefined} lang="en">{item}</Link>)}</nav>
+    <nav className={styles.chips} aria-label="SAT чадвар">{domains.map(item => <Link key={item} href={"/labs/progress/drill?type=" + encodeURIComponent(item)} aria-current={item === domain ? "page" : undefined} lang="en">{item}</Link>)}</nav>
     {problem ? <p className={styles.error} role="alert">{problem.message}{" "}
       {problem.plan ? <Link href="/subscribe/sat_pro">SAT Pro →</Link> : problem.href ? <Link href={problem.href}>Шалгалт руу буцах →</Link> : null}</p> : null}
     {loading && !items ? <p className={styles.muted} role="status">Асуулт ачаалж байна…</p> : null}

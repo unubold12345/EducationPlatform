@@ -1,0 +1,688 @@
+{
+  "listening": {
+    "1": {
+      "text": "Surname: ____",
+      "answers": [
+        "Hadley"
+      ],
+      "explanation": "The caller corrects the name on the enquiry from Hartley to Hadley. Evidence: “It should be Hadley, H, A, D, L, E, Y”"
+    },
+    "2": {
+      "text": "Day of the full island walk: ____",
+      "answers": [
+        "Friday"
+      ],
+      "explanation": "The Thursday departure only covers the village and gardens. Evidence: “For the full island route you need Friday”"
+    },
+    "3": {
+      "text": "Meeting point: at the ____",
+      "answers": [
+        "pier",
+        "ferry landing"
+      ],
+      "explanation": "The railway station is not the meeting place; the group gathers by the ferry landing at the pier. Evidence: “You'll need to continue down to the pier. The group gathers beside the ferry landing”"
+    },
+    "4": {
+      "text": "Cost per person: £____",
+      "answers": [
+        "twenty",
+        "20"
+      ],
+      "explanation": "Fifteen pounds is the price of the children's activity, not the walk. Evidence: “It's twenty per person”"
+    },
+    "5": {
+      "text": "Name of guide: ____",
+      "answers": [
+        "Ruth"
+      ],
+      "explanation": "Rose is taking a school group that day, so another guide leads the walk. Evidence: “You'll be with Ruth”"
+    },
+    "6": {
+      "text": "Most important item to carry: ____",
+      "answers": [
+        "water"
+      ],
+      "explanation": "A map is not needed because the guide has route information, and bottles cannot be refilled on the way. Evidence: “The important thing to carry is water”"
+    },
+    "7": {
+      "text": "Recommended footwear: ____",
+      "answers": [
+        "boots"
+      ],
+      "explanation": "Sandals are unsuitable because parts of the path stay wet and slippery. Evidence: “I'd recommend boots”"
+    },
+    "8": {
+      "text": "Main wildlife stop: the ____ (birds watched from a marked viewpoint)",
+      "answers": [
+        "cliffs"
+      ],
+      "explanation": "The group passes the beach, but the planned stop is elsewhere. Evidence: “You'll pass that, but the planned stop is at the cliffs”"
+    },
+    "9": {
+      "text": "Lunch: eaten at a ____ overlooking the bay",
+      "answers": [
+        "shelter"
+      ],
+      "explanation": "The group does not go back to a village cafe for lunch. Evidence: “The group eats at a shelter along the route, with a view over the bay”"
+    },
+    "10": {
+      "text": "Maximum number in the group: ____",
+      "answers": [
+        "sixteen",
+        "16"
+      ],
+      "explanation": "Eighteen was the old limit shown on the website. Evidence: “We've reduced the limit to sixteen”"
+    },
+    "11": {
+      "text": "Coats and bags go in lockers, as there is little space in the ____",
+      "answers": [
+        "dome"
+      ],
+      "explanation": "Lockers are needed because the dome is cramped and objects are hard to see in the dark. Evidence: “The dome has very little spare space”"
+    },
+    "12": {
+      "text": "Torches: only those with a ____ light are allowed",
+      "answers": [
+        "red"
+      ],
+      "explanation": "White light and covered phone screens are both ruled out. Evidence: “If you use a torch, it must have a red light”"
+    },
+    "13": {
+      "text": "Opening talk: held in the ____",
+      "answers": [
+        "hall"
+      ],
+      "explanation": "Talks used to be given on the roof, but that area is now for staff only. Evidence: “We'll begin with a talk in the hall”"
+    },
+    "14": {
+      "text": "Weather display: in the room named ____",
+      "answers": [
+        "Willow"
+      ],
+      "explanation": "Cedar holds the equipment store and will be closed. Evidence: “The weather display is in Willow”"
+    },
+    "15": {
+      "text": "If the sky is overcast, a ____ demonstrates the movement of objects in the sky",
+      "answers": [
+        "simulation"
+      ],
+      "explanation": "The alternative is not presented as a live image. Evidence: “If cloud prevents viewing, we offer a simulation. It shows how objects move across the sky”"
+    },
+    "16": {
+      "text": "Why are viewing turns at the telescope kept short?",
+      "options": [
+        "The objects being viewed soon move out of sight",
+        "Staff need time to answer questions between turns",
+        "Each visitor should get an equal chance to look"
+      ],
+      "answers": [
+        "Each visitor should get an equal chance to look"
+      ],
+      "explanation": "The speaker denies that objects disappear quickly, and questions between turns are only mentioned in passing. Evidence: “That isn't because the object will vanish after a minute; it's because everyone needs a fair opportunity to use shared equipment”"
+    },
+    "17": {
+      "text": "What should visitors do if the image is not clear?",
+      "options": [
+        "Adjust the focus a little at a time",
+        "Ask a member of staff for help",
+        "Hold the handrail and change position"
+      ],
+      "answers": [
+        "Ask a member of staff for help"
+      ],
+      "explanation": "Visitors must not touch the focusing controls, and the handrail is only for moving safely. Evidence: “Please leave the focusing controls alone. Staff set the instrument for each session and can help if the image isn't clear”"
+    },
+    "18": {
+      "text": "What happens if cloud arrives after a clear start?",
+      "options": [
+        "The group moves on to a different activity",
+        "Visitors wait beside the telescope until it clears",
+        "The visit ends and the building is closed"
+      ],
+      "answers": [
+        "The group moves on to a different activity"
+      ],
+      "explanation": "The building stays open and visitors are not kept waiting at the instrument. Evidence: “If that happens, we switch to another activity rather than close the whole building”"
+    },
+    "19": {
+      "text": "What are visitors told about seating assistance?",
+      "options": [
+        "It is mainly for children and older visitors",
+        "They should ask for it before the group moves on",
+        "It is easier to arrange once the lights are down"
+      ],
+      "answers": [
+        "They should ask for it before the group moves on"
+      ],
+      "explanation": "Help is not limited to children or older people, and requests are easier while the room is still lit. Evidence: “Tell a member of staff before we move so we can arrange a suitable position”"
+    },
+    "20": {
+      "text": "What should visitors who borrowed a torch do at the end?",
+      "options": [
+        "Use it on the road back to the car park",
+        "Keep it until everyone reaches the exit",
+        "Return it before picking up their bags"
+      ],
+      "answers": [
+        "Return it before picking up their bags"
+      ],
+      "explanation": "The unlit service road does not lead to the car park, and torches go back in a basket. Evidence: “If you've borrowed a torch, leave it in the basket before collecting your bag”"
+    },
+    "21": {
+      "text": "What will the students use as their main measure?",
+      "options": [
+        "How fast the buses travel between stops",
+        "How long the whole trip takes, change included",
+        "The distance between where trips begin and end"
+      ],
+      "answers": [
+        "How long the whole trip takes, change included"
+      ],
+      "explanation": "Vehicle speed was the first idea but was dropped because a quick ride can still be part of a slow trip. Evidence: “Our main outcome will be total journey time, including the connection”"
+    },
+    "22": {
+      "text": "Why does the tutor advise against leaving out waiting time?",
+      "options": [
+        "It is easier to record than time on the bus",
+        "Many of the hourly services are cancelled",
+        "It can last longer than the time on board"
+      ],
+      "answers": [
+        "It can last longer than the time on board"
+      ],
+      "explanation": "The student wanted to omit waiting to simplify recording; the tutor says missing a connection can cost more than the ride. Evidence: “It may dominate the journey. A passenger who misses an hourly service can lose much more time than the ride itself takes”"
+    },
+    "23": {
+      "text": "What does the tutor say about the time some passengers add by leaving home early?",
+      "options": [
+        "It should be added to the times recorded at stops",
+        "Interviews can show it but observation cannot",
+        "It shows that most of their journeys are delayed"
+      ],
+      "answers": [
+        "Interviews can show it but observation cannot"
+      ],
+      "explanation": "This time never appears at the bus stop, must not be merged with observed figures, and does not prove a delay on every trip. Evidence: “Your observations describe a specified part of the trip, while interviews can reveal additional effects on how people organise their day”"
+    },
+    "24": {
+      "text": "Why does the tutor want arrival and departure times recorded?",
+      "options": [
+        "To keep a count of the connections that were missed",
+        "To record when an observer could not see a bus",
+        "To see whether a connection was nearly made"
+      ],
+      "answers": [
+        "To see whether a connection was nearly made"
+      ],
+      "explanation": "A simple tally is not enough, and the note about losing sight of a vehicle is a separate addition. Evidence: “Without both, you can't tell whether a connection was nearly possible or whether the services were badly separated”"
+    },
+    "25": {
+      "text": "Why do the students want to interview people who do not use the buses?",
+      "options": [
+        "To learn what puts them off the service",
+        "To compare their views with those of passengers",
+        "To identify the one service they would prefer"
+      ],
+      "answers": [
+        "To learn what puts them off the service"
+      ],
+      "explanation": "Satisfaction is something current passengers describe, and non-users should not be assumed to want the same service. Evidence: “We need non-users to identify barriers, not just current passengers to describe satisfaction”"
+    },
+    "26": {
+      "text": "What does the tutor advise about the day affected by the storm?",
+      "options": [
+        "Include it while making the disruption clear",
+        "Leave it out, as it is not typical",
+        "Present it as a normal measure of reliability"
+      ],
+      "answers": [
+        "Include it while making the disruption clear"
+      ],
+      "explanation": "The day should not be discarded, but it should not be presented as typical without explanation either. Evidence: “Keep it, but record the disruption separately”"
+    },
+    "27": {
+      "text": "Why does the tutor say the before-and-after comparison needs caution?",
+      "options": [
+        "The averages may cover different numbers of trips",
+        "Roadworks are likely to slow the later journeys",
+        "Other changes might explain any improvement"
+      ],
+      "answers": [
+        "Other changes might explain any improvement"
+      ],
+      "explanation": "Roadworks are only one example of conditions that could change at the same time as the timetable. Evidence: “Other conditions may also change: school holidays, traffic, even roadworks”"
+    },
+    "28": {
+      "text": "What does the tutor say about using the route with the most complaints?",
+      "options": [
+        "It would fairly represent the whole network",
+        "It can be studied if the choice is explained",
+        "It should be rejected as the operator proposed it"
+      ],
+      "answers": [
+        "It can be studied if the choice is explained"
+      ],
+      "explanation": "Such a route is not a neutral sample, but the tutor does not rule it out. Evidence: “You can study it, provided you explain that choice”"
+    },
+    "29": {
+      "text": "What role does the tutor suggest for the bus operator?",
+      "options": [
+        "Pointing out any factual mistakes",
+        "Approving the conclusions before publication",
+        "Removing findings it considers unhelpful"
+      ],
+      "answers": [
+        "Pointing out any factual mistakes"
+      ],
+      "explanation": "The operator should not control the interpretation, and asking for a finding to be removed is contrasted with a correction. Evidence: “the operator can check factual details without controlling your interpretation”"
+    },
+    "30": {
+      "text": "Why does the tutor want the students to try out the recording sheet first?",
+      "options": [
+        "To decide how to share out the sessions",
+        "To settle how an arrival will be defined",
+        "To see how much data they can gather"
+      ],
+      "answers": [
+        "To settle how an arrival will be defined"
+      ],
+      "explanation": "The sessions are divided only after the instructions are revised, and a shared definition matters more than a large table. Evidence: “First pilot the recording sheet together. Check that you agree on what counts as arrival”"
+    },
+    "31": {
+      "text": "Like a battery, a heat store helps supply to keep pace with ____",
+      "answers": [
+        "demand"
+      ],
+      "explanation": "Both kinds of store do the same job even though they work differently. Evidence: “A battery and a hot-water store may both help match supply with demand”"
+    },
+    "32": {
+      "text": "The best storage material depends on the temperature needed, the ____ available and how heat is delivered",
+      "answers": [
+        "space"
+      ],
+      "explanation": "Water is common, but the choice of material rests on three factors. Evidence: “Choice depends on the temperature required, the available space and the way heat will eventually be delivered”"
+    },
+    "33": {
+      "text": "Losses depend on how long heat is held and on the temperature ____ across the tank wall",
+      "answers": [
+        "difference"
+      ],
+      "explanation": "No boundary prevents all loss, so storage time and the temperature gap both matter. Evidence: “Performance therefore depends partly on how long the energy must remain available and on the temperature difference across that boundary”"
+    },
+    "34": {
+      "text": "A sensor near the ____ of a tank may give a different reading from one lower down",
+      "answers": [
+        "top"
+      ],
+      "explanation": "The location of the sensor matters because the tank is not at one temperature. Evidence: “a reading near the top may differ from one at the bottom”"
+    },
+    "35": {
+      "text": "Strong ____ can make a tank seem evenly heated but leaves less water hot enough to use",
+      "answers": [
+        "mixing"
+      ],
+      "explanation": "Stratification keeps a useful hot region, which vigorous stirring of the water destroys. Evidence: “Vigorous mixing may make the tank look more uniform but reduce the amount available at the required delivery temperature”"
+    },
+    "36": {
+      "text": "Solar heat collected by day is often needed most in the ____",
+      "answers": [
+        "evening"
+      ],
+      "explanation": "Holding the heat until midnight would not necessarily match demand. Evidence: “Much of the hot water may be needed in the evening, after people return”"
+    },
+    "37": {
+      "text": "A ____ measures an amount but does not necessarily alter it",
+      "answers": [
+        "meter"
+      ],
+      "explanation": "The valve is the controlling component; the measuring one is a different device. Evidence: “A meter records a quantity but does not necessarily change it”"
+    },
+    "38": {
+      "text": "One control priority may be keeping a ____ in case more heat is needed than expected",
+      "answers": [
+        "reserve"
+      ],
+      "explanation": "This aim is contrasted with minimising the energy that has to be bought. Evidence: “A system designed to minimise purchased energy might behave differently from one designed to ensure a reserve for an unexpected demand”"
+    },
+    "39": {
+      "text": "A cheap ____ at the outset does not prove that a system will cost less over its life",
+      "answers": [
+        "quotation",
+        "price"
+      ],
+      "explanation": "Maintenance, inspection and staff time continue after the purchase. Evidence: “A low initial quotation is not sufficient evidence of lower lifetime cost”"
+    },
+    "40": {
+      "text": "Watching the finished system lets assumptions be tested and the ____ adjusted",
+      "answers": [
+        "controls"
+      ],
+      "explanation": "Monitoring after installation checks the design assumptions. Evidence: “Observing the completed system allows those assumptions to be checked and controls to be adjusted”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "Complete the sentence with ONE WORD from the passage: Former river courses were identified from historical plans and from ____ of soil taken near the surface.",
+      "answers": [
+        "samples"
+      ],
+      "explanation": "Paragraph B names the two sources used for mapping old channels. Evidence: “The team mapped former channels using old survey plans and shallow soil samples”"
+    },
+    "2": {
+      "text": "Complete the sentence with ONE WORD from the passage: Staff decided beforehand when the inlet would open, so they could not pick a favourable ____ after seeing how each flood developed.",
+      "answers": [
+        "threshold"
+      ],
+      "explanation": "The rule was fixed in advance to stop staff choosing a level that made results look good. Evidence: “The opening rule was specified in advance so that staff would not choose a successful-looking threshold after seeing each event”"
+    },
+    "3": {
+      "text": "Complete the sentence with ONE WORD from the passage: Landowners were concerned that stored floodwater might harm crops or leave ____ and rubbish behind.",
+      "answers": [
+        "sediment"
+      ],
+      "explanation": "Litter is the rubbish; the other deposit named is sediment. Evidence: “Temporarily storing floodwater could damage crops or leave sediment and litter”"
+    },
+    "4": {
+      "text": "Complete the sentence with ONE WORD from the passage: Because the ecological evidence was limited, the report offered an expected effect and a plan for ____ instead of announcing a success.",
+      "answers": [
+        "monitoring"
+      ],
+      "explanation": "Paragraph F says the report did not declare an ecological success. Evidence: “the report described an expected effect and a monitoring plan rather than declaring a completed ecological success”"
+    },
+    "5": {
+      "text": "The walls and straightened bends gave no protection to the sites they were built for.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph A: The works did protect particular sites, although problems continued further downstream. Evidence: “These works protected particular sites, but downstream residents continued to experience sudden rises”"
+    },
+    "6": {
+      "text": "Public summaries avoided promising that the valley would no longer flood.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph G: The summaries separated reducing risk from a guarantee the evidence could not support. Evidence: “Public summaries explained the difference between reducing risk and guaranteeing that a flood would never occur”"
+    },
+    "7": {
+      "text": "The combined approach was cheaper than a continuous high wall would have been.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph H compares the approach with a high wall only in terms of how simple it looks, not its cost. Evidence: “The approach was less visually simple than a continuous high wall”"
+    },
+    "8": {
+      "text": "a way in which badly sited storage might fail to help places further down the river",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B warns that the timing of a poorly placed scheme could clash with flow from another stream. Evidence: “A poorly located scheme might coincide with another tributary's peak rather than reducing the combined downstream peak”"
+    },
+    "9": {
+      "text": "why the length of time land stays under water matters to those who farm it",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Paragraph C contrasts a one-day shallow flood with water standing for a week. Evidence: “For farmers, a shallow flood lasting a day could have different consequences from standing water lasting a week”"
+    },
+    "10": {
+      "text": "the idea that local people's concerns revealed limits that engineers had to respect",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E says objections were not dismissed as ignorance but improved the design. Evidence: “Local knowledge identified constraints that engineers needed to incorporate”"
+    },
+    "11": {
+      "text": "the point that a structure behaving unexpectedly does not necessarily disprove the theory behind it",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Paragraph D says a departure from the design may reveal a practical issue rather than a wrong principle. Evidence: “A structure operating differently from its design was not necessarily evidence that the underlying hydraulic principle was wrong”"
+    },
+    "12": {
+      "text": "According to paragraph A, the engineers began to investigate whether",
+      "options": [
+        "the walls should be raised again after the latest floods",
+        "all of the existing defences ought to be removed",
+        "faster flow in one stretch caused trouble elsewhere",
+        "the river's former course could be traced from old plans"
+      ],
+      "answers": [
+        "faster flow in one stretch caused trouble elsewhere"
+      ],
+      "explanation": "Removing all defences was explicitly not implied, and tracing old channels is the work described in paragraph B. Evidence: “Engineers began investigating whether moving water faster through one reach could contribute to difficulties elsewhere”"
+    },
+    "13": {
+      "text": "Why did the engineers consider what would happen if a gate stayed closed or a screen became blocked?",
+      "options": [
+        "Both faults had occurred during the first year's high flows",
+        "They wanted to rely less on computer models",
+        "The inlet and gauges had not worked as intended",
+        "The scheme had to work acceptably when things went wrong"
+      ],
+      "answers": [
+        "The scheme had to work acceptably when things went wrong"
+      ],
+      "explanation": "The first year's flows were modest, the inlet and gauges worked, and the models remained necessary. Evidence: “A robust scheme needed to behave acceptably when conditions were imperfect”"
+    },
+    "14": {
+      "text": "Complete the sentence with ONE WORD from the passage: Volunteers were asked to write down each device's ____ number and to note how versions differed in appearance.",
+      "answers": [
+        "model"
+      ],
+      "explanation": "Paragraph B explains how contributors identified the version of a device. Evidence: “Contributors were asked to record model numbers and visible differences between versions”"
+    },
+    "15": {
+      "text": "Complete the sentence with ONE WORD from the passage: Guides sent readers to qualified professionals when equipment ran on mains power or contained damaged ____.",
+      "answers": [
+        "batteries"
+      ],
+      "explanation": "Paragraph C names two kinds of hazard that beginners were not expected to handle. Evidence: “Mains-powered equipment and damaged batteries were directed to qualified professionals where appropriate”"
+    },
+    "16": {
+      "text": "Complete the sentence with ONE WORD from the passage: Contributors were asked to show how the ____ were arranged before disconnecting them.",
+      "answers": [
+        "cables"
+      ],
+      "explanation": "Paragraph D describes recording the position of cables before they were removed. Evidence: “They also asked contributors to show the position of cables before removal”"
+    },
+    "17": {
+      "text": "Complete the sentence with ONE WORD from the passage: To help first-time repairers with specialist vocabulary, the network produced a ____ that included labelled pictures.",
+      "answers": [
+        "glossary"
+      ],
+      "explanation": "Paragraph F explains how unfamiliar technical terms were handled. Evidence: “The network developed a glossary with labelled photographs”"
+    },
+    "18": {
+      "text": "Most users read the compatibility section before starting a repair.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph B: The passage says the section allowed users to check a guide before an irreversible step, but not how many actually did. Evidence: “Users could decide whether the evidence applied to their object before beginning an irreversible step”"
+    },
+    "19": {
+      "text": "Editors regarded advice to stop a repair as a weakness in a guide.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph C: Saying when not to continue was treated as part of a guide's value. Evidence: “Explaining when not to continue was considered part of an instruction's usefulness, rather than a failure to provide a complete repair story”"
+    },
+    "20": {
+      "text": "A guide's number of views was not treated as evidence that it was accurate.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph E: Popularity was shown apart from review status because views indicated interest. Evidence: “Many views showed interest, not necessarily accuracy or suitability for every device version”"
+    },
+    "21": {
+      "text": "the idea that a reader's uncertainty can expose what a writer has assumed",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E says a tester's pauses could show what the author took for granted. Evidence: “A hesitation could reveal knowledge that the author had taken for granted”"
+    },
+    "22": {
+      "text": "the need to explain how to undo a step as well as how to reach the end result",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Paragraph D says a photograph of the dismantled object is not enough on its own. Evidence: “A picture of the fully dismantled object was not enough to tell a reader how to reach that state or how to reverse it”"
+    },
+    "23": {
+      "text": "the risk that a version in another language might seem as current as the corrected original",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Paragraph F describes marking older translations after a safety-critical change. Evidence: “the site marked older translations as needing review instead of allowing them to appear equally current”"
+    },
+    "24": {
+      "text": "a distinction between what a component must be capable of and where it can be bought",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Paragraph G separates a part's required rating from any particular shop. Evidence: “distinguished a necessary specification from a preferred supplier”"
+    },
+    "25": {
+      "text": "What problem with the first website is described in paragraph A?",
+      "options": [
+        "It expanded too slowly to attract many users",
+        "Contributors wrote about tools they did not own",
+        "Its guides were posted without photographs",
+        "Some guides left out a concealed fixing"
+      ],
+      "answers": [
+        "Some guides left out a concealed fixing"
+      ],
+      "explanation": "The site grew quickly and was built from photographs, and the missing tools were ones users lacked. Evidence: “users sometimes found that an instruction omitted a hidden fastener or assumed a tool they did not own”"
+    },
+    "26": {
+      "text": "According to paragraph G, which of the following did the network regard as a useful outcome?",
+      "options": [
+        "Learning that a product could not be fixed",
+        "Contributors selling more of their own tools",
+        "Sending readers to a single preferred supplier",
+        "Tracking how often supplier links were used"
+      ],
+      "answers": [
+        "Learning that a product could not be fixed"
+      ],
+      "explanation": "Tool sales and supplier links are commercial matters the site managed, not measures of success. Evidence: “safe diagnosis, an informed decision to stop and better information about an unrepairable design also counted as useful outcomes”"
+    },
+    "27": {
+      "text": "Complete the sentence with ONE WORD from the passage: A setting that speeds up growth may also raise water use or encourage ____.",
+      "answers": [
+        "disease"
+      ],
+      "explanation": "Paragraph A gives two possible costs of rapid growth. Evidence: “A setting that encouraged rapid growth could increase water demand or favour disease”"
+    },
+    "28": {
+      "text": "Complete the sentence with ONE WORD from the passage: Instruments that were not working properly were detected by means of ____ checks.",
+      "answers": [
+        "reference"
+      ],
+      "explanation": "Shields dealt with sunlight, while a different kind of check found faulty devices. Evidence: “Shields reduced this effect, while reference checks helped identify faulty devices”"
+    },
+    "29": {
+      "text": "Complete the sentence with ONE WORD from the passage: A graph of the times when conditions went past a set ____ was often more useful than the highest reading of the day.",
+      "answers": [
+        "threshold"
+      ],
+      "explanation": "Paragraph C prefers information about duration to a single daily maximum. Evidence: “A graph showing when conditions crossed a chosen threshold was often more informative than a daily maximum”"
+    },
+    "30": {
+      "text": "Complete the sentence with ONE WORD from the passage: The best recommendations applied to one stage of a crop and gave a ____ of moisture conditions that were acceptable.",
+      "answers": [
+        "range"
+      ],
+      "explanation": "Paragraph G describes what the conditional recommendations contained. Evidence: “They described a schedule for a particular crop stage, an acceptable range of moisture conditions and circumstances requiring review”"
+    },
+    "31": {
+      "text": "Many of the students began by assuming there was a single correct setting.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph A says many students expected one optimal answer. Evidence: “Many expected the task to have one optimal answer”"
+    },
+    "32": {
+      "text": "Allocating plants at random was enough to make the two compartments equivalent.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D: Random allocation reduced differences between plants but not between the structures. Evidence: “Randomly assigning plants could reduce plant-related differences but could not make the two structures physically identical”"
+    },
+    "33": {
+      "text": "Staff were sometimes unable to reach the site when an alarm went off.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph F: The passage states the condition for an alarm being useful but not whether it was ever unmet. Evidence: “An alarm was helpful only if someone knew what action to take and could reach the site”"
+    },
+    "34": {
+      "text": "an examination of what would happen if parts of the system stopped working",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Paragraph F describes testing a silent sensor and a stuck vent. Evidence: “The farm tested what would happen if a sensor stopped reporting or a vent failed to move”"
+    },
+    "35": {
+      "text": "a reason why combining readings from different positions would have hidden useful information",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B says one average figure would have concealed differences between locations. Evidence: “Averaging every reading into one greenhouse temperature would have concealed differences relevant to the plants”"
+    },
+    "36": {
+      "text": "the difference between the total amount picked and the amount fit for sale",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E separates harvested mass from produce meeting the quality criteria. Evidence: “The team distinguished total harvested mass from marketable yield”"
+    },
+    "37": {
+      "text": "the way that the effect of one condition in the air depends on another",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Paragraph C explains that humidity and temperature have to be considered together. Evidence: “Humidity interacted with temperature… the implications for plants depended on both conditions and on air movement”"
+    },
+    "38": {
+      "text": "The students reported the difference in shade between the compartments in order to",
+      "options": [
+        "show that the comparison could be fully relied upon",
+        "make it possible to plan an improved trial later",
+        "explain why the watering rules had been altered",
+        "prove that the two schedules had worked equally well"
+      ],
+      "answers": [
+        "make it possible to plan an improved trial later"
+      ],
+      "explanation": "Ignoring the difference would have given the comparison unwarranted certainty, and the watering rules were fixed in advance. Evidence: “Acknowledging the limitation allowed the next trial to be designed better”"
+    },
+    "39": {
+      "text": "According to paragraph G, earlier settings were archived with explanations so that",
+      "options": [
+        "the same settings could be reused in spring and in summer",
+        "each recommendation could cover all stages of a crop",
+        "newer settings could be shown to be more reliable",
+        "later teams would not repeat a failed trial by accident"
+      ],
+      "answers": [
+        "later teams would not repeat a failed trial by accident"
+      ],
+      "explanation": "A spring arrangement might not suit summer, and recommendations were tied to a particular crop stage. Evidence: “Earlier settings were retained in the archive with explanations, preventing a later team from unknowingly repeating an unsuccessful trial”"
+    },
+    "40": {
+      "instruction": "",
+      "text": "Which statement best sums up the writer's view of the greenhouse exercise?",
+      "options": [
+        "It failed because no single ideal temperature was found",
+        "It showed that automatic control should replace manual settings",
+        "It showed what a well-supported decision must contain",
+        "It proved that yield matters more than energy or water use"
+      ],
+      "answers": [
+        "It showed what a well-supported decision must contain"
+      ],
+      "explanation": "The writer says the lack of a universal temperature was not a failure, and the passage does not reject manual control or rank yield above other outcomes. Evidence: “It produced a clearer account of what a defensible answer would need to include”"
+    }
+  }
+}

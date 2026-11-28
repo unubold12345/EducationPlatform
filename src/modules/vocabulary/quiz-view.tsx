@@ -404,7 +404,7 @@ export function Quiz({ userId, words, decks, launch, now, onExit, onStudied, onS
     <section className={styles.questionCard} aria-labelledby="quiz-question" data-kind={question.kind}>
       <p className={styles.questionLead}><Glyph name={KIND_GLYPH[question.kind]} size={15} />{questionLead(question.direction, question.kind)}{question.retry ? <em>Дахин асууж байна</em> : null}</p>
       <div className={styles.promptRow}>
-        <h1 id="quiz-question" className={`${styles.questionPrompt} ${question.kind === "cloze" ? styles.promptSentence : ""}`}>{hiddenPrompt ? "🔊" : question.prompt}</h1>
+        <h1 id="quiz-question" className={`keep-case ${styles.questionPrompt} ${question.kind === "cloze" ? styles.promptSentence : ""}`}>{hiddenPrompt ? "🔊" : question.prompt}</h1>
         {mayHear && voiced ? <button type="button" className={styles.speakBig} onClick={() => speak(voiced.text, voiced.lang)} aria-label="Дуудлагыг сонсох" title="Сонсох"><Icon name="sound" size={19} /></button> : null}
       </div>
       {question.kind === "truefalse" ? <p className={styles.claim}><span>=</span>{question.claim}</p> : null}

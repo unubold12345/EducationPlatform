@@ -19,7 +19,6 @@ const tabs: { id: WorkspaceTab; href: string; label: string; icon: IconName }[] 
   { id: "myexams", href: "/workspace/my-exams", label: "Файлаас шалгалт", icon: "fileExam" },
   { id: "exams", href: "/exams", label: "Шалгалтууд", icon: "exam" },
   { id: "review", href: "/workspace/review", label: "Миний үр дүн", icon: "review" },
-  { id: "progress", href: "/workspace/progress", label: "Ахиц ба таамаг", icon: "trend" },
   { id: "workshop", href: "/workspace/workshop", label: "Workshop", icon: "workshop" },
   { id: "plans", href: "/workspace/plans", label: "Багцууд", icon: "plans" },
 ];
@@ -113,9 +112,10 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   </div></CreditsProvider>;
 }
 
-// The AI credits; the figures follow each AI reply's receipt. Hidden when they could not be read. The month's and
-// plan's credits fill the bar; purchased ("yellow") credits get their own row laid out the same way, in yellow,
-// labelled just "Кредит" and shown at 0 too (owner rules 2026-11-13, 2026-11-14).
+// The AI credits; the figures follow each AI reply's receipt. Hidden when they could not be read. Only the credits left
+// are shown, with no "/ total" or fill bar (owner, 2026-11-26); the icon turns amber below 15% of the month's and plan's
+// credits. Purchased ("yellow") credits get their own row laid out the same way, in yellow, labelled just "Кредит" and
+// shown at 0 too (owner rules 2026-11-13, 2026-11-14).
 function CreditMeter() {
   const { balance } = useCredits();
   if (!balance) return null;
@@ -123,10 +123,9 @@ function CreditMeter() {
   const share = normal.size ? Math.min(1, normal.left / normal.size) : 0;
   const low = share < 0.15 && balance.yellow === 0;
   return <>
-    <Link className="wsp-credits" href="/workspace/plans#credits" title={`AI кредит: ${formatCredits(normal.left)} / ${formatCredits(normal.size)}`} data-low={low ? "" : undefined}>
+    <Link className="wsp-credits" href="/workspace/plans#credits" title={`AI кредит: ${formatCredits(normal.left)}`} data-low={low ? "" : undefined}>
       <Icon name="bolt" size={18} />
-      <span className="wsp-credits-text"><span>AI кредит</span><strong>{formatCredits(normal.left)}<small> / {formatCredits(normal.size)}</small></strong></span>
-      <i className="wsp-credits-bar" aria-hidden="true"><b style={{ transform: `scaleX(${share})` }} /></i>
+      <span className="wsp-credits-text"><span>AI кредит</span><strong>{formatCredits(normal.left)}</strong></span>
     </Link>
     <Link className="wsp-credits is-yellow" href="/workspace/plans#credits" title={`Кредит: ${formatCredits(balance.yellow)}`}>
       <Icon name="bolt" size={18} />

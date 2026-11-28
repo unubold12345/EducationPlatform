@@ -39,6 +39,9 @@ const nextConfig: NextConfig = {
   "/api/mock-attempts/*/audio/topik":["./assets/topik-audio/*.mp3"],
   "/api/exam-practice/*/audio/topik":["./assets/topik-audio/*.mp3"],
   "/api/exams/audio-check":["./assets/exams/audio-check.mp3"],
+  // `/listening-lab/[file]` reads assets/listening-lab (the Listening Lab's five tests, about 36 MB) through
+  // listening-lab/audio-response.ts; Tests 2–5 need the IELTS Workshop plan, so they are not in public/:
+  "/listening-lab/*":["./assets/listening-lab/*.mp3"],
  },
 };
 export default nextConfig;

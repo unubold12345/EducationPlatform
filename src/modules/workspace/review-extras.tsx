@@ -1,6 +1,7 @@
 "use client";
 import dynamic from "next/dynamic";
 import type { ReactNode } from "react";
+import { Icon } from "./icons";
 import type { PublicExamAttempt } from "@/modules/exams/types";
 import { MockGrades } from "@/modules/exams/ai-grading/panel";
 import { ChineseText, HskImage, HskMaterial, HskQuestion, hskOptionLabels, hskPart, transcriptLines } from "@/modules/exams/hsk/view";
@@ -47,7 +48,7 @@ function Recordings({ attempt, stages, label }: { attempt: PublicExamAttempt; st
       <h3>{label(recording.stageId)}</h3>
       <audio controls preload="none" src={endpoint + recording.stageId} />
       <a className="text-link" download={recording.stageId + (recording.mime.includes("mp4") ? ".m4a" : ".webm")} href={endpoint + recording.stageId}>Татах ↓</a>
-    </div>)}</div> : <p className="wsp-muted">Хадгалсан бичлэг одоогоор байхгүй байна. Илгээж буй бичлэг байвал дуусмагц шинэчилнэ.</p>}
+    </div>)}</div> : <div className="wsp-recordings-empty" role="img" aria-label="Бичлэг байхгүй"><Icon name="mic" size={44} /></div>}
   </section>;
 }
 
@@ -70,7 +71,7 @@ export function ReviewExtras({ attempt, examiner, self, readings, onReadings }: 
       <div className="wsp-sections">{report.sections.map(section => <div key={section.title} className="wsp-section-score">
         <span>{section.title}</span><strong>{hskPracticeScore(section.correct, section.total)} <small>/ 100</small></strong><small>{section.correct} / {section.total} зөв</small>
       </div>)}</div>
-      <p className="wsp-extras-note hsk-note">Дадлагын оноо = зөв хариулт × {perItem} (хэсэг бүр 100). Хуучин HSK {level}-ийн тэнцэх босго 60% ({pass}/{max}) байсан; HSK 3.0-ийн босго хараахан нийтлэгдээгүй. Энэ нь албан, тэнцүүлсэн оноо биш; түвшин батлахгүй. {practice >= pass ? "Энэ mock-д " + pass + "-аас дээш авлаа." : pass + " хүртэл " + (pass - practice) + " оноо дутуу."} Эх зохиомжтой, багшийн хяналт хүлээгдэж буй дадлага.</p>
+      <p className="wsp-extras-note hsk-note">Дадлагын оноо = зөв хариулт × {perItem} (хэсэг бүр 100). Хуучин HSK {level}-ийн тэнцэх босго 60% ({pass}/{max}) байсан; HSK 3.0-ийн босго хараахан нийтлэгдээгүй. Энэ нь албан, тэнцүүлсэн оноо биш; түвшин батлахгүй. {practice >= pass ? "Энэ mock-д " + pass + "-аас дээш авлаа." : pass + " хүртэл " + (pass - practice) + " оноо дутуу."}</p>
     </Panel>;
   }
   if (attempt.program === "topik") {

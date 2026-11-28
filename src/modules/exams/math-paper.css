@@ -8,11 +8,21 @@
   vertical-align:middle;
   overflow-x:auto;
   overflow-y:hidden;
-  padding:3px 1px
+  /* 3px on the right holds KaTeX's 2px spacer after fractions and powers (.vlist-s); with 1px it overflowed and drew a
+     stray scrollbar under short answers such as 3/10. */
+  padding:3px 3px 3px 1px
 }
+/* Maths keeps KaTeX's own fonts (owner, 2026-11-25, after a side-by-side with Manrope): KaTeX builds ≠ from a glyph
+   only its font has (Manrope showed ≡) and places powers from its own letter metrics. Question and option text stay
+   Manrope; the maths inside both is KaTeX at the same size. */
 .math-inline .katex {
   font-size:1.1em;
   line-height:1.4
+}
+/* KaTeX sizes each line to min-content, which comes out short around fractions inside brackets ((9/10; 1/10)); the line
+   cannot wrap anyway (nowrap), so its full width is the right one. */
+.math-inline .katex .base {
+  width:max-content
 }
 .math-figure {
   width:min(100%,320px);
@@ -26,7 +36,7 @@
   overflow:visible
 }
 .math-figure svg text {
-  font:14px Georgia,"Times New Roman",serif
+  font:14px var(--font-ui), Arial, sans-serif
 }
 .math-figure .figure-secondary {
   stroke:currentColor;
@@ -38,7 +48,7 @@
   stroke:none
 }
 .math-figure figcaption {
-  font:italic 10px/1.4 Georgia,serif;
+  font:12px/1.4 var(--font-ui),Arial,sans-serif;
   text-align:center;
   opacity:.65;
   margin-top:4px
@@ -116,7 +126,7 @@
   gap:15px;
   padding-bottom:10px;
   border-bottom:1px solid var(--paper-ink);
-  font:500 9px/1.4 var(--font-ui),sans-serif;
+  font:500 11.5px/1.4 var(--font-ui),sans-serif;
   letter-spacing:.07em
 }
 .paper-title {
@@ -124,7 +134,7 @@
   padding:23px 0 22px
 }
 .paper-title p {
-  font:500 9px/1.4 var(--font-ui),sans-serif;
+  font:500 11.5px/1.4 var(--font-ui),sans-serif;
   letter-spacing:.16em;
   margin:0 0 9px;
   color:var(--paper-muted)
@@ -136,7 +146,7 @@
   color:var(--paper-ink)
 }
 .paper-title>span {
-  font:600 10px/1.5 var(--font-ui),sans-serif;
+  font:600 12px/1.5 var(--font-ui),sans-serif;
   letter-spacing:.06em
 }
 .paper-instructions {
@@ -184,7 +194,7 @@
   align-items:flex-start
 }
 .paper-question h3,.paper-fill-task>h3 {
-  font:400 13px/1.75 var(--font-ui),sans-serif;
+  font:var(--qa-weight) 14px/1.65 var(--font-ui),sans-serif;
   letter-spacing:0;
   margin:0;
   color:var(--paper-ink)
@@ -220,7 +230,7 @@
   align-items:center;
   gap:5px;
   min-height:38px;
-  font:14px/1.4 Georgia,"Times New Roman",serif;
+  font:var(--qa-weight) 14px/1.65 var(--font-ui),sans-serif;
   padding:2px 3px;
   cursor:pointer;
   border-radius:3px;
@@ -245,13 +255,13 @@
   align-items:center;
   justify-content:space-between;
   gap:10px;
-  font:italic 10px/1.5 Georgia,serif;
+  font:12px/1.5 var(--font-ui),Arial,sans-serif;
   border-top:1px solid var(--paper-line);
   padding-top:12px;
   margin-top:28px
 }
 .paper-page-footer strong {
-  font:400 12px/1.5 Georgia,serif
+  font:400 12px/1.5 var(--font-ui), Arial, sans-serif
 }
 .paper-fill-task {
   min-width:0
@@ -310,7 +320,7 @@
   margin-bottom:12px
 }
 .paper-answer-sheet header p {
-  font:500 8px/1.5 var(--font-ui),sans-serif;
+  font:500 11.5px/1.5 var(--font-ui),sans-serif;
   letter-spacing:.12em;
   margin:0 0 8px;
   color:var(--paper-muted)
@@ -325,7 +335,7 @@
   font:11px/1.4 var(--font-ui),sans-serif
 }
 .paper-sheet-guide {
-  font:10px/1.5 var(--font-ui),sans-serif;
+  font:12px/1.5 var(--font-ui),sans-serif;
   margin:8px 0;
   color:var(--paper-muted)
 }
@@ -337,7 +347,7 @@
   text-align:center
 }
 .paper-bubble-heading {
-  font:600 10px/1.5 var(--font-ui),sans-serif;
+  font:600 12px/1.5 var(--font-ui),sans-serif;
   border-bottom:1px solid var(--paper-line);
   padding-bottom:6px
 }
@@ -395,7 +405,7 @@
 }
 .paper-bubble-row label>span {
   pointer-events:none;
-  font:10px/1 Georgia,serif;
+  font:12px/1 var(--font-ui), Arial, sans-serif;
   color:#73767c;
   z-index:1
 }
@@ -422,14 +432,14 @@
   gap:7px
 }
 .paper-sheet-fills legend {
-  font:700 12px/1.4 Georgia,serif;
+  font:700 12px/1.4 var(--font-ui), Arial, sans-serif;
   padding:0 5px
 }
 .paper-sheet-fills label {
   display:flex;
   align-items:center;
   gap:6px;
-  font:12px Georgia,serif
+  font:12px var(--font-ui), Arial, sans-serif
 }
 .paper-sheet-fills input {
   width:100%;
@@ -441,7 +451,7 @@
   border-top:1px solid var(--paper-line);
   margin:18px 0 0;
   padding-top:10px;
-  font:10px/1.6 var(--font-ui),sans-serif;
+  font:12px/1.6 var(--font-ui),sans-serif;
   color:var(--paper-muted)
 }
 .paper-pagination {
@@ -529,10 +539,10 @@
     font-size:21px
   }
   .paper-title>span {
-    font-size:9px
+    font-size: 11.5px
   }
   .paper-header {
-    font-size:8px
+    font-size: 11.5px
   }
   .paper-question h3,.paper-fill-task>h3 {
     font-size:14px;
@@ -582,7 +592,7 @@
     padding:5px
   }
   .paper-pagination button {
-    font-size:10px;
+    font-size: 12px;
     padding:7px
   }
   .paper-inline-fill input {

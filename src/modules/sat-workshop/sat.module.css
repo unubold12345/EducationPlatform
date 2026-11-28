@@ -17,17 +17,17 @@
 .item[data-result="correct"] { border-color: color-mix(in srgb, var(--wsp-good) 45%, var(--wsp-line)); }
 .item[data-result="wrong"] { border-color: color-mix(in srgb, var(--wsp-bad) 45%, var(--wsp-line)); }
 /* Answers as the choice cards of the JLPT/HSK/TOPIK deck quiz (the owner's model, 2026-11-21). */
-.item :global(.answer-option) { gap: 12px; min-height: 54px; padding: 10px 14px; border: 2px solid var(--wsp-line); border-bottom-width: 4px; border-radius: 16px; background: var(--wsp-card); color: var(--wsp-ink); font-size: 16px; line-height: 1.4; box-shadow: none; }
+.item :global(.answer-option) { gap: 12px; min-height: 54px; padding: 10px 14px; border: 2px solid var(--wsp-line); border-bottom-width: 4px; border-radius: 16px; background: var(--wsp-card); color: var(--wsp-ink); font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; box-shadow: none; }
 .item :global(.answer-option:hover) { background: var(--wsp-hover); }
 .item :global(.answer-option input[type="radio"]) { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; appearance: none; pointer-events: none; }
 .item :global(.answer-option:has(input:focus-visible)) { outline: 2px solid var(--wsp-accent); outline-offset: 2px; }
 .item :global(.option-letter) { display: grid; flex: none; place-items: center; width: 28px; height: 28px; border: 1px solid var(--wsp-line-strong); border-radius: 8px; color: var(--wsp-muted); font-family: inherit; font-size: 12.5px; font-weight: 800; }
 .item :global(.answer-option.selected) { border-color: var(--wsp-accent); background: var(--wsp-accent-soft); }
-.item :global(.answer-option.selected .option-letter) { border-color: var(--wsp-accent); background: var(--wsp-accent); color: #fff; }
+.item :global(.answer-option.selected .option-letter) { border-color: var(--wsp-accent); background: var(--wsp-accent); color: var(--on-accent); }
 .itemHead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 10px; color: var(--wsp-muted); font-size: 12.5px; }
 .itemHead strong { color: var(--wsp-ink); font-size: 14px; }
 .passage { margin: 0; padding: 12px 14px; border-radius: 12px; background: var(--wsp-chip); color: var(--wsp-ink); font-size: 15px; line-height: 1.6; white-space: pre-line; }
-.prompt { margin: 0; color: var(--wsp-ink); font-weight: 600; }
+.prompt { margin: 0; color: var(--wsp-ink); font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; }
 .numberField { display: grid; gap: 4px; max-width: 240px; color: var(--wsp-muted); font-size: 13px; }
 .numberField input { padding: 9px 12px; border: 1px solid var(--wsp-line-strong); border-radius: 10px; background: var(--wsp-card); color: var(--wsp-ink); font: inherit; font-size: 15px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }

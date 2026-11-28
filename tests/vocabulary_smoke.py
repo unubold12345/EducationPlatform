@@ -65,12 +65,14 @@ with sync_playwright() as p:
     maker.pdf(path=str(TINY_PDF), format="A4")
     maker.context.close()
 
-    # Guests are sent to sign-in before the page streams any chrome; the old address follows.
+    # Guests are sent to sign-in before the page streams any chrome; the old address too, and sign-in maps it to the
+    # vocabulary bank (return-path.ts).
     for address in ("/workspace/vocabulary", "/workspace/flashcards"):
         guest = browser.new_context(viewport={"width": 1280, "height": 900})
         guest_page = guest.new_page()
         guest_page.goto(BASE + address)
-        expect(guest_page).to_have_url(re.compile(r"/login\?next=%2Fworkspace%2Fvocabulary"), timeout=15000)
+        expect(guest_page).to_have_url(BASE + "/login?next=" + address.replace("/", "%2F"), timeout=15000)
+        assert guest_page.locator(".wsp-side").count() == 0
         guest.close()
 
     context = browser.new_context(viewport={"width": 1440, "height": 1000}, color_scheme="dark")

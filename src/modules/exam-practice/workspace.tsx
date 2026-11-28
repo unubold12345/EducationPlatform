@@ -8,7 +8,8 @@ import { RichText } from "@/modules/exams/rich-text";
 import { ExamFigureView } from "@/modules/exams/figure";
 import { AssistantButton, type AssistantConfig, type AssistantTurn } from "@/modules/tutor/panel";
 import type { PracticeQuestion, PracticeReveal, PracticeView } from "./types";
-import { ListeningPracticeView } from "./listening-view";
+import { ListeningPartNav, ListeningPracticeView } from "./listening-view";
+import { GroupedSectionNav } from "./section-groups";
 import { audioPath } from "@/modules/exams/audio-files";
 import { JapaneseText } from "@/modules/exams/jlpt/text";
 import { JlptPracticeAudio } from "@/modules/exams/jlpt/practice-audio";
@@ -57,6 +58,13 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
   const examinerVoice=useExaminerVoice();
   const pending=useRef<Record<string,string>>({}),flagsDirty=useRef(false),flagsLatest=useRef(initial.flags),timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined),saving=useRef<Promise<boolean>|null>(null),heading=useRef<HTMLDivElement>(null);
   const {struck,toggle}=useEliminations("practice-"+form.slug);
+  // After «Шалгах» the result is brought into view: in the study split's card it can open under the action bar (2026-11-24).
+  const showResult=useRef(false);
+  const revealed=useCallback((node:HTMLElement|null)=>{
+    if(!node||!showResult.current)return;
+    showResult.current=false;
+    node.scrollIntoView({block:"nearest",behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  },[]);
   const {scale,controls}=usePassageScale();
 
   const question=form.questions.find(item=>item.id===currentId)??form.questions[0];
@@ -129,7 +137,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
       const response=await fetch(url+"/check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({questionId:question.id,response:value}),signal:AbortSignal.timeout(15000)});
       const data=await response.json();
       if(!response.ok)throw Error(data.error);
-      setReveals(current=>({...current,[question.id]:data.reveal}));
+      showResult.current=true;setReveals(current=>({...current,[question.id]:data.reveal}));
     }catch(reason){setError(reason instanceof Error&&reason.message&&reason.name!=="TimeoutError"?reason.message:"Холболтоо шалгаад дахин оролдоно уу.");}
     finally{setChecking(false);}
   }
@@ -213,6 +221,22 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
     suggestions:person?[["hint","Санаа, бүтэц"],["review","Бичсэнд минь санал өг"],["followup","Төстэй даалгавар"]]:reveal?[["review","Алдаагаа ойлгох"],["explain","Алхам алхмаар"],["followup","Төстэй асуулт"]]:[["hint","Санаа өгөх"],["explain","Арга заах"],["followup","Төстэй асуулт"]],
   };
 
+  // The answer's check: the result, key, explanation and transcript, then the check and AI help buttons. Both layouts put it
+  // in the question card under the answer (the study split had it in a third column until the owner asked, 2026-11-24, for
+  // the columns' heights to match).
+  const feedback=reveal?<section ref={revealed} className="practice-feedback" data-result={reveal.correct===null?"review":reveal.correct?"correct":"wrong"} role="status">
+    <strong>{reveal.correct===null?"Зөвлөмж":reveal.correct?"Зөв":hasAnswer?"Буруу":"Хариулаагүй"}</strong>
+    {reveal.answer&&topik&&person?<div className="topik-model"><p>Жишиг хариу:</p><div lang="ko">{reveal.answer.split("\n").map((line,i)=><p key={i}><KoreanText text={line} inline/></p>)}</div></div>:null}
+    {reveal.answer&&!(topik&&person)?<p>Зөв хариу: <b lang={answerLang}>{mathPaper?<MathFormula text={reveal.answer}/>:reveal.answer}</b></p>:null}
+    {reveal.explanation?<p lang={explainLang}>{mathPaper||physicsPaper?<MathText text={reveal.explanation}/>:reveal.explanation}</p>:null}
+    {reveal.transcript?<details className="practice-transcript"><summary>Бичлэгийн текст</summary><div lang={answerLang}>{hsk?transcriptLines(reveal.transcript).map((line,i)=><p key={i}><ChineseText line={line} readings={readings}/></p>):reveal.transcript.split(topik?"\n":"\n\n").map((line,i)=><p key={i}>{line}</p>)}</div></details>:null}
+    {person?null:<button type="button" className="text-link" onClick={()=>void retry([question.id])}>Энэ асуултыг дахин ажиллах</button>}
+  </section>:null;
+  const checkActions=<div className="practice-actions">
+    {reveal?null:<button type="button" className="button" disabled={checking} onClick={()=>void check()}>{checking?"Шалгаж байна…":person?"Зөвлөмж харах":hasAnswer?"Шалгах":"Хариуг харах"}</button>}
+    <AssistantButton config={assistant} turns={conversations[question.id]??[]} setTurns={update=>setConversations(current=>({...current,[question.id]:update(current[question.id]??[])}))}/>
+  </div>;
+
   // ЭЕШ keeps its own practice layout (the owner's pick, 2026-11-19).
   if(entrance)return <div className="exam-session practice-session">
     <div className="exam-toolbar">
@@ -270,25 +294,14 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
           {question.context&&!toefl?<section className="practice-context"><p className="eyebrow">{question.contextTitle??"Өгөгдөл"}</p><div lang="en"><RichText text={question.context}/></div></section>:null}
           {question.wordBank?.length?<section className="practice-bank" aria-label="Сонголтын сан"><p className="eyebrow">СОНГОЛТУУД</p><ol>{question.wordBank.map(item=><li key={item.label}><span>{item.label}</span><RichText text={item.text}/></li>)}</ol></section>:null}
           {hsk&&part?<div className="practice-hsk"><HskMaterial group={question.hskGroup} readings={readings} example={false}/><HskQuestion question={question} part={part} value={value} disabled={Boolean(reveal)} readings={readings} correct={reveal?.answerValue} onChange={change}/></div>:null}
-          {!hsk&&!topik&&question.prompt?<h2 lang={answerLang}>{mathPaper||physicsPaper?<MathText text={question.prompt}/>:jlpt?<JapaneseText text={question.prompt} readings={readings}/>:form.subject==="eesh-english"?<RichText text={question.prompt}/>:question.prompt}</h2>:null}
+          {!hsk&&!topik&&question.prompt?<h2 className="keep-case" lang={answerLang}>{mathPaper||physicsPaper?<MathText text={question.prompt}/>:jlpt?<JapaneseText text={question.prompt} readings={readings}/>:form.subject==="eesh-english"?<RichText text={question.prompt}/>:question.prompt}</h2>:null}
           {!hsk&&question.figure?<ExamFigureView figure={question.figure}/>:null}
           {!hsk&&!topik&&choices.length?<AnswerOptions name={question.id} selected={value} disabled={Boolean(reveal)} lang={answerLang} labels={question.optionLabels} onSelect={change} struck={struck[question.id]} onStrike={option=>toggle(question.id,option)} correctValue={reveal?.answerValue??reveal?.answer} options={choices.map(option=>({value:option,content:optionContent(option)}))}/>:null}
           {person&&!topik?<div className="exam-written-response"><label htmlFor="practice-text">{question.kind==="speaking"?"Санаа, тэмдэглэл":"Your response"}</label><textarea id="practice-text" lang="en" rows={question.kind==="essay"?15:5} maxLength={question.kind==="essay"?16000:4000} value={value} onChange={event=>change(event.target.value)}/><p className="fine-print">{words(value)} words{question.minWords?" · Minimum "+question.minWords:""}</p></div>:null}
           {(question.kind==="short"||question.kind==="number")&&!question.toefl&&!hsk?<div className="exam-short-response"><label htmlFor="practice-short">{entrance?"Хариу":question.kind==="number"?"Numerical response — integer, decimal or fraction":"Your answer — follow the word/number limit above"}</label><input id="practice-short" lang={answerLang} autoComplete="off" spellCheck={false} disabled={Boolean(reveal)} maxLength={160} value={value} onChange={event=>change(event.target.value)}/></div>:null}
 
-          {reveal?<section className="practice-feedback" data-result={reveal.correct===null?"review":reveal.correct?"correct":"wrong"} role="status">
-            <strong>{reveal.correct===null?"Зөвлөмж":reveal.correct?"Зөв":hasAnswer?"Буруу":"Хариулаагүй"}</strong>
-            {reveal.answer&&topik&&person?<div className="topik-model"><p>Жишиг хариу:</p><div lang="ko">{reveal.answer.split("\n").map((line,i)=><p key={i}><KoreanText text={line} inline/></p>)}</div></div>:null}
-            {reveal.answer&&!(topik&&person)?<p>Зөв хариу: <b lang={answerLang}>{mathPaper?<MathFormula text={reveal.answer}/>:reveal.answer}</b></p>:null}
-            {reveal.explanation?<p lang={explainLang}>{mathPaper||physicsPaper?<MathText text={reveal.explanation}/>:reveal.explanation}</p>:null}
-            {reveal.transcript?<details className="practice-transcript"><summary>Бичлэгийн текст</summary><div lang={answerLang}>{hsk?transcriptLines(reveal.transcript).map((line,i)=><p key={i}><ChineseText line={line} readings={readings}/></p>):reveal.transcript.split(topik?"\n":"\n\n").map((line,i)=><p key={i}>{line}</p>)}</div></details>:null}
-            {person?null:<button type="button" className="text-link" onClick={()=>void retry([question.id])}>Энэ асуултыг дахин ажиллах</button>}
-          </section>:null}
-
-          <div className="practice-actions">
-            {reveal?null:<button type="button" className="button" disabled={checking} onClick={()=>void check()}>{checking?"Шалгаж байна…":person?"Зөвлөмж харах":hasAnswer?"Шалгах":"Хариуг харах"}</button>}
-            <AssistantButton config={assistant} turns={conversations[question.id]??[]} setTurns={update=>setConversations(current=>({...current,[question.id]:update(current[question.id]??[])}))}/>
-          </div>
+          {feedback}
+          {checkActions}
           <div className="question-actions"><button className="button secondary" disabled={!previous} onClick={()=>previous&&go(previous.id)}>← Өмнөх</button>{next?<button className="button" onClick={()=>go(next.id)}>Дараах →</button>:nextSection?<button className="button" onClick={()=>openSection(nextSection.id)}>Дараагийн хэсэг →</button>:<Link className="button" href="/workspace">Дуусгах →</Link>}</div>
         </section>
       </div>
@@ -297,23 +310,24 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
     <footer className="exam-session-footer"><Link href="/workspace">Workspace →</Link><p>Дадлагын үр дүн шалгалтын түүхэнд орохгүй · Албан ёсны оноо биш</p></footer>
   </div>;;
 
-  // Every other programme: "study split" — the parts and answer grid on the left, the question in the middle, and
-  // the check, answer, explanation, transcript and AI help on the right (owner's pick, 2026-11-19).
-  const sideless=listening||examining;
+  // Every other programme: "study split" (owner's pick, 2026-11-19) — the parts and answer grid on the left, the question
+  // with its check, answer, explanation, transcript and AI help on the right. The rail and the question column share one
+  // height, and a passage and its question card scroll side by side at that height (owner 2026-11-24).
   const results=sectionQuestions.filter(item=>reveals[item.id]).length;
+  const split=Boolean(passage)&&!listening&&!examining;
   return <div className="exam-session practice-session study-session">
     {error?<div className="error-message study-error" role="alert"><p>{error}</p></div>:null}
-    <div className={"study-split"+(sideless?" is-wide":"")}>
+    <div className="study-split">
       <aside className="study-rail" aria-label="Дадлагын явц">
         <div className="study-rail-head"><p className="eyebrow">{lab?"Workshop · "+lab.title:"Дадлага · Цаггүй"}</p><strong>{form.title}</strong></div>
         <div className="practice-score">{entrance?<><strong>{summary.earned}<span> / {summary.points} оноо</span></strong><small>{summary.correct} / {summary.graded} зөв · {summary.checked} / {form.questions.length} шалгасан</small></>:<><strong>{summary.correct}<span> / {summary.graded}</span></strong><small>зөв · {summary.checked} / {form.questions.length} шалгасан</small></>}</div>
         <p className="study-save" role="status">{status}</p>
         <p className="study-label">Хэсгүүд</p>
-        <nav className="practice-sections" aria-label="Хэсгүүд">{form.sections.map(item=>{
+        {toefl?<GroupedSectionNav sections={form.sections} questions={form.questions} reveals={reveals} current={section.id} onOpen={openSection}/>:<nav className="practice-sections" aria-label="Хэсгүүд">{form.sections.map(item=>{
         const list=form.questions.filter(q=>q.section===item.id);
         return <button key={item.id} type="button" aria-current={item.id===section.id?"true":undefined} onClick={()=>openSection(item.id)}><span>{item.title}</span><small>{list.filter(q=>reveals[q.id]).length} / {list.length}</small><i aria-hidden="true" style={{inlineSize:(list.length?100*list.filter(q=>reveals[q.id]).length/list.length:0)+"%"}}/></button>;
-      })}</nav>
-        {sideless?null:<>
+      })}</nav>}
+        {listening||examining?null:<>
         <p className="study-label">Асуултууд</p>
         <div className="practice-filter" role="group" aria-label="Асуулт шүүх">
         {(Object.keys(filterNames) as Filter[]).map(name=><button key={name} type="button" aria-pressed={filter===name} onClick={()=>setFilter(name)}>{filterNames[name]}</button>)}
@@ -322,12 +336,14 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
         <p className="study-legend"><i data-state="correct"/>зөв <i data-state="wrong"/>алдсан <i data-state="answered"/>хариулсан</p>
         {wrongHere.length?<button type="button" className="practice-retry-all" onClick={()=>void retry(wrongHere)}>Алдсан {wrongHere.length} асуултаа дахин ажиллах</button>:null}
         </>}
+        {listening&&!examining?<><p className="study-label">Listening parts</p><ListeningPartNav questions={sectionQuestions} currentId={question.id} reveals={reveals} onSelect={setCurrentId}/></>:null}
         <div className="study-switches">{jlpt?<button type="button" aria-pressed={readings} onClick={()=>setReadings(!readings)}>ふりがな {readings?"✓":"—"}</button>:null}
         {hsk?<button type="button" aria-pressed={readings} onClick={()=>setReadings(!readings)}>Pinyin {readings?"✓":"—"}</button>:null}
         {section.math&&form.subject==="sat"?<button type="button" aria-pressed={tools} onClick={()=>setTools(open=>!open)}>Тооны машин / томьёо</button>:null}</div>
         <div className="study-links">{lab?<Link className="text-link" href={lab.href}>← {lab.title}</Link>:null}<Link className="text-link" href={form.briefingHref}>Цагтай шалгалт</Link><button type="button" className="text-link" onClick={()=>void resetAll()}>Дахин эхлэх</button>{lab?null:<Link className="text-link" href="/workspace">Workspace</Link>}</div>
+        <p className="study-keys fine-print">Товч: ← → асуулт · A–E сонголт · Enter шалгах · F тэмдэг</p>
       </aside>
-      <section className="study-main exam-workspace" aria-label={section.title}>
+      <section className={"study-main exam-workspace"+(listening||examining?"":" has-card")+(split?" has-passage":"")} aria-label={section.title}>
         <header className="study-head"><p className="eyebrow">{form.title}</p><h1>{section.title}</h1><p className="practice-progress">{results} / {sectionQuestions.length} энэ хэсэгт шалгасан</p></header>
         {section.hint||(section.kind==="speaking"&&speakingLab)?<p className="practice-hint">{section.hint}{section.kind==="speaking"&&speakingLab?<> <Link className="text-link" href="/labs/ielts-speaking">Speaking Lab-д чанга ярьж дасгал хийх →</Link></>:null}</p>:null}
       {examinerOffered&&!examining?<div className="practice-examiner-offer"><div><strong>AI шалгагчтай ярих</strong><p>{examinerName(examinerVoice)} энэ хэсгийн асуултуудыг чанга уншиж, таны хариуг сонсоод бичвэр болгон хадгална. Цаггүй; хэсгийг дахин хийж болно. Хариуг бичвэр болгохын тулд дууг манай сервер рүү илгээнэ (тэндээс яриа таних үйлчилгээнд дамжиж болно).</p><ExaminerPicker/></div><button type="button" className="button" onClick={()=>setExaminer(true)}>AI шалгагчтай эхлэх →</button></div>:null}
@@ -358,33 +374,20 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
           {question.context&&!toefl?<section className="practice-context"><p className="eyebrow">{question.contextTitle??"Өгөгдөл"}</p><div lang="en"><RichText text={question.context}/></div></section>:null}
           {question.wordBank?.length?<section className="practice-bank" aria-label="Сонголтын сан"><p className="eyebrow">СОНГОЛТУУД</p><ol>{question.wordBank.map(item=><li key={item.label}><span>{item.label}</span><RichText text={item.text}/></li>)}</ol></section>:null}
           {hsk&&part?<div className="practice-hsk"><HskMaterial group={question.hskGroup} readings={readings} example={false}/><HskQuestion question={question} part={part} value={value} disabled={Boolean(reveal)} readings={readings} correct={reveal?.answerValue} onChange={change}/></div>:null}
-          {!hsk&&!topik&&question.prompt?<h2 lang={answerLang}>{mathPaper||physicsPaper?<MathText text={question.prompt}/>:jlpt?<JapaneseText text={question.prompt} readings={readings}/>:form.subject==="eesh-english"?<RichText text={question.prompt}/>:question.prompt}</h2>:null}
+          {!hsk&&!topik&&question.prompt?<h2 className="keep-case" lang={answerLang}>{mathPaper||physicsPaper?<MathText text={question.prompt}/>:jlpt?<JapaneseText text={question.prompt} readings={readings}/>:form.subject==="eesh-english"?<RichText text={question.prompt}/>:question.prompt}</h2>:null}
           {!hsk&&question.figure?<ExamFigureView figure={question.figure}/>:null}
           {!hsk&&!topik&&choices.length?<AnswerOptions name={question.id} selected={value} disabled={Boolean(reveal)} lang={answerLang} labels={question.optionLabels} onSelect={change} struck={struck[question.id]} onStrike={option=>toggle(question.id,option)} correctValue={reveal?.answerValue??reveal?.answer} options={choices.map(option=>({value:option,content:optionContent(option)}))}/>:null}
-          {person&&!topik?<div className="exam-written-response"><label htmlFor="practice-text">{question.kind==="speaking"?"Санаа, тэмдэглэл":"Your response"}</label><textarea id="practice-text" lang="en" rows={question.kind==="essay"?15:5} maxLength={question.kind==="essay"?16000:4000} value={value} onChange={event=>change(event.target.value)}/><p className="fine-print">{words(value)} words{question.minWords?" · Minimum "+question.minWords:""}</p></div>:null}
+          {person&&!topik?<div className={"exam-written-response"+(question.kind==="essay"?" is-essay":"")}><label htmlFor="practice-text">{question.kind==="speaking"?"Санаа, тэмдэглэл":"Your response"}</label><textarea id="practice-text" lang="en" rows={question.kind==="essay"?15:5} maxLength={question.kind==="essay"?16000:4000} value={value} onChange={event=>change(event.target.value)}/><p className="fine-print">{words(value)} words{question.minWords?" · Minimum "+question.minWords:""}</p></div>:null}
           {(question.kind==="short"||question.kind==="number")&&!question.toefl&&!hsk?<div className="exam-short-response"><label htmlFor="practice-short">{entrance?"Хариу":question.kind==="number"?"Numerical response — integer, decimal or fraction":"Your answer — follow the word/number limit above"}</label><input id="practice-short" lang={answerLang} autoComplete="off" spellCheck={false} disabled={Boolean(reveal)} maxLength={160} value={value} onChange={event=>change(event.target.value)}/></div>:null}
+          {feedback}
+          {/* One bar at the card's foot: check and AI help, then previous / next. It stays in view while a long card scrolls. */}
+          <div className="study-card-foot">{checkActions}
             <div className="question-actions"><button className="button secondary" disabled={!previous} onClick={()=>previous&&go(previous.id)}>← Өмнөх</button>{next?<button className="button" onClick={()=>go(next.id)}>Дараах →</button>:nextSection?<button className="button" onClick={()=>openSection(nextSection.id)}>Дараагийн хэсэг →</button>:<Link className="button" href="/workspace">Дуусгах →</Link>}</div>
+          </div>
         </section>
       </div>
       </>}
       </section>
-      {sideless?null:<aside className="study-panel" aria-label="Шалгах, тайлбар">
-        <p className="study-label">{person?"Зөвлөмж":"Шалгах"} · {question.label}</p>
-            {reveal?<section className="practice-feedback" data-result={reveal.correct===null?"review":reveal.correct?"correct":"wrong"} role="status">
-            <strong>{reveal.correct===null?"Зөвлөмж":reveal.correct?"Зөв":hasAnswer?"Буруу":"Хариулаагүй"}</strong>
-            {reveal.answer&&topik&&person?<div className="topik-model"><p>Жишиг хариу:</p><div lang="ko">{reveal.answer.split("\n").map((line,i)=><p key={i}><KoreanText text={line} inline/></p>)}</div></div>:null}
-            {reveal.answer&&!(topik&&person)?<p>Зөв хариу: <b lang={answerLang}>{mathPaper?<MathFormula text={reveal.answer}/>:reveal.answer}</b></p>:null}
-            {reveal.explanation?<p lang={explainLang}>{mathPaper||physicsPaper?<MathText text={reveal.explanation}/>:reveal.explanation}</p>:null}
-            {reveal.transcript?<details className="practice-transcript"><summary>Бичлэгийн текст</summary><div lang={answerLang}>{hsk?transcriptLines(reveal.transcript).map((line,i)=><p key={i}><ChineseText line={line} readings={readings}/></p>):reveal.transcript.split(topik?"\n":"\n\n").map((line,i)=><p key={i}>{line}</p>)}</div></details>:null}
-            {person?null:<button type="button" className="text-link" onClick={()=>void retry([question.id])}>Энэ асуултыг дахин ажиллах</button>}
-          </section>:null}
-        {reveal?null:<p className="study-panel-note">{person?"Бичээд Зөвлөмж харах дарвал жишиг хариу, шалгах зүйлс энд гарна.":"Хариулаад Шалгах дарвал зөв хариу, тайлбар"+(question.audioPart?", бичлэгийн текст":"")+" энд гарна."}</p>}
-        <div className="practice-actions">
-              {reveal?null:<button type="button" className="button" disabled={checking} onClick={()=>void check()}>{checking?"Шалгаж байна…":person?"Зөвлөмж харах":hasAnswer?"Шалгах":"Хариуг харах"}</button>}
-          <AssistantButton config={assistant} turns={conversations[question.id]??[]} setTurns={update=>setConversations(current=>({...current,[question.id]:update(current[question.id]??[])}))}/>
-        </div>
-        <p className="study-keys fine-print">Товч: ← → асуулт · A–E сонголт · Enter шалгах · F тэмдэг</p>
-      </aside>}
     </div>
   </div>;
 }

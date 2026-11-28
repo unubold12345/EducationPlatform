@@ -4,7 +4,8 @@ Math labs (exercise sets by official question type, first set free, then the moc
 (hero, numbered topic path, the topic's tabs Дүрэм or Арга → Дасгал one question at a time like the exam screen, first topic
 for everyone, the rest with the SAT plan, keys only from the check API); the English grammar handbook (filtered to SAT, each
 group's first topic free, the rest with an English plan, the Mock tab on the mocks' own questions through their practice
-mode); the pacing trainer and the score planner in the reading layout; Desmos beside the practice; API guards, the
+mode); the time-management trainer (a whole module of a mock against its real time, shared with the other exams since
+2026-11-24) and the score planner in the reading layout; Desmos beside the practice; API guards, the
 open-sitting block and the phone layout. Real pages, real server code, real database; simulated payment; no AI call.
 """
 import os,re
@@ -13,12 +14,14 @@ from uuid import uuid4
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[1];ART=ROOT/'artifacts';ART.mkdir(exist_ok=True)
 BASE=os.environ.get('TEST_BASE_URL','http://localhost:3001').rstrip('/');ORIGIN={'Origin':BASE}
-LESSONS=BASE+'/api/labs/sat-lessons';PACE=BASE+'/api/labs/sat-pace';GRAMMAR=BASE+'/api/labs/grammar-lessons'
+LESSONS=BASE+'/api/labs/sat-lessons';PACE=BASE+'/api/labs/pace';GRAMMAR=BASE+'/api/labs/grammar-lessons'
 KEYS={'answers','answer','answerDisplay','explanation','answerValue','why'}
 WORKSHOPS=['rw','math','grammar','expression','desmos','pace','score']
+# Time management is the trainer every exam shares since 2026-11-24; its old SAT address redirects there.
+HREF=lambda w:'/labs/pace/sat' if w=='pace' else '/labs/sat-'+w
 # One question of the lesson runner (the deck quiz: counter and dots on top, the check and its result in the footer).
 ITEM='section[aria-labelledby^="lesson-q-"]'
-LOCKED=re.compile(r'^,?\s*багцад$',re.I)
+LOCKED=re.compile(r'^,?\s*түгжээтэй$',re.I)  # a locked topic's screen-reader word (no «Багцад» since 2026-11-25, owner)
 # The current topic sits inside the path's scroll box (the nav's last child), not cut off by it.
 IN_PATH="a=>{const o=a.closest('nav').lastElementChild.getBoundingClientRect(),i=a.getBoundingClientRect();return i.top>=o.top-1&&i.bottom<=o.bottom+1&&i.left>=o.left-1&&i.right<=o.right+1}"
 
@@ -41,48 +44,66 @@ def practice(page):
 def topic_links(page):
  # The numbered topic path beside the topic (a strip that scrolls sideways on a narrow page).
  return page.get_by_role('navigation',name='Сэдвүүд').locator('a')
-def run_pace(page,count):
- page.get_by_role('group',name='Асуултын тоо').get_by_role('button',name=f'{count} асуулт').click()
- page.get_by_role('button',name='Эхлэх').click()
+def run_pace(page,slug,section,count):
+ # Workshop → Цагийн менежмент: a mock's module, whole and in order, against the module's real time; marked at the end.
+ page.locator(f'[data-pace-mock="{slug}"] [data-pace-section="{section}"]').click()
+ page.locator('[data-pace-start]').click()
+ expect(page.get_by_role('timer')).to_be_visible()
  for i in range(count):
-  timer=page.get_by_role('timer');expect(timer).to_contain_text(f'Асуулт {i+1}/{count}')
+  expect(page.get_by_text(re.compile(rf'· {i+1}/{count}$'))).to_be_visible()
   options=page.locator('.answer-option')
   if options.count():options.first.click()
-  else:page.locator('input[inputmode=decimal]').fill('1')
-  page.get_by_role('button',name='Дуусгах' if i==count-1 else 'Дараах').click()
- rows=page.locator('table tbody tr');expect(rows).to_have_count(count)
- return [rows.nth(i).locator('td').nth(1).inner_text() for i in range(count)]
+  else:page.locator('#pace-short').fill('1')
+  if i<count-1:page.get_by_role('button',name='Дараах →').click()
+ page.locator('[data-pace-finish]').click()
+ rows=page.locator('[data-pace-row]');expect(rows).to_have_count(count)
+ return [rows.nth(i).locator('td').nth(3).inner_text() for i in range(count)]
 
 with sync_playwright() as p:
  browser=p.chromium.launch();errors=[]
- # Guest: the tab and tiles are public; a SAT page links back to the tab, not to the other workshops.
+ # Guests never enter the Workspace (owner rule 2026-11-23): the tab and every SAT page ask for sign-in; the APIs
+ # refuse the guest below.
  guest=browser.new_context(viewport={'width':1440,'height':950});gp=guest.new_page();gp.on('pageerror',lambda e:errors.append(str(e)))
+ for path,back in [('/workspace/workshop?exam=sat','%2Fworkspace%2Fworkshop%3Fexam%3Dsat'),('/labs/sat-expression?topic=contrast','%2Flabs%2Fsat-expression%3Ftopic%3Dcontrast'),
+   ('/labs/sat-grammar?topic=subject-verb-agreement','%2Flabs%2Fsat-grammar%3Ftopic%3Dsubject-verb-agreement')]+[('/labs/sat-'+w,'%2Flabs%2Fsat-'+w) for w in WORKSHOPS]:
+  gp.goto(BASE+path);expect(gp).to_have_url(BASE+'/login?next='+back);assert gp.locator('.wsp-side').count()==0,path
+ gp.close()
+ # A free account reads the tab and tiles; a SAT page links back to the tab, not to the other workshops.
+ reader=browser.new_context(viewport={'width':1440,'height':950});signup(reader,'SAT Workshop Reader');gp=reader.new_page();gp.on('pageerror',lambda e:errors.append(str(e)))
  gp.goto(BASE+'/workspace/workshop?exam=sat');tabs=gp.get_by_role('navigation',name='Шалгалт')
  expect(tabs.get_by_role('link',name='SAT')).to_have_attribute('aria-current','page')
- tiles=gp.locator('.workshop-tile');expect(tiles).to_have_count(8)
- for index,workshop in enumerate(WORKSHOPS):expect(tiles.nth(index)).to_have_attribute('href','/labs/sat-'+workshop)
- expect(tiles.nth(7)).to_have_attribute('href','/workspace/progress/drill');expect(tiles.nth(7)).to_contain_text('SAT Pro')
+ tiles=gp.locator('.workshop-tile');expect(tiles).to_have_count(10)
+ for index,workshop in enumerate(WORKSHOPS):expect(tiles.nth(index)).to_have_attribute('href',HREF(workshop))
+ # Then the English word decks (Академик үгс, 2026-11-28) and the Pro book library (Workshop → Номын сан, 2026-11-23), both
+ # shared with the IELTS and TOEFL tabs.
+ expect(tiles.nth(7)).to_have_attribute('href','/labs/english-words?exam=sat');expect(tiles.nth(7)).to_contain_text('Академик үгс')
+ expect(tiles.nth(8)).to_have_attribute('href','/labs/library');expect(tiles.nth(8)).to_contain_text('Номын сан')
+ # Ахиц ба таамаг moved from the Workspace rail into the IELTS, TOEFL and SAT tabs (2026-11-23); in the SAT tab it also
+ # replaces the Pro skill drill's tile, which opens from that page.
+ expect(tiles.nth(9)).to_have_attribute('href','/labs/progress?exam=sat');expect(tiles.nth(9)).to_contain_text('Ахиц ба таамаг')
+ # No badge on a tile (owner 2026-11-26): the plan is named on the progress page, not on the tile.
+ expect(gp.locator('.workshop-tile :is(.wsp-tag, .text-link)')).to_have_count(0)
+ expect(gp.locator('.workshop-tile[href="/labs/progress/drill"]')).to_have_count(0)
+ expect(gp.get_by_role('navigation',name='Workspace цэс').get_by_role('link',name='Ахиц ба таамаг')).to_have_count(0)
  expect(tiles.first.locator('svg[role=img]')).to_be_visible()
  gp.screenshot(path=str(ART/'sat-workshop-tab.png'),full_page=True)
  # Lessons: the rules, then one question at a time; options shown, keys and explanations only from the check API.
  gp.goto(BASE+'/labs/sat-expression');expect(gp.get_by_role('heading',level=1)).to_have_text('Шилжилт ба тэмдэглэл')
  expect(gp.locator('a[href="/workspace/workshop?exam=sat"]')).to_have_text('Workshop')
  for workshop in WORKSHOPS:
-  if workshop!='expression':expect(gp.locator(f'a[href="/labs/sat-{workshop}"]')).to_have_count(0)
+  if workshop!='expression':expect(gp.locator(f'a[href="{HREF(workshop)}"]')).to_have_count(0)
  expect(gp.get_by_role('heading',name='Шилжих үг: эсрэгцэл ба нэмэлт')).to_be_visible()
  expect(gp.get_by_role('tablist',name='Сэдвийн хэсэг').get_by_role('tab')).to_have_count(2)
  expect(gp.get_by_role('tab',name='Дүрэм')).to_have_attribute('aria-selected','true')
  gp.get_by_role('button',name='Дасгал хийх →').click();expect(gp.get_by_role('tab',name=re.compile('^Дасгал'))).to_have_attribute('aria-selected','true')
  expect(dots(gp)).to_have_count(6);item=gp.locator(ITEM);expect(item).to_have_count(1)
- expect(gp.get_by_role('link',name='Нэвтэрч шалгах →')).to_have_attribute('href','/login?next=%2Flabs%2Fsat-expression%3Ftopic%3Dcontrast')
  html=gp.content();assert 'Nevertheless,' in html and 'Шүүмжлэгчид муу гэж үзсэн' not in html
  dots(gp).nth(1).click();expect(dots(gp).nth(1)).to_have_attribute('aria-current','step');expect(gp.locator(ITEM).get_by_text('2 / 6',exact=True)).to_be_visible()
  gp.goto(BASE+'/labs/sat-expression?topic=cause');expect(gp.get_by_role('heading',name='Шилжих үг: шалтгаан, жишээ, дараалал')).to_be_visible()
- expect(dots(gp)).to_have_count(0);expect(gp.get_by_role('link',name='Нэвтрэх →')).to_have_count(1)
+ expect(dots(gp)).to_have_count(0)
  assert "The river's water level dropped sharply" not in gp.content()
  assert check(guest,'expression','contrast','t1','Nevertheless,').status==401
- assert guest.request.get(PACE+'?section=rw&size=5').status==401
- gp.goto(BASE+'/labs/sat-pace');expect(gp.get_by_role('heading',name='Нэвтэрч эхлэнэ үү')).to_be_visible()
+ assert guest.request.get(PACE+'?exam=sat&slug=sat-free&section=sat-rw-1').status==401
  # The grammar handbook on the SAT page, in the deck layout: the topic path (filtered to SAT) beside the open topic and its tabs.
  gp.goto(BASE+'/labs/sat-grammar');expect(gp.get_by_role('heading',level=1)).to_have_text('Англи хэлний дүрэм')
  tree=gp.get_by_role('navigation',name='Дүрмийн сэдвүүд')
@@ -93,7 +114,6 @@ with sync_playwright() as p:
  gp.goto(BASE+'/labs/sat-grammar?topic=subject-verb-agreement');expect(gp.get_by_role('heading',level=2,name='Өгүүлэгдэхүүн ба үйл үгийн нийлэмж')).to_be_visible()
  expect(gp.get_by_text(re.compile(r'mock-д \d+ асуулт')).first).to_be_visible()
  gp.get_by_role('tab',name=re.compile('^Дасгал')).click()
- expect(gp.get_by_role('link',name='Нэвтэрч шалгах →')).to_have_attribute('href','/login?next=%2Flabs%2Fsat-grammar%3Ftopic%3Dsubject-verb-agreement')
  assert 'Тиймээс ганц тооны is' not in gp.content()  # the explanation stays on the server (the passage itself says «of letters written»)
  gp.goto(BASE+'/labs/sat-grammar?topic=sentence-boundaries');expect(gp.get_by_text('Дүрмийн тайлбар, жишээ, дасгал нь англи хэлний багцад багтана',exact=False)).to_be_visible()
  assert 'Хоосон зайны хоёр тал хоёулаа бүрэн өгүүлбэр' not in gp.content()
@@ -106,7 +126,7 @@ with sync_playwright() as p:
  gp.get_by_role('button',name='Math давуу').click();expect(gp.get_by_text('660',exact=True)).to_have_count(1);expect(gp.get_by_text('740',exact=True)).to_have_count(1)
  gp.screenshot(path=str(ART/'sat-workshop-score.png'),full_page=True)
  # The labs (2026-11-20): exercise sets by official question type on top (first set open, no keys in the page), the SAT
- # mocks' modules below; a guest's mock cards go to the briefing.
+ # mocks' modules below; the free mock opens in the lab, a mock without access goes to its briefing.
  gp.goto(BASE+'/labs/sat-rw');expect(gp.get_by_role('heading',level=1)).to_have_text('Reading & Writing лаб')
  expect(gp.get_by_role('heading',name='Үгийн утга контекстэд')).to_be_visible()
  practice(gp);expect(dots(gp)).to_have_count(6)
@@ -114,15 +134,19 @@ with sync_playwright() as p:
  for group in ['Асуултын төрлөөр','Дасгал тест 1','Дасгал тест 2','Дасгал тест 3']:expect(topics.get_by_text(group,exact=True)).to_have_count(1)
  html=gp.content();assert 'Wild Bactrian camels' in html and 'Хоёр цэгийн ард бүгд тэсвэр' not in html
  mocks=gp.get_by_role('region',name='Mock-уудын Reading & Writing модулиуд')
- expect(mocks.locator('a[href="/exams/sat-free"]')).to_have_count(1);expect(mocks.locator('a[href="/exams/sat-full-01"]')).to_have_count(1)
+ expect(mocks.locator('a[href="/labs/mock/rw/sat-free"]')).to_have_count(1);expect(mocks.locator('a[href="/exams/sat-full-01"]')).to_have_count(1)
  gp.goto(BASE+'/labs/sat-rw?topic=data');expect(gp.get_by_role('heading',name='Хүснэгтийн өгөгдлөөр нотлох')).to_be_visible()
  expect(gp.locator(ITEM+' table')).to_have_count(0);assert 'Average daily screen time' not in gp.content()
- # A practice-test module is locked for guests: title and count only, no question text.
+ # A practice-test module is locked without the SAT plan: title and count only, no question text.
  gp.goto(BASE+'/labs/sat-rw?topic=t1-m1');expect(gp.get_by_role('heading',name='Дасгал тест 1 · Module 1')).to_be_visible();expect(dots(gp)).to_have_count(0)
  assert 'Before the twentieth century, most maps' not in gp.content()
  gp.goto(BASE+'/labs/sat-math');expect(gp.get_by_role('heading',level=1)).to_have_text('Math лаб')
  expect(gp.get_by_role('heading',name='Шугаман тэгшитгэл ба функц')).to_be_visible()
- practice(gp);expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(1)
+ # Desmos stays closed on the Math lab until its button is clicked (owner 2026-11-23), then stays open from item to item.
+ practice(gp);desmos=gp.locator(ITEM).get_by_role('button',name='Desmos',exact=True);expect(desmos).to_have_attribute('aria-pressed','false')
+ expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(0)
+ desmos.click();expect(desmos).to_have_attribute('aria-pressed','true');expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(1)
+ second=gp.locator(ITEM).get_by_role('button',name='Дасгал 2',exact=True);second.click();expect(second).to_have_attribute('aria-current','step');expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(1)
  expect(topic_links(gp)).to_have_count(17);expect(gp.get_by_role('navigation',name='Сэдвүүд').get_by_text('Ур чадвараар',exact=True)).to_have_count(1)
  expect(gp.get_by_role('region',name='Mock-уудын Math модулиуд').locator('a[href="/exams/sat-full-01"]')).to_have_count(1)
  assert check(guest,'rw','words','w1','hardy').status==401
@@ -170,13 +194,24 @@ with sync_playwright() as p:
  mock.locator('.answer-option').first.click();mock.get_by_role('button',name='Шалгах').click()
  expect(mock.get_by_text(re.compile('^(Зөв|Буруу)$')).first).to_be_visible();expect(mock.get_by_text('Хариу тухайн mock-ийн дадлагын горимд хадгалагдана.')).to_be_visible()
  fp.screenshot(path=str(ART/'sat-workshop-grammar.png'),full_page=True)
- for bad in ['section=rw&size=7','section=reading&size=5','section=math&size=27']:assert free.request.get(PACE+'?'+bad).status==400,bad
- items=free.request.get(PACE+'?section=rw&size=10').json()['items'];assert len(items)==10 and {item['slug'] for item in items}=={'sat-free'}
- for item in items:assert not KEYS&set(item),item.keys()
- fp.goto(BASE+'/labs/sat-pace');expect(fp.get_by_text('Танд үнэгүй SAT mock нээлттэй')).to_be_visible()
- expect(fp.get_by_role('heading',name='Хэсгээ сонгоно уу')).to_be_visible()
- run_pace(fp,5)
- expect(fp.get_by_text(re.compile(r'^\d/5$'))).to_be_visible()
+ for bad,status in [('exam=eesh&slug=sat-free&section=sat-rw-1',400),('exam=sat&slug=sat-free&section=rw',404),('exam=sat&slug=sat-free&section=a/b',400),
+                    ('exam=ielts&slug=sat-free&section=sat-rw-1',404),('exam=sat&slug=sat-full-01&section=sat-rw-1',402)]:
+  assert free.request.get(PACE+'?'+bad).status==status,bad
+ # The whole module in the mock's order, key-free, with each question's share of the 32 minutes; no random set.
+ got=free.request.get(PACE+'?exam=sat&slug=sat-free&section=sat-rw-1').json()
+ assert got['section']['seconds']==1920 and len(got['questions'])==27 and len(got['targets'])==27,got['section']
+ assert [q['label'] for q in got['questions']]==[q['label'] for q in free.request.get(PACE+'?exam=sat&slug=sat-free&section=sat-rw-1').json()['questions']]
+ for item in got['questions']:assert not KEYS&set(item),item.keys()
+ assert free.request.post(PACE+'?exam=sat',data={'slug':'sat-free','section':'sat-rw-1','answers':{}}).status==403
+ assert free.request.post(PACE+'?exam=sat',headers=ORIGIN,data={'slug':'sat-free','section':'sat-rw-1','answers':{'nope':'A'}}).status==400
+ fp.goto(BASE+'/labs/pace/sat');expect(fp.get_by_role('heading',level=1)).to_have_text('Цагийн менежмент')
+ expect(fp.locator('[data-pace-mock="sat-free"] [data-pace-section]')).to_have_count(2)
+ expect(fp.locator('[data-pace-mock="sat-full-01"]')).to_have_attribute('data-locked','')
+ # The old address sends students to the shared trainer.
+ fp.goto(BASE+'/labs/sat-pace');expect(fp).to_have_url(BASE+'/labs/pace/sat')
+ results=run_pace(fp,'sat-free','sat-math-1',22)
+ assert all(re.match(r'^(Зөв|Буруу)',value) for value in results),results
+ expect(fp.get_by_role('heading',name='Асуулт бүрээр')).to_be_visible()
  fp.screenshot(path=str(ART/'sat-workshop-pace.png'),full_page=True)
  # A full mock's lab opens only with access: a free account is sent to the briefing.
  fp.goto(BASE+'/labs/mock/rw/sat-full-01');expect(fp).to_have_url(BASE+'/exams/sat-full-01')
@@ -211,7 +246,7 @@ with sync_playwright() as p:
  assert check(plan,'expression','synthesis','s2','Hamadi paints large outdoor murals, and she uses acrylic paint.').json()['correct'] is False
  pp.goto(BASE+'/labs/sat-grammar?topic=modifiers');pp.get_by_role('tab',name=re.compile('^Дасгал')).click();expect(dots(pp)).to_have_count(6)
  expect(pp.get_by_role('navigation',name='Дүрмийн сэдвүүд').get_by_text(LOCKED)).to_have_count(0)
- slugs={item['slug'] for item in plan.request.get(PACE+'?section=math&size=22').json()['items']};assert len(slugs)>=5,slugs
+ assert len(plan.request.get(PACE+'?exam=sat&slug=sat-full-01&section=sat-math-1').json()['questions'])==22
  pp.goto(BASE+'/labs/sat-math');expect(pp.locator('a[href="/labs/mock/math/sat-full-01"]')).to_have_count(1);expect(pp.get_by_role('navigation',name='Сэдвүүд').get_by_text(LOCKED)).to_have_count(0)
  pp.goto(BASE+'/labs/mock/rw/sat-full-01');expect(pp.get_by_text('Reading & Writing · Module 1').first).to_be_visible()
  expect(pp.get_by_text('Math · Module 1')).to_have_count(0)
@@ -220,7 +255,7 @@ with sync_playwright() as p:
  # Phone layout: no sideways scroll on either tab; a lesson book's topic path is a strip scrolled to the current topic.
  for width in [390,320]:
   pp.set_viewport_size({'width':width,'height':844})
-  for path in ['/workspace/workshop?exam=sat','/labs/sat-grammar','/labs/sat-desmos','/labs/sat-score','/labs/sat-pace','/labs/sat-rw','/labs/sat-rw?topic=data','/labs/sat-math?topic=data','/labs/sat-rw?topic=t3-hard','/labs/sat-math?topic=t2-m1']:
+  for path in ['/workspace/workshop?exam=sat','/labs/sat-grammar','/labs/sat-desmos','/labs/sat-score','/labs/pace/sat','/labs/sat-rw','/labs/sat-rw?topic=data','/labs/sat-math?topic=data','/labs/sat-rw?topic=t3-hard','/labs/sat-math?topic=t2-m1']:
    pp.goto(BASE+path);pp.wait_for_timeout(200);fits(pp)
    if pp.get_by_role('tab',name=re.compile('^Дасгал')).count():practice(pp);pp.wait_for_timeout(200);fits(pp)
    if path=='/labs/sat-grammar':pp.screenshot(path=str(ART/f'sat-workshop-grammar-{width}.png'),full_page=True)
@@ -232,12 +267,12 @@ with sync_playwright() as p:
  attempt=plan.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'sat-free'});assert attempt.ok,attempt.status
  blocked=check(plan,'expression','contrast','t1','Nevertheless,');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
  blocked=grammar(plan,'subject-verb-agreement','a1','is');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
- blocked=plan.request.get(PACE+'?section=rw&size=5');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
+ blocked=plan.request.get(PACE+'?exam=sat&slug=sat-free&section=sat-rw-1');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
  pp.set_viewport_size({'width':1440,'height':950})
- for path in ['/labs/sat-grammar','/labs/sat-desmos','/labs/sat-pace','/labs/sat-rw','/labs/sat-math']:
+ for path in ['/labs/sat-grammar','/labs/sat-desmos','/labs/pace/sat','/labs/sat-rw','/labs/sat-math']:
   pp.goto(BASE+path);expect(pp.get_by_role('heading',name='Эхлээд шалгалтаа дуусгана уу')).to_be_visible()
  browser.close()
  assert not errors,errors
 print('SAT Workshop smoke passed: tab and tiles, back link only, labs, lesson books (deck layout: path, rules tab, one question at a time) '
-      'and keys, grammar handbook (SAT filter, free group topic, plan, Mock tab), pacing (free mock / plan), score planner, Desmos, API guards, '
+      'and keys, grammar handbook (SAT filter, free group topic, plan, Mock tab), time management (a whole module of the free mock / plan, key-free API, old address redirect), score planner, Desmos, API guards, '
       'open-sitting block, phone layout.')

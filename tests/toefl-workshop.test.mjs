@@ -264,12 +264,19 @@ test("the TOEFL pages reuse the labs' switches, access checks and prices", () =>
   assert.match(speakingPage, /if\(!speakingLabEnabled\(\)\)notFound\(\);/);
   assert.match(writingPage, /if\(!writingLabEnabled\(\)\)notFound\(\);/);
   assert.match(writingPage, /expertLibrary\(session\.user\.id,"toefl"\)/);
+  // Owner 2026-11-23 ("speaking and writing are free, fix it"): both pages need a plan that opens the TOEFL Workshop, and
+  // the routes behind them check it again before any credit is held.
+  for (const [page, title] of [[speakingPage, "TOEFL ярих дадлага"], [writingPage, "TOEFL бичих студи"]])
+    assert.ok(page.includes(`if(!session||!await hasExamWorkshop(session.user.id,"toefl"))return <WorkshopLocked exam="toefl" title="${title}"`), title);
+  assert.ok(writingPage.indexOf("hasExamWorkshop(session.user.id") < writingPage.indexOf("expertLibrary("), "no library read before the plan check");
+  const writing = text("src/modules/writing-lab/service.ts");
+  assert.match(writing, /if\(writingExam\(body\.task\)==="toefl"\)await requireExamWorkshop\(userId,"toefl","TOEFL бичих студи"\);\n await requireWritingLab\(userId\);/);
   assert.match(writingPage, /<WritingStudio exam="toefl"/);
   const route = text("src/app/api/labs/toefl-speaking/route.ts");
   assert.match(route, /checkOrigin\(request\);const user=await apiUser\(request\);/);
   const service = text("src/modules/toefl-speaking/service.ts");
   assert.match(service, /if\(!validInterviewInput\(body\)\)throw/);
-  assert.match(service, /await requireSpeakingLab\(userId\);/);
+  assert.match(service, /await requireExamWorkshop\(userId,"toefl","TOEFL ярих дадлага"\);\n await requireSpeakingLab\(userId\);/);
   assert.match(service, /speakingCompletion\(userId,"speaking-report",/);
   assert.match(service, /recheck:\(\)=>requireSpeakingLab\(userId\)/);
   // The speaking page talks only to the Lab's own voice and transcription routes and its report route.

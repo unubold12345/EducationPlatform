@@ -85,10 +85,18 @@ test("the lab mock page is practice mode narrowed to a skill: the same access, s
   // Only HSK and TOPIK, by own key: /labs/writing/toString is a 404, not a page.
   assert.match(writing, /Object\.hasOwn\(WRITING, value\)/);
   assert.match(writing, /if \(!isWritingExam\(exam\)\) notFound\(\);/);
-  assert.match(text("src/app/labs/ielts-listening/page.tsx"), /<ListeningLab mocks=\{await labMocks\(session\?\.user\.id,"ielts","listening"\)\}\/>/);
+  // Owner rule 2026-11-23: Test 1 for everyone, Tests 2–5 with the IELTS Workshop plan; the browser gets only those tests.
+  const listeningPage = text("src/app/labs/ielts-listening/page.tsx");
+  assert.match(listeningPage, /labMocks\(session\?\.user\.id,"ielts","listening"\)/);
+  assert.match(listeningPage, /const drills=listeningDrills\.filter\(drill=>open\|\|drill\.test===FREE_LISTENING_TEST\);/);
+  assert.match(listeningPage, /<ListeningLab drills=\{drills\} locked=\{locked\} mocks=\{mocks\}/);
+  assert.doesNotMatch(text("src/modules/listening-lab/client.tsx"), /drill-data|listeningDrills/);
+  assert.doesNotMatch(text("src/modules/listening-lab/progress.ts"), /drill-data|listeningDrills/);
   // Inside the reading page's own column, under the AI texts.
   assert.match(text("src/app/labs/reading/[exam]/page.tsx"), /<LanguageReading userId=\{user\.id\} exam=\{exam\}><LabMockSection title="Mock-ийн уншлага" mocks=\{await labMocks\(user\.id, exam, "reading"\)\} \/><\/LanguageReading>/);
-  for (const skill of ["listening", "reading"]) assert.match(text(`src/app/labs/toefl-${skill}/page.tsx`), new RegExp(`labMocks\\(session\\?\\.user\\.id, "toefl", "${skill}"\\)`));
+  assert.match(text("src/app/labs/toefl-listening/page.tsx"), /labMocks\(session\?\.user\.id, "toefl", "listening"\)/);
+  // TOEFL Reading lists the same mocks beside the student's own TOEFL practices (2026-11-24).
+  assert.match(text("src/app/labs/toefl-reading/page.tsx"), /labMocks\(userId \?\? undefined, "toefl", "reading"\)/);
   // The JLPT/HSK/TOPIK listening workshop: the plan and the sitting gate before the list, own keys only (no /toString page).
   const listening = text("src/app/labs/listening/[exam]/page.tsx");
   assert.match(listening, /const gate = await studyGate\(user\.id, exam, page\.title\);\n\s*if \(gate\) return gate;\n\s*return <LabMockPage[^\n]*groups=\{byLevel\(await labMocks\(user\.id, exam, "listening"\)\)\}/);

@@ -48,6 +48,14 @@ with sync_playwright() as p:
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
 
+    # Guests never enter the Workspace (owner rule 2026-11-23): the hub asks for sign-in, so the rest is seen signed in.
+    page.goto(BASE+"/exams/eesh")
+    expect(page).to_have_url(BASE+"/login?next=%2Fexams%2Feesh")
+    assert page.locator(".wsp-side").count()==0
+    # A learner without access is refused on the server.
+    password = "Local-Test-" + uuid4().hex
+    email = "qa-exam-entrance-" + uuid4().hex[:12] + "@example.invalid"
+    assert context.request.post(BASE + "/api/auth/sign-up/email", headers=ORIGIN, data={"name": "Entrance QA", "email": email, "password": password}).ok
     # The library and the ЭЕШ hub: five subjects, dense year cards, subject tabs.
     page.goto(BASE + "/exams")
     expect(page.locator(".library-list .exam-card")).to_have_count(7)  # SAT, IELTS, ЭЕШ, JLPT, HSK, TOEFL, TOPIK
@@ -87,10 +95,6 @@ with sync_playwright() as p:
         assert page.goto(BASE + path).status == 404, path
     assert context.request.post(BASE + "/api/paper-attempts", headers=ORIGIN, data={"slug": "eec-math-2020-a"}).status == 404
 
-    # A learner without access is refused on the server.
-    password = "Local-Test-" + uuid4().hex
-    email = "qa-exam-entrance-" + uuid4().hex[:12] + "@example.invalid"
-    assert context.request.post(BASE + "/api/auth/sign-up/email", headers=ORIGIN, data={"name": "Entrance QA", "email": email, "password": password}).ok
     assert context.request.post(BASE + "/api/mock-attempts", headers=ORIGIN, data={"slug": "eesh-math-2024-m1"}).status == 402
 
     # One bought Mathematics paper: 55 answers, one page at a time, answer sheet, marked out of 100.

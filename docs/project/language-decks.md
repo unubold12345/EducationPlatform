@@ -2,6 +2,42 @@
 
 Part of the [project guide](../PROJECT.md).
 
+### Offline English Workshop vocabulary
+
+The IELTS Academic, TOEFL iBT and SAT Workshops share a prepared 3,000-headword vocabulary pool.
+[Basic](../../MockExmps/Decks/english-vocabulary/basic.txt) holds 1,500 core academic words.
+[Pro](../../MockExmps/Decks/english-vocabulary/pro.txt) adds 1,500 advanced academic words and terms from common passage topics.
+Each UTF-8 file has one line per word in alphabetical order: `word | Mongolian translation | Mongolian meaning`. Codex wrote the
+Basic meanings and 731 of the Pro ones; Claude Code wrote the other 769 Pro entries in the same style after Codex reached its
+usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-28; see the next section.
+
+### English word decks in the Workshop (IELTS, TOEFL, SAT, 2026-11-28)
+
+- Owner request: Codex's lists in the Workshop, with an option to add the words to the Vocabulary bank. Code in
+  `src/modules/english-words/`.
+- Build: `node scripts/build-english-decks.mjs` (no AI) checks the lists (1,500 each, no word in both, alphabetical, Cyrillic-only
+  Mongolian fields) and writes `assets/language-decks/english-basic.json` and `english-pro.json`: 30 lessons of 50 words in list
+  order, titled by their first and last word; ids are the term's sha1, like the other decks. `--check` only checks. Lessons are
+  alphabetical, not by topic: the owner did not choose, and topic lessons would need the words grouped first.
+- Tile «Академик үгс» in the IELTS and TOEFL tabs after the grammar handbook, and in the SAT tab after its seven workshops; always
+  shown. It opens `/labs/english-words?exam=<tab>` (`&level=pro` for Pro); `exam` only sets the back link.
+- Access (`service.ts`): Basic with any active plan that opens the IELTS, TOEFL or SAT Workshop (the retired English and
+  Гадаад хэл plans too, until they end); Pro when one of them is a Pro plan. No free words. A locked level names the plans on
+  sale, and locked Pro links to Basic. Closed during a timed sitting (409), like the other decks.
+- Page (`client.tsx`, with the language deck page's styles): Basic/Pro switch, a lesson path showing how many of each lesson's
+  words are in the bank, word cards with term, translation, meaning and a speak button (browser voice), «Нэмэх» per word and
+  «Хичээлийн үгсийг нэмэх (n)» per lesson. No quiz or cards of its own: the words are studied in Vocabulary.
+- `POST /api/labs/english-words` `{ level, ids }` (1–50 distinct ids; same origin, verified session): the server takes the words
+  from its own deck and saves them through the bank's `addWords` (duplicates skipped, bank size enforced) into the bank deck
+  «Академик үгс · Basic» or «Академик үгс · Pro», source «Workshop · академик үгс», with the translation only (the meaning stays
+  on the page). The reply lists the ids now in the bank.
+- Checked 2026-11-28:
+  - `tests/english-words.test.mjs`;
+  - headless Playwright on dev 3008 with throwaway free, IELTS Basic and SAT Pro accounts: tiles, locked pages and 403, add one
+    word and a lesson, reload, the bank page, 400s, dark, 390/320 px with no sideways scroll;
+  - `npm run check:all`.
+- Not checked: a full bank and a timed sitting in the browser, phones, Safari, hosted. The meanings have had no teacher review.
+
 ### Workshop exam tabs and word decks (2026-11-18)
 
 - Owner rule: features for one exam show only to that exam's students. `/workspace/workshop` has tabs IELTS / JLPT / HSK / TOPIK
@@ -58,7 +94,8 @@ Part of the [project guide](../PROJECT.md).
   edits there survive re-runs); the plain run validates and writes `assets/language-decks/` (private, traced by
   `next.config.ts`). `MockExmps/Decks/check_readings.py` compares readings with pykakasi / pypinyin: on 2026-11-18 all 69
   differences were the dictionaries' (other readings of a kanji, neutral tones, tone sandhi). Meanings and examples are
-  drafts awaiting teacher review; the page says so.
+  drafts awaiting teacher review. The page no longer says so (owner request, 2026-11-26); the kanji and character tabs keep
+  their one-line hints without the draft clause.
 - Romaji (JLPT decks, 2026-11-18): a second toggle, off by default, kept per browser. Word romaji comes from the kana
   (`src/modules/language-decks/romaji.ts`, Hepburn: gakkou, kin'en, matcha); example romaji is drafted by DeepSeek and kept
   only when it is within 0.85 similarity of the kana's own romaji. Typed answers also accept si/ti/tu/hu/zi, nn and so on.

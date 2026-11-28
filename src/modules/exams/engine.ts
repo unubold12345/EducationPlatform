@@ -176,8 +176,11 @@ export function makeReport(state:ExamState):ExamReport {
   // ЭЕШ papers report marks by subject skill; SAT and IELTS keep their existing section names.
   const program=state.definition.program;
   const names=program==="toefl" ? ["Reading","Listening","Writing","Speaking"] : program==="jlpt" ? ["文字・語彙", "文法・読解", "聴解"] : program==="hsk" ? (state.definition.stages.some(s=>s.id==="hsk-w") ? ["听力 · Сонсох","阅读 · Унших","书写 · Бичих"] : ["听力 · Сонсох","阅读 · Унших"]) : program==="topik" ? (state.definition.stages.some(s=>s.id==="topik-w") ? ["듣기 · Сонсох","쓰기 · Бичих","읽기 · Унших"] : ["듣기 · Сонсох","읽기 · Унших"]) : program==="sat" ? ["Reading & Writing","Math"] : program==="entrance" ? [...new Set(reviews.filter(q=>!q.pretest).map(q=>q.domain))] : ["Listening","Academic Reading","Writing","Speaking"];
+  const inSection=(q:ExamReport["reviews"][number],title:string,sectionIndex:number)=>!!(program==="jlpt" ? q.number?.startsWith(["V","G","L"][sectionIndex]) : program==="hsk" ? q.groupId?.startsWith(["hsk-l-","hsk-r-","hsk-w-"][sectionIndex]) : program==="topik" ? q.groupId?.startsWith({"듣기":"topik-l-","쓰기":"topik-w-","읽기":"topik-r-"}[title.slice(0,2)]??"-") : program==="sat" ? (title==="Reading & Writing" ? q.id.startsWith("sat-rw") : q.id.startsWith("sat-math")) : q.domain===title);
+  // The result page lists questions under their section (owner 2026-11-26), pretest items too.
+  for (const q of reviews) { const at=names.findIndex((title,sectionIndex)=>inSection(q,title,sectionIndex)); if(at>=0)q.section=at; }
   const sections=names.map((title,sectionIndex)=>{
-    const list=reviews.filter(q=>!q.pretest&&(program==="jlpt" ? q.number?.startsWith(["V","G","L"][sectionIndex]) : program==="hsk" ? q.groupId?.startsWith(["hsk-l-","hsk-r-","hsk-w-"][sectionIndex]) : program==="topik" ? q.groupId?.startsWith({"듣기":"topik-l-","쓰기":"topik-w-","읽기":"topik-r-"}[title.slice(0,2)]??"-") : program==="sat" ? (title==="Reading & Writing" ? q.id.startsWith("sat-rw") : q.id.startsWith("sat-math")) : q.domain===title));
+    const list=reviews.filter(q=>!q.pretest&&inSection(q,title,sectionIndex));
     const graded=list.filter(q=>q.correct!==null);
     return {title,correct:list.filter(q=>q.correct===true).length,total:graded.length,pending:list.filter(q=>q.correct===null).length,points:graded.reduce((sum,q)=>sum+q.points,0),earned:graded.reduce((sum,q)=>sum+q.earned!,0)};
   });

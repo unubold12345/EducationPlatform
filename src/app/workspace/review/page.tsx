@@ -31,7 +31,7 @@ export default async function ReviewList({ searchParams }: { searchParams: Promi
     return "/workspace/review" + (text ? "?" + text : "");
   };
   return <div className="wsp-page wsp-review-list">
-    <header className="wsp-page-head"><div><h1 className="sr-only">Миний үр дүн</h1><p>Дууссан mock бүрийн оноо, алдсан асуулт, тайлбарыг эргэн хараад AI багшаас асууна уу.</p></div></header>
+    <h1 className="sr-only">Миний үр дүн</h1>
 
     {query.ended === "1" ? <p className="wsp-notice" role="status">Шалгалтыг зогсоолоо. Энэ удаагийн хариу, оноо хадгалагдаагүй.</p> : null}
 

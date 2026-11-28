@@ -32,4 +32,5 @@ repository at the same time. The permanent record stays in [OPERATIONS.md](./OPE
 
 | Agent | Started (UB) | Task | Files / areas | Shared resources | Status |
 | --- | --- | --- | --- | --- | --- |
+| Codex (GPT-6) | 2026-11-28 | Add Mongolian translations and meanings to the offline English Workshop decks | `MockExmps/Decks/english-vocabulary/`, `docs/project/language-decks.md`, operations log | none | done: Claude Code finished the Pro meanings (owner handoff); the owner may remove this row |
 | Claude Code (Fable 5.2) | 2026-11-15 | React Native (Expo) mobile app in sibling folder `../educationplatform-mobile`; additive mobile-client support in the web app | `src/lib/auth.ts`, `src/lib/api.ts`, new `src/app/api/mobile/**`, `src/modules/mobile/**`, `docs/project/mobile-app.md` | none (own preview port 3005 if needed; no build, no database change, no git) | in progress |

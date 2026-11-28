@@ -13,7 +13,7 @@
 .exam-examiner-turn { display: grid; gap: 6px; }
 .exam-examiner-turn p { font-size: 14px; line-height: 1.6; padding: 10px 14px; border-radius: 16px; border-top-left-radius: 6px; background: var(--paper); color: var(--ink); max-width: 92%; white-space: pre-wrap; overflow-wrap: anywhere; }
 .exam-examiner-turn p.mine { justify-self: end; border-radius: 16px; border-top-right-radius: 6px; background: color-mix(in srgb,var(--sl-accent) 12%,var(--sl-card)); }
-.exam-examiner-turn strong { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--sl-accent); margin-bottom: 2px; }
+.exam-examiner-turn strong { display: block; font-size: 11px; letter-spacing: 0;  color: var(--sl-accent); margin-bottom: 2px; }
 .exam-examiner-foot { margin-top: auto; padding: 12px 18px 16px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.6; color: var(--muted); }
 .exam-examiner-foot .sl-link { font-size: 12px; padding: 0; }
 

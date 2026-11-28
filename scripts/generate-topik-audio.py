@@ -116,7 +116,7 @@ def even_out(x):
 
 def forms(only):
     for level, folder in (('I', 'topik-i'), ('II', 'topik-ii')):
-        for number in (1, 2, 3):
+        for number in range(1, 7):
             slug = f'topik{len(level)}-mock-0{number}'
             path = FORMS / folder / f'mock-0{number}.json'
             if path.exists() and (not only or slug in only):

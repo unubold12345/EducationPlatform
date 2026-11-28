@@ -33,6 +33,16 @@ with sync_playwright() as p:
     context=browser.new_context(viewport={"width":1440,"height":950},reduced_motion="reduce",color_scheme="dark")
     page=context.new_page();errors=[]
     page.on("pageerror",lambda error:errors.append(str(error)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): a free mock's page asks for sign-in and returns to it.
+    for slug in ["sat-free","eesh-math-free"]:
+        page.goto(BASE+"/exams/"+slug)
+        expect(page).to_have_url(BASE+"/login?next=%2Fexams%2F"+slug)
+    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-free"}).status==401
+    assert context.request.get(BASE+"/api/exam-practice/hsk1-free").status==401
+
+    # A fresh free account: no plan, no purchase.
+    email="qa-exam-free-"+uuid4().hex[:12]+"@example.invalid"
+    assert context.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Free mock QA","email":email,"password":"Local-Test-"+uuid4().hex}).ok
     # Free mocks are listed only at the top of their programme hub, never on the /exams library (owner rule 2026-11-14).
     page.goto(BASE+"/exams")
     expect(page.locator("#free")).to_have_count(0)
@@ -43,23 +53,13 @@ with sync_playwright() as p:
         tiles=page.locator("a[data-free-mock]")
         expect(tiles).to_have_count(len(slugs))
         expect(tiles.first).to_have_attribute("href","/exams/"+slugs[0])
-        expect(tiles.first).to_contain_text("ҮНЭГҮЙ · ХАГАС MOCK")
-    # A guest is asked to sign in, never to pay.
+        expect(tiles.first).to_contain_text("Үнэгүй хагас mock")
+    # The free account is never asked to pay.
     page.goto(BASE+"/exams/sat-free")
-    expect(page.locator(".exam-free-gate")).to_contain_text("Бүртгэлтэй бүх хүнд үнэгүй")
     expect(page.locator(".exam-purchase-gate")).to_have_count(0)
     expect(page.locator(".briefing-price")).to_have_text("Үнэгүй · бүртгэлтэй бүх хүнд")
-    page.get_by_role("button",name="Нэвтэрч эхлэх",exact=False).click()
-    expect(page).to_have_url(BASE+"/login?next=%2Fexams%2Fsat-free")
     page.goto(BASE+"/exams/eesh-math-free")
-    expect(page.locator(".eesh-gate")).to_contain_text("ҮНЭГҮЙ ТУРШИЛТ")
     expect(page.locator(".eesh-rail-price")).to_have_text("Үнэгүй · бүртгэлтэй бүх хүнд")
-    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-free"}).status==401
-    assert context.request.get(BASE+"/api/exam-practice/hsk1-free").status==401
-
-    # A fresh free account: no plan, no purchase.
-    email="qa-exam-free-"+uuid4().hex[:12]+"@example.invalid"
-    assert context.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Free mock QA","email":email,"password":"Local-Test-"+uuid4().hex}).ok
     # Free mocks are never sold, and need no pick.
     assert context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"sat-free"}).status==409
     assert context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"sat-free"}).json()["kind"]=="free"
@@ -135,7 +135,7 @@ with sync_playwright() as p:
     expect(page.locator(".eesh-sit")).to_be_visible()
     fits(page,"eesh-sitting",(1440,390))
     page.goto(BASE+"/exams/jlpt-n5-free")
-    expect(page.locator(".jlpt-hub-head")).to_contain_text("ҮНЭГҮЙ ХАГАС MOCK")
+    expect(page.locator(".jlpt-hub-head")).to_contain_text("үнэгүй хагас mock")
     page.get_by_label("Дууг тод сонсож байна").check()
     page.locator(".exam-agreement input").check()
     page.get_by_role("button",name="Шалгалт эхлэх / үргэлжлүүлэх",exact=False).click()
@@ -143,7 +143,7 @@ with sync_playwright() as p:
     fits(page,"jlpt-sitting",(1440,390))
     # The library and the briefing stay readable on phones.
     page.goto(BASE+"/exams/ielts-academic-free")
-    expect(page.locator(".exam-briefing-copy .eyebrow")).to_have_text("ҮНЭГҮЙ ХАГАС MOCK · IELTS ACADEMIC")
+    expect(page.locator(".exam-briefing-copy .eyebrow")).to_have_text("Үнэгүй хагас mock · IELTS Academic")
     fits(page,"ielts-briefing")
     other=browser.new_context()
     assert other.request.get(endpoint).status==401

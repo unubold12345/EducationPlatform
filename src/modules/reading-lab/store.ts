@@ -1,7 +1,7 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import { READING_LIMITS } from "./contracts.ts";
-import { isSampleId, legacyState, readState, type LegacyState, type PracticeState } from "./state.ts";
+import { legacyState, readSampleStates, readState, type LegacyState, type PracticeState } from "./state.ts";
 
 // Since 2026-11-12 a signed-in student's Reading Lab practices and sample progress live on the account. This browser
 // keeps only a guest's sample progress (the shared "guest" slot; guests have no account) and the text size, a
@@ -25,11 +25,7 @@ function parse(raw: string | null): Record<string, unknown> {
     return record(value) ? value : {};
   } catch { return {}; }
 }
-function samplesOf(value: unknown): Record<string, PracticeState> {
-  const samples: Record<string, PracticeState> = {};
-  if (record(value)) for (const [id, state] of Object.entries(value).slice(0, 20)) if (isSampleId(id)) samples[id] = readState(state);
-  return samples;
-}
+const samplesOf = readSampleStates;
 function subscribe(callback: () => void) {
   addEventListener("storage", callback);
   addEventListener(EVENT, callback);

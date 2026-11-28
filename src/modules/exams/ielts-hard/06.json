@@ -1,0 +1,699 @@
+{
+  "listening": {
+    "1": {
+      "text": "Surname: ____",
+      "answers": [
+        "Palmer"
+      ],
+      "explanation": "The caller spells his name because a similar one is already on the list. Evidence: “My surname is Palmer: P, A, L, M, E, R”"
+    },
+    "2": {
+      "text": "Day of regular sessions: ____",
+      "answers": [
+        "Sunday",
+        "Sundays",
+        "Sunday morning",
+        "Sunday mornings"
+      ],
+      "explanation": "Saturday is ruled out because the building team uses it for maintenance. Evidence: “We garden on Sunday, usually in the morning before the roof gets too warm”"
+    },
+    "3": {
+      "text": "Month of the first session: ____",
+      "answers": [
+        "April"
+      ],
+      "explanation": "March was only the provisional plan, because the seasonal inspection must come first. Evidence: “We need the seasonal inspection completed first, so we're starting in April”"
+    },
+    "4": {
+      "text": "Membership fee this season: £____",
+      "answers": [
+        "thirty",
+        "30",
+        "£30",
+        "30 pounds",
+        "thirty pounds"
+      ],
+      "explanation": "Twenty pounds was last season's fee. Evidence: “It's thirty now because the shared materials cost more”"
+    },
+    "5": {
+      "text": "New members first meet in the ____",
+      "answers": [
+        "foyer"
+      ],
+      "explanation": "A volunteer takes new members up to the roof afterwards. Evidence: “New members meet in the foyer”"
+    },
+    "6": {
+      "text": "Bring your own ____ that fit well",
+      "answers": [
+        "gloves"
+      ],
+      "explanation": "Large tools such as spades are shared, but spare gloves may not suit everyone. Evidence: “Bring gloves that fit you comfortably”"
+    },
+    "7": {
+      "text": "First crop: ____",
+      "answers": [
+        "lettuce",
+        "lettuces"
+      ],
+      "explanation": "Tomatoes come later, when conditions are warmer. Evidence: “We begin with lettuce, which suits the shallow beds”"
+    },
+    "8": {
+      "text": "Take supplies up in the ____",
+      "answers": [
+        "lift"
+      ],
+      "explanation": "The ladder by the service door is only for authorised maintenance work. Evidence: “Use the lift with the volunteer”"
+    },
+    "9": {
+      "text": "Tools are returned to marked shelves in the ____",
+      "answers": [
+        "shed"
+      ],
+      "explanation": "Tools must not be left on the stairs, which are an escape route. Evidence: “In the shed, on the marked shelves”"
+    },
+    "10": {
+      "text": "Maximum number at one session: ____",
+      "answers": [
+        "twelve",
+        "12"
+      ],
+      "explanation": "Fourteen people came at once last year, which left too little supervised space. Evidence: “The limit is twelve”"
+    },
+    "11": {
+      "text": "Badges: collect from ____ before going into any restricted part of the centre",
+      "answers": [
+        "reception"
+      ],
+      "explanation": "Laboratory doors are not a place to register, even when staff are using them. Evidence: “Collect visitor badges at reception before entering any controlled area”"
+    },
+    "12": {
+      "text": "Keep to the ____ markings, as the other colour leads to staff areas",
+      "answers": [
+        "blue"
+      ],
+      "explanation": "The green markings lead to staff and maintenance areas. Evidence: “Follow the blue markings. Green ones lead towards staff and maintenance areas”"
+    },
+    "13": {
+      "text": "Because of its size, the see-through model is now shown in the ____",
+      "answers": [
+        "courtyard"
+      ],
+      "explanation": "The basement room was used in earlier years but is too small for the model. Evidence: “Our first demonstration is in the courtyard. The transparent model there is too large for the basement room visitors used in earlier years”"
+    },
+    "14": {
+      "text": "After comparing grain sizes, put each sample back in its labelled ____",
+      "answers": [
+        "tray"
+      ],
+      "explanation": "Visitors may handle the dry gravel but must not take any of it away. Evidence: “You can compare several grain sizes without taking any away; please return each sample to its labelled tray”"
+    },
+    "15": {
+      "text": "Save longer questions for the end, when the group meets in the ____",
+      "answers": [
+        "hall"
+      ],
+      "explanation": "The pump room is too noisy for a group discussion. Evidence: “After the tour we gather in the hall for questions”"
+    },
+    "16": {
+      "text": "What does the speaker say about the river model?",
+      "options": [
+        "It shows a general principle by changing one factor",
+        "It can predict exactly how a real flood behaves",
+        "It recreates the plants and sediment of a river"
+      ],
+      "answers": [
+        "It shows a general principle by changing one factor"
+      ],
+      "explanation": "The speaker denies that the model gives exact flood predictions or reproduces sediment and vegetation. Evidence: “We can vary one feature and watch the effect… Comparing two runs can clarify a principle”"
+    },
+    "17": {
+      "text": "Why are some of the windows covered?",
+      "options": [
+        "The rooms have not yet been decorated",
+        "Photographs are being taken for public display",
+        "Results must be comparable between sessions"
+      ],
+      "answers": [
+        "Results must be comparable between sessions"
+      ],
+      "explanation": "The coverings control light so that observations can be compared; they are not unfinished decoration. Evidence: “It isn't unfinished decoration. Researchers need conditions that can be compared across observations”"
+    },
+    "18": {
+      "text": "Visitors must ask before taking photographs because",
+      "options": [
+        "their badges only allow photos on the route",
+        "the rules are different in different places",
+        "the guide has to choose where each person stands"
+      ],
+      "answers": [
+        "the rules are different in different places"
+      ],
+      "explanation": "A badge does not settle the question, and the guide only suggests a good position. Evidence: “Permission varies between locations”"
+    },
+    "19": {
+      "text": "If visitors want to know how an instrument works, they should",
+      "options": [
+        "point out the control they are interested in",
+        "wait until the experiment that is running ends",
+        "explain to the guide what they would like to know"
+      ],
+      "answers": [
+        "explain to the guide what they would like to know"
+      ],
+      "explanation": "They are told to describe the question rather than demonstrate it by touching anything. Evidence: “describe your question to the guide instead of demonstrating it by touching a control”"
+    },
+    "20": {
+      "text": "Why does the speaker explain the alarm procedure before the tour?",
+      "options": [
+        "Any change to the plans will be less surprising",
+        "Visitors cannot ask about access once the tour begins",
+        "A practice evacuation will take place during the tour"
+      ],
+      "answers": [
+        "Any change to the plans will be less surprising"
+      ],
+      "explanation": "Accounting for the group is why visitors follow the guide, and access questions are simply invited before the start. Evidence: “We explain the route now so that a change to the planned programme will be straightforward rather than surprising”"
+    },
+    "21": {
+      "text": "What does the tutor advise the students to do?",
+      "options": [
+        "Focus on the number of objects that are mended",
+        "Make it clear which outcomes they can study",
+        "Show that the cafe deserves continued support"
+      ],
+      "answers": [
+        "Make it clear which outcomes they can study"
+      ],
+      "explanation": "The students want to look beyond repair counts, and the tutor says a general claim of value is less useful. Evidence: “Then define which outcomes you can actually investigate”"
+    },
+    "22": {
+      "text": "The students will record why repair work stopped in order to",
+      "options": [
+        "tell failed attempts apart from jobs not begun",
+        "find which spare parts are hardest to get",
+        "warn visitors about objects that are not safe"
+      ],
+      "answers": [
+        "tell failed attempts apart from jobs not begun"
+      ],
+      "explanation": "Missing parts and unsafe objects are the tutor's examples of practical limits, not the purpose of the record. Evidence: “We could record why work stopped. That would distinguish an unsuccessful attempt from a decision not to begin”"
+    },
+    "23": {
+      "text": "What concern do the students have about sitting at the reception desk?",
+      "options": [
+        "Few visitors would agree to an interview there",
+        "Other people might hear what visitors told them",
+        "Visitors might think they were cafe volunteers"
+      ],
+      "answers": [
+        "Visitors might think they were cafe volunteers"
+      ],
+      "explanation": "They expect recruitment there to be easy, and being overheard is the tutor's later point about the waiting area. Evidence: “That would make recruitment easy, but visitors might assume we're part of the repair team”"
+    },
+    "24": {
+      "text": "What is wrong with the students' first interview question?",
+      "options": [
+        "It takes for granted that the visit was useful",
+        "It is too confusing for some visitors to answer",
+        "It encourages people to criticise the cafe"
+      ],
+      "answers": [
+        "It takes for granted that the visit was useful"
+      ],
+      "explanation": "It is the visit, not the question, that might have been confusing, and the tutor wants wording that allows criticism. Evidence: “Our opening interview question asks how the visitor benefited… That assumes a benefit”"
+    },
+    "25": {
+      "text": "What does the tutor say about evidence of learning?",
+      "options": [
+        "Visitors' enthusiasm is a reasonable first indication",
+        "No one method shows all that visitors have learnt",
+        "A practical demonstration gives a full measure of skill"
+      ],
+      "answers": [
+        "No one method shows all that visitors have learnt"
+      ],
+      "explanation": "The tutor dismisses enthusiasm as evidence and says neither reports nor demonstrations are complete. Evidence: “avoid implying that either gives a complete measure of lasting learning”"
+    },
+    "26": {
+      "text": "What other explanation does the tutor give for a possible rise in the repair rate?",
+      "options": [
+        "Volunteers may have gained more experience",
+        "Repairs may have been grouped into broad categories",
+        "The objects brought in may have been easier to fix"
+      ],
+      "answers": [
+        "The objects brought in may have been easier to fix"
+      ],
+      "explanation": "Improved skill is the student's suggestion, and broad categories are how the students plan to record the work. Evidence: “More straightforward faults could raise the rate without a skill change”"
+    },
+    "27": {
+      "text": "What does the tutor think of attending one busy Saturday?",
+      "options": [
+        "It would be enough to note volunteer numbers",
+        "It may not be typical of the service as a whole",
+        "It would give the students too many people to interview"
+      ],
+      "answers": [
+        "It may not be typical of the service as a whole"
+      ],
+      "explanation": "Attendance and staffing vary, so the students are told to sample different sessions. Evidence: “Sample different sessions so that an unusually crowded or quiet day doesn't define the service”"
+    },
+    "28": {
+      "text": "What does the tutor say about volunteer hours?",
+      "options": [
+        "They should be given a cash value in the report",
+        "They should be listed with the donated equipment",
+        "The method used to count them should be explained"
+      ],
+      "answers": [
+        "The method used to count them should be explained"
+      ],
+      "explanation": "A money value needs a justified method, and donated equipment is kept apart from recurring expenses. Evidence: “explain how you counted volunteer hours, without assigning a precise monetary value unless you have a justified method”"
+    },
+    "29": {
+      "text": "What does the tutor say about involving the cafe organisers?",
+      "options": [
+        "They may spot a problem the students missed",
+        "They should choose the findings to report",
+        "They should check how the results are interpreted"
+      ],
+      "answers": [
+        "They may spot a problem the students missed"
+      ],
+      "explanation": "The organisers should not choose the findings, and their checking should be factual rather than about interpretation. Evidence: “They may identify a practical issue you've overlooked, such as the time spent finding spare parts”"
+    },
+    "30": {
+      "text": "Why can the students not yet say how much waste the cafe prevents?",
+      "options": [
+        "They have not counted the completed repairs",
+        "They do not know what visitors would otherwise have done",
+        "Environmental benefits are outside their research question"
+      ],
+      "answers": [
+        "They do not know what visitors would otherwise have done"
+      ],
+      "explanation": "They can report completed repairs and discuss possible environmental benefits, but key information is missing. Evidence: “You don't yet know what visitors would have done without the cafe or how long repaired objects remain in use”"
+    },
+    "31": {
+      "text": "Ring boundaries are clearer on a ____ surface than on a freshly cut one",
+      "answers": [
+        "prepared"
+      ],
+      "explanation": "Bark is mentioned only as a record of injuries, not as the material that is measured. Evidence: “A prepared surface reveals boundaries that may be hard to distinguish on a freshly cut piece”"
+    },
+    "32": {
+      "text": "A core loses much of its value if nobody knows where it came from or its ____",
+      "answers": [
+        "orientation"
+      ],
+      "explanation": "This is why each core taken with a borer must be labelled at once. Evidence: “a useful physical sample becomes much less informative when its source or orientation is uncertain”"
+    },
+    "33": {
+      "text": "Choosing only ____ examples can make an expected pattern look stronger than it is",
+      "answers": [
+        "striking"
+      ],
+      "explanation": "This is the opposite mistake to selecting trees just because they are easy to reach. Evidence: “choosing only striking examples can exaggerate an expected pattern”"
+    },
+    "34": {
+      "text": "A single exceptionally ____ ring should not be taken to mark the same year in every sample",
+      "answers": [
+        "narrow"
+      ],
+      "explanation": "Crossdating compares several distinctive runs of rings instead. Evidence: “rather than assuming that one unusually narrow ring must represent the same year everywhere”"
+    },
+    "35": {
+      "text": "Trees held back mainly by ____ may respond differently from those short of water",
+      "answers": [
+        "cold"
+      ],
+      "explanation": "How much rainfall matters depends on what mainly limits a tree's growth. Evidence: “a tree limited mainly by cold may respond differently from one limited by moisture”"
+    },
+    "36": {
+      "text": "A change over a tree's lifetime is not necessarily a sign of a change in ____",
+      "answers": [
+        "climate"
+      ],
+      "explanation": "Age affects growth, so lifetime trends have to be taken into account. Evidence: “A change across a tree's life must not automatically be read as a change in climate”"
+    },
+    "37": {
+      "text": "Neighbouring stands may differ in how deep the soil is, in ____ and in local disturbance",
+      "answers": [
+        "exposure"
+      ],
+      "explanation": "These details of the collection site help explain a pattern. Evidence: “Soil depth, exposure and local disturbance can differ between nearby stands”"
+    },
+    "38": {
+      "text": "Agreement among trees helps to separate a broad ____ from the history of a single tree",
+      "answers": [
+        "signal"
+      ],
+      "explanation": "This is what replication across several trees achieves. Evidence: “Agreement can help distinguish a wider signal from one individual's history”"
+    },
+    "39": {
+      "text": "Researchers say in what circumstances they think the comparison is ____",
+      "answers": [
+        "defensible"
+      ],
+      "explanation": "Because an overlap may be short and a relationship may change, the limits of the comparison are stated. Evidence: “Researchers therefore describe the calibration period and the conditions under which they consider the comparison defensible”"
+    },
+    "40": {
+      "text": "Rather than one line that looks exact, a graph can display a ____",
+      "answers": [
+        "range"
+      ],
+      "explanation": "Showing uncertainty helps readers separate well-supported changes from unresolved detail. Evidence: “A clear graph can include a range rather than a falsely exact line”"
+    }
+  },
+  "reading": {
+    "1": {
+      "text": "Complete the sentence with ONE WORD from the passage: Engineers warned that piling up bags or equipment, even for a short time, could focus ____ on one part of the roof.",
+      "answers": [
+        "loads"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B treats stored items as a risk because of where their weight falls. Evidence: “temporary storage of bags or equipment could concentrate loads in one place”"
+    },
+    "2": {
+      "text": "Complete the sentence with ONE WORD from the passage: The design arranged for a number of ____ to be made routinely after heavy rain.",
+      "answers": [
+        "checks"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph C describes how the outlets were kept clear. Evidence: “assigned routine checks after heavy rain”"
+    },
+    "3": {
+      "text": "Complete the sentence with ONE WORD from the passage: A large harvest that depended on constant care might be difficult for a volunteer group to maintain during ____.",
+      "answers": [
+        "holidays"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph D counts the effort needed as part of productivity. Evidence: “A high yield obtained through intensive daily attention might not be sustainable for a volunteer group during holidays”"
+    },
+    "4": {
+      "text": "Complete the sentence with ONE WORD from the passage: Gifts of money helped to buy equipment but were not relied on to meet ____ costs.",
+      "answers": [
+        "recurring"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph G separates one-off purchases from regular spending. Evidence: “Donations helped purchase equipment, but could not be assumed to cover recurring costs”"
+    },
+    "5": {
+      "text": "A suggestion to obstruct a drain so that the garden would seem to hold more water was turned down.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph C reports that the idea was rejected. Evidence: “The cooperative rejected a proposal to block an outlet to make the garden appear better at holding rainfall”"
+    },
+    "6": {
+      "text": "Crops that failed in the first season grew successfully once other varieties were tried.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph D: Volunteers compared varieties after a failure, but the passage does not say whether any crop later succeeded. Evidence: “Volunteers compared varieties rather than concluding from one failed planting that a whole crop could never grow there”"
+    },
+    "7": {
+      "text": "The team assumed that a cooler roof surface meant an equal fall in the temperature of the air nearby.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph E: The two temperatures were measured separately precisely because one did not imply the other. Evidence: “a cooler surface did not necessarily imply the same reduction in nearby air temperature”"
+    },
+    "8": {
+      "text": "an instruction not to change a layout for reasons of appearance",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B explains that the beds' positions followed the structural assessment. Evidence: “Residents were told not to move beds simply because another arrangement looked more attractive”"
+    },
+    "9": {
+      "text": "the idea that the effort behind a harvest should count when it is assessed",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Paragraph D says labour and watering were recorded alongside yields. Evidence: “Practical productivity included the effort required to obtain the harvest”"
+    },
+    "10": {
+      "text": "ways of letting people who could not do the gardening still share in the project",
+      "answers": [
+        "F"
+      ],
+      "explanation": "Paragraph F describes the noticeboard and the bed at the entrance. Evidence: “provided a ground-floor noticeboard for residents unable to visit the roof… A small accessible demonstration bed at the entrance offered another way to take part”"
+    },
+    "11": {
+      "text": "a step taken so that information would not be lost if one helper left",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Paragraph G explains why records were kept with the building's documents. Evidence: “If that volunteer moved away, the next group would still know where outlets were”"
+    },
+    "12": {
+      "text": "What point does the writer make about the roof in paragraph A?",
+      "options": [
+        "It was too weak to carry the weight of soil",
+        "It was the part of the building that most needed cooling",
+        "It was already serving purposes although it looked empty",
+        "It was where neighbours were already meeting"
+      ],
+      "answers": [
+        "It was already serving purposes although it looked empty"
+      ],
+      "explanation": "Cooling and a meeting place were hoped-for benefits, and the paragraph says only that loads would change. Evidence: “A roof that looked empty was already performing structural, drainage and maintenance functions”"
+    },
+    "13": {
+      "text": "What does the writer say about the cooperative's report after two seasons?",
+      "options": [
+        "It showed that the original environmental claims had been met",
+        "It explained the garden's success as the result of filling unused space",
+        "It recommended changing the agreements to suit the weather",
+        "It let residents weigh the benefits against the costs of continuing"
+      ],
+      "answers": [
+        "It let residents weigh the benefits against the costs of continuing"
+      ],
+      "explanation": "The early environmental claims were not necessarily the main achievements, and success did not come from simply filling space. Evidence: “This allowed residents to decide which benefits justified continuing costs”"
+    },
+    "14": {
+      "text": "Complete the sentence with ONE WORD from the passage: Doing trials on small pieces meant that less ____ was used and that a test could be carried out again.",
+      "answers": [
+        "material"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph C gives two advantages of small samples. Evidence: “Small samples saved material and allowed a trial to be repeated”"
+    },
+    "15": {
+      "text": "Complete the sentence with ONE WORD from the passage: A note about an approach that had been dropped could save others from needless ____.",
+      "answers": [
+        "repetition"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph D explains why entries did not all have to describe success. Evidence: “A record of a discarded approach could prevent unnecessary repetition”"
+    },
+    "16": {
+      "text": "Complete the sentence with ONE WORD from the passage: Some students found that describing an unsuccessful attempt to others made their own ____ clearer.",
+      "answers": [
+        "understanding"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph F describes what authors gained from explaining their samples. Evidence: “Authors sometimes found that explaining a failed attempt clarified their own understanding”"
+    },
+    "17": {
+      "text": "Complete the sentence with ONE WORD from the passage: Where there was no room to store a physical sample, ____ and notes were kept instead.",
+      "answers": [
+        "photographs"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph G says storage was limited. Evidence: “retaining photographs and notes when physical samples could not be kept”"
+    },
+    "18": {
+      "text": "Some labels suggested more than one possible cause of a fault.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph B says some labels left the cause open. Evidence: “Some labels included several possible explanations and a suggested next test”"
+    },
+    "19": {
+      "text": "Students were not penalised for working unsafely if the result was instructive.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph E says a useful lesson did not excuse danger. Evidence: “A dangerous action did not become acceptable merely because it produced an interesting lesson”"
+    },
+    "20": {
+      "text": "Students who lacked confidence were the most likely to ask for their samples to be anonymised.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph F mentions uncertain students and anonymised samples, but does not say who chose anonymity. Evidence: “public examples could otherwise discourage students who already felt uncertain. Contributors could anonymise a sample”"
+    },
+    "21": {
+      "text": "a way of grading designed so that admitting errors would not count against students",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E explains how the marking scheme supported openness. Evidence: “If students believed that every mistake would lower their grade, they had an incentive to hide evidence”"
+    },
+    "22": {
+      "text": "a mistaken impression that experts work without difficulty",
+      "answers": [
+        "A"
+      ],
+      "explanation": "Paragraph A describes what prospective students assumed. Evidence: “often assumed that skilled makers reached such results without hesitation or error”"
+    },
+    "23": {
+      "text": "a public explanation that was updated without hiding what it had said before",
+      "answers": [
+        "G"
+      ],
+      "explanation": "Paragraph G says labels kept old interpretations when they were updated. Evidence: “An old interpretation was not quietly erased; the revision showed how the conclusion had developed”"
+    },
+    "24": {
+      "text": "a caution against expecting a small-scale result to hold in every situation",
+      "answers": [
+        "C"
+      ],
+      "explanation": "Paragraph C warns that a sample answers only a limited question. Evidence: “a result on a small flat sample might not transfer perfectly to a large curved surface”"
+    },
+    "25": {
+      "text": "Why were students asked to record changes in the notebook at the time they made them?",
+      "options": [
+        "It showed why a choice had seemed sensible when it was made",
+        "It made the pages neater than an account written later",
+        "It meant that each entry would describe a successful step",
+        "It encouraged students to leave out personal reflection"
+      ],
+      "answers": [
+        "It showed why a choice had seemed sensible when it was made"
+      ],
+      "explanation": "The pages were sometimes messy, entries did not have to describe success, and reflection remained welcome. Evidence: “the timing helped reveal why a decision had seemed reasonable at the time”"
+    },
+    "26": {
+      "text": "What point does the writer make in paragraph H?",
+      "options": [
+        "Making excellence more accessible meant lowering standards",
+        "The display of errors did not mean outcomes were unimportant",
+        "Failure on its own was the workshop's main teaching resource",
+        "Expertise consisted mainly in avoiding any mismatch"
+      ],
+      "answers": [
+        "The display of errors did not mean outcomes were unimportant"
+      ],
+      "explanation": "Excellence stayed demanding, failure alone was not the resource, and skill included noticing a mismatch. Evidence: “The new collection did not imply that outcomes were unimportant”"
+    },
+    "27": {
+      "text": "Complete the sentence with ONE WORD from the passage: Because gates and paths differed, staff avoided using one correction ____ for the whole park.",
+      "answers": [
+        "factor"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B says entrances produced different patterns of passage. Evidence: “They did not assume that one correction factor would apply everywhere”"
+    },
+    "28": {
+      "text": "Complete the sentence with ONE WORD from the passage: Rather than following individuals, observers recorded what people were doing under general ____ such as walking or resting.",
+      "answers": [
+        "categories"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph C describes how activities were recorded. Evidence: “They recorded broad categories such as walking, resting and organised games without identifying individuals”"
+    },
+    "29": {
+      "text": "Complete the sentence with ONE WORD from the passage: One entrance that few people used was hard for ____ users to get through.",
+      "answers": [
+        "wheelchair"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph E uses this entrance to show why footfall alone is a poor guide. Evidence: “a little-used entrance that was difficult for wheelchair users to negotiate”"
+    },
+    "30": {
+      "text": "Complete the sentence with ONE WORD from the passage: As well as visitor figures, the city published habitat ____ so that gains from conservation could be seen.",
+      "answers": [
+        "indicators"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph G explains how the city judged its conservation work. Evidence: “The city reported habitat indicators alongside recreational use”"
+    },
+    "31": {
+      "text": "The team used interviews to work out how common each problem was among residents.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D says an interview could point to an issue without showing how widespread it was. Evidence: “A compelling account could identify an issue worth investigating without establishing how common it was among all residents”"
+    },
+    "32": {
+      "text": "The rise in visits was greatest at the entrances nearest the new playground.",
+      "answers": [
+        "NOT GIVEN"
+      ],
+      "explanation": "Paragraph F says counts at entrances serving different areas were compared, but not where the largest rise occurred. Evidence: “Staff compared weather patterns, school holidays and counts at entrances serving different areas”"
+    },
+    "33": {
+      "text": "The city accepted that a drop in visits to one spot could go together with an improvement for wildlife.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph G says a conservation success might lower footfall at a point. Evidence: “A successful conservation measure might reduce footfall at a particular point while improving habitat”"
+    },
+    "34": {
+      "text": "the danger of setting priorities only by present levels of use",
+      "answers": [
+        "E"
+      ],
+      "explanation": "Paragraph E explains how a barrier can keep use low and so never qualify for repair. Evidence: “If resources followed existing footfall alone, barriers could persist because they suppressed the very use that would justify repair”"
+    },
+    "35": {
+      "text": "a figure that was openly labelled as filling a gap in the record",
+      "answers": [
+        "B"
+      ],
+      "explanation": "Paragraph B describes how days without counter data were handled. Evidence: “Replacing missing days with a typical value was documented as an estimate, not presented as a direct observation”"
+    },
+    "36": {
+      "text": "a description of how a regular publication was revised",
+      "answers": [
+        "H"
+      ],
+      "explanation": "Paragraph H describes the new form of the yearly report. Evidence: “Larchester continued counting visitors, but the annual report changed”"
+    },
+    "37": {
+      "text": "an effort to gather views from people who did not go to the park",
+      "answers": [
+        "D"
+      ],
+      "explanation": "Paragraph D describes recruiting residents who did not visit. Evidence: “The team recruited beyond current park users through local organisations”"
+    },
+    "38": {
+      "text": "Why did the observation schedule include quieter areas and times?",
+      "options": [
+        "So that every visitor could be observed continuously",
+        "So that regular visitors could be identified",
+        "So that crowding on the busiest paths could be reduced",
+        "So that easily counted activities did not dominate"
+      ],
+      "answers": [
+        "So that easily counted activities did not dominate"
+      ],
+      "explanation": "Observers neither watched everyone nor identified individuals, and crowding is not the issue. Evidence: “to avoid allowing the easiest activities to count to become the only activities represented”"
+    },
+    "39": {
+      "text": "What is the writer's main purpose in the passage?",
+      "options": [
+        "To argue that interviews give a fuller picture than counters do",
+        "To explain why conservation should come before recreation",
+        "To show the value of counts whose limits are made clear",
+        "To explain how a new playground led to a rise in visitors"
+      ],
+      "answers": [
+        "To show the value of counts whose limits are made clear"
+      ],
+      "explanation": "The city kept counting, the playground's effect stayed uncertain and conservation is one strand of the argument. Evidence: “The numbers became more useful when their limits were visible”"
+    },
+    "40": {
+      "text": "how one visitor might add more than once to a total",
+      "answers": [
+        "A"
+      ],
+      "explanation": "Paragraph A explains what the entrance totals did and did not show. Evidence: “A person walking through twice could be counted twice”",
+      "instruction": "Which paragraph contains the following information? Choose A–H. You may use a letter more than once."
+    }
+  }
+}

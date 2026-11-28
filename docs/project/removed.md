@@ -12,6 +12,10 @@ variant, the `books` check group and suite, `pdfjs-dist` with its `public/pdfjs/
 `20261121120000_student_books` was deleted and the two tables dropped from the local database (owner choice); no hosted database had them.
 Copies of the removed files: ignored `artifacts/removed-library-2026-11-22.tar`. `tests/pro-perks.test.mjs` guards against their return.
 The Reading Lab, the vocabulary word bank and the `/exams` exam library are different features and stay.
+On 2026-11-23 the owner asked for a library again, for the Pro book feature only (the Reading Lab's «Өөрийн ном»). It was a
+Workspace tab for a few hours that day and now lives in the IELTS, TOEFL and SAT Workshops at `/labs/library`
+([reading-lab](./reading-lab.md)). `/workspace/library`, its rail tab and return path, the graded classics, the old reader routes,
+`/api/books`, `src/modules/books`, `pdfjs-dist` and the `Book`/`BookPart` models stay removed; `tests/pro-perks.test.mjs` guards them.
 
 ### Removed: practice exercises
 

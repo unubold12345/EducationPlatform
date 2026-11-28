@@ -140,7 +140,7 @@ function ToeflSpeaking({stage,slug,attemptId,elapsed,remaining,onRecording,chrom
  <section className="toefl-work toefl-speaking" aria-label={stage.title}>
   {timing&&!answering?<ClipPlayer src={clipUrl(attemptId,timing.clip)} offset={elapsed} active={elapsed<=timing.seconds+1} onEnded={()=>setHeard(true)}/>:null}
   {intro&&group?.toefl?.layout==='speaking-intro'?<div className="toefl-task" lang="en"><h2>{group.title}</h2><p>{group.toefl.scenario}</p>{group.toefl.picture?<p className="toefl-picture"><span>Picture</span>{group.toefl.picture}</p>:null}<p className="fine-print">Эхний асуулт {clock(remaining)}-ийн дараа эхэлнэ.</p></div>:null}
-  {!intro?<div className="toefl-speak-card"><p className="eyebrow">{stage.title}</p><h2 lang="en">{question?.prompt}</h2>
+  {!intro?<div className="toefl-speak-card"><p className="eyebrow">{stage.title}</p><h2 className="keep-case" lang="en">{question?.prompt}</h2>
    {answering?<><p className="toefl-window" role="timer">Ярих хугацаа: <strong>{clock(remaining)}</strong></p><SpeakingRecorder key={stage.id} onComplete={onRecording}/></>
    :<div className="toefl-listen-now" role="status"><span className="toefl-wave" aria-hidden="true"><i/><i/><i/><i/><i/></span>Сонсоно уу. Дохионы дараа ярина.</div>}</div>:null}
  </section>

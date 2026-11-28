@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
 
 BASE = os.environ.get("TEST_BASE_URL", "http://localhost:3001").rstrip("/")
@@ -15,9 +16,11 @@ with sync_playwright() as p:
     page.goto(BASE)
     page.wait_for_load_state("networkidle")
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
-    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(11, 13, 17)"
+    # Near-black page (2026-11-28); primary buttons in the off-white text colour.
+    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(10, 10, 10)"
+    assert page.evaluate("getComputedStyle(document.querySelector('.button')).backgroundColor") == "rgb(236, 234, 228)"
     page.evaluate("document.fonts.ready")
-    assert "inter" in page.evaluate("getComputedStyle(document.body).fontFamily").lower()
+    assert "manrope" in page.evaluate("getComputedStyle(document.body).fontFamily").lower()
     expect(page.locator('.launch-panel a[href="/exams/sat"]')).to_be_visible()
     expect(page.locator('.launch-panel a[href="/exams/ielts"]')).to_be_visible()
     expect(page.locator('.launch-panel a[href="/exams/eesh"]')).to_be_visible()
@@ -33,7 +36,17 @@ with sync_playwright() as p:
     page.locator(".theme-toggle").focus()
     page.keyboard.press("Enter")
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
-    for route in ["/exams", "/exams/sat", "/exams/ielts", "/exams/ielts-academic-01", "/programs", "/login", "/programs/entrance", "/workshops/ielts-writing-data"]:
+    # The sign-in page as a guest, who never enters the Workspace (owner rule 2026-11-23); the rest with an account.
+    page.goto(BASE + "/exams")
+    expect(page).to_have_url(BASE + "/login?next=%2Fexams")
+    page.wait_for_load_state("networkidle")
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    for width in [1440, 320]:
+        page.set_viewport_size({"width": width, "height": 1000})
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), ("/login", width)
+    page.screenshot(path=str(ARTIFACTS / "theme-login-mobile.png"), full_page=True)
+    assert context.request.post(BASE + "/api/auth/sign-up/email", headers={"Origin": BASE}, data={"name": "Theme QA", "email": "qa-theme-" + uuid4().hex[:12] + "@example.invalid", "password": "Local-Test-" + uuid4().hex}).ok
+    for route in ["/exams", "/exams/sat", "/exams/ielts", "/exams/ielts-academic-01", "/programs", "/programs/entrance", "/workshops/ielts-writing-data"]:
         page.goto(BASE + route)
         page.wait_for_load_state("networkidle")
         expect(page.locator("html")).to_have_attribute("data-theme", "dark")
@@ -55,4 +68,4 @@ with sync_playwright() as p:
     light.close()
     assert not errors, errors
     browser.close()
-print("Theme: Workspace palette, Inter, system default, saved overrides, keyboard toggle, routes and mobile passed")
+print("Theme: Workspace palette, Manrope, system default, saved overrides, keyboard toggle, routes and mobile passed")

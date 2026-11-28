@@ -3,7 +3,8 @@
 Only the paper's structure was taken from these sources: sections, timing, question order, task types, printed
 instructions, paired sets, per-question points and level cut scores. No item, script, text, picture or answer
 from a real paper is reproduced. Every dialogue, passage, chart, option, picture and explanation in
-`topik-i/` and `topik-ii/` is new. Checked 2026-11-17/18.
+`topik-i/` and `topik-ii/` is new. Checked 2026-11-17/18; forms 04–06 (2026-11-23/24) follow the same structure and
+took nothing else from these sources.
 
 | What | Where |
 | --- | --- |

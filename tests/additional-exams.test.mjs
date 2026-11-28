@@ -21,7 +21,7 @@ test("SAT keeps nine forms and IELTS twelve; additional mocks preserve existing 
     assert.equal(examDefinitions.filter(e=>e.program===program).length,program==='sat'?9:12);
     const original=findExam(slug(program,1));
     for(const n of program==='sat'?satPapers:ieltsPapers){
-      const exam=findExam(slug(program,n));assert.ok(exam);assert.equal(exam.version,program==='ielts'?2:1);
+      const exam=findExam(slug(program,n));assert.ok(exam);assert.equal(exam.version,program==='ielts'?3:1);
       assert.deepEqual(exam.stages.map(s=>[s.id,s.seconds,s.kind]),original.stages.map(s=>[s.id,s.seconds,s.kind]));
       assert.notEqual(exam.stages[0].questions[0].id,original.stages[0].questions[0].id);
       assert.notEqual(exam.stages[0].questions[0].prompt+exam.stages[0].questions[0].passage,original.stages[0].questions[0].prompt+original.stages[0].questions[0].passage);

@@ -23,6 +23,12 @@
 .practice-rendered { margin: 16px 0 18px; line-height: 1.75; }
 .practice-rendered .paper-question { border: 0; padding: 0; margin: 0; background: none; box-shadow: none; }
 .practice-digits { margin-top: 6px; }
+/* Question diagrams (stored SVGs: ЭЕШ physics 640 px, biology up to 1800 px wide) keep their natural size but never run
+   past the card. Until 2026-11-26 they had no rule here, so a physics diagram widened a 390 px phone page to 716 px. The
+   frame matches the timed session's; there is no height cap, since some maths and physics diagrams are three times as
+   tall as wide and a cap would shrink them to a sliver. */
+.practice-session .exam-figure.image-figure { box-sizing: border-box; width: fit-content; max-width: 100%; margin: 16px auto; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.practice-session .exam-figure.image-figure img { display: block; max-width: 100%; height: auto; }
 
 .practice-feedback { display: grid; gap: 8px; margin-top: 18px; padding: 16px 18px; border: 1px solid var(--line); border-left-width: 4px; border-radius: 12px; background: color-mix(in srgb, var(--paper) 42%, transparent); font-size: 14.5px; line-height: 1.7; }
 .practice-feedback p { margin: 0; }
@@ -43,7 +49,7 @@
 .practice-bank ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; margin: 0; padding: 0; list-style: none; }
 .practice-bank li { display: flex; gap: 8px; font-size: 12.5px; line-height: 1.6; }
 .practice-bank li > span:first-child { flex: 0 0 16px; font-family: var(--font-mono); color: var(--blue); font-size: 11px; }
-.practice-points { font-family: var(--font-mono); font-size: 10px; font-weight: 500; color: var(--muted); }
+.practice-points { font-family: var(--font-mono); font-size: 12px; font-weight: 500; color: var(--muted); }
 .practice-session .exam-answer-panel h2 .rich-text { white-space: pre-line; }
 @media (max-width: 600px) {
   .practice-bank ol { grid-template-columns: minmax(0, 1fr); }
@@ -71,17 +77,21 @@
 .practice-examiner-offer strong { font-size: 16px; }
 .practice-examiner-offer p { margin-top: 4px; font-size: 13px; line-height: 1.6; color: var(--muted); }
 
-/* Study split (2026-11-19, the owner's pick for every programme but ЭЕШ): rail | question | check panel. */
+/* Study split (2026-11-19, the owner's pick for every programme but ЭЕШ): rail | question. The check, answer, explanation
+   and AI help sit in the question card under the answer; until 2026-11-24 they had a third column, and the owner asked for
+   the columns' heights to match. The rail and the question column end on one line: the taller of the two contents, but
+   never more than the screen under the top bar (--study-h). The shorter side stretches to it (2026-11-25: stretching both
+   to the full screen left tall screens mostly blank), and a longer question, or a passage beside it, scrolls inside its
+   own pane with the previous / next buttons kept at the card's foot. */
 .study-session{padding-bottom:0}
 .study-error{margin:16px 24px 0}
-.study-split{display:grid;grid-template-columns:248px minmax(0,1fr) 320px;gap:24px;align-items:start;padding:24px;max-width:1640px;margin:0 auto}
-.study-split.is-wide{grid-template-columns:248px minmax(0,1fr)}
-.study-rail,.study-panel{position:sticky;top:calc(var(--wsp-top,0px) + 16px);max-height:calc(100dvh - var(--wsp-top,0px) - 32px);overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:16px;background:var(--panel,var(--paper));padding:16px;min-width:0}
+.study-split{--study-h:calc(100dvh - var(--wsp-top,0px) - 32px);display:grid;grid-template-columns:248px minmax(0,1fr);gap:24px;align-items:stretch;padding:24px;max-width:1640px;margin:0 auto;container:study/inline-size}
+.study-rail{position:sticky;top:calc(var(--wsp-top,0px) + 16px);max-height:var(--study-h);overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:16px;background:var(--panel,var(--paper));padding:16px;min-width:0}
 .study-rail-head strong{display:block;font-size:14px;line-height:1.4}
-.study-rail-head .eyebrow{font-size:10px;margin:0 0 4px}
+.study-rail-head .eyebrow{font-size: 12px;margin:0 0 4px}
 .study-rail .practice-score{text-align:left;margin-top:14px;padding:12px 0;border-block:1px solid var(--line)}
 .study-save{margin:8px 0 0;font-size:11px;color:var(--muted)}
-.study-label{margin:16px 0 6px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.study-label{margin:16px 0 6px;font-size: 12px;letter-spacing: 0;color:var(--muted)}
 .study-rail .practice-sections{display:grid;gap:3px;overflow:visible;padding:0;margin:0}
 .study-rail .practice-sections button{position:relative;max-width:none;display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 10px;font-size:12.5px;border-radius:10px;overflow:hidden}
 .study-rail .practice-sections button>small{flex:none;white-space:nowrap}
@@ -104,31 +114,57 @@
 .study-links{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px}
 .study-links .text-link{background:none;border:0;padding:0;font-size:12px}
 
-.study-main,.wsp .study-main{min-width:0;max-width:none;width:auto;padding:0;margin:0;container-type:inline-size}
+.study-main,.wsp .study-main{min-width:0;max-width:none;width:auto;padding:0;margin:0;container-type:inline-size;display:flex;flex-direction:column}
+.study-main>.exam-question-layout{flex:1 0 auto;align-items:stretch}
+/* The card is a column so its action bar (check, AI help, previous / next) rests at its foot when it is taller than the
+   question. */
+.study-main .exam-answer-panel{display:flex;flex-direction:column}
+.study-main .exam-answer-panel>*{flex-shrink:0}
+.study-main .practice-feedback{scroll-margin-bottom:120px}
+.study-card-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;margin-top:auto;padding-top:24px}
+.study-card-foot>.practice-actions{margin:0}
+.study-card-foot>.question-actions{margin:0 0 0 auto;gap:10px}
 .study-head{padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--line)}
-.study-head .eyebrow{font-size:10px;margin:0 0 6px}
+.study-head .eyebrow{font-size: 12px;margin:0 0 6px}
 .study-head h1{font-size:24px;line-height:1.35;margin:0}
 .study-head .practice-progress{margin:6px 0 0;font-size:12px;color:var(--muted)}
 .study-main .exam-question-layout{margin-top:0}
 @container (max-width:760px){.study-main .exam-question-layout.with-passage{grid-template-columns:minmax(0,1fr)}}
-
-.study-panel .study-label{margin-top:0}
-.study-panel .practice-feedback{margin-top:0}
-.study-panel-note{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
-.study-panel .practice-actions{margin-top:14px}
-.study-panel .practice-actions>.button{flex:1 1 auto}
+/* Writing: the answer box takes the card's spare height, so a card stretched to the rail's foot is room to write. */
+.study-main .exam-written-response.is-essay,.study-main .practice-topik:has(.topik-essay){flex:1 0 auto;display:flex;flex-direction:column}
+.study-main .practice-topik:has(.topik-essay){gap:4px}
+.study-main .exam-written-response.is-essay>textarea{flex:1 1 auto}
+.study-main .practice-topik:has(.topik-essay)>.topik-writing{flex:1 1 auto;display:flex;flex-direction:column}
+.study-main .practice-topik:has(.topik-essay) .topik-essay{flex:1 1 auto}
+/* On a screen tall enough to read (two columns, 600 px or more), the question column is at most the screen's height: the
+   question pane shrinks to the room left under the heading and scrolls inside (never below 480 px), so a long card ends
+   with the rail. A short one keeps its own height and stretches only to the rail's foot. If the blocks above the card
+   (the scratchpad, the calculator) leave less than that, the column scrolls as a whole. A passage goes beside the card
+   only when the column is wide enough for two panes; narrower, the two stack and follow their content. */
+@media(min-width:901px) and (min-height:600px){
+  .study-main.has-card:not(.has-passage){max-height:var(--study-h);overflow-y:auto;overscroll-behavior:contain}
+    .study-main.has-card:not(.has-passage)>.exam-question-layout{flex:1 1 auto;min-height:min(480px,calc(var(--study-h) - 140px));grid-template-rows:minmax(0,1fr)}
+    .study-main.has-card:not(.has-passage)>.exam-question-layout>*{min-height:0;max-height:none;margin:0;overflow:auto;overscroll-behavior:contain}
+    .study-main.has-card:not(.has-passage)>.exam-question-layout>.exam-answer-panel{padding-bottom:0}
+    .study-main.has-card:not(.has-passage)>.exam-question-layout>.exam-answer-panel>.study-card-foot{position:sticky;bottom:0;z-index:1;padding:20px 0 30px;background:linear-gradient(to bottom,transparent,var(--surface) 20px)}
+  @container study (min-width:1090px){
+    .study-main.has-passage{max-height:var(--study-h);overflow-y:auto;overscroll-behavior:contain}
+      .study-main.has-passage>.exam-question-layout{flex:1 1 auto;min-height:min(480px,calc(var(--study-h) - 140px));grid-template-rows:minmax(0,1fr)}
+      .study-main.has-passage>.exam-question-layout>*{min-height:0;max-height:none;margin:0;overflow:auto;overscroll-behavior:contain}
+      .study-main.has-passage>.exam-question-layout>.exam-answer-panel{padding-bottom:0}
+      .study-main.has-passage>.exam-question-layout>.exam-answer-panel>.study-card-foot{position:sticky;bottom:0;z-index:1;padding:20px 0 30px;background:linear-gradient(to bottom,transparent,var(--surface) 20px)}
+  }
+}
 .study-keys{margin:14px 0 0}
 
-/* Laptop: the panel drops under the question; the rail stays. */
+/* Laptop: a narrower rail. */
 @media(max-width:1279px){
   .study-split{grid-template-columns:232px minmax(0,1fr)}
-  .study-panel{grid-column:2;position:static;max-height:none}
 }
-/* Tablet and phone: one column — the rail becomes a block above the question, the panel follows it. */
+/* Tablet and phone: one column — the rail becomes a block above the question; heights follow the content. */
 @media(max-width:900px){
-  .study-split,.study-split.is-wide{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px}
+  .study-split{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px}
   .study-rail{position:static;max-height:none}
-  .study-panel{grid-column:auto}
   .study-rail .practice-sections{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px}
   .study-rail .practice-sections button{flex:0 0 auto;max-width:220px}
   .study-rail .question-strip{grid-template-columns:repeat(auto-fill,minmax(36px,1fr))}
@@ -145,7 +181,27 @@
   .study-links{padding-top:8px}
 }
 @media(max-width:600px){
-  .study-split,.study-split.is-wide{padding:12px 16px}
+  .study-split{padding:12px 16px}
   .study-head h1{font-size:19px}
   .study-error{margin:12px 16px 0}
+}
+
+/* TOEFL's grouped rail (owner 2026-11-28): one row per module; the open module lists its tasks, and a task with
+   several sets shows them as numbered chips. Stays a vertical list on phones too. */
+.study-rail .practice-groups{display:grid;gap:4px;overflow:visible;padding:0}
+.study-rail .practice-groups .practice-group-head{width:100%;max-width:none;flex:none}
+.study-rail .practice-group[data-current]>.practice-group-head{color:var(--ink);font-weight:600}
+.study-rail .practice-group-head[aria-expanded="true"]{border-color:color-mix(in srgb,var(--blue) 55%,var(--line))}
+.study-rail .practice-group-head>span::before{content:"▸";display:inline-block;margin-right:6px;transition:transform .15s}
+.study-rail .practice-group-head[aria-expanded="true"]>span::before{transform:rotate(90deg)}
+.practice-group-tasks{display:grid;gap:3px;margin:4px 0 6px 10px;padding-left:8px;border-left:1px solid var(--line)}
+.study-rail .practice-groups .practice-group-task{width:100%;max-width:none;flex:none;padding:5px 9px;font-size:12px}
+.practice-group-set{padding:4px 0 2px}
+.practice-group-set>p{margin:0 0 5px;padding:0 2px;font-size:12px;color:var(--muted)}
+.practice-group-set>div{display:flex;flex-wrap:wrap;gap:4px}
+.study-rail .practice-groups .practice-group-set button{flex:none;display:grid;place-items:center;min-width:34px;max-width:none;padding:4px 7px;border-radius:8px;font-size:11.5px;font-variant-numeric:tabular-nums}
+.study-rail .practice-groups .practice-group-set button[data-done]{border-color:color-mix(in srgb,var(--good,#2f7d4f) 55%,var(--line));color:var(--ink)}
+@media(max-width:900px){
+  .study-rail .practice-groups{display:grid;overflow:visible}
+  .study-rail .practice-groups button{max-width:none}
 }

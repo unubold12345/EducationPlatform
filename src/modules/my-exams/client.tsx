@@ -436,7 +436,6 @@ function ExamPdf({ exam }: { exam: SavedExam }) {
           </li> : null;
         })}</ol>
       </section> : null}
-      <p className="ps-fine">AI үүсгэсэн шалгалт: хариулт, тайлбарыг багш хянаагүй.</p>
     </PrintSheet> : null}
   </>;
 }
@@ -819,7 +818,6 @@ function Result({ exam, result, busy, error, onBack, onRetake, onDelete, renewin
       })}</div> : <div className={styles.empty}><h3>Энэ шүүлтэд асуулт байхгүй</h3><p>Бүгд гэсэн шүүлтээр бүх асуултаа харна уу.</p></div>}
     </section>
 
-    <p className={styles.fine}>AI үүсгэсэн шалгалт: хариулт, тайлбарыг багш хянаагүй.</p>
   </div>;
 }
 

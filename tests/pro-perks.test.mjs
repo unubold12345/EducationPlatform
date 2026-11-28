@@ -241,11 +241,16 @@ test("Ulaanbaatar months", () => {
 });
 
 test("pages and APIs check the plan on the server; the library is removed", () => {
-  assert.equal(workspaceTab("/workspace/progress"), "progress");
-  assert.equal(workspaceTab("/workspace/progress/drill"), "progress");
+  // Owner request 2026-11-23: «Ахиц ба таамаг» is a Workshop page for IELTS, TOEFL and SAT, not a rail tab.
+  assert.equal(workspaceTab("/labs/progress"), "workshop");
+  assert.equal(workspaceTab("/labs/progress/drill"), "workshop");
+  assert.equal(workspaceTab("/workspace/progress"), null);
+  assert.doesNotMatch(text("src/modules/workspace/shell.tsx"), /progress/);
+  for (const page of ["page.tsx", "drill/page.tsx"]) assert.match(text("src/app/workspace/progress/" + page), /redirect\("\/labs\/progress/);
+  for (const exam of ["ielts", "toefl", "sat"]) assert.match(text("src/app/workspace/workshop/page.tsx"), new RegExp(`progressTile\\("${exam}"\\)`));
   assert.equal(workspaceTab("/workspace/library"), null);
-  assert.match(text("src/app/workspace/progress/page.tsx"), /const access = await coachingAccess\(user\.id\)[\s\S]*progressReport\(user\.id, access\.exams\)/);
-  assert.match(text("src/app/workspace/progress/drill/page.tsx"), /coachingPlan\(user\.id, \["sat"\]\)/);
+  assert.match(text("src/app/labs/progress/page.tsx"), /const access = await coachingAccess\(user\.id\)[\s\S]*progressReport\(user\.id, access\.exams\)/);
+  assert.match(text("src/app/labs/progress/drill/page.tsx"), /coachingPlan\(user\.id, \["sat"\]\)/);
   assert.match(text("src/modules/pro-perks/service.ts"), /export async function satDrill[\s\S]*await requireCoaching\(userId, \["sat"\]\)[\s\S]*await requirePractice\(userId, slug\)/);
   // The report reads only the exams the plans cover.
   assert.match(text("src/modules/pro-perks/service.ts"), /const tracks = tracksOf\(exams\)/);

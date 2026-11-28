@@ -13,10 +13,10 @@
 .kicker {
   display: inline-flex; align-items: center; gap: 7px;
   margin: 0 0 12px; color: var(--wsp-accent);
-  font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  font-size: 12px; font-weight: 700; letter-spacing: 0;
 }
 .head h1 { margin: 0; font-size: clamp(21px, 3vw, 26px); font-weight: 720; line-height: 1.2; letter-spacing: -.03em; }
-.head h1 span { color: var(--wsp-accent); }
+.head h1 span { color: inherit; }
 .lead { max-width: 620px; margin: 10px 0 0; color: var(--wsp-muted); font-size: 14.5px; line-height: 1.6; }
 
 .top { display: grid; grid-template-columns: minmax(0, 1fr) 248px; align-items: stretch; gap: 14px; margin-bottom: 14px; }
@@ -41,6 +41,8 @@
 .studyRest { display: grid; flex: 1; place-content: center; justify-items: center; gap: 6px; padding: 20px 8px; text-align: center; }
 .studyRest h3 { margin: 0; font-size: 19px; font-weight: 700; letter-spacing: -.02em; }
 .studyRest p { max-width: 46ch; margin: 0; color: var(--wsp-muted); font-size: 13.5px; line-height: 1.6; }
+.studyEmpty { color: var(--wsp-soft); }
+.studyEmpty svg { box-sizing: content-box; width: 48px; height: 48px; padding: 26px; border-radius: 50%; background: var(--wsp-chip); }
 
 /* The figures are one column beside the card: a label and its number on each line. */
 .stats { display: flex; flex-direction: column; min-width: 0; padding: 4px 18px; border: 1px solid var(--wsp-line); border-radius: 20px; background: var(--wsp-card); }
@@ -81,10 +83,10 @@
 .primary {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   min-height: 38px; padding: 8px 15px; border: 0; border-radius: 10px;
-  background: var(--wsp-accent); color: #fff; font: inherit; font-size: 13px; font-weight: 650;
+  background: var(--wsp-primary); color: var(--wsp-primary-ink); font: inherit; font-size: 13px; font-weight: 650;
   cursor: pointer; transition: background .15s, opacity .15s;
 }
-.primary:hover:not(:disabled) { background: var(--wsp-accent-strong); }
+.primary:hover:not(:disabled) { background: var(--wsp-primary-hover); }
 .primary:disabled { opacity: .55; cursor: not-allowed; }
 .ghost {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px;
@@ -185,7 +187,7 @@
 .fileIcon {
   display: grid; place-items: center; flex-shrink: 0; width: 44px; height: 50px;
   border-radius: 10px; background: var(--wsp-accent-soft); color: var(--wsp-accent);
-  font-size: 10.5px; font-weight: 800; letter-spacing: .04em;
+  font-size: 12px; font-weight: 800; letter-spacing: .04em;
 }
 .fileText { display: flex; flex-direction: column; min-width: 0; }
 .fileText strong { overflow: hidden; color: var(--wsp-ink); font-size: 13.5px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
@@ -383,11 +385,11 @@
 .level[data-due] .levelText { color: var(--wsp-accent); }
 .deckChip, .sourceChip {
   overflow: hidden; max-width: 100%; padding: 2px 8px; border-radius: 999px;
-  font-size: 10.5px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap;
+  font-size: 12px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap;
 }
 .deckChip { background: var(--deck-soft); color: var(--deck); }
 .sourceChip { background: var(--wsp-chip); color: var(--wsp-muted); }
-.date { color: var(--wsp-soft); font-size: 10.5px; white-space: nowrap; }
+.date { color: var(--wsp-soft); font-size: 12px; white-space: nowrap; }
 .rows .wordEditing, .cards .wordEditing { display: block; grid-column: 1 / -1; padding: 14px; background: var(--wsp-card); }
 .cards .wordEditing { border-color: color-mix(in srgb, var(--wsp-accent) 45%, var(--wsp-line)); }
 .editGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -454,7 +456,7 @@
 .quizStart {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   width: 100%; min-height: 48px; padding: 11px 20px; border: 0; border-radius: 12px;
-  background: var(--wsp-accent); color: #fff; font: inherit; font-size: 14px; font-weight: 650;
+  background: var(--wsp-accent); color: var(--on-accent); font: inherit; font-size: 14px; font-weight: 650;
   cursor: pointer; transition: background .15s;
 }
 .quizStart:hover:not(:disabled) { background: var(--wsp-accent-strong); }
@@ -483,8 +485,8 @@
     var(--wsp-card);
   box-shadow: var(--wsp-shadow-card);
 }
-.questionLead { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0 0 10px; color: var(--wsp-accent); font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
-.questionLead em { padding: 2px 8px; border-radius: 999px; background: var(--wsp-amber-soft); color: var(--wsp-amber); font-size: 10.5px; font-style: normal; letter-spacing: 0; text-transform: none; }
+.questionLead { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0 0 10px; color: var(--wsp-accent); font-size: 11.5px; font-weight: 700; letter-spacing: 0; }
+.questionLead em { padding: 2px 8px; border-radius: 999px; background: var(--wsp-amber-soft); color: var(--wsp-amber); font-size: 12px; font-style: normal; letter-spacing: 0; text-transform: none; }
 .promptRow { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 20px; }
 .questionPrompt { flex: 1; min-width: 0; margin: 0; color: var(--wsp-ink); font-size: clamp(24px, 4vw, 34px); font-weight: 660; line-height: 1.28; letter-spacing: -.03em; overflow-wrap: anywhere; }
 .promptSentence { font-size: clamp(18px, 2.6vw, 23px); font-weight: 560; line-height: 1.5; letter-spacing: -.01em; }
@@ -538,7 +540,7 @@
 .feedback .feedbackHint { color: var(--wsp-soft); }
 .quizFoot { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 8px; }
 .footTools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
-.keys { color: var(--wsp-soft); font-size: 10.5px; }
+.keys { color: var(--wsp-soft); font-size: 12px; }
 
 .quizDone {
   display: grid; justify-items: center; max-width: 720px; margin: 22px auto 0; padding: 34px 30px;

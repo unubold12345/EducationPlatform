@@ -172,7 +172,10 @@ test("the studio's full review is the same examiner on DeepSeek, paid with credi
   assert.equal(creditCost("writing-review"), 21);
   const service = text("src/modules/writing-lab/expert-service.ts");
   // The studio's entry validates, then the shared step (also used for a mock's essays) runs the rest in this order.
-  const start = service.indexOf("export function createStrongReview(");
+  const start = service.indexOf("export async function createStrongReview(");
+  // The TOEFL studio's tasks need the TOEFL plan (owner 2026-11-23), checked before anything is held; IELTS tasks are unchanged.
+  assert.match(service, /if\(reviewExam\(body\.task\)==="toefl"\)await requireExamWorkshop\(userId,"toefl","TOEFL бичих студи"\);\n return strongReview\(userId,subjectOf\(body\)\);/);
+  assert.match(service, /if\(reviewExam\(body\.task\)==="toefl"\)await requireExamWorkshop\(userId,"toefl","TOEFL бичих студи"\);\n return expertReview\(userId,subjectOf\(body\)\);/);
   assert.match(service, /return strongReview\(userId,subjectOf\(body\)\);/);
   assert.match(service, /return expertReview\(userId,subjectOf\(body\)\);/);
   const strong = service.slice(start);

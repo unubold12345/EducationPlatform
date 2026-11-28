@@ -44,9 +44,9 @@ export type PlanDefinition = {
 export const ENGLISH_EXAMS = ["sat", "ielts", "toefl"] as const satisfies readonly ExamKey[];
 export const ASIAN_EXAMS = ["jlpt", "hsk", "topik"] as const satisfies readonly ExamKey[];
 
-/** Placeholder prices (owner rule 2026-11-20: "for now" 29,900 for every exam's plan); admins change them in the Prices tab. */
+/** Placeholder prices (owner rules 2026-11-20: "for now" 29,900 for every exam's plan; 2026-11-22: every Pro 49,900); admins change them in the Prices tab. */
 const BASIC = { amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, mockPicks:null } as const;
-const PRO = { amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, mockPicks:null } as const;
+const PRO = { amountMnt:49900, quarterMnt:133900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, mockPicks:null } as const;
 const PRO_FEATURES = ["Онооны таамаг, сарын ахицын тайлан", "Сул талын төлөвлөгөө"] as const;
 /** SAT Workshop (owner request 2026-11-20): seven workshops, see src/modules/sat-workshop/catalog.ts. */
 const SAT_WORKSHOP_FEATURE = "SAT workshop: R&W, Math лаб, дүрэм, шилжилт, Desmos, цаг, оноо";
@@ -96,15 +96,15 @@ export const PRO_OF: Partial<Record<SubscriptionProgram, readonly SubscriptionPr
 export const legacyPlans = [
   { program:"english_basic", title:"Англи хэл Basic (хуучин багц)", shortTitle:"Англи хэл Basic", amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:2, symbol:"En", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true,
     description:"Хуучин Англи хэл Basic багц: хугацаа дуустал SAT, IELTS, TOEFL-ийн бүх mock, workshop нээлттэй.", features:["SAT, IELTS, TOEFL-ийн бүх mock", "IELTS, TOEFL workshop"] },
-  { program:"english_pro", title:"Англи хэл Pro (хуучин багц)", shortTitle:"Англи хэл Pro", amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"En+", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true, coaching:ENGLISH_EXAMS,
+  { program:"english_pro", title:"Англи хэл Pro (хуучин багц)", shortTitle:"Англи хэл Pro", amountMnt:49900, quarterMnt:133900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"En+", exams:ENGLISH_EXAMS, mockPicks:null, workshops:true, coaching:ENGLISH_EXAMS,
     description:"Хуучин Англи хэл Pro багц: хугацаа дуустал SAT, IELTS, TOEFL-ийн бүх mock, workshop, Pro боломжууд нээлттэй.", features:["SAT, IELTS, TOEFL-ийн бүх mock", "IELTS, TOEFL workshop", "Онооны таамаг, сул талын төлөвлөгөө"] },
   { program:"asian_basic", title:"Ази хэл Basic (хуучин багц)", shortTitle:"Ази хэл Basic", amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:0, symbol:"あ", exams:ASIAN_EXAMS, mockPicks:null, workshops:true,
     description:"Хуучин Ази хэл Basic багц: хугацаа дуустал JLPT, HSK, TOPIK-ийн бүх mock, workshop нээлттэй.", features:["JLPT, HSK, TOPIK-ийн бүх mock", "JLPT, HSK, TOPIK workshop"] },
-  { program:"asian_pro", title:"Ази хэл Pro (хуучин багц)", shortTitle:"Ази хэл Pro", amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:0, symbol:"あ+", exams:ASIAN_EXAMS, mockPicks:null, workshops:true, coaching:ASIAN_EXAMS,
+  { program:"asian_pro", title:"Ази хэл Pro (хуучин багц)", shortTitle:"Ази хэл Pro", amountMnt:49900, quarterMnt:133900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:0, symbol:"あ+", exams:ASIAN_EXAMS, mockPicks:null, workshops:true, coaching:ASIAN_EXAMS,
     description:"Хуучин Ази хэл Pro багц: хугацаа дуустал JLPT, HSK, TOPIK-ийн бүх mock, workshop, Pro боломжууд нээлттэй.", features:["JLPT, HSK, TOPIK-ийн бүх mock", "JLPT, HSK, TOPIK workshop", "Онооны таамаг, сул талын төлөвлөгөө"] },
   { program:"language_basic", title:"Гадаад хэл Basic (хуучин багц)", shortTitle:"Гадаад хэл Basic", amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, expertReviews:2, symbol:"Aa", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true,
     description:"Хуучин Гадаад хэл Basic багц: хугацаа дуустал ЭЕШ-ээс бусад бүх mock, workshop нээлттэй.", features:["SAT, IELTS, TOEFL, JLPT, HSK, TOPIK-ийн бүх mock", "Бүх workshop"] },
-  { program:"language", title:"Гадаад хэл Pro (хуучин багц)", shortTitle:"Гадаад хэл Pro", amountMnt:59900, quarterMnt:159900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa+", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true, coaching:["sat","ielts","toefl","jlpt","hsk","topik"],
+  { program:"language", title:"Гадаад хэл Pro (хуучин багц)", shortTitle:"Гадаад хэл Pro", amountMnt:49900, quarterMnt:133900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa+", exams:["sat","ielts","toefl","jlpt","hsk","topik"], mockPicks:null, workshops:true, coaching:["sat","ielts","toefl","jlpt","hsk","topik"],
     description:"Хуучин Гадаад хэл Pro багц: хугацаа дуустал ЭЕШ-ээс бусад бүх mock, workshop нээлттэй.", features:["SAT, IELTS, TOEFL, JLPT, HSK, TOPIK-ийн бүх mock", "Бүх workshop"] },
   { program:"ielts", title:"IELTS (хуучин багц)", shortTitle:"IELTS", amountMnt:60000, quarterMnt:180000, tier:"basic", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, expertReviews:5, symbol:"Aa", exams:["ielts"], mockPicks:null, workshops:true,
     description:"Хуучин IELTS багц: хугацаа дуустал IELTS mock, workshop нээлттэй.", features:["12 бүтэн IELTS Academic mock", "4 Writing & Speaking workshop"] },

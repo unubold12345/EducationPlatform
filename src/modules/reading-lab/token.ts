@@ -1,5 +1,5 @@
 import { createCipheriv, createDecipheriv, createHash, hkdfSync, randomBytes } from "node:crypto";
-import { READING_LIMITS, choiceCount, type FullGroup, type ReadingLanguage } from "./contracts.ts";
+import { MAX_GAP_LETTERS, READING_LIMITS, choiceCount, isGroupFormat, type FullGroup, type ReadingLanguage } from "./contracts.ts";
 
 // Until 2026-11-12 a generated practice lived in the student's browser with its answer key sealed in an
 // AES-256-GCM token bound to one student; the server opened it to mark the answers. Practices now live on the
@@ -49,6 +49,7 @@ export function validGroups(value: unknown, paragraphs: number): value is FullGr
   const ok = value.every(group => {
     if (!record(group) || !text(group.instruction, 400) || !optional(group.limit, 200) || !optional(group.heading, 100)) return false;
     if (group.labels !== undefined && !["roman", "letter", "paragraph"].includes(group.labels as string)) return false;
+    if (group.format !== undefined && !isGroupFormat(group.format)) return false;
     if (group.options !== undefined && (!Array.isArray(group.options) || group.options.length > 12 || !group.options.every(option => text(option, 200)))) return false;
     if (!Array.isArray(group.questions) || !group.questions.length) return false;
     return group.questions.every(question => {
@@ -56,7 +57,8 @@ export function validGroups(value: unknown, paragraphs: number): value is FullGr
       if (!record(question) || typeof question.id !== "string" || !/^q\d{1,2}$/.test(question.id) || ids.has(question.id)) return false;
       ids.add(question.id);
       if (!text(question.prompt, 600) || !text(question.explanation, 1200) || !optional(question.evidence, 600)) return false;
-      if (question.kind === "gap") return Array.isArray(question.answers) && question.answers.length >= 1 && question.answers.length <= 6 && question.answers.every(answer => text(answer, 80));
+      if (question.kind === "gap") return Array.isArray(question.answers) && question.answers.length >= 1 && question.answers.length <= 6 && question.answers.every(answer => text(answer, 80))
+        && (question.letters === undefined || (Number.isInteger(question.letters) && (question.letters as number) >= 1 && (question.letters as number) <= MAX_GAP_LETTERS));
       if (question.kind === "choice" && !(Array.isArray(question.options) && question.options.length >= 2 && question.options.length <= 5 && question.options.every(option => text(option, 400)))) return false;
       if (question.kind !== "tfng" && question.kind !== "choice" && question.kind !== "match") return false;
       return index(question.answer, choiceCount(group as FullGroup, question as { kind: "tfng" | "choice" | "match"; options?: string[] }, paragraphs));

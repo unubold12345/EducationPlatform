@@ -17,8 +17,9 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 2). "Section 
 | AI tutor | DeepSeek math hints, explanations and mistake review; students can attach photos of a problem or their working (section 7) |
 | Speaking Lab | Isolated IELTS speaking studio at `/labs/ielts-speaking` |
 | Essay Studio | Workshop writing practice with AI corrections at `/labs/ielts-writing` |
-| Listening Lab | Five original IELTS Listening practice tests (Parts 1–4, mock-style recordings) at `/labs/ielts-listening`; the sidebar is one collapsible card per test (numbered header with checked parts and score; only the open test lists its parts; on phones a row of test chips over a sideways strip of parts). The page has no intro text. The player draws reading and checking breaks as hatched blocks on the track and a chip names what is playing (Заавар, Завсарлага with a countdown, Яриа), from `recordingPhases` in `drills.ts`. A visit opens on a part left half-answered, otherwise on the first part not yet checked (`startDrill` in `progress.ts`), not on the part clicked last |
+| Listening Lab | Five original IELTS Listening practice tests (Parts 1–4, mock-style recordings) at `/labs/ielts-listening`; the sidebar is one collapsible card per test (numbered header with checked parts and score; only the open test lists its parts; on phones a row of test chips over a sideways strip of parts). The page has no intro text. The player draws reading and checking breaks as hatched blocks on the track and a chip names what is playing (Заавар, Завсарлага with a countdown, Яриа), from `recordingPhases` in `drills.ts`. A visit opens on a part left half-answered, otherwise on the first part not yet checked (`startDrill` in `progress.ts`), not on the part clicked last. Access (owner 2026-11-23): Test 1 is open to everyone; Tests 2–5 need a plan that opens the IELTS Workshop (`hasExamWorkshop`). The tests live in `drill-data.ts`, which only the server imports: the page sends the open tests as props and the others as titles (`LockedDrill`: «4 хэсэг», parts linking to the plans or sign-in, a line naming the plans). The progress store works from the list it is given (`setLabDrills`) and keeps a locked test's score without its answers. The recordings are in `assets/listening-lab`, not `public/`: the route `src/app/listening-lab/[file]/route.ts` (`listening-lab/audio-response.ts`) serves them at the old `/listening-lab/<id>.mp3` URL, which the web player and the mobile app (with its session cookie) use, Test 1 to anyone and Tests 2–5 only with that plan (401 signed out, 403 without it; owner 2026-11-23) |
 | Reading Lab | Five original IELTS Academic passages (62 questions, seven question types) and credit-paid AI practices (8–24 questions, half-price retry) from the student's own file, page photos or pasted text at `/labs/ielts-reading` (section 7) |
+| Book library | Workshop → Номын сан at `/labs/library`, a tile in the IELTS, TOEFL and SAT tabs (any Pro plan, 2026-11-23): a shelf of the student's own EPUB/PDF books, an add page, a page per book with its contents, and a page per part with questions and words (section 7) |
 | Workspace | `/workspace`: the signed-in study app, separate from the marketing site, with left tabs for Home, AI chat, Vocabulary, Exams, Review, Workshop and Plans, plus the profile (section 7) |
 | Daily streak | Removed 2026-11-14 (owner request): no rail row, Home card or check-in route. The study roadmap page was removed on 2026-11-13 (section 7) |
 | Vocabulary | Add words and translations, organize them in decks, scan a document with AI and choose which words to keep, and study with an adaptive quiz that stores per-word progress at `/workspace/vocabulary`; the old `/workspace/flashcards` address redirects |
@@ -34,12 +35,17 @@ Existing purchases and LEGACY grants are preserved.
 **Mock skills in the labs (owner request 2026-11-19).** The Listening Lab lists the IELTS mocks' listening under its five tests
 («IELTS mock-ийн сонсгол»), the Reading Lab the IELTS mocks' reading («Mock-ийн уншлага»), and the Workshop's TOEFL tab has two list pages,
 `/labs/toefl-listening` and `/labs/toefl-reading`, for the nine TOEFL mocks, after its speaking and writing practice pages
-(`/labs/toefl-speaking`, `/labs/toefl-writing`; [labs](./speaking-writing-labs.md)). JLPT, HSK and TOPIK get the mocks' reading under the AI
+(`/labs/toefl-speaking`, `/labs/toefl-writing`; [labs](./speaking-writing-labs.md)); since 2026-11-24 `/labs/toefl-reading` also makes
+TOEFL-format practices from the student's own material ([reading-lab](./reading-lab.md)), and every exam tab except ЭЕШ has a
+«Цагийн менежмент» tile, `/labs/pace/<exam>` ([pace-trainer](./pace-trainer.md)). JLPT, HSK and TOPIK get the mocks' reading under the AI
 reading texts (`/labs/reading/<exam>`), the mocks' listening by level (`/labs/listening/<exam>`, 2026-11-21) and, for HSK 2 and TOPIK Ⅱ, a writing page `/labs/writing/hsk|topik` (JLPT has no writing paper).
 A card opens `/labs/mock/<skill>/<slug>`: practice mode narrowed to that skill's sections (`exam-practice/skills.ts`: `sectionSkill`,
 `labView`, `labFor`), so access (`mayUseMock`), the open-sitting block, saves, checks, audio and the assistant are the practice routes'
 own; the JLPT/HSK/TOPIK pages also need that exam's plan (`studyGate`). The lists (`exam-practice/lab-mocks.ts`) read access from the hub
-rule and send a locked mock to its briefing. In a lab, «Дахин эхлэх» retries only the questions shown, never the whole practice session.
+rule and send a locked mock to its briefing. A card's tag is «Үнэгүй», «Нээлттэй» or the price; a mock the plan includes has none
+(owner 2026-11-25: "remove багцад badge in everywhere"). That day the word also left the pace picker, the exam hub cards
+(«Эрх» reads «Нээлттэй», `hubCardLabel`), the locked Listening tests and Reading samples, and the book path's locked topics
+(lock icon only; screen readers hear «түгжээтэй»). The mobile API's `hubLabel` still sends «Багцад» (the mobile agent's area). In a lab, «Дахин эхлэх» retries only the questions shown, never the whole practice session.
 TOPIK writing and HSK sentence writing get AI feedback from the practice assistant's «Бичсэнд минь санал өг» on essay tasks.
 
 The mathematics tutor is offered when reviewing a submitted SAT Math mock. Every mock also has
@@ -48,11 +54,13 @@ practice mode at `/exams/<slug>/practice`, with its own assistant (section 7).
 The `/exams` library is a set of **exam tickets** (2026-11-20, owner: "think different, no plain rows on desktop", after a
 book-shelf version was "too much"; `src/app/exams/page.tsx`, server only): each programme is a boarding pass whose destination is
 who the exam is for, with the exam name as the big code, time per level and the skills (ЭЕШ: its five subjects), and a torn-off
-stub in its shade of the one blue with the full and free mock counts, the price and «Сонгох →». The whole ticket links to the hub;
+stub in its shade of the one blue with the full and free mock counts, the price and «Сонгох →». The whole ticket links to the hub
+(fixed 2026-11-28: `.ticket-body` was the title link's containing block, so the stub and «Сонгох →» were not clickable);
 an eighth navy ticket links to the monthly plans. Notches are cut with a CSS mask. A container query on `.library-page` follows
 the Workspace rail: two tickets across above 900px of canvas, one below, and under 520px the stub tears off at the bottom.
 Counts and section lengths come from `src/components/home-data.ts`, like the homepage chart. The tickets keep
-`.library-list .exam-card.<programme>` and `.exam-price` for the browser suites. Restore the row layout:
+`.library-list .exam-card.<programme>` and `.exam-price` for the browser suites. The footer keeps only its two links; its
+note that the tasks are not official material and give no official score was removed on 2026-11-27 (owner). Restore the row layout:
 `artifacts/design-backup-2026-11-20-exams/restore.ps1`. `/exams/sat` and `/exams/ielts` collect
 their six mocks. `/exams/eesh` is the ЭЕШ hub: subject tabs (`?subject=math|physics|english`) and dense
 year rows with five variants per year. The retired `/exams/eesh-math` route and the first four Mathematics

@@ -10,13 +10,13 @@ import { MaterialImages, useMaterialPick } from "@/modules/ai-images/client";
 import { ProcessingOverlay } from "@/modules/workspace/processing";
 import { PrintSheet, usePrintSheet } from "@/modules/workspace/print-sheet";
 import {
-  GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, allQuestions, groupType, matchCount, matchLabel, optionLetter, paragraphLabel,
-  passageWords, publicGroups, retryCount, type PublicGroup, type PublicQuestion, type ReadingAnswer, type ReadingGrade,
+  GAP, READING_LIMITS, READING_SAMPLE, READING_TOPIC_IDEAS, TFNG, TOEFL_READING, TOEFL_TOPIC_IDEAS, allQuestions, groupType, matchCount, matchLabel, optionLetter, paragraphLabel,
+  examRetryCount, passageWords, publicGroups, readingCountRange, type PublicGroup, type PublicQuestion, type ReadingAnswer, type ReadingExam, type ReadingGrade,
   type ReadingLanguage, type ResultItem,
 } from "./contracts";
-import { readingSamples, type ReadingSample } from "./samples";
+import type { LockedSample, ReadingSample, SampleSection } from "./samples";
 import {
-  practicesFullMessage, applyProgress, blankState, readSampleStates, readSavedPractice, readState,
+  practicesFullMessage, applyProgress, blankState, readSampleState, readSampleStates, readSavedPractice, readState,
   type PracticeState, type ProgressRequest, type SavedPractice,
 } from "./state";
 import {
@@ -26,7 +26,6 @@ import styles from "./reading.module.css";
 
 const ACCEPT = ".pdf,.docx,.pptx,.txt,.md,.csv,image/*";
 const ALLOWED = new Set(["pdf", "docx", "pptx", "txt", "md", "csv"]);
-const SECONDS = READING_LIMITS.minutes * 60;
 const API = "/api/labs/ielts-reading";
 // "11-р сарын 9" in Ulaanbaatar time (UTC+8 all year), written out by hand: the list is rendered on the server and
 // again in the browser, and a browser without Mongolian locale data would format the same date differently.
@@ -43,11 +42,35 @@ const filled = (value: ReadingAnswer | undefined) => typeof value === "number" |
 const range = (first: number, last: number) => first === last ? `Question ${first}` : `Questions ${first}–${last}`;
 const typesOf = (groups: readonly PublicGroup[]) => [...new Set(groups.map(group => groupType(group)).filter(Boolean))];
 
+type IconName = Parameters<typeof Icon>[0]["name"];
+/** What the page says for each exam (TOEFL since 2026-11-24, owner request "add reading from files for TOEFL reading"). */
+const COPY: Record<ReadingExam, {
+  title: string; back: string; workshop: string; login: string; lead: string; facts: [IconName, string][]; mocks: string; offer: string; offerText: string;
+}> = {
+  ielts: {
+    title: "Унших лаб", back: "Унших лаб", workshop: "/workspace/workshop", login: "/login?next=%2Flabs%2Fielts-reading",
+    lead: "IELTS Academic Reading-ийн маягаар эх бичвэр уншиж, асуултад хариулна. Хариултаа шалгахад зөв хариултын нотолгоог текстээс тэмдэглэж, яагаад зөв болохыг тайлбарлана.",
+    facts: [["clock", `${READING_SAMPLE.minutes} минут`], ["check", `3 текст · ${READING_SAMPLE.questions} асуулт`], ["search", "Нотолгоог текстээс тэмдэглэнэ"]],
+    mocks: "IELTS Academic mock-уудын 3 текст, 40 асуулт · цаггүй",
+    offer: "Өөрийн нийтлэл, хичээлээс IELTS дасгал",
+    offerText: "Нэвтэрч ороод файл, хуудасны зураг эсвэл текстээ оруулбал AI түүнээс IELTS маягийн эх бичвэр, асуулт бэлдэнэ. Дасгал, хариулт тань бүртгэлд хадгалагдана.",
+  },
+  toefl: {
+    title: "TOEFL уншлага", back: "TOEFL уншлага", workshop: "/workspace/workshop?exam=toefl", login: "/login?next=%2Flabs%2Ftoefl-reading",
+    lead: "TOEFL iBT Reading-ийн академик хоёр даалгаврын маягаар: үгийн дутуу үсгийг нөхөх (Complete the Words), академик эх бичвэрийн сонголттой асуулт (Read an Academic Passage). Өөрийн файл, зураг, текст эсвэл сэдвээс дасгал үүсгэж, mock-уудын Reading хэсгийг цаггүй ажиллана.",
+    facts: [["pen", `Complete the Words · ${TOEFL_READING.words} үг`], ["check", "Academic passage · сонголттой асуулт"], ["search", "Нотолгоог текстээс тэмдэглэнэ"]],
+    mocks: "TOEFL iBT mock-уудын Reading хэсэг · цаггүй",
+    offer: "Өөрийн нийтлэл, хичээлээс TOEFL дасгал",
+    offerText: "Нэвтэрч ороод файл, хуудасны зураг эсвэл текстээ оруулбал AI түүнээс TOEFL маягийн академик эх бичвэр, Complete the Words, асуулт бэлдэнэ. Дасгал, хариулт тань бүртгэлд хадгалагдана.",
+  },
+};
+
 /** One practice as the runner sees it: a passage, answer-free questions and how its progress is kept. */
 type RunnerPractice = {
   title: string;
   paragraphs: string[];
   groups: PublicGroup[];
+  sections?: SampleSection[];
   meta: string[];
   /** Where answers and the timer are saved on the account; null for a guest, whose sample progress stays in this browser. */
   saveUrl: string | null;
@@ -63,6 +86,22 @@ type RunnerPractice = {
 };
 type View = { kind: "library" } | { kind: "sample"; id: string } | { kind: "own"; id: string };
 
+function runnerSections(practice: RunnerPractice) {
+  let paragraphStart = 0;
+  let groupStart = 0;
+  const sections = practice.sections ?? [{ title: practice.title, paragraphCount: practice.paragraphs.length, groupCount: practice.groups.length }];
+  return sections.map(({ title, paragraphCount, groupCount }) => {
+    const section = {
+      title, groupStart,
+      paragraphs: practice.paragraphs.slice(paragraphStart, paragraphStart + paragraphCount),
+      groups: practice.groups.slice(groupStart, groupStart + groupCount),
+    };
+    paragraphStart += paragraphCount;
+    groupStart += groupCount;
+    return section;
+  });
+}
+
 const record = (value: unknown): value is Record<string, unknown> => Boolean(value) && typeof value === "object" && !Array.isArray(value);
 /** A refused request, carrying the server's own message. */
 class RequestError extends Error {}
@@ -70,18 +109,18 @@ class RequestError extends Error {}
 const failure = (reason: unknown, fallback: string) => reason instanceof RequestError ? reason.message : fallback;
 
 /** One progress request to the account; the reply is the stored state. Every route is same-origin and session-checked. */
-async function progress(url: string, method: "POST" | "PATCH", body: ProgressRequest | Record<string, unknown>, fallback: string): Promise<PracticeState> {
+async function progress(url: string, method: "POST" | "PATCH", body: ProgressRequest | Record<string, unknown>, fallback: string, read = readState): Promise<PracticeState> {
   const response = await fetch(url, { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000) });
   const data = await jsonObject(response);
   if (response.status === 401) throw new RequestError("Нэвтрэх хугацаа дууссан. Дахин нэвтэрнэ үү.");
   if (!response.ok) throw new RequestError(typeof data.error === "string" ? data.error : fallback);
   if (!record(data.state)) throw new RequestError("Хариу бүрэн ирсэнгүй. Дахин оролдоно уу.");
-  return readState(data.state);
+  return read(data.state);
 }
 
-// Samples carry their key in the page bundle; the runner only ever gets the answer-free groups.
-const SAMPLE_GROUPS = new Map(readingSamples.map(sample => [sample.id, publicGroups(sample.groups)]));
-function samplePractice(sample: ReadingSample, signedIn: boolean): RunnerPractice {
+// The page sends the open samples with their key (a guest's answers are marked here); the runner only ever gets the
+// answer-free groups. Locked samples (owner 2026-11-23: only the first is free) arrive as cards, without text or key.
+function samplePractice(sample: ReadingSample, groups: PublicGroup[], signedIn: boolean): RunnerPractice {
   const url = `${API}/samples/${sample.id}`;
   // A guest's answers are marked here and kept in this browser; the rules are the ones the server uses.
   const local = (state: PracticeState, request: ProgressRequest) => {
@@ -89,24 +128,24 @@ function samplePractice(sample: ReadingSample, signedIn: boolean): RunnerPractic
     return "stale" in outcome ? state : outcome.state;
   };
   return {
-    title: sample.title, paragraphs: sample.paragraphs, groups: SAMPLE_GROUPS.get(sample.id) ?? [],
+    title: sample.title, paragraphs: sample.paragraphs, groups, sections: sample.sections,
     meta: [sample.topic, sample.level, `${passageWords(sample.paragraphs)} үг`],
     saveUrl: signedIn ? url : null,
     // A signed-in student's sample is marked on the server with the same built-in key and kept on the account.
     check: async (state, finishedSeconds) => {
       const request: ProgressRequest = { action: "check", attempts: state.attempts, answers: state.answers, finishedSeconds };
-      return signedIn ? progress(url, "PATCH", request, "Хариулт шалгаж чадсангүй. Дахин оролдоно уу.") : local(state, request);
+      return signedIn ? progress(url, "PATCH", request, "Хариулт шалгаж чадсангүй. Дахин оролдоно уу.", readSampleState) : local(state, request);
     },
     retry: async state => {
       const request: ProgressRequest = { action: "retry", attempts: state.attempts };
-      return signedIn ? progress(url, "PATCH", request, "Дасгалыг шинээр эхлүүлж чадсангүй. Дахин оролдоно уу.") : local(state, request);
+      return signedIn ? progress(url, "PATCH", request, "Дасгалыг шинээр эхлүүлж чадсангүй. Дахин оролдоно уу.", readSampleState) : local(state, request);
     },
   };
 }
 function ownPractice(own: SavedPractice, renew: (own: SavedPractice) => Promise<void>): RunnerPractice {
   const url = `${API}/practices/${own.id}`;
   return {
-    renew: { credits: readingRetryPrice(own.paragraphs, retryCount(allQuestions(own.groups).length)), run: () => renew(own) },
+    renew: { credits: readingRetryPrice(own.paragraphs, examRetryCount(own.exam, allQuestions(own.groups).length)), run: () => renew(own) },
     title: own.title, paragraphs: own.paragraphs, groups: own.groups,
     meta: ["Миний дасгал", `${passageWords(own.paragraphs)} үг`, own.sourceName],
     saveUrl: url,
@@ -116,23 +155,74 @@ function ownPractice(own: SavedPractice, renew: (own: SavedPractice) => Promise<
   };
 }
 
-export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}, initialLimit = READING_LIMITS.freePractices, mocks = [] }: {
+/**
+ * One of the student's own practices in the runner, with its paid retry (new questions on the same passage). The Reading
+ * Lab opens its library practices with it, and Workshop → Номын сан the practices made from a book part (2026-11-23).
+ */
+export function OwnPracticeRunner({ own, notice, onState, onRenewed, onBack, backLabel }: {
+  own: SavedPractice;
+  /** What the last generation cost, shown once on the practice it made. */
+  notice: string | null;
+  onState: (state: PracticeState) => void;
+  /** The retry's new questions are on the account: the page keeps them and shows the notice. */
+  onRenewed: (practice: SavedPractice, notice: string) => void;
+  onBack: () => void;
+  backLabel?: string;
+}) {
+  const textSize = useTextSize();
+  const { apply } = useCredits();
+  // A retry: new questions on the passage kept with the practice, at the retry price. The server reads the
+  // passage, the count and the price from the account; the request names only the practice.
+  async function renew() {
+    const response = await fetch(`${API}/practices/${own.id}/regenerate`, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: "{}", signal: AbortSignal.timeout(175_000),
+    });
+    const data = await jsonObject(response);
+    if (response.status === 401) throw new RequestError("Нэвтрэх хугацаа дууссан. Дахин нэвтэрнэ үү.");
+    if (!response.ok) throw new RequestError(typeof data.error === "string" ? data.error : "Шинэ асуулт үүсгэж чадсангүй. Дахин оролдоно уу.");
+    apply(data);
+    // The new questions are already on the account; the reply is checked before it is shown.
+    const practice = readSavedPractice(data.practice);
+    if (!practice) throw new RequestError("Шинэ асуулт бүрэн ирсэнгүй. Хуудсаа дахин ачаална уу.");
+    const receipt = readReceipt(data);
+    onRenewed(practice, receipt ? `Шинэ асуулт бэлэн боллоо. ${receipt.spent} кредит зарцууллаа.` : "Шинэ асуулт бэлэн боллоо.");
+  }
+  // A retry replaces the questions, so the runner starts over with the new set.
+  return <Runner key={"own:" + own.id + ":" + (allQuestions(own.groups)[0]?.id ?? "")} practice={ownPractice(own, renew)} state={own.state} notice={notice}
+    onState={onState} textSize={textSize} onTextSize={saveTextSize} onBack={onBack} backLabel={backLabel} />;
+}
+
+export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lockedSamples = [], lockedHref = "/workspace/plans?exam=ielts", lockedNote = "", initialPractices = [], initialSamples = {}, initialLimit = READING_LIMITS.freePractices, initialUsed, mocks = [] }: {
+  /** The format of the student's own practices and the page's words (TOEFL since 2026-11-24); samples are IELTS only. */
+  exam?: ReadingExam;
   userKey: string | null;
+  /** The samples this student may open (the first for everyone, all five with the IELTS Workshop plan), with their key. */
+  samples: ReadingSample[];
+  /** The other samples as cards only; each links to `lockedHref` (sign-in or plans) and `lockedNote` names the plans. */
+  lockedSamples?: LockedSample[];
+  lockedHref?: string;
+  lockedNote?: string;
   /** The IELTS mocks' reading, each opening in the lab mock page (2026-11-19). */
   mocks?: LabMock[];
   /** A signed-in student's practices and sample progress, read from the account by the page. */
   initialPractices?: SavedPractice[];
   /** How many practices the student's plan keeps (owner rule 2026-11-17: free and Basic 5, Pro 15). */
   initialLimit?: number;
+  /** How many the account holds, IELTS and TOEFL together (one library); `initialPractices` are this exam's only. */
+  initialUsed?: number;
   initialSamples?: Record<string, PracticeState>;
 }) {
   const signedIn = userKey !== null;
+  const copy = COPY[exam];
   // Signed in, everything lives on the account: the page starts from the server's copy and every change goes through
   // the API. A guest's sample progress stays in this browser.
   const [practices, setPractices] = useState(initialPractices);
+  // The library is shared by both exams: the other exam's practices count too.
+  const used = Math.max(0, (initialUsed ?? initialPractices.length) - initialPractices.length) + practices.length;
   const [accountSamples, setAccountSamples] = useState(initialSamples);
   const guestSamples = useGuestSamples();
   const samples = signedIn ? accountSamples : guestSamples;
+  const sampleGroups = useMemo(() => new Map(openSamples.map(sample => [sample.id, publicGroups(sample.groups)])), [openSamples]);
   const textSize = useTextSize();
   const [view, setView] = useState<View>({ kind: "library" });
   // What the last generation actually cost, shown once on the practice it made.
@@ -140,7 +230,6 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
   const [listError, setListError] = useState("");
   const [moveNote, setMoveNote] = useState("");
   const [deleting, setDeleting] = useState<string | null>(null);
-  const { apply } = useCredits();
   useEffect(() => { window.scrollTo({ top: 0, behavior: "auto" }); }, [view]);
   const back = () => { setNotice(null); setView({ kind: "library" }); };
 
@@ -151,7 +240,8 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
   // Practices and sample progress kept in this browser before they moved to the account are sent there once and
   // then forgotten here. One the server cannot take now (a full library, a dropped connection) stays for the next visit.
   useEffect(() => {
-    if (!userKey) return;
+    // Browser-kept practices were all IELTS ones; the TOEFL page leaves them to the IELTS page.
+    if (!userKey || exam !== "ielts") return;
     const legacy = legacyReading(userKey);
     if (!legacy.practices.length && !legacy.samples) { tidyLegacyReading(userKey); return; }
     let cancelled = false;
@@ -195,7 +285,7 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
       ].filter(Boolean).join(" "));
     })();
     return () => { cancelled = true; };
-  }, [userKey, put]);
+  }, [userKey, exam, put]);
 
   // Keeps the library in step with the open runner; the runner sends the same progress to the account.
   const sampleChanged = (id: string, state: PracticeState) => {
@@ -205,23 +295,6 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
   const ownChanged = (id: string, state: PracticeState) => {
     setPractices(list => list.map(item => item.id === id ? { ...item, state } : item));
   };
-  // A retry: new questions on the passage kept with the practice, at the retry price. The server reads the
-  // passage, the count and the price from the account; the request names only the practice.
-  async function renew(own: SavedPractice) {
-    const response = await fetch(`${API}/practices/${own.id}/regenerate`, {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: "{}", signal: AbortSignal.timeout(175_000),
-    });
-    const data = await jsonObject(response);
-    if (response.status === 401) throw new RequestError("Нэвтрэх хугацаа дууссан. Дахин нэвтэрнэ үү.");
-    if (!response.ok) throw new RequestError(typeof data.error === "string" ? data.error : "Шинэ асуулт үүсгэж чадсангүй. Дахин оролдоно уу.");
-    apply(data);
-    // The new questions are already on the account; the reply is checked before it is shown.
-    const practice = readSavedPractice(data.practice);
-    if (!practice) throw new RequestError("Шинэ асуулт бүрэн ирсэнгүй. Хуудсаа дахин ачаална уу.");
-    const receipt = readReceipt(data);
-    put(practice);
-    setNotice({ id: practice.id, text: receipt ? `Шинэ асуулт бэлэн боллоо. ${receipt.spent} кредит зарцууллаа.` : "Шинэ асуулт бэлэн боллоо." });
-  }
   async function remove(own: SavedPractice) {
     if (deleting || !window.confirm(`"${own.title}" дасгалыг устгах уу? Хариулт, дүн хамт устана.`)) return;
     setDeleting(own.id); setListError("");
@@ -238,33 +311,30 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
   }
 
   if (view.kind === "sample") {
-    const sample = readingSamples.find(item => item.id === view.id);
-    if (sample) return <Runner key={"sample:" + sample.id} practice={samplePractice(sample, signedIn)} state={samples[sample.id] ?? blankState()}
+    const sample = openSamples.find(item => item.id === view.id);
+    if (sample) return <Runner key={"sample:" + sample.id} practice={samplePractice(sample, sampleGroups.get(sample.id) ?? [], signedIn)} state={samples[sample.id] ?? blankState()}
       onState={state => sampleChanged(sample.id, state)} textSize={textSize} onTextSize={saveTextSize} onBack={back} />;
   }
   if (view.kind === "own") {
     const own = practices.find(item => item.id === view.id);
-    // A retry replaces the questions, so the runner starts over with the new set.
-    if (own) return <Runner key={"own:" + own.id + ":" + (allQuestions(own.groups)[0]?.id ?? "")} practice={ownPractice(own, renew)} state={own.state} notice={notice?.id === own.id ? notice.text : null}
-      onState={state => ownChanged(own.id, state)} textSize={textSize} onTextSize={saveTextSize} onBack={back} />;
+    if (own) return <OwnPracticeRunner own={own} notice={notice?.id === own.id ? notice.text : null} onState={state => ownChanged(own.id, state)}
+      onRenewed={(practice, text) => { put(practice); setNotice({ id: practice.id, text }); }} onBack={back} backLabel={copy.back} />;
   }
 
   return <div className={`wsp-page ${styles.page}`}>
     <header className={styles.head}>
-      <p className={styles.kicker}><Link href="/workspace/workshop">Workshop</Link><span aria-hidden="true">·</span>Reading</p>
-      <h1 className="sr-only">Унших лаб</h1>
-      <p className={styles.lead}>IELTS Academic Reading-ийн маягаар эх бичвэр уншиж, асуултад хариулна. Хариултаа шалгахад зөв хариултын нотолгоог текстээс тэмдэглэж, яагаад зөв болохыг тайлбарлана.</p>
+      <p className={styles.kicker}><Link href={copy.workshop}>Workshop</Link><span aria-hidden="true">·</span>{exam === "toefl" ? "TOEFL Reading" : "Reading"}</p>
+      <h1 className="sr-only">{copy.title}</h1>
+      <p className={styles.lead}>{copy.lead}</p>
       <ul className={styles.facts} aria-label="Дасгалын бүтэц">
-        <li><Icon name="clock" size={16} />{READING_LIMITS.minutes} минут нэг текстэд</li>
-        <li><Icon name="check" size={16} />12–13 асуулт, 7 төрөл</li>
-        <li><Icon name="search" size={16} />Нотолгоог текстээс тэмдэглэнэ</li>
+        {copy.facts.map(([icon, text]) => <li key={text}><Icon name={icon} size={16} />{text}</li>)}
       </ul>
     </header>
 
-    <section className={styles.section} aria-labelledby="rl-samples">
-      <div className={styles.sectionHead}><h2 id="rl-samples">Жишээ дасгалууд</h2><span>Үнэгүй · амар хэцүүгийн дарааллаар{signedIn ? "" : " · явц энэ хөтөч дээр"}</span></div>
+    {openSamples.length || lockedSamples.length ? <section className={styles.section} aria-labelledby="rl-samples">
+      <div className={styles.sectionHead}><h2 id="rl-samples">Жишээ шалгалтууд</h2><span>{lockedSamples.length ? "Эхнийх нь үнэгүй" : "Бүгд нээлттэй"} · амар хэцүүгийн дарааллаар{signedIn ? "" : " · явц энэ хөтөч дээр"}</span></div>
       <div className={styles.samples}>
-        {readingSamples.map((sample, index) => {
+        {openSamples.map((sample, index) => {
           const state = samples[sample.id];
           const total = allQuestions(sample.groups).length;
           const started = state && Object.values(state.answers).some(filled);
@@ -281,26 +351,40 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
             </span>
           </button>;
         })}
+        {/* Locked samples: the card only, linking to sign-in or the plans. */}
+        {lockedSamples.map((sample, index) => <Link key={sample.id} className={styles.sample} href={lockedHref} prefetch={false} data-locked="" data-sample-locked={sample.id}>
+          <span className={styles.sampleTop}><span className={styles.sampleNum}>{String(openSamples.length + index + 1).padStart(2, "0")}</span><span className={styles.level}>{sample.level}</span></span>
+          <strong lang="en">{sample.title}</strong>
+          <span className={styles.topic}>{sample.topic}</span>
+          <span className={styles.summary}>{sample.summary}</span>
+          <span className={styles.types} lang="en">{sample.types.join(" · ")}</span>
+          <span className={styles.sampleFoot}>
+            <span>{sample.words} үг · {sample.questions} асуулт</span>
+          </span>
+        </Link>)}
       </div>
-    </section>
+      {lockedSamples.length && lockedNote ? <p className={styles.lockNote}>{lockedNote}</p> : null}
+    </section> : null}
 
     {mocks.length ? <section className={styles.section} aria-labelledby="rl-mocks">
-      <div className={styles.sectionHead}><h2 id="rl-mocks">Mock-ийн уншлага</h2><span>IELTS Academic mock-уудын 3 текст, 40 асуулт · цаггүй</span></div>
+      <div className={styles.sectionHead}><h2 id="rl-mocks">Mock-ийн уншлага</h2><span>{copy.mocks}</span></div>
       <LabMockList mocks={mocks} />
     </section> : null}
 
     <section className={styles.section} aria-labelledby="rl-create">
       <div className={styles.sectionHead}><h2 id="rl-create">Өөрийн дасгал үүсгэх</h2><span>Файл, зураг, текст эсвэл сэдвээс</span></div>
-      {signedIn ? <Creator full={practices.length >= initialLimit} limit={initialLimit} onCreated={(practice, text) => { put(practice); setNotice({ id: practice.id, text }); setView({ kind: "own", id: practice.id }); }} />
+      {signedIn ? <Creator exam={exam} full={used >= initialLimit} limit={initialLimit} onCreated={(practice, text) => { put(practice); setNotice({ id: practice.id, text }); setView({ kind: "own", id: practice.id }); }} />
         : <div className={styles.signin}>
           <span className={styles.signinMark} aria-hidden="true"><Icon name="spark" size={22} /></span>
-          <div><strong>Өөрийн нийтлэл, хичээлээс IELTS дасгал</strong><p>Нэвтэрч ороод файл, хуудасны зураг эсвэл текстээ оруулбал AI түүнээс IELTS маягийн эх бичвэр, асуулт бэлдэнэ. Дасгал, хариулт тань бүртгэлд хадгалагдана.</p></div>
-          <Link className={styles.primary} href="/login?next=%2Flabs%2Fielts-reading">Нэвтрэх</Link>
+          <div><strong>{copy.offer}</strong><p>{copy.offerText}</p></div>
+          <Link className={styles.primary} href={copy.login}>Нэвтрэх</Link>
         </div>}
+      {/* Whole books moved to Workshop → Номын сан (owner requests 2026-11-23); only this pointer stays here. */}
+      <p className={styles.lockNote}>Бүтэн номоо (EPUB, PDF) бүлгээр уншиж дасгал хийх бол Workshop-ийн <Link href="/labs/library" prefetch={false} data-library-link="">Номын сан</Link> (Pro багцад).</p>
     </section>
 
     {signedIn && (practices.length || moveNote || listError) ? <section className={styles.section} aria-labelledby="rl-own">
-      <div className={styles.sectionHead}><h2 id="rl-own">Миний дасгалууд</h2><span>{practices.length} / {initialLimit} · бүртгэлд</span></div>
+      <div className={styles.sectionHead}><h2 id="rl-own">Миний дасгалууд</h2><span>{used === practices.length ? `${used} / ${initialLimit} · бүртгэлд` : `${practices.length} энд · бүртгэлд нийт ${used} / ${initialLimit} (IELTS, TOEFL хамт)`}</span></div>
       {moveNote ? <p className={styles.notice} role="status">{moveNote}</p> : null}
       {listError ? <p className={styles.error} role="alert">{listError}</p> : null}
       <div className={styles.ownList}>{practices.map(own => {
@@ -325,8 +409,10 @@ export function ReadingLab({ userKey, initialPractices = [], initialSamples = {}
   </div>;
 }
 
-function Creator({ full, limit, onCreated }: { full: boolean; limit: number; onCreated: (practice: SavedPractice, notice: string) => void }) {
-  // A file, pasted text, or a topic the AI writes an original passage about (empty: a random IELTS topic).
+function Creator({ exam, full, limit, onCreated }: { exam: ReadingExam; full: boolean; limit: number; onCreated: (practice: SavedPractice, notice: string) => void }) {
+  // A file, pasted text, or a topic the AI writes an original passage about (empty: a random topic of the exam).
+  const counts = readingCountRange(exam);
+  const ideas = exam === "toefl" ? TOEFL_TOPIC_IDEAS : READING_TOPIC_IDEAS;
   const [mode, setMode] = useState<"file" | "text" | "topic">("file");
   const [topic, setTopic] = useState("");
   const material = useMaterialPick({ extensions: ALLOWED, maxBytes: READING_LIMITS.fileBytes, documentHint: "PDF, Word, PowerPoint, TXT, MD, CSV файл эсвэл хуудасны зураг сонгоно уу." });
@@ -334,7 +420,7 @@ function Creator({ full, limit, onCreated }: { full: boolean; limit: number; onC
   const file = picked?.kind === "document" ? picked.file : null;
   const [text, setText] = useState("");
   const [language, setLanguage] = useState<ReadingLanguage>("mn");
-  const [count, setCount] = useState<number>(READING_COUNT.default);
+  const [count, setCount] = useState<number>(counts.default);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState("");
   const [dragging, setDragging] = useState(false);
@@ -364,6 +450,7 @@ function Creator({ full, limit, onCreated }: { full: boolean; limit: number; onC
       if (mode === "file") material.append(form); else if (mode === "topic") form.append("topic", topic.trim()); else form.append("text", text.trim());
       form.append("language", language);
       form.append("count", String(count));
+      form.append("exam", exam);
       // The practice is saved on the account; the server counts the account's practices before any credits are held.
       form.append("store", "account");
       const response = await fetch(API, { method: "POST", body: form, signal: AbortSignal.timeout(175_000) });
@@ -414,9 +501,9 @@ function Creator({ full, limit, onCreated }: { full: boolean; limit: number; onC
         <textarea id="rl-topic" value={topic} maxLength={READING_LIMITS.topicRequest} disabled={pending} aria-describedby="rl-topic-hint"
           placeholder="жишээ нь: renewable energy in Mongolia, or the history of chess…" onChange={event => setTopic(event.currentTarget.value)} />
         <div className={styles.ideas} role="group" aria-label="Сэдвийн санаа">
-          {READING_TOPIC_IDEAS.slice(0, 4).map(idea => <button key={idea} type="button" onClick={() => setTopic(idea)} disabled={pending}>{idea}</button>)}
+          {ideas.slice(0, 4).map(idea => <button key={idea} type="button" onClick={() => setTopic(idea)} disabled={pending}>{idea}</button>)}
         </div>
-        <p id="rl-topic-hint" className={styles.counter}>{topic.length} / {READING_LIMITS.topicRequest} · хоосон бол AI санамсаргүй IELTS сэдэв сонгоно</p>
+        <p id="rl-topic-hint" className={styles.counter}>{topic.length} / {READING_LIMITS.topicRequest} · хоосон бол AI санамсаргүй {exam === "toefl" ? "TOEFL" : "IELTS"} сэдэв сонгоно</p>
       </div> : <div className={styles.paste}>
         <label htmlFor="rl-text" className="sr-only">Унших дасгал үүсгэх текст</label>
         <textarea id="rl-text" value={text} maxLength={READING_LIMITS.textChars} disabled={pending} spellCheck={false}
@@ -439,22 +526,27 @@ function Creator({ full, limit, onCreated }: { full: boolean; limit: number; onC
       <div className={styles.setting}>
         <label className={styles.settingLabel} htmlFor="rl-count">Асуултын тоо</label>
         <div className={styles.rangeRow}>
-          <input id="rl-count" type="range" min={READING_COUNT.min} max={READING_COUNT.max} step={1} value={count} onChange={event => setCount(Number(event.currentTarget.value))} disabled={pending} />
+          <input id="rl-count" type="range" min={counts.min} max={counts.max} step={1} value={count} onChange={event => setCount(Number(event.currentTarget.value))} disabled={pending} />
           <output htmlFor="rl-count">{count}</output>
         </div>
       </div>
-      <ul className={styles.will}>
+      {exam === "toefl" ? <ul className={styles.will}>
+        <li>{mode === "topic" ? "350–700 үгийн AI бичсэн академик эх бичвэр" : "300–700 үгийн TOEFL маягийн академик эх бичвэр"}</li>
+        <li>Complete the Words: {TOEFL_READING.words} үгийн дутуу үсэг</li>
+        <li>{count - TOEFL_READING.words} сонголттой асуулт: factual, inference, vocabulary, purpose</li>
+        <li>Хариулт бүрийн нотолгоо, тайлбар</li>
+      </ul> : <ul className={styles.will}>
         <li>{mode === "topic" ? "600–900 үгийн AI бичсэн IELTS маягийн эх бичвэр" : "450–900 үгийн IELTS маягийн эх бичвэр"}</li>
         <li>{count} асуулт: T/F/NG, сонголттой, нөхөх</li>
         <li>Хариулт бүрийн нотолгоо, тайлбар</li>
-      </ul>
+      </ul>}
       <button type="button" className={styles.generate} onClick={() => void generate()} disabled={!ready || pending} aria-busy={pending}>
         {pending ? <><i className={styles.spinner} aria-hidden="true" />Дасгал бэлдэж байна…</> : <><Icon name="spark" size={18} />Дасгал үүсгэх</>}
       </button>
       <p className={styles.cost}><CreditCost action="reading-practice" cost={hold} upTo /></p>
       {full ? <p className={styles.error} role="status">{practicesFullMessage(limit)}</p> : null}
       {error ? <p className={styles.error} role="alert">{error}</p> : null}
-      <p className={styles.fine}>Нэг асуулт 2 кредит; маш урт материалд AI-ийн зардлаас хамаарч арай илүү. Ирээгүй асуултын барьсан кредитийг буцаана. Сэдвээр үүсгэхэд AI эх бичвэрийг өөрийн мэдлэгээр бичнэ. Материалын текст эсвэл зураг AI руу илгээгдэнэ. Урт материалын эхний 45,000 тэмдэгтийг ашиглана. Файл, текст серверт хадгалагдахгүй. Дасгал, хариулт, дүн таны бүртгэлд хадгалагдаж, өөр төхөөрөмж дээр ч нээгдэнэ; хариултын түлхүүр шалгах хүртэл серверт үлдэнэ. Бүртгэлд {limit} хүртэл дасгал хадгална (үнэгүй ба Basic 5, Pro 15). AI-ийн бэлдсэн дасгал багшийн хяналтгүй. Хугацаатай шалгалтын үеэр хаалттай.</p>
+      <p className={styles.fine}>Нэг асуулт 2 кредит; маш урт материалд AI-ийн зардлаас хамаарч арай илүү. Ирээгүй асуултын барьсан кредитийг буцаана. Сэдвээр үүсгэхэд AI эх бичвэрийг өөрийн мэдлэгээр бичнэ. Материалын текст эсвэл зураг AI руу илгээгдэнэ. Урт материалын эхний 45,000 тэмдэгтийг ашиглана. Файл, текст серверт хадгалагдахгүй. Дасгал, хариулт, дүн таны бүртгэлд хадгалагдаж, өөр төхөөрөмж дээр ч нээгдэнэ; хариултын түлхүүр шалгах хүртэл серверт үлдэнэ. Бүртгэлд {limit} хүртэл дасгал хадгална (үнэгүй ба Basic 5, Pro 15). Хугацаатай шалгалтын үеэр хаалттай.</p>
     </div>
   </div>;
 }
@@ -533,9 +625,11 @@ function createSaver(url: string, onStatus: (status: SaveStatus) => void) {
   };
 }
 
-function Runner({ practice, state, notice = null, onState, textSize, onTextSize, onBack }: {
+function Runner({ practice, state, notice = null, onState, textSize, onTextSize, onBack, backLabel = "Унших лаб" }: {
   practice: RunnerPractice; state: PracticeState; notice?: string | null; onState: (state: PracticeState) => void;
   textSize: TextSize; onTextSize: (size: TextSize) => void; onBack: () => void;
+  /** What the back button names: the Reading Lab, or the book part a Workshop → Номын сан practice was made from. */
+  backLabel?: string;
 }) {
   const questions = useMemo(() => allQuestions(practice.groups), [practice.groups]);
   const numbers = useMemo(() => new Map(questions.map((question, index) => [question.id, index + 1])), [questions]);
@@ -543,10 +637,16 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
     const from = (list.at(-1)?.to ?? 0) + 1;
     return [...list, { from, to: from + group.questions.length - 1 }];
   }, []), [practice.groups]);
+  const sections = useMemo(() => runnerSections(practice), [practice]);
+  const [sectionIndex, setSectionIndex] = useState(0);
+  const section = sections[sectionIndex];
   const result = state.result;
   const checked = result !== null;
   const results = useMemo(() => new Map(result?.results.map(item => [item.id, item]) ?? []), [result]);
-  const marks = useMemo(() => result ? evidenceMarks(practice.paragraphs, result.results, numbers) : null, [practice.paragraphs, result, numbers]);
+  const marks = useMemo(() => result ? evidenceMarks(section.paragraphs, allQuestions(section.groups).flatMap(question => {
+    const item = results.get(question.id);
+    return item ? [item] : [];
+  }), numbers) : null, [section, result, results, numbers]);
   const answered = questions.filter(question => filled(state.answers[question.id])).length;
   const [pane, setPane] = useState<"passage" | "questions">("passage");
   const [busy, setBusy] = useState(false);
@@ -561,7 +661,8 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
   const [saver] = useState(() => practice.saveUrl ? createSaver(practice.saveUrl, setSaveStatus) : null);
   const passage = useRef<HTMLElement>(null);
   const timing = state.timerStartedAt !== null && !checked;
-  const left = timing ? SECONDS - Math.max(0, Math.round((now - state.timerStartedAt!) / 1000)) : SECONDS;
+  const minutes = practice.sections ? READING_SAMPLE.minutes : READING_LIMITS.minutes;
+  const left = minutes * 60 - (timing ? Math.max(0, Math.round((now - state.timerStartedAt!) / 1000)) : 0);
   const locked = checked || busy;
 
   useEffect(() => {
@@ -597,6 +698,12 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
   };
   function startTimer() { setNow(Date.now()); change({ ...state, timerStartedAt: Date.now() }); }
   function stopTimer() { if (window.confirm("Цагийг зогсоох уу? Хариултууд хэвээр үлдэнэ.")) change({ ...state, timerStartedAt: null }); }
+  function switchSection(index: number, nextPane = pane) {
+    setSectionIndex(index);
+    setPane(nextPane);
+    setFocus(null);
+    window.scrollTo({ top: 0 });
+  }
   async function check() {
     if (locked) return;
     const missing = questions.length - answered;
@@ -627,6 +734,7 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
       setFocus(null);
       onState(next);
       setPane("passage");
+      setSectionIndex(0);
     } catch (reason) {
       setError(failure(reason, "Дасгалыг шинээр эхлүүлж чадсангүй. Холболтоо шалгаад дахин оролдоно уу."));
     } finally { saver?.reopen(); setBusy(false); }
@@ -654,7 +762,7 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
     <ProcessingOverlay open={renewing} title="Шинэ асуулт бэлдэж байна…" detail="Энэ эх бичвэрт шинэ асуулт бэлдэж байна. 20–60 секунд орно." />
     {paper.printing ? <ReadingPdf practice={practice} result={result} job={paper.job} onDone={paper.done} /> : null}
     <header className={styles.bar}>
-      <button type="button" className={styles.back} onClick={onBack}><Icon name="back" size={18} /><span>Унших лаб</span></button>
+      <button type="button" className={styles.back} onClick={onBack}><Icon name="back" size={18} /><span>{backLabel}</span></button>
       <div className={styles.barTitle}><strong lang="en">{practice.title}</strong><small>{checked ? `${result.correct}/${result.total} зөв` : `${answered}/${questions.length} хариулсан`}</small></div>
       <div className={styles.barTools}>
         <button type="button" className={styles.tool} onClick={paper.print} title="PDF татах" aria-label="PDF татах" data-pdf=""><Icon name="download" size={16} /><span>PDF</span></button>
@@ -663,27 +771,33 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
           : timing ? <button type="button" className={styles.timer} data-over={left < 0 ? "" : undefined} data-low={left >= 0 && left <= 120 ? "" : undefined} onClick={stopTimer} disabled={busy} title="Цаг зогсоох">
             <Icon name="clock" size={16} />{left < 0 ? "+" + clock(-left) : clock(left)}
           </button>
-          : <button type="button" className={styles.tool} onClick={startTimer} disabled={busy}><Icon name="clock" size={16} /><span>{READING_LIMITS.minutes}:00</span></button>}
+          : <button type="button" className={styles.tool} onClick={startTimer} disabled={busy}><Icon name="clock" size={16} /><span>{minutes}:00</span></button>}
         {checked ? <button type="button" className={styles.secondary} onClick={() => void retry()} disabled={busy} aria-busy={busy}>Дахин оролдох</button>
           : <button type="button" className={styles.primary} onClick={() => void check()} disabled={busy || !answered} aria-busy={busy}>{busy ? "Шалгаж байна…" : "Хариулт шалгах"}</button>}
       </div>
     </header>
     {notice && !checked ? <p className={styles.notice} role="status">{notice}</p> : null}
-    {timing && left < 0 ? <p className={styles.overtime} role="status">{READING_LIMITS.minutes} минут дууслаа. Шалгалтад энэ үед дараагийн текст рүү шилжинэ. Хариултаа шалгана уу.</p> : null}
+    {timing && left < 0 ? <p className={styles.overtime} role="status">{minutes} минут дууслаа. Хариултаа шалгана уу.</p> : null}
     {error ? <p className={styles.error} role="alert">{error}</p> : null}
     {saveStatus === "stale" ? <p className={styles.overtime} role="status">Энэ дасгал өөр цонх эсвэл төхөөрөмж дээр өөрчлөгдсөн тул энд хийсэн өөрчлөлт хадгалагдсангүй. Хуудсаа дахин ачаална уу.</p>
       : saveStatus === "failed" ? <p className={styles.overtime} role="status">Хариулт бүртгэлд хадгалагдсангүй. Холболтоо шалгана уу; дахин оролдож байна.</p> : null}
 
+    {practice.sections ? <nav className={styles.passageNav} aria-label="Унших хэсгүүд">
+      {sections.map(({ groupStart, groups }, index) => <button key={index} type="button" aria-pressed={sectionIndex === index} onClick={() => switchSection(index)}>
+        <span>Текст {index + 1}</span>
+        <small>{ranges[groupStart].from}–{ranges[groupStart + groups.length - 1].to}</small>
+      </button>)}
+    </nav> : null}
     <div className={styles.tabs} role="tablist" aria-label="Харагдац">
       <button type="button" role="tab" aria-selected={pane === "passage"} onClick={() => setPane("passage")}>Текст</button>
       <button type="button" role="tab" aria-selected={pane === "questions"} onClick={() => setPane("questions")}>Асуултууд <small>{checked ? `${result.correct}/${result.total}` : `${answered}/${questions.length}`}</small></button>
     </div>
 
     <div className={styles.split}>
-      <article ref={passage} className={styles.passage} data-size={textSize} lang="en" aria-label="Унших текст">
+      <article key={sectionIndex} ref={passage} className={styles.passage} data-size={textSize} lang="en" aria-label="Унших текст">
         <p className={styles.meta} lang="mn">{practice.meta.filter(Boolean).join(" · ")}</p>
-        <h2>{practice.title}</h2>
-        {practice.paragraphs.map((paragraph, index) => <div key={index} className={styles.paragraph}>
+        <h2>{section.title}</h2>
+        {section.paragraphs.map((paragraph, index) => <div key={index} className={styles.paragraph}>
           <span className={styles.letter} aria-label={`Paragraph ${paragraphLabel(index)}`}>{paragraphLabel(index)}</span>
           <p>{marks ? highlight(paragraph, marks[index], focus) : paragraph}</p>
         </div>)}
@@ -696,8 +810,8 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
           <span className={styles.scoreText}><strong>{result.percent}% зөв</strong><small>{state.finishedSeconds !== null ? `${clock(state.finishedSeconds)} зарцуулсан · ` : ""}{state.attempts > 1 && state.best !== null ? `Шилдэг ${state.best}/${result.total}` : "Эхний оролдлого"}</small></span>
           <span className={styles.scoreHint}>Буруу хариулт бүрийн тайлбарыг уншаад «Текстээс харах»-ыг дарж нотолгоог олоорой.</span>
         </div> : null}
-        {practice.groups.map((group, groupIndex) => {
-          const { from, to } = ranges[groupIndex];
+        {section.groups.map((group, groupIndex) => {
+          const { from, to } = ranges[section.groupStart + groupIndex];
           const choices = group.options && group.labels !== "paragraph" ? group.options : null;
           return <div key={groupIndex} className={styles.group}>
             <div className={styles.groupHead}>
@@ -709,12 +823,14 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
               {group.heading ? <p>{group.heading}</p> : null}
               <ol>{choices.map((option, index) => <li key={index}><b>{matchLabel(group, index)}</b><span>{option}</span></li>)}</ol>
             </div> : group.heading ? <p className={styles.boxTitle} lang="en">{group.heading}</p> : null}
-            <ol className={styles.list}>{group.questions.map(question => <QuestionItem key={question.id} question={question} number={numbers.get(question.id) ?? 0} group={group}
-              paragraphs={practice.paragraphs.length} value={state.answers[question.id]} result={results.get(question.id)} locked={locked}
-              onAnswer={value => answer(question.id, value)} onShow={() => show(question.id)} />)}</ol>
+            {group.format === "words" ? <WordsParagraph group={group} numbers={numbers} answers={state.answers} results={results} locked={locked} onAnswer={answer} />
+              : <ol className={styles.list}>{group.questions.map(question => <QuestionItem key={question.id} question={question} number={numbers.get(question.id) ?? 0} group={group}
+                paragraphs={section.paragraphs.length} value={state.answers[question.id]} result={results.get(question.id)} locked={locked}
+                onAnswer={value => answer(question.id, value)} onShow={() => show(question.id)} />)}</ol>}
           </div>;
         })}
         <div className={styles.footer}>
+          {sectionIndex + 1 < sections.length ? <button type="button" className={styles.secondary} onClick={() => switchSection(sectionIndex + 1, "passage")}>Дараагийн текст</button> : null}
           {checked ? <button type="button" className={styles.secondary} onClick={() => void retry()} disabled={busy}>Дахин оролдох</button>
             : <><span>{answered}/{questions.length} хариулсан</span><button type="button" className={styles.primary} onClick={() => void check()} disabled={busy || !answered}>{busy ? "Шалгаж байна…" : "Хариулт шалгах"}</button></>}
           {practice.renew ? <button type="button" className={styles.secondary} onClick={() => void renew()} disabled={busy} aria-busy={renewing} data-renew="">
@@ -728,8 +844,8 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
 }
 
 /**
- * The practice on paper, saved as a PDF from the browser's print dialog: the passage, then the questions. The key and
- * explanations are on a last page only while the answers are checked, which is when the page holds them.
+ * The practice on paper, saved as a PDF from the browser's print dialog. Each passage precedes its questions.
+ * The key and explanations appear at the end after checking.
  */
 function ReadingPdf({ practice, result, job, onDone }: { practice: RunnerPractice; result: ReadingGrade | null; job: number; onDone: (job: number) => void }) {
   const key = result ? new Map(result.results.map(item => [item.id, item])) : null;
@@ -737,36 +853,42 @@ function ReadingPdf({ practice, result, job, onDone }: { practice: RunnerPractic
   const numbers = new Map(entries.map((entry, index) => [entry.question.id, index + 1]));
   const blank = <span className="ps-blank">&nbsp;</span>;
   const gapped = (prompt: string) => { const [before, after = ""] = prompt.split(GAP); return <>{before}{blank}{after}</>; };
-  const starts = practice.groups.map((_, index) => practice.groups.slice(0, index).reduce((sum, group) => sum + group.questions.length, 1));
+  const sections = runnerSections(practice);
   return <PrintSheet title={practice.title} job={job} onDone={onDone}>
     <header className="ps-head" lang="en">
       <h1>{practice.title}</h1>
-      <p lang="mn">{[...practice.meta.filter(Boolean), `${entries.length} асуулт`, `${READING_LIMITS.minutes} минут`].join(" · ")}</p>
+      <p lang="mn">{[...practice.meta.filter(Boolean), `${entries.length} асуулт`, `${practice.sections ? READING_SAMPLE.minutes : READING_LIMITS.minutes} минут`].join(" · ")}</p>
     </header>
-    <div lang="en">{practice.paragraphs.map((paragraph, index) => <div key={index} className="ps-para"><b>{paragraphLabel(index)}</b><p>{paragraph}</p></div>)}</div>
-    <section className="ps-page" lang="en">
-      {practice.groups.map((group, groupIndex) => {
-        const first = starts[groupIndex], last = first + group.questions.length - 1;
-        const choices = group.options && group.labels !== "paragraph" ? group.options : null;
-        return <div key={groupIndex} className="ps-group">
-          <h3>{range(first, last)}</h3>
-          <p>{group.instruction}{group.limit ? <> <b>{group.limit}</b></> : null}</p>
-          {choices ? <div className="ps-box">
-            {group.heading ? <p>{group.heading}</p> : null}
-            <ul className="ps-options">{choices.map((option, index) => <li key={index}><b>{matchLabel(group, index)}</b><span>{option}</span></li>)}</ul>
-          </div> : group.heading ? <p><b>{group.heading}</b></p> : null}
-          <ol className="ps-list">{group.questions.map(question => <li key={question.id} className="ps-q">
-            <span className="ps-num">{numbers.get(question.id)}.</span>
-            <div className="ps-body">
-              {question.kind === "tfng" ? <><p>{question.prompt}</p><div className="ps-inline">{TFNG.map(option => <span key={option}>☐ {option}</span>)}</div></>
-                : question.kind === "choice" ? <><p>{question.prompt}</p><ul className="ps-options">{question.options.map((option, index) => <li key={index}><b>{optionLetter(index)}.</b><span>{option}</span></li>)}</ul></>
-                  : question.prompt.includes(GAP) ? <p>{gapped(question.prompt)}</p>
-                    : <p>{question.prompt} {blank}</p>}
-            </div>
-          </li>)}</ol>
-        </div>;
-      })}
-    </section>
+    {sections.map((section, index) => <section key={index} className={index > 0 ? "ps-page" : undefined} lang="en">
+      {practice.sections ? <h2 className="ps-section">{section.title}</h2> : null}
+      <div>{section.paragraphs.map((paragraph, index) => <div key={index} className="ps-para"><b>{paragraphLabel(index)}</b><p>{paragraph}</p></div>)}</div>
+      <div className="ps-page">
+        {section.groups.map((group, groupIndex) => {
+          const first = numbers.get(group.questions[0].id) ?? 1, last = first + group.questions.length - 1;
+          const choices = group.options && group.labels !== "paragraph" ? group.options : null;
+          return <div key={groupIndex} className="ps-group">
+            <h3>{range(first, last)}</h3>
+            <p>{group.instruction}{group.limit ? <> <b>{group.limit}</b></> : null}</p>
+            {choices ? <div className="ps-box">
+              {group.heading ? <p>{group.heading}</p> : null}
+              <ul className="ps-options">{choices.map((option, index) => <li key={index}><b>{matchLabel(group, index)}</b><span>{option}</span></li>)}</ul>
+            </div> : group.heading ? <p><b>{group.heading}</b></p> : null}
+            {group.format === "words" ? <p>{group.questions.map(question => {
+              const [before, after = ""] = question.prompt.split(GAP);
+              return <Fragment key={question.id}>{before}<span className="ps-blank" style={{ minWidth: `${(question.kind === "gap" && question.letters ? question.letters : 3) * 0.75 + 0.6}em` }}><sup>{numbers.get(question.id)}</sup></span>{after}</Fragment>;
+            })}</p> : <ol className="ps-list">{group.questions.map(question => <li key={question.id} className="ps-q">
+              <span className="ps-num">{numbers.get(question.id)}.</span>
+              <div className="ps-body">
+                {question.kind === "tfng" ? <><p>{question.prompt}</p><div className="ps-inline">{TFNG.map(option => <span key={option}>☐ {option}</span>)}</div></>
+                  : question.kind === "choice" ? <><p>{question.prompt}</p><ul className="ps-options">{question.options.map((option, index) => <li key={index}><b>{optionLetter(index)}.</b><span>{option}</span></li>)}</ul></>
+                    : question.prompt.includes(GAP) ? <p>{gapped(question.prompt)}</p>
+                      : <p>{question.prompt} {blank}</p>}
+              </div>
+            </li>)}</ol>}
+          </div>;
+        })}
+      </div>
+    </section>)}
     {key ? <section className="ps-page ps-key" data-print-key="">
       <h2 className="ps-section" lang="en">Answers</h2>
       <ol className="ps-list">{entries.map(({ group, question }) => {
@@ -803,6 +925,34 @@ function answerDisplay(group: PublicGroup, question: PublicQuestion, item: Resul
     return index >= 0 ? `${item.answer}. ${group.options[index]}` : item.answer;
   }
   return item.answer;
+}
+
+/**
+ * TOEFL Complete the Words (2026-11-24): the group's prompts read in order are one paragraph, each ending at a word cut
+ * in half; the box after it takes the missing letters (or the whole word) and is as wide as the letters it hides. After
+ * a check each box is marked and the full words are listed under the paragraph.
+ */
+function WordsParagraph({ group, numbers, answers, results, locked, onAnswer }: {
+  group: PublicGroup; numbers: Map<string, number>; answers: Record<string, ReadingAnswer>; results: Map<string, ResultItem>; locked: boolean;
+  onAnswer: (id: string, value: ReadingAnswer | null) => void;
+}) {
+  const checked = group.questions.some(question => results.has(question.id));
+  return <div className={styles.words} lang="en">
+    <p>{group.questions.map(question => {
+      const [before, after = ""] = question.prompt.split(GAP);
+      const letters = question.kind === "gap" && question.letters ? question.letters : 3, result = results.get(question.id), value = answers[question.id];
+      return <Fragment key={question.id}>{before}<span className={styles.wordGap} data-result={result ? result.correct ? "good" : "bad" : undefined}>
+        <sup aria-hidden="true">{numbers.get(question.id)}</sup>
+        <input type="text" value={typeof value === "string" ? value : ""} readOnly={locked} aria-label={`Question ${numbers.get(question.id)}: ${letters} letters missing`}
+          placeholder={"_".repeat(letters)} autoComplete="off" autoCapitalize="off" spellCheck={false} maxLength={READING_LIMITS.answerChars}
+          style={{ width: `${letters * 0.72 + 1.3}em` }} onChange={event => onAnswer(question.id, event.currentTarget.value)} />
+      </span>{after}</Fragment>;
+    })}</p>
+    {checked ? <ol className={styles.wordKey} lang="mn">{group.questions.map(question => {
+      const result = results.get(question.id);
+      return result ? <li key={question.id} data-result={result.correct ? "good" : "bad"}><b>{numbers.get(question.id)}</b><span lang="en">{result.answer}</span>{result.correct ? " ✓" : ""}</li> : null;
+    })}</ol> : null}
+  </div>;
 }
 
 function QuestionItem({ question, number, group, paragraphs, value, result, locked, onAnswer, onShow }: {

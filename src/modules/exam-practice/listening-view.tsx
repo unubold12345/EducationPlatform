@@ -1,5 +1,5 @@
 "use client";
-// IELTS Listening in practice mode, in the Listening Lab layout: part list, a replayable player with speed
+// IELTS Listening in practice mode, in the Listening Lab layout: the part list in the practice rail, a replayable player with speed
 // and seek, a part's questions on one page, one check for the part and the transcript after checking.
 // Answers, checks and retries still go through the workspace's existing server calls.
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
@@ -63,6 +63,27 @@ export function QuestionPlayer({ className, ...player }: { className: string; sr
   return <section className={`${styles.root} ${styles.inline} ${className}`}><PracticePlayer {...player} /></section>;
 }
 
+/**
+ * The IELTS Listening parts as entries of the practice rail, styled like its section list: the part, its question
+ * range and how many are checked. Choosing one opens its first unchecked question.
+ */
+export function ListeningPartNav({ questions, currentId, reveals, onSelect }: Pick<Props, "questions" | "currentId" | "reveals" | "onSelect">) {
+  const parts = [...new Set(questions.map(q => q.audioPart ?? 1))].sort((a, b) => a - b);
+  const part = (questions.find(q => q.id === currentId) ?? questions[0])?.audioPart ?? parts[0];
+  return <nav className="practice-sections practice-parts" aria-label="Listening parts">
+    {parts.map(p => {
+      const list = questions.filter(q => (q.audioPart ?? 1) === p), done = list.filter(q => reveals[q.id]);
+      return <button key={p} type="button" aria-current={p === part ? "true" : undefined} data-part={p} onClick={() => {
+        onSelect((list.find(q => !reveals[q.id]) ?? list[0]).id);
+        requestAnimationFrame(() => document.getElementById("practice-part-title")?.scrollIntoView({ block: "nearest" }));
+      }}>
+        <span>Part {p} · {list[0].label}–{list[list.length - 1].label}</span><small>{done.length} / {list.length}</small>
+        <i aria-hidden="true" style={{ inlineSize: (list.length ? 100 * done.length / list.length : 0) + "%" }} />
+      </button>;
+    })}
+  </nav>;
+}
+
 export function ListeningPracticeView({ audio, questions, currentId, responses, reveals, flags, checking, onSelect, onChange, onFlag, onCheck, onRetry, assistant }: Props) {
   const parts = [...new Set(questions.map(q => q.audioPart ?? 1))].sort((a, b) => a - b);
   const current = questions.find(q => q.id === currentId) ?? questions[0];
@@ -75,28 +96,13 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
   const correct = checked.filter(q => reveals[q.id].correct).length;
   const answered = inPart.filter(q => responses[q.id]?.trim()).length;
   const transcript = checked.map(q => reveals[q.id].transcript).find(Boolean);
-  const [showText, setShowText] = useState(false);
-  const choosePart = (next: number) => {
-    const list = questions.filter(q => (q.audioPart ?? 1) === next);
-    setShowText(false);
-    onSelect((list.find(q => !reveals[q.id]) ?? list[0]).id);
-    requestAnimationFrame(() => document.getElementById("practice-part-title")?.scrollIntoView({ block: "nearest" }));
-  };
+  // The transcript is opened for one part at a time; choosing another part closes it.
+  const [shownPart, setShownPart] = useState<number | null>(null);
+  const showText = shownPart === part;
 
-  return <div className={`${styles.root} ${styles.mock}`}>
-    <div className={styles.layout}>
-      <nav className={styles.drills} aria-label="Listening parts">
-        {parts.map(p => {
-          const list = questions.filter(q => (q.audioPart ?? 1) === p), done = list.filter(q => reveals[q.id]);
-          const right = done.filter(q => reveals[q.id].correct).length;
-          return <button key={p} type="button" aria-current={p === part ? "true" : undefined} onClick={() => choosePart(p)} data-part={p}>
-            <span className={styles.part}>Part {p}</span>
-            <strong>Questions {list[0].label}–{list[list.length - 1].label}</strong>
-            <small>{done.length ? "Шалгасан" : "Шалгаагүй"}{done.length ? <em data-full={right === list.length ? "" : undefined}>{right}/{list.length}</em> : null}</small>
-          </button>;
-        })}
-      </nav>
-
+  // The parts are chosen in the practice rail (ListeningPartNav), as every other exam's sections are (owner 2026-11-28).
+  return <div className={`${styles.root} ${styles.mock} ${styles.practice} listening-practice`}>
+    <div className="listening-practice-body">
       <section className={styles.work} aria-labelledby="practice-part-title">
         <PracticePlayer src={`${audio}?part=${part}`} />
 
@@ -147,7 +153,7 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
         <div className={styles.transcript} data-practice-transcript={transcript ? "" : undefined}>
           <div className={styles.qhead}>
             <h3>Бичлэгийн текст</h3>
-            {transcript ? <button type="button" className={styles.link} onClick={() => setShowText(v => !v)}>{showText ? "Текст нуух" : "Текст харуулах"}</button> : null}
+            {transcript ? <button type="button" className={styles.link} onClick={() => setShownPart(showText ? null : part)}>{showText ? "Текст нуух" : "Текст харуулах"}</button> : null}
           </div>
           {transcript && showText ? <div className={styles.paragraphs} lang="en">{transcript.split("\n\n").map((line, i) => i === 0 ? <p key={i} className={styles.speaker}>{line}</p> : <p key={i}>{line}</p>)}</div>
             : <p className={styles.muted}>{transcript ? "Хариугаа шалгасан тул текстийг нээж, алдсан хэсгээ дахин сонсоорой." : "Текст хариултаа шалгасны дараа нээгдэнэ."}</p>}

@@ -3,40 +3,45 @@
    one blue accent and Inter. Exam pages rendered inside inherit these tokens. */
 
 .wsp {
-  --wsp-side: #f6f8fa;
-  --wsp-bg: #ffffff;
-  --wsp-card: #ffffff;
-  --wsp-ink: #111111;
-  --wsp-text: #2b2f36;
-  --wsp-muted: #6b7280;
-  --wsp-soft: #9ca3af;
-  --wsp-line: #e7e9ee;
-  --wsp-line-strong: #d7dbe2;
-  --wsp-hover: #eef1f5;
-  --wsp-chip: #f4f6f9;
-  --wsp-accent: #007aff;
-  --wsp-accent-strong: #0062d6;
-  --wsp-accent-soft: #eaf3ff;
-  --wsp-accent-ink: #ffffff;
-  --wsp-good: #12805c;
-  --wsp-good-soft: #e3f6ee;
-  --wsp-warn: #a35f00;
-  --wsp-warn-soft: #fff3df;
-  --wsp-bad: #d1343f;
-  --wsp-bad-soft: #fdebec;
-  --wsp-violet: #6a4cf5;
-  --wsp-violet-soft: #f0ecff;
-  --wsp-amber: #b86e00;
-  --wsp-amber-soft: #fff4e0;
+  /* Light palette (owner, 2026-11-25): stone canvas, off-white cards, near-black text, ballpoint-blue accent,
+     ink primary actions. */
+  --wsp-side: #e3e1dc;
+  --wsp-bg: #ebeae6;
+  --wsp-card: #fbfaf8;
+  --wsp-ink: #1d1c1a;
+  --wsp-text: #2e2c29;
+  --wsp-muted: #64615a;
+  --wsp-soft: #8c887f;
+  --wsp-line: #d9d6cf;
+  --wsp-line-strong: #c4c0b7;
+  --wsp-hover: #e2e0da;
+  --wsp-chip: #efeee9;
+  --wsp-accent: #2c46b8;
+  --wsp-accent-strong: #22388f;
+  --wsp-accent-soft: #e3e6f2;
+  --wsp-accent-ink: #fbfaf8;
+  --wsp-primary: #1d1c1a;
+  --wsp-primary-hover: #3b3935;
+  --wsp-primary-ink: #fbfaf8;
+  --wsp-good: #1f7a55;
+  --wsp-good-soft: #e1ede5;
+  --wsp-warn: #995a00;
+  --wsp-warn-soft: #f5e9d2;
+  --wsp-bad: #b8343c;
+  --wsp-bad-soft: #f6e2e0;
+  --wsp-violet: #5b45c9;
+  --wsp-violet-soft: #ebe7f2;
+  --wsp-amber: #a5620a;
+  --wsp-amber-soft: #f5e8d3;
   /* Purchased ("yellow") credits. */
-  --wsp-yellow: #8a6500;
+  --wsp-yellow: #7f5d00;
   --wsp-yellow-dot: #f5c518;
-  --wsp-yellow-soft: #fff7d6;
-  --wsp-yellow-line: #f3dd8a;
+  --wsp-yellow-soft: #f8efcc;
+  --wsp-yellow-line: #e8d48a;
   --wsp-cta: #ffd23f;
   --wsp-cta-ink: #1c1600;
-  --wsp-shadow-soft: 0 8px 16px rgba(0, 0, 0, .03);
-  --wsp-shadow-card: 0 14px 40px -18px rgba(17, 24, 39, .18), 0 2px 6px rgba(17, 24, 39, .04);
+  --wsp-shadow-soft: 0 1px 2px rgba(29, 28, 26, .05);
+  --wsp-shadow-card: 0 1px 2px rgba(29, 28, 26, .05), 0 10px 28px -16px rgba(29, 28, 26, .2);
   --wsp-rail: 260px;
   --wsp-top: 0px;
 
@@ -47,15 +52,16 @@
   --blue-dark: var(--wsp-accent-strong);
   --sky: var(--wsp-accent-soft);
   --line: var(--wsp-line);
-  --white: var(--wsp-bg);
-  --paper: var(--wsp-side);
+  --white: var(--wsp-card);
+  --page: var(--wsp-bg);
+  --paper: var(--wsp-bg);
   --surface: var(--wsp-card);
   --surface-hover: var(--wsp-hover);
   --purple: var(--wsp-violet-soft);
   --green: var(--wsp-good-soft);
-  --btn-bg: var(--wsp-accent);
-  --btn-ink: var(--wsp-accent-ink);
-  --btn-hover: var(--wsp-accent-strong);
+  --btn-bg: var(--wsp-primary);
+  --btn-ink: var(--wsp-primary-ink);
+  --btn-hover: var(--wsp-primary-hover);
   --font-ui: var(--font-wsp), "Segoe UI", Arial, sans-serif;
   --font-mono: var(--font-wsp), "Segoe UI", Arial, sans-serif;
 
@@ -69,40 +75,48 @@
   line-height: 1.55;
 }
 
+/* Dark palette, near-black since 2026-11-28 (owner: "more black darker color"), the site's dark tokens in theme.css:
+   rail #050505 below the #0a0a0a page, cards #161616, lines #303030 (#262626 before 2026-11-28's "a bit lighter"). Primary buttons are the text colour, and the accent
+   has no hue (off-white, owner 2026-11-26): fills of it carry --on-accent dark ink. --wsp-soft stays above 4.5:1 on the
+   cards. Restore the AI Studio greys: artifacts/design-backup-2026-11-28-dark-black/restore.ps1; the warm graphite:
+   artifacts/design-backup-2026-11-26-grey/restore.ps1. */
 :root[data-theme="dark"] .wsp {
-  --wsp-side: #111318;
-  --wsp-bg: #0b0d11;
-  --wsp-card: #14171d;
-  --wsp-ink: #f1f3f7;
-  --wsp-text: #d9dde4;
-  --wsp-muted: #9aa3b2;
-  --wsp-soft: #6f7885;
-  --wsp-line: #242931;
-  --wsp-line-strong: #323844;
-  --wsp-hover: #1b1f26;
-  --wsp-chip: #181c22;
-  --wsp-accent: #3d95ff;
-  --wsp-accent-strong: #6aadff;
-  --wsp-accent-soft: #10233d;
-  --wsp-accent-ink: #ffffff;
-  --wsp-good: #5dd3a5;
-  --wsp-good-soft: #0f2a20;
-  --wsp-warn: #f1b75e;
-  --wsp-warn-soft: #2b2010;
-  --wsp-bad: #ff8a93;
-  --wsp-bad-soft: #2e1519;
-  --wsp-violet: #ad9cff;
-  --wsp-violet-soft: #1d1836;
-  --wsp-amber: #f3b85c;
-  --wsp-amber-soft: #2a2010;
-  --wsp-yellow: #ffd95e;
+  --wsp-side: #050505;
+  --wsp-bg: #0a0a0a;
+  --wsp-card: #161616;
+  --wsp-ink: #eceae4;
+  --wsp-text: #d8d5ce;
+  --wsp-muted: #a29e95;
+  --wsp-soft: #96928a;
+  --wsp-line: #303030;
+  --wsp-line-strong: #404040;
+  --wsp-hover: #1f1f1f;
+  --wsp-chip: #1f1f1f;
+  --wsp-accent: #e4e1da;
+  --wsp-accent-strong: #ffffff;
+  --wsp-accent-soft: #222222;
+  --wsp-accent-ink: #0a0a0a;
+  --wsp-primary: #eceae4;
+  --wsp-primary-hover: #d3d0c8;
+  --wsp-primary-ink: #1d1c1a;
+  --wsp-good: #7fc99b;
+  --wsp-good-soft: #13211a;
+  --wsp-warn: #e2b066;
+  --wsp-warn-soft: #241d0f;
+  --wsp-bad: #f0938b;
+  --wsp-bad-soft: #2b1614;
+  --wsp-violet: #b4a7f0;
+  --wsp-violet-soft: #1d1926;
+  --wsp-amber: #e6b263;
+  --wsp-amber-soft: #241c0e;
+  --wsp-yellow: #f0cf63;
   --wsp-yellow-dot: #f5c518;
-  --wsp-yellow-soft: #2b2408;
-  --wsp-yellow-line: #5c4a0c;
+  --wsp-yellow-soft: #211c0a;
+  --wsp-yellow-line: #4d3f12;
   --wsp-cta: #ffd23f;
   --wsp-cta-ink: #1c1600;
-  --wsp-shadow-soft: 0 8px 16px rgba(0, 0, 0, .25);
-  --wsp-shadow-card: 0 18px 50px -24px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 255, 255, .02);
+  --wsp-shadow-soft: 0 1px 2px rgba(0, 0, 0, .3);
+  --wsp-shadow-card: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 30px -18px rgba(0, 0, 0, .65);
 }
 
 :root[data-ws-rail="collapsed"] .wsp { --wsp-rail: 76px; }
@@ -110,8 +124,14 @@
 /* The Workspace stands on its own: no site header or footer, and no marketing aurora, grid or sketches.
    Hidden only while the shell is on the page, so a 404 under /exams still shows the site chrome. */
 body:has(.wsp) .site-header, body:has(.wsp) .site-footer, body:has(.wsp) .education-backdrop { display: none; }
-body:has(.wsp) { background: #ffffff; }
-:root[data-theme="dark"] body:has(.wsp) { background: #0b0d11; }
+body:has(.wsp) { background: #ebeae6; }
+:root[data-theme="dark"] body:has(.wsp) { background: #0a0a0a; }
+/* Номын сан highlights (2026-11-28), painted with the CSS Custom Highlight API by reading-lab/library-reader.tsx. Global:
+   a CSS module would rename the highlight and the browser would never match it. Body text stays above 6:1 on the dark one. */
+::highlight(book-highlight) { background-color: #fbe39b; }
+::highlight(book-highlight-focus) { background-color: #f6c945; }
+:root[data-theme="dark"] ::highlight(book-highlight) { background-color: #574612; }
+:root[data-theme="dark"] ::highlight(book-highlight-focus) { background-color: #85691a; }
 body:has(.wsp)::before, body:has(.wsp)::after { display: none; }
 main:has(> .wsp) { isolation: auto; }
 
@@ -140,9 +160,8 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-logo-mark {
   display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
   width: 32px; height: 32px; border-radius: 9px;
-  background: linear-gradient(135deg, #2f80ff, #6a4cf5);
-  color: #fff; font-size: 19px; font-weight: 800; line-height: 1;
-  box-shadow: 0 6px 14px -6px rgba(47, 128, 255, .7);
+  background: var(--wsp-ink);
+  color: var(--wsp-card); font-size: 19px; font-weight: 800; line-height: 1;
 }
 .wsp-logo-mark span { color: #ffd23f; }
 .wsp-logo-word { display: flex; flex-direction: column; font-size: 16px; font-weight: 750; line-height: 1.1; letter-spacing: -.02em; white-space: nowrap; }
@@ -192,13 +211,13 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-plan-card { padding: 12px 14px; border: 1px solid var(--wsp-line); border-radius: 12px; background: var(--wsp-card); }
 .wsp-plan-card > span { color: var(--wsp-soft); font-size: 12px; font-weight: 600; }
 .wsp-plan-card p { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 0; }
-.wsp-plan-card strong { color: var(--wsp-ink); font-size: 14px; }
-.wsp-plan-card em { padding: 2px 8px; border-radius: 999px; background: var(--wsp-accent-soft); color: var(--wsp-accent); font-size: 12px; font-style: normal; font-weight: 600; }
+.wsp-plan-card strong { min-width: 0; color: var(--wsp-ink); font-size: 14px; line-height: 1.3; }
+.wsp-plan-card em { flex-shrink: 0; white-space: nowrap; padding: 2px 8px; border-radius: 999px; background: var(--wsp-accent-soft); color: var(--wsp-accent); font-size: 12px; font-style: normal; font-weight: 600; }
 .wsp-plan-card em.is-warn { background: var(--wsp-warn-soft); color: var(--wsp-warn); }
 
 .wsp-credits {
   position: relative; display: flex; align-items: center; gap: 10px;
-  padding: 10px 12px 13px; border: 1px solid var(--wsp-line); border-radius: 12px;
+  padding: 10px 12px; border: 1px solid var(--wsp-line); border-radius: 12px;
   background: var(--wsp-card); color: var(--wsp-accent);
 }
 .wsp-credits:hover { border-color: var(--wsp-line-strong); }
@@ -206,12 +225,9 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-credits-text { display: flex; flex: 1; align-items: baseline; justify-content: space-between; gap: 8px; min-width: 0; }
 .wsp-credits-text > span { color: var(--wsp-soft); font-size: 12px; font-weight: 600; }
 .wsp-credits-text strong { color: var(--wsp-ink); font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.wsp-credits-text small { color: var(--wsp-soft); font-size: 12px; font-weight: 500; }
-.wsp-credits-bar { position: absolute; right: 12px; bottom: 6px; left: 12px; height: 3px; overflow: hidden; border-radius: 999px; background: var(--wsp-chip); }
-.wsp-credits-bar b { display: block; height: 100%; background: currentColor; transform-origin: left; }
 .wsp-credits[data-low] { color: var(--wsp-warn); }
-/* Purchased credits: the same row as the AI credits, in yellow and without a bar (they never lapse). */
-.wsp-credits.is-yellow { padding-bottom: 10px; color: var(--wsp-yellow-dot); }
+/* Purchased credits: the same row as the AI credits, in yellow. */
+.wsp-credits.is-yellow { color: var(--wsp-yellow-dot); }
 .wsp-credits.is-yellow:hover { border-color: var(--wsp-yellow-line); }
 .wsp-credits.is-yellow .wsp-credits-text strong { color: var(--wsp-yellow); }
 
@@ -221,7 +237,7 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-notify-row[aria-expanded="true"] svg { color: var(--wsp-accent); }
 .wsp-notify-count { min-width: 20px; margin-left: auto; padding: 1px 6px; border-radius: 999px; background: var(--wsp-accent); color: var(--wsp-accent-ink); font-size: 11px; font-style: normal; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 18px; text-align: center; }
 .wsp-notify-top { position: relative; display: none; }
-.wsp-notify-top .wsp-notify-count { position: absolute; top: -2px; right: -4px; min-width: 16px; padding: 0 4px; font-size: 10px; line-height: 16px; }
+.wsp-notify-top .wsp-notify-count { position: absolute; top: -2px; right: -4px; min-width: 16px; padding: 0 4px; font-size: 12px; line-height: 16px; }
 .wsp-notify {
   position: fixed; bottom: 14px; left: calc(var(--wsp-rail) + 10px); z-index: 45;
   display: flex; flex-direction: column;
@@ -259,7 +275,7 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-avatar {
   display: grid; place-items: center; flex-shrink: 0;
   width: 32px; height: 32px; border-radius: 50%;
-  background: var(--wsp-accent); color: #fff;
+  background: var(--wsp-accent); color: var(--on-accent);
   font-size: 12.5px; font-weight: 700; letter-spacing: .02em;
 }
 .wsp-avatar.is-guest { background: var(--wsp-accent); }
@@ -287,8 +303,7 @@ main:has(> .wsp) { isolation: auto; }
 :root[data-ws-rail="collapsed"] .wsp-side-links button { justify-content: center; padding-inline: 0; }
 :root[data-ws-rail="collapsed"] .wsp-cta { font-size: 0; gap: 0; }
 :root[data-ws-rail="collapsed"] .wsp-credits { justify-content: center; padding-inline: 0; }
-:root[data-ws-rail="collapsed"] .wsp-notify-row .wsp-notify-count { position: absolute; top: 2px; right: 4px; min-width: 16px; padding: 0 4px; font-size: 10px; line-height: 16px; }
-:root[data-ws-rail="collapsed"] .wsp-credits-bar { right: 8px; left: 8px; }
+:root[data-ws-rail="collapsed"] .wsp-notify-row .wsp-notify-count { position: absolute; top: 2px; right: 4px; min-width: 16px; padding: 0 4px; font-size: 12px; line-height: 16px; }
 :root[data-ws-rail="collapsed"] .wsp-account-row { flex-direction: column; margin-inline: -12px; padding-inline: 12px; }
 
 /* ---------- Canvas ---------- */
@@ -321,7 +336,7 @@ main:has(> .wsp) { isolation: auto; }
   font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap;
 }
 .wsp-segment:hover { color: var(--wsp-ink); }
-.wsp-segment[aria-selected="true"] { background: var(--wsp-accent); color: #fff; box-shadow: 0 2px 3px rgba(0, 0, 0, .08); }
+.wsp-segment[aria-selected="true"] { background: var(--wsp-ink); color: var(--wsp-card); box-shadow: none; }
 .wsp-hero-panel { margin-bottom: 8px; }
 
 /* ---------- Composer ---------- */
@@ -369,11 +384,11 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-send {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   min-height: 36px; padding: 7px 16px;
-  border: 0; border-radius: 10px; background: var(--wsp-accent); color: #fff;
+  border: 0; border-radius: 10px; background: var(--wsp-primary); color: var(--wsp-primary-ink);
   font-size: 14px; font-weight: 600; cursor: pointer;
   transition: background .15s, transform .15s;
 }
-.wsp-send:hover:not(:disabled) { background: var(--wsp-accent-strong); }
+.wsp-send:hover:not(:disabled) { background: var(--wsp-primary-hover); }
 .wsp-send:disabled { background: var(--wsp-chip); color: var(--wsp-soft); cursor: not-allowed; }
 .wsp-send.is-round { width: 38px; min-height: 38px; padding: 0; border-radius: 50%; flex-shrink: 0; }
 
@@ -399,8 +414,8 @@ main:has(> .wsp) { isolation: auto; }
   font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer;
   transition: background .15s, border-color .15s, color .15s;
 }
-.wsp-primary { border: 0; background: var(--wsp-accent); color: #fff; }
-.wsp-primary:hover { background: var(--wsp-accent-strong); }
+.wsp-primary { border: 0; background: var(--wsp-primary); color: var(--wsp-primary-ink); }
+.wsp-primary:hover { background: var(--wsp-primary-hover); }
 .wsp-ghost { border: 1px solid var(--wsp-line); background: var(--wsp-card); color: var(--wsp-ink); }
 .wsp-ghost:hover { background: var(--wsp-chip); border-color: var(--wsp-line-strong); }
 
@@ -461,11 +476,11 @@ main:has(> .wsp) { isolation: auto; }
   transition: box-shadow .2s, transform .2s, border-color .2s;
 }
 .wsp-card:hover { border-color: var(--wsp-line-strong); box-shadow: var(--wsp-shadow-card); transform: translateY(-2px); }
-.wsp-card > strong { margin: 8px 6px 0; color: var(--wsp-ink); font-size: 15px; font-weight: 650; }
+.wsp-card > strong { margin: 8px 6px 0; color: var(--wsp-ink); font-size: 15px; font-weight: 700; }
 .wsp-card-detail { margin: 0 6px 6px; color: var(--wsp-muted); font-size: 12.5px; }
 .wsp-card .wsp-tag { margin: 0 6px; }
 .wsp-card-art { display: block; overflow: hidden; border-radius: 11px; background: var(--wsp-chip); }
-.wsp-card-art:is(.tone-blue, .tone-violet, .tone-green, .tone-amber) { background: linear-gradient(160deg, var(--wsp-accent-soft), var(--wsp-chip)); }
+.wsp-card-art:is(.tone-blue, .tone-violet, .tone-green, .tone-amber) { background: var(--wsp-chip); }
 
 .wsp-art { display: block; width: 100%; height: auto; }
 .wsp-art .paper { fill: var(--wsp-card); stroke: var(--wsp-line); }
@@ -475,9 +490,9 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-art .ring { fill: var(--wsp-card); stroke: var(--wsp-line-strong); }
 .wsp-art .fill { fill: var(--wsp-accent); }
 .wsp-art .dot { fill: var(--wsp-muted); font: 700 6px var(--font-wsp), sans-serif; }
-.wsp-art .dot.on { fill: #fff; }
+.wsp-art .dot.on { fill: var(--on-accent); }
 .wsp-art .badge { fill: var(--wsp-accent-soft); }
-.wsp-art .badge-text { fill: var(--wsp-accent); font: 700 9px var(--font-wsp), sans-serif; }
+.wsp-art .badge-text { fill: var(--wsp-accent); font: 700 11.5px var(--font-wsp), sans-serif; }
 .wsp-art .stroke { fill: none; stroke: var(--wsp-ink); stroke-width: 6; stroke-linecap: round; opacity: .82; }
 .wsp-art .grid { stroke: color-mix(in srgb, var(--wsp-ink) 8%, transparent); }
 .wsp-art .axis { stroke: color-mix(in srgb, var(--wsp-ink) 40%, transparent); stroke-width: 1.4; }
@@ -487,6 +502,18 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-art .kana { fill: var(--wsp-ink); font: 600 30px "Yu Gothic", "Hiragino Sans", "Noto Sans JP", sans-serif; }
 .wsp-art .kana.on { fill: var(--wsp-accent); }
 .wsp-art .kana.small { font-size: 13px; }
+.wsp-art .kana.zh { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
+.wsp-art .kana.ko { font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+.wsp-art .kana.ko.small { font-size: 18px; }
+.wsp-art .bar { fill: color-mix(in srgb, var(--wsp-ink) 34%, transparent); }
+.wsp-art .arc { fill: none; stroke: var(--wsp-accent); stroke-width: 4; stroke-linecap: round; }
+.wsp-art .score { fill: var(--wsp-ink); font: 700 17px var(--font-wsp), sans-serif; }
+.wsp-art .pinyin { fill: var(--wsp-muted); font: 600 11px var(--font-wsp), sans-serif; }
+.wsp-art .pinyin.on { fill: var(--wsp-accent); }
+.wsp-art .guide { stroke: color-mix(in srgb, var(--wsp-ink) 9%, transparent); stroke-dasharray: 3 3; }
+.wsp-art .tone { fill: none; stroke: color-mix(in srgb, var(--wsp-ink) 40%, transparent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.wsp-art .tone.on { stroke: var(--wsp-accent); }
+.wsp-art .op { fill: var(--wsp-muted); font: 600 13px var(--font-wsp), sans-serif; }
 
 .wsp-split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; }
 .wsp-split > .wsp-section { min-width: 0; }
@@ -557,7 +584,7 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-composer-foot .wsp-attach { margin-right: auto; }
 .wsp-bubble { max-width: min(560px, 85%); padding: 11px 16px; border-radius: 18px 18px 4px 18px; background: var(--wsp-chip); color: var(--wsp-ink); }
 .wsp-bubble p { margin: 0; color: inherit; font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; }
-.wsp-msg-avatar { display: grid; place-items: center; flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--wsp-accent); color: #fff; }
+.wsp-msg-avatar { display: grid; place-items: center; flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--wsp-accent); color: var(--on-accent); }
 .wsp-answer { position: relative; flex: 1; min-width: 0; padding-top: 3px; color: var(--wsp-ink); font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
 .wsp-copy { margin-top: 6px; padding: 2px 8px; border: 0; border-radius: 6px; background: transparent; color: var(--wsp-soft); font-size: 12.5px; cursor: pointer; }
 .wsp-copy:hover { background: var(--wsp-chip); color: var(--wsp-ink); }
@@ -576,7 +603,6 @@ main:has(> .wsp) { isolation: auto; }
 @keyframes wsp-dot { 0%, 80%, 100% { opacity: .3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
 @media (prefers-reduced-motion: reduce) { .wsp-typing i { animation: none; } .wsp *, .wsp *::before { transition: none !important; } }
 .wsp-dock { position: sticky; bottom: 0; z-index: 5; padding: 10px 0 14px; background: linear-gradient(to top, var(--wsp-bg) 78%, transparent); }
-.wsp-dock .wsp-fine { margin-top: 6px; }
 .wsp-composer.is-docked { gap: 8px; padding: 10px; border-radius: 18px; }
 .wsp-composer.is-docked .wsp-input textarea { min-height: 28px; }
 
@@ -608,7 +634,7 @@ a.wsp-domain.is-link:hover { background: var(--wsp-hover); }
 a.wsp-domain.is-link:hover > span { text-decoration: underline; text-underline-offset: 3px; }
 
 /* A programme's own result details under the scores (HSK /200, TOPIK level, AI grades, recordings). */
-.wsp-skipped { margin: 0 0 16px; border-radius: 12px; }
+.wsp-skipped { margin: 0 0 16px; }
 .wsp-extras-card { display: grid; gap: 14px; padding: 18px 20px; border: 1px solid var(--wsp-line); border-radius: 16px; background: var(--wsp-card); }
 .wsp-extras-card > .wsp-sections { margin-top: 0; }
 .wsp-extras-card > section { margin: 0; }
@@ -626,14 +652,31 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-recordings .wsp-recording { display: grid; gap: 8px; padding: 14px 16px; border: 1px solid var(--wsp-line); border-radius: 14px; background: var(--wsp-card); }
 .wsp-recordings .wsp-recording h3 { margin: 0; font-size: 14px; font-weight: 650; text-transform: capitalize; }
 .wsp-recordings .wsp-recording audio { width: 100%; margin: 0; }
+/* No recordings yet: one large mic in the middle instead of a sentence (owner 2026-11-28). */
+.wsp-recordings.exam-recordings > .wsp-recordings-empty { display: grid; place-items: center; min-height: 184px; margin: 0; border: 1px dashed var(--wsp-line-strong); border-radius: 16px; background: var(--wsp-card); color: var(--wsp-soft); }
+.wsp-recordings-empty svg { box-sizing: content-box; width: 44px; height: 44px; padding: 22px; border-radius: 50%; background: var(--wsp-chip); }
 .wsp-program-question { margin-bottom: 10px; }
 /* HSK pictures stay a readable size in the list, and the sitting's sticky picture row does not stick here. */
 .wsp-question figure.hsk-picture { max-width: 320px; }
 .wsp-question .hsk-picture-grid { position: static; background: none; box-shadow: none; }
 .wsp-program-question .wsp-answers { margin-top: 10px; }
 
-.wsp-review-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: start; gap: 24px; margin-top: 8px; }
-.wsp-review-main { min-width: 0; margin-top: 32px; }
+.wsp-review-questions { margin-top: 40px; }
+.wsp-review-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: start; gap: 24px; }
+.wsp-review-main { min-width: 0; }
+/* Result page: one ruled fold per section, all closed at first; opening one closes the others (owner 2026-11-26). */
+.wsp-review-section { border-top: 1px solid var(--wsp-line); }
+.wsp-review-section:last-of-type { border-bottom: 1px solid var(--wsp-line); }
+.wsp-review-section > summary { display: flex; align-items: baseline; gap: 12px; padding: 15px 4px; cursor: pointer; list-style: none; }
+.wsp-review-section > summary::-webkit-details-marker { display: none; }
+.wsp-review-section > summary:focus-visible { outline: 2px solid var(--wsp-ink); outline-offset: 2px; border-radius: 8px; }
+.wsp-review-section-title { color: var(--wsp-text); font-size: 15px; font-weight: 700; }
+.wsp-review-section > summary small { color: var(--wsp-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.wsp-review-section > summary svg { align-self: center; flex: none; margin-left: auto; color: var(--wsp-muted); transition: transform .15s; }
+.wsp-review-section > summary:hover svg { color: var(--wsp-text); }
+.wsp-review-section[open] > summary svg { transform: rotate(180deg); }
+.wsp-review-section > .wsp-questions { padding: 0 0 18px; }
+@media (prefers-reduced-motion: reduce) { .wsp-review-section > summary svg { transition: none; } }
 .wsp-questions { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }
 .wsp-question { position: relative; padding: 16px 18px; border: 1px solid var(--wsp-line); border-radius: 16px; background: var(--wsp-card); scroll-margin-top: 20px; transition: border-color .15s, box-shadow .15s; }
 .wsp-question::before { content: ""; position: absolute; inset: 14px auto 14px 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--wsp-line-strong); }
@@ -651,7 +694,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-question-domain { overflow: hidden; color: var(--wsp-muted); font-size: 12.5px; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 80px; }
 .wsp-question-points { margin-left: auto; color: var(--wsp-muted); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
 .wsp-question-note { margin: 0 0 10px; padding: 10px 12px; border-radius: 10px; background: var(--wsp-side); color: var(--wsp-text); font-size: 14px; }
-.wsp-question-prompt { margin: 0 0 12px; color: var(--wsp-ink); font-size: 15px; line-height: 1.65; white-space: pre-line; }
+.wsp-question-prompt { margin: 0 0 12px; color: var(--wsp-ink); font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; white-space: pre-line; }
 .wsp-question .exam-figure { margin: 4px 0 12px; }
 .wsp-question .exam-figure img { max-width: min(100%, 420px); height: auto; }
 .wsp-material { margin: 0 0 10px; border: 1px solid var(--wsp-line); border-radius: 10px; background: var(--wsp-side); }
@@ -664,7 +707,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-choice-letter { display: grid; place-items: center; flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--wsp-chip); color: var(--wsp-muted); font-size: 12px; font-weight: 700; }
 .is-right .wsp-choice-letter { background: var(--wsp-good); color: #fff; }
 .is-mine .wsp-choice-letter { background: var(--wsp-bad); color: #fff; }
-.wsp-choice-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.wsp-choice-text { flex: 1; min-width: 0; overflow-wrap: anywhere; font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; }
 .wsp-choice-mark { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; color: var(--wsp-muted); font-size: 12px; font-weight: 650; }
 .is-right .wsp-choice-mark { color: var(--wsp-good); }
 .is-mine .wsp-choice-mark { color: var(--wsp-bad); }
@@ -678,15 +721,18 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-explanation p { margin: 2px 0 0; color: var(--wsp-text); font-size: 14px; line-height: 1.65; white-space: pre-line; }
 .wsp-question-foot { display: flex; justify-content: flex-end; margin-top: 12px; }
 .wsp-ask { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 5px 12px; border: 1px solid color-mix(in srgb, var(--wsp-accent) 35%, var(--wsp-line)); border-radius: 999px; background: var(--wsp-card); color: var(--wsp-accent); font-size: 13px; font-weight: 600; cursor: pointer; }
-.wsp-ask:hover, .wsp-ask[aria-pressed="true"] { background: var(--wsp-accent); border-color: var(--wsp-accent); color: #fff; }
+.wsp-ask:hover, .wsp-ask[aria-pressed="true"] { background: var(--wsp-accent); border-color: var(--wsp-accent); color: var(--on-accent); }
 
 .wsp-coach {
   position: sticky; top: 20px;
   display: flex; flex-direction: column;
-  height: calc(100vh - 40px); height: calc(100dvh - 40px); margin-top: 32px;
+  max-height: calc(100vh - 40px); max-height: calc(100dvh - 40px);
   overflow: hidden; border: 1px solid var(--wsp-line); border-radius: 18px;
   background: var(--wsp-card); box-shadow: var(--wsp-shadow-card);
 }
+/* Before a question is picked the panel is only as tall as its note. With a question it opens at a steady chat height
+   and grows with the conversation up to the window, then the log scrolls. */
+.wsp-coach:has(.wsp-coach-log) { min-height: min(560px, calc(100dvh - 40px)); }
 .wsp-coach-head { display: flex; align-items: center; gap: 10px; padding: 14px 14px 12px; border-bottom: 1px solid var(--wsp-line); }
 .wsp-coach-head > div { flex: 1; min-width: 0; }
 .wsp-coach-head h2 { margin: 0; font-size: 15px; font-weight: 700; }
@@ -737,7 +783,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp .workshop-tile-art { aspect-ratio: 16 / 9; min-height: 0; overflow: hidden; grid-template-rows: minmax(0, 1fr); background: linear-gradient(160deg, var(--wsp-accent-soft), var(--wsp-chip)); }
 .wsp .workshop-partner { height: 100%; max-height: 100%; }
 .wsp .workshop-tile-body { gap: 6px; padding: 16px 18px 18px; }
-.wsp .workshop-tile-body h2 { font-size: 17px; font-weight: 650; }
+.wsp .workshop-tile-body h2 { font-size: 17px; font-weight: 700; }
 .wsp .workshop-tile-body p { color: var(--wsp-muted); font-size: 13.5px; }
 .wsp .workshop-tile-body .text-link { margin-top: 6px; padding-top: 0; color: var(--wsp-accent); font-size: 13px; }
 .workshop-listen { width: 100%; height: 100%; }
@@ -778,7 +824,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
   .wsp-review-grid { grid-template-columns: minmax(0, 1fr); }
   .wsp-coach {
     position: fixed; inset: auto 0 0 auto; top: 0; z-index: 60;
-    width: min(440px, 100%); height: 100%; margin: 0; border-radius: 0; border-width: 0 0 0 1px;
+    width: min(440px, 100%); height: 100%; max-height: none; margin: 0; border-radius: 0; border-width: 0 0 0 1px;
     transform: translateX(100%); visibility: hidden; transition: transform .25s ease, visibility .25s;
   }
   .wsp-coach[data-open] { transform: none; visibility: visible; }
@@ -788,8 +834,8 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
   .wsp-coach-launch {
     position: fixed; right: 18px; bottom: 18px; z-index: 30;
     display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 10px 18px;
-    border: 0; border-radius: 999px; background: var(--wsp-accent); color: #fff;
-    font-size: 14px; font-weight: 650; box-shadow: 0 12px 30px -10px rgba(0, 98, 214, .6); cursor: pointer;
+    border: 0; border-radius: 12px; background: var(--wsp-primary); color: var(--wsp-primary-ink);
+    font-size: 14px; font-weight: 650; box-shadow: 0 10px 24px -12px rgba(29, 28, 26, .45); cursor: pointer;
   }
 }
 
@@ -845,7 +891,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
   .wsp-logo.is-compact .wsp-logo-mark { width: 30px; height: 30px; font-size: 17px; }
   .wsp-topbar-title { flex: 1; min-width: 0; overflow: hidden; color: var(--wsp-ink); font-size: 15px; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
   .wsp-top-account { display: inline-flex; }
-  .wsp-top-signin { padding: 7px 14px; border-radius: 999px; background: var(--wsp-accent); color: #fff; font-size: 13.5px; font-weight: 650; }
+  .wsp-top-signin { padding: 7px 14px; border-radius: 999px; background: var(--wsp-accent); color: var(--on-accent); font-size: 13.5px; font-weight: 650; }
   .wsp-chat-head { top: 56px; }
   .wsp-content > .container { width: calc(100% - 40px); }
 }
@@ -886,7 +932,8 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
   .wsp-composer-foot { justify-content: stretch; }
   .wsp-composer-foot .wsp-select { flex: 1; }
   .wsp-composer-foot .wsp-select select { width: 100%; max-width: none; }
-  .wsp-send { flex: 1 0 100%; }
+  /* The round send beside a coach's text box keeps its size; a full-width one would squeeze the box to nothing. */
+  .wsp-send:not(.is-round) { flex: 1 0 100%; }
   .wsp-score-card { padding: 12px; }
 }
 

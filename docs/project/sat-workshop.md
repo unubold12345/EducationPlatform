@@ -1,7 +1,7 @@
 # SAT Workshop
 
 Owner request 2026-11-20: SAT Basic and Pro were sold but SAT had no Workshop ("make Workshop SAT, at least 6"). The Workshop
-page now has an SAT tab (`WORKSHOP_EXAMS`, between TOEFL and JLPT) with seven workshops and a Pro tile. Code lives in
+page now has an SAT tab (`WORKSHOP_EXAMS`, between TOEFL and JLPT) with seven workshops and the «Ахиц ба таамаг» tile (the Pro drill's own tile was merged into it on 2026-11-23). Code lives in
 `src/modules/sat-workshop/`; pages are `src/app/labs/sat-*`, all under the Workspace's Workshop tab (`workspace/paths.ts`).
 
 ## Pages
@@ -9,13 +9,13 @@ page now has an SAT tab (`WORKSHOP_EXAMS`, between TOEFL and JLPT) with seven wo
 | Page | What it is | Who can use it |
 | --- | --- | --- |
 | `/labs/sat-rw` | Exercise sets by official question type (7 × 6: Words in Context, Text Structure and Purpose, Cross-Text Connections, Central Ideas and Details, Command of Evidence textual and quantitative with tables, Inferences), three practice tests (Module 1, Module 2 easier, Module 2 harder; 27 each), then the SAT mocks' R&W modules (`LabMockSection`, `labMocks(…, "sat", "rw")`; a card opens `/labs/mock/rw/<slug>`, practice mode narrowed to `sat-rw-1`, `sat-rw-2:lower`, `sat-rw-2:higher`) | Sets: first set for everyone, the rest with SAT Basic or Pro. Mocks: the free mock, a purchase or an SAT plan (`hubAccess`); locked cards go to the briefing |
-| `/labs/sat-math` | Exercise sets by official skill (8 × 6: linear, systems and inequalities, equivalent expressions, nonlinear, ratios and percentages, data and probability with tables, geometry, trigonometry and circles), three practice tests (22 a module), the Desmos calculator beside them, then the mocks' Math modules (`sat-math-*`) | Same |
+| `/labs/sat-math` | Exercise sets by official skill (8 × 6: linear, systems and inequalities, equivalent expressions, nonlinear, ratios and percentages, data and probability with tables, geometry, trigonometry and circles), three practice tests (22 a module), the Desmos calculator beside them only after its «Desmos» button is clicked (closed at first, `toolOpen={false}`; stays open from item to item within a topic), then the mocks' Math modules (`sat-math-*`) | Same |
 | `/labs/sat-grammar` | The English grammar handbook filtered to SAT (2026-11-21, [english-grammar](./english-grammar.md)): 95 topics, the SAT mocks' Standard English Conventions questions per topic | Each group's first topic for everyone; the rest with an English plan (SAT Basic or Pro among them) |
 | `/labs/sat-expression` | Expression of Ideas: transitions (2 topics) and rhetorical synthesis, 6 items each | Same |
-| `/labs/sat-desmos` | Desmos methods: systems, parabolas, sliders, regression, inequalities (4 items each), the embedded calculator beside them (sticky) and a formula sheet below | Same |
-| `/labs/sat-pace` | Pacing trainer: R&W or Math, 5, 10 or a full module (27 / 22), one question at a time against 71 s / 95 s a question, no going back; then time per question and answers checked | Signed in; questions only from mocks the student may practise (the free mock without a plan) |
+| `/labs/sat-desmos` | Desmos methods: systems, parabolas, sliders, regression, inequalities (4 items each), the full Desmos calculator beside them (sticky; `desmos.com/calculator`, not the graph-only `?embed` view) and a formula sheet below | Same |
+| «Цагийн менежмент» tile → `/labs/pace/sat` | Since 2026-11-24 the shared trainer of six exams ([pace-trainer](./pace-trainer.md)): pick a mock and one module (Module 2 per route), work it whole in order against its real time, then time per question and part and the marked answers. The old `/labs/sat-pace` (random 5, 10 or a module) redirects here | Signed in; only mocks the student may practise (the free mock without a plan) |
 | `/labs/sat-score` | Score planner: a 400–1600 target, an even, R&W-leaning or Math-leaning split, right answers needed per section on the harder and easier Module 2, and the Module 1 cut (R&W 18/27, Math 15/22) | Everyone |
-| Pro tile → `/workspace/progress/drill` | The existing SAT Pro skill drill | SAT Pro (unchanged) |
+| «Ахиц ба таамаг» tile → `/labs/progress?exam=sat` | Forecast, sections, weak-spot plan; the SAT Pro skill drill (`/labs/progress/drill`) opens from its weak-spot card | SAT Pro (unchanged) |
 
 The R&W and Math sets (owner request 2026-11-20, "use the 2023+ practice tests") are **original look-alikes** of the official
 2023+ Digital SAT practice tests: the owner chose this because College Board's tests are for personal, non-commercial use (the
@@ -38,7 +38,11 @@ use the JLPT/HSK/TOPIK word-deck layout (`components/book-page.tsx`, `book-clien
 «Дасгал хийх», a link to the mocks' modules or the formula sheet, a ring of this browser's right answers), the numbered topic
 path (groups, progress rings, locks; a sideways strip under 960 px, scrolled to the current topic), the topic head and the
 tabs Арга (Дүрэм for transitions) and Дасгал: the deck quiz, one question at a time with choice cards, a passage over 240
-characters or a table on the left, Desmos beside the question on the Math and Desmos pages; then the previous and next topic.
+characters or a table on the left, Desmos beside the question on the Math page (behind its button) and the Desmos page (open at first); then the previous and next topic.
+Changing topic keeps the page where it is (owner 2026-11-24: "when changing tests, page is going to top"): the path's links,
+the lesson's previous / next and «Дараах сэдэв →» use `scroll={false}`, and when the reader was below the start of the path
+and lesson, `BookPath` brings that start into view (`.layout` keeps a scroll margin under the Workspace bar). The grammar
+handbook does the same, and the ЭЕШ drill and task pages change set with `router.push(..., { scroll: false })`.
 The pacing trainer and the score planner (`shell.tsx` on `components/workshop-frame.tsx`) use the JLPT reading page's
 layout: settings in a 330 px side card on the right, sticky, first on a narrow page; an empty card until the set starts.
 
@@ -54,10 +58,9 @@ layout: settings in a 330 px side card on the right, sticky, first on a narrow p
   plan (403 naming the plans), refuses during a timed sitting (403 with `href`), then grades one item. Number items accept
   integers, decimals, fractions and a Unicode minus. Items may carry a small `table` (sent with the question). Client files
   may import `lessons.ts` types only (unit test).
-- **Pacing.** `GET /api/labs/sat-pace?section=rw|math&size=` builds the set from open mocks' choice and number questions of that
-  section (unchecked first, round-robin across mocks), runs `requirePractice` per mock used and returns no keys. Answers are
-  checked at the end through `/api/exam-practice/<slug>/check`, so they count as practice checks.
-- **Timed sittings** close the lab, lesson, Desmos and pacing pages and both APIs (`TimedSittingOpen`), as practice does; the local
+- **Pacing** moved to the shared trainer on 2026-11-24 (`GET` / `POST /api/labs/pace`, `requirePractice`, key-free, marked at
+  the end without saving; [pace-trainer](./pace-trainer.md)). `GET /api/labs/sat-pace` was removed.
+- **Timed sittings** close the lab, lesson, Desmos and pacing pages and their APIs (`TimedSittingOpen`), as practice does; the local
   `DEV_PRACTICE_DURING_MOCK` override applies.
 - **Score curve.** The planner uses `satSectionScore` from `pro-perks/scores.ts` (the progress page's unofficial curve; the
   easier route is scaled by 0.75, so it tops out at 650 a section) and the engine's 65% routing cut. It is labelled
@@ -75,8 +78,9 @@ reviewed by a teacher. The formula sheet's first group is what the test's refere
 
 ## Tests
 
-`tests/sat-workshop.test.mjs` (data integrity, key stripping, checker, access order, pacing rules, planner tables, practice-test
-structure and order);
+`tests/sat-workshop.test.mjs` (data integrity, key stripping, checker, access order, the old pacing address's redirect, planner
+tables, practice-test structure and order; the trainer itself in `tests/pace.test.mjs`);
 `tests/workshop-labs.test.mjs` (SAT skills `rw` / `math`); browser suite `tests/sat_workshop_smoke.py`, check group `sat`
 (updated 2026-11-21 for the deck layout; passed on `next dev` 3011, and on the production build in `npm run check -- sat`
-and `npm run check:all` on 2026-11-22).
+and `npm run check:all` on 2026-11-22; on 2026-11-24 it runs the free mock's Math Module 1 in the shared trainer and passed in
+`npm run check -- sat`).

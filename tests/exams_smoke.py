@@ -33,18 +33,13 @@ with sync_playwright() as p:
     page.on("dialog",lambda dialog:dialog.accept() if dialog.type=="beforeunload" else dialog.dismiss())
     errors=[]
     page.on("pageerror",lambda e:errors.append(str(e)))
+    # Guests never enter the Workspace (owner rule 2026-11-23): the library and a mock's page ask for sign-in.
     page.goto(BASE+"/exams")
-    page.wait_for_load_state("networkidle")
-    expect(page.locator(".library-list .exam-card")).to_have_count(7)  # SAT, IELTS, ЭЕШ, JLPT, HSK, TOEFL, TOPIK
-    expect(page.locator(".library-list .exam-card.entrance")).to_have_count(1)
-    expect(page.locator(".library-list .exam-card.entrance").first).to_contain_text("ЭЕШ")
-    page.screenshot(path=str(ART/"exams-grid-desktop.png"),full_page=True)
+    expect(page).to_have_url(BASE+"/login?next=%2Fexams")
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-01"}).status==401
-    assert page.goto(BASE+"/exams/not-an-exam").status==404
-    # Registration returns to checkout; payment does not start a clock.
+    # Registration returns to the mock's page; payment does not start a clock.
     page.goto(BASE+"/exams/sat-full-01")
-    page.get_by_role("button",name="Эрх авах",exact=False).click()
-    page.wait_for_url("**/login?next=**")
+    expect(page).to_have_url(BASE+"/login?next=%2Fexams%2Fsat-full-01")
     page.get_by_role("link",name="Бүртгүүлэх",exact=True).click()
     page.mouse.move(0, 0)
     page.get_by_label("Нэр",exact=True).fill("Exam QA")
@@ -52,6 +47,16 @@ with sync_playwright() as p:
     password="Local-Test-"+uuid4().hex
     page.get_by_label("Нууц үг",exact=True).fill(password)
     page.get_by_role("button",name="Бүртгүүлэх",exact=True).click()
+    expect(page).to_have_url(BASE+"/exams/sat-full-01",timeout=20000)
+    page.goto(BASE+"/exams")
+    page.wait_for_load_state("networkidle")
+    expect(page.locator(".library-list .exam-card")).to_have_count(7)  # SAT, IELTS, ЭЕШ, JLPT, HSK, TOEFL, TOPIK
+    expect(page.locator(".library-list .exam-card.entrance")).to_have_count(1)
+    expect(page.locator(".library-list .exam-card.entrance").first).to_contain_text("ЭЕШ")
+    page.screenshot(path=str(ART/"exams-grid-desktop.png"),full_page=True)
+    assert page.goto(BASE+"/exams/not-an-exam").status==404
+    page.goto(BASE+"/exams/sat-full-01")
+    page.get_by_role("button",name="Эрх авах",exact=False).click()
     expect(page).to_have_url(BASE+"/checkout/sat-full-01",timeout=20000)
     expect(page.locator('.wsp-nav a[href="/exams"]')).to_have_attribute("aria-current","page")
     expect(page.locator(".site-header")).to_be_hidden()
@@ -109,7 +114,7 @@ with sync_playwright() as p:
         if stage_id=="sat-math-1":
             check_scratchpad(page,context,endpoint,ART,"sat-math")
             page.get_by_role("button",name="Тооны машин / томьёо",exact=True).click()
-            expect(page.locator(".exam-tools iframe")).to_have_attribute("src","https://www.desmos.com/calculator?embed")
+            expect(page.locator(".exam-tools iframe")).to_have_attribute("src","https://www.desmos.com/calculator")
             page.screenshot(path=str(ART/"sat-math-tools-desktop.png"),full_page=True)
             page.get_by_role("button",name="Тооны машин / томьёо",exact=True).click()
         if stage_id=="sat-rw-1":
@@ -219,6 +224,15 @@ with sync_playwright() as p:
     expect(page).to_have_url(BASE+"/workspace/review/"+sat_id)
     expect(page.locator(".wsp-score-card")).to_be_visible()
     page.locator(".wsp-filter button",has_text="Бүгд").click()
+    # Questions sit in one fold per section, all closed at first (owner 2026-11-26); opening one closes the other.
+    folds=page.locator(".wsp-review-section")
+    expect(folds).to_have_count(2)
+    expect(folds.locator("summary .wsp-review-section-title")).to_have_text(["Reading & Writing","Math"])
+    assert folds.evaluate_all("els=>els.every(el=>!el.open)")
+    expect(page.locator(".wsp-questions > li").first).to_be_hidden()
+    folds.nth(1).locator(":scope > summary").click()
+    folds.nth(0).locator(":scope > summary").click()
+    assert folds.evaluate_all("els=>els.map(el=>el.open)")==[True,False]
     expect(page.locator(".wsp-questions > li").first).to_be_visible()
     asked=[]
     def coach(route):

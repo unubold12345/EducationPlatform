@@ -87,7 +87,8 @@ Part of the [project guide](../PROJECT.md).
     pages, free versus plan drill, guards, sitting block, the drill page (addresses, old links, sign-in return, free-account
     notice), 390 px with figures loaded. 2026-11-21 on `next dev` 3011: 4 of 6 runs passed; 2 stopped at the pacing
     trainer's «Алгасах →» (Playwright: "element is not stable" for 30 s). 70 more pace clicks (3 isolated runs, 4 instrumented runs)
-    did not repeat it; cause not found. 2026-11-22 it passed in `npm run check:all` on a production build.
+    did not repeat it; cause not found. 2026-11-22 it passed in `npm run check:all` on a production build. That trainer was
+    replaced on 2026-11-24; the suite now runs the shared trainer on the maths free paper.
 
 ### 2027 forecast (`/labs/eesh/<subject>/forecast`, owner request 2026-11-20)
 
@@ -168,10 +169,9 @@ Part of the [project guide](../PROJECT.md).
   (`pickDrill` mode `figures`). Counts come from the built papers (`catalog.ts`, memoised per server).
 - **Жилээр харьцуулах** (`/years`): one unchecked question of a topic from each year, oldest first (mode `years`; the free
   paper has no year, so free accounts get a plan notice). Topics with drill questions in 3+ years.
-- **Цагийн менежмент** (`/pace`): ten drill questions one at a time against the latest paper's pace (`paceTarget`: the
-  minutes split between the parts by points, Part I's share over its questions; maths 120 s). The clock runs only in the
-  browser and grades nothing; at the end each answer goes through the practice check, then times, slow and rushed
-  questions and advice (`paceSummary`).
+- **Цагийн менежмент** (`/pace`): since 2026-11-24 the shared [time-management trainer](./pace-trainer.md) (owner: "make it
+  like other exams"): pick the free paper or any year's paper and do it whole on its printed time, marked at the end. The
+  ten-question set (`pace.tsx`, `paceTarget`, `paceSummary`, drill mode `pace`, now a 400) is gone.
 - **Онооны төлөвлөгөө** (`/plan`): a target slider over the forecast's points per topic times the student's accuracy (topic
   with 3+ checked, else its area with 3+, else all answers with 5+, else 50%). Topics are ranked by the points reaching
   90% would add, and the biggest gains are marked «Эхлээд» until the target is reached (`scorePlan`). An estimate, as the
@@ -191,9 +191,9 @@ Part of the [project guide](../PROJECT.md).
     British and American spellings both count (`spelling`). Missed words can be saved to the vocabulary bank through the
     normal bulk add (`/api/workspace/vocabulary/words`) in the decks «ЭЕШ: үгийн хэлбэр», «ЭЕШ: phrasal verbs» and «ЭЕШ: хэлц
     үг»; the bank's own limits and validation apply.
-- **Tests**: unit (whole tasks: one per Part II position, fresh first, skip, no answers; figures and years modes; pace target
-  and summary; planner; balancing, formulas, molar mass and elements; number reading and every conversion; Punnett ratios;
+- **Tests**: unit (whole tasks: one per Part II position, fresh first, skip, no answers; figures and years modes; the pace
+  page on the shared trainer; planner; balancing, formulas, molar mass and elements; number reading and every conversion; Punnett ratios;
   English data against the bank's validation; every formula through KaTeX with `strict: "error"`; pages, 404s, sign-in
   return and server checks). Smoke: the grid, 404s, guest sign-in links and API 401, the formula sheet typeset, the planner,
   each tool, free-account tasks and guards, a Part II task checked and saved then the next one, an English text with tips,
-  figures and years, a full pacing run, a saved vocabulary word, the open-sitting block and 390 px for the new pages.
+  figures and years, a shared-trainer run and its back link, a saved vocabulary word, the open-sitting block and 390 px for the new pages.

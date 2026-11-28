@@ -33,7 +33,7 @@
 .sizes button { display: grid; place-items: center; width: 30px; height: 28px; border: 0; border-radius: 999px; background: none; color: var(--wsp-muted); font: inherit; font-weight: 700; cursor: pointer; }
 .sizes button[aria-pressed="true"] { background: var(--wsp-accent-soft); color: var(--wsp-accent); }
 .voice { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
-.voiceButton { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border: 0; border-radius: 999px; background: var(--wsp-accent); color: #fff; font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
+.voiceButton { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border: 0; border-radius: 999px; background: var(--wsp-accent); color: var(--on-accent); font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
 
 .sentences { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
 .sentence { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 2px 10px; align-items: start; padding: 10px 8px; border-radius: 14px; }
@@ -56,7 +56,7 @@
 .readerFoot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px solid var(--wsp-line); }
 .readerFoot .fine { margin-left: auto; }
 .primaryButton, .ghostButton { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; }
-.primaryButton { border: 0; background: var(--wsp-accent); color: #fff; }
+.primaryButton { border: 0; background: var(--wsp-primary); color: var(--wsp-primary-ink); }
 .ghostButton { border: 1px solid var(--wsp-line-strong); background: var(--wsp-card); color: var(--wsp-ink); }
 
 .empty { display: grid; gap: 8px; padding: 28px 24px; border: 1px dashed var(--wsp-line-strong); border-radius: 18px; background: var(--wsp-card); }
@@ -79,7 +79,7 @@
 .lengths small { color: var(--wsp-muted); font-size: 11px; font-weight: 600; }
 .lengths button[aria-pressed="true"] { border-color: var(--wsp-accent); background: var(--wsp-accent-soft); color: var(--wsp-accent); }
 .lengths button[aria-pressed="true"] small { color: inherit; }
-.generate { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 11px 18px; border: 0; border-radius: 999px; background: var(--wsp-accent); color: #fff; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.generate { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 11px 18px; border: 0; border-radius: 999px; background: var(--wsp-primary); color: var(--wsp-primary-ink); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .generate:disabled { opacity: 0.5; cursor: default; }
 .error { margin: 0; color: var(--wsp-bad); font-size: 13px; }
 .notice { margin: 0; color: var(--wsp-good); font-size: 13px; }

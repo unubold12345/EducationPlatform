@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { EESH_DRILL_SIZE, SHARED_ENGLISH_DOMAINS, domainTrends, drillChoices, drillEligible, drillFilter, drillHref, drillValue, eeshProgress, formatRuns, pickDrill, topicsOf, weakest } from "../src/modules/eesh-workshop/contracts.ts";
 import { eeshInsights, eeshSubjects, eeshTopicIndex } from "../src/modules/eesh-workshop/insights.ts";
@@ -12,7 +12,7 @@ import { findExam } from "../src/modules/exams/definitions.ts";
 import { mockPractice } from "../src/modules/exam-practice/form.ts";
 import katex from "katex";
 import { READING_DOMAINS, READING_TIPS, TASK_SKIP_MAX, paperTasks, pickTask, readSkip, taskCounts, taskFilter, taskItem, taskKey, taskKindFor } from "../src/modules/eesh-workshop/tasks.ts";
-import { clockText, paceSummary, paceTarget, scorePlan } from "../src/modules/eesh-workshop/plan.ts";
+import { scorePlan } from "../src/modules/eesh-workshop/plan.ts";
 import { ChemError, balance, molarMass, parseFormula, subscripts } from "../src/modules/eesh-workshop/chem.ts";
 import { ELEMENTS } from "../src/modules/eesh-workshop/elements.ts";
 import { UNIT_TEMPLATES, checkUnit, formatNumber, parseNumber, unitTask } from "../src/modules/eesh-workshop/units.ts";
@@ -340,26 +340,20 @@ test("the figures and year-by-year pages use the drill's own rules", () => {
   assert.deepEqual(list, [...new Set(list)].sort(), "one question per year, oldest first");
   assert.ok(list.length >= 5);
   assert.deepEqual(drillFilter(insights, new URLSearchParams("all=1")), { all: true });
-  // The drill API takes a mixed set only for the pacing trainer and figures, and the year-by-year set for one topic.
+  // The drill API takes a mixed set only for the figures page, and the year-by-year set for one topic.
   const route = text("src/app/api/labs/eesh-drill/route.ts");
-  assert.match(route, /"all" in filter && mode !== "pace" && mode !== "figures"/);
+  assert.match(route, /"all" in filter && mode !== "figures"/);
   assert.match(route, /mode === "years" && !\("topic" in filter\)/);
 });
 
-test("the pacing trainer's target follows the latest paper, and its summary reads the times", () => {
-  assert.equal(paceTarget(eeshInsights("math").formats.at(-1)), 120);
-  for (const subject of SUBJECTS) assert.ok(paceTarget(eeshInsights(subject).formats.at(-1)) >= 40);
-  const slow = paceSummary(Array.from({ length: 10 }, () => ({ seconds: 200, answered: true, correct: false })), 120);
-  assert.equal(slow.slow, 10);
-  assert.equal(slow.slowWrong, 10);
-  assert.match(slow.advice[0], /удаан/);
-  const fast = paceSummary(Array.from({ length: 10 }, (_, i) => ({ seconds: 20, answered: i > 0, correct: i > 5 })), 120);
-  assert.equal(fast.skipped, 1);
-  assert.equal(fast.fastWrong, 5);
-  assert.equal(fast.correct, 4);
-  assert.equal(clockText(125), "2:05");
-  // The clock runs in the browser only: the answers go to the practice check API.
-  assert.match(text("src/modules/eesh-workshop/pace.tsx"), /\/api\/exam-practice\/\$\{item\.slug\}\/check/);
+test("Цагийн менежмент is the shared trainer: a whole paper on its printed time (owner 2026-11-24)", () => {
+  const page = text("src/app/labs/eesh/[subject]/pace/page.tsx");
+  assert.match(page, /<EeshFrame insights=\{insights\} current="pace"/);
+  assert.match(page, /<PaceTrainer exam=\{key\}/);
+  // The ten-question drill set and its own trainer are gone; the drill API refuses mode=pace.
+  assert.ok(!existsSync(new URL("../src/modules/eesh-workshop/pace.tsx", import.meta.url)));
+  assert.doesNotMatch(text("src/modules/eesh-workshop/contracts.ts"), /"pace"/);
+  assert.doesNotMatch(text("src/modules/eesh-workshop/plan.ts"), /paceTarget|paceSummary/);
 });
 
 test("the score planner ranks topics by the points they can add and reaches the target", () => {
@@ -502,7 +496,7 @@ test("each subject gets its Workshop pages, and every page keeps the checks on t
   assert.match(service, /if \(task\) await requirePractice\(userId, task\.slug\)/);
   assert.match(text("src/modules/eesh-workshop/task.tsx"), /\/api\/exam-practice\/\$\{task\.slug\}\/check/);
   // The client pieces get names, counts and their own data only.
-  for (const file of ["task.tsx", "pace.tsx", "plan-view.tsx", "tools.tsx"]) assert.doesNotMatch(text("src/modules/eesh-workshop/" + file), /insights|service|topic-index|catalog/, file);
+  for (const file of ["task.tsx", "plan-view.tsx", "tools.tsx"]) assert.doesNotMatch(text("src/modules/eesh-workshop/" + file), /insights|service|topic-index|catalog/, file);
   // No links to the other workshops on a workshop page (owner request 2026-11-21): the overview lists the subject's
   // Workshop pages, every other page links back to the overview.
   const frame = text("src/modules/eesh-workshop/frame.tsx");

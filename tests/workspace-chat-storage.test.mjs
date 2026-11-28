@@ -224,9 +224,9 @@ test("the browser keeps no chats of its own and moves its old ones once", () => 
   assert.match(store, /fitImportThread\(thread\)/);
   assert.match(store, /\.slice\(0, CHAT_STORE_LIMITS\.threads\)/, "the newest 30 move");
   assert.match(store, /export function useThreads\(userKey: string \| null\)/, "the sidebar's hook keeps its name");
+  // The "saved to your account" notes were removed on owner request (2026-11-26); nothing may claim browser-only storage.
   for (const path of ["src/modules/workspace/chat.tsx", "src/modules/workspace/home-switcher.tsx"]) {
     assert.doesNotMatch(text(path), /зөвхөн энэ хөтөчид|Зөвхөн энэ хөтөчид/, path);
-    assert.match(text(path), /бүртгэлд хадгалагд/, path);
   }
   assert.match(text("tests/exam_practice_smoke.py"), /"message":"Тусална уу","threadId":None,"after":0\}\)\.status==403/);
 });

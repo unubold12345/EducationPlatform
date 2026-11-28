@@ -20,8 +20,11 @@ export const isEnglishWordExam = (value: unknown): value is EnglishWordExam => E
 export const englishWordsPath = (exam: EnglishWordExam, level: EnglishWordLevel = "basic") =>
   `/labs/english-words?exam=${exam}${level === "basic" ? "" : "&level=" + level}`;
 
-/** `translation`: a short Mongolian equivalent; `meaning`: a Mongolian explanation in a sentence or two. */
-export type EnglishWord = { id: string; term: string; translation: string; meaning: string };
+/**
+ * `translation`: a short Mongolian equivalent; `meaning`: a Mongolian explanation in a sentence or two; `definition`: a short
+ * English learner's definition of the same sense (owner request 2026-11-29).
+ */
+export type EnglishWord = { id: string; term: string; translation: string; meaning: string; definition: string };
 export type EnglishLesson = { id: string; title: string; words: EnglishWord[] };
 export type EnglishDeck = { level: EnglishWordLevel; lessons: EnglishLesson[] };
 

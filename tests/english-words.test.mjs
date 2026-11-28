@@ -24,7 +24,7 @@ test("each level is 1,500 words in 30 lessons of 50, built from its list in orde
     for (const lesson of built.lessons) assert.equal(lesson.title, `${lesson.words[0].term} – ${lesson.words.at(-1).term}`);
     const source = list(level);
     assert.equal(source.length, 1500, level);
-    assert.deepEqual(words(level).map(word => [word.term, word.translation, word.meaning]), source, `${level}: run node scripts/build-english-decks.mjs`);
+    assert.deepEqual(words(level).map(word => [word.term, word.translation, word.meaning, word.definition]), source, `${level}: run node scripts/build-english-decks.mjs`);
     for (const word of words(level)) {
       assert.equal(word.id, createHash("sha1").update(word.term).digest("hex").slice(0, 10), word.term);
       assert.ok(!seen.has(word.term.toLowerCase()), `${word.term} is in both levels`);
@@ -40,6 +40,19 @@ test("every translation and meaning is Mongolian Cyrillic, short enough for the 
     assert.ok(word.translation.length <= 120 && word.translation !== word.meaning, word.term);
     assert.ok(word.meaning.length >= 15 && /[.!?]$/.test(word.meaning), word.term);
   }
+});
+
+test("every word has an English definition: one plain sentence that does not use the headword", () => {
+  const seen = new Map();
+  for (const level of ["basic", "pro"]) for (const word of words(level)) {
+    const definition = word.definition;
+    assert.ok(/^[A-Z][A-Za-z0-9 ,;:'()\-./%]*\.$/.test(definition) && definition.length >= 15 && definition.length <= 200, `${word.term}: ${definition}`);
+    assert.ok(!new RegExp(`(?<![A-Za-z])${word.term}(?![A-Za-z])`, "i").test(definition), `${word.term} defines itself`);
+    assert.ok(!seen.has(definition.toLowerCase()), `${word.term} has the same definition as ${seen.get(definition.toLowerCase())}`);
+    seen.set(definition.toLowerCase(), word.term);
+  }
+  const client = text("src/modules/english-words/client.tsx");
+  assert.match(client, /<span className=\{styles\.definition\} lang="en">\{word\.definition\}<\/span>/, "the card shows it, marked as English");
 });
 
 test("an add request is exactly { level, ids } with 1–50 distinct word ids", () => {

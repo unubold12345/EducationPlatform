@@ -12,8 +12,9 @@ import {
 import styles from "./english-words.module.css";
 
 // The English word deck page (Workshop → IELTS / TOEFL / SAT, owner request 2026-11-28): the level's lessons as a path, the
-// open lesson's words as cards with the Mongolian translation and meaning, and buttons that add a word or the whole lesson
-// to the student's Vocabulary bank, where the words are studied with cards and quizzes. Same look as the JLPT/HSK/TOPIK
+// open lesson's words as cards with the Mongolian translation, an English definition (2026-11-29) and the Mongolian
+// meaning, and buttons that add a word or the whole lesson to the student's Vocabulary bank, where the words are studied
+// with cards and quizzes. Same look as the JLPT/HSK/TOPIK
 // deck page (its styles), without a quiz of its own.
 const ring = (share: number) => ({ "--share": `${Math.round(share * 360)}deg` }) as CSSProperties;
 const API = "/api/labs/english-words";
@@ -124,6 +125,7 @@ export function EnglishWords({ exam, deck: content, access, initialSaved, bank: 
               <div className={styles.card}>
                 <span className={styles.term} lang="en">{word.term}</span>
                 <span className={styles.translation}>{word.translation}</span>
+                <span className={styles.definition} lang="en">{word.definition}</span>
                 <span className={styles.meaning}>{word.meaning}</span>
               </div>
               <div className={deck.wordFoot}>

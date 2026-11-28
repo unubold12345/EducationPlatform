@@ -37,6 +37,17 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
     word and a lesson, reload, the bank page, 400s, dark, 390/320 px with no sideways scroll;
   - `npm run check:all`.
 - Not checked: a full bank and a timed sitting in the browser, phones, Safari, hosted. The meanings have had no teacher review.
+- English definitions (owner request 2026-11-29, «Include english meaning of the words»):
+  - Each list line has a fourth field, a short English learner's definition of the sense the Mongolian teaches
+    (`definition` in the deck JSON). The build checks it: one plain-ASCII sentence of 15–200 characters with a capital and a
+    full stop that does not use the headword; the unit test also forbids two words sharing one.
+  - The card shows it under the translation (`lang="en"`), with the Mongolian meaning under a thin rule. The bank still
+    gets the translation only: it has no field for a definition.
+  - Drafted by four Claude Sonnet subagents from both Mongolian fields. 44 Basic definitions that added a sense the
+    Mongolian does not teach were rewritten (adopting a child, the capital city, a computer monitor and similar).
+  - Checked: `npm run check`; the 2026-11-28 Playwright run on dev 3008, extended to the definitions on all 50 Basic
+    lesson-1 cards and the first Pro card; light, dark, 390 and 320 px screenshots.
+  - Not checked: hosted. No teacher review; single-sense definitions were only spot-checked (40 random Basic entries).
 
 ### Workshop exam tabs and word decks (2026-11-18)
 

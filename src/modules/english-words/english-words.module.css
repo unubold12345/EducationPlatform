@@ -11,9 +11,11 @@
 .card { display: grid; align-content: start; gap: 4px; padding: 16px 16px 8px; }
 .term { color: var(--wsp-ink); font-size: 22px; font-weight: 650; line-height: 1.2; overflow-wrap: anywhere; }
 .translation { color: var(--wsp-accent); font-size: 15px; font-weight: 700; }
-/* The English definition first, then the Mongolian meaning under a thin rule. */
-.definition { margin-top: 2px; color: var(--wsp-ink); font-size: 13.5px; line-height: 1.45; }
-.meaning { margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--wsp-line); color: var(--wsp-text); font-size: 13.5px; line-height: 1.45; }
+/* One language at a time (owner request 2026-11-29): the Mongolian translation and meaning, or the English definition. */
+.definition { margin-top: 2px; color: var(--wsp-ink); font-size: 14.5px; line-height: 1.5; }
+.meaning { margin-top: 2px; color: var(--wsp-text); font-size: 13.5px; line-height: 1.45; }
+/* The language switch sits before the add-all button and wraps above it on a phone. */
+.actions { flex-wrap: wrap; align-items: center; }
 
 .add, .saved { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; border-radius: 10px; font: inherit; font-size: 13px; font-weight: 700; }
 .add { padding: 0 12px; border: 1px solid var(--wsp-line-strong); background: var(--wsp-card); color: var(--wsp-ink); cursor: pointer; }

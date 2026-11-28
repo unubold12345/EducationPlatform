@@ -1,0 +1,6 @@
+/* The Монгол / English switch for word meanings (2026-11-29); the same look as the English decks' level switch. */
+.gloss { display: inline-flex; flex: 0 0 auto; gap: 3px; width: fit-content; padding: 3px; border: 1px solid var(--wsp-line); border-radius: 12px; background: var(--wsp-chip); }
+.gloss button { min-height: 32px; padding: 0 13px; border: 0; border-radius: 9px; background: transparent; color: var(--wsp-muted); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.gloss button:hover { color: var(--wsp-ink); }
+.gloss button[aria-pressed="true"] { background: var(--wsp-card); color: var(--wsp-ink); box-shadow: 0 1px 3px rgb(0 0 0 / .12); }
+.gloss button:focus-visible { outline: 2px solid var(--wsp-accent); outline-offset: 1px; }

@@ -2,7 +2,7 @@
 // with which wrong options, and how a typed answer is judged. Pure and random-injectable, so the
 // shape is unit-tested. Grades go to the server afterwards as study progress, never as a score.
 
-import type { VocabularyWord } from "./contracts";
+import type { VocabularyWord, WordGloss } from "./contracts";
 import { isDue, isWeak, studyPriority } from "./study.ts";
 
 export const QUIZ_COUNTS = [10, 20, 30] as const;
@@ -38,7 +38,9 @@ export type QuizWord = Pick<VocabularyWord, "id" | "term" | "translation" | "exa
   // JLPT/HSK deck words (2026-11-18): the kana or pinyin reading, also accepted when typing the word, and the
   // language to read the term in (Chinese and Japanese share characters, so the script alone cannot tell).
   // `answers`: more spellings that count when the word is typed (a Japanese word's romaji: kazoku, shi/si…).
-  & { reading?: string | null; lang?: string; answers?: readonly string[] };
+  & { reading?: string | null; lang?: string; answers?: readonly string[] }
+  // `gloss: "en"`: `translation` holds the word's English definition (`withGloss`, the Vocabulary switch, 2026-11-29).
+  & { gloss?: WordGloss };
 export type QuizSpeech = { text: string; lang: string };
 export type QuizQuestion = {
   id: string;
@@ -239,12 +241,16 @@ export function buildQuiz(words: readonly QuizWord[], options: BuildOptions): Qu
   const picked = options.order === "smart" ? shuffle(ordered.slice(0, target), random) : ordered.slice(0, target);
   const questions: QuizQuestion[] = [];
 
-  /** Up to three wrong options: other words' values, nearest in deck and length first. */
-  function distractors(word: QuizWord, correct: string, side: (candidate: QuizWord) => string) {
+  /**
+   * Up to three wrong options: other words' values, nearest in deck and length first. Meanings come only from words shown
+   * in the same language, since an English definition among Mongolian translations (or the reverse) gives the answer away.
+   */
+  function distractors(word: QuizWord, correct: string, side: (candidate: QuizWord) => string, meanings: boolean) {
     const seen = new Set([normal(correct)]);
     const candidates: { value: string; rank: number }[] = [];
     for (const candidate of shuffle(bank, random)) {
       if (candidate.id === word.id) continue;
+      if (meanings && (candidate.gloss ?? "mn") !== (word.gloss ?? "mn")) continue;
       const value = side(candidate), key = normal(value);
       if (!key || seen.has(key)) continue;
       seen.add(key);
@@ -261,7 +267,9 @@ export function buildQuiz(words: readonly QuizWord[], options: BuildOptions): Qu
       ? (random() < 0.5 ? "term-to-translation" : "translation-to-term")
       : options.direction;
     const gap = clozeText(word.example, word.term);
-    const typed = (side: QuestionDirection) => (side === "term-to-translation" ? word.translation : word.term).length <= TYPING_MAX;
+    // Nobody types out an English definition, so such a word is typed only from its definition to the word.
+    const typed = (side: QuestionDirection) => side === "term-to-translation"
+      ? word.gloss !== "en" && word.translation.length <= TYPING_MAX : word.term.length <= TYPING_MAX;
     const fits: Record<QuizKind, boolean> = {
       choice: true,
       truefalse: true,
@@ -311,7 +319,7 @@ export function buildQuiz(words: readonly QuizWord[], options: BuildOptions): Qu
       questions.push({ ...base, kind, prompt: asking, options: [], answer: -1, accepted: [], claim: correct });
       continue;
     }
-    const wrong = distractors(word, correct, otherSide);
+    const wrong = distractors(word, correct, otherSide, side === "term-to-translation");
     if (!wrong.length) continue;
     if (kind === "truefalse") {
       const honest = random() < 0.5;

@@ -1,7 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
 import { Icon } from "@/modules/workspace/icons";
-import type { StudyUpdate, VocabularyWord } from "./contracts";
+import type { StudyUpdate, VocabularyWord, WordGloss } from "./contracts";
 import { isDue, studyPriority, type StudyGrade } from "./study";
 import { QUIZ_MIN_WORDS, speechFor } from "./quiz";
 import { failure, sendJson, VOCABULARY_API } from "./api";
@@ -15,8 +15,9 @@ import styles from "./vocabulary.module.css";
  * urgent first. A grade goes through the same review route as a quiz answer, so the server keeps the schedule.
  */
 export function StudyCard({ words, now, canSpeak, onStudied, onQuiz, reviewUrl = VOCABULARY_API + "/review" }: {
-  // JLPT/HSK deck words also carry a reading and a voice language (Workshop decks, 2026-11-18).
-  words: (VocabularyWord & { reading?: string | null; lang?: string })[]; now: number; canSpeak: (lang: string) => boolean;
+  // JLPT/HSK deck words also carry a reading and a voice language (Workshop decks, 2026-11-18). `gloss: "en"`: the
+  // translation is the word's English definition (the Vocabulary page's switch, `withGloss`, 2026-11-29).
+  words: (VocabularyWord & { reading?: string | null; lang?: string; gloss?: WordGloss })[]; now: number; canSpeak: (lang: string) => boolean;
   onStudied: (updates: StudyUpdate[]) => void; onQuiz: (launch: QuizLaunch) => void; reviewUrl?: string;
 }) {
   const [shown, setShown] = useState<string | null>(null);
@@ -65,7 +66,7 @@ export function StudyCard({ words, now, canSpeak, onStudied, onQuiz, reviewUrl =
         </p>
         {revealed ? <>
           {word.reading && word.reading !== word.term ? <p className={styles.studyReading}>{word.reading}</p> : null}
-          <p className={styles.studyAnswer}>{word.translation}</p>
+          <p className={styles.studyAnswer} lang={word.gloss === "en" ? "en" : undefined}>{word.translation}</p>
           {word.example ? <p className={styles.studyExample}>“{word.example}”</p> : null}
         </> : <Level word={word} now={now} />}
       </div>

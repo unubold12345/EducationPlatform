@@ -52,7 +52,25 @@ test("every word has an English definition: one plain sentence that does not use
     seen.set(definition.toLowerCase(), word.term);
   }
   const client = text("src/modules/english-words/client.tsx");
-  assert.match(client, /<span className=\{styles\.definition\} lang="en">\{word\.definition\}<\/span>/, "the card shows it, marked as English");
+  assert.match(client, /\{gloss === "en" \? <span className=\{styles\.definition\} lang="en">\{word\.definition\}<\/span> : <>/,
+    "the card shows it in English, marked as English, and the Mongolian translation and meaning otherwise");
+  assert.match(client, /<GlossSwitch gloss=\{gloss\} onChange=\{setGloss\} \/>/);
+});
+
+test("the Vocabulary bank shows the deck's English definition for words added from the decks, under one shared switch", async () => {
+  const { englishDefinition } = await import("../src/modules/english-words/content.ts");
+  const first = words("basic")[0], last = words("pro").at(-1);
+  assert.equal(englishDefinition(first.term), first.definition);
+  assert.equal(englishDefinition("  " + last.term.toUpperCase() + " "), last.definition, "found by the folded term");
+  assert.equal(englishDefinition("not a deck word"), null);
+  const service = text("src/modules/vocabulary/service.ts");
+  assert.match(service, /definition: row\.sourceName === ENGLISH_BANK_SOURCE \? englishDefinition\(row\.term\) : null,/, "only words that came from the decks");
+  const gloss = text("src/modules/vocabulary/gloss.tsx");
+  assert.match(gloss, /useSyncExternalStore\(subscribe, stored, \(\): WordGloss => "mn"\)/, "Mongolian until this browser chose English");
+  const vocabulary = text("src/modules/vocabulary/client.tsx");
+  assert.match(vocabulary, /<Quiz userId=\{userId\} words=\{glossed\}/);
+  assert.match(vocabulary, /<StudyCard words=\{glossed\}/);
+  assert.match(vocabulary, /<Library words=\{words\}/, "an edit starts from the saved translation, not the shown meaning");
 });
 
 test("an add request is exactly { level, ids } with 1–50 distinct word ids", () => {

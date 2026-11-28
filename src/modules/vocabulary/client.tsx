@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Icon } from "@/modules/workspace/icons";
 import {
-  bankFullMessage, VOCABULARY_LIMITS, VOCABULARY_SPACE, vocabularyUpgrade,
+  bankFullMessage, VOCABULARY_LIMITS, VOCABULARY_SPACE, vocabularyUpgrade, withGloss,
   type DeckColor, type StudyUpdate, type VocabularyDeck, type VocabularySpace, type VocabularyWord,
 } from "./contracts";
 import { SpacePanel } from "./space-panel";
@@ -14,6 +14,7 @@ import { Library, type LibraryActions, type QuizLaunch, type WordEdit } from "./
 import { ImportPanel, scanKey, type SavedImport } from "./import-panel";
 import { Quiz } from "./quiz-view";
 import { StudyCard } from "./study-card";
+import { useGloss } from "./gloss";
 import { ConfirmModal, Modal, type Confirm, type ConfirmRequest } from "./modal";
 import styles from "./vocabulary.module.css";
 
@@ -36,6 +37,9 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
   const [asking, setAsking] = useState<{ request: ConfirmRequest; answer: (value: string | null) => void } | null>(null);
   const confirm: Confirm = request => new Promise(resolve => setAsking({ request, answer: resolve }));
   const { canSpeak } = useVoices();
+  // Mongolian or English meanings (owner request 2026-11-29); the study card and the quiz get the words as shown.
+  const [gloss, setGloss] = useGloss();
+  const glossed = useMemo(() => withGloss(words, gloss), [words, gloss]);
 
   // A file scan that was not saved yet reopens its review list.
   useEffect(() => {
@@ -169,7 +173,7 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
     ok(`${saved.added} үг ${saved.deck ? `“${saved.deck.name}” багцад ` : "таны санд "}нэмэгдлээ.${extra ? " " + extra : ""}`);
   }
 
-  if (quiz) return <Quiz userId={userId} words={words} decks={decks} launch={quiz} now={now}
+  if (quiz) return <Quiz userId={userId} words={glossed} decks={decks} launch={quiz} now={now}
     onExit={() => { setQuiz(null); setNow(Date.now()); }} onStudied={applyStudy} onStar={ids => actions.star(ids, true)} />;
 
   return <div className={`wsp-page ${styles.page}`}>
@@ -179,7 +183,7 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
 
     {/* Study first (owner request 2026-11-15): the card to turn over leads the page, the figures sit beside it. */}
     <div className={styles.top}>
-    <StudyCard words={words} now={now} canSpeak={canSpeak} onStudied={applyStudy} onQuiz={openQuiz} />
+    <StudyCard words={glossed} now={now} canSpeak={canSpeak} onStudied={applyStudy} onQuiz={openQuiz} />
     <div className={styles.stats}>
       <div className={`${styles.stat} ${full ? styles.statFull : ""}`} data-stat="total" aria-label={`${words.length} / ${limit} хадгалсан үг`}>
         <span>Хадгалсан үг</span><strong>{number(words.length)}</strong><small>{number(limit)} хүртэл</small>
@@ -213,7 +217,8 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
       onBought={(next, added) => { setSpace(next); setPanel(null); ok(added ? `Үгсийн сангийн багтаамж ${number(added)} үгээр нэмэгдлээ. Одоо ${number(next.limit)} үг хадгална.` : `Энэ худалдан авалт аль хэдийн хийгдсэн. Багтаамж ${number(next.limit)} үг.`); }} /> : null}
     {asking ? <ConfirmModal request={asking.request} onAnswer={value => { asking.answer(value); setAsking(null); }} /> : null}
 
-    <Library words={words} decks={decks} now={now} canSpeak={canSpeak} actions={actions} onAdd={() => toggle("add")} onImport={() => toggle("import")} />
+    <Library words={words} decks={decks} now={now} canSpeak={canSpeak} actions={actions} onAdd={() => toggle("add")} onImport={() => toggle("import")}
+      gloss={gloss} onGloss={setGloss} />
   </div>;
 }
 

@@ -4,6 +4,7 @@ import { useState, type CSSProperties } from "react";
 import { Icon } from "@/modules/workspace/icons";
 import { failure, sendJson, type Notice } from "@/modules/vocabulary/api";
 import { speak, useVoices } from "@/modules/vocabulary/speech";
+import { GlossSwitch, useGloss } from "@/modules/vocabulary/gloss";
 import deck from "@/modules/language-decks/deck-page.module.css";
 import {
   ENGLISH_BANK_DECK, ENGLISH_WORD_LEVELS, englishWordsPath, findEnglishWordLevel,
@@ -12,10 +13,10 @@ import {
 import styles from "./english-words.module.css";
 
 // The English word deck page (Workshop → IELTS / TOEFL / SAT, owner request 2026-11-28): the level's lessons as a path, the
-// open lesson's words as cards with the Mongolian translation, an English definition (2026-11-29) and the Mongolian
-// meaning, and buttons that add a word or the whole lesson to the student's Vocabulary bank, where the words are studied
-// with cards and quizzes. Same look as the JLPT/HSK/TOPIK
-// deck page (its styles), without a quiz of its own.
+// open lesson's words as cards, and buttons that add a word or the whole lesson to the student's Vocabulary bank, where the
+// words are studied with cards and quizzes. A card shows one language at a time (owner request 2026-11-29): the Mongolian
+// translation and meaning by default, or the English definition, by a switch that the Vocabulary page shares. Same look as
+// the JLPT/HSK/TOPIK deck page (its styles), without a quiz of its own.
 const ring = (share: number) => ({ "--share": `${Math.round(share * 360)}deg` }) as CSSProperties;
 const API = "/api/labs/english-words";
 const LANG = "en-US";
@@ -30,6 +31,7 @@ export function EnglishWords({ exam, deck: content, access, initialSaved, bank: 
   const [busy, setBusy] = useState<string | null>(null);
   const [notice, setNotice] = useState<Notice | null>(null);
   const { canSpeak } = useVoices();
+  const [gloss, setGloss] = useGloss();
   const voiced = canSpeak(LANG);
   const level = findEnglishWordLevel(content.level);
   const words = content.lessons.flatMap(lesson => lesson.words);
@@ -107,7 +109,8 @@ export function EnglishWords({ exam, deck: content, access, initialSaved, bank: 
             <h2 lang="en">{current.title}</h2>
             <p className={deck.lessonMeta}>{current.words.length} үг · {inBank(current.words)} үгсийн санд</p>
           </div>
-          <div className={deck.lessonActions}>
+          <div className={`${deck.lessonActions} ${styles.actions}`}>
+            <GlossSwitch gloss={gloss} onChange={setGloss} />
             <button type="button" className={`${deck.primary} ${styles.addAll}`} disabled={!missing.length || full || busy !== null} aria-busy={busy === "lesson"}
               onClick={() => add(missing.map(word => word.id), "lesson")}>
               <Icon name={missing.length ? "plus" : "check"} size={17} />{missing.length ? `Хичээлийн үгсийг нэмэх (${missing.length})` : "Бүгд үгсийн санд"}
@@ -124,9 +127,10 @@ export function EnglishWords({ exam, deck: content, access, initialSaved, bank: 
             return <li key={word.id} data-saved={isSaved ? "true" : undefined}>
               <div className={styles.card}>
                 <span className={styles.term} lang="en">{word.term}</span>
-                <span className={styles.translation}>{word.translation}</span>
-                <span className={styles.definition} lang="en">{word.definition}</span>
-                <span className={styles.meaning}>{word.meaning}</span>
+                {gloss === "en" ? <span className={styles.definition} lang="en">{word.definition}</span> : <>
+                  <span className={styles.translation}>{word.translation}</span>
+                  <span className={styles.meaning}>{word.meaning}</span>
+                </>}
               </div>
               <div className={deck.wordFoot}>
                 {isSaved ? <span className={styles.saved}><Icon name="check" size={15} />Үгсийн санд</span>
@@ -142,7 +146,7 @@ export function EnglishWords({ exam, deck: content, access, initialSaved, bank: 
           {index > 0 ? <button type="button" className={deck.secondary} onClick={() => goLesson(content.lessons[index - 1].id)}>← Өмнөх хичээл</button> : <span />}
           {index < content.lessons.length - 1 ? <button type="button" className={deck.secondary} onClick={() => goLesson(content.lessons[index + 1].id)}>Дараах хичээл →</button> : null}
         </div>
-        <p className={deck.fine}>Нэмсэн үг англи үг, монгол орчуулгатайгаа «{ENGLISH_BANK_DECK[content.level]}» багцад орж, Үгсийн сангийн карт ба quiz-д давтагдана. Таны үгсийн сан: {number(bank.total)} / {number(bank.limit)} үг.</p>
+        <p className={deck.fine}>Нэмсэн үг монгол орчуулга, англи тайлбартайгаа «{ENGLISH_BANK_DECK[content.level]}» багцад орж, Үгсийн сангийн карт ба quiz-д давтагдана. Таны үгсийн сан: {number(bank.total)} / {number(bank.limit)} үг.</p>
       </main>
     </div>
   </div>;

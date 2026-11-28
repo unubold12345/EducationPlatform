@@ -41,13 +41,33 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   - Each list line has a fourth field, a short English learner's definition of the sense the Mongolian teaches
     (`definition` in the deck JSON). The build checks it: one plain-ASCII sentence of 15–200 characters with a capital and a
     full stop that does not use the headword; the unit test also forbids two words sharing one.
-  - The card shows it under the translation (`lang="en"`), with the Mongolian meaning under a thin rule. The bank still
-    gets the translation only: it has no field for a definition.
+  - Shown by a language switch since the same day's second request (below); the first version showed it under the
+    translation with the Mongolian meaning under a thin rule.
   - Drafted by four Claude Sonnet subagents from both Mongolian fields. 44 Basic definitions that added a sense the
     Mongolian does not teach were rewritten (adopting a child, the capital city, a computer monitor and similar).
   - Checked: `npm run check`; the 2026-11-28 Playwright run on dev 3008, extended to the definitions on all 50 Basic
     lesson-1 cards and the first Pro card; light, dark, 390 and 320 px screenshots.
   - Not checked: hosted. No teacher review; single-sense definitions were only spot-checked (40 random Basic entries).
+- Монгол / English switch and definitions in Vocabulary (owner request 2026-11-29, «add the english definition to
+  vocabulary too, do not show mn and en translation together, put option that changes every word to english, default is
+  mongolia»):
+  - `GlossSwitch` and `useGloss` (`src/modules/vocabulary/gloss.tsx`): one choice per browser in localStorage
+    (`education-word-gloss-v1`), shared by the deck page and the Vocabulary page; Mongolian when nothing is stored.
+  - Deck page: the switch sits before the add-lesson button. Mongolian shows the translation and the Mongolian meaning;
+    English shows only the definition.
+  - Vocabulary: words whose source is «Workshop · академик үгс» get `definition`, read from the deck by the folded term in
+    `publicWord` (`englishDefinition` in `english-words/content.ts`). Nothing is stored and there is no migration, so words
+    added earlier have it too. A word typed in by hand has none, even when it is a deck word, because its sense may differ.
+  - In English the list, the search, the study card and the quiz use the definition where there is one (`withGloss`); other
+    words keep their translation. The switch shows once a word has a definition. Editing a word still starts from its
+    translation.
+  - Quiz: meaning options come only from words shown in the same language, so a definition never sits among Mongolian
+    translations; a definition is never asked to be typed; a prompt over 60 characters uses the sentence size.
+  - The mobile route `src/app/api/mobile/vocabulary` (another agent's area, not changed) now also returns `definition`.
+  - Checked: `npm run check -- vocabulary decks` (build, the Vocabulary and JLPT/HSK deck browser suites); a Playwright
+    run on dev 3008 (free bank without the switch, deck page in both
+    languages and after reload, Vocabulary list, study card, search, edit form, three quizzes, 390 and 320 px, dark).
+  - Not checked: hosted; the mobile app.
 
 ### Workshop exam tabs and word decks (2026-11-18)
 

@@ -401,10 +401,11 @@ export function Quiz({ userId, words, decks, launch, now, onExit, onStudied, onS
     <div className={styles.studyBar}><span className={styles.track} aria-hidden="true"><i style={{ width: Math.round(((run.index + (answered ? 1 : 0)) / run.questions.length) * 100) + "%" }} /></span></div>
     {timed ? <div key={question.id} className={styles.timer} aria-hidden="true"><i style={{ animationDuration: settings.timer + "s" }} /></div> : null}
 
+    {/* A gap-fill sentence or a long meaning (an English definition, 2026-11-29) is set at the sentence size, not the word size. */}
     <section className={styles.questionCard} aria-labelledby="quiz-question" data-kind={question.kind}>
       <p className={styles.questionLead}><Glyph name={KIND_GLYPH[question.kind]} size={15} />{questionLead(question.direction, question.kind)}{question.retry ? <em>Дахин асууж байна</em> : null}</p>
       <div className={styles.promptRow}>
-        <h1 id="quiz-question" className={`keep-case ${styles.questionPrompt} ${question.kind === "cloze" ? styles.promptSentence : ""}`}>{hiddenPrompt ? "🔊" : question.prompt}</h1>
+        <h1 id="quiz-question" className={`keep-case ${styles.questionPrompt} ${question.kind === "cloze" || question.prompt.length > 60 ? styles.promptSentence : ""}`}>{hiddenPrompt ? "🔊" : question.prompt}</h1>
         {mayHear && voiced ? <button type="button" className={styles.speakBig} onClick={() => speak(voiced.text, voiced.lang)} aria-label="Дуудлагыг сонсох" title="Сонсох"><Icon name="sound" size={19} /></button> : null}
       </div>
       {question.kind === "truefalse" ? <p className={styles.claim}><span>=</span>{question.claim}</p> : null}

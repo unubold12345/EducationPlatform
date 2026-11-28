@@ -63,7 +63,28 @@ export type VocabularyWord = {
   wrong: number;
   reviewedAt: string | null;
   dueAt: string | null;
+  /**
+   * The English learner's definition of a word added from a Workshop English deck (owner request 2026-11-29). The server
+   * reads it from the deck by the word's term; it is not stored and never comes from the browser. Other words have none.
+   */
+  definition?: string | null;
 };
+/**
+ * The language word meanings are shown in (owner request 2026-11-29: Mongolian and English not side by side, one switch,
+ * Mongolian by default). In English a word with a definition shows it in place of its translation; the others keep theirs.
+ */
+export const WORD_GLOSSES = ["mn", "en"] as const;
+export type WordGloss = (typeof WORD_GLOSSES)[number];
+export const isWordGloss = (value: unknown): value is WordGloss => (WORD_GLOSSES as readonly unknown[]).includes(value);
+export const glossOf = (word: Pick<VocabularyWord, "translation" | "definition">, gloss: WordGloss) =>
+  gloss === "en" && word.definition ? word.definition : word.translation;
+/**
+ * The words as the study card and the quiz show them: in English a definition takes the translation's place and the word
+ * is marked `gloss: "en"`, so the quiz offers wrong options in the same language. Display only, never for an edit.
+ */
+export function withGloss<T extends Pick<VocabularyWord, "translation" | "definition">>(words: T[], gloss: WordGloss): T[] {
+  return gloss === "en" ? words.map(word => word.definition ? { ...word, translation: word.definition, gloss: "en" as const } : word) : words;
+}
 export type VocabularyDeck = { id: string; name: string; color: DeckColor; createdAt: string };
 /** What a quiz session sends back: one grade per word. */
 export type ReviewResult = { id: string; grade: StudyGrade };

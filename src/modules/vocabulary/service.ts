@@ -17,6 +17,8 @@ import {
 } from "./contracts";
 import { nextStudy, type StudyGrade } from "./study";
 import { aiFetch } from "@/modules/ai-usage/server";
+import { ENGLISH_BANK_SOURCE } from "@/modules/english-words/catalog";
+import { englishDefinition } from "@/modules/english-words/content";
 
 const LEASE_MS = 240_000;
 const DAILY_LIMIT = VOCABULARY_LIMITS.dailyImports;
@@ -33,6 +35,8 @@ type WordRow = {
 };
 type DeckRow = { id: string; name: string; color: string; createdAt: Date };
 
+// A word added from the Workshop English decks carries the deck's English definition (owner request 2026-11-29). It is
+// read from the deck by the term, not stored, so words added before 2026-11-29 have it too; other words have none.
 const publicWord = (row: WordRow): VocabularyWord => ({
   id: row.id,
   term: row.term,
@@ -47,6 +51,7 @@ const publicWord = (row: WordRow): VocabularyWord => ({
   wrong: row.wrong,
   reviewedAt: row.reviewedAt?.toISOString() ?? null,
   dueAt: row.dueAt?.toISOString() ?? null,
+  definition: row.sourceName === ENGLISH_BANK_SOURCE ? englishDefinition(row.term) : null,
 });
 const publicDeck = (row: DeckRow): VocabularyDeck => ({
   id: row.id, name: row.name, color: isDeckColor(row.color) ? row.color : "blue", createdAt: row.createdAt.toISOString(),

@@ -34,6 +34,8 @@
 .studyTerm > span { min-width: 0; overflow-wrap: anywhere; }
 .studyReading { margin: 0; color: var(--wsp-muted); font-size: 15px; font-weight: 600; }
 .studyAnswer { margin: 0; color: var(--wsp-accent); font-size: clamp(18px, 2.6vw, 22px); font-weight: 650; line-height: 1.4; overflow-wrap: anywhere; }
+/* An English definition is a sentence, not a word: smaller, and kept to a readable line length. */
+.studyAnswer[lang="en"] { max-width: 46ch; font-size: clamp(16px, 2vw, 18px); font-weight: 600; line-height: 1.5; }
 .studyExample { max-width: 54ch; margin: 0; color: var(--wsp-muted); font-size: 13.5px; font-style: italic; line-height: 1.55; overflow-wrap: anywhere; }
 .studyGrade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(460px, 100%); margin: 0 auto; }
 .studyGrade button { min-height: 46px; font-size: 14px; }

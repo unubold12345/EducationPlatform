@@ -56,7 +56,8 @@ export async function openEnglishWords(userId: string, level: EnglishWordLevel):
 /**
  * Adds deck words to the student's Vocabulary bank: `{ level, ids }`, at most a lesson's words. The words come from the
  * server's deck, never from the request; the bank's own rules apply (words already saved are skipped, the bank size is
- * enforced). They go into one bank deck per level with the Mongolian translation; the meaning stays on the deck page.
+ * enforced). They go into one bank deck per level with the Mongolian translation; the bank shows the deck's English
+ * definition beside it (read by term in the vocabulary service), and the Mongolian meaning stays on the deck page.
  */
 export async function addEnglishWords(userId: string, body: unknown): Promise<EnglishAddReply> {
   const input = readEnglishAdd(body);

@@ -2,7 +2,8 @@
 // assets/language-decks, which the build already traces for every route (next.config.ts).
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { EnglishDeck, EnglishWord, EnglishWordLevel } from "./catalog.ts";
+import { ENGLISH_WORD_LEVELS, type EnglishDeck, type EnglishWord, type EnglishWordLevel } from "./catalog.ts";
+import { termKey } from "../vocabulary/contracts.ts";
 
 const cache = new Map<EnglishWordLevel, { deck: EnglishDeck; byId: Map<string, EnglishWord> }>();
 
@@ -22,3 +23,10 @@ export const englishDeck = (level: EnglishWordLevel): EnglishDeck => load(level)
 export const englishWords = (level: EnglishWordLevel, ids: readonly string[]): EnglishWord[] =>
   ids.flatMap(id => load(level).byId.get(id) ?? []);
 export const englishWordCount = (level: EnglishWordLevel) => load(level).byId.size;
+
+let definitions: Map<string, string> | undefined;
+/** A deck word's English definition by its folded term (no word is in both levels), for the Vocabulary bank; null otherwise. */
+export function englishDefinition(term: string) {
+  definitions ??= new Map(ENGLISH_WORD_LEVELS.flatMap(level => [...load(level.id).byId.values()].map(word => [termKey(word.term), word.definition] as const)));
+  return definitions.get(termKey(term)) ?? null;
+}

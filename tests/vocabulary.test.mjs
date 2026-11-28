@@ -7,7 +7,7 @@ import {
   isImportKind, isImportLanguage, isImportLevel, isVocabularyId,
   parseGeneratedWords, readBulkRequest, readDeckFields, readImportCount, readReview, readSpaceRequest, readWordFields, readWordsJson, termKey, vocabularyCapacity,
   MAX_EXTRA_WORDS, VOCABULARY_SPACE,
-  vocabularyMessages, vocabularyUpgrade,
+  vocabularyMessages, vocabularyUpgrade, WORD_GLOSSES, glossOf, isWordGloss, withGloss,
 } from "../src/modules/vocabulary/contracts.ts";
 import { allPlans, subscriptionPlans } from "../src/modules/subscriptions/plans.ts";
 import {
@@ -466,6 +466,42 @@ test("duplicate meanings reduce options instead of breaking the quiz", () => {
   const nine = buildQuiz(healthy, { count: 20, direction: "mixed", random: seeded(9) });
   assert.equal(nine.length, 10);
   for (const item of nine) assert.equal(item.options.length, 4, "ten distinct words give four options");
+});
+
+test("English meanings replace the translation only when chosen, and a quiz keeps each question in one language", () => {
+  const defined = { id: "d1", term: "abandon", translation: "орхих", definition: "To leave someone or something behind for good.", example: null };
+  const plain = { id: "p1", term: "scarce", translation: "ховор", example: null };
+  assert.deepEqual(WORD_GLOSSES, ["mn", "en"]);
+  assert.ok(isWordGloss("en") && isWordGloss("mn") && !isWordGloss("ja") && !isWordGloss(null));
+  assert.equal(glossOf(defined, "mn"), "орхих", "Mongolian is the default meaning");
+  assert.equal(glossOf(defined, "en"), defined.definition);
+  assert.equal(glossOf(plain, "en"), "ховор", "a word without a definition keeps its translation");
+  const list = [defined, plain];
+  assert.equal(withGloss(list, "mn"), list, "Mongolian changes nothing");
+  const shown = withGloss(list, "en");
+  assert.deepEqual(shown[0], { ...defined, translation: defined.definition, gloss: "en" });
+  assert.equal(shown[1], plain);
+  assert.equal(defined.translation, "орхих", "the saved word itself is not changed");
+
+  // Four words with a definition and four without: no question puts an English definition beside a Mongolian translation.
+  const english = [
+    ["abandon", "To leave someone or something behind for good."], ["acquire", "To get or gain something over time."],
+    ["coherent", "Clear and logical, with parts that fit together."], ["derive", "To get something from a source or origin."],
+  ].map(([term, definition], index) => ({ id: "e" + index, term, translation: "орчуулга " + index, definition, example: null }));
+  const bank = withGloss([...english, ...words.slice(0, 4)], "en");
+  const isDefinition = value => english.some(word => word.definition === value);
+  let checked = 0;
+  for (let seed = 1; seed <= 40; seed++) {
+    for (const item of buildQuiz(bank, { count: 8, direction: "mixed", kinds: QUIZ_KINDS, random: seeded(seed), canSpeak: () => true })) {
+      const fromDeck = english.some(word => word.id === item.wordId);
+      if (item.direction !== "term-to-translation") continue;
+      if (item.kind === "truefalse") assert.equal(isDefinition(item.claim), fromDeck, item.claim);
+      else if (item.options.length) assert.ok(item.options.every(value => isDefinition(value) === fromDeck), JSON.stringify(item.options));
+      if (fromDeck) assert.notEqual(item.kind, "typing", "a definition is never typed out");
+      checked++;
+    }
+  }
+  assert.ok(checked > 100, "enough questions asked for a meaning");
 });
 
 test("document text and file names keep their old bounds", () => {

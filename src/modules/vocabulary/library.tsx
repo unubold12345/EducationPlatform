@@ -1,12 +1,13 @@
 "use client";
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
 import { Icon } from "@/modules/workspace/icons";
-import { DECK_COLORS, VOCABULARY_LIMITS, type DeckColor, type VocabularyDeck, type VocabularyWord } from "./contracts";
+import { DECK_COLORS, VOCABULARY_LIMITS, glossOf, type DeckColor, type VocabularyDeck, type VocabularyWord, type WordGloss } from "./contracts";
 import { isDue, isWeak, studyStatus, STUDY_BOX_MAX, type StudyStatus } from "./study";
 import { speechFor, type QuizScope } from "./quiz";
 import { speak } from "./speech";
 import { readStored, writeStored } from "./api";
 import { Glyph } from "./glyphs";
+import { GlossSwitch } from "./gloss";
 import type { Confirm, ConfirmRequest } from "./modal";
 import styles from "./vocabulary.module.css";
 
@@ -78,9 +79,11 @@ function sortWords(words: VocabularyWord[], sort: SortKey, now: number) {
   return copy.sort((a, b) => rank(a) - rank(b) || time(a.dueAt) - time(b.dueAt));
 }
 
-export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport }: {
+export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport, gloss, onGloss }: {
   words: VocabularyWord[]; decks: VocabularyDeck[]; now: number; canSpeak: (lang: string) => boolean;
   actions: LibraryActions; onAdd: () => void; onImport: () => void;
+  /** Mongolian or English meanings (2026-11-29); the switch shows once a word has an English definition. */
+  gloss: WordGloss; onGloss: (gloss: WordGloss) => void;
 }) {
   const [deck, setDeck] = useState<DeckFilter>("all");
   const [status, setStatus] = useState<StatusFilter>("all");
@@ -102,6 +105,7 @@ export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport 
   }, []);
 
   const activeDeck = decks.find(item => item.id === deck) ?? null;
+  const defined = useMemo(() => words.some(word => word.definition), [words]);
   // A deck deleted while it was open falls back to every word.
   const scope: DeckFilter = BUILT_IN.has(deck) || activeDeck ? deck : "all";
   const deckById = useMemo(() => new Map(decks.map(item => [item.id, item])), [decks]);
@@ -122,9 +126,9 @@ export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport 
   const filtered = useMemo(() => {
     const needle = query.trim().toLocaleLowerCase();
     const list = inScope.filter(word => matches(word, status, now)
-      && (!needle || [word.term, word.translation, word.example ?? "", word.sourceName ?? ""].some(value => value.toLocaleLowerCase().includes(needle))));
+      && (!needle || [word.term, word.translation, glossOf(word, gloss), word.example ?? "", word.sourceName ?? ""].some(value => value.toLocaleLowerCase().includes(needle))));
     return sortWords(list, sort, now);
-  }, [inScope, status, query, sort, now]);
+  }, [inScope, status, query, sort, now, gloss]);
 
   const size = VOCABULARY_LIMITS.pageSize;
   const pages = Math.max(1, Math.ceil(filtered.length / size));
@@ -194,6 +198,7 @@ export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport 
         <p>{narrowed || scope !== "all" ? `${filtered.length} / ${words.length} үг` : `${words.length} үг`}</p>
       </div>
       <div className={styles.libraryActions}>
+        {defined ? <GlossSwitch gloss={gloss} onChange={onGloss} /> : null}
         <button type="button" className={styles.ghost} onClick={onImport} aria-haspopup="dialog"><Glyph name="upload" size={16} />Файлаас оруулах</button>
         <button type="button" className={styles.primary} onClick={onAdd} aria-haspopup="dialog"><Icon name="plus" size={16} />Үг нэмэх</button>
       </div>
@@ -284,7 +289,7 @@ export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport 
           </div>
           <ul className={view === "cards" ? styles.cards : styles.rows}>
             {shown.map(word => <WordRow key={word.id} word={word} deck={word.deckId ? deckById.get(word.deckId) ?? null : null} decks={decks} now={now}
-              showDeck={scope === "all" || scope === "starred"} selected={selected.has(word.id)} onToggle={() => toggle(word.id)} canSpeak={canSpeak} actions={actions} />)}
+              showDeck={scope === "all" || scope === "starred"} selected={selected.has(word.id)} onToggle={() => toggle(word.id)} canSpeak={canSpeak} actions={actions} gloss={gloss} />)}
           </ul>
           {pages > 1 ? <nav className={styles.pager} aria-label="Хуудаслалт">
             <button type="button" className={styles.ghost} onClick={() => setPage(current - 1)} disabled={current === 0}><Icon name="back" size={15} />Өмнөх</button>
@@ -362,9 +367,9 @@ export function Level({ word, now }: { word: Pick<VocabularyWord, "box" | "corre
   </span>;
 }
 
-function WordRow({ word, deck, decks, now, showDeck, selected, onToggle, canSpeak, actions }: {
+function WordRow({ word, deck, decks, now, showDeck, selected, onToggle, canSpeak, actions, gloss }: {
   word: VocabularyWord; deck: VocabularyDeck | null; decks: VocabularyDeck[]; now: number; showDeck: boolean;
-  selected: boolean; onToggle: () => void; canSpeak: (lang: string) => boolean; actions: LibraryActions;
+  selected: boolean; onToggle: () => void; canSpeak: (lang: string) => boolean; actions: LibraryActions; gloss: WordGloss;
 }) {
   const [editing, setEditing] = useState(false);
   const [term, setTerm] = useState(word.term);
@@ -418,7 +423,7 @@ function WordRow({ word, deck, decks, now, showDeck, selected, onToggle, canSpea
       {voiced ? <button type="button" className={styles.speak} onClick={() => speak(voiced.text, voiced.lang)} aria-label={`${word.term} үгийг сонсох`} title="Сонсох"><Icon name="sound" size={15} /></button> : null}
     </div>
     <div className={styles.wordMeaning}>
-      <p className={styles.translation}>{word.translation}</p>
+      <p className={styles.translation} lang={gloss === "en" && word.definition ? "en" : undefined}>{glossOf(word, gloss)}</p>
       {word.example ? <p className={styles.example}>“{word.example}”</p> : null}
       {error ? <p className={styles.error} role="alert">{error}</p> : null}
     </div>

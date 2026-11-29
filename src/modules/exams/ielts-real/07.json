@@ -1,0 +1,719 @@
+{
+ "source": "",
+ "listening": [
+  {
+   "id": "il-07-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Booking a medical check-up\nMr. Jones moved to Los Angeles: Choose the correct letter, A, B or C.",
+   "options": [
+    "two weeks ago",
+    "three weeks ago",
+    "two days ago"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "two days ago"
+   ],
+   "explanation": "Answer: two days ago"
+  },
+  {
+   "id": "il-07-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nWhen does Mr. Jones have to go to his office? ____: Answer the questions. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "next Monday",
+    "Monday"
+   ],
+   "explanation": "Answer: next Monday"
+  },
+  {
+   "id": "il-07-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Booking a medical check-up\nMr. Jones works for a(n): Choose the correct letter, A, B or C.",
+   "options": [
+    "insurance company",
+    "medical company",
+    "real estate company"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "real estate company"
+   ],
+   "explanation": "Answer: real estate company"
+  },
+  {
+   "id": "il-07-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nMr. Jones' appointment with the doctor is at ____ a.m.: Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "9",
+    "nine",
+    "9.00",
+    "9:00",
+    "9 am",
+    "9 a.m."
+   ],
+   "explanation": "Answer: 9"
+  },
+  {
+   "id": "il-07-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nThe appointment is on ____.: Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Thursday"
+   ],
+   "explanation": "Answer: Thursday"
+  },
+  {
+   "id": "il-07-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nTests the insurance company requires — blood pressure, standard blood and urine tests, ____ levels: Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "cholesterol"
+   ],
+   "explanation": "Answer: cholesterol"
+  },
+  {
+   "id": "il-07-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nTests the insurance company requires — an ____ and checks for diabetes: Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "ECG",
+    "an ECG"
+   ],
+   "explanation": "Answer: ECG"
+  },
+  {
+   "id": "il-07-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nTests the insurance company requires — checks for diabetes and ____: Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "heart disease"
+   ],
+   "explanation": "Answer: heart disease"
+  },
+  {
+   "id": "il-07-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nWhat is Mr. Jones’ home telephone number including the area code? ____: Answer the questions. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "805 523 0296",
+    "8055230296",
+    "805-523-0296",
+    "(805) 523-0296",
+    "(805) 5230296"
+   ],
+   "explanation": "Answer: 805 523 0296"
+  },
+  {
+   "id": "il-07-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a medical check-up\nWhat is the secretary's first name? ____: Answer the questions. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Rebecca"
+   ],
+   "explanation": "Answer: Rebecca"
+  },
+  {
+   "id": "il-07-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nMr. Smith manages group tours to Australia, New Zealand and the ____: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "South Sea Islands"
+   ],
+   "explanation": "Answer: South Sea Islands"
+  },
+  {
+   "id": "il-07-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nMorning Sun Travel did some ____ and developed their new tour.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "market research",
+    "research"
+   ],
+   "explanation": "Answer: (market) research"
+  },
+  {
+   "id": "il-07-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nFrom the Five Seasons Hotel Sydney, one can clearly see a harbour, a bridge and ____: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Opera House",
+    "the Opera House",
+    "an opera house"
+   ],
+   "explanation": "Answer: (the) Opera House"
+  },
+  {
+   "id": "il-07-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · A new Australian group tour\nMr. Smith says that to get used to the time difference it is best to: Choose the correct letter, A, B or C.",
+   "options": [
+    "have a rest",
+    "visit a harbor",
+    "go outside"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "go outside"
+   ],
+   "explanation": "Answer: go outside"
+  },
+  {
+   "id": "il-07-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nA wombat looks like a ____ with short legs.: Complete the sentences. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "bear"
+   ],
+   "explanation": "Answer: bear"
+  },
+  {
+   "id": "il-07-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · A new Australian group tour\nAfter the visit to the Sydney Olympic Site the tour group will return to downtown Sydney by: Choose the correct letter, A, B or C.",
+   "options": [
+    "bus",
+    "boat",
+    "seaplane"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "boat"
+   ],
+   "explanation": "Answer: boat"
+  },
+  {
+   "id": "il-07-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nHow high will the seaplane fly over Bondi Beach? ____: Answer the questions. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "500 feet"
+   ],
+   "explanation": "Answer: 500 feet"
+  },
+  {
+   "id": "il-07-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nCuisines you can get in Australian cities — ____, Chinese: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "Greek"
+   ],
+   "explanation": "Answer: Greek"
+  },
+  {
+   "id": "il-07-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nCuisines you can get in Australian cities — Chinese, ____: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "Mexican"
+   ],
+   "explanation": "Answer: Mexican"
+  },
+  {
+   "id": "il-07-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · A new Australian group tour\nAfter Sydney, what is the destination on the tour itinerary? ____: Answer the questions. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "Melbourne"
+   ],
+   "explanation": "Answer: Melbourne"
+  },
+  {
+   "id": "il-07-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nWhy is Ann late preparing her talk? (answer 1 of 3): Choose THREE letters, A–E. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "her mother is ill",
+    "the doctor says Ann should do all the cooking and cleaning for her mother",
+    "Ann and her mother cannot pay for extra help",
+    "the neighbours are all too busy to help her mother",
+    "she spends too much time playing computer games"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "her mother is ill"
+   ],
+   "explanation": "Answer: her mother is ill. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nWhy is Ann late preparing her talk? (answer 2 of 3): Choose THREE letters, A–E. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "her mother is ill",
+    "the doctor says Ann should do all the cooking and cleaning for her mother",
+    "Ann and her mother cannot pay for extra help",
+    "the neighbours are all too busy to help her mother",
+    "she spends too much time playing computer games"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Ann and her mother cannot pay for extra help"
+   ],
+   "explanation": "Answer: Ann and her mother cannot pay for extra help. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nWhy is Ann late preparing her talk? (answer 3 of 3): Choose THREE letters, A–E. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "her mother is ill",
+    "the doctor says Ann should do all the cooking and cleaning for her mother",
+    "Ann and her mother cannot pay for extra help",
+    "the neighbours are all too busy to help her mother",
+    "she spends too much time playing computer games"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "the neighbours are all too busy to help her mother"
+   ],
+   "explanation": "Answer: the neighbours are all too busy to help her mother. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Students discuss a prison experiment\nBill read about the experiment when he was studying ____ at high school.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "social studies"
+   ],
+   "explanation": "Answer: social studies"
+  },
+  {
+   "id": "il-07-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Students discuss a prison experiment\nThe experiment was about how wearing a uniform can change people's ____.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "personalities",
+    "personality"
+   ],
+   "explanation": "Answer: personalities"
+  },
+  {
+   "id": "il-07-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nBill thinks that the professor is from: Choose the correct letter, A, B or C.",
+   "options": [
+    "University of America",
+    "University of California",
+    "University of Los Angeles"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "University of California"
+   ],
+   "explanation": "Answer: University of California"
+  },
+  {
+   "id": "il-07-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nThe police took the students to a: Choose the correct letter, A, B or C.",
+   "options": [
+    "school",
+    "prison",
+    "police station"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "school"
+   ],
+   "explanation": "Answer: school"
+  },
+  {
+   "id": "il-07-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nWhy does Bill say the arrested students did not know the other students? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "they had not been introduced",
+    "they went to different schools",
+    "to prevent them realizing they were there for the experiment they had signed up for",
+    "the other students were in uniform",
+    "the professor did not want them to know each other"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "they went to different schools"
+   ],
+   "explanation": "Answer: they went to different schools. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Students discuss a prison experiment\nWhy does Bill say the arrested students did not know the other students? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "they had not been introduced",
+    "they went to different schools",
+    "to prevent them realizing they were there for the experiment they had signed up for",
+    "the other students were in uniform",
+    "the professor did not want them to know each other"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "to prevent them realizing they were there for the experiment they had signed up for"
+   ],
+   "explanation": "Answer: to prevent them realizing they were there for the experiment they had signed up for. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Students discuss a prison experiment\nBill says the 'prisoners' started having ____.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "nervous breakdowns",
+    "nervous breakdown"
+   ],
+   "explanation": "Answer: nervous breakdown(s)"
+  },
+  {
+   "id": "il-07-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Types of advertising\nThe lecturer will talk about (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "the media",
+    "the internet",
+    "types of message",
+    "Yahoo",
+    "advertising"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "types of message"
+   ],
+   "explanation": "Answer: types of message. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Types of advertising\nThe lecturer will talk about (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "the media",
+    "the internet",
+    "types of message",
+    "Yahoo",
+    "advertising"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "advertising"
+   ],
+   "explanation": "Answer: advertising. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-07-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nEffective advertising uses the right ____ of advertising.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "type"
+   ],
+   "explanation": "Answer: type"
+  },
+  {
+   "id": "il-07-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nEffective advertising also needs the right ____.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "message"
+   ],
+   "explanation": "Answer: message"
+  },
+  {
+   "id": "il-07-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Types of advertising\nAdvertisers always want to change people’s: Choose the correct letter, A, B or C.",
+   "options": [
+    "buying habits",
+    "life",
+    "working habits"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "buying habits"
+   ],
+   "explanation": "Answer: buying habits"
+  },
+  {
+   "id": "il-07-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nConsumers often buy ____ mainly because they recognise the brand name, not the name of the manufacturer.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "products",
+    "these products"
+   ],
+   "explanation": "Answer: products"
+  },
+  {
+   "id": "il-07-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nThe speaker imagines Shell buying a ____ and marketing a beer.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "brewery"
+   ],
+   "explanation": "Answer: brewery"
+  },
+  {
+   "id": "il-07-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nThe imaginary Shell beer is called ____.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Grandad's Old Ale",
+    "Granddad's Old Ale",
+    "Grandads Old Ale",
+    "Granddads Old Ale"
+   ],
+   "explanation": "Answer: Grandad's Old Ale"
+  },
+  {
+   "id": "il-07-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nSan Fran Video Store's cards carried the same ____ as its newspaper ads.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "message"
+   ],
+   "explanation": "Answer: message"
+  },
+  {
+   "id": "il-07-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Types of advertising\nThe cards also had a ____ of the store locations.: Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "list"
+   ],
+   "explanation": "Answer: list"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Booking a medical check-up\n\nYou'll hear a number of different recordings and you'll have to answer the questions on what you hear. There will be time for you to read the instructions and questions and you'll have a chance to check your work.\nAll the recordings will be played once only.\nThe test is in four sections.\nWrite all your answers in the question booklet.\nAt the end of the test, you'll be given ten minutes to transfer all your answers to an answer sheet.\nNow turn to Section 1. Section 1.\nListen to the conversation between a doctor's secretary and Mr. Jones, who wants to make an appointment with the doctor.\nNow look at questions 1 to 5 on the form. Now we shall begin. You should answer the questions as you listen because you will not hear the recording a second time. First, you have another chance to look at questions 1 to 5. Listen carefully and answer questions 1 to 5.\nGood morning, Dr. Ritter's office.\nCan I help you?\nHi.\nYes, I'd like to make an appointment to come in for a check-up, please.\nOkay.\nMay I have your name, please?\nYes, it's Jones, Peter Jones.\nAnd you want a medical examination?\nThat's right.\nBy the way, my name's Rebecca.\nI'm Dr. Ritter's secretary.\nHave you seen Dr. Ritter before, Mr. Jones?\nActually, no, Rebecca.\nWe've only just moved to Los Angeles two days ago.\nGreat.\nWelcome to L.A., Mr. Jones.\nThank you.\nWhen would you like to come in?\nAny time this week would be fine.\nI don't have to go into office until next Monday.\nOkay, let me see.\nBut first, to see how long you'll need, could you tell me why you need the medical?\nMy insurance company needs it.\nAnd my companies were in real estate.\nMedical insurance also wants me to have one.\nKind of killing two birds with one stone.\nSure is.\nInsurance companies want a fairly complete examination, so that means you'll have to come in the morning and don't eat or drink anything after midnight the night before.\nNo problem.\nLet me see.\nWould 9 a.m.\nThursday be convenient?\n9 a.m.\nThursday.\nNo problem.\nOh, I forgot.\nWe have a meeting with my children's new headmaster that morning.\nThat's at 11.\nLook at questions 6 to 10. Now listen to more of the conversation between the secretary and Mr. Jones.\nThen answer questions 6 to 10.\nWhat school is that?\nBeverly Hills High School.\nOh, that's no problem.\nThe whole examination will take about an hour, maybe a bit more, and the school is only two blocks from here, a three-minute walk, so you'll have plenty of time.\nThat's good.\nSo 9 a.m.\nThursday.\nYou got it.\nNow, to save time when you get here, I'll ask you a few questions.\nFire away.\nFirst, what is your personal medical insurance company, Mr. Jones?\nBlue Cross.\nBlue Cross.\nAnd how old are you?\n46 today.\nHappy birthday.\nHaving a big party?\nNot really.\nWe don't know anybody here yet, except for two neighbors.\nI think my family planned to take me out to dinner.\nA secret surprise, hey?\nOkay, back to Blue Cross.\nI'm just checking what they need.\nLet's see.\nBlood pressure, standard blood and urine tests, cholesterol levels, ECG, checking for diabetes, heart disease, the usual things.\nDo you have a medical condition at the moment, Mr. Jones?\nNone at all, Touchwood.\nFit as a fiddle.\nThat's great.\nI'm sure you'll stay that way.\nAnd do you know the name of your company's health plan?\nYes, I've got it here somewhere.\nHere it is.\nThe Kaiser Health Insurance Company.\nKaiser, yes.\nThey need the same information as Blue Cross.\nSo, as you said, killing two birds with one stone.\nThat's right.\nAnd can I have your telephone number, Mr. Jones?\nSure.\nMy cell phone is 13805-56721.\n13805-56721.\nRight.\nAnd my home number is area code 805.\n523-0296.\n805-523-0296.\nAnd do you have email?\nYes, the address is pjones12 at hotspot.com.\npjones12 at hotspot.com.\nThat's it.\nWell, that's all I need for now.\nSee you Thursday, Mr Jones.\nSure thing, Rebecca.\nSee you then.\nBye.\nBye.\nThat is the end of Section 1. You now have some time to check your answers.",
+  "Part 2 · A new Australian group tour\n\nNow turn to Section 2. Section 2.\nYou are going to hear an introduction to a group tour to Australia by a travel company manager. First look at questions 11 to 15.\nAs you listen to the first part of the talk, answer questions 11 to 15.\nGood morning, everybody, and welcome to Morning Sun Travel. I'm Rick Smith, and I manage our group tours to Australia, New Zealand, and the South Sea Islands. It's good to see so many of you here. As you know, I'm going to introduce our latest product, the 21-Day grand Australian Tour.\nFirst of all, why did we develop this new tour? Well, our two-week Aussie tours have proved really popular over the past few years, so after doing some market research, we found that there's a demand for a longer tour. In fact, looking around, I see some faces I recognise. You two went on our Australian tour last year, right? Great. Good to see you back again. If you think I'm exaggerating about Australia, you can interrupt me.\nAnother thing. It's a long way from England to Australia, and many of our clients think it's a pity to go all that way for just a couple of weeks. So, our first three-week tour will head off in early November, about three months from now. Now, if we dim the light a bit. I'll show you some slides of what we'll do and see down under. Our first stop will be Sydney. It's one of my favourite cities, and we'll arrive mid-morning and check into one of my favourite hotels, the Five Seasons Hotel, Sydney.\nAmerica's most popular travel magazine selected it as the best hotel in Australia. Believe me. It deserves every one of its five stars. It has fantastic views of Sydney Harbour, the famous Opera House and Sydney Harbour Bridge. And for those of you who were born to shop, it's just a short walk away from Sydney's major shopping and business districts, great restaurants and bars, and for those of us who like to keep fit, there's a state-of-the-art spa and fitness centre with sauna and heated outdoor pool.\nWe'll have lunch in the hotel, and then off we'll go to explore. No time for a rest. To get over jet lag, it's best to get out and do something energetic. Our first afternoon, we'll stroll around the harbour and visit the Sydney Opera House. Then we'll have a relaxed evening, dining at Luigi's Place, one of the city's best Italian restaurants. Day 2. Lots of fresh air. We'll have a day trip to the Blue Mountains. Just look at these slides.\nWonderful views, complete with a walk through temperate rainforests. And these pictures are Featherdale Wildlife Park, the best wildlife park in Sydney, where you can feed kangaroos, have your photo taken with koala bears. And see over 2,000 different other types of Australian animals, including crocodiles, Tasmanian devils, wombats. Look at this picture of a wombat. Looks like a bear with short legs. And penguins, dingoes and snakes.\nLots of snakes. Some of Australia's snakes are the most poisonous in the world. And you can also learn about Aboriginal culture, and this is fun, try throwing a boomerang. As the talk continues, answer questions 16 to 20.\nAnd look at these slides.\nAustralia's Grand Canyon, the Megalong and Jemison Valleys. Incredible!\nOn the way back, we'll get in our bus and stop at the Sydney 2000 Olympic site, where you can see Stadium Australia, the Superdome, the Aquatic Centre, the Olympic Village and lots more. So, day two, great day! But that's not all. After that, we'll take a cruise down the Parramatta River under the Sydney Harbour Bridge and into Sydney Harbour.\nAny questions so far?\nOkay, let's see what we'll be doing on Day 3.\nAnyone flown in a seaplane?\nJust a few of you. Well... A visit to Sydney would not be complete without viewing the world-famous Bondi Beach from 500 feet in the air, and this is a picture of Bondi Beach.\nWe take off from Rose Bay, which is not far from our hotel. This should be a slide of Rose Bay.\nYes, it is. You can see the seaplane taking off. Then we fly down the coast to Bondi Beach. Look at that surf!\nReturning back up the coast, we fly over Manly and Long Reef before returning to the harbour, climbing to a height of 1,000 feet for a vista of Sydney Harbour, which will take your breath away. Look at this slide, and this one. Wow! And then back to Rose Bay.\nThen it'll be time for lunch in Chinatown.\nThat's a great thing about Australia. It's a country of immigrants, so in the cities you can get just about any food you like, Greek, Chinese, Mexican, you name it, and perhaps you'd like to try kangaroo meat, very low fat.\nAnd after a big lunch... We'll go to walk it off in Lunar Park. I can't begin to tell you how much there is to see and do here. We'll just run through a few slides.\nPictures worth a thousand words, as they say, to give you an idea.\nHey, I see the coffee's here. It's a bit early, not to worry. Let's all grab a cup now, and then we'll move on to Melbourne. Then the Great Barrier Reef, and all the other great places on the itinerary.\nThat is the end of Section 2. You now have some time to check your answers.",
+  "Part 3 · Students discuss a prison experiment\n\nNow turn to Section 3. Section 3.\nListen to the conversation between Bill and Ann, two students who are discussing the talks they have to present to their social psychology class.\nFirst, listen to the first part of the conversation and answer questions 21 to 25.\nYou now have some time to read questions 21 to 25.\nHi, Ann.\nHow's it going?\nI'm going mad.\nI haven't even started preparing my talk for tomorrow's political science class.\nMe neither.\nI've been so busy looking after my mum.\nShe's still ill?\nYeah.\nThe doctor says I should get someone to do all her cooking and cleaning for another week or so, but we can't afford to employ someone to help her.\nThe neighbours are all too busy.\nIt's not that I'm too busy with my other classes.\nThat's really tough.\nI've got no excuses for not being prepared.\nToo much time playing computer games.\nHow many times have I told you?\nI know, I know, but at least I've got a topic.\nWhich is?\nWell, it's about an experiment in Los Angeles, I think.\nThat I read about in social studies at high school.\nIt's about how wearing a uniform can change people's personalities.\nThis professor got a lot of his students to agree to take part in an experiment during the summer vacation, but he wouldn't tell them anything about it.\nAs the conversation continues, answer questions 26 to 30.\nYou now have some time to read questions 26 to 30.\nCan you remember the professor's name?\nNo, but I think he was from the University of California at Los Angeles.\nWell, at least you've got the most important thing, a topic.\nI haven't even got that.\nSo what happened in this experiment?\nWell, the prof got the local police to cooperate.\nOne night they went to about 20 students and arrested them.\nPoor guys didn't have a clue what for.\nAnd they didn't know it was the experiment they had volunteered for.\nThey had no idea.\nAnd it had been weeks since they volunteered for the experiment.\nAnyway, the cops took them to a school building that had been made to look like the inside of a prison or a police station.\nCan't remember.\nIt's not important.\nAnd what happened then?\nDid they get charged or something?\nDon't know.\nThey must have been told something, but that's not the main thing.\nWhich was?\nWell, what they didn't know was that about eight other students were waiting at the police station, or whatever it was, dressed up as prison guards.\nHey, now I think I read about that ages ago.\nThe experiment took place in the early 70s, and the students dressed as prison guards were told to act like prison guards.\nI've just thought of something.\nDid the arrested students know the other students?\nI don't know.\nI wouldn't have thought so.\nNo, different schools, because otherwise the ones who thought they'd been arrested...\nMight have realised it was the experiment they had signed up for.\nGuess you're right.\nBut then what happened?\nRemember?\nYeah, the guards really got into it and started treating the other guys like they see on the movies, making them do press-ups, cutting their hair really short, not letting them sleep.\nA real power trip.\nThe poor guys were terrified.\nYeah.\nThe experiment was supposed to last for a week, but things got out of control, remember?\nThe guys who thought they were prisoners, not guards, started having nervous breakdowns.\nHey, look at the time.\nI gotta go.\nAt least you've got something to talk about.\nHow role-playing can get real.\nEspecially when we put uniforms on.\nYeah, and the students were normal nice guys.\nWho didn't waste time with computer games.\nThat is the end of Section 3. You now have half a minute to check your answers.",
+  "Part 4 · Types of advertising\n\nNow turn to Section 4. Section 4.\nYou are going to hear a lecture about sales and marketing.\nYou now have some time to read questions 31 to 40.\nGood evening, and welcome to the second class of our sales and marketing course. Tonight, and in the next few weeks, I'll be talking about advertising. To be specific, about different types of advertising. Different types of message. All of which, of course, are supposed to make your company, or your organization, the government, perhaps, more successful. Now, please note that I'm not, at this stage, going to talk about advertising media.\nThere are various choices here. Radio, newspapers, television, billboards, magazines, and, of course, the Internet. It's almost impossible to go into Google or Yahoo or whatever and not find adverts on almost every page. But we'll talk about the various choices of media later. First, I will stress one thing. Advertising can be expensive, whether you are a small business, an NGO, or a multinational corporation.\nSo it's very important that what you spend on advertising is money well spent. Money that achieves your objectives, whatever they might be. The ads must be cost effective.\nIt is therefore essential to use the right type of advertising with the right message that make it effective. There are several types of advertising, aiming to promote one, sometimes more, of the following things. Brand name, company image, a product, a service, rather than a product, or a group, like a manufacturer's association or a cooperative.\nCan you think of anything else? Right, you might want to make people look after their health better and associate your company with things that can help them do this. But the common aim is that the advertiser wants to change or reinforce people's attitudes and perceptions, and in most cases, their behavior, maybe their buying habits. Which type you choose depends on your objectives. All clear so far? Good.\nOkay, let's look at a very common type, advertising designed to promote a brand name.\nIf you go out to buy many types of product, toothpaste, detergent, cheese, how many of you think of the name of the company that made it? Right, you don't usually think of Procter & Gamble when you buy the company's Tide laundry detergent. Or Cascade Dishwashing Powder. Or the Kraft Company, when you buy Philadelphia Cream Cheese. That's right. Philadelphia Cream Cheese is a registered brand name. In fact, the name of the company, Kraft, is hardly noticeable on the package.\nThe point is that these companies have successfully promoted the name of various products. And consumers buy these products primarily because they recognize the brand name and may not even know the name of the company that makes it. So, advertising to promote a brand name is designed to create and keep strong image in the customer's mind of the product, not the company. For example, would you buy a shell? You know the big oil company?\nWould you buy Shell beer? It's a famous company, but probably not.\nImagine. But what if Shell had bought a brewery and marketed a beer they called Grandad's Old Ale? You can bet that the word Shell Oil Company would be in the smallest print possible.\nAnd would never be mentioned in Grandad's Old Ale advertising. But when you buy a can of shell oil or some gasoline, the word shell is big and everywhere. So there's nothing better than a good brand name.\nNow, let's look at another type of advertising.\nAdvertising that is designed to promote a company image.\nImagine you've started a new company. You might want to start by getting the company name known first, before you worry about advertising your products and services.\nOne company that did this was in San Francisco, the San Fran Video Store. The managers decided to promote the company name rather than promote the videos they rented out.\nThey put small ads in local newspapers that simply said, San Fran Video Store, a great selection of movies.\nAnd they also had people handing out little cards with the same message on them, plus a list of the store locations.\nSo they didn't spend a fortune on advertising.\nThey put most of their money into making sure they had a great selection of movies, and it worked. They started with four stores in 1995, and now they have, at last count, 27.\nNow, can you think of examples of companies advertising both a product and a company name in the same advert? Come on, you must be able to think of one. What? That's right, a good example. Makers of luxury things like perfume and fashion. For example, when Chanel brings out a new perfume, the advertising message is always something like Nightlight by Chanel. This almost immediately gives the new perfume a good reputation because it's by Chanel.\nAnd also reinforces perception of the company name. So, the different types of advertising might not be mutually exclusive. The important thing is that the objectives must be clear, mutually supportive, and not contradictory. Another type of advertising is designed to promote a service rather than a physical product.\nBut our time is up, so we'll leave that till next time. Good night, everybody.\nThat is the end of Section 4. You now have some time to check your answers."
+ ]
+}

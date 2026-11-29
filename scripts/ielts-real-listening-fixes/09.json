@@ -1,0 +1,107 @@
+{
+ "source": "",
+ "titles": [
+  "Holiday rentals",
+  "DIY house painting",
+  "Student work placements",
+  "DNA and medieval manuscripts"
+ ],
+ "groups": {
+  "27": {
+   "instruction": "What does Linda think about each book on Matthew's reading list? Write the correct letter, A–F."
+  }
+ },
+ "items": {
+  "1": {
+   "text": "Property 1 — name ____",
+   "answers": ["Moonfleet"],
+   "explanation": "Answer: Moonfleet"
+  },
+  "2": {
+   "text": "Property 1 — rural; surrounded by ____"
+  },
+  "3": {
+   "text": "Property 1 — two-bedroom apartment; drawback is the distance from the ____"
+  },
+  "4": {
+   "text": "Property 1 — book online at www.____.com"
+  },
+  "5": {
+   "text": "Kingfisher — rural; next to the ____, with nice views"
+  },
+  "6": {
+   "text": "Kingfisher — three-bedroom house with a ____ room, living room and kitchen",
+   "answers": ["dining"],
+   "explanation": "Answer: dining"
+  },
+  "7": {
+   "text": "Sunnybanks — in a village, next to the ____"
+  },
+  "8": {
+   "text": "Sunnybanks — house with its own private ____"
+  },
+  "9": {
+   "text": "Sunnybanks — drawback is that there is no ____"
+  },
+  "10": {
+   "text": "Sunnybanks — to book, contact the ____"
+  },
+  "11": {
+   "text": "According to the speaker, why is it a good time for DIY painting?"
+  },
+  "21": {
+   "options": ["he was informed about an interesting vacancy", "he needs some extra income", "he wants to try out a career option"],
+   "answers": ["he was informed about an interesting vacancy"]
+  },
+  "27": {
+   "text": "The Science of Materials"
+  },
+  "28": {
+   "text": "Materials Engineering"
+  },
+  "29": {
+   "text": "Engineering Basics"
+  },
+  "30": {
+   "text": "The Evolution of Materials"
+  },
+  "31": {
+   "text": "Parchment (sheepskin) — white in colour and ____",
+   "answers": ["thin", "very thin"],
+   "explanation": "Answer: thin"
+  },
+  "32": {
+   "text": "Parchment — greasy, so writing could not be erased; often used for ____"
+  },
+  "33": {
+   "text": "Vellum (calfskin) — used for prestigious work because scribes could produce ____ lettering"
+  },
+  "34": {
+   "text": "Preparing the skins — soaked in barrels of lime; where lime was not available, the skins were ____"
+  },
+  "35": {
+   "text": "Preparing the skins — stretched and scraped to create the same ____ all over"
+  },
+  "36": {
+   "text": "Preparing the skins — vellum was then ____ to get the right colour"
+  },
+  "37": {
+   "text": "Identifying origins in the past — analysis of the handwriting and the ____ used by the writer"
+  },
+  "38": {
+   "text": "Identifying origins now — genetic data from manuscripts of known origin is used to create a ____"
+  },
+  "39": {
+   "text": "Uses of the new information — shows the ____ of the book industry"
+  },
+  "40": {
+   "text": "Uses of the new information — helps define ____ in the medieval period"
+  }
+ },
+ "corrections": {
+  "3": [
+   ["that one there, engineering Basics.", "that one there, Engineering Basics."],
+   ["The evolution of materials does, though.", "The Evolution of Materials does, though."]
+  ]
+ }
+}

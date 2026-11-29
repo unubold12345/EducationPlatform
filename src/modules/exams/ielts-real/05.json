@@ -1,0 +1,810 @@
+{
+ "source": "test-47",
+ "listening": [
+  {
+   "id": "il-05-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• Must find out which ____ arriving at: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "terminal"
+   ],
+   "explanation": "Answer: terminal"
+  },
+  {
+   "id": "il-05-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• Best taxi company ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Pantera"
+   ],
+   "explanation": "Answer: Pantera"
+  },
+  {
+   "id": "il-05-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• Note: Simon lives in the ____ of the city: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "east"
+   ],
+   "explanation": "Answer: east"
+  },
+  {
+   "id": "il-05-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• Simon’s cell phone number ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "07765 328 411",
+    "07765328411",
+    "07765 328411"
+   ],
+   "explanation": "Answer: 07765328411"
+  },
+  {
+   "id": "il-05-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• One smart dress — for a dinner at a ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "hotel restaurant",
+    "hotel"
+   ],
+   "explanation": "Answer: hotel (restaurant)"
+  },
+  {
+   "id": "il-05-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• A good ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "raincoat"
+   ],
+   "explanation": "Answer: raincoat"
+  },
+  {
+   "id": "il-05-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• Tough ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "walking shoes",
+    "shoes"
+   ],
+   "explanation": "Answer: (walking) shoes"
+  },
+  {
+   "id": "il-05-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• Try to find book named ____ by Rex Campbell: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Mountain Lives"
+   ],
+   "explanation": "Answer: mountain lives"
+  },
+  {
+   "id": "il-05-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• For Janice ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "chocolates",
+    "chocolate"
+   ],
+   "explanation": "Answer: chocolate(s)"
+  },
+  {
+   "id": "il-05-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Planning a visit abroad\n• For Alec ____ (with racing pictures): Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "calendar"
+   ],
+   "explanation": "Answer: calendar"
+  },
+  {
+   "id": "il-05-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nAccording to the speaker, in what way is Camber’s different from other theme parks?: Choose the correct letter, A, B or C.",
+   "options": [
+    "it is suitable for different age groups",
+    "it offers lots to do in wet weather",
+    "it has a focus on education"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "it has a focus on education"
+   ],
+   "explanation": "Answer: it has a focus on education"
+  },
+  {
+   "id": "il-05-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nThe park first opened in: Choose the correct letter, A, B or C.",
+   "options": [
+    "1980",
+    "1997",
+    "2004"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "1997"
+   ],
+   "explanation": "Answer: 1997"
+  },
+  {
+   "id": "il-05-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nWhat is included in the entrance fee?: Choose the correct letter, A, B or C.",
+   "options": [
+    "most rides and parking",
+    "all rides and some exhibits",
+    "parking and all rides"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "most rides and parking"
+   ],
+   "explanation": "Answer: most rides and parking"
+  },
+  {
+   "id": "il-05-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nBecoming a member of the Adventurers Club means: Choose the correct letter, A, B or C.",
+   "options": [
+    "you can avoid queuing so much",
+    "you can enter the park free for a year",
+    "you can visit certain zones closed to other people"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "you can avoid queuing so much"
+   ],
+   "explanation": "Answer: you can avoid queuing so much"
+  },
+  {
+   "id": "il-05-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nThe Future Farm zone encourages visitors to: Choose the correct letter, A, B or C.",
+   "options": [
+    "buy animals as pets",
+    "learn about the care of animals",
+    "get close to the animals"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "get close to the animals"
+   ],
+   "explanation": "Answer: get close to the animals"
+  },
+  {
+   "id": "il-05-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nWhen is hot food available in the park?: Choose the correct letter, A, B or C.",
+   "options": [
+    "10 am – 5.30 pm",
+    "11 am – 5 pm",
+    "10.30 am – 5 pm"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "11 am – 5 pm"
+   ],
+   "explanation": "Answer: 11 am – 5 pm"
+  },
+  {
+   "id": "il-05-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nRiver Adventure: Which special condition applies to each ride? Write the correct letter, A–F.",
+   "options": [
+    "Must be over a certain age",
+    "Must use special safety equipment",
+    "Must avoid it if they have health problems",
+    "Must wear a particular type of clothing",
+    "Must be over a certain height",
+    "Must be accompanied by an adult if under 16"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Must be accompanied by an adult if under 16"
+   ],
+   "explanation": "Answer: Must be accompanied by an adult if under 16"
+  },
+  {
+   "id": "il-05-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nJungle Jim Rollercoaster: Which special condition applies to each ride? Write the correct letter, A–F.",
+   "options": [
+    "Must be over a certain age",
+    "Must use special safety equipment",
+    "Must avoid it if they have health problems",
+    "Must wear a particular type of clothing",
+    "Must be over a certain height",
+    "Must be accompanied by an adult if under 16"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Must use special safety equipment"
+   ],
+   "explanation": "Answer: Must use special safety equipment"
+  },
+  {
+   "id": "il-05-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nSwoop Slide: Which special condition applies to each ride? Write the correct letter, A–F.",
+   "options": [
+    "Must be over a certain age",
+    "Must use special safety equipment",
+    "Must avoid it if they have health problems",
+    "Must wear a particular type of clothing",
+    "Must be over a certain height",
+    "Must be accompanied by an adult if under 16"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Must wear a particular type of clothing"
+   ],
+   "explanation": "Answer: Must wear a particular type of clothing"
+  },
+  {
+   "id": "il-05-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Camber's theme park podcast\nZip Go-Kart Stadium: Which special condition applies to each ride? Write the correct letter, A–F.",
+   "options": [
+    "Must be over a certain age",
+    "Must use special safety equipment",
+    "Must avoid it if they have health problems",
+    "Must wear a particular type of clothing",
+    "Must be over a certain height",
+    "Must be accompanied by an adult if under 16"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Must be over a certain height"
+   ],
+   "explanation": "Answer: Must be over a certain height"
+  },
+  {
+   "id": "il-05-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nWhat TWO things do Brad and Helen agree to say about listening in groups? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "Listening skills are often overlooked in business training",
+    "Learning to listen well is a skill that is easy for most people to learn",
+    "It is sometimes acceptable to argue against speakers",
+    "Body language is very important when listening",
+    "Listeners should avoid interrupting speakers"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Listening skills are often overlooked in business training"
+   ],
+   "explanation": "Answer: Listening skills are often overlooked in business training. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-05-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nWhat TWO things do Brad and Helen agree to say about listening in groups? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "Listening skills are often overlooked in business training",
+    "Learning to listen well is a skill that is easy for most people to learn",
+    "It is sometimes acceptable to argue against speakers",
+    "Body language is very important when listening",
+    "Listeners should avoid interrupting speakers"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Body language is very important when listening"
+   ],
+   "explanation": "Answer: Body language is very important when listening. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-05-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nWhat TWO things does the article say about goal setting? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "Meetings should start with a clear statement of goals",
+    "It is important for each individual’s goals to be explained",
+    "Everybody in the group should have the same goals",
+    "Goals should be a mix of the realistic and the ideal",
+    "Goals must always be achievable within a set time"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "It is important for each individual’s goals to be explained"
+   ],
+   "explanation": "Answer: It is important for each individual’s goals to be explained. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-05-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nWhat TWO things does the article say about goal setting? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "Meetings should start with a clear statement of goals",
+    "It is important for each individual’s goals to be explained",
+    "Everybody in the group should have the same goals",
+    "Goals should be a mix of the realistic and the ideal",
+    "Goals must always be achievable within a set time"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Goals must always be achievable within a set time"
+   ],
+   "explanation": "Answer: Goals must always be achievable within a set time. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-05-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nWhat TWO things do Brad and Helen agree are weak points in the article’s section on conflict resolution? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "It does not explore the topic in enough detail",
+    "It only discusses conservative views",
+    "It says nothing about the potential value of conflict",
+    "It talks too much about winners and losers",
+    "It does not provide definitions of key terms"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "It only discusses conservative views"
+   ],
+   "explanation": "Answer: It only discusses conservative views. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-05-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nWhat TWO things do Brad and Helen agree are weak points in the article’s section on conflict resolution? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "It does not explore the topic in enough detail",
+    "It only discusses conservative views",
+    "It says nothing about the potential value of conflict",
+    "It talks too much about winners and losers",
+    "It does not provide definitions of key terms"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "It says nothing about the potential value of conflict"
+   ],
+   "explanation": "Answer: It says nothing about the potential value of conflict. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-05-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nPreparing the PowerPoint: What do the students decide to do about each task? Write the correct letter, A–F.",
+   "options": [
+    "Contact the tutor for clarification",
+    "Check the assignment specifications",
+    "Leave it until the last task",
+    "Ask a course-mate to help",
+    "Find information on the internet",
+    "Look through course handbooks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Leave it until the last task"
+   ],
+   "explanation": "Answer: Leave it until the last task"
+  },
+  {
+   "id": "il-05-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nUsing direct quotations: What do the students decide to do about each task? Write the correct letter, A–F.",
+   "options": [
+    "Contact the tutor for clarification",
+    "Check the assignment specifications",
+    "Leave it until the last task",
+    "Ask a course-mate to help",
+    "Find information on the internet",
+    "Look through course handbooks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Check the assignment specifications"
+   ],
+   "explanation": "Answer: Check the assignment specifications"
+  },
+  {
+   "id": "il-05-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nCreating a handout: What do the students decide to do about each task? Write the correct letter, A–F.",
+   "options": [
+    "Contact the tutor for clarification",
+    "Check the assignment specifications",
+    "Leave it until the last task",
+    "Ask a course-mate to help",
+    "Find information on the internet",
+    "Look through course handbooks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Ask a course-mate to help"
+   ],
+   "explanation": "Answer: Ask a course-mate to help"
+  },
+  {
+   "id": "il-05-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Group work presentation\nDrawing up a bibliography: What do the students decide to do about each task? Write the correct letter, A–F.",
+   "options": [
+    "Contact the tutor for clarification",
+    "Check the assignment specifications",
+    "Leave it until the last task",
+    "Ask a course-mate to help",
+    "Find information on the internet",
+    "Look through course handbooks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Look through course handbooks"
+   ],
+   "explanation": "Answer: Look through course handbooks"
+  },
+  {
+   "id": "il-05-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Short growing season because of high altitude and low ____: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "rainfall"
+   ],
+   "explanation": "Answer: rainfall"
+  },
+  {
+   "id": "il-05-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Fresh vegetables imported by lorry or by ____, so are expensive: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "air"
+   ],
+   "explanation": "Answer: air"
+  },
+  {
+   "id": "il-05-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Need to use sunlight to prevent local plants from ____: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "freezing"
+   ],
+   "explanation": "Answer: freezing"
+  },
+  {
+   "id": "il-05-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Previous programmes to provide greenhouses were ____: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "unsuccessful"
+   ],
+   "explanation": "Answer: unsuccessful"
+  },
+  {
+   "id": "il-05-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Simple and ____ to build: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "cheap",
+    "inexpensive"
+   ],
+   "explanation": "Answer: cheap/ inexpensive"
+  },
+  {
+   "id": "il-05-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Made mainly from local materials (mud or stone for the walls, wood and ____ for the roof): Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "grass"
+   ],
+   "explanation": "Answer: grass"
+  },
+  {
+   "id": "il-05-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Runs solely on ____ energy: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "solar"
+   ],
+   "explanation": "Answer: solar"
+  },
+  {
+   "id": "il-05-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Only families who have a suitable ____ can own one: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "site",
+    "location"
+   ],
+   "explanation": "Answer: site"
+  },
+  {
+   "id": "il-05-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Inner ____ are painted black or white: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "walls"
+   ],
+   "explanation": "Answer: walls"
+  },
+  {
+   "id": "il-05-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Greenhouses for the Himalayas\n• Rural ____ have greater opportunities: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "women"
+   ],
+   "explanation": "Answer: women"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Planning a visit abroad\n\nSection 1. You will hear a woman, called Tanya, talking to her friend, called Simon, who lives abroad.\nTanya is planning to visit Simon.\nFirst, you have some time to look at questions 1 to 4. Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully and answer questions 1 to 4.\nHello?\nHi, is that Tanya?\nYes, Simon.\nLovely to hear you.\nHow are you?\nVery well, and we're so looking forward to seeing you.\nSo am I.\nNow, I don't have a lot of time, I'm afraid, so I wanted to make sure we've got all your details.\nHave you confirmed your flights?\nYes, I'm definitely coming on the 22nd of June.\nExcellent.\nHave you got your flight number?\nNot with me, I'm afraid, but I promise I'll email it.\nLet me make a note of all this.\nYes, do, because one of us will try to come and collect you from the airport, if we can.\nI presume you'll be coming into Terminal 1?\nAh, I don't know.\nI'll have to find out which one it is.\nYes, you must.\nWe don't want to be waiting at the wrong one.\nBut hang on.\nI'll be arriving at about lunchtime, and that'll mean you have to take time off work to pick me up.\nYou really mustn't do that.\nLook, we're not all that busy at work, and if there's a problem, I can text you when you arrive, and you can take a taxi.\nOK.\nThere's a really good company called Pantera.\nCan you spell that?\nIt's P-A-N-T-E-R-A.\nThey have a stand at the airport.\nYou can't miss it, and they're really reliable.\nGreat, thanks.\nHow far are you from the airport?\nAbout 40 minutes.\nAnd you're near the city centre, aren't you?\nWe're east of it, actually.\nDon't tell the driver city centre because you'll really get caught up in traffic.\nOK, and I'll make sure I carry your address with me.\nNow, have you got my mobile, uh, cell phone number?\nYes, you sent it last month.\nBut I tell you what, I don't think I've got yours.\nI'd better have it now, just in case.\nOkay, and I changed it recently anyway.\nReady?\nIt's 07765-328-411.\nBefore you hear the rest of the conversation, you have some time to look at questions 5 to 10. Now listen and answer questions 5 to 10.\nThanks.\nNow, what should I pack?\nWell, all the usual.\nCasual clothes, mainly.\nThough you'd better bring an evening dress.\nWe'll be having at least one fancy dinner at a hotel restaurant.\nOkay, now, when you're coming, unfortunately the weather is not going to be brilliant.\nI know.\nIt's the rainy season.\nI'm bringing an umbrella.\nWe have tons of those, so don't pack one.\nBut pack a raincoat, a good one, because we'll try and get out for plenty of hikes.\nOkay, sure.\nSounds super.\nJust what I love.\nAnd I'd better remember to pack my sturdy walking shoes.\nExcellent idea.\nIt's pretty rugged round here, so they have to be tough.\nI can imagine.\nI'm so looking forward to getting out.\nOh, Simon, before I forget, you recommended I read a book about your area.\nYeah.\nWhat was the name again?\nI'd like to read it.\nTo get an idea of the history, etc. It's called Mountain Lives, and it's...\nHang on, I'm just writing it down.\nOK?\nAnd it's by Rex Campbell.\nGreat.\nI'll try and get hold of that.\nWell worth it.\nNow, the really important things are gifts.\nOh, don't worry about that.\nJust bring yourself.\nI know, but I'd like to get something for your parents.\nWhat about Janice?\nI know she loves English tea.\nThat's very kind, but she's not drinking so much of that these days.\nBut she'd love some chocolate.\nYou know her favourite.\nOh yes, that'd be nice.\nI'll do that.\nAnd Alec.\nIs he still into racing?\nVery much so.\nI was thinking of bringing a calendar, you know, with horse racing pictures.\nWhat a good idea.\nHe'd love that.\nGreat.\nSo that's about it, I think.\nYes, I think so.\nSo you'll send me your number again.\nThat is the end of Section 1. You now have half a minute to check your answers.",
+  "Part 2 · Camber's theme park podcast\n\nNow turn to Section 2. Section 2. You will hear a podcast on Camber's theme park. Now you have some time to look at questions 11 to 16. Now listen, and answer questions 11 to 16.\nWelcome to Camber's Park Podcast. In the next few minutes, I'll tell you a little about the park, and the amazing things we have to offer. We like to think that Camber's offers more than other theme parks. Like them, we have a variety of exciting rides for people of all ages, but Camber's also places strong emphasis on the educational experience for its visitors. Not boring facts, but lots of interactive exhibits.\nAlthough it's mainly an outdoor experience, we do have some indoor activities if the weather gets too dreadful.\nThe park's got a lovely, well-established feel, set in 80 acres of beautiful countryside, about three miles south of the tourist resort of Dulchester.\nThe park was set up in 1997 by the Camber family, but then taken over by new owners in 2004, who have maintained the original vision of the Cambers. It has lots of old trees, hundreds of flower beds, and a gorgeous lake.\nCamber's has over 45 different rides, exhibits and arcades. All but one of these is free once you've paid your entrance fee. We charge a small fee for our newest ride to reduce the length of the queues. You don't pay anything for parking. A family ticket for a family of four. Works out at about £8 per person, which is amazing value. Full details of current prices are shown on our website, along with full details of rides, etc., and directions for getting to us.\nWe also have a number of special offers. For example, if you live locally, why not join our Adventurers Club, which entitles you to 50% off ticket prices all year round, and a special lane for all rides and exhibits, which means you don't have to wait to get into any part of the park. See the offers tab on the website.\nWe've recently added a number of new exhibits to the park. And we're particularly proud of our Future Farm zone, which houses over 20 different species of animals, from chipmunks to dairy cows. The emphasis is on getting near to the animals. All of them can be petted, and you can buy food for feeding the animals.\nMany of our younger visitors say that this is the high point of their visit.\nAnd speaking of food, don't let the animals have all the fun. We have a total of seven different catering outlets on the site. We're open 10 to 5.30 all year round, and cold drinks and snacks can be bought at any time during opening hours. And hot food is available most of the day in the Hungry Horse Café from 11 until 5, just half an hour before closing time.\nNow you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.\nNow we want all our visitors to have an exciting time when they come to the park, but our first priority must be safety. Parents and guardians know their children's behaviour and capabilities.\nBut here at the park, we have set certain conditions for each of the rides to ensure that all visitors get the maximum enjoyment out of the experience and feel secure at all times. There are four major rides at the park. Our newest ride is the River Adventure, which is designed to reproduce the experience of whitewater rafting.\nNo amount of protective clothing would make any difference, so only go on this ride if you're prepared to get wet. Children under 8 can go on this ride, but all under 16s must have an adult with them.\nNot all of our rides are designed for thrills and spills. Our Jungle Jim Rollercoaster is a gentler version of the classic Loop the Loop, specially created for whole family enjoyment, from the smallest children to elderly grandparents, suitable for all levels of disability and health conditions.\nCarriages have comfortable seating for up to eight people, with safety belts for each passenger, which must be worn at all times. Sit back and enjoy the scenery.\nOne of the best established and most popular of Camber's rides is the massive Swoop Slide. Whiz down the polished vertical slide, nine metres in height, and scream to your heart's content.\nThere are no age or height restrictions. Be careful, though. You must have on long trousers so you won't get any speed burns.\nAnd then there's the famous Zip Go-Kart Stadium, with 16 karts. Eight for single drivers and eight for kids preferring to ride along with mom, dad or carer. Take part in high-speed races in our specially designed Formula One style karts, but no bumping other karts, please. All riders must be above 1.2 meters because they have to be able to reach the pedals. Even in the shared karts. Full details of all safety features are available on our website at www.camberspark.com.\nSo come and make a day of it at Camber's Theme Park.\nThat is the end of Section 2. You now have half a minute to check your answers.",
+  "Part 3 · Group work presentation\n\nNow turn to Section 3. Section 3. You will hear two Business Studies students discussing a presentation they'll do on an article on working effectively in groups. First, you have some time to look at questions 21 to 26. Now listen and answer questions 21 to 26.\nSo, Brad, what did you think of the article on group work?\nOh, hi, Helen.\nYeah, it was pretty good, with helpful pieces of advice on how to make group work effective.\nI think we were lucky to be given such a straightforward text to present at the management skills seminar.\nYeah.\nActually, shall we discuss it now?\nHave you got time?\nSure.\nIt's only a ten-minute presentation, so we just need to explain and then give our views on the main points raised in the article.\nI'll jot down some notes.\nRight.\nSo, there are three main sections.\nI suggest we start with listening.\nYeah, effective listening in groups, because it's not something that's frequently covered on courses in our field.\nNo, and we should say that in the presentation.\nYeah, and also effective listening's pretty simple, you know.\nI don't think it's hard to learn.\nWell, people think it's easy, but in my experience, most of us tend to be very lazy listeners.\nOK, I wouldn't argue with that.\nSomething I do think we should emphasize is the power of the listener's posture, gestures, etc., in making speakers feel respected.\nNot that you're just waiting for them to finish.\nBefore jumping in with your own ideas?\nUh-huh.\nOkay, right.\nThe next section is on goal setting.\nLet's make sure we're clear what the article says on this.\nYeah.\nWell, firstly, it says that all group members must be given time to explain their own goals.\nThat's it, yeah.\nAnd then, did it say that the whole group should agree on common goals?\nThat's a bit too strong.\nIt's more that everyone's agendas should be equally acceptable.\nBut it does say that goals have to be realistic, you know...\nAchievable within a particular time?\nYou've got it.\nThat's really what the article's saying.\nThere isn't really any point in having ideals if group members know they won't come to anything within a reasonable period.\nSo, I think a summary covering those points will be enough for that part of the presentation, don't you?\nYep.\nNow, the last section is about conflict resolution.\nActually, I thought it was the worst part of the article.\nMe too.\nI don't think it went into sufficient detail on the issue.\nActually, I thought it devoted too much space to it, but that it was all rather boring, you know?\nIt didn't mention some of the more radical theories.\nAbsolutely.\nI found that really irritating.\nRight.\nAnd also, I think it could have said more about...\nConflict sometimes being healthy in groups.\nAbsolutely.\nIt just mentioned rather glibly about how we should avoid thinking of winners and losers, and that quick resolution of conflict is always desirable.\nWithout explaining what these terms mean?\nWell, it gives quite detailed definitions, but doesn't develop a proper argument.\nRight.\nSo, for the presentation, I think we just give some definitions and...\nAnd then explain what we felt were the weaknesses in the article's treatment of conflict resolution.\nYeah, good.\nNow you have some time to look at questions 27 to 30. Now listen and answer questions 27 to 30.\nSo, let's think about what we have to prepare for the actual presentation.\nWell, I suppose we'll use PowerPoint, but I'm hopeless at using it, especially if it has any visuals.\nI really have to look into doing a course on it because I know I'll need it in the future.\nDon't worry.\nI'm quite happy using PowerPoint and I'll put it together when everything else is ready.\nThat's a relief.\nBut yes, do that later.\nOK.\nNow, I heard the tutor saying we have to include some well-chosen quotations from the article.\nI'm not sure if we do.\nI'll email him to find out.\nNo need.\nI can just have a look at the specs he gave us when he set the task.\nThat'll be quicker.\nBut the tutor definitely said we have to prepare a handout to go with the talk.\nNot really sure how we do that.\nSarah did one last year.\nWho's she?\nShe's doing the same option as me on marketing.\nI'll ask her advice on what to include.\nGreat.\nSo that just leaves the bibliography at the end.\nI suppose it'll mainly be articles.\nYeah.\nSo we'll just look on the web, and we can leave that till later.\nBut we've been advised against that.\nWell, we could have a look through some journals in the library.\nI think we should start by looking through module handbooks.\nI think that'll give us some good leads.\nYeah, you're probably right.\nSo that's all the topics...\nThat is the end of Section 3. You now have half a minute to check your answers.",
+  "Part 4 · Greenhouses for the Himalayas\n\nNow turn to Section 4. Section 4. You will hear a lecturer talking to a group of engineering students about the design of a greenhouse.\nBefore you listen, you have some time to look at questions 31 to 40.\nNow listen, and answer questions 31 to 40.\nGood afternoon. This is the first of a series of lectures I'll be giving about engineering for sustainable development.\nI'll be presenting examples of engineering projects from a variety of contexts, and today I'm going to talk about a project to design a new kind of greenhouse for use in the Himalayan mountain regions.\nFirst of all, I'll tell you about the problem which was the context for this project. In the Himalayan mountains, fresh vegetables and other crops can only be grown outside for about 90 days during the summer, because the altitude of the region is around 3,500 meters, and because the rainfall is so low. In winter... Temperatures fall below minus 25 degrees centigrade, so fresh vegetables have to be imported. They arrive by truck in summer or by air in winter, which makes them expensive.\nLocal people rely on dried leafy vegetables and stored root crops during the winter, and rarely eat fresh vegetables.\nBut despite the sub-zero temperatures, the skies over the region are cloudless and there are over 300 sunny days per year. So an engineering solution was needed to exploit the sun's energy and protect locally produced plants from freezing during winter.\nAnd in fact, there had been programs in the past to provide greenhouses, but these were unsuccessful. The greenhouses weren't adapted for local conditions, so they tended to fall into disuse.\nSo, a few years ago, a project was initiated to design a better greenhouse, one which would meet the criteria for sustainability.\nSo, what are the criteria for sustainability? Well, first of all, the new greenhouse is designed to be relatively simple, so construction is cheap. Locally available materials are used wherever possible. The walls are generally constructed of mud bricks, made locally, although in areas of high snowfall more resilient walls of stone are needed. Rammed earth is also used. The main roof is generally made from locally available poplar wood, with water-resistant local grass for the covering.\nIn addition, the construction and maintenance of the greenhouse is done by local craftsmen, so local stonemasons are employed to build the greenhouse walls, and specialised training is provided for them wherever necessary. Then, the greenhouse is designed to run on solar power alone. There's no supplementary heating. And lastly, families are selected to own one of the new greenhouses with great care. They have to have a site which is suitable for constructing it on.\nThey also have to be keen to make a success of using it, and also to share the produce with the wider community through sale or barter. Potential owners are taken to see existing greenhouses before they make a final decision about having one.\nSo, those are the features which make the project sustainable.\nAnd now, I'll briefly describe the design of the greenhouse.\nThe greenhouses are orientated very carefully along an east-west axis so that there's a long south-facing side. The transparent cover on the south-facing side is made from a heavy-duty polythene which should last for at least five years. On the inside of the greenhouse, the walls are painted. The rear and west-facing walls are black to improve heat absorption, but the east-facing wall is white to reflect the morning sunlight onto the crops inside.\nFinally, there's a door in the wall at one end, and vents are incorporated into the roof, the door, and the wall at the other end. to enable control of humidity and prevent overheating. I'll turn now to the benefits which have resulted from the introduction of these new greenhouses. These benefits are of various kinds, but for now I'll just mention the social benefits.\nFirst of all, people who own a greenhouse gain social standing in their communities because they provide vegetables for the wider community, for regular consumption, as well as for festivals, and they also earn income. Secondly, because in rural areas it is women who usually grow the food, the greenhouses have increased their opportunities. They bring the benefits of improved nutrition and increased family income from the sale of surplus produce.\nAnd thirdly, as a result of their improved financial position, some families can now afford to educate their children for the first time.\nThat is the end of Section 4. You now have half a minute to check your answers."
+ ]
+}

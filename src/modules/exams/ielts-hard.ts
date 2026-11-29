@@ -47,9 +47,9 @@ function smallNumber(answer: string) {
 /**
  * Forms a marker accepts beside the keyed one, each only where the word limit leaves room: an article before a noun
  * ("the library"; "a"/"an" only before a singular countable one, so never "a shadows" or "an utilities"), a small number as digits or words ("6" / "six"), and an amount with its pound sign when the
- * printed note shows one ("£54").
+ * printed note shows one ("£54"). The Listening revision in ielts-real.ts applies the same rule to its questions.
  */
-function withVariants(question: ExamQuestion) {
+export function withVariants(question: ExamQuestion) {
   if (question.kind !== "short" || !question.maxWords) return;
   const limit = question.maxWords, extra: string[] = [], money = question.prompt.includes("£");
   for (const answer of question.answers.map(item => item.trim())) {

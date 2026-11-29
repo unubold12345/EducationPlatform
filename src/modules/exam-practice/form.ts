@@ -4,6 +4,8 @@ import { isCorrect } from "../exams/engine.ts";
 import { listeningScripts } from "../exams/ielts-listening.ts";
 import { additionalListeningScripts } from "../exams/ielts-additional-listening.ts";
 import { ieltsFormScripts } from "../exams/ielts-forms.ts";
+import { realListeningScripts } from "../exams/ielts-real.ts";
+import { IELTS_REAL_AUDIO_REVISION } from "../exams/audio-files.ts";
 import { isFreeMock } from "../exams/free/catalog.ts";
 import { freeListeningScripts } from "../exams/free/content.ts";
 import { entranceSubjectOf } from "../exams/entrance/catalog.ts";
@@ -36,6 +38,8 @@ const subjectOf = (definition: ExamDefinition): PracticeSubject => {
 
 const listeningPartSize = 10;
 function transcriptsFor(slug: string,revision:number) {
+  // IELTS 01–12 on audio revision 4 play the recorded Listening sets, whose scripts come from ielts-real.ts.
+  if (revision >= IELTS_REAL_AUDIO_REVISION) { const real = realListeningScripts(slug); if (real.length) return real; }
   const form = /^ielts-academic-0([1-6])$/.exec(slug)?.[1];
   if (!form) return isFreeMock(slug) ? freeListeningScripts(slug) : ieltsFormScripts(slug);
   const scripts = form === "1" ? listeningScripts : additionalListeningScripts(Number(form),revision);

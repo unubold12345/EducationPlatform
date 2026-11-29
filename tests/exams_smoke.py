@@ -156,11 +156,13 @@ with sync_playwright() as p:
     endpoint=BASE+"/api/mock-attempts/"+ielts_id
     listening=context.request.get(endpoint).json()
     assert listening["stage"]["seconds"]==1800 and len(listening["stage"]["questions"])==40
-    audio=context.request.get(endpoint+"/audio?part=1",headers={"Range":"bytes=0-1023"})
+    # Audio revision 4: the recorded set on its own route; the synthetic set's route refuses this attempt.
+    audio=context.request.get(endpoint+"/audio/real?part=1",headers={"Range":"bytes=0-1023"})
     assert audio.status==206 and len(audio.body())==1024 and audio.headers["content-type"]=="audio/mpeg"
-    assert context.request.get(endpoint+"/audio?part=2").status==403
-    assert context.request.get(endpoint+"/audio?part=../1").status==404
-    assert other.request.get(endpoint+"/audio?part=1").status==404
+    assert context.request.get(endpoint+"/audio/real?part=2").status==403
+    assert context.request.get(endpoint+"/audio/real?part=../1").status==404
+    assert context.request.get(endpoint+"/audio?part=1").status==404
+    assert other.request.get(endpoint+"/audio/real?part=1").status==404
     page.locator("[data-listening-player] audio").wait_for(state="attached")
     page.wait_for_function("document.querySelector('[data-listening-player] audio').readyState >= 1")
     reconnect=page.get_by_role("button",name="Дууг одоогийн байрлалаас холбох",exact=False)

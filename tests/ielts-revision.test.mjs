@@ -6,19 +6,22 @@ import { findExam } from '../src/modules/exams/definitions.ts';
 import { additionalListening } from '../src/modules/exams/ielts-additional-listening.ts';
 import { listeningFile, listeningParts, listeningPosition } from '../src/modules/exams/audio-files.ts';
 import { mockPractice } from '../src/modules/exam-practice/form.ts';
+import { realListeningScripts } from '../src/modules/exams/ielts-real.ts';
 import { validateContentShape } from '../src/modules/content/validation.ts';
 import { createExamState, stageFor } from '../src/modules/exams/engine.ts';
 
 const slug=n=>`ielts-academic-0${n}`;
 
+// The recorded-Listening revision (tests/ielts-real-listening.test.mjs) made these version 4 on audio revision 4: Listening
+// IDs end -r4, Reading keeps the harder revision's -h3.
 test('revised IELTS banks keep full sections, fresh scored IDs and qualified review for productive skills',()=>{
  for(let n=1;n<=6;n++){
-  const e=findExam(slug(n));assert.equal(e.version,3);
+  const e=findExam(slug(n));assert.equal(e.version,4);
   assert.deepEqual(e.stages.map(s=>s.seconds),[1800,120,3600,3600,240,60,120,300]);
   assert.equal(e.stages[0].questions.length,40);assert.equal(e.stages[2].questions.length,40);
   assert.deepEqual(e.stages[0].questions,e.stages[1].questions);
   for(const q of [...e.stages[0].questions,...e.stages[2].questions]){
-   assert.match(q.id,/-h3$/);
+   assert.match(q.id,q.domain==='Listening'?/-r4$/:/-h3$/);
    assert.doesNotMatch(JSON.stringify(q.options??[]),/This detail was not stated|Neither option was selected|Every disagreement described|unrelated personal biography/);
    if(q.options){assert.equal(new Set(q.options).size,q.options.length);assert.ok(q.options.includes(q.answers[0]));}
   }
@@ -34,9 +37,10 @@ test('revised IELTS banks keep full sections, fresh scored IDs and qualified rev
 test('new recordings retain legacy files and timing, with the revision held in each attempt snapshot',()=>{
  for(let n=2;n<=6;n++){
   const e=findExam(slug(n)),saved=createExamState(e,0);
-  assert.equal(saved.definition.audioRevision,3);
+  assert.equal(saved.definition.audioRevision,4);
   const edited=structuredClone(e);edited.audioRevision=1;assert.equal(validateContentShape(e,edited),false);
-  e.audioRevision=1;assert.equal(saved.definition.audioRevision,3);e.audioRevision=3;
+  e.audioRevision=1;assert.equal(saved.definition.audioRevision,4);e.audioRevision=4;
+  // Attempts saved on revisions 1 and 2 still find their own recordings.
   assert.match(listeningFile(slug(n),1,2),/-v2-part-1\.mp3$/);
   assert.equal(listeningFile(slug(n),1,1),`ielts-0${n}-part-1.mp3`);
   const legacy=JSON.parse(readFileSync(new URL(`../assets/exams/manifest-0${n}.json`,import.meta.url),'utf8'));
@@ -47,7 +51,7 @@ test('new recordings retain legacy files and timing, with the revision held in e
   }
   const at=listeningParts(slug(n),2)[0]+1;
   assert.equal(listeningPosition(slug(n),at,2).part,2);
-  assert.ok(stageFor(saved).questions.every(q=>q.id.endsWith('-h3')));
+  assert.ok(stageFor(saved).questions.every(q=>q.id.endsWith('-r4')));
  }
 });
 
@@ -74,13 +78,16 @@ test('audio revision 3 re-records Part 3 with each student line as its own turn 
   }
   hashes.add(manifest.parts[2].sha256);
   assert.match(listeningFile(slug(n),3,2),/-v2-part-3\.mp3$/);
+  // Practice follows the current form: since the recorded-Listening revision it is on audio revision 4 and reveals
+  // the recorded set's script, which has no joined "Student:" lines either.
   const source=mockPractice(findExam(slug(n))),q=source.form.questions.find(q=>q.audioPart===3);
-  assert.equal(source.audioRevision,3);
+  assert.equal(source.audioRevision,4);
   assert.doesNotMatch(source.reveal(q.id,{correct:true}).transcript,/[.?!] Student: /);
  }
  assert.equal(hashes.size,5);
 });
 
+// The revision-2 scripts stay in the code for attempts that started on them; practice now reveals the recorded set's script.
 test('revised scripts remove answer announcements and maintain evidence for every short completion',()=>{
  for(let n=2;n<=6;n++){
   const {questions,scripts}=additionalListening(n);
@@ -94,7 +101,7 @@ test('revised scripts remove answer announcements and maintain evidence for ever
   }
   const source=mockPractice(findExam(slug(n))),q=source.form.questions.find(q=>q.audioPart===3);
   const reveal=source.reveal(q.id,{correct:true});
-  assert.ok(reveal.transcript.includes(scripts[2].halves[0][0].text));
+  assert.equal(reveal.transcript,realListeningScripts(slug(n))[2]);
   assert.doesNotMatch(reveal.transcript,/Please put .+ in your notes/);
  }
 });

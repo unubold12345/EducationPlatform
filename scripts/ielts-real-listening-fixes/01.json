@@ -1,0 +1,126 @@
+{
+ "source": "test-40",
+ "titles": [
+  "Renting a flat",
+  "Welcome talk at Wildlife Haven",
+  "Course feedback form",
+  "Waste and waste treatment"
+ ],
+ "groups": {
+  "1": {
+   "instruction": "Choose the correct letter, A, B or C, for the owner's answer to each question."
+  },
+  "38": {
+   "instruction": "Which country uses each method of waste treatment the most? Write the correct letter, A–F."
+  }
+ },
+ "items": {
+  "1": {
+   "text": "Current gas safety certificate?",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "answers": [
+    "YES, DEFINITELY"
+   ],
+   "explanation": "Answer: YES, DEFINITELY"
+  },
+  "2": {
+   "text": "Gas inspection within the last twelve months?",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "answers": [
+    "YES, DEFINITELY"
+   ],
+   "explanation": "Answer: YES, DEFINITELY"
+  },
+  "3": {
+   "text": "Electricity checked in the last five years?",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "answers": [
+    "MAYBE"
+   ],
+   "explanation": "Answer: MAYBE"
+  },
+  "4": {
+   "text": "Sufficient electric sockets?",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "answers": [
+    "DEFINITELY NOT"
+   ],
+   "explanation": "Answer: DEFINITELY NOT"
+  },
+  "5": {
+   "text": "Fire detection equipment that works?",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "answers": [
+    "MAYBE"
+   ],
+   "explanation": "Answer: MAYBE"
+  },
+  "6": {
+   "text": "Previous tenants all returned keys?",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "answers": [
+    "YES, DEFINITELY"
+   ],
+   "explanation": "Answer: YES, DEFINITELY"
+  },
+  "14": {
+   "answers": [
+    "7 pm",
+    "7 p.m.",
+    "7pm",
+    "7",
+    "7.00 pm",
+    "7:00 pm",
+    "7 o'clock"
+   ]
+  },
+  "15": {
+   "text": "____ — departs at sundown; chance of a moonlight swim"
+  },
+  "16": {
+   "answers": [
+    "footwear",
+    "sensible footwear"
+   ]
+  },
+  "19": {
+   "answers": [
+    "spiders",
+    "poisonous spiders"
+   ]
+  },
+  "38": {
+   "text": "Incineration"
+  },
+  "39": {
+   "text": "Landfill"
+  },
+  "40": {
+   "text": "Recycling"
+  }
+ }
+}

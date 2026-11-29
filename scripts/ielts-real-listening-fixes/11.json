@@ -1,0 +1,150 @@
+{
+ "source": "",
+ "titles": [
+  "Greek island holiday apartments",
+  "A family railway theme park",
+  "Planning a dissertation",
+  "An underground eco-house"
+ ],
+ "groups": {
+  "14": {
+   "instruction": "What is the main area of work of each person now? Write the correct letter, A–H."
+  }
+ },
+ "items": {
+  "1": {
+   "text": "Blue Bay Apartments — just ____ metres from the beach"
+  },
+  "2": {
+   "text": "____ Apartments — own sun terraces, watersports, £490",
+   "answers": ["Sunshade"],
+   "explanation": "Answer: Sunshade"
+  },
+  "3": {
+   "text": "The Grand — Greek paintings and a ____"
+  },
+  "4": {
+   "text": "The Grand — overlooking ____"
+  },
+  "5": {
+   "text": "The Grand — cost £____",
+   "answers": ["319", "£319"]
+  },
+  "6": {
+   "text": "Insurance — cancellation, maximum £____",
+   "answers": ["10,000", "£10,000", "£10000"]
+  },
+  "7": {
+   "text": "Insurance — hospital £600, and an additional benefit allows a ____ to travel to the resort"
+  },
+  "8": {
+   "text": "Insurance — ____ departure, up to £1,000 depending on the reason"
+  },
+  "9": {
+   "text": "Insurance — personal belongings up to £3,000, but £500 for one ____"
+  },
+  "10": {
+   "text": "Name of assistant manager — Ben ____"
+  },
+  "14": {
+   "text": "Simon"
+  },
+  "15": {
+   "text": "Liz"
+  },
+  "16": {
+   "text": "Sarah"
+  },
+  "17": {
+   "text": "Duncan",
+   "options": ["advertising", "animal care", "building", "educational links", "engine maintenance", "food and drink", "sales", "staffing"],
+   "answers": ["building"],
+   "explanation": "Answer: building"
+  },
+  "18": {
+   "text": "Judith"
+  },
+  "19": {
+   "text": "Go-kart arena — ____ square metres in area"
+  },
+  "20": {
+   "text": "Go-kart arena — can be used by ____ year olds",
+   "answers": ["5-12", "5 to 12"],
+   "maxWords": 3,
+   "explanation": "Answer: 5-12"
+  },
+  "21": {
+   "text": "Dissertation topic — the ____"
+  },
+  "22": {
+   "text": "Strengths — ____ and computer modelling"
+  },
+  "23": {
+   "text": "Weaknesses — not enough background information; poor ____"
+  },
+  "24": {
+   "text": "Peer group discussion — increases ____"
+  },
+  "25": {
+   "text": "Peer group discussion — but dissertations tend to contain the same ____"
+  },
+  "26": {
+   "text": "Use the ____ service — provides a structured programme",
+   "answers": ["Student Support"],
+   "explanation": "Answer: Student Support"
+  },
+  "27": {
+   "text": "The service with a structured programme — limited number of ____"
+  },
+  "28": {
+   "text": "Study skills books — a good source of reference, but can be too ____"
+  },
+  "29": {
+   "text": "Read all your notes ____",
+   "answers": ["three times", "3 times"],
+   "explanation": "Answer: three times"
+  },
+  "30": {
+   "text": "Next tutorial date — ____ January",
+   "answers": ["25", "25th", "25 January", "25th January"],
+   "explanation": "Answer: 25th (January)"
+  },
+  "33": {
+   "text": "Design — the south-facing side was constructed of two layers of ____"
+  },
+  "34": {
+   "text": "Design — a layer of foam was used to improve the ____"
+  },
+  "35": {
+   "text": "Energy efficiency — to increase the light, the building has many internal mirrors and ____"
+  },
+  "36": {
+   "text": "Energy efficiency — in future, the house may produce more ____ than it needs"
+  },
+  "37": {
+   "text": "Energy efficiency — recycled wood was used for the ____"
+  },
+  "38": {
+   "text": "Energy efficiency — an organic system for processing domestic ____"
+  },
+  "39": {
+   "text": "Environmental cost — the use of large quantities of ____ during construction"
+  },
+  "40": {
+   "text": "Environmental cost — but the house will have paid its 'environmental debt' within ____",
+   "answers": ["15 years", "fifteen years"]
+  }
+ },
+ "corrections": {
+  "1": [
+   ["you meant the sunshade apartments.", "you meant the Sunshade apartments."]
+  ],
+  "2": [
+   ["Wimbridge is one of", "Winridge is one of"],
+   ["taking over from me and the area of construction", "taking over from me in the area of construction"]
+  ],
+  "3": [
+   ["I can see you to take discipline, but...", "I can see it'd take discipline, but..."]
+  ]
+ }
+}

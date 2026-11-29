@@ -54,8 +54,30 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   answers accept "a"/"an" only by sound and never before a plural, an "-ing" word or an uncountable noun ("the lockers"
   is right, "a lockers" wrong). Left as style notes: Form 01's narrator line before the second student, back-to-back
   caller turns in 02–06 Part 1, repeated Speaking Part 1 openers in 02–06, a two-word limit that rejects "18th of July".
-- Listening: 40 questions in about 30 minutes, plus 2 minutes checking, using four bundled synthetic
-  recordings.
+- Recorded-Listening revision (owner 2026-11-29, "replace all the existing mock exams' Listening"): all twelve forms
+  play the owner's recorded sets from `MockExmps/IELTS/real-listening` (third-party IELTS practice tests, which the owner cleared for the site on 2026-11-30; the pack stays local;
+  its README covers rights and `mapping.json` the source test of each mock). The 48 part files are copied unchanged into
+  `assets/ielts-real-audio/` (109 MB) with their own reader `audio-response-real.ts`, route segment `/audio/real` and
+  tracing key (138 MB function bundle after a build; no other audio route traces these files). `audio-files.ts` serves them from audio revision 4 (`IELTS_REAL_AUDIO_REVISION`); attempts and practice
+  forms on revisions 1–3 keep their recordings (revision 3, Part 3 of 02–06 below, was committed with revision 4, so new
+  attempts go straight to the recorded sets). `ielts-real.ts` runs last in `definitions.ts`: it takes the 40 Listening
+  questions from `src/modules/exams/ielts-real/NN.json` (server-side, with the four part scripts), raises the version
+  by one (01–06 → 4, 07–12 → 3) and gives Listening IDs `-r{version}`; Reading, Writing and Speaking are unchanged.
+  `node scripts/build-ielts-real-listening.mjs` builds those files from the pack's `listening.json`, the Whisper
+  transcripts in `artifacts/ielts-real-whisper3` and per-mock repairs in `scripts/ielts-real-listening-fixes/NN.json`
+  (part titles, lost table rows and matching labels, typos, wrong keys, accepted forms, transcript corrections).
+  Transcripts: faster-whisper large-v3 (GPU, float32) run once per Silero VAD chunk of up to 24 s with a punctuated
+  prompt; chunks where Whisper dropped speech or echoed the prompt were found by word-timestamp coverage and
+  transcribed again with the preceding text as prompt. Scripts have no speaker labels. A choose-TWO/THREE task keys
+  its letters in alphabetical order, one per item; a typed list keys answers in the order heard. Every mock was
+  blind-solved key-free by Sonnet agents and each difference resolved. `tests/ielts-real-listening.test.mjs` checks the
+  audio, routes, items and that every typed key is heard in its part's script. Left as recorded: "31st of September"
+  (04 Part 1), "social psychology" vs "political science" class (07 Part 3). Not done: the mobile practice route
+  (`src/app/api/mobile/practice/[slug]`) asks `audioPath(slug)` without the form's audio revision, so IELTS practice
+  audio in the app needs `audioPath(slug, form.audioRevision ?? 1)` there; a hosted `PublishedContent` version of a
+  mock keeps its old Listening until republished.
+- Listening: 40 questions in about 30 minutes, plus 2 minutes checking, using the four recorded parts (revision 4;
+  earlier attempts keep the synthetic recordings).
 - Reading: 40 questions over three passages (2,265 words) in 60 minutes.
 - Writing: two tasks in 60 minutes.
 - Speaking: a 12-minute simulation in four timed stages (Part 1, the preparation minute, the long turn, Part 3). The whole
@@ -99,8 +121,8 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   `audioPath()` in `audio-files.ts` picks the route, and each route refuses the other folder's mocks.
   `next.config.ts` lists only the `/audio/forms` folder: tracing keys match anywhere in a route path, so an `/audio`
   key would also feed `/audio/forms`. Give any new recording set its own folder, reader and route segment, and
-  check the bundle sizes in `.next/server/app/api/**/route.js.nft.json` after a build. There is one recording set per form,
-  so `audioRevision` is unset. Scripts stay out of the definition (and so out of attempt snapshots); practice
+  check the bundle sizes in `.next/server/app/api/**/route.js.nft.json` after a build. Mocks 07–12 had one recording set until the
+  recorded-Listening revision (audio revision 4 above); an attempt without `audioRevision` keeps the synthetic set. Scripts stay out of the definition (and so out of attempt snapshots); practice
   mode reads them by part after a check. Teacher review and learner calibration remain pending.
 
 ### JLPT N5 and N4

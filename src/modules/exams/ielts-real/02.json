@@ -1,0 +1,667 @@
+{
+ "source": "test-06",
+ "listening": [
+  {
+   "id": "il-02-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nCustomer’s name: ____: Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "John Pettersson",
+    "Pettersson"
+   ],
+   "explanation": "Answer: John Pettersson"
+  },
+  {
+   "id": "il-02-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nMaximum class size: ____: Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "12"
+   ],
+   "explanation": "Answer: 12"
+  },
+  {
+   "id": "il-02-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nHours of study per day (weekdays): ____: Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "5"
+   ],
+   "explanation": "Answer: 5"
+  },
+  {
+   "id": "il-02-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nMost expensive accommodation: ____: Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "Bed and breakfast"
+   ],
+   "explanation": "Answer: Bed and breakfast"
+  },
+  {
+   "id": "il-02-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nFirst Berlin course begins: ____: Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "8th June",
+    "8 June",
+    "June 8",
+    "June 8th",
+    "8th of June",
+    "the 8th of June",
+    "eighth June"
+   ],
+   "explanation": "Answer: 8th June"
+  },
+  {
+   "id": "il-02-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Booking a German course\nWhich TWO things does he need to buy for the course? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "computer",
+    "computer disks",
+    "dictionary",
+    "translation exercises",
+    "textbooks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "dictionary"
+   ],
+   "explanation": "Answer: dictionary. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-02-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Booking a German course\nWhich TWO things does he need to buy for the course? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "computer",
+    "computer disks",
+    "dictionary",
+    "translation exercises",
+    "textbooks"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "textbooks"
+   ],
+   "explanation": "Answer: textbooks. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-02-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nWithout the student discount, the course costs ____ Euros.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "550"
+   ],
+   "explanation": "Answer: 550"
+  },
+  {
+   "id": "il-02-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nPayment can be made by credit card or by ____: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Bank transfer"
+   ],
+   "explanation": "Answer: Bank transfer"
+  },
+  {
+   "id": "il-02-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking a German course\nTo get a free course you need to find ____ other people.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "five",
+    "5"
+   ],
+   "explanation": "Answer: Five"
+  },
+  {
+   "id": "il-02-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nMinisters and officials put the ____ of the agriculture business first.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Profits"
+   ],
+   "explanation": "Answer: Profits"
+  },
+  {
+   "id": "il-02-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nHormones make cattle ____, thus making meat production more profitable.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Grow faster"
+   ],
+   "explanation": "Answer: Grow faster"
+  },
+  {
+   "id": "il-02-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe use of hormones was banned over ____ ago in Europe.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "20 years"
+   ],
+   "explanation": "Answer: 20 years"
+  },
+  {
+   "id": "il-02-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe USA and Canada asked the WTO to declare the ban ____: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "Illegal"
+   ],
+   "explanation": "Answer: Illegal"
+  },
+  {
+   "id": "il-02-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nA Danish study shows that growth hormones are ____ more dangerous than was previously thought.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "200 times"
+   ],
+   "explanation": "Answer: 200 times"
+  },
+  {
+   "id": "il-02-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe government has not been testing beef which is ____, much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella.: Complete the summary. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "Imported"
+   ],
+   "explanation": "Answer: Imported"
+  },
+  {
+   "id": "il-02-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe government has not been testing beef which is (16), much to the anger of Mr. Verral. About ____ of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella.: Complete the summary. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "40%",
+    "40 per cent",
+    "40 percent"
+   ],
+   "explanation": "Answer: 40%"
+  },
+  {
+   "id": "il-02-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe government has not been testing beef which is (16), much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of ____. However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella.: Complete the summary. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "growth hormones",
+    "hormones"
+   ],
+   "explanation": "Answer: (growth) hormones"
+  },
+  {
+   "id": "il-02-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe government has not been testing beef which is (16), much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a ____ of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella.: Complete the summary. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "large stockpile",
+    "stockpile"
+   ],
+   "explanation": "Answer: Large stockpile"
+  },
+  {
+   "id": "il-02-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Hormones in beef\nThe government has not been testing beef which is (16), much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with ____ of salmonella.: Complete the summary. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "a rare form",
+    "rare form"
+   ],
+   "explanation": "Answer: A rare form"
+  },
+  {
+   "id": "il-02-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Project on top achievers\nAlthough it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into ____. High achievers work hard, but within (22). It is also important to choose (23) you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want (25), not just external rewards.: Complete the summary. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Decline"
+   ],
+   "explanation": "Answer: Decline"
+  },
+  {
+   "id": "il-02-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Project on top achievers\nAlthough it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within ____. It is also important to choose (23) you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want (25), not just external rewards.: Complete the summary. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Strict limits"
+   ],
+   "explanation": "Answer: Strict limits"
+  },
+  {
+   "id": "il-02-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Project on top achievers\nAlthough it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within (22). It is also important to choose ____ you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want (25), not just external rewards.: Complete the summary. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "a career",
+    "career"
+   ],
+   "explanation": "Answer: A career"
+  },
+  {
+   "id": "il-02-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Project on top achievers\nAlthough it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within (22). It is also important to choose (23) you enjoy. Top achievers spend over ____ of their working hours doing work they prefer. They want (25), not just external rewards.: Complete the summary. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Two-thirds",
+    "Two thirds",
+    "Twothirds"
+   ],
+   "explanation": "Answer: Two-thirds"
+  },
+  {
+   "id": "il-02-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Project on top achievers\nAlthough it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within (22). It is also important to choose (23) you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want ____, not just external rewards.: Complete the summary. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Internal satisfaction"
+   ],
+   "explanation": "Answer: Internal satisfaction"
+  },
+  {
+   "id": "il-02-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Project on top achievers\nTop achievers take risks: Choose the correct letter, A, B or C.",
+   "options": [
+    "without worrying about the consequences",
+    "only if they are assured of success",
+    "even if they face possible failure"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "even if they face possible failure"
+   ],
+   "explanation": "Answer: even if they face possible failure"
+  },
+  {
+   "id": "il-02-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Project on top achievers\nVery often perfectionists: Choose the correct letter, A, B or C.",
+   "options": [
+    "turn out to be top achievers",
+    "don’t get many results",
+    "are not hard working"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "don’t get many results"
+   ],
+   "explanation": "Answer: don’t get many results"
+  },
+  {
+   "id": "il-02-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Project on top achievers\nWhen top achievers make mistakes: Choose the correct letter, A, B or C.",
+   "options": [
+    "they ignore the fact",
+    "they get angry with themselves",
+    "they learn from the experience"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "they learn from the experience"
+   ],
+   "explanation": "Answer: they learn from the experience"
+  },
+  {
+   "id": "il-02-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Project on top achievers\nTop achievers tend to be people who: Choose the correct letter, A, B or C.",
+   "options": [
+    "work well with others",
+    "prefer to work alone",
+    "complicate matters"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "work well with others"
+   ],
+   "explanation": "Answer: work well with others"
+  },
+  {
+   "id": "il-02-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Project on top achievers\nLoners: Choose the correct letter, A, B or C.",
+   "options": [
+    "want to do everything themselves",
+    "are free of the compulsion to be perfect",
+    "take no notice of rivals"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "want to do everything themselves"
+   ],
+   "explanation": "Answer: want to do everything themselves"
+  },
+  {
+   "id": "il-02-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Seasonal affective disorder\nExposure to bright light: Choose the correct letter, A, B or C.",
+   "options": [
+    "stopped production of melatonin in patients",
+    "increased the production of melatonin in many patients",
+    "caused people to crave sweet things"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "stopped production of melatonin in patients"
+   ],
+   "explanation": "Answer: stopped production of melatonin in patients"
+  },
+  {
+   "id": "il-02-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Seasonal affective disorder\nMelatonin’s role in SAD is: Choose the correct letter, A, B or C.",
+   "options": [
+    "not considered that important",
+    "now fully understood",
+    "not fully understood"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "not fully understood"
+   ],
+   "explanation": "Answer: not fully understood"
+  },
+  {
+   "id": "il-02-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Seasonal affective disorder\nSubsyndromal SAD: Choose the correct letter, A, B or C.",
+   "options": [
+    "is more common than SAD",
+    "has approximately the same number of sufferers as SAD",
+    "is far less common than SAD"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "is more common than SAD"
+   ],
+   "explanation": "Answer: is more common than SAD"
+  },
+  {
+   "id": "il-02-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Seasonal affective disorder\nYou would expect the typical SAD sufferer to be: Choose the correct letter, A, B or C.",
+   "options": [
+    "a 45 year old man",
+    "a 16 year old girl",
+    "a 25 year old woman"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "a 25 year old woman"
+   ],
+   "explanation": "Answer: a 25 year old woman"
+  },
+  {
+   "id": "il-02-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Seasonal affective disorder\nDepression probably has a ____ as it seems to run in the family.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Genetic component"
+   ],
+   "explanation": "Answer: Genetic component"
+  },
+  {
+   "id": "il-02-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Seasonal affective disorder\nMany SAD sufferers have a ____ craving.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Carbohydrate"
+   ],
+   "explanation": "Answer: Carbohydrate"
+  },
+  {
+   "id": "il-02-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Seasonal affective disorder\nSerotonin has a ____ effect on the brain.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Soothing"
+   ],
+   "explanation": "Answer: Soothing"
+  },
+  {
+   "id": "il-02-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Seasonal affective disorder\nThe serotonin system of the brain cannot regulate itself well during ____: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "the winter",
+    "winter"
+   ],
+   "explanation": "Answer: (the) winter"
+  },
+  {
+   "id": "il-02-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Seasonal affective disorder\nSome neurotransmitters may be ____ in certain cases.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "Inadequate"
+   ],
+   "explanation": "Answer: Inadequate"
+  },
+  {
+   "id": "il-02-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Seasonal affective disorder\nMany SAD sufferers put on fat in autumn and early winter, just as ____ do.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "hibernators",
+    "hibernating animals"
+   ],
+   "explanation": "Answer: hibernators"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Booking a German course\n\nNow turn to Section 1. Section 1. You will hear a conversation about a language course. First, you have some time to look at questions 1 to 5. You will see that there is an example that has been done for you. On this occasion only, the conversation relating to this will be played first.\nGood morning, Borgheimer Language Courses.\nHow may I help you?\nOh, yes.\nI contacted you some time ago about following a German course in Germany, and you advised me to take your placement test before we go any further.\nWell, I've done that now, so I'd like to go ahead with booking the course for this summer, if that's possible.\nCertainly, sir.\nYou said you took the placement test.\nWhat was the result?\nI was placed at the O-3 level.\nO-3.\nRight.\nThat's lower intermediate.\nFine, Mr...\nThe answer is Level 3 or Lower Intermediate.\nSo the course level has been filled in for you.\nNow we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully and answer questions 1 to 5.\nPettersson.\nJohn Pettersson.\nCould you spell that for me, please, Mr. Pettersson?\nP-E-T-T-E-R-S-S-O-N.\nThat's a double T and a double S.\nAm I right?\nThat's right.\nNow, could I ask you where the course takes place.\nWell, we offer courses in Hamburg and Berlin.\nFor your level, there's never a problem.\nThere are always plenty of people for the intermediate classes.\nOh dear.\nDoes that mean that there might be a lot of students in my class?\nI wouldn't be very happy about that.\nNo, don't worry, Mr. Pettersson.\nThe maximum class size is 12, but I've never known there to be more than 9 or 10 in a class.\nIt could even be 5 or 6.\nGood.\nActually, I'd prefer to study in Berlin.\nAnd how long is the course?\nThree weeks, five hours a day.\nTwo hours only on Saturday.\nSundays free.\nI see.\nAnd what about accommodation?\nThere you have a choice, Mr. Pettersson.\nYou can either stay with a German family who are used to having such guests, or you can stay on the university campus.\nOr we can book you into a nearby bed and breakfast.\nIs there a big difference in price?\nNot really.\nStaying with the family works out the cheapest, and the bed and breakfast is a bit more money.\nStaying on the university campus comes somewhere between the two, price-wise, but Berlin is not too expensive anyway.\nWhich do you recommend?\nWell, if you want to practice your German and be part of a German family, I would recommend staying with a family.\nOur families are all hand-picked, and we've never had any sort of complaint.\nYes, I'll probably do that, then.\nWhat are the dates of the course?\nThe first summer course starts on 1st June in Hamburg, and a week later in Berlin, which is what would concern you as you have chosen the Berlin course.\nThat's the 8th of June.\nThe next course would begin on the 2nd of July, and then...\nThe 2nd of July course would be perfect for me.\nCan you put me down for it now?\nCertainly, Mr. Pettersson.\nCan I have your address, please?\n26 Mayfield Drive, Orpington, Kent.\nI'm afraid I can't remember the postal code.\nDon't worry, Mr. Pettersson.\nI'll check on it.\nBefore you hear the rest of the conversation, you have some time to look at questions 6 to 10. Now listen and answer questions 6 to 10.\nThere are a couple of other things I'd like to ask.\nCertainly.\nWhat do I need to bring on the course?\nWell, apart from the obvious, you'll need our textbooks.\nI'll email you the name and publisher.\nYou should be able to find it in your local bookstore.\nIf you do have problems, call me or email me and I'll see what I can do.\nWe provide the computers, computer disks, translation exercises and all that sort of thing, but you will need a good dictionary.\nWe recommend Langenscheidt, which is more than adequate for your level.\nYou don't have to go and spend a lot of money on an expensive dictionary.\nNot yet, anyway.\nMaybe you will when your German reaches a very high standard.\nThat would be very nice.\nNow, finally, what about the cost of the course, and how do I pay?\nWould you like to pay that in pounds or in euros?\nEuros would be fine.\nIn that case, it's 550 euros.\nYou can pay by credit card if you like.\nOh dear, I'm afraid I haven't got a credit card.\nHow else can I pay?\nThat's not a problem, Mr. Pettersson.\nYou can pay by bank transfer.\nFine.\nBy the way...\nI forgot to mention, I am a full-time student.\nHave you got a student card?\nOh, yes.\nThen that does make a difference, you'll be pleased to hear.\nYou are entitled to 35% off the full price, and if you can persuade a few people to join you, it would work out even cheaper.\nHow do you mean, exactly?\nWell...\nFor every five people you find, one goes free.\nIn other words, if there are six of you, you get one free course.\nOf course, in reality, you would divide up the savings amongst you, presumably.\nRight.\nWell, I'll see what I can do.\nThank you.\nNot at all, Mr. Pettersson, and I'm sure you'll enjoy the course.\nThere are, of course, sightseeing possibilities.\nWould you like me to send you our brochure describing them?\nYes, thank you.\nI'd appreciate that.\nAnyway, thanks for your help.\nIf I want to call back, who do I ask for?\nSusanna, I'm here most of the time.\nThat is the end of Section 1. You now have half a minute to check your answers.",
+  "Part 2 · Hormones in beef\n\nNow turn to Section 2. Section 2.\nYou will now hear a radio talk on agricultural regulations.\nFirst, you have some time to look at questions 11 to 15. Now listen carefully and answer questions 11 to 15.\nCould there be clearer proof of the arrogance and indifference of those who are supposed to keep our food safe than the muzzling of John Verrill? Agriculture is a business, true, and businesses have to make money. But this shows how ministers and officials put the profits of the agriculture business before the well-being of the British people. Mr Verrill, a pharmaceutical chemist, was appointed to represent consumers on one of the many committees that advise the government on food safety.\nWhen he tried to do his job, though, and wanted to warn ministers of a danger to children's health, he was refused permission to do so. The danger comes from hormones given to cattle in the USA and some other countries to make them grow faster. They speed up the animal's development to maturity, thus making meat production more profitable. There have, however, long been fears that the hormones have horrendous effects on the people who eat them, causing diseases as serious as cancer.\nOnce these hormones were used on British cattle too, but over 20 years ago they were banned in Europe for being too dangerous.\nIndeed, so concerned is the European Union that it banned imports of hormone-fed beef years ago, much to the fury of the U.S. government, which wants to sell it all over the world. Several years ago, the USA and Canada asked the World Trade Organization to declare the ban illegal and to punish Europe for failing to lift it. The WTO, with its long record of refusing to let environmental or safety concerns interfere with trade, agreed, imposing fines of more than $120 million a year on the EU for its refusal to back down.\nThe British government now backs the Americans, claiming that there is no proof that hormone-fed beef does any harm. This is where Mr. Verrill comes in. He is very angry with the government, especially as their claim comes out just after a Danish study shows that growth hormones are 200 times more dangerous than was previously thought. Worried by these findings, Mr. Verrill spoke to government representatives, who did nothing.\nBefore you hear the rest of the talk, you have some time to look at questions 16 to 20. Now listen and answer questions 16 to 20.\nNot only that, but they have not been testing beef which is imported, which, by law, they are required to do. This directly affects the British public, as about 40% of the beef British people eat comes from abroad, supposedly from countries like Brazil. Which does not allow the use of growth hormones.\nBrazilian beef is stocked by some British supermarkets and widely used in catering. Yet, when a Brazilian farm was recently visited by EU inspectors, a large stockpile of this banned substance was found.\nThis is not the first food scandal we have had in our country. Take the present concern over a well-known chocolate company. Several months ago, the company found out that its sweets were contaminated with a rare form of salmonella, but they did nothing about it, leaving their sweets in the shops to be bought by the unsuspecting public.\nIt was not until five months later, when several children had suffered food poisoning, that the chocolate bars were removed from the shelves.\nIt makes you wonder how many other dangerous foods have been allowed onto our plates.\nThat is the end of Section 2. You now have half a minute to check your answers.",
+  "Part 3 · Project on top achievers\n\nNow turn to Section 3. Section 3. You will hear a conversation between a tutor and two students, Amanda and Jake. First, you have some time to look at questions 21 to 25. Now listen carefully and answer questions 21 to 25.\nSo, Jake and Amanda, how did the project go?\nVery well, I think, Dr. Hinton.\nI certainly learned a lot and enjoyed myself at the same time.\nMe too.\nSo, remind me, what was your project about?\nBasically, what makes successful people.\nLet's call them...\nTop achievers, successful.\nYes.\nHow are they different from us?\nWhat do they do that other less successful people don't do?\nInteresting.\nAnd did you come to any conclusions?\nQuite a few, actually.\nGood.\nShare some with me, then.\nWell, I'd always thought that a top achiever would be the sort of person who would bring work home every night and slave over it, but it appears not.\nThose types tend to peak early and then go into decline.\nThey become addicted to work itself, with much less concern for results.\nWe found that high achievers were certainly ready to work hard, but within strict limits.\nThey knew how to relax, could leave their work at the office, prize close friends and family life, and spend a healthy amount of time with their children and friends.\nThere's a lesson for us all there.\nAnyway, go on.\nIt's also very important to choose a career which you enjoy, not just one that pays well, or which assures you of a pension many years down the line.\nSurely that's important, though, Amanda.\nYes, I agree, but being happy in your work is far more important than anything else.\nTop achievers spend over two-thirds of their working hours on doing work they truly prefer and only one-third on disliked chores.\nThey want internal satisfaction, not just external rewards such as pay rises and promotions.\nBefore you hear the rest of the conversation, you have some time to look at questions 26 to 30. Now listen and answer questions 26 to 30.\nActually, in the end, they often have both, because they enjoy what they are doing, so their work is better and their rewards higher.\nYes, Jake, that certainly makes sense.\nNow, can I ask you something?\nDo high achievers, as you call them, take many risks?\nYes and no. I interviewed one business executive who told me he was able to take risks because he carefully considered how he could salvage the situation if it all went wrong.\nHe imagined the worst that could happen, and if he could live with that, he went ahead.\nIf not, he didn't take the chance.\nOther people prefer to stay in what I heard described as the comfort zone setting for security, even if it means settling for mediocrity and boredom, too.\nWould you call top achievers perfectionists?\nContrary to what I expected, no, I wouldn't.\nWe came to the conclusion that a lot of ambitious and hard-working people are so obsessed with perfection that they actually turn out very little work.\nI happen to know a university teacher, a friend of my mother's, who has spent over ten years preparing a study about a playwright.\nShe is so worried that she has missed something, she still hasn't sent the manuscript to a publisher.\nMeanwhile, the playwright, who was at the height of his fame when the project began, has faded from public view.\nThe woman's study, even if finally published, will interest few people.\nSo what has this got to do with top achievers?\nWell, top achievers are almost always free of the compulsion to be perfect.\nThey don't think of their mistakes as failures.\nInstead, they learn from them so they can do better next time.\nHmm.\nWell, would you call them competitive?\nHigh performers focus more on bettering their own previous efforts than on beating competitors.\nIn fact, I, or we, came to the conclusion that worrying too much about competitors' abilities and possible superiority can be self-defeating.\nYes.\nAnd we found that top achievers tend to be team players rather than loners.\nThey recognise that groups can solve certain complicated problems better than individuals and are eager to let other people do part of the work.\nYes.\nLoners, who are often over-concerned about rivals...\nCan't delegate important work or decision-making.\nTheir performance is limited because they must do everything themselves.\nWell, it looks as if you two have done a thorough job and learned something into the bargain too.\nNow there are just a couple of points I'd like to clarify with you.\nThat is the end of Section 3. You now have half a minute to check your answers.",
+  "Part 4 · Seasonal affective disorder\n\nNow turn to Section 4. Section 4. You will hear a talk on seasonal affective disorder. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\nIn the past few years, a new condition has been identified and given a name, SAD, short for Seasonal Affective Disorder. This is now recognised as a distinct kind of clinical depression.\nWhere people become depressed at the onset of winter, accompanied by a craving for sweet things, causing weight gain. Each spring and summer would then bring on almost maniacal highs and feelings of boundless energy and happiness.\nExperiments to combat this depression showed that increased exposure to bright light in humans could suppress their production of a darkness-related hormone called melatonin. The light needed to induce this change was about 2,000 lux, or about four times brighter than ordinary household lighting. It was then calculated that if bright light could suppress melatonin secretion, then it might have other effects on the brain, including the reversal of symptoms of depression.\nWhile melatonin's precise role in SAD has not been pinned down, the theory led to effective treatment.\nNot surprisingly, SAD affects more people where winter nights are longer and days shorter.\nIn the UK, an estimated half a million adults develop full-blown SAD in winter, and twice this number suffer the milder condition called subsyndromal SAD. About 80% of sufferers improve when given light therapy. And improvement usually comes within two to four days. Scientists are still unsure why winter depression happens, but more than a decade of research has turned up some surprising findings. Nearly 80% of SAD victims are women.\nResearchers are uncertain why this is so. SAD can affect people at any age. But typically, it begins around the age of 20 and becomes less common between 40 and 50. SAD is comparatively rare in children and adolescents, but so far, researchers have been unable to come up with a logical reason for this.\nAs many as half of SAD sufferers have at least one family member with depressive illness, suggesting that the depression has a genetic component. Some patients experience shifts in their body clocks when they're depressed in winter. They are morning people at one time of the year and become evening people at another.\nWhat is the underlying difference between SAD sufferers and others? A clue can be found in carbohydrate craving, a common symptom. People often become obsessed with chocolate, for example. Carbohydrates alter brain chemistry by increasing the level of a soothing chemical called serotonin, a neurotransmitter that carries signals between brain cells. SAD sufferers crave carbohydrates because they may need serotonin to lift their mood.\nThis craving can be intense, in fact, an addiction. It may be that the serotonin system of the brain has problems regulating itself during the winter. Some SAD sufferers respond well to the drug Prozac. Thought to influence the brain's serotonin-using system. Other brain chemicals and hormones probably play a role in winter depression. Another neurotransmitter, dopamine, for example, may be inadequate in certain cases.\nResearchers hope to uncover clues to SAD's secret by probing similarities between SAD and hibernation.\nThough no valid link between the two has been established, some SAD patients say they feel like hibernating animals. SAD sufferers tend to put on fat in autumn and early winter, roughly the time when such hibernators as bears and squirrels do.\nThat is the end of Section 4. You now have half a minute to check your answers."
+ ]
+}

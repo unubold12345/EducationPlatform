@@ -267,7 +267,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
         onRestart={ids=>{for(const id of ids){const target=sectionQuestions.find(item=>item.id===id);if(target)changeFor(target,"");}}}
         onLeave={()=>setExaminer(false)}/>:null}
       {examinerOffered?<SpeakingReportCard base={url} recordId={"practice:"+form.slug} transcripts={spoken} note="дадлагын үр дүнд орохгүй"/>:null}
-      {examining?null:listening?<ListeningPracticeView audio={url+audioPath(form.slug)} questions={sectionQuestions} currentId={question.id} responses={responses} reveals={reveals} flags={flags} checking={checking}
+      {examining?null:listening?<ListeningPracticeView audio={url+audioPath(form.slug,form.audioRevision??1)} questions={sectionQuestions} currentId={question.id} responses={responses} reveals={reveals} flags={flags} checking={checking}
         onSelect={setCurrentId} onChange={(id,value)=>{const target=sectionQuestions.find(item=>item.id===id);if(target)changeFor(target,value);}} onFlag={flagFor}
         onCheck={ids=>void checkMany(ids)} onRetry={ids=>void retry(ids)}
         assistant={<AssistantButton config={assistant} turns={conversations[question.id]??[]} setTurns={update=>setConversations(current=>({...current,[question.id]:update(current[question.id]??[])}))}/>}/>:<>
@@ -281,7 +281,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
       {jlpt&&question.audioPart?<JlptPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart} revision={form.audioRevision}/>:null}
       {hsk&&question.audioPart?<HskPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart}/>:null}
       {topik&&question.audioPart?<TopikPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart}/>:null}
-      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="listening-player practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><audio key={question.audioPart} controls preload="none" src={url+audioPath(form.slug)+"?part="+question.audioPart} aria-label={"Listening recording part "+question.audioPart}/></section>:null}
+      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="listening-player practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><audio key={question.audioPart} controls preload="none" src={url+audioPath(form.slug,form.audioRevision??1)+"?part="+question.audioPart} aria-label={"Listening recording part "+question.audioPart}/></section>:null}
       <div className={"exam-question-layout "+(passage?"with-passage":"")}>
         {passage&&jlpt?<aside className="jlpt-passage" aria-label="Унших эх"><JapaneseText text={passage} readings={readings}/></aside>:null}
         {passage&&!jlpt?<PassagePane title={passageTitle} text={passage} caption={question.kind==="essay"?"Academic Writing · Task 1 data":undefined} controls={controls} scale={scale}/>:null}
@@ -352,7 +352,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
         onRestart={ids=>{for(const id of ids){const target=sectionQuestions.find(item=>item.id===id);if(target)changeFor(target,"");}}}
         onLeave={()=>setExaminer(false)}/>:null}
       {examinerOffered?<SpeakingReportCard base={url} recordId={"practice:"+form.slug} transcripts={spoken} note="дадлагын үр дүнд орохгүй"/>:null}
-        {examining?null:listening?<ListeningPracticeView audio={url+audioPath(form.slug)} questions={sectionQuestions} currentId={question.id} responses={responses} reveals={reveals} flags={flags} checking={checking}
+        {examining?null:listening?<ListeningPracticeView audio={url+audioPath(form.slug,form.audioRevision??1)} questions={sectionQuestions} currentId={question.id} responses={responses} reveals={reveals} flags={flags} checking={checking}
         onSelect={setCurrentId} onChange={(id,value)=>{const target=sectionQuestions.find(item=>item.id===id);if(target)changeFor(target,value);}} onFlag={flagFor}
         onCheck={ids=>void checkMany(ids)} onRetry={ids=>void retry(ids)}
         assistant={<AssistantButton config={assistant} turns={conversations[question.id]??[]} setTurns={update=>setConversations(current=>({...current,[question.id]:update(current[question.id]??[])}))}/>}/>:<>
@@ -361,7 +361,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
       {jlpt&&question.audioPart?<JlptPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart} revision={form.audioRevision}/>:null}
       {hsk&&question.audioPart?<HskPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart}/>:null}
       {topik&&question.audioPart?<TopikPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart}/>:null}
-      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="listening-player practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><audio key={question.audioPart} controls preload="none" src={url+audioPath(form.slug)+"?part="+question.audioPart} aria-label={"Listening recording part "+question.audioPart}/></section>:null}
+      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="listening-player practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><audio key={question.audioPart} controls preload="none" src={url+audioPath(form.slug,form.audioRevision??1)+"?part="+question.audioPart} aria-label={"Listening recording part "+question.audioPart}/></section>:null}
       <div className={"exam-question-layout "+(passage?"with-passage":"")}>
           {passage&&jlpt?<aside className="jlpt-passage" aria-label="Унших эх"><JapaneseText text={passage} readings={readings}/></aside>:null}
         {passage&&!jlpt?<PassagePane title={passageTitle} text={passage} caption={question.kind==="essay"?"Academic Writing · Task 1 data":undefined} controls={controls} scale={scale}/>:null}

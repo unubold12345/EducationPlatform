@@ -19,7 +19,8 @@ test("IELTS Mocks 07–12 join the catalogue after 01–06 with the full four-sk
   for (const slug of slugs) {
     const exam = findExam(slug);
     assert.equal(exam.title, `IELTS Academic · Full Mock ${slug.slice(-2)}`);
-    assert.equal(exam.audioRevision, undefined, slug);
+    // The recorded-Listening revision (tests/ielts-real-listening.test.mjs) moved every form to audio revision 4.
+    assert.equal(exam.audioRevision, 4, slug);
     assert.deepEqual(exam.stages.map(stage => stage.id), ["ielts-listening", "ielts-listening-check", "ielts-reading", "ielts-writing", "ielts-speaking-1", "ielts-speaking-prep", "ielts-speaking-2", "ielts-speaking-3"]);
     const [listening, check, reading, writing] = exam.stages;
     assert.equal(listening.questions, check.questions, slug);
@@ -33,7 +34,7 @@ test("IELTS Mocks 07–12 join the catalogue after 01–06 with the full four-sk
     assert.doesNotMatch(JSON.stringify(exam), /"listening":|"listeningPart":/);
     for (const question of [...listening.questions, ...reading.questions]) {
       assert.ok(question.answers.length, question.id);
-      assert.ok(question.explanation.includes("Evidence"), question.id);
+      if (question.domain !== "Listening") assert.ok(question.explanation.includes("Evidence"), question.id);
       if (question.kind === "choice") {
         assert.equal(new Set(question.options).size, question.options.length, question.id);
         assert.ok(question.options.includes(question.answers[0]), question.id);
@@ -57,12 +58,9 @@ test("every new Listening part names its title and instruction once", () => {
       assert.ok(info.parsed.every(parsed => parsed.instruction && !parsed.text.includes("Write the correct letter")), `${slug} part ${part + 1}`);
     }
   }
-  // Mocks 07 and 10 label a plan; it is drawn once for the part.
-  for (const [slug, plan] of [["ielts-academic-07", "mock-07"], ["ielts-academic-10", "mock-10"]]) {
-    const figure = findExam(slug).stages[0].questions.find(question => question.figure)?.figure;
-    assert.equal(figure?.src, `/ielts-mocks/${plan}-listening-plan.svg`);
-    assert.ok(existsSync(disk("public" + figure.src)));
-  }
+  // The plans that Mocks 07 and 10 labelled belonged to their synthetic Listening; the recorded sets have none, and
+  // the plan files stay for attempts that started on it.
+  for (const plan of ["mock-07", "mock-10"]) assert.ok(existsSync(disk(`public/ielts-mocks/${plan}-listening-plan.svg`)), plan);
 });
 
 test("a fully correct new form scores 40/40 twice and leaves Writing and Speaking for human review", () => {
@@ -74,10 +72,13 @@ test("a fully correct new form scores 40/40 twice and leaves Writing and Speakin
     assert.deepEqual(report.sections.slice(0, 2).map(section => [section.correct, section.total]), [[40, 40], [40, 40]], slug);
     assert.ok(report.sections.slice(2).every(section => section.pending > 0), slug);
   }
-  const time = findExam("ielts-academic-07").stages[0].questions.find(question => question.answers.includes("6:30"));
+  // A clock time is right with a colon or a full stop, and a different time is wrong (a price such as 4.45 has no colon form).
+  const time = examDefinitions.flatMap(exam => exam.stages[0].questions).find(question => question.kind === "short" && question.answers.some(answer => /^\d{1,2}\.\d{2}$/.test(answer)) && question.answers.some(answer => /^\d{1,2}:\d{2}$/.test(answer)));
   assert.ok(time);
-  assert.equal(isCorrect(time, "6.30"), true);
-  assert.equal(isCorrect(time, "7:30"), false);
+  const [hours, minutes] = time.answers.find(answer => /^\d{1,2}[.:]\d{2}$/.test(answer)).split(/[.:]/);
+  assert.equal(isCorrect(time, `${hours}.${minutes}`), true);
+  assert.equal(isCorrect(time, `${hours}:${minutes}`), true);
+  assert.equal(isCorrect(time, `${Number(hours) + 1}:${minutes}`), false);
 });
 
 test("each new form plays its own four re-encoded recordings within the 30-minute Listening stage", () => {

@@ -19,13 +19,15 @@ def fixture(action,attempt_id,*args):
 # SAT 02–09 and IELTS 02–06 come from the site's revised authoring; IELTS 07–12 from the offline IELTS pack.
 FORMS=[("sat","sat-full",n) for n in range(2,10)]+[("ielts","ielts-academic",n) for n in range(2,13)]
 LAST={"sat":9,"ielts":12}
-# Each audio route bundles only its own recordings (next.config.ts): Mocks 07–12 use /audio/forms.
+# Each audio route bundles only its own recordings (next.config.ts). Since audio revision 4 (2026-11-29) every IELTS
+# mock plays its recorded set on /audio/real; /audio (02–06) and /audio/forms (07–12) keep the synthetic sets for
+# attempts that started on them.
 def audio_path(program,n):
-    return "/audio/forms" if program=="ielts" and n>6 else "/audio"
+    return "/audio/real" if program=="ielts" else "/audio"
 def other_audio_path(program,n):
-    return "/audio" if audio_path(program,n)=="/audio/forms" else "/audio/forms"
+    return ("/audio/forms" if n>6 else "/audio") if program=="ielts" else "/audio/forms"
 def ielts_audio(n,part):
-    return ROOT/(f"assets/exams/ielts-{n:02}-v2-part-{part}.mp3" if n<=6 else f"assets/ielts-forms/ielts-{n:02}-part-{part}.mp3")
+    return ROOT/f"assets/ielts-real-audio/ielts-{n:02}-real-part-{part}.mp3"
 
 def state(context,endpoint):
     r=context.request.get(endpoint)
@@ -127,12 +129,10 @@ with sync_playwright() as p:
                         expect(diagram).to_have_js_property("complete",True)
                         assert diagram.evaluate("image=>image.naturalWidth>0")
                     if n==7 and stage["id"]=="ielts-listening":
+                        # The recorded set names each part; it has no plan (the synthetic set's plan stays for its attempts).
                         page.locator('[data-part="2"]').click()
-                        plan=page.locator('img[src="/ielts-mocks/mock-07-listening-plan.svg"]')
-                        expect(plan).to_be_visible()
-                        expect(plan).to_have_js_property("complete",True)
-                        assert plan.evaluate("image=>image.naturalWidth>0")
-                        expect(page.locator("#listening-part-title")).to_contain_text("riverside craft fair")
+                        expect(page.locator("#listening-part-title")).to_contain_text("A new Australian group tour")
+                        expect(page.locator('img[src="/ielts-mocks/mock-07-listening-plan.svg"]')).to_have_count(0)
                     if n==7 and stage["id"]=="ielts-reading":
                         page.locator(".exam-question-map button, .question-strip button").filter(has_text="27").first.click()
                         expect(page.locator(".option-letter").first).to_have_text("i")

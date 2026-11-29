@@ -1,0 +1,685 @@
+{
+ "source": "test-18",
+ "listening": [
+  {
+   "id": "il-04-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nPhil Parrott — job ____ teacher: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "sports"
+   ],
+   "explanation": "Answer: sports"
+  },
+  {
+   "id": "il-04-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nPhil Parrott — sounds ____, but perhaps too health-conscious: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "energetic"
+   ],
+   "explanation": "Answer: energetic"
+  },
+  {
+   "id": "il-04-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nPhil Parrott — needs a ____ because of his equipment: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "big room"
+   ],
+   "explanation": "Answer: big room"
+  },
+  {
+   "id": "il-04-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nDavid ____ — lawyer; wants to pay less for gas and electricity: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "Spencer"
+   ],
+   "explanation": "Answer: Spencer"
+  },
+  {
+   "id": "il-04-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nThe lawyer — older, quiet and ____: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "hard-working",
+    "hard working",
+    "hardworking"
+   ],
+   "explanation": "Answer: hard-working"
+  },
+  {
+   "id": "il-04-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nLeo Norris — job ____: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "engineer"
+   ],
+   "explanation": "Answer: engineer"
+  },
+  {
+   "id": "il-04-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nLeo Norris — funny, lazy, not ____ or stressed, an outdoor type: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "competitive"
+   ],
+   "explanation": "Answer: competitive"
+  },
+  {
+   "id": "il-04-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nLeo Norris — wants somewhere to keep his ____: Complete the table. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "bicycle"
+   ],
+   "explanation": "Answer: bicycle"
+  },
+  {
+   "id": "il-04-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nLeo’s phone number (mobile) ____: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "07776872433",
+    "0777 687 2433"
+   ],
+   "explanation": "Answer: 07776872433"
+  },
+  {
+   "id": "il-04-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Finding a new flatmate\nLeo would like to move in on ____: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "28 September",
+    "28th September",
+    "September 28",
+    "September 28th",
+    "28th of September"
+   ],
+   "explanation": "Answer: 28 september"
+  },
+  {
+   "id": "il-04-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Active Outdoor Club talk\nRefreshments will be served: Choose the correct letter, A, B or C.",
+   "options": [
+    "at the front counter",
+    "in the lobby",
+    "at the back of the hall"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "in the lobby"
+   ],
+   "explanation": "Answer: in the lobby"
+  },
+  {
+   "id": "il-04-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Active Outdoor Club talk\nNick Noble advertised: Choose the correct letter, A, B or C.",
+   "options": [
+    "on the radio",
+    "on a billboard",
+    "in the newspaper"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "on the radio"
+   ],
+   "explanation": "Answer: on the radio"
+  },
+  {
+   "id": "il-04-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Active Outdoor Club talk\nThe original number of founding members was about: Choose the correct letter, A, B or C.",
+   "options": [
+    "12",
+    "20",
+    "200"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "12"
+   ],
+   "explanation": "Answer: 12"
+  },
+  {
+   "id": "il-04-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Active Outdoor Club talk\nThe club provides activities mainly for reasonably fit: Choose the correct letter, A, B or C.",
+   "options": [
+    "males up to 75",
+    "females with young children",
+    "males and females of any age"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "males and females of any age"
+   ],
+   "explanation": "Answer: males and females of any age"
+  },
+  {
+   "id": "il-04-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Active Outdoor Club talk\nActivity ____ — Tuesday and Saturday, about 3–5 hours, contact the coordinator: Complete the table. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "tramping"
+   ],
+   "explanation": "Answer: tramping"
+  },
+  {
+   "id": "il-04-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Active Outdoor Club talk\nActivity ____ — Thursday and Sunday, up to 3 hours: Complete the table. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "walks",
+    "walking"
+   ],
+   "explanation": "Answer: walks"
+  },
+  {
+   "id": "il-04-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Active Outdoor Club talk\nThursday and Sunday activity (up to 3 hours) — contact the ____: Complete the table. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "organiser"
+   ],
+   "explanation": "Answer: organiser"
+  },
+  {
+   "id": "il-04-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Active Outdoor Club talk\nWanderers — Sunday, length of activities ____, contact the leader: Complete the table. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "variable"
+   ],
+   "explanation": "Answer: variable"
+  },
+  {
+   "id": "il-04-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Active Outdoor Club talk\n____ weekends — Saturday and Sunday, all weekend: Complete the table. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "mystery"
+   ],
+   "explanation": "Answer: mystery"
+  },
+  {
+   "id": "il-04-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Active Outdoor Club talk\nWeekends away (Saturday and Sunday) — contact the ____: Complete the table. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "chairman"
+   ],
+   "explanation": "Answer: chairman"
+  },
+  {
+   "id": "il-04-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Television assignment tutorial\nWhat is the main topic of the assignment?: Choose the correct letter, A, B or C.",
+   "options": [
+    "the historical development of television",
+    "the development of new media",
+    "the cultural future of television"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "the cultural future of television"
+   ],
+   "explanation": "Answer: the cultural future of television"
+  },
+  {
+   "id": "il-04-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Television assignment tutorial\nAccording to the research, which new technology is the biggest competition for television at present?: Choose the correct letter, A, B or C.",
+   "options": [
+    "iPods",
+    "mobile phones",
+    "video games"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "video games"
+   ],
+   "explanation": "Answer: video games"
+  },
+  {
+   "id": "il-04-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Television assignment tutorial\nAccording to the tutor, television programmes might become as short as: Choose the correct letter, A, B or C.",
+   "options": [
+    "45 minutes",
+    "4 to 5 minutes",
+    "10 minutes"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "4 to 5 minutes"
+   ],
+   "explanation": "Answer: 4 to 5 minutes"
+  },
+  {
+   "id": "il-04-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Television assignment tutorial\nWhat part of the library is going to be closed for one week?: Choose the correct letter, A, B or C.",
+   "options": [
+    "the sociology section",
+    "the media studies section",
+    "the journals section"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "the media studies section"
+   ],
+   "explanation": "Answer: the media studies section"
+  },
+  {
+   "id": "il-04-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Television assignment tutorial\nWhich body do they decide to complain to?: Choose the correct letter, A, B or C.",
+   "options": [
+    "Premises committee",
+    "Students’ Union",
+    "the library"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Premises committee"
+   ],
+   "explanation": "Answer: Premises committee"
+  },
+  {
+   "id": "il-04-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Television assignment tutorial\nWhat will the reprographics office do?: Choose the correct letter, A, B or C.",
+   "options": [
+    "send emails to your tutor",
+    "send your dissertation to you",
+    "send your dissertation to your tutor"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "send your dissertation to your tutor"
+   ],
+   "explanation": "Answer: send your dissertation to your tutor"
+  },
+  {
+   "id": "il-04-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Television assignment tutorial\nWhat does the tutor compare homemade videos with? ____: Answer the questions. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "a podcast",
+    "podcast"
+   ],
+   "explanation": "Answer: a podcast"
+  },
+  {
+   "id": "il-04-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Television assignment tutorial\nWhat is the title of Mrs Jones’s lecture? ____: Answer the questions. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "culture and society"
+   ],
+   "explanation": "Answer: culture and society"
+  },
+  {
+   "id": "il-04-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Television assignment tutorial\nWhere is the lecture? ____: Answer the questions. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "university theatre",
+    "university theater"
+   ],
+   "explanation": "Answer: university theatre"
+  },
+  {
+   "id": "il-04-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Television assignment tutorial\nWhen is the final date for the assignment? ____: Answer the questions. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "4 July",
+    "4th July",
+    "July 4",
+    "July 4th",
+    "4th of July",
+    "the 4th of July"
+   ],
+   "explanation": "Answer: 4 July"
+  },
+  {
+   "id": "il-04-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nSamuel Wells ____ before Scholastic House opened in 1903.: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "died in 1900",
+    "died"
+   ],
+   "explanation": "Answer: died (in 1900)"
+  },
+  {
+   "id": "il-04-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nThere were ____ original students.: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "10",
+    "ten"
+   ],
+   "explanation": "Answer: 10"
+  },
+  {
+   "id": "il-04-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nScholastic House became ____ in 1963.: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "co-educational",
+    "co educational",
+    "coeducational"
+   ],
+   "explanation": "Answer: co-educational"
+  },
+  {
+   "id": "il-04-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nOne of these students became a prominent ____: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "teacher",
+    "university teacher"
+   ],
+   "explanation": "Answer: teacher"
+  },
+  {
+   "id": "il-04-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nScholastic House experienced difficulties during ____: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "the Great War",
+    "Great War",
+    "1914 to 1918",
+    "1914-1918"
+   ],
+   "explanation": "Answer: the great war"
+  },
+  {
+   "id": "il-04-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nThe college has a tradition of learning and ____: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "tolerance"
+   ],
+   "explanation": "Answer: tolerance"
+  },
+  {
+   "id": "il-04-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Welcome to Scholastic House\nSince 1927, controversial ____ have been discussed in public.: Complete the sentences. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "topics",
+    "issues"
+   ],
+   "explanation": "Answer: topics/ issues"
+  },
+  {
+   "id": "il-04-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Welcome to Scholastic House\nThe college discusses controversial issues because it: Choose the correct letter, A, B or C.",
+   "options": [
+    "informs the debate",
+    "reduces tension",
+    "encourages argument"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "informs the debate"
+   ],
+   "explanation": "Answer: informs the debate"
+  },
+  {
+   "id": "il-04-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Welcome to Scholastic House\nThe principal believes that: Choose the correct letter, A, B or C.",
+   "options": [
+    "science is less advanced than medicine",
+    "philosophy is more useful than science",
+    "science is ahead of philosophy"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "science is ahead of philosophy"
+   ],
+   "explanation": "Answer: science is ahead of philosophy"
+  },
+  {
+   "id": "il-04-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Welcome to Scholastic House\nThe principal urges the students to: Choose the correct letter, A, B or C.",
+   "options": [
+    "accept what they are told",
+    "ask questions at all times",
+    "think only about their studies"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "ask questions at all times"
+   ],
+   "explanation": "Answer: ask questions at all times"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Finding a new flatmate\n\nYou will hear a conversation between two flatmates, Craig and Don, who are looking for a third person to share their flat. First, you have some time to look at questions 1 to 5.\nIn the exam, you would have 25 seconds to look at the questions.\nPause the recording for 25 seconds now.\nNow we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully and answer questions 1 to 5.\nHi, Craig.\nBeen home long?\nYeah, quite a time.\nDid anyone phone about renting the spare room?\nYeah, we've had three phone calls about it.\nReally?\nYeah.\nDo you want to hear about them?\nSure.\nRight.\nThe first one was called Phil Parrott.\nUh-huh.\nHe's a teacher.\nHe's just qualified and he teaches sports.\nOK.\nActually, I'm not sure about him.\nHe certainly sounded energetic, but he asked lots of questions about whether we smoked and what sort of food we cooked.\nYeah, I mean, we don't exactly live on pizza and chips and takeaways.\nWell, not quite, but...\nBut he might be a bit too health-conscious to really fit in with the sort of life we lead.\nYeah.\nAnd he asked a lot of questions about the room.\nHe said he needs a big room because he's got lots of sports equipment.\nWell, that's OK.\nThe room's quite big, but I'm not so sure about him.\nWhat about the second one?\nHe was called David Spencer.\nSpender?\nNo, Spencer.\nC-E-R.\nHe works at Cooper Long.\nYou know, the big company on Broad Street.\nHe said he was a lawyer.\nOh.\nI'd have thought in that case he'd be earning enough to rent his own place.\nI wonder why he wants to share a flat.\nWell, he didn't say.\nHe's quite a bit older than us.\nHe did say he's just moved down here from the north of England.\nHe seemed very quiet, actually.\nMaybe he wants to meet some new people.\nI got the impression he was a hard-working kind of person who doesn't go out all that much.\nRight.\nBut he sounded OK.\nOh, one thing, though.\nHe said he wouldn't be staying in the flat at the weekends, so he wants to pay reduced costs for gas and electricity, because he's only here five days out of seven.\nOh.\nI'm not sure about that.\nWhat do you think?\nWell, I suppose it's fair, but it all sounds a bit complicated.\nBefore you hear the rest of the talk, you have some time to look at questions 6 to 10.\nIn the exam, you would have 25 seconds to look at the questions.\nPause the recording for 25 seconds now.\nNow listen and answer questions 6 to 10.\nAnyway, there was a third person, Leo Norris.\nYes.\nHe's an engineer.\nOh, yeah.\nAnd he's about our age.\nRight.\nWhat did he sound like?\nWell, actually, he was really funny.\nI couldn't stop laughing when I was talking to him.\nHe said he was very lazy and never got up until noon at weekends, and I said that wouldn't be a problem here.\nNo, certainly not.\nBut actually, I suspect he was joking when he said he was lazy.\nI think he lives life as it comes.\nHe's certainly not competitive or stressed, but he likes cycling and things like that.\nHe sounds like an outdoor type.\nAnyway, I thought he sounded as if he'd fit in.\nHe wanted to check if there was somewhere safe for his bicycle.\nThat's not a problem.\nNo, he can leave it in the garage with my car.\nSo did you get his contact details?\nYes, he left his mobile number.\nIt's...\n0-777-687-2433.\nAnd does he want to move in straight away?\nWell, he's paid his rent in his present place up to the 31st of September, but he said that if possible he'd like to move in a bit before then.\nHe said the 28th of September.\nAnd he was OK about the rent?\nYeah.\nHe said it was fine.\nRight.\nSo shall we give him a ring and see if he wants to come round?",
+  "Part 2 · Active Outdoor Club talk\n\nNow turn to Section 2. Section 2. You will hear a member of the Active Outdoor Club talking to a group of interested potential members. First, you have some time to look at questions 11 to 14. Listen carefully and answer questions 11 to 14.\nI'd like to welcome you all to our Active Outdoor Club. I'll start by telling you a little bit about the history of the club and all that it can offer, and there will be a chance for you to ask questions over tea and coffee in the lobby afterwards.\nYou'll also be able to pick up pamphlets from the table at the back of the hall. And, if you wish to purchase any of our products, Bill will serve you at the front counter. As most of you probably know, the club was founded by Nick Noble about 30 years ago. He thought of placing an advertisement in the local newspaper, or erecting a billboard somewhere. But it was the radio that he decided on to reach the most people.\nYou know, other people who might be interested in outdoor pursuits. Just basic activities like walking or tramping. Anything active that could take place in some of the beautiful outdoor settings that this country has to offer. Nick was overwhelmed by the response he got. And the club soon grew from a dozen or so friends and enthusiasts to around 200 members 20 years ago, and steadily since then to reach a membership of over 2,500 now.\nYou don't have to be a hardened athlete or extreme adventurer. On the contrary. It's a group that encourages friendship and fellowship through social and recreational activities. The club tries to cater for all levels of maturity and both genders. In fact, anyone who has the physical ability and a moderate level of health and fitness to participate in open-air activity on a regular basis.\nI think our youngest member is a five-year-old boy, and our oldest member is a seventy-five-year-old man. Of course, we have more challenging opportunities for those who are up to it, but all excursions are graded according to level of difficulty, and there will always be something for those families with small children. More about that later. I'm sure you realise that it's part of the focus of the club to ensure that our natural environment is kept as pristine as possible.\nWe all have a keen interest in conservation and many of our members contribute their time or give a monetary donation to organisations that work to enhance and beautify our natural heritage.\nBefore you hear the rest of the talk, you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20.\nOK, now going back to the grades of activity. First of all, tramping. This is very popular with singles and couples without children, but is certainly not restricted to those groups. Tramping is arranged for Tuesdays and Saturdays throughout the year. Most tramps are of a duration of three to five hours, depending on the weather and the terrain, and of course the time of year. You would need to check the newsletter or the website to find out place and time, and if you wish to participate, phone the coordinator who can give you more information.\nI'll move on now to walking, which is very popular with families, but open to everyone. And walks are arranged for every Thursday and every Sunday over the course of the entire year. Walks last no more than three hours, although the Thursday walks might be shorter. And again, you would have to check the newsletter for details of the time and area to meet and get in touch with the walking organiser to confirm your participation.\nNow, the Wanderers are what you might call a subgroup of the Active Outdoor Club. This group was set up to cater for the less active, more elderly, or families with very young children who still want to enjoy the great outdoors, but without quite so much exertion. Bear in mind that the length of these activities is variable, but we're always home before dark. Any member of the club is welcome to join in their activities on a Sunday, which include visiting some of our more beautiful parks and botanical gardens, beach walks, picnics, and even boat trips to visit some of the small islands off the coast.\nOften, guided tours can be arranged if there is enough interest. If you'd like to see what the Wanderers are up to, check the website and then phone the leader for more information. I'll bet you're all ready for that cup of tea now. But before I finish, I really must mention something that can be a lot of fun. A great opportunity to form new or strengthen existing friendships. And a chance to explore a part of the country that you may never have seen before.\nThese are our mystery weekends. The committee puts a lot of time and effort into the organisation of these weekends away, not only for health and safety reasons, but also to ensure that everything runs smoothly and everyone has a good time. There will be a charge to cover travel and accommodation costs, but apart from that, it's an affordable and exciting weekend away from the city. For more information, call the Chairman of the Committee.\nYou'll find his phone number in the newsletter. So, that's all I have to say at this point. Please enjoy the refreshments, chat with the others, and feel free to ask questions. All the committee members are wearing large red name badges, so they're easy to find.\nThat is the end of Section 2. You now have half a minute to check your answers.",
+  "Part 3 · Television assignment tutorial\n\nSection 3. You will hear a tutor and some students talking about an assignment. Listen carefully and answer questions 21 to 26.\nCome in.\nSit down.\nGood to see you.\nHello.\nNow, this assignment.\nThe best thing we can do, I think, is to think how we can approach it.\nThe main point is to investigate television, but not what's happened in the past.\nI was thinking that it would be necessary to go over the new media first, and then...\nYes, that's a way to make a start, but you need to do that quite briefly.\nBut it's quite a complex topic.\nYes, I agree, but the emphasis must be on the future development of television as a cultural phenomenon.\nYes.\nI've been reading the talk by Ashley Highfield.\nAll right.\nAnd what do you take from that?\nWhat are the things that are competing with television?\nWell, to start with, there is the games console.\nThen there is the personal computer and the Internet.\nThen again, the mobile phone with its capability of games and puzzles and, of course, internet access.\nLastly, there is the iPod with the possibility of listening to music wherever you go.\nGood.\nYou've understood that.\nNow, which of these presents the greatest competition for television?\nWell, according to the research, it's video games.\nYes, that's true at present.\nBut in the future...\nI think the phone will present the greatest threat then.\nAnd why?\nBecause it's mobile, portable, and it's developing fast.\nYeah, I think you're right.\nYou need always to look to the future and try to assess how things will develop, as we said.\nGood.\nNow...\nYou need to move on to the new social trends in connection with television.\nIs one of them the idea that programmes might become shorter and shorter?\nAh, yes.\nThe average programme might be ten minutes.\nOr even less.\nJust mini-programmes, say, four to five minutes long.\nNow, do you think you can get access to all the materials you need?\nThe problem at the moment is the library.\nOh, yes.\nWhat's happening there?\nThere's a tremendous amount of noise because of the new extension they are building.\nIt's quite impossible to work there.\nThey are stopping work for a week next week, I believe, and then all the sections will be open.\nThere's a hold-up because some roof tiles have not arrived, so there'll be peace for that week.\nBut then after that, the Media Studies section will be closed for a week, and all the noise and dirt will start up again.\nYes, the Sociology section will be open, and there's some good stuff there for you on this topic, and it's further away from the noise.\nYes, I don't think the Sociology section is affected at all, and neither is the Journal section.\nNo. Obviously they're rotating the closures, and it was Sociology's turn to close for a week last term.\nI think we should make a complaint.\nYes, I think you should.\nI've had a word with the library staff.\nThey are very sympathetic, but...\nThey are affected by these works just as we are.\nIf I were you, I'd make a complaint directly to the Premises Committee.\nThey only meet once a year, but in fact I know they're having a meeting next Tuesday.\nYou might like to make contact with them, but don't say that I suggested this.\nYes, but the Students' Union might be better, since they are independent of the university.\nThat's true, but I can't imagine that people haven't already approached them about this.\nLet's try the Premises Committee.\nGood idea.\nWhy not?\nOkay.\nNow, don't forget I need a copy of your dissertations by email and two copies in print, that is, on paper.\nIf you give the Reprographics Office 24 hours' notice, they'll make copies for you.\nAnd if you give them my details, they'll send those copies directly to me.\nThey won't send copies to you, so you'll need to take your own copy personally from them.\nGood.\nAny questions?\nNow answer questions 27 to 30.\nOne little thing was just that I wondered whether we should actually talk about that famous website.\nYou know, the one, YouTube.\nAh, I was rather hoping you hadn't overlooked that.\nGood point.\nIt's mostly homemade videos.\nI suppose you could say that each video is a television version of a podcast.\nAnything else?\nYes, I've got a question, I'm afraid.\nI'm not completely clear about the exact meaning of culture as we are using it in this subject.\nWell, Mrs Jones is giving a lecture on culture and society in the University Theatre.\nIt's on Wednesday at 10am, and you can learn all about it there, I'm sure.\nCan you give us that again, please?\nYes, that's Culture and Society.\nIt's in the University Theatre.\nAnd let me just check the time.\nYes, here it is.\n10 a.m.\non Wednesday.\nShe'll be giving a very thorough discussion of the issues in defining what culture means.\nRight, that's good.\nThe thing is, the reading list confused me a bit.\nOne thing that occurred to me was that it might be broken down into subsections for future students.\nYes, that's a fair point.\nI'll bear that in mind.\nNow, don't forget, you need to do the reading and finish the assignment by the 4th of July.\nIs that OK?\nFine.\nThank you very much.",
+  "Part 4 · Welcome to Scholastic House\n\nNow turn to Section 4. Section 4. You will hear an extract from an introductory talk given to a group of students who have just entered a university residential college.\nThe speaker is the principal of the college.\nListen to what the speaker says and answer questions 31 to 37.\nFirst, you have some time to look at questions 31 to 37. Now listen carefully and answer questions 31 to 37.\nGood morning, and welcome to Scholastic House. I'm delighted to see you here. It is my duty to explain to you some of the history of our college, and some of the traditions which I hope you will uphold.\nThe idea for Scholastic House was expounded by Samuel Wells in 1898.\nWells was a visionary, whose ideas were well ahead of his time.\nHe wanted a college which would encourage friendship between people of different races and nationalities.\nWells died in 1900, before he could see the college in action.\nScholastic House finally began operating in 1903, with ten students. Those students came from Asia, Europe, and the Americas. At that time, Scholastic House accepted only male students. Although it has been co-educational since 1963.\nNine of these foundation students went on to lead illustrious lives. The only exception died tragically on his way home from Scholastic House to Sarawak. He had only recently graduated with an honours degree in law and he was robbed of a brilliant future.\nThe other nine students, as I said, led very fulfilling lives. Three became political leaders, three became doctors. Perhaps the most famous graduate became a university teacher and was responsible for the introduction of modern teaching training methods in his country.\nTwo of the original group became senior engineers and went on to deeply influence the way the water systems of their country were exploited.\nThe college ran into hard times during the period of the Great War, 1914 to 1918, when the charter of the college was interpreted to mean that neither students nor staff could take part in the war effort.\nMany people felt that this indicated a lack of national spirit, and the walls of the college were frequently marked with graffiti.\nMeantime, outside the college, tens of thousands of young men went away to fight in Europe, never to return.\nThe college was building a reputation for learning and for tolerance of opposing views.\nScholastic House debate and discussion nights were open to the public in 1927 and have been available to anyone who wishes to attend ever since. It is a proud tradition of the college that any view may be expressed, provided that it can be defended intellectually.\nOver the years, topics which were controversial at the time have been discussed and debated.\nNow look at questions 38 to 40.\nAs I said, the College has a proud history of publicly examining controversial issues. Why should we do this? The publicity we receive is often sensational, and there is no joy in encouraging argument for its own sake. In fact, that sort of discussion just increases tension. The only legitimate reason for our behaviour is that it casts light upon the topic in question and informs the debate.\nAnd controversial topics are the ones which most need informed attention. As the world forges ahead, we often find our scientists have outstripped our philosophers. We frequently develop scientific marvels without realising their full implications.\nNowhere is this more obvious than in medicine. We are now able to keep people alive far longer than before, but this medical ability must be measured in relation to the quality of those lives. I urge you to spend your time at Scholastic House wisely. You are the heirs of an excellent academic tradition of which we can all be justly proud.\nIt is your responsibility to continue this tradition of querying where our world is going. Progress is not always upwards.\nI wish you every joy in your time here, and I hope that I will hear much well-informed debate from you.\nThat is the end of Section 4. Now you have some time to check your answers."
+ ]
+}

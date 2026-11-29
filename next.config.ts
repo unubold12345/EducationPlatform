@@ -38,6 +38,9 @@ const nextConfig: NextConfig = {
   // `/audio/topik` reads assets/topik-audio (TOPIK I and II 01–03, about 70 MB) through audio-response-topik.ts:
   "/api/mock-attempts/*/audio/topik":["./assets/topik-audio/*.mp3"],
   "/api/exam-practice/*/audio/topik":["./assets/topik-audio/*.mp3"],
+  // `/audio/real` reads assets/ielts-real-audio (IELTS 01–12 audio revision 4, about 110 MB) through audio-response-real.ts:
+  "/api/mock-attempts/*/audio/real":["./assets/ielts-real-audio/*.mp3"],
+  "/api/exam-practice/*/audio/real":["./assets/ielts-real-audio/*.mp3"],
   "/api/exams/audio-check":["./assets/exams/audio-check.mp3"],
   // `/listening-lab/[file]` reads assets/listening-lab (the Listening Lab's five tests, about 36 MB) through
   // listening-lab/audio-response.ts; Tests 2–5 need the IELTS Workshop plan, so they are not in public/:

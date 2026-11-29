@@ -159,7 +159,7 @@ with sync_playwright() as p:
         assert context.request.post(api(slug,"/assistant"),headers=ORIGIN,data={**good,"questionId":question}).status==403
         assert context.request.patch(api(slug),headers=ORIGIN,data={"responses":{}}).status==403
         assert context.request.delete(api(slug),headers=ORIGIN).status==403
-    assert context.request.get(api("ielts-academic-02","/audio?part=1")).status==403
+    assert context.request.get(api("ielts-academic-02","/audio/real?part=1")).status==403
     # The Workspace AI chat is closed too, before any provider call.
     assert context.request.post(BASE+"/api/workspace/chat",headers=ORIGIN,data={"mode":"ask","subject":"general","language":"mn","message":"Тусална уу","threadId":None,"after":0}).status==403
 
@@ -223,21 +223,22 @@ with sync_playwright() as p:
     expect(page.locator('nav[aria-label="Хэсгүүд"] button')).to_have_count(6)
     expect(page.locator(":is(.exam-toolbar,.study-head,.sheet-head) h1")).to_contain_text("Listening")
     audio=page.locator("[data-practice-audio] audio")
-    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio?part=1")
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio/real?part=1")
     # The four parts are chosen in the practice rail, like every other exam's sections (owner 2026-11-28).
     parts=page.locator('.study-rail nav[aria-label="Listening parts"] button')
     expect(parts).to_have_count(4)
     parts.nth(1).click()
-    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio?part=2")
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio/real?part=2")
     expect(parts.nth(1)).to_have_attribute("aria-current","true")
     parts.nth(0).click()
-    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio?part=1")
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio/real?part=1")
     expect(page.locator("[data-practice-audio] input[type=range]")).to_be_enabled()
     expect(page.locator("[data-practice-audio]").get_by_role("button",name="Тоглуулах")).to_be_enabled()
-    ranged=context.request.get(api(slug,"/audio?part=1"),headers={"Range":"bytes=0-99"})
+    ranged=context.request.get(api(slug,"/audio/real?part=1"),headers={"Range":"bytes=0-99"})
     assert ranged.status==206 and ranged.headers["content-type"]=="audio/mpeg" and len(ranged.body())==100
-    assert context.request.get(api(slug,"/audio?part=9")).status==404
-    assert context.request.get(api("ielts-academic-03","/audio?part=1")).status==402
+    assert context.request.get(api(slug,"/audio/real?part=9")).status==404
+    assert context.request.get(api(slug,"/audio?part=1")).status==404
+    assert context.request.get(api("ielts-academic-03","/audio/real?part=1")).status==402
     expect(page.locator("[data-practice-transcript]")).to_have_count(0)
     first=page.get_by_label("Question 1",exact=True)
     first.fill("guess")
@@ -320,7 +321,7 @@ with sync_playwright() as p:
     other=browser.new_context()
     assert other.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Other Practice QA","email":"qa-exam-practice-"+uuid4().hex[:12]+"@example.invalid","password":password}).ok
     assert other.request.patch(api(SAT),headers=ORIGIN,data={"responses":{}}).status==402
-    assert other.request.get(api("ielts-academic-02","/audio?part=1")).status==402
+    assert other.request.get(api("ielts-academic-02","/audio/real?part=1")).status==402
     other.close()
     errors=[error for error in errors if "negative time stamp" not in error]
     assert not errors,errors

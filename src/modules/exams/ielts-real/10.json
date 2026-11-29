@@ -1,0 +1,848 @@
+{
+ "source": "",
+ "listening": [
+  {
+   "id": "il-10-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nOccupation — ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "accountant"
+   ],
+   "explanation": "Answer: accountant"
+  },
+  {
+   "id": "il-10-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nAge group — ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "over 50",
+    "over fifty"
+   ],
+   "explanation": "Answer: over 50"
+  },
+  {
+   "id": "il-10-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nType of membership — ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "family"
+   ],
+   "explanation": "Answer: family"
+  },
+  {
+   "id": "il-10-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nLength of membership — ____ years: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "9",
+    "nine"
+   ],
+   "explanation": "Answer: 9"
+  },
+  {
+   "id": "il-10-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nWhy joined — recommended by a ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "doctor"
+   ],
+   "explanation": "Answer: doctor"
+  },
+  {
+   "id": "il-10-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nFacility used most — ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "swimming pool",
+    "pool",
+    "the swimming pool",
+    "the pool"
+   ],
+   "explanation": "Answer: (swimming) pool"
+  },
+  {
+   "id": "il-10-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nFacility not used — tennis courts (because she is reluctant to ____): Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "pay extra",
+    "pay"
+   ],
+   "explanation": "Answer: pay (extra)"
+  },
+  {
+   "id": "il-10-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nSuggestions for improvements — have more ____: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "social events"
+   ],
+   "explanation": "Answer: social events"
+  },
+  {
+   "id": "il-10-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nSuggestions for improvements — install ____ in the gym: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "air conditioning",
+    "air-conditioning",
+    "airconditioning"
+   ],
+   "explanation": "Answer: air conditioning"
+  },
+  {
+   "id": "il-10-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Health club customer survey\nSuggestions for improvements — open the ____ later at weekends: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "restaurant"
+   ],
+   "explanation": "Answer: restaurant"
+  },
+  {
+   "id": "il-10-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nArrange a row of ____ over the pit: Complete the flow-chart. Choose the correct letter, A–G, for each answer.",
+   "options": [
+    "air",
+    "ash",
+    "earth",
+    "grass",
+    "sticks",
+    "stones",
+    "water"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "sticks"
+   ],
+   "explanation": "Answer: sticks"
+  },
+  {
+   "id": "il-10-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nPlace ____ on top: Complete the flow-chart. Choose the correct letter, A–G, for each answer.",
+   "options": [
+    "air",
+    "ash",
+    "earth",
+    "grass",
+    "sticks",
+    "stones",
+    "water"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "stones"
+   ],
+   "explanation": "Answer: stones"
+  },
+  {
+   "id": "il-10-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nLight the fire; when the stones fall into the pit, remove ____ from them: Complete the flow-chart. Choose the correct letter, A–G, for each answer.",
+   "options": [
+    "air",
+    "ash",
+    "earth",
+    "grass",
+    "sticks",
+    "stones",
+    "water"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "ash"
+   ],
+   "explanation": "Answer: ash"
+  },
+  {
+   "id": "il-10-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nCover the pit with ____: Complete the flow-chart. Choose the correct letter, A–G, for each answer.",
+   "options": [
+    "air",
+    "ash",
+    "earth",
+    "grass",
+    "sticks",
+    "stones",
+    "water"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "grass"
+   ],
+   "explanation": "Answer: grass"
+  },
+  {
+   "id": "il-10-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nPlace wrapped food on top and cover it with ____: Complete the flow-chart. Choose the correct letter, A–G, for each answer.",
+   "options": [
+    "air",
+    "ash",
+    "earth",
+    "grass",
+    "sticks",
+    "stones",
+    "water"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "earth"
+   ],
+   "explanation": "Answer: earth"
+  },
+  {
+   "id": "il-10-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nRemove the stick and put ____ into the hole: Complete the flow-chart. Choose the correct letter, A–G, for each answer.",
+   "options": [
+    "air",
+    "ash",
+    "earth",
+    "grass",
+    "sticks",
+    "stones",
+    "water"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "water"
+   ],
+   "explanation": "Answer: water"
+  },
+  {
+   "id": "il-10-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nWhich TWO characteristics apply to the bamboo oven? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "It’s suitable for windy weather.",
+    "The fire is lit below the bottom end of the bamboo.",
+    "The bamboo is cut into equal lengths.",
+    "The oven hangs from a stick.",
+    "It cooks food by steaming it."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "The fire is lit below the bottom end of the bamboo."
+   ],
+   "explanation": "Answer: The fire is lit below the bottom end of the bamboo. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-10-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nWhich TWO characteristics apply to the bamboo oven? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "It’s suitable for windy weather.",
+    "The fire is lit below the bottom end of the bamboo.",
+    "The bamboo is cut into equal lengths.",
+    "The oven hangs from a stick.",
+    "It cooks food by steaming it."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "It cooks food by steaming it."
+   ],
+   "explanation": "Answer: It cooks food by steaming it. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-10-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nWhich TWO pieces of advice does the speaker give about eating wild fungi? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "Cooking doesn’t make poisonous fungi edible.",
+    "Edible wild fungi can be eaten without cooking.",
+    "Wild fungi are highly nutritious.",
+    "Some edible fungi look very similar to poisonous varieties.",
+    "Fungi which cannot be identified should only be eaten in small quantities."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Cooking doesn’t make poisonous fungi edible."
+   ],
+   "explanation": "Answer: Cooking doesn’t make poisonous fungi edible. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-10-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Outdoor survival cooking\nWhich TWO pieces of advice does the speaker give about eating wild fungi? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "Cooking doesn’t make poisonous fungi edible.",
+    "Edible wild fungi can be eaten without cooking.",
+    "Wild fungi are highly nutritious.",
+    "Some edible fungi look very similar to poisonous varieties.",
+    "Fungi which cannot be identified should only be eaten in small quantities."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Some edible fungi look very similar to poisonous varieties."
+   ],
+   "explanation": "Answer: Some edible fungi look very similar to poisonous varieties. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-10-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nPhoebe’s main reason for choosing her topic was that: Choose the correct letter, A, B or C.",
+   "options": [
+    "her classmates had been very interested in it.",
+    "it would help prepare her for her first teaching post.",
+    "she had been inspired by a particular book."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "she had been inspired by a particular book."
+   ],
+   "explanation": "Answer: she had been inspired by a particular book."
+  },
+  {
+   "id": "il-10-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nPhoebe’s main research question related to: Choose the correct letter, A, B or C.",
+   "options": [
+    "the effect of teacher discipline.",
+    "the variety of learning activities.",
+    "levels of pupil confidence."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "the effect of teacher discipline."
+   ],
+   "explanation": "Answer: the effect of teacher discipline."
+  },
+  {
+   "id": "il-10-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nPhoebe was most surprised by her finding that: Choose the correct letter, A, B or C.",
+   "options": [
+    "gender did not influence behaviour significantly.",
+    "girls were more negative about school than boys.",
+    "boys were more talkative than girls in class."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "girls were more negative about school than boys."
+   ],
+   "explanation": "Answer: girls were more negative about school than boys."
+  },
+  {
+   "id": "il-10-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nRegarding teaching, Phoebe says she has learned that: Choose the correct letter, A, B or C.",
+   "options": [
+    "teachers should be flexible in their lesson planning.",
+    "brighter children learn from supporting weaker ones.",
+    "children vary from each other in unpredictable ways."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "teachers should be flexible in their lesson planning."
+   ],
+   "explanation": "Answer: teachers should be flexible in their lesson planning."
+  },
+  {
+   "id": "il-10-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nTony is particularly impressed by Phoebe’s ability to: Choose the correct letter, A, B or C.",
+   "options": [
+    "recognise the limitations of such small-scale research.",
+    "reflect on her own research experience in an interesting way.",
+    "design her research in such a way as to minimise difficulties."
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "reflect on her own research experience in an interesting way."
+   ],
+   "explanation": "Answer: reflect on her own research experience in an interesting way."
+  },
+  {
+   "id": "il-10-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nObserving lessons: What did Phoebe find difficult about each research technique? Write the correct letter, A–G.",
+   "options": [
+    "Obtaining permission",
+    "Deciding on a suitable focus",
+    "Concentrating while gathering data",
+    "Working collaboratively",
+    "Processing data she had gathered",
+    "Finding a suitable time to conduct the research",
+    "Getting hold of suitable equipment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Processing data she had gathered"
+   ],
+   "explanation": "Answer: Processing data she had gathered"
+  },
+  {
+   "id": "il-10-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nInterviewing teachers: What did Phoebe find difficult about each research technique? Write the correct letter, A–G.",
+   "options": [
+    "Obtaining permission",
+    "Deciding on a suitable focus",
+    "Concentrating while gathering data",
+    "Working collaboratively",
+    "Processing data she had gathered",
+    "Finding a suitable time to conduct the research",
+    "Getting hold of suitable equipment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Getting hold of suitable equipment"
+   ],
+   "explanation": "Answer: Getting hold of suitable equipment"
+  },
+  {
+   "id": "il-10-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nInterviewing pupils: What did Phoebe find difficult about each research technique? Write the correct letter, A–G.",
+   "options": [
+    "Obtaining permission",
+    "Deciding on a suitable focus",
+    "Concentrating while gathering data",
+    "Working collaboratively",
+    "Processing data she had gathered",
+    "Finding a suitable time to conduct the research",
+    "Getting hold of suitable equipment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Obtaining permission"
+   ],
+   "explanation": "Answer: Obtaining permission"
+  },
+  {
+   "id": "il-10-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nUsing questionnaires: What did Phoebe find difficult about each research technique? Write the correct letter, A–G.",
+   "options": [
+    "Obtaining permission",
+    "Deciding on a suitable focus",
+    "Concentrating while gathering data",
+    "Working collaboratively",
+    "Processing data she had gathered",
+    "Finding a suitable time to conduct the research",
+    "Getting hold of suitable equipment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Working collaboratively"
+   ],
+   "explanation": "Answer: Working collaboratively"
+  },
+  {
+   "id": "il-10-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · A trainee teacher's research\nTaking photographs: What did Phoebe find difficult about each research technique? Write the correct letter, A–G.",
+   "options": [
+    "Obtaining permission",
+    "Deciding on a suitable focus",
+    "Concentrating while gathering data",
+    "Working collaboratively",
+    "Processing data she had gathered",
+    "Finding a suitable time to conduct the research",
+    "Getting hold of suitable equipment"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Deciding on a suitable focus"
+   ],
+   "explanation": "Answer: Deciding on a suitable focus"
+  },
+  {
+   "id": "il-10-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nJuniper was one of the first plants to colonise Britain after the last ____: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "ice age"
+   ],
+   "explanation": "Answer: ice age"
+  },
+  {
+   "id": "il-10-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nIts smoke is virtually ____ so juniper wood was used as fuel in illegal activities.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "invisible"
+   ],
+   "explanation": "Answer: invisible"
+  },
+  {
+   "id": "il-10-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nOils from the plant were used to prevent ____ spreading.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "infection",
+    "infections"
+   ],
+   "explanation": "Answer: infection(s)"
+  },
+  {
+   "id": "il-10-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nNowadays, its berries are widely used to ____ food and drink: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "flavor",
+    "flavour"
+   ],
+   "explanation": "Answer: flavor"
+  },
+  {
+   "id": "il-10-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nJuniper plants also support several species of insects and ____: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "fungi",
+    "fungus",
+    "fungus species"
+   ],
+   "explanation": "Answer: fungi / fungus (species)"
+  },
+  {
+   "id": "il-10-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nIn current juniper populations, ratios of the ____ are poor.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "sexes"
+   ],
+   "explanation": "Answer: sexes"
+  },
+  {
+   "id": "il-10-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nMany of the bushes in each group are of the same age so ____ of whole populations is rapid.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "extinction"
+   ],
+   "explanation": "Answer: extinction"
+  },
+  {
+   "id": "il-10-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nPlantlife is trialling novel techniques across ____ areas of England.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "lowland"
+   ],
+   "explanation": "Answer: lowland"
+  },
+  {
+   "id": "il-10-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nOne measure is to introduce ____ for seedlings.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "shelters",
+    "shelter"
+   ],
+   "explanation": "Answer: shelter(s)"
+  },
+  {
+   "id": "il-10-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Saving the juniper bush\nA further step is to plant ____ from healthy bushes.: Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "cuttings"
+   ],
+   "explanation": "Answer: cuttings"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Health club customer survey\n\nTest 1. Section 1. You will hear a woman being interviewed by a market researcher in a health club about her membership of the club. First, you have some time to look at questions 1 to 5. Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully and answer questions 1 to 5.\nExcuse me, I wonder if you'd have the time to take part in some market research?\nUm, what's it about?\nAbout this club and your experiences and opinions about being a member.\nIt'll take less than five minutes.\nOh, OK then, as long as it's quick.\nCan I start by taking your name?\nIt's Selina Thompson.\nIs that T-H-O-M-P-S-O-N?\nYes.\nGreat, thanks.\nAnd what do you do for a living?\nWell, I'm an accountant, but I'm between jobs at the moment.\nI understand, but that's the job I'll put down on the form.\nAnd would you mind my asking which age group you fall into?\nBelow 30, 31 to 50 and above?\nOver 50.\nI think we can safely say.\nGreat, thanks.\nAnd which type of membership do you have?\nSorry, I'm not sure what you mean.\nDo you mean how long of...\nNo, is it a single person membership?\nOh, right.\nNo, it's a family membership.\nThanks.\nAnd how long have you been a member?\nOh, let me see.\nI was certainly here five years ago, and it was probably...\nTwo to three years more than that?\nShall I put down eight?\nOh, I remember now.\nIt's nine, definitely.\nSorry.\nNo problem.\nI've got that.\nAnd the last question in this first part is, what brought you to the club?\nSorry?\nHow did you find out about the club?\nDid you see any ads?\nWell, I did actually, but I have to say I wasn't really attracted to the club because of that.\nIt was through word of mouth.\nSo you were recommended by a friend?\nActually, my doctor.\nI'd been suffering from high blood pressure, and he said the club was very supportive of people with that condition, so I signed up.\nGreat, thanks.\nBefore you hear the rest of the conversation, you have some time to look at questions 6 to 10. Now listen and answer questions 6 to 10.\nNow, for the second part of the form, I want to ask a bit more about your experience of the club.\nSure.\nHow often would you say you use the club?\nIt varies enormously, depending on how busy I am.\nOf course.\nBut on average, per month?\nI'd say it averages out at twice a week.\nOK, so eight on average.\nYeah, and four of those are aquaerobics classes.\nThat leads me to the next question.\nWould you say the swimming pool is the facility you make most use of?\nFair to say that, yeah.\nRight, thanks.\nAnd are there any facilities you don't use?\nOne area I realise I've never used is the tennis courts, and there's one simple reason for that.\nYou don't play tennis?\nActually, I'm not bad at it.\nIt's that I'm not happy having to pay extra for that privilege.\nAh, right.\nI've made a note of that.\nThanks.\nNow, in the last section, are there any suggestions or recommendations you have for improvements to the club?\nOnly about health and fitness?\nAnything at all.\nWell...\nI'd like to see more social events.\nIt isn't just a question of getting together for games or classes, but other things, you know.\nYes, sure.\nAnd another thing that I was thinking when I had my yoga class in the gym last night, we were all sweltering in the heat, was that I think they should...\nPut in, well, you know...\nAir conditioning.\nThat's exactly what I mean.\nThe rooms are really light and well designed, but they do need proper installations.\nSure.\nWell...\nI've made a note of that.\nGood.\nSo, is there anything else you'd like to suggest?\nAbout quality of service, for example?\nOh, everyone's very nice here.\nThey couldn't be more friendly and helpful.\nOh, but I tell you what, it's a shame the restaurant isn't open in the evening on Saturday.\nAnd Sunday as well, for that matter.\nSo, the club should...\nOpen it later on those days.\nOK.\nWell, thank you very much.\nThat's all the questions I have.\nThat is the end of Section 1. You now have half a minute to check your answers.",
+  "Part 2 · Outdoor survival cooking\n\nNow turn to Section 2. Test 1. Section 2. You will hear a trainer giving a talk to people who want to learn outdoor survival skills. First, you have some time to look at questions 11 to 16. Now listen and answer questions 11 to 16.\nGood morning, everyone, and welcome to our Outdoor Survival Program. As you know, this week you'll be learning some of the basic information and skills you need to look after yourself independently in the outdoors.\nThese first two days will be based here in the classroom, and then we'll be taking a camping trip to put into practice some of the things you've learned.\nI'm going to start off with the topic of food, and to start with, I'll describe just two methods which we'll be putting into practice at our camp. And which make use of natural resources. The steam pit and the bamboo pot. I've got two posters here to make things clearer. And I'll start with the steam pit here. To make this, you'll need some dry sticks, some grass, some loose earth, and some stones. And for this week only, some matches!\nThe first thing you do is to dig a shallow pit in the place you've chosen to do your cooking. Let's say about 25 centimeters deep and 30 centimeters wide.\nYour sticks have to be a bit wider than the pit because you have to put a line of them along the top from one end of the pit to the other. Before setting light to these, you take some large stones and arrange them on top. Then you start the fire and wait till the wooden platform burns through and the stones fall into the pit.\nAt this point, brush away any pieces of hot ash from the stones. You can use a handful of grass and then take another stick and push it down into the center of the pit between the stones. After that, you cover the whole pit with a thick layer of grass. And then you can put your food on it. Wrapped in more pieces of grass, like parcels.\nFinally, cover the whole thing with earth. You have to pat it firmly to seal the pit. Then all you have to do is take the stick out and pour a bit of water into the opening that it leaves. It should take about four hours for your food to cook, as it cooks slowly in the steam that's created inside the pit.\nNow you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.\nSo, simple but effective. The other method you're going to practice this week is the bamboo oven.\nNow the steam pit is ideal in certain conditions because the heat is below ground level. For example, if there's a strong wind and you're afraid a fire might spread. But when it's safe to have an open fire, you can use the bamboo oven method.\nYou get a length of bamboo, which as you probably know is hollow and consists of a number of individual sections with a wall in between. You use a sharp stick to make a hole in each of the dividing walls apart from the end one. Then you lean the bamboo over a fire with the top propped up by a forked stick.\nYou pour enough water in the top to fill the bottom section, and then light a fire underneath that section to heat the water. Then you put your food inside the top section, and the steam coming up the bamboo through the holes you made cooks it.\nI'm going to move on now to food itself. And talk about some of the wild plants you might cook. I'm going to begin with fungi. That's mushrooms and toadstools. I'm sure you'll be aware that some of these are edible, and they're delicious, but some of them are highly poisonous.\nNow, whether they're poisonous or not... All fungi that you find in the wild should be cooked before eating, because that helps to destroy any compounds in them that might be mildly toxic. But be aware that any amount of cooking won't make poisonous varieties any safer to eat, unless you can definitely identify a fungus you should never eat it. It's not worth the risk. And you need to be really sure, because some fungi that are poisonous are very similar in appearance to certain edible varieties.\nThey can easily be mistaken for each other. So, having said all that, fungi are delicious when they're freshly picked, and although they are only moderately nutritious, they do contain minerals which the body needs.\nI'll move on now to leafy plants, which are generally...\nThat is the end of Section 2. You now have half a minute to check your answers.",
+  "Part 3 · A trainee teacher's research\n\nNow turn to Section 3. Test 1. Section 3. You will hear a woman called Phoebe, who is training to be a teacher, talking to her tutor called Tony about research she has done in a school. First, you have some time to look at questions 21 to 25. Now listen and answer questions 21 to 25.\nSo, how did you get on with your school-based research, Phoebe?\nWell, it was exhausting, but really valuable.\nGood.\nWhat was the specific focus you chose?\nMy title is Attitudes Towards Study Among 11 to 12-Year-Old Pupils.\nRight, and what made you choose that focus?\nWell, that's a bit difficult.\nLots of my classmates decided on their focus really early on, mainly on the basis of what they thought would help in their future career, you know, in their first year's teaching.\nSo that's what helped you decide?\nActually, it was that I came across a book written by experienced teachers on student attitudes, and that motivated me to go for the topic.\nOK.\nSo what were your research questions or issues?\nWell, I wanted to look at the ways students responded to different teachers, particularly focusing on whether very strict teachers made teenagers less motivated.\nAnd from your research, did you find that was true?\nNo, not from what I saw, you know, from my five days observation, talking to people and so forth.\nOK.\nWe'll talk about the actual research methods in a moment, but before that, can you briefly summarise what your most striking findings are?\nWell, what really amazed me was the significant gender differences.\nI didn't set out to focus on that, but I found that boys were much more positive about being at school.\nGirls were more impatient.\nThey talked a lot about wanting to grow up and leave school.\nVery interesting.\nYeah, it is.\nFrom doing the research, it was clear to me that you might start out to focus on one thing, but you pick up lots of unexpected insights.\nRight.\nDid you get any insights into teaching?\nYes, certainly.\nI was doing a lot of observations of the way kids with very different abilities collaborate on certain tasks, you know, help each other, and I began to realise that the lessons were developing in really unexpected ways.\nSo what conclusion do you draw from that?\nWell, I know it's necessary for teachers to prepare lessons carefully, but it's great if they also allow lessons to go their own ways.\nGood point.\nNow, I'm really pleased to see you doing this, analysing and drawing conclusions based on data.\nBut surely this isn't proper data.\nBecause it's derived from such small-scale research.\nWell, as long as you don't make grand claims for your findings, this data is entirely valid.\nI like the way you're already stepping back from the experience and thinking about what you've learned about research.\nWell done.\nBut I know I could have done it better.\nAs you become more experienced, you'll find ways to reduce the risk of difficulties.\nOK.\nNow you have some time to look at questions 26 to 30. Now listen and answer questions 26 to 30.\nSo, let's look in more detail at how you gathered your data.\nLet's start with lesson observation.\nWell, it generally went quite smoothly.\nI chose my focus and designed my checklist.\nThen teachers allowed me into their classes without any problems, which surprised me.\nIt was afterwards that the grueling work started.\nYeah, it's very time-consuming, isn't it?\nMaking sense of...\nAbsolutely.\nMuch more so than interview data, for example.\nThat was relatively easy to process, though I wanted to make sure I used a high-quality recorder to make transcription easier.\nAnd I had to wait until one became available.\nRight.\nAnd did you interview some kids as well?\nIn the end, yes.\nI talked to ten, and they were great.\nI'd imagined I'd be bored listening to them, but...\nSo it was easy to concentrate.\nSure.\nOne of the teachers was a bit worried about the ethics, you know, whether it was right to interview young pupils, and it took a while for him to agree to let me talk to three of the kids in his class, but he relented in the end.\nGood.\nWhat other methods did you use?\nI experimented with questionnaires, but I really regret that now.\nI decided to share the work with another student, but we had such different agendas it ended up taking twice as long.\nThat's a shame.\nIt might be worth you reflecting on ways you might improve on that for future projects.\nYou're right, yeah.\nOkay.\nAnd the other thing I did was stills photography.\nI didn't take as many pictures as I'd hoped to.\nLack of time?\nIt's pretty easy just snapping away, but I wanted each snap to have a purpose, you know, that would contribute to my research aims, and I found that difficult.\nWell, that's understandable, but remember...\nThat is the end of Section 3. You now have half a minute to check your answers.",
+  "Part 4 · Saving the juniper bush\n\nNow turn to Section 4. Test 1, Section 4. You will hear an environmental studies student giving a presentation about his project on saving an endangered species of plant. Now you have some time to look at questions 31 to 40. Now listen and answer questions 31 to 40.\nFor my presentation, I'm going to summarise what I've found out about efforts to save one plant species, the juniper bush. It once flourished in Britain and throughout the world's temperate zones, but over the last few decades has declined considerably.\nBefore I go on to explain the steps being taken to save it in England, let me start by looking at some background information and why the juniper has been so important in cultural as well as ecological terms, historically and in the present day.\nFirstly, I want to emphasise the fact that juniper is a very ancient plant. It has been discovered that it was actually amongst the first species of plants to establish itself in Britain in the period following the most recent Ice Age, and, as I say, it has a much-valued place in British culture.\nIt was used widely as a fuel during the Middle Ages, because when burnt, the smoke given off is all but invisible, and so any illicit activities involving fire could go on without being detected, for example, cooking game hunted illegally. It also has valuable medicinal properties. Particularly during large epidemics, oils were extracted from the juniper wood and sprayed in the air to try to prevent the spread of infection in hospital wards.\nAnd these days, perhaps its most well-known use is in cuisine, cooking, where its berries are a much-valued ingredient, used to flavour a variety of meat dishes and also drinks.\nTurning now to ecological issues, juniper bushes play an important role in supporting other living things. If juniper bushes are wiped out, this would radically affect many different insect and also fungus species. We simply cannot afford to let this species die out.\nSo, why is the juniper plant declining at such a rapid rate? Well, a survey conducted in the north and west of Britain in 2004-5 showed that a major problem is the fact that in present-day populations, ratios between the sexes are unbalanced, and without a proper mix of male and female, bushes don't get pollinated.\nAlso, the survey found that in a lot of these populations, the plants are the same age, so this means that bushes grow old and start to die at similar times, leading to swift extinction of whole populations.\nNow, the charity Plantlife is trying to do something to halt the decline in juniper species. It's currently trying out two new major salvage techniques, this time focusing on lowland regions of England.\nThe first thing it's trying is to provide shelters for the seedlings in areas where juniper populations are fairly well established.\nThese, of course, are designed to help protect the plants at their most vulnerable stage. A further measure is that in areas where colonies have all but died out, numbers are being bolstered by the planting of cuttings which have been taken from healthy bushes elsewhere.\nNow, I hope I've given a clear picture of the problems facing this culturally and ecologically valuable plant, and of the measures being taken by Plantlife to tackle them. If anyone has any questions, I'd be happy...\nThat is the end of Section 4. You now have half a minute to check your answers. That is the end of the listening test. You now have 10 minutes to transfer your answers to the separate answer sheet."
+ ]
+}

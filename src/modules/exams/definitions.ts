@@ -7,6 +7,7 @@ import type { ExamDefinition, ExamQuestion } from "./types.ts";
 import { createAdditionalExams } from "./additional-definitions.ts";
 import { createIeltsForms } from "./ielts-forms.ts";
 import { hardenIelts } from "./ielts-hard.ts";
+import { withRealListening } from "./ielts-real.ts";
 import { entranceDefinition } from "./entrance/content.ts";
 import { entranceSlugs } from "./entrance/catalog.ts";
 import { jlptDefinition } from "./jlpt/content.ts";
@@ -58,8 +59,9 @@ const originalExamDefinitions: ExamDefinition[] = [
 ];
 const revisedDefinitions: ExamDefinition[] = [...originalExamDefinitions,...createAdditionalExams(originalExamDefinitions)].map(reviseIelts);
 // IELTS Mocks 07–12 come from the offline pack and borrow the revised Mock 02 stage timing.
-// The harder-question revision is applied last, so Mocks 07–12 still borrow the unrevised Mock 02 stage timing.
-export const examDefinitions: ExamDefinition[] = [...revisedDefinitions,...createIeltsForms(revisedDefinitions.find(exam=>exam.slug==="ielts-academic-02")!)].map(hardenIelts);
+// The harder-question revision is applied after them, so Mocks 07–12 still borrow the unrevised Mock 02 stage timing;
+// the recorded-Listening revision (ielts-real.ts) comes last and replaces all twelve Listening sections.
+export const examDefinitions: ExamDefinition[] = [...revisedDefinitions,...createIeltsForms(revisedDefinitions.find(exam=>exam.slug==="ielts-academic-02")!)].map(hardenIelts).map(withRealListening);
 // SAT/IELTS live in memory; the ЭЕШ, JLPT, HSK, TOEFL and free mocks are read from assets on demand. The free mocks stay out
 // of `examDefinitions` (the paid collections and mock counts), so they are found by slug only.
 export function findExam(slug:string) { return examDefinitions.find(exam=>exam.slug===slug) ?? entranceDefinition(slug) ?? jlptDefinition(slug) ?? hskDefinition(slug) ?? toeflDefinition(slug) ?? topikDefinition(slug) ?? freeDefinition(slug); }

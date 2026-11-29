@@ -56,7 +56,8 @@ test("every auto-graded question of every tracked full mock has a type with its 
   assert.deepEqual(missing, []);
   for (const type of types) assert.doesNotMatch(typeTip(type), /цаггүй дадлагаар давтаж/, "generic tip for " + type);
   // The IELTS wording rules find every task family the forms use.
-  for (const type of ["True / False / Not Given", "Yes / No / Not Given", "Matching headings", "Matching information", "Sentence / summary completion", "Form / note completion", "Map / plan labelling"]) assert.ok(types.has(type), type);
+  // No "Map / plan labelling": the recorded Listening sets (2026-11-29) have no plan; the type stays for older attempts.
+  for (const type of ["True / False / Not Given", "Yes / No / Not Given", "Matching headings", "Matching information", "Sentence / summary completion", "Form / note completion"]) assert.ok(types.has(type), type);
   // TOPIK blocks of the same kind count together.
   assert.ok(types.has("읽기 · Бичвэр унших") && ![...types].some(type => /^(듣기|읽기) \[/.test(type)));
 });

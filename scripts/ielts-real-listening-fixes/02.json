@@ -1,0 +1,134 @@
+{
+ "source": "test-06",
+ "titles": [
+  "Booking a German course",
+  "Hormones in beef",
+  "Project on top achievers",
+  "Seasonal affective disorder"
+ ],
+ "items": {
+  "1": {
+   "answers": [
+    "John Pettersson",
+    "Pettersson"
+   ],
+   "explanation": "Answer: John Pettersson"
+  },
+  "10": {
+   "answers": [
+    "five",
+    "5"
+   ]
+  },
+  "12": {
+   "text": "Hormones make cattle ____, thus making meat production more profitable."
+  },
+  "15": {
+   "text": "A Danish study shows that growth hormones are ____ more dangerous than was previously thought."
+  },
+  "16": {
+   "text": "The government has not been testing beef which is ____, much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella."
+  },
+  "17": {
+   "answers": [
+    "40%",
+    "40 per cent",
+    "40 percent"
+   ],
+   "text": "The government has not been testing beef which is (16), much to the anger of Mr. Verral. About ____ of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella."
+  },
+  "18": {
+   "text": "The government has not been testing beef which is (16), much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of ____. However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella."
+  },
+  "19": {
+   "answers": [
+    "large stockpile",
+    "stockpile"
+   ],
+   "text": "The government has not been testing beef which is (16), much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a ____ of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with (20) of salmonella."
+  },
+  "20": {
+   "answers": [
+    "a rare form",
+    "rare form"
+   ],
+   "text": "The government has not been testing beef which is (16), much to the anger of Mr. Verral. About (17) of the beef which British people eat comes from abroad, some of it from Brazil, a country which on paper does not allow the use of (18). However, when some EU inspectors visited a Brazilian farm, they found a (19) of the banned substance. This is not the first food scandal we have had in this country. Several months ago, a well-known chocolate company found out its sweets were contaminated with ____ of salmonella."
+  },
+  "21": {
+   "text": "Although it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into ____. High achievers work hard, but within (22). It is also important to choose (23) you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want (25), not just external rewards."
+  },
+  "22": {
+   "text": "Although it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within ____. It is also important to choose (23) you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want (25), not just external rewards."
+  },
+  "23": {
+   "answers": [
+    "a career",
+    "career"
+   ],
+   "text": "Although it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within (22). It is also important to choose ____ you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want (25), not just external rewards."
+  },
+  "24": {
+   "text": "Although it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within (22). It is also important to choose (23) you enjoy. Top achievers spend over ____ of their working hours doing work they prefer. They want (25), not just external rewards."
+  },
+  "25": {
+   "text": "Although it is thought that people who bring work home every night would be top achievers, they tend to peak early and then go into (21). High achievers work hard, but within (22). It is also important to choose (23) you enjoy. Top achievers spend over (24) of their working hours doing work they prefer. They want ____, not just external rewards."
+  },
+  "34": {
+   "options": [
+    "a 45 year old man",
+    "a 16 year old girl",
+    "a 25 year old woman"
+   ],
+   "answers": [
+    "a 25 year old woman"
+   ],
+   "explanation": "Answer: a 25 year old woman"
+  },
+  "40": {
+   "text": "Many SAD sufferers put on fat in autumn and early winter, just as ____ do.",
+   "answers": [
+    "hibernators",
+    "hibernating animals"
+   ],
+   "explanation": "Answer: hibernators"
+  }
+ },
+ "corrections": {
+  "1": [
+   [
+    "Section 2 is in four sections. Now turn",
+    "Now turn"
+   ],
+   [
+    "Petterson",
+    "Pettersson"
+   ],
+   [
+    "Pettison",
+    "Pettersson"
+   ],
+   [
+    "Pettersen",
+    "Pettersson"
+   ],
+   [
+    "Pettiton",
+    "Pettersson"
+   ]
+  ],
+  "4": [
+   [
+    "sad sufferers",
+    "SAD sufferers"
+   ],
+   [
+    "Sad sufferers",
+    "SAD sufferers"
+   ],
+   [
+    "some sad patients",
+    "some SAD patients"
+   ]
+  ]
+ }
+}

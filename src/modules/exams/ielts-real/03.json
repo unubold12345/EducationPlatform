@@ -1,0 +1,744 @@
+{
+ "source": "test-07",
+ "listening": [
+  {
+   "id": "il-03-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Booking festival tickets\nIn the lobby of the library George saw: Choose the correct letter, A, B or C.",
+   "options": [
+    "a group playing music",
+    "a display of instruments",
+    "a video about the festival"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "a video about the festival"
+   ],
+   "explanation": "Answer: a video about the festival"
+  },
+  {
+   "id": "il-03-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Booking festival tickets\nGeorge wants to sit at the back so they can: Choose the correct letter, A, B or C.",
+   "options": [
+    "see well",
+    "hear clearly",
+    "pay less"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "hear clearly"
+   ],
+   "explanation": "Answer: hear clearly"
+  },
+  {
+   "id": "il-03-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\nAddress: ____ Westsea: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "48 North Avenue"
+   ],
+   "explanation": "Answer: 48 north avenue"
+  },
+  {
+   "id": "il-03-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\nPostcode: ____: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "WS6 2YH",
+    "WS62YH"
+   ],
+   "explanation": "Answer: WS62YH"
+  },
+  {
+   "id": "il-03-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\nTelephone: ____: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "01674 553242",
+    "01674553242"
+   ],
+   "explanation": "Answer: 01674553242"
+  },
+  {
+   "id": "il-03-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\n17 June, singer — ticket price includes ____ in the garden (£6, two tickets): Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "drinks",
+    "refreshments"
+   ],
+   "explanation": "Answer: drinks/ refreshments"
+  },
+  {
+   "id": "il-03-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\n22 June — ____ Anna Ventura (£7, one ticket): Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "pianist",
+    "the pianist",
+    "piano player"
+   ],
+   "explanation": "Answer: pianist/ piano player"
+  },
+  {
+   "id": "il-03-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\n23 June, Spanish dance and guitar concert — ticket price £____: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "10.50",
+    "£10.50"
+   ],
+   "explanation": "Answer: 10.50"
+  },
+  {
+   "id": "il-03-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\n23 June, Spanish dance and guitar concert — number of tickets ____: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "4",
+    "four"
+   ],
+   "explanation": "Answer: 4"
+  },
+  {
+   "id": "il-03-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "short",
+   "prompt": "Part 1 · Booking festival tickets\nNB: Children/ students/ senior citizens have ____ discount on all tickets: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "50%",
+    "50 per cent",
+    "50 percent"
+   ],
+   "explanation": "Answer: 50%"
+  },
+  {
+   "id": "il-03-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nThe museum closes at ____ p.m. on Mondays.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "1.30",
+    "1:30"
+   ],
+   "explanation": "Answer: 1.30"
+  },
+  {
+   "id": "il-03-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nThe museum is not open on ____: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "25 December",
+    "25th December",
+    "December 25",
+    "December 25th",
+    "25th of December"
+   ],
+   "explanation": "Answer: 25 December"
+  },
+  {
+   "id": "il-03-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nSchool groups are met by tour guides in the ____: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "car park",
+    "car parking"
+   ],
+   "explanation": "Answer: car park"
+  },
+  {
+   "id": "il-03-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nThe whole visit takes 90 minutes, including ____ minutes for the guided tour.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "45"
+   ],
+   "explanation": "Answer: 45"
+  },
+  {
+   "id": "il-03-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nThere are ____ behind the museum where students can have lunch.: Complete the sentences. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "tables"
+   ],
+   "explanation": "Answer: tables"
+  },
+  {
+   "id": "il-03-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nWhich THREE things can students have with them in the museum? (answer 1 of 3): Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "food",
+    "water",
+    "cameras",
+    "books",
+    "bags",
+    "pens",
+    "worksheets"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "cameras"
+   ],
+   "explanation": "Answer: cameras. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nWhich THREE things can students have with them in the museum? (answer 2 of 3): Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "food",
+    "water",
+    "cameras",
+    "books",
+    "bags",
+    "pens",
+    "worksheets"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "pens"
+   ],
+   "explanation": "Answer: pens. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nWhich THREE things can students have with them in the museum? (answer 3 of 3): Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "food",
+    "water",
+    "cameras",
+    "books",
+    "bags",
+    "pens",
+    "worksheets"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "worksheets"
+   ],
+   "explanation": "Answer: worksheets. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nWhich TWO activities can students do after the tour at present? (answer 1 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "build model dinosaurs",
+    "watch films",
+    "draw dinosaurs",
+    "find dinosaur eggs",
+    "play computer games"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "watch films"
+   ],
+   "explanation": "Answer: watch films. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · School visits to a dinosaur museum\nWhich TWO activities can students do after the tour at present? (answer 2 of 2): Choose TWO letters, A–E. Give the two letters in alphabetical order, one per question.",
+   "options": [
+    "build model dinosaurs",
+    "watch films",
+    "draw dinosaurs",
+    "find dinosaur eggs",
+    "play computer games"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "play computer games"
+   ],
+   "explanation": "Answer: play computer games. The two correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nThe tutor thinks that Sandra’s proposal: Choose the correct letter, A, B or C.",
+   "options": [
+    "should be re-ordered in some parts",
+    "needs a contents page",
+    "ought to include more information"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "should be re-ordered in some parts"
+   ],
+   "explanation": "Answer: should be re-ordered in some parts"
+  },
+  {
+   "id": "il-03-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nThe proposal would be easier to follow if Sandra: Choose the correct letter, A, B or C.",
+   "options": [
+    "inserted subheadings",
+    "used more paragraphs",
+    "shortened her sentences"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "shortened her sentences"
+   ],
+   "explanation": "Answer: shortened her sentences"
+  },
+  {
+   "id": "il-03-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nWhat was the problem with the formatting on Sandra’s proposal?: Choose the correct letter, A, B or C.",
+   "options": [
+    "Separate points were not clearly identified",
+    "The headings were not always clear",
+    "Page numbering was not used in an appropriate way"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Separate points were not clearly identified"
+   ],
+   "explanation": "Answer: Separate points were not clearly identified"
+  },
+  {
+   "id": "il-03-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nSandra became interested in visiting the Navajo National Park through: Choose the correct letter, A, B or C.",
+   "options": [
+    "articles she read",
+    "movies she saw as a child",
+    "photographs she found on the internet"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "movies she saw as a child"
+   ],
+   "explanation": "Answer: movies she saw as a child"
+  },
+  {
+   "id": "il-03-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nWhich THREE topics does Sandra agree to include in the proposal? (answer 1 of 3): Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "climate change",
+    "field trip activities",
+    "geographical features",
+    "impact of tourism",
+    "myths and legends",
+    "plant and animal life",
+    "social history"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "field trip activities"
+   ],
+   "explanation": "Answer: field trip activities. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nWhich THREE topics does Sandra agree to include in the proposal? (answer 2 of 3): Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "climate change",
+    "field trip activities",
+    "geographical features",
+    "impact of tourism",
+    "myths and legends",
+    "plant and animal life",
+    "social history"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "geographical features"
+   ],
+   "explanation": "Answer: geographical features. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "choice",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nWhich THREE topics does Sandra agree to include in the proposal? (answer 3 of 3): Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question.",
+   "options": [
+    "climate change",
+    "field trip activities",
+    "geographical features",
+    "impact of tourism",
+    "myths and legends",
+    "plant and animal life",
+    "social history"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "plant and animal life"
+   ],
+   "explanation": "Answer: plant and animal life. The three correct letters are given in alphabetical order."
+  },
+  {
+   "id": "il-03-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nThe tribal park covers ____ hectares.: Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "12,000",
+    "12000"
+   ],
+   "explanation": "Answer: 12,000"
+  },
+  {
+   "id": "il-03-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nSandra suggests that they hire ____ for transport.: Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "horses"
+   ],
+   "explanation": "Answer: horses"
+  },
+  {
+   "id": "il-03-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Feedback on a field trip proposal\nShe says they could also explore the local ____: Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "caves"
+   ],
+   "explanation": "Answer: caves"
+  },
+  {
+   "id": "il-03-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• The effects of different processes on the ____ of the Earth: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "surface"
+   ],
+   "explanation": "Answer: surface"
+  },
+  {
+   "id": "il-03-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• The dynamic between ____ and population: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "environment"
+   ],
+   "explanation": "Answer: environment"
+  },
+  {
+   "id": "il-03-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Human lifestyles and their ____: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "impact",
+    "effects"
+   ],
+   "explanation": "Answer: impact/ effects"
+  },
+  {
+   "id": "il-03-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Biophysical, topographic, political, social, economic, historical and ____ geography and also cartography: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "urban"
+   ],
+   "explanation": "Answer: urban"
+  },
+  {
+   "id": "il-03-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Without geographical knowledge we could not identify the ____ that relate to our surroundings: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "problems"
+   ],
+   "explanation": "Answer: problems"
+  },
+  {
+   "id": "il-03-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Find data e.g. conduct censuses, collect information in the form of ____ using computer and satellite technology: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "images"
+   ],
+   "explanation": "Answer: images"
+  },
+  {
+   "id": "il-03-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Analyse data – identify ____ e.g. cause and effect: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "patterns"
+   ],
+   "explanation": "Answer: patterns"
+  },
+  {
+   "id": "il-03-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\nBut a two-dimensional map will always have some ____: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "distortion"
+   ],
+   "explanation": "Answer: distortion"
+  },
+  {
+   "id": "il-03-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Aerial photographs can show vegetation problems, ____ density, the ocean floor etc.: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "traffic"
+   ],
+   "explanation": "Answer: traffic"
+  },
+  {
+   "id": "il-03-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Introduction to geography\n• Landsats — used for monitoring ____ conditions etc.: Complete the notes. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "weather"
+   ],
+   "explanation": "Answer: weather"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Booking festival tickets\n\nTest 1. You will hear a number of different recordings, and you will have to answer questions on what you hear. There will be time for you to read the instructions and questions, and you will have a chance to check your work.\nAll the recordings will be played once only.\nThe test is in four sections.\nAt the end of the test, you will be given 10 minutes to transfer your answers to an answer sheet.\nNow turn to Section 1. Section 1. You will hear a conversation between two friends called George and Nina about a summer music festival. First, you have some time to look at questions 1 and 2. Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully and answer questions 1 and 2.\nHi, George.\nGlad you're back.\nLoads of people have phoned you.\nReally?\nI felt just like your secretary.\nSorry.\nI went into the library this afternoon to have a look at a newspaper and I came across something really interesting.\nWhat?\nA book?\nNo, a brochure from a summer festival, mainly Spanish music.\nLook, I've got it here.\nSpanish music?\nI really love the guitar.\nLet's have a look.\nSo what's this group, uh, Guitarrini?\nThey're really good.\nThey had a video with all the highlights of the festival at a stand in the lobby to the library, so I heard them.\nThey play fantastic instruments, drums and flutes and old kinds of guitars.\nI've never heard anything like it before.\nSounds great.\nOkay, shall we go then?\nSpoil ourselves?\nYes, let's.\nThe only problem is there aren't any cheap seats.\nIt's all one price.\nWell, in that case, we could sit right at the front.\nWe'd have a really good view.\nYeah, though I think that if you sit at the back, you can actually hear the whole thing better.\nYes.\nAnyway, we can decide when we get there.\nBefore you hear the rest of the conversation, you have some time to look at questions 3 to 10. Now listen and answer questions 3 to 10.\nSo will you fill in the form, or shall I?\nI'll do it.\nName, George O'Neill.\nAddress, 48 North Avenue, Westsea.\nDo you remember our new postcode?\nStill can't remember it.\nJust a minute.\nI've got it written down here.\nAh, W-S-6.\n2-Y-H.\nDo you need the phone, too?\nPlease.\nI'm really bad at numbers.\n0-1-6-7-4-5-5-3-2-4-2.\nSo let's book two tickets for Guitarrini.\nOkay.\nIf you're sure, £7.50 each is all right.\nHow do you feel about the singer?\nI haven't quite decided, but I've noticed something on the booking form that might just persuade me.\nWhat's that, then?\nFree refreshments.\nReally?\nYes, look here.\nSunday, 17th of June.\nSinger.\nTicket, six pounds, includes drinks in the garden.\nSounds like a bargain to me.\nYes.\nLet's book two tickets for that.\nSo, what else?\nI'm feeling quite keen now.\nHow about The Pianist on the 22nd of June?\nAnna Ventura?\nI've just remembered that's my evening class night.\nThat's okay.\nI'll just have to go on my own.\nBut we can go to the Spanish dance and guitar concert together, can't we?\nYes, I'm sure Tom and Kieran would enjoy that too.\nGood heavens, £10.50 a ticket.\nI can see we're going to have to go without food for the rest of the week.\nWe'll need to book four.\nI wish we were students.\nLook, children, students and senior citizens get a 50% discount on everything.\nIf only.\nThat is the end of Section 1. You now have half a minute to check your answers.",
+  "Part 2 · School visits to a dinosaur museum\n\nNow turn to Section 2. Section 2. You will hear the education officer of a dinosaur museum giving information to some teachers who are planning a school visit. First, you have some time to look at questions 11 to 15. Now listen carefully and answer questions 11 to 15.\nHello, and thank you for asking me to your teacher's meeting to talk about the Dinosaur museum and to tell you a bit about what you can do with your students there. Well, let me give you some of the basic information first. In regard to opening hours, we're open every day of the week from 9am to 8pm, except on Mondays when we close at 1.30pm.\nAnd in fact, the only day in the year when we're closed is on the 25th of December. You can book a guided tour for your school group any time that we're open. If you bring a school group to the museum, when you arrive, we ask you to remain with your group in the car park. One or more of the tour guides will welcome you there and brief you about what the tour will be about. We do this there because our entrance is quite small and we really haven't got much room for briefing groups in the exhibition area.\nAs far as the amount of time you'll need goes, if you bring a school group, you should plan on allowing a minimum of 90 minutes for the visit. This allows 15 minutes to get on and off the coach, 45 minutes for the guided tour, and 30 minutes for after-tour activities.\nIf you're going to have lunch at the museum, you will of course have to allow more time.\nThere are two cafes in the museum with seating for 80 people.\nIf you want to eat there, you'll need to reserve some seating, as they can get quite crowded at lunchtime. Then outside the museum at the back there are tables and students can bring their own lunch and eat it there in the open air.\nBefore you hear the rest of the talk, you have some time to look at questions 16 to 20. Now listen and answer questions 16 to 20.\nWhen the students come into the museum foyer, we ask them to check in their backpacks with their books, lunchboxes, etc. at the cloakroom before they enter the museum proper. I'm afraid in the past we have had a few things gone missing after school visits, so this is a strict rule.\nAlso, some of the exhibits are fragile, and we don't want them to be accidentally knocked. But we do provide school students with handouts with questions and quizzes on them. There's so much that students can learn in the museum, and it's fun for them to have something to do. Of course, they'll need to bring something to write with for these.\nWe do allow students to take photographs. For students who are doing projects, it's useful to make some kind of visual record of what they see that they can add to their reports. And finally, they should not bring anything to eat into the museum, or drinks of any kind.\nThere are also a few things that students can do after the tour.\nIn the theatrette on the ground floor, there are continuous screenings of short documentaries about dinosaurs which they can see at any time. We used to have an activity room with more interactive things like making models of dinosaurs and drawing and painting pictures, even hunting for dinosaur eggs. But unfortunately the room was damaged in a bad storm recently when water came in the roof, so that's closed at the moment.\nBut we do have an IT centre where students have access to CD-ROMs with a range of dinosaur games. These games are a lot of fun, but they also teach the students about the lives of dinosaurs, how they found food, protected their habitat, survived threats, that kind of thing.\nAnd I think that's all I have to tell you. Please feel free to ask any questions if you would like to know anything else.\nThat is the end of Section 2. You now have half a minute to check your answers.",
+  "Part 3 · Feedback on a field trip proposal\n\nNow turn to Section 3. Section 3. You will hear a student called Sandra talking to her tutor about a draft proposal she has written for a competition. First, you have some time to look at questions 21 to 24. Now listen carefully and answer questions 21 to 24.\nRight, Sandra.\nYou wanted to see me to get some feedback on your group's proposal, the one you're submitting for the Geography Society Field Trip Competition.\nI've had a look through your proposal, and I think it's a really good choice.\nIn fact, I only have a few things to say about it, but even in an outline document like this, you really have to be careful to avoid typos and problems with layout in the proposal, and even in the contents page.\nSo read it through carefully before submitting it, okay?\nWill do.\nAnd I've made a few notes on the proposal about things which could have been better sequenced.\nOkay.\nAs for the writing itself, I've annotated the proposal as and where I thought it could be improved.\nGenerally speaking, I feel you've often used complex structures and long sentences for the sake of it, and as a consequence, although your paragraphing and inclusion of subheadings help, it's quite hard to follow your train of thought at times.\nSo...\nCut them down a bit, can you?\nReally?\nYes, and don't forget simple formatting like numbering.\nDidn't I use page numbers?\nI didn't mean that.\nLook, you've remembered to include headers and footers, which is good, but listing ideas clearly is important.\nNumber them or use bullet points, which is even clearer.\nThen you'll focus the reader on your main points.\nI thought your suggestion to go to the Navajo Tribal Park was a very good idea.\nOh, I've always wanted to go there.\nMy father was a great fan of cowboy films and the Wild West, so I was subjected to seeing all the epics, many of which were shot there.\nAs a consequence, it feels very familiar to me, and it's...\nAwesome!\nBoth geographically and visually.\nSo it's somewhere I've always wanted to visit.\nThe subsequent research I did and the online photographs made me even keener.\nBefore you hear the rest of the conversation, you have some time to look at questions 25 to 30. Now listen and answer questions 25 to 30.\nInteresting.\nRight, let's look at the content of your proposal now.\nDid you find it comprehensive enough?\nWell, yes and no. You've listed several different topics on your contents page, but I'm not sure they're all relevant.\nNo?\nWell, I thought that from the perspective of a field trip, one thing I needed to focus on was the sandstone plateau and cliffs themselves.\nThe way they tower up from the flat landscape is just amazing.\nThe fact that the surrounding softer rocks were eroded by wind and rain, leaving these huge outcrops high above the plain.\nIt's hardly surprising that tourists flock to see the area.\nWell, yes, I'd agree with including those points.\nAnd then the fact that it's been home to Native American Navajos and all the social history that goes with that.\nThe hardships they endured trying to save their territory from the invading settlers.\nTheir culture is so rich.\nAll those wonderful stories.\nWell, I agree it's interesting, but it's not immediately relevant to your proposal, Sandra.\nSo at this stage, I suggest you focus on other considerations.\nI think an indication of what the students on the trip could actually do when they get there should be far more central, so that certainly needs to be included and to be expanded upon.\nAnd I'd like to see something about the local wildlife and vegetation, too.\nNot that I imagine there's much to see.\nPresumably the tourist invasion hasn't helped.\nOkay.\nI'll do some work on those two areas as well.\nBut you're right.\nThere's not much apart from some very shallow-rooted species.\nAlthough it's cold and snowy there in the winter, the earth is baked so hard in the summer sun that rainwater can't penetrate.\nSo it's a case of flood or drought, really.\nSo I understand.\nNow, before we look at everything in more detail, I've got a few factual questions for you.\nIt would be a good idea to include the answers in your finished proposal, because they're missing from your draft.\nFine.\nSo you mentioned the monoliths and the spires, which was good, but what area does the tribal park cover?\nDo you know?\n12,000 hectares, and the plain is at about 5,850 meters above sea level.\nLarger than I expected.\nOkay, where's the nearest accommodation?\nThat's a practical detail that you haven't included.\nHave you done any research on that?\nYes, there's nowhere to stay in the park itself.\nBut there's an old trading post called Goulding quite near.\nAll kinds of tours start from Goulding, too.\nWhat kind of tours?\nWell, the most popular are in four-wheel drive Jeeps, but I wouldn't recommend hiring those.\nI think the best way to appreciate the area would be to hire horses instead and trek around on those.\nBiking is not allowed, and it's impossible to drive around the area in private vehicles.\nThe tracks are too rough.\nOkay.\nLastly, what else is worth visiting there?\nThere are several caves.\nBut I haven't looked into any details.\nI'll find out about them.\nOkay, good.\nNow what I'd like to know is...\nThat is the end of Section 3. You now have half a minute to check your answers.",
+  "Part 4 · Introduction to geography\n\nNow turn to Section 4. Section 4. You will hear a lecturer's introduction to a geography module. First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.\nSo, welcome to your introductory geography lecture. We'll begin with some basics. Firstly, what do we learn by studying geography? Well, we learn a great deal about all the processes that have affected and that continue to affect the Earth's surface. But we learn far more than that. Because studying geography also informs us about the different kinds of relationships that develop between a particular environment and the people that live there.\nOkay, we like to think of geography as having two main branches. There's the study of the nature of our planet, its physical features, what it actually looks like. And then there's the study of the ways in which we choose to live and of the impact of those on our planet. Our current use of carbon fuels is a good example of that.\nBut there are more specific study areas to consider too, and we'll be looking at each of these in turn throughout the semester.\nThese include biophysical geography, by which I mean the study of the natural environment and all its living things. Then there's topography. That looks at the shapes of the land and oceans. There's the study of political geography and social geography too, of course, which is the study of communities of people. We have economic geography. In which we examine all kinds of resources and their use. Agriculture, for example.\nNext comes historical geography. The understanding of how people and their environments and the ways they interact have changed over a period of time. And urban geography. An aspect I'm particularly interested in, which takes as its focus the location of cities, the services that those cities provide, and migration of people to and from such cities. And lastly, we have cartography. That's the art and science of map making.\nYou'll be doing a lot of that.\nSo... To summarise before we continue, we now have our key answer.\nStudying this subject is important because without geographical knowledge, we would know very little about our surroundings and we wouldn't be able to identify all the problems that relate to them. So, by definition, we wouldn't be in an informed position to work out how to solve any of them.\nOkay, now for some practicalities. What do geographers actually do? Well, we collect data to begin with. You'll be doing a lot of that on your first field trip. How do we do this? There are several means. We might, for example, conduct a census, count a population in a given area, perhaps.\nWe also need images of the Earth's surface, which we can produce by means of computer generation technology, or with the help of satellite relays. We've come a very long way from the early exploration of the world by sailing ships, when geographers only had pens and paper at their disposal.\nAfter we've gathered our information, we must analyse it.\nWe need to look for patterns, most commonly those of causes and consequences.\nThis kind of information helps us to predict and resolve problems that could affect the world we live in. But we don't keep all this information confidential. We then need to publish our findings so that other people can access it and be informed by it.\nAnd one way in which this information can be published is in the form of maps.\nYou'll all have used one at some stage of your life already. Let's consider the benefits of maps from a geographer's perspective.\nMaps can be folded and put in a pocket, and can provide a great store of reference when they're collected into an atlas.\nThey can depict the physical features of the entire planet if necessary, or just a small part of it in much greater detail. But there is a drawback. You can't exactly replicate something that is three-dimensional, like our planet, on a flat piece of paper, because paper has only two dimensions. And that means there'll always be a certain degree of distortion on a map. It can't be avoided.\nWe can also use aerial photographs, pictures taken by cameras at high altitude above the Earth. These are great for showing all kinds of geographical features that are not easy to see from the ground.\nYou can easily illustrate areas of diseased trees or how much traffic is on the roads at a given time or information about deep sea beds, for example. Then there are Landsats. These are satellites that circle the Earth and transmit visual information to computers at receiving stations.\nThey circle the Earth several times a day, and can provide a mass of information. You'll all be familiar with the information they give us about the weather, for example.\nSo what we're going to do now is look at a short presentation in which you'll see all these tools.\nThat is the end of Section 4. You now have half a minute to check your answers. That is the end of the listening test.\nIn the IELTS test, you would now have 10 minutes to transfer your answers to the answer sheet."
+ ]
+}

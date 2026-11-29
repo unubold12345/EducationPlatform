@@ -4,6 +4,13 @@ const revisedAudio=revisedData as Record<string,{prefix:string;seconds:number[]}
 // student's line is its own turn; Parts 1, 2 and 4 play the revision-2 files.
 import v3Data from "./ielts-audio-v3.json" with { type: "json" };
 const audioV3=v3Data as Record<string,{files:string[];seconds:number[]}>;
+// IELTS 01–12 Listening revision 4 (2026-11-29): the owner's recorded Listening sets (MockExmps/IELTS/real-listening),
+// four part files per mock in assets/ielts-real-audio, served by `…/audio/real`. Only attempts and practice forms with
+// audio revision 4 or later use them; earlier attempts keep the recordings their snapshot names.
+import realData from "./ielts-real-audio.json" with { type: "json" };
+const realAudio=realData as Record<string,{prefix:string;seconds:number[]}>;
+export const IELTS_REAL_AUDIO_REVISION=4;
+const realListening=(slug:string,version:number)=>version>=IELTS_REAL_AUDIO_REVISION&&Object.hasOwn(realAudio,slug);
 import formsData from "./ielts-forms-audio.json" with { type: "json" };
 // Mocks 07–12 (scripts/build-ielts-mocks.mjs) have one recording set each, so no audio revision applies.
 const formsAudio=Object.values(formsData as Record<string,{prefix:string;seconds:number[]}>);
@@ -33,13 +40,14 @@ const isTopik = (slug:string)=>/^topik[12]-mock-0[1-9]$/.test(slug);
  * Which audio route serves a mock. Each route bundles one recording folder into its server function, which must
  * stay under Vercel's 250 MB: `…/audio` serves assets/exams (IELTS 01–06, JLPT), `…/audio/forms` serves
  * assets/ielts-forms (IELTS 07–12), `…/audio/hsk` serves assets/hsk-audio (HSK 1–2) and `…/audio/free` serves
- * assets/free-audio (the free mocks) and `…/audio/jlpt` serves assets/jlpt-audio (JLPT audio revision 2). A new
- * recording set should get its own folder and route segment. `version` is the attempt's or practice form's audio revision.
+ * assets/free-audio (the free mocks), `…/audio/jlpt` serves assets/jlpt-audio (JLPT audio revision 2) and `…/audio/real`
+ * serves assets/ielts-real-audio (IELTS 01–12 audio revision 4). A new recording set should get its own folder and
+ * route segment. `version` is the attempt's or practice form's audio revision.
  */
 // TOEFL (assets/toefl-audio) plays one clip per item through `…/audio/toefl` and its own handlers in toefl/audio.ts, not this set.
-export type AudioSet="base"|"forms"|"hsk"|"free"|"jlpt"|"topik";
-export const audioSetOf=(slug:string,version=2):AudioSet=>Object.hasOwn(formsData,slug)?"forms":Object.hasOwn(hskAudio,slug)?"hsk":isTopik(slug)?"topik":Object.hasOwn(freeAudio,slug)?"free":jlptRevised(slug,version)?"jlpt":"base";
-export const audioPath=(slug:string,version=2)=>({base:"/audio",forms:"/audio/forms",hsk:"/audio/hsk",free:"/audio/free",jlpt:"/audio/jlpt",topik:"/audio/topik"} as const)[audioSetOf(slug,version)];
+export type AudioSet="base"|"forms"|"hsk"|"free"|"jlpt"|"topik"|"real";
+export const audioSetOf=(slug:string,version=2):AudioSet=>realListening(slug,version)?"real":Object.hasOwn(formsData,slug)?"forms":Object.hasOwn(hskAudio,slug)?"hsk":isTopik(slug)?"topik":Object.hasOwn(freeAudio,slug)?"free":jlptRevised(slug,version)?"jlpt":"base";
+export const audioPath=(slug:string,version=2)=>({base:"/audio",forms:"/audio/forms",hsk:"/audio/hsk",free:"/audio/free",jlpt:"/audio/jlpt",topik:"/audio/topik",real:"/audio/real"} as const)[audioSetOf(slug,version)];
 const timed=(catalog:ItemTimings,slug:string,id:string)=>Object.hasOwn(catalog,slug)&&Object.hasOwn(catalog[slug].questions,id)?catalog[slug].questions[id]:undefined;
 export function jlptQuestionAudio(slug:string,id:string,version=2) { return (jlptRevised(slug,version)?timed(jlptAudioV2,slug,id):timed(jlptAudio,slug,id))??timed(freeAudio,slug,id); }
 /** Where one HSK item (its number and both readings) sits in its part's track, for practice replay. */
@@ -82,6 +90,7 @@ const listeningSeconds:Record<string,readonly number[]>={
 const prefixOf=(slug:string)=>Object.hasOwn(listeningFiles,slug)?listeningFiles[slug]:undefined;
 // Exact allowlist keeps user input out of filesystem paths. A snapshot explicitly selects its original audio revision.
 export function listeningFile(slug:string,part:number,version=2):string|undefined {
+  if(realListening(slug,version))return Number.isInteger(part)&&part>=1&&part<=4?`${realAudio[slug].prefix}-part-${part}.mp3`:undefined;
   if(Object.hasOwn(freeAudio,slug))return Number.isInteger(part)&&part>=1&&part<=freeAudio[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
   // HSK 3.0: HSK 1 has four part tracks, HSK 2 three (the catalogue lists each one).
   if(Object.hasOwn(hskAudio,slug))return Number.isInteger(part)&&part>=1&&part<=hskAudio[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
@@ -91,6 +100,7 @@ export function listeningFile(slug:string,part:number,version=2):string|undefine
   return prefix&&Number.isInteger(part)&&part>=1&&part<=4?`${prefix}-part-${part}.mp3`:undefined;
 }
 export function listeningParts(slug:string,version=2):readonly number[] {
+  if(realListening(slug,version))return realAudio[slug].seconds;
   if(Object.hasOwn(freeAudio,slug))return freeAudio[slug].seconds;
   if(jlptRevised(slug,version))return jlptAudioV2[slug].seconds;
   if(Object.hasOwn(jlptAudio,slug))return jlptAudio[slug].seconds;

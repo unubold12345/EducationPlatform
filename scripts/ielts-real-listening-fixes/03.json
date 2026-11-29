@@ -1,0 +1,147 @@
+{
+ "source": "test-07",
+ "titles": [
+  "Booking festival tickets",
+  "School visits to a dinosaur museum",
+  "Feedback on a field trip proposal",
+  "Introduction to geography"
+ ],
+ "groups": {
+  "25": {
+   "instruction": "Choose THREE letters, A–G. Give the three letters in alphabetical order, one per question."
+  }
+ },
+ "items": {
+  "3": {
+   "answers": [
+    "48 North Avenue"
+   ]
+  },
+  "4": {
+   "answers": [
+    "WS6 2YH",
+    "WS62YH"
+   ]
+  },
+  "5": {
+   "answers": [
+    "01674 553242",
+    "01674553242"
+   ]
+  },
+  "6": {
+   "text": "17 June, singer — ticket price includes ____ in the garden (£6, two tickets)"
+  },
+  "7": {
+   "text": "22 June — ____ Anna Ventura (£7, one ticket)",
+   "answers": [
+    "pianist",
+    "the pianist",
+    "piano player"
+   ]
+  },
+  "8": {
+   "text": "23 June, Spanish dance and guitar concert — ticket price £____",
+   "answers": [
+    "10.50",
+    "£10.50"
+   ]
+  },
+  "9": {
+   "text": "23 June, Spanish dance and guitar concert — number of tickets ____",
+   "answers": [
+    "4",
+    "four"
+   ]
+  },
+  "10": {
+   "answers": [
+    "50%",
+    "50 per cent",
+    "50 percent"
+   ]
+  },
+  "13": {
+   "answers": [
+    "car park",
+    "car parking"
+   ],
+   "explanation": "Answer: car park"
+  },
+  "25": {
+   "options": [
+    "climate change",
+    "field trip activities",
+    "geographical features",
+    "impact of tourism",
+    "myths and legends",
+    "plant and animal life",
+    "social history"
+   ]
+  },
+  "26": {
+   "options": [
+    "climate change",
+    "field trip activities",
+    "geographical features",
+    "impact of tourism",
+    "myths and legends",
+    "plant and animal life",
+    "social history"
+   ]
+  },
+  "27": {
+   "options": [
+    "climate change",
+    "field trip activities",
+    "geographical features",
+    "impact of tourism",
+    "myths and legends",
+    "plant and animal life",
+    "social history"
+   ],
+   "answers": [
+    "plant and animal life"
+   ],
+   "explanation": "Answer: plant and animal life. The three correct letters are given in alphabetical order."
+  },
+  "29": {
+   "text": "Sandra suggests that they hire ____ for transport."
+  },
+  "35": {
+   "text": "• Without geographical knowledge we could not identify the ____ that relate to our surroundings"
+  },
+  "39": {
+   "text": "• Aerial photographs can show vegetation problems, ____ density, the ocean floor etc."
+  },
+  "40": {
+   "text": "• Landsats — used for monitoring ____ conditions etc."
+  }
+ },
+ "corrections": {
+  "1": [
+   [
+    "West Sea",
+    "Westsea"
+   ],
+   [
+    "Guitarini?",
+    "Guitarrini?"
+   ],
+   [
+    "$7.50",
+    "£7.50"
+   ]
+  ],
+  "3": [
+   [
+    "Twelve thousand hectares, and the plane is",
+    "12,000 hectares, and the plain is"
+   ],
+   [
+    "the park park itself",
+    "the park itself"
+   ]
+  ]
+ }
+}

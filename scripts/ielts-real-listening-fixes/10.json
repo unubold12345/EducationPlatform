@@ -1,0 +1,116 @@
+{
+ "source": "",
+ "titles": [
+  "Health club customer survey",
+  "Outdoor survival cooking",
+  "A trainee teacher's research",
+  "Saving the juniper bush"
+ ],
+ "groups": {
+  "11": {
+   "instruction": "Complete the flow-chart. Choose the correct letter, A–G, for each answer."
+  },
+  "26": {
+   "instruction": "What did Phoebe find difficult about each research technique? Write the correct letter, A–G."
+  }
+ },
+ "items": {
+  "1": {
+   "text": "Occupation — ____"
+  },
+  "2": {
+   "text": "Age group — ____",
+   "answers": ["over 50", "over fifty"]
+  },
+  "3": {
+   "text": "Type of membership — ____"
+  },
+  "4": {
+   "text": "Length of membership — ____ years",
+   "answers": ["9", "nine"]
+  },
+  "5": {
+   "text": "Why joined — recommended by a ____"
+  },
+  "6": {
+   "text": "Facility used most — ____",
+   "answers": ["swimming pool", "pool", "the swimming pool", "the pool"]
+  },
+  "7": {
+   "text": "Facility not used — tennis courts (because she is reluctant to ____)"
+  },
+  "8": {
+   "text": "Suggestions for improvements — have more ____"
+  },
+  "9": {
+   "text": "Suggestions for improvements — install ____ in the gym",
+   "answers": ["air conditioning", "air-conditioning"]
+  },
+  "10": {
+   "text": "Suggestions for improvements — open the ____ later at weekends"
+  },
+  "11": {
+   "text": "Arrange a row of ____ over the pit"
+  },
+  "12": {
+   "text": "Place ____ on top"
+  },
+  "13": {
+   "text": "Light the fire; when the stones fall into the pit, remove ____ from them"
+  },
+  "14": {
+   "text": "Cover the pit with ____"
+  },
+  "15": {
+   "text": "Place wrapped food on top and cover it with ____"
+  },
+  "16": {
+   "text": "Remove the stick and put ____ into the hole"
+  },
+  "17": {
+   "explanation": "Answer: The fire is lit below the bottom end of the bamboo. The two correct letters are given in alphabetical order."
+  },
+  "18": {
+   "explanation": "Answer: It cooks food by steaming it. The two correct letters are given in alphabetical order."
+  },
+  "19": {
+   "explanation": "Answer: Cooking doesn’t make poisonous fungi edible. The two correct letters are given in alphabetical order."
+  },
+  "20": {
+   "explanation": "Answer: Some edible fungi look very similar to poisonous varieties. The two correct letters are given in alphabetical order."
+  },
+  "26": {
+   "text": "Observing lessons"
+  },
+  "27": {
+   "text": "Interviewing teachers"
+  },
+  "28": {
+   "text": "Interviewing pupils"
+  },
+  "29": {
+   "text": "Using questionnaires"
+  },
+  "30": {
+   "text": "Taking photographs"
+  },
+  "33": {
+   "answers": ["infection", "infections"],
+   "explanation": "Answer: infection(s)"
+  },
+  "35": {
+   "answers": ["fungi", "fungus", "fungus species"],
+   "explanation": "Answer: fungi / fungus (species)"
+  },
+  "39": {
+   "answers": ["shelters", "shelter"],
+   "explanation": "Answer: shelter(s)"
+  }
+ },
+ "corrections": {
+  "4": [
+   ["the charity Plant Life is", "the charity Plantlife is"],
+   ["taken by plant life to tackle", "taken by Plantlife to tackle"]
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "source": "",
+ "titles": [
+  "Enquiring about a restaurant job",
+  "A new sports shop opening",
+  "Students review their first semester",
+  "Causes of whale strandings"
+ ],
+ "items": {
+  "1": {
+   "text": "Type of work — ____",
+   "answers": ["answering the phone", "answering phone", "answering phones", "answering the phones", "phone answering", "answer phone", "answer the phone"],
+   "explanation": "Answer: answering (the) phone"
+  },
+  "2": {
+   "text": "Work in the ____ branch",
+   "answers": ["Hillsdunne Road", "Hillsdunne"],
+   "explanation": "Answer: Hillsdunne (Road), spelled H-I-L-L-S-D-U-N-N-E"
+  },
+  "3": {
+   "text": "Nearest bus stop — next to ____",
+   "answers": ["library", "the library"],
+   "explanation": "Answer: (the) library"
+  },
+  "4": {
+   "text": "Pay — £____ an hour",
+   "answers": ["4.45", "£4.45"]
+  },
+  "6": {
+   "answers": ["after 11 o'clock", "after eleven o'clock", "after 11", "after eleven", "after 11 pm", "after 11pm", "after 11 p.m.", "after 11.00", "after 11.00 pm"],
+   "explanation": "Answer: after 11 o'clock"
+  },
+  "7": {
+   "text": "Qualities required — ____",
+   "answers": ["clear voice", "a clear voice"]
+  },
+  "8": {
+   "text": "Qualities required — ability to ____"
+  },
+  "9": {
+   "text": "Interview arranged for Thursday ____ at 6 pm",
+   "answers": ["22 October"],
+   "explanation": "Answer: 22 October"
+  },
+  "10": {
+   "text": "Ask for Samira ____"
+  },
+  "31": {
+   "text": "Mass strandings — common in areas where the ____ can change quickly"
+  },
+  "32": {
+   "text": "Parasites — some can affect marine animals' ____, which they depend on for navigation"
+  },
+  "33": {
+   "text": "Toxins — poisons from ____ are commonly consumed by whales",
+   "answers": ["plants or animals", "plants and animals", "plants and/or animals"],
+   "explanation": "Answer: plants or animals"
+  },
+  "34": {
+   "text": "Accidental strandings — unlikely, because the majority of animals were not ____ when they stranded"
+  },
+  "35": {
+   "text": "Human activity — ____ from military tests are linked to some recent strandings",
+   "answers": ["noises", "noise", "loud noises", "loud noise"],
+   "explanation": "Answer: (loud) noise(s)"
+  },
+  "36": {
+   "text": "The Bahamas stranding in 2000 was unusual because the whales were all ____"
+  },
+  "37": {
+   "text": "The Bahamas stranding in 2000 was unusual because the whales were not in a ____"
+  },
+  "38": {
+   "text": "Group behaviour — more strandings in the most ____ species of whales"
+  },
+  "39": {
+   "text": "Group behaviour — in the 1994 dolphin stranding, only the ____ was ill"
+  },
+  "40": {
+   "text": "Further information — stranding ____ have been set up around the world to rescue animals"
+  }
+ },
+ "corrections": {
+  "1": [
+   ["is in Hillsdon Road.", "is in Hillsdunne Road."],
+   ["Better than hostile food.", "Better than hostel food."]
+  ]
+ }
+}

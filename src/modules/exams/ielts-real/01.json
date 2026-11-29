@@ -1,0 +1,722 @@
+{
+ "source": "test-40",
+ "listening": [
+  {
+   "id": "il-01-1",
+   "number": "1",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nCurrent gas safety certificate?: Choose the correct letter, A, B or C, for the owner's answer to each question.",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "YES, DEFINITELY"
+   ],
+   "explanation": "Answer: YES, DEFINITELY"
+  },
+  {
+   "id": "il-01-2",
+   "number": "2",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nGas inspection within the last twelve months?: Choose the correct letter, A, B or C, for the owner's answer to each question.",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "YES, DEFINITELY"
+   ],
+   "explanation": "Answer: YES, DEFINITELY"
+  },
+  {
+   "id": "il-01-3",
+   "number": "3",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nElectricity checked in the last five years?: Choose the correct letter, A, B or C, for the owner's answer to each question.",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "MAYBE"
+   ],
+   "explanation": "Answer: MAYBE"
+  },
+  {
+   "id": "il-01-4",
+   "number": "4",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nSufficient electric sockets?: Choose the correct letter, A, B or C, for the owner's answer to each question.",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "DEFINITELY NOT"
+   ],
+   "explanation": "Answer: DEFINITELY NOT"
+  },
+  {
+   "id": "il-01-5",
+   "number": "5",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nFire detection equipment that works?: Choose the correct letter, A, B or C, for the owner's answer to each question.",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "MAYBE"
+   ],
+   "explanation": "Answer: MAYBE"
+  },
+  {
+   "id": "il-01-6",
+   "number": "6",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nPrevious tenants all returned keys?: Choose the correct letter, A, B or C, for the owner's answer to each question.",
+   "options": [
+    "YES, DEFINITELY",
+    "MAYBE",
+    "DEFINITELY NOT"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "YES, DEFINITELY"
+   ],
+   "explanation": "Answer: YES, DEFINITELY"
+  },
+  {
+   "id": "il-01-7",
+   "number": "7",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nOn which floor is the storeroom?: Choose the correct letter, A, B or C.",
+   "options": [
+    "first",
+    "second",
+    "third"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "third"
+   ],
+   "explanation": "Answer: third"
+  },
+  {
+   "id": "il-01-8",
+   "number": "8",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nWhat is the temperature of the hot water?: Choose the correct letter, A, B or C.",
+   "options": [
+    "55",
+    "60",
+    "70"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "60"
+   ],
+   "explanation": "Answer: 60"
+  },
+  {
+   "id": "il-01-9",
+   "number": "9",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nHow big is the garden?: Choose the correct letter, A, B or C.",
+   "options": [
+    "20 m2",
+    "90 m2",
+    "150 m2"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "150 m2"
+   ],
+   "explanation": "Answer: 150 m2"
+  },
+  {
+   "id": "il-01-10",
+   "number": "10",
+   "domain": "Listening",
+   "listeningPart": 1,
+   "kind": "choice",
+   "prompt": "Part 1 · Renting a flat\nWhat size is the television?: Choose the correct letter, A, B or C.",
+   "options": [
+    "70 cm",
+    "80 cm",
+    "90 cm"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "80 cm"
+   ],
+   "explanation": "Answer: 80 cm"
+  },
+  {
+   "id": "il-01-11",
+   "number": "11",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nAt the Wildlife Haven there are not any: Choose the correct letter, A, B or C.",
+   "options": [
+    "telephone or radios",
+    "radios or TVs",
+    "telephones or TVs"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "radios or TVs"
+   ],
+   "explanation": "Answer: radios or TVs"
+  },
+  {
+   "id": "il-01-12",
+   "number": "12",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "choice",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nThe guests were told to: Choose the correct letter, A, B or C.",
+   "options": [
+    "collect their luggage from the bus",
+    "wait to be shown to their rooms",
+    "find their own rooms"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "find their own rooms"
+   ],
+   "explanation": "Answer: find their own rooms"
+  },
+  {
+   "id": "il-01-13",
+   "number": "13",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nGuided forest walk — Away from ____: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "walking tracks"
+   ],
+   "explanation": "Answer: walking tracks"
+  },
+  {
+   "id": "il-01-14",
+   "number": "14",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nMoonlight forest walk — Departs at ____: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "7 pm",
+    "7 p.m.",
+    "7pm",
+    "7",
+    "7.00 pm",
+    "7:00 pm",
+    "7 o'clock"
+   ],
+   "explanation": "Answer: 7"
+  },
+  {
+   "id": "il-01-15",
+   "number": "15",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\n____ — departs at sundown; chance of a moonlight swim: Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "waterfall walk"
+   ],
+   "explanation": "Answer: waterfall walk"
+  },
+  {
+   "id": "il-01-16",
+   "number": "16",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nWhat THREE items of clothing does the speaker recommend for the national park? (answer 1 of 3) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "footwear",
+    "sensible footwear"
+   ],
+   "explanation": "Answer: footwear"
+  },
+  {
+   "id": "il-01-17",
+   "number": "17",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nWhat THREE items of clothing does the speaker recommend for the national park? (answer 2 of 3) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "socks"
+   ],
+   "explanation": "Answer: socks"
+  },
+  {
+   "id": "il-01-18",
+   "number": "18",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nWhat THREE items of clothing does the speaker recommend for the national park? (answer 3 of 3) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "hat"
+   ],
+   "explanation": "Answer: hat"
+  },
+  {
+   "id": "il-01-19",
+   "number": "19",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nWhich TWO things in the national park does the speaker give a warning about? (answer 1 of 2) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "spiders",
+    "poisonous spiders"
+   ],
+   "explanation": "Answer: spiders"
+  },
+  {
+   "id": "il-01-20",
+   "number": "20",
+   "domain": "Listening",
+   "listeningPart": 2,
+   "kind": "short",
+   "prompt": "Part 2 · Welcome talk at Wildlife Haven\nWhich TWO things in the national park does the speaker give a warning about? (answer 2 of 2) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN THREE WORDS for each answer.",
+   "maxWords": 3,
+   "answers": [
+    "wild berries"
+   ],
+   "explanation": "Answer: wild berries"
+  },
+  {
+   "id": "il-01-21",
+   "number": "21",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nDates: From ____ to (22): Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "5 May",
+    "5th May",
+    "May 5",
+    "May 5th",
+    "5th of May",
+    "the 5th of May"
+   ],
+   "explanation": "Answer: 5 May"
+  },
+  {
+   "id": "il-01-22",
+   "number": "22",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nDates: From (21) to ____: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "16 July",
+    "16th July",
+    "July 16",
+    "July 16th",
+    "16th of July",
+    "the 16th of July"
+   ],
+   "explanation": "Answer: 16 July"
+  },
+  {
+   "id": "il-01-23",
+   "number": "23",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nCourse organization — – ____ – useful to have (24) at beginning of course · – too much work in (25) of the course – could be more evenly balanced: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "was clear",
+    "clear"
+   ],
+   "explanation": "Answer: (was) clear"
+  },
+  {
+   "id": "il-01-24",
+   "number": "24",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nCourse organization — – (23) – useful to have ____ at beginning of course · – too much work in (25) of the course – could be more evenly balanced: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "course outline",
+    "outline"
+   ],
+   "explanation": "Answer: (course) outline"
+  },
+  {
+   "id": "il-01-25",
+   "number": "25",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nCourse organization — – (23) – useful to have (24) at beginning of course · – too much work in ____ of the course – could be more evenly balanced: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "2nd half",
+    "second half"
+   ],
+   "explanation": "Answer: 2nd half"
+  },
+  {
+   "id": "il-01-26",
+   "number": "26",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nCourse delivery — – good ____ · – some (27) sessions went too long: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "standard of teaching",
+    "teaching"
+   ],
+   "explanation": "Answer: (standard of) teaching"
+  },
+  {
+   "id": "il-01-27",
+   "number": "27",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nCourse delivery — – good (26) · – some ____ sessions went too long: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "group discussion",
+    "discussion"
+   ],
+   "explanation": "Answer: (group) discussion"
+  },
+  {
+   "id": "il-01-28",
+   "number": "28",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nMaterials and equipment — – good ____ · – not enough copies of key texts available – need more computers: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "handouts"
+   ],
+   "explanation": "Answer: handouts"
+  },
+  {
+   "id": "il-01-29",
+   "number": "29",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nTesting and evaluation — – quick feedback from oral presentations – making criteria for oral presentations known in advance · – too much ____ – can we know criteria for making final exams?: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "written work"
+   ],
+   "explanation": "Answer: written work"
+  },
+  {
+   "id": "il-01-30",
+   "number": "30",
+   "domain": "Listening",
+   "listeningPart": 3,
+   "kind": "short",
+   "prompt": "Part 3 · Course feedback form\nOther comments — – excellent ____: Complete the notes. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+   "maxWords": 4,
+   "answers": [
+    "student support"
+   ],
+   "explanation": "Answer: student support"
+  },
+  {
+   "id": "il-01-31",
+   "number": "31",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nWhere was a Stone Age rubbish dump found? ____: Answer the questions. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "Norway"
+   ],
+   "explanation": "Answer: Norway"
+  },
+  {
+   "id": "il-01-32",
+   "number": "32",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nIn Medieval Times what type of waste was most common? ____: Answer the questions. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "organic"
+   ],
+   "explanation": "Answer: organic"
+  },
+  {
+   "id": "il-01-33",
+   "number": "33",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nWhat did science link with waste? ____: Answer the questions. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "disease"
+   ],
+   "explanation": "Answer: disease"
+  },
+  {
+   "id": "il-01-34",
+   "number": "34",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nWhich invention is the biggest problem for the environment? ____: Answer the questions. Write ONE WORD for each answer.",
+   "maxWords": 1,
+   "answers": [
+    "plastic"
+   ],
+   "explanation": "Answer: plastic"
+  },
+  {
+   "id": "il-01-35",
+   "number": "35",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nList THREE factors which led to the increase in waste. (answer 1 of 3) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "mass manufacturing"
+   ],
+   "explanation": "Answer: mass manufacturing"
+  },
+  {
+   "id": "il-01-36",
+   "number": "36",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nList THREE factors which led to the increase in waste. (answer 2 of 3) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "packaging"
+   ],
+   "explanation": "Answer: packaging"
+  },
+  {
+   "id": "il-01-37",
+   "number": "37",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "short",
+   "prompt": "Part 4 · Waste and waste treatment\nList THREE factors which led to the increase in waste. (answer 3 of 3) ____: Answer the questions. Write the answers in the order you hear them. Write NO MORE THAN TWO WORDS for each answer.",
+   "maxWords": 2,
+   "answers": [
+    "disposable goods"
+   ],
+   "explanation": "Answer: disposable goods"
+  },
+  {
+   "id": "il-01-38",
+   "number": "38",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Waste and waste treatment\nIncineration: Which country uses each method of waste treatment the most? Write the correct letter, A–F.",
+   "options": [
+    "Denmark",
+    "Germany",
+    "Japan",
+    "Switzerland",
+    "UK",
+    "USA"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Japan"
+   ],
+   "explanation": "Answer: Japan"
+  },
+  {
+   "id": "il-01-39",
+   "number": "39",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Waste and waste treatment\nLandfill: Which country uses each method of waste treatment the most? Write the correct letter, A–F.",
+   "options": [
+    "Denmark",
+    "Germany",
+    "Japan",
+    "Switzerland",
+    "UK",
+    "USA"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "UK"
+   ],
+   "explanation": "Answer: UK"
+  },
+  {
+   "id": "il-01-40",
+   "number": "40",
+   "domain": "Listening",
+   "listeningPart": 4,
+   "kind": "choice",
+   "prompt": "Part 4 · Waste and waste treatment\nRecycling: Which country uses each method of waste treatment the most? Write the correct letter, A–F.",
+   "options": [
+    "Denmark",
+    "Germany",
+    "Japan",
+    "Switzerland",
+    "UK",
+    "USA"
+   ],
+   "optionLabels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "compactOptions": true,
+   "answers": [
+    "Switzerland"
+   ],
+   "explanation": "Answer: Switzerland"
+  }
+ ],
+ "scripts": [
+  "Part 1 · Renting a flat\n\nSection 1. You will hear a telephone conversation between two people about a flat. Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully, and answer questions 1 to 6.\nThis is Simon Marshall.\nI spoke to you the other day about renting flat 3A.\nOh, yes.\nHello, Simon.\nWhat can I do for you?\nWell, there are a few health and safety things I'd like to run through, if that's OK.\nYes, fine.\nRight.\nWell, the first thing, bearing in mind it's quite an old house, is whether there's any damp.\nI'm thinking here of the exterior walls and the floor.\nWell, I've never known any problems with damp there.\nIt was all right last time I checked, certainly, though that was before the recent wet weather.\nI'd better have another look and get back to you on that.\nOK.\nNow the next thing is the gas supply.\nDo you have a safety certificate?\nA current one, that is.\nWe do.\nAll the gas appliances have been checked by a registered engineer.\nYes, I was going to ask about that.\nWhen did they actually do the inspection?\nLet me think.\nThey sent an engineer to check something early last year, but...\nNo, that wasn't the inspection.\nOh, I remember now, it was in the spring.\nIn fact, I've got the certificate here somewhere.\nYes, that's it.\nMarch 22nd, so it's just over five months ago.\nAnd the electricity, when was the last time all the wiring was inspected?\nI know it doesn't have to be checked as often as the gas, but it's still important, especially in older properties.\nAs it happens, we had an electrician in when we redecorated Flat 3A.\nIf he looked at everything then, he would have charged us for it.\nI'll find the bill and check it if you like.\nFine.\nAnd when was that?\nEr, the decorators finished just before Easter, so that would be about 18 months ago.\nMm-hm.\nJust one more point on the electrics.\nAre there enough plug sockets in the flat?\nIt depends what you mean by enough, really.\nWell, I've got quite a lot of electrical things, computer, radio, lamps, kitchen appliances and so on, and I'm wondering whether I could plug them all in without having cables trailing all over the place.\nI think there's one per room.\nThat's fairly normal in older properties.\nI'll take that as a no, then.\nAll right.\nNow, another safety point.\nIs there a smoke alarm?\nYes, there's one in the kitchen.\nAnd is it in good working order?\nI'll have to try it out and let you know.\nRight.\nNow, you mentioned the previous tenants.\nDo they, or anyone else who's lived in the flat, still have keys to the door?\nWe're very strict about that.\nEveryone has to hand back the keys when they leave or we don't return the deposit.\nAnd those in 3A have always done so.\nTest 2. Listening. Section 1. Now listen and answer questions 7 to 10.\nOK.\nNow there are a few other practical details.\nFirstly, you mentioned a room where people can leave things like suitcases and bags and things.\nWhere exactly is that?\nIs it next to 3A, which I take it is on the third floor?\nWell, the apartment's on the third, yes, but the storeroom's a little way away, just past the second door to the right, under the stairs, in fact.\nBut it's on the same floor, isn't it?\nYes, it is.\nFine.\nNow, another thing I wanted to check is that there's hot water in the apartment.\nOh, yes.\nIt runs off the central heating.\nThat was installed back in the 70s, I think, so there's a permanent supply.\nBut is it really hot, not just warm or lukewarm?\nI suppose it depends what you mean by hot, but it's at a constant 60 degrees.\nThat sounds fine.\nYes, it used to be set at 55, but last year the tenants asked us to increase it, so we did.\nOh, I'm glad about that.\nOK, now can you tell me a bit about the yard and the garden?\nHow big are they?\nWell, the yard at the side of the house is about 20 square metres.\nOh, so there's room for my motorbike then.\nActually, it's only a 50cc moped, but I like to keep it off the road at night.\nYes, there's more than enough space there, even with all the wheelie bins.\nAnd the garden?\nThat's much bigger, about 150 square metres.\nWho looks after it, by the way?\nOld Mr Collins.\nHe's almost 90, but he's out there every day.\nAnd the last point, the TV.\nWhat size screen is it?\nIt's 70 centimetres wide, I think.\nNo, sorry, that was the old one.\nThis one's 80.\nYou can get 90-odd channels on it, so I'm told.\nReally?\nSo there's a satellite dish on the roof, is there?\nNo, it's cable TV here.\nIt doesn't cost much between everyone, though.\nAh, that's very interesting.\nOK, thanks for your help.\nI'll be in touch again soon.\nThank you.\nBye for now.\nBye.\nThat is the end of Section 1.",
+  "Part 2 · Welcome talk at Wildlife Haven\n\nNow turn to Section 2. Section 2.\nYou are going to hear a guide named Matt who is introducing their trip in Wildlife Haven.\nNow you have some time to look at questions 11 to 15. Now listen to the first part of the introduction carefully and answer questions 11 to 15.\nWell, good morning, everybody. My name's Matt, and I'm one of the three guides here at Wildlife Haven. Our job is to make sure that you all have a great time here with us and go home feeling happy and relaxed. As you can see... We're away from the city in a remote area between a national park and the sea. To encourage you to relax, there are no radios or TVs, and the only phones and newspapers are in the office.\nSo, if peace and quiet is what you've come for, this is the place to be.\nFrom your cabin on the hill, you'll find you have the national park behind you, and you can look out from the sea from your front balcony.\nYour luggage will be unloaded from the bus and taken to your rooms in a few minutes.\nOnce you have picked up your key at reception, please locate your room and check that all your luggage has arrived.\nThe daily program here at Wildlife Haven is flexible and only as demanding as you want it to be.\nYou should each have a brochure setting out the facilities and various walking tracks you can take. And on the bus, you are given a green sheet setting out a number of group tours in the coming week. If you want to join any tour, just write your name and room number on the relevant sheet along the wall here.\nTomorrow, there is a Beachcombers and Rockhoppers tour. Exploring marine life in the rock pools along the beach. Or, if you'd prefer to go inland, there's a guided forest walk that takes you off the walking tracks. If you want to catch some lunch, you could join the beach fishing expedition. And at night, you'll see there is a moonlight forest walk that leaves each night at 7 p.m. So there is plenty to choose from at Wildlife Haven, and of course, that includes just sitting on your balcony watching the waves roll in.\nBut I would recommend my favorite tour, the Waterfall Walk. This departs at sundown each day and also provides the opportunity to have a moonlight swim.\nNow you have some time to look at questions 16 to 20.\nIn the second part of the introduction, you are going to get some advice from Matt.\nListen carefully and answer questions 16 to 20.\nYou've chosen to visit us in January, which is one of our hotter months. And although you may be tempted to wear a minimum of clothing, you should always take precautions against injury, particularly in the national park.\nThis includes sensible footwear. You'd be surprised how many of our guests ignore this advice and end up being sorry. And socks are a good idea, too. And even though you might be under trees a lot of the time, it's a good idea to wear a hat in this hot climate. There's no need to be too concerned about walking in the national park, provided you use common sense.\nIt's true that there are poisonous spiders in the park, but they are really more frightened of you than you are likely to be of them.\nI should also warn you against eating any wild berries. Some are edible, but you should avoid them all. We'll provide all the food you can eat.\nWell, that's about all for now. Dinner is from 6 to 8 p.m. in this building.\nThis is the end of Section 2. You now have half a minute to check your answers.",
+  "Part 3 · Course feedback form\n\nNow turn to Section 3. Section 3. You will hear two friends discussing a course they have just done. First, you have some time to look at questions 21 to 27. Now listen carefully and answer questions 21 to 27.\nOh, Ben, I just remembered I never filled in that form for Nick.\nAh.\nDid you do it?\nThe course feedback form?\nYes.\nIf you want, we can do it together.\nI've got mine here.\nIs that okay?\nYeah.\nOkay, let's have a look then.\nWhat do we have to do?\nLet's fill in the top first.\nLet's see.\nCourse.\nCourse code.\nIt's communication in business.\nOK.\nCommunication in business.\nI do know that, but what's the code?\nCB16 something.\nCB162, isn't it?\nThat's it.\nOK.\nAnd dates.\nWhen did we start?\nI remember my birthday's on May 4th, and it was the day after.\nIt must have been May 5th.\nGosh, it doesn't seem that long ago, does it?\nNo. And we finish at the end of this week on Friday, so that's July 15th.\n16th.\nMonday was the 12th.\nRight, that was the easy bit.\nNow let's have a look.\nPlease give your comments on the following aspects of the course.\nOK, what's the first one?\nOh, course organisation.\nWhat do you think?\nUh, clear.\nIt was, wasn't it?\nYeah, I think the organisation was clear.\nOK, anything else for course organisation?\nUm, it was a good thing he gave us the course outline at the beginning, in the first session.\nThat was useful, so I'll put that down, shall I?\nYeah.\nNow, going on to suggestions for improvement, one thing that wasn't so good, I think we could have done a bit more work at the beginning.\nI mean, at the beginning, it seemed dead easy.\nYeah.\nI thought it was going to be really easy, and then all of a sudden in the second half of the course, we got a whole load of work, reading to do and essays and things.\nYeah, it'd be better if it was more even.\nOkay, now course delivery.\nDoes that mean teaching?\nYeah, I suppose so.\nWell, what I thought was really good on this course was the standard of teaching.\nActually, I mean, some of the teachers were better than others, but the standard generally was fine.\nMuch better than other courses I've been on.\nYeah, I agree.\nLet's put that then.\nWhat about suggestions for improvement?\nI...\nI didn't think it was all that wonderful when we had great long group discussion sessions that went on for hours and hours.\nI don't mean we shouldn't have group discussions, just that they shouldn't go on too long.\nBefore you hear the rest of the discussion, you have some time to look at questions 28 to 30. Now listen and answer questions 28 to 30.\nNow, on to Materials and Equipment.\nOh, now, what was good about some sessions was the handouts.\nYes, I thought all the handouts were good, actually, and some were great, with website addresses and everything.\nOne problem, though, with Materials was the key texts.\nYes, there just weren't enough copies on reserve in the library.\nAnd if you can't get the key texts before the session, how are you supposed to do the reading?\nYeah.\nAnd not enough computers.\nYou have to wait ages to get one.\nOkay.\nTesting and evaluation.\nWell, I don't know.\nIt's hard to say until we've got our written assignments back.\nOh, don't talk about it.\nI only got mine in yesterday.\nIt was a real struggle.\nOh, I hate to think what mark I'll get.\nYeah, but at least we've done the oral presentation.\nI thought that was good, the way I got my feedback really quickly.\nYes, it was.\nAnd I like the way we knew what would be evaluated on.\nWe knew the criteria, so we knew we had to think about clarity, organization, and so on.\nYeah, but I'm not so sure about the written work.\nOne thing I think is that there's just too much.\nIt's really stressful.\nOh, yes, I'd agree.\nAnd I don't see why they can't let us know the criteria they use for marking.\nThe written assignments?\nBut he told us.\nNo, for the final exams.\nWhat are they looking for?\nWhat are the criteria?\nWhat makes a pass or a fail?\nYeah, I never thought of that.\nIt'd be really useful.\nOK.\nAny other comments?\nI thought student support was excellent.\nYeah, me too.\nOK.\nExcellent.\nOther comments?\nNo, I can't think of anything else.\nNor me.\nOkay, so that's done.\nThanks, Ben.\nNo, thank you.\nThat is the end of Section 3. You now have half a minute to check your answers.",
+  "Part 4 · Waste and waste treatment\n\nNow turn to Section 4. Section 4. You will hear a talk about waste and waste treatment. First, you have some time to look at questions 31 to 34. Now listen to the first part of the talk and answer questions 31 to 34.\nGood afternoon, everybody.\nToday I'll be talking about the issue of waste, which has become an immense problem in today's society.\nWe face huge challenges in terms of reducing its creation in the first place, and then in dealing with it when it has been created.\nNow, the model of nature would be our ideal. A completely cyclical system in which no excess waste is generated that can't be processed by itself. However, we humans have proved, despite our apparent intelligence and ingenuity, quite incapable of achieving this. Where did it all go wrong? We have evidence that in ancient Greece and Rome, governments operated municipal waste collection, and a huge Stone Age mound was identified some years ago in Norway as waste disposal.\nSo we can see that people have been generating waste for a very long time indeed. However, during the Dark Ages, sophisticated municipal waste processing disappeared.\nThe medieval answer to waste was to throw it out of the window.\nBut this waste, apart from broken pottery and a few metal objects, was largely organic. This meant, of course, that it was quickly absorbed into the environment by the natural processes of decay. However, many concerned people, such as doctors, claim that this created health problems, although it wasn't until science produced convincing evidence of the connection between rubbish and disease that governments began to see the importance of dealing with the problem effectively.\nUnfortunately, their response has remained slower than the generation of waste.\nIt is very hard to deal with waste that won't melt into the environment, as so many of our modern consumer goods won't. And that's why the invention of plastic has caused the worst headache for the environment. It's more than nature can deal with.\nNow you have some time to look at questions 35 to 37. Now listen to the next part of the talk and answer questions 35 to 37.\nIn order to address the root of the problem of waste, we need to think about what has made the quantity of waste accelerate in growth. I'd identify three main reasons. As many countries became industrialized, we saw the advent of mass manufacturing. This has been enormously damaging as it has greatly increased the amount of things on the planet's surface which don't go away by themselves.\nClosely related to this is packaging, necessary for transporting things around the world, but then extremely difficult to get rid of properly. And a third aspect to the problem has been disposable goods.\nWe have become accustomed to so many things being to use and then discard that we find it hard to imagine life without them. And yet we spare little thought for where they go when we do discard them.\nNow you have some time to look at questions 38 to 40. Now listen to the rest of the talk and answer questions 38 to 40.\nRight now, let's move on from where all this waste comes from to what is done with it all now it's here.\nDifferent countries deal with waste differently. Of course, each country also changes what it does. So the figures for waste treatment I've got here are likely to change in the future.\nLet's look at Municipal Solid Waste, or MSW.\nMSW is important to consider because it's effectively a measurement of consumerism, how much waste people produce that goes beyond the absolute basic requirements in life to eat and drink.\nOne of the main ways of dealing with MSW is incineration, burning it. This is adopted variously around the world. The U.K. burns relatively little waste, as does the U.S., while Denmark burns about half of all waste, and Japan uses this method for as much as three quarters.\nThese are broad brushstrokes, of course, because an important issue is how efficient and clean the burning process is.\nAnother major form of waste treatment is using landfill sites, basically burying the waste in the earth.\nCurrently, this method is the dominant process used in the U.K. at over 80 percent. And is also heavily used in Germany and in the U.S., while densely populated and mountainous countries, such as Switzerland and Japan, dispose of relatively little this way.\nA third, and much better, way of dealing with waste is to recycle it, turning it back into more things we need.\nIt must be said that much depends here on whether further waste is generated by the recycling processes themselves. The U.K. and Japan have rather poor records in recycling, while Switzerland tops the table in this respect. And reasonably impressive levels are achieved by Denmark and Germany. I really hope that if we all gathered here again ten years from now, these figures would be much higher.\nTime and a lot of effort will tell.\nThat is the end of Section 4. You now have half a minute to check your answers."
+ ]
+}

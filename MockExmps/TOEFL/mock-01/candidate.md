@@ -964,7 +964,7 @@ Your professor is teaching a class on urban planning. Write a post responding to
 An effective response will contain at least 100 words.
 
 > **Dr. Osei**  
-> Over the next two weeks, we will look at how cities manage transportation. Some places, including the city of Tallinn in Estonia and the country of Luxembourg, have made buses and trams free for residents. Supporters say this reduces traffic and helps people with low incomes, while opponents worry about the cost. What do you think? Should cities make public transportation free for everyone? Why or why not?
+> Over the next two weeks, we will look at how cities manage transportation. Some places have made buses and trams free to ride: the city of Tallinn in Estonia for its registered residents, and the whole country of Luxembourg for everyone. Supporters say this reduces traffic and helps people with low incomes, while opponents worry about the cost. What do you think? Should cities make public transportation free for everyone? Why or why not?
 
 > **Claire**  
 > I think free public transportation is a great idea. When people don't have to pay, more of them leave their cars at home, so there is less traffic and cleaner air. It also helps students and workers who spend a large part of their income just getting to school or to their jobs.

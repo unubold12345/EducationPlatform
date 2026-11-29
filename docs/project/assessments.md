@@ -46,8 +46,14 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   admin version in `PublishedContent` keeps serving that version until it is republished. `tests/ielts-hard.test.mjs`
   checks every key and quoted evidence against the scripts and passages. Each form was blind-solved key-free by a
   Sonnet agent after the rewrite (80 of 80), then checked again on 2026-11-28 by reviewers holding the key (no wrong
-  key; about a dozen close distractors, gaps and explanations tightened). Not fixed here: ten inline `Student:` labels inside the 02–06 Part 3
-  scripts (in the released audio), the typed-character plans of 07 and 10, table-only Task 1 in 01–04 and 06.
+  key; about a dozen close distractors, gaps and explanations tightened). Not fixed here: the typed-character plans of
+  07 and 10, table-only Task 1 in 01–04 and 06.
+- Review fixes (2026-11-29; all twelve forms blind-solved key-free again, 960 of 960 keys stand): the ten inline
+  `Student:` labels in the 02–06 Part 3 scripts are gone in audio revision 3 (below); Form 01 statement items print the
+  TRUE/FALSE/NOT GIVEN or YES/NO/NOT GIVEN instruction and its passage titles read `Reading passage N · title`; typed
+  answers accept "a"/"an" only by sound and never before a plural, an "-ing" word or an uncountable noun ("the lockers"
+  is right, "a lockers" wrong). Left as style notes: Form 01's narrator line before the second student, back-to-back
+  caller turns in 02–06 Part 1, repeated Speaking Part 1 openers in 02–06, a two-word limit that rejects "18th of July".
 - Listening: 40 questions in about 30 minutes, plus 2 minutes checking, using four bundled synthetic
   recordings.
 - Reading: 40 questions over three passages (2,265 words) in 60 minutes.
@@ -64,7 +70,12 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   `manifest-06.json`, and `manifest-v2-02.json` through `manifest-v2-06.json`. `scripts/generate-ielts-audio.py` (setup in its header) regenerates the revised 02–06 set with local
   Kokoro-82M neural voices (Apache-2.0) at one natural pace. Revised Parts 1–3 have 30-second reading/checking pauses;
   Part 4 has a one-minute preview and a continuous lecture. The generator also updates the answer-free
-  `ielts-audio-v2.json` timing catalogue. `audioRevision` in each attempt snapshot selects the matching files and timing;
+  `ielts-audio-v2.json` timing catalogue. Audio revision 3 (2026-11-29, 02–06): `episodeScripts(..., 3)` gives each
+  student line that ran on after another speaker's Part 3 turn its own turn, and `scripts/generate-ielts-audio-v3.py`
+  re-recorded only Part 3 (`ielts-0N-v3-part-3.mp3`, `manifest-v3-0N.json`, catalogue `ielts-audio-v3.json`) on the local
+  Kokoro path of `scripts/generate-free-audio.py`; Parts 1, 2 and 4 are the revision-2 files. Its `--check` re-renders
+  revision-2 Part 3 (same length, decoded PCM correlation 0.9998). `audioRevision` in each attempt snapshot selects the
+  matching files and timing;
   missing revision means legacy audio, independently of the publishing version. Never overwrite a released recording set.
   Parts play back to back; the 30-minute stage leaves checking time after the last part.
 - Mocks 07–12 (2026-11-10): Codex's offline pack `MockExmps/IELTS` (kept local, not committed) is converted by
@@ -392,6 +403,7 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   `answers.md`, `examiner.md` (recording scripts with US/UK/AU voice codes) and `mock.json`; `_source/AUTHORING.md` is the
   writing spec. Details, what was checked and the pack's own decisions (module split, routing at about 60 %, raw scores only):
   `MockExmps/TOEFL/README.md` and `SOURCES.md`.
+- Review (2026-11-29): a second blind solve (2026-11-29, Claude Sonnet 5.5 without the key; every Build a Sentence difference in 01-06 came from a sheet that left out the given ending and spare chip, so 07-09 were solved from sheets that show them as the site does): all 1,233 keys stand. Fixed on screen only, no recording changed: a second valid order in 07 Build a Sentence 6 (spare chip now "did"), a refusal-like distractor in 02 Choose a Response 33, a correct reply copied between 02 and 03 (03 Choose a Response 34), loose wording in 02 Listening 47, 04 Listening 36, 07 Read in Daily Life 47 and 09 Listening 16, and Luxembourg's free transport (for everyone; Tallinn's is for residents) in the 01 discussion prompt. Left as is: simplified history in talks (01 sea otters "in the eighteen hundreds"), weekday dates that fit 2025 in form 03 and 2026 elsewhere.
 - Offline recordings (2026-11-18): `mock-NN/audio/` has one MP3 per spoken item (51 per form: Choose a Response prompts,
   conversations, announcements, talks, the two speaking scenario lines, Listen and Repeat sentences, interview questions)
   and `audio-manifest.json` (voice per speaker, duration, file and source-text SHA-256, revision). `_source/generate_audio.py`

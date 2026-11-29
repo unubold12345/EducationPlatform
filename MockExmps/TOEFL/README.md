@@ -66,7 +66,8 @@ records the audio hashes too.
   independent model run (Claude Sonnet 5.5, one run per form). It agreed with the key on 134 to 137 items per
   form. Each disagreement was resolved: seven Build a Sentence items that could be assembled a second way and two
   loose answer options were rewritten, the others were solver slips against a clear key. Rewritten items were
-  checked by the builder but not solved a second time.
+  checked by the builder but not solved a second time. A
+  second blind solve (2026-11-29, Claude Sonnet 5.5 without the key; every Build a Sentence difference in 01-06 came from a sheet that left out the given ending and spare chip, so 07-09 were solved from sheets that show them as the site does): all 1,233 keys stand. Fixed on screen only, no recording changed: a second valid order in 07 Build a Sentence 6 (spare chip now "did"), a refusal-like distractor in 02 Choose a Response 33, a correct reply copied between 02 and 03 (03 Choose a Response 34), loose wording in 02 Listening 47, 04 Listening 36, 07 Read in Daily Life 47 and 09 Listening 16, and Luxembourg's free transport (for everyone; Tallinn's is for residents) in the 01 discussion prompt. Left as is: simplified history in talks (01 sea otters "in the eighteen hundreds"), weekday dates that fit 2025 in form 03 and 2026 elsewhere.
 - Short items that several forms had written almost identically (response prompts, Build a Sentence replies) were
   found with a word-overlap scan and rewritten; no pair of forms now shares one.
 - Academic passages, talks and Complete the Words paragraphs were read once by the author of form 01 for factual

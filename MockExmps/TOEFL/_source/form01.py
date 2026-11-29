@@ -1182,9 +1182,10 @@ Min-jun Park
         "professor": {
             "name": "Dr. Osei",
             "post": (
-                "Over the next two weeks, we will look at how cities manage transportation. Some places, "
-                "including the city of Tallinn in Estonia and the country of Luxembourg, have made buses and "
-                "trams free for residents. Supporters say this reduces traffic and helps people with low "
+                "Over the next two weeks, we will look at how cities manage transportation. Some places have "
+                "made buses and trams free to ride: the city of Tallinn in Estonia for its registered residents, "
+                "and the whole country of Luxembourg for everyone. Supporters say this reduces traffic and helps "
+                "people with low "
                 "incomes, while opponents worry about the cost. What do you think? Should cities make public "
                 "transportation free for everyone? Why or why not?"
             ),

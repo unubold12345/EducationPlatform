@@ -74,6 +74,25 @@ test("revised keys are options or words of the source, within the word limit, wi
   }
 });
 
+test("statement items print their own instruction, and articles are accepted only where they are English", () => {
+  for (const slug of slugs) {
+    const reading = findExam(slug).stages[2];
+    for (const question of reading.questions) {
+      const bank = (question.options ?? []).join(",");
+      if (bank === "TRUE,FALSE,NOT GIVEN") assert.match(question.prompt, /agree with the information[\s\S]*TRUE, FALSE or NOT GIVEN\.\n/, `${slug} ${question.id}`);
+      if (bank === "YES,NO,NOT GIVEN") assert.match(question.prompt, /views of the writer[\s\S]*YES, NO or NOT GIVEN\.\n/, `${slug} ${question.id}`);
+    }
+    assert.ok(reading.passages.every(passage => / · \S/.test(passage.title)), slug);
+    for (const stage of findExam(slug).stages.slice(0, 3)) for (const question of stage.questions) for (const answer of question.answers) {
+      assert.doesNotMatch(answer, /^an? \S*[^su\s]s$/i, `${slug} ${question.id}: ${answer}`);
+      assert.doesNotMatch(answer, /^an [^aeiouh]|^an u(ni|s[eu]|ti)|^a [aeio]/i, `${slug} ${question.id}: ${answer}`);
+    }
+  }
+  const lockers = findExam("ielts-academic-02").stages[0].questions.find(question => question.answers[0] === "lockers");
+  assert.equal(isCorrect(lockers, "the lockers"), true);
+  assert.equal(isCorrect(lockers, "a lockers"), false);
+});
+
 test("the right option cannot be picked by its length or position", () => {
   for (const slug of slugs) {
     const exam = findExam(slug);

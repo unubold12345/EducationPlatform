@@ -956,9 +956,9 @@ LISTENING_UPPER = [
         "Yes, the cover was torn already.",
         "I've already shifted all the furniture.",
         "I would, but I'm away all weekend.",
-        "No, Saturday turned out quite busy.",
+        "Yes, Saturday was really busy.",
         "C", "To 'cover a shift' is to work in someone's place. C refuses politely with a reason; A and B take "
-             "'cover' and 'shift' literally."),
+             "'cover' and 'shift' literally, and D talks about a Saturday that is already over."),
     lcr("M-AU", "That midterm was a piece of cake, wasn't it?",
         "Speak for yourself. I ran out of time.",
         "No thanks, I've only just had lunch.",
@@ -1143,7 +1143,7 @@ LISTENING_UPPER = [
               "They are the main way children learn grammar.",
               "They usually leave young children confused.",
               "They happen more often with older children.",
-              "They are too rarely about grammar to teach it.",
+              "They rarely focus on children's grammar.",
               "D", "inference",
               "Corrections tend 'to be about facts, not grammar', so they cannot be the source of children's "
               "grammar."),

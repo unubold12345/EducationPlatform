@@ -115,9 +115,12 @@ const episodes: Episode[][] = [
   ],
 ];
 
-function episodeScripts(paper:number, part:number): AudioTurn[][] {
+function episodeScripts(paper:number, part:number, revision=2): AudioTurn[][] {
   const segments=revised[(paper-2)*4+part-1];
-  const turns=segments.map((text,segment):AudioTurn[] => text.split(" | ").map((raw,i) => {
+  // In ten Part 3 segments the source runs a student's line on after another speaker's (". Student: ..."), which the
+  // revision-2 recording reads in that voice, label included. Revision 3 gives each of those lines its own turn.
+  const turnsOf=(text:string)=>revision>=3&&part===3?text.split(/ \| |(?<=[.?!]) (?=Student: )/):text.split(" | ");
+  const turns=segments.map((text,segment):AudioTurn[] => turnsOf(text).map((raw,i) => {
     const tutor=raw.startsWith("Tutor:"),student=raw.startsWith("Student:");
     const staffStarts=([2,3,4].includes(paper)&&segment===0)||(paper===3&&segment===1);
     const voice:AudioTurn["voice"]=part===3?(tutor?"tutor":"woman"):part===1?((i+(staffStarts?1:0))%2===0?"man":"woman"):part===2?"woman":"tutor";
@@ -139,11 +142,11 @@ function legacyEpisodeScripts(episode: Episode, part: number): AudioTurn[][] {
 }
 
 export function additionalListeningScripts(paper:number,revision=2) {
-  return episodes[paper-2].map((episode,i)=>({title:episode.title,halves:revision===1?legacyEpisodeScripts(episode,i+1):episodeScripts(paper,i+1)}));
+  return episodes[paper-2].map((episode,i)=>({title:episode.title,halves:revision===1?legacyEpisodeScripts(episode,i+1):episodeScripts(paper,i+1,revision)}));
 }
 
-export function additionalListening(paper: number) {
-  const scripts=additionalListeningScripts(paper);
+export function additionalListening(paper: number, revision=2) {
+  const scripts=additionalListeningScripts(paper,revision);
   const questions=episodes[paper-2].flatMap((episode,part)=>episode.facts.map(([label,raw,,reason],i)=>{
     const answer=raw.trim(),id=`il-${paper}-${part*10+i+1}-v2`;
     const prompt=`Part ${part+1} · ${episode.title}\n${label}: ${part===2||part===1&&i>=5?"Choose ONE answer.":"Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER."}`;

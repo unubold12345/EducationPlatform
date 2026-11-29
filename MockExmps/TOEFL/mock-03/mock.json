@@ -1460,13 +1460,13 @@
         "voice": "M-US",
         "prompt": "That exam wasn't nearly as bad as everyone made out.",
         "options": [
-          "Speak for yourself. I ran out of time.",
+          "Really? I thought it was awful.",
           "They made it out of recycled paper, I think.",
           "Yes, it's nearly eight o'clock already.",
           "Everyone went out afterwards."
         ],
         "answer": "A",
-        "why": "'Speak for yourself' signals disagreement: the second speaker found the exam hard.",
+        "why": "'Really? I thought it was awful' disagrees: the second speaker found the exam hard. B, C and D repeat 'made out', 'nearly' and 'everyone'.",
         "number": 34
       },
       {

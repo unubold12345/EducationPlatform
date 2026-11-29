@@ -766,7 +766,7 @@ Listen to the speaker. Choose the best response.
    - **A** Yes, the cover was torn already.
    - **B** I've already shifted all the furniture.
    - **C** I would, but I'm away all weekend.
-   - **D** No, Saturday turned out quite busy.
+   - **D** Yes, Saturday was really busy.
 
 **34.** *(recording)*
 
@@ -880,7 +880,7 @@ Listen to the speaker. Choose the best response.
    - **A** They are the main way children learn grammar.
    - **B** They usually leave young children confused.
    - **C** They happen more often with older children.
-   - **D** They are too rarely about grammar to teach it.
+   - **D** They rarely focus on children's grammar.
 
 ---
 

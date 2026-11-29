@@ -230,7 +230,7 @@ Read a chain of text messages.
 > Dario (8:05 a.m.): Hi Mei. Can you work for me on Saturday morning? My brother's wedding is that day.  
 > Mei (8:11 a.m.): I can work from 8 to 12, but I have a class at 1.  
 > Dario (8:13 a.m.): That's fine. My shift ends at noon. I'll take your Sunday shift in return.  
-> Mei (8:14 a.m.): Deal! Please tell Ms. Farrow, the manager, that we changed.  
+> Mei (8:14 a.m.): Deal! Please tell Ms. Farrow, the manager, that we've swapped shifts.  
 > Dario (8:15 a.m.): I'll call her right now.
 
 **46.** Why does Dario write to Mei?
@@ -924,7 +924,7 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
    ______ ______ ______ ______ ______?
 
-   `you` / `has` / `have` / `sent` / `their slides yet` / `everyone`
+   `you` / `has` / `did` / `sent` / `their slides yet` / `everyone`
 
 **7.** *How do we hand in the final essay?*
 

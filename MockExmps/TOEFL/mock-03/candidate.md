@@ -777,7 +777,7 @@ Listen to the speaker. Choose the best response.
 
 **34.** *(recording)*
 
-   - **A** Speak for yourself. I ran out of time.
+   - **A** Really? I thought it was awful.
    - **B** They made it out of recycled paper, I think.
    - **C** Yes, it's nearly eight o'clock already.
    - **D** Everyone went out afterwards.

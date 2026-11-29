@@ -1,5 +1,9 @@
 import revisedData from "./ielts-audio-v2.json" with { type: "json" };
 const revisedAudio=revisedData as Record<string,{prefix:string;seconds:number[]}>;
+// IELTS 02–06 audio revision 3 (scripts/generate-ielts-audio-v3.py, 2026-11-29): Part 3 re-recorded so that each
+// student's line is its own turn; Parts 1, 2 and 4 play the revision-2 files.
+import v3Data from "./ielts-audio-v3.json" with { type: "json" };
+const audioV3=v3Data as Record<string,{files:string[];seconds:number[]}>;
 import formsData from "./ielts-forms-audio.json" with { type: "json" };
 // Mocks 07–12 (scripts/build-ielts-mocks.mjs) have one recording set each, so no audio revision applies.
 const formsAudio=Object.values(formsData as Record<string,{prefix:string;seconds:number[]}>);
@@ -82,6 +86,7 @@ export function listeningFile(slug:string,part:number,version=2):string|undefine
   // HSK 3.0: HSK 1 has four part tracks, HSK 2 three (the catalogue lists each one).
   if(Object.hasOwn(hskAudio,slug))return Number.isInteger(part)&&part>=1&&part<=hskAudio[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
   if(Object.hasOwn(jlptAudio,slug)||Object.hasOwn(jlptAudioV2,slug)||Object.hasOwn(topikAudio,slug))return Number.isInteger(part)&&part>=1&&part<=4?`${slug}-part-${part}.mp3`:undefined;
+  if(version>=3&&Object.hasOwn(audioV3,slug))return Number.isInteger(part)&&part>=1&&part<=4?audioV3[slug].files[part-1]:undefined;
   const prefix=version>=2&&Object.hasOwn(revisedAudio,slug)?revisedAudio[slug].prefix:prefixOf(slug);
   return prefix&&Number.isInteger(part)&&part>=1&&part<=4?`${prefix}-part-${part}.mp3`:undefined;
 }
@@ -91,6 +96,7 @@ export function listeningParts(slug:string,version=2):readonly number[] {
   if(Object.hasOwn(jlptAudio,slug))return jlptAudio[slug].seconds;
   if(Object.hasOwn(hskAudio,slug))return hskAudio[slug].seconds;
   if(Object.hasOwn(topikAudio,slug))return topikAudio[slug].seconds;
+  if(version>=3&&Object.hasOwn(audioV3,slug))return audioV3[slug].seconds;
   if(version>=2&&Object.hasOwn(revisedAudio,slug))return revisedAudio[slug].seconds;
   const prefix=prefixOf(slug);
   return prefix?listeningSeconds[prefix]:[450,450,450,450];

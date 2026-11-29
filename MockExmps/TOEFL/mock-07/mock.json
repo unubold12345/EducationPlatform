@@ -348,7 +348,7 @@
         "type": "daily_life",
         "format": "text_messages",
         "heading": "Read a chain of text messages.",
-        "text": "Dario (8:05 a.m.): Hi Mei. Can you work for me on Saturday morning? My brother's wedding is that day.\nMei (8:11 a.m.): I can work from 8 to 12, but I have a class at 1.\nDario (8:13 a.m.): That's fine. My shift ends at noon. I'll take your Sunday shift in return.\nMei (8:14 a.m.): Deal! Please tell Ms. Farrow, the manager, that we changed.\nDario (8:15 a.m.): I'll call her right now.",
+        "text": "Dario (8:05 a.m.): Hi Mei. Can you work for me on Saturday morning? My brother's wedding is that day.\nMei (8:11 a.m.): I can work from 8 to 12, but I have a class at 1.\nDario (8:13 a.m.): That's fine. My shift ends at noon. I'll take your Sunday shift in return.\nMei (8:14 a.m.): Deal! Please tell Ms. Farrow, the manager, that we've swapped shifts.\nDario (8:15 a.m.): I'll call her right now.",
         "questions": [
           {
             "q": "Why does Dario write to Mei?",
@@ -1851,12 +1851,12 @@
           "their slides yet"
         ],
         "focus": "perfect",
-        "extra": "have",
+        "extra": "did",
         "number": 6,
         "display": [
           "you",
           "has",
-          "have",
+          "did",
           "sent",
           "their slides yet",
           "everyone"

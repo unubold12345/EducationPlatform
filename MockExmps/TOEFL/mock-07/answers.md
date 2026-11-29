@@ -259,7 +259,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 3. **Which topic did you choose for your talk?** (wh question)
 4. **The evening class is less crowded than the morning one.** (comparison)
 5. **You might want to buy your ticket before the weekend.** (modal)
-6. **Has everyone sent you their slides yet?** (perfect) Unused box: `have`.
+6. **Has everyone sent you their slides yet?** (perfect) Unused box: `did`.
 7. **All assignments must be submitted through the course website.** (passive)
 8. **I can't find the charger that you lent me.** (relative clause) Unused box: `who`.
 9. **Does anyone know how long the repairs will take?** (embedded question) Unused box: `will the repairs`.

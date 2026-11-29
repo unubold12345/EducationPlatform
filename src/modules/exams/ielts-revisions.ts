@@ -33,7 +33,7 @@ const originalListeningDistractors:string[][]=[
 export function reviseIelts(exam:ExamDefinition):ExamDefinition {
  if(exam.program!=="ielts")return exam;
  const revised=structuredClone(exam),paper=Number(exam.slug.slice(-2)),data=writingData[paper-1];
- revised.version=2;revised.audioRevision=paper===1?1:2;
+ revised.version=2;revised.audioRevision=paper===1?1:3;
  revised.description=`Original revised practice form ${String(paper).padStart(2,"0")}: four synthetic Listening recordings, three full-length Reading passages, two Writing tasks and a recorded Speaking simulation. Human review and learner calibration remain pending.`;
  const task=revised.stages[3].questions[0];
  task.id=task.id.replace(/-v1$/,"")+"-v2";

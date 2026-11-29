@@ -274,7 +274,7 @@ READING_LOWER = [
 Dario (8:05 a.m.): Hi Mei. Can you work for me on Saturday morning? My brother's wedding is that day.
 Mei (8:11 a.m.): I can work from 8 to 12, but I have a class at 1.
 Dario (8:13 a.m.): That's fine. My shift ends at noon. I'll take your Sunday shift in return.
-Mei (8:14 a.m.): Deal! Please tell Ms. Farrow, the manager, that we changed.
+Mei (8:14 a.m.): Deal! Please tell Ms. Farrow, the manager, that we've swapped shifts.
 Dario (8:15 a.m.): I'll call her right now.
 """.strip(),
         "questions": [
@@ -1213,7 +1213,7 @@ WRITING = {
               ["you", "might", "want", "to buy", "your ticket"], "modal", suffix="before the weekend"),
         build("Our group presentation is on Thursday morning.",
               "Has everyone sent you their slides yet?",
-              ["has", "everyone", "sent", "you", "their slides yet"], "perfect", extra="have"),
+              ["has", "everyone", "sent", "you", "their slides yet"], "perfect", extra="did"),
         build("How do we hand in the final essay?",
               "All assignments must be submitted through the course website.",
               ["all", "assignments", "must", "be", "submitted through", "the course website"], "passive"),

@@ -220,7 +220,7 @@
 
 **33. C** "I don't suppose you could look after my cat this weekend?" 'I don't suppose you could...?' is a polite request. C refuses politely by giving a reason.
 
-**34. A** "That exam wasn't nearly as bad as everyone made out." 'Speak for yourself' signals disagreement: the second speaker found the exam hard.
+**34. A** "That exam wasn't nearly as bad as everyone made out." 'Really? I thought it was awful' disagrees: the second speaker found the exam hard. B, C and D repeat 'made out', 'nearly' and 'everyone'.
 
 **35. D** "You might want to back up your files before you install that update." 'You might want to' is polite advice. D accepts it and hints at a past loss of files.
 

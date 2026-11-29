@@ -34,9 +34,9 @@ test('revised IELTS banks keep full sections, fresh scored IDs and qualified rev
 test('new recordings retain legacy files and timing, with the revision held in each attempt snapshot',()=>{
  for(let n=2;n<=6;n++){
   const e=findExam(slug(n)),saved=createExamState(e,0);
-  assert.equal(saved.definition.audioRevision,2);
+  assert.equal(saved.definition.audioRevision,3);
   const edited=structuredClone(e);edited.audioRevision=1;assert.equal(validateContentShape(e,edited),false);
-  e.audioRevision=1;assert.equal(saved.definition.audioRevision,2);e.audioRevision=2;
+  e.audioRevision=1;assert.equal(saved.definition.audioRevision,3);e.audioRevision=3;
   assert.match(listeningFile(slug(n),1,2),/-v2-part-1\.mp3$/);
   assert.equal(listeningFile(slug(n),1,1),`ielts-0${n}-part-1.mp3`);
   const legacy=JSON.parse(readFileSync(new URL(`../assets/exams/manifest-0${n}.json`,import.meta.url),'utf8'));
@@ -49,6 +49,36 @@ test('new recordings retain legacy files and timing, with the revision held in e
   assert.equal(listeningPosition(slug(n),at,2).part,2);
   assert.ok(stageFor(saved).questions.every(q=>q.id.endsWith('-h3')));
  }
+});
+
+test('audio revision 3 re-records Part 3 with each student line as its own turn and keeps the other revision-2 files',()=>{
+ const hashes=new Set();
+ for(let n=2;n<=6;n++){
+  const v2=additionalListening(n,2).scripts,v3=additionalListening(n,3).scripts;
+  const manifest=JSON.parse(readFileSync(new URL(`../assets/exams/manifest-v3-0${n}.json`,import.meta.url),'utf8'));
+  assert.equal(manifest.scriptsSha256,createHash('sha256').update(JSON.stringify(v3)).digest('hex'));
+  for(const i of [0,1,3])assert.deepEqual(v3[i],v2[i]);
+  // The released revision-2 scripts keep the joined lines their recording reads; revision 3 splits them.
+  assert.ok(v2[2].halves.flat().some(t=>/[.?!] Student: /.test(t.text)),slug(n));
+  assert.equal(v3[2].halves.flat().length,v2[2].halves.flat().length+2);
+  assert.ok(v3[2].halves.flat().every(t=>!/\b(Student|Tutor):/.test(t.text)),slug(n));
+  const seconds=listeningParts(slug(n),3);
+  assert.ok(seconds.reduce((a,b)=>a+b,0)<=findExam(slug(n)).stages[0].seconds);
+  for(const part of manifest.parts){
+   const name=listeningFile(slug(n),part.part,3);
+   assert.equal(name,manifest.files[part.part-1]);
+   assert.equal(name,part.part===3?`ielts-0${n}-v3-part-3.mp3`:listeningFile(slug(n),part.part,2));
+   const bytes=readFileSync(new URL(`../assets/exams/${name}`,import.meta.url));
+   assert.equal(bytes.length,part.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),part.sha256);
+   assert.ok(Math.abs(seconds[part.part-1]-part.seconds)<0.01);
+  }
+  hashes.add(manifest.parts[2].sha256);
+  assert.match(listeningFile(slug(n),3,2),/-v2-part-3\.mp3$/);
+  const source=mockPractice(findExam(slug(n))),q=source.form.questions.find(q=>q.audioPart===3);
+  assert.equal(source.audioRevision,3);
+  assert.doesNotMatch(source.reveal(q.id,{correct:true}).transcript,/[.?!] Student: /);
+ }
+ assert.equal(hashes.size,5);
 });
 
 test('revised scripts remove answer announcements and maintain evidence for every short completion',()=>{

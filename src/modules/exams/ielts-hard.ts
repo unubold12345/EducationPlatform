@@ -27,7 +27,8 @@ type Override = {
 type Form = { listening?: Record<string, Override>; reading?: Record<string, Override> };
 const forms: Record<string, Form> = { "01": f01 as unknown as Form, "02": f02 as unknown as Form, "03": f03 as unknown as Form, "04": f04 as unknown as Form, "05": f05 as unknown as Form, "06": f06 as unknown as Form, "07": f07 as unknown as Form, "08": f08 as unknown as Form, "09": f09 as unknown as Form, "10": f10 as unknown as Form, "11": f11 as unknown as Form, "12": f12 as unknown as Form };
 
-const ARTICLES = ["the", "a", "an"];
+// Nouns a candidate would not write with "a" or "an" ("an evidence"); plurals and -ing forms are caught by their ending.
+const UNCOUNTABLE = new Set(["advice", "equipment", "erosion", "evidence", "furniture", "information", "insulation", "knowledge", "luggage", "research", "software", "storage", "traffic"]);
 const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
 const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
 /** 0–99 in words, as a candidate would type it ("sixty-five"). */
@@ -45,7 +46,7 @@ function smallNumber(answer: string) {
 
 /**
  * Forms a marker accepts beside the keyed one, each only where the word limit leaves room: an article before a noun
- * ("the library"), a small number as digits or words ("6" / "six"), and an amount with its pound sign when the
+ * ("the library"; "a"/"an" only before a singular countable one, so never "a shadows" or "an utilities"), a small number as digits or words ("6" / "six"), and an amount with its pound sign when the
  * printed note shows one ("£54").
  */
 function withVariants(question: ExamQuestion) {
@@ -62,7 +63,11 @@ function withVariants(question: ExamQuestion) {
     const words = answer.split(/\s+/);
     // Names, days and months (capitalised keys) take no article.
     if (/^[\d£A-Z]/.test(answer) || /^(the|a|an)$/i.test(words[0])) continue;
-    for (const article of ARTICLES) if (article === "the" || (article === "an") === /^[aeiou]/i.test(answer)) extra.push(`${article} ${answer}`);
+    extra.push(`the ${answer}`);
+    const last = words[words.length - 1].toLowerCase();
+    if (/[^su]s$/.test(last) || /ing$/.test(last) || UNCOUNTABLE.has(last)) continue;
+    // "an" by sound: an umbrella, an hour; a unit, a user, a utility.
+    extra.push(`${/^(?:[aeio]|u(?!ni|s[eu]|ti)|hour|honest|honour|heir)/i.test(answer) ? "an" : "a"} ${answer}`);
   }
   question.answers = [...new Set([...question.answers, ...extra.filter(item => item && within(item, limit))])];
 }

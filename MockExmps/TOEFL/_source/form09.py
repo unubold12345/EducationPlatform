@@ -556,7 +556,7 @@ LISTENING_ROUTER = [
               "Visit her cousin's print shop",
               "Buy a fountain pen",
               "Send an email to the teacher",
-              "Write to their former classmates",
+              "Contact the rest of their class",
               "D", "prediction",
               "'I'll post in the class group tonight.' The printing comes later, once the messages have been "
               "collected."),

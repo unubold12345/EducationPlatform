@@ -54,7 +54,7 @@ function fill(id: string, passage: string, prompt: string, answer: string, why: 
   return { ...short(id,"Academic Reading",prompt,[answer],why,maxWords), passage };
 }
 function mc(id: string, passage: string, prompt: string, answer: string, wrong: string[], why: string) { return choice(id,"Academic Reading",passage,prompt,answer,wrong,why); }
-const P1="Reading passage 1", P2="Reading passage 2", P3="Reading passage 3";
+const P1="Reading passage 1 · The repair centre in the old depot", P2="Reading passage 2 · Shade on city streets", P3="Reading passage 3 · Keeping digital archives usable";
 export const readingPassages = [{title:P1,text:passage1},{title:P2,text:passage2},{title:P3,text:passage3}];
 export const ieltsReading: ExamQuestion[] = [
   tf("ir1",P1,"The repair centre's organisers initially expected technical equipment to be the main factor in success.","TRUE","Paragraph A explicitly says the organisers expected success to depend mainly on technical equipment."),

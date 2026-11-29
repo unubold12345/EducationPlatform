@@ -477,7 +477,7 @@ Listen to the speaker. Choose the best response.
    - **A** Visit her cousin's print shop
    - **B** Buy a fountain pen
    - **C** Send an email to the teacher
-   - **D** Write to their former classmates
+   - **D** Contact the rest of their class
 
 ### Listen to a Conversation (Questions 17-18)
 

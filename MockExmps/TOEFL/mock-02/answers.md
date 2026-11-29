@@ -218,7 +218,7 @@
 | 38 | A | 39 | C | 40 | D | 41 | B | 42 | A |
 | 43 | C | 44 | B | 45 | C | 46 | A | 47 | D |
 
-**33. C** "Any chance you could cover my shift on Saturday?" To 'cover a shift' is to work in someone's place. C refuses politely with a reason; A and B take 'cover' and 'shift' literally.
+**33. C** "Any chance you could cover my shift on Saturday?" To 'cover a shift' is to work in someone's place. C refuses politely with a reason; A and B take 'cover' and 'shift' literally, and D talks about a Saturday that is already over.
 
 **34. A** "That midterm was a piece of cake, wasn't it?" 'A piece of cake' means very easy. 'Speak for yourself' disagrees: the exam was hard for the second speaker.
 

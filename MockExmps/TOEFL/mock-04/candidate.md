@@ -781,7 +781,7 @@ Listen to the speaker. Choose the best response.
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**36.** Why does the professor say that she gives the same answer herself?
+**36.** Why does the professor say, "I say it myself more often than you'd think"?
 
    - **A** To admit that she has not read the student's work
    - **B** To reassure him that not knowing something is normal

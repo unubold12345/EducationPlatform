@@ -1,0 +1,60 @@
+{
+  "source": "Original authored synthetic practice recordings; Kokoro-82M neural voices (Apache-2.0)",
+  "revision": 3,
+  "paper": 5,
+  "scriptsSha256": "1946b26e0d720e649c07c43970aa34233007feee7d9e0548035eb0b9722e2db7",
+  "files": [
+    "ielts-05-v2-part-1.mp3",
+    "ielts-05-v2-part-2.mp3",
+    "ielts-05-v3-part-3.mp3",
+    "ielts-05-v2-part-4.mp3"
+  ],
+  "reusedFromRevision2": [
+    1,
+    2,
+    4
+  ],
+  "model": {
+    "name": "onnx-community/Kokoro-82M-v1.0-ONNX",
+    "file": "onnx/model.onnx",
+    "sha256": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb"
+  },
+  "voices": {
+    "narrator": "bf_emma",
+    "woman": "af_heart",
+    "man": "am_michael",
+    "tutor": "bf_emma"
+  },
+  "speed": 1.0,
+  "pauses": [
+    30.0,
+    30.0,
+    30.0
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "seconds": 301.711,
+      "bytes": 2414444,
+      "sha256": "9e0f18a8290f517ee6bd06257affdaae6244129764a5b02674c36e75c5209223"
+    },
+    {
+      "part": 2,
+      "seconds": 313.01,
+      "bytes": 2504876,
+      "sha256": "c0acf2d4fc7cf2d6291478d879f7ca25ee94b34beafbe153bb858efd107e0c73"
+    },
+    {
+      "part": 3,
+      "seconds": 427.523,
+      "bytes": 3420908,
+      "sha256": "8f9037014fbf1146941379af110aed4de989a3839a6d35e05c9f300478b9c643"
+    },
+    {
+      "part": 4,
+      "seconds": 432.458,
+      "bytes": 3460460,
+      "sha256": "0bfba2591ee2d1ecc5e37912a641442245571ee5cc54cf41b0a417264a40cf12"
+    }
+  ]
+}

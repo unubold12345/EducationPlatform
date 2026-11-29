@@ -987,7 +987,7 @@ LISTENING_UPPER = [
             ("Man", "It would, actually. Could I come by on Wednesday?"),
         ],
         "questions": [
-            q("Why does the professor say that she gives the same answer herself?",
+            q("Why does the professor say, \"I say it myself more often than you'd think\"?",
               "To admit that she has not read the student's work",
               "To reassure him that not knowing something is normal",
               "To show that she dislikes answering questions",

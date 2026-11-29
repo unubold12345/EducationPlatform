@@ -69,13 +69,21 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   Transcripts: faster-whisper large-v3 (GPU, float32) run once per Silero VAD chunk of up to 24 s with a punctuated
   prompt; chunks where Whisper dropped speech or echoed the prompt were found by word-timestamp coverage and
   transcribed again with the preceding text as prompt. Scripts have no speaker labels. A choose-TWO/THREE task keys
-  its letters in alphabetical order, one per item; a typed list keys answers in the order heard. Every mock was
-  blind-solved key-free by Sonnet agents and each difference resolved. `tests/ielts-real-listening.test.mjs` checks the
+  its letters in alphabetical order, one per item; a typed list keys answers in the order heard (each instruction says
+  so; the engine marks items one by one, so letters in another order score nothing). A part with several tasks prints
+  each task's instruction above its own questions (`listeningPartInfo(...).runs`, timed and practice views; 34 of the
+  48 parts, 7 with different word limits). Mock 02's sheet capitalised every typed key, so its fixes file keys the
+  common words in lower case and the article forms apply ("a decline"); names keep their capital. Every mock was
+  blind-solved key-free by Sonnet agents and each difference resolved; a second key-free solve of the built sets
+  (2026-11-30) found no wrong key (480 of 480; the one difference, 05 Q25, was the solver missing Brad's disagreement). `tests/ielts-real-listening.test.mjs` checks the
   audio, routes, items and that every typed key is heard in its part's script. Left as recorded: "31st of September"
   (04 Part 1), "social psychology" vs "political science" class (07 Part 3). Not done: the mobile practice route
   (`src/app/api/mobile/practice/[slug]`) asks `audioPath(slug)` without the form's audio revision, so IELTS practice
-  audio in the app needs `audioPath(slug, form.audioRevision ?? 1)` there; a hosted `PublishedContent` version of a
-  mock keeps its old Listening until republished.
+  audio in the app needs `audioPath(slug, form.audioRevision ?? 1)` there (until then the app's IELTS practice audio
+  answers 404), and `src/app/api/mobile/exams/briefing/[slug]` counts the old part lengths. A hosted
+  `PublishedContent` version of a mock keeps serving its stored, old Listening, and the admin editor cannot publish
+  the new source over it (ids, version and audio revision differ), so check the hosted table for keys
+  `ielts-academic-01`–`12` before deploying.
 - Listening: 40 questions in about 30 minutes, plus 2 minutes checking, using the four recorded parts (revision 4;
   earlier attempts keep the synthetic recordings).
 - Reading: 40 questions over three passages (2,265 words) in 60 minutes.

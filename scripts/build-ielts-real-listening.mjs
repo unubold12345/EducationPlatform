@@ -122,7 +122,7 @@ function answerVariants(answers, maxWords) {
       const name = MONTHS.find(item => item.toLowerCase() === month.toLowerCase());
       if (name && day >= 1 && day <= 31) out.push(`${day} ${name}`, `${day}${suffix(day)} ${name}`, `${name} ${day}`, `${name} ${day}${suffix(day)}`, `${day}${suffix(day)} of ${name}`, `the ${day}${suffix(day)} of ${name}`);
     }
-    out.push(raw.replace(/\b(\d{1,2})(?:st|nd|rd|th)\b/gi, (_, number) => ORDINALS[Number(number)] ?? `${number}th`));
+    out.push(raw.replace(/\b(\d{1,2})(?:st|nd|rd|th)\b/gi, (written, number) => ORDINALS[Number(number)] ?? written));
     for (const [index, word] of ORDINALS.entries()) if (index && new RegExp(`\\b${word}\\b`, "i").test(raw)) out.push(raw.replace(new RegExp(`\\b${word}\\b`, "i"), `${index}${suffix(index)}`));
     if (/^\d{1,3}(?:,\d{3})+$/.test(raw)) out.push(raw.replace(/,/g, ""));
     // 12000 → 12,000; not years, phone numbers or codes.

@@ -57,6 +57,9 @@
 .qhead p { margin: 0; color: var(--muted); font-size: 13px; font-style: italic; }
 .questions ol { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
 .questions li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 10px; border-radius: 12px; }
+/* A part with several tasks prints each instruction above its own questions (IELTS recorded Listening). */
+.questions .taskNote { margin: 16px 0 2px; padding: 0 10px; color: var(--muted); font-size: 13px; font-style: italic; line-height: 1.5; }
+.questions .qhead + .taskNote { margin-top: 0; }
 .questions li[data-result="good"] { background: color-mix(in srgb, var(--good) 8%, transparent); }
 .questions li[data-result="bad"] { background: color-mix(in srgb, var(--bad) 8%, transparent); }
 .num { display: grid; flex: none; place-items: center; width: 26px; height: 26px; margin-top: 2px; border-radius: 8px; background: var(--soft); font-size: 13px; font-weight: 700; }
@@ -113,6 +116,7 @@ li[data-result] .choice label[data-correct] .letter { border-color: var(--good);
   .track { flex-basis: calc(100% - 60px); }
   .tools { width: 100%; justify-content: flex-end; }
   .questions li { padding: 8px 4px; gap: 10px; }
+  .questions .taskNote { padding: 0 4px; }
   .gap input { width: 120px; }
   .lines button { grid-template-columns: 1fr; gap: 0; }
   .actions { flex-wrap: wrap; }

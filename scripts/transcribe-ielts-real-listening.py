@@ -48,7 +48,7 @@ PROMPT = "Good morning. Thank you for calling. Could you spell that for me, plea
 ECHO = re.compile(r"thank you for calling|could you spell that for me, please\? yes, it's s-m-i-t-h|\bs-m-i-t-h\b|thank you\.?$", re.I)
 
 model = WhisperModel("large-v3", device="cuda", compute_type="float32", local_files_only=True,
-                     download_root=os.environ.get("WHISPER_CACHE", str(Path(os.environ["LOCALAPPDATA"]) / "OmniVoice/hf_cache")))
+                     download_root=os.environ.get("WHISPER_CACHE") or str(Path(os.environ["LOCALAPPDATA"]) / "OmniVoice/hf_cache"))
 
 
 def chunks_of(audio):

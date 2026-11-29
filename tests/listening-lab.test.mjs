@@ -78,6 +78,9 @@ test("mock listening prompts show their title and instruction once per part",asy
  assert.deepEqual(splitListeningPrompt("Recommended public car park: the ____ car park (ONE WORD)"),{title:null,text:"Recommended public car park: the ____ car park (ONE WORD)",instruction:null});
  const info=listeningPartInfo(["Part 2 · Tour\nA: Complete the notes. Write ONE.","Part 2 · Tour\nB: Choose ONE answer.","Part 2 · Tour\nC: Choose ONE answer."]);
  assert.equal(info.title,"Tour");assert.deepEqual(info.instructions,["Complete the notes. Write ONE.","Choose ONE answer."]);
+ // Several tasks in one part: each instruction is printed above its own run of questions, not joined in the heading.
+ assert.deepEqual(info.runs,[{instruction:"Complete the notes. Write ONE.",from:0,to:1},{instruction:"Choose ONE answer.",from:1,to:3}]);
+ assert.deepEqual(listeningPartInfo(["Part 1 · Form\nA: Complete the form. Write ONE WORD.","Part 1 · Form\nB: Complete the form. Write ONE WORD."]).runs,[{instruction:null,from:0,to:2}]);
 });
 
 test("player phases: narrator, three breaks and two stretches of talk cover the whole recording",()=>{

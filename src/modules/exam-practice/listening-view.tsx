@@ -109,11 +109,13 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
         <div className={styles.questions}>
           <div className={styles.qhead}>
             <h3 id="practice-part-title" tabIndex={-1}>Part {part}{info.title ? ` · ${info.title}` : ""} · Questions {inPart[0].label}–{inPart[inPart.length - 1].label}</h3>
-            <p>{info.instructions.length ? info.instructions.join(" · ") : "Follow the word/number limit printed on each question."}</p>
+            {info.instructions.length > 1 ? null : <p>{info.instructions[0] ?? "Follow the word/number limit printed on each question."}</p>}
           </div>
           {plan ? <ExamFigureView figure={plan} /> : null}
-          <ol>{inPart.map((question, index) => {
-            const value = responses[question.id] ?? "", reveal = reveals[question.id], flagged = flags.includes(question.id);
+          {info.runs.map(run => <Fragment key={run.from}>
+          {run.instruction ? <p className={styles.taskNote} lang="en">{run.instruction}</p> : null}
+          <ol>{inPart.slice(run.from, run.to).map((question, j) => {
+            const index = run.from + j, value = responses[question.id] ?? "", reveal = reveals[question.id], flagged = flags.includes(question.id);
             const result = reveal ? (reveal.correct ? "good" : "bad") : undefined, active = question.id === current.id;
             const prompt = info.parsed[index].text, blank = question.kind !== "choice" && prompt.includes("____");
             const input = <input type="text" value={value} disabled={Boolean(reveal)} autoComplete="off" spellCheck={false} maxLength={160} aria-label={`Question ${question.label}`}
@@ -139,6 +141,7 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
               <button type="button" className={styles.flag} aria-pressed={flagged} aria-label={`Question ${question.label}: ${flagged ? "тэмдэг арилгах" : "дараа харах"}`} onClick={e => { e.stopPropagation(); onFlag(question.id); }}>⚑</button>
             </li>;
           })}</ol>
+          </Fragment>)}
           <div className={styles.actions}>
             {open.length ? <>
               <p className={styles.muted}>{answered}/{inPart.length} хариулсан{checked.length ? ` · ${checked.length} шалгасан` : ""}</p>

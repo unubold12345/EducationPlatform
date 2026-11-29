@@ -105,6 +105,8 @@ test("every question is well formed, its keys mark correct, and each part shows 
       assert.ok(info.title && !/^Section \d$/.test(info.title), `${paper} part ${part + 1}: ${info.title}`);
       assert.ok(info.instructions.length >= 1, `${paper} part ${part + 1}`);
       assert.ok(info.parsed.every(parsed => parsed.instruction), `${paper} part ${part + 1}`);
+      // A part whose tasks differ prints every instruction, word limit included, above its own questions.
+      if (info.instructions.length > 1) assert.ok(info.runs.every(run => run.instruction) && info.runs.at(-1).to === 10, `${paper} part ${part + 1}`);
     }
     // One stem shared by several items is either an ordered list or a lettered "choose TWO/THREE" task.
     const stems = new Map();
@@ -148,4 +150,15 @@ test("a fully correct sitting scores 40/40 in Listening", () => {
     for (const stage of exam.stages) for (const question of stage.questions) state.responses[question.id] = question.answers[0] ?? "Practice response.";
     assert.deepEqual(makeReport(state).sections[0], { ...makeReport(state).sections[0], correct: 40, total: 40 }, paper);
   }
+});
+
+test("common-word keys take the article forms; names keep their capital", () => {
+  // Mock 02's answer sheet capitalised every typed key; its fixes file keys the common words in lower case (2026-11-30).
+  const two = findExam(slugOf("02")).stages[0].questions, item = n => two[n - 1];
+  for (const n of [4, 9, 11, 12, 14, 16, 21, 22, 24, 25, 35, 36, 37, 39]) assert.match(item(n).answers[0], /^[a-z]/, `02 Q${n}`);
+  assert.equal(isCorrect(item(21), "a decline"), true);
+  assert.equal(isCorrect(item(21), "Decline"), true);
+  assert.equal(isCorrect(item(36), "carbohydrate"), true);
+  assert.match(item(1).answers[0], /^John Pettersson$/);
+  assert.match(findExam(slugOf("01")).stages[0].questions[30].answers[0], /^Norway$/);
 });

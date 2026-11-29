@@ -91,11 +91,13 @@ export function ListeningSection({ attemptId, slug, stage, elapsed, version=1, a
         <div className={styles.questions}>
           <div className={styles.qhead}>
             <h3 id="listening-part-title" tabIndex={-1}>Part {selected}{info.title ? ` · ${info.title}` : ""} · Questions {first}–{first + questions.length - 1}</h3>
-            <p>{info.instructions.length ? info.instructions.join(" · ") : "Follow the word/number limit printed on each question."}</p>
+            {info.instructions.length > 1 ? null : <p>{info.instructions[0] ?? "Follow the word/number limit printed on each question."}</p>}
           </div>
           {plan ? <ExamFigureView figure={plan} /> : null}
-          <ol>{questions.map((question, i) => {
-            const value = answers[question.id] ?? "", number = first + i, flagged = flags.includes(question.id);
+          {info.runs.map(run => <Fragment key={run.from}>
+          {run.instruction ? <p className={styles.taskNote} lang="en">{run.instruction}</p> : null}
+          <ol>{questions.slice(run.from, run.to).map((question, j) => {
+            const i = run.from + j, value = answers[question.id] ?? "", number = first + i, flagged = flags.includes(question.id);
             const prompt = info.parsed[i].text, blank = question.kind !== "choice" && prompt.includes("____");
             return <li key={question.id} data-flagged={flagged ? "" : undefined}>
               <span className={styles.num}>{number}</span>
@@ -113,6 +115,7 @@ export function ListeningSection({ attemptId, slug, stage, elapsed, version=1, a
               <button type="button" className={styles.flag} aria-pressed={flagged} aria-label={`Question ${number}: ${flagged ? "тэмдэг арилгах" : "дараа харах"}`} onClick={() => onFlag(question.id)} disabled={disabled}>⚑</button>
             </li>;
           })}</ol>
+          </Fragment>)}
           <div className={styles.actions}>
             {selected > 1 ? <button type="button" className="button secondary small" onClick={() => show(selected - 1)}>← Part {selected - 1}</button> : <span />}
             {selected < parts ? <button type="button" className="button small" onClick={() => show(selected + 1)}>Part {selected + 1} →</button> : null}

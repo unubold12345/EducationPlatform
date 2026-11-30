@@ -9,7 +9,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 8). "Section 
 | `src/lib` | Auth, session, API, config, email and shared helpers |
 | `src/modules/content` | Catalog, drafts, review and published content resolution |
 | `src/modules/workshops` | IELTS writing and speaking workshop tasks |
-| `src/modules/listening-lab` | Listening Lab drills (`drill-data.ts`, server only; helpers and types in `drills.ts`), timings, browser progress and player (its CSS also styles the IELTS mock Listening stages via `src/modules/exams/listening-section.tsx`); audio in `assets/listening-lab`, served by `src/app/listening-lab/[file]/route.ts` (Tests 2–5 need the IELTS Workshop plan) |
+| `src/modules/listening-lab` | Listening Lab tests (`tests/NN.json` read by `drill-data.ts`, server only; helpers and types in `drills.ts`), browser progress and player (its CSS also styles the IELTS mock Listening stages via `src/modules/exams/listening-section.tsx`); audio in `assets/listening-lab`, served by `src/app/listening-lab/[file]/route.ts` (Tests 2–10 need the IELTS Workshop plan) |
 | `src/modules/exams` | SAT/IELTS sitting lifecycle, timers and the shared scoring engine |
 | `src/modules/exam-practice` | Untimed practice on mocks: forms, checks, progress and the assistant |
 | `src/modules/exams/entrance` | ЭЕШ catalogue, lazy content loader, hub, compact briefing, sitting and results |

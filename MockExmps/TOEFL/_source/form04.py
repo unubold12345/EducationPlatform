@@ -44,8 +44,8 @@ Department of Public Works
         "questions": [
             q("Why was the notice written?",
               "To tell drivers when they must keep their cars off a street",
-              "To announce that a parking garage will be closed for cleaning",
-              "To explain how to pay a fine for parking illegally",
+              "To announce that the Marsh Road garage will be closed for cleaning",
+              "To explain how drivers should pay a fine for parking illegally",
               "To ask residents to help clean their street",
               "A", "purpose",
               "'Parking is not allowed on either side of the street during these hours', that is, Thursday from "
@@ -54,7 +54,7 @@ Department of Public Works
               "They will be washed by the city crews.",
               "They will be moved to the Marsh Road garage for free.",
               "They will be removed, and their owners will pay.",
-              "They will get a warning but no fine.",
+              "They will get a warning from the police but no fine.",
               "C", "detail",
               "Such vehicles 'will be towed at the owner's expense'. The garage is only where drivers may park "
               "for free."),
@@ -67,11 +67,11 @@ Department of Public Works
         "text": """
 To: Tomás Herrera
 From: Brightwater Dental Care
-Subject: Your appointment on June 14
+Subject: Your appointment on June 16
 
 Dear Mr. Herrera,
 
-This message confirms your cleaning and checkup with Dr. Anand on Tuesday, June 14, at 2:30 p.m. Please arrive fifteen minutes early to update your patient form, and bring your insurance card.
+This message confirms your cleaning and checkup with Dr. Anand on Tuesday, June 16, at 2:30 p.m. Please arrive fifteen minutes early to update your patient form, and bring your insurance card.
 
 Our office has moved since your last visit. We are now on the second floor of the Linden Building at 40 Canal Street. Parking behind the building is free for patients; simply give your license plate number to the receptionist.
 
@@ -84,8 +84,8 @@ Brightwater Dental Care
         "questions": [
             q("What is Mr. Herrera asked to do on the day of his appointment?",
               "Pay a $25 fee at the front desk",
-              "Call the office to confirm the time",
-              "Send a copy of his insurance card by email",
+              "Call the office to check the time",
+              "Email a copy of his insurance card",
               "Come early to update some information",
               "D", "detail",
               "'Please arrive fifteen minutes early to update your patient form.' The $25 is charged only for a "
@@ -93,7 +93,7 @@ Brightwater Dental Care
             q("What can be inferred about Mr. Herrera?",
               "He has never met Dr. Anand.",
               "He has been a patient of this office before.",
-              "He asked to change the time of his appointment.",
+              "He asked to change his appointment time.",
               "He usually travels to the office by bus.",
               "B", "inference",
               "'Our office has moved since your last visit' shows that he has been there before."),
@@ -101,7 +101,7 @@ Brightwater Dental Care
               "How long the appointment will last",
               "Where the office is now located",
               "What he should bring with him",
-              "How he can avoid paying a cancellation fee",
+              "How to avoid a cancellation fee",
               "A", "negative",
               "The email gives the new address, asks for the insurance card and explains the 24-hour rule. The "
               "length of the visit is never mentioned."),
@@ -161,10 +161,10 @@ Join online or at the ticket desk.
 """.strip(),
         "questions": [
             q("What do Family members receive that Individual members do not?",
-              "A discount in the museum shop",
-              "A monthly newsletter",
-              "Passes for guests",
-              "Entry to members-only evenings",
+              "A discount on shop items",
+              "A newsletter each month",
+              "Two free guest passes",
+              "Entry to members' events",
               "C", "detail",
               "The Family plan has all Individual benefits 'plus two free guest passes each year'. The other "
               "three belong to every plan."),
@@ -223,7 +223,7 @@ Join online or at the ticket desk.
               "The reason given is 'since a borrowed word is never given back': a real loan is returned, a "
               "loanword is not."),
             q('The word "encountered" in the passage is closest in meaning to',
-              "learned to cook", "wrote about", "paid for", "came across",
+              "learned to cook", "wrote books about", "paid for", "came across",
               "D", "vocabulary",
               "To encounter something is to meet or come across it; the speakers met these foods for the first "
               "time."),
@@ -270,16 +270,16 @@ I had lunch here on Saturday with two friends. The vegetable soup was hot and ta
 """.strip(),
         "questions": [
             q("What problem did Hana have at the restaurant?",
-              "The food was cold.",
+              "The vegetable soup was cold.",
               "The room was too loud.",
               "The waiter was very slow.",
               "The bread was old.",
               "B", "detail",
               "'The only problem was the noise... it was hard to hear my friends.'"),
             q("What will Hana probably do on her next visit?",
-              "Order a different soup",
+              "Order a different kind of soup",
               "Eat at another restaurant",
-              "Come with more friends",
+              "Bring more friends",
               "Choose a table outdoors",
               "D", "inference",
               "'I will go again, but next time I will sit outside.'"),
@@ -370,15 +370,15 @@ READING_UPPER = [
         ],
         "questions": [
             q("Why does the author mention a firefly and a lighthouse?",
-              "To explain how planets reflect the light of a star",
+              "To explain how planets reflect a star's light",
               "To show how hard it is to see a planet near its star",
               "To describe the instruments astronomers used before 1995",
-              "To suggest that most stars are brighter than the Sun",
+              "To suggest that most stars are much brighter than the Sun",
               "B", "purpose",
               "The comparison follows 'that faint glow is drowned out by the star it circles': the firefly is "
               "the planet, the lighthouse the star."),
             q("According to the passage, what does the transit method measure?",
-              "Slight changes in the color of a star's light",
+              "Changes in the color of a star's light",
               "The glow reflected by a planet's surface",
               "The distance between a star and Earth",
               "Small, regular drops in a star's brightness",
@@ -391,8 +391,8 @@ READING_UPPER = [
               "The next sentence shows that both methods favor one kind of planet, so 'not neutral' means not "
               "unbiased."),
             q("What can be inferred about a small planet that orbits far from its star?",
-              "It cannot have formed in the same way as Earth.",
-              "It reflects more light than a giant planet does.",
+              "It cannot have formed in the same way as Earth did.",
+              "It reflects more starlight than a giant planet does.",
               "It is more likely to be missed by both methods.",
               "It causes its star to wobble more strongly.",
               "C", "inference",
@@ -415,34 +415,34 @@ READING_UPPER = [
 # ===============================================================================================================
 LISTENING_ROUTER = [
     lcr("F-UK", "Where did you put the charger for the laptop?",
-        "It took about an hour.",
+        "It took about an hour to charge.",
         "No, the laptop is mine.",
         "It's plugged in by the sofa.",
-        "They charge ten dollars a day.",
+        "They charge ten dollars a day here.",
         "C", "'Where' needs a place. D only repeats the sound of 'charge'."),
     lcr("M-US", "Have you had a chance to look over my essay yet?",
         "I'm about halfway through it.",
         "Yes, the chances are good.",
-        "It's over there, on the shelf.",
-        "I looked everywhere for it.",
+        "It's over there, on the top shelf.",
+        "I looked everywhere for it today.",
         "A", "A answers indirectly: the reading has started but is not finished. B, C and D reuse 'chance', "
              "'over' and 'look'."),
     lcr("F-AU", "Could you give me a hand with these posters?",
-        "I handed it in on Monday.",
+        "I handed it in to her on Monday.",
         "My hands are really cold.",
-        "The posters cost five dollars.",
+        "The posters cost five dollars each.",
         "Sure. Where do you want them?",
         "D", "'Give me a hand' is a request for help; D agrees. A and B take 'hand' literally."),
     lcr("M-UK", "What did you think of the campus tour?",
-        "I think it starts at the main gate.",
+        "I think it starts at the main gate at nine.",
         "A bit rushed, but the guide was helpful.",
         "Yes, I thought so, too.",
         "We're expecting about fifty visitors today.",
-        "B", "'What did you think of...?' asks for an opinion. A answers where, and C agrees with nothing."),
+        "B", "'What did you think of...?' asks for an opinion. A answers where and when, and C agrees with nothing."),
     lcr("F-US", "Shouldn't you be at swimming practice by now?",
         "It was canceled at the last minute.",
         "Yes, the pool is on the right.",
-        "I suppose it's about three o'clock.",
+        "I think it's about three o'clock.",
         "No, I've never swum there before.",
         "A", "The speaker is surprised to see the other person; A explains why they are not at practice."),
     lcr("M-AU", "How often do you go back to your hometown?",
@@ -455,16 +455,16 @@ LISTENING_ROUTER = [
         "The prize was a free lunch for two.",
         "It's on the ground floor.",
         "Again? It's already expensive.",
-        "Yes, I heard the music, too.",
+        "Yes, I heard the music there, too.",
         "C", "A natural reaction to unwelcome news. A plays on 'prices' and 'prize'."),
     lcr("M-US", "Would it be all right if I turned in the assignment tomorrow?",
-        "Turn right at the corner.",
+        "Turn right at the corner after the bank.",
         "As long as it's on my desk by noon.",
         "It was assigned at the start of last week.",
         "Yes, you turned it off.",
         "B", "The speaker asks for permission. B gives it with a condition, without saying 'yes'."),
     lcr("F-AU", "Which bus should I take to get downtown?",
-        "It takes about half an hour.",
+        "It takes about half an hour by bus.",
         "Downtown is very busy on weekends.",
         "I took it last night.",
         "The 12 or the 40. Both go there.",
@@ -482,7 +482,7 @@ LISTENING_ROUTER = [
         "There's a sign on the door.",
         "C", "'When' needs a time. A is a place; B and D reuse 'last' and 'sign'."),
     lcr("M-AU", "You've done a great job on these slides.",
-        "Yes, I'm looking for a job.",
+        "Yes, I'm looking for a part-time job.",
         "Thanks. They took me all weekend.",
         "The slide is next to the playground.",
         "No, I haven't done it yet.",
@@ -513,9 +513,9 @@ LISTENING_ROUTER = [
               "B", "detail",
               "His room is next to the laundry room: 'The machines run until midnight, and I can't sleep.'"),
             q("What will the man probably do next?",
-              "Pay a fee for the room change",
-              "Move his things to an empty room",
-              "Come back to the office next Monday",
+              "Pay a fee to change rooms",
+              "Move into a new room today",
+              "Return next Monday morning",
               "Complete a request form",
               "D", "prediction",
               "'You can fill out the request form today... Here's the form.' The move itself must wait, and "
@@ -549,7 +549,7 @@ LISTENING_ROUTER = [
             q("What will the speakers probably do next?",
               "Work together on Sunday evening",
               "Look for another coworker to help",
-              "Speak to their manager",
+              "Go and speak to their manager",
               "Check the schedule for next month",
               "C", "prediction",
               "The manager wants every swap recorded: 'Then let's go and see her now.'"),
@@ -718,9 +718,9 @@ LISTENING_ROUTER = [
               "'A placebo they're told is expensive works better than one they think is cheap.'"),
             q("Why does the professor mention a broken bone?",
               "To show that placebos have limits",
-              "To give an example of pain that placebos remove",
-              "To explain how natural painkillers are released",
-              "To describe an experiment with two groups",
+              "To name a pain that placebos remove",
+              "To show how painkillers are released",
+              "To describe a study with two groups",
               "A", "function",
               "'Placebos mostly affect things we feel... A sugar pill won't mend a broken bone.'"),
             q("Why do researchers give a placebo to one group when they test a new medicine?",
@@ -802,13 +802,13 @@ LISTENING_LOWER = [
         "D", "A polite request is answered by agreeing to do it."),
     lcr("F-AU", "When does the next train leave?",
         "In about ten minutes.",
-        "From platform two.",
+        "From platform number two.",
         "It goes to the city center.",
         "Yes, I left early.",
         "A", "'When' needs a time. B answers 'where from'."),
     lcr("M-US", "Do you live with your family?",
-        "Yes, she is my little sister.",
-        "He is ten years old.",
+        "Yes, she is my youngest sister.",
+        "He is ten years old this year.",
         "No, I live with two friends.",
         "No, I don't have it.",
         "C", "C answers the question about where the person lives."),
@@ -819,7 +819,7 @@ LISTENING_LOWER = [
         "I'd like a hot coffee.",
         "A", "The speaker feels hot; A suggests a way to cool the room."),
     lcr("M-AU", "Who is your English teacher this year?",
-        "On Mondays and Thursdays.",
+        "On Tuesday mornings.",
         "In Room 9.",
         "I like English a lot.",
         "Mr. Petersen. He's new.",
@@ -827,7 +827,7 @@ LISTENING_LOWER = [
     lcr("F-US", "Would you like to come to my party on Saturday?",
         "It was a great party.",
         "I'd love to. What time?",
-        "Yes, I like Saturdays a lot.",
+        "I like Saturdays.",
         "She came last week.",
         "B", "An invitation is accepted with 'I'd love to'."),
     {
@@ -847,10 +847,10 @@ LISTENING_LOWER = [
         ],
         "questions": [
             q("Which movie do the students choose?",
-              "A space movie",
+              "A movie set in space",
               "A movie about a sister",
               "A funny movie",
-              "A long movie",
+              "A long film",
               "C", "detail",
               "The man does not like space movies, so the woman says, 'The comedy, then.'"),
             q("How much will each student pay for a ticket tonight?",
@@ -949,9 +949,9 @@ LISTENING_LOWER = [
 LISTENING_UPPER = [
     lcr("F-AU", "I'm completely swamped with this grant report.",
         "The swamp is past the river.",
-        "They granted it last spring.",
+        "They granted it to us last spring.",
         "Can I take some off your hands?",
-        "Yes, I reported it this morning.",
+        "Yes, I reported it early this morning.",
         "C", "'Swamped' means overloaded with work, so the natural reply is an offer of help. A takes the word "
              "literally."),
     lcr("M-US", "You're not seriously thinking of handing it in like that, are you?",
@@ -988,17 +988,17 @@ LISTENING_UPPER = [
         ],
         "questions": [
             q("Why does the professor say, \"I say it myself more often than you'd think\"?",
-              "To admit that she has not read the student's work",
+              "To admit that she has not yet read the student's abstract",
               "To reassure him that not knowing something is normal",
               "To show that she dislikes answering questions",
-              "To suggest that his research question is too difficult",
+              "To suggest that his research question is far too difficult",
               "B", "function",
               "He fears a question he cannot answer; she replies that even she says 'I haven't looked into it "
               "yet' 'more often than you'd think'."),
             q("What does the professor imply about presenting at the student conference?",
-              "It will be judged as strictly as a professional meeting.",
-              "It is only for students who have completed their studies.",
-              "It matters less than finishing the interviews.",
+              "It will be judged by very strict standards.",
+              "It is only for finished research projects.",
+              "It is less important than the interviews.",
               "It is a safe place to gain experience.",
               "D", "inference",
               "'Nobody expects a finished study', and he should do it now, 'while the stakes are low'."),
@@ -1020,9 +1020,9 @@ LISTENING_UPPER = [
         "questions": [
             q("Why is the university changing the way students register?",
               "The system failed when too many students used it at once.",
-              "Final-year students complained that they could not get into classes.",
+              "Final-year students could not get into their classes.",
               "The Registrar's Office has too few employees.",
-              "Students were registering for more credits than allowed.",
+              "Students registered for more credits than allowed.",
               "A", "detail",
               "'The system crashed within minutes of opening, when several thousand students logged in at "
               "once. To avoid a repeat...'"),
@@ -1060,7 +1060,7 @@ LISTENING_UPPER = [
             q("What is the talk mainly about?",
               "How Swiss villages divide their land",
               "Why fishing boats have become larger",
-              "How governments decide who should own a resource",
+              "How governments decide who owns land",
               "Why shared resources risk being overused",
               "D", "main_idea",
               "The pasture story, the overfishing example and Ostrom's findings all concern the tragedy of the "
@@ -1121,9 +1121,9 @@ LISTENING_UPPER = [
             q('What does the professor imply when he says "you can guess how that ends for a curious little '
               'fish"?',
               "The small fish is eaten.",
-              "The small fish learns to avoid light.",
-              "The small fish steals the lure.",
-              "The small fish begins to glow.",
+              "The small fish swims away.",
+              "The small fish finds food.",
+              "The small fish glows, too.",
               "A", "inference",
               "The glowing lure hangs 'in front of its mouth', so a fish that comes to look becomes a meal."),
             q("Why does the hatchetfish have lights on its belly?",
@@ -1278,7 +1278,7 @@ SPEAKING = {
         "sentences": [
             "The changing rooms are down the hall.",
             "Every member gets a free towel.",
-            "The swimming pool is open from six in the morning until nine.",
+            "The swimming pool is open from six in the morning until nine at night.",
             "You can book a fitness class online or on our phone app.",
             "Please wipe down each machine after you finish using it.",
             "If you'd like a personal training session, you can sign up with any of our coaches.",
@@ -1353,7 +1353,7 @@ SPEAKING = {
                 "model": (
                     "Yes, I think cities should be able to limit tourist numbers when it is really necessary. "
                     "In very popular places, residents face higher rents, crowded buses, and noise late at "
-                    "night, and some of them finally move away. If that continues, the city loses the local "
+                    "night, and some of them eventually move away. If that continues, the city loses the local "
                     "life that made it attractive in the first place. However, I would not close the city to "
                     "visitors. A better method is to control the busiest places and times, for example by "
                     "selling a fixed number of tickets for a famous square or museum each day. Cities can also "

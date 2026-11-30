@@ -12,6 +12,8 @@ export function safeReturnPath(value: unknown) {
   if (value === "/labs/ielts-speaking" || value === "/labs/ielts-reading") return value;
   // TOEFL Reading, where a student makes their own TOEFL practice (2026-11-24).
   if (value === "/labs/toefl-reading") return value;
+  // One of its ten full Reading tests (2026-11-30).
+  if (/^\/labs\/toefl-reading\/(0[1-9]|10)$/.test(value)) return value;
   // Workshop → ЭЕШ pages that need sign-in (2026-11-20): only the five subjects and these pages, exact paths.
   if (/^\/labs\/eesh\/(math|physics|chemistry|biology|english)\/(drill|part2|reading|figures|years|pace|plan|tools)$/.test(value)) return value;
   // Workshop → SAT pages (2026-11-20): exact paths only.

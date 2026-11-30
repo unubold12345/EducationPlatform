@@ -1,0 +1,448 @@
+{
+ "id": "academic-04",
+ "topic": "Инженерчлэл, аман түүх",
+ "level": "Band 7+",
+ "summary": "Хонгил барихдаа уулыг доороос нь унших, аман түүхийн бичлэг дэх өрөөний дуу, үр дүнг хэн хэмжих эрхтэй вэ.",
+ "passages": [
+  {
+   "title": "Reading a mountain from below",
+   "paragraphs": [
+    "A tunnel offers a view of a mountain that is almost the reverse of the ordinary one. A walker sees the ridge, then the rocks exposed at its surface. A construction team sees a succession of materials at the height of the works while most of the ridge remains inaccessible. When the northern rail bore was planned beneath the Arlen hills, maps suggested a comparatively simple boundary between two sorts of rock. The engineering team represented it as a clean line. That simplification was valuable for costing the work, but the exploratory bore revealed that rock previously grouped under a single colour could behave in several ways at the same depth.",
+    "One reason lay in the disposition of fractures. In an intact sample, the strength of the dominant rock could be measured with considerable precision. In the tunnel, the ease with which a block came away depended more on the directions of cracks crossing it. Several steep fractures presented little difficulty where they crossed the route at an angle. Farther along, similar cracks ran nearly parallel to the planned side wall and could release long slabs into the working space. The distinction mattered for quantities as well as safety. A method adequate at one point could require many more supports at another, although the laboratory's classification of the rock did not change.",
+    "Exploratory drilling gave advance notice of some transitions. When water entered a trial hole more quickly than expected, the team inferred that it might have reached a fracture connected to a supply farther away. Slow flow was more difficult to interpret. It could mean the rock was relatively intact, or that a crack had been plugged by very fine material disturbed during drilling. The crew therefore repeated measurements after the hole had stood undisturbed. Some suspected low-flow areas then admitted water at higher rates. The procedure lengthened the survey but reduced the chance of translating a transient feature of drilling into a permanent description of the mountain.",
+    "An unexpected aid came from old maintenance diaries. A road tunnel much higher on the slope had developed damp patches at several recorded locations. Those patches were initially dismissed because the older work did not cross the proposed line. When compared with maps of fractures, however, several lay on plausible continuations of structures observed in the new trial bore. In one place, runoff from a shallow depression could plausibly enter cracks near the upper tunnel and move deeper through the same system. The diaries could not confirm this connection, but they pointed to a surface area that the team could monitor during rain.",
+    "Monitoring required attention to delays. Rain at the surface did not produce an immediate rise in flow in the trial hole. A first pulse could reach it before the general water level rose, while sustained rain was followed by a broad increase that lasted days. The team installed recording instruments to reconcile events that could not easily be compared from occasional visits. The purpose was to examine whether flows tended to rise after the same kinds of rainfall, rather than to force every measurement into one response curve. Several short intense storms left surprisingly little evidence in the hole. A second recording site provided a comparison outside the suspected fracture system. On some days both sites showed a similar increase, which made it harder to attribute the increase to the proposed local connection. The value of the comparison was greatest when the two sites responded differently to the same rain.",
+    "The completed geological model was accompanied by a map of uncertainty. Areas encountered by drilling were marked differently from ones inferred through the alignment of features. Teams bidding to complete the tunnel could then see where the estimate relied on extrapolation. The map did not make uncertain structures more predictable. It gave contractors a way to plan what observations they would make when the tunnel reached them. At several locations, the contract set aside time for observation before decisions about additional supports were made.",
+    "The line through the hills is thus both a means of transport and a narrow sampling device. As a sampling device it has a pronounced bias. Its path was chosen to carry trains conveniently between two destinations, and convenient routes do not necessarily cross every feature a geologist would like to see. The most useful conclusions acknowledge that bias and show what other sources of information compensate for it."
+   ],
+   "groups": [
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A situation in which a property measured on a specimen gave insufficient guidance for the works",
+       "answer": 1,
+       "explanation": "B догол мөрт дээжинд хэмжсэн чулууны бат бөх байдал хангалтгүй байсан, учир нь туннелд блок салах нь хагарлын чиглэлээс илүү хамаардаг байжээ. Лабораторийн ангилал ижил ч шаардлагатай бэхэлгээний тоо өөр байж болсон.",
+       "evidence": "In the tunnel, the ease with which a block came away depended more on the directions of cracks crossing it."
+      },
+      {
+       "kind": "match",
+       "prompt": "A distinction on a document sent to potential contractors",
+       "answer": 5,
+       "explanation": "F догол мөрт өрөмдлөгөөр шууд тааралдсан хэсгийг шинж чанаруудын уялдаанаас таамагласан хэсгээс өөрөөр тэмдэглэсэн, энэ нь тендерт оролцогчдод өгсөн баримт бичиг дээрх ялгаа юм.",
+       "evidence": "Areas encountered by drilling were marked differently from ones inferred through the alignment of features."
+      },
+      {
+       "kind": "match",
+       "prompt": "An instance of identifying a monitoring site from a record of another structure",
+       "answer": 3,
+       "explanation": "D догол мөрт өндөр байрлах авто замын туннелийн засварын өдрийн тэмдэглэл нь баг бороо орох үед хянах боломжтой гадаргуугийн хэсгийг заасан гэжээ. Энэ нь өөр байгууламжийн бичлэгээс хяналтын цэг олсон тохиолдол.",
+       "evidence": "The diaries could not confirm this connection, but they pointed to a surface area that the team could monitor during rain."
+      },
+      {
+       "kind": "match",
+       "prompt": "An explanation of the bias introduced by the route's purpose",
+       "answer": 6,
+       "explanation": "G догол мөрт замыг галт тэргийг хоёр цэгийн хооронд тохиромжтой явуулахаар сонгосон тул геологичийн үзэхийг хүсдэг бүх шинж чанарыг огтолдоггүй гэжээ. Энэ нь зам тавьсан зорилгоос үүссэн хазайлт.",
+       "evidence": "Its path was chosen to carry trains conveniently between two destinations, and convenient routes do not necessarily cross every feature a geologist would like to see."
+      },
+      {
+       "kind": "match",
+       "prompt": "The possibility that a low reading is produced by the act of testing",
+       "answer": 2,
+       "explanation": "C догол мөрт удаан урсгал нь өрөмдлөгийн үеэр хөдөлсөн маш нарийн материал хагарлыг бөглөснөөс болсон байж болно гэжээ. Тиймээс бага үзүүлэлт нь туршилтын үйл ажиллагаанаас үүссэн байх боломжтой.",
+       "evidence": "or that a crack had been plugged by very fine material disturbed during drilling"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the flow chart.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Flow-chart completion",
+     "heading": "Investigating water movement",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "In a ______, an unusually rapid influx suggested a connection beyond the immediate area.",
+       "answers": [
+        "trial hole"
+       ],
+       "explanation": "C догол мөрт ус «trial hole» буюу туршилтын цооногт хүлээгдсэнээс хурдан орсон нь холын усны эх үүсвэртэй холбогдсон хагарал гэж баг дүгнэжээ.",
+       "evidence": "When water entered a trial hole more quickly than expected, the team inferred that it might have reached a fracture connected to a supply farther away."
+      },
+      {
+       "kind": "gap",
+       "prompt": "A small flow might indicate obstruction by ______ dislodged during drilling.",
+       "answers": [
+        "fine material"
+       ],
+       "explanation": "C догол мөрт бага урсгал нь өрөмдлөгийн үеэр хөдөлсөн маш нарийн материалаар хагарал бөглөгдсөнийг илэрхийлж болно гэжээ. Хоосон зайд «fine material» орно.",
+       "evidence": "or that a crack had been plugged by very fine material disturbed during drilling"
+      },
+      {
+       "kind": "gap",
+       "prompt": "From old records and fracture maps, the team identified a shallow ______ where runoff might reach cracks.",
+       "answers": [
+        "depression"
+       ],
+       "explanation": "D догол мөрт хуучин тэмдэглэл ба хагарлын зургаас гадаргуугийн гүехэн «depression» буюу хотгорыг олсон бөгөөд тэндээс урсаж буй ус хагарал руу орж болох байжээ.",
+       "evidence": "runoff from a shallow depression could plausibly enter cracks near the upper tunnel"
+      },
+      {
+       "kind": "gap",
+       "prompt": "After observing a delay, the group installed ______ to compare the pattern of rain with later flow changes.",
+       "answers": [
+        "recording instruments"
+       ],
+       "explanation": "E догол мөрт гэнэтийн хоцролтыг харсны дараа баг хааяа очиж харьцуулах боломжгүй үйл явдлуудыг уялдуулахын тулд «recording instruments» буюу бичлэгийн хэрэгсэл суурилуулсан.",
+       "evidence": "The team installed recording instruments to reconcile events that could not easily be compared from occasional visits."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The exploratory work confirmed that all rock assigned one colour behaved alike at a given depth.",
+       "answer": 1,
+       "explanation": "A догол мөрт хайгуулын цооног нэг өнгөөр бүлэглэсэн чулуулаг нэг гүнд хэд хэдэн янзаар ааш гаргаж болохыг илрүүлсэн гэжээ. Иймээс бүгд адил байсан гэдэг нь худал.",
+       "evidence": "the exploratory bore revealed that rock previously grouped under a single colour could behave in several ways at the same depth"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Nearly parallel cracks could release long pieces of rock into the space used by the crew.",
+       "answer": 0,
+       "explanation": "B догол мөрт төлөвлөсөн хажуугийн хананд бараг зэрэгцээ хагарал урт хавтан чулууг ажлын орон зай руу унагаж болно гэжээ. Тиймээс мэдэгдэл үнэн.",
+       "evidence": "could release long slabs into the working space"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The older road tunnel lay at a greater elevation than the new works.",
+       "answer": 0,
+       "explanation": "D догол мөрт хуучин авто замын туннель налуугийн хамаагүй дээр байрлаж, нойтон толбо гарсан гэжээ. Тиймээс шинэ ажлаас илүү өндөр байрлалтай.",
+       "evidence": "A road tunnel much higher on the slope had developed damp patches at several recorded locations."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "By the end of the study, the area around the upper tunnel contained more rainfall gauges than the valley below.",
+       "answer": 2,
+       "explanation": "D ба E догол мөрт ямар нэг бороо хэмжигчийн тоог дурдаагүй бөгөөд дээд туннелийн орчим ба доод хөндийг харьцуулаагүй. Тиймээс энэ мэдээлэл өгөгдөөгүй."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Borrowing the sound of a room",
+   "paragraphs": [
+    "A public collection of oral histories values the intelligibility of recorded voices. It also values signs of where a conversation took place. An interview carried out in a kitchen may preserve the closing of a cupboard or a pause in which the speaker waits for a kettle. A recording made in a hired room may contain a persistent echo. Taking out all such sound could make a voice easier to hear while removing cues that help a listener understand how an exchange unfolded. When the Fenwick collection began distributing recordings to schools, requests for clearer sound exposed disagreement about what an editor could legitimately change.",
+    "Audio engineer Katri Bell approached the problem through short samples of each room without speech. She looked for sounds that continued while the speaker fell silent. These samples allowed her to reduce the audibility of a fan without repeatedly removing parts of a voice at the same pitch. The method was less effective where an outside noise occurred only once, or where the sound of a voice triggered a response in the room itself. Bell advocated doing little to recordings that contained frequent events overlapping speech. In her trials, a conservative treatment produced fewer odd changes in the voice than a stronger setting, particularly when the speaker changed from speaking softly to suddenly laughing.",
+    "The historian Luca Han preferred to retain an untreated version even for simple alterations. In one interview, a shopkeeper shifted to a more formal tone whenever the door opened. The editor could treat the bell at the door as an isolated distraction. A historian interested in how the conversation changed with audience might need precisely that cue. Han did not expect all students to compare two recordings. He wanted a stable original that researchers could consult if a passage seemed puzzling, with an explicit account of what had been done to the edition in daily use. To be useful, the account had to describe changes in terms intelligible to someone without audio training.",
+    "Teacher Salma Adey observed that students' preferences depended partly on the task. When they were listening to establish dates, they objected to interference from sounds that masked words. When asked who seemed to influence what the speaker said, some students listened more closely to interruptions and changes of voice. Adey suggested short paired extracts for the second kind of activity. Learners could hear the same exchange with fuller room sound and with reduced background, then account for changes in their own interpretation. The exercise made the work of editing a subject they could discuss. It also challenged the assumption that the clearer recording was necessarily more informative for every purpose.",
+    "A separate complication arose in a tape whose first minutes had been recorded outdoors. The levels changed sharply when the interviewer and speaker went inside. The reduction settings chosen for the opening caused an almost complete removal of low sounds in the new space. Originally the archive had planned one adjustment for every recording. The editor instead marked the change in setting and prepared distinct adjustments for each location. The revised file still sounded continuous because both conditions were judged against their own background. The change of location was also added to the notes, so that a school using only a short excerpt would know which part of the conversation it had received.",
+    "The collection settled on descriptions that refer to a purpose and a place in the recording. Its edited files do not carry a generic label promising “restored sound”. Instead, they may note that a motor was reduced throughout a particular extract or that a brief overlap could not be made clearer without changing the voice. This level of description permits later editors to check whether an earlier choice still suits a new work. It also lets archive visitors ask for the same part of a conversation in a different version without having to locate it anew.",
+    "Public access has led to one further change. The voices now circulate outside the contexts in which they were originally recorded. A worksheet that reproduces only a speaker's words can lose differences of tone that neither edition of the recording removed. The collection therefore regards descriptions of editing as one contribution to interpreting the evidence. It encourages teachers to indicate which version was used and what material was left outside the extract."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "Making previous edits traceable for future uses",
+      "A further loss when excerpts are used outside the archive",
+      "Why tape was unsuitable for use outdoors",
+      "Separate adjustments for changing acoustic conditions",
+      "The licensing cost of supplying originals to teachers",
+      "The kinds of sound suited to a cautious technical treatment",
+      "A conflict brought into view by educational use",
+      "A learning activity based on contrasting editions",
+      "An interruption that may matter to later interpretation"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 6,
+       "explanation": "A догол мөр сургуулиудад бичлэг түгээж эхлэхэд илүү тод дууны хүсэлт засварлагч юуг зөвшөөрөгдөхүйц өөрчлөх тухай санал зөрөлдөөнийг ил гаргасныг өгүүлнэ.",
+       "evidence": "When the Fenwick collection began distributing recordings to schools, requests for clearer sound exposed disagreement about what an editor could legitimately change."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 5,
+       "explanation": "B догол мөр Белл тогтмол дуу чимээг сөргөөр нөлөөлөхгүй багасгаж болохыг, давтамжтай давхцсан дуу чимээтэй бичлэгт бага зүйл хийхийг дэмжсэнийг тайлбарлана. Энэ нь болгоомжтой техникийн боловсруулалтад тохирох дууны төрлүүд юм.",
+       "evidence": "Bell advocated doing little to recordings that contained frequent events overlapping speech."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 8,
+       "explanation": "C догол мөр хаалганы хонх нь сэтгэлийн өнгө аясын өөрчлөлтийг ойлгоход чухал дохио болохыг харуулсан. Яриа үзэгчээс хамаарч өөрчлөгдсөнийг судалдаг түүхчид яг тэр дохио хэрэг болно.",
+       "evidence": "A historian interested in how the conversation changed with audience might need precisely that cue."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 7,
+       "explanation": "D догол мөрт суралцагчид ижил яриаг өрөөний дуутай болон дууг багасгасан хоёр хувилбараар сонсож, өөрсдийн ойлголт хэрхэн өөрчлөгдсөнийг тайлбарладаг. Энэ нь хоёр хувилбарыг харьцуулсан сургалтын үйл ажиллагаа.",
+       "evidence": "Learners could hear the same exchange with fuller room sound and with reduced background, then account for changes in their own interpretation."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 3,
+       "explanation": "E догол мөрт засварлагч тохиргооны өөрчлөлтийг тэмдэглэж, байршил бүрт тусад нь тохируулга бэлдсэн гэжээ. Энэ нь акустик нөхцөл өөрчлөгдөхөд тусдаа тохируулга хийснийг харуулна.",
+       "evidence": "The editor instead marked the change in setting and prepared distinct adjustments for each location."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 0,
+       "explanation": "F догол мөр засварыг тодорхой тайлбарласнаар хожим засварлагчид өмнөх шийдвэр шинэ ажилд тохирох эсэхийг шалгах боломжтой болно гэж үздэг. Энэ нь өмнөх засварыг мөрдөх боломжтой болгодог.",
+       "evidence": "This level of description permits later editors to check whether an earlier choice still suits a new work."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph G",
+       "answer": 1,
+       "explanation": "G догол мөрт дуу хоолой анхны орчноосоо гадуур тархаж байгаа тул ажлын хуудас зөвхөн үгийг хуулбарлахад өнгө аясын ялгаа алдагдана. Энэ нь архиваас гадуур хэсэгчилсэн хэрэглээний нэмэлт алдагдал.",
+       "evidence": "The voices now circulate outside the contexts in which they were originally recorded."
+      }
+     ]
+    },
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Luca Han",
+      "Salma Adey",
+      "Katri Bell"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Prepare an activity in which listeners compare what they infer from two versions.",
+       "answer": 1,
+       "explanation": "D догол мөрт Адей хоёр дахь төрлийн даалгаварт товч хосолсон хэсгүүдийг санал болгосон. Сонсогчид хоёр хувилбарыг сонсоод өөрсдийн ойлголтын өөрчлөлтийг тайлбарладаг.",
+       "evidence": "Adey suggested short paired extracts for the second kind of activity."
+      },
+      {
+       "kind": "match",
+       "prompt": "Preserve a version that researchers can consult to resolve uncertainties about the edited audio.",
+       "answer": 0,
+       "explanation": "C догол мөрт Хан эргэлзээтэй хэсэг гарвал судлаачид лавлаж болох тогтвортой анхны хувилбар хэрэгтэй гэж үзсэн. Энэ нь боловсруулсан дууны тухай эргэлзээг тайлах хувилбар.",
+       "evidence": "He wanted a stable original that researchers could consult if a passage seemed puzzling"
+      },
+      {
+       "kind": "match",
+       "prompt": "Collect samples during periods when no one is speaking.",
+       "answer": 2,
+       "explanation": "B догол мөрт инженер Белл хүн ярихгүй байх үеийн өрөө бүрийн богино дээжээр асуудалд хандсан гэжээ. Энэ нь ярианы завсрын дуугаар дүүрэн дээж.",
+       "evidence": "Audio engineer Katri Bell approached the problem through short samples of each room without speech."
+      }
+     ]
+    },
+    {
+     "instruction": "Answer the questions below.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Short-answer questions",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "What appliance did Bell use as an example of a lasting sound that could be made less audible?",
+       "answers": [
+        "fan"
+       ],
+       "explanation": "B догол мөрт дээжүүд Беллд «fan» буюу сэнсний тогтмол дууг бичлэгийн хоолойг тасалдуулахгүйгээр багасгах боломж олгосон гэжээ.",
+       "evidence": "These samples allowed her to reduce the audibility of a fan"
+      },
+      {
+       "kind": "gap",
+       "prompt": "What sounded whenever the shop door opened?",
+       "answers": [
+        "bell"
+       ],
+       "explanation": "C догол мөрт дэлгүүрийн эзэн хаалга нээгдэх болгонд албан ёсны өнгөнд шилждэг, засварлагч хаалганы «bell» буюу хонхыг сэтгэл сарниулах зүйл гэж үзэж болох байжээ.",
+       "evidence": "The editor could treat the bell at the door as an isolated distraction."
+      },
+      {
+       "kind": "gap",
+       "prompt": "What broad category of sound almost disappeared indoors after the initial settings were applied?",
+       "answers": [
+        "low sounds"
+       ],
+       "explanation": "E догол мөрт нээлтийн хэсэгт сонгосон багасгалтын тохиргоо шинэ орчинд «low sounds» буюу намхан дууг бараг бүрэн арилгасан гэжээ.",
+       "evidence": "caused an almost complete removal of low sounds in the new space"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Who is entitled to measure success",
+   "paragraphs": [
+    "A city that funds advice centres usually wants to know whether the centres have produced benefits. It may count completed consultations or attempt to discover what clients did afterwards. The first procedure is feasible. The second is more likely to reach the outcomes that made the centres worth funding. The contrast encourages the familiar complaint that administrators are measuring whatever they can conveniently count. Yet there is a previous question: which effects have the right to enter the evaluation at all? A centre used by people facing eviction could increase the accuracy of applications while also transferring time and effort from officials to applicants. Different measures assign the costs and gains to different people.",
+    "One defence of an official measure is to say that it reflects the funder's stated objective. If the allocation is made to reduce the number of incomplete applications, it seems fair to assess centres on that basis. This carries some force. An evaluation cannot be made to include every effect to which someone draws attention. The difficulty is that the funder's objective may be pursued in ways that alter the meaning of success. Staff could reduce the proportion of incomplete applications by turning away visitors who are least able to gather documents. The official rate could then improve without a corresponding improvement in applicants' ability to get assistance.",
+    "It may seem natural to compensate by asking service users to choose the measure themselves. But the category of user also requires investigation. A short questionnaire at the door is unlikely to represent people who never managed to enter the building. Relatives who arrange transport or interpret conversations may also make important contributions without being registered as clients. Meanwhile, the priorities of a person who expects to attend once may differ from those of someone likely to need repeated help. An account of how opinions were obtained therefore matters at least as much as a statement that user experience informed the design.",
+    "One alternative is to use a public comparison exercise. The designers describe several ways in which a centre could meet the target, including cases that look similar in the official figures but distribute inconvenience differently. Participants are asked which cases they would want reported separately and which differences were decisive. Their responses can reveal distinct ideas of what the service was for. If a disadvantage becomes visible only through this comparison, the exercise may justify recording it even when participants cannot agree on the weight it should have. The proposed indicator does not have to consist of a single combined figure.",
+    "There are practical objections. Describing hypothetical services encourages imagination but the choice of examples shapes what people can imagine. A team might describe vivid burdens for one group while using implausibly mild examples for another. Nor is the opportunity to take part evenly distributed. One answer is to invite objections to the range of cases and publish some that previous discussions omitted. An objection does not automatically establish that the disputed effect is important. It changes the material on which the next discussion can proceed. The method's credibility depends partly on leaving a route for an overlooked issue to be put back into consideration.",
+    "This approach is unlikely to spare administrators the need to make decisions. A budget still has to be distributed. But it makes clear where a decision rests on a judgement that could have been made differently. Suppose the city keeps incomplete applications as a measure and also reports unsuccessful attempts to obtain an appointment. It can still prioritise the former in a limited programme. It will have to face evidence that a falling rate of incomplete applications accompanies worsening access. Even a measure the city ultimately declines to count may have done work by revealing how activity elsewhere in the system was being changed.",
+    "The test of an evaluation is therefore partly retrospective. When undesirable behaviour is discovered, can readers determine which successful figures it helped produce? If they can, the evaluation has given them a basis for revising both the programme and the device they use to see it. A stable measure is worth keeping where it continues to support this kind of inquiry. Evaluators must therefore preserve the components of an indicator when they publish it. A future reader should be able to inspect the events that a reassuring total gathered together, particularly if people working under the programme had a reason to influence which events entered the count."
+   ],
+   "groups": [
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "An evaluation should cover every consequence that any participant draws to its attention.",
+       "answer": 1,
+       "explanation": "B догол мөрт үнэлгээнд хэн нэгний анхаарал татсан үр нөлөө бүрийг оруулах боломжгүй гэж шууд хэлсэн. Иймээс бүх үр дагаврыг хамруулах ёстой гэсэн мэдэгдэл зохиогчийн үзэлтэй зөрчилдөнө.",
+       "evidence": "An evaluation cannot be made to include every effect to which someone draws attention."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "A centre might improve its official completion indicator by helping fewer of the people with the greatest difficulty.",
+       "answer": 0,
+       "explanation": "B догол мөрт баримт бичиг цуглуулахад хамгийн хэцүү хүмүүсийг буцаавал бүрэн бус өргөдлийн хувь буурч болно гэсэн жишээ өгсөн. Тиймээс албан ёсны үзүүлэлт сайжирч болно.",
+       "evidence": "Staff could reduce the proportion of incomplete applications by turning away visitors who are least able to gather documents."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The writer has personally interviewed relatives who provided transport to advice centres.",
+       "answer": 2,
+       "explanation": "C догол мөр тээвэр зохион байгуулдаг төрөл садангийн хүмүүсийн үүргийг дурдсан боловч зохиогч өөрөө тэднээс ярилцлага авсан эсэхийг заагаагүй. Тиймээс энэ мэдээлэл өгөгдөөгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The comparison exercise can be useful even when it fails to produce agreement on how much an effect matters.",
+       "answer": 0,
+       "explanation": "D догол мөрт оролцогчид жингийн талаар санал нийлэхгүй байсан ч сул тал харагдсан бол бүртгэх нь зөв байж болно гэжээ. Тиймээс харьцуулалтын дасгал зөвшилцөлгүй ч хэрэгтэй.",
+       "evidence": "the exercise may justify recording it even when participants cannot agree on the weight it should have"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The examples used in a comparison exercise can shape which problems people think of.",
+       "answer": 0,
+       "explanation": "E догол мөрт жишээнүүдийн сонголт хүмүүс юуг төсөөлж чадахыг тодорхойлдог гэсэн эсэргүүцлийг шууд дэвшүүлжээ. Тиймээс жишээ нь санаанд орох асуудлыг хэлбэржүүлнэ.",
+       "evidence": "the choice of examples shapes what people can imagine"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The author argues that comparison exercises will remove the need to make allocation decisions.",
+       "answer": 1,
+       "explanation": "F догол мөрт энэ арга захиргааны ажилтнуудыг шийдвэр гаргах хэрэгцээнээс чөлөөлөхгүй, төсвийг хуваарилах шаардлага хэвээр гэжээ. Иймээс зохиогч тэр хэрэгцээг арилгана гэж маргаагүй.",
+       "evidence": "This approach is unlikely to spare administrators the need to make decisions."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What does the writer primarily question in the opening paragraph?",
+       "options": [
+        "Whether cities can collect accurate counts of consultations.",
+        "Whether incomplete applications are a problem for most clients.",
+        "Whether advice centres can be staffed by volunteers.",
+        "Whose costs and benefits are included in a judgement of success."
+       ],
+       "answer": 3,
+       "explanation": "A догол мөр төгсгөлдөө өөр өөр хэмжүүр зардал ба ашгийг өөр хүмүүст оноодог гэж дүгнэжээ. Тиймээс зохиогч амжилтыг дүгнэхэд хэний зардал, ашиг тооцогдож байгааг асууж байна.",
+       "evidence": "Different measures assign the costs and gains to different people."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why does the writer discuss a questionnaire at the door?",
+       "options": [
+        "To explain how service locations affect staff retention.",
+        "To show selection problems in defining service users’ views.",
+        "To argue that interviews are usually shorter than questionnaires.",
+        "To establish that screening at the door prevents false applications."
+       ],
+       "answer": 1,
+       "explanation": "C догол мөрт хаалган дээрх богино асуулга барилгад хэзээ ч орж чадаагүй хүмүүсийг төлөөлөхгүй гэжээ. Тиймээс хэрэглэгчийн саналыг тодорхойлоход сонгон шалгаруулалтын гажуудал бий.",
+       "evidence": "A short questionnaire at the door is unlikely to represent people who never managed to enter the building."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is a proposed way to improve the comparison exercise?",
+       "options": [
+        "Let participants challenge which cases have been put before them.",
+        "Require a single score jointly agreed by all participants.",
+        "Give the most experienced attendees a deciding vote.",
+        "Replace fictional situations with a record of the oldest advice centre."
+       ],
+       "answer": 0,
+       "explanation": "E догол мөрт тохиолдлуудын хүрээний талаар эсэргүүцэл урьж, өмнөх хэлэлцүүлгээс орхигдсон зарим тохиолдлыг нийтлэх замаар сайжруулахыг санал болгосон. Оролцогчид тавигдсан тохиолдлуудыг эргэлзэж болно.",
+       "evidence": "One answer is to invite objections to the range of cases and publish some that previous discussions omitted."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is the purpose of the example in paragraph F?",
+       "options": [
+        "To argue that clients should decide the final budget themselves.",
+        "To demonstrate that access and completion are inversely related in every kind of programme.",
+        "To show that a city can remain accountable for effects outside its primary indicator.",
+        "To establish that the accuracy of application figures is irrelevant."
+       ],
+       "answer": 2,
+       "explanation": "F догол мөрт бүрэн бус өргөдлийн хувь буурах нь хандалт муудахтай хамт явж байгаа нотолгоотой тулгарна гэжээ. Хот үндсэн үзүүлэлтээс гадуурх үр нөлөөнд ч хариуцлага хүлээсээр байж чадна.",
+       "evidence": "It will have to face evidence that a falling rate of incomplete applications accompanies worsening access."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the summary.",
+     "limit": "Write NO MORE THAN THREE WORDS from the passage for each answer.",
+     "heading": "Looking back at evaluation",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "A public comparison can depict outcomes that look alike in ______ but impose different burdens.",
+       "answers": [
+        "official figures"
+       ],
+       "explanation": "D догол мөрт зохиогчид «official figures» буюу албан ёсны тоо баримтад ижил харагдах боловч эвгүй байдлыг өөрөөр хуваарилдаг тохиолдлуудыг дүрсэлдэг гэжээ.",
+       "evidence": "including cases that look similar in the official figures but distribute inconvenience differently"
+      },
+      {
+       "kind": "gap",
+       "prompt": "In the proposed example, the city adds data on failed attempts to get an ______.",
+       "answers": [
+        "appointment"
+       ],
+       "explanation": "F догол мөрт хот бүрэн бус өргөдлийн хувийн хамт уулзалтын цаг авахад бүтэлгүйтсэн оролдлогыг мөн мэдээлнэ гэж жишээ авсан. Хоосон зайд «appointment» орно.",
+       "evidence": "also reports unsuccessful attempts to obtain an appointment"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Once ______ is found, readers should be able to trace which apparent successes it contributed to.",
+       "answers": [
+        "undesirable behaviour"
+       ],
+       "explanation": "G догол мөрт «undesirable behaviour» буюу хүсээгүй зан үйл илэрсэн үед уншигчид ямар амжилттай тоог бий болгосныг тодорхойлж чадах эсэх нь үнэлгээний шалгуур гэжээ.",
+       "evidence": "When undesirable behaviour is discovered, can readers determine which successful figures it helped produce?"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Such evidence can guide revision of the measuring device as well as of the ______.",
+       "answers": [
+        "programme"
+       ],
+       "explanation": "G догол мөрт ийм нотолгоо нь хөтөлбөр болон түүнийг харахад ашигладаг хэмжүүрийн аль алиныг нь шинэчлэх үндэс болно гэжээ. Хоосон зайд «programme» таарна.",
+       "evidence": "the evaluation has given them a basis for revising both the programme and the device they use to see it"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

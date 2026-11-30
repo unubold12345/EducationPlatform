@@ -90,7 +90,7 @@
             "q": "According to the sign, which of the following is NOT allowed in the park?",
             "options": [
               "Walking a dog on a leash",
-              "Cooking at a grill in the picnic area",
+              "Cooking at a picnic-area grill",
               "Riding a bicycle on a forest trail",
               "Staying in the park until sunset"
             ],
@@ -103,9 +103,9 @@
             "q": "What can be inferred about visitors who walk past the sign into the park?",
             "options": [
               "They will have to keep their trash until they leave.",
-              "They will need to pay a fee at the ranger station.",
+              "They will pay a fee at the ranger station.",
               "They will find trash cans beside the paved loop.",
-              "They will not be allowed to bring any food with them."
+              "They will not be allowed to bring food with them."
             ],
             "answer": "A",
             "kind": "inference",
@@ -123,7 +123,7 @@
           {
             "q": "Why did Dr. Halvorsen write this email?",
             "options": [
-              "To announce that a field trip has been moved to Saturday",
+              "To announce that a trip has been moved to Saturday",
               "To tell students what they need to know before a trip",
               "To explain how a five-page report will be graded",
               "To ask students to pay for their seats on the bus"
@@ -137,7 +137,7 @@
             "q": "What will students receive from the department?",
             "options": [
               "A field notebook and a pencil",
-              "Lunch and a liter of water",
+              "A packed lunch and some water",
               "A pair of sturdy shoes",
               "A hand lens and a hard hat"
             ],
@@ -150,9 +150,9 @@
             "q": "What will most likely happen to a student who reaches the parking lot at 7:40 a.m. on Saturday?",
             "options": [
               "The student will have to write a report.",
-              "The student will be given a seat at the back of the bus.",
-              "The student will be lent a hard hat by the driver.",
-              "The student will be asked to come back on Thursday."
+              "The student will sit at the back of the bus.",
+              "The student will be lent the last hard hat.",
+              "The student will have to come back Thursday."
             ],
             "answer": "A",
             "kind": "inference",
@@ -218,8 +218,8 @@
             "q": "A customer returns working headphones in the original box, with all accessories, two weeks after delivery. What will happen?",
             "options": [
               "The full price will be returned to the customer.",
-              "The customer will be refunded $6 less than the price.",
-              "The return will be refused because nothing is broken.",
+              "The customer will be refunded $6 less than what was paid.",
+              "The return will be refused since nothing is broken.",
               "The customer will have to pay for a new box."
             ],
             "answer": "B",
@@ -369,7 +369,7 @@
               "Clean the refrigerator every Friday afternoon",
               "Put their name and the date on their food",
               "Take their lunch boxes home every day",
-              "Stop keeping bottles in the break room"
+              "Stop keeping drink bottles in the break room"
             ],
             "answer": "B",
             "kind": "detail",
@@ -403,7 +403,7 @@
               "The hours of the laundry room",
               "The days when trash is picked up",
               "The place where residents can park",
-              "The ways in which rent can be paid"
+              "The ways that rent can be paid"
             ],
             "answer": "C",
             "kind": "negative",
@@ -464,7 +464,7 @@
             "q": "What is the main idea of the passage?",
             "options": [
               "Antibiotics should be replaced by treatments that do not harm gut bacteria.",
-              "Most bacteria in the body are helpful partners, but the balance can be upset.",
+              "Many bacteria in the body are helpful partners, but the balance can be upset.",
               "Scientists once misjudged bacteria because they had no means of counting them.",
               "The immune system depends entirely on vitamins made in the intestine."
             ],
@@ -477,13 +477,13 @@
             "q": "The word \"indispensable\" in the passage is closest in meaning to",
             "options": [
               "essential",
-              "invisible",
-              "widespread",
-              "adaptable"
+              "unseen",
+              "commonplace",
+              "replaceable"
             ],
             "answer": "A",
             "kind": "vocabulary",
-            "why": "Something indispensable cannot be done without; the next paragraph lists tasks that only these bacteria perform.",
+            "why": "Something indispensable cannot be done without; the next paragraph lists tasks 'that human cells cannot' do.",
             "number": 47
           },
           {
@@ -578,7 +578,7 @@
         "voice": "F-US",
         "prompt": "How come the seminar room is locked?",
         "options": [
-          "By pressing the green button.",
+          "By pressing the green button outside.",
           "The cleaners are still in there, I think.",
           "It comes with two keys.",
           "At the end of the corridor."
@@ -609,7 +609,7 @@
           "They came out of the lab together.",
           "In the main hall, I believe.",
           "Not until the end of next week, apparently.",
-          "There were four of us in the group."
+          "There were four students in the group."
         ],
         "answer": "C",
         "why": "'When' needs a time. B gives a place and D a number.",
@@ -662,7 +662,7 @@
         "voice": "F-US",
         "prompt": "Why don't you run your idea by the rest of the team first?",
         "options": [
-          "Because I ran out of time yesterday.",
+          "Because I simply ran out of time yesterday.",
           "I usually run before breakfast.",
           "They finished first in the relay.",
           "Good point. I'll raise it at Monday's meeting."
@@ -1188,7 +1188,7 @@
         "voice": "M-UK",
         "prompt": "Can you show me how to use this photocopier?",
         "options": [
-          "It's next to the window.",
+          "It's right next to the window.",
           "Ten copies, please.",
           "No, I didn't see the show.",
           "Sure. First, put your paper here."
@@ -1233,7 +1233,7 @@
           "Congratulations! That's great news.",
           "I'll drive you to school.",
           "Yes, please pass the salt.",
-          "It starts at nine o'clock."
+          "It starts at nine o'clock sharp."
         ],
         "answer": "A",
         "why": "The natural reply to good news is to congratulate the speaker.",
@@ -1260,7 +1260,7 @@
         "options": [
           "It's a brown coat.",
           "Because the heater isn't working.",
-          "I bought it last winter.",
+          "My mom bought it last winter.",
           "Yes, I am."
         ],
         "answer": "B",
@@ -1364,8 +1364,8 @@
             "q": "What does the speaker ask visitors not to do?",
             "options": [
               "Take photos of the penguins",
-              "Knock on the window",
-              "Ask the keepers questions",
+              "Knock on the glass window",
+              "Ask the zookeepers questions",
               "Bring ice cream to the pool"
             ],
             "answer": "B",
@@ -1397,10 +1397,10 @@
           {
             "q": "Where should the students wait for the bus?",
             "options": [
-              "In the library",
-              "In the school office",
+              "In the school library",
+              "Inside the school office",
               "At the bus stop outside",
-              "In their classroom"
+              "In their own classrooms"
             ],
             "answer": "A",
             "kind": "detail",
@@ -1451,7 +1451,7 @@
         "prompt": "From what I hear, the editor wasn't exactly over the moon about our article.",
         "options": [
           "Yes, I heard the whole concert this morning.",
-          "The moon was really bright last night.",
+          "The moon was really bright and full last night.",
           "No, she wants us to cut it by a third.",
           "The article is on the shared drive."
         ],
@@ -1466,7 +1466,7 @@
         "options": [
           "Typical. I suppose we'll be here till midnight.",
           "Yes, I finished early as well.",
-          "The waiter will be with us in a moment.",
+          "The waiter will be with us in just a moment.",
           "That's far too much for me."
         ],
         "answer": "A",
@@ -1478,7 +1478,7 @@
         "voice": "M-AU",
         "prompt": "You couldn't put in a good word for me with Professor Thackeray, could you?",
         "options": [
-          "I couldn't think of the right word either.",
+          "I couldn't find the right word either.",
           "Yes, she writes extremely well.",
           "No, I put it back on her desk.",
           "I'd be glad to. I'm seeing her on Friday."
@@ -1536,10 +1536,10 @@
           {
             "q": "What does the woman imply about the man's weekly reports?",
             "options": [
-              "She would rather receive them on Mondays.",
+              "She would rather get them on Mondays.",
               "He has been handing them in late.",
-              "They are too rough to show the director.",
-              "He should spend his weekends improving them."
+              "They are too rough for the director.",
+              "He should improve them on weekends."
             ],
             "answer": "B",
             "kind": "inference",
@@ -1691,7 +1691,7 @@
             "q": "What can be inferred about animals without hard parts, such as jellyfish?",
             "options": [
               "They did not exist until fairly recent times.",
-              "They decay more slowly than animals with shells.",
+              "They decay more slowly than animals with hard shells.",
               "They are poorly represented among known fossils.",
               "They were usually buried faster than other animals."
             ],
@@ -1810,8 +1810,7 @@
         "answer": "New software is being installed on all the machines.",
         "chips": [
           "is being",
-          "installed",
-          "on",
+          "installed on",
           "all",
           "the machines"
         ],
@@ -1819,11 +1818,10 @@
         "prefix": "New software",
         "number": 5,
         "display": [
-          "on",
-          "all",
-          "installed",
           "the machines",
-          "is being"
+          "installed on",
+          "is being",
+          "all"
         ]
       },
       {

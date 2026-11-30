@@ -1,0 +1,1166 @@
+{
+ "test": 4,
+ "source": "IELTS Listening pack, test 41",
+ "parts": [
+  {
+   "part": 1,
+   "title": "Harbour cruise enquiry",
+   "skill": "Table completion · Note completion",
+   "intro": "You will hear a tourist asking about cruises around the harbour.",
+   "audio": {
+    "from": 0,
+    "seconds": 242.81,
+    "sha256": "e32d434e6305f334ec2b2779947e84530d6f0fce9ba9cba3e89ae52399efeee7"
+   },
+   "lines": [
+    {
+     "t": 0,
+     "e": 8.06,
+     "speaker": "Narrator",
+     "text": "You will hear a tourist asking about cruises around the harbour. First, look at questions 1 to 7."
+    },
+    {
+     "t": 28.45,
+     "e": 34.41,
+     "speaker": "Narrator",
+     "text": "Now listen to the first part of the conversation and complete questions 1 to 7 on the table."
+    },
+    {
+     "t": 43.17,
+     "e": 45.83,
+     "speaker": "Receptionist",
+     "text": "Good morning, Blue Harbour Cruises. How can I help you?"
+    },
+    {
+     "t": 46.05,
+     "e": 51.21,
+     "speaker": "Tourist",
+     "text": "Oh, um, good morning. Um, can you tell me something about the different cruises you run?"
+    },
+    {
+     "t": 51.73,
+     "e": 56.57,
+     "speaker": "Receptionist",
+     "text": "Well, we run three cruises every day, each offering something slightly different."
+    },
+    {
+     "t": 56.93,
+     "e": 60.59,
+     "speaker": "Tourist",
+     "text": "Oh, let me just get a pencil so I can make a note of this. Right."
+    },
+    {
+     "t": 61.54,
+     "e": 68.16,
+     "speaker": "Receptionist",
+     "text": "Firstly, there's the Highlight Cruise, then we do the Noon Cruise, and we also have our Coffee Cruise."
+    },
+    {
+     "t": 68.62,
+     "e": 73.1,
+     "speaker": "Tourist",
+     "text": "Hmm. Could you tell me a bit about them? When they leave, how often, that sort of thing?"
+    },
+    {
+     "t": 73.52,
+     "e": 82.32,
+     "speaker": "Receptionist",
+     "text": "Well, the Highlight Cruise is $16 per person, and that leaves at 9.30 every morning and takes two hours to go around the harbour."
+    },
+    {
+     "t": 83.14,
+     "e": 86.94,
+     "speaker": "Tourist",
+     "text": "Right, 9.30. And do you get coffee or refreshments?"
+    },
+    {
+     "t": 87.16,
+     "e": 94.64,
+     "speaker": "Receptionist",
+     "text": "No, but there's a kiosk on board where you can buy drinks and snacks. And we do provide everyone with a free souvenir postcard."
+    },
+    {
+     "t": 94.9,
+     "e": 95.34,
+     "speaker": "Tourist",
+     "text": "Right."
+    },
+    {
+     "t": 95.86,
+     "e": 106.63,
+     "speaker": "Receptionist",
+     "text": "And then there's our Noon Cruise at $42 per person. This is more expensive, but of course it takes longer, and for that price you get a three-course lunch."
+    },
+    {
+     "t": 106.83,
+     "e": 109.33,
+     "speaker": "Tourist",
+     "text": "Oh, that sounds good. And what about the last one?"
+    },
+    {
+     "t": 109.69,
+     "e": 115.65,
+     "speaker": "Receptionist",
+     "text": "That's the Coffee Cruise. Well, that's $25 each. It takes two and a half hours."
+    },
+    {
+     "t": 116.05,
+     "e": 116.87,
+     "speaker": "Tourist",
+     "text": "When does that leave?"
+    },
+    {
+     "t": 117.19,
+     "e": 118.75,
+     "speaker": "Receptionist",
+     "text": "At a quarter past two daily."
+    },
+    {
+     "t": 119.37,
+     "e": 121.23,
+     "speaker": "Tourist",
+     "text": "And presumably the coffee is included?"
+    },
+    {
+     "t": 121.57,
+     "e": 124.73,
+     "speaker": "Receptionist",
+     "text": "Yes, and sandwiches are served free of charge."
+    },
+    {
+     "t": 128.33,
+     "e": 131.97,
+     "speaker": "Narrator",
+     "text": "Now you have some time to look at questions 8 to 10."
+    },
+    {
+     "t": 150.37,
+     "e": 154.81,
+     "speaker": "Narrator",
+     "text": "As you listen to the rest of the conversation, answer questions 8 to 10."
+    },
+    {
+     "t": 159.59,
+     "e": 165.65,
+     "speaker": "Tourist",
+     "text": "A coffee cruise would suit us best, as lunch is included at the hotel. Can I book for two people for tomorrow, please?"
+    },
+    {
+     "t": 166.21,
+     "e": 171.79,
+     "speaker": "Receptionist",
+     "text": "No need to book. Just be down at the quay at two o'clock. All our cruises depart from jetty number two."
+    },
+    {
+     "t": 172.09,
+     "e": 173.33,
+     "speaker": "Tourist",
+     "text": "Can you tell me where that is exactly?"
+    },
+    {
+     "t": 173.65,
+     "e": 178.57,
+     "speaker": "Receptionist",
+     "text": "Yes. Number two jetty is opposite the shops. It's clearly signposted."
+    },
+    {
+     "t": 178.67,
+     "e": 182.01,
+     "speaker": "Tourist",
+     "text": "Right. And can you tell me, is there a commentary?"
+    },
+    {
+     "t": 182.51,
+     "e": 185.17,
+     "speaker": "Receptionist",
+     "text": "Yes, there's a commentary on all the cruises."
+    },
+    {
+     "t": 185.47,
+     "e": 190.21,
+     "speaker": "Tourist",
+     "text": "Is it possible to listen to the commentary in Japanese? My friend doesn't speak much English."
+    },
+    {
+     "t": 190.69,
+     "e": 197.01,
+     "speaker": "Receptionist",
+     "text": "It's in English only, I'm afraid. But the two guides usually speak some Japanese, so she'll be able to ask questions."
+    },
+    {
+     "t": 197.25,
+     "e": 197.81,
+     "speaker": "Tourist",
+     "text": "Oh, fine."
+    },
+    {
+     "t": 198.37,
+     "e": 208.57,
+     "speaker": "Receptionist",
+     "text": "Oh, and one other thing. I should just mention that it gets extremely hot on the upper deck at this time of year, so it's a good idea to wear a hat. Otherwise, you could get quite badly sunburned."
+    },
+    {
+     "t": 208.57,
+     "e": 211.11,
+     "speaker": "Tourist",
+     "text": "Right, I'll remember that. Thanks very much."
+    },
+    {
+     "t": 218.85,
+     "e": 223.79,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 1. You now have half a minute to check your answers."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the table below.",
+     "limit": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+     "heading": "HARBOUR CRUISES",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Name of cruise: Highlight Cruise · Noon Cruise · ______ Cruise",
+       "answers": [
+        "Coffee"
+       ],
+       "evidence": "and we also have our Coffee Cruise"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Highlight Cruise ($16 per person) — departure time: ______",
+       "answers": [
+        "9.30",
+        "9:30",
+        "9.30 am",
+        "9:30 am",
+        "half past nine"
+       ],
+       "evidence": "that leaves at 9.30 every morning"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Highlight Cruise — included in the price: ______",
+       "answers": [
+        "postcard",
+        "a postcard",
+        "souvenir postcard",
+        "a souvenir postcard",
+        "free souvenir postcard",
+        "free postcard"
+       ],
+       "evidence": "with a free souvenir postcard"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Noon Cruise — price per person: ______",
+       "answers": [
+        "$42",
+        "42 dollars",
+        "forty-two dollars",
+        "forty two dollars",
+        "fortytwo dollars"
+       ],
+       "evidence": "Noon Cruise at $42 per person"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Noon Cruise — included in the price: ______",
+       "answers": [
+        "lunch",
+        "three-course lunch",
+        "three course lunch",
+        "threecourse lunch",
+        "a three-course lunch",
+        "a threecourse lunch",
+        "3-course lunch"
+       ],
+       "evidence": "for that price you get a three-course lunch"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Third cruise ($25 per person) — departure time: ______",
+       "answers": [
+        "2.15",
+        "2:15",
+        "2.15 pm",
+        "2:15 pm",
+        "quarter past two"
+       ],
+       "evidence": "At a quarter past two daily."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Third cruise — included in the price: coffee and ______",
+       "answers": [
+        "sandwiches"
+       ],
+       "evidence": "sandwiches are served free of charge"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the notes below.",
+     "limit": "Write NO MORE THAN THREE WORDS for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Jetty No. 2 is situated ______.",
+       "answers": [
+        "opposite the shops",
+        "opposite shops"
+       ],
+       "evidence": "Number two jetty is opposite the shops."
+      },
+      {
+       "kind": "gap",
+       "prompt": "The commentary is in ______.",
+       "answers": [
+        "English only",
+        "English"
+       ],
+       "evidence": "It's in English only, I'm afraid."
+      },
+      {
+       "kind": "gap",
+       "prompt": "The lady recommends that they ______.",
+       "answers": [
+        "wear a hat",
+        "wear hats"
+       ],
+       "evidence": "it's a good idea to wear a hat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Preparing for a job interview",
+   "skill": "Table completion · Note completion",
+   "intro": "You will hear an extract from a talk about employment interviews.",
+   "audio": {
+    "from": 242.81,
+    "seconds": 411.39,
+    "sha256": "3168e934864452f78bd2b9ca4e9afe5a10f404f97ddb4debc8d3c8b28be62f49"
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "e": 10.42,
+     "speaker": "Narrator",
+     "text": "You will hear an extract from a talk about employment interviews. First, you have some time to look at questions 11 to 14."
+    },
+    {
+     "t": 30.28,
+     "e": 34.04,
+     "speaker": "Narrator",
+     "text": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+     "t": 35.54,
+     "e": 51.06,
+     "speaker": "Presenter",
+     "text": "Today I have with me Sandy Richardson of the Local Workforce Center, and she'll be talking about that critical step towards the goal of employment, the interview. Sandy, what is an interview for and what's the best way to approach it?"
+    },
+    {
+     "t": 51.4,
+     "e": 71.52,
+     "speaker": "Sandy",
+     "text": "A job interview is simply a meeting between you and a potential employer to discuss your qualifications and see if there is a fit. The employer wants to verify what they know about you and talk about your qualifications. If you have been called for an interview, you can assume that the employer is interested in you."
+    },
+    {
+     "t": 71.92,
+     "e": 87.96,
+     "speaker": "Sandy",
+     "text": "The employer has a need that you may be able to meet, so it's your goal to identify that need and convince the employer that you're the one for the job. As everyone knows, interviews can be stressful, but when you're well prepared, there's no reason to panic."
+    },
+    {
+     "t": 88.75,
+     "e": 114.97,
+     "speaker": "Sandy",
+     "text": "Preparation is the key to success in a job search, and you can begin by collecting together all the documents you may need for the interview, such as extra copies of your resume, lists of references, and letters of recommendation. You could also take some work samples, selecting from what you have designed, drawn, or written, for instance, and make sure you have a pen and pad of paper for taking notes."
+    },
+    {
+     "t": 115.97,
+     "e": 125.79,
+     "speaker": "Sandy",
+     "text": "The next step is to find out about the post. The more you know about the job, the employer, and the industry, the better prepared you will be to target your qualifications."
+    },
+    {
+     "t": 127.18,
+     "e": 142.16,
+     "speaker": "Sandy",
+     "text": "Always request a job description from the employer and research employer profiles at the Chamber of Commerce or local library. You could also try to network with people who work for the company or with employees of companies associated with it."
+    },
+    {
+     "t": 142.62,
+     "e": 156.91,
+     "speaker": "Sandy",
+     "text": "The next step is to match your qualifications to the requirements of the job. A good approach is to write out your qualifications along with the job requirements. Think about some standard interview questions and how you might respond."
+    },
+    {
+     "t": 157.51,
+     "e": 173.79,
+     "speaker": "Sandy",
+     "text": "Most questions are designed to find out more about you, your qualifications, or to test your reactions in a given situation. If you don't have any experience or skills in a required area, think about how you might compensate for those deficiencies."
+    },
+    {
+     "t": 177.29,
+     "e": 182.89,
+     "speaker": "Narrator",
+     "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+     "t": 213.29,
+     "e": 216.83,
+     "speaker": "Narrator",
+     "text": "Now listen and answer questions 15 to 20."
+    },
+    {
+     "t": 218.05,
+     "e": 235.79,
+     "speaker": "Sandy",
+     "text": "During an interview, it's important that you be yourself. Get a good night's sleep and plan your travel to be there in plenty of time so that you're not arriving out of breath with 30 seconds to spare. Don't, though, present yourself for the interview too early, 10 minutes at most."
+    },
+    {
+     "t": 236.88,
+     "e": 251.24,
+     "speaker": "Sandy",
+     "text": "In the interview, listen carefully to each question asked. Take your time in responding and make sure your answers are positive. It's important to express a good attitude and show that you're willing to work, eager to learn, and are flexible."
+    },
+    {
+     "t": 251.88,
+     "e": 263.1,
+     "speaker": "Sandy",
+     "text": "If you are unsure of a question, don't be afraid to ask for clarification. In fact, it's sometimes a good strategy to close a response with a question for the interviewer."
+    },
+    {
+     "t": 263.2,
+     "e": 287.78,
+     "speaker": "Sandy",
+     "text": "In general, focus on your qualifications and look for opportunities to personalize the interview. Briefly answer questions with examples of how you responded in comparable situations, from either your life or previous job experiences. Something you should avoid are yes or no responses to questions. But don't dwell too long on non-job-related topics."
+    },
+    {
+     "t": 288.4,
+     "e": 306.69,
+     "speaker": "Sandy",
+     "text": "Use caution if you are questioned about your salary requirements. The best strategy is to avoid the question until you have been offered a job. Questions about salary asked before there is a job offer are usually screening questions that may eliminate you from consideration, so be warned."
+    },
+    {
+     "t": 307.29,
+     "e": 320.03,
+     "speaker": "Sandy",
+     "text": "On the other hand, it isn't inappropriate to show your enthusiasm if your first impressions of the interview and of the employer are good ones. So, if the job sounds like what you are looking for, say so."
+    },
+    {
+     "t": 321.04,
+     "e": 338.9,
+     "speaker": "Sandy",
+     "text": "Keep in mind that the interview is not over when you are asked if you have any questions. Come prepared to ask a couple of specific questions that, again, show your knowledge and interest in the job. Close the interview in the same friendly, positive manner in which you started."
+    },
+    {
+     "t": 339.42,
+     "e": 343.96,
+     "speaker": "Sandy",
+     "text": "When the interview is over, leave promptly. Don't overstay your time."
+    },
+    {
+     "t": 345,
+     "e": 357.78,
+     "speaker": "Sandy",
+     "text": "Think about the interview and learn from the experience. Evaluate the success and failures. The more you learn from the interview, the easier the next one will become. You'll become much more confident."
+    },
+    {
+     "t": 358.36,
+     "e": 373.42,
+     "speaker": "Sandy",
+     "text": "To close, here are a few more tips. First, maintain good eye contact throughout the interview and be aware of nonverbal body language. Second, dress a step above what you would wear on the job."
+    },
+    {
+     "t": 373.6,
+     "e": 388.08,
+     "speaker": "Sandy",
+     "text": "Go to the hairdressers, have a shave, etc. Remember that your appearance is a key indicator of whether you have the right attitude, so it can pay to give some thought to how you look. And finally, don't be a clock watcher."
+    },
+    {
+     "t": 388.72,
+     "e": 390.72,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 2."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the table below.",
+     "limit": "Write NO MORE THAN THREE WORDS for each answer.",
+     "heading": "PREPARING FOR THE INTERVIEW",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Step 1: Prepare things to take — gather all documents, e.g. copies of your resume; choose ______, e.g. designs, drawings, written work; take a pen and paper for notes",
+       "answers": [
+        "work samples",
+        "some work samples"
+       ],
+       "evidence": "You could also take some work samples"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step 2: Find out about the post — ask the firm for a ______; see profiles at the Chamber of Commerce or library",
+       "answers": [
+        "job description"
+       ],
+       "evidence": "Always request a job description from the employer"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step 2: Find out about the post — network with ______ of this or related firms",
+       "answers": [
+        "employees"
+       ],
+       "evidence": "or with employees of companies associated with it"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step 3: Match yourself to the job — compare your qualifications with what is required; imagine likely questions and your answers; decide how to make up for a lack of ______ in a required area",
+       "answers": [
+        "experience or skills",
+        "skills or experience",
+        "experience",
+        "skills"
+       ],
+       "evidence": "If you don't have any experience or skills in a required area"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the notes below.",
+     "limit": "Write NO MORE THAN THREE WORDS for each answer.",
+     "heading": "AT THE INTERVIEW",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Arrive no more than ______ before the time of the interview.",
+       "answers": [
+        "ten minutes",
+        "10 minutes"
+       ],
+       "evidence": "too early, 10 minutes at most"
+      },
+      {
+       "kind": "gap",
+       "prompt": "After you hear the question, you can ______ before you reply.",
+       "answers": [
+        "take your time"
+       ],
+       "evidence": "Take your time in responding"
+      },
+      {
+       "kind": "gap",
+       "prompt": "You can ______ if you don't understand what they are asking you.",
+       "answers": [
+        "ask for clarification"
+       ],
+       "evidence": "don't be afraid to ask for clarification"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Wait for them to offer you the job before you say what ______ you want.",
+       "answers": [
+        "salary"
+       ],
+       "evidence": "questioned about your salary requirements"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Learning from the experience will make you more ______ in future interviews.",
+       "answers": [
+        "confident"
+       ],
+       "evidence": "You'll become much more confident."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Think about your ______ — it shows whether you have the right attitude.",
+       "answers": [
+        "appearance"
+       ],
+       "evidence": "your appearance is a key indicator of whether you have the right attitude"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Weather and mood project",
+   "skill": "Sentence completion · Matching · Choose THREE letters",
+   "intro": "You will hear two university students, Phil and Stella, talking to their tutor about their research project.",
+   "audio": {
+    "from": 654.2,
+    "seconds": 456.87,
+    "sha256": "7c383df370bdbef7df41bbcb040cd619b0d9e6df60d628ede08e5f319a948fe1"
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "e": 3.58,
+     "speaker": "Narrator",
+     "text": "Now turn to Section 3 on page 69."
+    },
+    {
+     "t": 9.04,
+     "e": 25.4,
+     "speaker": "Narrator",
+     "text": "Section 3. You will hear two university students, Phil and Stella, talking to their tutor about their research project. First, you have some time to look at questions 21 to 27 on pages 69 and 70."
+    },
+    {
+     "t": 46.61,
+     "e": 50.89,
+     "speaker": "Narrator",
+     "text": "Now listen carefully and answer questions 21 to 27."
+    },
+    {
+     "t": 53.93,
+     "e": 71.88,
+     "speaker": "Tutor",
+     "text": "Come in. Ah, yes, Stella. Is Phil there too? Good. Come on in. OK, so you're here to discuss your research projects. Have you decided what to focus on? You were thinking of something about the causes of mood changes, weren't you?"
+    },
+    {
+     "t": 72.16,
+     "e": 83.84,
+     "speaker": "Stella",
+     "text": "Yes, but the last time we saw you, you suggested we narrowed it down to either the effects of weather or urban environment. So we've decided to focus on the effects of weather."
+    },
+    {
+     "t": 84.18,
+     "e": 89.24,
+     "speaker": "Tutor",
+     "text": "Right. That's more manageable. So your goal is, Phil?"
+    },
+    {
+     "t": 90.03,
+     "e": 96.87,
+     "speaker": "Phil",
+     "text": "To prove the hypothesis, no, to investigate the hypothesis that the weather has an effect on a person's mood."
+    },
+    {
+     "t": 97.05,
+     "e": 100.71,
+     "speaker": "Tutor",
+     "text": "Good. And what's your thesis, Stella?"
+    },
+    {
+     "t": 101.09,
+     "e": 110.79,
+     "speaker": "Stella",
+     "text": "Well, our thesis is that in general, when the weather's good, it has a positive effect on a person's mood, and bad weather has a negative effect."
+    },
+    {
+     "t": 111.73,
+     "e": 117.73,
+     "speaker": "Tutor",
+     "text": "Can you define your terms here? For example, what do you mean by good and bad?"
+    },
+    {
+     "t": 118.03,
+     "e": 125.37,
+     "speaker": "Phil",
+     "text": "OK. Well, good would be sunny, warm weather, and bad would be when it's cold and cloudy or raining."
+    },
+    {
+     "t": 125.71,
+     "e": 131.29,
+     "speaker": "Tutor",
+     "text": "And how would you define an effect on a person's mood? What would you be looking to find?"
+    },
+    {
+     "t": 131.59,
+     "e": 133.85,
+     "speaker": "Phil",
+     "text": "An effect on the way a person feels."
+    },
+    {
+     "t": 135.6,
+     "e": 142.54,
+     "speaker": "Stella",
+     "text": "A change in the way they feel, like from feeling happy and optimistic to sad and depressed."
+    },
+    {
+     "t": 143.58,
+     "e": 147.52,
+     "speaker": "Tutor",
+     "text": "Right. And what sort of weather variables will you be looking at?"
+    },
+    {
+     "t": 147.76,
+     "e": 156.32,
+     "speaker": "Phil",
+     "text": "Oh, sunshine, temperature, cloudiness, precipitation, among others. It'll depend a bit on what the weather's like when we do the survey."
+    },
+    {
+     "t": 156.88,
+     "e": 166.56,
+     "speaker": "Tutor",
+     "text": "Fine. We'll talk about that in a minute. But first, what about background reading? I gave you some suggestions. Did you manage to read any of it?"
+    },
+    {
+     "t": 166.74,
+     "e": 188.11,
+     "speaker": "Stella",
+     "text": "Yes. We read the Ross Vickers article, the one comparing the groups of American Marines training in summer and winter. That's quite relevant to our study. It was interesting because the Marines who were training in the cold winter conditions tried to cheer themselves up by thinking of warm places, but it didn't really work."
+    },
+    {
+     "t": 188.45,
+     "e": 195.09,
+     "speaker": "Phil",
+     "text": "Yes, they were trying to force themselves to have a positive mental outlook, but in fact it had the opposite effect."
+    },
+    {
+     "t": 198.16,
+     "e": 227.01,
+     "speaker": "Stella",
+     "text": "And we found some more research by someone who wasn't on the reading list you gave us, George Whitebourne. He compared people living in three countries with very different climatic conditions. Actually, he looked at several things, not just the weather, but he found some people's reactions to bad weather were much worse than others, and it was linked to how stressed they were generally. The weather on its own didn't have such a significant effect on mood."
+    },
+    {
+     "t": 227.5,
+     "e": 229.8,
+     "speaker": "Phil",
+     "text": "And we looked at a paper by Haver..."
+    },
+    {
+     "t": 229.8,
+     "e": 230.16,
+     "speaker": "Stella",
+     "text": "Haverton."
+    },
+    {
+     "t": 230.38,
+     "e": 253.09,
+     "speaker": "Phil",
+     "text": "Yeah. He broke weather up into about 15 or 16 categories and did qualitative and quantitative research. He found that humans respond to conditions in the weather with immediate responses, such as fear or amazement. But these responses can also be linked to associations from their earlier life, such as a particular happy or sad event."
+    },
+    {
+     "t": 253.53,
+     "e": 255.97,
+     "speaker": "Tutor",
+     "text": "Did you have a look at Stanfield's work?"
+    },
+    {
+     "t": 256.21,
+     "e": 263.33,
+     "speaker": "Stella",
+     "text": "Yes. It was interesting because the type of questions he asked was similar to what we were planning to use in our survey."
+    },
+    {
+     "t": 263.81,
+     "e": 264.23,
+     "speaker": "Tutor",
+     "text": "Yes."
+    },
+    {
+     "t": 264.57,
+     "e": 280.63,
+     "speaker": "Stella",
+     "text": "He asked people how they were feeling on days with good and bad weather. He found the biggest factor seemed to be the humidity. Moods were most negative on days with a lot of rainfall. Long periods without sunshine had some effect, but nothing like as much."
+    },
+    {
+     "t": 280.95,
+     "e": 284.21,
+     "speaker": "Tutor",
+     "text": "Hmm. That could be quite a useful model for your project."
+    },
+    {
+     "t": 284.47,
+     "e": 291.49,
+     "speaker": "Phil",
+     "text": "Yes, we thought so too, although we can't continue our survey for as long as he did. He did his over a six-month period."
+    },
+    {
+     "t": 294.57,
+     "e": 299.89,
+     "speaker": "Narrator",
+     "text": "You now have some time to look at questions 28 to 30 on page 70."
+    },
+    {
+     "t": 320.37,
+     "e": 323.89,
+     "speaker": "Narrator",
+     "text": "Now listen and answer questions 28 to 30."
+    },
+    {
+     "t": 326.77,
+     "e": 331.43,
+     "speaker": "Tutor",
+     "text": "Right. Well, you've made quite a good start. So, where are you going from here?"
+    },
+    {
+     "t": 331.71,
+     "e": 343.57,
+     "speaker": "Phil",
+     "text": "Well, we've already made the questionnaire we're going to use for the survey. It's quite short, just eight questions. We're aiming to survey 20 people over a period of three months from October to December."
+    },
+    {
+     "t": 344.27,
+     "e": 360.37,
+     "speaker": "Stella",
+     "text": "We can't specify the actual dates yet because it depends on the weather. We want to do the survey on days with a range of different weather conditions. And we'll just be working on campus, so our data will only be statistically sound for the student population here."
+    },
+    {
+     "t": 360.79,
+     "e": 368.09,
+     "speaker": "Tutor",
+     "text": "That's OK. Have you thought how you'll determine what will constitute each aspect of weather? And how many you're looking at?"
+    },
+    {
+     "t": 368.29,
+     "e": 369.77,
+     "speaker": "Stella",
+     "text": "We decided on four."
+    },
+    {
+     "t": 370.23,
+     "e": 385.87,
+     "speaker": "Phil",
+     "text": "The amount of sunshine, cloudiness, temperature and precipitation. We thought we might use the internet to get data on weather conditions on the days we do the survey, but we haven't found the information we need, so we might have to measure it ourselves. We'll see."
+    },
+    {
+     "t": 386.38,
+     "e": 410.84,
+     "speaker": "Stella",
+     "text": "Then we've got to analyse the results, and we'll do that using a spreadsheet, giving numeric values to answers. And then, of course, we have to present our findings to the class, and we want to make it quite an interactive session. We want to involve the class in some way in the presentation. Maybe by trying to create different climatic conditions in the classroom, but we're still thinking about it."
+    },
+    {
+     "t": 411,
+     "e": 419.18,
+     "speaker": "Tutor",
+     "text": "I see. Well, that sounds as if you're on the right lines. Now, what I'd suggest that you think about..."
+    },
+    {
+     "t": 422.19,
+     "e": 427.11,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 3. You now have half a minute to check your answers."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the sentences below.",
+     "limit": "Write NO MORE THAN THREE WORDS for each answer.",
+     "heading": "EFFECTS OF WEATHER ON MOOD",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Phil and Stella's goal is to ______ the hypothesis that weather has an effect on a person's mood.",
+       "answers": [
+        "investigate"
+       ],
+       "evidence": "to investigate the hypothesis that the weather has an effect"
+      },
+      {
+       "kind": "gap",
+       "prompt": "They expect to find that 'good' weather (weather which is ______) has a positive effect on a person's mood.",
+       "answers": [
+        "sunny and warm",
+        "warm and sunny",
+        "sunny, warm"
+       ],
+       "evidence": "good would be sunny, warm weather"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Stella defines 'effect on mood' as a ______ in the way a person feels.",
+       "answers": [
+        "change"
+       ],
+       "evidence": "A change in the way they feel"
+      }
+     ]
+    },
+    {
+     "instruction": "What information was given by each writer? Choose your answers from the box, A–F.",
+     "options": [
+      "the benefits of moving to a warmer environment",
+      "the type of weather with the worst effect on mood",
+      "how past events affect attitudes to weather",
+      "the important effect of stress on mood",
+      "the importance of the effect of hours of sunshine on mood",
+      "psychological problems due to having to cope with bad weather"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Vickers",
+       "answer": 5,
+       "evidence": "but in fact it had the opposite effect"
+      },
+      {
+       "kind": "match",
+       "prompt": "Whitebourne",
+       "answer": 3,
+       "evidence": "it was linked to how stressed they were generally"
+      },
+      {
+       "kind": "match",
+       "prompt": "Haverton",
+       "answer": 2,
+       "evidence": "linked to associations from their earlier life, such as a particular happy or sad event"
+      },
+      {
+       "kind": "match",
+       "prompt": "Stanfield",
+       "answer": 1,
+       "evidence": "Moods were most negative on days with a lot of rainfall."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose THREE letters, A–H.",
+     "questions": [
+      {
+       "kind": "multi",
+       "prompt": "Which THREE things do Phil and Stella still have to decide on?",
+       "options": [
+        "how to analyse their results",
+        "their methods of presentation",
+        "the design of their questionnaire",
+        "the location of their survey",
+        "weather variables to be measured",
+        "the dates of their survey",
+        "the size of their survey",
+        "the source of data on weather variables"
+       ],
+       "answers": [
+        1,
+        5,
+        7
+       ],
+       "evidence": [
+        "but we're still thinking about it",
+        "We can't specify the actual dates yet because it depends on the weather.",
+        "so we might have to measure it ourselves"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The six-term school year",
+   "skill": "Multiple choice · Summary completion",
+   "intro": "You will hear part of a lecture about the school calendar.",
+   "audio": {
+    "from": 1111.07,
+    "seconds": 239.17,
+    "sha256": "246fc300c7bc2e6ddd07738f4a08ec60fcbe23cfb82688f620effeb4f89a83f9"
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "e": 1.26,
+     "speaker": "Narrator",
+     "text": "Exam Listening."
+    },
+    {
+     "t": 1.86,
+     "e": 12.28,
+     "speaker": "Narrator",
+     "text": "Section 4. You will hear part of a lecture about the school calendar. Listen carefully and answer questions 31 to 40."
+    },
+    {
+     "t": 13.9,
+     "e": 27.22,
+     "speaker": "Lecturer",
+     "text": "So, having seen that the six-term system has passed the test of cost-effectiveness, we can move on to the educational aspects of this arrangement. Firstly, all the terms would be approximately the same length."
+    },
+    {
+     "t": 27.66,
+     "e": 40.34,
+     "speaker": "Lecturer",
+     "text": "Instead of terms up to 13 weeks, which we have now, there could be a repeating pattern of 7 weeks of term time plus 2 weeks of vacation. This would be repeated 6 times per year."
+    },
+    {
+     "t": 40.74,
+     "e": 54.54,
+     "speaker": "Lecturer",
+     "text": "How does this affect the effectiveness of the educational provision? The most noticeable result would be that the very long summer holiday would be reduced in length. This by-product of the six-term system could be beneficial."
+    },
+    {
+     "t": 54.9,
+     "e": 66.6,
+     "speaker": "Lecturer",
+     "text": "There's plenty of evidence of huge learning loss by pupils during the summer holidays. By learning loss, we mean the amount that pupils forget or lose during a holiday break."
+    },
+    {
+     "t": 67.5,
+     "e": 93.41,
+     "speaker": "Lecturer",
+     "text": "Ashley carried out a number of analyses which showed this conclusively. He investigated 39 studies examining the effects of summer holidays on standardized test scores. His analyses indicated that summer learning loss equaled two weeks to seven weeks of instruction. On average, children's test scores were three weeks lower than when they left school in the previous term."
+    },
+    {
+     "t": 93.95,
+     "e": 119.12,
+     "speaker": "Lecturer",
+     "text": "He also found differences in the learning loss effect according to subject. The subjects he analysed were reading, writing and maths, and he found that the effect was greatest in maths and reading. Furthermore, although all social groups experienced roughly similar learning loss in the field of maths, the studies found that disadvantaged children showed even greater losses in reading skills."
+    },
+    {
+     "t": 119.86,
+     "e": 130.48,
+     "speaker": "Lecturer",
+     "text": "So, the problem of learning loss in traditional schools is clear. However, the results of studies into the six-term system and learning loss are ambiguous."
+    },
+    {
+     "t": 131.4,
+     "e": 153.9,
+     "speaker": "Lecturer",
+     "text": "Marchmont found that pupils in six-term schools maintained their test scores after the shorter holiday period. This is certainly an improvement on the traditional system where, as we have seen, pupils perform worse after the summer break. Benson, however, found no differences between those in traditional schools and on the six-term schedule."
+    },
+    {
+     "t": 155.02,
+     "e": 166.32,
+     "speaker": "Lecturer",
+     "text": "It would seem reasonable that if long holidays result in learning loss, then shorter holidays should result in less learning loss. So, we await the outcome of further studies."
+    },
+    {
+     "t": 167.4,
+     "e": 180.5,
+     "speaker": "Lecturer",
+     "text": "Historically, of course, everyone knows the reason for our system of three terms per year. In days when agriculture was of much greater importance in our working lives, it was essential that the children helped with the harvest."
+    },
+    {
+     "t": 180.98,
+     "e": 195.7,
+     "speaker": "Lecturer",
+     "text": "Later on, this changed, and more people moved into the towns. But then there was a new problem. Before air conditioning, it was very impractical to try to teach children in the summer months. Nowadays, that's no longer a barrier."
+    },
+    {
+     "t": 196.62,
+     "e": 214.26,
+     "speaker": "Lecturer",
+     "text": "One way of providing something different is the summer school. Here, there is a completely different kind of educational provision. Cooper and others investigated 93 summer schools and the results they achieved. They all had a positive effect on learning."
+    },
+    {
+     "t": 215.14,
+     "e": 238.14,
+     "speaker": "Lecturer",
+     "text": "Most summer schools, of course, have small classes, and class size was shown to have a positive effect. Additionally, summer school children usually benefit from a great deal of parental support, not least because payment of fees is involved, and this, as so often, was shown to produce very good outcomes. Results were most impressive, in maths in general."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "How long would terms be under the six-term system?",
+       "options": [
+        "six weeks",
+        "seven weeks",
+        "thirteen weeks"
+       ],
+       "answer": 1,
+       "evidence": "a repeating pattern of 7 weeks of term time plus 2 weeks of vacation"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What would happen to the summer holiday?",
+       "options": [
+        "It would disappear.",
+        "It would be shortened.",
+        "It would be lengthened."
+       ],
+       "answer": 1,
+       "evidence": "the very long summer holiday would be reduced in length"
+      },
+      {
+       "kind": "choice",
+       "prompt": "How much was the average learning loss in the summer?",
+       "options": [
+        "two weeks",
+        "three weeks",
+        "seven weeks"
+       ],
+       "answer": 1,
+       "evidence": "On average, children's test scores were three weeks lower"
+      },
+      {
+       "kind": "choice",
+       "prompt": "In which subject was learning loss greatest among disadvantaged children?",
+       "options": [
+        "maths",
+        "reading",
+        "writing"
+       ],
+       "answer": 1,
+       "evidence": "disadvantaged children showed even greater losses in reading skills"
+      },
+      {
+       "kind": "choice",
+       "prompt": "According to Marchmont's research, in the six-term system pupils performed",
+       "options": [
+        "better than under the existing system.",
+        "worse than under the existing system.",
+        "the same as under the existing system."
+       ],
+       "answer": 0,
+       "evidence": "This is certainly an improvement on the traditional system"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the summary below.",
+     "limit": "Write NO MORE THAN TWO WORDS for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "The school terms that we use originated when many people worked in ______.",
+       "answers": [
+        "agriculture"
+       ],
+       "evidence": "In days when agriculture was of much greater importance"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Also, because of the heat, it was difficult to teach children in July and August before the invention of ______.",
+       "answers": [
+        "air-conditioning",
+        "air conditioning",
+        "airconditioning"
+       ],
+       "evidence": "Before air conditioning, it was very impractical"
+      },
+      {
+       "kind": "gap",
+       "prompt": "A different approach can be provided by the ______.",
+       "answers": [
+        "summer school",
+        "summer schools"
+       ],
+       "evidence": "One way of providing something different is the summer school."
+      },
+      {
+       "kind": "gap",
+       "prompt": "An important factor in the success of these is the small ______.",
+       "answers": [
+        "class size",
+        "class sizes",
+        "classes"
+       ],
+       "evidence": "class size was shown to have a positive effect"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Also, the element of ______ is usually present, which contributes greatly.",
+       "answers": [
+        "parental support"
+       ],
+       "evidence": "usually benefit from a great deal of parental support"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

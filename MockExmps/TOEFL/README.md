@@ -68,6 +68,30 @@ records the audio hashes too.
   loose answer options were rewritten, the others were solver slips against a clear key. Rewritten items were
   checked by the builder but not solved a second time. A
   second blind solve (2026-11-29, Claude Sonnet 5.5 without the key; every Build a Sentence difference in 01-06 came from a sheet that left out the given ending and spare chip, so 07-09 were solved from sheets that show them as the site does): all 1,233 keys stand. Fixed on screen only, no recording changed: a second valid order in 07 Build a Sentence 6 (spare chip now "did"), a refusal-like distractor in 02 Choose a Response 33, a correct reply copied between 02 and 03 (03 Choose a Response 34), loose wording in 02 Listening 47, 04 Listening 36, 07 Read in Daily Life 47 and 09 Listening 16, and Luxembourg's free transport (for everyone; Tallinn's is for residents) in the 01 discussion prompt. Left as is: simplified history in talks (01 sea otters "in the eighteen hundreds"), weekday dates that fit 2025 in form 03 and 2026 elsewhere.
+- Answer lengths (2026-12-01, owner request "if there is fix needed in toefl, fix it"): the option lengths gave keys
+  away. Always picking the longest option scored up to 71 % in a sitting (form 01 Listening; 01, 06, 07, 09 over a
+  third), always the second longest up to 72 % (form 04 Reading; the key trimmed beside one long near miss). The
+  options of 230 of the 783 choice items were re-lengthened (mostly distractors; 18 keys reworded, 2 explanations updated), so no fixed
+  length guess scores over 36 % in any sitting; `build.py` now refuses more (`check_rank_strategies`), and
+  `tests/toefl.test.mjs` checks the site files. Keys, letters, scripts and recordings are unchanged. A key-free
+  re-solve of the 230 items (Claude Sonnet 5.5) matched every key; one distractor it flagged as a possible reply was
+  reworded (09 Listening, lab fees). Also fixed: form 04's dental appointment "Tuesday, June 14" (no year near 2026)
+  is now June 16. A second-word screen of all 360 Complete the Words gaps (dictionary candidates judged in context
+  by Claude Sonnet 5.5) found none.
+- Full re-check (2026-12-01, owner: "check again ... until there is nothing to fix"; Claude Code, Opus 5.5 with
+  Claude Sonnet 5.5 checkers): a key-free solve of all 1,233 items (1,230; the three misses were the solver's
+  grammar or letter-count slips), a keyed review of each whole mock (texts, scripts, keys, explanations, writing
+  and speaking models) and a Harper grammar scan (no real error). Fixed: second valid Build a Sentence orders in
+  05-5 ("You" now given, box "can catch"), 07-7 ("All" given) and 08-5 (box "installed on"); arguable distractors in
+  01 Listening 45, 05 Listening 26 and 09 Listening 22; keys worded more exactly in 03 Reading 49, 08 Reading 29 and
+  46 and 09 Reading 27, a vague option in 03 Reading 31; explanations in 01, 03, 07 and 08; 06 Complete the Words
+  "numerals" (the digits, not numbers, came from India) and "$80 for each ten-week class"; the interview models of
+  04 and 05. Three recordings were remade with their scripts (generator and Whisper check as in
+  [AUDIO.md](AUDIO.md)): 01 phone repair (a dropped phone is not a warranty case; the man now says he did not drop
+  it), 04 Listen and Repeat 3 ("until nine at night"), 06 tour bus ("an hour and fifteen minutes", not "just over an
+  hour"). Every changed item was solved and reviewed again (two more rounds) until nothing was found. Left as is:
+  British and Australian wording from British and Australian voices, "No," agreeing with a negative statement
+  (08 Listening 33), distractors that are unsupported rather than false (04 Reading 24).
 - Short items that several forms had written almost identically (response prompts, Build a Sentence replies) were
   found with a word-overlap scan and rewritten; no pair of forms now shares one.
 - Academic passages, talks and Complete the Words paragraphs were read once by the author of form 01 for factual

@@ -10,7 +10,7 @@ import { MaterialImages, useMaterialPick } from "@/modules/ai-images/client";
 import { ProcessingOverlay } from "@/modules/workspace/processing";
 import { PrintSheet, usePrintSheet } from "@/modules/workspace/print-sheet";
 import {
-  GAP, READING_LIMITS, READING_SAMPLE, READING_TOPIC_IDEAS, TFNG, TOEFL_READING, TOEFL_TOPIC_IDEAS, allQuestions, groupType, matchCount, matchLabel, optionLetter, paragraphLabel,
+  GAP, READING_LIMITS, READING_SAMPLE, READING_TOPIC_IDEAS, TOEFL_READING, TOEFL_TOPIC_IDEAS, allQuestions, groupType, matchCount, matchLabel, optionLetter, paragraphLabel, statementLabels,
   examRetryCount, passageWords, publicGroups, readingCountRange, type PublicGroup, type PublicQuestion, type ReadingAnswer, type ReadingExam, type ReadingGrade,
   type ReadingLanguage, type ResultItem,
 } from "./contracts";
@@ -57,8 +57,8 @@ const COPY: Record<ReadingExam, {
   },
   toefl: {
     title: "TOEFL уншлага", back: "TOEFL уншлага", workshop: "/workspace/workshop?exam=toefl", login: "/login?next=%2Flabs%2Ftoefl-reading",
-    lead: "TOEFL iBT Reading-ийн академик хоёр даалгаврын маягаар: үгийн дутуу үсгийг нөхөх (Complete the Words), академик эх бичвэрийн сонголттой асуулт (Read an Academic Passage). Өөрийн файл, зураг, текст эсвэл сэдвээс дасгал үүсгэж, mock-уудын Reading хэсгийг цаггүй ажиллана.",
-    facts: [["pen", `Complete the Words · ${TOEFL_READING.words} үг`], ["check", "Academic passage · сонголттой асуулт"], ["search", "Нотолгоог текстээс тэмдэглэнэ"]],
+    lead: "TOEFL iBT Reading-ийг жинхэнэ шалгалтын бүтцээр нь ажиллана: Module 1, дүнгээс нь хамаарсан Module 2 (Upper эсвэл Lower), Complete the Words, Read in Daily Life, Read an Academic Passage. Мөн mock-уудын Reading хэсэг, өөрийн файл, зураг, текст эсвэл сэдвээс хийсэн дасгал.",
+    facts: [["clock", "Бүтэн тест · 50 асуулт · 29 минут"], ["pen", `Complete the Words · ${TOEFL_READING.words} үг`], ["search", "Нотолгоог текстээс тэмдэглэнэ"]],
     mocks: "TOEFL iBT mock-уудын Reading хэсэг · цаггүй",
     offer: "Өөрийн нийтлэл, хичээлээс TOEFL дасгал",
     offerText: "Нэвтэрч ороод файл, хуудасны зураг эсвэл текстээ оруулбал AI түүнээс TOEFL маягийн академик эх бичвэр, Complete the Words, асуулт бэлдэнэ. Дасгал, хариулт тань бүртгэлд хадгалагдана.",
@@ -192,11 +192,11 @@ export function OwnPracticeRunner({ own, notice, onState, onRenewed, onBack, bac
     onState={onState} textSize={textSize} onTextSize={saveTextSize} onBack={onBack} backLabel={backLabel} />;
 }
 
-export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lockedSamples = [], lockedHref = "/workspace/plans?exam=ielts", lockedNote = "", initialPractices = [], initialSamples = {}, initialLimit = READING_LIMITS.freePractices, initialUsed, mocks = [] }: {
+export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lockedSamples = [], lockedHref = "/workspace/plans?exam=ielts", lockedNote = "", initialPractices = [], initialSamples = {}, initialLimit = READING_LIMITS.freePractices, initialUsed, mocks = [], tests = null }: {
   /** The format of the student's own practices and the page's words (TOEFL since 2026-11-24); samples are IELTS only. */
   exam?: ReadingExam;
   userKey: string | null;
-  /** The samples this student may open (the first for everyone, all five with the IELTS Workshop plan), with their key. */
+  /** The samples this student may open (the first for everyone, all fifteen with the IELTS Workshop plan), with their key. */
   samples: ReadingSample[];
   /** The other samples as cards only; each links to `lockedHref` (sign-in or plans) and `lockedNote` names the plans. */
   lockedSamples?: LockedSample[];
@@ -204,6 +204,8 @@ export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lock
   lockedNote?: string;
   /** The IELTS mocks' reading, each opening in the lab mock page (2026-11-19). */
   mocks?: LabMock[];
+  /** TOEFL's ten full Reading tests (2026-11-30), drawn by the page above the mocks' reading. */
+  tests?: ReactNode;
   /** A signed-in student's practices and sample progress, read from the account by the page. */
   initialPractices?: SavedPractice[];
   /** How many practices the student's plan keeps (owner rule 2026-11-17: free and Basic 5, Pro 15). */
@@ -365,6 +367,8 @@ export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lock
       </div>
       {lockedSamples.length && lockedNote ? <p className={styles.lockNote}>{lockedNote}</p> : null}
     </section> : null}
+
+    {tests}
 
     {mocks.length ? <section className={styles.section} aria-labelledby="rl-mocks">
       <div className={styles.sectionHead}><h2 id="rl-mocks">Mock-ийн уншлага</h2><span>{copy.mocks}</span></div>
@@ -690,12 +694,13 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
     onState(next);
     saver?.queue(saveBody(next));
   };
-  const answer = (id: string, value: ReadingAnswer | null) => {
+  const answerAll = (values: [id: string, value: ReadingAnswer | null][]) => {
     if (locked) return;
     const answers = { ...state.answers };
-    if (value === null || value === "") delete answers[id]; else answers[id] = value;
+    for (const [id, value] of values) if (value === null || value === "") delete answers[id]; else answers[id] = value;
     change({ ...state, answers });
   };
+  const answer = (id: string, value: ReadingAnswer | null) => answerAll([[id, value]]);
   function startTimer() { setNow(Date.now()); change({ ...state, timerStartedAt: Date.now() }); }
   function stopTimer() { if (window.confirm("Цагийг зогсоох уу? Хариултууд хэвээр үлдэнэ.")) change({ ...state, timerStartedAt: null }); }
   function switchSection(index: number, nextPane = pane) {
@@ -812,7 +817,7 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
         </div> : null}
         {section.groups.map((group, groupIndex) => {
           const { from, to } = ranges[section.groupStart + groupIndex];
-          const choices = group.options && group.labels !== "paragraph" ? group.options : null;
+          const choices = group.options && group.labels !== "paragraph" && !group.pick ? group.options : null;
           return <div key={groupIndex} className={styles.group}>
             <div className={styles.groupHead}>
               <h3 lang="en">{range(from, to)}</h3>
@@ -823,7 +828,12 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
               {group.heading ? <p>{group.heading}</p> : null}
               <ol>{choices.map((option, index) => <li key={index}><b>{matchLabel(group, index)}</b><span>{option}</span></li>)}</ol>
             </div> : group.heading ? <p className={styles.boxTitle} lang="en">{group.heading}</p> : null}
+            {group.figure ? <figure className={styles.figure}>
+              {/* eslint-disable-next-line @next/next/no-img-element -- a small static SVG diagram; there is nothing to optimise. */}
+              <img src={group.figure.src} alt={group.figure.alt} width={group.figure.width} height={group.figure.height} />
+            </figure> : null}
             {group.format === "words" ? <WordsParagraph group={group} numbers={numbers} answers={state.answers} results={results} locked={locked} onAnswer={answer} />
+              : group.pick ? <ol className={styles.list}><PickItem group={group} numbers={numbers} answers={state.answers} results={results} locked={locked} onAnswer={answerAll} onShow={show} /></ol>
               : <ol className={styles.list}>{group.questions.map(question => <QuestionItem key={question.id} question={question} number={numbers.get(question.id) ?? 0} group={group}
                 paragraphs={section.paragraphs.length} value={state.answers[question.id]} result={results.get(question.id)} locked={locked}
                 onAnswer={value => answer(question.id, value)} onShow={() => show(question.id)} />)}</ol>}
@@ -865,7 +875,7 @@ function ReadingPdf({ practice, result, job, onDone }: { practice: RunnerPractic
       <div className="ps-page">
         {section.groups.map((group, groupIndex) => {
           const first = numbers.get(group.questions[0].id) ?? 1, last = first + group.questions.length - 1;
-          const choices = group.options && group.labels !== "paragraph" ? group.options : null;
+          const choices = group.options && group.labels !== "paragraph" && !group.pick ? group.options : null;
           return <div key={groupIndex} className="ps-group">
             <h3>{range(first, last)}</h3>
             <p>{group.instruction}{group.limit ? <> <b>{group.limit}</b></> : null}</p>
@@ -873,13 +883,18 @@ function ReadingPdf({ practice, result, job, onDone }: { practice: RunnerPractic
               {group.heading ? <p>{group.heading}</p> : null}
               <ul className="ps-options">{choices.map((option, index) => <li key={index}><b>{matchLabel(group, index)}</b><span>{option}</span></li>)}</ul>
             </div> : group.heading ? <p><b>{group.heading}</b></p> : null}
-            {group.format === "words" ? <p>{group.questions.map(question => {
+            {/* eslint-disable-next-line @next/next/no-img-element -- the printed copy needs the plain SVG file. */}
+            {group.figure ? <img src={group.figure.src} alt={group.figure.alt} width={group.figure.width} height={group.figure.height} style={{ display: "block", width: "100%", maxWidth: "14cm", height: "auto", margin: "0 auto 8px" }} /> : null}
+            {group.pick ? <ol className="ps-list"><li className="ps-q">
+              <span className="ps-num">{first}–{last}.</span>
+              <div className="ps-body"><p>{group.questions[0].prompt}</p><ul className="ps-options">{(group.options ?? []).map((option, index) => <li key={index}><b>☐ {matchLabel(group, index)}.</b><span>{option}</span></li>)}</ul></div>
+            </li></ol> : group.format === "words" ? <p>{group.questions.map(question => {
               const [before, after = ""] = question.prompt.split(GAP);
               return <Fragment key={question.id}>{before}<span className="ps-blank" style={{ minWidth: `${(question.kind === "gap" && question.letters ? question.letters : 3) * 0.75 + 0.6}em` }}><sup>{numbers.get(question.id)}</sup></span>{after}</Fragment>;
             })}</p> : <ol className="ps-list">{group.questions.map(question => <li key={question.id} className="ps-q">
               <span className="ps-num">{numbers.get(question.id)}.</span>
               <div className="ps-body">
-                {question.kind === "tfng" ? <><p>{question.prompt}</p><div className="ps-inline">{TFNG.map(option => <span key={option}>☐ {option}</span>)}</div></>
+                {question.kind === "tfng" ? <><p>{question.prompt}</p><div className="ps-inline">{statementLabels(group).map(option => <span key={option}>☐ {option}</span>)}</div></>
                   : question.kind === "choice" ? <><p>{question.prompt}</p><ul className="ps-options">{question.options.map((option, index) => <li key={index}><b>{optionLetter(index)}.</b><span>{option}</span></li>)}</ul></>
                     : question.prompt.includes(GAP) ? <p>{gapped(question.prompt)}</p>
                       : <p>{question.prompt} {blank}</p>}
@@ -971,7 +986,7 @@ function QuestionItem({ question, number, group, paragraphs, value, result, lock
   if (question.kind === "tfng") {
     body = <fieldset className={styles.tfng}>
       <legend>{question.prompt}</legend>
-      <div>{TFNG.map((option, index) => <label key={option} data-chosen={value === index ? "" : undefined} data-correct={result && result.answer === option ? "" : undefined}>
+      <div>{statementLabels(group).map((option, index) => <label key={option} data-chosen={value === index ? "" : undefined} data-correct={result && result.answer === option ? "" : undefined}>
         <input type="radio" name={"rl-" + question.id} checked={value === index} disabled={locked} onChange={() => onAnswer(index)} />{option}
       </label>)}</div>
     </fieldset>;
@@ -1001,6 +1016,47 @@ function QuestionItem({ question, number, group, paragraphs, value, result, lock
         <p><b>{result.correct ? "Зөв." : "Зөв хариулт:"}</b>{result.correct ? null : <span lang="en"> {answerDisplay(group, question, result)}</span>}</p>
         <p>{result.explanation}</p>
         {result.evidence ? <button type="button" className={styles.linkButton} onClick={onShow}><Icon name="search" size={15} />Текстээс харах</button> : null}
+      </div> : null}
+    </div>
+  </li>;
+}
+
+/**
+ * IELTS "Choose TWO letters" (2026-11-30, the offline Academic Reading papers): one prompt and one lettered list for two
+ * numbers. The student ticks as many letters as the group has questions; they are kept on the group's questions in letter
+ * order, and each key letter among them earns its mark whichever number holds it (`gradeReading`).
+ */
+function PickItem({ group, numbers, answers, results, locked, onAnswer, onShow }: {
+  group: PublicGroup; numbers: Map<string, number>; answers: Record<string, ReadingAnswer>; results: Map<string, ResultItem>; locked: boolean;
+  onAnswer: (values: [id: string, value: ReadingAnswer | null][]) => void; onShow: (id: string) => void;
+}) {
+  const ids = group.questions.map(question => question.id);
+  const chosen = [...new Set(ids.map(id => answers[id]).filter((value): value is number => typeof value === "number"))].sort((a, b) => a - b);
+  const full = chosen.length >= ids.length;
+  const items = ids.flatMap(id => { const item = results.get(id); return item ? [item] : []; });
+  const keys = new Set(items.map(item => item.answer));
+  const good = items.filter(item => item.correct).length;
+  const first = numbers.get(ids[0]) ?? 0, last = numbers.get(ids[ids.length - 1]) ?? first;
+  const toggle = (index: number) => {
+    const next = chosen.includes(index) ? chosen.filter(value => value !== index) : full ? chosen : [...chosen, index].sort((a, b) => a - b);
+    onAnswer(ids.map((id, position) => [id, next[position] ?? null]));
+  };
+  return <li className={styles.item} data-result={items.length ? good === ids.length ? "good" : "bad" : undefined} lang="en">
+    <span className={styles.num} data-range="">{first}–{last}</span>
+    <div className={styles.itemBody}>
+      <fieldset className={styles.choice}>
+        <legend>{group.questions[0]?.prompt}</legend>
+        {(group.options ?? []).map((option, index) => <label key={index} data-chosen={chosen.includes(index) ? "" : undefined} data-correct={keys.has(matchLabel(group, index)) ? "" : undefined}>
+          <input type="checkbox" checked={chosen.includes(index)} disabled={locked || (full && !chosen.includes(index))} onChange={() => toggle(index)} />
+          <span className={styles.optionLetter}>{matchLabel(group, index)}</span><span>{option}</span>
+        </label>)}
+      </fieldset>
+      {items.length ? <div className={styles.feedback} lang="mn">
+        <p><b>{good}/{ids.length} зөв.</b> Зөв хариулт: <span lang="en">{[...keys].sort().join(", ")}</span></p>
+        {items.map(item => <Fragment key={item.id}>
+          <p><b lang="en">{item.answer}.</b> {item.explanation}</p>
+          {item.evidence ? <button type="button" className={styles.linkButton} onClick={() => onShow(item.id)}><Icon name="search" size={15} />Текстээс харах</button> : null}
+        </Fragment>)}
       </div> : null}
     </div>
   </li>;

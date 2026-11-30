@@ -1,0 +1,987 @@
+{
+ "id": "toefl-reading-08",
+ "number": 8,
+ "summary": "Цусны эргэлт, бартер, зааны нам дуу, санах ойн ордны арга болон өдөр тутмын 6 текст",
+ "passages": [
+  "The Hidden Voices of Elephants",
+  "The Memory Palace"
+ ],
+ "minutes": {
+  "router": 20,
+  "lower": 9,
+  "upper": 9
+ },
+ "routing": {
+  "upper": 21,
+  "of": 35
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "words",
+    "subject": "Biology",
+    "segments": [
+     "The circulatory system is the network that carries blood around the body. The ",
+     {
+      "q": "r1"
+     },
+     ", a ",
+     {
+      "q": "r2"
+     },
+     " muscle ",
+     {
+      "q": "r3"
+     },
+     " the ",
+     {
+      "q": "r4"
+     },
+     ", pumps ",
+     {
+      "q": "r5"
+     },
+     " through ",
+     {
+      "q": "r6"
+     },
+     " called blood vessels. Arteries ",
+     {
+      "q": "r7"
+     },
+     " blood ",
+     {
+      "q": "r8"
+     },
+     " from ",
+     {
+      "q": "r9"
+     },
+     " heart, ",
+     {
+      "q": "r10"
+     },
+     " veins bring it back. Along the way, the blood delivers oxygen and food to the body's cells and removes waste such as carbon dioxide. At rest, a healthy adult heart usually beats between 60 and 100 times a minute."
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "prefix": "he",
+      "missing": 3,
+      "answer": "heart",
+      "explanation": "heart — зүрх. «a strong muscle in the chest» гэсэн тайлбар цээжинд байдаг хүчтэй булчинг, өөрөөр хэлбэл зүрхийг заана."
+     },
+     {
+      "id": "r2",
+      "number": 2,
+      "prefix": "str",
+      "missing": 3,
+      "answer": "strong",
+      "explanation": "strong — хүчтэй. «muscle» нэр үгийн өмнөх тэмдэг нэр: хүчтэй булчин."
+     },
+     {
+      "id": "r3",
+      "number": 3,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "in",
+      "explanation": "in — дотор. «in the chest» — цээжинд."
+     },
+     {
+      "id": "r4",
+      "number": 4,
+      "prefix": "ch",
+      "missing": 3,
+      "answer": "chest",
+      "explanation": "chest — цээж. Зүрх цээжний хөндийд байрладаг."
+     },
+     {
+      "id": "r5",
+      "number": 5,
+      "prefix": "bl",
+      "missing": 3,
+      "answer": "blood",
+      "explanation": "blood — цус. Зүрх цус шахдаг; эхний өгүүлбэрт ч «carries blood» гэж дурдсан."
+     },
+     {
+      "id": "r6",
+      "number": 6,
+      "prefix": "tu",
+      "missing": 3,
+      "answer": "tubes",
+      "explanation": "tubes — хоолойнууд. «tubes called blood vessels» — судас гэж нэрлэгддэг хоолойнууд; олон тоо."
+     },
+     {
+      "id": "r7",
+      "number": 7,
+      "prefix": "ca",
+      "missing": 3,
+      "answer": "carry",
+      "explanation": "carry — зөөх. «Arteries carry blood away…» — артери цусыг зүрхнээс холдуулан зөөдөг."
+     },
+     {
+      "id": "r8",
+      "number": 8,
+      "prefix": "aw",
+      "missing": 2,
+      "answer": "away",
+      "explanation": "away — холдуулан. «away from the heart» — зүрхнээс гадагш; «bring it back»-тай эсрэгцэнэ."
+     },
+     {
+      "id": "r9",
+      "number": 9,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль. «the heart» — дээр дурдсан зүрх."
+     },
+     {
+      "id": "r10",
+      "number": 10,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба. Артери ба венийн үүргийг холбож буй холбоос."
+     }
+    ]
+   },
+   {
+    "type": "words",
+    "subject": "Economics",
+    "segments": [
+     "Barter is the direct exchange of goods or services without the use of money. A ",
+     {
+      "q": "r11"
+     },
+     " might, ",
+     {
+      "q": "r12"
+     },
+     " example, ",
+     {
+      "q": "r13"
+     },
+     " a ",
+     {
+      "q": "r14"
+     },
+     " of ",
+     {
+      "q": "r15"
+     },
+     " for a pair of shoes. The ",
+     {
+      "q": "r16"
+     },
+     " problem ",
+     {
+      "q": "r17"
+     },
+     " this ",
+     {
+      "q": "r18"
+     },
+     " is ",
+     {
+      "q": "r19"
+     },
+     " each ",
+     {
+      "q": "r20"
+     },
+     " must want what the other offers. Economists call this requirement a double coincidence of wants, and it helps explain why most societies eventually adopted money."
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "prefix": "far",
+      "missing": 3,
+      "answer": "farmer",
+      "explanation": "farmer — тариачин. Төмс ургуулдаг хүн; «A farmer might…» — тариачин … байж магадгүй."
+     },
+     {
+      "id": "r12",
+      "number": 12,
+      "prefix": "f",
+      "missing": 2,
+      "answer": "for",
+      "explanation": "for — жишээ нь. «for example» тогтмол хэллэг."
+     },
+     {
+      "id": "r13",
+      "number": 13,
+      "prefix": "tr",
+      "missing": 3,
+      "answer": "trade",
+      "explanation": "trade — солилцох. «trade … for a pair of shoes» — … -ийг нэг хос гутлаар солих."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "prefix": "sa",
+      "missing": 2,
+      "answer": "sack",
+      "explanation": "sack — шуудай. «a sack of potatoes» — нэг шуудай төмс."
+     },
+     {
+      "id": "r15",
+      "number": 15,
+      "prefix": "pota",
+      "missing": 4,
+      "answer": "potatoes",
+      "explanation": "potatoes — төмс. Тариачны ургуулдаг бүтээгдэхүүн; олон тоо."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "prefix": "ma",
+      "missing": 2,
+      "answer": "main",
+      "explanation": "main — гол, хамгийн чухал. «The main problem» — хамгийн гол асуудал."
+     },
+     {
+      "id": "r17",
+      "number": 17,
+      "prefix": "wi",
+      "missing": 2,
+      "answer": "with",
+      "explanation": "with — -тай холбоотой. «the problem with this system» — энэ системийн асуудал."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "prefix": "sys",
+      "missing": 3,
+      "answer": "system",
+      "explanation": "system — систем. Бартерыг солилцооны «system» гэж нэрлэжээ."
+     },
+     {
+      "id": "r19",
+      "number": 19,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "that",
+      "explanation": "that — гэдэг нь. «is that…» — асуудал нь … явдал юм гэсэн бүтэц."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "prefix": "per",
+      "missing": 3,
+      "answer": "person",
+      "explanation": "person — хүн. «each person» — хүн бүр; «each»-ийн дараа ганц тоо."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "notice",
+    "heading": "Read a notice.",
+    "text": "HOLIDAY ORDERS AT HEARTHSTONE BAKERY\n\nPlanning a holiday meal? Order your pies, bread, and cakes in advance! Pre-orders must be placed by December 19, either online or at the counter. A $10 deposit is required for each order, and the rest is paid at pickup.\n\nPickup days: December 22 and 23, 8:00 a.m. to 6:00 p.m.\n\nPlease note that we cannot take orders by phone. The bakery will be closed from December 24 to 26.",
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+       "To explain how and when customers can order holiday baked goods",
+       "To announce that the bakery is opening a second location",
+       "To advertise a special discount on holiday pies and cakes",
+       "To explain why the bakery will be closed for several days"
+      ],
+      "answer": 0,
+      "explanation": "Мэдэгдэл баярын бялуу, талх, торт урьдчилан захиалах хугацаа, арга, урьдчилгаа төлбөр, авах өдрүүдийг тайлбарлажээ. Хаагдах өдрүүдийг зөвхөн төгсгөлд нь дурдсан тул D гол зорилго биш.",
+      "evidence": "Order your pies, bread, and cakes in advance! Pre-orders must be placed by December 19"
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "detail",
+      "prompt": "What is true about pre-orders?",
+      "options": [
+       "They can be placed by telephone.",
+       "They must be paid for in full when ordered.",
+       "They require a small payment in advance.",
+       "They can be picked up on December 24."
+      ],
+      "answer": 2,
+      "explanation": "Захиалга бүрд 10 долларын урьдчилгаа шаардлагатай, үлдсэнийг авахдаа төлнө гэжээ. Утсаар захиалга авахгүй тул A, 12-р сарын 24-нд талх нарийн боов хаалттай тул D буруу.",
+      "evidence": "A $10 deposit is required for each order, and the rest is paid at pickup."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: Priyanka Desai\nFrom: Altamira Air\nSubject: Schedule change to your trip on August 3\n\nDear Ms. Desai,\n\nYour first flight on August 3, from Calder City to Port Ellery, will now leave at 11:20 a.m. instead of 8:45 a.m. Because of this change, you would arrive too late for your connecting flight to Westmoor. We have therefore moved you to the next connecting flight, which leaves Port Ellery at 5:30 p.m. and arrives in Westmoor at 7:10 p.m.\n\nIf the new plan works for you, you do not need to do anything. If it does not, you can:\n- move your whole trip to August 2 or August 4 at no cost, or\n- cancel the trip and receive a travel credit worth your ticket price plus $50, valid for one year.\n\nPlease choose an option at least 48 hours before departure on our Manage Booking page.\n\nAltamira Air",
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "Why did Altamira Air send the email?",
+      "options": [
+       "To tell Ms. Desai that her flight to Port Ellery is canceled",
+       "To explain how a time change affects her connection",
+       "To ask Ms. Desai to pay for a seat on a later flight",
+       "To offer Ms. Desai a seat in a more comfortable class"
+      ],
+      "answer": 1,
+      "explanation": "Имэйлд эхний нислэг хоцорч хөөрөх болсон тул Desai дамжин нисэх нислэгтээ амжихгүй болсныг тайлбарлаад, түүнийг дараагийн нислэгт шилжүүлснээ мэдэгджээ. Нислэг цуцлагдаагүй, цаг нь өөрчлөгдсөн тул A буруу.",
+      "evidence": "Because of this change, you would arrive too late for your connecting flight to Westmoor."
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "detail",
+      "prompt": "What will happen if Ms. Desai does not respond to the email?",
+      "options": [
+       "Her trip will be canceled and she will get a credit.",
+       "She will travel on August 2 instead.",
+       "Her first flight will leave at 8:45 a.m. as planned.",
+       "She will take the 5:30 p.m. connecting flight."
+      ],
+      "answer": 3,
+      "explanation": "Шинэ төлөвлөгөө тохирвол «you do not need to do anything» гэжээ; тэгэхээр хариу өгөхгүй бол түүнийг шилжүүлсэн 17:30-ийн нислэгээр нисгэнэ. Эхний нислэг одоо 11:20-д хөөрөх тул C буруу.",
+      "evidence": "We have therefore moved you to the next connecting flight, which leaves Port Ellery at 5:30 p.m."
+     },
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT an option offered to Ms. Desai?",
+      "options": [
+       "Getting her money back in cash",
+       "Keeping the new connecting flight",
+       "Traveling on a different day for free",
+       "Receiving a credit for a future trip"
+      ],
+      "answer": 0,
+      "explanation": "Имэйлд шинэ нислэгийг хүлээн авах, аяллаа 8-р сарын 2 эсвэл 4-нд үнэгүй шилжүүлэх, эсвэл цуцалж аяллын кредит авах гэсэн сонголт байна. Мөнгөө бэлнээр буцааж авах тухай дурдаагүй."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "social_post",
+    "heading": "Read a social media post.",
+    "text": "Eastside Runners\nPosted by Marisol T., yesterday at 6:40 p.m.\n\nWant to start running but don't like running alone? Join us! We meet every Tuesday and Thursday at 6:30 a.m. by the fountain in Corley Park, plus a longer run on Saturdays at 8:00 a.m. We have three pace groups, so beginners are welcome. Membership is free; just fill out the form on our website before your first run. Please wear a reflective vest on weekdays, since it's still dark at that hour.",
+    "questions": [
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the post?",
+      "options": [
+       "To announce a race that will be held in Corley Park",
+       "To invite people to join a running group",
+       "To remind members to pay their yearly fees",
+       "To find a new leader for one of the pace groups"
+      ],
+      "answer": 1,
+      "explanation": "Нийтлэл «Join us!» гэж уриалаад, гүйлтийн бүлгийн уулзах цаг, газар, гишүүнчлэлийн нөхцөлийг тайлбарлажээ. Гишүүнчлэл үнэгүй тул C буруу.",
+      "evidence": "Want to start running but don't like running alone? Join us!"
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "inference",
+      "prompt": "What can be inferred about the Tuesday and Thursday runs?",
+      "options": [
+       "They are only for experienced runners.",
+       "They are longer than the Saturday run.",
+       "They start before the sun comes up.",
+       "They begin outside the club's office."
+      ],
+      "answer": 2,
+      "explanation": "Ажлын өдрүүдэд гүйлт 6:30-д эхэлдэг бөгөөд «it's still dark at that hour» буюу тэр үед харанхуй хэвээр байдаг гэжээ. Тэгэхээр нар мандахаас өмнө эхэлнэ. Гурван хурдны бүлэгтэй, эхлэгчдийг урьдаг тул A, бямба гарагийн гүйлт урт тул B буруу.",
+      "evidence": "Please wear a reflective vest on weekdays, since it's still dark at that hour."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "schedule",
+    "heading": "Read a schedule.",
+    "text": "PINE HOLLOW SUMMER DAY CAMP\nDaily Schedule (ages 6 to 11)\n\n8:00 to 8:45 a.m. Drop-off at the Main Lodge\n9:00 a.m. Morning meeting\n9:30 a.m. Swimming (Groups A and B) / Arts and crafts (Groups C and D)\n11:00 a.m. Groups switch activities\n12:30 p.m. Lunch (bring your own; no nuts, please)\n1:30 p.m. Nature walk or sports\n3:30 p.m. Snack and quiet reading\n4:00 to 5:00 p.m. Pickup at the Main Lodge\n\nDrop-off and pickup rules:\n- A parent or guardian must sign the child in and out every day.\n- Children can be picked up only by adults on the approved list. Please show a photo ID.\n- A fee of $1 is charged for each minute after 5:00 p.m.",
+    "questions": [
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "inference",
+      "prompt": "When will a child in Group C most likely go swimming?",
+      "options": [
+       "At 9:00 a.m.",
+       "At 9:30 a.m.",
+       "At 12:30 p.m.",
+       "At 11:00 a.m."
+      ],
+      "answer": 3,
+      "explanation": "9:30-д A, B бүлэг усанд сэлж, C, D бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол A, B бүлгийн цаг тул B буруу.",
+      "evidence": "11:00 a.m. Groups switch activities"
+     },
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "detail",
+      "prompt": "What must a parent do when bringing a child to camp in the morning?",
+      "options": [
+       "Sign the child in",
+       "Pay a daily camp fee",
+       "Show the child's photo ID",
+       "Pack a snack with nuts"
+      ],
+      "answer": 0,
+      "explanation": "Дүрэмд эцэг эх эсвэл асран хамгаалагч хүүхдээ өдөр бүр бүртгүүлж (sign in), бүртгэлээс гаргах ёстой гэжээ. Зурагтай үнэмлэхийг хүүхдийг авч буй насанд хүрэгч үзүүлдэг тул C, самар хориотой тул D буруу.",
+      "evidence": "A parent or guardian must sign the child in and out every day."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "inference",
+      "prompt": "What will happen if a parent arrives to pick up a child at 5:10 p.m.?",
+      "options": [
+       "A counselor will drive the child home.",
+       "The parent will be charged $10.",
+       "The child will have to wait until 6:00 p.m.",
+       "The parent will need a new photo ID."
+      ],
+      "answer": 1,
+      "explanation": "17:00 цагаас хойшх минут бүрд 1 доллар төлнө гэжээ. 17:10-д ирвэл 10 минут хоцорсон тул 10 доллар төлнө.",
+      "evidence": "A fee of $1 is charged for each minute after 5:00 p.m."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Zoology",
+    "title": "The Hidden Voices of Elephants",
+    "paragraphs": [
+     "Elephants are known for their loud trumpeting, but much of their communication takes place at pitches too low for humans to hear. In the 1980s, a researcher working at a zoo noticed a faint throbbing in the air near the elephants, similar to the feeling of standing beside a large organ. Recordings later confirmed that the animals were producing deep rumbles below the range of human hearing.",
+     "Such low sounds have an important advantage: they lose less energy as they travel than higher sounds do, and they pass easily around trees and over hills. As a result, an elephant's rumble can be detected by other elephants several kilometers away. The range is greatest in the evening, when the air near the ground is cool and calm. Some scientists believe that elephants can also sense the vibrations these calls create in the ground, perhaps through their sensitive feet.",
+     "This long-distance communication helps elephants manage their complex social lives. Family groups that have separated to search for food can stay in contact and later meet again. A female that is ready to mate can announce it to males far away, and a mother can call a calf that has wandered off. Without such calls, coordinating the movements of animals spread across a wide area would be much more difficult."
+    ],
+    "questions": [
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "factual",
+      "prompt": "According to the passage, why can elephant rumbles be detected so far away?",
+      "options": [
+       "They travel only through the ground.",
+       "They are strongest in the middle of a hot day.",
+       "Low sounds lose little energy as they travel.",
+       "Trees and hills make the sounds louder."
+      ],
+      "answer": 2,
+      "explanation": "2-р догол мөрөнд нам дуу өндөр дуунаас бага энерги алдаж, мод, толгодыг амархан тойрон өнгөрдөг тул хэдэн километрийн цаанаас сонсогддог гэжээ. Хамгийн хол хүрэх нь орой тул B, мод толгод дууг чангатгадаггүй, зүгээр тойрон өнгөрдөг тул D буруу.",
+      "evidence": "they lose less energy as they travel than higher sounds do, and they pass easily around trees and over hills"
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "vocabulary",
+      "prompt": "The word \"faint\" in the passage is closest in meaning to",
+      "options": [
+       "sudden",
+       "loud",
+       "regular",
+       "weak"
+      ],
+      "answer": 3,
+      "explanation": "«faint» гэдэг нь бүдэг, сул, арай ядан мэдрэгдэх гэсэн утгатай. Судлаач хүний чихэнд сонсогдохгүй нам дууны бүдэг доргилтыг мэдэрсэн тул «weak» тохирно; «loud» эсрэг утгатай.",
+      "evidence": "noticed a faint throbbing in the air near the elephants"
+     },
+     {
+      "id": "r33",
+      "number": 33,
+      "kind": "inference",
+      "prompt": "What can be inferred about the researcher at the zoo?",
+      "options": [
+       "The researcher sensed the sounds before they could be explained.",
+       "The researcher heard the rumbles clearly without any equipment.",
+       "The researcher first found the rumbles by studying recordings.",
+       "The researcher was playing an organ near the elephants."
+      ],
+      "answer": 0,
+      "explanation": "1-р догол мөрөнд судлаач агаарт бүдэг доргилт мэдэрсэн бөгөөд «Recordings later confirmed» буюу дараа нь бичлэгээр нотлогдсон гэжээ. Дуу хүний сонсох хүрээнээс доогуур тул B, бичлэг хожим хийгдсэн тул C буруу.",
+      "evidence": "Recordings later confirmed that the animals were producing deep rumbles below the range of human hearing."
+     },
+     {
+      "id": "r34",
+      "number": 34,
+      "kind": "purpose",
+      "prompt": "Why does the author mention a mother calling a calf that has wandered off?",
+      "options": [
+       "To show that young elephants cannot produce rumbles",
+       "To give an example of how elephants use long-distance calls",
+       "To explain why female elephants rarely leave their families",
+       "To describe how family groups search for food"
+      ],
+      "answer": 1,
+      "explanation": "3-р догол мөрөнд холын харилцаа зааны нийгмийн амьдралд хэрхэн тусалдгийг тайлбарлаж, жишээ болгон салсан бүлгүүд, хослох гэж буй эм заан, тэнүүчилсэн төлөө дуудах эхийг дурджээ.",
+      "evidence": "a mother can call a calf that has wandered off"
+     },
+     {
+      "id": "r35",
+      "number": 35,
+      "kind": "negative_factual",
+      "prompt": "According to the passage, all of the following are purposes of elephants' low calls EXCEPT",
+      "options": [
+       "keeping separated family members in contact",
+       "letting males know that a female is ready to mate",
+       "calling back a young elephant that has wandered away",
+       "warning other elephants that hunters are nearby"
+      ],
+      "answer": 3,
+      "explanation": "3-р догол мөрөнд салсан гэр бүлийн бүлгүүд холбоотой байх, эм заан эр зааныг дуудах, эх нь төлөө дуудах гэсэн зорилгыг дурдсан. Анчдын тухай сэрэмжлүүлэх тухай огт бичээгүй."
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "words",
+    "subject": "History",
+    "segments": [
+     "A lighthouse is a tall tower with a bright light at the top that helps ships find their way at night. The ",
+     {
+      "q": "l1"
+     },
+     " warns ",
+     {
+      "q": "l2"
+     },
+     " about ",
+     {
+      "q": "l3"
+     },
+     " rocks ",
+     {
+      "q": "l4"
+     },
+     " shows ",
+     {
+      "q": "l5"
+     },
+     " where ",
+     {
+      "q": "l6"
+     },
+     " coast is. In the past, ",
+     {
+      "q": "l7"
+     },
+     " lived ",
+     {
+      "q": "l8"
+     },
+     " or ",
+     {
+      "q": "l9"
+     },
+     " the ",
+     {
+      "q": "l10"
+     },
+     " to look after its lamp. Today, most lighthouses work automatically, so people no longer need to live in them."
+    ],
+    "questions": [
+     {
+      "id": "l1",
+      "number": 36,
+      "prefix": "li",
+      "missing": 3,
+      "answer": "light",
+      "explanation": "light — гэрэл. Эхний өгүүлбэрт дурдсан «a bright light»-ийг «The light» гэж дахин нэрлэжээ."
+     },
+     {
+      "id": "l2",
+      "number": 37,
+      "prefix": "sai",
+      "missing": 4,
+      "answer": "sailors",
+      "explanation": "sailors — далайчид. Усан онгоцоор явдаг хүмүүст аюулыг сануулна; олон тоо."
+     },
+     {
+      "id": "l3",
+      "number": 38,
+      "prefix": "dang",
+      "missing": 5,
+      "answer": "dangerous",
+      "explanation": "dangerous — аюултай. «rocks» нэр үгийн өмнөх тэмдэг нэр: аюултай хад."
+     },
+     {
+      "id": "l4",
+      "number": 39,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба. «warns … and shows …» — хоёр үйлийг холбоно."
+     },
+     {
+      "id": "l5",
+      "number": 40,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "them",
+      "explanation": "them — тэднийг, тэдэнд (далайчдад). «shows them where…» — хаана … болохыг тэдэнд харуулна."
+     },
+     {
+      "id": "l6",
+      "number": 41,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль. «where the coast is» — эрэг хаана байгааг."
+     },
+     {
+      "id": "l7",
+      "number": 42,
+      "prefix": "kee",
+      "missing": 4,
+      "answer": "keepers",
+      "explanation": "keepers — манаачид. Гэрэлт цамхагийг хариуцдаг хүмүүс; олон тоо."
+     },
+     {
+      "id": "l8",
+      "number": 43,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "in",
+      "explanation": "in — дотор. «lived in or near the tower» — цамхаг дотор юм уу ойролцоо амьдардаг байсан."
+     },
+     {
+      "id": "l9",
+      "number": 44,
+      "prefix": "ne",
+      "missing": 2,
+      "answer": "near",
+      "explanation": "near — ойр. «in or near» — дотор нь эсвэл ойролцоо."
+     },
+     {
+      "id": "l10",
+      "number": 45,
+      "prefix": "to",
+      "missing": 3,
+      "answer": "tower",
+      "explanation": "tower — цамхаг. Эхний өгүүлбэрт «a tall tower» гэж дурдсан."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "text_messages",
+    "heading": "Read a chain of text messages.",
+    "text": "Sofia (3:15 p.m.): Hi Mateo! Did you see a black calculator in Room 108 after chemistry? I think I left it on my desk.\nMateo (3:18 p.m.): Yes! Someone found one and gave it to Professor Lin. She took it to the science office.\nSofia (3:19 p.m.): Great. Is the office still open?\nMateo (3:20 p.m.): Until 4:30, I think. It's on the second floor.\nSofia (3:21 p.m.): Thanks! I'll go there right now.",
+    "questions": [
+     {
+      "id": "l11",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "Where is Sofia's calculator now?",
+      "options": [
+       "On her desk in Room 108",
+       "In Mateo's backpack",
+       "In the science office",
+       "In Professor Lin's car"
+      ],
+      "answer": 2,
+      "explanation": "Матео хэн нэгэн тооны машиныг олж профессор Линд өгсөн, тэр түүнийг шинжлэх ухааны оффис руу аваачсан гэжээ. Тиймээс одоо 108-р өрөөнд биш, оффист байна.",
+      "evidence": "She took it to the science office."
+     },
+     {
+      "id": "l12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What will Sofia most likely do next?",
+      "options": [
+       "Go to the second floor",
+       "Wait until tomorrow morning",
+       "Send a message to Professor Lin",
+       "Look in Room 108 again"
+      ],
+      "answer": 0,
+      "explanation": "Оффис хоёрдугаар давхарт, 16:30 хүртэл ажиллана гэхэд Софиа «I'll go there right now» буюу одоо шууд очно гэжээ.",
+      "evidence": "It's on the second floor."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "letter",
+    "heading": "Read a letter.",
+    "text": "Cedar Point Apartments\n240 Orchard Avenue\n\nOctober 5\n\nDear Residents,\n\nNext week, workers will replace the old windows in all apartments. The work will take place from Monday, October 12, to Friday, October 16, between 9:00 a.m. and 4:00 p.m. Each apartment will need about three hours. A schedule showing the day for your apartment is posted in the lobby.\n\nPlease move furniture and plants at least three feet away from your windows before the workers arrive. You do not need to be at home, but please keep pets in a closed room.\n\nThe new windows will keep your homes warmer and quieter this winter.\n\nThank you,\nRuth Abernathy\nBuilding Manager",
+    "questions": [
+     {
+      "id": "l13",
+      "number": 48,
+      "kind": "purpose",
+      "prompt": "Why did Ruth Abernathy write the letter?",
+      "options": [
+       "To ask residents to pay for their new windows",
+       "To announce that the rent will go up in winter",
+       "To invite residents to a meeting in the lobby",
+       "To tell residents about work in their apartments"
+      ],
+      "answer": 3,
+      "explanation": "Захидлын эхэнд ирэх долоо хоногт бүх байрны хуучин цонхыг солино гэж мэдэгдээд, ажлын цаг, оршин суугчдын бэлтгэх зүйлийг тайлбарлажээ.",
+      "evidence": "Next week, workers will replace the old windows in all apartments."
+     },
+     {
+      "id": "l14",
+      "number": 49,
+      "kind": "detail",
+      "prompt": "How can residents find out which day the workers will come?",
+      "options": [
+       "By calling the building manager",
+       "By checking a schedule in the lobby",
+       "By asking the workers on Monday",
+       "By reading a notice on their front door"
+      ],
+      "answer": 1,
+      "explanation": "Байр бүрийн өдрийг харуулсан хуваарийг үүдний танхимд (lobby) байршуулсан гэжээ.",
+      "evidence": "A schedule showing the day for your apartment is posted in the lobby."
+     },
+     {
+      "id": "l15",
+      "number": 50,
+      "kind": "detail",
+      "prompt": "What are residents asked to do before the work?",
+      "options": [
+       "Stay at home all day",
+       "Open all their windows",
+       "Move things away from the windows",
+       "Take their pets to stay with a neighbor"
+      ],
+      "answer": 2,
+      "explanation": "Ажилчид ирэхээс өмнө тавилга, ургамлаа цонхноос дор хаяж гурван фут холдуулахыг хүссэн. Гэртээ байх шаардлагагүй тул A, гэрийн тэжээвэр амьтныг хаалттай өрөөнд байлгах тул D буруу.",
+      "evidence": "Please move furniture and plants at least three feet away from your windows"
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "words",
+    "subject": "Psychology",
+    "segments": [
+     "The anchoring effect is the tendency to rely too heavily on the first piece of information offered when making a judgment. In one well-known study, ",
+     {
+      "q": "u1"
+     },
+     " who ",
+     {
+      "q": "u2"
+     },
+     " just ",
+     {
+      "q": "u3"
+     },
+     " a ",
+     {
+      "q": "u4"
+     },
+     " high ",
+     {
+      "q": "u5"
+     },
+     " gave ",
+     {
+      "q": "u6"
+     },
+     " estimates ",
+     {
+      "q": "u7"
+     },
+     " an ",
+     {
+      "q": "u8"
+     },
+     " quantity than those who had seen a low number. Sales staff ",
+     {
+      "q": "u9"
+     },
+     " this ",
+     {
+      "q": "u10"
+     },
+     " when they mention a high original price before offering a discount. Even experts, such as judges, are affected by anchors they know to be irrelevant."
+    ],
+    "questions": [
+     {
+      "id": "u1",
+      "number": 36,
+      "prefix": "partic",
+      "missing": 6,
+      "answer": "participants",
+      "explanation": "participants — оролцогчид. Туршилтад оролцсон хүмүүс; араас нь «who had just seen…» тодотгол ирнэ."
+     },
+     {
+      "id": "u2",
+      "number": 37,
+      "prefix": "h",
+      "missing": 2,
+      "answer": "had",
+      "explanation": "had — туслах үйл үг. «had just seen» — дөнгөж харсан байсан; «gave» өнгөрсөн цагийн өмнө болсон үйлдэл тул өнгөрсөн төгс «had»; «has», «have» тохирохгүй."
+     },
+     {
+      "id": "u3",
+      "number": 38,
+      "prefix": "se",
+      "missing": 2,
+      "answer": "seen",
+      "explanation": "seen — харсан. «had … seen» — «see» үйл үгийн гуравдугаар хэлбэр."
+     },
+     {
+      "id": "u4",
+      "number": 39,
+      "prefix": "ran",
+      "missing": 3,
+      "answer": "random",
+      "explanation": "random — санамсаргүй. «a random high number» — санамсаргүй сонгосон өндөр тоо."
+     },
+     {
+      "id": "u5",
+      "number": 40,
+      "prefix": "num",
+      "missing": 3,
+      "answer": "number",
+      "explanation": "number — тоо. Өндөр тоо («high number») болон бага тоог харьцуулан эсрэгцүүлжээ."
+     },
+     {
+      "id": "u6",
+      "number": 41,
+      "prefix": "lar",
+      "missing": 3,
+      "answer": "larger",
+      "explanation": "larger — илүү их. «larger estimates … than those…» — бусдаас илүү өндөр тооцоо."
+     },
+     {
+      "id": "u7",
+      "number": 42,
+      "prefix": "f",
+      "missing": 2,
+      "answer": "for",
+      "explanation": "for — -ын талаар. «estimates for an unrelated quantity» — хамааралгүй хэмжигдэхүүний талаарх тооцоо."
+     },
+     {
+      "id": "u8",
+      "number": 43,
+      "prefix": "unre",
+      "missing": 5,
+      "answer": "unrelated",
+      "explanation": "unrelated — хамааралгүй. Харсан тоотой ямар ч холбоогүй хэмжигдэхүүн."
+     },
+     {
+      "id": "u9",
+      "number": 44,
+      "prefix": "exp",
+      "missing": 4,
+      "answer": "exploit",
+      "explanation": "exploit — ашиглах. Худалдагчид энэ хандлагыг өөрсдийн ашиг сонирхолд санаатай ашигладаг."
+     },
+     {
+      "id": "u10",
+      "number": 45,
+      "prefix": "bi",
+      "missing": 2,
+      "answer": "bias",
+      "explanation": "bias — хазайлт, хэвшмэл хандлага. «this bias» — бэхэлгээний нөлөө гэх сэтгэлзүйн хазайлт."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Psychology",
+    "title": "The Memory Palace",
+    "paragraphs": [
+     "Long before paper was cheap, speakers in ancient Greece and Rome had to deliver long speeches without notes. A technique they relied on, now called the memory palace, is still taught today. The user pictures a familiar building, such as his or her own home, and mentally places an image of each item to be remembered at a particular spot inside it. To recall the items, the user takes the same imaginary walk and \"sees\" each image in turn.",
+     "The method takes advantage of a strength of human memory. People are generally far better at remembering places than abstract information such as lists of words, perhaps because finding one's way around was essential to survival for most of human history. Linking new information to familiar locations therefore turns a weak kind of memory into a strong one. The images work best when they are strange or exaggerated, since unusual pictures stand out.",
+     "Almost all competitors in memory championships use some version of the technique. Studies suggest that their brains are not unusual; their training is. In one experiment, ordinary volunteers who practiced the method for several weeks greatly improved their recall of word lists. Nevertheless, the technique has limits: it suits ordered information, but it does little to help people understand ideas."
+    ],
+    "questions": [
+     {
+      "id": "u11",
+      "number": 46,
+      "kind": "main_idea",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+       "Why ancient speakers rarely used written notes",
+       "How an old memory technique works and why it is effective",
+       "How competitors are chosen for memory championships",
+       "Why human memory for places has grown weaker over time"
+      ],
+      "answer": 1,
+      "explanation": "Өгүүлэл эртний илтгэгчдийн хэрэглэж байсан «memory palace» аргыг тайлбарлаад (1-р догол мөр), яагаад үр дүнтэй байдгийг (2-р догол мөр), өнөөдрийн хэрэглээ ба хязгаарыг (3-р догол мөр) өгүүлдэг. A бол зөвхөн эхлэлийн дэлгэрэнгүй.",
+      "evidence": "A technique they relied on, now called the memory palace, is still taught today."
+     },
+     {
+      "id": "u12",
+      "number": 47,
+      "kind": "vocabulary",
+      "prompt": "The word \"exaggerated\" in the passage is closest in meaning to",
+      "options": [
+       "familiar",
+       "simplified",
+       "realistic",
+       "overstated"
+      ],
+      "answer": 3,
+      "explanation": "«exaggerated» гэдэг нь хэтрүүлсэн, байгаагаас нь томруулсан гэсэн утгатай. Догол мөрөнд хачин, хэтрүүлсэн дүрс илүү тод санагддаг гэж тайлбарласан тул «overstated» тохирно.",
+      "evidence": "The images work best when they are strange or exaggerated"
+     },
+     {
+      "id": "u13",
+      "number": 48,
+      "kind": "inference",
+      "prompt": "What does the author suggest about competitors in memory championships?",
+      "options": [
+       "Their success depends more on practice than on natural ability.",
+       "They were born with brains that are larger than average.",
+       "They rarely use the memory palace technique.",
+       "They understand complex ideas better than other people."
+      ],
+      "answer": 0,
+      "explanation": "3-р догол мөрөнд тэдний тархи онцгой биш, харин «their training is» буюу сургалт нь онцгой гэжээ. Тиймээс амжилт нь төрөлхийн чадвараас илүү дадлагаас хамаарна. Бараг бүгд энэ аргыг хэрэглэдэг тул C буруу.",
+      "evidence": "Studies suggest that their brains are not unusual; their training is."
+     },
+     {
+      "id": "u14",
+      "number": 49,
+      "kind": "paragraph_relationship",
+      "prompt": "How does the second paragraph relate to the first paragraph?",
+      "options": [
+       "It describes an older method that the memory palace replaced.",
+       "It names famous speakers who used the method in the first paragraph.",
+       "It explains why the method described in the first paragraph works.",
+       "It argues that the method in the first paragraph is rarely effective."
+      ],
+      "answer": 2,
+      "explanation": "1-р догол мөрөнд аргыг хэрхэн хэрэглэдгийг тайлбарласан бол 2-р догол мөр «The method takes advantage of a strength of human memory» гэж эхэлж, яагаад үр дүнтэй байдгийн шалтгааныг өгнө.",
+      "evidence": "The method takes advantage of a strength of human memory."
+     },
+     {
+      "id": "u15",
+      "number": 50,
+      "kind": "factual",
+      "prompt": "According to the passage, what is one limitation of the memory palace?",
+      "options": [
+       "It is of little help in understanding ideas.",
+       "It works only for people with an unusual memory for places.",
+       "It requires imagining a building the user has never seen.",
+       "It takes many years of practice to learn."
+      ],
+      "answer": 0,
+      "explanation": "Сүүлийн өгүүлбэрт энэ арга дараалсан мэдээлэлд тохиромжтой ч санааг ойлгоход бараг тус болдоггүй гэжээ. Энгийн сайн дурынхан хэдхэн долоо хоногт сайжирсан тул B, D, танил барилгыг ашигладаг тул C буруу.",
+      "evidence": "it suits ordered information, but it does little to help people understand ideas."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -44,3 +44,6 @@ MockExmps/TOPIK/
 
 # Reference voice clips for scripts/generate-topik-audio.py. Not served.
 assets/topik-audio/voices/
+
+# Offline sources of the TOEFL Reading Lab tests and their keyed review papers. The site uses src/modules/reading-lab/toefl-tests/. Never deployed.
+MockExmps/TOEFL-Reading/

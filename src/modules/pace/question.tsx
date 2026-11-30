@@ -34,7 +34,7 @@ export function PaceQuestion({ subject, slug, question, passages, value, reading
   const choices = question.kind === "choice" ? question.options ?? [] : [];
   return <div className={"exam-question-layout " + (passage ? "with-passage" : "")}>
     {passage && jlpt ? <aside className="jlpt-passage" aria-label="Унших эх"><JapaneseText text={passage} readings={readings} /></aside> : null}
-    {passage && !jlpt ? <PassagePane title={passageTitle} text={passage} caption={essay ? "Academic Writing · Task 1 data" : undefined} /> : null}
+    {passage && !jlpt ? <PassagePane title={passageTitle} text={passage} caption={essay ? "Academic Writing · Task 1 data" : undefined} tables={subject === "sat"} /> : null}
     <section className="exam-answer-panel">
       {topik ? <div className="practice-topik">{question.topikGroup ? <TopikGroupHead group={question.topikGroup} note={(question.instructions ?? "").split("\n").slice(1).join(" ")} /> : null}
         {question.kind === "essay" ? <TopikWriting question={question} value={value} disabled={false} onChange={onChange} />

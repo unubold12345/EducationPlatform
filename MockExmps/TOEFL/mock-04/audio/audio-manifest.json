@@ -1,7 +1,7 @@
 {
   "form": 4,
   "id": "toefl-ibt-04",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -173,11 +173,11 @@
     },
     "speaking": {
       "recordings": 13,
-      "speechSeconds": 99.62,
+      "speechSeconds": 100.16,
       "pauseSeconds": 250,
-      "totalSeconds": 349.62,
+      "totalSeconds": 350.16,
       "blueprintMinutes": 8,
-      "ratioToBlueprint": 0.728
+      "ratioToBlueprint": 0.729
     }
   },
   "recordings": [
@@ -2027,23 +2027,23 @@
           "voice": "bm_fable"
         }
       },
-      "seconds": 4.975,
-      "pcmSeconds": 4.975,
+      "seconds": 5.508,
+      "pcmSeconds": 5.508,
       "pauseAfterSeconds": 10,
-      "bytes": 40583,
-      "sha256": "37a99870a3f8b12916a03a23fe73409f1b172dc4285b14cfe35dc178860ff2a4",
-      "sourceSha256": "db778fcd85f805756da5ac613b8612c556eb8e7c1ede687a56a74346c3fb9b71",
-      "fingerprint": "695ff831c698b02806a07268ab5252f3e9dafb18076f575be030fdf0be615c86",
-      "revision": 1,
-      "gain": 1.4234,
+      "bytes": 44807,
+      "sha256": "c8e7d38b9003f90b7bbdc6e6816af359e1a3096deccbe4a7c47ffbe64acb497f",
+      "sourceSha256": "3a57f17786cbf342b9607dc8ede404cab03510b7147371997c276b8bb2cb3d62",
+      "fingerprint": "6b42923875b4941ba506cbd5d67f7d89949a669d0fef63a2794f3d7d24e57cee",
+      "revision": 2,
+      "gain": 1.4262,
       "segments": [
         {
           "speaker": null,
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 4.075,
-          "text": "The swimming pool is open from six in the morning until nine."
+          "seconds": 4.608,
+          "text": "The swimming pool is open from six in the morning until nine at night."
         }
       ]
     },

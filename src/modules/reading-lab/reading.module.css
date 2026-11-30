@@ -243,6 +243,7 @@
 .item[data-result="good"] { background: var(--wsp-good-soft); }
 .item[data-result="bad"] { background: var(--wsp-bad-soft); }
 .num { display: grid; flex: none; place-items: center; width: 28px; height: 28px; margin-top: 1px; border-radius: 9px; background: var(--wsp-chip); color: var(--wsp-ink); font-size: 13px; font-weight: 750; font-variant-numeric: tabular-nums; }
+.num[data-range] { width: auto; min-width: 28px; padding: 0 7px; white-space: nowrap; }
 .item[data-result="good"] .num { background: var(--wsp-good); color: #fff; }
 .item[data-result="bad"] .num { background: var(--wsp-bad); color: #fff; }
 .itemBody { flex: 1; min-width: 0; font-size: 15px; line-height: 1.55; }
@@ -271,6 +272,12 @@
 .item[data-result] .tfng label[data-correct] { border-color: var(--wsp-good); background: var(--wsp-good); color: #fff; }
 .item[data-result] .choice label[data-correct] { border-color: color-mix(in srgb, var(--wsp-good) 55%, transparent); }
 .item[data-result] .choice label[data-correct] .optionLetter { border-color: var(--wsp-good); background: var(--wsp-good); color: #fff; }
+/* Choose TWO: once two letters are ticked, the others wait until one is cleared. */
+.item:not([data-result]) .choice label:has(input[type="checkbox"]:disabled) { opacity: .5; cursor: default; }
+.item:not([data-result]) .choice label:has(input[type="checkbox"]:disabled):hover { background: transparent; }
+/* A diagram to label: drawn dark on white in both themes, like the paper. */
+.figure { margin: 0 0 12px; padding: 10px; border: 1px solid var(--wsp-line-strong); border-radius: 12px; background: #fff; }
+.figure img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; }
 
 .gap { margin: 3px 0 0; line-height: 2.1; }
 .gap input, .select {

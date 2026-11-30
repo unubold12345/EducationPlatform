@@ -1,5 +1,5 @@
 // Per-browser answers and scores for the Listening Lab. Never sent to the server or the student's account.
-// The page sends only the tests the student may open (Test 1 for everyone, all five with the IELTS Workshop plan), and
+// The page sends only the tests the student may open (Test 1 for everyone, all ten with the IELTS Workshop plan), and
 // the lab hands them here with `setLabDrills` before reading the store.
 import type {ListeningAnswer,ListeningDrill} from "./drills";
 
@@ -8,7 +8,8 @@ export type DrillState={answers:Record<number,Answer>;checked:boolean;best:numbe
 export type ListeningMode="practice"|"exam";
 export type Lab={drill:string;mode:ListeningMode;speed:number;drills:Record<string,DrillState>};
 
-const KEY="education-listening-lab-v2",SPEEDS=[0.75,0.9,1,1.15];
+// v3 (2026-11-30): the ten recorded tests replaced the five synthetic ones, so earlier answers belong to no test.
+const KEY="education-listening-lab-v3",SPEEDS=[0.75,0.9,1,1.15];
 export const LISTENING_SPEEDS=SPEEDS;
 export const blankDrillState=():DrillState=>({answers:{},checked:false,best:null,attempts:0});
 let drills:ListeningDrill[]=[];
@@ -51,7 +52,7 @@ function read():Lab {
     if(question.kind==="gap"&&typeof answer==="string"&&answer.length<=80)answers[Number(index)]=answer;
     if(question.kind==="choice"&&letter(answer,question.options.length))answers[Number(index)]=answer as number;
     if(question.kind==="match"&&letter(answer,item.options))answers[Number(index)]=answer as number;
-    if(question.kind==="two"&&Array.isArray(answer)&&answer.length<=2&&answer.every(v=>letter(v,question.options.length)))answers[Number(index)]=answer as number[];
+    if(question.kind==="multi"&&Array.isArray(answer)&&answer.length<=question.answers.length&&answer.every(v=>letter(v,question.options.length)))answers[Number(index)]=answer as number[];
    }
    states[id]={answers,checked:state.checked===true,best,attempts};
   }

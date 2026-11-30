@@ -114,7 +114,7 @@
 
 **3. D** "Would you mind keeping your voice down in here?" A request to speak quietly is met with an apology. A and B reuse 'down' and 'keep'.
 
-**4. B** "How often does the shuttle to the train station run?" 'How often' asks for frequency. A answers 'how long' and C answers 'how'.
+**4. B** "How often does the shuttle to the train station run?" 'How often' asks for frequency. A gives a travel time, and C says how the speaker usually travels, not how often the shuttle runs.
 
 **5. A** "I think I left my umbrella in the lecture hall." The helpful reaction to a forgotten item is to offer to go back for it.
 

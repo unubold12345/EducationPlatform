@@ -100,15 +100,15 @@
           "kind": "choice",
           "prompt": "Which choice best describes the overall structure of the text?",
           "options": [
-            "It compares the dances of two bee species and explains why one is more accurate.",
-            "It proposes a new theory of bee communication and then rejects every earlier study.",
-            "It describes a behaviour, presents an assumption about the behaviour's importance, and then reports a finding that complicates that assumption.",
-            "It describes an experiment in detail and then explains how the experiment was funded."
+            "It describes a behaviour, then explains how researchers first learned to interpret it.",
+            "It describes a behaviour, then compares it with other ways that honeybees share information.",
+            "It describes a behaviour, then reports a finding that challenges an earlier assumption about it.",
+            "It describes a behaviour, then reports a finding that confirms an earlier assumption about it."
           ],
           "answers": [
-            "It describes a behaviour, presents an assumption about the behaviour's importance, and then reports a finding that complicates that assumption."
+            "It describes a behaviour, then reports a finding that challenges an earlier assumption about it."
           ],
-          "explanation": "The text explains the dance, states what researchers 'once assumed', and then introduces evidence with 'However' that weakens that assumption.",
+          "explanation": "The text explains the dance, states what researchers 'once assumed', and then introduces evidence with 'However' that weakens that assumption rather than confirming it.",
           "passage": "Honeybees share the location of food through a 'waggle dance': a returning forager moves in a figure-eight pattern, and the angle of the straight middle run indicates the direction of the food relative to the sun. Researchers once assumed that the dance was the colony's main source of information about food. However, when experiments made the dances impossible to follow, colonies in some environments gathered food nearly as well as colonies whose dances could be read."
         },
         {
@@ -117,15 +117,15 @@
           "kind": "choice",
           "prompt": "Which choice best states the main purpose of the text?",
           "options": [
-            "To explain why the clock shop went out of business",
-            "To describe the history of the street in detail",
-            "To argue that old shops should be protected by law",
-            "To show a character becoming aware of something she had long overlooked"
+            "To explain why the clock shop on Mara's street went out of business",
+            "To describe how the street changed after the clock shop closed",
+            "To show a character deciding to change her morning routine",
+            "To show a character noticing something she had long overlooked"
           ],
           "answers": [
-            "To show a character becoming aware of something she had long overlooked"
+            "To show a character noticing something she had long overlooked"
           ],
-          "explanation": "Mara ignores the shop for years and only notices the loss, and the new quiet, when it closes. The text gives no reasons for the closure, no history and no argument.",
+          "explanation": "Mara ignores the shop for years and only notices the loss, and the quiet, when it closes. The quiet had come over time ('had become'), the text gives no reason for the closure, and nothing shows her changing her routine.",
           "passage": "Mara had walked past the old clock shop every morning for years without once looking in. On the day it closed, she stopped. Through the dusty window she could see the empty hooks where the clocks had hung, and for the first time she noticed how quiet the street had become."
         },
         {
@@ -134,15 +134,15 @@
           "kind": "choice",
           "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the planners described in Text 1?",
           "options": [
-            "By arguing that the planners overlook how people change their driving habits when roads are widened",
-            "By agreeing that wider highways permanently end traffic jams",
-            "By claiming that cities should remove all of their highways",
-            "By noting that the planners' proposal would cost too much"
+            "By arguing that the planners overlook how wider roads lead people to drive more",
+            "By agreeing that more lanes let more cars move at once, so journeys become faster",
+            "By suggesting that the planners underestimate how many people already drive",
+            "By noting that the planners' proposal would cost more than it would save"
           ],
           "answers": [
-            "By arguing that the planners overlook how people change their driving habits when roads are widened"
+            "By arguing that the planners overlook how wider roads lead people to drive more"
           ],
-          "explanation": "Text 2's point is that easier driving creates new trips, which the planners' reasoning ignores. It never discusses cost or removing highways.",
+          "explanation": "Text 2's point is that easier driving creates new trips, which the planners' reasoning ignores. It disputes the planners' claim rather than agreeing with it, and it is about new trips, not today's drivers or cost.",
           "passage": "Text 1\nSome urban planners argue that adding lanes to busy highways reduces traffic jams. More space, they say, lets more cars move at once, so journeys become faster.\n\nText 2\nStudies of several cities have found that new highway lanes are often filled within a few years. When driving becomes easier, people make trips they previously avoided, and congestion returns. This effect, known as induced demand, suggests that wider roads alone rarely solve traffic problems."
         },
         {
@@ -151,15 +151,15 @@
           "kind": "choice",
           "prompt": "Which choice best states the main idea of the text?",
           "options": [
-            "Farmers in dry regions should stop growing crops that need water.",
-            "Soil sensors are too expensive for most farmers to use.",
-            "Heavy watering always produces the largest harvests.",
-            "Soil sensors may help farmers use less water while keeping their harvests nearly as large."
+            "Soil sensors help farmers in dry regions grow larger harvests than before.",
+            "Farmers with sensors probably watered their crops more often than other farmers.",
+            "Watering lightly leads to smaller harvests in dry regions, even with sensors.",
+            "Soil sensors may help farmers use less water and still get nearly the same harvest."
           ],
           "answers": [
-            "Soil sensors may help farmers use less water while keeping their harvests nearly as large."
+            "Soil sensors may help farmers use less water and still get nearly the same harvest."
           ],
-          "explanation": "The study's result is less water with almost the same harvest. Nothing in the text discusses cost, and the result contradicts 'always'.",
+          "explanation": "The study's result is less water with almost the same harvest: not a larger harvest, and not the smaller one that light watering usually brings. The text does not say how often anyone watered.",
           "passage": "Farmers in dry regions often face a difficult choice: water crops heavily and risk running short later in the season, or water lightly and accept smaller harvests. In one study, farmers in an arid region used soil sensors that report moisture at several depths. These farmers applied about a fifth less water than nearby farmers without sensors, yet their harvests were nearly the same size."
         },
         {
@@ -168,15 +168,15 @@
           "kind": "choice",
           "prompt": "According to the text, what happened after the park changed its plantings?",
           "options": [
-            "The volunteers stopped counting birds.",
-            "Insect-eating birds disappeared from the park.",
+            "The species count fell after the change.",
+            "Birds that eat seeds became more common than insect-eating birds.",
             "More bird species were recorded in the park.",
             "The remaining lawn attracted more species than the shrubs did."
           ],
           "answers": [
             "More bird species were recorded in the park."
           ],
-          "explanation": "The count rose from 41 to 58 species after the change. The text says new insect-eating birds appeared, not that they left.",
+          "explanation": "The count rose from 41 to 58 species after the change, not the reverse, and new insect-eating birds appeared. Nothing compares seed-eating with insect-eating birds, or the lawn with the shrubs.",
           "passage": "In 2019, volunteers began counting the bird species that visited a city park each weekend. In the first year they recorded 41 species. After the park replaced part of its lawn with native shrubs and flowering plants, the yearly count rose to 58 species within three years, including several insect-eating birds that had never been recorded there."
         },
         {
@@ -202,13 +202,13 @@
           "kind": "choice",
           "prompt": "Which choice best describes data from the table that support the researcher's conclusion?",
           "options": [
-            "Group W studied the fewest hours and had the lowest average score.",
-            "Group X studied six hours each week.",
-            "Group Y had a higher average score than Group Z, although Group Z studied more hours each week.",
-            "Every group had an average score above 60."
+            "Group W studied the fewest hours each week and had the lowest average score.",
+            "Group X studied six hours each week and had an average score of 74.",
+            "Group Z studied the most hours each week but had a lower average score than Group Y.",
+            "Every group studied at least four hours each week and averaged above 60."
           ],
           "answers": [
-            "Group Y had a higher average score than Group Z, although Group Z studied more hours each week."
+            "Group Z studied the most hours each week but had a lower average score than Group Y."
           ],
           "explanation": "The second half of the conclusion needs the top-study group (Z, 10 hours) to score below another group: Y scored 81 and Z scored 79. The choice about Group W supports only the first half.",
           "passage": "A researcher recorded the average weekly study time and the average score on a final test for four groups of students.\n\nGroup | Weekly study (hours) | Average score\nW | 4 | 68\nX | 6 | 74\nY | 8 | 81\nZ | 10 | 79\n\nThe researcher concluded that scores generally rose with study time but that the group that studied most did not have the highest average score."
@@ -220,14 +220,14 @@
           "prompt": "Which choice most logically completes the text?",
           "options": [
             "the residents probably obtained sea fish from traders.",
-            "the town was originally built on the coast.",
-            "the residents did not eat fish at all.",
+            "the residents probably caught the fish in a nearby river.",
+            "the residents probably travelled to the coast to catch sea fish.",
             "river fish were more popular in the town than sea fish."
           ],
           "answers": [
             "the residents probably obtained sea fish from traders."
           ],
-          "explanation": "Sea fish reached a town whose people did not travel to the sea, so someone else brought them: trade fits the evidence. The bones themselves contradict the other choices.",
+          "explanation": "Sea fish reached a town whose people did not travel to the sea, so someone else brought them: trade fits the evidence. The bones are from sea fish, not river fish, and nothing shows the residents travelled to the coast.",
           "passage": "Archaeologists studying an ancient inland trading town found large numbers of fish bones, although the town was more than 200 kilometres from the nearest coast. The bones came from sea fish rather than river fish, and there is no evidence that the town's residents travelled to the coast themselves. The archaeologists therefore concluded that ______"
         },
         {
@@ -236,15 +236,15 @@
           "kind": "choice",
           "prompt": "Which choice best states a conclusion that the biologist's findings support?",
           "options": [
-            "The lizards prefer cold climates to warm ones.",
-            "Rocks are warmer than open ground at midday.",
-            "The lizards are active only at night.",
-            "The lizards probably avoid midday activity to keep from overheating."
+            "The lizards hide at midday mainly to avoid predators.",
+            "The rocks the lizards hide under are warmer than open ground at midday.",
+            "The lizards are most active when the ground is at its warmest.",
+            "The lizards probably hide at midday to keep from overheating."
           ],
           "answers": [
-            "The lizards probably avoid midday activity to keep from overheating."
+            "The lizards probably hide at midday to keep from overheating."
           ],
-          "explanation": "The lizards hide exactly when the ground exceeds their safe temperature, which suggests the hiding prevents overheating. The text says they are active in the morning and afternoon.",
+          "explanation": "The lizards hide exactly when the ground exceeds their safe temperature, which suggests the hiding prevents overheating. The text mentions no predators or rock temperatures, and the lizards are active in the cooler morning and late afternoon.",
           "passage": "A biologist observed that a species of desert lizard is active in the early morning and late afternoon but hides under rocks around midday. When she measured the ground temperature, she found that between late morning and early afternoon it often rose above the highest body temperature the lizards can safely tolerate."
         },
         {
@@ -253,15 +253,15 @@
           "kind": "choice",
           "prompt": "Based on the text, what does the narrator eventually realise about the grandfather's advice?",
           "options": [
-            "It was a joke with no real meaning.",
+            "It was a reminder to taste the soup only at the end.",
             "It was meant to teach careful observation.",
-            "It showed that he had forgotten his recipes.",
-            "It was meant to discourage the narrator from cooking."
+            "It showed he wanted to keep his recipes secret.",
+            "It was meant to teach that soup needs little salt."
           ],
           "answers": [
             "It was meant to teach careful observation."
           ],
-          "explanation": "The final sentence states the realisation: the advice taught the narrator to pay attention rather than measure.",
+          "explanation": "The final sentence states the realisation: the advice taught the narrator to pay attention rather than measure. The narrator once took it as teasing, and nothing suggests secrecy or a rule about when to taste.",
           "passage": "Grandfather never wrote down his recipes. When I asked him how much salt to add to the soup, he would taste it, frown and say, 'Until it tells you it's ready.' For years I thought he was teasing me. Only after I began cooking for my own family did I understand that he had been teaching me to pay attention rather than to measure."
         },
         {
@@ -391,14 +391,14 @@
           "options": [
             "bird's",
             "birds",
-            "birds's",
+            "birds, whose",
             "birds'"
           ],
           "answers": [
             "birds'"
           ],
-          "explanation": "The eggs belong to many birds, so the plural possessive 'birds'' is correct.",
-          "passage": "The researchers counted the seabirds' nests and found that the ______ eggs were laid weeks earlier than in previous years."
+          "explanation": "The eggs belong to forty birds, so the plural possessive 'birds'' is correct; 'birds, whose' leaves the clause after 'found that' without a verb.",
+          "passage": "The researchers tagged forty seabirds in the colony and found that all forty ______ eggs were laid weeks earlier than in previous years."
         },
         {
           "id": "sat-rw-free-23",
@@ -457,15 +457,15 @@
           "kind": "choice",
           "prompt": "The student wants to emphasise the historical importance of the Orkhon Valley. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "options": [
-            "The Orkhon Valley, a UNESCO World Heritage site since 2004, contains the ruins of Kharkhorum, the 13th-century capital of the Mongol Empire.",
-            "The Orkhon Valley is a valley in central Mongolia.",
-            "In 2004, UNESCO added several new places to its list.",
-            "Both the Orkhon Valley and the ruins of Kharkhorum are in central Mongolia."
+            "The Orkhon Valley holds the ruins of Kharkhorum, the 13th-century capital of the Mongol Empire.",
+            "The Orkhon Valley is in central Mongolia, the region where the ruins of Kharkhorum are found.",
+            "Kharkhorum was the capital of the Mongol Empire in the 13th century.",
+            "The Orkhon Valley, in central Mongolia, was added to UNESCO's World Heritage List in 2004."
           ],
           "answers": [
-            "The Orkhon Valley, a UNESCO World Heritage site since 2004, contains the ruins of Kharkhorum, the 13th-century capital of the Mongol Empire."
+            "The Orkhon Valley holds the ruins of Kharkhorum, the 13th-century capital of the Mongol Empire."
           ],
-          "explanation": "Only this choice links the valley to its World Heritage status and to an imperial capital, which shows its historical importance. The other choices give only a location or a general fact about UNESCO.",
+          "explanation": "Only this choice ties the valley to history: it holds the ruins of the Mongol Empire's 13th-century capital. One choice describes Kharkhorum without the valley; the others give the valley's location or the year UNESCO listed it.",
           "passage": "While researching a topic, a student has taken the following notes:\n• The Orkhon Valley is in central Mongolia.\n• It was added to UNESCO's World Heritage List in 2004.\n• The valley contains archaeological remains from many centuries, including the ruins of Kharkhorum.\n• Kharkhorum was the capital of the Mongol Empire in the 13th century."
         },
         {
@@ -474,13 +474,13 @@
           "kind": "choice",
           "prompt": "The student wants to present a benefit of placing solar panels above canals. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
           "options": [
-            "Solar panels convert sunlight into electricity.",
-            "Solar panels produce less electricity when they become hot.",
-            "In one test, solar panels were installed above a canal.",
-            "In one test, solar panels above a canal produced slightly more electricity than panels on land because the water kept them cooler."
+            "Solar panels convert sunlight into electricity, though they produce less when they become hot.",
+            "In one test, solar panels were installed above a canal, with water flowing beneath them.",
+            "Solar panels above a canal were compared with similar panels installed on land.",
+            "In one test, panels above a canal stayed cooler and made slightly more electricity than panels on land."
           ],
           "answers": [
-            "In one test, solar panels above a canal produced slightly more electricity than panels on land because the water kept them cooler."
+            "In one test, panels above a canal stayed cooler and made slightly more electricity than panels on land."
           ],
           "explanation": "Only this choice states a benefit of the canal location and the reason for it. The others give background, or the test's setting, without the benefit.",
           "passage": "While researching a topic, a student has taken the following notes:\n• Solar panels convert sunlight into electricity.\n• Panels produce less electricity when they become hot.\n• In one test, panels were installed above a canal.\n• The water below cooled the panels, and they produced slightly more electricity than similar panels on land.\n• Covering the canal also reduced evaporation."
@@ -514,11 +514,18 @@
           "id": "sat-math-free-2",
           "domain": "Algebra",
           "kind": "number",
-          "prompt": "A line in the xy-plane passes through the points (0, 4) and (2, 10). What is the slope of the line?",
+          "prompt": "The line shown in the xy-plane passes through the marked points (0, 4) and (2, 10). What is the slope of the line?",
           "answers": [
             "3"
           ],
-          "explanation": "Slope = (10 − 4)/(2 − 0) = 6/2 = 3."
+          "explanation": "Slope = (10 − 4)/(2 − 0) = 6/2 = 3.",
+          "figure": {
+            "kind": "image",
+            "src": "/exam-assets/sat/sat-free/sat-math-free-2.svg",
+            "alt": "A line in the xy-plane through the marked points (0, 4) and (2, 10).",
+            "width": 354,
+            "height": 352
+          }
         },
         {
           "id": "sat-math-free-3",
@@ -566,7 +573,7 @@
           "id": "sat-math-free-6",
           "domain": "Geometry and Trigonometry",
           "kind": "choice",
-          "prompt": "In a triangle, two of the angles measure 48° and 67°. What is the measure, in degrees, of the third angle?",
+          "prompt": "In the triangle shown, what is the value of x?",
           "options": [
             "55",
             "75",
@@ -576,7 +583,14 @@
           "answers": [
             "65"
           ],
-          "explanation": "The angles of a triangle add to 180°: 180 − 48 − 67 = 65. 115 is the sum of the two given angles."
+          "explanation": "The angles of a triangle add to 180°: x = 180 − 48 − 67 = 65. 115 is the sum of the two given angles.",
+          "figure": {
+            "kind": "image",
+            "src": "/exam-assets/sat/sat-free/sat-math-free-6.svg",
+            "alt": "A triangle with base angles of 48° and 67°; the third angle is marked x°.",
+            "width": 287,
+            "height": 229
+          }
         },
         {
           "id": "sat-math-free-7",
@@ -656,7 +670,7 @@
           "id": "sat-math-free-12",
           "domain": "Geometry and Trigonometry",
           "kind": "choice",
-          "prompt": "A rectangle has a length of 12 and a width of 5. What is the length of a diagonal of the rectangle?",
+          "prompt": "The rectangle shown has a length of 12 and a width of 5. What is the length of a diagonal of the rectangle?",
           "options": [
             "7",
             "13",
@@ -666,7 +680,14 @@
           "answers": [
             "13"
           ],
-          "explanation": "The diagonal is the hypotenuse of a right triangle with legs 12 and 5: √(144 + 25) = √169 = 13."
+          "explanation": "The diagonal is the hypotenuse of a right triangle with legs 12 and 5: √(144 + 25) = √169 = 13.",
+          "figure": {
+            "kind": "image",
+            "src": "/exam-assets/sat/sat-free/sat-math-free-12.svg",
+            "alt": "A rectangle with length 12 and width 5 and one diagonal drawn.",
+            "width": 354,
+            "height": 175
+          }
         },
         {
           "id": "sat-math-free-13",
@@ -794,7 +815,7 @@
           "id": "sat-math-free-21",
           "domain": "Geometry and Trigonometry",
           "kind": "choice",
-          "prompt": "In right triangle ABC, angle C is a right angle, AC = 8 and AB = 17. What is the value of cos A?",
+          "prompt": "In right triangle ABC shown, angle C is a right angle, AC = 8 and AB = 17. What is the value of cos A?",
           "options": [
             "8/17",
             "15/17",
@@ -804,7 +825,14 @@
           "answers": [
             "8/17"
           ],
-          "explanation": "BC = √(17² − 8²) = 15. Cosine is adjacent over hypotenuse: for angle A, the adjacent side is AC = 8 and the hypotenuse is AB = 17."
+          "explanation": "BC = √(17² − 8²) = 15. Cosine is adjacent over hypotenuse: for angle A, the adjacent side is AC = 8 and the hypotenuse is AB = 17.",
+          "figure": {
+            "kind": "image",
+            "src": "/exam-assets/sat/sat-free/sat-math-free-21.svg",
+            "alt": "Right triangle ABC with the right angle at C, AC = 8 and AB = 17; side BC is not labelled.",
+            "width": 187,
+            "height": 244
+          }
         },
         {
           "id": "sat-math-free-22",

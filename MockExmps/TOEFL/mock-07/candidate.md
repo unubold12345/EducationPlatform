@@ -145,7 +145,7 @@ Read a webpage.
 
 **28.** What can be inferred about a member who has the Basic plan?
 
-   - **A** The member may bring a guest once a month.
+   - **A** The member may bring along a guest once a month.
    - **B** The member does not pay a joining fee.
    - **C** The member can take two classes a week.
    - **D** The member cannot use the gym on weekends.
@@ -236,7 +236,7 @@ Read a chain of text messages.
 **46.** Why does Dario write to Mei?
 
    - **A** To invite her to a wedding
-   - **B** To ask what time her class starts
+   - **B** To ask when her class starts
    - **C** To tell her that the store is closed on Saturday
    - **D** To ask her to work in his place
 
@@ -244,7 +244,7 @@ Read a chain of text messages.
 
    - **A** Phone the manager
    - **B** Go to his class
-   - **C** Start his Saturday shift
+   - **C** Call Mei back
    - **D** Send Mei the new schedule
 
 ### Read in Daily Life (Questions 48-50)
@@ -279,10 +279,10 @@ Read a flyer.
 
 **49.** What should shoppers bring to the sale?
 
-   - **A** A credit card
-   - **B** Cash
-   - **C** Their own bags
-   - **D** A parking ticket
+   - **A** A credit card to pay with
+   - **B** Cash to pay the sellers
+   - **C** Bags to carry their things
+   - **D** A ticket for free parking
 
 **50.** What will happen to the money from the lemonade and cookies?
 
@@ -317,7 +317,7 @@ Read an academic passage.
 
 **46.** According to the passage, why was penicillin not used to treat patients soon after its discovery?
 
-   - **A** Doctors doubted that a mold could cure infections.
+   - **A** Doctors doubted that a common mold could cure infections.
    - **B** Fleming was unable to make it in sufficient amounts.
    - **C** The first tests on bacteria gave disappointing results.
    - **D** Factories were busy producing other medicines.
@@ -367,7 +367,7 @@ Listen to the speaker. Choose the best response.
 **1.** *(recording)*
 
    - **A** Yes, I signed the letter yesterday.
-   - **B** The tournament was really exciting.
+   - **B** The tournament was really exciting last year.
    - **C** It's pinned to the board by the gym door.
    - **D** We need six players on each side.
 
@@ -375,13 +375,13 @@ Listen to the speaker. Choose the best response.
 
    - **A** Not bad, though the portions are rather small.
    - **B** Yes, I'd like a cheese sandwich, please.
-   - **C** It's just past the bridge on the left.
+   - **C** It's just past the bridge, on the left-hand side.
    - **D** I usually have lunch at about one.
 
 **3.** *(recording)*
 
-   - **A** No thanks, I've already saved the file.
-   - **B** I think the printer is upstairs.
+   - **A** No thanks, I've already saved the file twice.
+   - **B** I think the printer is upstairs, by the library.
    - **C** It's a comfortable chair, isn't it?
    - **D** Sure, but I have to leave in ten minutes.
 
@@ -422,8 +422,8 @@ Listen to the speaker. Choose the best response.
 
 **9.** *(recording)*
 
-   - **A** It was held in the main hall.
-   - **B** Because it starts at nine tomorrow.
+   - **A** It was held in the main hall downstairs.
+   - **B** Because it starts at nine tomorrow morning.
    - **C** Yes, he gave a great talk.
    - **D** His train was canceled, apparently.
 
@@ -436,7 +436,7 @@ Listen to the speaker. Choose the best response.
 
 **11.** *(recording)*
 
-   - **A** Yes, the election is next week.
+   - **A** Yes, the student union election is next week.
    - **B** Well, which ones are you choosing between?
    - **C** I took the bus this morning.
    - **D** It took me two terms to finish.
@@ -603,8 +603,8 @@ Listen to the speaker. Choose the best response.
 
    - **A** It required too many farm animals.
    - **B** Part of the land produced no food each year.
-   - **C** It allowed insects to spread between fields.
-   - **D** It could be used only for growing wheat.
+   - **C** It allowed insects to spread easily between fields.
+   - **D** It could be used only for growing wheat and barley.
 
 **31.** What does the professor say about clover?
 
@@ -639,8 +639,8 @@ Listen to the speaker. Choose the best response.
 
 **34.** *(recording)*
 
-   - **A** I swim every Saturday.
-   - **B** It's two dollars.
+   - **A** I swim there every Saturday.
+   - **B** It's two dollars for students.
    - **C** Yes, I can stop now.
    - **D** Yes, it's the third stop.
 
@@ -693,7 +693,7 @@ Listen to the speaker. Choose the best response.
 **41.** How do choir members learn a new song?
 
    - **A** They read the music at home.
-   - **B** They sing it alone for the teacher.
+   - **B** They sing it alone for the teacher first.
    - **C** They listen to the teacher play it.
    - **D** They watch a video of it.
 
@@ -746,8 +746,8 @@ Listen to the speaker. Choose the best response.
 
 **47.** What time will practice start?
 
-   - **A** At three thirty
-   - **B** At four o'clock
+   - **A** At three thirty, as usual
+   - **B** At four this afternoon
    - **C** At five o'clock
    - **D** At four thirty
 
@@ -807,8 +807,8 @@ Listen to the speaker. Choose the best response.
 **38.** What is the main purpose of the announcement?
 
    - **A** To explain new rules for late-night library use
-   - **B** To announce that the library will close earlier
-   - **C** To invite students to apply for a library card
+   - **B** To announce that the library will close earlier at night
+   - **C** To invite students to get a library card
    - **D** To apologize for noise in the study rooms
 
 **39.** What can be inferred about the reason for the new rules?
@@ -840,7 +840,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** Air molecules scatter short waves more than long ones.
    - **B** Blue light travels faster than red light.
-   - **C** The sun produces more blue light than any other color.
+   - **C** The sun produces far more blue light than any other color.
    - **D** Blue waves are too long to pass through the air.
 
 **43.** Why does the professor bring up violet light?
@@ -928,9 +928,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **7.** *How do we hand in the final essay?*
 
-   ______ ______ ______ ______ ______ ______.
+   All ______ ______ ______ ______ ______.
 
-   `the course website` / `assignments` / `all` / `must` / `be` / `submitted through`
+   `must` / `the course website` / `be` / `submitted through` / `assignments`
 
 **8.** *Why do you look so worried?*
 

@@ -82,6 +82,8 @@ export function readReadingCount(value: unknown, exam: ReadingExam = "ielts"): n
 
 export type ReadingLanguage = "mn" | "en";
 export const TFNG = ["TRUE", "FALSE", "NOT GIVEN"] as const;
+/** The writer's views or claims (IELTS "Yes / No / Not Given"): the same three answers, by the same index. */
+export const YNNG = ["YES", "NO", "NOT GIVEN"] as const;
 export const GAP = "______";
 const LETTERS = "ABCDEFGHIJKL";
 const ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"];
@@ -113,7 +115,21 @@ export type GroupFormat = "words" | "passage";
 export const isGroupFormat = (value: unknown): value is GroupFormat => value === "words" || value === "passage";
 /** The most letters a Complete the Words gap may hide. */
 export const MAX_GAP_LETTERS = 20;
-type GroupBase = { instruction: string; limit?: string; heading?: string; options?: string[]; labels?: GroupLabels; format?: GroupFormat; paragraphCount?: number };
+/** A drawing printed with a group (a diagram to label), served from `public/`. */
+export type GroupFigure = { src: string; alt: string; width: number; height: number };
+type GroupBase = {
+  instruction: string; limit?: string; heading?: string; options?: string[]; labels?: GroupLabels; format?: GroupFormat; paragraphCount?: number;
+  /** Statements about the writer's views: YES / NO / NOT GIVEN in place of TRUE / FALSE / NOT GIVEN (built-in tests only). */
+  claims?: boolean;
+  /**
+   * "Choose TWO letters" (built-in tests only): each question of the group is one letter of the group's list, the
+   * questions share one prompt and are answered together, and a letter earns its mark in either order.
+   */
+  pick?: number;
+  /** The exam's name for the task when the question kind does not tell it (a table, a flow chart, a diagram...). */
+  task?: string;
+  figure?: GroupFigure;
+};
 export type PublicGroup = GroupBase & { questions: PublicQuestion[] };
 export type FullGroup = GroupBase & { questions: FullQuestion[] };
 export type Passage = { title: string; paragraphs: string[] };
@@ -146,12 +162,14 @@ export function allQuestions<T extends { questions: unknown[] }>(groups: T[]): T
   return groups.flatMap(group => group.questions);
 }
 /** The exam's name of a question group, for the practice list and the question paper. */
-export function groupType(group: Pick<GroupBase, "labels" | "heading" | "format"> & { questions: readonly { kind: PublicQuestion["kind"]; prompt: string }[] }) {
+export function groupType(group: Pick<GroupBase, "labels" | "heading" | "format" | "claims" | "pick" | "task"> & { questions: readonly { kind: PublicQuestion["kind"]; prompt: string }[] }) {
   const first = group.questions[0];
   if (!first) return "";
+  if (group.task) return group.task;
   if (group.format === "words") return "Complete the Words";
   if (group.format === "passage") return "Read an Academic Passage";
-  if (first.kind === "tfng") return "True / False / Not Given";
+  if (group.pick) return "Multiple choice";
+  if (first.kind === "tfng") return group.claims ? "Yes / No / Not Given" : "True / False / Not Given";
   if (first.kind === "choice") return "Multiple choice";
   if (first.kind === "gap") return group.heading ? "Summary completion" : "Sentence completion";
   if (group.labels === "roman") return "Matching headings";
@@ -182,9 +200,11 @@ export function gapCorrect(accepted: readonly string[], given: unknown) {
   return Boolean(answer) && accepted.some(option => normaliseGap(option) === answer);
 }
 
+/** The three answers a statement question offers: the writer's claims or the passage's information. */
+export const statementLabels = (group: Pick<GroupBase, "claims">) => group.claims ? YNNG : TFNG;
 function answerText(group: FullGroup, question: FullQuestion) {
   if (question.kind === "gap") return question.answers[0];
-  if (question.kind === "tfng") return TFNG[question.answer];
+  if (question.kind === "tfng") return statementLabels(group)[question.answer];
   if (question.kind === "choice") return optionLetter(question.answer);
   return matchLabel(group, question.answer);
 }
@@ -195,13 +215,17 @@ function isCorrect(question: FullQuestion, given: ReadingAnswer | undefined) {
 
 /** Marks every question; a blank counts as wrong. The same rules grade samples in the browser and generated practices on the server. */
 export function gradeReading(groups: FullGroup[], answers: ReadingAnswers): ReadingGrade {
-  const results: ResultItem[] = groups.flatMap(group => group.questions.map(question => {
-    const given = Object.prototype.hasOwnProperty.call(answers, question.id) ? answers[question.id] : undefined;
-    return {
-      id: question.id, correct: isCorrect(question, given), answer: answerText(group, question), explanation: question.explanation,
+  const given = (id: string) => Object.prototype.hasOwnProperty.call(answers, id) ? answers[id] : undefined;
+  const results: ResultItem[] = groups.flatMap(group => {
+    // Choose TWO: the letters the student chose for the group, in any order. Each key letter among them earns its mark,
+    // so a letter chosen twice still counts once.
+    const chosen = group.pick ? new Set(group.questions.map(question => given(question.id)).filter(value => typeof value === "number")) : null;
+    return group.questions.map(question => ({
+      id: question.id, correct: chosen && question.kind === "match" ? chosen.has(question.answer) : isCorrect(question, given(question.id)),
+      answer: answerText(group, question), explanation: question.explanation,
       ...(question.evidence ? { evidence: question.evidence } : {}),
-    };
-  }));
+    }));
+  });
   const correct = results.filter(item => item.correct).length;
   return { total: results.length, correct, percent: results.length ? Math.round((correct / results.length) * 100) : 0, results };
 }

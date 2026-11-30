@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Manrope, Arial, Helvetica, sans-serif" font-size="17" fill="#1f2328">
+  <title>Prototype strip and support</title>
+  <!-- Fixed support with its matching mark -->
+  <rect x="50" y="262" width="110" height="26" fill="#fff" stroke="#3b4048" stroke-width="1.8"/>
+  <line x1="104" y1="266" x2="104" y2="278" stroke="#3b4048" stroke-width="1.8"/>
+  <!-- Stiffer lower section -->
+  <rect x="96" y="170" width="16" height="92" fill="#fff" stroke="#3b4048" stroke-width="1.8"/>
+  <!-- More flexible upper section, bending towards the upper end -->
+  <path d="M96 170 C96 112 78 66 40 30 L50 22 C90 60 112 108 112 170 Z" fill="#fff" stroke="#3b4048" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Gradual change at the junction -->
+  <line x1="88" y1="170" x2="120" y2="170" stroke="#3b4048" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Control mark on the strip, lined up with the mark on the support -->
+  <line x1="98" y1="232" x2="110" y2="232" stroke="#3b4048" stroke-width="1.8"/>
+  <path d="M104 237 L104 251 M100 246 L104 251 L108 246" fill="none" stroke="#3b4048" stroke-width="1.5"/>
+
+  <g fill="none" stroke="#6b7280" stroke-width="1.2">
+    <polyline points="190,29 52,27"/>
+    <polyline points="190,87 150,87 113,169"/>
+    <polyline points="190,145 150,145 113,200"/>
+    <polyline points="190,203 150,203 111,232"/>
+    <polyline points="190,257 176,257 161,271"/>
+  </g>
+  <g fill="#3b4048">
+    <circle cx="52" cy="27" r="3"/><circle cx="113" cy="170" r="3"/><circle cx="113" cy="200" r="3"/>
+    <circle cx="111" cy="232" r="3"/><circle cx="161" cy="271" r="3"/>
+  </g>
+
+  <text x="198" y="34"><tspan font-weight="700">23</tspan>  More bending towards</text>
+  <text x="226" y="55">the ________</text>
+  <text x="198" y="92"><tspan font-weight="700">24</tspan>  Make the change gradual</text>
+  <text x="226" y="113">to protect the ________</text>
+  <text x="198" y="150"><tspan font-weight="700">22</tspan>  Lower section is ________</text>
+  <text x="226" y="171">than the upper section</text>
+  <text x="198" y="208"><tspan font-weight="700">25</tspan>  Control ________ on strip</text>
+  <text x="198" y="262"><tspan font-weight="700">26</tspan>  Fixed ________ carries</text>
+  <text x="226" y="283">a matching mark</text>
+</svg>

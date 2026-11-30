@@ -48,16 +48,16 @@ Read a sign.
 **21.** According to the sign, which of the following is NOT allowed in the park?
 
    - **A** Walking a dog on a leash
-   - **B** Cooking at a grill in the picnic area
+   - **B** Cooking at a picnic-area grill
    - **C** Riding a bicycle on a forest trail
    - **D** Staying in the park until sunset
 
 **22.** What can be inferred about visitors who walk past the sign into the park?
 
    - **A** They will have to keep their trash until they leave.
-   - **B** They will need to pay a fee at the ranger station.
+   - **B** They will pay a fee at the ranger station.
    - **C** They will find trash cans beside the paved loop.
-   - **D** They will not be allowed to bring any food with them.
+   - **D** They will not be allowed to bring food with them.
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -79,7 +79,7 @@ Read an email.
 
 **23.** Why did Dr. Halvorsen write this email?
 
-   - **A** To announce that a field trip has been moved to Saturday
+   - **A** To announce that a trip has been moved to Saturday
    - **B** To tell students what they need to know before a trip
    - **C** To explain how a five-page report will be graded
    - **D** To ask students to pay for their seats on the bus
@@ -87,16 +87,16 @@ Read an email.
 **24.** What will students receive from the department?
 
    - **A** A field notebook and a pencil
-   - **B** Lunch and a liter of water
+   - **B** A packed lunch and some water
    - **C** A pair of sturdy shoes
    - **D** A hand lens and a hard hat
 
 **25.** What will most likely happen to a student who reaches the parking lot at 7:40 a.m. on Saturday?
 
    - **A** The student will have to write a report.
-   - **B** The student will be given a seat at the back of the bus.
-   - **C** The student will be lent a hard hat by the driver.
-   - **D** The student will be asked to come back on Thursday.
+   - **B** The student will sit at the back of the bus.
+   - **C** The student will be lent the last hard hat.
+   - **D** The student will have to come back Thursday.
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -151,8 +151,8 @@ Read a product page on a shopping website.
 **29.** A customer returns working headphones in the original box, with all accessories, two weeks after delivery. What will happen?
 
    - **A** The full price will be returned to the customer.
-   - **B** The customer will be refunded $6 less than the price.
-   - **C** The return will be refused because nothing is broken.
+   - **B** The customer will be refunded $6 less than what was paid.
+   - **C** The return will be refused since nothing is broken.
    - **D** The customer will have to pay for a new box.
 
 **30.** What is true about the price of $89.00?
@@ -244,7 +244,7 @@ Read a memo.
    - **A** Clean the refrigerator every Friday afternoon
    - **B** Put their name and the date on their food
    - **C** Take their lunch boxes home every day
-   - **D** Stop keeping bottles in the break room
+   - **D** Stop keeping drink bottles in the break room
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -284,7 +284,7 @@ Read a letter.
    - **A** The hours of the laundry room
    - **B** The days when trash is picked up
    - **C** The place where residents can park
-   - **D** The ways in which rent can be paid
+   - **D** The ways that rent can be paid
 
 **50.** Why would Ms. Banerjee call 555-0176?
 
@@ -320,16 +320,16 @@ Read an academic passage.
 **46.** What is the main idea of the passage?
 
    - **A** Antibiotics should be replaced by treatments that do not harm gut bacteria.
-   - **B** Most bacteria in the body are helpful partners, but the balance can be upset.
+   - **B** Many bacteria in the body are helpful partners, but the balance can be upset.
    - **C** Scientists once misjudged bacteria because they had no means of counting them.
    - **D** The immune system depends entirely on vitamins made in the intestine.
 
 **47.** The word "indispensable" in the passage is closest in meaning to
 
    - **A** essential
-   - **B** invisible
-   - **C** widespread
-   - **D** adaptable
+   - **B** unseen
+   - **C** commonplace
+   - **D** replaceable
 
 **48.** According to the passage, which of the following is NOT something that gut bacteria do?
 
@@ -389,7 +389,7 @@ Listen to the speaker. Choose the best response.
 
 **4.** *(recording)*
 
-   - **A** By pressing the green button.
+   - **A** By pressing the green button outside.
    - **B** The cleaners are still in there, I think.
    - **C** It comes with two keys.
    - **D** At the end of the corridor.
@@ -406,7 +406,7 @@ Listen to the speaker. Choose the best response.
    - **A** They came out of the lab together.
    - **B** In the main hall, I believe.
    - **C** Not until the end of next week, apparently.
-   - **D** There were four of us in the group.
+   - **D** There were four students in the group.
 
 **7.** *(recording)*
 
@@ -431,7 +431,7 @@ Listen to the speaker. Choose the best response.
 
 **10.** *(recording)*
 
-   - **A** Because I ran out of time yesterday.
+   - **A** Because I simply ran out of time yesterday.
    - **B** I usually run before breakfast.
    - **C** They finished first in the relay.
    - **D** Good point. I'll raise it at Monday's meeting.
@@ -641,7 +641,7 @@ Listen to the speaker. Choose the best response.
 
 **34.** *(recording)*
 
-   - **A** It's next to the window.
+   - **A** It's right next to the window.
    - **B** Ten copies, please.
    - **C** No, I didn't see the show.
    - **D** Sure. First, put your paper here.
@@ -665,7 +665,7 @@ Listen to the speaker. Choose the best response.
    - **A** Congratulations! That's great news.
    - **B** I'll drive you to school.
    - **C** Yes, please pass the salt.
-   - **D** It starts at nine o'clock.
+   - **D** It starts at nine o'clock sharp.
 
 **38.** *(recording)*
 
@@ -678,7 +678,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** It's a brown coat.
    - **B** Because the heater isn't working.
-   - **C** I bought it last winter.
+   - **C** My mom bought it last winter.
    - **D** Yes, I am.
 
 ### Listen to a Conversation (Questions 40-41)
@@ -713,8 +713,8 @@ Listen to the speaker. Choose the best response.
 **43.** What does the speaker ask visitors not to do?
 
    - **A** Take photos of the penguins
-   - **B** Knock on the window
-   - **C** Ask the keepers questions
+   - **B** Knock on the glass window
+   - **C** Ask the zookeepers questions
    - **D** Bring ice cream to the pool
 
 ### Listen to an Announcement (Questions 44-45)
@@ -730,10 +730,10 @@ Listen to the speaker. Choose the best response.
 
 **45.** Where should the students wait for the bus?
 
-   - **A** In the library
-   - **B** In the school office
+   - **A** In the school library
+   - **B** Inside the school office
    - **C** At the bus stop outside
-   - **D** In their classroom
+   - **D** In their own classrooms
 
 ### Listen to an Announcement (Questions 46-47)
 
@@ -766,7 +766,7 @@ Listen to the speaker. Choose the best response.
 **33.** *(recording)*
 
    - **A** Yes, I heard the whole concert this morning.
-   - **B** The moon was really bright last night.
+   - **B** The moon was really bright and full last night.
    - **C** No, she wants us to cut it by a third.
    - **D** The article is on the shared drive.
 
@@ -774,12 +774,12 @@ Listen to the speaker. Choose the best response.
 
    - **A** Typical. I suppose we'll be here till midnight.
    - **B** Yes, I finished early as well.
-   - **C** The waiter will be with us in a moment.
+   - **C** The waiter will be with us in just a moment.
    - **D** That's far too much for me.
 
 **35.** *(recording)*
 
-   - **A** I couldn't think of the right word either.
+   - **A** I couldn't find the right word either.
    - **B** Yes, she writes extremely well.
    - **C** No, I put it back on her desk.
    - **D** I'd be glad to. I'm seeing her on Friday.
@@ -790,10 +790,10 @@ Listen to the speaker. Choose the best response.
 
 **36.** What does the woman imply about the man's weekly reports?
 
-   - **A** She would rather receive them on Mondays.
+   - **A** She would rather get them on Mondays.
    - **B** He has been handing them in late.
-   - **C** They are too rough to show the director.
-   - **D** He should spend his weekends improving them.
+   - **C** They are too rough for the director.
+   - **D** He should improve them on weekends.
 
 **37.** What does the woman mean when she says, "Consider yourself asked"?
 
@@ -873,7 +873,7 @@ Listen to the speaker. Choose the best response.
 **46.** What can be inferred about animals without hard parts, such as jellyfish?
 
    - **A** They did not exist until fairly recent times.
-   - **B** They decay more slowly than animals with shells.
+   - **B** They decay more slowly than animals with hard shells.
    - **C** They are poorly represented among known fossils.
    - **D** They were usually buried faster than other animals.
 
@@ -918,9 +918,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **5.** *Why can't we use the computer lab this afternoon?*
 
-   New software ______ ______ ______ ______ ______.
+   New software ______ ______ ______ ______.
 
-   `on` / `all` / `installed` / `the machines` / `is being`
+   `the machines` / `installed on` / `is being` / `all`
 
 **6.** *I need to pick up my transcript before Friday.*
 

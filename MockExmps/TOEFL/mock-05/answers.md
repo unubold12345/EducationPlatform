@@ -258,7 +258,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 2. **Have you tried changing your password?** (yes no question)
 3. **How often do you plan to ride it?** (wh question)
 4. **It was much harder than the first one.** (comparison)
-5. **You can take the shuttle from the student center.** (modal)
+5. **You can catch the shuttle from the student center.** (modal)
 6. **Has she already found a place to live?** (perfect) Unused box: `did she`.
 7. **It is being painted and will reopen on Monday.** (passive)
 8. **I wonder whether we have to work in groups.** (embedded question) Unused box: `do we`.
@@ -339,7 +339,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 
 **11. Here is my last question. Do you think every school should require students to learn a musical instrument? Why or why not?** (opinion)
 
-> I think schools should give every student the chance to learn an instrument, but I would not make it a requirement for many years. Learning an instrument teaches patience, because you improve only through regular practice, and playing in a group teaches students to listen to each other. For those reasons, one or two years of lessons in primary school would be valuable for everyone. After that, students should be free to choose. If teenagers are forced to continue with an instrument they dislike, the lessons become a punishment, and that time could be spent on art, sports, or another skill.
+> I think schools should give every student the chance to learn an instrument, but I would only make it a requirement for a short time. Learning an instrument teaches patience, because you improve only through regular practice, and playing in a group teaches students to listen to each other. For those reasons, one or two years of lessons in primary school would be valuable for everyone. After that, students should be free to choose. If teenagers are forced to continue with an instrument they dislike, the lessons become a punishment, and that time could be spent on art, sports, or another skill.
 
 | Score | Interview descriptor |
 | --- | --- |

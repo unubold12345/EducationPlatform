@@ -7,8 +7,8 @@ import { requireExamWorkshop } from "@/modules/subscriptions/mock-access";
 import { listeningDrills } from "./drill-data";
 import { FREE_LISTENING_TEST } from "./drills";
 
-// The Listening Lab recordings (scripts/generate-listening-lab-audio.py) live in assets/listening-lab, not public/, so a
-// URL alone opens nothing (owner 2026-11-23). Same rule as the page: Test 1 plays for everyone, Tests 2–5 only for a
+// The Listening Lab recordings (one per part, cut by scripts/build-listening-lab.mjs) live in assets/listening-lab, not
+// public/, so a URL alone opens nothing (owner 2026-11-23). Same rule as the page: Test 1 plays for everyone, Tests 2–10 only for a
 // signed-in account whose plan opens the IELTS Workshop. Only the `/listening-lab/[file]` route imports this, so only it
 // bundles that folder. The exact id allowlist keeps the URL out of filesystem paths.
 export async function listeningLabAudio(request: Request, file: string) {

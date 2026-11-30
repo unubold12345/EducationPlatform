@@ -135,7 +135,7 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 *Listen to an announcement on a tour bus.*
 
-[F-UK] OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen now. The bus will leave again at one thirty, so you have just over an hour. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.
+[F-UK] OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen now. The bus will leave again at one thirty, so you have an hour and fifteen minutes. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.
 
 ### Announcement (Questions 44-45)
 

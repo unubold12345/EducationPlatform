@@ -69,12 +69,33 @@ layout: settings in a 330 px side card on the right, sticky, first on a narrow p
 
 ## Content status
 
-604 items, all original, with Mongolian explanations and English SAT-style stems: 73 in the lesson workshops, 285 R&W (42 in
-type sets, 243 in practice tests) and 246 Math (48 + 198) in the labs. Every Math and Desmos answer was recomputed in sympy
-(practice tests: a scratch script per test, 198/198); keys are spread across A–D per module (unit test). Ambiguous R&W options
-found on a self-review were rewritten; no independent blind solve yet. Passages use
-invented or generic researchers and studies (no claims about real findings beyond common knowledge). No blind solve yet; not
-reviewed by a teacher. The formula sheet's first group is what the test's reference sheet gives; the rest is a study aid.
+569 items, all original, with Mongolian explanations and English SAT-style stems: 38 in the lesson workshops (Expression 18,
+Desmos 20), 285 R&W (42 in type sets, 243 in practice tests) and 246 Math (48 + 198) in the labs. Every Math and Desmos answer
+was recomputed in sympy (practice tests: a scratch script per test, 198/198); keys are spread across A–D per module (unit test).
+Passages use invented or generic researchers and studies (no claims about real findings beyond common knowledge). Not reviewed
+by a teacher. The formula sheet's first group is what the test's reference sheet gives; the rest is a study aid.
+
+**Workshop check (2026-11-30, Claude Code):** key-free blind solves (Sonnet) matched 266/266 Math and Desmos keys and 301/303
+R&W and Expression keys; the two (t1-easy q17 it/its, t2-hard q20 the comma after 1957) were made unambiguous. Items that
+repeated another Workshop item or a mock item got new numbers: t1-m1 q5, q13, q20; t1-hard q1, q4, q14; t3-hard q19; ratios
+r2; Desmos sliders k2. A second Sonnet pass read every Mongolian explanation against its key: one wrong comparison fixed
+(t1-easy q20, 3/7 vs 3/5). Expression keys were spread over A–D (they were A/B or B/C only).
+
+**R&W choice rewrite (2026-11-30, owner: "fix the fixes, then check again"):** the R&W and Expression choices were reworked
+as the mocks' were ([assessments](./assessments.md)). Before, the key was the longest choice in 44–75% of items per module or
+set group and 139 keys were over 1.15× the longest wrong choice. 177 items changed (key letters kept; long keys trimmed,
+weak wrong choices rewritten to fail only on the passage, explanations updated): now no key is over 1.15× and always picking
+the k-th longest choice scores 15–34% in every group (guard in `tests/sat-workshop.test.mjs`). A passage-free Sonnet screen
+ruled out 27% of wrong choices (44% before) and still guessed the key in 71% (78%), mostly notes and support items. Key-free
+Sonnet solves of every changed item matched the keys. Fixed on the way: a doubled "the" after the blank (t1-m1 q15, q19),
+nonword possessive choices (birds's, sisters's, childrens, puppie's; now a "…, whose" fragment) and possessive items with two
+right readings ("The two scientist's findings", "The child's coats", "The teams' new uniforms", "The puppy toys"), which
+now have context that leaves one.
+
+**Fourth check (2026-11-30, owner: "check again all"):** key-free Sonnet solves matched 266/266 Math and Desmos keys and
+301/303 R&W and Expression keys. The two misses were the solver's (t1-m1 q20 took the dangling modifier, t1-easy q22 took
+"However," for cause and effect), so no key changed. Data t4 still gave its key away: it was the only "It is plausible…"
+choice and the longest. Two wrong choices now also start that way (the whole country; 54–58%, half the margin of error).
 
 ## Tests
 

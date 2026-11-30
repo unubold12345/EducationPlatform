@@ -1,5 +1,6 @@
-// Five original IELTS Academic-style tests for the Workshop. The original passages are first so saved
-// answers keep their question IDs. Each test has three passages and 40 questions.
+// Fifteen IELTS Academic-style tests for the Workshop: the five original tests, then (2026-11-30) the ten Academic Reading
+// tests in `academic-tests.ts`. The original passages are first so saved answers keep their question IDs. Each test has
+// three passages and 40 questions.
 import { AI_GROUPS, allQuestions, groupType, passageWords, type FullGroup, type FullQuestion, type Passage } from "./contracts.ts";
 import type { DraftPassage } from "./sample-content.ts";
 import { urbanHeatSections } from "./sample-sections/urban-heat.ts";
@@ -7,6 +8,7 @@ import { takhiSections } from "./sample-sections/takhi.ts";
 import { sleepMemorySections } from "./sample-sections/sleep-memory.ts";
 import { paperSections } from "./sample-sections/paper.ts";
 import { birdNavigationSections } from "./sample-sections/bird-navigation.ts";
+import { academicTests } from "./academic-tests.ts";
 
 export type SampleSection = { title: string; paragraphCount: number; groupCount: number };
 type SampleCard = { id: string; topic: string; level: string; summary: string };
@@ -156,10 +158,10 @@ const samples: DraftSample[] = [
       {
         ...CHOOSE,
         questions: [
-          { kind: "choice", prompt: "What did researchers discover in the 1950s?", options: ["The brain stops working completely during deep sleep.", "Sleep consists of separate stages that are repeated during the night.", "People need at least ninety minutes of sleep to feel rested.", "The brain is more active at night than during the day."], answer: 1, evidence: "sleep is made up of distinct stages that repeat in cycles of roughly ninety minutes throughout the night", explanation: "A догол мөр: нойр давтагддаг тусдаа үе шатуудаас бүрддэг болохыг илрүүлсэн. 90 минут бол нэг мөчлөгийн урт, шаардлагатай нойрны хэмжээ биш." },
-          { kind: "choice", prompt: "During REM sleep,", options: ["neurons fire together in slow, regular waves.", "the body's muscles are unusually active.", "most vivid dreams take place.", "the brain is less active than in deep sleep."], answer: 2, evidence: "the stage in which most vivid dreams occur", explanation: "B догол мөр: REM үед хамгийн тод зүүд зүүдэлдэг. Удаан, жигд долгион бол гүн нойрны шинж, булчин харин түр саажилттай байдаг." },
-          { kind: "choice", prompt: "In the word-pair experiments, the two groups", options: ["learned different lists of words.", "performed equally well before the break.", "were tested immediately after waking up.", "were given new information during the interval."], answer: 1, evidence: "both groups were equally good at the task before the break", explanation: "C догол мөр: завсарлагаанаас өмнө хоёр бүлэг адилхан сайн байсан тул ялгаа нь нойроос үүдэлтэй гэж үздэг." },
-          { kind: "choice", prompt: "What does the writer say about the experiment with the mathematical task?", options: ["It proved that REM sleep is needed to solve problems.", "It was carried out with professional musicians.", "It did not show which stage of sleep was responsible.", "It found that sleep doubles the amount people remember."], answer: 2, evidence: "which did not separate the different stages of sleep", explanation: "E догол мөрт энэ туршилт нойрны үе шатуудыг ялгаагүй гэжээ, тиймээс аль үе шат нөлөөлснийг харуулаагүй. «Twice as likely» нь далд аргыг олох магадлалын тухай." },
+          { kind: "choice", prompt: "What did researchers discover in the 1950s?", options: ["The brain switches off almost completely during the deepest stage of sleep.", "Sleep consists of separate stages that are repeated during the night.", "People need at least ninety minutes of sleep before they feel rested.", "The brain is more active at night than during the day."], answer: 1, evidence: "sleep is made up of distinct stages that repeat in cycles of roughly ninety minutes throughout the night", explanation: "A догол мөр: нойр давтагддаг тусдаа үе шатуудаас бүрддэг болохыг илрүүлсэн. 90 минут бол нэг мөчлөгийн урт, шаардлагатай нойрны хэмжээ биш." },
+          { kind: "choice", prompt: "During REM sleep,", options: ["neurons fire in slow, regular waves.", "the muscles are unusually active.", "most vivid dreams take place.", "the brain is less active than in deep sleep."], answer: 2, evidence: "the stage in which most vivid dreams occur", explanation: "B догол мөр: REM үед хамгийн тод зүүд зүүдэлдэг. Удаан, жигд долгион бол гүн нойрны шинж, булчин харин түр саажилттай байдаг." },
+          { kind: "choice", prompt: "In the word-pair experiments, the two groups", options: ["learned different lists of words.", "performed equally well before the break.", "were tested immediately after waking.", "were given new information during the interval."], answer: 1, evidence: "both groups were equally good at the task before the break", explanation: "C догол мөр: завсарлагаанаас өмнө хоёр бүлэг адилхан сайн байсан тул ялгаа нь нойроос үүдэлтэй гэж үздэг." },
+          { kind: "choice", prompt: "What does the writer say about the experiment with the mathematical task?", options: ["It proved that REM sleep is needed to solve new problems.", "It was carried out with professional musicians.", "It did not show which stage of sleep was responsible.", "It found that sleep doubles the amount people remember."], answer: 2, evidence: "which did not separate the different stages of sleep", explanation: "E догол мөрт энэ туршилт нойрны үе шатуудыг ялгаагүй гэжээ, тиймээс аль үе шат нөлөөлснийг харуулаагүй. «Twice as likely» нь далд аргыг олох магадлалын тухай." },
         ],
       },
       {
@@ -260,8 +262,8 @@ const samples: DraftSample[] = [
       {
         ...CHOOSE,
         questions: [
-          { kind: "choice", prompt: "According to the writer, a bird that has only a compass sense", options: ["cannot fly in a straight line.", "would not realise that it had been blown off course.", "can only migrate during the day.", "needs to follow other birds."], answer: 1, evidence: "it would have no way of knowing that it needed to change direction", explanation: "B догол мөр: зөвхөн луужинтай шувуу чиглэлээ барьж чадна, гэхдээ шуурганд хөөгдвөл чиглэлээ өөрчлөх ёстойгоо мэдэхгүй." },
-          { kind: "choice", prompt: "What did Kramer notice about his starlings during the migration season?", options: ["They refused to move when the sky was cloudy.", "They tried to escape through the top of the cage.", "Their restless movements pointed in their migratory direction.", "They became active only at night."], answer: 2, evidence: "they fluttered restlessly in the direction they would normally fly", explanation: "C догол мөр: шувууд ердийн нүүдлийн чиглэл рүүгээ тайван бус далавчаа дэвсэж байсан." },
+          { kind: "choice", prompt: "According to the writer, a bird that has only a compass sense", options: ["cannot fly in a straight line over long stretches of open sea.", "would not realise that it had been blown off course.", "can only migrate during the day, when the sun is visible.", "needs to follow older birds on the journey south each year."], answer: 1, evidence: "it would have no way of knowing that it needed to change direction", explanation: "B догол мөр: зөвхөн луужинтай шувуу чиглэлээ барьж чадна, гэхдээ шуурганд хөөгдвөл чиглэлээ өөрчлөх ёстойгоо мэдэхгүй." },
+          { kind: "choice", prompt: "What did Kramer notice about his starlings during the migration season?", options: ["They refused to move around the cage whenever the sky was cloudy.", "They tried to escape through the top of the cage whenever it was covered.", "Their restless movements pointed in their migratory direction.", "They became active mainly at night, when the stars were clearly visible."], answer: 2, evidence: "they fluttered restlessly in the direction they would normally fly", explanation: "C догол мөр: шувууд ердийн нүүдлийн чиглэл рүүгээ тайван бус далавчаа дэвсэж байсан." },
           { kind: "choice", prompt: "What does the writer say about how birds detect the magnetic field?", options: ["It has been proven to depend on the eye.", "It works in the same way as a human compass.", "It requires a clear view of the sky.", "The mechanism is not yet fully understood."], answer: 3, evidence: "Exactly how they sense the field remains uncertain", explanation: "E догол мөр: шувуу соронзон орныг яг яаж мэдэрдэг нь тодорхойгүй. Нүдний уураг бол зөвхөн таамаглал, батлагдаагүй." },
         ],
       },
@@ -288,7 +290,12 @@ const additionalSections: Record<string, DraftPassage[]> = {
   "urban-heat": urbanHeatSections, takhi: takhiSections, "sleep-memory": sleepMemorySections,
   paper: paperSections, "bird-navigation": birdNavigationSections,
 };
-export const readingSamples = samples.map(sample => numbered(sample, additionalSections[sample.id]));
+/** The ten Academic Reading tests (2026-11-30) follow the five; each card shows its first passage. */
+const academic: [DraftSample, DraftPassage[]][] = academicTests.map(({ passages: [first, ...rest], ...card }) => [{ ...card, ...first }, rest]);
+export const readingSamples = [
+  ...samples.map(sample => numbered(sample, additionalSections[sample.id])),
+  ...academic.map(([sample, rest]) => numbered(sample, rest)),
+];
 export function findReadingSample(id: unknown) {
   return readingSamples.find(sample => sample.id === id) ?? null;
 }

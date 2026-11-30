@@ -86,7 +86,7 @@
 
 **46. B** (main idea) Paragraph 1 says most microbes are harmless and many indispensable, paragraph 2 lists what they do for us, and paragraph 3 begins 'This partnership can be disturbed'.
 
-**47. A** (vocabulary) Something indispensable cannot be done without; the next paragraph lists tasks that only these bacteria perform.
+**47. A** (vocabulary) Something indispensable cannot be done without; the next paragraph lists tasks 'that human cells cannot' do.
 
 **48. D** (negative factual) Paragraph 2 mentions breaking down fibers, manufacturing vitamins and leaving 'little room for harmful species'. Nothing says that the bacteria remove antibiotics.
 

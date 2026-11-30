@@ -98,13 +98,17 @@ with sync_playwright() as p:
  interview={'topic':'commuting','language':'mn','answers':[{'question':1,'transcript':'I usually study at the library because it is quiet and I can focus on my work there for many hours every day.','seconds':30}]}
  assert free.request.post(BASE+'/api/labs/toefl-speaking',headers=ORIGIN,data=interview).status==403
  # IELTS listening and reading (owner 2026-11-23): only Test 1 and the first sample are free; the rest are listed, locked.
- fp.goto(BASE+'/labs/ielts-listening');expect(fp.locator('[data-test]')).to_have_count(5);expect(fp.locator('[data-locked] [data-test]')).to_have_count(4)
+ # The Listening Lab's ten recorded tests (owner 2026-11-30): a locked test sends its part titles, never its script.
+ fp.goto(BASE+'/labs/ielts-listening');expect(fp.locator('[data-test]')).to_have_count(10);expect(fp.locator('[data-locked] [data-test]')).to_have_count(9)
  fp.locator('[data-test="2"]').click();expect(fp.locator('[data-drill-locked]')).to_have_count(4);expect(fp.locator('[data-drill-locked]').first).to_have_attribute('href','/workspace/plans?exam=ielts')
- assert 'Booking swimming lessons' in fp.content() and 'Westfield Leisure Centre' not in fp.content(),'a locked test sends its title, never its script'
- # The recordings are not public files: Test 1 plays for anyone, Tests 2–5 need the plan even with the URL.
- assert free.request.get(BASE+'/listening-lab/t1-breakfast.mp3').status==200
- for drill in ['t2-chocolate','t3-garden','t4-cafe','t5-birds']:assert free.request.get(BASE+'/listening-lab/'+drill+'.mp3').status==403,drill
- guest=browser.new_context();assert guest.request.get(BASE+'/listening-lab/t2-chocolate.mp3').status==401,'signed out';guest.close()
+ locked=json.loads((ROOT/'src'/'modules'/'listening-lab'/'tests'/'02.json').read_text(encoding='utf-8'))['parts'][0]
+ script=max((line['text'] for line in locked['lines'] if line['speaker']!='Narrator'),key=len)
+ assert locked['title'] in fp.content() and script not in fp.content(),'a locked test sends its title, never its script'
+ # The recordings are not public files: Test 1 plays for anyone, Tests 2–10 need the plan even with the URL.
+ assert free.request.get(BASE+'/listening-lab/test-1-part-1.mp3').status==200
+ for drill in ['test-2-part-1','test-5-part-3','test-10-part-4']:assert free.request.get(BASE+'/listening-lab/'+drill+'.mp3').status==403,drill
+ assert free.request.get(BASE+'/listening-lab/t1-breakfast.mp3').status==404,'the synthetic tests are gone'
+ guest=browser.new_context();assert guest.request.get(BASE+'/listening-lab/test-2-part-1.mp3').status==401,'signed out';guest.close()
  fp.goto(BASE+'/labs/ielts-reading');expect(fp.locator('button[data-sample]')).to_have_count(1);expect(fp.locator('a[data-sample-locked]')).to_have_count(4)
  assert free.request.patch(BASE+'/api/labs/ielts-reading/samples/takhi',headers=ORIGIN,data={'action':'retry','attempts':0}).status==403
  # A free account sees the mocks with their briefing links, not the lab pages.
@@ -124,8 +128,8 @@ with sync_playwright() as p:
  assert ep.locator('a[href^="/labs/mock/"]').count()==0,'IELTS Basic does not open the TOEFL mocks'
  ep.goto(BASE+'/labs/ielts-reading');expect(ep.locator('a[href^="/labs/mock/reading/ielts-"]').first).to_be_visible()
  expect(ep.locator('button[data-sample]')).to_have_count(5);expect(ep.locator('a[data-sample-locked]')).to_have_count(0)
- ep.goto(BASE+'/labs/ielts-listening');expect(ep.locator('[data-locked] [data-test]')).to_have_count(0);ep.locator('[data-test="2"]').click();expect(ep.locator('[data-drill^="t2-"]')).to_have_count(4)
- for drill in ['t2-chocolate','t5-birds']:
+ ep.goto(BASE+'/labs/ielts-listening');expect(ep.locator('[data-locked] [data-test]')).to_have_count(0);ep.locator('[data-test="2"]').click();expect(ep.locator('[data-drill^="test-2-"]')).to_have_count(4)
+ for drill in ['test-2-part-1','test-10-part-4']:
   audio=english.request.get(BASE+'/listening-lab/'+drill+'.mp3');assert audio.status==200 and audio.headers['content-type']=='audio/mpeg',drill
  english.close()
 

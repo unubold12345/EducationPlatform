@@ -12,7 +12,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Reading Lab · Workshop", robots: { index: false, follow: false } };
 
 // The sample passages are open during a timed mock, like the Listening Lab: they are original, unrelated to any mock and
-// use no AI. Since 2026-11-23 (owner request) only the first is free; the other four need a plan that opens the IELTS
+// use no AI. Since 2026-11-23 (owner request) only the first is free; the others need a plan that opens the IELTS
 // Workshop, so the page sends only the samples the student may open (the sample API checks again) and the rest as cards.
 // Making a practice from the student's own material needs a session and credits.
 // A signed-in student's practices and sample progress live on the account and are read here.

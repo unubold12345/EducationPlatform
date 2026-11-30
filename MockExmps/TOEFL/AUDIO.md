@@ -40,19 +40,19 @@ Sitting time = recordings + administration pauses, against the module times of t
 
 | Form | Recordings | Module 1 (18 min) | Lower (7 min) | Upper (11 min) | Speaking (8 min) | Manifest |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | 51 | 19:08 (speech 6:48) | 7:57 (speech 2:17) | 10:22 (speech 4:22) | 5:46 (speech 1:36) | [audio-manifest.json](mock-01/audio/audio-manifest.json) |
+| 01 | 51 | 19:10 (speech 6:50) | 7:57 (speech 2:17) | 10:22 (speech 4:22) | 5:46 (speech 1:36) | [audio-manifest.json](mock-01/audio/audio-manifest.json) |
 | 02 | 51 | 19:20 (speech 7:00) | 7:51 (speech 2:11) | 10:16 (speech 4:16) | 5:47 (speech 1:37) | [audio-manifest.json](mock-02/audio/audio-manifest.json) |
 | 03 | 51 | 19:31 (speech 7:11) | 7:59 (speech 2:19) | 10:29 (speech 4:29) | 5:45 (speech 1:35) | [audio-manifest.json](mock-03/audio/audio-manifest.json) |
 | 04 | 51 | 19:28 (speech 7:08) | 7:55 (speech 2:15) | 10:34 (speech 4:34) | 5:50 (speech 1:40) | [audio-manifest.json](mock-04/audio/audio-manifest.json) |
 | 05 | 51 | 19:30 (speech 7:10) | 8:03 (speech 2:23) | 10:18 (speech 4:18) | 5:43 (speech 1:33) | [audio-manifest.json](mock-05/audio/audio-manifest.json) |
-| 06 | 51 | 19:11 (speech 6:51) | 8:05 (speech 2:25) | 10:25 (speech 4:25) | 5:45 (speech 1:35) | [audio-manifest.json](mock-06/audio/audio-manifest.json) |
+| 06 | 51 | 19:11 (speech 6:51) | 8:06 (speech 2:26) | 10:25 (speech 4:25) | 5:45 (speech 1:35) | [audio-manifest.json](mock-06/audio/audio-manifest.json) |
 | 07 | 51 | 20:12 (speech 7:52) | 8:05 (speech 2:25) | 10:32 (speech 4:32) | 5:52 (speech 1:42) | [audio-manifest.json](mock-07/audio/audio-manifest.json) |
 | 08 | 51 | 19:32 (speech 7:12) | 7:56 (speech 2:16) | 10:29 (speech 4:29) | 5:52 (speech 1:42) | [audio-manifest.json](mock-08/audio/audio-manifest.json) |
 | 09 | 51 | 19:58 (speech 7:38) | 8:02 (speech 2:22) | 10:15 (speech 4:15) | 6:01 (speech 1:51) | [audio-manifest.json](mock-09/audio/audio-manifest.json) |
 
 ## Machine check
 
-Last run 2026-11-18: **needs review**. 459 recordings in 9 forms: files, manifests, hashes, source-text hashes, voices, decoding and durations passed. Whisper round trip: 419 recordings match their script word for word after normalisation; 23 differ in ordinary words (30 word errors in 22718 words, 0.13%) and 17 only in the spelling of names (26 name differences in all).
+Last run 2026-12-01: **needs review**. 459 recordings in 9 forms: files, manifests, hashes, source-text hashes, voices, decoding and durations passed. Whisper round trip: 419 recordings match their script word for word after normalisation; 23 differ in ordinary words (30 word errors in 22725 words, 0.13%) and 17 only in the spelling of names (26 name differences in all).
 
 Recordings that need a human ear: Whisper's transcript differs from the script in the words shown. `word` rows come first, because a mispronounced or swallowed word would show there; `name` rows differ only in how a personal or place name is spelled. Some rows are Whisper's own mistakes, but each should be heard once.
 
@@ -93,7 +93,7 @@ Recordings that need a human ear: Whisper's transcript differs from the script i
 | 05 | `listening-m1-17-conversation` | name | 1/111 | professor hartmann do | professor hartman do |
 | 05 | `listening-m2-lower-40-conversation` | name | 1/82 | hi sofia are | hi sophia are |
 | 06 | `listening-m1-15-conversation` | name | 1/95 | so pilar birthday | so pillars birthday |
-| 06 | `listening-m2-lower-42-announcement` | name | 1/92 | of pendlow for | of pendlo for |
+| 06 | `listening-m2-lower-42-announcement` | name | 1/93 | of pendlow for | of pendlo for |
 | 06 | `listening-m2-lower-46-announcement` | name | 1/86 | mr olsen class | mr olson class |
 | 08 | `listening-m1-08-response` | name | 1/13 | dr castellano would | dr casalano would |
 | 08 | `listening-m2-lower-40-conversation` | name | 1/87 | hi camila i | hi camilla i |

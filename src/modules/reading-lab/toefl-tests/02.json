@@ -1,0 +1,985 @@
+{
+ "id": "toefl-reading-02",
+ "number": 2,
+ "summary": "Хүлэмжийн нөлөө, хөдөлмөрийн хуваарь, намрын навчны өнгө, чингэлэг тээвэр ба дэлхийн худалдаа болон өдөр тутмын 6 текст",
+ "passages": [
+  "The Colors of Autumn Leaves",
+  "The Box That Changed Trade"
+ ],
+ "minutes": {
+  "router": 20,
+  "lower": 9,
+  "upper": 9
+ },
+ "routing": {
+  "upper": 21,
+  "of": 35
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "words",
+    "subject": "Environmental science",
+    "segments": [
+     "The greenhouse effect is the warming of a planet's surface by gases in its atmosphere that trap heat. Sunlight ",
+     {
+      "q": "r1"
+     },
+     " through ",
+     {
+      "q": "r2"
+     },
+     " air ",
+     {
+      "q": "r3"
+     },
+     " warms ",
+     {
+      "q": "r4"
+     },
+     " ground, ",
+     {
+      "q": "r5"
+     },
+     " then ",
+     {
+      "q": "r6"
+     },
+     " off heat. Gases ",
+     {
+      "q": "r7"
+     },
+     " as ",
+     {
+      "q": "r8"
+     },
+     " dioxide ",
+     {
+      "q": "r9"
+     },
+     " part ",
+     {
+      "q": "r10"
+     },
+     " this heat and send some of it back toward the surface. Without this natural effect, Earth would be far too cold for most life. However, burning coal, oil, and gas adds more of these gases and makes the effect stronger."
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "prefix": "pas",
+      "missing": 3,
+      "answer": "passes",
+      "explanation": "passes — нэвтэрч өнгөрдөг. «Sunlight passes through the air» = нарны гэрэл агаараар нэвтэрнэ."
+     },
+     {
+      "id": "r2",
+      "number": 2,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль; «through the air» = агаараар."
+     },
+     {
+      "id": "r3",
+      "number": 3,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба, тэгээд. Нарны гэрлийн хоёр үйлдлийг («passes», «warms») холбоно."
+     },
+     {
+      "id": "r4",
+      "number": 4,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль; «warms the ground» = газрын гадаргууг дулаацуулна."
+     },
+     {
+      "id": "r5",
+      "number": 5,
+      "prefix": "wh",
+      "missing": 3,
+      "answer": "which",
+      "explanation": "which — «which then gives off heat»: газар өөрөө дулаан ялгаруулдаг гэж тайлбарласан холбоос үг."
+     },
+     {
+      "id": "r6",
+      "number": 6,
+      "prefix": "gi",
+      "missing": 3,
+      "answer": "gives",
+      "explanation": "gives — ялгаруулдаг. «gives off heat» = дулаан ялгаруулах; ганц тооны эзэнтэй тул -s."
+     },
+     {
+      "id": "r7",
+      "number": 7,
+      "prefix": "su",
+      "missing": 2,
+      "answer": "such",
+      "explanation": "such — «such as» = жишээлбэл, тухайлбал гэсэн тогтмол хослол."
+     },
+     {
+      "id": "r8",
+      "number": 8,
+      "prefix": "car",
+      "missing": 3,
+      "answer": "carbon",
+      "explanation": "carbon — нүүрстөрөгч. «carbon dioxide» = нүүрсхүчлийн хий, гол хүлэмжийн хий."
+     },
+     {
+      "id": "r9",
+      "number": 9,
+      "prefix": "abs",
+      "missing": 3,
+      "answer": "absorb",
+      "explanation": "absorb — шингээх. Хий дулааны нэг хэсгийг шингээж, буцааж газар руу илгээнэ."
+     },
+     {
+      "id": "r10",
+      "number": 10,
+      "prefix": "o",
+      "missing": 1,
+      "answer": "of",
+      "explanation": "of — «part of this heat» = энэ дулааны нэг хэсэг."
+     }
+    ]
+   },
+   {
+    "type": "words",
+    "subject": "Economics",
+    "segments": [
+     "The division of labor is the separation of a work process into smaller tasks, each done by a different person or group. When ",
+     {
+      "q": "r11"
+     },
+     " focus ",
+     {
+      "q": "r12"
+     },
+     " a ",
+     {
+      "q": "r13"
+     },
+     " task, ",
+     {
+      "q": "r14"
+     },
+     " become ",
+     {
+      "q": "r15"
+     },
+     " and ",
+     {
+      "q": "r16"
+     },
+     " skilled at it. In a ",
+     {
+      "q": "r17"
+     },
+     " car ",
+     {
+      "q": "r18"
+     },
+     ", for ",
+     {
+      "q": "r19"
+     },
+     ", each ",
+     {
+      "q": "r20"
+     },
+     " may repeat just one step many times a day. In 1776 the economist Adam Smith argued that such specialization is a key source of national wealth."
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "prefix": "peo",
+      "missing": 3,
+      "answer": "people",
+      "explanation": "people — хүмүүс. «they become» гэж олон тоогоор дахин заагдсан эзэн."
+     },
+     {
+      "id": "r12",
+      "number": 12,
+      "prefix": "o",
+      "missing": 1,
+      "answer": "on",
+      "explanation": "on — «focus on» = ...-д анхаарлаа төвлөрүүлэх гэсэн тогтмол хослол."
+     },
+     {
+      "id": "r13",
+      "number": 13,
+      "prefix": "sin",
+      "missing": 3,
+      "answer": "single",
+      "explanation": "single — ганц, нэг. «a single task» = ганцхан ажил."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "they",
+      "explanation": "they — тэд. Өгүүлбэрийн хоёр дахь хэсгийн эзэн, «people»-г заана."
+     },
+     {
+      "id": "r15",
+      "number": 15,
+      "prefix": "fas",
+      "missing": 3,
+      "answer": "faster",
+      "explanation": "faster — илүү хурдан. «faster and more skilled» гэж харьцуулах зэрэг хоёулаа ирнэ."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "prefix": "mo",
+      "missing": 2,
+      "answer": "more",
+      "explanation": "more — илүү. «more skilled» = илүү чадварлаг; урт тэмдэг нэрийн харьцуулах зэрэг."
+     },
+     {
+      "id": "r17",
+      "number": 17,
+      "prefix": "la",
+      "missing": 3,
+      "answer": "large",
+      "explanation": "large — том. «a large car factory» = машины том үйлдвэр."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "prefix": "fac",
+      "missing": 4,
+      "answer": "factory",
+      "explanation": "factory — үйлдвэр. Машин хийдэг газар: «car factory»."
+     },
+     {
+      "id": "r19",
+      "number": 19,
+      "prefix": "exa",
+      "missing": 4,
+      "answer": "example",
+      "explanation": "example — жишээ. «for example» = жишээлбэл."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "prefix": "wor",
+      "missing": 3,
+      "answer": "worker",
+      "explanation": "worker — ажилчин. «each» гэсний дараа ганц тооны нэр үг ирнэ."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "notice",
+    "heading": "Read a notice.",
+    "text": "CAMPUS COPY CENTER\nExtended Hours for Final Exams\n\nFrom Monday, December 8, to Friday, December 19, the Copy Center in the Student Union will be open from 7:00 a.m. to midnight every day, including weekends. During this period, large poster printing will not be available, but regular printing, copying, and binding will continue as usual.\n\nOur normal hours (8:00 a.m. to 6:00 p.m., Monday to Friday) return on Monday, December 22.",
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+       "To explain how to print posters for class projects",
+       "To announce longer opening hours for a short time",
+       "To tell students that the Copy Center is moving",
+       "To say that the Copy Center will close on weekends"
+      ],
+      "answer": 1,
+      "explanation": "Мэдэгдэлд Хувилах төв 12-р сарын 8-19-нд амралтын өдрүүдийг оруулаад өдөр бүр өглөөний 7-оос шөнө дунд хүртэл ажиллана гэжээ: шалгалтын үеийн түр сунгасан цаг. Амралтын өдөр ч ажиллах тул (D) буруу.",
+      "evidence": "will be open from 7:00 a.m. to midnight every day, including weekends"
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "detail",
+      "prompt": "Which service will be unavailable from December 8 to December 19?",
+      "options": [
+       "Binding documents",
+       "Making photocopies",
+       "Regular printing",
+       "Printing large posters"
+      ],
+      "answer": 3,
+      "explanation": "Мэдэгдэлд энэ хугацаанд «large poster printing will not be available» гэж, харин энгийн хэвлэл, хувилах, хавтаслах үйлчилгээ хэвээр гэжээ.",
+      "evidence": "large poster printing will not be available"
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: New Volunteer Counselors\nFrom: Teresa Lindgren, Camp Pinecrest\nSubject: Orientation weekend, June 14-15\n\nHello everyone,\n\nWelcome to the Camp Pinecrest team! Before campers arrive on June 22, all new counselors must attend our orientation weekend on June 14 and 15. You will learn our safety rules, meet the group leaders, and practice the activities you will lead, such as canoeing and campfire cooking.\n\nA bus will leave the Brookside Station parking lot at 8:00 a.m. on Saturday and bring you back at 5:00 p.m. on Sunday. You will sleep in the cabins, so please bring a sleeping bag, a flashlight, and clothes that can get dirty. All meals are provided.\n\nIf you have not yet returned your signed health form, please email it to me by June 10.\n\nSee you soon,\nTeresa",
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "Why did Teresa write the email?",
+      "options": [
+       "To ask counselors to choose the activities they want to lead",
+       "To give new counselors details about a required event",
+       "To thank volunteers for their work during the summer",
+       "To tell counselors that the campers will arrive early"
+      ],
+      "answer": 1,
+      "explanation": "Имэйлд шинэ зөвлөхүүд 6-р сарын 14-15-ны танилцах сургалтад заавал оролцох ёстой гээд, автобус, авчрах зүйл зэрэг дэлгэрэнгүйг өгсөн. Хүүхдүүд 22-нд ирэх нь хэвээр тул (D) буруу.",
+      "evidence": "all new counselors must attend our orientation weekend on June 14 and 15"
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "detail",
+      "prompt": "According to the email, what will counselors do during orientation?",
+      "options": [
+       "Meet the parents of the campers",
+       "Choose their cabins for the summer",
+       "Practice the activities they will lead",
+       "Fill in their health forms together"
+      ],
+      "answer": 2,
+      "explanation": "1-р догол мөрөнд аюулгүйн дүрэм сурах, бүлгийн ахлагчидтай танилцах, удирдах үйл ажиллагаагаа дадлагажуулах гэжээ. Эцэг эх биш, бүлгийн ахлагчидтай уулзана (A буруу).",
+      "evidence": "practice the activities you will lead, such as canoeing and campfire cooking"
+     },
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "inference",
+      "prompt": "What can be inferred about the orientation weekend?",
+      "options": [
+       "It will begin after the campers have arrived.",
+       "Counselors will spend the night at the camp.",
+       "Counselors must bring their own food.",
+       "Counselors will drive themselves to the camp."
+      ],
+      "answer": 1,
+      "explanation": "2-р догол мөрөнд «You will sleep in the cabins» гэж, унтлагын уут авчрахыг хүссэн тул лагерьт хонох болно. Хоол бүгд олгогдох тул (C), автобус явах тул (D) буруу.",
+      "evidence": "You will sleep in the cabins, so please bring a sleeping bag"
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "social_post",
+    "heading": "Read a post on a neighborhood message board.",
+    "text": "Northside Neighbors Board\nPosted by Olu Adeyemi, today at 9:20 a.m.\n\nFREE MOVING BOXES! We finished unpacking last weekend and have about 30 boxes in good condition, plus a roll of bubble wrap. They're stacked by the side door of 27 Birch Court. Just take what you need. There's no need to message me first. Anything left by Sunday night goes to recycling, so please come before then!",
+    "questions": [
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "purpose",
+      "prompt": "Why did Olu write the post?",
+      "options": [
+       "To ask neighbors to help him move house",
+       "To sell his moving boxes at a low price",
+       "To find someone who can recycle his boxes",
+       "To offer items to anyone who wants them"
+      ],
+      "answer": 3,
+      "explanation": "Олу «FREE MOVING BOXES!» гэж, хайрцгуудаа хэрэгтэй хүн бүр үнэгүй авч болно гэжээ. Тэд аль хэдийн нүүж дууссан тул (A), үнэгүй тул (B) буруу.",
+      "evidence": "Just take what you need."
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "inference",
+      "prompt": "What can be inferred from the post?",
+      "options": [
+       "People can collect boxes without contacting Olu.",
+       "Olu is getting ready to move to a new home.",
+       "The boxes will be available for several weeks.",
+       "Olu wants people to return the boxes later."
+      ],
+      "answer": 0,
+      "explanation": "Нийтлэлд «There's no need to message me first» гэсэн тул Олутай холбогдохгүйгээр хайрцгаа авч болно. Ням гарагийн орой үлдсэнийг дахин боловсруулалтад өгөх тул (C) буруу.",
+      "evidence": "There's no need to message me first."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "schedule",
+    "heading": "Read a schedule.",
+    "text": "EASTFIELD COMMUNITY COLLEGE\nEvening Courses, Spring Term (8 weeks, starting March 3)\n\nIntroduction to Bookkeeping\nMondays and Wednesdays, 6:30-8:30 p.m., Room B12, $120\n\nBasic Car Maintenance\nTuesdays, 7:00-9:00 p.m., Auto Workshop, $95 (safety glasses included)\n\nDigital Photography\nThursdays, 6:00-8:00 p.m., Room C4, $85 (bring your own camera or phone)\n\nPublic Speaking\nFridays, 6:00-7:30 p.m., Room A7, $70\n\nEach course is limited to 15 students. Students who sign up for two courses receive $20 off the total. Parking is free after 5:00 p.m. in Lot 3. Register online or at the front office by February 24.",
+    "questions": [
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "detail",
+      "prompt": "Which course meets more than once a week?",
+      "options": [
+       "Public Speaking",
+       "Basic Car Maintenance",
+       "Introduction to Bookkeeping",
+       "Digital Photography"
+      ],
+      "answer": 2,
+      "explanation": "Хуваарьт зөвхөн нягтлан бодох бүртгэлийн хичээл «Mondays and Wednesdays» буюу долоо хоногт хоёр удаа ордог. Бусад нь долоо хоногт нэг өдөр.",
+      "evidence": "Introduction to Bookkeeping\nMondays and Wednesdays"
+     },
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "inference",
+      "prompt": "A student signs up for Digital Photography and Public Speaking. How much will the student pay in total?",
+      "options": [
+       "$115",
+       "$135",
+       "$155",
+       "$175"
+      ],
+      "answer": 1,
+      "explanation": "Гэрэл зураг $85, илтгэх ур чадвар $70, нийт $155. Хоёр хичээлд бүртгүүлбэл «$20 off the total» буюу $20 хямдрах тул $135 төлнө.",
+      "evidence": "Students who sign up for two courses receive $20 off the total."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT mentioned in the schedule?",
+      "options": [
+       "The date by which students must register",
+       "Where students can park in the evening",
+       "A discount for taking two courses",
+       "The names of the course teachers"
+      ],
+      "answer": 3,
+      "explanation": "Хуваарьт бүртгэлийн эцсийн хугацаа (2-р сарын 24), оройн машины зогсоол (Lot 3), хоёр хичээлийн хөнгөлөлт бичигдсэн. Багш нарын нэр огт байхгүй."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Botany",
+    "title": "The Colors of Autumn Leaves",
+    "paragraphs": [
+     "Every autumn, the forests of many cool regions turn yellow, orange, and red. These colors may seem to appear suddenly, but most of them have been inside the leaves all along. During spring and summer, leaves are packed with chlorophyll, the green pigment that plants use to capture sunlight and make food. There is so much chlorophyll that its green hides every other color.",
+     "As the days grow shorter and cooler, trees prepare for winter by shutting down their leaves. A layer of cells forms where each leaf joins its branch, slowly cutting off the flow of water. Chlorophyll is no longer replaced, and as it breaks down, yellow and orange pigments called carotenoids become visible. These pigments were present throughout the summer; they were simply hidden.",
+     "Red and purple colors have a different origin. In trees such as some maples, the leaves produce new pigments called anthocyanins in autumn. Scientists think these pigments may act like sunscreen, protecting the leaf while the tree pulls useful nutrients back into its branches before the leaf falls. Sunny days and cool nights tend to produce the brightest reds, which is why autumn colors vary from year to year."
+    ],
+    "questions": [
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "factual",
+      "prompt": "According to the passage, why are yellow and orange colors usually not seen in summer?",
+      "options": [
+       "Large amounts of green pigment cover them.",
+       "They are made only when the nights turn cold.",
+       "Trees keep them in their branches until autumn.",
+       "Strong summer sunlight breaks them down quickly."
+      ],
+      "answer": 0,
+      "explanation": "1-р догол мөрөнд хлорофилл маш их байдаг тул «its green hides every other color» гэжээ. Шар, улбар шар өнгө зуны турш навчинд байсан тул (B) буруу.",
+      "evidence": "There is so much chlorophyll that its green hides every other color."
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "vocabulary",
+      "prompt": "The word \"origin\" in the passage is closest in meaning to",
+      "options": [
+       "appearance",
+       "purpose",
+       "source",
+       "strength"
+      ],
+      "answer": 2,
+      "explanation": "«origin» нь гарал үүсэл, эх үүсвэр гэсэн утгатай: улаан өнгө шар өнгөнөөс өөрөөр, шинээр үүсдэг. Хамгийн ойр нь «source».",
+      "evidence": "Red and purple colors have a different origin."
+     },
+     {
+      "id": "r33",
+      "number": 33,
+      "kind": "inference",
+      "prompt": "What can be inferred about the layer of cells that forms where a leaf joins its branch?",
+      "options": [
+       "It produces the red pigments found in maple leaves.",
+       "It forms only during unusually sunny autumns.",
+       "It protects the leaf from strong sunlight.",
+       "It plays a part in the leaf losing its green color."
+      ],
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд энэ давхарга усны урсгалыг хааж, үүний дараа хлорофилл нөхөгдөхөө больж задардаг гэжээ. Тэгэхээр навч ногоон өнгөө алдахад нөлөөлдөг. Улаан пигментийг навч өөрөө гаргадаг (A буруу).",
+      "evidence": "slowly cutting off the flow of water. Chlorophyll is no longer replaced"
+     },
+     {
+      "id": "r34",
+      "number": 34,
+      "kind": "purpose",
+      "prompt": "Why does the author compare anthocyanins to sunscreen?",
+      "options": [
+       "To show that both are made from the same substances",
+       "To describe a possible role that the pigments play",
+       "To suggest that people could use them on their skin",
+       "To explain why leaves stay green during the summer"
+      ],
+      "answer": 1,
+      "explanation": "3-р догол мөрөнд эрдэмтэд эдгээр пигмент нарнаас хамгаалах тос шиг навчийг хамгаалдаг байж магадгүй гэжээ: «sunscreen» гэсэн харьцуулалт нь пигментийн боломжит үүргийг тайлбарлана.",
+      "evidence": "Scientists think these pigments may act like sunscreen, protecting the leaf"
+     },
+     {
+      "id": "r35",
+      "number": 35,
+      "kind": "negative_factual",
+      "prompt": "Which of the following is NOT mentioned as affecting the color of autumn leaves?",
+      "options": [
+       "Heavy rain in early autumn",
+       "Days that grow shorter",
+       "Cool temperatures at night",
+       "Sunny weather during the day"
+      ],
+      "answer": 0,
+      "explanation": "Өдөр богиносох, хүйтрэх (2-р догол мөр), нартай өдөр ба сэрүүн шөнө (3-р догол мөр) дурдагдсан. Намрын хүчтэй борооны тухай эхээс огт дурдаагүй."
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "words",
+    "subject": "Geography",
+    "segments": [
+     "A river is a natural stream of water that flows across land toward a sea, a lake, or another river. ",
+     {
+      "q": "l1"
+     },
+     " and ",
+     {
+      "q": "l2"
+     },
+     " snow ",
+     {
+      "q": "l3"
+     },
+     " the ",
+     {
+      "q": "l4"
+     },
+     " feed ",
+     {
+      "q": "l5"
+     },
+     " streams ",
+     {
+      "q": "l6"
+     },
+     " join together. As ",
+     {
+      "q": "l7"
+     },
+     " water ",
+     {
+      "q": "l8"
+     },
+     " in, ",
+     {
+      "q": "l9"
+     },
+     " river ",
+     {
+      "q": "l10"
+     },
+     " wider and stronger. Rivers carry soil and stones, and they drop much of it where they slow down. For thousands of years, people have built towns beside rivers for water, food, and transport."
+    ],
+    "questions": [
+     {
+      "id": "l1",
+      "number": 36,
+      "prefix": "Ra",
+      "missing": 2,
+      "answer": "Rain",
+      "explanation": "Rain — бороо. «Rain and melting snow» = бороо ба хайлж буй цас; өгүүлбэрийн эхний үг."
+     },
+     {
+      "id": "l2",
+      "number": 37,
+      "prefix": "mel",
+      "missing": 4,
+      "answer": "melting",
+      "explanation": "melting — хайлж буй. Уулын цас хайлж ус болдог."
+     },
+     {
+      "id": "l3",
+      "number": 38,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "in",
+      "explanation": "in — «in the mountains» буюу ууланд; байршлыг заах угтвар үг."
+     },
+     {
+      "id": "l4",
+      "number": 39,
+      "prefix": "moun",
+      "missing": 5,
+      "answer": "mountains",
+      "explanation": "mountains — уулс. «the» гэсний дараа олон тооны нэр үг; голууд ихэвчлэн уулнаас эхэлдэг."
+     },
+     {
+      "id": "l5",
+      "number": 40,
+      "prefix": "sm",
+      "missing": 3,
+      "answer": "small",
+      "explanation": "small — жижиг. «small streams» = жижиг горхи; гол том болохоос өмнө."
+     },
+     {
+      "id": "l6",
+      "number": 41,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "that",
+      "explanation": "that — «streams that join together» = нийлдэг горхинууд; нэр үгийг тодотгоно."
+     },
+     {
+      "id": "l7",
+      "number": 42,
+      "prefix": "mo",
+      "missing": 2,
+      "answer": "more",
+      "explanation": "more — илүү. «As more water flows in» = илүү их ус орж ирэх тусам."
+     },
+     {
+      "id": "l8",
+      "number": 43,
+      "prefix": "fl",
+      "missing": 3,
+      "answer": "flows",
+      "explanation": "flows — урсдаг. Ус «flows in» буюу урсаж орно; ганц тооны эзэнтэй тул -s."
+     },
+     {
+      "id": "l9",
+      "number": 44,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль; «the river» = тэр гол."
+     },
+     {
+      "id": "l10",
+      "number": 45,
+      "prefix": "gr",
+      "missing": 3,
+      "answer": "grows",
+      "explanation": "grows — болдог, томордог. «grows wider and stronger» = улам өргөн, хүчтэй болно."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "advertisement",
+    "heading": "Read an advertisement.",
+    "text": "BUSY DAY? WE'LL WALK YOUR DOG!\n\nPaws & Go Dog Walking\n- 30-minute walk: $15\n- 60-minute walk: $25\n- Walks Monday to Friday, 7:00 a.m. to 6:00 p.m.\n- We never walk more than three dogs at a time.\n\nYour first walk is free! All of our walkers have at least two years of experience with dogs.\n\nCall or text Teo at 555-0193.",
+    "questions": [
+     {
+      "id": "l11",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "How much does a one-hour walk usually cost?",
+      "options": [
+       "$15",
+       "$20",
+       "$25",
+       "$30"
+      ],
+      "answer": 2,
+      "explanation": "Зар дээр 60 минутын алхалт $25 гэжээ. $15 бол 30 минутын үнэ.",
+      "evidence": "60-minute walk: $25"
+     },
+     {
+      "id": "l12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What can be inferred about the dog-walking service?",
+      "options": [
+       "It does not walk dogs on weekends.",
+       "It walks large groups of dogs together.",
+       "Its walkers are new to working with dogs.",
+       "It charges for the first walk."
+      ],
+      "answer": 0,
+      "explanation": "Зар дээр алхалт зөвхөн Даваагаас Баасан гараг хүртэл гэжээ, тэгэхээр амралтын өдөр ажилладаггүй. Нэг удаад гурваас олон нохой авдаггүй тул (B) буруу.",
+      "evidence": "Walks Monday to Friday, 7:00 a.m. to 6:00 p.m."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "instructions",
+    "heading": "Read a set of instructions.",
+    "text": "HOW TO RESET YOUR STUDENT PORTAL PASSWORD\n\n1. Go to the Hollis Academy Student Portal and click \"Forgot password?\" under the login box.\n2. Enter your student number. Do not enter your name or email address.\n3. A reset link will be sent to the email address that the school has for you. The link works for 30 minutes only.\n4. Click the link and choose a new password. It must have at least 10 characters, one capital letter, and one number.\n5. Log in with your new password.\n\nDid not get the email? Check your spam folder first. If it is not there, visit the school office with your student ID card. Staff cannot reset passwords by phone.",
+    "questions": [
+     {
+      "id": "l13",
+      "number": 48,
+      "kind": "detail",
+      "prompt": "What should students type in step 2?",
+      "options": [
+       "Their name and email address",
+       "The password they forgot",
+       "The number on their phone",
+       "Their student number"
+      ],
+      "answer": 3,
+      "explanation": "2-р алхамд «Enter your student number» гэж, нэр, имэйл хаягаа оруулахгүй байхыг анхааруулсан.",
+      "evidence": "Enter your student number. Do not enter your name or email address."
+     },
+     {
+      "id": "l14",
+      "number": 49,
+      "kind": "inference",
+      "prompt": "What will happen if a student clicks the reset link an hour after getting it?",
+      "options": [
+       "The school will send a new password.",
+       "The link will no longer work.",
+       "The student will be asked to call the office.",
+       "The password will be reset automatically."
+      ],
+      "answer": 1,
+      "explanation": "3-р алхамд холбоос «works for 30 minutes only» буюу зөвхөн 30 минут ажиллана гэжээ; нэг цагийн дараа ажиллахгүй. Утсаар нууц үг сэргээдэггүй тул (C) буруу.",
+      "evidence": "The link works for 30 minutes only."
+     },
+     {
+      "id": "l15",
+      "number": 50,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT required for a new password?",
+      "options": [
+       "At least ten characters",
+       "A capital letter",
+       "A symbol such as @ or #",
+       "A number"
+      ],
+      "answer": 2,
+      "explanation": "4-р алхамд шинэ нууц үг дор хаяж 10 тэмдэгт, нэг том үсэг, нэг тоотой байх ёстой гэжээ. Тусгай тэмдэгтийн шаардлага байхгүй."
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "words",
+    "subject": "Sociology",
+    "segments": [
+     "Social mobility refers to the movement of individuals or families between positions in a society's economic and social hierarchy. It ",
+     {
+      "q": "u1"
+     },
+     " often ",
+     {
+      "q": "u2"
+     },
+     " by ",
+     {
+      "q": "u3"
+     },
+     " the ",
+     {
+      "q": "u4"
+     },
+     " or ",
+     {
+      "q": "u5"
+     },
+     " of adults with those of their parents. In ",
+     {
+      "q": "u6"
+     },
+     " where ",
+     {
+      "q": "u7"
+     },
+     " is ",
+     {
+      "q": "u8"
+     },
+     ", children's ",
+     {
+      "q": "u9"
+     },
+     " depend ",
+     {
+      "q": "u10"
+     },
+     " on family background. Studies have found that countries with large gaps between rich and poor tend to have lower mobility, a pattern sometimes called the Great Gatsby curve."
+    ],
+    "questions": [
+     {
+      "id": "u1",
+      "number": 36,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "is",
+      "explanation": "is — «It is often measured»: үйлдэгдэх хэвийн «be» үйл үг."
+     },
+     {
+      "id": "u2",
+      "number": 37,
+      "prefix": "meas",
+      "missing": 4,
+      "answer": "measured",
+      "explanation": "measured — хэмжигддэг. «is often measured by» = ихэвчлэн ...-аар хэмжигддэг."
+     },
+     {
+      "id": "u3",
+      "number": 38,
+      "prefix": "comp",
+      "missing": 5,
+      "answer": "comparing",
+      "explanation": "comparing — харьцуулах. «comparing ... with those of» = ...-г ...-тай харьцуулах."
+     },
+     {
+      "id": "u4",
+      "number": 39,
+      "prefix": "inc",
+      "missing": 4,
+      "answer": "incomes",
+      "explanation": "incomes — орлого. «the incomes or jobs of adults» = насанд хүрэгчдийн орлого, ажил."
+     },
+     {
+      "id": "u5",
+      "number": 40,
+      "prefix": "jo",
+      "missing": 2,
+      "answer": "jobs",
+      "explanation": "jobs — ажил, мэргэжил. Орлоготой хамт нийгмийн байр суурийг харуулна."
+     },
+     {
+      "id": "u6",
+      "number": 41,
+      "prefix": "soci",
+      "missing": 5,
+      "answer": "societies",
+      "explanation": "societies — нийгмүүд. «In societies where» = ...байдаг нийгэмд."
+     },
+     {
+      "id": "u7",
+      "number": 42,
+      "prefix": "mobi",
+      "missing": 4,
+      "answer": "mobility",
+      "explanation": "mobility — шилжих чадвар. Догол мөрийн гол ойлголт «social mobility»-г давтана."
+     },
+     {
+      "id": "u8",
+      "number": 43,
+      "prefix": "hi",
+      "missing": 2,
+      "answer": "high",
+      "explanation": "high — өндөр. «mobility is high» = шилжилт өндөр."
+     },
+     {
+      "id": "u9",
+      "number": 44,
+      "prefix": "fut",
+      "missing": 4,
+      "answer": "futures",
+      "explanation": "futures — ирээдүй. «children's futures» = хүүхдийн ирээдүй; «depend» олон тооны үйл үг."
+     },
+     {
+      "id": "u10",
+      "number": 45,
+      "prefix": "le",
+      "missing": 2,
+      "answer": "less",
+      "explanation": "less — бага. «depend less on» = ...-аас бага хамаардаг."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Business history",
+    "title": "The Box That Changed Trade",
+    "paragraphs": [
+     "For most of history, loading a cargo ship was slow and costly. Goods arrived at the docks in sacks, barrels, and crates of every size, and dockworkers carried them aboard piece by piece. A ship could spend as long in port as at sea, and theft was common. For many products, long-distance trade was simply not worth the expense.",
+     "In 1956, the American trucking businessman Malcolm McLean sent a converted tanker from Newark to Houston carrying fifty-eight metal boxes that had been lifted straight off trucks. The idea was not entirely new, but McLean pursued it with unusual determination, and containers of standard sizes were gradually adopted worldwide. Because a container could travel by ship, train, and truck without being opened, cranes could load a vessel in hours rather than days.",
+     "The consequences reached far beyond the docks. As shipping costs fell, firms could make parts in one country, assemble them in another, and sell the finished goods almost anywhere, creating today's global supply chains. The change was not painless: crowded harbors in old city centers lost business to new ports with space for cranes, and many dockworkers lost their jobs. Some economists even argue that the humble box did more to expand world trade than any trade agreement."
+    ],
+    "questions": [
+     {
+      "id": "u11",
+      "number": 46,
+      "kind": "main_idea",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+       "Why dockworkers resisted new technology in ports",
+       "How Malcolm McLean built a large trucking business",
+       "Why theft was so common in ports in the past",
+       "How a simple way of shipping goods reshaped trade"
+      ],
+      "answer": 3,
+      "explanation": "Эх бичвэр чингэлэгээс өмнөх удаан ачилт, чингэлэг хэрхэн бий болсон, дэлхийн худалдаанд үзүүлсэн нөлөөг өгүүлдэг. Хулгай, ажилчид бол зөвхөн нэг хэсгийн дэлгэрэнгүй."
+     },
+     {
+      "id": "u12",
+      "number": 47,
+      "kind": "vocabulary",
+      "prompt": "The word \"consequences\" in the passage is closest in meaning to",
+      "options": [
+       "dangers",
+       "results",
+       "reasons",
+       "costs"
+      ],
+      "answer": 1,
+      "explanation": "«consequences» нь үр дагавар гэсэн утгатай: 3-р догол мөр чингэлэгийн үр дүнг (нийлүүлэлтийн сүлжээ, шинэ боомт) тоочдог. Хамгийн ойр нь «results».",
+      "evidence": "The consequences reached far beyond the docks."
+     },
+     {
+      "id": "u13",
+      "number": 48,
+      "kind": "inference",
+      "prompt": "What can be inferred about the harbors in old city centers?",
+      "options": [
+       "They handled more cargo after containers appeared.",
+       "They were the first to use containers of standard sizes.",
+       "They lacked the room that container shipping required.",
+       "They employed fewer dockworkers before the 1950s."
+      ],
+      "answer": 2,
+      "explanation": "3-р догол мөрөнд хотын төвийн хуучин боомтууд «new ports with space for cranes»-д ачаа эргэлтээ алдсан гэжээ: тэдэнд чингэлэгт шаардлагатай зай байгаагүй. Тэд ачаагаа алдсан тул (A) буруу.",
+      "evidence": "crowded harbors in old city centers lost business to new ports with space for cranes"
+     },
+     {
+      "id": "u14",
+      "number": 49,
+      "kind": "purpose",
+      "prompt": "Why does the author mention that a ship could spend as long in port as at sea?",
+      "options": [
+       "To stress how inefficient loading was before containers",
+       "To show that early cargo ships made only short trips",
+       "To explain why theft became less common over time",
+       "To compare the speed of tankers with other vessels"
+      ],
+      "answer": 0,
+      "explanation": "1-р догол мөр чингэлэгээс өмнөх ачилт хэр удаан, үнэтэй байсныг харуулдаг. Хөлөг далайд байхтай адил хугацаа боомтод зарцуулдаг байсан гэдэг нь тэр үр ашиггүй байдлыг онцолсон жишээ.",
+      "evidence": "A ship could spend as long in port as at sea"
+     },
+     {
+      "id": "u15",
+      "number": 50,
+      "kind": "factual",
+      "prompt": "According to the passage, why could ships carrying containers be loaded so quickly?",
+      "options": [
+       "The boxes were lighter than barrels and crates.",
+       "Dockworkers were paid extra for working faster.",
+       "Only converted tankers were used to carry them.",
+       "The goods did not need to be unpacked between vehicles."
+      ],
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд чингэлэгийг хөлөг, галт тэрэг, ачааны машинаар нээлгүй тээж болдог тул кран хөлгийг хэдэн өдөр биш хэдэн цагт ачдаг болсон гэжээ.",
+      "evidence": "Because a container could travel by ship, train, and truck without being opened, cranes could load a vessel in hours rather than days."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -84,17 +84,17 @@ Read an email.
 
 **24.** What should Mr. Karimi do if he is not free on Wednesday afternoon?
 
-   - **A** Send an email suggesting two other dates
-   - **B** Come to the garden center on Monday instead
-   - **C** Wait for Ms. Solberg to contact him again
+   - **A** Send an email with two other dates
+   - **B** Visit the garden center on Monday
+   - **C** Wait for Ms. Solberg to call again
    - **D** Telephone Ms. Solberg by Monday
 
 **25.** Which of the following is NOT mentioned in the email?
 
-   - **A** How long the interview will last
-   - **B** Where visitors can leave their cars
+   - **A** How long the interview will be
+   - **B** Where visitors may leave a car
    - **C** What Mr. Karimi should wear
-   - **D** Where the interview will take place
+   - **D** Which room the interview is in
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -265,7 +265,7 @@ Read a web page.
 > Japanese for Beginners: Wednesdays, 7:00-8:30 p.m.  
 > Spanish Conversation (Level 2): Thursdays, 6:00-7:30 p.m.  
 >
-> Cost: $80 per class. The price includes the textbook. Students and people over 65 pay $60.  
+> Cost: $80 for each ten-week class. The price includes the textbook. Students and people over 65 pay $60.  
 >
 > Each class has room for 12 people. Sign up online or at the front desk by September 7. Not sure about your level? Come to our free open evening on September 2 at 6:00 p.m. and talk to the teachers.
 
@@ -300,7 +300,7 @@ Questions 36-50 · 9 minutes
 
 Fill in the missing letters in the paragraph. Each `_` stands for one letter.
 
-> Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It **(36)** `of _ _ _` occurs **(37)** `thr _ _ _ _` trade, **(38)** `migr _ _ _ _ _`, and **(39)** `conq _ _ _ _`, which **(40)** `br _ _ _` different **(41)** `gro _ _ _` into **(42)** `con _ _ _ _`. The **(43)** `num _ _ _ _` we **(44)** `u _ _` today, **(45)** `f _ _` example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.
+> Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It **(36)** `of _ _ _` occurs **(37)** `thr _ _ _ _` trade, **(38)** `migr _ _ _ _ _`, and **(39)** `conq _ _ _ _`, which **(40)** `br _ _ _` different **(41)** `gro _ _ _` into **(42)** `con _ _ _ _`. The **(43)** `nume _ _ _ _` we **(44)** `u _ _` today, **(45)** `f _ _` example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.
 
 ### Read an Academic Passage (Questions 46-50)
 
@@ -317,8 +317,8 @@ Read an academic passage.
 **46.** What is the passage mainly about?
 
    - **A** The history of a popular type of fastener
-   - **B** Why natural materials are stronger than artificial ones
-   - **C** How evolution produces new species of plants and animals
+   - **B** Why natural materials are stronger than man-made ones
+   - **C** How evolution produces new plant and animal species
    - **D** The promise and limits of copying nature in engineering
 
 **47.** According to the passage, what did George de Mestral see through the microscope?
@@ -366,27 +366,27 @@ Listen to the speaker. Choose the best response.
 **1.** *(recording)*
 
    - **A** I left at about four o'clock.
-   - **B** They report to the dean.
+   - **B** They report directly to the dean of science.
    - **C** Just put them on the desk by the door.
    - **D** Yes, you really should.
 
 **2.** *(recording)*
 
    - **A** Sure, I'm not going anywhere.
-   - **B** My eyes are fine, thanks.
-   - **C** No, I bought it last year.
+   - **B** My eyes are fine, thanks for asking.
+   - **C** No, I bought it in town last year.
    - **D** It's a brown leather one.
 
 **3.** *(recording)*
 
-   - **A** No, I don't believe him either.
-   - **B** The bus terminal is over there.
+   - **A** No, I don't believe what he said either.
+   - **B** The bus terminal is just over there.
    - **C** Please wait until the end.
    - **D** I know. The weeks have flown by.
 
 **4.** *(recording)*
 
-   - **A** The printer is on the left.
+   - **A** The printer is on the left, by the window.
    - **B** That'd be great, if it's no trouble.
    - **C** Yes, I feel very well today.
    - **D** No, I don't drink coffee.
@@ -395,8 +395,8 @@ Listen to the speaker. Choose the best response.
 
    - **A** I doubt she has time before Friday.
    - **B** About twenty minutes ago.
-   - **C** It's about the French Revolution.
-   - **D** I asked for a glass of water.
+   - **C** It's about the French Revolution, I think.
+   - **D** I asked the waiter for a glass of water.
 
 **6.** *(recording)*
 
@@ -407,10 +407,10 @@ Listen to the speaker. Choose the best response.
 
 **7.** *(recording)*
 
-   - **A** Yes, I can sell it to you.
+   - **A** Yes, I can sell it to you for ten dollars.
    - **B** That was last week's, not today's.
    - **C** No, I didn't see him there.
-   - **D** Yes, I'd like to say a few words.
+   - **D** Yes, I'd like to say a few words first.
 
 **8.** *(recording)*
 
@@ -442,10 +442,10 @@ Listen to the speaker. Choose the best response.
 
 **12.** *(recording)*
 
-   - **A** You should eat more slowly.
+   - **A** You should eat more slowly and chew well.
    - **B** I'm not afraid of dogs.
    - **C** Could you share the work with someone?
-   - **D** The cafeteria closes at eight.
+   - **D** The cafeteria closes at eight on weekdays.
 
 ### Listen to a Conversation (Questions 13-14)
 
@@ -532,9 +532,9 @@ Listen to the speaker. Choose the best response.
 
 **22.** Why are students asked to book a time online?
 
-   - **A** So that enough sandwiches can be ordered
-   - **B** So that their student cards can be checked
-   - **C** So that the visit takes only ten minutes
+   - **A** So that enough sandwiches are ordered
+   - **B** So that their student cards are checked
+   - **C** So that the visit is only ten minutes
    - **D** So that they will not have to wait
 
 ### Listen to an Announcement (Questions 23-24)
@@ -600,16 +600,16 @@ Listen to the speaker. Choose the best response.
 
 **30.** Why does the professor mention wax?
 
-   - **A** To describe a substance that never freezes
+   - **A** To describe a substance that never freezes in cold weather
    - **B** To show how most substances behave when they are solid
    - **C** To explain what water molecules are made of
-   - **D** To give an example of a solid that floats
+   - **D** To give an example of a solid that floats on its own liquid
 
 **31.** According to the professor, what happens to water molecules when water freezes?
 
    - **A** They join in a fixed pattern with space between them.
-   - **B** They move faster and slide past each other.
-   - **C** They crowd more closely together than before.
+   - **B** They move much faster and slide easily past each other.
+   - **C** They crowd more closely together than they did as a liquid.
    - **D** They break apart into smaller pieces.
 
 **32.** What does the professor imply would happen if ice were denser than liquid water?
@@ -645,15 +645,15 @@ Listen to the speaker. Choose the best response.
 
 **35.** *(recording)*
 
-   - **A** He's seven.
-   - **B** He's my brother.
-   - **C** He's at school.
-   - **D** He's very tall.
+   - **A** He's seven years old.
+   - **B** He's my younger brother.
+   - **C** He's at school with me.
+   - **D** He's very tall and thin.
 
 **36.** *(recording)*
 
    - **A** I'm in class 3B.
-   - **B** Yes, I watched it on TV.
+   - **B** Yes, I watched it on TV last night.
    - **C** Sorry, I have a piano lesson.
    - **D** He plays very well.
 
@@ -669,7 +669,7 @@ Listen to the speaker. Choose the best response.
    - **A** At half past seven.
    - **B** At the cinema.
    - **C** For two hours.
-   - **D** With my friends.
+   - **D** With my two best friends.
 
 **39.** *(recording)*
 
@@ -692,8 +692,8 @@ Listen to the speaker. Choose the best response.
 **41.** What will the speakers do next?
 
    - **A** Walk in the same direction together
-   - **B** Look at a map of the campus
-   - **C** Study chemistry in the library
+   - **B** Look for the lab on a map of the campus
+   - **C** Study for a chemistry test in the library
    - **D** Wait for the man's teacher
 
 ### Listen to an Announcement (Questions 42-43)
@@ -709,7 +709,7 @@ Listen to the speaker. Choose the best response.
 
 **43.** What can the passengers leave on the bus?
 
-   - **A** Their phones
+   - **A** Their mobile phone
    - **B** Their coats and bags
    - **C** Their money
    - **D** Their lunch
@@ -776,10 +776,10 @@ Listen to the speaker. Choose the best response.
 
 **35.** *(recording)*
 
-   - **A** The exchange rate is good today.
+   - **A** The exchange rate is good now.
    - **B** I applied two coats of paint.
    - **C** Yes, great minds think alike.
-   - **D** What's holding you back?
+   - **D** So what's holding you back?
 
 ### Listen to a Conversation (Questions 36-37)
 
@@ -824,9 +824,9 @@ Listen to the speaker. Choose the best response.
 **40.** What is the talk mainly about?
 
    - **A** Why some products gain value as more people use them
-   - **B** How the telephone was invented and sold
+   - **B** How the telephone was invented and sold around the world
    - **C** Why new companies should charge low prices
-   - **D** How governments control very large firms
+   - **D** How governments control firms that have become very large
 
 **41.** Why does the professor mention an umbrella?
 
@@ -844,10 +844,10 @@ Listen to the speaker. Choose the best response.
 
 **43.** What does the professor imply about a market that is dominated by one giant firm?
 
-   - **A** The firm must have broken competition laws.
+   - **A** The firm must have broken competition laws to grow.
    - **B** Its product may not be the best one available.
    - **C** It will soon be replaced by a newer rival.
-   - **D** It probably offers its service free of charge.
+   - **D** It probably offers its basic service free of charge.
 
 ### Listen to an Academic Talk (Questions 44-47)
 

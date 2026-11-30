@@ -22,7 +22,73 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   44 Math in two 35-minute modules.
 - Operational raw counts are 50 Reading/Writing and 40 Math. Routing assumes 65% accuracy; each
   module includes two pretest questions.
-- Math includes multiple-choice and numerical-response items.
+- Math includes multiple-choice and numerical-response items. Typed answers follow the Digital SAT's rules: keys are
+  in lowest terms, and a fraction key between 0 and 1 whose decimal does not fit the five spaces also accepts the
+  rounded or truncated four- and three-place decimals (3/7: .4285, .4286, 0.428, 0.429; 0.43 is too short).
+  `satGridAnswers()` in `builders.ts` adds them for Mock 01 and 02–09; reviews and practice show the fraction
+  (`answerDisplay`). Negative numbers print with the minus sign (−9).
+- Every context row in `sat-additional.ts` must fit every template it fills: lower-route measures are weekly counts
+  taken at the place, and the higher route's self-comparison item needs a limitation about who ran or rated the work.
+- Reading and Writing option lengths (2026-11-30): no key is more than 1.15 times its longest distractor, and in every
+  sitting (first module plus either second module) and in the free mock, always picking the shortest, second-shortest,
+  second-longest or longest option scores at most 40% (now 13–36%; chance is 25%). Before, the second-longest option
+  was the key in 54–62% of items, because most items had one long near-miss beside two short, obviously wrong
+  distractors, and some templates and eight free items had a key up to twice as long as any other option. New items
+  need two plausible distractors and a near-miss about as long as the key; `tests/additional-exams.test.mjs` checks
+  both rules.
+- Reading and Writing distractors (2026-11-30): a passage-free screen, in which a Sonnet student sees only the question
+  and choices, ruled out 271 of 333 distractors in Mock 01, Mock 02 (standing for the 02–09 templates) and the free
+  mock. They were absurd or trivial ("Some benches were painted green"), extreme ("must work everywhere") or off-topic,
+  and the key was often the only careful choice. About 100 Mock 01 choices, 44 templates (about 100 choices) and 20
+  free-mock choices now fail only on the passage: a misread number, a reversed relationship, the wrong group, place or
+  factor, a true detail that misses the question, or a cautious claim about the wrong thing. At most one choice per
+  item overstates. A re-screen ruled out 147 of 318. What remains is mostly notes items, whose stem names the goal, and
+  strengthen/weaken stems; the screener still found most keys, so write new items with at least two near-misses in
+  the key's register. Key-free solves of all changed items matched every key.
+- Third check (2026-11-30): key-free Sonnet solves of every Reading and Writing item (Mocks 01–09 and the free mock,
+  756) and of the Mock 01 and free-mock Math (88) matched every key; a script re-solved the 488 Math items in 02–09
+  that have no figure, and all 83 figures were compared by eye with their question and key. Three 02–09 template slips
+  were fixed: higher-15 took measurements "immediately after the storm" at museums and farms, first-17's blank
+  followed a space and its sentence wanted a colon that no choice offered, and higher-26 said "a logistics research
+  group is a group of researchers". Punctuation choices that start with a space are intended (the blank touches the
+  word before it).
+- Same-in-every-paper items (2026-11-30, found by the SAT Workshop check): Math higher-16 now has a different rise and fall
+  in each paper (keys 96, 99, 91, 100, 84, 75, 120, 88%), and RW higher-18 and higher-23 name the paper's place and
+  measure, so no 02–09 item is word for word the same in all eight papers.
+- Possessive choices (2026-11-30): nonword choices (lower-19 "members's", higher-21 "teams's", free-mock item 22 "birds's")
+  became "…, whose" fragments, since the SAT never offers misspellings; higher-21 now opens "Two teams studied … separately",
+  because "The two team's reports" also read as one team's two reports.
+- Fourth check (2026-11-30): key-free Sonnet solves matched every key again (R&W 02–05 and 06–09, 324 each; Mock 01
+  and the free mock with their Math, 196; the 40 figure items from their descriptions), and a script re-solved the 488
+  Math items in 02–09. Fixed from the solvers' notes: paper 08's context row aimed at "fewer muscle injuries" in a trial
+  that measured sprint performance (now "faster sprint times"); first-10 now asks what reduces the chance that the two
+  conditions already differed before the study, since "a separate control condition" was arguable; Mock 01 lower-11's
+  key states the fact ("The fourth bus carried 27, more than any other bus"); free-mock item 22 has forty tagged birds,
+  so "bird's" cannot be read as the species. A solve of the 13 changed items matched.
+- Math figures (2026-11-30): black-on-white SVG drawings in the Digital SAT style, drawn to scale by `sat-figures.ts`
+  (right and other triangles, rectangles, circles, parallel lines, a box, similar triangles, line, parabola and rate
+  graphs on square grids). `sat-figure-files.ts` lists them and `node scripts/build-sat-figures.mjs` writes them to
+  `public/sat-mocks/<question id>.svg` (the free mock's to `MockExmps/Free/_source/sat_figures/`, which `sat.py` copies
+  into the pack). The alt text is the SVG title; a drawing never prints its key. `tests/sat-figures.test.mjs` fails on a
+  missing or stale file. The folder is not under `public/exam-assets/` because source files may not name that path
+  (`official-papers-removal.test.mjs`).
+- On the xy-plane graphs, an axis number that the line or curve would run through is left out, as on a printed graph,
+  and the gridlines at the arrowheads are not numbered (second check, 2026-11-30: curves crossed the numbers in most
+  graphs). A circle's diameter length sits over its middle, with no centre dot, not over one radius. The AI math tutor gets each figure's
+  alt text and the answer choices, because some items give their angles, points or graph only in the figure; the
+  test checks that no drawing's alt text states its key, since hints send it too.
+- Figures per form: Mock 01 has 7, on unchanged items (IDs kept). Forms 02–09 have 9. Pythagoras, circle, garden and
+  30° triangle get a figure only. Five items are new:
+  - first route: slope read from a graph (v2) and a parallel-line angle, typed (v2, replacing a rectangle perimeter
+    the garden repeats; so every route now has six typed items);
+  - lower route: a rate graph (v3) and an isosceles base angle (v3, replacing a 5-12-13 hypotenuse);
+  - higher route: a parabola's equation read from its zeros and y-intercept (v2).
+  The free mock has 4 figures.
+- `balanceKeys()` in `builders.ts` places Math multiple-choice keys so A–D are each keyed four times in sixteen, never
+  three in a row; the ID-based offset of `choice()` had keyed one letter only once in many modules. Only option order
+  changed. Reading and Writing positions were already balanced.
+- SAT texts show a block of "a | b | c" lines as a table (`PassagePane` `tables`, set for SAT in the runner, practice
+  and pace). Other programmes use " | " in ordinary lines, so they keep plain paragraphs.
 - Results are raw scores. There is no 200–800 scaled score.
 
 ### IELTS Academic
@@ -46,8 +112,8 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   admin version in `PublishedContent` keeps serving that version until it is republished. `tests/ielts-hard.test.mjs`
   checks every key and quoted evidence against the scripts and passages. Each form was blind-solved key-free by a
   Sonnet agent after the rewrite (80 of 80), then checked again on 2026-11-28 by reviewers holding the key (no wrong
-  key; about a dozen close distractors, gaps and explanations tightened). Not fixed here: the typed-character plans of
-  07 and 10, table-only Task 1 in 01–04 and 06.
+  key; about a dozen close distractors, gaps and explanations tightened). Not fixed here: table-only Task 1 in 01–04
+  and 06 (the typed-character plans of 07 and 10 went with the synthetic Listening; see the recorded revision below).
 - Review fixes (2026-11-29; all twelve forms blind-solved key-free again, 960 of 960 keys stand): the ten inline
   `Student:` labels in the 02–06 Part 3 scripts are gone in audio revision 3 (below); Form 01 statement items print the
   TRUE/FALSE/NOT GIVEN or YES/NO/NOT GIVEN instruction and its passage titles read `Reading passage N · title`; typed
@@ -84,6 +150,30 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   `PublishedContent` version of a mock keeps serving its stored, old Listening, and the admin editor cannot publish
   the new source over it (ids, version and audio revision differ), so check the hosted table for keys
   `ielts-academic-01`–`12` before deploying.
+- Answer-pattern review (owner 2026-12-01, "check all ielts mocks ... fix it until no more"): scans of all 13 forms
+  (keys among options, duplicate options, TRUE/FALSE/NOT GIVEN spread, explanation against key, word limits, spacing and
+  brackets, figure files, Harper British spelling and grammar) found no wrong key. Reading choice keys were D in 29 of
+  78 single-answer questions; seven were moved to A or B by swapping two options in `ielts-hard/NN.json` (01 R13, R24;
+  02 R39; 03 R12; 04 R25; 05 R26; 12 R34), now A 19, B 19, C 18, D 22. Three Mock 01 keys stood out by length (R25 and
+  R36 over 15% shorter than every wrong option, R40 95 characters against 71); one or two wrong options each were
+  reworded. Keys, explanations, versions and IDs are unchanged: choices are stored and marked as option text, so open
+  attempts and checked practice answers mark as before. Writing Task 2 in 02–06 now opens "You should spend about 40
+  minutes" like the others; 04 Q10's explanation reads "28 September" (also in its fixes file). Left as printed in the
+  third-party recorded sets: their options' American spellings (color, harbor; "flavour" is accepted beside "flavor")
+  and per-part length patterns.
+  - Second pass (owner: "check again ... until there are nothing to fix"): a key-free Sonnet solve of the 17 edited
+    questions matched every key; Mock 01 R36 and R40 each lost a wrong option the solver called off-topic or absurd
+    (now "Reducing storage costs by keeping fewer versions of each file"; "A digital archive earns trust by making its
+    records as complete and neutral as possible"), and a re-solve of R35–R40 matched with no defensible second option.
+    Harper now also lints the Reading passages (nothing real). Writing Task 1: distribution tables sum to 100, every
+    figure's plotted values match its data (line points, bar heights, pie angles), prompt years are in the data.
+    Mock 10's diagram label "Unsuitable panels → grind again" sat on its return arrow; it moved beside it
+    (`MockExmps/IELTS/_source/figures.py`, `public/ielts-mocks/mock-10-writing-1.svg`). Task 1 tables at 390 px:
+    03 hid its 2025 column off the card with no cue, and 01, 04, 06, 09 and 12 were clipped. `PassagePane` (timed
+    sitting, practice, pace) now uses narrower cell padding, tighter on phones, and a table that still has to scroll
+    sideways gets a hint line and a fade on the side that hides columns (09 at 390 and 1024 px). A Playwright pass of
+    every section of the 13 forms in practice mode (all Listening parts, all 40 Reading questions, both Writing tasks,
+    every Speaking part) at 390 and 1280 px found no overflow, broken image or console error.
 - Listening: 40 questions in about 30 minutes, plus 2 minutes checking, using the four recorded parts (revision 4;
   earlier attempts keep the synthetic recordings).
 - Reading: 40 questions over three passages (2,265 words) in 60 minutes.
@@ -403,6 +493,11 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
 - Site details: each programme hub shows its free mock as the first tile (the `/exams` strip was removed on 2026-11-14); briefings say free and half-length; the HSK result scales
   each section to 100 by its item count (×10 here); the free IELTS Speaking ends after Part 2 (stage `ielts-speaking-2-final`, which the
   examiner closes with the end-of-test line). Admins can fix them like any mock. Teacher and native-speaker review remain pending.
+- IELTS answer lengths (2026-12-01): every Listening choice key was the shortest option (4 of 4) and three of six Reading keys
+  were clearly the longest. Eight wrong options in `MockExmps/Free/_source/ielts.py` were shortened or lengthened (Listening 11, 12,
+  14; Reading 11, 13, 24, 25); keys, explanations and the scripts are unchanged, so no audio was regenerated. The briefing
+  said "no band score" beside "Оноо + AI band"; it now says Listening and Reading give raw scores and Writing and Speaking an
+  AI practice band. The pack and `assets/free-mocks/ielts-academic-free.json` were rebuilt; no other free mock changed.
 
 ### TOEFL iBT (2026-11-18)
 
@@ -434,6 +529,14 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   writing spec. Details, what was checked and the pack's own decisions (module split, routing at about 60 %, raw scores only):
   `MockExmps/TOEFL/README.md` and `SOURCES.md`.
 - Review (2026-11-29): a second blind solve (2026-11-29, Claude Sonnet 5.5 without the key; every Build a Sentence difference in 01-06 came from a sheet that left out the given ending and spare chip, so 07-09 were solved from sheets that show them as the site does): all 1,233 keys stand. Fixed on screen only, no recording changed: a second valid order in 07 Build a Sentence 6 (spare chip now "did"), a refusal-like distractor in 02 Choose a Response 33, a correct reply copied between 02 and 03 (03 Choose a Response 34), loose wording in 02 Listening 47, 04 Listening 36, 07 Read in Daily Life 47 and 09 Listening 16, and Luxembourg's free transport (for everyone; Tallinn's is for residents) in the 01 discussion prompt. Left as is: simplified history in talks (01 sea otters "in the eighteen hundreds"), weekday dates that fit 2025 in form 03 and 2026 elsewhere.
+- Review (2026-12-01): option lengths gave keys away (always the longest option: up to 71 % of a Listening sitting;
+  always the second longest: up to 72 % of a Reading sitting). 230 of 783 choice items were re-lengthened, on screen
+  only; every sitting is now at most 36 % for any fixed length rank, enforced by the pack's `build.py` and
+  `tests/toefl.test.mjs`. Key-free re-solve 230/230; form 04 date slip fixed. Details: `MockExmps/TOEFL/README.md`.
+- Full re-check (2026-12-01): key-free solve of all 1,233 items (1,230, solver slips only) and a keyed review of each
+  mock. Fixed three second Build a Sentence orders (05-5, 07-7, 08-5), three arguable distractors, five key wordings,
+  explanations, two precision slips in 06 and the 04/05 interview models; three recordings remade with their
+  scripts (01 phone repair, 04 Listen and Repeat 3, 06 tour bus). Changed items re-checked until clean.
 - Offline recordings (2026-11-18): `mock-NN/audio/` has one MP3 per spoken item (51 per form: Choose a Response prompts,
   conversations, announcements, talks, the two speaking scenario lines, Listen and Repeat sentences, interview questions)
   and `audio-manifest.json` (voice per speaker, duration, file and source-text SHA-256, revision). `_source/generate_audio.py`

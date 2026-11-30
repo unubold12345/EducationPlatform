@@ -1,0 +1,452 @@
+{
+ "id": "academic-02",
+ "topic": "Түүх, музей, хууль",
+ "level": "Band 7+",
+ "summary": "Хотын хонхны дохио хил давсан нь, музейн үзмэрийн хайрцаг доторх температур, өмнөх шийдвэр хэзээ жишиг болох вэ.",
+ "passages": [
+  {
+   "title": "When the bells crossed the border",
+   "paragraphs": [
+    "Municipal bells once regulated many activities whose timing was negotiable in theory and remarkably rigid in practice. In the lower Vey valley markets opened at a recognised signal, barges paid different dues after the evening bell, and workers completed tasks in light that varied with the season. The notes audible in adjacent settlements sometimes overlapped. This created problems for an observer at an outlying wharf, where one town's signal could arrive from farther away than a bell operated under another jurisdiction. The issue was more complicated than one of volume: the familiar distinction between a local sound and a foreign one could become a distinction between competing instructions about what a person was entitled to do.",
+    "The survival of detailed foundry records has encouraged historians to concentrate on the identity and cost of the bells. These accounts reveal which communities pooled metal or paid for transport in instalments. They are much less forthcoming about the listeners who disagreed over signals. A new project therefore began with disputes over unpaid dues, where an otherwise incidental expression such as “on the second stroke” could become central to a case. These records represent an untypical sample of days on the river. However, their very insistence on reconstructing what people were doing at particular moments provides a sense of how a signal entered an ordinary sequence of actions.",
+    "The sound could be identified by pattern as well as pitch. One town briefly tried distinguishing its evening signal with a pause after the first pair of strokes. Boats moving steadily downstream could detect the pause, even if wind had distorted the quality of the sound. Yet a town council minute records an objection from merchants. Bargemen waiting for the pause could delay payment and then claim that the collection period had elapsed. The minute does not say how widespread the practice was. It shows that redesigning a signal could change the opportunity for tactical behaviour, even when the alleged offenders had little trouble recognising it.",
+    "Along the northern quay a timber shield was added to the bell frame. It faced the open water and reduced sound reaching houses behind the tower. The carpenter's drawing has sometimes been cited as evidence of an early concern about public noise. The contractor's instructions suggest a more immediate purpose. The quay's leaseholders were responsible for operating a separate bell used to give notice of approaching timber rafts. Complaints about overlapping calls during unloading had become expensive. The shield was fitted at the point where the two sounds were most likely to interfere, even though interference meant that people may subsequently have noticed the bell less often at home.",
+    "A change in jurisdiction could make this local knowledge less valuable. When two ferry landings began operating under a single authority, the former signals were retained at first. This helped crews who had worked the river for years. A revised timetable eventually introduced a common signal, distinguished by two short strokes following one long one. Crews at both landings then knew when the new timetable required them to depart. Passengers nevertheless complained that their arrival time was harder to estimate. The old landings had not measured the day in quite the same way, but some regular passengers had known how to exploit the difference to make a connection.",
+    "One modern reconstruction placed microphones at points described by witnesses and used the height of surviving towers to estimate the likely acoustic range. The researchers discovered that the proportion of reconstructed calls audible from a given position changed greatly with assumptions about wind. They published several alternatives to prevent one apparently exact map acquiring unwarranted authority. The maps are especially revealing when compared with witness accounts that differ. A convincing account of why one person heard a signal and another did not can involve their positions, the orientation of the quay and the direction of travel. An exact time of day is only one of several things that such a reconstruction might help to establish.",
+    "The attempt to synchronise the valley ultimately succeeded in an administrative sense: officials started using compatible signals. The research nevertheless suggests that a more uniform system may have exchanged one kind of practical knowledge for another. The distribution of benefits depends on how a person enters the story. A manager concerned with comparable records may welcome the common signal. A traveller who knew how to transfer between boats could regard it as the disappearance of a useful arrangement."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "A common signal and a loss for some travellers",
+      "An unintended opportunity for strategic delay",
+      "Whose interests are served by greater uniformity",
+      "The practical reason for a physical alteration",
+      "Punishment for failing to recognise a signal",
+      "The influence of a new material on foundry costs",
+      "Evidence from occasions when payments were contested",
+      "An ambiguity about which rules applied",
+      "What can be learnt by mapping alternative conditions"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 7,
+       "explanation": "A догол мөрт хөрш хотуудын хонхны дохио нэг усан боомт дээр давхцаж, дотоодын болон гадаадын дууны ялгаа нь хүн юу хийх эрхтэйг заасан өрсөлдөгч заавар болдог гэжээ. Энэ нь аль дүрэм хамаарах нь тодорхойгүй болохыг харуулна.",
+       "evidence": "the familiar distinction between a local sound and a foreign one could become a distinction between competing instructions about what a person was entitled to do"
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 6,
+       "explanation": "B догол мөрт шинэ төсөл төлбөрийн маргаанаас эхэлсэн гэжээ. Эдгээр бичиг баримт тухайн мөчид хүмүүс юу хийж байсныг сэргээдэг тул төлбөр маргагдсан тохиолдлын нотолгоо юм.",
+       "evidence": "A new project therefore began with disputes over unpaid dues"
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 1,
+       "explanation": "C догол мөрт дохиог шинэчилсэн нь хөлөг онгоцчдод төлбөрөө хойшлуулж, дараа нь хугацаа өнгөрсөн гэж маргах боломж олгосон гэжээ. Энэ нь санамсаргүй гарсан стратегийн хойшлуулалт.",
+       "evidence": "Bargemen waiting for the pause could delay payment and then claim that the collection period had elapsed."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 3,
+       "explanation": "D догол мөрт модон бамбай нь шууд практик шалтгаантай: буулгах үеийн давхцсан дуудлагын гомдол үнэтэй болсон байжээ. Нийтийн дуу чимээний асуудал биш гэсэн үг.",
+       "evidence": "Complaints about overlapping calls during unloading had become expensive."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 0,
+       "explanation": "E догол мөрт нэгдсэн дохио гарсны дараа зорчигчид ирэх цагаа тооцоолоход хэцүү болсон гэж гомдолложээ. Өмнөх ялгааг ашиглан холболт хийдэг байсан зарим зорчигчид ашигтай зохицуулалтаа алдсан.",
+       "evidence": "Passengers nevertheless complained that their arrival time was harder to estimate."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 8,
+       "explanation": "F догол мөрт судлаачид нэг нарийн мэт газрын зураг хэт эрх мэдэлтэй болохоос сэргийлж хэд хэдэн хувилбар нийтэлсэн гэжээ. Эдгээр өөр нөхцөлийн зураглал гэрчийн мэдээллийг тайлбарлахад тусалдаг.",
+       "evidence": "They published several alternatives to prevent one apparently exact map acquiring unwarranted authority."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph G",
+       "answer": 2,
+       "explanation": "G догол мөрт ашиг тус хэнд ногдох нь тухайн хүн түүхэнд хэрхэн оролцож байгаагаас хамаарна гэжээ. Менежер нэгдсэн дохиог сайшааж, зорчигч хэрэгтэй зохицуулалт алдсан гэж үзнэ.",
+       "evidence": "The distribution of benefits depends on how a person enters the story."
+      }
+     ]
+    },
+    {
+     "instruction": "Answer the questions below.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Short-answer questions",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "What goods carried in rafts were crews warned about by a separate quay bell?",
+       "answers": [
+        "timber"
+       ],
+       "explanation": "D догол мөрт эрэг дээрх тусдаа хонх ойртож буй «timber rafts» буюу модон салын тухай мэдэгддэг байсан гэжээ. Хариулт нь timber.",
+       "evidence": "a separate bell used to give notice of approaching timber rafts"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Which weather variable had a large effect on audibility in the reconstruction?",
+       "answers": [
+        "wind"
+       ],
+       "explanation": "F догол мөрт дуу сонсогдох хувь салхины таамаглалаас ихээр хамаарч өөрчлөгддөг гэжээ. Тиймээс цаг уурын хүчин зүйл нь салхи (wind).",
+       "evidence": "changed greatly with assumptions about wind"
+      },
+      {
+       "kind": "gap",
+       "prompt": "What devices did the modern team put at locations described by witnesses?",
+       "answers": [
+        "microphones"
+       ],
+       "explanation": "F догол мөрт орчин үеийн судалгааны баг гэрчүүдийн дүрсэлсэн цэгүүдэд «microphones» буюу микрофон байрлуулсан гэжээ.",
+       "evidence": "One modern reconstruction placed microphones at points described by witnesses"
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The sequence of strokes could help listeners identify the evening signal even if its sound quality was affected.",
+       "answer": 0,
+       "explanation": "C догол мөрт салхи дууны чанарыг гажуудуулсан ч дараалсан цохилтын завсарлагыг голоор уруудаж яваа завьнууд мэдэрч чадна гэжээ. Тиймээс цохилтын хэв шинж дохиог таниулсан.",
+       "evidence": "Boats moving steadily downstream could detect the pause, even if wind had distorted the quality of the sound."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The ferry landings switched to a single common signal as soon as they came under the same authority.",
+       "answer": 1,
+       "explanation": "E догол мөрт хоёр боомт нэг эрх мэдлийн дор орсны дараа өмнөх дохиог эхлээд хэвээр хадгалсан гэжээ. Нэгдсэн дохио хожим нэвтэрсэн тул мэдэгдэл худал.",
+       "evidence": "the former signals were retained at first"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The final timetable prescribed identical ferry fares at both landings.",
+       "answer": 2,
+       "explanation": "E догол мөр дохио ба хөдлөх цагийн тухай ярьсан боловч хоёр боомтын тээврийн хөлс ижил байсан эсэхийг огт дурдаагүй. Тиймээс энэ мэдээлэл өгөгдөөгүй."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The temperature inside a crate",
+   "paragraphs": [
+    "If a museum lends an object to a distant venue, deciding whether it will remain safe often takes longer than planning the exhibition. A lender can ask for a fixed transport temperature and specify a range beyond which the shipment must be stopped. But a thermometer outside a packed object merely describes one part of a chain of conditions. A winter delay on an airport apron may produce a large drop in air temperature before the inside of a well-insulated crate responds. A broad temperature range at the shipping depot could be less important than repeatedly bringing a cold object into moist air whenever the crate is opened for inspection.",
+    "Conservator Mira Okoro began by comparing four crate designs carrying dummy loads. The dummies had a common exterior size but differed in mass, which affected the time each took to warm. Okoro was interested in the slowest part of each load, since it could still be cool after the air inside the crate had warmed enough to appear safe. She therefore used more than one sensor position. Once a metal dummy was in a room with rising humidity, beads of water developed on its underside. A sensor in the top air space recorded conditions that made the interior seem less threatening. The dummy had rested on a nearly continuous support, producing a concealed zone in which warm air circulated slowly.",
+    "The logistics coordinator, Esther Webb, drew a different lesson from the same observation. To track every possible cold spot, she thought, would make the crate too complicated for regular use. What she wanted was a reliable interval between delivery and unpacking. She suggested combining slow-warming loads and the coolest arrival conditions in a preliminary test, and adding time for a delay. The resulting estimate could be printed on a card beside the catches. Webb insisted that the card give a range because the receiving team might have to adjust its schedule when the crate was unusually cold, and because a single conservative time could consume most of an installation day.",
+    "For the engineer Jakob Sato, the chief drawback of an interval was that it could be observed perfectly and still leave staff with inadequate information. Some crates were brought in through a service corridor where the radiators were routinely turned off during unloading. A time calculated for a heated room would be inapplicable, even if the unloading crew recorded the start of the interval with precision. Sato proposed a release rule comparing a sensor near the payload with a sensor in the receiving room. The rule remained vulnerable to poorly chosen sensor positions. It had the benefit of directing attention to a relationship between environments rather than the expiry of a fixed length of time.",
+    "A full rehearsal revealed a more ordinary source of risk. The order in which crates arrived determined what staff chose to open first. With no secure holding area, delayed crates obstructed the only route for carrying mount frames to the display hall. The contractor had asked staff to wait for clearance, but every hour of waiting increased the temptation to move or open a container early. The museum converted a disused sorting bay into an acclimatisation area. Routes for mount frames remained clear. The practical change reduced pressure to treat the formal rule as a matter for negotiation, though it did not improve the crate's physical ability to keep heat out.",
+    "In the next loan the museum trialled all three advisers' ideas in altered form. It tracked conditions at a position informed by Okoro's measurements, gave the receiving team the range proposed by Webb and included Sato's comparison as a final release check. The result was not a universally safe design, because some objects are particularly vulnerable to repeated changes in relative humidity. It was a way of separating three problems that an outside thermometer had conflated: estimating the response of a load, coordinating the sequence of work and determining whether two spaces were sufficiently alike at the time of unpacking.",
+    "The shipping contract was also rewritten. Rather than assessing every excursion on a carrier's temperature record as a breach of a single condition, the contract called for a review of exposures that lasted long enough to affect the payload. It still required carriers to record where and when an exposure happened. That information helps establish what response was appropriate and whether it was feasible within the working conditions of a particular transfer."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Esther Webb",
+      "Jakob Sato",
+      "Mira Okoro"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Base the decision to release an object on measurements made on opposite sides of an environmental boundary.",
+       "answer": 1,
+       "explanation": "D догол мөрт Сато ачааны ойрхи мэдрэгчийг хүлээн авах өрөөний мэдрэгчтэй харьцуулдаг суллах дүрмийг санал болгосон. Энэ нь хоёр орчны хоорондох хилийн хоёр талын хэмжилт юм.",
+       "evidence": "Sato proposed a release rule comparing a sensor near the payload with a sensor in the receiving room."
+      },
+      {
+       "kind": "match",
+       "prompt": "Use a range rather than a single waiting period to help the receiving team plan.",
+       "answer": 0,
+       "explanation": "C догол мөрт Вэбб хүлээн авагч баг хуваарьаа тохируулах боломжтой байхын тулд картанд ганц хугацаа биш завсар бичихийг шаардсан. Ингэснээр төлөвлөхөд хялбар болно.",
+       "evidence": "Webb insisted that the card give a range because the receiving team might have to adjust its schedule"
+      },
+      {
+       "kind": "match",
+       "prompt": "Place instruments at several positions to find out whether parts of the load respond differently.",
+       "answer": 2,
+       "explanation": "B догол мөрт Окоро нэгээс олон мэдрэгчийн байрлал ашигласан, учир нь хайрцгийн дээд агаар аюулгүй мэт харагдаж байхад ачааны удаан дулаарах хэсэг хүйтэн хэвээр байж болно. Ингэж ачааны хэсгүүд өөр өөрөөр хариу үйлдэл үзүүлэхийг шалгасан.",
+       "evidence": "She therefore used more than one sensor position."
+      },
+      {
+       "kind": "match",
+       "prompt": "Include the cold end of the likely delivery conditions in a trial used to set a schedule.",
+       "answer": 0,
+       "explanation": "C догол мөрт Вэбб удаан дулаарах ачаа ба хамгийн хүйтэн ирэх нөхцөлийг урьдчилсан туршилтад хамтатган тооцохыг санал болгосон. Энэ нь хуваарь тогтооход хүйтэн төгсгөлийн нөхцөлийг оруулж байна.",
+       "evidence": "She suggested combining slow-warming loads and the coolest arrival conditions in a preliminary test"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the sentences.",
+     "limit": "Write NO MORE THAN THREE WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Under the metal dummy, circulation was restricted by a nearly continuous ______.",
+       "answers": [
+        "support"
+       ],
+       "explanation": "B догол мөрт металл дамми бараг тасралтгүй «support» буюу тулгуур дээр байрласан тул дулаан агаар удаан эргэлддэг далд бүс үүссэн гэжээ.",
+       "evidence": "The dummy had rested on a nearly continuous support"
+      },
+      {
+       "kind": "gap",
+       "prompt": "The service corridor could remain unusually cold because its ______ were turned off during unloading.",
+       "answers": [
+        "radiators"
+       ],
+       "explanation": "D догол мөрт үйлчилгээний коридорт буулгах үеэр «radiators» буюу халаагуур заншлаараа унтраастай байдаг гэжээ. Иймээс тэнд хүйтэн хэвээр үлдэж болно.",
+       "evidence": "where the radiators were routinely turned off during unloading"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Delayed containers obstructed the route used to move ______.",
+       "answers": [
+        "mount frames"
+       ],
+       "explanation": "E догол мөрт саатсан хайрцгууд бэхэлгээний хүрээг үзэсгэлэнгийн танхим руу зөөх цорын ганц замыг хаасан гэжээ. Хоосон зайд «mount frames» орно.",
+       "evidence": "delayed crates obstructed the only route for carrying mount frames to the display hall"
+      },
+      {
+       "kind": "gap",
+       "prompt": "A former ______ was made available to keep waiting crates away from the route.",
+       "answers": [
+        "sorting bay"
+       ],
+       "explanation": "E догол мөрт музей ашиглагдахаа больсон «sorting bay» буюу ангилах хэсгийг дасан зохицох талбай болгон хувиргасан гэжээ. Ингэснээр хүлээж буй хайрцгууд замаас хол байлаа.",
+       "evidence": "The museum converted a disused sorting bay into an acclimatisation area."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What limitation of an external thermometer does the opening emphasise?",
+       "options": [
+        "It cannot link conditions inside the package to those during later unpacking.",
+        "It produces useful results only for shipments carried by air, not by road or sea.",
+        "Its readings are more affected by humidity than by temperature in damp climates.",
+        "It is usually too slow to detect a change in the air on an airport apron."
+       ],
+       "answer": 0,
+       "explanation": "A догол мөрт гаднах термометр багласан зүйлийн доторх нөхцөлийн гинжний зөвхөн нэг хэсгийг л тодорхойлдог гэжээ. Иймээс хайрцгийн доторх байдлыг дараа нээх үеийн нөхцөлтэй холбож чадахгүй.",
+       "evidence": "a thermometer outside a packed object merely describes one part of a chain of conditions"
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why did Okoro use loads of different masses?",
+       "options": [
+        "They were selected to represent different exterior dimensions.",
+        "They were intended to require different types of support.",
+        "Their interiors differed in the time needed to warm.",
+        "Their mass determined which crate could be lifted safely."
+       ],
+       "answer": 2,
+       "explanation": "B догол мөрт дамми гадна хэмжээгээрээ ижил боловч жингээрээ ялгаатай бөгөөд энэ нь тус бүрийн дулаарах хугацаанд нөлөөлсөн гэжээ. Тиймээс жингийн ялгаа нь дулаарах хугацааны ялгаатай холбоотой.",
+       "evidence": "The dummies had a common exterior size but differed in mass, which affected the time each took to warm."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What did the full rehearsal show about the formal rule?",
+       "options": [
+        "The most heavily insulated loads were always opened first.",
+        "Some staff could not identify which adviser had written it.",
+        "Working arrangements could create incentives to disregard it.",
+        "Staff doubted that its environmental reasoning was sound."
+       ],
+       "answer": 2,
+       "explanation": "E догол мөрт хүлээх цаг бүр хайрцгийг эрт нээх уруу таталтыг нэмэгдүүлдэг гэжээ. Иймээс ажлын зохион байгуулалт албан ёсны дүрмийг үл тоох сэдлийг бий болгож чадна.",
+       "evidence": "every hour of waiting increased the temptation to move or open a container early"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What limitation of the combined procedure does the writer identify?",
+       "options": [
+        "It applies only to loads transported in winter.",
+        "Some objects have sensitivities that the general design cannot fully address.",
+        "It requires staff to give up approximate schedules in favour of fixed hourly departures.",
+        "It cannot be used alongside a shipping contract."
+       ],
+       "answer": 1,
+       "explanation": "F догол мөрт хослуулсан арга бүх зүйлд аюулгүй загвар биш, учир нь зарим эд зүйл харьцангуй чийгийн давтан өөрчлөлтөд онцгой эмзэг гэжээ. Ерөнхий загвар тэдгээр мэдрэмжийг бүрэн шийдэж чадахгүй.",
+       "evidence": "some objects are particularly vulnerable to repeated changes in relative humidity"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What changed in the revised contract?",
+       "options": [
+        "The carrier was no longer expected to document air exposure.",
+        "The location of exposure became the only factor used in assessing it, regardless of how long it lasted.",
+        "The carrier became responsible for deciding when to unpack an object.",
+        "The duration and likely consequences of a temperature departure became relevant to review."
+       ],
+       "answer": 3,
+       "explanation": "G догол мөрт гэрээ тээвэрлэгчийн температурын гажуудал бүрийг зөрчил гэж үзэхийн оронд ачаанд нөлөөлөхөөр урт үргэлжилсэн нөлөөллийг хянан үзэхийг шаардсан. Тиймээс үргэлжлэх хугацаа ба үр дагавар чухал болсон.",
+       "evidence": "the contract called for a review of exposures that lasted long enough to affect the payload"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What counts as a precedent",
+   "paragraphs": [
+    "When an administrative panel is asked to give reasons for a decision, it often points to a previous case. To someone unfamiliar with the panel's work, this may appear to be an easy means of ensuring consistency. There is an existing outcome, a new situation may look similar, and using the earlier reasoning would seem to spare everybody another inquiry. Yet the work starts precisely where the resemblance is noticed. Two cases may share many characteristics and differ in the one circumstance that made the earlier conclusion defensible. Conversely, cases that look nothing alike from a distance can be similar in the way that made a particular rule useful.",
+    "Consider a town that offers temporary exemptions from rules about occupying public space. A periodic street market receives an exemption because its tables can be removed quickly when an ambulance needs to pass. A group running a free exhibition asks for an exemption too, pointing out that both activities bring visitors into the area. The benefit to the neighbourhood was mentioned in the market decision. But the market had already qualified for consideration on that ground, and the immediate obstacle was access for emergency vehicles. On the earlier reasoning, the relevant question is whether the exhibits can be cleared promptly. To cite the number of visitors as sufficient is to confuse a condition for consideration with the issue on which the decision turned.",
+    "A frequent suggestion is that panels should list decisive considerations in a standard field. The suggestion has obvious attractions. Brief decisions containing several pages of background can leave future readers uncertain about the status of a sentence tucked near the end. Still, identifying a factor as decisive can encourage subsequent readers to overlook the conditions that gave it importance. The speed at which street furniture can be removed mattered because another entrance was unusable. If future panels simply ask whether objects can be moved, they may apply an emergency-access criterion even where there is no plausible conflict. A short statement should guide attention back to the circumstances rather than claim to have captured their significance for all future cases.",
+    "Occasionally a later case clarifies the scope of an earlier one more effectively than the original panel could. A request concerning a public performance involved a clear alternative entrance but an unusually heavy stage. The stage could not move promptly. In isolation this fact resembled the obstacle presented by the exhibition plan. Once the alternative entrance was considered, however, the resemblance lost much of its force. The later panel did not have to reject the emergency-access reasoning. It had to identify the situation in which the difficulty of moving objects prevented access. The earlier decision became more useful through a well-explained departure from its apparent rule.",
+    "There is a different problem when outcomes are grouped statistically. A public report may show that applications for markets are approved much more often than those for performances. Such a finding would justify an investigation, particularly if the groups corrected plans with similar frequency. It would not by itself establish that the cases within each category shared the configurations of features that earlier panels treated as important. People using outcomes to check fairness need records that show which actions were available to applicants, what alterations staff discussed with them and why an alternative failed to settle the issue. The original denial rate can make those missing details worth finding.",
+    "Panel training might therefore concentrate on how to propose and test a comparison. Trainees could begin by writing two accounts of the same pair of cases, each emphasising a different similarity. The next step would be to ask which account explains the function of the earlier decision's most contested requirement. One way to do this is to imagine removing a condition and ask whether the obstacle would have persisted. The exercise encourages attention to the dependence of a decision on its setting. It also makes it easier for a panel to explain why a feature once thought essential can be disregarded now, without giving the impression that similar applicants will simply be treated differently.",
+    "A precedent, seen this way, is an invitation to reopen a limited question about reasoning. The reader need not reconsider every detail of the original application. Rather, a small set of candidate explanations has to be set against the conditions in which they were used. The work is demanding when a decision is terse or a new situation is unfamiliar. It becomes easier when panels describe the obstacle they encountered and preserve a record of serious alternatives."
+   ],
+   "groups": [
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The visual resemblance of two cases is enough to decide whether the same reasoning should apply.",
+       "answer": 1,
+       "explanation": "A догол мөрт хоёр тохиолдол олон шинжээр төстэй ч өмнөх дүгнэлтийг үндэслэлтэй болгосон нэг нөхцөлөөр ялгаатай байж болно гэжээ. Тиймээс гадаад төстэй байдал дангаараа хангалтгүй.",
+       "evidence": "Two cases may share many characteristics and differ in the one circumstance that made the earlier conclusion defensible."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Visitor numbers were the issue that determined the market’s exemption.",
+       "answer": 1,
+       "explanation": "B догол мөрт зах зээлийн чөлөөлөлтийн шийдвэрт тулгамдсан асуудал нь яаралтай тусламжийн тээврийн хэрэгслийн нэвтрэх зам байсан гэжээ. Зочдын тоо тэр шийдвэрийн гол асуудал биш.",
+       "evidence": "the immediate obstacle was access for emergency vehicles"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The town considered withdrawing the market’s exemption after the exhibition group applied.",
+       "answer": 2,
+       "explanation": "Эшлэл нь үзэсгэлэн зохион байгуулагч хүсэлт гаргасны дараа хот зах зээлийн чөлөөлөлтийг цуцлахыг бодсон эсэх талаар юу ч хэлээгүй. Тиймээс энэ мэдээлэл өгөгдөөгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "A standard field can make future readers pay too little attention to the setting of a decisive factor.",
+       "answer": 0,
+       "explanation": "C догол мөрт шийдвэрлэх хүчин зүйлийг тодорхойлох нь дараачийн уншигчдыг түүнд ач холбогдол өгсөн нөхцөлийг орхихыг дэмжиж болно гэсэн сануулга бий. Тиймээс стандарт талбар нөхцөлд хандах анхаарлыг сулруулж болно.",
+       "evidence": "identifying a factor as decisive can encourage subsequent readers to overlook the conditions that gave it importance"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The alternative entrance in the performance example was built after the earlier market ruling.",
+       "answer": 2,
+       "explanation": "D догол мөр тоглолтын хүсэлтэд өөр орох хаалга байсныг дурдсан боловч түүнийг зах зээлийн шийдвэрийн дараа барьсан эсэхийг заагаагүй. Тиймээс энэ мэдээлэл өгөгдөөгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Published differences between approval rates can provide a reason to investigate how panels decide.",
+       "answer": 0,
+       "explanation": "E догол мөрт зах зээл болон тоглолтын зөвшөөрлийн хувь хэмжээний том зөрүү нь шалгалт хийх үндэслэл болно гэжээ. Тиймээс нийтэлсэн зөрүү нь панелийн шийдвэр гаргалтыг судлах шалтгаан болж чадна.",
+       "evidence": "Such a finding would justify an investigation"
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A suggested training exercise that involves supposing that one condition was absent",
+       "answer": 5,
+       "explanation": "F догол мөрт сургалтад нэг нөхцөлийг хасаж, саад тэр чигээрээ үлдэх байсан эсэхийг асуух дасгал санал болгосон. Энэ нь нөхцөлийг байхгүй гэж төсөөлөх дасгал юм.",
+       "evidence": "One way to do this is to imagine removing a condition and ask whether the obstacle would have persisted."
+      },
+      {
+       "kind": "match",
+       "prompt": "An example of a positive feature that got an application considered without settling it",
+       "answer": 1,
+       "explanation": "B догол мөрт хөршийн ашиг тус зах зээлийг авч үзэх эрхтэй болгосон боловч шийдвэрийг тодорхойлсон нь яаралтай тусламжийн замын нэвтрэлт байв. Энэ нь эерэг шинж чанар нь шийдвэрлэсэнгүй, зөвхөн авч үзэх шалтгаан болсон жишээ.",
+       "evidence": "But the market had already qualified for consideration on that ground, and the immediate obstacle was access for emergency vehicles."
+      },
+      {
+       "kind": "match",
+       "prompt": "An explanation of why recording possible changes to applications can help assess fairness",
+       "answer": 4,
+       "explanation": "E догол мөрт шударга байдлыг шалгахад өргөдөл гаргагчид ямар арга боломжтой байсан, ажилтнууд ямар өөрчлөлт ярилцсаныг харуулсан бичлэг хэрэгтэй гэжээ. Ингэж зөвхөн хувь хэмжээгээр бус бодит зүйлээр дүгнэнэ.",
+       "evidence": "People using outcomes to check fairness need records that show which actions were available to applicants, what alterations staff discussed with them and why an alternative failed to settle the issue."
+      },
+      {
+       "kind": "match",
+       "prompt": "A case in which choosing a different outcome helped define the relevance of a past decision",
+       "answer": 3,
+       "explanation": "D догол мөрт хожмын тоглолтын хэрэг өөр шийдвэр гарч, өмнөх тохиолдлын хамрах хүрээг тодруулсан. Өмнөх шийдвэр тайлбарлагдсан хазайлтаар илүү хэрэгтэй болсон.",
+       "evidence": "The earlier decision became more useful through a well-explained departure from its apparent rule."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete each sentence with the correct ending from the list. Write the correct letter.",
+     "task": "Matching sentence endings",
+     "heading": "List of endings",
+     "labels": "letter",
+     "options": [
+      "disallow an event whenever its fixtures are hard to move.",
+      "make the relevant conditions explicit for later readers.",
+      "identify whether the earlier obstacle would still exist.",
+      "keep a record of plausible alternatives.",
+      "give each activity type the same approval rate.",
+      "report a departure without rejecting the earlier reasoning."
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "According to the writer, a short statement of the decisive factor should help to",
+       "answer": 1,
+       "explanation": "C догол мөрт богино мэдэгдэл нөхцөл байдалд анхаарлыг буцаах ёстой бөгөөд тэдгээрийн ач холбогдлыг бүгдийг агуулсан гэж зарлах ёсгүй гэжээ. Тиймээс хамааралтай нөхцөлийг ирээдүйн уншигчдад тодорхой болгоно.",
+       "evidence": "A short statement should guide attention back to the circumstances rather than claim to have captured their significance for all future cases."
+      },
+      {
+       "kind": "match",
+       "prompt": "By allowing for the existence of a usable second entrance, the performance panel could",
+       "answer": 5,
+       "explanation": "D догол мөрт хожмын панел яаралтай нэвтрэлтийн үндэслэлийг няцаах шаардлагагүй, харин хөдөлгөх хүндрэл нэвтрэлтийг саатуулсан нөхцөлийг тодруулсан. Иймээс өмнөх үндэслэлийг няцаахгүйгээр хазайлтыг тайлагнасан.",
+       "evidence": "The later panel did not have to reject the emergency-access reasoning."
+      },
+      {
+       "kind": "match",
+       "prompt": "The suggested thought experiment in panel training is designed to",
+       "answer": 2,
+       "explanation": "F догол мөрт нөхцөлийг хасахаар төсөөлж, саад хэвээр үлдэх байсан эсэхийг асуух дасгал нь өмнөх саад одоо ч байх эсэхийг тодорхойлоход зориулагдсан.",
+       "evidence": "One way to do this is to imagine removing a condition and ask whether the obstacle would have persisted."
+      },
+      {
+       "kind": "match",
+       "prompt": "The writer suggests that panels can make precedents easier to use if they describe the difficulty and",
+       "answer": 3,
+       "explanation": "G догол мөрт панелууд тулгарсан саадаа тайлбарлаж, нухацтай хувилбаруудыг хадгалбал прецедентийг ашиглахад хялбар болно гэжээ. Иймээс зөвхөн хүндрэлийг дүрслэхээс гадна боломжит хувилбаруудын бүртгэл хөтөлнө.",
+       "evidence": "It becomes easier when panels describe the obstacle they encountered and preserve a record of serious alternatives."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

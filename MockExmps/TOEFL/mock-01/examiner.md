@@ -74,7 +74,7 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 *Listen to a conversation at a phone repair shop.* Voices: Man = M-US, Woman = F-UK
 
-**Man:** Hi. I dropped my phone yesterday, and now the screen doesn't respond when I touch it.  
+**Man:** Hi. Since yesterday, the screen on my phone doesn't respond when I touch it. I haven't dropped it or anything.  
 **Woman:** Let me take a look. Hmm, the glass isn't cracked, so it's probably the layer underneath. We'd have to replace the whole screen.  
 **Man:** How much would that cost?  
 **Woman:** For this model, a hundred and twenty dollars. It takes about two hours.  

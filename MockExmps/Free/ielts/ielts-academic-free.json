@@ -3,7 +3,7 @@
   "version": 1,
   "program": "ielts",
   "title": "IELTS Academic · Free Half Mock",
-  "description": "Half of an IELTS Academic test: Listening Parts 1–2, Reading Passages 1–2 (repair cafés; tree rings), Writing Task 1 and Speaking Parts 1–2. Free sampler; no band score.",
+  "description": "Half of an IELTS Academic test: Listening Parts 1–2, Reading Passages 1–2 (repair cafés; tree rings), Writing Task 1 and Speaking Parts 1–2. Free sampler: Listening and Reading give raw scores, not a band; Writing and Speaking get an AI practice band.",
   "sources": [
     {
       "label": "IELTS — Academic test format",
@@ -209,9 +209,9 @@
           "kind": "choice",
           "prompt": "Part 2 · Volunteer orientation at a nature reserve\nThe lakes at the reserve were formed by: Choose the correct letter, A, B or C.",
           "options": [
-            "natural flooding of low ground",
+            "natural flooding",
             "digging for gravel",
-            "a river changing its course"
+            "river erosion"
           ],
           "optionLabels": [
             "A",
@@ -234,7 +234,7 @@
           "kind": "choice",
           "prompt": "Part 2 · Volunteer orientation at a nature reserve\nWhy are there no volunteer sessions on Sundays?: Choose the correct letter, A, B or C.",
           "options": [
-            "The reserve is closed to the public.",
+            "The reserve is closed.",
             "There are not enough staff to supervise.",
             "Too many visitors use the paths."
           ],
@@ -286,7 +286,7 @@
           "options": [
             "walk dogs anywhere on the reserve",
             "feed bread to the ducks",
-            "buy grain from the visitor centre"
+            "buy duck food"
           ],
           "optionLabels": [
             "A",
@@ -704,9 +704,9 @@
           "kind": "choice",
           "prompt": "Part 2 · Volunteer orientation at a nature reserve\nThe lakes at the reserve were formed by: Choose the correct letter, A, B or C.",
           "options": [
-            "natural flooding of low ground",
+            "natural flooding",
             "digging for gravel",
-            "a river changing its course"
+            "river erosion"
           ],
           "optionLabels": [
             "A",
@@ -729,7 +729,7 @@
           "kind": "choice",
           "prompt": "Part 2 · Volunteer orientation at a nature reserve\nWhy are there no volunteer sessions on Sundays?: Choose the correct letter, A, B or C.",
           "options": [
-            "The reserve is closed to the public.",
+            "The reserve is closed.",
             "There are not enough staff to supervise.",
             "Too many visitors use the paths."
           ],
@@ -781,7 +781,7 @@
           "options": [
             "walk dogs anywhere on the reserve",
             "feed bread to the ducks",
-            "buy grain from the visitor centre"
+            "buy duck food"
           ],
           "optionLabels": [
             "A",
@@ -1179,9 +1179,9 @@
           "prompt": "Choose the correct letter, A, B, C or D.\nAccording to paragraph D, Rob Ellis believes that watching repairs helps visitors to",
           "explanation": "Seeing a fault found changes how visitors see their possessions. Evidence: “A toaster stops being a sealed box and becomes a collection of parts”",
           "options": [
-            "save money on new products.",
+            "save money that would otherwise go on new products.",
             "understand how their possessions are made.",
-            "start their own repair businesses.",
+            "start small repair businesses of their own.",
             "choose better tools."
           ],
           "optionLabels": [
@@ -1229,7 +1229,7 @@
           "options": [
             "They are disappointed when a repair fails.",
             "They would rather repair things alone.",
-            "They want new laws on repair.",
+            "They want laws that give everyone a right to repair.",
             "They value the social side of the café."
           ],
           "optionLabels": [
@@ -1497,7 +1497,7 @@
           "explanation": "His original aim was evidence of solar cycles. Evidence: “hoped that tree rings might reveal past cycles of activity on the Sun”",
           "options": [
             "to date old buildings",
-            "to measure rainfall in deserts",
+            "to measure how much rain fell in desert regions",
             "to look for past cycles of activity on the Sun",
             "to find the oldest living tree"
           ],
@@ -1521,9 +1521,9 @@
           "explanation": "Wood cut after an artist's death shows the attribution is wrong. Evidence: “a work could not have been painted by the artist to whom it was attributed”",
           "options": [
             "show that some paintings were attributed to the wrong artist.",
-            "restore damaged paintings.",
+            "restore paintings whose wooden panels had been damaged.",
             "identify the paints an artist used.",
-            "find out where an artist lived."
+            "find out which region an artist lived and worked in."
           ],
           "optionLabels": [
             "A",

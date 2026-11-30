@@ -91,7 +91,7 @@
             "options": [
               "To inform residents that a storage area will be unavailable for a few days",
               "To remind residents to lock their bicycles at night",
-              "To explain how to register a bicycle with the Housing Office",
+              "To explain how to register a bicycle with the Housing Office before the weekend",
               "To announce that new bicycles are available to rent"
             ],
             "answer": "A",
@@ -185,7 +185,7 @@
             "options": [
               "He had finished shopping when he read Maya's message.",
               "He forgot to bring enough money to the store.",
-              "He is planning to prepare the vegetables.",
+              "He is planning to prepare the vegetables when he gets home.",
               "He does not like eating rice for dinner."
             ],
             "answer": "A",
@@ -206,7 +206,7 @@
             "options": [
               "A child taking a swimming lesson",
               "An adult swimming laps",
-              "A family playing in the water",
+              "A family splashing around",
               "A group of children without an adult"
             ],
             "answer": "B",
@@ -220,7 +220,7 @@
               "It is cheaper for children under 12.",
               "It must be bought before June 1.",
               "It lets the holder bring a visitor once at no cost.",
-              "It includes the cost of a towel and a lock."
+              "It covers the cost of a towel and a lock on every visit."
             ],
             "answer": "C",
             "kind": "detail",
@@ -255,10 +255,10 @@
           {
             "q": "According to the passage, why is city noise a problem for birds?",
             "options": [
-              "It makes it difficult for them to find food.",
+              "It makes it difficult for them to find enough food.",
               "It slowly damages their hearing.",
               "It interferes with the way they communicate.",
-              "It attracts predators to their nests."
+              "It attracts predators to the places where they nest."
             ],
             "answer": "C",
             "kind": "factual",
@@ -389,8 +389,8 @@
             "options": [
               "Planting flowers",
               "Painting tables",
-              "Picking up trash",
-              "Repairing boats"
+              "Picking up trash by the lake",
+              "Repairing the boats"
             ],
             "answer": "D",
             "kind": "negative",
@@ -491,7 +491,7 @@
             "options": [
               "good deal",
               "risky choice",
-              "new product",
+              "new item",
               "common mistake"
             ],
             "answer": "A",
@@ -502,7 +502,7 @@
           {
             "q": "Why does the author state that the customers' needs \"have not changed, yet their preferences have\"?",
             "options": [
-              "To suggest that customers want more coffee than they did before",
+              "To suggest that customers who see the medium size want more coffee than they did before",
               "To argue that customers should always buy the small size",
               "To emphasize that the decoy changes choices without changing what people require",
               "To explain why cafés often lose money on medium drinks"
@@ -551,7 +551,7 @@
         "prompt": "How did your presentation go this morning?",
         "options": [
           "At nine o'clock, in Room 12.",
-          "It's about renewable energy.",
+          "It's about renewable energy in Europe.",
           "Better than I expected, actually.",
           "Yes, I'm going there now."
         ],
@@ -565,7 +565,7 @@
         "prompt": "Would you mind if I opened the window?",
         "options": [
           "Not at all. It's a bit warm in here.",
-          "Yes, I opened it this morning.",
+          "Yes, I opened it first thing this morning.",
           "I don't mind washing them.",
           "It's the one on the left."
         ],
@@ -592,7 +592,7 @@
         "voice": "F-UK",
         "prompt": "Why don't we take a short break?",
         "options": [
-          "Because it broke yesterday.",
+          "Because the machine broke yesterday.",
           "Good idea. I could use a coffee.",
           "It takes about ten minutes.",
           "No, we didn't take it."
@@ -609,7 +609,7 @@
           "It's on the second floor.",
           "For two hours, I believe.",
           "I did it last week, so it must be yours.",
-          "Turn left at the end of the hall."
+          "Turn left at the end of the hall, then right."
         ],
         "answer": "C",
         "why": "The question asks who should do it. C answers indirectly: it is the first speaker's turn.",
@@ -621,7 +621,7 @@
         "prompt": "The elevator is out of order again.",
         "options": [
           "I'd like to order now, please.",
-          "It goes up to the tenth floor.",
+          "It goes all the way up to the tenth floor.",
           "Thanks, I'll have the same.",
           "Then I guess we're taking the stairs."
         ],
@@ -648,7 +648,7 @@
         "voice": "F-AU",
         "prompt": "How long have you been waiting for the bus?",
         "options": [
-          "It's the number fourteen.",
+          "It's the number fourteen to the station.",
           "About two kilometers.",
           "Long enough to read a whole chapter.",
           "I'll wait for you there."
@@ -677,9 +677,9 @@
         "prompt": "This printer jams every time I use it.",
         "options": [
           "Try the one upstairs. It's much newer.",
-          "I love that kind of music.",
+          "I love that kind of music. It's so relaxing.",
           "You should print it in color.",
-          "It's kept in the top drawer."
+          "It's kept in the top drawer of the cabinet."
         ],
         "answer": "A",
         "why": "The speaker complains about a machine; A offers a practical alternative.",
@@ -757,8 +757,8 @@
           {
             "q": "What will the man probably do next?",
             "options": [
-              "Walk to the Science Library",
-              "Send the woman an email immediately",
+              "Walk to the Science Library to collect the book himself",
+              "Send the woman an email immediately about the delay",
               "Arrange for the book to be sent to his library",
               "Cancel the woman's request"
             ],
@@ -814,10 +814,10 @@
           {
             "q": "What problem do the speakers have?",
             "options": [
-              "The hiking trail has been closed.",
+              "The hiking trail has been closed because it is too muddy.",
               "Bad weather is expected on the day of their hike.",
               "The woman has to work on Saturday.",
-              "They cannot agree on which trail to take."
+              "They cannot agree on which trail to take on Saturday."
             ],
             "answer": "B",
             "kind": "detail",
@@ -894,9 +894,9 @@
             "q": "Why does the professor mention the library's map collection?",
             "options": [
               "To suggest material the student could use for a narrower topic",
-              "To explain why the library is often crowded",
+              "To explain why the library's map room is often crowded with students",
               "To show that streetcars are no longer in use",
-              "To remind the student to return some maps"
+              "To remind the student to return some maps he borrowed last semester"
             ],
             "answer": "A",
             "kind": "function",
@@ -915,7 +915,7 @@
         "script": [
           [
             "Man",
-            "Hi. I dropped my phone yesterday, and now the screen doesn't respond when I touch it."
+            "Hi. Since yesterday, the screen on my phone doesn't respond when I touch it. I haven't dropped it or anything."
           ],
           [
             "Woman",
@@ -950,21 +950,21 @@
           {
             "q": "What is wrong with the man's phone?",
             "options": [
-              "The glass is cracked.",
+              "The glass on the screen is badly cracked.",
               "The battery runs out quickly.",
               "The screen does not react to touch.",
-              "It will not turn on."
+              "It will not turn on after he dropped it."
             ],
             "answer": "C",
             "kind": "detail",
-            "why": "'The screen doesn't respond when I touch it.' The woman says the glass is not cracked.",
+            "why": "'The screen on my phone doesn't respond when I touch it.' The woman says the glass is not cracked, and he has not dropped it.",
             "number": 19
           },
           {
             "q": "What does the woman suggest the man do?",
             "options": [
-              "Buy a less expensive phone",
-              "Come back in two hours",
+              "Buy a cheaper phone instead of fixing this one",
+              "Come back in two hours to pick up the phone",
               "Pay for the repair in advance",
               "Contact the company that made the phone"
             ],
@@ -985,9 +985,9 @@
             "q": "What is the main purpose of the announcement?",
             "options": [
               "To tell students that an exam will be held in a different place",
-              "To explain which topics will be on an exam",
+              "To explain which topics will be covered on next week's midterm exam",
               "To inform students that an exam has been postponed",
-              "To describe construction plans for the building"
+              "To describe the construction work that is being done in the building"
             ],
             "answer": "A",
             "kind": "purpose",
@@ -1053,7 +1053,7 @@
             "q": "What is the talk mainly about?",
             "options": [
               "How sea otters hunt for food",
-              "Why kelp grows quickly in cold water",
+              "Why kelp grows quickly in cold ocean water",
               "How one species can shape an entire ecosystem",
               "Why hunting was common in the 1800s"
             ],
@@ -1065,10 +1065,10 @@
           {
             "q": "According to the professor, what do sea urchins eat?",
             "options": [
-              "Small fish",
-              "Kelp",
+              "Small fish and shrimp",
+              "Giant seaweed",
               "Sea otters",
-              "Shellfish"
+              "Clams and mussels"
             ],
             "answer": "B",
             "kind": "detail",
@@ -1079,7 +1079,7 @@
             "q": "What happened after hunters killed most of the sea otters?",
             "options": [
               "The fish population increased.",
-              "Kelp forests spread along the coast.",
+              "Kelp forests spread along the whole coast.",
               "Sea urchins began to disappear.",
               "Sea urchins multiplied and destroyed the kelp."
             ],
@@ -1094,7 +1094,7 @@
               "To support the idea that otters are the reason kelp forests recover",
               "To show that urchins cannot survive without otters",
               "To explain why otters are still hunted today",
-              "To suggest that kelp forests are not important to fish"
+              "To suggest that kelp forests are not really important to fish"
             ],
             "answer": "A",
             "kind": "function",
@@ -1184,10 +1184,10 @@
         "voice": "M-US",
         "prompt": "Is this seat taken?",
         "options": [
-          "No, go ahead.",
+          "No, it's free.",
           "I took it yesterday.",
           "It's a nice chair.",
-          "At three o'clock."
+          "At four o'clock."
         ],
         "answer": "A",
         "why": "The speaker wants to sit down; A says the seat is free.",
@@ -1198,7 +1198,7 @@
         "voice": "F-AU",
         "prompt": "Thanks for helping me carry those boxes.",
         "options": [
-          "They're in the kitchen.",
+          "They're in the kitchen on the table.",
           "No problem. I was happy to help.",
           "Yes, I need some help.",
           "There are six boxes."
@@ -1212,7 +1212,7 @@
         "voice": "M-UK",
         "prompt": "Where can I buy a bus pass?",
         "options": [
-          "It costs thirty dollars.",
+          "It costs thirty dollars for a whole month.",
           "Every fifteen minutes.",
           "The bus is late today.",
           "At the ticket office in the station."
@@ -1229,7 +1229,7 @@
           "Yes, please. Just half a cup.",
           "I like the green one.",
           "It's four o'clock.",
-          "No, I don't have any."
+          "No, I don't have any tea at home."
         ],
         "answer": "A",
         "why": "An offer is accepted with 'Yes, please'.",
@@ -1309,8 +1309,8 @@
             "q": "Why was the woman unsure when she arrived?",
             "options": [
               "She did not know how to play chess.",
-              "She thought she was late for the meeting.",
-              "She had forgotten to bring a chessboard.",
+              "She thought she was late for the start of the meeting.",
+              "She had forgotten to bring her chessboard from home.",
               "She did not know if she was in the correct place."
             ],
             "answer": "D",
@@ -1376,8 +1376,8 @@
           {
             "q": "What should students do if they want to attend the event?",
             "options": [
-              "Pay for a ticket at the door",
-              "Arrive at the student center by seven",
+              "Pay for a ticket at the door of the student center",
+              "Arrive at the student center by seven on Thursday",
               "Sign up on the club's website",
               "Get a ticket from the club office in advance"
             ],
@@ -1424,9 +1424,9 @@
             "q": "Why do students need to bring a notebook?",
             "options": [
               "To complete an assignment during the visit",
-              "To write down the bus schedule",
+              "To write down the bus schedule for the trip home",
               "To draw pictures of the building",
-              "To take notes during lunch"
+              "To take notes during lunch in the museum café"
             ],
             "answer": "A",
             "kind": "detail",
@@ -1444,7 +1444,7 @@
         "options": [
           "Yes, it happened on Tuesday.",
           "No, I wouldn't mind at all.",
-          "The seminar room is upstairs.",
+          "The seminar room is on the third floor.",
           "I'm afraid I missed that one, too."
         ],
         "answer": "D",
@@ -1458,7 +1458,7 @@
         "options": [
           "Be careful not to break it.",
           "You might want to talk to your advisor first.",
-          "I think it fell behind the desk.",
+          "I think it fell behind the big desk by the window.",
           "The term ends in December."
         ],
         "answer": "B",
@@ -1560,7 +1560,7 @@
             "options": [
               "The speaker's travel plans were disrupted.",
               "Too few people had registered.",
-              "The auditorium was not available.",
+              "The auditorium in Baker Hall was not available.",
               "The speaker was feeling unwell."
             ],
             "answer": "A",
@@ -1571,9 +1571,9 @@
           {
             "q": "What can be inferred about the lecture?",
             "options": [
-              "People who registered must sign up a second time.",
+              "People who registered for tonight must sign up again for the new date.",
               "It will be shorter than originally planned.",
-              "It will be recorded for students who cannot attend.",
+              "It will be recorded for students who cannot attend on the new date.",
               "More people want to attend than the organizers first expected."
             ],
             "answer": "D",
@@ -1592,9 +1592,9 @@
           {
             "q": "What is the main point of the talk?",
             "options": [
-              "Students should spend more total hours studying.",
+              "Students should spend more total hours studying than they usually do.",
               "Spreading study sessions over time improves long-term memory.",
-              "Rereading notes is the most reliable way to learn.",
+              "Rereading notes the night before is the most reliable way to learn.",
               "Memory research has changed little in a century."
             ],
             "answer": "B",
@@ -1652,10 +1652,10 @@
           {
             "q": "What is the talk mainly about?",
             "options": [
-              "How ancient sculptors carved marble",
+              "How ancient sculptors carved statues from smooth white marble",
               "Why museums restore damaged statues",
               "A common misunderstanding about how ancient statues looked",
-              "The differences between Greek and Roman art"
+              "The differences between Greek and Roman ways of making statues"
             ],
             "answer": "C",
             "kind": "main_idea",
@@ -1667,12 +1667,12 @@
             "options": [
               "Weather and burial wore the paint away over time.",
               "The Greeks removed the paint themselves.",
-              "The marble slowly absorbed the paint.",
-              "Ultraviolet light destroyed the pigments."
+              "The marble slowly absorbed most of the paint.",
+              "Researchers' ultraviolet lamps faded the paint."
             ],
             "answer": "A",
             "kind": "detail",
-            "why": "'After two thousand years of sun, rain, and burial in the ground, most of it simply wore away.'",
+            "why": "'After two thousand years of sun, rain, and burial in the ground, most of it simply wore away.' Ultraviolet light is how researchers find traces of paint (D), and the cleaning was done by later collectors, not the Greeks (B).",
             "number": 45
           },
           {
@@ -1692,7 +1692,7 @@
             "q": "What does the professor imply about visitors who dislike the colored reconstructions?",
             "options": [
               "They have studied ancient art carefully.",
-              "They are right that the colors are inaccurate.",
+              "They are right that the reconstructions use the wrong colors.",
               "Their reaction may reflect modern taste rather than ancient taste.",
               "They prefer Roman statues to Greek ones."
             ],

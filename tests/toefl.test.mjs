@@ -48,6 +48,28 @@ test('nine TOEFL forms load by slug, outside the in-memory list, with 20 stages 
  }
 });
 
+/** Expected share right for "always pick the k-th longest option" (k 0 = longest … 3 = shortest; ties split). */
+function rankShares(questions){
+ const share=[0,0,0,0];
+ for(const question of questions){
+  const lengths=question.options.map(option=>option.length),key=lengths[question.options.indexOf(question.answers[0])];
+  const above=lengths.filter(n=>n>key).length,ties=lengths.filter(n=>n===key).length;
+  for(let rank=above;rank<above+ties;rank++)share[rank]+=1/ties;
+ }
+ return share.map(value=>value/questions.length);
+}
+test('no sitting rewards a length guess: always the longest, 2nd, 3rd or shortest option scores at most 36 %',()=>{
+ for(const slug of toeflSlugs()){
+  const exam=findExam(slug),stage=id=>exam.stages.find(item=>item.id===id);
+  for(const [first,second] of [['toefl-r1','toefl-r2'],['toefl-l1','toefl-l2']])for(const route of ['lower','higher']){
+   const questions=[...stage(first).questions,...stage(second).variants[route]].filter(question=>question.kind==='choice'&&question.options.length===4);
+   assert.ok(questions.length>=20,slug+' '+first);
+   const shares=rankShares(questions);
+   assert.ok(Math.max(...shares)<=0.36,`${slug} ${first} + ${route}: ${shares.map(value=>Math.round(value*100)+'%').join(' ')}`);
+  }
+ }
+});
+
 test('the build is repeatable and copies every recording unchanged',()=>{
  const before=readFileSync('src/modules/exams/toefl/catalog.json','utf8')+readFileSync('src/modules/exams/toefl/timeline.json','utf8')+readFileSync('assets/toefl/toefl-05.json','utf8');
  execFileSync(process.execPath,['scripts/build-toefl-mocks.mjs'],{stdio:'pipe'});

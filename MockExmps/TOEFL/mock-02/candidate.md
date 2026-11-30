@@ -47,7 +47,7 @@ Read a sign.
 
 **21.** How do residents pay for a wash?
 
-   - **A** With coins
+   - **A** With coins at the machine
    - **B** With a special card
    - **C** At the front desk
    - **D** Through their monthly rent
@@ -81,8 +81,8 @@ Read an email.
 **23.** Why did Ms. Kobayashi write the email?
 
    - **A** To let tenants know about a coming inspection
-   - **B** To announce that the heaters will be replaced
-   - **C** To ask tenants to pay for new smoke detectors
+   - **B** To announce that heaters will be replaced
+   - **C** To ask tenants to pay for smoke detectors
    - **D** To remind tenants that pets are not allowed
 
 **24.** What are tenants asked to do before the visit?
@@ -94,9 +94,9 @@ Read an email.
 
 **25.** Which of the following will the inspector NOT examine?
 
-   - **A** The smoke detectors
-   - **B** The window locks
-   - **C** The heating system
+   - **A** The smoke alarms
+   - **B** The locks on the windows
+   - **C** The heating equipment
    - **D** The kitchen faucet
 
 ### Read in Daily Life (Questions 26-27)
@@ -181,7 +181,7 @@ Read an academic passage.
 
    - **A** How to choose plants for a rooftop garden
    - **B** The advantages and limits of planted rooftops
-   - **C** Why flooding has become more common in cities
+   - **C** Why flooding has become common in cities
    - **D** The history of roof construction in Germany
 
 **32.** According to the passage, how do green roofs help during storms?
@@ -193,16 +193,16 @@ Read an academic passage.
 
 **33.** The word "considerable" in the passage is closest in meaning to
 
-   - **A** large
-   - **B** uncertain
-   - **C** familiar
-   - **D** recent
+   - **A** large in amount
+   - **B** not clearly known
+   - **C** known to everyone
+   - **D** from recent years
 
 **34.** What can be inferred about older buildings?
 
    - **A** Most of them already have a drainage layer under the roof.
-   - **B** They stay cooler in summer than buildings with planted roofs.
-   - **C** Their owners are not allowed to receive payments from the city.
+   - **B** They stay much cooler in summer than buildings with planted roofs.
+   - **C** Their owners are not allowed to receive any payments from the city.
    - **D** Many would need structural work before plants could be added.
 
 **35.** Why does the author mention tax reductions and direct payments?
@@ -279,10 +279,10 @@ Read a set of instructions.
 
 **49.** What can a person NOT do at this machine?
 
-   - **A** Borrow five books at one time
-   - **B** Get a receipt by email
-   - **C** Choose a language
-   - **D** Borrow a DVD
+   - **A** Borrow up to five books
+   - **B** Get the receipt by email
+   - **C** Choose your own language
+   - **D** Borrow a movie on DVD
 
 **50.** Who needs to talk to a librarian?
 
@@ -317,30 +317,30 @@ Read an academic passage.
 
 **46.** What is the passage mainly about?
 
-   - **A** The ways in which chimpanzees and humans digest raw food
-   - **B** The reasons archaeologists find it hard to date ancient fires
-   - **C** The methods scientists use to measure the brain's energy needs
+   - **A** The ways in which chimpanzees and humans digest food
+   - **B** The reasons experts find it hard to date ancient fires
+   - **C** The methods used to measure the brain's energy needs
    - **D** A proposed link between cooking and brain growth
 
 **47.** According to the passage, what is one effect of heating food?
 
-   - **A** It removes most of the energy from the food.
+   - **A** It removes most of the energy from food.
    - **B** It lowers the effort of chewing and digestion.
-   - **C** It makes meat safer to store for long periods.
+   - **C** It makes meat much safer to store for long periods.
    - **D** It causes teeth to grow smaller within a lifetime.
 
 **48.** The word "surplus" in the passage is closest in meaning to
 
-   - **A** necessary
-   - **B** hidden
-   - **C** extra
-   - **D** limited
+   - **A** strictly necessary
+   - **B** hidden from others
+   - **C** more than needed
+   - **D** smaller than usual
 
 **49.** Why does the author mention wild chimpanzees?
 
    - **A** To illustrate how much time eating raw food can take
    - **B** To show that some animals have learned to use fire
-   - **C** To suggest that their brains are as large as early humans'
+   - **C** To suggest that their brains are as large as ours
    - **D** To explain where Wrangham carried out his research
 
 **50.** What does the passage imply about Wrangham's proposal?
@@ -415,10 +415,10 @@ Listen to the speaker. Choose the best response.
 
 **8.** *(recording)*
 
-   - **A** It costs about fifteen dollars.
+   - **A** It cost me fifteen dollars.
    - **B** Go ahead. It's in my bag.
-   - **C** Yes, I charged it last night.
-   - **D** I don't mind walking, really.
+   - **C** Yes, I charged it yesterday.
+   - **D** I don't mind walking at all.
 
 **9.** *(recording)*
 
@@ -436,10 +436,10 @@ Listen to the speaker. Choose the best response.
 
 **11.** *(recording)*
 
-   - **A** He's in his office until five today.
-   - **B** It's about pollution in local rivers.
+   - **A** He's in his office all afternoon.
+   - **B** It's on pollution in local rivers.
    - **C** He wants me to narrow it down.
-   - **D** I'll say it again more slowly.
+   - **D** OK, I'll say it again more slowly.
 
 **12.** *(recording)*
 
@@ -653,10 +653,10 @@ Listen to the speaker. Choose the best response.
 
 **36.** *(recording)*
 
-   - **A** They're at school now.
-   - **B** Yes, he is my brother.
-   - **C** Just one sister.
-   - **D** My mother is a nurse.
+   - **A** They're at school today.
+   - **B** No, he isn't my brother.
+   - **C** Yes, just one sister.
+   - **D** My mother is a teacher.
 
 **37.** *(recording)*
 
@@ -722,9 +722,9 @@ Listen to the speaker. Choose the best response.
 **44.** What is the announcement mainly about?
 
    - **A** A club for language practice
-   - **B** A language class with a new teacher
-   - **C** A trip for international students
-   - **D** A shop that sells notebooks and pens
+   - **B** A language class for beginners
+   - **C** A trip for students from abroad
+   - **D** A store for notebooks and pens
 
 **45.** What should students bring to the meeting?
 

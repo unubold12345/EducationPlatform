@@ -93,18 +93,18 @@ Hiring Manager
               "She thanks him for applying and would 'like to invite you to an interview'. No job has been "
               "offered yet."),
             q("What should Mr. Karimi do if he is not free on Wednesday afternoon?",
-              "Send an email suggesting two other dates",
-              "Come to the garden center on Monday instead",
-              "Wait for Ms. Solberg to contact him again",
+              "Send an email with two other dates",
+              "Visit the garden center on Monday",
+              "Wait for Ms. Solberg to call again",
               "Telephone Ms. Solberg by Monday",
               "D", "detail",
               "'If this time does not suit you, please call me at 555-0142 by Monday.' Monday is the deadline "
               "for calling, not a new interview day."),
             q("Which of the following is NOT mentioned in the email?",
-              "How long the interview will last",
-              "Where visitors can leave their cars",
+              "How long the interview will be",
+              "Where visitors may leave a car",
               "What Mr. Karimi should wear",
-              "Where the interview will take place",
+              "Which room the interview is in",
               "C", "negative",
               "The email gives the length ('about thirty minutes'), the parking ('the lot on Quarry Road') and "
               "the place ('the office behind the greenhouse'). Clothing is never mentioned."),
@@ -316,7 +316,7 @@ French for Beginners: Tuesdays, 6:00-7:30 p.m.
 Japanese for Beginners: Wednesdays, 7:00-8:30 p.m.
 Spanish Conversation (Level 2): Thursdays, 6:00-7:30 p.m.
 
-Cost: $80 per class. The price includes the textbook. Students and people over 65 pay $60.
+Cost: $80 for each ten-week class. The price includes the textbook. Students and people over 65 pay $60.
 
 Each class has room for 12 people. Sign up online or at the front desk by September 7. Not sure about your level? Come to our free open evening on September 2 at 6:00 p.m. and talk to the teachers.
 """.strip(),
@@ -353,7 +353,7 @@ READING_UPPER = [
             "to another. "
             "It of[ten] occurs thr[ough] trade, migr[ation], and conq[uest], which br[ing] different gro[ups] "
             "into con[tact]. "
-            "The num[bers] we u[se] today, f[or] example, were developed in India and reached Europe through "
+            "The nume[rals] we u[se] today, f[or] example, were developed in India and reached Europe through "
             "the Arab world. "
             "Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own "
             "needs and traditions."
@@ -383,8 +383,8 @@ READING_UPPER = [
         "questions": [
             q("What is the passage mainly about?",
               "The history of a popular type of fastener",
-              "Why natural materials are stronger than artificial ones",
-              "How evolution produces new species of plants and animals",
+              "Why natural materials are stronger than man-made ones",
+              "How evolution produces new plant and animal species",
               "The promise and limits of copying nature in engineering",
               "D", "main_idea",
               "Paragraphs 1 and 2 present biomimicry and two successes; paragraph 3 begins 'Biomimicry is not a "
@@ -427,25 +427,25 @@ READING_UPPER = [
 LISTENING_ROUTER = [
     lcr("F-UK", "Where should I leave these lab reports?",
         "I left at about four o'clock.",
-        "They report to the dean.",
+        "They report directly to the dean of science.",
         "Just put them on the desk by the door.",
         "Yes, you really should.",
         "C", "'Where' needs a place. A repeats 'leave' as 'left'; B repeats 'report'."),
     lcr("M-US", "Could you keep an eye on my bag while I get a coffee?",
         "Sure, I'm not going anywhere.",
-        "My eyes are fine, thanks.",
-        "No, I bought it last year.",
+        "My eyes are fine, thanks for asking.",
+        "No, I bought it in town last year.",
         "It's a brown leather one.",
         "A", "'Keep an eye on' means watch. A agrees to the request; B takes 'eye' literally."),
     lcr("F-AU", "I can't believe it's already the end of term.",
-        "No, I don't believe him either.",
-        "The bus terminal is over there.",
+        "No, I don't believe what he said either.",
+        "The bus terminal is just over there.",
         "Please wait until the end.",
         "I know. The weeks have flown by.",
         "D", "The speaker is surprised at how fast time has passed; D agrees. B plays on 'term' and "
              "'terminal'."),
     lcr("M-UK", "Do you want me to print a copy for you as well?",
-        "The printer is on the left.",
+        "The printer is on the left, by the window.",
         "That'd be great, if it's no trouble.",
         "Yes, I feel very well today.",
         "No, I don't drink coffee.",
@@ -453,8 +453,8 @@ LISTENING_ROUTER = [
     lcr("F-US", "How about asking the tutor to explain it again?",
         "I doubt she has time before Friday.",
         "About twenty minutes ago.",
-        "It's about the French Revolution.",
-        "I asked for a glass of water.",
+        "It's about the French Revolution, I think.",
+        "I asked the waiter for a glass of water.",
         "A", "'How about ...?' is a suggestion. A responds to it indirectly, with a reason it may not work."),
     lcr("M-AU", "How much longer do you need the microscope?",
         "About thirty centimeters, I think.",
@@ -463,10 +463,10 @@ LISTENING_ROUTER = [
         "I need it for my biology class.",
         "C", "'How much longer' asks about time. A gives a length, B a price, and D says why, not how long."),
     lcr("F-UK", "Didn't you say the seminar was canceled?",
-        "Yes, I can sell it to you.",
+        "Yes, I can sell it to you for ten dollars.",
         "That was last week's, not today's.",
         "No, I didn't see him there.",
-        "Yes, I'd like to say a few words.",
+        "Yes, I'd like to say a few words first.",
         "B", "B corrects the misunderstanding: a different seminar was canceled."),
     lcr("M-US", "The Wi-Fi in this building keeps cutting out.",
         "I cut the picture out of a magazine.",
@@ -495,10 +495,10 @@ LISTENING_ROUTER = [
         "The team won its third debate in a row.",
         "B", "'Who' needs a person. C answers when and where."),
     lcr("M-AU", "I'm afraid I've bitten off more than I can chew with this project.",
-        "You should eat more slowly.",
+        "You should eat more slowly and chew well.",
         "I'm not afraid of dogs.",
         "Could you share the work with someone?",
-        "The cafeteria closes at eight.",
+        "The cafeteria closes at eight on weekdays.",
         "C", "'To bite off more than you can chew' is to take on too much. C offers a way to reduce the "
              "load; A takes the idiom literally."),
     {
@@ -653,9 +653,9 @@ LISTENING_ROUTER = [
               "B", "purpose",
               "It is 'a reminder' about Wednesday's blood-donation drive and ends 'we hope to see you there'."),
             q("Why are students asked to book a time online?",
-              "So that enough sandwiches can be ordered",
-              "So that their student cards can be checked",
-              "So that the visit takes only ten minutes",
+              "So that enough sandwiches are ordered",
+              "So that their student cards are checked",
+              "So that the visit is only ten minutes",
               "So that they will not have to wait",
               "D", "detail",
               "'Please book a time on the union's website so that nobody has to wait in line.'"),
@@ -775,17 +775,17 @@ LISTENING_ROUTER = [
               "The professor asks why ice floats and explains it by the open pattern of molecules in ice, then "
               "shows why it matters."),
             q("Why does the professor mention wax?",
-              "To describe a substance that never freezes",
+              "To describe a substance that never freezes in cold weather",
               "To show how most substances behave when they are solid",
               "To explain what water molecules are made of",
-              "To give an example of a solid that floats",
+              "To give an example of a solid that floats on its own liquid",
               "B", "function",
               "Wax illustrates the normal case: 'the solid form is denser than the liquid, so the solid "
               "sinks'. Solid wax goes down, so D is the opposite."),
             q("According to the professor, what happens to water molecules when water freezes?",
               "They join in a fixed pattern with space between them.",
-              "They move faster and slide past each other.",
-              "They crowd more closely together than before.",
+              "They move much faster and slide easily past each other.",
+              "They crowd more closely together than they did as a liquid.",
               "They break apart into smaller pieces.",
               "A", "detail",
               "'Each molecule locks onto its neighbors in a fixed, open pattern ... That pattern has a lot of "
@@ -816,14 +816,14 @@ LISTENING_LOWER = [
         "Of course. Here you go.",
         "D", "A polite request is answered by agreeing to help."),
     lcr("M-AU", "How old is your little brother?",
-        "He's seven.",
-        "He's my brother.",
-        "He's at school.",
-        "He's very tall.",
+        "He's seven years old.",
+        "He's my younger brother.",
+        "He's at school with me.",
+        "He's very tall and thin.",
         "A", "'How old' needs an age."),
     lcr("F-UK", "Do you want to play football after class?",
         "I'm in class 3B.",
-        "Yes, I watched it on TV.",
+        "Yes, I watched it on TV last night.",
         "Sorry, I have a piano lesson.",
         "He plays very well.",
         "C", "C refuses the invitation politely and gives a reason."),
@@ -837,7 +837,7 @@ LISTENING_LOWER = [
         "At half past seven.",
         "At the cinema.",
         "For two hours.",
-        "With my friends.",
+        "With my two best friends.",
         "A", "'When' needs a time. B answers where and C how long."),
     lcr("M-UK", "This soup is delicious. Did you make it?",
         "Yes, I'd like some soup.",
@@ -869,8 +869,8 @@ LISTENING_LOWER = [
               "'Go straight down this path and turn left at the fountain.'"),
             q("What will the speakers do next?",
               "Walk in the same direction together",
-              "Look at a map of the campus",
-              "Study chemistry in the library",
+              "Look for the lab on a map of the campus",
+              "Study for a chemistry test in the library",
               "Wait for the man's teacher",
               "A", "prediction",
               "The woman is going to the library next to the lab building: 'We can walk together.'"),
@@ -882,7 +882,7 @@ LISTENING_LOWER = [
         "voice": "F-UK",
         "script": (
             "OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen "
-            "now. The bus will leave again at one thirty, so you have just over an hour. There is a small "
+            "now. The bus will leave again at one thirty, so you have an hour and fifteen minutes. There is a small "
             "restaurant across the street and a bakery next to the post office. Please take your money and your "
             "phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be "
             "back on time, because we have a long drive to the lake this afternoon."
@@ -896,7 +896,7 @@ LISTENING_LOWER = [
               "D", "detail",
               "'The bus will leave again at one thirty.' Twelve fifteen is the time now."),
             q("What can the passengers leave on the bus?",
-              "Their phones",
+              "Their mobile phone",
               "Their coats and bags",
               "Their money",
               "Their lunch",
@@ -978,10 +978,10 @@ LISTENING_UPPER = [
         "A", "The speaker criticizes the committee; A politely disagrees. B, C and D reuse 'point' or "
              "'miss' with other meanings."),
     lcr("F-US", "I'm in two minds about applying for the exchange program.",
-        "The exchange rate is good today.",
+        "The exchange rate is good now.",
         "I applied two coats of paint.",
         "Yes, great minds think alike.",
-        "What's holding you back?",
+        "So what's holding you back?",
         "D", "'In two minds' means undecided, so the natural reply asks what the doubt is."),
     {
         "type": "conversation",
@@ -1073,9 +1073,9 @@ LISTENING_UPPER = [
         "questions": [
             q("What is the talk mainly about?",
               "Why some products gain value as more people use them",
-              "How the telephone was invented and sold",
+              "How the telephone was invented and sold around the world",
               "Why new companies should charge low prices",
-              "How governments control very large firms",
+              "How governments control firms that have become very large",
               "A", "main_idea",
               "The professor defines a network effect, 'a product becomes more valuable to each user as the "
               "number of users grows', and gives two consequences."),
@@ -1096,10 +1096,10 @@ LISTENING_UPPER = [
               "'Nobody wants to join an empty network, which is why new platforms so often give their service "
               "away for free ... They're buying a crowd.'"),
             q("What does the professor imply about a market that is dominated by one giant firm?",
-              "The firm must have broken competition laws.",
+              "The firm must have broken competition laws to grow.",
               "Its product may not be the best one available.",
               "It will soon be replaced by a newer rival.",
-              "It probably offers its service free of charge.",
+              "It probably offers its basic service free of charge.",
               "B", "inference",
               "'Don't assume the best product won. Sometimes it's simply the one that got big first.'"),
         ],

@@ -1,0 +1,986 @@
+{
+ "id": "toefl-reading-05",
+ "number": 5,
+ "summary": "Элэгдэл, хувьцааны зах зээл, монгол гэрийн бүтэц, толинд өөрийгөө таньдаг амьтад болон өдөр тутмын 6 текст",
+ "passages": [
+  "The Mongolian Ger",
+  "Who Is in the Mirror?"
+ ],
+ "minutes": {
+  "router": 20,
+  "lower": 9,
+  "upper": 9
+ },
+ "routing": {
+  "upper": 21,
+  "of": 35
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "words",
+    "subject": "Earth science",
+    "segments": [
+     "Erosion is the process by which water, wind, and ice wear away rock and soil and carry them to new places. Over ",
+     {
+      "q": "r1"
+     },
+     " periods, ",
+     {
+      "q": "r2"
+     },
+     " can ",
+     {
+      "q": "r3"
+     },
+     " deep ",
+     {
+      "q": "r4"
+     },
+     " into ",
+     {
+      "q": "r5"
+     },
+     " rock. ",
+     {
+      "q": "r6"
+     },
+     " blows ",
+     {
+      "q": "r7"
+     },
+     " grains ",
+     {
+      "q": "r8"
+     },
+     " sand ",
+     {
+      "q": "r9"
+     },
+     " rocks ",
+     {
+      "q": "r10"
+     },
+     " slowly wears them away. Farmers try to slow erosion by planting trees and grasses, whose roots hold the soil firmly in place."
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "prefix": "lo",
+      "missing": 2,
+      "answer": "long",
+      "explanation": "long — урт. «Over long periods» = урт хугацааны турш."
+     },
+     {
+      "id": "r2",
+      "number": 2,
+      "prefix": "riv",
+      "missing": 3,
+      "answer": "rivers",
+      "explanation": "rivers — голууд. «can cut deep valleys» — урсгал ус хөндий зүсдэг; олон тоо."
+     },
+     {
+      "id": "r3",
+      "number": 3,
+      "prefix": "c",
+      "missing": 2,
+      "answer": "cut",
+      "explanation": "cut — зүсэх, огтлох. «can cut deep valleys into hard rock» = хатуу чулуулагт гүн хөндий зүсэх."
+     },
+     {
+      "id": "r4",
+      "number": 4,
+      "prefix": "val",
+      "missing": 4,
+      "answer": "valleys",
+      "explanation": "valleys — хөндийнүүд. «deep» тэмдэг нэрийн дараах олон тооны нэр үг."
+     },
+     {
+      "id": "r5",
+      "number": 5,
+      "prefix": "ha",
+      "missing": 2,
+      "answer": "hard",
+      "explanation": "hard — хатуу. «hard rock» = хатуу чулуулаг; «rock» нэр үгийг тодотгосон тэмдэг нэр."
+     },
+     {
+      "id": "r6",
+      "number": 6,
+      "prefix": "Wi",
+      "missing": 2,
+      "answer": "Wind",
+      "explanation": "Wind — салхи. Эхний өгүүлбэрт «water, wind, and ice» гэж дурдсан хүчний нэг; «blows» үйл үгийн эзэн."
+     },
+     {
+      "id": "r7",
+      "number": 7,
+      "prefix": "ti",
+      "missing": 2,
+      "answer": "tiny",
+      "explanation": "tiny — өчүүхэн, жижигхэн. «tiny grains of sand» = элсний жижигхэн ширхэг."
+     },
+     {
+      "id": "r8",
+      "number": 8,
+      "prefix": "o",
+      "missing": 1,
+      "answer": "of",
+      "explanation": "of — «grains of sand» = элсний ширхэг."
+     },
+     {
+      "id": "r9",
+      "number": 9,
+      "prefix": "aga",
+      "missing": 4,
+      "answer": "against",
+      "explanation": "against — -ыг мөргөн, ...руу. «blows ... against rocks» = чулуу руу үлээж мөргүүлэх."
+     },
+     {
+      "id": "r10",
+      "number": 10,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба, тэгээд. Салхины хоёр үйлдлийг (үлээх, аажмаар элээх) холбосон холбоос үг."
+     }
+    ]
+   },
+   {
+    "type": "words",
+    "subject": "Economics",
+    "segments": [
+     "The stock market is a system in which people buy and sell shares, which are small pieces of ownership in companies. When a ",
+     {
+      "q": "r11"
+     },
+     " sells ",
+     {
+      "q": "r12"
+     },
+     " to ",
+     {
+      "q": "r13"
+     },
+     " public, ",
+     {
+      "q": "r14"
+     },
+     " raises ",
+     {
+      "q": "r15"
+     },
+     " that it can use to grow. ",
+     {
+      "q": "r16"
+     },
+     " then ",
+     {
+      "q": "r17"
+     },
+     " the ",
+     {
+      "q": "r18"
+     },
+     " among ",
+     {
+      "q": "r19"
+     },
+     ", and ",
+     {
+      "q": "r20"
+     },
+     " rise or fall with demand. A share's price therefore reflects what investors believe the company will earn in the future."
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "prefix": "com",
+      "missing": 4,
+      "answer": "company",
+      "explanation": "company — компани. «When a company sells shares» — «a» гэсний дараах ганц тооны нэр үг."
+     },
+     {
+      "id": "r12",
+      "number": 12,
+      "prefix": "sha",
+      "missing": 3,
+      "answer": "shares",
+      "explanation": "shares — хувьцаа. Эхний өгүүлбэрт тайлбарласан «shares»; компани олон нийтэд зардаг."
+     },
+     {
+      "id": "r13",
+      "number": 13,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль; «to the public» = олон нийтэд."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "it",
+      "explanation": "it — тэр (компани). Өгүүлбэрийн хоёр дахь хэсгийн эзэн; өмнөх «a company»-г заана."
+     },
+     {
+      "id": "r15",
+      "number": 15,
+      "prefix": "mo",
+      "missing": 3,
+      "answer": "money",
+      "explanation": "money — мөнгө. «raises money» = мөнгө босгох, хөрөнгө татах."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "prefix": "Inve",
+      "missing": 5,
+      "answer": "Investors",
+      "explanation": "Investors — хөрөнгө оруулагчид. Хувьцаа худалдан авч арилждаг хүмүүс; өгүүлбэрийн эхний үг."
+     },
+     {
+      "id": "r17",
+      "number": 17,
+      "prefix": "tr",
+      "missing": 3,
+      "answer": "trade",
+      "explanation": "trade — арилжих. «trade the shares among themselves» = хувьцааг хоорондоо арилжих."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "prefix": "sha",
+      "missing": 3,
+      "answer": "shares",
+      "explanation": "shares — хувьцаа. Хөрөнгө оруулагчид хоорондоо арилждаг зүйл."
+     },
+     {
+      "id": "r19",
+      "number": 19,
+      "prefix": "thems",
+      "missing": 5,
+      "answer": "themselves",
+      "explanation": "themselves — өөрсдөө. «among themselves» буюу өөр хоорондоо; хөрөнгө оруулагчид бие биетэйгээ арилжина."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "prefix": "pri",
+      "missing": 3,
+      "answer": "prices",
+      "explanation": "prices — үнэ. «prices rise or fall with demand» = үнэ эрэлтээс хамаарч өснө эсвэл буурна."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "notice",
+    "heading": "Read a notice.",
+    "text": "EASTGATE STATION: TICKET MACHINES BEING REPLACED\n\nFrom Monday, February 9, to Sunday, February 15, the ticket machines in the main hall will be removed and replaced with new ones. During this time, please buy your ticket in one of these ways:\n- At the ticket office next to Platform 1 (open 6:00 a.m. to 10:00 p.m.)\n- Through the Eastgate Rail app\n- On the train, from the conductor (cash only, no extra charge this week)\n\nThe new machines will accept cards, phones, and cash.",
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+       "To explain other ways to buy tickets",
+       "To announce that the station will close for a week",
+       "To introduce a new kind of monthly train ticket",
+       "To warn travelers that ticket prices will go up"
+      ],
+      "answer": 0,
+      "explanation": "Мэдэгдэлд 2-р сарын 9-15-ны хооронд тасалбарын машинуудыг солих тул тасалбараа өөр гурван аргаар авахыг тайлбарласан. Буудал хаагдахгүй, касс ажиллана (B буруу).",
+      "evidence": "During this time, please buy your ticket in one of these ways:"
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "detail",
+      "prompt": "What is true about buying a ticket on the train this week?",
+      "options": [
+       "It costs more than usual.",
+       "It can be paid for by phone.",
+       "It is allowed only after 10:00 p.m.",
+       "It must be paid for in cash."
+      ],
+      "answer": 3,
+      "explanation": "Мэдэгдэлд галт тэрэг дээр кондуктороос «cash only» буюу зөвхөн бэлнээр, энэ долоо хоногт нэмэлт төлбөргүй авна гэжээ. Тиймээс (A) буруу.",
+      "evidence": "On the train, from the conductor (cash only, no extra charge this week)"
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: All students and staff\nFrom: Halden University IT Services\nSubject: Moving to the new email system\n\nDear students and colleagues,\n\nOn the weekend of March 21-22, all university email accounts will be moved to our new system, CampusMail. Your email address and password will not change, and all of your old messages will be copied automatically.\n\nDuring the move, from 6:00 p.m. on Friday, March 20, until Monday morning, you will be able to receive messages but not send them. Please send any urgent emails before then.\n\nAfter the move, you will need to install the CampusMail app on your phone, because the old app will stop working on March 23. Saved contacts will not be copied, so please export them before Friday.\n\nIT Services",
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the email?",
+      "options": [
+       "To ask users to choose a new password",
+       "To announce that email addresses will change",
+       "To prepare users for a new email system",
+       "To report a problem with the university's network"
+      ],
+      "answer": 2,
+      "explanation": "Имэйлд бүх хаягийг 3-р сарын 21-22-нд CampusMail шинэ системд шилжүүлэх тул хэрэглэгчид юу хийхийг тайлбарласан. Хаяг, нууц үг өөрчлөгдөхгүй тул (A, B) буруу.",
+      "evidence": "all university email accounts will be moved to our new system, CampusMail"
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "detail",
+      "prompt": "According to the email, what will happen during the move?",
+      "options": [
+       "Users will be unable to send emails.",
+       "Users will lose their old messages.",
+       "Users will receive new email addresses.",
+       "Users will not get any new messages."
+      ],
+      "answer": 0,
+      "explanation": "2-р догол мөрөнд Баасан гарагийн оройноос Даваа гарагийн өглөө хүртэл захидал хүлээн авч болох ч илгээж болохгүй гэжээ. Хүлээн авах боломжтой тул (D) буруу.",
+      "evidence": "you will be able to receive messages but not send them"
+     },
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "inference",
+      "prompt": "What can be inferred about users' saved contacts?",
+      "options": [
+       "They will appear in the new app.",
+       "They will be lost unless users export them.",
+       "They can still be copied after March 23.",
+       "They are stored safely by IT Services."
+      ],
+      "answer": 1,
+      "explanation": "Имэйлийн төгсгөлд хадгалсан харилцагчид хуулагдахгүй тул Баасан гарагаас өмнө экспортлохыг хүссэн. Тэгэхээр экспортлохгүй бол алга болно. Мессежүүд л автоматаар хуулагдана (A буруу).",
+      "evidence": "Saved contacts will not be copied, so please export them before Friday."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "text_messages",
+    "heading": "Read a chain of text messages.",
+    "text": "Bongani (9:32 a.m.): The printer on our floor is jammed again, and the client meeting starts at 10:00. I need ten copies of the report.\nClaire (9:34 a.m.): Oh no. The one on the fourth floor works, but you need a code to use it. Mine is 4417.\nBongani (9:35 a.m.): Thanks! Should I also email the report to the client in case they want a digital copy?\nClaire (9:36 a.m.): Good idea. I'll call IT about our printer.",
+    "questions": [
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "inference",
+      "prompt": "Why does Claire give Bongani a number?",
+      "options": [
+       "So that he can call the IT office",
+       "So that he can join the meeting online",
+       "So that he can unlock the meeting room",
+       "So that he can use a different printer"
+      ],
+      "answer": 3,
+      "explanation": "Клэр дөрөвдүгээр давхрын принтер ажилладаг ч код хэрэгтэй гээд өөрийн кодыг өгсөн. Тэгэхээр тоо нь өөр принтер ашиглахад зориулагдсан. IT руу Клэр өөрөө залгана (A буруу).",
+      "evidence": "The one on the fourth floor works, but you need a code to use it. Mine is 4417."
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "detail",
+      "prompt": "What will Claire do next?",
+      "options": [
+       "Print the copies for Bongani",
+       "Email the report to the client",
+       "Contact IT about the jammed printer",
+       "Move the meeting to a later time"
+      ],
+      "answer": 2,
+      "explanation": "Клэр «I'll call IT about our printer» гэж бичсэн. Тайланг үйлчлүүлэгч рүү имэйлээр явуулах санааг Бонгани гаргасан (B буруу).",
+      "evidence": "I'll call IT about our printer."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "menu",
+    "heading": "Read a menu.",
+    "text": "LAKEMONT MIDDLE SCHOOL CAFETERIA\nLunch Menu: Week of October 13\n\nMonday: Chicken noodle soup with bread (G)\nTuesday: Bean and cheese tacos (D)\nWednesday: Fish sticks with rice (F, G)\nThursday: Vegetable fried rice (S)\nFriday: Cheese pizza (D, G)\n\nEvery lunch comes with fruit and a choice of milk or juice. Water is available at no cost.\n\nAllergy key: D = dairy, F = fish, G = gluten, S = soy\nOur kitchen does not use peanuts or tree nuts.\n\nStudents with allergies can ask for a special meal. A parent must fill out a form at the school office at least one week in advance.",
+    "questions": [
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "inference",
+      "prompt": "Which main dish would be safe for a student who cannot eat dairy or gluten?",
+      "options": [
+       "Chicken noodle soup",
+       "Vegetable fried rice",
+       "Fish sticks with rice",
+       "Bean and cheese tacos"
+      ],
+      "answer": 1,
+      "explanation": "Тэмдэглэгээгээр сүүн бүтээгдэхүүн нь D, цавуулаг нь G. Аль алиныг нь агуулаагүй хоол бол зөвхөн S тэмдэгтэй ногоотой шарсан будаа. Тако (D), шөл (G), загас (F, G) тохирохгүй.",
+      "evidence": "Thursday: Vegetable fried rice (S)"
+     },
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "detail",
+      "prompt": "What must happen before a student can get a special meal?",
+      "options": [
+       "A parent must complete a form a week ahead.",
+       "The student must call the cafeteria the day before.",
+       "The student must bring a note from home that day.",
+       "A parent must pay an extra fee at the school office."
+      ],
+      "answer": 0,
+      "explanation": "Цэсний төгсгөлд тусгай хоол авахын тулд эцэг эх нь сургуулийн оффист дор хаяж долоо хоногийн өмнө маягт бөглөх ёстой гэжээ. Нэмэлт төлбөрийн тухай байхгүй (D буруу).",
+      "evidence": "A parent must fill out a form at the school office at least one week in advance."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT stated on the menu?",
+      "options": [
+       "Each lunch includes fruit.",
+       "Water is free of charge.",
+       "The kitchen does not use nuts.",
+       "A lunch costs $3.50 a day."
+      ],
+      "answer": 3,
+      "explanation": "Цэсэнд үдийн хоол бүр жимстэй, ус үнэгүй, гал тогоо самар хэрэглэдэггүй гэж бичсэн. Үдийн хоолны үнийн тухай огт дурдаагүй."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Architecture",
+    "title": "The Mongolian Ger",
+    "paragraphs": [
+     "For centuries, herding families on the Mongolian steppe have lived in gers, round tents that can be taken apart and moved with the seasons. The frame consists of wooden lattice walls that fold like an accordion, long roof poles, and a wooden ring at the top called the toono. This frame is wrapped in layers of felt made from sheep's wool and covered with a waterproof outer cloth, all tied in place with ropes. An experienced family can put up a ger in a few hours.",
+     "Every part of the design suits a harsh climate. The round shape offers little resistance to strong winds, and it encloses the most space with the least material. A stove in the center heats the interior evenly, and its smoke escapes through the toono, which also lets in daylight. In winter, families add extra layers of felt; in summer, they roll up the lower edge of the covering to let air flow through.",
+     "The ger is more than a shelter. Its door traditionally faces south, and the patch of sunlight that falls through the toono moves around the inside during the day, once serving as a kind of clock. Today gers remain common in the countryside and on the edges of Ulaanbaatar, and their light, portable design continues to interest architects."
+    ],
+    "questions": [
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "factual",
+      "prompt": "According to the passage, what is the toono?",
+      "options": [
+       "A wall made of folding wooden strips",
+       "A layer of felt added in winter",
+       "A ring at the top of the frame",
+       "A stove in the center of the ger"
+      ],
+      "answer": 2,
+      "explanation": "1-р догол мөрөнд хүрээ нь эвхэгддэг хана, унь, дээд талын «a wooden ring at the top called the toono» буюу тооноос бүрдэнэ гэжээ. Эвхэгддэг модон тор (A) нь тооно биш, хана.",
+      "evidence": "a wooden ring at the top called the toono"
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "vocabulary",
+      "prompt": "The word \"harsh\" in the passage is closest in meaning to",
+      "options": [
+       "dry",
+       "severe",
+       "changing",
+       "mild"
+      ],
+      "answer": 1,
+      "explanation": "«harsh» нь хатуу ширүүн гэсэн утгатай: хүчтэй салхи, хүйтэн өвөлтэй уур амьсгал. Хамгийн ойр нь «severe»; «mild» эсрэг утгатай.",
+      "evidence": "Every part of the design suits a harsh climate."
+     },
+     {
+      "id": "r33",
+      "number": 33,
+      "kind": "purpose",
+      "prompt": "Why does the author mention that the round shape \"encloses the most space with the least material\"?",
+      "options": [
+       "To explain one advantage of the ger's form",
+       "To show that gers are larger than other tents",
+       "To suggest that felt is costly to produce",
+       "To describe how the frame is put together"
+      ],
+      "answer": 0,
+      "explanation": "2-р догол мөр гэрийн загвар бүр хатуу уур амьсгалд тохирдгийг харуулдаг. Дугуй хэлбэр бага материалаар их зай хүрээлдэг гэдэг нь энэ хэлбэрийн нэг давуу тал.",
+      "evidence": "Every part of the design suits a harsh climate. The round shape offers little resistance to strong winds, and it encloses the most space with the least material."
+     },
+     {
+      "id": "r34",
+      "number": 34,
+      "kind": "negative_factual",
+      "prompt": "Which of the following is NOT mentioned as a way the ger suits its climate?",
+      "options": [
+       "Its shape resists strong winds.",
+       "Felt layers can be added in winter.",
+       "Its covering can be rolled up in summer.",
+       "Its walls are made of heavy stone."
+      ],
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд дугуй хэлбэр салхинд тэсвэртэй, өвөл эсгий нэмдэг, зун туургыг шуудаг гэжээ. Хана нь чулуу биш, эвхэгддэг мод (1-р догол мөр)."
+     },
+     {
+      "id": "r35",
+      "number": 35,
+      "kind": "inference",
+      "prompt": "What can be inferred about the patch of sunlight that falls through the toono?",
+      "options": [
+       "It was the main source of heat in winter.",
+       "It helped people tell the time.",
+       "It shone mostly on the door of the ger.",
+       "It was used to dry the felt in summer."
+      ],
+      "answer": 1,
+      "explanation": "3-р догол мөрөнд тооноор тусах нарны гэрэл өдрийн турш гэрийн дотор эргэлдэж, «a kind of clock» болдог байсан гэжээ: байрлалаар нь цагийг тааварладаг байжээ. Гэрийг зуух халаадаг (A буруу).",
+      "evidence": "moves around the inside during the day, once serving as a kind of clock"
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "words",
+    "subject": "Environmental science",
+    "segments": [
+     "Recycling is the process of collecting used materials, such as glass, paper, and metal, and turning them into new products. Used ",
+     {
+      "q": "l1"
+     },
+     " bottles ",
+     {
+      "q": "l2"
+     },
+     " be ",
+     {
+      "q": "l3"
+     },
+     " and ",
+     {
+      "q": "l4"
+     },
+     " into ",
+     {
+      "q": "l5"
+     },
+     " ones. ",
+     {
+      "q": "l6"
+     },
+     " is ",
+     {
+      "q": "l7"
+     },
+     " with ",
+     {
+      "q": "l8"
+     },
+     " and ",
+     {
+      "q": "l9"
+     },
+     " into ",
+     {
+      "q": "l10"
+     },
+     " sheets. Recycling saves energy and raw materials, and it means that less waste ends up in landfills. Many cities ask people to sort their waste into separate bins at home."
+    ],
+    "questions": [
+     {
+      "id": "l1",
+      "number": 36,
+      "prefix": "gl",
+      "missing": 3,
+      "answer": "glass",
+      "explanation": "glass — шил. «glass bottles» = шилэн сав; эхний өгүүлбэрт «glass» дурдагдсан."
+     },
+     {
+      "id": "l2",
+      "number": 37,
+      "prefix": "c",
+      "missing": 2,
+      "answer": "can",
+      "explanation": "can — чадна, болно. «can be melted» = хайлуулж болно."
+     },
+     {
+      "id": "l3",
+      "number": 38,
+      "prefix": "mel",
+      "missing": 3,
+      "answer": "melted",
+      "explanation": "melted — хайлуулсан. Шилийг халааж хайлуулдаг; «be» дараа -ed хэлбэр."
+     },
+     {
+      "id": "l4",
+      "number": 39,
+      "prefix": "sha",
+      "missing": 3,
+      "answer": "shaped",
+      "explanation": "shaped — хэлбэржүүлсэн. «melted and shaped into new ones» = хайлуулж, шинэ сав болгон хэлбэржүүлнэ."
+     },
+     {
+      "id": "l5",
+      "number": 40,
+      "prefix": "n",
+      "missing": 2,
+      "answer": "new",
+      "explanation": "new — шинэ. «new ones» = шинэ савнууд."
+     },
+     {
+      "id": "l6",
+      "number": 41,
+      "prefix": "Pa",
+      "missing": 3,
+      "answer": "Paper",
+      "explanation": "Paper — цаас. Эхний өгүүлбэрт дурдсан материал; «sheets» гэсэн нь цаасыг заана."
+     },
+     {
+      "id": "l7",
+      "number": 42,
+      "prefix": "mi",
+      "missing": 3,
+      "answer": "mixed",
+      "explanation": "mixed — холисон. «mixed with water» = устай холино."
+     },
+     {
+      "id": "l8",
+      "number": 43,
+      "prefix": "wa",
+      "missing": 3,
+      "answer": "water",
+      "explanation": "water — ус. Цаасыг устай холиж зутан болгоно."
+     },
+     {
+      "id": "l9",
+      "number": 44,
+      "prefix": "tur",
+      "missing": 3,
+      "answer": "turned",
+      "explanation": "turned — болгосон. «turned into» = ...болгон хувиргах."
+     },
+     {
+      "id": "l10",
+      "number": 45,
+      "prefix": "fr",
+      "missing": 3,
+      "answer": "fresh",
+      "explanation": "fresh — шинэ, цэвэр. «fresh sheets» = шинэ цаасан хуудас."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "flyer",
+    "heading": "Read a flyer.",
+    "text": "STORY HOUR AT TURNPAGE BOOKS\nEvery Saturday at 10:30 a.m.\n\nBring your little ones (ages 3 to 6) to hear a story read aloud by one of our staff. After the story, children can color pictures from the book.\n\nThis week: a funny story about a snail who learns to swim.\n\nFree! No need to sign up. Parents must stay in the store during story hour.",
+    "questions": [
+     {
+      "id": "l11",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "Who is story hour for?",
+      "options": [
+       "Children who can already read alone",
+       "Parents who want to buy new books",
+       "Young children aged three to six",
+       "Children aged six to ten"
+      ],
+      "answer": 2,
+      "explanation": "Хуудсанд «Bring your little ones (ages 3 to 6)» гэжээ: 3-6 настай бяцхан хүүхдүүдэд зориулсан.",
+      "evidence": "Bring your little ones (ages 3 to 6) to hear a story read aloud"
+     },
+     {
+      "id": "l12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What can be inferred about story hour?",
+      "options": [
+       "Parents may leave the store during it.",
+       "Families can come without booking a place.",
+       "Children must bring a book from home.",
+       "It takes place twice every week."
+      ],
+      "answer": 1,
+      "explanation": "Хуудсанд «No need to sign up» буюу бүртгүүлэх шаардлагагүй гэсэн тул гэр бүлүүд урьдчилан захиалахгүй ирж болно. Эцэг эх дэлгүүрт үлдэх ёстой тул (A) буруу.",
+      "evidence": "Free! No need to sign up."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: Samuel Okonkwo\nFrom: Willowbrook Animal Clinic\nSubject: Reminder: Biscuit's yearly checkup\n\nDear Mr. Okonkwo,\n\nThis is a reminder that your dog, Biscuit, is due for her yearly checkup. We have booked her in with Dr. Petrova on Thursday, May 8, at 4:15 p.m.\n\nPlease do not feed Biscuit for six hours before the visit, because the doctor will do a blood test. Water is fine. Bring her on a leash or in a carrier.\n\nIf this time does not work for you, please call us at 555-0128 at least one day before. We are open Monday to Saturday.\n\nBest wishes,\nWillowbrook Animal Clinic",
+    "questions": [
+     {
+      "id": "l13",
+      "number": 48,
+      "kind": "purpose",
+      "prompt": "Why did the clinic send the email?",
+      "options": [
+       "To ask the owner to choose a new doctor",
+       "To give the owner the results of a blood test",
+       "To invite the owner to a free training class",
+       "To remind the owner of his dog's appointment"
+      ],
+      "answer": 3,
+      "explanation": "Имэйл «This is a reminder» гэж эхэлж, Бискитийн жилийн үзлэг 5-р сарын 8-нд болохыг сануулсан. Цусны шинжилгээг үзлэгийн үеэр авна, хариу биш (B буруу).",
+      "evidence": "This is a reminder that your dog, Biscuit, is due for her yearly checkup."
+     },
+     {
+      "id": "l14",
+      "number": 49,
+      "kind": "detail",
+      "prompt": "What should Mr. Okonkwo do before the visit?",
+      "options": [
+       "Give Biscuit no food for six hours",
+       "Not let Biscuit drink any water",
+       "Bring a sample of Biscuit's food",
+       "Arrive one hour before the visit"
+      ],
+      "answer": 0,
+      "explanation": "Имэйлд цусны шинжилгээ авах тул үзлэгээс зургаан цагийн өмнөөс хоол өгөхгүй байхыг хүссэн. «Water is fine» гэсэн тул (B) буруу.",
+      "evidence": "Please do not feed Biscuit for six hours before the visit"
+     },
+     {
+      "id": "l15",
+      "number": 50,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT mentioned in the email?",
+      "options": [
+       "The name of the doctor",
+       "The time of the visit",
+       "The cost of the checkup",
+       "How to change the visit time"
+      ],
+      "answer": 2,
+      "explanation": "Имэйлд эмчийн нэр (Dr. Petrova), цаг (4:15), цагаа солих арга (утсаар залгах) бичигдсэн. Үзлэгийн үнийн тухай огт байхгүй."
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "words",
+    "subject": "Psychology",
+    "segments": [
+     "The bystander effect is the tendency for individuals to be less likely to help a person in need when other people are present. Each ",
+     {
+      "q": "u1"
+     },
+     " assumes ",
+     {
+      "q": "u2"
+     },
+     " another ",
+     {
+      "q": "u3"
+     },
+     " will ",
+     {
+      "q": "u4"
+     },
+     " in, ",
+     {
+      "q": "u5"
+     },
+     " no one does. The ",
+     {
+      "q": "u6"
+     },
+     " the ",
+     {
+      "q": "u7"
+     },
+     ", the ",
+     {
+      "q": "u8"
+     },
+     " responsible ",
+     {
+      "q": "u9"
+     },
+     " member ",
+     {
+      "q": "u10"
+     },
+     ". In experiments in the late 1960s, people who thought they alone could hear an emergency helped far more often than those who believed others were also listening."
+    ],
+    "questions": [
+     {
+      "id": "u1",
+      "number": 36,
+      "prefix": "obse",
+      "missing": 4,
+      "answer": "observer",
+      "explanation": "observer — ажиглагч, гэрч. «Each» гэсний дараа ганц тооны нэр үг; явдлыг харж буй хүн."
+     },
+     {
+      "id": "u2",
+      "number": 37,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "that",
+      "explanation": "that — «assumes that ...» = ...гэж таамагладаг гэсэн холбоос үг."
+     },
+     {
+      "id": "u3",
+      "number": 38,
+      "prefix": "per",
+      "missing": 3,
+      "answer": "person",
+      "explanation": "person — хүн. «another person» буюу өөр нэг хүн; гэрч бүр тусламжийг бусдаас хүлээдэг."
+     },
+     {
+      "id": "u4",
+      "number": 39,
+      "prefix": "st",
+      "missing": 2,
+      "answer": "step",
+      "explanation": "step — алхам. «step in» = оролцох, тусламж үзүүлэхээр орох."
+     },
+     {
+      "id": "u5",
+      "number": 40,
+      "prefix": "s",
+      "missing": 1,
+      "answer": "so",
+      "explanation": "so — тиймээс. «so no one does» = тиймээс хэн ч тусалдаггүй."
+     },
+     {
+      "id": "u6",
+      "number": 41,
+      "prefix": "lar",
+      "missing": 3,
+      "answer": "larger",
+      "explanation": "larger — илүү том. «The larger ..., the less ...» = ...том байх тусам ...бага."
+     },
+     {
+      "id": "u7",
+      "number": 42,
+      "prefix": "cr",
+      "missing": 3,
+      "answer": "crowd",
+      "explanation": "crowd — олон хүн, цугласан хүмүүс. Гэрчүүдийн бүлэг."
+     },
+     {
+      "id": "u8",
+      "number": 43,
+      "prefix": "le",
+      "missing": 2,
+      "answer": "less",
+      "explanation": "less — бага. «the less responsible» = төдий чинээ бага хариуцлага мэдэрнэ."
+     },
+     {
+      "id": "u9",
+      "number": 44,
+      "prefix": "ea",
+      "missing": 2,
+      "answer": "each",
+      "explanation": "each — бүр. «each member» = гишүүн бүр."
+     },
+     {
+      "id": "u10",
+      "number": 45,
+      "prefix": "fe",
+      "missing": 3,
+      "answer": "feels",
+      "explanation": "feels — мэдэрдэг. «each member feels» = гишүүн бүр мэдэрнэ; ганц тоо тул -s."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Animal cognition",
+    "title": "Who Is in the Mirror?",
+    "paragraphs": [
+     "In 1970 the psychologist Gordon Gallup devised a simple test of self-recognition. After chimpanzees had grown used to a mirror, he placed an odorless red mark on their brows while they were under anesthesia. When the animals woke and saw their reflections, they repeatedly touched the mark on their own faces, behavior suggesting that they understood the image to be themselves rather than another chimpanzee.",
+     "Since then, the mark test has been tried on many species. Chimpanzees and orangutans usually pass, and so, according to some studies, do bottlenose dolphins, Asian elephants, and Eurasian magpies. Most monkeys, by contrast, fail even after long experience with mirrors, and human children typically pass only between about eighteen months and two years of age.",
+     "Critics caution against reading too much into these results. The test depends heavily on vision, so it may underestimate species that rely chiefly on smell, such as dogs. When researchers presented dogs with samples of their own scent and that of other dogs, the animals treated the two differently, a hint of self-awareness that a mirror would never reveal. Failing the mark test, in other words, does not prove that an animal lacks a sense of self."
+    ],
+    "questions": [
+     {
+      "id": "u11",
+      "number": 46,
+      "kind": "factual",
+      "prompt": "According to the passage, what did the chimpanzees in Gallup's study do?",
+      "options": [
+       "They tried to remove the marks from other chimpanzees.",
+       "They touched a mark that only the mirror showed them.",
+       "They ignored the mirror once the mark had been added.",
+       "They behaved as if another animal were in the mirror."
+      ],
+      "answer": 1,
+      "explanation": "1-р догол мөрөнд шимпанзе толинд тусгалаа хараад нүүрэн дээрх тэмдэг рүүгээ дахин дахин гараа хүргэсэн гэжээ. Тэд тусгалыг өөр амьтан биш өөрсдөө гэж ойлгосон тул (D) буруу.",
+      "evidence": "they repeatedly touched the mark on their own faces"
+     },
+     {
+      "id": "u12",
+      "number": 47,
+      "kind": "vocabulary",
+      "prompt": "The word \"caution\" in the passage is closest in meaning to",
+      "options": [
+       "hope",
+       "agree",
+       "decide",
+       "warn"
+      ],
+      "answer": 3,
+      "explanation": "«caution against» нь ...-аас сэрэмжлүүлэх гэсэн утгатай: шүүмжлэгчид үр дүнг хэт их тайлбарлахаас сэрэмжлүүлдэг. Хамгийн ойр нь «warn».",
+      "evidence": "Critics caution against reading too much into these results."
+     },
+     {
+      "id": "u13",
+      "number": 48,
+      "kind": "inference",
+      "prompt": "What can be inferred about the dogs in the scent study?",
+      "options": [
+       "They passed the mirror test when it was repeated.",
+       "They preferred the scent of other dogs to any mirror.",
+       "They could tell their own scent from others'.",
+       "They quickly lost interest in all of the samples."
+      ],
+      "answer": 2,
+      "explanation": "3-р догол мөрөнд нохойнууд өөрийн болон бусад нохойн үнэрийг «treated the two differently» буюу өөрөөр хүлээж авсан гэжээ: өөрийн үнэрийг бусдынхаас ялгадаг. Нохой толины сорилыг давсан гэж бичээгүй (A буруу).",
+      "evidence": "the animals treated the two differently, a hint of self-awareness that a mirror would never reveal"
+     },
+     {
+      "id": "u14",
+      "number": 49,
+      "kind": "paragraph_relationship",
+      "prompt": "How does the third paragraph relate to the first two paragraphs?",
+      "options": [
+       "It questions what the test described earlier can show.",
+       "It describes a newer form of Gallup's experiment.",
+       "It gives more examples of species that pass the test.",
+       "It explains why chimpanzees did better than monkeys."
+      ],
+      "answer": 0,
+      "explanation": "1, 2-р догол мөр толины сорил, түүнийг давсан амьтдыг тайлбарласан. 3-р нь «Critics caution» гэж эхэлж, сорил харааны мэдрэмжид тулгуурладаг тул бүх зүйлийг харуулж чадахгүйг тайлбарлана.",
+      "evidence": "Failing the mark test, in other words, does not prove that an animal lacks a sense of self."
+     },
+     {
+      "id": "u15",
+      "number": 50,
+      "kind": "purpose",
+      "prompt": "Why does the author mention human children in the second paragraph?",
+      "options": [
+       "To argue that young children are less clever than apes",
+       "To explain how Gallup first developed the mark test",
+       "To suggest that monkeys learn faster than children",
+       "To show that even humans pass only after a certain age"
+      ],
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд хүүхдүүд ихэвчлэн 18 сараас хоёр нас хүртэлх үед л сорилыг давдаг гэжээ: хүн ч тодорхой наснаас хойш л өөрийгөө таньдгийг харуулсан жишээ.",
+      "evidence": "human children typically pass only between about eighteen months and two years of age"
+     }
+    ]
+   }
+  ]
+ }
+}

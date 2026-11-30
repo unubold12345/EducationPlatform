@@ -39,12 +39,16 @@ test("new SAT banks have 147 distinct IDs per form, valid options, numeric keys 
     // Every form opens with its own context, so no Module 1 passage repeats another form's.
     openings.add(exam.stages[0].questions[0].passage);
     for(const bank of rw){assert.equal(bank.length,27);assert.equal(new Set(bank.map(q=>q.domain)).size,4);}
-    for(const [i,bank] of math.entries()){assert.equal(bank.length,22);assert.equal(new Set(bank.map(q=>q.domain)).size,4);assert.equal(bank.filter(q=>q.kind==='number').length,i===0?5:6);}
+    // Six typed answers in every route since 2026-11-30 (the first route's parallel-line angle is typed).
+    for(const bank of math){assert.equal(bank.length,22);assert.equal(new Set(bank.map(q=>q.domain)).size,4);assert.equal(bank.filter(q=>q.kind==='number').length,6);}
     for(const bank of [...rw,...math]){
       assert.equal(bank.filter(q=>q.pretest).length,2);
       for(const q of bank){
         assert.ok(!ids.has(q.id),q.id);ids.add(q.id);
-        assert.equal(q.answers.length,1);assert.ok(q.explanation.trim());
+        // One key; a typed fraction may also list the grid decimals the Digital SAT accepts (next test).
+        const extra=q.answers.slice(1);
+        assert.ok(!extra.length||(q.kind==='number'&&q.answerDisplay===q.answers[0]&&extra.every(d=>/^0\.\d{3,4}$/.test(d))),q.id);
+        assert.ok(q.explanation.trim());
         assert.equal(isCorrect(q,q.answers[0]),true,q.id);
         if(q.options){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4,q.id);assert.ok(q.options.includes(q.answers[0]));}
       }
@@ -53,14 +57,74 @@ test("new SAT banks have 147 distinct IDs per form, valid options, numeric keys 
   assert.equal(ids.size,1176);assert.equal(openings.size,satPapers.length);
 });
 
+test("every SAT Math module keys A–D about equally, never three in a row (balanceKeys, 2026-11-30)",()=>{
+  for(let n=1;n<=9;n++){
+    const exam=findExam(slug('sat',n));
+    for(const bank of [exam.stages[3].questions,...Object.values(exam.stages[4].variants)]){
+      const keys=bank.filter(q=>q.options).map(q=>q.options.indexOf(q.answers[0])),counts=[0,1,2,3].map(k=>keys.filter(key=>key===k).length);
+      assert.ok(Math.max(...counts)-Math.min(...counts)<=1,`${bank[0].id}: ${counts}`);
+      assert.ok(keys.every((key,i)=>i<2||key!==keys[i-1]||key!==keys[i-2]),bank[0].id);
+    }
+  }
+});
+
+test("SAT Reading and Writing option lengths do not give the key away, in Mocks 01–09 and the free mock (2026-11-30)",()=>{
+  // Always picking "the k-th longest option" (ties split) scores 25% by chance. Before 2026-11-30 "the second-longest"
+  // scored 54–62% in every sitting, and some keys were twice as long as any distractor.
+  const odds=q=>{const k=q.answers[0].length,L=q.options.map(o=>o.length),below=L.filter(x=>x<k).length,ties=L.filter(x=>x===k).length;
+    return [0,1,2,3].map(i=>i>=below&&i<below+ties?1/ties:0);};
+  const check=(label,qs)=>{
+    for(const q of qs){
+      const longest=Math.max(...q.options.filter(o=>o!==q.answers[0]).map(o=>o.length));
+      assert.ok(q.answers[0].length<=1.15*longest,`${q.id}: key ${q.answers[0].length} characters, longest distractor ${longest}`);
+    }
+    const score=qs.map(odds).reduce((a,b)=>a.map((x,i)=>x+b[i]));
+    assert.ok(Math.max(...score)<=0.4*qs.length,`${label}, shortest to longest: ${score.map(x=>Math.round(100*x/qs.length)+'%').join(' ')}`);
+  };
+  for(let n=1;n<=9;n++){
+    const exam=findExam(slug('sat',n)),first=exam.stages[0].questions.filter(q=>q.options);
+    for(const [route,second] of Object.entries(exam.stages[1].variants))check(`${exam.slug} first + ${route}`,[...first,...second.filter(q=>q.options)]);
+  }
+  const free=JSON.parse(readFileSync(new URL('../assets/free-mocks/sat-free.json',import.meta.url),'utf8').replace(/^﻿/,''));
+  check('sat-free',free.stages.flatMap(s=>s.questions).filter(q=>q.id.startsWith('sat-rw')&&q.options));
+});
+
+test("SAT typed fractions also accept the rounded or truncated decimals that fill the Digital SAT's five spaces",()=>{
+  let checked=0;
+  for(let n=1;n<=9;n++){
+    const exam=findExam(slug('sat',n));
+    const math=[exam.stages[3].questions,...Object.values(exam.stages[4].variants)].flat();
+    for(const q of math.filter(q=>q.kind==='number'&&/^\d+\/\d+$/.test(q.answers[0]))){
+      const [top,bottom]=q.answers[0].split('/').map(Number),value=top/bottom;
+      const gcd=(x,y)=>y?gcd(y,x%y):x;assert.equal(gcd(top,bottom),1,`${q.id} key in lowest terms`);
+      if(Number.isInteger(value*10000)){assert.equal(q.answers.length,1,q.id);continue;}
+      assert.equal(q.answerDisplay,q.answers[0],q.id);
+      // 3/7: .4285 and .4286, 0.428 and 0.429 are right; 0.43 is too short, and the next fraction is wrong. A form
+      // equal in value to a two-place decimal (8/17 as 0.470 = 0.47) is not listed.
+      for(const round of [Math.floor,Math.round]){
+        const four=(round(value*10000)/10000).toFixed(4).slice(1),three=(round(value*1000)/1000).toFixed(3);
+        for(const typed of [four,three]){
+          const long=typed.replace(/0+$/,'').split('.')[1].length>=3;
+          assert.equal(isCorrect(q,typed),long,`${q.id} ${typed}`);
+        }
+      }
+      assert.equal(isCorrect(q,value.toFixed(2)),false,`${q.id} two places`);
+      assert.equal(isCorrect(q,`${top+1}/${bottom}`),false,q.id);
+      checked++;
+    }
+  }
+  assert.equal(checked,25);
+});
+
 test("new SAT numeric answers agree with independent arithmetic and reject extraneous radical roots",()=>{
   for(const p of satPapers)for(const [route,r] of [['lower',0],['first',1],['higher',2]]){
     const qs=additionalMath(p,route),a=p*3+r+2,b=a+3;
     // Module 2 has its own items since 2026-11-13: the lower route is a separate bank (phone plan, 2(x − p), √(x − p),
-    // spinner, 5-12-13 triangle, garden perimeter), the higher route ends with a conditional probability and a 30° side.
+    // spinner, isosceles base angle, garden perimeter), the higher route ends with a conditional probability and a 30°
+    // side. Since 2026-11-30 the first route ends with a parallel-line angle, 180 − (30 + 5p), typed like the others.
     const expected=route==='higher'?{3:b,7:a+b,12:2*a-1,17:a/(a+b),20:4*p,21:8*a}
-      :route==='lower'?{3:p+2,7:b,12:(p+1)**2+p,17:a/(a+b),20:13*p,21:2*(a+b)}
-      :{3:p+r+2,7:b+2*p,12:((2*p+1)**2-1)/2,17:a/(a+b),20:4*p,21:2*(a+b)};
+      :route==='lower'?{3:p+2,7:b,12:(p+1)**2+p,17:a/(a+b),20:(180-(20+4*p))/2,21:2*(a+b)}
+      :{3:p+r+2,7:b+2*p,12:((2*p+1)**2-1)/2,17:a/(a+b),20:4*p,21:180-(30+5*p)};
     for(const [i,value] of Object.entries(expected))assert.equal(isCorrect(qs[i],String(value)),true,`${p}/${route}/${i}`);
     if(route==='higher'){
       const root=Number(qs[12].answers[0]);assert.equal(Math.sqrt(root+(a-1)**2),root-(a-1));assert.equal(isCorrect(qs[12],'0'),false);

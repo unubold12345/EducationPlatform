@@ -1,0 +1,467 @@
+{
+ "id": "academic-10",
+ "topic": "Намаг, дизайн, үйлчилгээ",
+ "level": "Band 7+",
+ "summary": "Байнга өөрчлөгддөг намгийн усны зураг, уян хаалт хаана нугарах ёстой вэ, орлох үйлчилгээ сонголтыг хадгалж чадах уу.",
+ "passages": [
+  {
+   "title": "A map of water that never stood still",
+   "paragraphs": [
+    "A group investigating the former marshes of Endrow found a sequence of maps showing an increasingly firm boundary between water and land. On the latest map a sharp line surrounded a large pool. Earlier maps used loose shading that extended beyond its edges. It was easy to tell a story of gradual drainage. Before accepting it, the researchers asked when the maps had been made and why a surveyor would have had to locate the water's edge. A person recording a route through the marsh could treat a shallow flooded field as something to avoid. A person collecting rent could still count that field as part of a tenant's holding.",
+    "The earliest surviving survey accompanied a proposal to widen a route used by horse-drawn carts. Its annotations identify places where a wheel could sink. The shaded area consequently included some ground where water was rarely visible. The surveyor appears to have checked the surface after rain and to have used a short pole to test its firmness. On a later map prepared to divide fishing rights, a continuous boundary separated two areas in which nets could be set. That line followed stakes across part of the pool. It divided rights within the same body of water rather than recording the edge of the pool.",
+    "The comparison was complicated further by the way copies were made. A coloured drawing was copied in black ink for inclusion in a printed estate report. On the drawing the extent of a pale region could be judged by the edge of a wash. The printer converted the wash into a pattern of small marks. An assistant drew a solid line around the pattern to keep its edge legible at a reduced size. A new boundary in the printed report could therefore owe its existence to the scale of reproduction. The underlying survey had not necessarily changed.",
+    "The team used drainage records to put the apparent changes in order. A payment for digging a ditch was sometimes followed by a short report on how it had performed. In one case a completed ditch carried away water during the summer. In winter water occasionally flowed back through it from an adjoining river. The associated map was dated late in the first dry season. Its narrower shading could thus be consistent with a real change, but it did not establish that the maximum extent of flooding had declined. To answer the latter question, the researchers sought records made when the land was likely to be very wet.",
+    "Some records of that kind turned up in correspondence about repairs to a wooden footbridge. By noting which parts could not be reached, repair crews gave indirect evidence about where water stood or the surface failed. The team compared the letters with the surveyors' descriptions. They identified three sites where both described difficult access, but the dates in the correspondence represented several different winters. The combined result therefore showed recurring difficulties rather than a single area that had been flooded all at once. The researchers made that distinction explicit on the maps used in their report. A related problem arose when a repair was recorded for an unusually wet month but the workers reached the bridge by boat. The path could have been impassable, or the boat could simply have been more convenient for bringing heavy equipment. The support that such a record gives to an inference depends on whether the choice of transport had more than one convincing explanation. The report records some such possibilities beside the reconstructed areas.",
+    "The final display gives some boundaries more than one label. One can be a recorded physical observation, another a limit on a right and a third an aid to printing. Boundaries of these kinds sometimes lie close to one another. That proximity is itself worth explaining where people deliberately used an existing bank as a convenient division of rights. Treating all lines as evidence for a common physical feature would miss that relationship. Treating every difference as a drafting mistake would miss it too.",
+    "The group is now reconstructing a winter route across the marsh. Its evidence will be the broadest span of locations passable under given conditions. A single line might be easier to draw, but it would suggest the very stability the archive has led the group to question."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "The purpose and timing behind apparently comparable maps",
+      "Two maps drawn to address different practical needs",
+      "Season limited what a drainage map could establish",
+      "Indirect observations that cannot be pooled as one event",
+      "A firm boundary introduced through reproduction",
+      "Evidence of a dispute over payments for fishing rights",
+      "How a newly built footbridge ended problems with access",
+      "A planned reconstruction that allows for variation",
+      "Interpreting the proximity of different kinds of line"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 0,
+       "explanation": "A догол мөрт судлаачид газрын зургийг хэзээ, ямар зорилгоор зурсныг асууж, ус хатсан тухай энгийн түүхийг шууд хүлээж аваагүй тул зорилго, цаг хугацаа гол сэдэв.",
+       "evidence": "Before accepting it, the researchers asked when the maps had been made and why a surveyor would have had to locate the water's edge."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 1,
+       "explanation": "B догол мөрт нэг судалгаа тэрэгний замыг өргөтгөх санал дагалдаж, нөгөө нь загасчлах эрхийг хуваахад зориулагдсан тул хоёр газрын зураг өөр өөр практик хэрэгцээнд үйлчилсэн.",
+       "evidence": "The earliest surviving survey accompanied a proposal to widen a route used by horse-drawn carts."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 4,
+       "explanation": "C догол мөрт өнгөт зургийг хар бэхээр хуулж, жижигрүүлж хэвлэхэд тусгаарлах шугам нэмэгдсэн тул хатуу хил хэвлэлтийн масштабаас үүссэн байж болно.",
+       "evidence": "A new boundary in the printed report could therefore owe its existence to the scale of reproduction."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 2,
+       "explanation": "D догол мөрт газрын зураг эхний хуурай улирлын сүүлд хийгдсэн тул шугам нарийссан нь бодит өөрчлөлттэй нийцэх боловч үерийн хамгийн их хэмжээ буурсныг нотолж чадахгүй.",
+       "evidence": "Its narrower shading could thus be consistent with a real change, but it did not establish that the maximum extent of flooding had declined."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 3,
+       "explanation": "E догол мөрт гүүрийн засварын захидлууд хэд хэдэн өөр өвлийн мэдээллээс бүрдсэн тул нэг удаагийн үер биш, давтагдах хүндрэлийг харуулсан бөгөөд тэдгээрийг нэг үйл явдал мэтээр нэгтгэж болохгүй.",
+       "evidence": "The combined result therefore showed recurring difficulties rather than a single area that had been flooded all at once."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 8,
+       "explanation": "F догол мөрт бодит ажиглалт, эрхийн хязгаар, хэвлэлтийн тусламж гэсэн өөр төрлийн шугамууд ойр байж болох бөгөөд тэдгээрийн ойр байдлыг тайлбарлах нь чухал.",
+       "evidence": "Boundaries of these kinds sometimes lie close to one another."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph G",
+       "answer": 7,
+       "explanation": "G догол мөрт бүлэг өвлийн замыг боломжит байршлын өргөн мужаар сэргээж байгаа бөгөөд нэг шугам зурах нь архивын эргэлзүүлсэн тогтвортой байдлыг санагдуулна.",
+       "evidence": "A single line might be easier to draw, but it would suggest the very stability the archive has led the group to question."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The route survey marked some ground where water was seldom visible.",
+       "answer": 0,
+       "explanation": "B догол мөрт замын судалгаанд дугуй суух газрыг тэмдэглэсэн тул ус ховор харагддаг зарим газар сүүдэртэй муж дотор орсон гэжээ.",
+       "evidence": "The shaded area consequently included some ground where water was rarely visible."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The line through the fishing area showed the physical edge of the pool.",
+       "answer": 1,
+       "explanation": "B догол мөрт загасны талбайг дайрсан шугам нуур дотор эрхийг хуваасан бөгөөд нуурын захыг заагаагүй гэж тодорхой бичсэн тул мэдэгдэл худал.",
+       "evidence": "It divided rights within the same body of water rather than recording the edge of the pool."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The equipment for testing ground firmness was made by the estate's blacksmith.",
+       "answer": 2,
+       "explanation": "B догол мөрт хөрсний бат бэхийг шалгахад богино шон ашигласныг дурдсан ч түүнийг эдлэнгийн дархан хийсэн эсэхийг хэлээгүй."
+      }
+     ]
+    },
+    {
+     "instruction": "Answer the questions below.",
+     "limit": "Write NO MORE THAN ONE WORD from the passage for each answer.",
+     "task": "Short-answer questions",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "What did the printer use a pattern of in place of the coloured wash?",
+       "answers": [
+        "marks"
+       ],
+       "explanation": "C догол мөрт хэвлэгч өнгөт усан будгийг жижиг тэмдгүүдийн хэв маягаар сольсон гэж бичсэн. Хариулт нь marks.",
+       "evidence": "The printer converted the wash into a pattern of small marks."
+      },
+      {
+       "kind": "gap",
+       "prompt": "What feature sometimes carried water back from the river?",
+       "answers": [
+        "ditch"
+       ],
+       "explanation": "D догол мөрт зуны улиралд ус зайлуулсан ч өвөл голоос ус буцаж урсдаг байсан нь ditch буюу суваг байв.",
+       "evidence": "In one case a completed ditch carried away water during the summer. In winter water occasionally flowed back through it from an adjoining river."
+      },
+      {
+       "kind": "gap",
+       "prompt": "What structure was the subject of the repair letters used by the team?",
+       "answers": [
+        "footbridge"
+       ],
+       "explanation": "E догол мөрт судлаачдын ашигласан захидал модон footbridge буюу явган хүний гүүрийн засварын тухай байсан.",
+       "evidence": "Some records of that kind turned up in correspondence about repairs to a wooden footbridge."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A question of where a plant can bend",
+   "paragraphs": [
+    "Engineers designing barriers for exposed roofs sometimes take inspiration from plants. A reed that bends when hit by a gust experiences less resistance than a rigid object of the same height. This observation does not tell a designer how to distribute flexible material along a manufactured barrier. When the Osprey design school tested reed-like strips, it first made each strip from one material of constant thickness. The strips bent reliably, but their tips could move far enough to strike an adjacent row. The useful question became where bending should be allowed, and which other movements ought to remain small.",
+    "Materials scientist Pavel Ives examined the effect of changing the lower third of a prototype. If the base is too flexible, the entire strip inclines with very little change in its own curvature. The tip then sweeps a large area even though the strip suffers little local strain. Ives used a stiffer lower section and allowed more bending towards the upper end. This reduced the swept area in short gusts. The junction between soft and stiff materials became vulnerable, however. If its properties changed abruptly, repeated motion could produce damage at the join. Ives proposed a gradual change to reduce concentration of strain.",
+    "Designer Anika Gore focused on adjacent rows. A row facing the wind could divert air upwards and leave a lower-pressure region behind it. Staggering the next row reduced the likelihood of contact between tips, but it sometimes put one strip directly in a stream emerging from a gap in the first row. Its movements then increased. Gore asked for tests on several rows at once instead of extrapolating the behaviour of a single strip. She also suggested recording where leaves and accumulated grit changed the size of the gaps. The safest spacing in a clean prototype might not remain equally safe outdoors.",
+    "Maintenance engineer Marko Eames was interested in when a damaged piece would be noticed. A failed strip did not necessarily fall off the barrier. It could instead remain tilted, adding new loads to its neighbours. Staff looking from a distance might see only a slight change in the outline. Eames proposed a control mark on each strip that would line up with one on the support when the strip was at rest. Inspection became quicker because a worker could see a break in the line before identifying its exact cause. Such a mark would be useless while the wind was holding every strip away from its resting position.",
+    "The full trial recorded both gust duration and peak speed. A strip that flexed briefly during a short gust could return nearly to its starting position before the next one. During several rapid gusts its return was interrupted. In that case a later gust of the same peak speed produced a larger movement because it arrived before the strip had settled. The engineers added repeated-pulse tests to a procedure that had previously applied isolated gusts. Passing the new tests required changing the distribution of stiffness and the interval between rows. Gust tests had originally used the same starting angle by realigning the strips between trials. In the repeated sequence, this automatic reset was suspended. The second movement inherited part of the first movement, which brought the test closer to conditions outside. Engineers could still compare isolated readings when diagnosing individual materials. That comparison now answered a smaller question than the examination of the full barrier.",
+    "Early publicity presented the system as a copy of a reed. The final design report was more specific. It described which aspects of reed movement had been useful prompts and which design requirements had arisen solely because strips would be placed in close regular rows. A natural example was most productive when it led the team to ask a question about motion. It offered no immediate answer to a question about inspection, damage or installation on a particular roof.",
+    "The report includes several photographs of failed trials. The team chose to include them because two barriers could meet the same resistance threshold while failing at different places later. A useful evaluation also had to show where those differences would become apparent."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Marko Eames",
+      "Pavel Ives",
+      "Anika Gore"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Include neighbouring components together when studying changes in airflow.",
+       "answer": 2,
+       "explanation": "C догол мөрт Гор нэг туузны ажиллагааг ерөнхийлөхийн оронд хэд хэдэн эгнээг нэг дор туршихыг хүссэн нь агаарын урсгалын өөрчлөлтийг хөрш элементүүдтэй хамт судлахыг хэлнэ.",
+       "evidence": "Gore asked for tests on several rows at once instead of extrapolating the behaviour of a single strip."
+      },
+      {
+       "kind": "match",
+       "prompt": "Make one region of the strip progressively firmer to avoid a vulnerable boundary.",
+       "answer": 1,
+       "explanation": "B догол мөрт Айвс зөөлөн, хатуу материалын уулзвар гэмтэхээс сэргийлж материалын шинж чанарыг аажим өөрчлөхийг санал болгосон.",
+       "evidence": "Ives proposed a gradual change to reduce concentration of strain."
+      },
+      {
+       "kind": "match",
+       "prompt": "Provide a reference for spotting a lasting shift from the normal position.",
+       "answer": 0,
+       "explanation": "D догол мөрт Эймс тайван байдалд туузны тэмдэг тулгуурын тэмдэгтэй нэг шулуунд байх шалгах тэмдэглэгээ санал болгосон нь байнгын хазайлтыг шуурхай олж харах жишиг болно.",
+       "evidence": "Eames proposed a control mark on each strip that would line up with one on the support when the strip was at rest."
+      },
+      {
+       "kind": "match",
+       "prompt": "Investigate how debris affects passages between neighbouring components.",
+       "answer": 2,
+       "explanation": "C догол мөрт Гор навч, хуримтлагдсан элс хөрш элементүүдийн завсрын хэмжээг өөрчилдөг газрыг бүртгэхийг санал болгосон.",
+       "evidence": "She also suggested recording where leaves and accumulated grit changed the size of the gaps."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why could a very flexible base be unsuitable even if the material did not experience much strain?",
+       "options": [
+        "It would make strain impossible to measure at any point.",
+        "It would restrict airflow by narrowing the gap between neighbouring strips at rest.",
+        "It would cause a marked increase in the stiffness of the top of the strip.",
+        "It could allow the tip to move through an excessively wide area."
+       ],
+       "answer": 3,
+       "explanation": "B догол мөрт суурь хэт уян бол туузны бүхэл бие хазайж, тусгай муруйлт бага өөрчлөгдсөн ч үзүүр том талбай хамарч, нөгөө эгнээнд хүрч болно.",
+       "evidence": "If the base is too flexible, the entire strip inclines with very little change in its own curvature. The tip then sweeps a large area even though the strip suffers little local strain."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What was an unexpected effect of staggering the rows?",
+       "options": [
+        "It allowed all strips to move in exactly the same way.",
+        "The leading row became rigid when debris collected around it.",
+        "A gap could direct a stream of air onto a strip behind it.",
+        "The space between every pair of strips became larger."
+       ],
+       "answer": 2,
+       "explanation": "C догол мөрт эгнээг сэлгэн байрлуулбал үзүүрүүдийн хүрэлцэх магадлал буурсан ч эхний эгнээний завсраас гарсан урсгал арын туузыг шууд дайрч хөдөлгөөнийг нэмэгдүүлж болсон.",
+       "evidence": "Staggering the next row reduced the likelihood of contact between tips, but it sometimes put one strip directly in a stream emerging from a gap in the first row."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why did an isolated gust prove insufficient as a test?",
+       "options": [
+        "Successive gusts could interact with movement that had not yet died away.",
+        "It did not ensure that all strips moved in the same direction as the wind.",
+        "The staff could not photograph the moment of highest wind speed with their cameras.",
+        "It had to be weaker than the usual conditions outdoors."
+       ],
+       "answer": 0,
+       "explanation": "E догол мөрт дараагийн салхины шуурга туузыг тогтохоос өмнө ирвэл ижил оргил хурдтай ч илүү их хөдөлгөөн үүсгэдэг тул дан шуурга хангалтгүй.",
+       "evidence": "In that case a later gust of the same peak speed produced a larger movement because it arrived before the strip had settled."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is the main reason for publishing photographs of failed trials?",
+       "options": [
+        "To show that most actual barrier units were repaired on site.",
+        "To identify limits hidden by a single successful measurement.",
+        "To discourage comparison with natural materials.",
+        "To establish a uniform inspection interval for all roofs."
+       ],
+       "answer": 1,
+       "explanation": "G догол мөрт хоёр хаалт ижил эсэргүүцлийн босгыг давсан ч дараа нь өөр газар эвдэрч болох тул бүтэлгүйтсэн туршилтын зургууд нэг амжилттай хэмжилтийн нуусан хязгаарыг харуулдаг.",
+       "evidence": "The team chose to include them because two barriers could meet the same resistance threshold while failing at different places later."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the diagram.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Diagram label completion",
+     "heading": "Prototype strip and support",
+     "figure": {
+      "src": "/reading-lab/prototype-strip.svg",
+      "width": 480,
+      "height": 300,
+      "alt": "A flexible strip standing on a fixed support. Its lower section is straight; its upper section curves towards the tip. A dashed line marks the change between the two sections, a mark on the lower strip points down to a matching mark on the support, and five labels, 22 to 26, point to the lower section, the upper end, the junction, the mark on the strip and the support."
+     },
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Lower section is ______ than the upper section",
+       "answers": [
+        "stiffer"
+       ],
+       "explanation": "B догол мөрт Айвс доод хэсгийг хатуу болгож, upper буюу дээд төгсгөл рүү илүү нугаралтыг зөвшөөрсөн. Хариулт нь stiffer.",
+       "evidence": "Ives used a stiffer lower section and allowed more bending towards the upper end."
+      },
+      {
+       "kind": "gap",
+       "prompt": "More bending towards the ______",
+       "answers": [
+        "upper end"
+       ],
+       "explanation": "B догол мөрт илүү нугаралтыг дээд хэсэг рүү чиглүүлсэн гэж бичсэн тул хариулт нь upper end.",
+       "evidence": "Ives used a stiffer lower section and allowed more bending towards the upper end."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Make the change gradual to protect the ______",
+       "answers": [
+        "join",
+        "junction"
+       ],
+       "explanation": "B догол мөрт зөөлөн, хатуу материалын холболт гэнэт өөрчлөгдвөл давтагдах хөдөлгөөнөөс join дээр гэмтэл үүсч болно гэж бичсэн тул өөрчлөлтийг аажим болгох нь тэр хэсгийг хамгаална.",
+       "evidence": "If its properties changed abruptly, repeated motion could produce damage at the join."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Control ______ on strip",
+       "answers": [
+        "mark"
+       ],
+       "explanation": "D догол мөрт Эймс туузан дээр control mark буюу хяналтын тэмдэг, тулгуур дээр нөгөөг нь тавихыг санал болгосон.",
+       "evidence": "Eames proposed a control mark on each strip that would line up with one on the support when the strip was at rest."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Fixed ______ carries a matching mark",
+       "answers": [
+        "support"
+       ],
+       "explanation": "D догол мөрт тайван байдалд туузан дээрх тэмдэгтэй нэг шулуунд орох нөгөө тэмдэг нь support буюу тулгуур дээр байдаг.",
+       "evidence": "Eames proposed a control mark on each strip that would line up with one on the support when the strip was at rest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Can a substitute preserve a choice?",
+   "paragraphs": [
+    "An institution planning to withdraw a service will often point to an alternative. A paper form can be replaced by an online form, a staffed office by a telephone line. The alternative may perform the expected transaction perfectly under a model set of conditions. It may also give people different opportunities to revise a decision before it is recorded. Anyone comparing the original and substitute by listing the final transactions that are possible can miss a loss of control along the way. A service is used in time, and its value can lie in what people can discover before deciding whether to complete an action.",
+    "Consider a worker applying for a transfer between offices. At a staffed desk she can ask whether a position would permit work on certain days without lodging a formal application. The replacement form accepts applications for all the same posts. To learn about the hours she may have to enter a preferred location or allow a manager to see that she is considering a move. The available final decisions have apparently been preserved. A step once taken in private has acquired consequences. If the worker holds back, records of completed transfers cannot reveal what prevented her from investigating one.",
+    "One reaction is to demand that every previous route remain available. This can protect valuable choices, but it can also preserve steps that excluded users. A private conversation with a clerk may have been available only to people who could reach an office at certain hours. The task is to identify which function would be worth supplying in the new arrangement, and to ask who could actually make use of the old one. It may be possible to disclose working hours before a form is opened. Equally, if hours depend on negotiation, a confidential enquiry may be more effective than a general information page.",
+    "The concept of reversibility helps specify the problem. An apparent opportunity to go back is useful if relevant conditions can be restored. Reopening a draft does not reverse what happened if a colleague received notice when the draft was created. In other cases the important effect is milder. A person who can cancel a reservation may still have to wait several days before making another, losing a chance to consider two dates at once. Asking whether a person can undo a step requires a description of which conditions they would need to recover and how long recovery would take. Reversibility can depend on which other people are involved. An enquiry visible to a single administrator may be easy to delete from a recording system. It can still affect a later conversation if the administrator recalls it. The designer has to ask which effects can be prevented, not merely whether the visible record can be removed. It may be easier to change the audience of an early step than to promise that all its consequences can be recovered.",
+    "A substitute can also introduce choices that never previously existed. An application system could let someone obtain information outside office hours or save two versions while considering a decision. These advantages can justify a change even where a previous route is lost. The comparison is more informative when it explains which people acquire the advantages and in what circumstances others incur additional risks. An overall count of applications can remain constant even if two groups experience changes in opposite directions.",
+    "During a transition the institution can track points at which people leave a procedure, but it should not assume that every departure has the same meaning. Someone might have found a decisive piece of information and chosen appropriately to stop. Another might have left because continuing would disclose an intention. Interviews can clarify the difference, provided people can participate without being required to reveal the very intention they wished to keep private. The choice of how to evaluate the service thus raises some of the same issues as the initial choice of replacement. Other evidence can come from observing decisions in a model setting, although the absence of consequences may make a participant more willing to try an option there. A decision made in the model therefore has to be interpreted with its lower stakes in view.",
+    "An adequate account of substitution follows a person through an option long enough to see what happens before and after a decision. It asks which opportunities survive, which new ones have appeared and what it now takes to change course. That account is more demanding than a list of available outcomes. It is also better able to show where one change in procedure would protect a choice without requiring the entire old system to be retained."
+   ],
+   "groups": [
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "An observation about waiting time after a step has formally been reversed",
+       "answer": 3,
+       "explanation": "D догол мөрт захиалгыг цуцалсан ч өөр захиалга хийхээс өмнө хэдэн өдөр хүлээх шаардлагатай байж болно гэж бичсэн нь албан ёсны буцаалтын дараах хүлээлт.",
+       "evidence": "A person who can cancel a reservation may still have to wait several days before making another, losing a chance to consider two dates at once."
+      },
+      {
+       "kind": "match",
+       "prompt": "The possibility that access to a useful old procedure was already uneven",
+       "answer": 2,
+       "explanation": "C догол мөрт бичиг хэргийн ажилтантай хувийн яриа зөвхөн тодорхой цагт оффист хүрч чадах хүмүүст л нээлттэй байсан нь хуучин журамд хүртээмж тэгш бус байж болохыг харуулна.",
+       "evidence": "A private conversation with a clerk may have been available only to people who could reach an office at certain hours."
+      },
+      {
+       "kind": "match",
+       "prompt": "Two unlike reasons for stopping partway through a procedure",
+       "answer": 5,
+       "explanation": "F догол мөрт хэн нэгэн шийдвэрлэх мэдээлэл олоод зөв зогссон байж болох ба өөр хүн үргэлжлүүлбэл зорилгоо илчлэх байсан тул гарсан гэсэн хоёр өөр шалтгааныг дурдсан.",
+       "evidence": "Someone might have found a decisive piece of information and chosen appropriately to stop. Another might have left because continuing would disclose an intention."
+      },
+      {
+       "kind": "match",
+       "prompt": "An example of equivalent formal access involving a new disclosure",
+       "answer": 1,
+       "explanation": "B догол мөрт ижил албан тушаалын өргөдөл хүлээн авагдсан ч ажлын цагийн талаар мэдэхийн тулд сонирхож буй байршил, шилжих бодлоо менежерт илчлэх шаардлага гарч болно.",
+       "evidence": "To learn about the hours she may have to enter a preferred location or allow a manager to see that she is considering a move."
+      },
+      {
+       "kind": "match",
+       "prompt": "An instance in which one total can conceal opposite effects",
+       "answer": 4,
+       "explanation": "E догол мөрт өргөдлийн нийт тоо өөрчлөгдөхгүй байсан ч хоёр бүлэгт эсрэг чиглэлийн өөрчлөлт гарч болох тул нэг нийлбэр нь эсрэг нөлөөг нууж чадна.",
+       "evidence": "An overall count of applications can remain constant even if two groups experience changes in opposite directions."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "Equal lists of possible final transactions guarantee equal control over intermediate decisions.",
+       "answer": 1,
+       "explanation": "A догол мөрт эцсийн гүйлгээний жагсаалтыг харьцуулах нь явцын хяналт алдагдахыг орхигдуулж болно гэсэн тул ижил жагсаалт ижил хяналтыг баталгаажуулахгүй.",
+       "evidence": "Anyone comparing the original and substitute by listing the final transactions that are possible can miss a loss of control along the way."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "In the transfer example, changes to working hours had to be approved by a national authority.",
+       "answer": 2,
+       "explanation": "B догол мөрт ажлын цагийг хэн батлах тухай огт дурдаагүй, тиймээс үндэсний байгууллага батлах ёстой эсэх нь тодорхойгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The old method of obtaining information is worth considering even when its original delivery route cannot be preserved.",
+       "answer": 0,
+       "explanation": "C догол мөрт хуучин арга хэвээр хадгалагдах боломжгүй ч түүний гүйцэтгэж байсан үүргийг шинэ зохицуулалтад хэрхэн өгөхийг тодорхойлох нь зүйтэй гэж зохиогч үзсэн.",
+       "evidence": "The task is to identify which function would be worth supplying in the new arrangement, and to ask who could actually make use of the old one."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The ability to reopen a draft necessarily undoes whatever happened when the draft was created.",
+       "answer": 1,
+       "explanation": "D догол мөрт ноорог дахин нээх нь ноорог үүсгэхэд хамт олонд мэдэгдэл очсон бол юуг ч буцаадаггүй гэсэн тул дахин нээх чадвар бүхнийг арилгана гэх нь буруу.",
+       "evidence": "Reopening a draft does not reverse what happened if a colleague received notice when the draft was created."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "A constant number of applications demonstrates that gains and losses have been distributed equally.",
+       "answer": 1,
+       "explanation": "E догол мөрт өргөдлийн тоо тогтмол байх нь хоёр бүлгийн ашиг, хохирол тэгш хуваагдсаныг батлахгүй, харин эсрэг туршлагыг нууж болно гэжээ.",
+       "evidence": "An overall count of applications can remain constant even if two groups experience changes in opposite directions."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Exit interviews can reproduce the disclosure problem that the new service is intended to investigate.",
+       "answer": 0,
+       "explanation": "F догол мөрт ярилцлага нь хүмүүсийг нуух гэсэн зорилгоо илчлэхийг шаардахгүй байж л тус болох тул тийм шаардлага тавьбал нууцлалын асуудлыг давтана.",
+       "evidence": "Interviews can clarify the difference, provided people can participate without being required to reveal the very intention they wished to keep private."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose TWO letters, A–E.",
+     "labels": "letter",
+     "options": [
+      "Is the annual count of transactions larger than it has ever been?",
+      "Can people regain the circumstances they were in before a step was taken?",
+      "Does the institution have a legal obligation to retain an exact copy of every old form?",
+      "Do most users know the cost of developing the replacement?",
+      "Can users discover key information before revealing their intentions?"
+     ],
+     "pick": 2,
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Choose TWO questions the author regards as important when judging a substitute service.",
+       "answer": 1,
+       "explanation": "D догол мөрт хүн алхмыг буцааж чадах эсэхийг асуухад ямар нөхцөлийг сэргээх, сэргээхэд хэр удаан хугацаа шаардагдахыг тодорхойлох ёстой гэж зохиогч онцолсон.",
+       "evidence": "Asking whether a person can undo a step requires a description of which conditions they would need to recover and how long recovery would take."
+      },
+      {
+       "kind": "match",
+       "prompt": "Choose TWO questions the author regards as important when judging a substitute service.",
+       "answer": 4,
+       "explanation": "A догол мөрт үйлчилгээний үнэ цэн нь хүмүүс үйлдлээ дуусгахаас өмнө юу олж мэдэж чадахад оршдог гэж бичсэн тул зорилгоо илчлэхээс өмнө мэдээлэл олох боломж чухал.",
+       "evidence": "A service is used in time, and its value can lie in what people can discover before deciding whether to complete an action."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Which statement best expresses the passage’s argument?",
+       "options": [
+        "Services should be compared by following people’s decisions and their chances along the way.",
+        "Access can only be evaluated by asking former employees how a service was delivered.",
+        "A service should retain every physical route until application numbers begin to fall.",
+        "Final actions are a complete basis for deciding whether a service has been replaced successfully."
+       ],
+       "answer": 0,
+       "explanation": "G догол мөрт зохистой дүгнэлт хүнийг шийдвэр гаргахаас өмнө, дараа нь юу болохыг дагаж, ямар боломж үлдэж, шинээр гарч ирснийг үздэг гэсэн нь эцсийн үр дүнгийн жагсаалтаас илүү шаардлагатай.",
+       "evidence": "An adequate account of substitution follows a person through an option long enough to see what happens before and after a decision."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

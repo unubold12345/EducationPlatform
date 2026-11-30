@@ -1,0 +1,987 @@
+{
+ "id": "toefl-reading-10",
+ "number": 10,
+ "summary": "Мэдрэлийн систем, нийлүүлэлтийн сүлжээ, какаогоос шоколад хүртэл, эвшээхийн шалтгаан болон өдөр тутмын 6 текст",
+ "passages": [
+  "From Bitter Drink to Candy Bar",
+  "Why Do We Yawn?"
+ ],
+ "minutes": {
+  "router": 20,
+  "lower": 9,
+  "upper": 9
+ },
+ "routing": {
+  "upper": 21,
+  "of": 35
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "words",
+    "subject": "Biology",
+    "segments": [
+     "The nervous system is the network that carries messages between the brain and the rest of the body. It is ",
+     {
+      "q": "r1"
+     },
+     " up ",
+     {
+      "q": "r2"
+     },
+     " the ",
+     {
+      "q": "r3"
+     },
+     ", the ",
+     {
+      "q": "r4"
+     },
+     " cord, ",
+     {
+      "q": "r5"
+     },
+     " a ",
+     {
+      "q": "r6"
+     },
+     " number of nerves. Nerves ",
+     {
+      "q": "r7"
+     },
+     " signals ",
+     {
+      "q": "r8"
+     },
+     " the ",
+     {
+      "q": "r9"
+     },
+     " to ",
+     {
+      "q": "r10"
+     },
+     " brain, which then sends instructions back to the muscles. Along some nerves, these messages can travel at more than 100 meters per second."
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "prefix": "ma",
+      "missing": 2,
+      "answer": "made",
+      "explanation": "made — бүрдсэн. «is made up of» — …-аас бүрддэг гэсэн тогтмол хэллэг."
+     },
+     {
+      "id": "r2",
+      "number": 2,
+      "prefix": "o",
+      "missing": 1,
+      "answer": "of",
+      "explanation": "of — «made up of» хэллэгийн угтвар: …-аас бүрдэх."
+     },
+     {
+      "id": "r3",
+      "number": 3,
+      "prefix": "br",
+      "missing": 3,
+      "answer": "brain",
+      "explanation": "brain — тархи. Эхний өгүүлбэрт дурдсан «the brain» буюу тархи."
+     },
+     {
+      "id": "r4",
+      "number": 4,
+      "prefix": "spi",
+      "missing": 3,
+      "answer": "spinal",
+      "explanation": "spinal — нугасны. «the spinal cord» — нугас; «cord»-ын өмнөх тэмдэг нэр."
+     },
+     {
+      "id": "r5",
+      "number": 5,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба. Жагсаалтын сүүлийн зүйлийн өмнө ирнэ."
+     },
+     {
+      "id": "r6",
+      "number": 6,
+      "prefix": "hu",
+      "missing": 2,
+      "answer": "huge",
+      "explanation": "huge — асар их. «a huge number of nerves» — асар олон мэдрэл."
+     },
+     {
+      "id": "r7",
+      "number": 7,
+      "prefix": "ca",
+      "missing": 3,
+      "answer": "carry",
+      "explanation": "carry — дамжуулах. «Nerves carry signals» — мэдрэл дохио дамжуулдаг."
+     },
+     {
+      "id": "r8",
+      "number": 8,
+      "prefix": "fr",
+      "missing": 2,
+      "answer": "from",
+      "explanation": "from — -аас. «from the senses to the brain» — мэдрэхүйгээс тархи руу."
+     },
+     {
+      "id": "r9",
+      "number": 9,
+      "prefix": "sen",
+      "missing": 3,
+      "answer": "senses",
+      "explanation": "senses — мэдрэхүйн эрхтнүүд. Нүд, чих зэрэг мэдрэхүйг заана; олон тоо."
+     },
+     {
+      "id": "r10",
+      "number": 10,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль. «to the brain» — дээр дурдсан тархи руу."
+     }
+    ]
+   },
+   {
+    "type": "words",
+    "subject": "Business",
+    "segments": [
+     "A supply chain is the network of businesses and steps that turns raw materials into a finished product and delivers it to customers. ",
+     {
+      "q": "r11"
+     },
+     " an ",
+     {
+      "q": "r12"
+     },
+     " shirt ",
+     {
+      "q": "r13"
+     },
+     " pass ",
+     {
+      "q": "r14"
+     },
+     " several ",
+     {
+      "q": "r15"
+     },
+     " before ",
+     {
+      "q": "r16"
+     },
+     " reaches a store. Because ",
+     {
+      "q": "r17"
+     },
+     " step ",
+     {
+      "q": "r18"
+     },
+     " on ",
+     {
+      "q": "r19"
+     },
+     " one ",
+     {
+      "q": "r20"
+     },
+     " it, a delay at a single factory can leave shops without goods. For this reason, many companies now buy parts from several suppliers instead of relying on just one."
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "prefix": "Ev",
+      "missing": 2,
+      "answer": "Even",
+      "explanation": "Even — …ч гэсэн, хүртэл. «Even an ordinary shirt» — энгийн цамц хүртэл; онцолж буй үг."
+     },
+     {
+      "id": "r12",
+      "number": 12,
+      "prefix": "ordi",
+      "missing": 4,
+      "answer": "ordinary",
+      "explanation": "ordinary — энгийн. «an ordinary shirt» — энгийн цамц; эгшгээр эхэлсэн тул «an»."
+     },
+     {
+      "id": "r13",
+      "number": 13,
+      "prefix": "m",
+      "missing": 2,
+      "answer": "may",
+      "explanation": "may — магадгүй. «may pass through» — дамжиж магадгүй; модаль үйл үг."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "prefix": "thr",
+      "missing": 4,
+      "answer": "through",
+      "explanation": "through — дамжин. «pass through» — хэд хэдэн улсаар дамжин өнгөрөх гэсэн утга."
+     },
+     {
+      "id": "r15",
+      "number": 15,
+      "prefix": "coun",
+      "missing": 5,
+      "answer": "countries",
+      "explanation": "countries — улсууд. «several» гэсний дараа олон тоо ирнэ."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "it",
+      "explanation": "it — энэ (цамц). «before it reaches a store» — дэлгүүрт хүрэхээсээ өмнө."
+     },
+     {
+      "id": "r17",
+      "number": 17,
+      "prefix": "ea",
+      "missing": 2,
+      "answer": "each",
+      "explanation": "each — бүр. «each step» — алхам бүр; ганц тоо."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "prefix": "dep",
+      "missing": 4,
+      "answer": "depends",
+      "explanation": "depends — хамаардаг. «depends on» — …-аас хамаарах; «step» ганц тоо тул -s."
+     },
+     {
+      "id": "r19",
+      "number": 19,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль. «the one before it» — түүний өмнөх нь."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "prefix": "bef",
+      "missing": 3,
+      "answer": "before",
+      "explanation": "before — өмнө. «the one before it» — түүний өмнөх алхам."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "notice",
+    "heading": "Read a notice.",
+    "text": "TRAIL CLOSURE\n\nThe Cedar Falls Trail is closed between the parking area and Miller's Overlook while the footbridge over Stony Creek is repaired. The closure begins on August 4 and is expected to last about six weeks.\n\nDuring this time, hikers can reach the overlook on the Ridge Loop, which starts at the same parking area. This route is two miles longer and steeper in places, so allow extra time.\n\nPlease do not try to cross the creek on foot. The water is deeper and faster than it looks.\n\nCounty Parks Department",
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+       "To announce that a new trail has opened in the county",
+       "To inform hikers that part of a trail cannot be used",
+       "To warn visitors about problems in the parking area",
+       "To ask volunteers to help rebuild a footbridge"
+      ],
+      "answer": 1,
+      "explanation": "Мэдэгдлийн эхэнд гүүр засварлах хугацаанд Cedar Falls замын зогсоолоос ажиглалтын цэг хүртэлх хэсэг хаалттай гэжээ. Шинэ зам нээгээгүй, харин өөр замаар явахыг зөвлөсөн тул A буруу.",
+      "evidence": "The Cedar Falls Trail is closed between the parking area and Miller's Overlook"
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "detail",
+      "prompt": "What is true about the Ridge Loop?",
+      "options": [
+       "It is a longer way to reach the overlook.",
+       "It crosses Stony Creek without a bridge.",
+       "It begins at a different parking area.",
+       "It will also be closed for six weeks."
+      ],
+      "answer": 0,
+      "explanation": "Ridge Loop нь ижил зогсоолоос эхэлдэг бөгөөд хоёр миль урт, зарим газраа эгц гэжээ. Ижил зогсоолоос эхэлдэг тул C буруу. Ridge Loop горхи гатална гэж огт дурдаагүй тул B, зургаан долоо хоног хаагдах нь Ridge Loop биш, Cedar Falls Trail тул D буруу.",
+      "evidence": "This route is two miles longer and steeper in places"
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: All members\nFrom: The Loft Coworking\nSubject: Changes to our membership plans starting March 1\n\nDear members,\n\nStarting March 1, we are simplifying our plans:\n\n- Flex: 10 days per month for $120, now including two hours of meeting-room use each month.\n- Desk: your own reserved desk, available 24 hours a day, for $260 per month (up from $240). The price includes a locker.\n- The Evening plan will no longer be offered. Current Evening members will be moved to Flex but will keep paying their current price of $90 until June 30.\n\nYou do not need to do anything to keep your plan. If you would like to switch plans, please speak to the front desk before February 25.\n\nThank you for working with us,\nImani Clarke, Community Manager",
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "Why was the email sent?",
+      "options": [
+       "To invite members to a party at the coworking space",
+       "To announce that the coworking space is moving",
+       "To ask members to renew their contracts online",
+       "To explain changes to the membership options"
+      ],
+      "answer": 3,
+      "explanation": "Имэйлд 3-р сарын 1-ээс гишүүнчлэлийн төлөвлөгөөг хялбарчилж буйгаа мэдэгдээд, төлөвлөгөө тус бүрийн өөрчлөлтийг тайлбарлажээ. Төлөвлөгөөгөө хадгалахад юу ч хийх шаардлагагүй тул C буруу.",
+      "evidence": "Starting March 1, we are simplifying our plans"
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "inference",
+      "prompt": "What can be inferred about current Evening members?",
+      "options": [
+       "They must leave the coworking space by March 1.",
+       "They will pay $120 for Flex starting in March.",
+       "They may have to pay more after June 30.",
+       "They will each be given a reserved desk."
+      ],
+      "answer": 2,
+      "explanation": "Оройн төлөвлөгөөний гишүүдийг «Flex» руу шилжүүлэх ч 6-р сарын 30 хүртэл одоогийн 90 долларын үнээр төлүүлнэ гэжээ; тэгэхээр түүнээс хойш үнэ нь нэмэгдэж магадгүй. 3-р сараас 120 доллар төлөхгүй тул B буруу.",
+      "evidence": "will keep paying their current price of $90 until June 30"
+     },
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "detail",
+      "prompt": "According to the email, what is true about the Desk plan?",
+      "options": [
+       "It comes with a place to store things.",
+       "Its price will go down in March.",
+       "It can be used only during the day.",
+       "It includes ten days of use per month."
+      ],
+      "answer": 0,
+      "explanation": "«Desk» төлөвлөгөөний үнэд «a locker» буюу эд зүйл хадгалах шүүгээ багтана гэжээ. Үнэ 240-өөс 260 болж нэмэгдсэн тул B, 24 цаг ашиглах боломжтой тул C буруу; сард 10 өдөр бол «Flex».",
+      "evidence": "The price includes a locker."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "social_post",
+    "heading": "Read a post on a neighborhood message board.",
+    "text": "Linden Court Neighbors\nPosted by Haruto S., 5 hours ago\n\nBOOK SWAP this Saturday, 10:00 a.m. to noon, in the courtyard behind Building C! Bring up to five books you have finished with and take home the same number of \"new\" ones. All kinds of books are welcome, including children's books, but please no textbooks or magazines. Books left at the end will be donated to the school library on Pine Street. If it rains, we'll meet in the lobby of Building A instead.",
+    "questions": [
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "detail",
+      "prompt": "How many books can each person take home?",
+      "options": [
+       "Five, even if they bring none",
+       "Any number they would like to have",
+       "Only one book for each family",
+       "As many as they bring, up to five"
+      ],
+      "answer": 3,
+      "explanation": "Нийтлэлд таваас ихгүй ном авчирч, яг тэр тооны «шинэ» ном авч болно гэжээ. Ном авчраагүй хүн тав авах боломжгүй тул A буруу.",
+      "evidence": "Bring up to five books you have finished with and take home the same number"
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "detail",
+      "prompt": "What will happen to books that are left at the end of the swap?",
+      "options": [
+       "They will be returned to their owners.",
+       "They will be given to a school library.",
+       "They will be saved for the next swap.",
+       "They will be thrown away."
+      ],
+      "answer": 1,
+      "explanation": "Үлдсэн номыг Pine Street дээрх сургуулийн номын санд хандивлана гэжээ.",
+      "evidence": "Books left at the end will be donated to the school library on Pine Street."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "webpage",
+    "heading": "Read a web page.",
+    "text": "HALVERSON PLANETARIUM\nShows and Tickets\n\nShows (45 minutes each):\n- \"Journey to the Outer Planets\": 11:00 a.m. and 2:00 p.m.\n- \"Night Sky Tonight\" (a live talk by one of our astronomers): 4:00 p.m.\n- \"Little Stars\" (for children ages 3 to 6): 10:00 a.m., weekends only\n\nTickets: $12 adults; $8 children and seniors (65+). Children under 3 are free. Doors close when a show begins, and latecomers cannot enter.\n\nAccessibility:\n- Wheelchair spaces are available in the front row. Please request one when you buy your ticket.\n- Free headphones with audio description are available at the front desk.\n- The theater is dark during shows. Visitors who are uncomfortable in the dark may ask for a seat near an exit, where a small light stays on.",
+    "questions": [
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "detail",
+      "prompt": "Which show is led by a member of the planetarium's staff?",
+      "options": [
+       "Journey to the Outer Planets",
+       "Little Stars",
+       "Night Sky Tonight",
+       "The 11:00 a.m. show"
+      ],
+      "answer": 2,
+      "explanation": "«Night Sky Tonight» бол одон орон судлаачийн «a live talk» буюу шууд яриа гэжээ. 11:00 цагийн шоу бол «Journey to the Outer Planets» тул D буруу.",
+      "evidence": "\"Night Sky Tonight\" (a live talk by one of our astronomers): 4:00 p.m."
+     },
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "inference",
+      "prompt": "A family arrives at 2:05 p.m. for the 2:00 p.m. show. What will most likely happen?",
+      "options": [
+       "They will receive a discount on their tickets.",
+       "They will not be allowed into the theater.",
+       "They will be given seats in the front row.",
+       "They will be offered free headphones instead."
+      ],
+      "answer": 1,
+      "explanation": "Шоу эхлэхэд хаалга хаагдаж, хоцорсон хүнийг оруулахгүй гэжээ. Тиймээс 14:05-д ирсэн гэр бүл театрт орж чадахгүй.",
+      "evidence": "Doors close when a show begins, and latecomers cannot enter."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT mentioned as a service for visitors with special needs?",
+      "options": [
+       "A sign language interpreter",
+       "Spaces for wheelchairs",
+       "Headphones that describe the show",
+       "Seats close to a lit exit"
+      ],
+      "answer": 0,
+      "explanation": "Хүртээмжийн хэсэгт тэргэнцрийн байр, тайлбартай чихэвч, гэрэлтэй гарцын ойролцоох суудлыг дурдсан. Дохионы хэлний орчуулагчийн тухай бичээгүй."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "History",
+    "title": "From Bitter Drink to Candy Bar",
+    "paragraphs": [
+     "Long before it became a sweet treat, chocolate was a bitter drink. The cacao tree grows in the tropical forests of the Americas, and people in what is now Mexico and Central America were making drinks from its seeds thousands of years ago. The Maya and, later, the Aztecs ground the roasted seeds, mixed them with water and spices such as chili, and poured the liquid from cup to cup to create foam. The seeds were so valued that the Aztecs used them as money.",
+     "Spanish explorers brought cacao to Europe in the sixteenth century. Many Europeans at first found the drink too bitter, but once it was sweetened with sugar and flavored with cinnamon or vanilla, it became fashionable among the wealthy. Because both sugar and cacao had to be shipped across the ocean, it remained a luxury for a long time.",
+     "Chocolate as most people know it is the product of nineteenth-century inventions. In the 1820s, a Dutch chemist developed a press that removed most of the fat, called cocoa butter, from the ground seeds, leaving a powder that mixed easily with water. In the following decades, makers found that adding cocoa butter back to the powder produced a paste that could be shaped into solid bars. Toward the end of the century, Swiss makers added milk, creating the milder milk chocolate that is still popular today."
+    ],
+    "questions": [
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "factual",
+      "prompt": "According to the passage, how did the Maya and the Aztecs make their cacao drink foamy?",
+      "options": [
+       "By sweetening it with sugar and vanilla",
+       "By heating it until it began to boil",
+       "By mixing cocoa butter into the liquid",
+       "By pouring it from one cup to another"
+      ],
+      "answer": 3,
+      "explanation": "1-р догол мөрөнд майя, ацтекууд шингэнийг аяганаас аяга руу асгаж хөөс үүсгэдэг байсан гэжээ. Элсэн чихэр, ванилийг хожим европчууд нэмсэн тул A буруу.",
+      "evidence": "poured the liquid from cup to cup to create foam"
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "vocabulary",
+      "prompt": "The word \"fashionable\" in the passage is closest in meaning to",
+      "options": [
+       "popular",
+       "unusual",
+       "expensive",
+       "healthy"
+      ],
+      "answer": 0,
+      "explanation": "«fashionable» гэдэг нь моодонд орсон, олны дунд түгээмэл болсон гэсэн утгатай. Чихэрлэг болсны дараа уг ундаа баячуудын дунд түгээмэл болжээ. Үнэтэй байсан нь үнэн ч «expensive» гэдэг нь энэ үгийн утга биш.",
+      "evidence": "it became fashionable among the wealthy"
+     },
+     {
+      "id": "r33",
+      "number": 33,
+      "kind": "inference",
+      "prompt": "What can be inferred about chocolate in Europe before the nineteenth century?",
+      "options": [
+       "It was normally drunk without any sugar.",
+       "It was usually eaten in the form of solid bars.",
+       "Most ordinary people could not afford it.",
+       "It was made from cacao grown on European farms."
+      ],
+      "answer": 2,
+      "explanation": "2-р догол мөрөнд шоколадны ундаа баячуудын дунд түгээмэл болсон бөгөөд элсэн чихэр, какаог далай дамнан тээдэг байсан тул удаан хугацаанд тансаг зүйл хэвээр байсан гэжээ. Хатуу шоколад 19-р зуунд бий болсон тул B буруу.",
+      "evidence": "Because both sugar and cacao had to be shipped across the ocean, it remained a luxury for a long time."
+     },
+     {
+      "id": "r34",
+      "number": 34,
+      "kind": "purpose",
+      "prompt": "Why does the author mention that the Aztecs used cacao seeds as money?",
+      "options": [
+       "To explain how cacao was brought to Europe",
+       "To show how highly the seeds were valued",
+       "To suggest that chocolate was cheap in the Americas",
+       "To describe the way the seeds were roasted"
+      ],
+      "answer": 1,
+      "explanation": "«The seeds were so valued that…» гэсэн бүтэц нь үрийг ямар их үнэлдэг байсныг онцолж, жишээ болгон мөнгө болгон хэрэглэдэг байсныг дурдсан. Энэ нь какао хямд байсан гэсэн C-гийн эсрэг.",
+      "evidence": "The seeds were so valued that the Aztecs used them as money."
+     },
+     {
+      "id": "r35",
+      "number": 35,
+      "kind": "negative_factual",
+      "prompt": "All of the following are described as steps toward modern chocolate EXCEPT",
+      "options": [
+       "removing fat from the seeds to make a powder",
+       "shaping a paste of cocoa into solid bars",
+       "adding milk to create a milder taste",
+       "growing cacao trees on farms in Europe"
+      ],
+      "answer": 3,
+      "explanation": "3-р догол мөрөнд өөх тосыг шахаж нунтаг гаргах, зуурмагийг хатуу хавтан болгох, сүү нэмж зөөлөн амттай болгох гэсэн алхмыг дурджээ. Харин какаог далай дамнан тээдэг байсан бөгөөд Европт тариалсан тухай огт бичээгүй."
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "words",
+    "subject": "Geography",
+    "segments": [
+     "A map is a drawing that shows a place, such as a city or a country, as it would look from above. ",
+     {
+      "q": "l1"
+     },
+     " help ",
+     {
+      "q": "l2"
+     },
+     " find ",
+     {
+      "q": "l3"
+     },
+     " way ",
+     {
+      "q": "l4"
+     },
+     " new ",
+     {
+      "q": "l5"
+     },
+     ". Most maps have a key ",
+     {
+      "q": "l6"
+     },
+     " explains ",
+     {
+      "q": "l7"
+     },
+     " each ",
+     {
+      "q": "l8"
+     },
+     " means, ",
+     {
+      "q": "l9"
+     },
+     " a ",
+     {
+      "q": "l10"
+     },
+     " that shows distances. Today, many people use maps on their phones, which can also show where they are."
+    ],
+    "questions": [
+     {
+      "id": "l1",
+      "number": 36,
+      "prefix": "Ma",
+      "missing": 2,
+      "answer": "Maps",
+      "explanation": "Maps — газрын зургууд. Эхний өгүүлбэрт тодорхойлсон «map» үгийн олон тоо; өгүүлбэрийн эзэн."
+     },
+     {
+      "id": "l2",
+      "number": 37,
+      "prefix": "peo",
+      "missing": 3,
+      "answer": "people",
+      "explanation": "people — хүмүүс. «help people find» — хүмүүст олоход нь тусална."
+     },
+     {
+      "id": "l3",
+      "number": 38,
+      "prefix": "th",
+      "missing": 3,
+      "answer": "their",
+      "explanation": "their — тэдний. «find their way» — замаа олох гэсэн хэллэг."
+     },
+     {
+      "id": "l4",
+      "number": 39,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "in",
+      "explanation": "in — -д. «in new places» — шинэ газруудад."
+     },
+     {
+      "id": "l5",
+      "number": 40,
+      "prefix": "pla",
+      "missing": 3,
+      "answer": "places",
+      "explanation": "places — газрууд. «new» тэмдэг нэрийн дараах олон тооны нэр үг."
+     },
+     {
+      "id": "l6",
+      "number": 41,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "that",
+      "explanation": "that — холбоо үг. «a key that explains» — тэмдгүүдийг тайлбарладаг хэсэг (key)."
+     },
+     {
+      "id": "l7",
+      "number": 42,
+      "prefix": "wh",
+      "missing": 2,
+      "answer": "what",
+      "explanation": "what — юу. «what each symbol means» — тэмдэг бүр юу гэсэн утгатай болохыг."
+     },
+     {
+      "id": "l8",
+      "number": 43,
+      "prefix": "sym",
+      "missing": 3,
+      "answer": "symbol",
+      "explanation": "symbol — тэмдэг. Газрын зураг дээрх дүрс тэмдэг; «each»-ийн дараа ганц тоо."
+     },
+     {
+      "id": "l9",
+      "number": 44,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба. Газрын зургийн хоёр хэсгийг холбоно."
+     },
+     {
+      "id": "l10",
+      "number": 45,
+      "prefix": "sc",
+      "missing": 3,
+      "answer": "scale",
+      "explanation": "scale — масштаб. «a scale that shows distances» — зай харуулдаг масштаб."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "receipt",
+    "heading": "Read a receipt.",
+    "text": "KESTON ELECTRONICS\n85 Market Street\nApril 9, 4:12 p.m.\n\nWireless keyboard ........ $45.00\nUSB cable ................ $9.00\nSubtotal ................. $54.00\nTax ...................... $4.32\nTotal .................... $58.32\nPaid by credit card\n\nReturns: Unopened items may be returned within 30 days with this receipt.\nWarranty: The keyboard has a one-year warranty from the date of purchase. Please keep this receipt as proof of purchase.",
+    "questions": [
+     {
+      "id": "l11",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "Until when is the keyboard covered by the warranty?",
+      "options": [
+       "Until May 9 of the same year",
+       "For 30 days after it was bought",
+       "For two years after purchase",
+       "Until April 9 of the next year"
+      ],
+      "answer": 3,
+      "explanation": "Баримтад гар (keyboard) худалдан авсан өдрөөс хойш нэг жилийн баталгаатай гэжээ. 4-р сарын 9-нд авсан тул дараа жилийн 4-р сарын 9 хүртэл. 30 хоног бол буцаалтын хугацаа тул B буруу.",
+      "evidence": "The keyboard has a one-year warranty from the date of purchase."
+     },
+     {
+      "id": "l12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What can be inferred from the receipt?",
+      "options": [
+       "The customer paid for the items in cash.",
+       "The cable can be returned if it is unopened.",
+       "The keyboard cost more than $50.",
+       "The store did not charge any tax."
+      ],
+      "answer": 1,
+      "explanation": "Нээгээгүй барааг 30 хоногийн дотор баримттай буцааж болно гэжээ; кабель ч бас бараа тул савлагааг нь нээгээгүй бол буцааж болно. Кредит картаар төлсөн тул A буруу.",
+      "evidence": "Unopened items may be returned within 30 days with this receipt."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "instructions",
+    "heading": "Read a set of instructions.",
+    "text": "USING THE KITCHEN COFFEE MACHINE\n\n1. Check that the water tank is at least half full. If it is not, fill it with cold water from the sink.\n2. Place a cup under the spout.\n3. Press the button for the size you want: small, medium, or large.\n4. Wait until the light stops flashing before you remove your cup.\n\nPlease remember:\n- Empty the used coffee container when the red light comes on.\n- Milk is in the small fridge. Please put it back after use.\n- Clean the machine every Friday afternoon. The cleaning schedule is on the fridge door.\n\nQuestions? Ask Ana in the front office.",
+    "questions": [
+     {
+      "id": "l13",
+      "number": 48,
+      "kind": "detail",
+      "prompt": "What should a person do first?",
+      "options": [
+       "Clean the coffee machine",
+       "Take the milk out of the fridge",
+       "Make sure there is enough water",
+       "Wait for the red light to come on"
+      ],
+      "answer": 2,
+      "explanation": "1-р алхамд усны сав дор хаяж хагас дүүрэн эсэхийг шалгаж, дутуу бол хүйтэн усаар дүүргэ гэжээ. Машиныг баасан гарагт цэвэрлэдэг тул A буруу.",
+      "evidence": "Check that the water tank is at least half full."
+     },
+     {
+      "id": "l14",
+      "number": 49,
+      "kind": "detail",
+      "prompt": "When can a person take the cup away?",
+      "options": [
+       "After the light stops flashing",
+       "When the red light comes on",
+       "As soon as the button is pressed",
+       "When the water tank is full"
+      ],
+      "answer": 0,
+      "explanation": "4-р алхамд гэрэл анивчихаа болих хүртэл хүлээгээд аягаа ав гэжээ. Улаан гэрэл бол ашигласан кофены савыг хоослох дохио тул B буруу.",
+      "evidence": "Wait until the light stops flashing before you remove your cup."
+     },
+     {
+      "id": "l15",
+      "number": 50,
+      "kind": "detail",
+      "prompt": "Where is the cleaning schedule?",
+      "options": [
+       "In the front office",
+       "Next to the sink",
+       "Inside the small fridge",
+       "On the fridge door"
+      ],
+      "answer": 3,
+      "explanation": "Цэвэрлэгээний хуваарь хөргөгчийн хаалган дээр байгаа гэжээ. Хөргөгч дотор сүү байдаг тул C буруу.",
+      "evidence": "The cleaning schedule is on the fridge door."
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "words",
+    "subject": "Linguistics",
+    "segments": [
+     "A dialect is a variety of a language that is associated with a particular region or social group. Dialects ",
+     {
+      "q": "u1"
+     },
+     " differ ",
+     {
+      "q": "u2"
+     },
+     " pronunciation, ",
+     {
+      "q": "u3"
+     },
+     ", and ",
+     {
+      "q": "u4"
+     },
+     ", yet ",
+     {
+      "q": "u5"
+     },
+     " of ",
+     {
+      "q": "u6"
+     },
+     " dialects ",
+     {
+      "q": "u7"
+     },
+     " usually understand one another. Linguists stress that no ",
+     {
+      "q": "u8"
+     },
+     " is ",
+     {
+      "q": "u9"
+     },
+     " better ",
+     {
+      "q": "u10"
+     },
+     " another; the standard variety is simply the one linked to power and education. In fact, whether a variety counts as a dialect or as a separate language is often decided by politics rather than by linguistic differences."
+    ],
+    "questions": [
+     {
+      "id": "u1",
+      "number": 36,
+      "prefix": "m",
+      "missing": 2,
+      "answer": "may",
+      "explanation": "may — байж болох. «may differ» — ялгаатай байж болно; модаль үйл үг."
+     },
+     {
+      "id": "u2",
+      "number": 37,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "in",
+      "explanation": "in — -аараа. «differ in pronunciation» — дуудлагаараа ялгаатай байх."
+     },
+     {
+      "id": "u3",
+      "number": 38,
+      "prefix": "vocab",
+      "missing": 5,
+      "answer": "vocabulary",
+      "explanation": "vocabulary — үгсийн сан. Дуудлага, дүрмийн хамт жагсаасан хэлний бүрэлдэхүүн хэсэг."
+     },
+     {
+      "id": "u4",
+      "number": 39,
+      "prefix": "gra",
+      "missing": 4,
+      "answer": "grammar",
+      "explanation": "grammar — дүрэм, хэлзүй. Жагсаалтын сүүлийн зүйл."
+     },
+     {
+      "id": "u5",
+      "number": 40,
+      "prefix": "spea",
+      "missing": 4,
+      "answer": "speakers",
+      "explanation": "speakers — ярьдаг хүмүүс. «speakers of different dialects» — өөр өөр аялгаар ярьдаг хүмүүс."
+     },
+     {
+      "id": "u6",
+      "number": 41,
+      "prefix": "diff",
+      "missing": 5,
+      "answer": "different",
+      "explanation": "different — өөр өөр, ялгаатай. Аялгууд нь ялгаатай ч ярьдаг хүмүүс нь бие биенээ ойлгодог."
+     },
+     {
+      "id": "u7",
+      "number": 42,
+      "prefix": "c",
+      "missing": 2,
+      "answer": "can",
+      "explanation": "can — чадах. «can usually understand one another» — ихэвчлэн бие биенээ ойлгож чаддаг."
+     },
+     {
+      "id": "u8",
+      "number": 43,
+      "prefix": "dia",
+      "missing": 4,
+      "answer": "dialect",
+      "explanation": "dialect — аялга. «no dialect is…» — ямар ч аялга … биш; «no»-гийн дараа ганц тоо."
+     },
+     {
+      "id": "u9",
+      "number": 44,
+      "prefix": "inher",
+      "missing": 5,
+      "answer": "inherently",
+      "explanation": "inherently — угаасаа, мөн чанараараа. «inherently better» — угаасаа илүү."
+     },
+     {
+      "id": "u10",
+      "number": 45,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "than",
+      "explanation": "than — -аас. «better than another» — нөгөөгөөсөө илүү гэсэн харьцуулалт."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Biology",
+    "title": "Why Do We Yawn?",
+    "paragraphs": [
+     "Nearly everyone yawns, and so do many other animals, from fish to dogs; scans show that humans start yawning even before birth. Yet the purpose of yawning remains uncertain. A long-popular explanation held that people yawn to take in extra oxygen. When researchers tested this idea in the 1980s, however, they found that breathing air rich in oxygen did not make people yawn less, nor did air with extra carbon dioxide make them yawn more.",
+     "A more recent hypothesis proposes that yawning helps to cool the brain. A deep yawn stretches the jaw, which increases blood flow to the head, while the rush of air may carry away excess heat. In support of this view, people tend to yawn less when the surrounding air is hotter than the body, when a yawn could no longer cool anything, and studies have found that holding a cold pack to the forehead reduces yawning.",
+     "Any complete theory must also account for the odd fact that yawns are contagious. Seeing, hearing, or even reading about a yawn often triggers one. Such contagion is rare in very young children and is more common among friends and relatives than among strangers, which has led some researchers to link it to the ability to share others' feelings. Yawning, in other words, may serve more than one purpose."
+    ],
+    "questions": [
+     {
+      "id": "u11",
+      "number": 46,
+      "kind": "purpose",
+      "prompt": "Why does the author mention research from the 1980s?",
+      "options": [
+       "To show that yawning was first studied at that time",
+       "To support the idea that yawning adds oxygen to the blood",
+       "To explain why an older theory lost support",
+       "To describe how scans revealed yawning before birth"
+      ],
+      "answer": 2,
+      "explanation": "1-р догол мөрөнд хүчилтөрөгч авах гэсэн хуучин тайлбарыг 1980-аад оны туршилтаар шалгахад хүчилтөрөгч ихтэй агаар эвшээхийг багасгаагүй гэжээ. Тэгэхээр уг судалгаа хуучин онол яагаад дэмжлэгээ алдсныг харуулна; тайлбарыг дэмжээгүй тул B буруу.",
+      "evidence": "they found that breathing air rich in oxygen did not make people yawn less"
+     },
+     {
+      "id": "u12",
+      "number": 47,
+      "kind": "vocabulary",
+      "prompt": "The word \"triggers\" in the passage is closest in meaning to",
+      "options": [
+       "causes",
+       "prevents",
+       "follows",
+       "copies"
+      ],
+      "answer": 0,
+      "explanation": "«trigger» гэдэг нь ямар нэг зүйлийг өдөөх, үүсгэх гэсэн утгатай. Бусдын эвшээхийг харах, сонсох нь бидэнд эвшээх хүслийг үүсгэдэг тул «causes» тохирно.",
+      "evidence": "Seeing, hearing, or even reading about a yawn often triggers one."
+     },
+     {
+      "id": "u13",
+      "number": 48,
+      "kind": "inference",
+      "prompt": "According to the cooling hypothesis, why would people yawn less when the air is very hot?",
+      "options": [
+       "Hot air contains less oxygen than cool air does.",
+       "A yawn would bring in air that could not cool the brain.",
+       "The body produces more carbon dioxide in hot weather.",
+       "Blood stops flowing to the head when it is hot."
+      ],
+      "answer": 1,
+      "explanation": "2-р догол мөрөнд эвшээх нь агаараар дамжуулан тархийг хөргөдөг гэсэн таамаглалыг тайлбарлаад, агаар биеэс халуун үед «a yawn could no longer cool anything» гэжээ. Тэгэхээр ийм үед эвшээх нь тархийг хөргөхгүй тул бага эвшээнэ.",
+      "evidence": "when a yawn could no longer cool anything"
+     },
+     {
+      "id": "u14",
+      "number": 49,
+      "kind": "paragraph_relationship",
+      "prompt": "How does the third paragraph relate to the first two paragraphs?",
+      "options": [
+       "It provides further evidence for the oxygen theory.",
+       "It shows that the cooling theory has been disproved.",
+       "It describes the experiments mentioned in the first paragraph.",
+       "It raises a feature that any explanation still needs to address."
+      ],
+      "answer": 3,
+      "explanation": "3-р догол мөр «Any complete theory must also account for…» гэж эхэлж, эвшээх халдвартай байдаг гэсэн шинжийг онолууд тайлбарлах ёстойг онцолжээ. Хөргөх онолыг үгүйсгээгүй тул B буруу.",
+      "evidence": "Any complete theory must also account for the odd fact that yawns are contagious."
+     },
+     {
+      "id": "u15",
+      "number": 50,
+      "kind": "factual",
+      "prompt": "According to the passage, which of the following is true of contagious yawning?",
+      "options": [
+       "It is most common among strangers.",
+       "It happens only when people see a yawn.",
+       "It is uncommon in very young children.",
+       "It was first noticed in the 1980s."
+      ],
+      "answer": 2,
+      "explanation": "3-р догол мөрөнд халдварт эвшээх нь бага насны хүүхдэд ховор гэжээ. Танихгүй хүмүүсээс илүү найз, хамаатнуудын дунд түгээмэл тул A, сонсох, уншихад ч үүсдэг тул B буруу.",
+      "evidence": "Such contagion is rare in very young children"
+     }
+    ]
+   }
+  ]
+ }
+}

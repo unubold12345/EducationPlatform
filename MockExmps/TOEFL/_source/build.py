@@ -295,6 +295,32 @@ def check_keys(keys: list[str], where: str, rep: Report, low: float = 0.15, high
             rep.err(where, f"four identical keys in a row ({a})")
 
 
+def choice_items(tasks: list[dict]) -> list[dict]:
+    """The four-option items of a module: Choose a Response tasks and the questions of every other task."""
+    found = [t for t in tasks if t.get("type") == "choose_response"]
+    found += [q for t in tasks for q in t.get("questions", [])]
+    return [q for q in found if len(q.get("options", [])) == 4 and q.get("answer") in LETTERS]
+
+
+def check_rank_strategies(items: list[dict], where: str, rep: Report, limit: float = 0.36) -> None:
+    """A sitting must not reward a fixed length guess: "always pick the longest option", the 2nd longest, the 3rd or
+    the shortest (ties split) may each score at most `limit`. Added 2026-12-01 after mocks scored 60-71% that way."""
+    if not items:
+        return
+    share = [0.0] * 4
+    for item in items:
+        lengths = [len(o) for o in item["options"]]
+        key = lengths[LETTERS.index(item["answer"])]
+        above = sum(1 for n in lengths if n > key)
+        ties = sum(1 for n in lengths if n == key)
+        for rank in range(above, above + ties):
+            share[rank] += 1 / ties
+    names = ("longest", "2nd longest", "3rd longest", "shortest")
+    for name, value in zip(names, share):
+        if value / len(items) > limit:
+            rep.err(where, f"always picking the {name} option scores {value / len(items):.0%} (at most {limit:.0%}); re-length options")
+
+
 def build_tokens(item: dict) -> list[str]:
     return [t for t in [item.get("prefix", "")] + list(item.get("chips", [])) + [item.get("suffix", "")] if t]
 
@@ -468,6 +494,11 @@ def validate(form: dict, rep: Report) -> None:
     for accent in ("US", "UK", "AU"):
         if accents[accent] < 6:
             rep.err(f"{tag} listening", f"only {accents[accent]} parts use a {accent} voice (at least 6 required)")
+
+    for section in ("reading", "listening"):
+        for path in ("lower", "upper"):
+            sitting = choice_items(form[section].get("router", [])) + choice_items(form[section].get(path, []))
+            check_rank_strategies(sitting, f"{tag} {section} Module 1 + {path.title()}", rep)
 
     check_writing(form["writing"], f"{tag} writing", rep)
     check_speaking(form["speaking"], f"{tag} speaking", rep)

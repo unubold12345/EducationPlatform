@@ -195,7 +195,7 @@ Read aloud: "You are learning how to show new members around a fitness center. L
 
 1. The changing rooms are down the hall. *(beep, then 8 s of recording time)*
 2. Every member gets a free towel. *(beep, then 8 s of recording time)*
-3. The swimming pool is open from six in the morning until nine. *(beep, then 10 s of recording time)*
+3. The swimming pool is open from six in the morning until nine at night. *(beep, then 10 s of recording time)*
 4. You can book a fitness class online or on our phone app. *(beep, then 10 s of recording time)*
 5. Please wipe down each machine after you finish using it. *(beep, then 10 s of recording time)*
 6. If you'd like a personal training session, you can sign up with any of our coaches. *(beep, then 12 s of recording time)*

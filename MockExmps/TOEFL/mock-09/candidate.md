@@ -116,7 +116,7 @@ Read a chain of text messages.
 
 **27.** What does Idris say he will do?
 
-   - **A** Persuade their mother to change her plans
+   - **A** Ask their mother to visit Aunt Celia on Sunday
    - **B** Visit Aunt Celia on Saturday afternoon
    - **C** Buy bread on the way to the station
    - **D** Tell their mother when the train gets in
@@ -159,9 +159,9 @@ Read a train timetable.
 
 **30.** How can passengers avoid paying an extra $2?
 
-   - **A** By traveling on a Saturday or Sunday
+   - **A** By traveling on a weekend instead of a weekday
    - **B** By using a station machine before boarding
-   - **C** By choosing a train that is not an express
+   - **C** By choosing a train that is not an express service
    - **D** By reserving a seat in advance
 
 ### Read an Academic Passage (Questions 31-35)
@@ -195,7 +195,7 @@ Read an academic passage.
    - **A** To explain why workers were too tired to work on Mondays
    - **B** To show that factory owners also ran other businesses
    - **C** To give examples of how businesses gained from the free afternoon
-   - **D** To argue that leisure mattered more than work in Britain
+   - **D** To argue that leisure mattered more than work in early industrial Britain
 
 **34.** The word "scarce" in the passage is closest in meaning to
 
@@ -314,7 +314,7 @@ Read an academic passage.
 
    - **A** Why children's brains develop faster than adults' brains
    - **B** The brain's ability to change throughout life, and its limits
-   - **C** How taxi drivers in London are trained and licensed
+   - **C** How taxi drivers in London are trained and licensed over many years
    - **D** New treatments that repair damaged brain cells
 
 **47.** According to the passage, what did the study of taxi drivers find?
@@ -327,8 +327,8 @@ Read an academic passage.
 **48.** The word "overturned" in the passage is closest in meaning to
 
    - **A** disproved
-   - **B** supported
-   - **C** explained
+   - **B** strengthened
+   - **C** ignored
    - **D** delayed
 
 **49.** What can be inferred about a person who stops playing a musical instrument for many years?
@@ -363,14 +363,14 @@ Listen to the speaker. Choose the best response.
 
    - **A** I left it in my locker.
    - **B** Oh no. I'd better run back and check.
-   - **C** The lab report is due on Friday.
+   - **C** The lab report is due on Friday morning.
    - **D** No, I don't remember his name.
 
 **2.** *(recording)*
 
-   - **A** I'd like a room with a view.
+   - **A** I'd like a room with a view of the lake.
    - **B** By bus, most mornings.
-   - **C** Yes, I'd like that very much.
+   - **C** Yes, I'd like that very much, thank you.
    - **D** She's quiet, which suits me fine.
 
 **3.** *(recording)*
@@ -378,7 +378,7 @@ Listen to the speaker. Choose the best response.
    - **A** Someone burned toast in the kitchen, I heard.
    - **B** My alarm clock is on the shelf.
    - **C** I'm alarmed by the price, too.
-   - **D** The fire station is on Thornby Road.
+   - **D** The fire station is on Thornby Road, near the park.
 
 **4.** *(recording)*
 
@@ -392,18 +392,18 @@ Listen to the speaker. Choose the best response.
    - **A** Cut through the parking lot behind the gym.
    - **B** Every ten minutes or so.
    - **C** It's the tallest one on campus.
-   - **D** I'm studying civil engineering.
+   - **D** I'm studying civil engineering in my second year.
 
 **6.** *(recording)*
 
    - **A** It finished at five thirty.
-   - **B** I'm sure the reporter will call back.
-   - **C** Five copies should be enough.
+   - **B** I'm sure the reporter will call back soon.
+   - **C** Five copies should be enough for everyone.
    - **D** Would it help if I checked the figures?
 
 **7.** *(recording)*
 
-   - **A** The ride is forty minutes long.
+   - **A** The ride is about forty minutes long from here.
    - **B** There's roadwork on the bridge, apparently.
    - **C** I usually take the number six.
    - **D** It's been a long day for me, too.
@@ -411,7 +411,7 @@ Listen to the speaker. Choose the best response.
 **8.** *(recording)*
 
    - **A** I cut my hand on it last week.
-   - **B** The keys are on the kitchen table.
+   - **B** The keys are on the kitchen table by the door.
    - **C** There's a hardware store two streets down.
    - **D** Yes, it was cut by ten percent.
 
@@ -427,7 +427,7 @@ Listen to the speaker. Choose the best response.
    - **A** Better than usual. We ran out of chairs.
    - **B** It turned out to be a comedy.
    - **C** Turn left just after the cinema.
-   - **D** It starts at eight every Tuesday.
+   - **D** It starts at eight every Tuesday and Thursday.
 
 **11.** *(recording)*
 
@@ -438,9 +438,9 @@ Listen to the speaker. Choose the best response.
 
 **12.** *(recording)*
 
-   - **A** Don't worry, it isn't broken.
+   - **A** Don't worry, it isn't broken. I already checked.
    - **B** Let's go for a walk and clear our heads.
-   - **C** I studied there for two years.
+   - **C** I studied there for two years before I moved.
    - **D** It could use a new battery.
 
 ### Listen to a Conversation (Questions 13-14)
@@ -450,9 +450,9 @@ Listen to the speaker. Choose the best response.
 **13.** Why has the woman's permit not arrived?
 
    - **A** She has not paid for it yet.
-   - **B** The office has run out of permits.
+   - **B** The office has run out of parking permits.
    - **C** It was sent to her previous address.
-   - **D** She ordered it only this morning.
+   - **D** She ordered it online only this morning.
 
 **14.** What does the man say the woman must do herself?
 
@@ -467,16 +467,16 @@ Listen to the speaker. Choose the best response.
 
 **15.** Why does the man not like the idea of a pen?
 
-   - **A** It would cost too much for the class.
+   - **A** It would cost too much money for the class.
    - **B** The teacher probably has many already.
    - **C** The teacher never writes by hand.
-   - **D** Another class has already bought one.
+   - **D** Another class has already bought one for him.
 
 **16.** What will the woman probably do next?
 
-   - **A** Visit her cousin's print shop
-   - **B** Buy a fountain pen
-   - **C** Send an email to the teacher
+   - **A** Visit her cousin's print shop to order the book
+   - **B** Buy a fountain pen for the teacher
+   - **C** Send an email to the teacher about the gift
    - **D** Contact the rest of their class
 
 ### Listen to a Conversation (Questions 17-18)
@@ -512,8 +512,8 @@ Listen to the speaker. Choose the best response.
 
    - **A** She thinks the suit is of poor quality.
    - **B** She will finish the job faster than she usually does.
-   - **C** She will charge extra for quick service.
-   - **D** She wants the man to buy a new jacket.
+   - **C** She will charge extra because the job has to be done quickly.
+   - **D** She wants the man to buy a new jacket in a smaller size.
 
 ### Listen to an Announcement (Questions 21-22)
 
@@ -529,7 +529,7 @@ Listen to the speaker. Choose the best response.
 **22.** What does the speaker say about taking photographs?
 
    - **A** It is allowed if the flash is turned off.
-   - **B** It is permitted only during the intermission.
+   - **B** It is permitted only from the back of the hall.
    - **C** It will be possible in the lobby after the show.
    - **D** It must be approved by an usher.
 
@@ -539,9 +539,9 @@ Listen to the speaker. Choose the best response.
 
 **23.** What is the professor mainly talking about?
 
-   - **A** The results of last year's final evaluation
+   - **A** The results of last year's final evaluation of the course
    - **B** A change to the date of the midterm exam
-   - **C** A new rule about emailing the professor
+   - **C** A new rule about emailing the professor outside office hours
    - **D** A chance to comment on the course while it is running
 
 **24.** Why does the professor mention worked examples?
@@ -597,8 +597,8 @@ Listen to the speaker. Choose the best response.
 **30.** According to the professor, what is the left-digit effect?
 
    - **A** People judge a price mainly by its first number.
-   - **B** People remember the last number of a price best.
-   - **C** People read prices more slowly than words.
+   - **B** People remember the last number in a price most easily.
+   - **C** People read prices more slowly than they read words.
    - **D** People prefer prices that have fewer digits.
 
 **31.** Why does the professor mention a price change from $3.60 to $3.59?
@@ -636,7 +636,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** Of course. What size do you need?
    - **B** Yes, I tried very hard.
-   - **C** They are forty dollars.
+   - **C** They are only forty dollars this week.
    - **D** No, I walk to school.
 
 **35.** *(recording)*
@@ -651,12 +651,12 @@ Listen to the speaker. Choose the best response.
    - **A** She is forty-five.
    - **B** Good idea. I'll buy the eggs.
    - **C** The cake was delicious.
-   - **D** He bakes bread every day.
+   - **D** He bakes bread every day at home.
 
 **37.** *(recording)*
 
    - **A** In the top drawer of my desk.
-   - **B** They cost three dollars.
+   - **B** They cost three dollars at the shop.
    - **C** I cut the paper already.
    - **D** Yes, you can keep them.
 
@@ -688,7 +688,7 @@ Listen to the speaker. Choose the best response.
 **41.** What will the students do next?
 
    - **A** Eat in the cafeteria
-   - **B** Go home to get a book
+   - **B** Go home to get his book
    - **C** Visit their teacher
    - **D** Do homework in the library
 
@@ -701,7 +701,7 @@ Listen to the speaker. Choose the best response.
    - **A** A new bakery in the store
    - **B** Special prices on some food today
    - **C** A change in opening hours
-   - **D** Free drinks for shoppers
+   - **D** Free drinks for shoppers today
 
 **43.** What do shoppers get if they buy two bags of oranges?
 
@@ -743,7 +743,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** At nine o'clock
    - **B** At nine fifteen
-   - **C** At ten o'clock
+   - **C** At ten
    - **D** At nine ten
 
 ## Listening Module 2 - Upper
@@ -765,7 +765,7 @@ Listen to the speaker. Choose the best response.
 
 **34.** *(recording)*
 
-   - **A** I picked it up on Monday, actually.
+   - **A** I picked it up from the office on Monday, actually.
    - **B** Thanks, that's a weight off my mind.
    - **C** It was the best week of the whole term.
    - **D** Sorry, I had no idea you were so snowed under.
@@ -775,7 +775,7 @@ Listen to the speaker. Choose the best response.
    - **A** They are steep. Have you looked into the department grant?
    - **B** My heart races before every exam, too.
    - **C** Then I'm glad you signed up in time.
-   - **D** The lab is free on Wednesday afternoons.
+   - **D** The lab is free on Wednesday afternoons, when nobody has booked it.
 
 ### Listen to a Conversation (Questions 36-37)
 
@@ -811,7 +811,7 @@ Listen to the speaker. Choose the best response.
    - **A** They will have to pay a late fee.
    - **B** Their format check will be refused.
    - **C** They may run out of time for corrections.
-   - **D** They can ask for a short extension.
+   - **D** They can ask for a short extension if needed.
 
 ### Listen to an Academic Talk (Questions 40-43)
 
@@ -840,9 +840,9 @@ Listen to the speaker. Choose the best response.
 
 **43.** Why does the professor mention wind and trees?
 
-   - **A** To explain how gas moves around a black hole
+   - **A** To explain how gas moves around a black hole before falling in
    - **B** To illustrate how an unseen thing is known by its effects
-   - **C** To describe the conditions needed for observation
+   - **C** To describe the weather conditions needed for observing the sky
    - **D** To suggest that black holes are common in nature
 
 ### Listen to an Academic Talk (Questions 44-47)

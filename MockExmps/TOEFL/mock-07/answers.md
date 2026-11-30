@@ -42,7 +42,7 @@
 
 **29. B** (detail) The fee 'is not charged if you sign up for twelve months'. A student ID gives 10% off the monthly price, not the fee.
 
-**30. A** (negative) Premium lists the pool, unlimited group classes and a free locker. Personal training is not offered in any plan.
+**30. A** (negative) Premium lists the pool, unlimited group classes and a free locker. Personal training is not mentioned for any plan.
 
 **31. C** (main idea) Paragraphs 1 and 2 explain what a habit is and how repetition builds it; paragraph 3 explains why habits 'are hard to break by willpower alone'.
 

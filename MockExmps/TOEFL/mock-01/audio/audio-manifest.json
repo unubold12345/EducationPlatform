@@ -1,7 +1,7 @@
 {
   "form": 1,
   "id": "toefl-ibt-01",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -149,11 +149,11 @@
   "timing": {
     "router": {
       "recordings": 20,
-      "speechSeconds": 408.19,
+      "speechSeconds": 410.1,
       "pauseSeconds": 740,
-      "totalSeconds": 1148.19,
+      "totalSeconds": 1150.1,
       "blueprintMinutes": 18,
-      "ratioToBlueprint": 1.063
+      "ratioToBlueprint": 1.065
     },
     "lower": {
       "recordings": 11,
@@ -904,29 +904,29 @@
           "voice": "bf_emma"
         }
       },
-      "seconds": 40.569,
-      "pcmSeconds": 40.569,
+      "seconds": 42.477,
+      "pcmSeconds": 42.477,
       "pauseAfterSeconds": 50,
-      "bytes": 325350,
-      "sha256": "fee7d5101dcbabceff73de6647bae720e707b0722428508650865f6fb56e70bd",
-      "sourceSha256": "fd50b3753ab72e520b7d28f6a5788ea5ee420e0de1e9b60f5095a0668f5b290d",
-      "fingerprint": "227bc2b05a800172c2ea169142c6deb53ebc07eb1454cc746ad136466e2e5d1e",
-      "revision": 1,
-      "gain": 1.0204,
+      "bytes": 340518,
+      "sha256": "9e10605b845a22800a6d0afe014bcd4025216618aee892b98ad405bcbb10e471",
+      "sourceSha256": "51fb148297ffe55025195ca411ca9687c5b371e29bf47a2f6fab28aea92bf6cd",
+      "fingerprint": "e680f9cf3966527f3c51917e696a90cf684fda6a4f8ef6e8946eb57696e21d54",
+      "revision": 2,
+      "gain": 1.0265,
       "segments": [
         {
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
           "start": 0.3,
-          "seconds": 5.376,
-          "text": "Hi. I dropped my phone yesterday, and now the screen doesn't respond when I touch it."
+          "seconds": 7.283,
+          "text": "Hi. Since yesterday, the screen on my phone doesn't respond when I touch it. I haven't dropped it or anything."
         },
         {
           "speaker": "Woman",
           "code": "F-UK",
           "voice": "bf_emma",
-          "start": 6.176,
+          "start": 8.083,
           "seconds": 7.271,
           "text": "Let me take a look. Hmm, the glass isn't cracked, so it's probably the layer underneath. We'd have to replace the whole screen."
         },
@@ -934,7 +934,7 @@
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 13.947,
+          "start": 15.854,
           "seconds": 1.621,
           "text": "How much would that cost?"
         },
@@ -942,7 +942,7 @@
           "speaker": "Woman",
           "code": "F-UK",
           "voice": "bf_emma",
-          "start": 16.068,
+          "start": 17.975,
           "seconds": 4.254,
           "text": "For this model, a hundred and twenty dollars. It takes about two hours."
         },
@@ -950,7 +950,7 @@
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 20.822,
+          "start": 22.729,
           "seconds": 4.766,
           "text": "Oh. That's more than I expected. I only paid two hundred for the phone."
         },
@@ -958,7 +958,7 @@
           "speaker": "Woman",
           "code": "F-UK",
           "voice": "bf_emma",
-          "start": 26.088,
+          "start": 27.995,
           "seconds": 7.548,
           "text": "I understand. Is it still under warranty? If you bought it less than a year ago, the manufacturer might cover the repair."
         },
@@ -966,7 +966,7 @@
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 34.136,
+          "start": 36.043,
           "seconds": 3.072,
           "text": "I got it in March, so that's only eight months."
         },
@@ -974,7 +974,7 @@
           "speaker": "Woman",
           "code": "F-UK",
           "voice": "bf_emma",
-          "start": 37.708,
+          "start": 39.615,
           "seconds": 2.261,
           "text": "Then I'd call them before you pay us anything."
         }

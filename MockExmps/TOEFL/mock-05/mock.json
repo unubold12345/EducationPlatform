@@ -91,7 +91,7 @@
             "options": [
               "To find the owner of some forgotten food",
               "To announce a weekly clean-out of the refrigerator",
-              "To complain that some of his food has been taken",
+              "To complain that some of his food has been taken by others",
               "To tell residents that the refrigerator will be replaced"
             ],
             "answer": "B",
@@ -104,7 +104,7 @@
             "options": [
               "Keep their food in the drawer under the microwave",
               "Take all of their food out by Friday evening",
-              "Let him know which containers belong to them",
+              "Tell him which containers belong to them",
               "Put a name and a date on their food"
             ],
             "answer": "D",
@@ -151,7 +151,7 @@
             "options": [
               "Ms. Carvalho must collect it from a store.",
               "Ms. Carvalho will not be charged extra for it.",
-              "It will be delivered the day before the visit.",
+              "It will be delivered before the visit.",
               "It has to be returned after one year."
             ],
             "answer": "B",
@@ -184,7 +184,7 @@
             "q": "What can be inferred about the tickets?",
             "options": [
               "Kenji will lose money on them.",
-              "They must be collected at the arena.",
+              "They must be picked up in person.",
               "Kenji prefers to sell them one at a time.",
               "They are for seats in different rows."
             ],
@@ -220,7 +220,7 @@
               "Only a limited number of people can take part.",
               "It is open only to student filmmakers.",
               "It is covered by the weekend pass.",
-              "It will be taught by the festival's directors."
+              "It will be taught by the festival directors."
             ],
             "answer": "A",
             "kind": "inference",
@@ -353,10 +353,10 @@
           {
             "q": "Why does Farid write to Lucia?",
             "options": [
-              "To ask her where the flower shop is",
+              "To ask where the flower shop is",
               "To say that he missed his train",
               "To tell her about a new arrival time",
-              "To thank her for carrying his suitcase"
+              "To thank her for carrying his bag"
             ],
             "answer": "C",
             "kind": "purpose",
@@ -537,7 +537,7 @@
         "prompt": "Is the chemistry lab open on Saturdays?",
         "options": [
           "It's on the third floor.",
-          "Yes, I opened it for you.",
+          "Yes, I opened it for you earlier.",
           "Only in the morning, I think.",
           "I took chemistry in my first year."
         ],
@@ -551,8 +551,8 @@
         "prompt": "Could you lend me a pen for a moment?",
         "options": [
           "Sure. Here, take this one.",
-          "It ended just a moment ago.",
-          "I can't open it either.",
+          "The class ended just a moment ago.",
+          "I can't open the door either.",
           "No, I didn't land there."
         ],
         "answer": "A",
@@ -594,7 +594,7 @@
         "options": [
           "Let me try. Sometimes it sticks.",
           "Yes, it's quite close to the door.",
-          "The shop closes at nine.",
+          "The shop closes at nine on Sundays.",
           "I got it at the window."
         ],
         "answer": "A",
@@ -608,7 +608,7 @@
         "options": [
           "I saved the file already.",
           "It's a lecture on climate change.",
-          "No, the seats were all blue.",
+          "No, the seats there were all blue.",
           "Please do. I may be a bit late."
         ],
         "answer": "D",
@@ -621,7 +621,7 @@
         "prompt": "Why is the cafeteria so crowded today?",
         "options": [
           "It's across from the gym.",
-          "Because I wasn't hungry.",
+          "Because I wasn't hungry this morning.",
           "There's a conference on campus.",
           "Yes, the crowd was extremely loud."
         ],
@@ -637,7 +637,7 @@
           "The lab is closed on Fridays.",
           "Just once, at the welcome event.",
           "No, I haven't finished the report.",
-          "Yes, I'll meet you at the lab."
+          "Yes, I'll meet you at the lab later."
         ],
         "answer": "B",
         "why": "The tag question checks whether they have met. B confirms it without saying 'yes'.",
@@ -665,7 +665,7 @@
           "Sure. Is seven all right?",
           "They're in my other backpack.",
           "It's over on the left.",
-          "I went there last night."
+          "I went over there last night."
         ],
         "answer": "A",
         "why": "'How about...?' is a suggestion to study together. A accepts and proposes a time.",
@@ -676,9 +676,9 @@
         "voice": "F-UK",
         "prompt": "I can't believe how much the textbook costs.",
         "options": [
-          "It costs less to travel by coach.",
+          "It usually costs less to travel by coach.",
           "Tell me about it. I got mine used.",
-          "Yes, I believe it's in the library.",
+          "Yes, I believe it's in the main library.",
           "The text arrived this morning."
         ],
         "answer": "B",
@@ -690,10 +690,10 @@
         "voice": "M-AU",
         "prompt": "Are you presenting first, or is Dana?",
         "options": [
-          "Yes, it's my very first time.",
-          "It was a present from Dana.",
+          "Yes, it's the first time.",
+          "It's a present from Dana.",
           "She is. I'm right after her.",
-          "The first slide is missing."
+          "The first slide is blank."
         ],
         "answer": "C",
         "why": "An either/or question needs a choice, not 'yes'. C says Dana goes first.",
@@ -1069,8 +1069,8 @@
           {
             "q": "According to the professor, what happens when water vapor turns into liquid?",
             "options": [
-              "The air becomes drier.",
-              "The ocean cools down.",
+              "The wind slows down.",
+              "The sea cools down.",
               "Heat is released.",
               "The storm stops rising."
             ],
@@ -1174,7 +1174,7 @@
         "voice": "F-UK",
         "prompt": "Excuse me, where is the computer room?",
         "options": [
-          "At nine o'clock.",
+          "At nine o'clock every morning.",
           "Next to the main office.",
           "Yes, I have a new computer.",
           "It's very fast."
@@ -1203,8 +1203,8 @@
         "prompt": "Can you help me move this table to the window?",
         "options": [
           "Sure. Let me take this end.",
-          "It's made of very dark wood.",
-          "I moved here in May.",
+          "It's made of a very dark wood.",
+          "I moved here in May last year.",
           "Yes, it's a table."
         ],
         "answer": "A",
@@ -1230,9 +1230,9 @@
         "voice": "F-US",
         "prompt": "Happy birthday, Ana! This is for you.",
         "options": [
-          "Yes, I can do it for you.",
+          "Yes, I can do it for you tomorrow.",
           "Oh, thank you! That's so kind.",
-          "I'm twenty years old this year.",
+          "I'm twenty-one years old this year.",
           "Yes, it's my bag."
         ],
         "answer": "B",
@@ -1247,7 +1247,7 @@
           "No, it stopped an hour ago.",
           "I like the rain.",
           "It's just outside the front door.",
-          "My coat is in the car."
+          "My coat is in the car outside."
         ],
         "answer": "A",
         "why": "A yes/no question about the weather now. Only A answers it; D is about a coat, not the rain.",
@@ -1258,7 +1258,7 @@
         "voice": "F-UK",
         "prompt": "Who teaches your art class on Mondays?",
         "options": [
-          "In Room 5.",
+          "In Room 5, on the second floor.",
           "Art is my favorite subject.",
           "For two years.",
           "Mr. Banerjee. He's great."
@@ -1447,7 +1447,7 @@
         "prompt": "I don't suppose you'd be up for proofreading my cover letter tonight?",
         "options": [
           "No, I suppose the cover is torn.",
-          "The letter came by post yesterday.",
+          "The letter arrived yesterday.",
           "Send it over. I'm free after nine.",
           "Yes, I was up all night reading."
         ],
@@ -1475,7 +1475,7 @@
         "prompt": "You'd think they'd have fixed the heating in this library by now.",
         "options": [
           "I think they fixed the price last week.",
-          "The library opens at eight, I think.",
+          "The library opens at eight every day, I think.",
           "Yes, I'll have it fixed by now.",
           "I know. I've kept my coat on all day."
         ],
@@ -1534,7 +1534,7 @@
             "options": [
               "It would take more time than they have.",
               "It would reward Dmitri for doing nothing.",
-              "It would improve the quality of the report.",
+              "It would make the report much better.",
               "It would annoy their professor."
             ],
             "answer": "B",
@@ -1545,7 +1545,7 @@
           {
             "q": "What does the man mean when he says he would rather not \"go over his head\"?",
             "options": [
-              "He thinks the report is far too difficult for Dmitri.",
+              "He thinks the report is too hard for Dmitri.",
               "He wants to avoid missing the Friday deadline.",
               "He refuses to do any of Dmitri's work.",
               "He prefers to talk to Dmitri before the professor."
@@ -1568,7 +1568,7 @@
             "options": [
               "To explain a new way of applying for scholarships",
               "To announce a new scholarship for next year",
-              "To warn students that the deadline has been moved",
+              "To warn students that the deadline has changed",
               "To describe how to write a personal statement"
             ],
             "answer": "A",
@@ -1800,24 +1800,23 @@
       },
       {
         "context": "I don't have a car to get to the airport.",
-        "answer": "You can take the shuttle from the student center.",
+        "answer": "You can catch the shuttle from the student center.",
         "chips": [
-          "you",
-          "can take",
+          "can catch",
           "the shuttle",
           "from",
           "the student",
           "center"
         ],
         "focus": "modal",
+        "prefix": "You",
         "number": 5,
         "display": [
-          "the shuttle",
           "from",
-          "you",
-          "center",
           "the student",
-          "can take"
+          "can catch",
+          "center",
+          "the shuttle"
         ]
       },
       {
@@ -1996,7 +1995,7 @@
         {
           "kind": "opinion",
           "q": "Here is my last question. Do you think every school should require students to learn a musical instrument? Why or why not?",
-          "model": "I think schools should give every student the chance to learn an instrument, but I would not make it a requirement for many years. Learning an instrument teaches patience, because you improve only through regular practice, and playing in a group teaches students to listen to each other. For those reasons, one or two years of lessons in primary school would be valuable for everyone. After that, students should be free to choose. If teenagers are forced to continue with an instrument they dislike, the lessons become a punishment, and that time could be spent on art, sports, or another skill."
+          "model": "I think schools should give every student the chance to learn an instrument, but I would only make it a requirement for a short time. Learning an instrument teaches patience, because you improve only through regular practice, and playing in a group teaches students to listen to each other. For those reasons, one or two years of lessons in primary school would be valuable for everyone. After that, students should be free to choose. If teenagers are forced to continue with an instrument they dislike, the lessons become a punishment, and that time could be spent on art, sports, or another skill."
         }
       ]
     }

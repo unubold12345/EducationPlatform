@@ -1,0 +1,470 @@
+{
+ "id": "academic-07",
+ "topic": "Гүүр, архив, дүрэм",
+ "level": "Band 7+",
+ "summary": "Гүүрний урт улирлаар өөрчлөгдөх нь, дуусаагүй гэрэл зургийн үнэ цэнэ, онцгой тохиолдол дүрмийг ойлгомжтой болгох нь.",
+ "passages": [
+  {
+   "title": "How a bridge remembers summer",
+   "paragraphs": [
+    "Drivers crossing the Mardon bridge hardly notice that the roadway is interrupted at each end. The interruptions accommodate changes in the length of the span. Steel expands on warm days and contracts when it cools, so a deck rigidly attached at both ends can exert large forces on its supports. A movable joint allows the deck to change length without pushing continuously against the end structure. As the bridge ages, the joint also becomes a site where debris accumulates and water enters. Records of the widths of its gaps therefore reflect the condition of the structure as well as some aspects of local weather.",
+    "A first attempt to use the records treated the width of the joint as an indirect measure of air temperature. On many days the expected relationship was clear. Yet the same temperature could be associated with different readings in the morning and the evening. The deck was warmed primarily from above, and its thicker parts took longer to respond than the air. Even in the afternoon a sensor in direct sunlight could give a poor indication of the temperature of the whole deck. Engineers added measurements below the surface. They found that the combination of those temperatures gave a clearer account of movement than a record from any one place.",
+    "The group distinguished delays after a change in weather from irregular motion as the deck warmed. At one end a measuring device recorded almost no change through a period of gradual heating. The gap then narrowed suddenly. An inspection showed fine gravel lodged between two sliding surfaces. The obstruction allowed force to build up before movement took place. Cleaning it out restored more gradual movement, although the measuring device had needed no repair. It was important to retain the irregular sequence in the archive. A later engineer might use it to identify a similar obstruction rather than mistake the interval of steady readings for stable weather.",
+    "Another difficulty came from a change in traffic. Heavy vehicles passing close together could briefly depress the centre of the span, causing a tiny movement at the joint. The research team collected readings often enough to distinguish these quick effects from changes that took hours. One alternative was to average readings over an hour. That removed most short traffic effects but could conceal sudden movement after sticking. Instead, the investigators retained summaries at two intervals and linked sharp departures to a nearby vehicle counter. They could then decide which events warranted inspection without assuming that every abrupt change had the same cause. The team also avoided comparing its summaries as if the instruments had been running for precisely the same periods. A temporary interruption after an electrical repair removed much of the record from a busy afternoon. It would have been easy to call the next day more eventful simply because more of it had been observed. Reporting the extent of coverage helped prevent a repaired instrument from appearing to reveal a new mechanical trend.",
+    "The weather signal itself also had value. A record from an open site nearby gave the town its usual reference for heat. The bridge sometimes stayed warm well after that site cooled, especially following a day with strong sunlight. Engineers deciding when to carry out repairs needed to know how the deck behaved during those hours. A joint installed when the span was unusually long could be given insufficient allowance for movement in the opposite direction. Staff began writing brief accounts of conditions during installation so that later readings could be compared against a more informative initial state.",
+    "The experience changed how the bridge authority wrote requirements for its instruments. It had previously asked for reliable values at regular intervals. It added a requirement to document events that could interrupt the ordinary relationship between temperature and movement. The resulting archive includes cleaning, traffic changes and sensor replacements. Keeping a history of the measuring system helps engineers decide whether a change belongs to the bridge itself or to the conditions of observation.",
+    "There is scope for more precise prediction, but the authority remains careful about what the data can establish. An increase in unusual readings can justify looking for a problem. Evidence from a gap alone cannot establish that an entire span needs replacement. Its value is greatest when a known local mechanism connects what was recorded to a broader question for the inspection team."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "The importance of the span’s state when work is done",
+      "How heavy traffic permanently distorts the deck",
+      "Recording the circumstances in which measurements are made",
+      "Stored force and the usefulness of an unusual record",
+      "A component that responds to heat and accumulates debris",
+      "When a warning sign supports further enquiry",
+      "A plan to reconstruct historical air temperatures",
+      "Distinguishing influences that act over different timescales",
+      "The limits of using temperatures from single locations"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 4,
+       "explanation": "A догол мөрт гүүрний холбоос халуунд тэлж, хүйтэнд агших тавцанг зөөлөн зөвшөөрдөг бөгөөд хөгширөхөд хог шороо хуримтлагдаж, ус нэвтэрдэг газар болно гэж хоёр талыг нь тайлбарласан.",
+       "evidence": "As the bridge ages, the joint also becomes a site where debris accumulates and water enters."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 8,
+       "explanation": "B догол мөрт нэг цэгийн температур, тэр дундаа нарны шууд тусгалтай мэдрэгч тавцангийн температурыг муу илэрхийлдэг тул хэд хэдэн газрын хэмжилтийг нэгтгэсэн нь илүү тодорхой байсан.",
+       "evidence": "They found that the combination of those temperatures gave a clearer account of movement than a record from any one place."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 3,
+       "explanation": "C догол мөрт хайрга гулсах гадаргуунд гацаж хүч хуримтлагдаж байгаад гэнэт хөдөлсөн бөгөөд ийм ердийн бус бүртгэл нь саад тотгорыг дараа танихад хэрэг болно.",
+       "evidence": "The obstruction allowed force to build up before movement took place."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 7,
+       "explanation": "D догол мөрт ачааны машины богино нөлөө ба цагаар хэмжигдэх өөрчлөлтийг ялгахын тулд хэмжилтийг олон удаа авч, хоёр интервалын дүгнэлт хадгалсан.",
+       "evidence": "The research team collected readings often enough to distinguish these quick effects from changes that took hours."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 0,
+       "explanation": "E догол мөрт гүүр урт байх үед суулгасан холбоос эсрэг чиглэлийн хөдөлгөөнд хангалтгүй зай үлдээж болох тул суулгах үеийн байдлыг тэмдэглэж эхэлсэн.",
+       "evidence": "A joint installed when the span was unusually long could be given insufficient allowance for movement in the opposite direction."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 2,
+       "explanation": "F догол мөрт хэмжих системийн түүх, жишээ нь цэвэрлэгээ, замын хөдөлгөөний өөрчлөлт, мэдрэгч солилтыг хадгалах нь өөрчлөлт гүүрнээс уу, ажиглалтын нөхцөлөөс үү гэдгийг ялгахад тусална.",
+       "evidence": "Keeping a history of the measuring system helps engineers decide whether a change belongs to the bridge itself or to the conditions of observation."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph G",
+       "answer": 5,
+       "explanation": "G догол мөрт ердийн бус заалт ихсэх нь асуудал хайх үндэслэл болох боловч нэг цоорхойн мэдээллээр бүхэл тавцанг солих шийдвэр гаргаж болохгүй гэжээ.",
+       "evidence": "An increase in unusual readings can justify looking for a problem."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the sentences.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Fine ______ discovered between sliding surfaces explained an abrupt narrowing of the gap.",
+       "answers": [
+        "gravel"
+       ],
+       "explanation": "C догол мөрт шалгалтаар хоёр гулсах гадаргуугийн хооронд бага зэргийн хайрга шигдсэн байсныг олсон бөгөөд энэ нь завсар гэнэт нарийссаныг тайлбарлав.",
+       "evidence": "An inspection showed fine gravel lodged between two sliding surfaces."
+      },
+      {
+       "kind": "gap",
+       "prompt": "The team matched sudden changes to readings from a nearby ______.",
+       "answers": [
+        "vehicle counter",
+        "counter"
+       ],
+       "explanation": "D догол мөрт гэнэтийн өөрчлөлтийг ойролцоох «vehicle counter» буюу тээврийн хэрэгслийн тоолуурын өгөгдөлтэй холбосон гэж бичсэн. Хариулт нь vehicle counter.",
+       "evidence": "linked sharp departures to a nearby vehicle counter"
+      },
+      {
+       "kind": "gap",
+       "prompt": "After days of strong ______, the bridge sometimes retained heat longer than the reference site.",
+       "answers": [
+        "sunlight"
+       ],
+       "explanation": "E догол мөрт гүүр нарны хүчтэй гэрэлтэй өдрийн дараа ойролцоох нээлттэй станцаас хамаагүй удаан дулаан хэвээр байдаг гэжээ. Хариулт нь sunlight.",
+       "evidence": "The bridge sometimes stayed warm well after that site cooled, especially following a day with strong sunlight."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "At a given air temperature the gap was always the same width in the morning as in the evening.",
+       "answer": 1,
+       "explanation": "B догол мөрт ижил температурт өглөө, орой өөр хэмжилт гарч болдог гэсэн тул завсар үргэлж ижил өргөнтэй гэсэн мэдэгдэл худал.",
+       "evidence": "Yet the same temperature could be associated with different readings in the morning and the evening."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The device in paragraph C required repair before more regular movement resumed.",
+       "answer": 1,
+       "explanation": "C догол мөрт хайргыг цэвэрлэснээр хөдөлгөөн тогтворжсон бөгөөд хэмжих төхөөрөмж засвар шаардаагүй гэж тодорхой бичсэн тул мэдэгдэл нь зөрчилдөнө.",
+       "evidence": "Cleaning it out restored more gradual movement, although the measuring device had needed no repair."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The team obtained measurements from a second bridge built to the same design.",
+       "answer": 2,
+       "explanation": "Passage-д ижил загвараар барьсан хоёр дахь гүүрнээс хэмжилт авсан тухай огт дурдаагүй, зөвхөн Mardon гүүрний мэдээлэл ярьсан."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The economics of an unfinished photograph",
+   "paragraphs": [
+    "Photographers working for local newspapers once delivered several photographs of the same event. A printer might select one showing all the faces clearly and cut away much of the background. A picture surviving as a clipping therefore records a decision about what readers needed to see. At the Brevin archive, most negatives were preserved in long strips, including many exposures that had not been selected. When staff first prepared an online exhibition, the unprinted images were mainly treated as substitutes for clipped pictures in poor condition. Researchers soon found they could also reveal revisions in the original interpretation of an event.",
+    "Historian Dinah Voss examined photographs of a factory opening. In the published frame, a representative held open a gate, with officials assembled neatly behind her. In several exposures immediately beforehand, workers were still moving crates through the same entrance. The pictures did not prove that the published scene was deceptive. They did show that getting a view suitable for printing had required waiting for the ordinary use of the gate to stop. Voss suggested reading caption and sequence together. Each shows the point at which a description of an industrial site gave way to the record of a prepared occasion.",
+    "Editor Carl Mase wanted to preserve evidence of a different sort. Some negatives bear lines made with a fine tool to indicate the portion that would be printed. In a first digital image, the software treated such lines as scratches and reduced their visibility. Mase asked for a view in which the marks could be inspected. He also wanted an image made for casual readers, in which damage could be reduced without claiming that the result had never been altered. Retaining both versions would reveal decisions about framing while continuing to provide a readable image for public presentation.",
+    "Archivist Imogen Ho asked a more mundane question. Why had so many unprinted images survived in this collection at all? Early envelopes often contained pictures from different assignments. The newspaper grouped them in the order in which the film was processed, since it charged photographers for rolls wasted during a job. According to Ho, that accounting practice helps explain why exposures of a council meeting turn up alongside photographs of a school concert. The arrangement does not establish a thematic connection between them. The old order is nevertheless useful evidence of the conditions under which the photographer worked.",
+    "An online index originally reproduced the categories in the newspaper's own files. Images near the end of a roll could then be difficult to find if the event had never acquired a caption. The project allowed contributors to suggest descriptions for such images while preserving the original sequence. Several remembered details of a shop front that staff could use to identify its street. Some also assigned familiar names to people who were not present. The archive therefore recorded new descriptions separately and linked them to whatever supported them. People could inspect an identification without treating the originating claim as a catalogue fact.",
+    "A cost remains. Storage is cheap compared with the labour required to describe a collection adequately. If eight photographs show nearly the same assembly, attaching a full record to each may delay description of many unrelated events. Staff now record a sequence first and identify individual frames when a difference matters to the description. A knowledgeable viewer can ask for more detail. The method allows the archive to preserve distinctions without giving every image the same share of time. Allocation of descriptive effort is itself a decision about who will be able to discover material. If more detailed records are always made for events that are already familiar, searching may reinforce what readers know. The sequence-first procedure therefore gives some attention to groups of exposures without an evident destination in the catalogue. Good reasons for selecting a frame are sometimes found only after the ordinary names have ceased to be useful.",
+    "Precisely what constitutes an unfinished photograph has changed across the life of the collection. To a printer it may have meant an exposure awaiting a choice about framing. To an archivist it may mean a picture without a reliable identification. To a reader it might be the visible part of an event whose crucial action lies just outside the frame. Access to a sequence makes these different senses of incompleteness easier to examine together."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Dinah Voss",
+      "Imogen Ho",
+      "Carl Mase"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Preserve visible evidence of the printer’s intended boundaries for a published image.",
+       "answer": 2,
+       "explanation": "C догол мөрт Масе сөрөг дээрх нарийн хэрэгслийн зураасыг хэвлэх хэсгийг заасан нотолгоо гэж үзэж, тэдгээр тэмдэглэгээг шалгаж болох дижитал дүрс хүссэн.",
+       "evidence": "Mase asked for a view in which the marks could be inspected."
+      },
+      {
+       "kind": "match",
+       "prompt": "Look at what had to stop before a selected photograph could be made.",
+       "answer": 0,
+       "explanation": "B догол мөрт Восс хэвлэхэд тохирох зураг авахын тулд хаалгыг ердийн ашиглалт зогстол хүлээх шаардлагатай байсныг онцолсон.",
+       "evidence": "They did show that getting a view suitable for printing had required waiting for the ordinary use of the gate to stop."
+      },
+      {
+       "kind": "match",
+       "prompt": "Use the way photography was billed to explain the grouping of pictures.",
+       "answer": 1,
+       "explanation": "D догол мөрт Хо сонин зураглаачдаас хоосон орсон хальсны төлбөр авдаг байсан тул хальсыг боловсруулсан дарааллаар нь бүлэглэсэн гэж тайлбарласан.",
+       "evidence": "The newspaper grouped them in the order in which the film was processed, since it charged photographers for rolls wasted during a job."
+      },
+      {
+       "kind": "match",
+       "prompt": "Give casual users an accessible image alongside a version useful for inspecting physical marks.",
+       "answer": 2,
+       "explanation": "C догол мөрт Масе энгийн уншигчдад зориулж гэмтлийг багасгасан дүрс, шалгагчдад зориулж тэмдэглэгээ харагдах дүрс гэж хоёр хувилбар хадгалахыг хүссэн.",
+       "evidence": "He also wanted an image made for casual readers, in which damage could be reduced without claiming that the result had never been altered."
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "An attempt to reduce descriptive labour without losing the possibility of finer identification",
+       "answer": 5,
+       "explanation": "F догол мөрт ажилтнууд эхлээд дарааллыг бүхэлд нь тайлбарлаж, ялгаа нь чухал үед л тусдаа кадрыг тодорхойлдог нь хөдөлмөрийг хэмнэж нарийвчлалыг алдахгүй.",
+       "evidence": "Staff now record a sequence first and identify individual frames when a difference matters to the description."
+      },
+      {
+       "kind": "match",
+       "prompt": "An explanation for unrelated events appearing side by side in storage",
+       "answer": 3,
+       "explanation": "D догол мөрт хальсыг боловсруулсан дарааллаар нь хадгалсан учраас зөвлөлийн хурал, сургуулийн концертын зураг зэрэгцэж харагддаг гэж тайлбарласан.",
+       "evidence": "According to Ho, that accounting practice helps explain why exposures of a council meeting turn up alongside photographs of a school concert."
+      },
+      {
+       "kind": "match",
+       "prompt": "A system that allows public contributions to be checked against their evidence",
+       "answer": 4,
+       "explanation": "E догол мөрт олон нийтийн саналыг тусад нь бүртгэж, тэдгээрийг дэмжих нотолгоотой холбосноор хүн бүр тодорхойлолтыг шалгаж чаддаг.",
+       "evidence": "The archive therefore recorded new descriptions separately and linked them to whatever supported them."
+      },
+      {
+       "kind": "match",
+       "prompt": "A kind of historical evidence that software almost removed from an image",
+       "answer": 2,
+       "explanation": "C догол мөрт анхны дижитал дүрсэнд программ хэвлэх хэсгийг заасан нарийн зураасыг зураас гэж үзэж харагдах байдлыг нь бууруулсан.",
+       "evidence": "In a first digital image, the software treated such lines as scratches and reduced their visibility."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What was the original online exhibition’s main reason for using unpublished images?",
+       "options": [
+        "To test public suggestions about uncatalogued frames.",
+        "To reconstruct the sequence in which events occurred.",
+        "To replace damaged or poor-quality printed views.",
+        "To question the paper’s selection of public events."
+       ],
+       "answer": 2,
+       "explanation": "A догол мөрт анхны онлайн үзэсгэлэнд хэвлэгдээгүй зургийг голчлон муу байдалтай хайчилсан зургийн орлуулагч гэж үзсэн гэж бичсэн.",
+       "evidence": "the unprinted images were mainly treated as substitutes for clipped pictures in poor condition."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is Voss’s conclusion about the factory photograph?",
+       "options": [
+        "Its published caption was definitely written before the event took place.",
+        "It shows that the gate was never normally used by workers or visitors.",
+        "It belonged to an unrelated job on the same roll.",
+        "It shows an ordinary activity at a moment of interruption."
+       ],
+       "answer": 3,
+       "explanation": "B догол мөрт хэвлэгдсэн зураг нь хаалгыг ердийн ашиглалт түр зогссон агшинд авсныг харуулдаг гэж Восс дүгнэсэн боловч зураг хуурамч гэж батлаагүй.",
+       "evidence": "They did show that getting a view suitable for printing had required waiting for the ordinary use of the gate to stop."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why was reliance on the newspaper's categories limiting?",
+       "options": [
+        "An uncaptioned event might be hard to locate in the index.",
+        "The files grouped every picture from one street under a single label.",
+        "It was impossible to preserve the film order in any kind of index.",
+        "The categories identified photographers but omitted places."
+       ],
+       "answer": 0,
+       "explanation": "E догол мөрт сонины ангилал дээр тулгуурласан индекст тайлбаргүй үйл явдлын зургийг олоход хүндрэлтэй байсан тул ангилал хязгаарлагдмал байсан.",
+       "evidence": "Images near the end of a roll could then be difficult to find if the event had never acquired a caption."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why does the author distinguish several meanings of “unfinished”?",
+       "options": [
+        "To explain why cropped views should be given priority in digital restoration.",
+        "To show that completeness depends on what a viewer needs from the image.",
+        "To rank the kinds of incompleteness according to archival importance and cost.",
+        "To argue that each kind of incompleteness needs a separate catalogue."
+       ],
+       "answer": 1,
+       "explanation": "G догол мөрт хэвлэгч, архивч, уншигч гурав тус бүр бүрэн бус зургийг өөр утгаар ойлгодог тул бүрэн байдал нь үзэгчид юу хэрэгтэйгээс хамаарна.",
+       "evidence": "Precisely what constitutes an unfinished photograph has changed across the life of the collection."
+      }
+     ]
+    },
+    {
+     "instruction": "Answer the questions below.",
+     "limit": "Write NO MORE THAN ONE WORD from the passage for each answer.",
+     "task": "Short-answer questions",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "What written element did Voss propose reading with the sequence of images?",
+       "answers": [
+        "caption"
+       ],
+       "explanation": "B догол мөрт Восс зургийн дарааллыг тайлбар буюу «caption»-тай хамт унших санал гаргасан. Хариулт нь caption.",
+       "evidence": "Voss suggested reading caption and sequence together."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How exceptions make a rule legible",
+   "paragraphs": [
+    "Organisations often try to make a new rule comprehensible by supplying a few examples. Easy examples can help a newcomer get started: an ordinary application receives one kind of response and an obviously ineligible application receives another. Problems appear when somebody encounters a case that resembles both. A rule aimed at preserving availability might require staff to refuse bookings made long in advance, while exempting bookings that allow a whole community programme to be planned. A newcomer who has seen only simple examples has little basis for recognising a case in which advance planning and fair availability pull in different directions.",
+    "A tempting solution is to issue a more exhaustive list of exceptions. The rule can then be applied to a long sequence of named cases. Some lists reduce uncertainty, particularly when a small set of recurring problems has become familiar. They are less successful when exceptions have accumulated in response to disputes whose circumstances are no longer remembered. A rule about community programmes might exempt an evening course but not an occasional lecture, although the reason for the distinction concerned the repeated shortage of rooms on one particular day. The list appears to draw a lasting boundary between kinds of activity. The original decision was addressed to a more limited obstacle.",
+    "Training can use such examples without reproducing their historical accidents. A trainer first explains a decision and asks what changes would reverse it. Changing the name of the event while keeping the same pattern of room use should have little effect if availability was genuinely decisive. Adding a different room might make the original exclusion unnecessary. The trainee is learning how to relate the wording of the rule to an obstacle it was supposed to prevent. This does not make the rule unlimitedly flexible. A reason to depart from an old result has to survive comparison with similar cases affected by the same obstacle.",
+    "There is a danger in making the purpose of a rule too broad. Almost any decision about a room could be defended as furthering the general welfare. If that claim is allowed to settle the matter, the narrow interest that led to adoption of the rule disappears from view. An explanation of the rule's purpose should be specific enough that a plausible decision can fail to serve it. For example, a proposed exception intended to help plan a series may accomplish little if rooms are still cancelled at short notice. The exception could increase access to bookings without making a series easier to organise.",
+    "Another problem concerns the cases organisations preserve. A difficult case that reaches an appeals panel may leave a detailed record. Cases that never present a dispute look less informative and may be discarded. Yet a well-handled application can show staff quietly offering alternatives before a conflict arises. A file of formal appeals may therefore make the organisation look as if its choice is always between approval and outright refusal. Studying ordinary cases alongside disputed ones can reveal a range of actions that a list of rulings does not capture. It can also show whether equivalent alternatives are being offered to people with similar needs.",
+    "Readers who are encouraged to question a rule may initially be slower at applying it. They have more possible interpretations to check. The extra work can pay off later when a situation falls near a boundary, since they can explain a decision without guessing which superficial similarity a past officer would have noticed. Guidance gains value if its examples help reveal the considerations staff must weigh and illustrate how those considerations can cease to apply. A practical manual can reinforce this process by recording unsuccessful comparisons. An account of a tempting but misleading similarity makes a short rule more usable in a way that a further uncontroversial example seldom does. Readers can see how the same requirement might matter in a different context without being told simply to trust the judgement of an experienced colleague.",
+    "An exception is thus informative even when it is rarely used. It can identify a conflict the text of a short rule leaves implicit. Its value to a newcomer depends on being able to see where the conflict began and why it mattered."
+   ],
+   "groups": [
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "Examples that are easy to classify can be helpful at the start of training.",
+       "answer": 0,
+       "explanation": "A догол мөрт хялбар ангилагддаг жишээнүүд шинээр ирэгчид эхлэхэд тусалдаг гэж зохиогч шууд хэлсэн.",
+       "evidence": "Easy examples can help a newcomer get started"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "A long list of exceptions always offers less guidance than a short one.",
+       "answer": 1,
+       "explanation": "B догол мөрт зарим урт жагсаалт, ялангуяа танил давтагдах асуудлын үед тодорхойгүй байдлыг бууруулдаг гэсэн тул урт жагсаалт үргэлж бага зааварчилгаа өгдөг гэсэн нь буруу.",
+       "evidence": "Some lists reduce uncertainty, particularly when a small set of recurring problems has become familiar."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The room shortage in the example in paragraph B occurred on a Friday.",
+       "answer": 2,
+       "explanation": "B догол мөрт өрөөний хомсдол тодорхой нэг өдөр гарсныг дурдсан ч тэр өдөр нь Баасан гараг эсэхийг хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Changing only an event’s name should normally change the outcome if availability was decisive.",
+       "answer": 1,
+       "explanation": "C догол мөрт өрөө ашиглалтын хэв маяг ижил байхад үйл явдлын нэр солих нь хэрэв хүртээмж шийдвэрлэх шалтгаан байсан бол бага нөлөөтэй байх ёстой гэж бичсэн тул нэр өөрчлөх нь үр дүнг өөрчлөх ёстой гэсэн мэдэгдэл буруу.",
+       "evidence": "Changing the name of the event while keeping the same pattern of room use should have little effect if availability was genuinely decisive."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The purpose used to evaluate a decision should be specific enough to exclude some plausible decisions.",
+       "answer": 0,
+       "explanation": "D догол мөрт дүрмийн зорилгыг тодорхой байлгах ёстой бөгөөд боломжит шийдвэр түүнд үйлчлэхгүй байх боломжтой байх ёстой гэж зохиогч хэлсэн.",
+       "evidence": "An explanation of the rule's purpose should be specific enough that a plausible decision can fail to serve it."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "All the files of undisputed applications discussed by the author had been removed from the organisation’s archive.",
+       "answer": 2,
+       "explanation": "E догол мөрт маргаангүй өргөдлийн файлыг зарим тохиолдолд хаядаг гэж ярьсан боловч бүгдийг нь архиваас устгасан гэж хэлээгүй."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why might the exception for a course be misleading when read later?",
+       "options": [
+        "It is likely to have been created as a general principle that no longer applies to any case.",
+        "It guarantees the organisers a room regardless of when the course takes place.",
+        "Its language may seem to settle a wider distinction than the problem that originally justified it.",
+        "It cannot be applied unless the applicant knows the names of earlier officers."
+       ],
+       "answer": 2,
+       "explanation": "B догол мөрт жагсаалт нь үйл ажиллагааны төрлүүдийн хооронд байнгын хил зурсан мэт харагдах боловч анхны шийдвэр илүү явцуу бэрхшээлд хандсан байсан.",
+       "evidence": "The list appears to draw a lasting boundary between kinds of activity."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is the trainee asked to do in paragraph C?",
+       "options": [
+        "Find alterations that would make the original decision unjustified.",
+        "Explain the available rules without referring to examples.",
+        "Write a rule drawn solely from cases where bookings were granted.",
+        "Infer an official's intentions from the name given to an event."
+       ],
+       "answer": 0,
+       "explanation": "C догол мөрт сургагч шийдвэрийг тайлбарлаад ямар өөрчлөлт түүнийг эсрэгээр болгохыг асууж, оролцогч шийдвэрийг үндэслэлгүй болгох өөрчлөлтийг олдог.",
+       "evidence": "A trainer first explains a decision and asks what changes would reverse it."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What can studying ordinary applications reveal?",
+       "options": [
+        "Where a published rule was originally written.",
+        "Whether appellants understood the formal hearing procedure.",
+        "Which type of room is most likely to be used repeatedly.",
+        "Which intermediate actions staff take to avoid a dispute."
+       ],
+       "answer": 3,
+       "explanation": "E догол мөрт ердийн өргөдлүүдийг судлахад ажилтнууд маргаан үүсэхээс өмнө өөр хувилбар санал болгодог завсрын үйлдлүүд харагдана.",
+       "evidence": "Yet a well-handled application can show staff quietly offering alternatives before a conflict arises."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What trade-off does the writer identify in paragraph F?",
+       "options": [
+        "More alternatives increase fairness while making rules harder to publish.",
+        "Additional effort at first can lead to better reasoning in borderline cases.",
+        "Staff familiar with past decisions may struggle to learn new rules.",
+        "Examples can speed an applicant’s decision at the cost of staff independence."
+       ],
+       "answer": 1,
+       "explanation": "F догол мөрт асуулт тавьж сурсан хүн эхэндээ удаан хэрэглэдэг ч дараа нь хилийн тохиолдолд өмнөх ажилтны төсөөлөл таамаглахгүйгээр шийдвэрээ тайлбарлаж чадна.",
+       "evidence": "The extra work can pay off later when a situation falls near a boundary, since they can explain a decision without guessing which superficial similarity a past officer would have noticed."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete each sentence with the correct ending from the list. Write the correct letter.",
+     "task": "Matching sentence endings",
+     "heading": "List of endings",
+     "labels": "letter",
+     "options": [
+      "the original obstacle should still shape interpretation.",
+      "late cancellations could still make a series difficult to plan.",
+      "staff cease to need an explanation for any departure.",
+      "staff can compare possible responses other than acceptance or refusal.",
+      "the rule could appear to distinguish different types of event permanently.",
+      "the original decision had no effect on room availability."
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "In the example of the two types of event, the old decision could be read so that",
+       "answer": 4,
+       "explanation": "B догол мөрт курсыг чөлөөлж лекцийг чөлөөлөөгүй жишээ нь тухайн өдрийн өрөөний хомсдолд зориулагдсан байсан ч жагсаалт үйл ажиллагааны төрлүүдийн байнгын ялгаа мэт харагдана.",
+       "evidence": "The list appears to draw a lasting boundary between kinds of activity."
+      },
+      {
+       "kind": "match",
+       "prompt": "When a case changes, comparison with similar cases can test whether",
+       "answer": 0,
+       "explanation": "C догол мөрт хуучин шийдвэрээс гарах шалтгаан нь адил саад бэрхшээлд өртсөн төстэй тохиолдлуудтай харьцуулахад тэсвэрлэх ёстой гэсэн нь анхны саад шийдвэрийг чиглүүлсээр байх эсэхийг шалгана.",
+       "evidence": "A reason to depart from an old result has to survive comparison with similar cases affected by the same obstacle."
+      },
+      {
+       "kind": "match",
+       "prompt": "Even if an exception gives access to advance reservations,",
+       "answer": 1,
+       "explanation": "D догол мөрт цуврал төлөвлөхөд туслах хүлээн авалт байсан ч өрөөг богино хугацаанд цуцалсаар байвал цувралыг зохион байгуулах нь хэцүү хэвээр.",
+       "evidence": "For example, a proposed exception intended to help plan a series may accomplish little if rooms are still cancelled at short notice."
+      },
+      {
+       "kind": "match",
+       "prompt": "An archive that keeps routine cases can help reveal choices so that",
+       "answer": 3,
+       "explanation": "E догол мөрт маргаангүй ердийн тохиолдлыг хадгалах нь шийдвэрийн жагсаалтад харагдахгүй олон төрлийн үйлдлийг, жишээ нь зөвшөөрөх, татгалзахаас өөр хувилбаруудыг илрүүлнэ.",
+       "evidence": "Studying ordinary cases alongside disputed ones can reveal a range of actions that a list of rulings does not capture."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

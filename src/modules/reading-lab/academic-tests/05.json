@@ -1,0 +1,459 @@
+{
+ "id": "academic-05",
+ "topic": "Хот, акустик, таамаг",
+ "level": "Band 7+",
+ "summary": "Хотын хуучин судалгаанд алга болсон дээврүүд, буудлын хүлээх байрны дуу, таамаглал өөрөө үр дүнгээ өөрчлөх нь.",
+ "passages": [
+  {
+   "title": "An inventory of missing roofs",
+   "paragraphs": [
+    "Rain damage to the municipal survey of Astermere left the lower corners of many pages illegible. The surviving survey is still a remarkably detailed description of a town adapting to a new canal. It seems particularly useful for tracing how yards between dwellings were roofed over to make workshops. The first inventory of such conversions, assembled long after the survey, defined a conversion as present whenever a roof was explicitly mentioned. This produced a map on which conversions clustered near the canal. A later team noticed that the convention favoured properties described at length. It therefore began with the apparently perverse task of investigating yards for which the survey did not record a roof.",
+    "A preliminary check used invoices for timber delivered to known addresses. Some explicitly described work over a yard. Several could be matched to entries in the survey that referred only to a paved area behind a house. At first this discrepancy appeared to expose extensive errors. Yet invoices recorded a transaction, and some of the roofs they described may never have been completed. The researchers began looking for traces that would survive if a roof had been put up. They could not visit every site, but where walls remained they found sockets that had once held large crossbeams. These had a different spacing from the many shallow holes left by ordinary fencing at the same locations.",
+    "Evidence from the town's fire service complicated the chronology. In one street, several recorded roofs appeared to have been removed shortly before the survey was made. An older list of converted yards could therefore disagree with an accurate survey. The researchers used dated reports of fires to trace alterations in a few properties, since the reports sometimes distinguished a covered yard from an adjoining room. They also noted the limits of this evidence. A record was more likely if a large building had been damaged. On a street occupied by small workshops, several conversions might leave little trace in the fire service files simply because no incident brought a particular property to its attention.",
+    "There was also a change in terminology. One surveyor used “shed” for a building attached to a house and “cover” when a roof spanned the yard without side walls. Another surveyor could call either structure a shed and sometimes used the term for detached buildings. The survey's address book reveals that individual surveyors tended to work in contiguous streets. A boundary between their assignments could therefore create an apparent boundary between building practices. The team retained the original words and linked them to descriptions, rather than mechanically assigning the same architectural meaning to a word wherever it occurred.",
+    "The older inventory was not discarded. Instead the researchers estimated, for selected blocks, how many clearly confirmed conversions it had captured. They then ran a comparison using different rules for uncertain cases. The canal concentration weakened under several alternatives but did not disappear. In particular, buildings rented to businesses near the loading basin often showed independent physical or documentary evidence of conversion. The revised map showed several plausible strengths for the association. It also showed a small number of streets where rain damage made the survey an exceptionally poor guide and where additional observations would most improve the picture.",
+    "The value of the exercise reaches beyond the history of roofs. An archive can contain gaps caused by deterioration, omissions caused by recording habits and entries that disagree because the world changed between observations. Each calls for a different kind of follow-up. Applying a single correction to all blank spaces would make the map look more systematic while exaggerating what was known. The revised survey allows a reader to distinguish yards judged likely to be open from yards about which no useful judgement survives. This distinction matters even to researchers who have no interest in individual yards. A model that assigns every unknown case to the most common category can change the strength of a spatial pattern. The resulting confidence would be supplied by the model's own assumptions about the very distribution being investigated.",
+    "A new public map includes a layer devoted to disagreement. It displays the original entries beside other traces and makes it possible to propose a correction. Contributors are asked to state when an observation was made and which property it concerns. A late photograph of an open yard is welcome. Its date helps determine whether the image is a challenge to an earlier account or evidence of a subsequent change."
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the table.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Table completion",
+     "heading": "Evidence under review",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Timber invoices — identifies a transaction, but cannot establish that the roof was ______.",
+       "answers": [
+        "completed"
+       ],
+       "explanation": "B догол мөрт модны нэхэмжлэх нь гүйлгээг бүртгэдэг боловч тэдгээрт дүрслэгдсэн зарим дээвэр хэзээ ч «completed» буюу дуусгагдаагүй байж болно гэжээ.",
+       "evidence": "some of the roofs they described may never have been completed"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Surviving wall — the pattern of ______ can mark the position of substantial beams.",
+       "answers": [
+        "sockets"
+       ],
+       "explanation": "B догол мөрт үлдсэн ханан дээр том хөндлөвч барьж байсан «sockets» буюу залгуурууд олдсон бөгөөд тэдгээрийн зай нь хашааны гүехэн нүхнээс өөр байжээ.",
+       "evidence": "where walls remained they found sockets that had once held large crossbeams"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Fire service documents — depended on an ______ bringing the site to officials’ attention.",
+       "answers": [
+        "incident"
+       ],
+       "explanation": "C догол мөрт гал түймрийн албаны файлд тохиолдол ямар нэг «incident» буюу осол тухайн байшинд анхаарал татаагүй бол бүртгэгдэхгүй байж болно гэжээ.",
+       "evidence": "simply because no incident brought a particular property to its attention"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Survey address book — showed assignment of neighbouring streets to individual ______.",
+       "answers": [
+        "surveyors"
+       ],
+       "explanation": "D догол мөрт хаягийн дэвтэр тус бүр нь «surveyors» буюу хэмжигчид зэргэлдээ гудамжуудад ажилладаг байсныг харуулдаг гэжээ. Хоосон зайд энэ үг орно.",
+       "evidence": "individual surveyors tended to work in contiguous streets"
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The original inventory treated any explicit mention of a roof as a sign of a conversion.",
+       "answer": 0,
+       "explanation": "A догол мөрт анхны тооллого дээвэр тодорхой дурдагдсан бол хөрвүүлэлт байна гэж тодорхойлсон гэж шууд бичсэн. Тиймээс мэдэгдэл үнэн.",
+       "evidence": "defined a conversion as present whenever a roof was explicitly mentioned"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The sockets interpreted as holding crossbeams had the same spacing as the holes attributed to fences.",
+       "answer": 1,
+       "explanation": "B догол мөрт хөндлөвчийн залгуурууд хашааны олон гүехэн нүхнээс өөр зайтай байсан гэжээ. Тиймээс ижил зайтай гэсэн мэдэгдэл худал.",
+       "evidence": "These had a different spacing from the many shallow holes left by ordinary fencing at the same locations."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The earliest known fire report concerned a property beside the canal.",
+       "answer": 2,
+       "explanation": "C догол мөр гал түймрийн мэдээлэл хэрхэн тусгагдсаныг ярьсан боловч хамгийн анхны мэдээлэл ба түүний байршлыг дурдаагүй. Тиймээс сувгийн дэргэдэх эсэх нь тодорхойгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "All surveyors used the word “shed” for exactly the same type of building.",
+       "answer": 1,
+       "explanation": "D догол мөрт нэг хэмжигч «shed» гэж байшинд залгагдсан барилгыг, нөгөө нь хоёр бүтцийг хоёуланг нь нэрлэж, бие даасан барилгад ч хэрэглэдэг байжээ. Иймээс үг ижил утгатай биш.",
+       "evidence": "Another surveyor could call either structure a shed and sometimes used the term for detached buildings."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The concentration near the canal disappeared in every comparison using revised rules.",
+       "answer": 1,
+       "explanation": "E догол мөрт сувгийн ойролцоох төвлөрөл хэд хэдэн хувилбарт сулармаар боловч алга болоогүй гэжээ. Тиймээс бүх харьцуулалтад алга болсон гэдэг нь худал.",
+       "evidence": "The canal concentration weakened under several alternatives but did not disappear."
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "An instruction aimed at distinguishing a correction from a later development",
+       "answer": 6,
+       "explanation": "G догол мөрт засвар оруулагчаас ажиглалтын огноог асуух нь зураг нь өмнөх тайлбарт эсэргүүцэл үү, эсвэл дараа гарсан өөрчлөлтийн нотолгоо уу гэдгийг ялгахад тусална гэжээ.",
+       "evidence": "Its date helps determine whether the image is a challenge to an earlier account or evidence of a subsequent change."
+      },
+      {
+       "kind": "match",
+       "prompt": "An example of different sources disagreeing because some structures had ceased to exist",
+       "answer": 2,
+       "explanation": "C догол мөрт нэг гудамжинд хэд хэдэн бүртгэгдсэн дээвэр хэмжилтээс өмнө буулгагдсан тул хуучин жагсаалт нарийн хэмжилттэй зөрчилдөж болно гэжээ. Эх сурвалжууд тэр бүтэц байхгүй болсонтой холбоотой зөрсөн.",
+       "evidence": "In one street, several recorded roofs appeared to have been removed shortly before the survey was made."
+      },
+      {
+       "kind": "match",
+       "prompt": "A way to locate places where extra investigation would be especially valuable",
+       "answer": 4,
+       "explanation": "E догол мөрт шинэчилсэн зураг бороонд эвдэрсэн хэмжилт онцгой муу хөтөч болсон, нэмэлт ажиглалт зургийг хамгийн их сайжруулах цөөн гудамжийг харуулсан гэжээ.",
+       "evidence": "It also showed a small number of streets where rain damage made the survey an exceptionally poor guide and where additional observations would most improve the picture."
+      },
+      {
+       "kind": "match",
+       "prompt": "A distinction between an inference about a yard and a lack of evidence for any inference",
+       "answer": 5,
+       "explanation": "F догол мөрт шинэчилсэн хэмжилт нээлттэй байх магадлалтай гэж үнэлэгдсэн хашааг, ямар ч ашигтай дүгнэлт үлдээгүй хашаанаас ялгаж харуулдаг гэжээ.",
+       "evidence": "The revised survey allows a reader to distinguish yards judged likely to be open from yards about which no useful judgement survives."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The shape of a listening shelter",
+   "paragraphs": [
+    "A station shelter must let passengers see an arriving train, provide an exit that is obvious in a crowd and offer some protection in poor weather. A design competition at Bunford added a less familiar requirement: an announcement should be understandable without being louder than necessary at nearby homes. A conventional specification might have set a minimum volume at the far end of the platform. The team responsible for the competition argued that loud speech is not always intelligible speech. An echo arriving after an important consonant can mask it, particularly when the listener is already trying to distinguish words through the sound of rain.",
+    "Acoustician Lian Frost began with the roof. A hard continuous surface throws back much of the sound that reaches it. If the public-address speaker is near the outer edge, that reflection can reach someone standing under the middle of the shelter at a noticeably different time from the direct sound. Frost proposed fitting an absorbent panel to part of the underside. This panel had to retain its acoustic properties when wet and allow inspection without removing the rest of the roof. Initial computer simulations made a large panel look attractive. Tests on a prototype suggested that changing a smaller section close to the speaker gave almost the same gain.",
+    "The architect Tomas Field wanted to know which spaces should be treated as normal listening positions. Passengers tended to face away from the track when using a timetable, and during peak periods a second row stood outside the covered area. Measurements at the centres of seats would miss both groups. Field therefore asked volunteers to trace how they chose a place to stand after entering the platform from either end. Several late passengers walked directly under a speaker and then turned back towards the exit, so a voice that appeared to come from the train when they first arrived became difficult to locate moments later.",
+    "Neighbourhood representative Priya Selby welcomed the plan to reduce unnecessary volume but questioned whether a steady background reading would reveal the effect on residents. The announcements varied in time and some included instructions that were repeated urgently. People were more likely to be disturbed by a sudden voice when the rest of the street had been quiet. Selby suggested keeping a short record of audible events overnight, paired with a description of what was already audible immediately before each one. This could help the team distinguish interventions that changed the average level from those that reduced the most conspicuous intrusions.",
+    "Two prototype shelters were built. One had a larger transparent side panel to reduce glare on the timetable by supporting a deeper roof. It looked better from the road, but its corner trapped reflections. The corner presented little problem at noon when subjects stood near the middle. At night, passengers moved towards the brighter timetable. Their preferred standing position was then exactly where the excessive reflection became audible. The team's observations were therefore recorded together with the distribution of light. A measure taken at a fixed point would otherwise have missed why one small corner mattered to so many actual listeners.",
+    "The eventual specification required designers to give a reason for each listening position used in a test. The authority also asked for an explanation of when it might have to revise the tested positions. Changes to lighting, seating and access can move listeners while leaving the acoustics of the empty shelter unaltered. The authority kept a limit on volume, in part because it was easy to monitor consistently. Compliance with that limit established only one aspect of a useful shelter. A successful design had to provide intelligible speech where there was a practical reason for passengers to stand.",
+    "This way of testing a small public structure adds time to its design. It can also avoid expensive work later. When a station reports complaints about indistinct speech, replacing the speakers is an obvious response. At Bunford the most effective initial change was an alteration to the surface nearest to them, before any new speakers were considered. Later requests from two other stations did not lead directly to purchase of the same panel material. One had an open wall on the track side. The other used directional speakers at a lower point. In each case an inspection was needed to decide whether the same kind of reflection was making speech difficult."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Priya Selby",
+      "Lian Frost",
+      "Tomas Field"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Find out where passengers actually choose to stand under different approaches to the platform.",
+       "answer": 2,
+       "explanation": "C догол мөрт Филд сайн дурынхныг платформд аль ч төгсгөлөөс орсны дараа хаана зогсохоо хэрхэн сонгосныг мөрдүүлсэн. Иймээс зорчигчид бодитоор хаана зогсохыг олж мэдсэн.",
+       "evidence": "Field therefore asked volunteers to trace how they chose a place to stand after entering the platform from either end."
+      },
+      {
+       "kind": "match",
+       "prompt": "Keep evidence about how quiet it was just before an announcement was heard in the neighbourhood.",
+       "answer": 0,
+       "explanation": "D догол мөрт Селби шөнийн сонсогдох үйл явдлыг тэр бүрийн өмнөх чимээний тайлбартай хамт богино бүртгэлд хөтлөхийг санал болгосон. Энэ нь зарлал сонсогдохын өмнө хэр нам гүм байсныг хадгална.",
+       "evidence": "Selby suggested keeping a short record of audible events overnight, paired with a description of what was already audible immediately before each one."
+      },
+      {
+       "kind": "match",
+       "prompt": "Alter part of the surface that returns sound to passengers.",
+       "answer": 1,
+       "explanation": "B догол мөрт Фрост дээврийн доод талын нэг хэсэгт шингээгч хавтан суурилуулахыг санал болгосон. Энэ нь зорчигч руу дууг буцааж ойлгодог гадаргуугийн нэг хэсгийг өөрчилж байна.",
+       "evidence": "Frost proposed fitting an absorbent panel to part of the underside."
+      },
+      {
+       "kind": "match",
+       "prompt": "Include especially noticeable disturbances when evaluating changes to average levels.",
+       "answer": 0,
+       "explanation": "D догол мөрт дундаж түвшинг өөрчилдөг арга хэмжээг хамгийн анзаарагдахуйц цочролыг бууруулдаг арга хэмжээнээс ялгахыг Селби хүссэн. Тиймээс дундаж үнэлгээнд ил тод саад тотгорыг оруулна.",
+       "evidence": "This could help the team distinguish interventions that changed the average level from those that reduced the most conspicuous intrusions."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why did the team challenge an ordinary minimum-volume specification?",
+       "options": [
+        "Speech can remain difficult to understand if reflected sound obscures parts of it.",
+        "Announcements are intelligible only in places with seating.",
+        "Speakers fail if used above a volume their manufacturer recommends for continuous outdoor use.",
+        "Volume varies less than the quantity of outside sound."
+       ],
+       "answer": 0,
+       "explanation": "A догол мөрт чанга яриа үргэлж ойлгомжтой яриа биш, чухал гийгүүлэгчийн дараа ирэх цуурай түүнийг далдалж болно гэжээ. Ойсон дуу яриаг бүдгэрүүлбэл дууг чангалсан ч ойлгоход хэцүү хэвээр.",
+       "evidence": "An echo arriving after an important consonant can mask it"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What did the prototype establish about the absorbent material?",
+       "options": [
+        "A larger section was necessary when the material got wet.",
+        "The improvement depended on treating the entire underside.",
+        "A targeted treatment could nearly match the effect of treating a larger area.",
+        "Altering the portion nearest the middle gave the largest reduction in echo."
+       ],
+       "answer": 2,
+       "explanation": "B догол мөрт прототипийн туршилт чанга яригчийн ойролцоох жижиг хэсгийг өөрчлөх нь том хавтантай бараг ижил ашиг өгдгийг харуулсан. Тиймээс чиглүүлсэн боловсруулалт үр дүнд ойртсон.",
+       "evidence": "Tests on a prototype suggested that changing a smaller section close to the speaker gave almost the same gain."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What made the reflection in a corner a significant problem at night?",
+       "options": [
+        "The transparent panel became less absorbent as it cooled.",
+        "Users gathered there because of the location of the lighted timetable.",
+        "The public-address program used longer and more complicated messages once the evening began.",
+        "Different tests had used different public-address speakers."
+       ],
+       "answer": 1,
+       "explanation": "E догол мөрт шөнө зорчигчид илүү гэрэлтэй хуваарийн самбар руу хөдөлж, ойлт сонсогдох яг тэр газарт зогсож байжээ. Иймээс хуваарийн самбарын байрлал буланд хүмүүсийг цуглуулсан.",
+       "evidence": "At night, passengers moved towards the brighter timetable."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why might the authority reconsider a tested position after construction?",
+       "options": [
+        "Nearby homes could ask to have the recorded results revised after complaints about noise.",
+        "The amount of time needed to make a recording might decrease.",
+        "The speakers could have been installed at exactly the predicted angle, with no adjustment.",
+        "Changes unrelated to the shelter’s sound could move passengers elsewhere."
+       ],
+       "answer": 3,
+       "explanation": "F догол мөрт гэрэлтүүлэг, суудал, орох гарах замын өөрчлөлт нь хоосон байрны акустикийг хөндөлгүйгээр сонсогчдыг шилжүүлж болно гэжээ. Тиймээс сэжигтэй газрыг дахин хянах шаардлага гарч болно.",
+       "evidence": "Changes to lighting, seating and access can move listeners while leaving the acoustics of the empty shelter unaltered."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the sentences.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Reflected sound from a continuous roof may arrive later than the ______ from the speaker.",
+       "answers": [
+        "direct sound"
+       ],
+       "explanation": "B догол мөрт чанга яригчаас шууд ирэх «direct sound» буюу шууд дуунаас ойсон дуу мэдэгдэхүйц өөр цагт сонсогчид хүрч болно гэжээ.",
+       "evidence": "that reflection can reach someone standing under the middle of the shelter at a noticeably different time from the direct sound"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Frost wanted the panel to allow ______ without taking off the whole roof.",
+       "answers": [
+        "inspection"
+       ],
+       "explanation": "B догол мөрт хавтан нь дээврийн бусад хэсгийг салгахгүйгээр «inspection» буюу үзлэг хийх боломж олгох ёстой байсан гэжээ.",
+       "evidence": "allow inspection without removing the rest of the roof"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Those who stood in a ______ at peak times were not represented by measurements at central seats.",
+       "answers": [
+        "second row"
+       ],
+       "explanation": "C догол мөрт ачаалал ихтэй үед нөмрөгөөс гадна «second row» буюу хоёр дахь эгнээ зогсдог байсан бөгөөд суудлын төвийн хэмжилт тэднийг алдсан гэжээ.",
+       "evidence": "a second row stood outside the covered area"
+      },
+      {
+       "kind": "gap",
+       "prompt": "The corner was a greater problem at night because of the changed location of passengers relative to the brighter ______.",
+       "answers": [
+        "timetable"
+       ],
+       "explanation": "E догол мөрт шөнө зорчигчид илүү гэрэлтэй «timetable» буюу хуваарийн самбар руу очиж, ойлт яг тэнд сонсогддог байсан гэжээ.",
+       "evidence": "At night, passengers moved towards the brighter timetable."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Ease of monitoring was one reason the ______ on volume was retained.",
+       "answers": [
+        "limit"
+       ],
+       "explanation": "F догол мөрт эрх бүхий байгууллага дууны хэмжээний «limit» буюу хязгаарыг хэвээр хадгалсан, учир нь тогтмол хянахад хялбар байсан гэжээ.",
+       "evidence": "The authority kept a limit on volume, in part because it was easy to monitor consistently."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Does making a prediction change the thing predicted?",
+   "paragraphs": [
+    "A shop that expects unusually high demand may order more stock. If the prediction is finally judged against recorded sales, there is a complication. The larger order makes it possible to sell goods that would otherwise have been unavailable. A prediction once difficult to verify can help bring about the outcome that confirms it. Other forecasts operate in the opposite direction. A warning that a public space is likely to become crowded may persuade people to go elsewhere. These cases make it awkward to assess a forecast by putting the published value next to a later total, although such comparisons often look like the most straightforward way to improve accuracy.",
+    "There is a temptation to rescue the comparison by asking what would have happened without publication. This is a worthwhile question, provided it is kept distinct from a different one: what difference did people make after seeing the forecast? An unrealised flood warning may represent a poor estimate of how much water would enter a settlement. It may equally be consistent with a useful warning if staff closed a barrier after receiving it and kept the anticipated water out. The relevant outcome depends on whether the forecast was meant to describe a vulnerable situation under existing conditions or predict what would happen once action had been taken.",
+    "Consider forecasts used in maintaining shared equipment. Staff can be told that a particular machine is likely to fail within a month. They can respond by inspecting it, reducing its hours of operation or assigning work to adjacent machines. If the first machine survives but the next one fails, recording a single error for the original prediction loses most of the story. It conflates a potentially accurate estimate of vulnerability with the success of interventions at the first machine, and with the possible costs of transferring work. A better investigation would keep a record of the activity changed by the forecast, including changes beyond the object to which its number was originally attached.",
+    "This distinction also matters when comparing competing methods. Suppose one system gives precise probabilities and another simply separates machines that need prompt inspection from those that can wait. A rich classification may be scientifically preferable if both convey the same evidence. However, supervisors may need a simpler ranking to decide where to send limited staff. Conversely, if the simplified method hides the degree of uncertainty, they may commit considerable effort to cases barely above a threshold. Accuracy under a stated set of assumptions and suitability for a particular response are separate properties. A comparison that takes only the eventual failure count as its standard can fail to measure either one well.",
+    "One practical approach is to preserve a version of the original forecast alongside a description of the action it invited. The description might include a trigger for intervention, options available at the time and the extent to which other users could observe the decision. Researchers could then identify cases in which the preferred response was unavailable, even though the forecast itself had been delivered on schedule. Such cases can help separate technical performance from institutional trouble. Their value requires caution, since a response might be unavailable precisely at the sites where estimating the outcome was most difficult in the first place.",
+    "It is sometimes possible to compare sites that receive forecasts at different times. If early and late recipients have similar conditions initially, the difference can help estimate the consequences of giving staff more time to react. This method cannot reproduce the world in which no forecast had ever been contemplated. Late recipients may have made preparations after hearing informally that a warning system would be introduced. The comparison can still yield a useful result if the investigator specifies which difference in exposure it estimates and avoids silently extending that result to questions about publication in general.",
+    "A forecast therefore has a second history once it has been released. It is received, interpreted and sometimes passed on to people outside its original audience. Investigating that history need not make the estimate itself less accountable. It provides a basis for saying which error belongs to a model, which consequence belongs to a decision and when both need to be studied together."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "Two questions behind an unfulfilled warning",
+      "Evidence that all informal warnings are ineffective",
+      "How a prediction can favour or obstruct its own fulfilment",
+      "Effects on equipment outside the prediction's direct scope",
+      "An archive of proposals and the constraints on acting",
+      "Why response needs matter in comparisons of methods",
+      "The limited inference available from different issue times",
+      "How to derive a more precise threshold mathematically",
+      "Reconstructing the later history of a published estimate"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 2,
+       "explanation": "A догол мөрт урьдчилсан таамаг баталгаажуулах үр дүнг өөрөө бий болгож болох, жишээ нь их захиалсан бараа зарагдсан тохиолдлыг дурдсан. Мөн хүн олонтой гэсэн сэрэмжлүүлэг хүмүүсийг өөр рүү явуулж болно.",
+       "evidence": "A prediction once difficult to verify can help bring about the outcome that confirms it."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 0,
+       "explanation": "B догол мөр биелээгүй үерийн сэрэмжлүүлгийн ард хоёр асуулт байгааг ялгадаг: хариу арга хэмжээгүй үед юу болох байсан бэ, мөн сэрэмжлүүлгийг үзсэний дараа хүмүүс юу өөрчилсөн бэ.",
+       "evidence": "This is a worthwhile question, provided it is kept distinct from a different one: what difference did people make after seeing the forecast?"
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 3,
+       "explanation": "C догол мөрт машин эвдрэх магадлалтай гэсэн мэдэгдлийн дараа ажлыг зэргэлдээх машинд шилжүүлж болох, ингэснээр урьдчилсан тооцооны шууд хамрах хүрээнээс гадуурх тоног төхөөрөмжид нөлөө гарахыг тайлбарлав.",
+       "evidence": "They can respond by inspecting it, reducing its hours of operation or assigning work to adjacent machines."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 5,
+       "explanation": "D догол мөр аргуудыг харьцуулахад таамгийн нарийвчлал ба тодорхой арга хэмжээнд тохирохын ялгааг тайлбарлана. Ахлагчид хязгаарлагдмал ажилтнаа хаашаа илгээхээ шийдэхийн тулд хялбар эрэмбэ хэрэгтэй байж болно.",
+       "evidence": "Accuracy under a stated set of assumptions and suitability for a particular response are separate properties."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 4,
+       "explanation": "E догол мөр анхны таамаг ба түүний урьсан арга хэмжээний тайлбарыг хамт хадгалахыг санал болгож, тэр үед арга хэмжээ авах боломжгүй байсан тохиолдлыг олох зам нээнэ.",
+       "evidence": "One practical approach is to preserve a version of the original forecast alongside a description of the action it invited."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 6,
+       "explanation": "F догол мөр урьдчилсан мэдээг өөр өөр цагт авсан газруудыг харьцуулж болох ч энэ нь урьдчилсан мэдээ огт байгаагүй ертөнцийг дахин үүсгэж чадахгүй гэж тайлбарлана. Иймээс гаргах дүгнэлт хязгаарлагдмал.",
+       "evidence": "This method cannot reproduce the world in which no forecast had ever been contemplated."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph G",
+       "answer": 8,
+       "explanation": "G догол мөрт нийтлэгдсэний дараа урьдчилсан таамаг хоёр дахь түүхтэй болдог: хүлээн авагдаж, тайлбарлагдаж, өөр хүмүүст дамждаг гэж бичсэн. Энэ түүхийг сэргээн судлах нь гол санаа.",
+       "evidence": "A forecast therefore has a second history once it has been released."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "A shop’s ordering decision can help make recorded sales match what it predicted.",
+       "answer": 0,
+       "explanation": "A догол мөрт илүү их захиалсан нь өөрөөр байхгүй байх байсан барааг зарах боломж олгодог гэжээ. Тиймээс дэлгүүрийн захиалгын шийдвэр борлуулалтыг таамагтай нийцүүлэхэд тусална.",
+       "evidence": "The larger order makes it possible to sell goods that would otherwise have been unavailable."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The absence of flooding always demonstrates that the warning was a poor estimate.",
+       "answer": 1,
+       "explanation": "B догол мөрт ажилтнууд хаалт хаасны улмаас үер гараагүй бол сэрэмжлүүлэг ашигтай байсантай нийцнэ гэж бичсэн. Тиймээс үер гараагүй нь үргэлж муу тооцоо гэсэн үг биш.",
+       "evidence": "It may equally be consistent with a useful warning if staff closed a barrier after receiving it and kept the anticipated water out."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "In the equipment example the supervisors followed a legally binding inspection schedule.",
+       "answer": 2,
+       "explanation": "C догол мөр хариу үйлдлийн боломжит хувилбаруудыг, тухайлбал үзлэг хийх, ажиллах цагийг багасгах зэргийг дурдсан ч хуулиар заавал мөрдөх үзлэгийн хуваарь байсан тухай хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Comparable sites receiving forecasts at different times can offer some evidence about the effect of giving people longer to respond.",
+       "answer": 0,
+       "explanation": "F догол мөрт урьдчилсан мэдээг өөр цагт авсан, ижил нөхцөлтэй газруудыг харьцуулбал ажилтанд хариу өгөх нэмэлт хугацаа өгөхийн үр дагаврыг тооцоолох боломжтой гэжээ.",
+       "evidence": "If early and late recipients have similar conditions initially, the difference can help estimate the consequences of giving staff more time to react."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why would a single error recorded for the original machine be inadequate?",
+       "options": [
+        "It would distinguish equipment faults from production delays too early in the month.",
+        "It would rule out producing a probability for the next month.",
+        "It would hide how a response could alter outcomes for this machine and others.",
+        "It would imply that neighbouring machines had received separate forecasts from the planners."
+       ],
+       "answer": 2,
+       "explanation": "C догол мөрт анхны машины ганц алдаа нь урьдчилсан тооцооны үнэн зөв байдлыг, анхны машин дээрх арга хэмжээний амжилтыг, ажил шилжүүлэхийн өртгийг хольж, хариу үйлдэл үр дүнг хэрхэн өөрчилснийг нуудаг.",
+       "evidence": "It conflates a potentially accurate estimate of vulnerability with the success of interventions at the first machine, and with the possible costs of transferring work."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What caution does the writer attach to cases where an intervention was unavailable?",
+       "options": [
+        "All forecasts in those cases should be automatically discarded.",
+        "Those sites may already present unusual difficulties for prediction.",
+        "The intervention is unlikely to have been proposed in the first place.",
+        "The problem can be addressed by removing timing data."
+       ],
+       "answer": 1,
+       "explanation": "E догол мөрт арга хэмжээ авах боломжгүй байсан газрууд яг үр дүнг тооцоолоход хамгийн хэцүү байсан газрууд байж болно гэж анхааруулсан. Тиймээс тэдгээр газар урьдчилан таамаглахад онцгой хүндрэлтэй.",
+       "evidence": "a response might be unavailable precisely at the sites where estimating the outcome was most difficult in the first place"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is the main argument of the passage?",
+       "options": [
+        "Assessing forecasts can require examining what their publication led people to do.",
+        "Forecasts should be replaced by instructions whenever staff are short of time.",
+        "Almost all apparently inaccurate forecasts reveal a successful response.",
+        "Predictions are reliable only when recipients cannot act on them."
+       ],
+       "answer": 0,
+       "explanation": "G догол мөр нийтлэгдсэний дараах түүхийг судлах нь аль алдаа загварынх, аль үр дагавар шийдвэрийнх болохыг хэлж өгнө гэж дүгнэнэ. Иймээс үнэлгээ нь хүмүүс юу хийсэнийг шалгахыг шаардаж болно.",
+       "evidence": "It provides a basis for saying which error belongs to a model, which consequence belongs to a decision and when both need to be studied together."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

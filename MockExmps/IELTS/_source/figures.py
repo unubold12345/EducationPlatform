@@ -60,7 +60,7 @@ def charts():
     for x,y,lines in nodes:body+=box(x,y,220,75,lines)
     for x1,y1,x2,y2 in [(280,132,370,132),(590,132,680,132),(790,170,790,255),(680,292,590,292),(370,292,280,292),(170,330,170,440),(280,477,370,477),(590,477,680,477)]:body+=f'<path d="M{x1} {y1} L{x2} {y2}" fill="none" stroke="#384e60" stroke-width="2" marker-end="url(#arrow)"/>'
     body+=box(370,195,220,40,['Non-cork: leave process'],'#fbe8dc')+f'<path d="M480 170 V195" stroke="#384e60" marker-end="url(#arrow)"/>'
-    body+=label(390,378,'Unsuitable panels → grind again',16)+f'<path d="M480 440 V330" fill="none" stroke="#384e60" stroke-width="2" marker-end="url(#arrow)"/>'
+    body+=label(492,390,'Unsuitable panels → grind again',16)+f'<path d="M480 440 V330" fill="none" stroke="#384e60" stroke-width="2" marker-end="url(#arrow)"/>'
     body+=label(40,225,'Binder input ↓',17)+label(500,570,'Proposed process. No numerical conditions are specified.',17,'middle')
     save(10,'Used cork stoppers → floor panels',body)
     body=label(955,90,'N ↑',20,'end')

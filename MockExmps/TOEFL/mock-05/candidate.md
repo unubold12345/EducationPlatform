@@ -46,14 +46,14 @@ Read a note.
 
    - **A** To find the owner of some forgotten food
    - **B** To announce a weekly clean-out of the refrigerator
-   - **C** To complain that some of his food has been taken
+   - **C** To complain that some of his food has been taken by others
    - **D** To tell residents that the refrigerator will be replaced
 
 **22.** What does Tomasz ask the people who share the refrigerator to do?
 
    - **A** Keep their food in the drawer under the microwave
    - **B** Take all of their food out by Friday evening
-   - **C** Let him know which containers belong to them
+   - **C** Tell him which containers belong to them
    - **D** Put a name and a date on their food
 
 ### Read in Daily Life (Questions 23-25)
@@ -93,7 +93,7 @@ Read an email.
 
    - **A** Ms. Carvalho must collect it from a store.
    - **B** Ms. Carvalho will not be charged extra for it.
-   - **C** It will be delivered the day before the visit.
+   - **C** It will be delivered before the visit.
    - **D** It has to be returned after one year.
 
 ### Read in Daily Life (Questions 26-27)
@@ -115,7 +115,7 @@ Read a post in an online student group.
 **27.** What can be inferred about the tickets?
 
    - **A** Kenji will lose money on them.
-   - **B** They must be collected at the arena.
+   - **B** They must be picked up in person.
    - **C** Kenji prefers to sell them one at a time.
    - **D** They are for seats in different rows.
 
@@ -152,7 +152,7 @@ Read a schedule.
    - **A** Only a limited number of people can take part.
    - **B** It is open only to student filmmakers.
    - **C** It is covered by the weekend pass.
-   - **D** It will be taught by the festival's directors.
+   - **D** It will be taught by the festival directors.
 
 **30.** Which of the following is NOT mentioned in the schedule?
 
@@ -231,10 +231,10 @@ Read a chain of text messages.
 
 **46.** Why does Farid write to Lucia?
 
-   - **A** To ask her where the flower shop is
+   - **A** To ask where the flower shop is
    - **B** To say that he missed his train
    - **C** To tell her about a new arrival time
-   - **D** To thank her for carrying his suitcase
+   - **D** To thank her for carrying his bag
 
 **47.** What can be inferred about Lucia?
 
@@ -366,15 +366,15 @@ Listen to the speaker. Choose the best response.
 **1.** *(recording)*
 
    - **A** It's on the third floor.
-   - **B** Yes, I opened it for you.
+   - **B** Yes, I opened it for you earlier.
    - **C** Only in the morning, I think.
    - **D** I took chemistry in my first year.
 
 **2.** *(recording)*
 
    - **A** Sure. Here, take this one.
-   - **B** It ended just a moment ago.
-   - **C** I can't open it either.
+   - **B** The class ended just a moment ago.
+   - **C** I can't open the door either.
    - **D** No, I didn't land there.
 
 **3.** *(recording)*
@@ -395,20 +395,20 @@ Listen to the speaker. Choose the best response.
 
    - **A** Let me try. Sometimes it sticks.
    - **B** Yes, it's quite close to the door.
-   - **C** The shop closes at nine.
+   - **C** The shop closes at nine on Sundays.
    - **D** I got it at the window.
 
 **6.** *(recording)*
 
    - **A** I saved the file already.
    - **B** It's a lecture on climate change.
-   - **C** No, the seats were all blue.
+   - **C** No, the seats there were all blue.
    - **D** Please do. I may be a bit late.
 
 **7.** *(recording)*
 
    - **A** It's across from the gym.
-   - **B** Because I wasn't hungry.
+   - **B** Because I wasn't hungry this morning.
    - **C** There's a conference on campus.
    - **D** Yes, the crowd was extremely loud.
 
@@ -417,7 +417,7 @@ Listen to the speaker. Choose the best response.
    - **A** The lab is closed on Fridays.
    - **B** Just once, at the welcome event.
    - **C** No, I haven't finished the report.
-   - **D** Yes, I'll meet you at the lab.
+   - **D** Yes, I'll meet you at the lab later.
 
 **9.** *(recording)*
 
@@ -431,21 +431,21 @@ Listen to the speaker. Choose the best response.
    - **A** Sure. Is seven all right?
    - **B** They're in my other backpack.
    - **C** It's over on the left.
-   - **D** I went there last night.
+   - **D** I went over there last night.
 
 **11.** *(recording)*
 
-   - **A** It costs less to travel by coach.
+   - **A** It usually costs less to travel by coach.
    - **B** Tell me about it. I got mine used.
-   - **C** Yes, I believe it's in the library.
+   - **C** Yes, I believe it's in the main library.
    - **D** The text arrived this morning.
 
 **12.** *(recording)*
 
-   - **A** Yes, it's my very first time.
-   - **B** It was a present from Dana.
+   - **A** Yes, it's the first time.
+   - **B** It's a present from Dana.
    - **C** She is. I'm right after her.
-   - **D** The first slide is missing.
+   - **D** The first slide is blank.
 
 ### Listen to a Conversation (Questions 13-14)
 
@@ -568,8 +568,8 @@ Listen to the speaker. Choose the best response.
 
 **26.** According to the professor, what happens when water vapor turns into liquid?
 
-   - **A** The air becomes drier.
-   - **B** The ocean cools down.
+   - **A** The wind slows down.
+   - **B** The sea cools down.
    - **C** Heat is released.
    - **D** The storm stops rising.
 
@@ -631,7 +631,7 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** At nine o'clock.
+   - **A** At nine o'clock every morning.
    - **B** Next to the main office.
    - **C** Yes, I have a new computer.
    - **D** It's very fast.
@@ -646,8 +646,8 @@ Listen to the speaker. Choose the best response.
 **35.** *(recording)*
 
    - **A** Sure. Let me take this end.
-   - **B** It's made of very dark wood.
-   - **C** I moved here in May.
+   - **B** It's made of a very dark wood.
+   - **C** I moved here in May last year.
    - **D** Yes, it's a table.
 
 **36.** *(recording)*
@@ -659,9 +659,9 @@ Listen to the speaker. Choose the best response.
 
 **37.** *(recording)*
 
-   - **A** Yes, I can do it for you.
+   - **A** Yes, I can do it for you tomorrow.
    - **B** Oh, thank you! That's so kind.
-   - **C** I'm twenty years old this year.
+   - **C** I'm twenty-one years old this year.
    - **D** Yes, it's my bag.
 
 **38.** *(recording)*
@@ -669,11 +669,11 @@ Listen to the speaker. Choose the best response.
    - **A** No, it stopped an hour ago.
    - **B** I like the rain.
    - **C** It's just outside the front door.
-   - **D** My coat is in the car.
+   - **D** My coat is in the car outside.
 
 **39.** *(recording)*
 
-   - **A** In Room 5.
+   - **A** In Room 5, on the second floor.
    - **B** Art is my favorite subject.
    - **C** For two years.
    - **D** Mr. Banerjee. He's great.
@@ -763,7 +763,7 @@ Listen to the speaker. Choose the best response.
 **33.** *(recording)*
 
    - **A** No, I suppose the cover is torn.
-   - **B** The letter came by post yesterday.
+   - **B** The letter arrived yesterday.
    - **C** Send it over. I'm free after nine.
    - **D** Yes, I was up all night reading.
 
@@ -777,7 +777,7 @@ Listen to the speaker. Choose the best response.
 **35.** *(recording)*
 
    - **A** I think they fixed the price last week.
-   - **B** The library opens at eight, I think.
+   - **B** The library opens at eight every day, I think.
    - **C** Yes, I'll have it fixed by now.
    - **D** I know. I've kept my coat on all day.
 
@@ -789,12 +789,12 @@ Listen to the speaker. Choose the best response.
 
    - **A** It would take more time than they have.
    - **B** It would reward Dmitri for doing nothing.
-   - **C** It would improve the quality of the report.
+   - **C** It would make the report much better.
    - **D** It would annoy their professor.
 
 **37.** What does the man mean when he says he would rather not "go over his head"?
 
-   - **A** He thinks the report is far too difficult for Dmitri.
+   - **A** He thinks the report is too hard for Dmitri.
    - **B** He wants to avoid missing the Friday deadline.
    - **C** He refuses to do any of Dmitri's work.
    - **D** He prefers to talk to Dmitri before the professor.
@@ -807,7 +807,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** To explain a new way of applying for scholarships
    - **B** To announce a new scholarship for next year
-   - **C** To warn students that the deadline has been moved
+   - **C** To warn students that the deadline has changed
    - **D** To describe how to write a personal statement
 
 **39.** Why does the speaker advise students to contact their referee early?
@@ -915,9 +915,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **5.** *I don't have a car to get to the airport.*
 
-   ______ ______ ______ ______ ______ ______.
+   You ______ ______ ______ ______ ______.
 
-   `the shuttle` / `from` / `you` / `center` / `the student` / `can take`
+   `from` / `the student` / `can catch` / `center` / `the shuttle`
 
 **6.** *My cousin is moving to Toronto next month.*
 

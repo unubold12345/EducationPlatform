@@ -89,7 +89,7 @@
           {
             "q": "How do residents pay for a wash?",
             "options": [
-              "With coins",
+              "With coins at the machine",
               "With a special card",
               "At the front desk",
               "Through their monthly rent"
@@ -124,8 +124,8 @@
             "q": "Why did Ms. Kobayashi write the email?",
             "options": [
               "To let tenants know about a coming inspection",
-              "To announce that the heaters will be replaced",
-              "To ask tenants to pay for new smoke detectors",
+              "To announce that heaters will be replaced",
+              "To ask tenants to pay for smoke detectors",
               "To remind tenants that pets are not allowed"
             ],
             "answer": "A",
@@ -149,9 +149,9 @@
           {
             "q": "Which of the following will the inspector NOT examine?",
             "options": [
-              "The smoke detectors",
-              "The window locks",
-              "The heating system",
+              "The smoke alarms",
+              "The locks on the windows",
+              "The heating equipment",
               "The kitchen faucet"
             ],
             "answer": "D",
@@ -257,7 +257,7 @@
             "options": [
               "How to choose plants for a rooftop garden",
               "The advantages and limits of planted rooftops",
-              "Why flooding has become more common in cities",
+              "Why flooding has become common in cities",
               "The history of roof construction in Germany"
             ],
             "answer": "B",
@@ -281,10 +281,10 @@
           {
             "q": "The word \"considerable\" in the passage is closest in meaning to",
             "options": [
-              "large",
-              "uncertain",
-              "familiar",
-              "recent"
+              "large in amount",
+              "not clearly known",
+              "known to everyone",
+              "from recent years"
             ],
             "answer": "A",
             "kind": "vocabulary",
@@ -295,8 +295,8 @@
             "q": "What can be inferred about older buildings?",
             "options": [
               "Most of them already have a drainage layer under the roof.",
-              "They stay cooler in summer than buildings with planted roofs.",
-              "Their owners are not allowed to receive payments from the city.",
+              "They stay much cooler in summer than buildings with planted roofs.",
+              "Their owners are not allowed to receive any payments from the city.",
               "Many would need structural work before plants could be added."
             ],
             "answer": "D",
@@ -400,10 +400,10 @@
           {
             "q": "What can a person NOT do at this machine?",
             "options": [
-              "Borrow five books at one time",
-              "Get a receipt by email",
-              "Choose a language",
-              "Borrow a DVD"
+              "Borrow up to five books",
+              "Get the receipt by email",
+              "Choose your own language",
+              "Borrow a movie on DVD"
             ],
             "answer": "D",
             "kind": "negative",
@@ -463,9 +463,9 @@
           {
             "q": "What is the passage mainly about?",
             "options": [
-              "The ways in which chimpanzees and humans digest raw food",
-              "The reasons archaeologists find it hard to date ancient fires",
-              "The methods scientists use to measure the brain's energy needs",
+              "The ways in which chimpanzees and humans digest food",
+              "The reasons experts find it hard to date ancient fires",
+              "The methods used to measure the brain's energy needs",
               "A proposed link between cooking and brain growth"
             ],
             "answer": "D",
@@ -476,9 +476,9 @@
           {
             "q": "According to the passage, what is one effect of heating food?",
             "options": [
-              "It removes most of the energy from the food.",
+              "It removes most of the energy from food.",
               "It lowers the effort of chewing and digestion.",
-              "It makes meat safer to store for long periods.",
+              "It makes meat much safer to store for long periods.",
               "It causes teeth to grow smaller within a lifetime."
             ],
             "answer": "B",
@@ -489,14 +489,14 @@
           {
             "q": "The word \"surplus\" in the passage is closest in meaning to",
             "options": [
-              "necessary",
-              "hidden",
-              "extra",
-              "limited"
+              "strictly necessary",
+              "hidden from others",
+              "more than needed",
+              "smaller than usual"
             ],
             "answer": "C",
             "kind": "vocabulary",
-            "why": "Surplus energy is energy left over beyond what is needed, that is, extra energy.",
+            "why": "Surplus energy is energy left over beyond what the body needs, that is, more than needed.",
             "number": 48
           },
           {
@@ -504,7 +504,7 @@
             "options": [
               "To illustrate how much time eating raw food can take",
               "To show that some animals have learned to use fire",
-              "To suggest that their brains are as large as early humans'",
+              "To suggest that their brains are as large as ours",
               "To explain where Wrangham carried out his research"
             ],
             "answer": "A",
@@ -634,10 +634,10 @@
         "voice": "F-UK",
         "prompt": "Do you mind if I borrow your charger for a minute?",
         "options": [
-          "It costs about fifteen dollars.",
+          "It cost me fifteen dollars.",
           "Go ahead. It's in my bag.",
-          "Yes, I charged it last night.",
-          "I don't mind walking, really."
+          "Yes, I charged it yesterday.",
+          "I don't mind walking at all."
         ],
         "answer": "B",
         "why": "'Go ahead' gives permission and says where the charger is.",
@@ -676,10 +676,10 @@
         "voice": "M-UK",
         "prompt": "What did Professor Hale say about your proposal?",
         "options": [
-          "He's in his office until five today.",
-          "It's about pollution in local rivers.",
+          "He's in his office all afternoon.",
+          "It's on pollution in local rivers.",
           "He wants me to narrow it down.",
-          "I'll say it again more slowly."
+          "OK, I'll say it again more slowly."
         ],
         "answer": "C",
         "why": "The question asks for the professor's comment. B gives the topic of the proposal instead.",
@@ -1224,10 +1224,10 @@
         "voice": "M-AU",
         "prompt": "Do you have any brothers or sisters?",
         "options": [
-          "They're at school now.",
-          "Yes, he is my brother.",
-          "Just one sister.",
-          "My mother is a nurse."
+          "They're at school today.",
+          "No, he isn't my brother.",
+          "Yes, just one sister.",
+          "My mother is a teacher."
         ],
         "answer": "C",
         "why": "C answers the question about brothers and sisters directly.",
@@ -1389,9 +1389,9 @@
             "q": "What is the announcement mainly about?",
             "options": [
               "A club for language practice",
-              "A language class with a new teacher",
-              "A trip for international students",
-              "A shop that sells notebooks and pens"
+              "A language class for beginners",
+              "A trip for students from abroad",
+              "A store for notebooks and pens"
             ],
             "answer": "A",
             "kind": "main_idea",

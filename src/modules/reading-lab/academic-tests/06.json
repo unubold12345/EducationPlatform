@@ -1,0 +1,450 @@
+{
+ "id": "academic-06",
+ "topic": "Цас, хаяг, орчуулга",
+ "level": "Band 7+",
+ "summary": "Өвлийн цасыг бэлчээрт хадгалах, түр хаягтай уншигчдад мэдэгдэл хүргэх, ангиллыг өөр хэлэнд шилжүүлэх нь.",
+ "passages": [
+  {
+   "title": "Keeping winter water on the hill",
+   "paragraphs": [
+    "Snow fences are commonly installed to keep drifts off roads. On the upland farms of the Nerris plateau, a trial used low barriers with a different purpose. The farmers wanted late snowmelt where grass remained short in early summer. They hoped to intercept blowing snow high on the slope and spread its effect over a longer period. The largest drifts in the first winter formed close to the barriers. By summer, however, the parts of the pasture that had held the most snow did not always have the greatest increase in plant growth. This was an early indication that moving snow to a desired point was only one part of the experiment.",
+    "A barrier with gaps slows wind while letting some of it pass through. The reduction in speed encourages snow to collect downstream. At the same height, a solid barrier can create a short zone of intense turbulence as the air accelerates around its top. Snow may be swept out of a place where the designers hoped it would settle. The trial compared barriers with different proportions of open space. The most successful arrangement for building a long drift in level ground included regular gaps and had its lower edge raised slightly. This kept the lower openings from becoming blocked by thin accumulations early in the winter.",
+    "Placement on a slope changed the outcome. Several farmers wanted a drift just above a broad strip of productive ground. A site appeared suitable on a map because it lay uphill of that strip. The snow that melted there actually supplied a narrow channel that crossed the pasture quickly. Other drifts contained less water but soaked areas of soil directly below them. The team revisited the sites during thawing and mapped the routes taken by meltwater. On the resulting map, an apparently generous supply above a field could look less valuable than a smaller supply whose outflow remained in contact with the ground for longer. A closer description of the soil made sense of several differences. Some upper strips were damp beneath a thin surface layer that looked dry. Elsewhere the same quantity of meltwater accumulated above a compact layer and ran sideways once a shallow depression filled. Measuring moisture at just one depth would have put those two responses in the same category. Farmers were more interested in whether moisture remained within reach of roots.",
+    "The timing of melt also produced mixed effects. At one location a persistent drift compressed the emerging grass and kept the soil cold after nearby ground had thawed. By the time that part of the field was ready to grow, the adjacent pasture already had tall vegetation. Moisture released later supported growth in the dry weeks that followed. The farmers could use that benefit only by moving the date at which livestock returned to the field. In another location, a shallower drift was exhausted earlier but caused less delay. Comparing grass production on a single spring date favoured the shallower drift and overlooked the reason for storing snow.",
+    "To establish what the barriers added, investigators compared strips uphill and downhill of the equipment with similar unfenced slopes. They also photographed markers after storms to estimate how often snow had moved before disappearing. Several apparently barren strips had been covered briefly then exposed by a shift in wind. A simple end-of-winter photograph would have classed them as unoccupied by drifts. The images instead revealed repeated changes. Such changes mattered because a brief covering can insulate the ground and because snow moved from one part of a field normally has to come from somewhere nearby.",
+    "The practical guide developed after the trial opens with questions about the field and the work done there. It asks where meltwater can drain and when grass needs to become available. It treats a fence's height and degree of openness as ways of answering those questions, to be adjusted where conditions permit. The advice is less easily condensed than a standard height recommendation. It allows a farmer to decide that a position producing less impressive photographs may be the one worth maintaining.",
+    "One result remained difficult to judge. Winter wind redistributed snow across property boundaries, so it was possible for a barrier to improve one holding while reducing supply to another. The investigators had not set out to measure that exchange. Their final report distinguished the demonstrated benefit to some strips from the unresolved consequences for the plateau as a whole."
+   ],
+   "groups": [
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The trial barriers were erected chiefly to prevent snow from settling on roads.",
+       "answer": 1,
+       "explanation": "A догол мөрт туршилтын саадыг замаас цас зайлуулахад биш, бэлчээрт хожуу хайлах цас, ус өгөхөд зориулсан гэж тодорхой бичсэн тул мэдэгдэл нь passage-тай зөрчилдөнө.",
+       "evidence": "On the upland farms of the Nerris plateau, a trial used low barriers with a different purpose."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "An uninterrupted barrier can increase air disturbance in part of the area intended for snow deposition.",
+       "answer": 0,
+       "explanation": "B догол мөрт хатуу, нүхгүй хаалт нь орой дээгүүр агаар хурдалж, богино хугацаанд хүчтэй эргүүлэг үүсгэж, цас суухыг хүссэн газраас цасыг сэвэлж болно гэжээ.",
+       "evidence": "At the same height, a solid barrier can create a short zone of intense turbulence as the air accelerates around its top."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The team measured chemical differences between water from large and small drifts.",
+       "answer": 2,
+       "explanation": "C догол мөрт хайлсан усны чиглэл, хөрсөнд шингэх байдлыг тайлбарласан ч томоохон, жижиг овоолгын усны химийн найрлагыг хэмжсэн тухай огт дурдаагүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "A persistent drift could delay growth and provide moisture at a later stage.",
+       "answer": 0,
+       "explanation": "D догол мөрт нэг газар удаан хадгалагдсан цасны овоолго өвсний ургалтыг хойшлуулж, хөрсийг хүйтэн байлгасан ч дараа нь суларсан чийг хуурайшилтын үед ургалтыг дэмжсэн гэжээ.",
+       "evidence": "Moisture released later supported growth in the dry weeks that followed."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Photographs were taken at more than one point in the winter to study snow movement.",
+       "answer": 0,
+       "explanation": "E догол мөрт судлаачид цасны хөдөлгөөнийг үнэлэхийн тулд шуурганы дараа тэмдэглэгээний зургийг авсан гэсэн нь өвлийн туршид олон удаа зураг авсныг харуулна.",
+       "evidence": "They also photographed markers after storms to estimate how often snow had moved before disappearing."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What did the trial reveal about placing drifts above productive pasture?",
+       "options": [
+        "The routes taken by the water could matter more than the amount of snow stored.",
+        "Water entered the soil fastest where the slope was steepest.",
+        "The highest position always provided the longest release period, whatever the season.",
+        "The most productive pasture needed the highest barriers."
+       ],
+       "answer": 0,
+       "explanation": "C догол мөрт хамгийн их цас хуримтлагдсан мэт харагдах газрын ус хурдан урсаж, багахан хэмжээний ус хөрстэй удаан харьцсан газар илүү үнэ цэнтэй байж болсныг хэлжээ. Тиймээс ус урсах зам хуримтлагдсан цасны хэмжээнээс илүү чухал.",
+       "evidence": "On the resulting map, an apparently generous supply above a field could look less valuable than a smaller supply whose outflow remained in contact with the ground for longer."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What limitation does paragraph D identify in an early comparison of the grass?",
+       "options": [
+        "It disregarded the fact that livestock had already eaten the tallest grass.",
+        "It could miss differences in how much snow was recorded during storms.",
+        "It could misrepresent the value of moisture later in the season.",
+        "It assumed that adjacent pasture had received experimental barriers."
+       ],
+       "answer": 2,
+       "explanation": "D догол мөрт хаврын нэг өдрийн өвсний ургацыг харьцуулбал нимгэн овоолго давуу гарч, цас хадгалсны гол учир буюу хожуу ялгарах чийгийг үл тоомсорлодог гэжээ.",
+       "evidence": "Comparing grass production on a single spring date favoured the shallower drift and overlooked the reason for storing snow."
+      },
+      {
+       "kind": "choice",
+       "prompt": "In the final paragraph, what remains unresolved?",
+       "options": [
+        "Whether the trial changed snow distribution beyond the fields where barriers stood.",
+        "Whether raised barriers worked better than unraised ones on level ground.",
+        "Whether any fenced strip received enough moisture to change its growth.",
+        "Whether the work took place during typical weather conditions."
+       ],
+       "answer": 0,
+       "explanation": "G догол мөрт тайлан зарим талбайн нотлогдсон ашгийг талбайн хил дамжин цас дахин хуваарилагдсанаас болж өндөрлөгийн бусад хэсэгт гарсан үр дагавраас салгасан бөгөөд сүүлийнх нь шийдэгдээгүй хэвээр байна.",
+       "evidence": "Their final report distinguished the demonstrated benefit to some strips from the unresolved consequences for the plateau as a whole."
+      }
+     ]
+    },
+    {
+     "instruction": "Answer the questions below.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Short-answer questions",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "What air movement can become unusually intense when wind passes over a solid barrier?",
+       "answers": [
+        "turbulence"
+       ],
+       "explanation": "B догол мөрт хатуу хаалтны орой дээгүүр агаар хурдалж «intense turbulence» буюу хүчтэй эргүүлэг үүсдэг гэсэн тул хариулт нь turbulence.",
+       "evidence": "a solid barrier can create a short zone of intense turbulence"
+      },
+      {
+       "kind": "gap",
+       "prompt": "What carried meltwater quickly across the pasture at one apparently good location?",
+       "answers": [
+        "channel",
+        "narrow channel"
+       ],
+       "explanation": "C догол мөрт газрын зураг дээр тохиромжтой харагдсан цасны хайлсан ус бэлчээрийг хурдан гаталсан «a narrow channel» буюу нарийн суваг хангасан гэжээ. Хариулт нь channel.",
+       "evidence": "The snow that melted there actually supplied a narrow channel that crossed the pasture quickly."
+      },
+      {
+       "kind": "gap",
+       "prompt": "What were photographed after storms to help track movement?",
+       "answers": [
+        "markers"
+       ],
+       "explanation": "E догол мөрт цасны хөдөлгөөнийг тооцохын тулд шуурганы дараа markers буюу тэмдэглэгээг зурагжуулсан гэж бичсэн.",
+       "evidence": "They also photographed markers after storms to estimate how often snow had moved before disappearing."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Which weather factor could change and leave previously snow-covered ground exposed?",
+       "answers": [
+        "wind"
+       ],
+       "explanation": "E догол мөрт өмнө нь цасаар хучигдсан зарим барзгар газар салхины чиглэл өөрчлөгдсөнөөс болж ил гарсан гэжээ. Хариулт нь wind.",
+       "evidence": "Several apparently barren strips had been covered briefly then exposed by a shift in wind."
+      },
+      {
+       "kind": "gap",
+       "prompt": "What did winter wind carry snow across?",
+       "answers": [
+        "property boundaries"
+       ],
+       "explanation": "G догол мөрт өвлийн салхи цасыг property boundaries буюу өмчийн хил дамжуулан дахин хуваарилдаг тул нэг эзэмшлийг сайжруулж нөгөөг дутагдуулж болзошгүй гэжээ.",
+       "evidence": "Winter wind redistributed snow across property boundaries"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Notice for a temporary address",
+   "paragraphs": [
+    "A city often counts journeys to its services as if an address were a durable statement about the person who gave it. Many people, however, receive mail somewhere other than where they spend most nights. Work changes, short tenancies and periods of looking after relatives can move an individual repeatedly. A city library service discovered the importance of this difference when it investigated delays in returning books. Reminder letters were reaching the addresses on file, yet some borrowers saw them only after a much later visit. The city had optimised delivery to a fixed place. It could not assume that this meant rapid delivery to a person.",
+    "Ruth Oda, who supervised branch operations, proposed allowing borrowers to name a collection point. Staff would keep reminders at that branch for people whose movements did not suit postal delivery. A collection point would have the disadvantage of requiring people to travel before they knew whether there was a message. Oda asked volunteers to choose among branches they already visited, rather than simply assigning each the point closest to a residential address. Several used a branch beside a job that was farther from home. The arrangement was initially offered only where staff could file notices without obstructing the loan desk or exposing other people's details.",
+    "Nabil Eren, a community worker, argued that the option would be less valuable if people had to settle on it for a whole year. For a period of training a borrower might pass the same branch daily. After the course, visiting that branch might suddenly become burdensome. Eren proposed a recorded date when the collection preference would be reviewed. A notice sent well before that date could invite the borrower to extend the arrangement. If there was no reply, staff would not assume that the borrower no longer needed the service. They would ask again through the alternative method supplied when the choice was made.",
+    "Data analyst Maeve Lott wanted an evaluation that did not reward the most easily quantified delivery step. She distinguished whether a message left the library, whether a person had acknowledged it and whether it was still possible to act on it at that point. A higher acknowledgement rate might result from adding an extra request to every notice. That request could be helpful to the evaluation and irritating to borrowers. Lott therefore supplemented logs of acknowledgements with interviews about messages that had arrived too late. They were harder to count, but they gave information about which demands could reasonably be made of a delivery route.",
+    "The project also considered privacy. One borrower did not want letters about loans sent to a shared address during a temporary move. Another found electronic notifications inconvenient because family members shared a device. Selecting a less visible route was not always consistent with using the route that gave the fastest acknowledgement. The service avoided treating delay as unambiguous evidence of a poor choice. Staff instead asked borrowers to identify which contacts could be used if a reminder was missed. Important messages might use a route suitable only for less frequent contact, rather than exposing every routine reminder through it. A small pilot detail illustrates the difference. A person who changed collection points could ask staff to hold messages already printed for pickup at the former branch. Routine transfers between branches took time, so staff kept the original publication date on every moved notice. A fresh date would make an old action look available again. Tracking the handover took more effort than counting the notices that emerged from the printer.",
+    "When the trial ended, default settings were revised for every borrower. A contact method remained necessary, but it was recorded alongside a short description of its intended use. The library could thus distinguish a place suitable for routine reminders from a way to recover contact after a prolonged interruption. The city provided a place to review this information whenever someone used the service. Asking for an updated address only when someone renewed a card had previously meant long gaps between opportunities for correction.",
+    "The main lesson was relevant beyond libraries. Specifying the endpoints of a delivery system is easier than discovering how often real journeys connect them. Better service records make those journeys easier to discuss, especially while the arrangement can still be revised."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Maeve Lott",
+      "Nabil Eren",
+      "Ruth Oda"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Separate successful dispatch from receipt while action is still possible.",
+       "answer": 0,
+       "explanation": "D догол мөрт Лотт захиа номын сангаас гарсан эсэх, хүн хүлээн авч мэдсэн эсэх, тэр үед нь үйлдэл хийх боломжтой эсэхийг тус тусад нь ялгасан.",
+       "evidence": "She distinguished whether a message left the library, whether a person had acknowledged it and whether it was still possible to act on it at that point."
+      },
+      {
+       "kind": "match",
+       "prompt": "Use a point already on the borrower’s route even if it is relatively far from home.",
+       "answer": 2,
+       "explanation": "B догол мөрт Ода сайн дурынхныг гэрт нь хамгийн ойр салбарыг оноохын оронд өөрсдийн ердийн явдаг салбарыг сонгуулсан бөгөөд зарим нь гэрээс хол ажлын газрынхаа дэргэдэх салбарыг сонгосон.",
+       "evidence": "Oda asked volunteers to choose among branches they already visited, rather than simply assigning each the point closest to a residential address."
+      },
+      {
+       "kind": "match",
+       "prompt": "Set a time at which a contact preference should be reconsidered.",
+       "answer": 1,
+       "explanation": "C догол мөрт Эрэн сонголтыг хянах огноог тэмдэглэхийг санал болгосон нь тохиргоог дахин авч үзэх хугацаатай холбогдоно.",
+       "evidence": "Eren proposed a recorded date when the collection preference would be reviewed."
+      },
+      {
+       "kind": "match",
+       "prompt": "Use conversations about late messages to supplement the numerical records.",
+       "answer": 0,
+       "explanation": "D догол мөрт Лотт хүлээн зөвшөөрсөн бүртгэлийн нэмэлтээр хоцорч ирсэн мессежийн талаар ярилцлага авсан нь тоон бүртгэлийг нөхсөн.",
+       "evidence": "Lott therefore supplemented logs of acknowledgements with interviews about messages that had arrived too late."
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "An instance of different people sharing equipment used to receive notices",
+       "answer": 4,
+       "explanation": "E догол мөрт нэг зээлдэгч гэр бүлийнхэнтэйгээ нэг төхөөрөмж хуваалцдаг тул цахим мэдэгдэл тохиромжгүй гэж үзсэн.",
+       "evidence": "Another found electronic notifications inconvenient because family members shared a device."
+      },
+      {
+       "kind": "match",
+       "prompt": "A practical constraint on the branches that could run the initial scheme",
+       "answer": 1,
+       "explanation": "B догол мөрт анхны схемийг зөвхөн ажилтнууд зээлийн лангууг саатуулахгүйгээр, бусдын мэдээллийг ил болгохгүйгээр мэдэгдэл хадгалж чадах салбарт санал болгосон гэжээ.",
+       "evidence": "The arrangement was initially offered only where staff could file notices without obstructing the loan desk or exposing other people's details."
+      },
+      {
+       "kind": "match",
+       "prompt": "Two functions distinguished in the revised contact records",
+       "answer": 5,
+       "explanation": "F догол мөрт шинэчилсэн бүртгэл холбоо барих аргыг ердийн сануулгад тохирох эсэх, удаан тасалдлын дараа холбоо сэргээх арга эсэх гэж хоёр зориулалтаар ялгана.",
+       "evidence": "The library could thus distinguish a place suitable for routine reminders from a way to recover contact after a prolonged interruption."
+      },
+      {
+       "kind": "match",
+       "prompt": "A mismatch between the apparent completion of delivery and a reader obtaining the notice",
+       "answer": 0,
+       "explanation": "A догол мөрт сануулах захидал бүртгэлтэй хаягт хүрсэн боловч зээлдэгчид хэдэн хоногийн дараа л харсан нь хүргэлт дууссан мэт харагдах ба хүн бодитоор авсан хоёрын зөрүүг харуулна.",
+       "evidence": "Reminder letters were reaching the addresses on file, yet some borrowers saw them only after a much later visit."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete each sentence with the correct ending from the list. Write the correct letter.",
+     "task": "Matching sentence endings",
+     "heading": "List of endings",
+     "labels": "letter",
+     "options": [
+      "keep details private while allowing notice storage.",
+      "make contact details easier to update between renewals.",
+      "be reachable by an alternative method if they gave no reply.",
+      "could sometimes conflict with the quickest receipt of a message.",
+      "give useful information only at the point of card renewal.",
+      "could make the process more annoying for borrowers.",
+      "the branch closest to a home was invariably easiest to visit."
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A branch had to be able to",
+       "answer": 0,
+       "explanation": "B догол мөрт салбар зөвхөн мэдэгдлийг ажилтан хадгалж чаддаг, бусдын мэдээллийг ил болгохгүй байх нөхцөлд л схемд оролцож болно гэж заасан.",
+       "evidence": "The arrangement was initially offered only where staff could file notices without obstructing the loan desk or exposing other people's details."
+      },
+      {
+       "kind": "match",
+       "prompt": "Under Eren’s proposal, borrowers could",
+       "answer": 2,
+       "explanation": "C догол мөрт Эрэний саналаар хэрэв зээлдэгч хариу өгөхгүй бол ажилтан сонголт хийхдээ өгсөн нөөц аргаар дахин холбогдоно.",
+       "evidence": "They would ask again through the alternative method supplied when the choice was made."
+      },
+      {
+       "kind": "match",
+       "prompt": "Lott recognised that asking everyone to acknowledge a receipt",
+       "answer": 5,
+       "explanation": "D догол мөрт бүх мэдэгдэлд нэмэлт хүсэлт оруулбал үнэлгээнд тус болох ч зээлдэгчдэд бухимдал төрүүлж болно гэж Лотт үзсэн.",
+       "evidence": "That request could be helpful to the evaluation and irritating to borrowers."
+      },
+      {
+       "kind": "match",
+       "prompt": "A preference for a less visible message route",
+       "answer": 3,
+       "explanation": "E догол мөрт ил харагдахгүй сувгийг сонгох нь хамгийн хурдан хүлээн зөвшөөрөх сувагтай үргэлж нийцдэггүй гэжээ.",
+       "evidence": "Selecting a less visible route was not always consistent with using the route that gave the fastest acknowledgement."
+      },
+      {
+       "kind": "match",
+       "prompt": "A review opportunity during ordinary service use would",
+       "answer": 1,
+       "explanation": "F догол мөрт үйлчилгээ авах бүрт мэдээллээ шинэчлэх газар өгснөөр хаягийг зөвхөн картаа сунгахад л шинэчилдэг байсан урт завсрыг арилгана.",
+       "evidence": "Asking for an updated address only when someone renewed a card had previously meant long gaps between opportunities for correction."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "When a category travels across languages",
+   "paragraphs": [
+    "Public surveys are often translated before their results are compared. The familiar ideal is a set of questions that respondents in different languages understand in the same way. A careful translation may use an ordinary expression rather than reproduce the grammar of the original. There is nevertheless a challenge that lexical decisions alone cannot solve. Respondents often have to decide whether an experience counts as an example of what the question asks about. Two well-translated questions may elicit different responses because respondents are used to grouping their experiences in different ways. That difference can be exactly what the survey should discover or an obstacle to finding out something else.",
+    "Imagine a questionnaire about participation in organised activity. One community uses a term normally applied to groups that keep lists of members. In another, a similar activity can be organised through recurring invitations and lack a fixed boundary around participants. A translator could produce a phrase capable of covering both arrangements. Some recipients may still answer by thinking exclusively about formally registered groups, because the surrounding questionnaire refers to officers and joining dates. The meaning they assign depends partly on what they take the researchers to be counting. A carefully chosen phrase can offer less flexibility in a questionnaire than it would have in an ordinary conversation.",
+    "One way to investigate the problem is to present brief cases before asking a general question. A case can describe an activity in terms that avoid the key category word. Respondents can then be asked whether they would include it and why. A researcher might find that a monthly meeting is accepted as participation where people are expected to help set up, but disregarded if they attend only when they feel like it. The aim is to expose assumptions about roles and commitments, even when people agree about every fact in the case. Responses also indicate which distinctions remain contested within a group. The cases can be presented in pairs whose facts differ in one respect. Someone who includes both activities may be able to explain a broader rule than someone who accepts just one. Yet it remains possible that the salient difference was not the contrast intended by the researcher. Asking about omitted details gives respondents a way to identify circumstances that the designers overlooked.",
+    "Care is needed before treating an explanation as evidence of what a respondent ordinarily does. People may produce a neat reason after they have already made a quick, intuitive decision. In an interview they may also introduce distinctions that would have no effect on a brief written response. Researchers can ask someone to complete the original task and return to the case later, or compare answers collected under different arrangements. When they report disagreement, they can state where in that sequence it appeared. This makes it easier to distinguish differences used spontaneously from distinctions suggested by the design.",
+    "A further question is whether to alter the questionnaire once a difference has been identified. For a count of formal memberships, adding a description of registration can produce comparisons that better suit the immediate purpose. For a study of the ways people take part in common activities, the same decision would remove much of what the researchers hoped to learn. An alternative is to record several behaviours and ask different questions of the data later. Descriptions such as receiving invitations and carrying out regular tasks can be useful without assuming that they always imply one underlying form of participation.",
+    "None of these strategies guarantees uniform interpretation. Even a simple description can draw different expectations about what occurs often enough to count as regular. Their merit is that interpretive decisions become easier to locate. A reader may be able to tell that the analysis would change if occasional helpers were counted, and judge whether that change matters for the question at hand. An apparently universal score gives the reader far less opportunity to make such a judgement.",
+    "The practical goal is to report a comparison of something that survives the move between settings. Sometimes that will be a specific event, and sometimes a contrast in what respondents regard as important. The writer of a survey can serve either purpose, provided users can see which kind of comparison the instrument supports."
+   ],
+   "groups": [
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "Close equivalence between expressions is sufficient to ensure that respondents classify experiences in the same way.",
+       "answer": 1,
+       "explanation": "A догол мөрт орчуулга сайн байсан ч хүмүүс туршлагаа өөр өөрөөр бүлэглэдэг тул хоёр сайн орчуулсан асуулт өөр хариу гаргаж болно гэсэн нь үгийн тэнцүү байдал хангалтгүйг харуулна.",
+       "evidence": "Two well-translated questions may elicit different responses because respondents are used to grouping their experiences in different ways."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Other questions in a survey may narrow how respondents interpret a broad expression.",
+       "answer": 0,
+       "explanation": "B догол мөрт асуулгын бусад хэсэг буюу албан тушаалтан, элссэн огноог дурдах нь өргөн утгатай хэллэгийг зөвхөн бүртгэлтэй бүлэгт хязгаарлах нөлөөтэй гэжээ.",
+       "evidence": "Some recipients may still answer by thinking exclusively about formally registered groups, because the surrounding questionnaire refers to officers and joining dates."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The questionnaire in paragraph B had already been translated into three languages before the difficulty arose.",
+       "answer": 2,
+       "explanation": "B догол мөрт асуулгын жишээ нь зөвхөн төсөөллийн жишээ бөгөөд хэдэн хэл рүү орчуулагдсан тухай юу ч хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Reasons offered during an interview always reveal the distinctions made before a respondent answered.",
+       "answer": 1,
+       "explanation": "D догол мөрт хүмүүс аяндаа шийдвэр гаргасныхаа дараа цэгцтэй шалтгаан зохиож болдог тул тайлбар нь өмнөх ялгааг үргэлж илтгэхгүй.",
+       "evidence": "People may produce a neat reason after they have already made a quick, intuitive decision."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Defining participation through formal registration is equally useful regardless of what a study aims to investigate.",
+       "answer": 1,
+       "explanation": "E догол мөрт албан ёсны бүртгэлээр тодорхойлох нь гишүүнчлэлийн тооллогод тохирох ч оролцооны янз бүрийн хэлбэрийг судлахад олох зүйлийн ихэнхийг алдагдуулна гэсэн тул зорилгоос үл хамаарна гэж үзэхгүй.",
+       "evidence": "For a study of the ways people take part in common activities, the same decision would remove much of what the researchers hoped to learn."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "More detailed reporting can allow readers to judge the effect of changing an inclusion decision.",
+       "answer": 0,
+       "explanation": "F догол мөрт нарийвчилсан тайлан нь жишээлбэл хааяа тусалдаг хүмүүсийг оруулбал шинжилгээ өөрчлөгдөхийг уншигч тодорхойлж, ач холбогдлыг нь дүгнэх боломж олгоно.",
+       "evidence": "A reader may be able to tell that the analysis would change if occasional helpers were counted, and judge whether that change matters for the question at hand."
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "An example of how a part played in an event could determine inclusion",
+       "answer": 2,
+       "explanation": "C догол мөрт сарын уулзалтыг зохион байгуулахад тусалдаг хүн оролцогч гэж тооцогдох, хүссэн үедээ л ирэх хүн тооцогдохгүй гэсэн жишээ нь үүргийн нөлөөг харуулна.",
+       "evidence": "A researcher might find that a monthly meeting is accepted as participation where people are expected to help set up, but disregarded if they attend only when they feel like it."
+      },
+      {
+       "kind": "match",
+       "prompt": "A proposed method for checking when a difference first appeared",
+       "answer": 3,
+       "explanation": "D догол мөрт судлаачид даалгаврыг дуусгаад дараа нь тохиолдол руу буцах, эсвэл өөр дарааллаар цуглуулсан хариултыг харьцуулж, санал зөрөлдөөн хаана гарсныг заах аргыг санал болгосон.",
+       "evidence": "Researchers can ask someone to complete the original task and return to the case later, or compare answers collected under different arrangements."
+      },
+      {
+       "kind": "match",
+       "prompt": "A distinction between studying a particular occurrence and studying what people value",
+       "answer": 6,
+       "explanation": "G догол мөрт харьцуулалт нь тодорхой үйл явдал эсвэл хариулагчид юуг чухал гэж үздэг тухай ялгаа байж болно гэж бичсэн.",
+       "evidence": "Sometimes that will be a specific event, and sometimes a contrast in what respondents regard as important."
+      },
+      {
+       "kind": "match",
+       "prompt": "An example of information that can be collected independently of a single composite category",
+       "answer": 4,
+       "explanation": "E догол мөрт урилга хүлээн авах, тогтмол үүрэг гүйцэтгэх зэрэг үйлдлийг нэг нэгдсэн ангилалд оруулахгүйгээр тусад нь цуглуулж болно гэжээ.",
+       "evidence": "Descriptions such as receiving invitations and carrying out regular tasks can be useful without assuming that they always imply one underlying form of participation."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What is the purpose of using cases without the central category word?",
+       "options": [
+        "To establish whether people remember the definition in the survey introduction.",
+        "To stop respondents from considering their own responsibilities.",
+        "To reduce the number of languages in which examples must be provided.",
+        "To find out how respondents decide what belongs in the category."
+       ],
+       "answer": 3,
+       "explanation": "C догол мөрт гол ангиллын үггүй тохиолдлууд нь хариулагчид үүрэг, амлалтын тухай ямар таамаглал ашиглан ангилдгийг илрүүлэх зорилготой.",
+       "evidence": "The aim is to expose assumptions about roles and commitments, even when people agree about every fact in the case."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is one potential advantage of recording several behaviours separately?",
+       "options": [
+        "Each respondent receives an aggregate measure appropriate only to them, not to groups.",
+        "Researchers can avoid all judgements about how to group evidence.",
+        "The data allow varied analyses without assuming the behaviours mean the same thing.",
+        "Apparently conflicting responses can always be attributed to mistranslation by interviewers."
+       ],
+       "answer": 2,
+       "explanation": "E догол мөрт хэд хэдэн үйлдлийг тусад нь бүртгэвэл нэг гол хэлбэр байгааг таамаглалгүйгээр дараа нь өөр өөр асуулт тавьж шинжилж болно.",
+       "evidence": "An alternative is to record several behaviours and ask different questions of the data later."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What does the author want survey users to be able to do?",
+       "options": [
+        "Recognise what kind of comparison the survey makes possible.",
+        "Assume a uniform score means respondents offered the same interpretation.",
+        "Identify every source of disagreement before analysing results.",
+        "Choose a translation according to the number of words it contains."
+       ],
+       "answer": 0,
+       "explanation": "G догол мөрт судалгаа зохиогч хэрэглэгчид асуулга ямар төрлийн харьцуулалт хийх боломжтойг харж чаддаг байхыг шаардсан.",
+       "evidence": "The writer of a survey can serve either purpose, provided users can see which kind of comparison the instrument supports."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Which title best summarises the passage?",
+       "options": [
+        "When reliable interviews become a less expensive alternative to surveys",
+        "Why multilingual surveys must examine what respondents classify together",
+        "How to find the most economical translation of each word",
+        "Whose membership list should be used for an international survey"
+       ],
+       "answer": 1,
+       "explanation": "Эхний догол мөрөөс эхлэн сэдэв нь хэл хоорондын судалгаанд хариулагчид туршлагаа хэрхэн ангилдаг тухай болохыг харуулсан тул B гарчиг тохирно. Ярилцлага, үнэ, гишүүнчлэлийн жагсаалт нь гол санаа биш.",
+       "evidence": "Respondents often have to decide whether an experience counts as an example of what the question asks about."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

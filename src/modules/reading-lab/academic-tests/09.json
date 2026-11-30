@@ -1,0 +1,450 @@
+{
+ "id": "academic-09",
+ "topic": "Музей, багаж, сэргээн босголт",
+ "level": "Band 7+",
+ "summary": "Хуучин байшингийн орчныг музейд тайлбарлах, нэг ажиглагчид тааруулсан багаж, үнэмшилтэй сэргээн босголтын асуудал.",
+ "passages": [
+  {
+   "title": "Moving a room without moving its walls",
+   "paragraphs": [
+    "A nineteenth-century house on a former industrial estate is now used to explain how workers lived near a dye works. The building has survived, but its relation to the street has changed. What appears from outside to be the main door was once a back entrance. A new road passed beside it after the houses in the next row were removed. In the first museum plan, visitors entered this apparently obvious door and passed through a sequence of rooms said to reflect everyday domestic life. The sequence looked natural in the present landscape. It would have seemed curious to people who used the house before the roadway moved.",
+    "An inventory taken when the estate changed hands provides a list of objects in each room. The order in which the surveyor wrote the entries was assumed to indicate the intended order of a tour. A closer comparison across adjoining houses suggested that the surveyor frequently began with the easiest door to reach from the previous property. Some inventories began with a kitchen and others with a small bedroom opening onto a yard. Researchers came to distinguish the path of one official from the conventional path of somebody coming home after work. The list remained valuable, but its sequence now needed a separate explanation.",
+    "The bedrooms posed a different problem. Historians knew the number of occupants from records made on three dates. The space per person varied considerably. One interpretation was that the rooms had been used to lodge temporary workers. No surviving document described a particular lodger arriving. However, the rooms contained marks consistent with partitions being installed and removed repeatedly. Similar marks in a more complete building had been associated with bringing several households into a space previously used by one. The marks establish the possibility of dividing a room. They cannot show whether the people on either side of a partition paid different rents or belonged to different households.",
+    "A path behind the row of houses was gradually filled in. The museum team excavated a short section and found two surfaces at different levels. The higher one carried evidence of wheeled traffic. The lower one had a narrow worn strip beside a drain. Old plans used the same outline for both periods, so a person relying on the plans alone might suppose the path had supported similar activity throughout. The excavation suggests a change in what could move through it. The researchers considered whether the later surface made it easier to deliver fuel directly to the houses. They looked for measurements of door openings and the width of the tightest bends.",
+    "A change in the opening of individual rooms may also have affected things beyond entry and delivery. Someone moving through the earlier yard could see several kitchens without entering them. After a taller boundary was built, a person could pass almost as close without seeing who was at work. The new display allows visitors to stand at both positions. It avoids specifying how inhabitants felt about the change, since the archive contains little evidence of their reaction. What the team can show is that some encounters became easier to avoid, while casual observation became less likely along the reconstructed route. The team also rejected several false starts in reconstructing visibility. At first the display showed lines drawn at the height of a tall adult standing on the newer surface. A child approaching a kitchen or someone carrying goods might have looked through a different opening. The revised display distinguishes positions at which a view would have been possible from claims about what a particular passer-by would ordinarily notice.",
+    "The finished museum keeps the accessible entrance beside the modern road. It identifies the point at which visitors would once have arrived and lets them join that route inside. Staff have kept some of the earlier labels to show how assumptions about access shaped the first display. The revision demonstrates a difference between restoring objects and restoring the relationship among them. The route in which a visitor sees familiar objects can change what those objects seem to say about the activities of a household.",
+    "A visitor need not accept every inference in order to benefit from the layout. The display distinguishes where a feature is physically visible, where its former position was reconstructed and where an account of its use remains hypothetical."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why did the original arrangement of rooms seem natural to later visitors?",
+       "options": [
+        "The old front door had been accurately restored in its first position.",
+        "The curators followed a route still regularly used by residents.",
+        "The records showed that all residents entered through the same door.",
+        "The site’s changed road layout gave an old secondary entrance a new prominence."
+       ],
+       "answer": 3,
+       "explanation": "A догол мөрт шинэ зам хажуугаар өнгөрсний дараа гаднаас гол хаалга мэт харагдах оролт нь өмнө нь арын хаалга байсан тул зам нүүснээр хоёрдогч хаалга онцгой ач холбогдол авсан.",
+       "evidence": "What appears from outside to be the main door was once a back entrance."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What did comparison across houses suggest about the order of the inventory?",
+       "options": [
+        "It reflected a different family's tastes in each room.",
+        "It depended in part on how the surveyor reached each building.",
+        "It consistently followed the normal route of a worker returning home.",
+        "It showed which rooms stayed in use after the estate changed hands."
+       ],
+       "answer": 1,
+       "explanation": "B догол мөрт зэргэлдээ байшингуудыг харьцуулахад судлаач өмнөх байрнаас хамгийн амар хүрэх хаалгаар эхэлдэг байсан тул бүртгэлийн дараалал нь түүний ирсэн замаас хэсэгчлэн хамаарна.",
+       "evidence": "A closer comparison across adjoining houses suggested that the surveyor frequently began with the easiest door to reach from the previous property."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What conclusion do the marks in the bedrooms support on their own?",
+       "options": [
+        "The partitions were made to a common design.",
+        "Temporary workers were charged different rates.",
+        "It was possible for a room to be divided.",
+        "Exactly two households occupied each room."
+       ],
+       "answer": 2,
+       "explanation": "C догол мөрт унтлагын өрөөний тэмдэг нь тусгаарлах хана суулгаж, салгаж байсныг харуулдаг тул өрөөг хуваах боломжтой байсан гэсэн дүгнэлтийг л дэмжинэ.",
+       "evidence": "The marks establish the possibility of dividing a room."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What does the display demonstrate about the taller boundary?",
+       "options": [
+        "The same physical distance could allow less visual contact.",
+        "Delivery staff could see more from the upper path.",
+        "Inhabitants found the new route more convenient for fuel deliveries.",
+        "The construction changed what residents were willing to say in public."
+       ],
+       "answer": 0,
+       "explanation": "E догол мөрт өндөр хашаа баригдсаны дараа хүн ойролцоо өнгөрч байсан ч гал тогоонд хэн ажиллаж байгааг харахгүй болсон нь ижил зайд харааны холбоо багасахыг харуулна.",
+       "evidence": "After a taller boundary was built, a person could pass almost as close without seeing who was at work."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The estate inventory identified the arrival of a named lodger.",
+       "answer": 1,
+       "explanation": "C догол мөрт тодорхой оршин суугч ирсэн тухай ямар ч баримт бичиг байхгүй гэж шууд бичсэн тул нэрлэсэн түр оршин суугч ирсэн гэх баримт байхгүй.",
+       "evidence": "No surviving document described a particular lodger arriving."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The older path surface had a narrow strip of wear beside a drain.",
+       "answer": 0,
+       "explanation": "D догол мөрт доод давхаргад ус зайлуулах суваг дагуух нарийн элэгдсэн зурвас байсан гэж тодорхой бичсэн.",
+       "evidence": "The lower one had a narrow worn strip beside a drain."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The archivists found out which season the taller boundary had been built in.",
+       "answer": 2,
+       "explanation": "E догол мөрт өндөр хашааг барьсныг дурдсан ч аль улиралд баригдсаныг архивчид олж тогтоосон тухай огт хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The completed museum still admitted visitors beside the modern road.",
+       "answer": 0,
+       "explanation": "F догол мөрт дууссан музей орчин үеийн замын дэргэдэх нэвтрэхэд хялбар оролтыг хэвээр үлдээсэн гэж бичсэн.",
+       "evidence": "The finished museum keeps the accessible entrance beside the modern road."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the sentences.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "The old ______ showed much the same path outline for both periods.",
+       "answers": [
+        "plans"
+       ],
+       "explanation": "D догол мөрт хуучин «plans» буюу төлөвлөгөөнд хоёр үеийн замыг ижил контураар зурсан тул тэдгээрийг тулгуурлавал хоёр үед ижил үйл ажиллагаа явагдсан гэж бодож болно.",
+       "evidence": "Old plans used the same outline for both periods"
+      },
+      {
+       "kind": "gap",
+       "prompt": "The team asked if the later path helped people deliver ______ to the houses.",
+       "answers": [
+        "fuel"
+       ],
+       "explanation": "D догол мөрт судлаачид хожуу гадаргуу нь байшингуудад шууд fuel буюу түлш хүргэхэд хялбар болгосон эсэхийг авч үзсэн.",
+       "evidence": "The researchers considered whether the later surface made it easier to deliver fuel directly to the houses."
+      },
+      {
+       "kind": "gap",
+       "prompt": "The researchers sought information about doorways and the dimensions of the tightest ______.",
+       "answers": [
+        "bends"
+       ],
+       "explanation": "D догол мөрт судлаачид хаалганы хэмжээ, хамгийн нарийн bends буюу эргэлтийн өргөнийг хайсан гэж бичсэн.",
+       "evidence": "They looked for measurements of door openings and the width of the tightest bends."
+      },
+      {
+       "kind": "gap",
+       "prompt": "To indicate how the first display was influenced by assumptions, the museum retained some original ______.",
+       "answers": [
+        "labels"
+       ],
+       "explanation": "F догол мөрт анхны үзмэр таамаглал нөлөөлснийг харуулахын тулд музей өмнөх зарим labels буюу шошгыг хадгалсан.",
+       "evidence": "Staff have kept some of the earlier labels to show how assumptions about access shaped the first display."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Visitors can learn which explanations for past use are still ______.",
+       "answers": [
+        "hypothetical"
+       ],
+       "explanation": "G догол мөрт үзмэр нь бодитоор харагдах, сэргээж байгуулсан, ашиглалтын тайлбар нь hypothetical буюу таамаглал хэвээр байгаа зүйлсийг ялгадаг.",
+       "evidence": "where an account of its use remains hypothetical"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "An instrument made for one observer",
+   "paragraphs": [
+    "During the expansion of a maritime college, its surveyors were offered a set of identical hand-held instruments for measuring small angles between points on land. The previous instruments had been assembled in ones and twos and adjusted to suit the people who used them. The new batch promised easier comparison across coastal surveys. Yet in the first exercise using it, students reported a wider range of readings than advanced students had produced with the older tools. This looked like an argument against standard manufacturing until observers noticed that the standard instruments had been given out with settings that many users found awkward to read.",
+    "Instrument maker Freja Lin studied the mechanism that brought the scale into view. Its movement was deliberately stiff, so that the setting would not change when a surveyor handled the instrument on a windy shore. A person with a shorter reach tended to make the adjustment before aiming, then use the instrument even if the selected position was slightly uncomfortable. Lin designed a catch that loosened the adjustment only while a thumb rested in a particular place. The scale could then be moved in position without making it less secure afterwards. She expected readings taken after adjustment to be more consistent because people would no longer defer the change until they had finished sighting.",
+    "Instructor Omar Grant thought a second difficulty was the absence of an agreed way to hold the instrument while taking a reading. He asked students to compare their first attempts without coaching, then repeat the measurements after practising a grip with one elbow supported. Variation fell even for students who reported no trouble seeing the scale. This worried Grant, because a stable position was not always available during a real survey. He proposed alternating supported exercises with observations made in difficult positions, so students would learn to recognise when the environment undermined a method that otherwise worked well.",
+    "Statistician Erin Fort was more interested in the record of rejected readings. The original exercise asked students to submit a final angle after repeating a reading as often as they wished. Some students rejected a result when it differed markedly from their earlier ones. Others continued until they obtained two nearly identical readings. Fort argued that reported consistency could reflect rules for selecting what to submit. She asked for the order of observations and for a reason each time somebody set one aside. The precision of the results that reached the teaching office was useful information only when there was evidence about which results had failed to reach it.",
+    "The next coastal exercise kept a reference instrument in a sheltered place. Student teams moved their equipment between two exposed points and made observations in both directions. A small difference followed one instrument across teams and positions. The team eventually found that its scale had been printed just off centre. Other discrepancies followed no instrument consistently but grew on days when the students could not find a secure place to stand. The new protocol therefore helped distinguish a fault worth repairing from a difficulty to which the observer had to adapt in the field.",
+    "The college retained the standard design. Individual fit was treated as an ordinary part of preparing the instrument, and the identity of the user was recorded with the settings. Future investigators can now ask whether results became more similar because the tools were physically alike or because staff had helped users achieve comparably useful arrangements. These are different achievements. Standard production made one possible. It did not automatically deliver the other. For the next intake, students practised adapting the same instrument to two users. They compared choices of setting before attempting to compare numerical results. This made visible a kind of preparation that the earlier instructions had treated as a property of the device. It also gave new users a way to ask for useful advice without having to reproduce the settings chosen by someone whose reach and stance were unlike their own.",
+    "The lesson is visible on a single page of the new manual. A diagram gives the dimensions of the scale. A short paragraph beneath it tells an observer how to recognise when fatigue or position has made the scale hard to read. Both belong in a manual for a measuring instrument."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Freja Lin",
+      "Omar Grant",
+      "Erin Fort"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Study which observations were withheld before results were submitted.",
+       "answer": 2,
+       "explanation": "D догол мөрт Форт ажиглалтын дараалал, мөн нэг үр дүнг хойш тавьсан бүрийн шалтгааныг бүртгэхийг хүсч, илгээгдээгүй хэмжилтийг судалсан.",
+       "evidence": "She asked for the order of observations and for a reason each time somebody set one aside."
+      },
+      {
+       "kind": "match",
+       "prompt": "Make an adjustment easier to carry out without weakening the position of the scale thereafter.",
+       "answer": 0,
+       "explanation": "B догол мөрт Лин эрхий хуруу тодорхой байрлалд байх үед л тохируулга сулардаг түгжээ зохион, дараа нь байрлалыг чанд барьж өгсөн.",
+       "evidence": "Lin designed a catch that loosened the adjustment only while a thumb rested in a particular place."
+      },
+      {
+       "kind": "match",
+       "prompt": "Arrange practice in places where the otherwise useful technique may be hard to maintain.",
+       "answer": 1,
+       "explanation": "C догол мөрт Грант тулгууртай дасгалыг хэцүү байрлалд хийсэн ажиглалттай ээлжлүүлж, арга сайн ч гэсэн бодит нөхцөлд хадгалахад хэцүү байдлыг сургахыг санал болгосон.",
+       "evidence": "He proposed alternating supported exercises with observations made in difficult positions"
+      },
+      {
+       "kind": "match",
+       "prompt": "Determine whether apparent precision is partly a consequence of a selection rule.",
+       "answer": 2,
+       "explanation": "D догол мөрт Форт мэдээлсэн тогтвортой байдал нь аль хэмжилтийг илгээхийг сонгох дүрмийг тусгаж болно гэж маргасан тул нарийвчлал хэсэгчлэн сонголтоос хамаарна.",
+       "evidence": "Fort argued that reported consistency could reflect rules for selecting what to submit."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the table.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "task": "Table completion",
+     "heading": "Changes in the exercise",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Handling trial — practising with one ______ supported reduced variation.",
+       "answers": [
+        "elbow"
+       ],
+       "explanation": "C догол мөрт оюутнууд нэг elbow буюу тохойгоо тулж барих барилтыг дадлагажуулсны дараа хэмжилтийн зөрүү багассан.",
+       "evidence": "then repeat the measurements after practising a grip with one elbow supported."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Selection trial — record the ______ of the readings and why any reading was rejected.",
+       "answers": [
+        "order"
+       ],
+       "explanation": "D догол мөрт Форт хэмжилтүүдийн order буюу дараалал болон нэгийг тавьсан шалтгааныг тэмдэглэхийг шаардсан.",
+       "evidence": "She asked for the order of observations and for a reason each time somebody set one aside."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Coastal exercise — keep a ______ instrument in a sheltered position.",
+       "answers": [
+        "reference"
+       ],
+       "explanation": "E догол мөрт дараагийн далайн эргийн дасгалд хамгаалагдсан газар reference буюу жишиг багажийг байршуулсан.",
+       "evidence": "The next coastal exercise kept a reference instrument in a sheltered place."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Instrument defect — an off-centre ______ was responsible for a stable discrepancy.",
+       "answers": [
+        "scale"
+       ],
+       "explanation": "E догол мөрт нэг багажийн тогтвортой зөрүүг түүний scale буюу хуваарь төвөөсөө бага зэрэг хазайж хэвлэгдсэнтэй холбон тайлбарласан.",
+       "evidence": "The team eventually found that its scale had been printed just off centre."
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A defect that stayed associated with the same instrument when the people using it changed",
+       "answer": 4,
+       "explanation": "E догол мөрт нэг багаж баг, байрлал солигдоход ч мөр мөрөөрөө ижил зөрүүтэй байсан нь согог тухайн багажид хамааралтайг харуулсан.",
+       "evidence": "A small difference followed one instrument across teams and positions."
+      },
+      {
+       "kind": "match",
+       "prompt": "A difficulty that was particularly relevant to individuals with shorter reach",
+       "answer": 1,
+       "explanation": "B догол мөрт богино хүрэлцээтэй хүмүүс байрлал бага зэрэг эвгүй байсан ч тохируулгыг онилохоос өмнө хийж, тэр байрлалаар үргэлжлүүлдэг байсан.",
+       "evidence": "A person with a shorter reach tended to make the adjustment before aiming, then use the instrument even if the selected position was slightly uncomfortable."
+      },
+      {
+       "kind": "match",
+       "prompt": "A distinction between making devices physically similar and making them similarly workable for different people",
+       "answer": 5,
+       "explanation": "F догол мөрт үр дүн ижилсэх нь багаж биет хувьд адил учраас үү, эсвэл ажилтнууд хэрэглэгчдэд тохирсон тохиргоо хийж өгсөн учраас уу гэж ялгасан.",
+       "evidence": "Future investigators can now ask whether results became more similar because the tools were physically alike or because staff had helped users achieve comparably useful arrangements."
+      },
+      {
+       "kind": "match",
+       "prompt": "An expected advantage of standardisation that the initial results seemed to undermine",
+       "answer": 0,
+       "explanation": "A догол мөрт стандарт багаж харьцуулалтыг хөнгөвчлөх ёстой байсан ч эхний дасгалд оюутнуудын заалтын хэлбэлзэл хуучин багажтай харьцуулахад илүү их гарсан.",
+       "evidence": "Yet in the first exercise using it, students reported a wider range of readings than advanced students had produced with the older tools."
+      },
+      {
+       "kind": "match",
+       "prompt": "A document that covers both the physical device and how observers recognise an obstacle to its use",
+       "answer": 6,
+       "explanation": "G догол мөрт гарын авлагын нэг хуудас хуваарийн хэмжээсийн зураг болон ядаралт, байрлал хуваарийг уншихад саад болохыг таних товч тайлбарыг хамтад нь агуулдаг.",
+       "evidence": "A diagram gives the dimensions of the scale. A short paragraph beneath it tells an observer how to recognise when fatigue or position has made the scale hard to read."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The problem with a plausible reconstruction",
+   "paragraphs": [
+    "In a field subject to frequent change, a record of how something was done can outlast the material that made it possible. A workshop may preserve directions for finishing a surface even after the tools and supplies have disappeared. A modern practitioner following those directions can produce an object that resembles a survivor. This achievement is real. It establishes that the appearance is attainable under the modern conditions supplied. It does not answer every question that led to reconstructing the procedure, particularly where several different ways of working would leave surfaces that look nearly identical.",
+    "Consider a passage in an old manual advising a worker to polish a plate until it gives a clear return. Modern readers may assume this concerns a reflection. An apprentice familiar with the trade might instead have listened for a characteristic change in the sound of a rough tool sliding on the metal. Working until a surface reflects an image could give a satisfactory object. The experiment would reveal little about whether an older practitioner had applied the same stopping rule. A persuasive reconstruction must allow for the possibility that an unavailable word carried instructions about how to recognise a stage rather than a specification of its finished appearance.",
+    "A useful alternative is to set up two reconstructions capable of competing for the same evidence. Instead of testing one modern reading against a general impression of a finished plate, an investigator can ask what distinct effects following the two proposed rules would leave. Polishing until reflection becomes clear might require continued work on areas already smooth enough to change the sound of a tool. This could yield a different distribution of wear on the plate or the tool. If both methods are possible, the presence of a predicted difference would give a reason to prefer one. If their traces overlap, the result would identify a limit on what objects can tell us about the original choice. The experiment could also be conducted in stages. First the modern practitioner would record when each signal appeared while working in familiar conditions. Later the same worker could perform the procedure in conditions where hearing or sight was less reliable. Even a null result would be informative if it showed that two proposed signals coincided across all changes the investigator could plausibly introduce. An undifferentiated resemblance would then cease to be the sole basis for comparison.",
+    "What counts as a plausible alternative changes as one learns about the setting. A method that seems needlessly slow in a quiet room can be useful when several people share a space and bright light is available only intermittently. A workpiece could be moved near a window at one stage and returned for further finishing later. If a researcher replaces this working pattern with constant light, the apparent superiority of a visual rule may arise from the design of the experiment. Reproducing every feature of a workshop is unnecessary. Investigating which features could reverse the apparent advantage of a method is more informative.",
+    "That proposal has a drawback. Once researchers start looking for conditions under which an otherwise unpromising alternative succeeds, they can usually devise a satisfying story. A safeguard is to demand an observation that the new story has yet to explain. For example, an account that relies on moving plates repeatedly may lead to an expectation of handling marks in a particular place. The same hypothesis should explain why marks are absent in circumstances where moving plates would offer little benefit. Testing an implication beyond the observation that inspired the explanation gives it a chance of failing in a meaningful way.",
+    "Public demonstrations may still require a single working procedure. A visitor cannot be shown every combination of tools and conditions in a short visit. The interpreter can identify which parts are well established and which were chosen because a choice was needed to carry out the demonstration. A reconstruction presented this way can raise historical questions even when it remains an incomplete historical answer. A short record of the modern decisions can also assist later researchers, who might be able to repeat the work using a tool closer to the original one. They would need to know exactly where the demonstrator had departed from the written instruction.",
+    "The merit of a reconstruction ultimately depends on what it allows one to compare. A convincing object can be one result. Learning that previous evidence cannot distinguish two methods can be another, especially if the experiment has found a different trace by which to tell them apart."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose TWO letters, A–E.",
+     "labels": "letter",
+     "options": [
+      "Keep modern choices out of any explanation given to visitors.",
+      "Identify a new observation that the favoured account gives reason to expect.",
+      "Use only the procedure that most quickly produces a visually convincing object.",
+      "Look for physical effects that competing methods would leave differently.",
+      "Recreate every feature of the original workshop before testing a method."
+     ],
+     "pick": 2,
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Choose TWO ways the writer proposes making a reconstruction more informative.",
+       "answer": 3,
+       "explanation": "C догол мөрт өрсөлдөгч хоёр дүрэм тус бүр ямар өөр ул мөр үлдээхийг асуух нь сэргээн босголтыг мэдээлэлтэй болгох нэг арга юм.",
+       "evidence": "an investigator can ask what distinct effects following the two proposed rules would leave."
+      },
+      {
+       "kind": "match",
+       "prompt": "Choose TWO ways the writer proposes making a reconstruction more informative.",
+       "answer": 1,
+       "explanation": "E догол мөрт шинэ тайлбар тайлбарлаагүй байгаа ажиглалтыг шаардаж, түүнийг сорьж үзэх нь баталгаа болдог гэж бичсэн.",
+       "evidence": "A safeguard is to demand an observation that the new story has yet to explain."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "Producing a reasonably similar plate is enough to settle the stopping rule an old worker used.",
+       "answer": 1,
+       "explanation": "B догол мөрт гадаргуу тусгал өгтөл өнгөлөх нь сайн эдлэл гаргаж болох ч хуучин ажилтан ижил зогсоох дүрэм хэрэглэсэн эсэхийг туршилт хэлэхгүй гэсэн тул ижил төстэй хавтан хангалтгүй.",
+       "evidence": "The experiment would reveal little about whether an older practitioner had applied the same stopping rule."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "A convincing modern result can be consistent with more than one interpretation of “clear return”.",
+       "answer": 0,
+       "explanation": "B догол мөрт «clear return» гэдэг үг үзэгдэх хэлбэрийг биш, үе шатыг таних зааврыг илэрхийлж болох тул итгэмжтэй орчин үеийн үр дүн нэгээс олон тайлбартай нийцнэ.",
+       "evidence": "A persuasive reconstruction must allow for the possibility that an unavailable word carried instructions about how to recognise a stage rather than a specification of its finished appearance."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The old manual was originally distributed only among workers who had completed a formal apprenticeship.",
+       "answer": 2,
+       "explanation": "Гарын авлага зөвхөн албан ёсны дадлагыг дүүргэсэн ажилтнуудад тараагдсан эсэх талаар passage юу ч хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Making light constantly available could change which method seems best.",
+       "answer": 0,
+       "explanation": "D догол мөрт тогтмол гэрэл ашиглавал харааны дүрмийн давуу тал туршилтын зохион байгуулалтаас л үүсч болох тул нөхцөл өөрчлөгдөхөд хамгийн сайн арга өөрчлөгдөж болно.",
+       "evidence": "If a researcher replaces this working pattern with constant light, the apparent superiority of a visual rule may arise from the design of the experiment."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "An account can be improved by examining where a predicted trace should be absent.",
+       "answer": 0,
+       "explanation": "E догол мөрт тайлбар нь хавтан зөөх нь ашиггүй нөхцөлд ул мөр байхгүйг мөн тайлбарлах ёстой гэснээр таамагласан ул мөр байх ёсгүй газрыг шалгах нь тайлбарыг сайжруулна.",
+       "evidence": "The same hypothesis should explain why marks are absent in circumstances where moving plates would offer little benefit."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "Why interpreters should avoid using historical instructions",
+      "When working conditions change which method looks preferable",
+      "Giving a new interpretation an independent test",
+      "Communicating evidential limits in a live example",
+      "Comparing possible methods through distinct consequences",
+      "The comparative value of a reconstruction",
+      "What a matching appearance is able to establish",
+      "An ambiguous instruction about recognising completion",
+      "The employment cost of training metal workers"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 6,
+       "explanation": "A догол мөрт орчин үеийн мастер хуулбар бүтээж чадах нь жинхэнэ ололт боловч адил харагддаг олон аргыг ялгаж чадахгүй тул таарсан харагдац юуг батлах хязгаартай.",
+       "evidence": "It does not answer every question that led to reconstructing the procedure, particularly where several different ways of working would leave surfaces that look nearly identical."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 7,
+       "explanation": "B догол мөрт хуучин гарын авлагын «clear return» нь тусгалыг ч, багажны дууны өөрчлөлтийг ч заасан байж болох тул дуусгах үе шатыг таних тодорхойгүй заавар юм.",
+       "evidence": "A persuasive reconstruction must allow for the possibility that an unavailable word carried instructions about how to recognise a stage rather than a specification of its finished appearance."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 4,
+       "explanation": "C догол мөрт хоёр зогсоох дүрмийг өрсөлдүүлж, тус бүр ямар өөр ул мөр үлдээхийг харьцуулах аргыг тайлбарласан.",
+       "evidence": "Instead of testing one modern reading against a general impression of a finished plate, an investigator can ask what distinct effects following the two proposed rules would leave."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 1,
+       "explanation": "D догол мөрт ажлын нөхцөл, жишээ нь гэрэл өөрчлөгдөхөд аль арга илүү харагдах нь өөрчлөгддөг тул ямар шинж чанар давуу талыг эргүүлж чадахыг судлах нь илүү мэдээлэлтэй.",
+       "evidence": "Investigating which features could reverse the apparent advantage of a method is more informative."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 2,
+       "explanation": "E догол мөрт тайлбарыг тайлбарыг төрүүлсэн ажиглалтаас гадуурх үр дагавраар шалгах нь утга бүхий байдлаар бүтэлгүйтэх боломж олгоно.",
+       "evidence": "Testing an implication beyond the observation that inspired the explanation gives it a chance of failing in a meaningful way."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 3,
+       "explanation": "F догол мөрт олон нийтийн үзүүлбэрт тайлбарлагч юу сайн нотлогдсон, юуг үзүүлэхэд зайлшгүй сонгосныг ялгаж, нотлогааны хязгаарыг үзэгчдэд хүргэж болно.",
+       "evidence": "The interpreter can identify which parts are well established and which were chosen because a choice was needed to carry out the demonstration."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph G",
+       "answer": 5,
+       "explanation": "G догол мөрт сэргээн босголтын үнэ цэн нь юуг харьцуулах боломж олгохоос хамаарна гэж дүгнэсэн.",
+       "evidence": "The merit of a reconstruction ultimately depends on what it allows one to compare."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

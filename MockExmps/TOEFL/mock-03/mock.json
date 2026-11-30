@@ -102,7 +102,7 @@
           {
             "q": "What can be inferred about the café today?",
             "options": [
-              "One of its usual items is not for sale.",
+              "One of its usual items is unavailable today.",
               "It will stop serving food at 3:00 p.m.",
               "Every dish on the menu contains cheese.",
               "Its drinks cost more in the afternoon."
@@ -137,8 +137,8 @@
             "q": "According to the email, how can students arrange to talk to Dr. Castellano on Friday?",
             "options": [
               "By sending him an email",
-              "By calling the History Department Office",
-              "By going to his office in Room 318",
+              "By calling the department office",
+              "By going to Room 318",
               "By signing up on the course website"
             ],
             "answer": "D",
@@ -151,8 +151,8 @@
             "options": [
               "The city where the conference will take place",
               "The room where the extra office hours will be held",
-              "The length of each video meeting",
-              "The reason Dr. Castellano should not be emailed"
+              "The length of each video meeting offered on Friday",
+              "The reason students should not email Dr. Castellano"
             ],
             "answer": "A",
             "kind": "negative",
@@ -173,7 +173,7 @@
               "Keep their windows closed at night",
               "Take the cat to Linden Park",
               "Catch the cat as fast as they can",
-              "Phone him if they see the cat"
+              "Phone him if they see the cat nearby"
             ],
             "answer": "D",
             "kind": "detail",
@@ -204,9 +204,9 @@
           {
             "q": "Which cost is included in the monthly rent?",
             "options": [
-              "Electricity",
-              "Internet service",
-              "Heating",
+              "Electricity and gas",
+              "Internet and cable TV",
+              "Water and heating",
               "Use of the washing machines"
             ],
             "answer": "C",
@@ -231,8 +231,8 @@
             "q": "What must a person do in order to see the apartment?",
             "options": [
               "Pay a deposit of $850",
-              "Visit on a weekday morning",
-              "Sign a twelve-month lease",
+              "Visit on a weekday",
+              "Sign a year-long lease",
               "Arrange a time in advance"
             ],
             "answer": "D",
@@ -256,7 +256,7 @@
             "q": "What is the passage mainly about?",
             "options": [
               "Methods that teachers use to help students meet their deadlines",
-              "The emotional roots of delaying tasks and ways to reduce it",
+              "The emotional roots of delaying tasks and ways to reduce the habit",
               "Reasons that time management skills are declining among students",
               "The harmful effects of stress and guilt on exam results"
             ],
@@ -282,8 +282,8 @@
             "q": "The word \"remedies\" in the passage is closest in meaning to",
             "options": [
               "solutions",
-              "warnings",
-              "questions",
+              "dangers",
+              "doubts",
               "experiments"
             ],
             "answer": "A",
@@ -353,10 +353,10 @@
           {
             "q": "What did the customer buy two of?",
             "options": [
-              "Desk lamps",
+              "Small desk lamps",
               "Bath towels",
-              "Coffee mugs",
-              "Store cards"
+              "Mugs",
+              "Store credit cards"
             ],
             "answer": "B",
             "kind": "detail",
@@ -368,7 +368,7 @@
             "options": [
               "The customer gets the money back.",
               "The customer must pay a fee.",
-              "The store will not accept the item.",
+              "The store will refuse the item.",
               "The customer receives store credit."
             ],
             "answer": "D",
@@ -389,8 +389,8 @@
             "options": [
               "Get a parking card from the front desk",
               "Pay a fee for a parking space",
-              "Start parking their cars on Mill Street",
-              "Tell the manager when they work late"
+              "Start parking their cars on Mill Street instead",
+              "Tell the manager when they plan to work late"
             ],
             "answer": "A",
             "kind": "detail",
@@ -490,7 +490,7 @@
             "q": "The word \"ambiguous\" in the passage is closest in meaning to",
             "options": [
               "rare",
-              "damaged",
+              "split",
               "misplaced",
               "unclear"
             ],
@@ -503,7 +503,7 @@
             "q": "What can be inferred about a tree that shows one very narrow ring?",
             "options": [
               "It was growing in a tropical region.",
-              "That tree alone cannot reveal the cause.",
+              "It alone cannot show what caused the ring.",
               "It was cut down during that year.",
               "It must have lived through a severe drought."
             ],
@@ -536,7 +536,7 @@
         "voice": "M-US",
         "prompt": "Where did you park your bike this morning?",
         "options": [
-          "About ten minutes ago.",
+          "About ten minutes ago, I think.",
           "I usually walk in the park.",
           "Behind the science lab.",
           "It's a blue one."
@@ -551,9 +551,9 @@
         "prompt": "Have you handed in your history essay yet?",
         "options": [
           "Not yet. It's almost done.",
-          "Yes, he handed it to me.",
+          "Yes, he handed it to me yesterday.",
           "It's about trade in ancient Egypt.",
-          "By hand, with a blue pen."
+          "By hand, with a pen."
         ],
         "answer": "A",
         "why": "A answers the yes/no question and adds how far the essay is. C answers 'what about'.",
@@ -564,7 +564,7 @@
         "voice": "M-AU",
         "prompt": "Would you mind keeping your voice down in here?",
         "options": [
-          "It's down the hall, second door on the left.",
+          "It's down the hall by the elevator.",
           "I've kept all of my old notes.",
           "No, I've never heard her sing.",
           "Sorry. I didn't realize I was so loud."
@@ -578,13 +578,13 @@
         "voice": "F-US",
         "prompt": "How often does the shuttle to the train station run?",
         "options": [
-          "It takes about half an hour by road.",
+          "About half an hour by road.",
           "Every twenty minutes, I think.",
           "By bus, most of the time.",
           "I ran there this morning."
         ],
         "answer": "B",
-        "why": "'How often' asks for frequency. A answers 'how long' and C answers 'how'.",
+        "why": "'How often' asks for frequency. A gives a travel time, and C says how the speaker usually travels, not how often the shuttle runs.",
         "number": 4
       },
       {
@@ -606,7 +606,7 @@
         "voice": "F-AU",
         "prompt": "What did you think of the guest speaker?",
         "options": [
-          "I think she's speaking at four o'clock.",
+          "I think she's speaking at two.",
           "About two hundred guests.",
           "Honestly, I expected a bit more.",
           "Yes, I thought about it."
@@ -622,7 +622,7 @@
         "options": [
           "I saved the file on my laptop.",
           "Please do. I might be a little late.",
-          "The front door is usually locked at night.",
+          "The front door is always locked.",
           "No, I haven't seen it anywhere."
         ],
         "answer": "B",
@@ -635,7 +635,7 @@
         "prompt": "Isn't the chemistry lab closed on Fridays?",
         "options": [
           "Yes, I closed the window.",
-          "I'd like some fries with that, please.",
+          "I'd like some fries, please.",
           "It's close to the library.",
           "Only in the afternoon, I think."
         ],
@@ -817,7 +817,7 @@
               "It takes too long to cook.",
               "They made it for the last dinner.",
               "Some of the guests do not eat meat.",
-              "Chicken is too expensive this week."
+              "Chicken costs too much this week."
             ],
             "answer": "C",
             "kind": "detail",
@@ -886,7 +886,7 @@
             "options": [
               "She has not taken the required courses.",
               "She missed the registration deadline.",
-              "The seminar is only for first-year students.",
+              "The seminar is for first-year students.",
               "The classroom has a limited number of seats."
             ],
             "answer": "D",
@@ -1177,7 +1177,7 @@
           "At seven thirty.",
           "Across the street.",
           "By bus.",
-          "Two tickets, please."
+          "Tickets, please."
         ],
         "answer": "B",
         "why": "'Where' needs a place. A gives a time.",
@@ -1205,7 +1205,7 @@
           "Great. The band played for two hours.",
           "At the town hall, I think.",
           "I'm fine, thank you.",
-          "It starts at eight o'clock."
+          "It starts at eight o'clock sharp."
         ],
         "answer": "A",
         "why": "'How was...?' asks for a description. C answers 'How are you?'",
@@ -1216,10 +1216,10 @@
         "voice": "M-AU",
         "prompt": "Do you have any pets at home?",
         "options": [
-          "It is near my school.",
-          "Yes, he is my brother.",
+          "It is near my new school.",
+          "Yes, he is my older brother.",
           "I have one small dog.",
-          "My home is very old."
+          "My home is old."
         ],
         "answer": "C",
         "why": "C tells the speaker about a pet. The other replies do not answer the question.",
@@ -1326,9 +1326,9 @@
             "q": "How do the speakers learn where the room is?",
             "options": [
               "They look at a map.",
-              "They ask a teacher.",
+              "They ask a teacher for help.",
               "They read a sign on a door.",
-              "They call a friend."
+              "They go online."
             ],
             "answer": "A",
             "kind": "detail",
@@ -1539,7 +1539,7 @@
               "The company has a poor reputation.",
               "Such opportunities are rare.",
               "The man should ask for more money.",
-              "The job involves working outdoors."
+              "The job is mostly done outdoors."
             ],
             "answer": "B",
             "kind": "function",
@@ -1604,10 +1604,10 @@
           {
             "q": "What is the talk mainly about?",
             "options": [
-              "How the Romans designed large domes",
-              "Why modern engineers no longer use lime",
+              "How the Romans built large domes",
+              "Why engineers no longer use lime",
               "What makes Roman concrete so durable",
-              "How sea water damages modern harbors"
+              "How sea water damages harbors"
             ],
             "answer": "C",
             "kind": "main_idea",

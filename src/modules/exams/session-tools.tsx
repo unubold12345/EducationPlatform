@@ -77,14 +77,40 @@ export function usePassageScale() {
   };
 }
 
-export function PassagePane({title,text,caption,controls,scale}:{title:string;text:string;caption?:string;controls?:ReactNode;scale?:number}) {
-  // Writing data: a block whose every line is "a | b | c" is a table; notes before or after it stay paragraphs.
-  const blocks = text.split(/\n{2,}/).map(block => caption && block.split("\n").every(row => row.includes(" | ")) ? block.split("\n").map(row => row.split(" | ")) : block);
+export function PassagePane({title,text,caption,tables,controls,scale}:{title:string;text:string;caption?:string;tables?:boolean;controls?:ReactNode;scale?:number}) {
+  // Writing data (with a caption) and SAT texts (`tables`): a block whose every line is "a | b | c" is a table; notes
+  // before or after it stay paragraphs. Other programmes use " | " inside ordinary lines, so tables are opt-in.
+  const blocks = text.split(/\n{2,}/).map(block => (caption || tables) && block.includes("\n") && block.split("\n").every(row => row.includes(" | ")) ? block.split("\n").map(row => row.split(" | ")) : block);
   const firstTable = blocks.findIndex(block => Array.isArray(block));
   return <section className="exam-passage" lang="en" style={scale && scale !== 1 ? { fontSize: scale + "em" } : undefined} data-scaled={scale && scale !== 1 ? "" : undefined}>
     <div className="passage-head"><h2>{title}</h2>{controls}</div>
-    {blocks.map((rows, index) => Array.isArray(rows) ? <div className="table-scroll" key={index}><table>{index === firstTable ? <caption>{caption}</caption> : null}<thead><tr>{rows[0].map(cell => <th scope="col" key={cell}>{cell}</th>)}</tr></thead><tbody>{rows.slice(1).map(row => <tr key={row[0]}>{row.map((cell, i) => i === 0 ? <th scope="row" key={i}>{cell}</th> : <td key={i}>{cell}</td>)}</tr>)}</tbody></table></div> : <p key={index}>{rows}</p>)}
+    {blocks.map((rows, index) => Array.isArray(rows) ? <DataTable key={index}><table>{index === firstTable ? <caption>{caption}</caption> : null}<thead><tr>{rows[0].map(cell => <th scope="col" key={cell}>{cell}</th>)}</tr></thead><tbody>{rows.slice(1).map(row => <tr key={row[0]}>{row.map((cell, i) => i === 0 ? <th scope="row" key={i}>{cell}</th> : <td key={i}>{cell}</td>)}</tr>)}</tbody></table></DataTable> : <p key={index}>{rows}</p>)}
   </section>;
+}
+
+// A data table wider than the card (a phone, a seven-column Task 1 table) scrolls sideways. Without a cue a whole column
+// can sit out of sight, so an overflowing table gets a hint line and a fade on the edge that still hides columns.
+function DataTable({children}:{children:ReactNode}) {
+  const box = useRef<HTMLDivElement>(null);
+  const [more, setMore] = useState<"" | "right" | "left" | "both">("");
+  useEffect(() => {
+    const element = box.current;
+    if (!element) return;
+    const update = () => {
+      const hidden = element.scrollWidth - element.clientWidth;
+      const left = element.scrollLeft > 1, right = element.scrollLeft < hidden - 1;
+      setMore(hidden <= 1 ? "" : left && right ? "both" : left ? "left" : "right");
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(element);
+    element.addEventListener("scroll", update, { passive: true });
+    return () => { observer.disconnect(); element.removeEventListener("scroll", update); };
+  }, []);
+  return <>
+    {more ? <span className="table-scroll-hint">Хүснэгтийг хажуу тийш гүйлгэнэ үү →</span> : null}
+    <div className="table-scroll" ref={box} data-more={more || undefined} tabIndex={more ? 0 : undefined} role={more ? "region" : undefined} aria-label={more ? "Хүснэгт, хажуу тийш гүйлгэнэ" : undefined}>{children}</div>
+  </>;
 }
 
 export type OptionItem = { value: string; content: ReactNode };

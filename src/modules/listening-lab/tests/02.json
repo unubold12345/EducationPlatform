@@ -1,0 +1,997 @@
+{
+ "test": 2,
+ "source": "IELTS Listening pack, test 10",
+ "parts": [
+  {
+   "part": 1,
+   "title": "Hotel reservation",
+   "skill": "Form completion · Choose THREE letters · Multiple choice",
+   "intro": "You will hear a woman making a hotel reservation over the phone.",
+   "audio": {
+    "from": 0,
+    "seconds": 256.95,
+    "sha256": "a8e1c52687c28d73b6100d2beb505d5268fa6f160447688e4db124154840f347"
+   },
+   "lines": [
+    {
+     "t": 1.25,
+     "e": 9.77,
+     "speaker": "Narrator",
+     "text": "Section 1. You will hear a woman making a hotel reservation over the phone. First, you have some time to look at questions 1 to 4."
+    },
+    {
+     "t": 31.94,
+     "e": 42.3,
+     "speaker": "Narrator",
+     "text": "Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully and answer questions 1 to 4."
+    },
+    {
+     "t": 45.8,
+     "e": 47.54,
+     "speaker": "Receptionist",
+     "text": "Good afternoon, Grandview Hotel."
+    },
+    {
+     "t": 48.3,
+     "e": 58.86,
+     "speaker": "Roxanne",
+     "text": "Yes, hello. I'm planning to spend a few days in your city next week, and I'd like to make a reservation."
+    },
+    {
+     "t": 59.5,
+     "e": 62.42,
+     "speaker": "Receptionist",
+     "text": "Of course. When did you want to stay here?"
+    },
+    {
+     "t": 63.32,
+     "e": 66.94,
+     "speaker": "Roxanne",
+     "text": "Next week, Wednesday night and Thursday night."
+    },
+    {
+     "t": 67.4,
+     "e": 70.54,
+     "speaker": "Receptionist",
+     "text": "So, that's February 13th and 14th."
+    },
+    {
+     "t": 70.78,
+     "e": 72.1,
+     "speaker": "Roxanne",
+     "text": "Yes, that's right."
+    },
+    {
+     "t": 72.5,
+     "e": 74.2,
+     "speaker": "Receptionist",
+     "text": "And how many guests will there be?"
+    },
+    {
+     "t": 74.72,
+     "e": 77.98,
+     "speaker": "Roxanne",
+     "text": "Just me. So, do you have a room available?"
+    },
+    {
+     "t": 78.84,
+     "e": 84.56,
+     "speaker": "Receptionist",
+     "text": "Yes, we do. I'll just need to take some of your information. May I have your name, please?"
+    },
+    {
+     "t": 85.16,
+     "e": 92.16,
+     "speaker": "Roxanne",
+     "text": "Oh, right, yes. It's Roxanne Wilson. W-I-L-S-O-N."
+    },
+    {
+     "t": 92.56,
+     "e": 96.5,
+     "speaker": "Receptionist",
+     "text": "Thank you, Miss Wilson. And may I have your credit card number?"
+    },
+    {
+     "t": 97.12,
+     "e": 103.1,
+     "speaker": "Roxanne",
+     "text": "It's 2-3-3-6-1-8-9-8-7-2."
+    },
+    {
+     "t": 103.66,
+     "e": 112.99,
+     "speaker": "Receptionist",
+     "text": "9-8-7-2. Got it. All right, Miss Wilson. I have your reservation confirmed. Can I help you with anything else?"
+    },
+    {
+     "t": 135.81,
+     "e": 138.13,
+     "speaker": "Narrator",
+     "text": "Now listen and answer questions 5 to 10."
+    },
+    {
+     "t": 141.8,
+     "e": 152.82,
+     "speaker": "Roxanne",
+     "text": "Well, yes, I was wondering, since I'll have a couple of free hours Friday morning before I leave, is there anything interesting to see close to the hotel?"
+    },
+    {
+     "t": 153.26,
+     "e": 157.3,
+     "speaker": "Receptionist",
+     "text": "Do you like museums? The art museum's very close by."
+    },
+    {
+     "t": 157.64,
+     "e": 167.49,
+     "speaker": "Roxanne",
+     "text": "I love museums, but not art. Can't stand it. I've heard your city has a very interesting science museum, though."
+    },
+    {
+     "t": 167.75,
+     "e": 173.29,
+     "speaker": "Receptionist",
+     "text": "Yes, but unfortunately it's closed in the winter. Are you interested in shopping?"
+    },
+    {
+     "t": 173.71,
+     "e": 178.41,
+     "speaker": "Roxanne",
+     "text": "Sure. I love shopping. Are there any good stores nearby?"
+    },
+    {
+     "t": 178.97,
+     "e": 192.91,
+     "speaker": "Receptionist",
+     "text": "Yes. We have a large shopping mall just two bus stops away. You take the bus to Monument Square, and it's just half a block from there. Just look for the post office, and you'll see the mall entrance next to it."
+    },
+    {
+     "t": 193.75,
+     "e": 198.79,
+     "speaker": "Roxanne",
+     "text": "Fabulous. What about lunch? I hear your city has good restaurants."
+    },
+    {
+     "t": 199.75,
+     "e": 205.45,
+     "speaker": "Receptionist",
+     "text": "Yes, there's a nice restaurant very near. It's just across the street from the park."
+    },
+    {
+     "t": 205.81,
+     "e": 217.19,
+     "speaker": "Roxanne",
+     "text": "Sounds good. I can have lunch, then walk in the park afterwards. I have one more question. What's the best way to get to the hotel from the airport?"
+    },
+    {
+     "t": 217.95,
+     "e": 222.59,
+     "speaker": "Receptionist",
+     "text": "Subway is the fastest, of course. There are buses, but they're quite slow."
+    },
+    {
+     "t": 223.03,
+     "e": 229.63,
+     "speaker": "Roxanne",
+     "text": "I'll be arriving quite late, after 10 p.m. I thought I might have to take a taxi."
+    },
+    {
+     "t": 230.18,
+     "e": 231.74,
+     "speaker": "Receptionist",
+     "text": "The subway runs until midnight."
+    },
+    {
+     "t": 232.04,
+     "e": 238.9,
+     "speaker": "Roxanne",
+     "text": "Oh, good. Then I'll do that. Will there be someone at the hotel front desk that late?"
+    },
+    {
+     "t": 239.26,
+     "e": 242.7,
+     "speaker": "Receptionist",
+     "text": "Oh, yes. The front desk stays open until 2."
+    },
+    {
+     "t": 246.47,
+     "e": 250.95,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 1. You now have half a minute to check your answers."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the form below.",
+     "limit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+     "heading": "GRANDVIEW HOTEL",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Arrival date: ______ 13th; number of nights: 2",
+       "answers": [
+        "February"
+       ],
+       "evidence": "So, that's February 13th and 14th."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Number of guests: ______",
+       "answers": [
+        "one",
+        "1"
+       ],
+       "evidence": "Just me."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Guest name: Roxanne ______",
+       "answers": [
+        "Wilson"
+       ],
+       "evidence": "It's Roxanne Wilson. W-I-L-S-O-N."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Credit card number: ______",
+       "answers": [
+        "2336189872"
+       ],
+       "evidence": "It's 2-3-3-6-1-8-9-8-7-2."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose THREE letters, A–G.",
+     "questions": [
+      {
+       "kind": "multi",
+       "prompt": "Which THREE places will the caller visit?",
+       "options": [
+        "art museum",
+        "science museum",
+        "shopping mall",
+        "monument",
+        "post office",
+        "restaurant",
+        "park"
+       ],
+       "answers": [
+        2,
+        5,
+        6
+       ],
+       "evidence": [
+        "We have a large shopping mall just two bus stops away.",
+        "there's a nice restaurant very near",
+        "then walk in the park afterwards"
+       ]
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "When will the caller arrive at the airport?",
+       "options": [
+        "In the morning",
+        "In the afternoon",
+        "At night"
+       ],
+       "answer": 2,
+       "evidence": "I'll be arriving quite late, after 10 p.m."
+      },
+      {
+       "kind": "choice",
+       "prompt": "How will the caller get to the hotel?",
+       "options": [
+        "Subway",
+        "Bus",
+        "Taxi"
+       ],
+       "answer": 0,
+       "evidence": "The subway runs until midnight."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What time does the hotel front desk close?",
+       "options": [
+        "10:00",
+        "12:00",
+        "2:00"
+       ],
+       "answer": 2,
+       "evidence": "The front desk stays open until 2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "City bus tour",
+   "skill": "Note completion · Table completion",
+   "intro": "You will hear a tour leader giving information about a bus tour.",
+   "audio": {
+    "from": 256.95,
+    "seconds": 218.85,
+    "sha256": "8c27056c2ce59e621f63051f579aa87233b585a65178ddb8bdd1013ece026178"
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "e": 9.1,
+     "speaker": "Narrator",
+     "text": "Section 2. You will hear a tour leader giving information about a bus tour. First, you have some time to look at questions 11 to 15."
+    },
+    {
+     "t": 42.96,
+     "e": 47.28,
+     "speaker": "Narrator",
+     "text": "As you listen to the first part of the talk, answer questions 11 to 15."
+    },
+    {
+     "t": 50.96,
+     "e": 66.06,
+     "speaker": "Tour leader",
+     "text": "Thank you for choosing City Tours. The reason so many people choose our tours when visiting this city is because you can design your tour to suit your own interests. Your all-day pass entitles you to board our bus at any stop and stay as long as you like at each place."
+    },
+    {
+     "t": 66.44,
+     "e": 81.23,
+     "speaker": "Tour leader",
+     "text": "The all-day bus pass costs $18 for adults. Children between the ages of 5 and 12 pay half the adult fare, and children under 5 ride for free. Our buses run every hour on the half hour, starting at 8.30am."
+    },
+    {
+     "t": 81.95,
+     "e": 98.5,
+     "speaker": "Tour leader",
+     "text": "Our most popular tour is the Centre City Tour, which goes to all the major attractions in the centre of the city. From the starting point here at the tour bus office, the bus goes to the first stop, Hill Park. As you may guess, this park is located at the top of a small hill."
+    },
+    {
+     "t": 98.78,
+     "e": 113.73,
+     "speaker": "Tour leader",
+     "text": "The next stop is the fishing docks. Following that, the bus goes on to the third stop, Bay Bridge, located at the foot of the bridge which crosses the bay. The fourth stop is in the Shopping District, then the fifth and last stop is at Green Street."
+    },
+    {
+     "t": 131.79,
+     "e": 134.79,
+     "speaker": "Narrator",
+     "text": "Now listen and answer questions 16 to 20."
+    },
+    {
+     "t": 138.42,
+     "e": 151.22,
+     "speaker": "Tour leader",
+     "text": "There are many interesting things to do and see on the Centre City Tour. At the first stop, you can enjoy a spectacular view of the bay, the city, and especially of the fishing docks, which are located at the foot of the hill."
+    },
+    {
+     "t": 151.54,
+     "e": 161.34,
+     "speaker": "Tour leader",
+     "text": "At the second stop, you can walk around and look at the boats. Fresh fish from the bay is also for sale here, since this is the place where the fishermen bring in their catch."
+    },
+    {
+     "t": 161.88,
+     "e": 172.96,
+     "speaker": "Tour leader",
+     "text": "The next stop is where some of the city's finest seafood restaurants are located, so you might want to plan a lunch stop here. You can eat fresh fish here, prepared in the traditional local way."
+    },
+    {
+     "t": 173.26,
+     "e": 185.56,
+     "speaker": "Tour leader",
+     "text": "The fourth stop is, of course, where you can do your shopping. Don't miss the opportunity to purchase some of our city's famous handmade baskets. You'll want to take several home as souvenirs of your visit to our city."
+    },
+    {
+     "t": 186.32,
+     "e": 203.35,
+     "speaker": "Tour leader",
+     "text": "Finally, at the last stop on the tour, you can visit one of the oldest buildings in our city, the theatre. This building was built over 400 years ago and is still used today as a place to see plays, musicals and other performances, as well as our annual film festival."
+    },
+    {
+     "t": 207.02,
+     "e": 211.88,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 2. You now have half a minute to check your answers."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the information below.",
+     "limit": "Write ONE NUMBER for each answer.",
+     "heading": "CITY TOURS FARE INFORMATION",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Adult all-day pass: $______",
+       "answers": [
+        "18",
+        "$18"
+       ],
+       "evidence": "The all-day bus pass costs $18 for adults."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Children 5–12 pay half; under 5 free. First bus of the day: ______ am (then every hour on the half hour)",
+       "answers": [
+        "8.30",
+        "8:30"
+       ],
+       "evidence": "starting at 8.30am"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the information below.",
+     "limit": "Write NO MORE THAN TWO WORDS for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Starting point: Tour Bus Office. First stop: ______",
+       "answers": [
+        "Hill Park"
+       ],
+       "evidence": "the bus goes to the first stop, Hill Park."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Second stop: Fishing Docks. Third stop: ______",
+       "answers": [
+        "Bay Bridge"
+       ],
+       "evidence": "the bus goes on to the third stop, Bay Bridge"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Fourth stop: Shopping District. Fifth stop: ______",
+       "answers": [
+        "Green Street"
+       ],
+       "evidence": "the fifth and last stop is at Green Street."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the chart below.",
+     "limit": "Write ONE WORD ONLY for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "First stop: enjoy the ______ of the bay",
+       "answers": [
+        "view"
+       ],
+       "evidence": "you can enjoy a spectacular view of the bay"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Second stop: look at the ______",
+       "answers": [
+        "boats"
+       ],
+       "evidence": "you can walk around and look at the boats."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Third stop: ______ fresh fish",
+       "answers": [
+        "eat"
+       ],
+       "evidence": "You can eat fresh fish here"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Fourth stop: purchase ______",
+       "answers": [
+        "baskets"
+       ],
+       "evidence": "purchase some of our city's famous handmade baskets."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Fifth stop: visit the ______",
+       "answers": [
+        "theatre",
+        "theater"
+       ],
+       "evidence": "one of the oldest buildings in our city, the theatre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Planning a research project",
+   "skill": "Short-answer questions · Note completion",
+   "intro": "You will hear a conversation between two students planning a research project.",
+   "audio": {
+    "from": 475.8,
+    "seconds": 240.1,
+    "sha256": "f7b5b6a7dacf3de9e982fa860e31a61d892a716d7a7a83a765da3128589c4725"
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "e": 10.4,
+     "speaker": "Narrator",
+     "text": "Section 3. You will hear a conversation between two students planning a research project. First, you have some time to look at questions 21 to 23."
+    },
+    {
+     "t": 34,
+     "e": 38.88,
+     "speaker": "Narrator",
+     "text": "As you listen to the first part of the conversation, answer questions 21 to 23."
+    },
+    {
+     "t": 42.67,
+     "e": 47.35,
+     "speaker": "Student A",
+     "text": "We'd better start planning our research project because we don't have much time left before it's due."
+    },
+    {
+     "t": 47.53,
+     "e": 49.75,
+     "speaker": "Student B",
+     "text": "I know. Only three more weeks."
+    },
+    {
+     "t": 50.09,
+     "e": 53.23,
+     "speaker": "Student A",
+     "text": "Is that all? I thought we had more time than that."
+    },
+    {
+     "t": 53.41,
+     "e": 64.34,
+     "speaker": "Student B",
+     "text": "Well, let's get to work then. Okay, so we agreed we're going to interview shoppers about their spending habits. Did we decide to conduct our interviews at the department store?"
+    },
+    {
+     "t": 64.56,
+     "e": 72.96,
+     "speaker": "Student A",
+     "text": "We haven't decided anything definitely yet, but I think the shopping mall would be a better place. We'd get more of a variety of shoppers there."
+    },
+    {
+     "t": 73.33,
+     "e": 79.79,
+     "speaker": "Student B",
+     "text": "Yes, that's a good point. So let's do that. How many interviews did the professor say we had to complete?"
+    },
+    {
+     "t": 80.19,
+     "e": 84.35,
+     "speaker": "Student A",
+     "text": "She said at least 30. That sounds like a lot, doesn't it?"
+    },
+    {
+     "t": 84.87,
+     "e": 90.35,
+     "speaker": "Student B",
+     "text": "Yes, but if we divide it up between the two of us, that's just 15 each."
+    },
+    {
+     "t": 90.57,
+     "e": 91.69,
+     "speaker": "Student A",
+     "text": "That's not so bad."
+    },
+    {
+     "t": 124.11,
+     "e": 127.39,
+     "speaker": "Narrator",
+     "text": "Now listen and answer questions 24 to 30."
+    },
+    {
+     "t": 130.8,
+     "e": 133.7,
+     "speaker": "Student A",
+     "text": "Okay, so I guess we'd better start designing our questionnaire."
+    },
+    {
+     "t": 134.14,
+     "e": 142.7,
+     "speaker": "Student B",
+     "text": "Well, we have to do some reading first, don't we? Didn't we say we were going to compare our results to the results of a government study?"
+    },
+    {
+     "t": 143.42,
+     "e": 150.89,
+     "speaker": "Student A",
+     "text": "Right, the government study about how the economic crisis has changed people's spending habits. We want to see if we get similar results."
+    },
+    {
+     "t": 151.31,
+     "e": 158.97,
+     "speaker": "Student B",
+     "text": "Yes, so we'd better read that first and then design our questionnaire. Then I guess we'll be ready to go out and interview shoppers."
+    },
+    {
+     "t": 159.25,
+     "e": 166.59,
+     "speaker": "Student A",
+     "text": "No, don't you remember? The professor said she had to approve our questionnaire first before we actually conducted the interviews."
+    },
+    {
+     "t": 166.89,
+     "e": 175.65,
+     "speaker": "Student B",
+     "text": "Oh, right. So we'll get her approval and then conduct the interviews. I think a Saturday would be the best day for the interviews because everyone's out shopping then."
+    },
+    {
+     "t": 176.05,
+     "e": 178.13,
+     "speaker": "Student A",
+     "text": "Right, we'll do it on a Saturday then."
+    },
+    {
+     "t": 178.73,
+     "e": 187.41,
+     "speaker": "Student B",
+     "text": "And let's also plan to get together the next day to analyse the results. It's best to do that while everything's fresh in our minds, don't you think?"
+    },
+    {
+     "t": 187.91,
+     "e": 200.9,
+     "speaker": "Student A",
+     "text": "Sure, that sounds like a good idea. Okay, so then we're going to have to present our results to the class. Do you have any ideas for that? It's an important part of our grade, so I think we should plan it well."
+    },
+    {
+     "t": 201.2,
+     "e": 212.38,
+     "speaker": "Student B",
+     "text": "Well, I think the obvious thing is to prepare some charts showing our results and how they compare with the government study. That will help make the information a lot clearer to the class."
+    },
+    {
+     "t": 212.66,
+     "e": 217.08,
+     "speaker": "Student A",
+     "text": "Right. Okay, so we'll draw up some charts of the results."
+    },
+    {
+     "t": 217.52,
+     "e": 224.02,
+     "speaker": "Student B",
+     "text": "And then that's it. All that will be left to do is give the class presentation. Do you think we can be ready on time?"
+    },
+    {
+     "t": 224.42,
+     "e": 227.16,
+     "speaker": "Student A",
+     "text": "I sure hope so. Let's get started now."
+    },
+    {
+     "t": 230.8,
+     "e": 235.32,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 3. You now have half a minute to check your answers."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Answer the questions below.",
+     "limit": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "When is the research project due? ______",
+       "answers": [
+        "in three weeks",
+        "three weeks",
+        "in 3 weeks",
+        "3 weeks"
+       ],
+       "evidence": "Only three more weeks."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Where will the students conduct the interviews? ______",
+       "answers": [
+        "a shopping mall",
+        "the shopping mall",
+        "shopping mall"
+       ],
+       "evidence": "I think the shopping mall would be a better place."
+      },
+      {
+       "kind": "gap",
+       "prompt": "How many interviews will they complete altogether? ______",
+       "answers": [
+        "thirty",
+        "30",
+        "at least 30",
+        "at least thirty"
+       ],
+       "evidence": "She said at least 30."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the outline showing the steps the students will take to complete their project.",
+     "limit": "Write NO MORE THAN THREE WORDS for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Step A: Read ______",
+       "answers": [
+        "a government study",
+        "the government study",
+        "government study"
+       ],
+       "evidence": "compare our results to the results of a government study?"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step B: Design ______",
+       "answers": [
+        "the questionnaire",
+        "our questionnaire",
+        "a questionnaire",
+        "questionnaire"
+       ],
+       "evidence": "we'd better read that first and then design our questionnaire."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step C: Get ______",
+       "answers": [
+        "professor's approval",
+        "the professor's approval",
+        "approval",
+        "her approval"
+       ],
+       "evidence": "The professor said she had to approve our questionnaire first"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step D: ______",
+       "answers": [
+        "conduct interviews",
+        "conduct the interviews",
+        "interview shoppers",
+        "conduct our interviews"
+       ],
+       "evidence": "So we'll get her approval and then conduct the interviews."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step E: Get together to ______",
+       "answers": [
+        "analyse the results",
+        "analyze the results",
+        "analyse results",
+        "analyze results"
+       ],
+       "evidence": "get together the next day to analyse the results."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step F: Prepare ______",
+       "answers": [
+        "charts",
+        "some charts"
+       ],
+       "evidence": "the obvious thing is to prepare some charts showing our results"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Step G: Give ______",
+       "answers": [
+        "class presentation",
+        "the class presentation",
+        "a class presentation"
+       ],
+       "evidence": "All that will be left to do is give the class presentation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Life of Louisa May Alcott",
+   "skill": "Table completion",
+   "intro": "You will hear a professor give a lecture on Louisa May Alcott.",
+   "audio": {
+    "from": 715.9,
+    "seconds": 283.45,
+    "sha256": "3805ec3d848ace11d77ed1043fb92d2a28873a0d465224c00a4980dddb707f47"
+   },
+   "lines": [
+    {
+     "t": 0.3,
+     "e": 9.74,
+     "speaker": "Narrator",
+     "text": "Section 4. You will hear a professor give a lecture on Louisa May Alcott. First, you have some time to look at the questions 31 to 40."
+    },
+    {
+     "t": 27.56,
+     "e": 32.76,
+     "speaker": "Narrator",
+     "text": "Now listen carefully and complete the timeline in questions 31 to 40."
+    },
+    {
+     "t": 36.75,
+     "e": 59.19,
+     "speaker": "Professor",
+     "text": "Good afternoon. Today I'd like to continue our discussion of the lives of prominent American writers by talking about Louisa May Alcott, one of the best-known 19th century writers. Alcott is known for her moralistic girls' novels, but she was a much more serious individual than those novels might lead one to believe."
+    },
+    {
+     "t": 60.2,
+     "e": 80.6,
+     "speaker": "Professor",
+     "text": "She was born in 1832, the daughter of Bronson Alcott, who was one of the founders of the Transcendentalist movement. Bronson Alcott was a philosopher, but not a provider, and the family lived close to poverty. From an early age, Louisa was determined to find a way to improve her family's economic situation."
+    },
+    {
+     "t": 81.96,
+     "e": 104.02,
+     "speaker": "Professor",
+     "text": "As a teenager, she worked to support her family by taking on a variety of low-paying jobs, including teacher, seamstress, and household servant. Alcott also started writing when she was young. She wrote her first novel when she was just 17 years old, although it wasn't published until many years after her death. It was called The Inheritance."
+    },
+    {
+     "t": 105.23,
+     "e": 122.63,
+     "speaker": "Professor",
+     "text": "In 1861, the Civil War broke out. Alcott worked as a volunteer, sewing uniforms and bandages for soldiers. The following year, she enlisted as an Army nurse. She spent the war years in Washington, nursing wounded soldiers at a military hospital."
+    },
+    {
+     "t": 123.13,
+     "e": 139.37,
+     "speaker": "Professor",
+     "text": "While working at the hospital, she wrote many letters to her family at home in Massachusetts. After the war, she turned the letters into a book, which was published under the title Hospital Sketches. She also wrote numerous romantic stories, which she sold to magazines."
+    },
+    {
+     "t": 140.47,
+     "e": 157.04,
+     "speaker": "Professor",
+     "text": "Around this same time, she was offered the opportunity to travel to Europe as the companion to an invalid. When she returned home from Europe in 1866, she found her family still in financial difficulty and in need of money, so she went back to writing."
+    },
+    {
+     "t": 157.46,
+     "e": 179.27,
+     "speaker": "Professor",
+     "text": "Her big break came in 1868, with the publication of her first novel for girls, Little Women. The novel achieved instant success, and the public wanted more. From then on, Alcott supported herself and her family by writing novels for girls. It wasn't the writing she had dreamed of doing, but it earned her a good income."
+    },
+    {
+     "t": 180.21,
+     "e": 195.25,
+     "speaker": "Professor",
+     "text": "Alcott took care of her family for the rest of her life. In 1878, her youngest sister, May, got married. A year later, May died after giving birth to a daughter. Louisa Alcott raised her sister's orphaned child."
+    },
+    {
+     "t": 196.49,
+     "e": 211.61,
+     "speaker": "Professor",
+     "text": "In 1882, Bronson Alcott suffered a stroke. Soon after that, Louisa Alcott set up a house for him, her niece, her sister Anna, and Anna's two sons in Boston. Her mother was no longer living by this time."
+    },
+    {
+     "t": 212.3,
+     "e": 221.94,
+     "speaker": "Professor",
+     "text": "Alcott was still writing novels for girls, including two sequels to Little Women, Little Men, and Jo's Boys. The latter was published in 1886."
+    },
+    {
+     "t": 222.86,
+     "e": 236.15,
+     "speaker": "Professor",
+     "text": "Louisa Alcott had suffered poor health ever since she contracted typhoid fever while working as a war nurse. She died in March of 1888, at the age of 55. She was buried in Concord, Massachusetts."
+    },
+    {
+     "t": 240.55,
+     "e": 245.15,
+     "speaker": "Narrator",
+     "text": "That is the end of Section 4. You now have half a minute to check your answers."
+    },
+    {
+     "t": 275.79,
+     "e": 279.85,
+     "speaker": "Narrator",
+     "text": "You will now have 10 minutes to transfer your answers to the listening answer sheet."
+    }
+   ],
+   "groups": [
+    {
+     "instruction": "Complete the timeline below.",
+     "limit": "Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "1832: Alcott was ______",
+       "answers": [
+        "born"
+       ],
+       "evidence": "She was born in 1832"
+      },
+      {
+       "kind": "gap",
+       "prompt": "In her teens, Alcott worked to ______",
+       "answers": [
+        "support her family"
+       ],
+       "evidence": "she worked to support her family by taking on a variety of low-paying jobs"
+      },
+      {
+       "kind": "gap",
+       "prompt": "At age 17, Alcott wrote ______",
+       "answers": [
+        "her first novel",
+        "her 1st novel",
+        "first novel",
+        "1st novel",
+        "The Inheritance"
+       ],
+       "evidence": "She wrote her first novel when she was just 17 years old"
+      },
+      {
+       "kind": "gap",
+       "prompt": "1861: Alcott worked as a volunteer, sewing ______",
+       "answers": [
+        "uniforms and bandages",
+        "bandages and uniforms"
+       ],
+       "evidence": "sewing uniforms and bandages for soldiers"
+      },
+      {
+       "kind": "gap",
+       "prompt": "After the ______: Alcott published her letters in a book called Hospital Sketches.",
+       "answers": [
+        "war",
+        "Civil War"
+       ],
+       "evidence": "After the war, she turned the letters into a book"
+      },
+      {
+       "kind": "gap",
+       "prompt": "______: Alcott returned from her trip to Europe.",
+       "answers": [
+        "1866"
+       ],
+       "evidence": "When she returned home from Europe in 1866"
+      },
+      {
+       "kind": "gap",
+       "prompt": "______: Alcott published Little Women.",
+       "answers": [
+        "1868"
+       ],
+       "evidence": "Her big break came in 1868"
+      },
+      {
+       "kind": "gap",
+       "prompt": "1879: ______ died.",
+       "answers": [
+        "May",
+        "her sister May",
+        "sister May",
+        "her youngest sister"
+       ],
+       "evidence": "A year later, May died after giving birth to a daughter."
+      },
+      {
+       "kind": "gap",
+       "prompt": "______: Alcott's father suffered a stroke; soon after, she set up a home for her family in Boston.",
+       "answers": [
+        "1882"
+       ],
+       "evidence": "In 1882, Bronson Alcott suffered a stroke."
+      },
+      {
+       "kind": "gap",
+       "prompt": "1888: Alcott ______",
+       "answers": [
+        "died",
+        "died in March"
+       ],
+       "evidence": "She died in March of 1888, at the age of 55."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

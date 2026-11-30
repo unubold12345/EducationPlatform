@@ -183,7 +183,7 @@
           {
             "q": "What does Idris say he will do?",
             "options": [
-              "Persuade their mother to change her plans",
+              "Ask their mother to visit Aunt Celia on Sunday",
               "Visit Aunt Celia on Saturday afternoon",
               "Buy bread on the way to the station",
               "Tell their mother when the train gets in"
@@ -230,9 +230,9 @@
           {
             "q": "How can passengers avoid paying an extra $2?",
             "options": [
-              "By traveling on a Saturday or Sunday",
+              "By traveling on a weekend instead of a weekday",
               "By using a station machine before boarding",
-              "By choosing a train that is not an express",
+              "By choosing a train that is not an express service",
               "By reserving a seat in advance"
             ],
             "answer": "B",
@@ -284,7 +284,7 @@
               "To explain why workers were too tired to work on Mondays",
               "To show that factory owners also ran other businesses",
               "To give examples of how businesses gained from the free afternoon",
-              "To argue that leisure mattered more than work in Britain"
+              "To argue that leisure mattered more than work in early industrial Britain"
             ],
             "answer": "C",
             "kind": "purpose",
@@ -465,7 +465,7 @@
             "options": [
               "Why children's brains develop faster than adults' brains",
               "The brain's ability to change throughout life, and its limits",
-              "How taxi drivers in London are trained and licensed",
+              "How taxi drivers in London are trained and licensed over many years",
               "New treatments that repair damaged brain cells"
             ],
             "answer": "B",
@@ -490,8 +490,8 @@
             "q": "The word \"overturned\" in the passage is closest in meaning to",
             "options": [
               "disproved",
-              "supported",
-              "explained",
+              "strengthened",
+              "ignored",
               "delayed"
             ],
             "answer": "A",
@@ -538,7 +538,7 @@
         "options": [
           "I left it in my locker.",
           "Oh no. I'd better run back and check.",
-          "The lab report is due on Friday.",
+          "The lab report is due on Friday morning.",
           "No, I don't remember his name."
         ],
         "answer": "B",
@@ -550,9 +550,9 @@
         "voice": "M-UK",
         "prompt": "How do you like your new roommate?",
         "options": [
-          "I'd like a room with a view.",
+          "I'd like a room with a view of the lake.",
           "By bus, most mornings.",
-          "Yes, I'd like that very much.",
+          "Yes, I'd like that very much, thank you.",
           "She's quiet, which suits me fine."
         ],
         "answer": "D",
@@ -567,7 +567,7 @@
           "Someone burned toast in the kitchen, I heard.",
           "My alarm clock is on the shelf.",
           "I'm alarmed by the price, too.",
-          "The fire station is on Thornby Road."
+          "The fire station is on Thornby Road, near the park."
         ],
         "answer": "A",
         "why": "'Any idea why...?' asks for a reason. Only A gives one; the others repeat 'alarm' or 'fire'.",
@@ -595,7 +595,7 @@
           "Cut through the parking lot behind the gym.",
           "Every ten minutes or so.",
           "It's the tallest one on campus.",
-          "I'm studying civil engineering."
+          "I'm studying civil engineering in my second year."
         ],
         "answer": "A",
         "why": "The speaker wants a route. Only A gives directions.",
@@ -607,8 +607,8 @@
         "prompt": "I'm not sure I can finish this report by five.",
         "options": [
           "It finished at five thirty.",
-          "I'm sure the reporter will call back.",
-          "Five copies should be enough.",
+          "I'm sure the reporter will call back soon.",
+          "Five copies should be enough for everyone.",
           "Would it help if I checked the figures?"
         ],
         "answer": "D",
@@ -620,7 +620,7 @@
         "voice": "F-US",
         "prompt": "What's taking the bus so long today?",
         "options": [
-          "The ride is forty minutes long.",
+          "The ride is about forty minutes long from here.",
           "There's roadwork on the bridge, apparently.",
           "I usually take the number six.",
           "It's been a long day for me, too."
@@ -635,7 +635,7 @@
         "prompt": "Is there anywhere around here I can get a key cut?",
         "options": [
           "I cut my hand on it last week.",
-          "The keys are on the kitchen table.",
+          "The keys are on the kitchen table by the door.",
           "There's a hardware store two streets down.",
           "Yes, it was cut by ten percent."
         ],
@@ -665,7 +665,7 @@
           "Better than usual. We ran out of chairs.",
           "It turned out to be a comedy.",
           "Turn left just after the cinema.",
-          "It starts at eight every Tuesday."
+          "It starts at eight every Tuesday and Thursday."
         ],
         "answer": "A",
         "why": "'Turnout' is the number of people who came. A says that many did; B only sounds similar.",
@@ -690,9 +690,9 @@
         "voice": "M-AU",
         "prompt": "I could really do with a break from all this studying.",
         "options": [
-          "Don't worry, it isn't broken.",
+          "Don't worry, it isn't broken. I already checked.",
           "Let's go for a walk and clear our heads.",
-          "I studied there for two years.",
+          "I studied there for two years before I moved.",
           "It could use a new battery."
         ],
         "answer": "B",
@@ -749,9 +749,9 @@
             "q": "Why has the woman's permit not arrived?",
             "options": [
               "She has not paid for it yet.",
-              "The office has run out of permits.",
+              "The office has run out of parking permits.",
               "It was sent to her previous address.",
-              "She ordered it only this morning."
+              "She ordered it online only this morning."
             ],
             "answer": "C",
             "kind": "detail",
@@ -818,10 +818,10 @@
           {
             "q": "Why does the man not like the idea of a pen?",
             "options": [
-              "It would cost too much for the class.",
+              "It would cost too much money for the class.",
               "The teacher probably has many already.",
               "The teacher never writes by hand.",
-              "Another class has already bought one."
+              "Another class has already bought one for him."
             ],
             "answer": "B",
             "kind": "detail",
@@ -831,9 +831,9 @@
           {
             "q": "What will the woman probably do next?",
             "options": [
-              "Visit her cousin's print shop",
-              "Buy a fountain pen",
-              "Send an email to the teacher",
+              "Visit her cousin's print shop to order the book",
+              "Buy a fountain pen for the teacher",
+              "Send an email to the teacher about the gift",
               "Contact the rest of their class"
             ],
             "answer": "D",
@@ -973,8 +973,8 @@
             "options": [
               "She thinks the suit is of poor quality.",
               "She will finish the job faster than she usually does.",
-              "She will charge extra for quick service.",
-              "She wants the man to buy a new jacket."
+              "She will charge extra because the job has to be done quickly.",
+              "She wants the man to buy a new jacket in a smaller size."
             ],
             "answer": "B",
             "kind": "inference",
@@ -1006,7 +1006,7 @@
             "q": "What does the speaker say about taking photographs?",
             "options": [
               "It is allowed if the flash is turned off.",
-              "It is permitted only during the intermission.",
+              "It is permitted only from the back of the hall.",
               "It will be possible in the lobby after the show.",
               "It must be approved by an usher."
             ],
@@ -1026,9 +1026,9 @@
           {
             "q": "What is the professor mainly talking about?",
             "options": [
-              "The results of last year's final evaluation",
+              "The results of last year's final evaluation of the course",
               "A change to the date of the midterm exam",
-              "A new rule about emailing the professor",
+              "A new rule about emailing the professor outside office hours",
               "A chance to comment on the course while it is running"
             ],
             "answer": "D",
@@ -1134,8 +1134,8 @@
             "q": "According to the professor, what is the left-digit effect?",
             "options": [
               "People judge a price mainly by its first number.",
-              "People remember the last number of a price best.",
-              "People read prices more slowly than words.",
+              "People remember the last number in a price most easily.",
+              "People read prices more slowly than they read words.",
               "People prefer prices that have fewer digits."
             ],
             "answer": "A",
@@ -1194,7 +1194,7 @@
         "options": [
           "Of course. What size do you need?",
           "Yes, I tried very hard.",
-          "They are forty dollars.",
+          "They are only forty dollars this week.",
           "No, I walk to school."
         ],
         "answer": "A",
@@ -1223,7 +1223,7 @@
           "She is forty-five.",
           "Good idea. I'll buy the eggs.",
           "The cake was delicious.",
-          "He bakes bread every day."
+          "He bakes bread every day at home."
         ],
         "answer": "B",
         "why": "'Let's...' is a suggestion. B accepts it and offers to help.",
@@ -1235,7 +1235,7 @@
         "prompt": "Where do you keep the scissors?",
         "options": [
           "In the top drawer of my desk.",
-          "They cost three dollars.",
+          "They cost three dollars at the shop.",
           "I cut the paper already.",
           "Yes, you can keep them."
         ],
@@ -1330,7 +1330,7 @@
             "q": "What will the students do next?",
             "options": [
               "Eat in the cafeteria",
-              "Go home to get a book",
+              "Go home to get his book",
               "Visit their teacher",
               "Do homework in the library"
             ],
@@ -1353,7 +1353,7 @@
               "A new bakery in the store",
               "Special prices on some food today",
               "A change in opening hours",
-              "Free drinks for shoppers"
+              "Free drinks for shoppers today"
             ],
             "answer": "B",
             "kind": "main_idea",
@@ -1433,7 +1433,7 @@
             "options": [
               "At nine o'clock",
               "At nine fifteen",
-              "At ten o'clock",
+              "At ten",
               "At nine ten"
             ],
             "answer": "D",
@@ -1464,7 +1464,7 @@
         "voice": "F-US",
         "prompt": "Of all the weeks to ask me for a favor, you had to pick this one.",
         "options": [
-          "I picked it up on Monday, actually.",
+          "I picked it up from the office on Monday, actually.",
           "Thanks, that's a weight off my mind.",
           "It was the best week of the whole term.",
           "Sorry, I had no idea you were so snowed under."
@@ -1481,7 +1481,7 @@
           "They are steep. Have you looked into the department grant?",
           "My heart races before every exam, too.",
           "Then I'm glad you signed up in time.",
-          "The lab is free on Wednesday afternoons."
+          "The lab is free on Wednesday afternoons, when nobody has booked it."
         ],
         "answer": "A",
         "why": "The speaker did not sign up, because of the cost. A sympathizes and suggests a solution; C misreads the conditional.",
@@ -1578,7 +1578,7 @@
               "They will have to pay a late fee.",
               "Their format check will be refused.",
               "They may run out of time for corrections.",
-              "They can ask for a short extension."
+              "They can ask for a short extension if needed."
             ],
             "answer": "C",
             "kind": "inference",
@@ -1635,9 +1635,9 @@
           {
             "q": "Why does the professor mention wind and trees?",
             "options": [
-              "To explain how gas moves around a black hole",
+              "To explain how gas moves around a black hole before falling in",
               "To illustrate how an unseen thing is known by its effects",
-              "To describe the conditions needed for observation",
+              "To describe the weather conditions needed for observing the sky",
               "To suggest that black holes are common in nature"
             ],
             "answer": "B",

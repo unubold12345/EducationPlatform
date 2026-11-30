@@ -405,10 +405,10 @@
     "13": {
       "text": "What point is made about the report produced after a year?",
       "options": [
-        "It showed how much waste the centre had prevented",
+        "It admitted what each of its measures could not show",
         "It depended mainly on what visitors said they had learned",
         "It argued that the centre's social role mattered most",
-        "It admitted what each of its measures could not show"
+        "It showed how much waste the centre had prevented"
       ],
       "answers": [
         "It admitted what each of its measures could not show"
@@ -505,9 +505,9 @@
       "text": "The researchers' criticism of planting budgets was that they",
       "options": [
         "were spent on species unsuited to the climate",
-        "aimed to plant too few new trees",
+        "could leave out the cost of establishing young trees",
         "paid for replacing dead trees rather than for planting new ones",
-        "could leave out the cost of establishing young trees"
+        "aimed to plant too few new trees"
       ],
       "answers": [
         "could leave out the cost of establishing young trees"
@@ -518,7 +518,7 @@
       "text": "How did the study regard the roof tested at a bus stop?",
       "options": [
         "As something to be used alongside planting",
-        "As proof that a structure can match a mature tree",
+        "As proof that a roof can match a mature tree",
         "As a measure to be removed when nearby trees mature",
         "As unsuitable for sites above underground services"
       ],
@@ -648,14 +648,22 @@
       "text": "Which statement best sums up the writer's argument?",
       "options": [
         "An archive earns trust by showing how its decisions were reached and letting them be questioned",
-        "Digitisation projects should start by agreeing a comprehensive standard",
+        "Digitisation projects should begin by agreeing a single standard that suits every kind of collection",
         "Keeping original files matters more than widening access to them",
-        "Automated tools will in time remove the need for archivists' judgement"
+        "A digital archive earns trust by making its records as complete and neutral as possible"
       ],
       "answers": [
         "An archive earns trust by showing how its decisions were reached and letting them be questioned"
       ],
       "explanation": "Evidence: “They make consequential decisions visible, preserve evidence that permits those decisions to be examined… The archive succeeds not by eliminating judgment, but by making judgment accountable”"
+    },
+    "36": {
+      "options": [
+        "Maintaining access while documenting format changes",
+        "Making preservation less dependent on description",
+        "Selecting the original format as the most authentic means of access",
+        "Reducing storage costs by keeping fewer versions of each file"
+      ]
     }
   }
 }

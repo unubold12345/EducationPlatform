@@ -30,6 +30,7 @@ const MOCKS = [
 const PLANNED = [
   { prefix: /^\/exam-assets\/eesh\/[a-z]+\/(eesh-[a-z]+-free)\/([\w.-]+\.svg)$/, source: (slug, name) => join(PACK, "eesh", "images", slug, name) },
   { prefix: /^\/exam-assets\/hsk\/(hsk1-free)\/([\w.-]+\.svg)$/, source: (slug, name) => join(PACK, "hsk", "images", slug, name) },
+  { prefix: /^\/exam-assets\/sat\/(sat-free)\/([\w.-]+\.svg)$/, source: (slug, name) => join(PACK, "sat", "images", slug, name) },
   { prefix: /^\/ielts-mocks\/(ielts-free)\/([\w.-]+\.svg)$/, source: (_slug, name) => join(PACK, "ielts", "images", "ielts-free", name) },
 ];
 const SHARED = /^\/exam-assets\/hsk\/examples\/[\w.-]+\.svg$/;

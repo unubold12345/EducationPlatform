@@ -1,0 +1,459 @@
+{
+ "id": "academic-03",
+ "topic": "Цэцэрлэг, хүртээмж, мэдрэхүй",
+ "level": "Band 7+",
+ "summary": "Жимсний цэцэрлэгийн хананы сүүдэр, тэгш бус явган замын үнэ цэнэ, давтагдах дууг хэрхэн анзаардаг нь.",
+ "passages": [
+  {
+   "title": "The shadow of an orchard wall",
+   "paragraphs": [
+    "In the north-facing gardens of Werriton, the orchard wall is the visible survivor of a production system whose more fragile components disappeared generations ago. Where guides once pointed to the wall as a means of excluding animals, new work has drawn attention to its unequal faces. The bricks on the southern side were carefully fitted and relatively dark. On the other side, repairs had often been made with uneven stone. Several iron fastenings survive along the better finished face. The distinction is consistent with gardeners cultivating fruit against the wall, but the position of a fastening tells us little about when it was installed. Restoration teams therefore had to investigate how several different improvements might have been superimposed.",
+    "Brickwork absorbs heat during the day and gives up part of it after sunset. An exposed fruit tree may cool rapidly on a clear night, while a tree trained close to the wall loses heat more slowly. Height and orientation matter, as does the position of individual branches. A high branch may have a clearer view of the sky and cool more quickly than a lower branch partly sheltered by foliage. Equally, cold air can collect at the foot of a poorly drained slope. These complications explain why the presence of an orchard wall cannot by itself establish that the trees enjoyed a more favourable climate. The balance of local effects had to be assessed at the scale of an individual growing position.",
+    "A gardener's notebook describes covering selected branches with woven mats. An early catalogue inferred that the mats stayed up throughout the coldest months. The notebook, however, says that the mats were rolled back before the workers fetched their morning tools. The practice helped the plants during cold nights without depriving them of light during the day. Retractable covers also required a worker to watch the weather and make decisions near the beginning and end of the working day. In a demonstration garden staffed mainly in the afternoon, the protection was harder to achieve than the restored hardware suggested. An ordinary set of instructions giving a calendar date for installing protection would have been simpler to supervise. It would have achieved a different result, since successive nights at the same time of year can present radically different conditions for a small number of sensitive branches.",
+    "Another part of the garden has channels running just inside the top of the wall. Rainwater has sometimes been proposed as their load, since the channels slope slightly and reach a narrow opening. The restoration team examined the material on the opening's inner surface. It contained soot and remained black in a protected portion far from any recent fire. The channels could have allowed hot gases to circulate behind the brickwork. Initially, however, only a short stretch was heated in this way. More channels could be linked when fuel and labour were available, and marks in the brickwork indicate that several were closed off later.",
+    "The team used a small replica to investigate how the circulation might have worked. They made two lengths equal in height but assigned different thicknesses to the front faces. The thick face continued yielding warmth for longer. Under certain conditions it was also so slow to warm that there was little advantage after an unexpected evening frost had already begun. During planned tests the fire was lit early, drawing on the same advance decisions that would have mattered to the original staff. The researchers distinguished the advantage of sustained operation from the advantage of rapid response. They reported one measure for each rather than declaring a single wall thickness superior.",
+    "The reconstruction reveals a sophisticated way to manage several small differences rather than one ingenious device. Positioning a trained tree, selecting which branches to protect and keeping warmth in a section of wall were partly independent decisions. Only the wall has been reliably available to visitors. Keeping that structure in good order preserves evidence that could otherwise vanish. Recording who would have operated it, at what times and under what constraints preserves a different kind of evidence about whether the system would have worked in practice.",
+    "The present project leaves some fittings empty. Its designers could have used a surviving drawing from another region to fill them, but the spacing of the holes differs from the drawing. The label beside the empty fastenings asks visitors to consider how a proposed attachment would have been moved and where it could have been stored. Leaving the assembly incomplete puts those questions in view."
+   ],
+   "groups": [
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The south face of the wall and the other face showed the same quality of fitting.",
+       "answer": 1,
+       "explanation": "A догол мөрт өмнөд тал нь нямбай тавигдсан тоосготой, нөгөө тал нь жигд бус чулуугаар засагдсан гэж тодорхой ялгасан. Тиймээс хоёр талын чанар ижил биш.",
+       "evidence": "On the other side, repairs had often been made with uneven stone."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "In some circumstances, a tree branch higher up can cool faster than a lower one.",
+       "answer": 0,
+       "explanation": "B догол мөрт өндөр мөчир тэнгэрийг илүү сайн харж, навчисаар хэсэгчлэн халхлагдсан намхан мөчрөөс хурдан хөрч болно гэжээ. Тиймээс мэдэгдэл үнэн.",
+       "evidence": "A high branch may have a clearer view of the sky and cool more quickly than a lower branch partly sheltered by foliage."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The notebook states how many mats were available at the beginning of each winter.",
+       "answer": 2,
+       "explanation": "C догол мөр дэвтэр дэх бүрхэвчийг хэрхэн, хэзээ ашигласныг л тайлбарласан. Өвлийн эхээр хэдэн дэвсгэр байсныг огт дурдаагүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The soot was found only in a part of the opening exposed to a recent fire.",
+       "answer": 1,
+       "explanation": "D догол мөрт тортог саяхан гал гарсан газраас хол, хамгаалагдсан хэсэгт хар хэвээр байсан гэжээ. Тиймээс зөвхөн саяхны галд өртсөн хэсэгт олдсон гэдэг нь худал.",
+       "evidence": "It contained soot and remained black in a protected portion far from any recent fire."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The thick experimental wall released warmth for a longer period than the thin wall.",
+       "answer": 0,
+       "explanation": "E догол мөрт зузаан нүүр хэсэг удаан хугацаанд дулаан ялгаруулсаар байсан гэж шууд бичсэн. Тиймээс зузаан хана нимгэнээс удаан дулаацуулсан.",
+       "evidence": "The thick face continued yielding warmth for longer."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the summary.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "heading": "Interpreting the original wall",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Iron ______ on the better finished face provided clues to earlier cultivation.",
+       "answers": [
+        "fastenings"
+       ],
+       "explanation": "A догол мөрт илүү сайн өнгөлсөн талд хэд хэдэн төмөр «fastenings» буюу бэхэлгээ үлдсэн нь жимс ургуулсны шинж гэжээ. Хоосон зайд энэ үг таарна.",
+       "evidence": "Several iron fastenings survive along the better finished face."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Workers could protect branches at night using ______ that were removed in the morning.",
+       "answers": [
+        "woven mats",
+        "mats"
+       ],
+       "explanation": "C догол мөрт цэцэрлэгчийн тэмдэглэлд сонгосон мөчрүүдийг «woven mats» буюу нэхмэл дэвсгэрээр хучдаг, өглөө эргүүлж авдаг байсан гэжээ.",
+       "evidence": "describes covering selected branches with woven mats"
+      },
+      {
+       "kind": "gap",
+       "prompt": "One theory was that the channels once carried ______.",
+       "answers": [
+        "rainwater"
+       ],
+       "explanation": "D догол мөрт сувгууд бага зэрэг налуутай тул тэдгээрээр «rainwater» буюу бороо ус урсдаг байсан гэж урьд нь санал болгосон гэжээ.",
+       "evidence": "Rainwater has sometimes been proposed as their load"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Black residue suggested that they may have carried ______ behind the brick surface instead.",
+       "answers": [
+        "hot gases"
+       ],
+       "explanation": "D догол мөрт тортог байгаа нь суваг тоосгоны ард халуун хий, «hot gases» эргэлдүүлж болох байсныг харуулна гэжээ.",
+       "evidence": "The channels could have allowed hot gases to circulate behind the brickwork."
+      }
+     ]
+    },
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A reason for presenting two measures of the experimental structure",
+       "answer": 4,
+       "explanation": "E догол мөрт судлаачид удаан тогтвортой ажиллах ба хурдан хариу өгөх давуу талыг ялгаж, тус бүрт нэг хэмжүүр өгсөн, нэг зузааныг шууд дээд гэж зарлаагүй. Тиймээс хоёр хэмжүүр илтгэнэ.",
+       "evidence": "They reported one measure for each rather than declaring a single wall thickness superior."
+      },
+      {
+       "kind": "match",
+       "prompt": "An explanation of why a practice that was once possible is difficult to reproduce with present staffing",
+       "answer": 2,
+       "explanation": "C догол мөрт өдрийн хоёрдугаар хагаст голчлон ажилладаг үзүүлэнгийн цэцэрлэгт хамгаалалт сэргээсэн техник хэрэгслээс илүү хэцүү болсон гэжээ. Эрт орой шийдвэр гаргах ажилтан хэрэгтэй байжээ.",
+       "evidence": "In a demonstration garden staffed mainly in the afternoon, the protection was harder to achieve than the restored hardware suggested."
+      },
+      {
+       "kind": "match",
+       "prompt": "A decision to leave a visible gap in the reconstruction",
+       "answer": 6,
+       "explanation": "G догол мөрт одоогийн төсөл зарим бэхэлгээг санаатайгаар хоосон үлдээсэн гэжээ. Энэ нь сэргээн босголтод харагдах орон зай үлдээх шийдвэр юм.",
+       "evidence": "The present project leaves some fittings empty."
+      },
+      {
+       "kind": "match",
+       "prompt": "An argument for documenting the operation of the wall as well as maintaining its fabric",
+       "answer": 5,
+       "explanation": "F догол мөрт хана өөрийг нь хадгалахаас гадна хэн, хэзээ, ямар хязгаарлалттай ажиллуулж байсныг тэмдэглэх нь өөр төрлийн нотолгоог хадгална гэжээ.",
+       "evidence": "Recording who would have operated it, at what times and under what constraints preserves a different kind of evidence about whether the system would have worked in practice."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The value of an uneven route",
+   "paragraphs": [
+    "Trail maps usually show how far a walker moves and how much height is gained. They do not reliably show who will be able to use a route. A line marked as an easy loop can include a narrow passage where walkers with different speeds cannot pass. A flatter alternative can be discouraging on a wet day if the edges offer nowhere firm to stand. These examples are familiar to the wardens at Latch Moor, who had received requests for a single accessibility grade. They decided to trial several ways of describing surfaces before attaching an overall grade to any path. The aim was to produce descriptions that could inform a choice even when two people needed opposite things.",
+    "The ecologist Rowan Lenn reported on the fine gravel that maintenance crews had been spreading. It provided a relatively even surface at first. In rain, runoff was directed along the worn centre and carried fine particles to a stream. This left the middle rougher and made the stream bed less suitable for certain organisms. Lenn suggested cutting short breaks in the trail's margin to let water reach adjacent ground at intervals. The proposal hardly changed the profile visible on a route map. It was intended to preserve the surface for walkers by altering the path water took on its way downhill.",
+    "Physical therapist Meena Deol was concerned that an ideal of uniform smoothness might conceal the significance of transitions. A person comfortable on a gravel stretch may be unable to move confidently onto a grass verge. Deol arranged for volunteers to describe the moment they changed surface, and the availability of a stable place to stop before the change. One of the most useful features proved to be a level shoulder, a short area of firm ground immediately beside a path. It allowed a walker to pause and assess a change without obliging others to queue. The shoulder could improve confidence even when the approaching slope itself was left untouched.",
+    "Jorge Kaye, responsible for the reserve's map, faced the problem of where to place these indications. Dotting every transition on a small sheet would make familiar paths hard to recognise. He suggested an accompanying strip diagram, running from the gate to the end of a route, with transitions placed in the order walkers encountered them. Visitors who crossed the route partway through would need to know which direction the diagram assumed. The map therefore marked entrances by the same names as those used on the strip. A walker could use the map to locate an entrance and then consult the strip to decide which first surface change to expect.",
+    "The first draft included a yellow warning beside a depression that occasionally filled with water. Interviews showed that the wording was understood in several ways. For some readers it meant that the route could not be used after any rain. Others treated it as an indication that a drop had been repaired. Kaye replaced the warning with a physical description and added the location of a gate through which visitors could turn back. More walkers chose the route on days when the depression was dry. The team was unable to tell whether the change had encouraged more walking in wet weather, because the second interview period happened to be drier than the first.",
+    "Meanwhile, repairs introduced a narrow wooden crossing at the depression. Its surface was firmer than the ground it replaced, but its sides gave people no room to adjust their position when another party approached. The wardens received as many queries as before. The episode reinforced a central point of the trial: recording the physical dimensions of a feature is necessary but some effects emerge only through an interaction between path users. Without observing how groups pass, a surveyor can describe the board accurately and still fail to identify why it delays people.",
+    "The final guidance uses one panel for features likely to remain constant and a shorter insert for temporary conditions. The wardens can replace the insert after heavy rain without paying for an entirely new map. The representation will still require checking as repairs and vegetation alter the trail. Its advantage is that corrections can be made to a particular claim about a particular point."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Meena Deol",
+      "Jorge Kaye",
+      "Rowan Lenn"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Look at whether users can interrupt their movement comfortably just before an abrupt change.",
+       "answer": 0,
+       "explanation": "C догол мөрт Деол сайн дурынхан гадаргуу солих мөчийг, мөн өөрчлөлтийн өмнө тогтвортой зогсох газар байгаа эсэхийг дүрсэлж өгөхөд санаа тавьсан. Энэ нь огцом өөрчлөлтийн өмнө зогсож чадах эсэх юм.",
+       "evidence": "Deol arranged for volunteers to describe the moment they changed surface, and the availability of a stable place to stop before the change."
+      },
+      {
+       "kind": "match",
+       "prompt": "Give users information in the sequence they will actually encounter it.",
+       "answer": 1,
+       "explanation": "D догол мөрт Кэй шилжилтүүдийг алхагчид тааралдах дарааллаар нь байрлуулсан зурвас диаграмм санал болгосон. Энэ нь мэдээллийг бодит тааралдах дарааллаар нь өгч байна.",
+       "evidence": "He suggested an accompanying strip diagram, running from the gate to the end of a route, with transitions placed in the order walkers encountered them."
+      },
+      {
+       "kind": "match",
+       "prompt": "Change drainage to reduce damage to a chosen walking surface.",
+       "answer": 2,
+       "explanation": "B догол мөрт Ленн мөрийн гадаргуугийн эвдрэлийг багасгахын тулд усны урсах замыг өөрчлөх санал дэвшүүлсэн. Тэр зорилго нь алхагчдад зориулсан гадаргууг хадгалах юм.",
+       "evidence": "It was intended to preserve the surface for walkers by altering the path water took on its way downhill."
+      },
+      {
+       "kind": "match",
+       "prompt": "Coordinate the names in two ways of representing the same route.",
+       "answer": 1,
+       "explanation": "D догол мөрт газрын зураг орох хаалгыг зурвас диаграммтай ижил нэрээр тэмдэглэсэн гэжээ. Тиймээс нэг маршрутыг харуулах хоёр аргын нэрийг уялдуулсан хүн нь Кэй.",
+       "evidence": "The map therefore marked entrances by the same names as those used on the strip."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete each sentence with the correct ending from the list. Write the correct letter.",
+     "task": "Matching sentence endings",
+     "heading": "List of endings",
+     "labels": "letter",
+     "options": [
+      "runoff can transport small particles from the worn path into a stream.",
+      "the time taken to repair a temporary feature can be calculated.",
+      "a description can be revised without replacing the whole map.",
+      "the path can be used comfortably by every visitor.",
+      "a person can stop to assess a transition without blocking others.",
+      "a firmer surface can leave a difficulty connected with passing unresolved."
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "One cost of the original gravel treatment was that",
+       "answer": 0,
+       "explanation": "B догол мөрт бороонд ус элэгдсэн төвөөр урсаж, нарийн ширхгийг горхи руу зөөдөг байсан гэжээ. Эхний хайрганы хэрэглээний сөрөг талын нэг нь энэ.",
+       "evidence": "In rain, runoff was directed along the worn centre and carried fine particles to a stream."
+      },
+      {
+       "kind": "match",
+       "prompt": "An advantage of adding a level shoulder is that",
+       "answer": 4,
+       "explanation": "C догол мөрт тэгш хэсэг алхагчид бусдыг дараалалд зогсоолгүйгээр түр зогсож, шилжилтийг үнэлэх боломж олгодог гэжээ.",
+       "evidence": "It allowed a walker to pause and assess a change without obliging others to queue."
+      },
+      {
+       "kind": "match",
+       "prompt": "One observation after the wooden crossing was added was that",
+       "answer": 5,
+       "explanation": "F догол мөрт модон гарц нь хатуу гадаргуутай боловч хажуу талд нь өөр бүлэг ойртоход байрлал зохицуулах зай үлдээгээгүй, тиймээс хүндрэл хэвээр үлдсэн.",
+       "evidence": "its sides gave people no room to adjust their position when another party approached"
+      },
+      {
+       "kind": "match",
+       "prompt": "A practical benefit of the temporary insert is that",
+       "answer": 2,
+       "explanation": "G догол мөрт хүнд бороо оройн дараа түр оруулгыг солих боломжтой, шинэ газрын зураг гаргах зардал гарахгүй гэжээ. Тиймээс тайлбарыг бүхэл газрын зургийг солихгүйгээр шинэчилж болно.",
+       "evidence": "The wardens can replace the insert after heavy rain without paying for an entirely new map."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What prompted the wardens to delay assigning a single accessibility grade?",
+       "options": [
+        "They wanted information useful to people with different requirements.",
+        "They thought each route should be graded by its most difficult section.",
+        "Their surveyors had not measured changes in height.",
+        "They had received only requests about route distances."
+       ],
+       "answer": 0,
+       "explanation": "A догол мөрт ажилтнууд эсрэг эрэлт хэрэгцээтэй хоёр хүнд ч сонголт хийхэд тусалдаг тайлбар гаргахыг зорьж, ерөнхий зэрэглэлийг хойшлуулсан гэжээ.",
+       "evidence": "The aim was to produce descriptions that could inform a choice even when two people needed opposite things."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why did Kaye use a strip diagram?",
+       "options": [
+        "To illustrate how surface conditions vary from season to season.",
+        "To indicate changes in a usable sequence without crowding the map.",
+        "To record how many people entered at each gate.",
+        "To make route directions independent of the point of entry."
+       ],
+       "answer": 1,
+       "explanation": "D догол мөрт жижиг зураг дээр шилжилт бүрийг цэглэвэл танил зам таних хэцүү болно, тиймээс дараалсан зурвас диаграмм ашигласан. Энэ нь газрын зургийг нь бөглөрүүлэлгүй дарааллыг үзүүлнэ.",
+       "evidence": "Dotting every transition on a small sheet would make familiar paths hard to recognise."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why could the team reach no clear conclusion about wet-weather walking after the wording changed?",
+       "options": [
+        "The visitors who read the label had also used the wooden crossing.",
+        "The team had discarded the earlier interview records.",
+        "The second set of interviews took place in generally drier conditions.",
+        "The wording remained unclear in the second draft."
+       ],
+       "answer": 2,
+       "explanation": "E догол мөрт хоёр дахь ярилцлагын үе нэгдүгээрээсээ хуурай байсан учраас зөвлөмж нь нойтон цаг агаарт алхалтыг өдөөсөн эсэхийг тодорхой хэлэх боломжгүй болсон.",
+       "evidence": "because the second interview period happened to be drier than the first"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What does the example of the crossing contribute to the argument?",
+       "options": [
+        "It shows the limits of studying a structure apart from how people use it.",
+        "It undermines the need to record temporary conditions.",
+        "It shows that most accessibility issues can be resolved by improving walking surfaces.",
+        "It shows why dimensions of features can be ignored when visitor numbers are low."
+       ],
+       "answer": 0,
+       "explanation": "F догол мөрт хамтдаа өнгөрөх бүлгүүдийг ажиглахгүйгээр самбарыг нарийн тодорхойлсон ч яагаад хүмүүсийг хойшлуулдгийг олж чадахгүй гэжээ. Тиймээс бүтцийг хэрэглээнээс нь тусад нь судлах хязгаар харагдана.",
+       "evidence": "Without observing how groups pass, a surveyor can describe the board accurately and still fail to identify why it delays people."
+      },
+      {
+       "kind": "choice",
+       "prompt": "How does the final approach make ongoing improvements easier?",
+       "options": [
+        "It keeps repair information separate from route information altogether.",
+        "It lets staff correct specific statements as conditions change.",
+        "It incorporates all possible variations into a single grade.",
+        "It replaces observation with fixed standards for all paths."
+       ],
+       "answer": 1,
+       "explanation": "G догол мөрт сайжруулалт нь тодорхой цэгийн тодорхой мэдэгдлийг засах боломжтой гэдэгт оршино гэжээ. Ажилтнууд нөхцөл өөрчлөгдөхөд тусгай мэдэгдлийг залруулна.",
+       "evidence": "Its advantage is that corrections can be made to a particular claim about a particular point."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The experience of a repeated sound",
+   "paragraphs": [
+    "A familiar exercise in perception research asks listeners to report when a recorded signal becomes noticeable against a background. One might imagine that repeating the same signal makes the exercise a more reliable measure of sensitivity. Repetition does average out some momentary fluctuations, such as a listener's brief loss of concentration. It can also teach the participant what to listen for. The second effect raises a question that a large number of identical trials cannot answer by itself: is the experiment estimating an ability the listener brought into the room or a skill acquired while the experiment was taking place?",
+    "A response depends partly on what the listener takes the task to require. One volunteer may report only sounds that are unmistakably present. Another may treat the slightest impression as enough evidence to press a key. If both detect the weak signals equally well, the second can still appear more sensitive when the researcher counts successes alone. Recording responses on occasions when the signal is absent provides a means of assessing this problem. A higher rate of true detections can then be interpreted alongside a higher rate of false alarms. However, this correction still assumes that the listener's way of responding is reasonably stable over the interval used for the estimate.",
+    "A researcher can deliberately disturb this stability. In one example, volunteers heard the same test sounds in two sessions but were told that a false alarm would cost them more in the second session. Many adjusted quickly and withheld marginal responses. That result is consistent with a change in the standard of evidence for a decision. It does not establish that the sound itself was experienced in precisely the same way. If listeners had redirected their attention to avoid a penalty, they might also have heard different aspects of the recording. A decision rule and a perceptual skill need not change independently merely because a researcher can name them separately.",
+    "Feedback raises a related difficulty. A demonstration played before the trials can help everyone recognise the target. Feedback after each individual trial instead gives listeners repeated information about which impressions were reliable. This may be desirable in a study of learning. In a study designed to estimate prior familiarity, such feedback can compress differences between people who arrived with very different experience. The late trials may then appear admirably consistent at the very point when their relevance to the original question is declining. Agreement between repeated measurements is valuable only if one knows what the repeated measurements have become measurements of.",
+    "So should an investigator simply shorten the experiment? A shorter task can reduce the chance of learning, but it also leaves fewer observations from which to infer anything about the listener. The more revealing strategy may be to compare different positions in a sequence of trials. For instance, a researcher could present several closely related signals, repeat some early and reserve others for later. Better performance on all later sounds could reflect a general adjustment to the task. A gain concentrated on sounds already heard would be more consistent with development of a signal-specific skill. The design deliberately preserves a useful difference that would be hidden if all sounds were treated alike.",
+    "The distinction has consequences outside the laboratory. When a company tests an audible alarm, it may care both about whether a new operator responds on the first morning and whether someone accustomed to the system reacts consistently months later. An experiment can address either issue, and the engineers may require answers to both. Describing a single preferred sound without specifying how much exposure the listener received leaves the end user unable to interpret the recommendation. The most useful report gives the relevant history of encounters with the signal, including demonstrations and any penalties, and explains which group of prospective listeners that history was intended to represent.",
+    "More generally, repeated measurement can be a form of interaction. The procedure provides information even when the investigator has no intention of training anybody. Treating the evolving relationship between participant and task as a subject of inquiry offers a way to determine when averaging is sensible and when it would merely hide a systematic change. A study can make this distinction useful by publishing estimates for specified parts of a session and explaining why those parts were chosen. Anybody attempting to reproduce the result then knows which history of encounters the original investigators considered relevant."
+   ],
+   "groups": [
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A proposal to treat different sounds differently within the same trial sequence",
+       "answer": 4,
+       "explanation": "E догол мөрт нэг дарааллын доторх хэд хэдэн ойролцоо дохиог зарим нь эрт, зарим нь хожим давтахаар хуваахыг санал болгосон. Энэ нь өөр өөр дууг өөр өөрөөр хандах санаа.",
+       "evidence": "a researcher could present several closely related signals, repeat some early and reserve others for later"
+      },
+      {
+       "kind": "match",
+       "prompt": "Two practical settings for judging a single type of signal",
+       "answer": 5,
+       "explanation": "F догол мөрт дохиоллыг шинэ оператор эхний өглөө хэрхэн хариу үйлдэл үзүүлэх, дадсан хүн хэдэн сарын дараа хэрхэн хариулахыг хоёр тусдаа нөхцөл болгон тусгасан.",
+       "evidence": "it may care both about whether a new operator responds on the first morning and whether someone accustomed to the system reacts consistently months later"
+      },
+      {
+       "kind": "match",
+       "prompt": "A warning about a remaining assumption after recording false alarms",
+       "answer": 1,
+       "explanation": "B догол мөрт худал дохиог тэмдэглэснээр засвар хийсэн ч сонсогчийн хариу өгөх арга тооцооны хугацаанд боломжийн тогтвортой гэсэн таамаглал хэвээр үлддэг гэж сануулсан.",
+       "evidence": "However, this correction still assumes that the listener"
+      },
+      {
+       "kind": "match",
+       "prompt": "An example of raising the cost of a mistaken response",
+       "answer": 2,
+       "explanation": "C догол мөрт сайн дурынхан хоёр дахь хуралд худал дохио илүү өртөгтэй болно гэж хэлүүлсэн. Энэ нь буруу хариултын өртгийг өсгөсөн жишээ юм.",
+       "evidence": "volunteers heard the same test sounds in two sessions but were told that a false alarm would cost them more in the second session"
+      },
+      {
+       "kind": "match",
+       "prompt": "A way of making people with different prior experience perform more similarly",
+       "answer": 3,
+       "explanation": "D догол мөрт туршилт бүрийн дараах эргэх холбоо урьд нь танил байсан хүмүүсийн ялгааг бүдэгрүүлж, өөр өөр туршлагатай хүмүүсийг ижил төстэй болгож болно гэжээ.",
+       "evidence": "In a study designed to estimate prior familiarity, such feedback can compress differences between people who arrived with very different experience."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "Counting detections alone can make a person appear more sensitive because of a difference in willingness to respond.",
+       "answer": 0,
+       "explanation": "B догол мөрт хоёр сонсогч сул дохиог адил сайн илрүүлсэн ч нэг нь хариулах хүсэл ихтэй бол зөвхөн амжилтыг тоолоход илүү мэдрэмтгий мэт харагдана гэжээ. Энэ нь бичигчийн үзэлтэй таарна.",
+       "evidence": "If both detect the weak signals equally well, the second can still appear more sensitive when the researcher counts successes alone."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Increasing the penalty for a false alarm proves that attention to the recording remains unchanged.",
+       "answer": 1,
+       "explanation": "C догол мөрт торгууль зайлсхийх гэж анхаарлаа өөрчилсөн бол сонсогчид бичлэгийн өөр талыг сонссон байж болно гэжээ. Тиймээс торгууль нэмэх нь анхаарал хэвээр үлдсэнийг нотлохгүй.",
+       "evidence": "If listeners had redirected their attention to avoid a penalty, they might also have heard different aspects of the recording."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The volunteers in the penalty study had previously received formal instruction in listening to recordings.",
+       "answer": 2,
+       "explanation": "C догол мөр торгуулийн туршилтын сайн дурынхан өмнө нь сонсох албан ёсны сургалтад хамрагдсан эсэхийг огт дурдаагүй. Тиймээс бичигчийн байр суурь тодорхойгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The author believes researchers should always minimise the number of observations.",
+       "answer": 1,
+       "explanation": "E догол мөрт богино даалгавар суралцах боломжийг багасгадаг ч ажиглалт цөөн үлдээдэг гэж хэлж, өөр стратеги санал болгосон. Тиймээс ажиглалтыг үргэлж хамгийн цөөн байлгах ёстой гэдэгтэй санал нийлэхгүй.",
+       "evidence": "A shorter task can reduce the chance of learning, but it also leaves fewer observations from which to infer anything about the listener."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "An audible alarm may need to be tested with listeners who have had different amounts of exposure.",
+       "answer": 0,
+       "explanation": "F догол мөрт дохиоллыг шинэ оператор болон дадсан хүн хоёрт тус тусад нь шалгах хэрэг гарч болохыг, хоёр асуултын хариулт хоёулаа хэрэгтэй байж болохыг бичсэн.",
+       "evidence": "An experiment can address either issue, and the engineers may require answers to both."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why does the author call consistency in the late trials potentially misleading?",
+       "options": [
+        "Later trials use fundamentally different instruments that cannot be compared with earlier ones.",
+        "Participants may all become equally unwilling to report a signal.",
+        "The responses may reflect skills learnt in the procedure, not earlier familiarity.",
+        "Early differences between participants typically arise from defective recordings made in the laboratory."
+       ],
+       "answer": 2,
+       "explanation": "D догол мөрт сүүлийн туршилтууд эхний асуултад хамаарах байдал буурч байхад ч гайхалтай тогтвортой харагдаж болно гэжээ. Хариулт нь процедурын явцад олдсон ур чадвар, урьдын танилцлага биш гэсэн үг.",
+       "evidence": "The late trials may then appear admirably consistent at the very point when their relevance to the original question is declining."
+      },
+      {
+       "kind": "choice",
+       "prompt": "In the design in paragraph E, what would improvement limited to previously presented sounds suggest?",
+       "options": [
+        "The penalty altered general willingness to respond.",
+        "The trials were too brief to contain a learning effect.",
+        "Listeners had adjusted equally to all sounds.",
+        "Experience with a particular signal mattered."
+       ],
+       "answer": 3,
+       "explanation": "E догол мөрт зөвхөн өмнө сонссон дуунууд дээр сайжрах нь тодорхой дохионд хамаарах ур чадварын хөгжилтэй илүү нийцнэ гэжээ. Иймээс тодорхой дохиотой туршлага чухал байсан.",
+       "evidence": "A gain concentrated on sounds already heard would be more consistent with development of a signal-specific skill."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What information is necessary for the report about alarm performance to be useful?",
+       "options": [
+        "An account of listeners’ earlier encounters with the signal.",
+        "The proportion who could describe the alarm before any testing.",
+        "A ranking of the operators’ qualifications.",
+        "A complete map of the place where the alarm was tested, including exits."
+       ],
+       "answer": 0,
+       "explanation": "F догол мөрт хамгийн хэрэгтэй тайлан дохиотой өмнө тохиолдсон туршлагыг, тухайлбал демонстраци ба торгуулийг дүрсэлдэг гэжээ. Тиймээс сонсогчдын өмнөх хэрэглээний тайлбар хэрэгтэй.",
+       "evidence": "The most useful report gives the relevant history of encounters with the signal, including demonstrations and any penalties"
+      },
+      {
+       "kind": "choice",
+       "prompt": "Which claim best captures the final paragraph?",
+       "options": [
+        "Training is an effect that occurs only when promised explicitly.",
+        "Repeat measurements should be pooled whenever they come from the same person.",
+        "Most learning effects disappear if the investigator leaves the room.",
+        "The act of measuring repeatedly can itself change what is being measured."
+       ],
+       "answer": 3,
+       "explanation": "G догол мөрт давтан хэмжилт нь харилцан үйлдлийн нэг хэлбэр байж болно, процедур өөрөө мэдээлэл өгдөг гэжээ. Иймээс олон дахин хэмжих нь хэмжиж буй зүйлийг өөрчилж чадна.",
+       "evidence": "More generally, repeated measurement can be a form of interaction."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

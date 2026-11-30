@@ -4,9 +4,9 @@ import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
 import { ownMock } from "@/modules/exams/service";
 import { activeTimedSitting } from "@/modules/exams/active-sitting";
-import { makeReport } from "@/modules/exams/engine";
 import type { ExamState } from "@/modules/exams/types";
 import { validTutorInput, tutorDay, type TutorInput, type TutorContext } from "./contracts";
+import { tutorContext } from "./context";
 import { deepseekTutor } from "./provider";
 import { chargeCredits } from "@/modules/credits/service";
 
@@ -18,9 +18,9 @@ async function contextFor(input: TutorInput,userId: string):Promise<TutorContext
   const target=input.target;
   const row=await ownMock(target.attemptId,userId),state=row.state as unknown as ExamState;
   if(row.status!=="SUBMITTED"||!state.finishedAt)throw new ApiError(403,"AI тусламжийг шалгалт дууссаны дараа ашиглана уу.");
-  const q=makeReport(state).reviews.find(q=>q.id===target.questionId&&q.id.startsWith("sat-math"));
-  if(!q)throw new ApiError(404,"Математикийн бодлого олдсонгүй.");
-  return {title:state.definition.title,prompt:q.prompt,selected:q.selected,answer:q.answer,explanation:q.explanation,review:true};
+  const context=tutorContext(state,target.questionId);
+  if(!context)throw new ApiError(404,"Математикийн бодлого олдсонгүй.");
+  return context;
 }
 export async function tutorReply(userId:string,body:unknown) {
   if(!validTutorInput(body))throw new ApiError(400,"AI хүсэлтийн бүтэц буруу байна.");

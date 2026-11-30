@@ -45,7 +45,7 @@ Read a notice.
 
    - **A** To inform residents that a storage area will be unavailable for a few days
    - **B** To remind residents to lock their bicycles at night
-   - **C** To explain how to register a bicycle with the Housing Office
+   - **C** To explain how to register a bicycle with the Housing Office before the weekend
    - **D** To announce that new bicycles are available to rent
 
 **22.** What will happen to bicycles that are still in the room on Monday?
@@ -113,7 +113,7 @@ Read a chain of text messages.
 
    - **A** He had finished shopping when he read Maya's message.
    - **B** He forgot to bring enough money to the store.
-   - **C** He is planning to prepare the vegetables.
+   - **C** He is planning to prepare the vegetables when he gets home.
    - **D** He does not like eating rice for dinner.
 
 ### Read in Daily Life (Questions 28-30)
@@ -142,7 +142,7 @@ Read a schedule.
 
    - **A** A child taking a swimming lesson
    - **B** An adult swimming laps
-   - **C** A family playing in the water
+   - **C** A family splashing around
    - **D** A group of children without an adult
 
 **29.** What is true about the monthly pass?
@@ -150,7 +150,7 @@ Read a schedule.
    - **A** It is cheaper for children under 12.
    - **B** It must be bought before June 1.
    - **C** It lets the holder bring a visitor once at no cost.
-   - **D** It includes the cost of a towel and a lock.
+   - **D** It covers the cost of a towel and a lock on every visit.
 
 **30.** According to the schedule, what should visitors bring if they want to use a locker?
 
@@ -173,10 +173,10 @@ Read an academic passage.
 
 **31.** According to the passage, why is city noise a problem for birds?
 
-   - **A** It makes it difficult for them to find food.
+   - **A** It makes it difficult for them to find enough food.
    - **B** It slowly damages their hearing.
    - **C** It interferes with the way they communicate.
-   - **D** It attracts predators to their nests.
+   - **D** It attracts predators to the places where they nest.
 
 **32.** The word "modify" in the passage is closest in meaning to
 
@@ -263,8 +263,8 @@ Read a flyer.
 
    - **A** Planting flowers
    - **B** Painting tables
-   - **C** Picking up trash
-   - **D** Repairing boats
+   - **C** Picking up trash by the lake
+   - **D** Repairing the boats
 
 **49.** What are volunteers asked to bring?
 
@@ -322,12 +322,12 @@ Read an academic passage.
 
    - **A** good deal
    - **B** risky choice
-   - **C** new product
+   - **C** new item
    - **D** common mistake
 
 **49.** Why does the author state that the customers' needs "have not changed, yet their preferences have"?
 
-   - **A** To suggest that customers want more coffee than they did before
+   - **A** To suggest that customers who see the medium size want more coffee than they did before
    - **B** To argue that customers should always buy the small size
    - **C** To emphasize that the decoy changes choices without changing what people require
    - **D** To explain why cafés often lose money on medium drinks
@@ -363,14 +363,14 @@ Listen to the speaker. Choose the best response.
 **2.** *(recording)*
 
    - **A** At nine o'clock, in Room 12.
-   - **B** It's about renewable energy.
+   - **B** It's about renewable energy in Europe.
    - **C** Better than I expected, actually.
    - **D** Yes, I'm going there now.
 
 **3.** *(recording)*
 
    - **A** Not at all. It's a bit warm in here.
-   - **B** Yes, I opened it this morning.
+   - **B** Yes, I opened it first thing this morning.
    - **C** I don't mind washing them.
    - **D** It's the one on the left.
 
@@ -383,7 +383,7 @@ Listen to the speaker. Choose the best response.
 
 **5.** *(recording)*
 
-   - **A** Because it broke yesterday.
+   - **A** Because the machine broke yesterday.
    - **B** Good idea. I could use a coffee.
    - **C** It takes about ten minutes.
    - **D** No, we didn't take it.
@@ -393,12 +393,12 @@ Listen to the speaker. Choose the best response.
    - **A** It's on the second floor.
    - **B** For two hours, I believe.
    - **C** I did it last week, so it must be yours.
-   - **D** Turn left at the end of the hall.
+   - **D** Turn left at the end of the hall, then right.
 
 **7.** *(recording)*
 
    - **A** I'd like to order now, please.
-   - **B** It goes up to the tenth floor.
+   - **B** It goes all the way up to the tenth floor.
    - **C** Thanks, I'll have the same.
    - **D** Then I guess we're taking the stairs.
 
@@ -411,7 +411,7 @@ Listen to the speaker. Choose the best response.
 
 **9.** *(recording)*
 
-   - **A** It's the number fourteen.
+   - **A** It's the number fourteen to the station.
    - **B** About two kilometers.
    - **C** Long enough to read a whole chapter.
    - **D** I'll wait for you there.
@@ -426,9 +426,9 @@ Listen to the speaker. Choose the best response.
 **11.** *(recording)*
 
    - **A** Try the one upstairs. It's much newer.
-   - **B** I love that kind of music.
+   - **B** I love that kind of music. It's so relaxing.
    - **C** You should print it in color.
-   - **D** It's kept in the top drawer.
+   - **D** It's kept in the top drawer of the cabinet.
 
 **12.** *(recording)*
 
@@ -450,8 +450,8 @@ Listen to the speaker. Choose the best response.
 
 **14.** What will the man probably do next?
 
-   - **A** Walk to the Science Library
-   - **B** Send the woman an email immediately
+   - **A** Walk to the Science Library to collect the book himself
+   - **B** Send the woman an email immediately about the delay
    - **C** Arrange for the book to be sent to his library
    - **D** Cancel the woman's request
 
@@ -461,10 +461,10 @@ Listen to the speaker. Choose the best response.
 
 **15.** What problem do the speakers have?
 
-   - **A** The hiking trail has been closed.
+   - **A** The hiking trail has been closed because it is too muddy.
    - **B** Bad weather is expected on the day of their hike.
    - **C** The woman has to work on Saturday.
-   - **D** They cannot agree on which trail to take.
+   - **D** They cannot agree on which trail to take on Saturday.
 
 **16.** What do the speakers decide to do on Saturday?
 
@@ -487,9 +487,9 @@ Listen to the speaker. Choose the best response.
 **18.** Why does the professor mention the library's map collection?
 
    - **A** To suggest material the student could use for a narrower topic
-   - **B** To explain why the library is often crowded
+   - **B** To explain why the library's map room is often crowded with students
    - **C** To show that streetcars are no longer in use
-   - **D** To remind the student to return some maps
+   - **D** To remind the student to return some maps he borrowed last semester
 
 ### Listen to a Conversation (Questions 19-20)
 
@@ -497,15 +497,15 @@ Listen to the speaker. Choose the best response.
 
 **19.** What is wrong with the man's phone?
 
-   - **A** The glass is cracked.
+   - **A** The glass on the screen is badly cracked.
    - **B** The battery runs out quickly.
    - **C** The screen does not react to touch.
-   - **D** It will not turn on.
+   - **D** It will not turn on after he dropped it.
 
 **20.** What does the woman suggest the man do?
 
-   - **A** Buy a less expensive phone
-   - **B** Come back in two hours
+   - **A** Buy a cheaper phone instead of fixing this one
+   - **B** Come back in two hours to pick up the phone
    - **C** Pay for the repair in advance
    - **D** Contact the company that made the phone
 
@@ -516,9 +516,9 @@ Listen to the speaker. Choose the best response.
 **21.** What is the main purpose of the announcement?
 
    - **A** To tell students that an exam will be held in a different place
-   - **B** To explain which topics will be on an exam
+   - **B** To explain which topics will be covered on next week's midterm exam
    - **C** To inform students that an exam has been postponed
-   - **D** To describe construction plans for the building
+   - **D** To describe the construction work that is being done in the building
 
 **22.** What will the professor do later today?
 
@@ -552,21 +552,21 @@ Listen to the speaker. Choose the best response.
 **25.** What is the talk mainly about?
 
    - **A** How sea otters hunt for food
-   - **B** Why kelp grows quickly in cold water
+   - **B** Why kelp grows quickly in cold ocean water
    - **C** How one species can shape an entire ecosystem
    - **D** Why hunting was common in the 1800s
 
 **26.** According to the professor, what do sea urchins eat?
 
-   - **A** Small fish
-   - **B** Kelp
+   - **A** Small fish and shrimp
+   - **B** Giant seaweed
    - **C** Sea otters
-   - **D** Shellfish
+   - **D** Clams and mussels
 
 **27.** What happened after hunters killed most of the sea otters?
 
    - **A** The fish population increased.
-   - **B** Kelp forests spread along the coast.
+   - **B** Kelp forests spread along the whole coast.
    - **C** Sea urchins began to disappear.
    - **D** Sea urchins multiplied and destroyed the kelp.
 
@@ -575,7 +575,7 @@ Listen to the speaker. Choose the best response.
    - **A** To support the idea that otters are the reason kelp forests recover
    - **B** To show that urchins cannot survive without otters
    - **C** To explain why otters are still hunted today
-   - **D** To suggest that kelp forests are not important to fish
+   - **D** To suggest that kelp forests are not really important to fish
 
 ### Listen to an Academic Talk (Questions 29-32)
 
@@ -628,21 +628,21 @@ Listen to the speaker. Choose the best response.
 
 **34.** *(recording)*
 
-   - **A** No, go ahead.
+   - **A** No, it's free.
    - **B** I took it yesterday.
    - **C** It's a nice chair.
-   - **D** At three o'clock.
+   - **D** At four o'clock.
 
 **35.** *(recording)*
 
-   - **A** They're in the kitchen.
+   - **A** They're in the kitchen on the table.
    - **B** No problem. I was happy to help.
    - **C** Yes, I need some help.
    - **D** There are six boxes.
 
 **36.** *(recording)*
 
-   - **A** It costs thirty dollars.
+   - **A** It costs thirty dollars for a whole month.
    - **B** Every fifteen minutes.
    - **C** The bus is late today.
    - **D** At the ticket office in the station.
@@ -652,7 +652,7 @@ Listen to the speaker. Choose the best response.
    - **A** Yes, please. Just half a cup.
    - **B** I like the green one.
    - **C** It's four o'clock.
-   - **D** No, I don't have any.
+   - **D** No, I don't have any tea at home.
 
 **38.** *(recording)*
 
@@ -675,8 +675,8 @@ Listen to the speaker. Choose the best response.
 **40.** Why was the woman unsure when she arrived?
 
    - **A** She did not know how to play chess.
-   - **B** She thought she was late for the meeting.
-   - **C** She had forgotten to bring a chessboard.
+   - **B** She thought she was late for the start of the meeting.
+   - **C** She had forgotten to bring her chessboard from home.
    - **D** She did not know if she was in the correct place.
 
 **41.** What does the man say about Thursdays?
@@ -710,8 +710,8 @@ Listen to the speaker. Choose the best response.
 
 **44.** What should students do if they want to attend the event?
 
-   - **A** Pay for a ticket at the door
-   - **B** Arrive at the student center by seven
+   - **A** Pay for a ticket at the door of the student center
+   - **B** Arrive at the student center by seven on Thursday
    - **C** Sign up on the club's website
    - **D** Get a ticket from the club office in advance
 
@@ -736,9 +736,9 @@ Listen to the speaker. Choose the best response.
 **47.** Why do students need to bring a notebook?
 
    - **A** To complete an assignment during the visit
-   - **B** To write down the bus schedule
+   - **B** To write down the bus schedule for the trip home
    - **C** To draw pictures of the building
-   - **D** To take notes during lunch
+   - **D** To take notes during lunch in the museum café
 
 ## Listening Module 2 - Upper
 
@@ -754,14 +754,14 @@ Listen to the speaker. Choose the best response.
 
    - **A** Yes, it happened on Tuesday.
    - **B** No, I wouldn't mind at all.
-   - **C** The seminar room is upstairs.
+   - **C** The seminar room is on the third floor.
    - **D** I'm afraid I missed that one, too.
 
 **34.** *(recording)*
 
    - **A** Be careful not to break it.
    - **B** You might want to talk to your advisor first.
-   - **C** I think it fell behind the desk.
+   - **C** I think it fell behind the big desk by the window.
    - **D** The term ends in December.
 
 **35.** *(recording)*
@@ -797,14 +797,14 @@ Listen to the speaker. Choose the best response.
 
    - **A** The speaker's travel plans were disrupted.
    - **B** Too few people had registered.
-   - **C** The auditorium was not available.
+   - **C** The auditorium in Baker Hall was not available.
    - **D** The speaker was feeling unwell.
 
 **39.** What can be inferred about the lecture?
 
-   - **A** People who registered must sign up a second time.
+   - **A** People who registered for tonight must sign up again for the new date.
    - **B** It will be shorter than originally planned.
-   - **C** It will be recorded for students who cannot attend.
+   - **C** It will be recorded for students who cannot attend on the new date.
    - **D** More people want to attend than the organizers first expected.
 
 ### Listen to an Academic Talk (Questions 40-43)
@@ -813,9 +813,9 @@ Listen to the speaker. Choose the best response.
 
 **40.** What is the main point of the talk?
 
-   - **A** Students should spend more total hours studying.
+   - **A** Students should spend more total hours studying than they usually do.
    - **B** Spreading study sessions over time improves long-term memory.
-   - **C** Rereading notes is the most reliable way to learn.
+   - **C** Rereading notes the night before is the most reliable way to learn.
    - **D** Memory research has changed little in a century.
 
 **41.** Why does the professor mention Hermann Ebbinghaus?
@@ -845,17 +845,17 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the talk mainly about?
 
-   - **A** How ancient sculptors carved marble
+   - **A** How ancient sculptors carved statues from smooth white marble
    - **B** Why museums restore damaged statues
    - **C** A common misunderstanding about how ancient statues looked
-   - **D** The differences between Greek and Roman art
+   - **D** The differences between Greek and Roman ways of making statues
 
 **45.** According to the professor, what is one reason the statues lost their color?
 
    - **A** Weather and burial wore the paint away over time.
    - **B** The Greeks removed the paint themselves.
-   - **C** The marble slowly absorbed the paint.
-   - **D** Ultraviolet light destroyed the pigments.
+   - **C** The marble slowly absorbed most of the paint.
+   - **D** Researchers' ultraviolet lamps faded the paint.
 
 **46.** How do researchers find traces of the original paint?
 
@@ -867,7 +867,7 @@ Listen to the speaker. Choose the best response.
 **47.** What does the professor imply about visitors who dislike the colored reconstructions?
 
    - **A** They have studied ancient art carefully.
-   - **B** They are right that the colors are inaccurate.
+   - **B** They are right that the reconstructions use the wrong colors.
    - **C** Their reaction may reflect modern taste rather than ancient taste.
    - **D** They prefer Roman statues to Greek ones.
 

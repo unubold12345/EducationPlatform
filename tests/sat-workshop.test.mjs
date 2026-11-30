@@ -222,3 +222,28 @@ test("three practice tests in each lab: Module 1 and both Module 2 routes, in th
     assert.ok(typed >= 5 && typed <= 8, `${topic.id} ${typed}`);
   }
 });
+
+test("R&W and Expression option lengths do not give the key away, per module and set group (2026-11-30)", () => {
+  // The mocks' rule (tests/additional-exams.test.mjs): always picking "the k-th longest option" (ties split) scores 25%
+  // by chance. Before 2026-11-30 "the longest" scored 44–75% in every group and 139 keys were over 1.15 times as long as
+  // any wrong choice.
+  const odds = item => {
+    const lengths = item.options.map(option => option.length), key = lengths[item.answer];
+    const below = lengths.filter(length => length < key).length, ties = lengths.filter(length => length === key).length;
+    return [0, 1, 2, 3].map(rank => rank >= below && rank < below + ties ? 1 / ties : 0);
+  };
+  const groups = [
+    ["type sets", lessonBook("rw").topics.filter(topic => !/^t\d-/.test(topic.id))],
+    ...lessonBook("rw").topics.filter(topic => /^t\d-/.test(topic.id)).map(topic => [topic.id, [topic]]),
+    ["expression", lessonBook("expression").topics],
+  ];
+  for (const [label, topics] of groups) {
+    const items = topics.flatMap(topic => topic.items.filter(item => item.kind === "choice"));
+    for (const item of items) {
+      const key = item.options[item.answer].length, longest = Math.max(...item.options.filter((_, index) => index !== item.answer).map(option => option.length));
+      assert.ok(key <= 1.15 * longest, `${label} ${item.id}: key ${key} characters, longest wrong choice ${longest}`);
+    }
+    const score = items.map(odds).reduce((sum, row) => sum.map((value, rank) => value + row[rank]));
+    assert.ok(Math.max(...score) <= 0.4 * items.length, `${label}, shortest to longest: ${score.map(value => Math.round(100 * value / items.length) + "%").join(" ")}`);
+  }
+});

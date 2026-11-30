@@ -144,7 +144,7 @@
 
 **18. A** (function) After agreeing that streetcars are a better topic, she points him to a source he can use for it.
 
-**19. C** (detail) 'The screen doesn't respond when I touch it.' The woman says the glass is not cracked.
+**19. C** (detail) 'The screen on my phone doesn't respond when I touch it.' The woman says the glass is not cracked, and he has not dropped it.
 
 **20. D** (detail) The phone may still be under warranty: 'I'd call them [the manufacturer] before you pay us anything.'
 
@@ -242,7 +242,7 @@
 
 **44. C** (main idea) People assumed the statues were meant to be white; in fact most were painted.
 
-**45. A** (detail) 'After two thousand years of sun, rain, and burial in the ground, most of it simply wore away.'
+**45. A** (detail) 'After two thousand years of sun, rain, and burial in the ground, most of it simply wore away.' Ultraviolet light is how researchers find traces of paint (D), and the cleaning was done by later collectors, not the Greeks (B).
 
 **46. D** (detail) 'Researchers shine ultraviolet light on the stone, which makes invisible traces of pigment glow.'
 

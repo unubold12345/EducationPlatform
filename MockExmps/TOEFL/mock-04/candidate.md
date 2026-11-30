@@ -44,8 +44,8 @@ Read a notice.
 **21.** Why was the notice written?
 
    - **A** To tell drivers when they must keep their cars off a street
-   - **B** To announce that a parking garage will be closed for cleaning
-   - **C** To explain how to pay a fine for parking illegally
+   - **B** To announce that the Marsh Road garage will be closed for cleaning
+   - **C** To explain how drivers should pay a fine for parking illegally
    - **D** To ask residents to help clean their street
 
 **22.** What will happen to vehicles left on Alder Street on Thursday morning?
@@ -53,7 +53,7 @@ Read a notice.
    - **A** They will be washed by the city crews.
    - **B** They will be moved to the Marsh Road garage for free.
    - **C** They will be removed, and their owners will pay.
-   - **D** They will get a warning but no fine.
+   - **D** They will get a warning from the police but no fine.
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -61,11 +61,11 @@ Read an email.
 
 > To: Tomás Herrera  
 > From: Brightwater Dental Care  
-> Subject: Your appointment on June 14  
+> Subject: Your appointment on June 16  
 >
 > Dear Mr. Herrera,  
 >
-> This message confirms your cleaning and checkup with Dr. Anand on Tuesday, June 14, at 2:30 p.m. Please arrive fifteen minutes early to update your patient form, and bring your insurance card.  
+> This message confirms your cleaning and checkup with Dr. Anand on Tuesday, June 16, at 2:30 p.m. Please arrive fifteen minutes early to update your patient form, and bring your insurance card.  
 >
 > Our office has moved since your last visit. We are now on the second floor of the Linden Building at 40 Canal Street. Parking behind the building is free for patients; simply give your license plate number to the receptionist.  
 >
@@ -78,15 +78,15 @@ Read an email.
 **23.** What is Mr. Herrera asked to do on the day of his appointment?
 
    - **A** Pay a $25 fee at the front desk
-   - **B** Call the office to confirm the time
-   - **C** Send a copy of his insurance card by email
+   - **B** Call the office to check the time
+   - **C** Email a copy of his insurance card
    - **D** Come early to update some information
 
 **24.** What can be inferred about Mr. Herrera?
 
    - **A** He has never met Dr. Anand.
    - **B** He has been a patient of this office before.
-   - **C** He asked to change the time of his appointment.
+   - **C** He asked to change his appointment time.
    - **D** He usually travels to the office by bus.
 
 **25.** Which of the following does the email NOT tell Mr. Herrera?
@@ -94,7 +94,7 @@ Read an email.
    - **A** How long the appointment will last
    - **B** Where the office is now located
    - **C** What he should bring with him
-   - **D** How he can avoid paying a cancellation fee
+   - **D** How to avoid a cancellation fee
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -144,10 +144,10 @@ Read a webpage.
 
 **28.** What do Family members receive that Individual members do not?
 
-   - **A** A discount in the museum shop
-   - **B** A monthly newsletter
-   - **C** Passes for guests
-   - **D** Entry to members-only evenings
+   - **A** A discount on shop items
+   - **B** A newsletter each month
+   - **C** Two free guest passes
+   - **D** Entry to members' events
 
 **29.** A member wants to see a special exhibition. What will the member have to do?
 
@@ -192,7 +192,7 @@ Read an academic passage.
 **33.** The word "encountered" in the passage is closest in meaning to
 
    - **A** learned to cook
-   - **B** wrote about
+   - **B** wrote books about
    - **C** paid for
    - **D** came across
 
@@ -233,16 +233,16 @@ Read a review.
 
 **46.** What problem did Hana have at the restaurant?
 
-   - **A** The food was cold.
+   - **A** The vegetable soup was cold.
    - **B** The room was too loud.
    - **C** The waiter was very slow.
    - **D** The bread was old.
 
 **47.** What will Hana probably do on her next visit?
 
-   - **A** Order a different soup
+   - **A** Order a different kind of soup
    - **B** Eat at another restaurant
-   - **C** Come with more friends
+   - **C** Bring more friends
    - **D** Choose a table outdoors
 
 ### Read in Daily Life (Questions 48-50)
@@ -312,14 +312,14 @@ Read an academic passage.
 
 **46.** Why does the author mention a firefly and a lighthouse?
 
-   - **A** To explain how planets reflect the light of a star
+   - **A** To explain how planets reflect a star's light
    - **B** To show how hard it is to see a planet near its star
    - **C** To describe the instruments astronomers used before 1995
-   - **D** To suggest that most stars are brighter than the Sun
+   - **D** To suggest that most stars are much brighter than the Sun
 
 **47.** According to the passage, what does the transit method measure?
 
-   - **A** Slight changes in the color of a star's light
+   - **A** Changes in the color of a star's light
    - **B** The glow reflected by a planet's surface
    - **C** The distance between a star and Earth
    - **D** Small, regular drops in a star's brightness
@@ -333,8 +333,8 @@ Read an academic passage.
 
 **49.** What can be inferred about a small planet that orbits far from its star?
 
-   - **A** It cannot have formed in the same way as Earth.
-   - **B** It reflects more light than a giant planet does.
+   - **A** It cannot have formed in the same way as Earth did.
+   - **B** It reflects more starlight than a giant planet does.
    - **C** It is more likely to be missed by both methods.
    - **D** It causes its star to wobble more strongly.
 
@@ -361,28 +361,28 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** It took about an hour.
+   - **A** It took about an hour to charge.
    - **B** No, the laptop is mine.
    - **C** It's plugged in by the sofa.
-   - **D** They charge ten dollars a day.
+   - **D** They charge ten dollars a day here.
 
 **2.** *(recording)*
 
    - **A** I'm about halfway through it.
    - **B** Yes, the chances are good.
-   - **C** It's over there, on the shelf.
-   - **D** I looked everywhere for it.
+   - **C** It's over there, on the top shelf.
+   - **D** I looked everywhere for it today.
 
 **3.** *(recording)*
 
-   - **A** I handed it in on Monday.
+   - **A** I handed it in to her on Monday.
    - **B** My hands are really cold.
-   - **C** The posters cost five dollars.
+   - **C** The posters cost five dollars each.
    - **D** Sure. Where do you want them?
 
 **4.** *(recording)*
 
-   - **A** I think it starts at the main gate.
+   - **A** I think it starts at the main gate at nine.
    - **B** A bit rushed, but the guide was helpful.
    - **C** Yes, I thought so, too.
    - **D** We're expecting about fifty visitors today.
@@ -391,7 +391,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** It was canceled at the last minute.
    - **B** Yes, the pool is on the right.
-   - **C** I suppose it's about three o'clock.
+   - **C** I think it's about three o'clock.
    - **D** No, I've never swum there before.
 
 **6.** *(recording)*
@@ -406,18 +406,18 @@ Listen to the speaker. Choose the best response.
    - **A** The prize was a free lunch for two.
    - **B** It's on the ground floor.
    - **C** Again? It's already expensive.
-   - **D** Yes, I heard the music, too.
+   - **D** Yes, I heard the music there, too.
 
 **8.** *(recording)*
 
-   - **A** Turn right at the corner.
+   - **A** Turn right at the corner after the bank.
    - **B** As long as it's on my desk by noon.
    - **C** It was assigned at the start of last week.
    - **D** Yes, you turned it off.
 
 **9.** *(recording)*
 
-   - **A** It takes about half an hour.
+   - **A** It takes about half an hour by bus.
    - **B** Downtown is very busy on weekends.
    - **C** I took it last night.
    - **D** The 12 or the 40. Both go there.
@@ -438,7 +438,7 @@ Listen to the speaker. Choose the best response.
 
 **12.** *(recording)*
 
-   - **A** Yes, I'm looking for a job.
+   - **A** Yes, I'm looking for a part-time job.
    - **B** Thanks. They took me all weekend.
    - **C** The slide is next to the playground.
    - **D** No, I haven't done it yet.
@@ -456,9 +456,9 @@ Listen to the speaker. Choose the best response.
 
 **14.** What will the man probably do next?
 
-   - **A** Pay a fee for the room change
-   - **B** Move his things to an empty room
-   - **C** Come back to the office next Monday
+   - **A** Pay a fee to change rooms
+   - **B** Move into a new room today
+   - **C** Return next Monday morning
    - **D** Complete a request form
 
 ### Listen to a Conversation (Questions 15-16)
@@ -476,7 +476,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** Work together on Sunday evening
    - **B** Look for another coworker to help
-   - **C** Speak to their manager
+   - **C** Go and speak to their manager
    - **D** Check the schedule for next month
 
 ### Listen to a Conversation (Questions 17-18)
@@ -572,9 +572,9 @@ Listen to the speaker. Choose the best response.
 **27.** Why does the professor mention a broken bone?
 
    - **A** To show that placebos have limits
-   - **B** To give an example of pain that placebos remove
-   - **C** To explain how natural painkillers are released
-   - **D** To describe an experiment with two groups
+   - **B** To name a pain that placebos remove
+   - **C** To show how painkillers are released
+   - **D** To describe a study with two groups
 
 **28.** Why do researchers give a placebo to one group when they test a new medicine?
 
@@ -642,14 +642,14 @@ Listen to the speaker. Choose the best response.
 **35.** *(recording)*
 
    - **A** In about ten minutes.
-   - **B** From platform two.
+   - **B** From platform number two.
    - **C** It goes to the city center.
    - **D** Yes, I left early.
 
 **36.** *(recording)*
 
-   - **A** Yes, she is my little sister.
-   - **B** He is ten years old.
+   - **A** Yes, she is my youngest sister.
+   - **B** He is ten years old this year.
    - **C** No, I live with two friends.
    - **D** No, I don't have it.
 
@@ -662,7 +662,7 @@ Listen to the speaker. Choose the best response.
 
 **38.** *(recording)*
 
-   - **A** On Mondays and Thursdays.
+   - **A** On Tuesday mornings.
    - **B** In Room 9.
    - **C** I like English a lot.
    - **D** Mr. Petersen. He's new.
@@ -671,7 +671,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** It was a great party.
    - **B** I'd love to. What time?
-   - **C** Yes, I like Saturdays a lot.
+   - **C** I like Saturdays.
    - **D** She came last week.
 
 ### Listen to a Conversation (Questions 40-41)
@@ -680,10 +680,10 @@ Listen to the speaker. Choose the best response.
 
 **40.** Which movie do the students choose?
 
-   - **A** A space movie
+   - **A** A movie set in space
    - **B** A movie about a sister
    - **C** A funny movie
-   - **D** A long movie
+   - **D** A long film
 
 **41.** How much will each student pay for a ticket tonight?
 
@@ -759,9 +759,9 @@ Listen to the speaker. Choose the best response.
 **33.** *(recording)*
 
    - **A** The swamp is past the river.
-   - **B** They granted it last spring.
+   - **B** They granted it to us last spring.
    - **C** Can I take some off your hands?
-   - **D** Yes, I reported it this morning.
+   - **D** Yes, I reported it early this morning.
 
 **34.** *(recording)*
 
@@ -783,16 +783,16 @@ Listen to the speaker. Choose the best response.
 
 **36.** Why does the professor say, "I say it myself more often than you'd think"?
 
-   - **A** To admit that she has not read the student's work
+   - **A** To admit that she has not yet read the student's abstract
    - **B** To reassure him that not knowing something is normal
    - **C** To show that she dislikes answering questions
-   - **D** To suggest that his research question is too difficult
+   - **D** To suggest that his research question is far too difficult
 
 **37.** What does the professor imply about presenting at the student conference?
 
-   - **A** It will be judged as strictly as a professional meeting.
-   - **B** It is only for students who have completed their studies.
-   - **C** It matters less than finishing the interviews.
+   - **A** It will be judged by very strict standards.
+   - **B** It is only for finished research projects.
+   - **C** It is less important than the interviews.
    - **D** It is a safe place to gain experience.
 
 ### Listen to an Announcement (Questions 38-39)
@@ -802,9 +802,9 @@ Listen to the speaker. Choose the best response.
 **38.** Why is the university changing the way students register?
 
    - **A** The system failed when too many students used it at once.
-   - **B** Final-year students complained that they could not get into classes.
+   - **B** Final-year students could not get into their classes.
    - **C** The Registrar's Office has too few employees.
-   - **D** Students were registering for more credits than allowed.
+   - **D** Students registered for more credits than allowed.
 
 **39.** What can be inferred about a student who has completed few credits?
 
@@ -821,7 +821,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** How Swiss villages divide their land
    - **B** Why fishing boats have become larger
-   - **C** How governments decide who should own a resource
+   - **C** How governments decide who owns land
    - **D** Why shared resources risk being overused
 
 **41.** Why does the professor say that "nobody in the story is a villain"?
@@ -859,9 +859,9 @@ Listen to the speaker. Choose the best response.
 **45.** What does the professor imply when he says "you can guess how that ends for a curious little fish"?
 
    - **A** The small fish is eaten.
-   - **B** The small fish learns to avoid light.
-   - **C** The small fish steals the lure.
-   - **D** The small fish begins to glow.
+   - **B** The small fish swims away.
+   - **C** The small fish finds food.
+   - **D** The small fish glows, too.
 
 **46.** Why does the hatchetfish have lights on its belly?
 

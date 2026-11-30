@@ -1,0 +1,454 @@
+{
+ "id": "academic-01",
+ "topic": "Усан сан, зах зээл",
+ "level": "Band 7+",
+ "summary": "Усан сангийн тунадаснаас үерийн түүх унших, бүтээгдэхүүний онлайн бирж, нэг тайлбарыг өөр нөхцөлд хэрэглэх нь.",
+ "passages": [
+  {
+   "title": "The sediment clock",
+   "paragraphs": [
+    "The engineers who first surveyed the reservoir at Darnwick wanted to know how much water it would hold. Their successors are interested in an apparently quite different property: how long the basin can remember. In a valley where written records of flooding start only after the railway arrived, the material settling to the floor offers a record with a much longer reach. A slice through the deposit may contain a sequence of pale and dark bands, with an occasional coarse stripe interrupting them. The temptation is to read the stripes as dates in a diary. But a deposit preserves the way material reached one particular point in the basin, and the relationship between that process and events upstream has to be established afresh. An additional problem is scale. The largest floods familiar to residents may have covered roads along the river while leaving the narrow valley near the reservoir largely undisturbed. Events remembered locally cannot therefore be used indiscriminately as a test of which deposits the basin ought to contain.",
+    "The quiet water of a deep reservoir ordinarily admits very little coarse sand to its centre. During a flood, however, muddy river water can become sufficiently dense to plunge below the clearer reservoir water and remain close to the bed. A bottom current of this sort can travel considerably farther than surface water carrying similarly sized grains. When it loses velocity, the largest particles fall out first and finer material settles over them. The resulting stripe can have a sharp lower boundary and a gradual transition upwards. This pattern is consistent with an inflow event but can have other causes. A slope collapse within the basin, for instance, can produce a broadly comparable sequence without any contemporaneous rise in river discharge.",
+    "To distinguish the two sources, one team collected cores along a transect running from the river entrance towards the dam. Rather than counting every visible stripe, the researchers traced particular stripes from core to core. Some grew rapidly thinner with increasing distance from the entrance. Others were absent near the river but thickened beside a submerged headland where the slopes are steep. Mineral composition provided a second check. Several deposits near the headland contained fragments of a rock characteristic of the valley walls. The thinner, more widely distributed deposits contained a suite of grains found in the upper catchment. Neither test was decisive by itself. In combination they made it possible to exclude several internal failures from the provisional flood record.",
+    "Dates were harder to assign. For a short interval in the twentieth century, a change in atmospheric fallout left a recognisable chemical marker. In sediment cores from the deepest area it appears as a narrow peak. The same signal is spread across a thicker interval in shallower cores, where burrowing animals have disturbed the layers. The date of the chemical event is well constrained, but the vertical position of individual grains near that position is uncertain. Accordingly, the team based its age model on the deep cores and used shallow ones chiefly to investigate where deposits occurred. The age model gave ranges, often spanning several years, rather than a single year for every stripe.",
+    "A separate difficulty is that the reservoir's sensitivity has changed. Commercial forestry temporarily increased the amount of loose material available on the upper slopes. A modest flood during that period might have left a stripe as prominent as that produced by a much greater discharge under dense vegetation. Conversely, a severe flood can fail to leave a recognisable mark if an earlier event has already washed easily mobilised sediment from the channel margins. For this reason the researchers declined to convert stripe thickness into discharge. They instead treated it as one piece of evidence about delivery to the basin, to be compared against historical photographs and engineering records where these were available.",
+    "The project has nevertheless altered the local understanding of flood risk. The archive contains periods with many deposits of river origin and nearby intervals with very few. Whether the pattern chiefly reflects variations in flooding or changes in the supply of sediment remains an open question. Its practical value lies in identifying intervals worth investigating through independent archives. Timber from old bridges, for example, can sometimes establish that repairs happened shortly after the date range estimated from sediment. Agreement does not turn the basin into a precise clock. It does provide a reason to ask whether floods that altered the valley once could do so again under present conditions."
+   ],
+   "groups": [
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A way in which one event changes the likelihood that a later one will be recorded",
+       "answer": 4,
+       "explanation": "E догол мөрт өмнөх үер сувгийн ирмэгээс хөдлөхөд хялбар хурдсыг аль хэдийн угааж авсан бол хожмын хүчтэй үер ч мөр үлдээхгүй байж болно гэжээ. Иймээс нэг үйл явдал дараагийнхын бүртгэгдэх магадлалыг өөрчилдөг.",
+       "evidence": "a severe flood can fail to leave a recognisable mark if an earlier event has already washed easily mobilised sediment from the channel margins"
+      },
+      {
+       "kind": "match",
+       "prompt": "A division of analytical tasks according to sampling depth",
+       "answer": 3,
+       "explanation": "D догол мөрт баг насны тооцоог гүн цөмүүд дээр үндэслэж, гүехэн цөмүүдийг голчлон хурдас хаана тогтсоныг судлахад ашигласан гэжээ. Энэ нь дээжийн гүнээс хамаарсан ажлын хуваарилалт юм.",
+       "evidence": "the team based its age model on the deep cores and used shallow ones chiefly to investigate where deposits occurred"
+      },
+      {
+       "kind": "match",
+       "prompt": "Evidence linking certain deposits to rock beside the basin",
+       "answer": 2,
+       "explanation": "C догол мөрт хойд хөндлийн ойролцоох хэд хэдэн хурдас хөндийн хана шиг чулууны хэлтэрхий агуулсан гэж бичсэн. Энэ нь тодорхой хурдсыг сав газрын хажуугийн чулуулагтай холбож байна.",
+       "evidence": "Several deposits near the headland contained fragments of a rock characteristic of the valley walls."
+      },
+      {
+       "kind": "match",
+       "prompt": "A use for the record that does not require its ambiguities to be resolved",
+       "answer": 5,
+       "explanation": "F догол мөрт бүртгэл бүрэн нарийн цаг биш ч бие даасан архивуудаар судлах нь зүйтэй үеийг тодруулахад практик үнэтэй гэжээ. Тиймээс тодорхойгүй байдлыг бүрэн арилгахгүйгээр ашиглаж болно.",
+       "evidence": "Its practical value lies in identifying intervals worth investigating through independent archives."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "At ordinary times, little coarse sand reaches the deep centre of the reservoir.",
+       "answer": 0,
+       "explanation": "B догол мөрт гүн усан сангийн нам гүм ус төвдөө бүдүүн элсийг маш бага оруулдаг гэж шууд хэлсэн тул мэдэгдэл үнэн.",
+       "evidence": "The quiet water of a deep reservoir ordinarily admits very little coarse sand to its centre."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The current described can move coarse material underneath clearer water.",
+       "answer": 0,
+       "explanation": "B догол мөрт үерийн үед лаг ихтэй өтгөн ус цэвэр усны доогуур шургаж, ёроолд ойр урсдаг гэжээ. Тэр урсгал бүдүүн ширхгийг цэвэр усны доогуур зөөдөг тул үнэн.",
+       "evidence": "muddy river water can become sufficiently dense to plunge below the clearer reservoir water and remain close to the bed"
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The researchers used visual counts of every stripe as their main analytical method.",
+       "answer": 1,
+       "explanation": "C догол мөрт судлаачид харагдах зурвас бүрийг тоолохын оронд тодорхой зурвасуудыг цөмөөс цөмд мөрдсөн гэжээ. Тиймээс тоолол гол арга байсан гэдэг нь худал.",
+       "evidence": "Rather than counting every visible stripe, the researchers traced particular stripes from core to core."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The coring team returned to the reservoir at the same time every year.",
+       "answer": 2,
+       "explanation": "Эшлэл нь цөм авах ажлыг хэзээ хийснийг, жил бүр нэг цагт эргэж очсон эсэхийг дурдаагүй. Өгөгдсөн мэдээллээс үүнийг батлах ч үгүйсгэх ч боломжгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The team could establish an exact calendar year for each stripe.",
+       "answer": 1,
+       "explanation": "D догол мөрт насны загвар зурвас бүрт нэг он биш, ихэвчлэн хэдэн жилийн хүрээ өгсөн гэжээ. Тиймээс яг календарийн он тогтоох боломжгүй байсан тул мэдэгдэл худал.",
+       "evidence": "The age model gave ranges, often spanning several years, rather than a single year for every stripe."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the sentences.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "The team sampled the reservoir floor along a ______ from the river entrance towards the dam.",
+       "answers": [
+        "transect"
+       ],
+       "explanation": "C догол мөрт баг голын орцоос далан руу чиглэсэн «transect» шугамын дагуу цөм цуглуулсан гэжээ. Өгүүлбэрийн хоосон зайд яг энэ үг таарна.",
+       "evidence": "one team collected cores along a transect running from the river entrance towards the dam"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Layers in shallow areas had been mixed by ______.",
+       "answers": [
+        "burrowing animals"
+       ],
+       "explanation": "D догол мөрт гүехэн цөмүүдэд ухагч амьтад давхаргыг үймүүлсэн гэжээ. Иймээс хоосон зайд «burrowing animals» орно.",
+       "evidence": "where burrowing animals have disturbed the layers"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Temporary changes in loose material on upper slopes were linked to ______.",
+       "answers": [
+        "commercial forestry"
+       ],
+       "explanation": "E догол мөрт өгсүүр налуу дээрх сул материалын хэмжээг түр хугацаанд нэмэгдүүлсэн шалтгаан нь арилжааны ойн аж ахуй гэжээ. Тиймээс «commercial forestry» таарна.",
+       "evidence": "Commercial forestry temporarily increased the amount of loose material available on the upper slopes."
+      },
+      {
+       "kind": "gap",
+       "prompt": "A possible independent record of the timing of repairs is provided by ______ taken from old bridges.",
+       "answers": [
+        "timber"
+       ],
+       "explanation": "F догол мөрт хуучин гүүрний мод нь урьдчилсан тооцоотой ойролцоо хугацаанд засвар хийснийг батлах бие даасан эх сурвалж болдог гэжээ. Хоосон зайд «timber» орно.",
+       "evidence": "Timber from old bridges, for example, can sometimes establish that repairs happened shortly after the date range estimated from sediment."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The auction without bids",
+   "paragraphs": [
+    "At a regional produce exchange, experienced buyers once walked through a warehouse before a sale, lifting the tops of crates and talking to growers. Prices were announced lot by lot and the buyers indicated their willingness to pay in public. When the exchange moved much of its business online, the directors tried to preserve the old atmosphere by adding a live feed and a running commentary. The result was technically faithful to the course of the sale but socially misleading. Online observers could see prices without knowing why two similar lots had different audiences. Nor could a remote buyer tell whether a rival was still considering a lot or had paused to settle an unrelated matter.",
+    "An alternative design came from Ina Keer, a cooperative organiser. She proposed asking buyers to register acceptable combinations of delivery time, quality and quantity in advance. The exchange could then find allocations in a single batch. Growers had complained that buyers bid conservatively because they did not know whether they could assemble a full lorry load by the end of the morning. In Keer's design, a buyer could agree to take a small lot provided the exchange could simultaneously match it with compatible produce. The proposal was called an auction without bids in conversation. The phrase was convenient, although the mechanism still required buyers to state a maximum cost for each acceptable bundle.",
+    "Peter Nash, who advised several small growers, saw a disadvantage. In the old warehouse a grower who received a disappointing offer could sometimes secure a better one through conversation about an unadvertised property of the produce. An unusually firm variety of pear, for example, might be ideal for a kitchen serving many meals on consecutive days. Unless the digital description included that property, the allocation system had no basis for recognising its importance. Nash wanted growers to have a formal route to amend descriptions before the matching deadline. He opposed late private deals, which would give a buyer information unavailable to its rivals.",
+    "The pilot produced a result neither adviser had predicted. Trades involving straightforward grades of apples were settled more quickly, but exceptional lots did not necessarily take longer to sell. Some buyers who had rarely visited the warehouse were willing to specify unusual tolerances in advance, an option they had not enjoyed during a crowded public sale. Familiarity with farm names became less advantageous in these cases because searchable descriptions disclosed attributes that had previously circulated in small networks. On the other hand, two growers who had formerly depended on specialist buyers saw orders fall. Their products fitted existing grades well enough to enter among many near substitutes, where their established reputations carried little weight. The exchange had expected the availability of more detail to increase the advantage of established buyers, who knew which descriptions could be relied on. The experiment suggested instead that the consequences of detail depended on whether the attribute in question could be stated in a way that a buyer elsewhere found useful.",
+    "An economist, Leila Montero, cautioned that the trial could not establish what these growers would earn once participants had adapted. Buyers might revise their tolerances after a poor delivery. Growers could alter the mix of crops they offered, or invest in descriptions and certification. Such changes would in turn modify the set of bids that the algorithm was trying to reconcile. Montero suggested running the digital exchange repeatedly while preserving a record of participants' adjustments. A comparison of total sales in the first month with sales in the old warehouse would obscure the process through which the new rules were becoming familiar.",
+    "The directors eventually kept an inspection room alongside the electronic system. Individual buyers could look at samples but any newly identified characteristic had to be added to the public lot description before it could affect a formal allocation. The room also offered an opportunity to query rejected matches. In one case a buyer had specified a delivery window so narrow that a short journey between two farms could not be scheduled. Staff offered to explain the constraint while leaving it to the buyer to change the entry. The procedure made visible an element of expertise that the original live feed had omitted: the work of discovering which conditions were genuinely indispensable and which had been adopted simply because the old exchange worked that way."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Peter Nash",
+      "Leila Montero",
+      "Ina Keer"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Give growers a way to revise what the system knows about a consignment.",
+       "answer": 0,
+       "explanation": "C догол мөрт Нэш тариаланчид тохирох хугацаанаас өмнө тайлбарыг засах албан ёсны зам байх ёстой гэж үзсэн. Энэ нь тээвэрлэлтийн тухай системийн мэдээллийг шинэчлэх арга юм.",
+       "evidence": "Nash wanted growers to have a formal route to amend descriptions before the matching deadline."
+      },
+      {
+       "kind": "match",
+       "prompt": "Design a transaction that can proceed only if other purchases are secured alongside it.",
+       "answer": 2,
+       "explanation": "B догол мөрт Кер жижиг лотыг зөвхөн нэгэн зэрэг тохирох бусад бүтээгдэхүүнтэй хослуулж чадвал авах гэрээг санал болгосон. Тиймээс ийм нөхцөлт хэлцэл түүний санаа.",
+       "evidence": "a buyer could agree to take a small lot provided the exchange could simultaneously match it with compatible produce"
+      },
+      {
+       "kind": "match",
+       "prompt": "Observe market behaviour over several rounds before judging a group’s returns.",
+       "answer": 1,
+       "explanation": "E догол мөрт эдийн засагч Монтеро цахим бирж хэд хэдэн удаа ажиллаж, оролцогчдын зохицолтыг тэмдэглэхийг санал болгосон. Ингэснээр бүлгийн орлогыг дүгнэхээс өмнө зах зээлийн зан үйлийг ажиглана.",
+       "evidence": "Montero suggested running the digital exchange repeatedly"
+      },
+      {
+       "kind": "match",
+       "prompt": "Prevent revisions from turning into exclusive information for individual purchasers.",
+       "answer": 0,
+       "explanation": "C догол мөрт Нэш хожуу хувийн хэлцлийг эсэргүүцсэн, учир нь тэр нь нэг худалдан авагчид өрсөлдөгчдөд байхгүй мэдээлэл өгнө. Тиймээс засвар нь онцгой мэдээлэл болохоос сэргийлж байна.",
+       "evidence": "He opposed late private deals, which would give a buyer information unavailable to its rivals."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why did the running commentary fail to recreate an important feature of the warehouse sale?",
+       "options": [
+        "It was only available while sales were paused.",
+        "It showed outcomes but not some of the reasons behind buyers’ behaviour.",
+        "It encouraged remote buyers to prioritise familiar farms over newer ones whenever prices rose.",
+        "It omitted the prices at which less popular lots were sold."
+       ],
+       "answer": 1,
+       "explanation": "A догол мөрт онлайн ажиглагчид үнийг харах боловч яагаад ижил төстэй хоёр лотын үзэгчид өөр байсныг мэддэггүй гэжээ. Тиймээс тайлбар үр дүнг үзүүлсэн ч зарим шалтгааныг үзүүлээгүй.",
+       "evidence": "Online observers could see prices without knowing why two similar lots had different audiences."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why could some unusual lots sell without difficulty in the pilot?",
+       "options": [
+        "The matching program assigned priority to produce outside ordinary grades whenever a grower requested it.",
+        "Growers were allowed to bypass standard descriptions.",
+        "Buyers who rarely appeared at the old exchange could state specialised requirements.",
+        "Staff manually arranged direct sales for such lots."
+       ],
+       "answer": 2,
+       "explanation": "D догол мөрт агуулахад ховор очдог зарим худалдан авагчид урьдчилан ер бусын шаардлагыг тодорхойлоход бэлэн байсан гэжээ. Тиймээс онцгой лотууд хүндрэлгүй зарагдсан.",
+       "evidence": "Some buyers who had rarely visited the warehouse were willing to specify unusual tolerances in advance"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What happened to two growers during the pilot?",
+       "options": [
+        "They withdrew after their produce was classed as exceptional.",
+        "They lost some orders once buyers could choose among similar lots.",
+        "They gained repeat orders from buyers new to the exchange.",
+        "They had to reduce the grade stated for several lots."
+       ],
+       "answer": 1,
+       "explanation": "D догол мөрт мэргэжлийн худалдан авагчдаас хамааралтай байсан хоёр тариаланчийн захиалга буурсан гэжээ. Тэдний бүтээгдэхүүн олон ойролцоо орлуулагчтай шигдэж, нэр хүнд нь үнэлэгдсэнгүй.",
+       "evidence": "two growers who had formerly depended on specialist buyers saw orders fall"
+      },
+      {
+       "kind": "choice",
+       "prompt": "What does the example of the narrow delivery window illustrate?",
+       "options": [
+        "The inspection room was most valuable for identifying flaws in produce before dispatch.",
+        "A seemingly necessary condition may be revisable once its effect is understood.",
+        "Staff could override buyers’ chosen conditions when suppliers complained about them.",
+        "The relative locations of farms mattered only in the warehouse system."
+       ],
+       "answer": 1,
+       "explanation": "F догол мөрт нарийн хүргэлтийн цонхны жишээ нь ямар нөхцөл үнэхээр зайлшгүй, аль нь зүгээр л хуучин биржийн заншил байсныг олж тогтоох ажлыг харуулсан. Тиймээс шаардлагатай мэт нөхцөл өөрчлөгдөж болно.",
+       "evidence": "the work of discovering which conditions were genuinely indispensable and which had been adopted simply because the old exchange worked that way"
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the summary.",
+     "limit": "Write NO MORE THAN THREE WORDS from the passage for each answer.",
+     "heading": "Following the pilot",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "Evaluation over time would allow the exchange to see whether a buyer changed its ______ following an unsatisfactory delivery.",
+       "answers": [
+        "tolerances"
+       ],
+       "explanation": "E догол мөрт худалдан авагчид муу хүргэлтийн дараа өөрсдийн «tolerances» буюу зөвшөөрөх хэмжээг өөрчилж болно гэжээ. Хураангуйн хоосон зайд энэ үг орно.",
+       "evidence": "Buyers might revise their tolerances after a poor delivery."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Growers might spend money on better descriptions or on ______.",
+       "answers": [
+        "certification"
+       ],
+       "explanation": "E догол мөрт тариаланчид тайлбар болон «certification» буюу гэрчилгээнд хөрөнгө оруулж болно гэжээ. Тиймээс хоосон зайд certification орно.",
+       "evidence": "Growers could alter the mix of crops they offered, or invest in descriptions and certification."
+      },
+      {
+       "kind": "gap",
+       "prompt": "To view samples, buyers could use the newly retained ______.",
+       "answers": [
+        "inspection room"
+       ],
+       "explanation": "F догол мөрт захирлууд электрон системийн хажууд «inspection room» буюу үзлэгийн өрөөг үлдээсэн бөгөөд тэнд дээжийг харж болно. Иймээс энэ хоёр үг хоосон зайд таарна.",
+       "evidence": "The directors eventually kept an inspection room alongside the electronic system."
+      },
+      {
+       "kind": "gap",
+       "prompt": "Before it could influence matching, a new characteristic needed to appear in the ______.",
+       "answers": [
+        "public lot description"
+       ],
+       "explanation": "F догол мөрт шинэ шинж чанар албан ёсны хуваарилалтад нөлөөлөхөөс өмнө «public lot description» буюу нийтийн лотын тайлбарт нэмэгдэх ёстой гэжээ.",
+       "evidence": "any newly identified characteristic had to be added to the public lot description before it could affect a formal allocation"
+      },
+      {
+       "kind": "gap",
+       "prompt": "Staff diagnosed one failed match in which the buyer had set an excessively short ______.",
+       "answers": [
+        "delivery window"
+       ],
+       "explanation": "F догол мөрт нэг худалдан авагч хоёр фермийн хоорондох богино замыг ч товлох боломжгүй маш явцуу «delivery window» тогтоосон гэжээ. Хоосон зайд энэ хоёр үг орно.",
+       "evidence": "a buyer had specified a delivery window so narrow that a short journey between two farms could not be scheduled"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is an explanation transferable?",
+   "paragraphs": [
+    "When two researchers explain the same outcome, one can often supply considerably fewer details than the other without appearing less successful. A psychologist explaining why a novice missed a road sign may refer to restricted attention. A traffic engineer may describe exactly where the sign was mounted, the position of a bend and the rate at which a driver approaches it. The accounts can coexist because they are intended to support different judgements. The psychologist might want to anticipate a similar failure on a different route. The engineer may want to decide whether to move a particular sign. The apparent contest between economy and richness becomes meaningful only when the judgement to be supported has been specified.",
+    "It is tempting to take this observation as permission to choose whatever level of detail suits a reader's preference. That would sacrifice an important constraint. Detail is dispensable when removing it leaves the relevant inference intact. A satisfying story told to a particular audience can still fail this test. Suppose students are told that novices miss information because urgent tasks absorb their attention. Their teacher may then expect them to infer that relieving any one urgent task will make the next sign easier to detect. But this would be unwarranted if reducing the task merely allowed drivers to accelerate, leaving them with still less time to respond. In such a context, speed becomes part of the explanation that the students require.",
+    "In research, a common response is to give the explanation a formal core. The authors state a model with a small number of variables and specify how it was fitted or derived. They hope the model can then be used elsewhere without bringing along the history of the original study. There is much to be said for such economy. A successful compact model can expose an assumption that an elaborate description conceals. It can also permit readers to ask what would happen if an individual condition changed. Yet equations cannot themselves identify every circumstance in which those assumptions will be reasonable. It takes additional knowledge to decide whether a variable that mattered in one setting has a useful counterpart in another.",
+    "Conversely, insisting on preserving every detail has substantial costs. Fieldnotes may tell us how the research assistants spoke to participants or how appointments were arranged, but a reader facing thousands of pages may miss a short observation that proves indispensable. An account can be rich and unusable at the same time. One response is to document a small number of unsuccessful attempts to use the original explanation. These attempts can show what investigators initially regarded as comparable, which features subsequently became important and whether the revised explanation still applied to the first case. A failure of this kind may convey more about the limits of the original claim than several further successful predictions under nearly identical conditions.",
+    "There is, however, a trap in reporting unsuccessful transfers. People are more likely to describe a case as unexpectedly difficult if they have already presumed that the original result would apply. These records may therefore overrepresent conspicuous similarities such as the use of the same instrument. Cases in which nobody tried the original explanation may contain little obvious overlap yet be theoretically informative. A deliberate comparison among both kinds of case can disrupt habitual ways of classifying a problem. For instance, a team that usually compares one road with another might learn more from a workstation where a user has to change focus repeatedly while performing time-sensitive operations.",
+    "The broader consequence is that transfer is itself an activity to be learned. Teaching students a list of approved applications risks giving the impression that explanations travel in labelled containers. Asking students to identify what would have to remain stable for a claim to work elsewhere makes the labour explicit. They may find that a result survives changes of population but fails when a procedure changes the order in which information appears. They may also find that different users of an explanation need to preserve different features. None of this prevents the development of general principles. It changes what we count as evidence for them, and it gives the reader a job beyond deciding whether the original conclusion was persuasive. Such exercises can also change the discussion of failure within a class. If a claim ceases to work when students alter a sequence, the instructor can ask what new prediction the revision makes. This allows the class to evaluate the quality of a proposed boundary rather than merely noting where the first claim broke down."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose the correct heading for each paragraph from the list below. Write the correct Roman numeral.",
+     "heading": "List of headings",
+     "labels": "roman",
+     "options": [
+      "How relevance constrains the removal of detail",
+      "Why research assistants prefer elaborate protocols",
+      "A ranking of the reliability of different disciplines",
+      "A benefit and a boundary of formal models",
+      "A judgement that determines what an account must contain",
+      "The selectivity of evidence about failure",
+      "The informational value of unsuccessful use",
+      "Making the work of transfer visible in teaching"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Paragraph A",
+       "answer": 4,
+       "explanation": "A догол мөр тайлбар ямар шийдвэрийг дэмжих гэж байгаагаас шалтгаалж өөр өөр түвшний нарийвчлалтай байж болно гэж үздэг. Тиймээс энэ шийдвэр тайлбарт юу байх ёстойг тодорхойлдог гэсэн гарчиг таарна.",
+       "evidence": "The apparent contest between economy and richness becomes meaningful only when the judgement to be supported has been specified."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph B",
+       "answer": 0,
+       "explanation": "B догол мөр дэлгэрэнгүйг хасахад хамааралтай дүгнэлт хэвээр үлдэх ёстой гэсэн хязгаарыг тодорхойлдог. Хурдны жишээ нь хамаарал хасалтыг хязгаарладгийг харуулсан.",
+       "evidence": "Detail is dispensable when removing it leaves the relevant inference intact."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph C",
+       "answer": 3,
+       "explanation": "C догол мөр жижиг загварын хэмнэлт, шинэ нөхцөл асуух боломжийг сайшааж, гэхдээ тэгшитгэл өөрөө загварыг хаана хэрэглэж болохыг хэлж чадахгүй гэдгийг тэмдэглэсэн. Тиймээс давуу тал ба хил хязгаарын гарчиг тохирно.",
+       "evidence": "Yet equations cannot themselves identify every circumstance in which those assumptions will be reasonable."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph D",
+       "answer": 6,
+       "explanation": "D догол мөр анхны тайлбарыг хэрэглэх оролдлого бүтэлгүйтсэнийг тэмдэглэх нь анхны мэдэгдлийн хязгаарыг маш сайн харуулдаг гэжээ. Тиймээс бүтэлгүйтлийн мэдээллийн үнэ цэнийн тухай гарчиг таарна.",
+       "evidence": "A failure of this kind may convey more about the limits of the original claim than several further successful predictions under nearly identical conditions."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph E",
+       "answer": 5,
+       "explanation": "E догол мөр хүмүүс анхны үр дүн хамаарна гэж урьдчилан таамагласан үедээ л тохиолдлыг хүндрэлтэй гэж тайлбарладаг тул бүтэлгүйтлийн бүртгэл сонгомол болдгийг тайлбарлана.",
+       "evidence": "People are more likely to describe a case as unexpectedly difficult if they have already presumed that the original result would apply."
+      },
+      {
+       "kind": "match",
+       "prompt": "Paragraph F",
+       "answer": 7,
+       "explanation": "F догол мөр оюутнуудад мэдэгдэл өөр газар ажиллахын тулд юу тогтвортой байх ёстойг тодорхойлуулах нь шилжүүлэлтийн ажлыг ил болгодог гэж үзнэ. Энэ нь сургалтын тухай гарчигтай таарна.",
+       "evidence": "Asking students to identify what would have to remain stable for a claim to work elsewhere makes the labour explicit."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "A more economical account is necessarily more suitable for making predictions in a new setting.",
+       "answer": 1,
+       "explanation": "C догол мөрт хэмнэлттэй загвар ч тэр нөхцөл өөр орчинд тохирох эсэхийг тэгшитгэлээр шийдэж чадахгүй, нэмэлт мэдлэг хэрэгтэй гэжээ. Тиймээс хэмнэлттэй тайлбар заавал илүү таатай биш.",
+       "evidence": "Yet equations cannot themselves identify every circumstance in which those assumptions will be reasonable."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "An account can be pleasing to its audience while omitting conditions needed to justify an inference.",
+       "answer": 0,
+       "explanation": "B догол мөрт үзэгчдэд таалагдах сэтгэл ханамжтай түүх ч дүгнэлтийн шалгуурт унаж болно гэж шууд хэлсэн. Тиймээс бичигчийн байр суурьтай нийцнэ.",
+       "evidence": "A satisfying story told to a particular audience can still fail this test."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The students in the road-sign example were recruited from an advanced driving course.",
+       "answer": 2,
+       "explanation": "Замын тэмдгийн жишээнд оюутнуудыг хаанаас, ямар сургалтаас авсныг дурдаагүй. Тэд хөгжүүлсэн жолооны курсийн оюутнууд эсэх нь тодорхойгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Researchers should supply every detail from their original fieldnotes to make transfer possible.",
+       "answer": 1,
+       "explanation": "D догол мөрт бүх дэлгэрэнгүйг хадгалахыг шаардах нь ихээхэн зардалтай, олон мянган хуудсанд чухал ажиглалт далд үлдэнэ гэжээ. Тиймээс судлаачид бүгдийг нийтлэх ёстой гэсэн нь зохиогчийн саналтай зөрчилдөнө.",
+       "evidence": "Conversely, insisting on preserving every detail has substantial costs."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Comparison with a seemingly different domain can help researchers reconsider their categories.",
+       "answer": 0,
+       "explanation": "E догол мөрт хоёр төрлийн тохиолдлыг санаатайгаар харьцуулах нь асуудлыг ангилах хэвшмэл арга замыг эвддэг гэжээ. Ажлын байрны жишээ нь харагдах төстэй бус салбартай харьцуулахыг дэмжинэ.",
+       "evidence": "A deliberate comparison among both kinds of case can disrupt habitual ways of classifying a problem."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "What is the main purpose of the speed example in paragraph B?",
+       "options": [
+        "To question whether novices actually see fewer signs than trained drivers do in busy traffic.",
+        "To argue that evidence from roads rarely applies to classrooms.",
+        "To explain why realistic speed estimates should be withheld from learners until training is complete.",
+        "To show that removing one limitation can introduce a relevant consequence of its own."
+       ],
+       "answer": 3,
+       "explanation": "B догол мөрт ажлыг багасгавал жолооч хурдалж, хариу өгөх хугацаа бүр багасна гэсэн жишээг ашигласан. Энэ нь нэг хязгаарлалтыг арилгахад өөр чухал үр дагавар үүсч болохыг харуулж байна.",
+       "evidence": "But this would be unwarranted if reducing the task merely allowed drivers to accelerate, leaving them with still less time to respond."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why does the writer mention the use of the same instrument?",
+       "options": [
+        "It shows how to compare procedures without introducing unfamiliar variables.",
+        "It is the factor the writer regards as most reliable for predicting transfer.",
+        "It indicates that failed transfers are generally caused by measuring devices.",
+        "It is a similarity that can influence which attempts at transfer get made and reported."
+       ],
+       "answer": 3,
+       "explanation": "E догол мөрт ижил багаж ашигласан гэх мэт ил төстэй байдал хэт их бүртгэгдэнэ гэжээ. Тиймээс ийм төстэй байдал аль шилжүүлэлтийг оролдож, тайлагнахад нөлөөлж болно.",
+       "evidence": "These records may therefore overrepresent conspicuous similarities such as the use of the same instrument."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Which statement best expresses the conclusion?",
+       "options": [
+        "Assessment of an explanation includes establishing which conditions its new uses depend on.",
+        "Once principles are established, readers can apply an account by reproducing the original procedure.",
+        "General explanations should eventually replace judgements about individual settings.",
+        "Readers should give priority to deciding whether the original research was convincing."
+       ],
+       "answer": 0,
+       "explanation": "F догол мөр уншигчид мэдэгдэл өөр газар ажиллахын тулд юу тогтвортой байх ёстойг тодорхойлох ёстой, энэ нь анхны дүгнэлт үнэмшилтэй эсэхээс давсан ажил гэж үзнэ. Тиймээс хэрэглээний нөхцөлийг тогтоох нь үнэлгээний хэсэг.",
+       "evidence": "Asking students to identify what would have to remain stable for a claim to work elsewhere makes the labour explicit."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

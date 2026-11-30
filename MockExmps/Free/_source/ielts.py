@@ -4,10 +4,11 @@ Listening Parts 1–2 (20 questions), Reading Passages 1–2 (26 questions, 40 m
 Speaking Parts 1–2: about half of the test in 84 minutes. Stage IDs reuse "ielts-listening" and
 "ielts-listening-check" because the site's audio and practice code key on them.
 
-Listening audio is not generated yet. The full scripts, with speaker labels and the reading pauses, are
-written to ielts-academic-free-listening.json for the existing local Kokoro pipeline. Each Listening
+The full Listening scripts, with speaker labels and the reading pauses, are written to
+ielts-academic-free-listening.json, which scripts/generate-free-audio.py voices with Kokoro. Each Listening
 question also carries the short excerpt that contains its answer (`listening.script`), which the site shows
-only in review. No band score is calculated.
+only in review. Listening and Reading give raw scores and no overall band is calculated; Writing and Speaking
+get the site's AI practice band.
 """
 
 from __future__ import annotations
@@ -124,13 +125,13 @@ def listening() -> list[dict]:
                     "options": options, "optionLabels": ["A", "B", "C"], "answers": [options["ABC".index(answer)]],
                     "explanation": f"Evidence: “{evidence}”. {explanation}", "listening": {"part": 2, "script": evidence}})
 
-    mc(11, "The lakes at the reserve were formed by", ["natural flooding of low ground", "digging for gravel", "a river changing its course"], "B",
+    mc(11, "The lakes at the reserve were formed by", ["natural flooding", "digging for gravel", "river erosion"], "B",
        "every one of them was dug by machines for gravel", "Visitors wrongly assume the lakes are natural.")
-    mc(12, "Why are there no volunteer sessions on Sundays?", ["The reserve is closed to the public.", "There are not enough staff to supervise.", "Too many visitors use the paths."], "C",
+    mc(12, "Why are there no volunteer sessions on Sundays?", ["The reserve is closed.", "There are not enough staff to supervise.", "Too many visitors use the paths."], "C",
        "the paths were too crowded for practical work", "Sunday is now for visitors only.")
     mc(13, "Volunteers must bring their own", ["gloves", "vests", "boots"], "C",
        "Please bring your own boots", "Gloves, tools and vests are provided.")
-    mc(14, "Visitors should be asked not to", ["walk dogs anywhere on the reserve", "feed bread to the ducks", "buy grain from the visitor centre"], "B",
+    mc(14, "Visitors should be asked not to", ["walk dogs anywhere on the reserve", "feed bread to the ducks", "buy duck food"], "B",
        "please ask visitors not to feed the ducks bread", "Dogs are allowed on the main path, and grain is sold for the ducks.")
 
     bank = ["counting plants", "repairing paths", "cutting plants back", "protecting young trees", "talking to visitors",
@@ -230,7 +231,7 @@ def reading() -> list[dict]:
     abcd = list("ABCD")
     add(11, P1_TITLE, f"{CHOOSE4}\nAccording to paragraph D, Rob Ellis believes that watching repairs helps visitors to", "choice", "B",
         "Seeing a fault found changes how visitors see their possessions.",
-        options=["save money on new products.", "understand how their possessions are made.", "start their own repair businesses.", "choose better tools."],
+        options=["save money that would otherwise go on new products.", "understand how their possessions are made.", "start small repair businesses of their own.", "choose better tools."],
         labels=abcd, evidence="A toaster stops being a sealed box and becomes a collection of parts", text=P1)
     add(12, P1_TITLE, f"{CHOOSE4}\nWhich criticism of repair cafés is mentioned in paragraph E?", "choice", "C",
         "Critics doubt that the cafés make a measurable difference to waste.",
@@ -238,7 +239,7 @@ def reading() -> list[dict]:
         labels=abcd, evidence="the number of items repaired is small compared with the quantity of goods a town throws away", text=P1)
     add(13, P1_TITLE, f"{CHOOSE4}\nWhat does Asha Patel suggest about the café's visitors?", "choice", "D",
         "Visitors return even when their lamp is not fixed, because of the time spent with neighbours.",
-        options=["They are disappointed when a repair fails.", "They would rather repair things alone.", "They want new laws on repair.", "They value the social side of the café."],
+        options=["They are disappointed when a repair fails.", "They would rather repair things alone.", "They want laws that give everyone a right to repair.", "They value the social side of the café."],
         labels=abcd, evidence="They come back anyway.", text=P1)
 
     for n, paragraph, answer, explanation in [
@@ -260,11 +261,11 @@ def reading() -> list[dict]:
         add(n, P2_TITLE, f"{SENTENCE}\n{sentence}", "short", answers, explanation, max_words=1, evidence=evidence, text=P2)
     add(24, P2_TITLE, f"{CHOOSE4}\nWhy did A. E. Douglass first study tree rings?", "choice", "C",
         "His original aim was evidence of solar cycles.",
-        options=["to date old buildings", "to measure rainfall in deserts", "to look for past cycles of activity on the Sun", "to find the oldest living tree"],
+        options=["to date old buildings", "to measure how much rain fell in desert regions", "to look for past cycles of activity on the Sun", "to find the oldest living tree"],
         labels=abcd, evidence="hoped that tree rings might reveal past cycles of activity on the Sun", text=P2)
     add(25, P2_TITLE, f"{CHOOSE4}\nAccording to paragraph D, art historians have used tree rings to", "choice", "A",
         "Wood cut after an artist's death shows the attribution is wrong.",
-        options=["show that some paintings were attributed to the wrong artist.", "restore damaged paintings.", "identify the paints an artist used.", "find out where an artist lived."],
+        options=["show that some paintings were attributed to the wrong artist.", "restore paintings whose wooden panels had been damaged.", "identify the paints an artist used.", "find out which region an artist lived and worked in."],
         labels=abcd, evidence="a work could not have been painted by the artist to whom it was attributed", text=P2)
     add(26, P2_TITLE, f"{CHOOSE4}\nWhat does the writer say about trees in many tropical regions?", "choice", "D",
         "With little seasonal change, growth is almost continuous.",
@@ -349,7 +350,7 @@ def build(program_dir):
     definition = {
         "slug": SLUG, "version": 1, "program": "ielts",
         "title": "IELTS Academic · Free Half Mock",
-        "description": "Half of an IELTS Academic test: Listening Parts 1–2, Reading Passages 1–2 (repair cafés; tree rings), Writing Task 1 and Speaking Parts 1–2. Free sampler; no band score.",
+        "description": "Half of an IELTS Academic test: Listening Parts 1–2, Reading Passages 1–2 (repair cafés; tree rings), Writing Task 1 and Speaking Parts 1–2. Free sampler: Listening and Reading give raw scores, not a band; Writing and Speaking get an AI practice band.",
         "sources": [
             {"label": "IELTS — Academic test format", "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test"},
             {"label": "IELTS — Reading", "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"},

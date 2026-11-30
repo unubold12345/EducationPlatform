@@ -117,8 +117,13 @@ amount a strong speaker says in 45 seconds.
 4. **No outside knowledge.** Every question can be answered from the text or recording alone, and cannot be
    answered without it.
 5. **Keys are spread.** Plan the letters before writing options. Per module of 12 or more questions each letter
-   takes 15 to 36 %; over a whole section about a quarter each; never four identical keys in a row. Do not make
-   the key the longest option.
+   takes 15 to 36 %; over a whole section about a quarter each; never four identical keys in a row.
+   **Length gives nothing away** (2026-12-01): in each sitting (Module 1 + Lower, Module 1 + Upper) of Reading and of
+   Listening, "always pick the longest option", the 2nd longest, the 3rd or the shortest may each score at most
+   36 % (ties split); `build.py` refuses more. Plan a target length rank per item as you plan the letters. Avoid the
+   two shapes found in the first nine forms: the key as the longest, most qualified option (up to 71 % in form 01
+   Listening), and the key trimmed to second-longest beside one long near miss and two short absurd options (up to
+   72 % in form 04 Reading). Very short options (prices, numbers, one word) are best left the same length.
 6. **Listening is written for the ear.** Short clauses, contractions, natural fillers ("Well,", "Hmm."), no lists
    of more than three items, no abbreviations or symbols.
 7. **Fair and international.** No topic that needs local cultural knowledge, nothing about religion, party

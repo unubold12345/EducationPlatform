@@ -1,0 +1,471 @@
+{
+ "id": "academic-08",
+ "topic": "Экологи, суваг, ур чадвар",
+ "level": "Band 7+",
+ "summary": "Модны мөчир дээрх жижиг ургамлууд, нарийн сувгаар нэвтрэх цагийн хуваарилалт, шавь нарын ур чадвар юунаас ахисан бэ.",
+ "passages": [
+  {
+   "title": "A ladder through dry air",
+   "paragraphs": [
+    "The first inventories of small plants growing on mature trees in the Laverin ravine were made from the ground. An observer could easily examine fallen branches and the lowest two metres of each trunk. Higher up, dark patches merged into a nearly continuous covering. A later survey used a suspended platform to count plants on living branches at different heights. Its researchers did not expect merely to add species to the earlier list. They wanted to ask whether the list from below overrepresented plants whose preferred sites were easy to reach. They also suspected that branches falling to the ground had experienced unusual stresses before they broke.",
+    "The plants in question take much of their water from the atmosphere or from moisture collecting on bark. They gain little from access to soil at the base of the tree. Height creates a trade-off. Leaves near the top are exposed to more light but may dry quickly in moving air. Those lower down can remain wet longer but receive less light. The simplest account predicts an intermediate level at which growth should be quickest. In fact, several species were concentrated near the limits of the height range. A single optimum can conceal the extent to which species tolerate irregular drying, require bright conditions or reproduce only in a small number of suitable sites.",
+    "Early measurements suggested that bark near the top stayed damp for longer than the prevailing account predicted. The apparent exception occurred mainly in the morning. Mist frequently entered the ravine above the surface layer of air, leaving visible droplets on exposed branches. Below this moving band, some species benefited from shade during the day but received little direct water from the mist. The investigators therefore put sensors at several locations on each of a number of trees, rather than treating height as a straightforward proxy for humidity. They found differences between the sheltered and exposed faces of the same trunk, particularly when the mist arrived with wind.",
+    "A further distinction concerns how water is stored. A cluster of small plants can hold water between stems and leaves. The thin layer in contact with bark can remain damp after exposed tips have lost moisture. A sample measured after being removed from a branch may therefore appear much drier than the living cluster did, since disturbing it can release standing water. To test this, the team weighed pieces of material inside shallow trays, catching droplets released as the material was lifted. The weight of the tray and wet material together revealed water unavailable in records made after the tray had been drained.",
+    "Experiments with fragments attached to boards revealed a second bias. Young fragments grew quickly on smooth boards hung in the shelter of a trunk, but very few remained attached after a season on exposed branches. Plants of the same type were occasionally found high in the canopy. On close inspection those individuals were growing in narrow fissures that gave their bases protection from wind. Fast growth under suitable conditions was therefore compatible with limited occupation at some heights, because the establishment of a fragment depended on the availability of a physical refuge before rapid growth could begin. The distinction was reinforced when fragments in some sheltered fissures produced little growth during a dry interval but survived to resume it. A short experiment ending during that interval could have treated the fissures as poor places. The location seemed differently valuable after a longer observation. Survival provided an opportunity for later growth, and the value of the opportunity depended on events the early measurements did not describe.",
+    "The final survey distinguishes three scales at which a site might be described. Conditions in the ravine determine when mist is present. The position of a branch determines how it meets the mist, wind and sunlight. The texture of bark determines whether a small fragment can remain in place. Each scale explains outcomes that look like exceptions at another. An elevation on a map provides a useful place to begin, but it gives an incomplete account of the conditions a plant experiences.",
+    "For a return visit, staff marked both occupied and empty sites. Empty fissures may distinguish branches where plants repeatedly fail from branches that plants have had little opportunity to reach. The investigators intend to monitor the same sites through several seasons rather than assume that a single inventory reveals the processes keeping them empty."
+   ],
+   "groups": [
+    {
+     "instruction": "Which paragraph contains the following information? Write the correct letter. You may use a letter more than once.",
+     "labels": "paragraph",
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "A measurement method that allows for material lost when a sample is moved",
+       "answer": 3,
+       "explanation": "D догол мөрт судлаачид сорьцыг салбараас авахад ялгарах дусаалыг хуримтлуулахын тулд тавиур ашиглан жинлэсэн нь зөөвөрлөхөд гарсан усны алдагдлыг тооцсон арга.",
+       "evidence": "To test this, the team weighed pieces of material inside shallow trays, catching droplets released as the material was lifted."
+      },
+      {
+       "kind": "match",
+       "prompt": "An observation that led researchers to distrust height as a simple substitute for humidity",
+       "answer": 2,
+       "explanation": "C догол мөрт өндрийг чийгшлийн энгийн орлуулагч гэж үзэхийн оронд мод бүрийн олон цэгт мэдрэгч тавьсан нь хэмжилтийн дараа өндөр нь чийгийг хангалттай тайлбарладаггүйг харуулна.",
+       "evidence": "The investigators therefore put sensors at several locations on each of a number of trees, rather than treating height as a straightforward proxy for humidity."
+      },
+      {
+       "kind": "match",
+       "prompt": "A reason to count sites currently lacking the plants",
+       "answer": 6,
+       "explanation": "G догол мөрт хоосон ан цав нь ургамал байнга үхдэг салбарыг, тийшээ хүрэх боломж бага байсан салбараас ялгаж чадах тул хоосон газруудыг ч тоолсон.",
+       "evidence": "Empty fissures may distinguish branches where plants repeatedly fail from branches that plants have had little opportunity to reach."
+      },
+      {
+       "kind": "match",
+       "prompt": "An experiment showing a difference between fast growth and continued presence",
+       "answer": 4,
+       "explanation": "E догол мөрт хөвөн самбарт наасан хэсгүүд хамгаалагдсан газар хурдан ургасан ч ил салбарт нэг улирлын дараа цөөхөн нь л үлдсэн нь хурдан өсөлт, тогтвортой оршихуй хоёр өөр гэдгийг харуулсан.",
+       "evidence": "Young fragments grew quickly on smooth boards hung in the shelter of a trunk, but very few remained attached after a season on exposed branches."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the summary.",
+     "limit": "Write NO MORE THAN TWO WORDS from the passage for each answer.",
+     "heading": "Observing the canopy",
+     "questions": [
+      {
+       "kind": "gap",
+       "prompt": "The later survey gained access to branches by means of a ______.",
+       "answers": [
+        "suspended platform",
+        "platform"
+       ],
+       "explanation": "A догол мөрт хожим хийсэн судалгаа амьд мөчрийн ургамлыг янз бүрийн өндөрт тоолохын тулд «a suspended platform» буюу өлгөөтэй тавцан ашигласан.",
+       "evidence": "A later survey used a suspended platform to count plants on living branches at different heights."
+      },
+      {
+       "kind": "gap",
+       "prompt": "In the mornings a band of ______ delivered droplets directly to some higher branches.",
+       "answers": [
+        "mist"
+       ],
+       "explanation": "C догол мөрт өглөө өндөр, ил мөчрүүдэд манан дусал үлдээдэг байсан гэж бичсэн тул хоосон зайд mist гэж орно.",
+       "evidence": "Mist frequently entered the ravine above the surface layer of air, leaving visible droplets on exposed branches."
+      },
+      {
+       "kind": "gap",
+       "prompt": "The plants could retain water in the spaces between their leaves and ______.",
+       "answers": [
+        "stems"
+       ],
+       "explanation": "D догол мөрт жижиг ургамлын бөөгнөрөл навч, stems буюу ишний хооронд ус хадгалж чаддаг гэж тайлбарласан.",
+       "evidence": "A cluster of small plants can hold water between stems and leaves."
+      },
+      {
+       "kind": "gap",
+       "prompt": "High in the canopy, narrow ______ sometimes provided shelter for the base of a plant.",
+       "answers": [
+        "fissures"
+       ],
+       "explanation": "E догол мөрт өндөр мөчир дээр байсан ургамлууд салхинаас суурийг нь хамгаалдаг нарийн fissures буюу ан цавд ургасан байсан гэжээ.",
+       "evidence": "On close inspection those individuals were growing in narrow fissures that gave their bases protection from wind."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the information in the passage? Write TRUE if the statement agrees, FALSE if it contradicts the information, or NOT GIVEN if the passage does not say.",
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "The early inventories could readily include fallen branches.",
+       "answer": 0,
+       "explanation": "A догол мөрт газраас ажиглагч унасан мөчир болон их биеийн доод хэсгийг амархан шалгаж чадна гэж шууд бичсэн.",
+       "evidence": "An observer could easily examine fallen branches and the lowest two metres of each trunk."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Every species was found to occupy predominantly the middle of the vertical range.",
+       "answer": 1,
+       "explanation": "B догол мөрт хэд хэдэн зүйл өндрийн мужийн хязгаар орчимд төвлөрсөн гэж бичсэн тул бүх зүйл дунд хэсэгт байдаг гэсэн мэдэгдэл буруу.",
+       "evidence": "In fact, several species were concentrated near the limits of the height range."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The trays used in the weighing study were made of aluminium.",
+       "answer": 2,
+       "explanation": "D догол мөрт жинлэхэд ашигласан тавиур гүехэн байсныг дурдсан ч хөнгөн цагаанаар хийсэн эсэхийг хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The surveys established an average annual rate at which fragments first reached empty fissures.",
+       "answer": 2,
+       "explanation": "G догол мөрт хоосон газруудыг ирээдүйд дахин ажиглахаар төлөвлөж байгаа ч хэсгүүд ан цавд жилд дунджаар хэдэн удаа хүрдэг талаар тоо өгөөгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The final explanation gives bark texture a role in whether a fragment remains in position.",
+       "answer": 0,
+       "explanation": "F догол мөрт холтосны бүтэц жижиг хэсэг байрандаа үлдэх эсэхийг тодорхойлдог гэж ажлын эцсийн тайлбарт тусгагдсан.",
+       "evidence": "The texture of bark determines whether a small fragment can remain in place."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The price of keeping a narrow passage open",
+   "paragraphs": [
+    "The old Bracken navigation includes a cutting too narrow for two loaded vessels to pass. For decades a keeper assigned available times in the order in which requests arrived. A regular carrier could predict much of its schedule this way. Small carriers, however, often learnt when a vessel would be free only after a customer confirmed a cargo. By then the earliest slots had been taken. When traffic increased, the authority considered selling permits in advance. A higher price might direct access to more valuable journeys. It might also give established carriers a reason to buy rights they were unsure of using, leaving some vessels waiting outside an empty cutting.",
+    "Trade representative Elin Rais suggested reserving a fraction of each day's slots for short-notice allocations. The amount could vary with the season. Rais's proposal drew attention to a source of uncertainty that advance sales would pass to the carriers. If a dock does not call for a load until it knows when a berth will be free, a transporter may never be able to plan as far ahead as its rivals. A reserve would change what counted as a worthwhile request. Operators could compete for a place even if they had not bought an option before learning about the shipment.",
+    "Harbour manager Daniel Wu favoured a charge for returning a permit too late for someone else to make use of it. He wanted carriers that could anticipate changes to inform the authority promptly. He did not propose charging everyone who cancelled. A vessel could be held by a breakdown or by the closure of a lock, problems an operator could neither predict nor remedy. The authority would therefore have to check enough of the circumstances to distinguish avoidable delay in reporting from circumstances beyond the carrier's influence. A charge easy to administer on paper thus led to difficult decisions about how and when causes would be investigated.",
+    "Mathematician Amina Price noted that the headline figure for unused slots concealed two quite different losses. There were permits that were not used because carriers cancelled. There were also times when a boat could have entered but a later boat would be unable to pass in the opposite direction before closing. Leaving the cutting empty could therefore be the most effective available use of a short interval. Price proposed examining sequences rather than individual slots. An allocation could release three places for vessels moving one way and one for a vessel moving against them. What mattered was how those movements fit together and how much time was lost in changing direction.",
+    "The next trial retained all three suggestions in limited form. Staff kept a small number of permits until the previous afternoon. They published a cancellation log but delayed introducing a fee while they checked what causes could be verified. Finally, they changed the sequence of available permits on selected afternoons. The order of vessel movements became more predictable on trial days. Since some vessels responded by booking different arrival times, the reduction in delays could not be attributed entirely to the last scheduling change. The trial showed that the package could work, while leaving the separate contribution of each measure uncertain. The authority also studied the exchange of messages on days when conditions changed suddenly. A dispatcher might need to know that several vessels would be late before altering the direction of clearing traffic. If those notices arrived separately over an hour, more time could be lost even when the eventual count of cancelled permits was the same. Advance knowledge was valuable because of what could be done before another vessel entered.",
+    "An objection from residents introduced another complication. Afternoon groups of vessels could increase the number of engine starts in a short period. The noise was less evenly distributed even if boats spent less total time waiting. A public report had counted aggregate vessel hours. It underspecified the change for people living near the entrance. The authority added a record of when engine starts clustered, leaving itself free to weigh this effect alongside delay rather than suggesting the two could be measured in the same units.",
+    "The cutting is short enough to be crossed in minutes, but this has never made access simple. Its management depends on when operators learn what they need, how changes are communicated and which journeys can be combined. Asking who values a permit most means deciding which of these conditions should be reflected in the way it is offered."
+   ],
+   "groups": [
+    {
+     "instruction": "Match each statement with the correct person. Write the correct letter. You may use a letter more than once.",
+     "heading": "List of people",
+     "labels": "letter",
+     "options": [
+      "Elin Rais",
+      "Daniel Wu",
+      "Amina Price"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Distinguish idle moments that could be used from those that protect a later movement.",
+       "answer": 2,
+       "explanation": "D догол мөрт Прайс хоосон орох завсар нь эсрэг чиглэлийн дараагийн завийг нэвтрүүлэх хамгийн үр дүнтэй хэрэглээ байж болно гэж ялгасан.",
+       "evidence": "Leaving the cutting empty could therefore be the most effective available use of a short interval."
+      },
+      {
+       "kind": "match",
+       "prompt": "Keep some opportunities open for operators who receive cargo confirmation relatively late.",
+       "answer": 0,
+       "explanation": "B догол мөрт Райс өдөр бүрийн зарим цагийг богино хугацааны хуваарилалтад нөөцлөхийг санал болгосон нь ачаагаа хожуу баталгаажуулдаг оператор руу чиглэнэ.",
+       "evidence": "Trade representative Elin Rais suggested reserving a fraction of each day's slots for short-notice allocations."
+      },
+      {
+       "kind": "match",
+       "prompt": "Identify when a late notification could reasonably have been avoided.",
+       "answer": 1,
+       "explanation": "C догол мөрт Ву хоцрогдсон мэдэгдлийг тойрч гарах боломжтой байсан эсэхийг шалгахын тулд нөхцөл байдлыг шалгах хэрэгтэй гэж үзсэн.",
+       "evidence": "The authority would therefore have to check enough of the circumstances to distinguish avoidable delay in reporting from circumstances beyond the carrier's influence."
+      },
+      {
+       "kind": "match",
+       "prompt": "Evaluate arrangements that admit vessels in groups according to direction.",
+       "answer": 2,
+       "explanation": "D догол мөрт Прайс нэг чиглэлд гурван зөвшөөрөл, эсрэг чиглэлд нэгийг өгөх мэт дарааллын хуваарилалтыг судлахыг санал болгосон.",
+       "evidence": "An allocation could release three places for vessels moving one way and one for a vessel moving against them."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why might advance sales fail to keep the passage busy?",
+       "options": [
+        "Operators could acquire permits they later did not need.",
+        "Established carriers preferred the earliest slots to be reserved for them.",
+        "Some customers could not afford to hire a loaded vessel.",
+        "The authority had no reliable method of closing the cutting."
+       ],
+       "answer": 0,
+       "explanation": "A догол мөрт урьдчилсан борлуулалт нь тогтсон тээвэрлэгчдэд ашиглахдаа эргэлзсэн эрхээ худалдан авах шалтгаан болж, зарим хөлөг хоосон сувгийн гадна хүлээж магадгүй гэжээ.",
+       "evidence": "It might also give established carriers a reason to buy rights they were unsure of using, leaving some vessels waiting outside an empty cutting."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why did Wu’s proposal look simpler than it would be to apply?",
+       "options": [
+        "Permits remained usable after the permitted time expired.",
+        "It depended on establishing the financial value of each shipment.",
+        "Charging fairly would require deciding which late reports were avoidable.",
+        "No one could establish when permits had been returned."
+       ],
+       "answer": 2,
+       "explanation": "C догол мөрт хоцорч мэдээлсэн нь зайлсхийх боломжтой байсан уу, тээвэрлэгчээс үл хамаарах нөхцөл байсан уу гэдгийг шалгахгүйгээр шударга төлбөр ногдуулах боломжгүй.",
+       "evidence": "The authority would therefore have to check enough of the circumstances to distinguish avoidable delay in reporting from circumstances beyond the carrier's influence."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What can be inferred from the trial?",
+       "options": [
+        "Each proposed measure contributed equally to shorter waits.",
+        "Cancellation fees were the most effective part of the scheme.",
+        "More predictable movements meant the permit reserve could be eliminated.",
+        "Changed booking behaviour made it hard to attribute the outcome to one measure."
+       ],
+       "answer": 3,
+       "explanation": "E догол мөрт зарим хөлөг өөр өөр хугацаанд ирэхээр захиалсан тул саатал буурсныг сүүлийн хуваарийн өөрчлөлтөд бүрэн хамааруулж болохгүй байсан гэж бичсэн.",
+       "evidence": "Since some vessels responded by booking different arrival times, the reduction in delays could not be attributed entirely to the last scheduling change."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What did the residents' objection reveal?",
+       "options": [
+        "One of the original counts of vessels was inaccurate.",
+        "A better total for carriers could coincide with worse timing of noise for residents.",
+        "The cost of stopping and restarting engines fell mainly on permit holders, not on harbour staff.",
+        "Fewer movements during each hour would guarantee less idle time."
+       ],
+       "answer": 1,
+       "explanation": "F догол мөрт завиуд бага хүлээсэн ч хөдөлгүүрийн дуу чимээ тэгш бус хуваарилагдсан гэсэн нь нийт үзүүлэлт сайжирч, оршин суугчдад муудсаныг харуулна.",
+       "evidence": "The noise was less evenly distributed even if boats spent less total time waiting."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete each sentence with the correct ending from the list. Write the correct letter.",
+     "task": "Matching sentence endings",
+     "heading": "List of endings",
+     "labels": "letter",
+     "options": [
+      "was published before the authority decided whether it could check causes.",
+      "could be identified from the results for the whole trial package.",
+      "even when a vessel is able to enter immediately.",
+      "needed to take into account the costs of changing direction.",
+      "would require a fee for any breakdown, however unexpected.",
+      "learnt about shipments too late to compete for advance places.",
+      "was not designed to describe clustered noise near the entrance."
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "An allocation plan for alternating traffic",
+       "answer": 3,
+       "explanation": "D догол мөрт эсрэг чиглэлтэй хөдөлгөөнийг төлөвлөхдөө хөдөлгөөнүүд хэрхэн зохицох, чиглэл солиход хэр хугацаа алдагдахыг анхаарах ёстой.",
+       "evidence": "What mattered was how those movements fit together and how much time was lost in changing direction."
+      },
+      {
+       "kind": "match",
+       "prompt": "Keeping the cutting empty can protect a later movement",
+       "answer": 2,
+       "explanation": "D догол мөрт сувгийг хоосон орхих нь богино завсарт хамгийн үр дүнтэй хэрэглээ байж болно гэсэн тул нэг хөлөг шууд орж чадах үед ч дараагийн хөдөлгөөнийг хамгаалж болно.",
+       "evidence": "Leaving the cutting empty could therefore be the most effective available use of a short interval."
+      },
+      {
+       "kind": "match",
+       "prompt": "One group that might benefit from Rais’s proposal consisted of small carriers who",
+       "answer": 5,
+       "explanation": "A догол мөрт жижиг тээвэрлэгчид ачаа баталгаажсаны дараа л хөлөг хэзээ чөлөөтэй болохыг мэддэг байсан тул өмнөх зөвшөөрлүүд аль хэдийн авагдсан байдаг.",
+       "evidence": "Small carriers, however, often learnt when a vessel would be free only after a customer confirmed a cargo."
+      },
+      {
+       "kind": "match",
+       "prompt": "The authority’s record of withdrawn bookings",
+       "answer": 0,
+       "explanation": "E догол мөрт албан тушаалтнууд ямар шалтгааныг баталгаажуулж болохыг шалгаж байх хооронд төлбөр оруулахыг хойшлуулж, цуцлалтын бүртгэлийг нийтэлсэн.",
+       "evidence": "They published a cancellation log but delayed introducing a fee while they checked what causes could be verified."
+      },
+      {
+       "kind": "match",
+       "prompt": "The public report’s aggregate measure of vessel hours",
+       "answer": 6,
+       "explanation": "F догол мөрт олон нийтийн тайлан нийт хөлгийн цагийг тоолсон тул үүдэнд ойрхон оршин суугчдын хувьд өөрчлөлтийг бүрэн тусгаж чадаагүй.",
+       "evidence": "A public report had counted aggregate vessel hours. It underspecified the change for people living near the entrance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The uncertain origin of a change in skill",
+   "paragraphs": [
+    "An apprenticeship study recorded the time new furniture makers took to fit a drawer. Over the first weeks the time declined sharply. A tempting inference was that the apprentices had become more dexterous. Close observation disclosed a change that was easy to miss when looking only at the finished drawer. Newcomers repeatedly tried the drawer in its opening. More experienced apprentices spent slightly longer checking the front of the opening before making the first adjustment. Their hands sometimes moved at about the same speed as before, but they appeared to have reorganised the order in which they sought information.",
+    "Calling this a change in planning is useful, provided planning is not understood as an entirely internal calculation. In one workshop, apprentices learnt to leave a small chalk mark when they detected a high spot. The mark was not part of the final object and was removed before inspection. It reduced the chance of returning to an area they had already assessed. Such devices are interesting because they may contribute to performance in ways that cannot be carried elsewhere unchanged. A new workshop might use a surface that could not be marked, or its rules might require all marks to be wiped away before a colleague handled the object.",
+    "A skill test in two settings can help reveal this dependence. The study organisers offered a different tool for checking alignment at the second bench. If performance deteriorated, the change would establish that some part of the original achievement relied on conditions at the first. It would not be sufficient to conclude that apprentices had learnt only a rigid routine. A person may recognise the relevance of a new tool yet require time to learn how to read it. Performance immediately after a move and improvement during subsequent attempts answer different questions. They should not be treated as two interchangeable measures of adaptability.",
+    "There is also a distinction between how a method is acquired and how it is executed later. A teacher may have helped a learner direct attention to the workpiece by putting questions at certain points. Once that way of looking becomes habitual, the teacher no longer needs to be present. Removing the questions before the first day of training and removing them after a month would therefore test different claims. A condition can matter to the acquisition of a skill even if it has little effect on someone who has already acquired it. A complete account of dependence must specify the phase in which the aid is relevant.",
+    "The focus on rearranging information has implications for the comparison of learners. One apprentice can arrive with a reliable way of finding a high spot and use training to reduce unnecessary movements. Another can improve faster because a tutor has shown a more productive order of checking. An improvement total combines changes that may have different significance. This need not be a problem when the purpose is simply to ensure that everybody meets a minimum standard. It matters to an employer deciding whether to supply more practice on the same object or to let a learner handle unfamiliar ones.",
+    "A further challenge is how to capture evidence without changing the work. Requiring learners to explain every movement can disrupt a developed sequence. The study team therefore asked for explanations immediately after a few selected attempts and used direct observation for the others. The accounts sometimes disagreed about when a judgement was made. The disagreement was treated as an indication that an important stage was difficult to locate, rather than discarded in favour of the most plausible source. To reduce the risk of confusing recollection with what happened, some apprentices were invited to demonstrate what they had noticed on a second unfinished drawer. That demonstration did not provide direct evidence about the earlier attempt. It did give observers a way to see what a verbal distinction meant in practice, especially when the person used the same phrase for stages that required visibly different checks.",
+    "Speed will remain important in a working shop, but it is an endpoint of many possible rearrangements. Tracking how each rearrangement depends on tools, advice and the sequence of observations produces evidence that can guide a new round of training."
+   ],
+   "groups": [
+    {
+     "instruction": "Choose TWO letters, A–E.",
+     "labels": "letter",
+     "options": [
+      "They retained the unfinished chalk marks in the final drawer.",
+      "They used a visible reminder of a place already checked.",
+      "They stopped using tools to check alignment.",
+      "They followed a prescribed change to the width of every drawer opening.",
+      "They changed when they examined the front of the opening."
+     ],
+     "pick": 2,
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "Choose TWO explanations for why the apprentices could fit drawers faster without simply moving their hands more quickly.",
+       "answer": 1,
+       "explanation": "B догол мөрт шохойн тэмдэг нь аль хэдийн шалгасан хэсэг рүү буцахаас сэргийлсэн бөгөөд энэ нь гараа хурдан хөдөлгөхгүйгээр хугацаа хэмнэсэн нэг арга.",
+       "evidence": "It reduced the chance of returning to an area they had already assessed."
+      },
+      {
+       "kind": "match",
+       "prompt": "Choose TWO explanations for why the apprentices could fit drawers faster without simply moving their hands more quickly.",
+       "answer": 4,
+       "explanation": "E догол мөрт туршлагатай дадлагажигчид эхний тохируулгаас өмнө нүхний урд хэсгийг арай удаан шалгадаг болсон нь мэдээлэл хайх дарааллаа өөрчилснийг харуулна.",
+       "evidence": "More experienced apprentices spent slightly longer checking the front of the opening before making the first adjustment."
+      }
+     ]
+    },
+    {
+     "instruction": "Do the following statements agree with the views or claims of the writer? Write YES if the statement agrees, NO if it contradicts the writer, or NOT GIVEN if the writer’s position cannot be determined.",
+     "claims": true,
+     "questions": [
+      {
+       "kind": "tfng",
+       "prompt": "A method using a temporary mark may depend on practices that differ between workplaces.",
+       "answer": 0,
+       "explanation": "B догол мөрт түр тэмдэг мэт хэрэгсэл гүйцэтгэлд тусалдаг боловч өөр орчинд өөрчлөлтгүйгээр шилжүүлэх боломжгүй байж болно гэж бичсэн нь ажлын байр хоорондын зуршлаас хамаарахыг харуулна.",
+       "evidence": "Such devices are interesting because they may contribute to performance in ways that cannot be carried elsewhere unchanged."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "Poor performance immediately after a move proves that the learner has acquired only a rigid routine.",
+       "answer": 1,
+       "explanation": "C догол мөрт шилжсэний дараа гүйцэтгэл муудсан ч суралцагч зөвхөн хатуу дадлага сурсан гэж дүгнэхэд хангалттай биш гэж зохиогч шууд хэлсэн.",
+       "evidence": "It would not be sufficient to conclude that apprentices had learnt only a rigid routine."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The second bench was in a different building from the first.",
+       "answer": 2,
+       "explanation": "C догол мөрт хоёр дахь тавцанд өөр хэрэгсэл өгсөн гэж ярьсан ч хоёр тавцан өөр барилгад байсан эсэхийг хэлээгүй."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "An aid can contribute to learning even if an experienced user can perform without it.",
+       "answer": 0,
+       "explanation": "D догол мөрт нөхцөл нь ур чадвар эзэмшихэд чухал байж болох ч аль хэдийн эзэмшсэн хүнд бага нөлөөтэй байж болно гэж зохиогч хэлсэн.",
+       "evidence": "A condition can matter to the acquisition of a skill even if it has little effect on someone who has already acquired it."
+      },
+      {
+       "kind": "tfng",
+       "prompt": "The researchers treated every disagreement in explanations as a reason to favour direct observation.",
+       "answer": 1,
+       "explanation": "F догол мөрт тайлбарын зөрүүг чухал үе шатыг тодорхойлоход хэцүү гэсэн шинж гэж үзсэн бөгөөд шууд ажиглалтыг илүүд үзэж хаяагүй.",
+       "evidence": "The disagreement was treated as an indication that an important stage was difficult to locate, rather than discarded in favour of the most plausible source."
+      }
+     ]
+    },
+    {
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "kind": "choice",
+       "prompt": "Why compare performance on arrival at the second bench with later attempts?",
+       "options": [
+        "To check whether the first measuring tool produced a reliable instrument reading.",
+        "To compare two unrelated interpretations of the drawer design.",
+        "To identify apprentices who were rewarded for moving quickly.",
+        "To distinguish adjustment to a new setting from what transfers immediately."
+       ],
+       "answer": 3,
+       "explanation": "C догол мөрт шилжсэн даруйх гүйцэтгэл, дараагийн оролдлогуудын сайжрал хоёр өөр асуултад хариулдаг тул шинэ тавцанд дасан зохицоход юу шууд шилжсэнийг ялгана.",
+       "evidence": "Performance immediately after a move and improvement during subsequent attempts answer different questions."
+      },
+      {
+       "kind": "choice",
+       "prompt": "What is the main point of the two examples in paragraph E?",
+       "options": [
+        "Equal gains may represent processes with different implications for further training.",
+        "Comparison is impossible without identical previous experience.",
+        "Tutors should always teach a single way of finding a high spot.",
+        "Speed should be excluded from assessment as soon as a learner achieves a minimum standard."
+       ],
+       "answer": 0,
+       "explanation": "E догол мөрт хоёр дадлагажигч адил хэмжээгээр сайжирсан ч нэг нь өөрийн арга, нөгөө нь зааварчийн өгсөн дарааллаас тул цаашдын сургалтанд өөр утгатай.",
+       "evidence": "An improvement total combines changes that may have different significance."
+      },
+      {
+       "kind": "choice",
+       "prompt": "Why ask for explanations after only selected attempts?",
+       "options": [
+        "The study used different standards for experienced and inexperienced workers.",
+        "The routine could be altered if learners had to describe it continuously.",
+        "Direct observations could not reveal whether an action had been performed.",
+        "Learners had trouble understanding the researcher’s question."
+       ],
+       "answer": 1,
+       "explanation": "F догол мөрт хөдөлгөөн бүрээ тайлбарлуулбал хөгжсөн дарааллыг эвдэж болох тул судлаачид зөвхөн сонгосон оролдлогын дараа тайлбар асуусан.",
+       "evidence": "Requiring learners to explain every movement can disrupt a developed sequence."
+      }
+     ]
+    },
+    {
+     "instruction": "Complete the summary using the list of words and phrases below. Write the correct letter for each gap.",
+     "heading": "Evidence for interpreting improvement",
+     "labels": "letter",
+     "options": [
+      "subsequent attempts",
+      "a uniform standard",
+      "unfamiliar objects",
+      "a random delay",
+      "a disagreement",
+      "a repeatable explanation",
+      "an acquisition phase"
+     ],
+     "questions": [
+      {
+       "kind": "match",
+       "prompt": "The author distinguishes performance just after a move from gains across ______.",
+       "answer": 0,
+       "explanation": "C догол мөрт шилжсэн даруйх гүйцэтгэлийг дараагийн оролдлогуудын дагуух сайжралаас ялгасан тул хоосон зайд subsequent attempts орно.",
+       "evidence": "Performance immediately after a move and improvement during subsequent attempts answer different questions."
+      },
+      {
+       "kind": "match",
+       "prompt": "Identifying when a person needed a teacher’s questions distinguishes ______ from later performance.",
+       "answer": 6,
+       "explanation": "D догол мөрт нөхцөл нь ур чадвар эзэмших үе шатанд чухал, дараа нь хэрэггүй байж болох тул багшийн асуулт хэзээ хэрэгтэйг тодорхойлох нь acquisition phase-ийг дараагийн гүйцэтгэлээс ялгана.",
+       "evidence": "A condition can matter to the acquisition of a skill even if it has little effect on someone who has already acquired it."
+      },
+      {
+       "kind": "match",
+       "prompt": "As an employer, one might want to know whether a learner is ready for ______.",
+       "answer": 2,
+       "explanation": "E догол мөрт ажил олгогч суралцагчид нэг ижил зүйл дээр илүү дадлага өгөх үү, эсвэл танил бус зүйл өгөх үү гэдгийг шийддэг тул хоосон зайд unfamiliar objects тохирно.",
+       "evidence": "It matters to an employer deciding whether to supply more practice on the same object or to let a learner handle unfamiliar ones."
+      },
+      {
+       "kind": "match",
+       "prompt": "The researchers regarded ______ between two accounts as a clue that it was hard to tell when a decision occurred.",
+       "answer": 4,
+       "explanation": "F догол мөрт хоёр тайлбар шийдвэр хэзээ гарсан талаар зөрсөн нь чухал үе шатыг тодорхойлоход хэцүү гэсэн шинж тул зөрүүг сэжүүр гэж үзсэн.",
+       "evidence": "The accounts sometimes disagreed about when a judgement was made."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

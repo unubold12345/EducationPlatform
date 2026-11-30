@@ -88,7 +88,7 @@
 
 **47. B** (factual) With cooked food the body 'spends less effort chewing and digesting it'.
 
-**48. C** (vocabulary) Surplus energy is energy left over beyond what is needed, that is, extra energy.
+**48. C** (vocabulary) Surplus energy is energy left over beyond what the body needs, that is, more than needed.
 
 **49. A** (purpose) 'Wild chimpanzees spend several hours a day simply chewing'; cooking 'freed early humans from this burden'.
 

@@ -1,0 +1,987 @@
+{
+ "id": "toefl-reading-06",
+ "number": 6,
+ "summary": "Симбиоз, зохиогчийн эрх, мангрын ой, унадаг дугуйн хөгжил болон өдөр тутмын 6 текст",
+ "passages": [
+  "Forests at the Edge of the Sea",
+  "From Running Machine to Safety Bicycle"
+ ],
+ "minutes": {
+  "router": 20,
+  "lower": 9,
+  "upper": 9
+ },
+ "routing": {
+  "upper": 21,
+  "of": 35
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "words",
+    "subject": "Biology",
+    "segments": [
+     "Symbiosis is a close and lasting relationship between two different species. In ",
+     {
+      "q": "r1"
+     },
+     " cases, ",
+     {
+      "q": "r2"
+     },
+     " partners ",
+     {
+      "q": "r3"
+     },
+     " from ",
+     {
+      "q": "r4"
+     },
+     " together. Small cleaner fish, for instance, ",
+     {
+      "q": "r5"
+     },
+     " the ",
+     {
+      "q": "r6"
+     },
+     " animals ",
+     {
+      "q": "r7"
+     },
+     " live ",
+     {
+      "q": "r8"
+     },
+     " the ",
+     {
+      "q": "r9"
+     },
+     " of ",
+     {
+      "q": "r10"
+     },
+     " fish, which helps keep those fish healthy. In other cases, one partner gains at the expense of the other, as when a tick feeds on the blood of a deer. Biologists call this second kind of relationship parasitism."
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "prefix": "ma",
+      "missing": 2,
+      "answer": "many",
+      "explanation": "many — олон. «In many cases» буюу «олон тохиолдолд» гэсэн тогтмол хэллэг."
+     },
+     {
+      "id": "r2",
+      "number": 2,
+      "prefix": "bo",
+      "missing": 2,
+      "answer": "both",
+      "explanation": "both — хоёулаа. Хоёр түнш хоёулаа ашиг хүртэж байгааг «partners» гэсэн олон тоо харуулна."
+     },
+     {
+      "id": "r3",
+      "number": 3,
+      "prefix": "ben",
+      "missing": 4,
+      "answer": "benefit",
+      "explanation": "benefit — ашиг хүртэх. «from» угтвартай хамт «benefit from» буюу «…-аас ашиг олох» гэсэн утгатай."
+     },
+     {
+      "id": "r4",
+      "number": 4,
+      "prefix": "liv",
+      "missing": 3,
+      "answer": "living",
+      "explanation": "living — амьдрах. «from» угтварын дараа үйл үг -ing хэлбэртэй ирнэ: «living together» — хамт амьдрах."
+     },
+     {
+      "id": "r5",
+      "number": 5,
+      "prefix": "rem",
+      "missing": 3,
+      "answer": "remove",
+      "explanation": "remove — арилгах, зайлуулах. Жижиг загас том загасны арьсан дээрх амьтдыг цэвэрлэж байгааг өгүүлбэр харуулна."
+     },
+     {
+      "id": "r6",
+      "number": 6,
+      "prefix": "ti",
+      "missing": 2,
+      "answer": "tiny",
+      "explanation": "tiny — маш жижиг. «the» ба «animals»-ын хооронд тэмдэг нэр орно; арьсан дээр амьдардаг амьтад маш жижиг."
+     },
+     {
+      "id": "r7",
+      "number": 7,
+      "prefix": "th",
+      "missing": 2,
+      "answer": "that",
+      "explanation": "that — тодотгол өгүүлбэр эхлүүлэх холбоо үг. «animals that live…» — … амьдардаг амьтад."
+     },
+     {
+      "id": "r8",
+      "number": 8,
+      "prefix": "o",
+      "missing": 1,
+      "answer": "on",
+      "explanation": "on — дээр. «live on the skin» — арьсан дээр амьдрах."
+     },
+     {
+      "id": "r9",
+      "number": 9,
+      "prefix": "sk",
+      "missing": 2,
+      "answer": "skin",
+      "explanation": "skin — арьс. «on the skin of larger fish» — том загасны арьсан дээр."
+     },
+     {
+      "id": "r10",
+      "number": 10,
+      "prefix": "lar",
+      "missing": 3,
+      "answer": "larger",
+      "explanation": "larger — илүү том. Жижиг цэвэрлэгч загасыг «larger fish» буюу илүү том загастай харьцуулж байна."
+     }
+    ]
+   },
+   {
+    "type": "words",
+    "subject": "Law",
+    "segments": [
+     "Copyright is a legal right that gives the creator of an original work control over how it is copied and shared. It ",
+     {
+      "q": "r11"
+     },
+     " many ",
+     {
+      "q": "r12"
+     },
+     " of ",
+     {
+      "q": "r13"
+     },
+     " work, ",
+     {
+      "q": "r14"
+     },
+     " books, ",
+     {
+      "q": "r15"
+     },
+     ", photographs, ",
+     {
+      "q": "r16"
+     },
+     " computer ",
+     {
+      "q": "r17"
+     },
+     ". In ",
+     {
+      "q": "r18"
+     },
+     " countries, ",
+     {
+      "q": "r19"
+     },
+     " protection ",
+     {
+      "q": "r20"
+     },
+     " for the creator's whole life and for several decades afterward. When copyright ends, the work enters the public domain, and anyone may use it freely."
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "prefix": "cov",
+      "missing": 3,
+      "answer": "covers",
+      "explanation": "covers — хамардаг. «It covers many kinds of…» — олон төрлийн бүтээлийг хамардаг; гуравдагч биеийн -s төгсгөлтэй."
+     },
+     {
+      "id": "r12",
+      "number": 12,
+      "prefix": "ki",
+      "missing": 3,
+      "answer": "kinds",
+      "explanation": "kinds — төрлүүд. «many kinds of» — олон төрлийн гэсэн хэллэг; «many»-ийн дараа олон тоо ирнэ."
+     },
+     {
+      "id": "r13",
+      "number": 13,
+      "prefix": "crea",
+      "missing": 4,
+      "answer": "creative",
+      "explanation": "creative — бүтээлч. «work» нэр үгийн өмнө тэмдэг нэр орно: бүтээлч ажил, уран бүтээл."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "prefix": "incl",
+      "missing": 5,
+      "answer": "including",
+      "explanation": "including — үүнд … орно. Жагсаалтыг эхлүүлдэг үг; араас нь ном, дуу, гэрэл зураг гэх жишээ ирж байна."
+     },
+     {
+      "id": "r15",
+      "number": 15,
+      "prefix": "so",
+      "missing": 3,
+      "answer": "songs",
+      "explanation": "songs — дуунууд. Ном, гэрэл зурагтай хамт жагсаасан бүтээлийн төрөл, олон тоогоор."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба. Жагсаалтын сүүлчийн зүйлийн өмнө «and» холбоос орно."
+     },
+     {
+      "id": "r17",
+      "number": 17,
+      "prefix": "prog",
+      "missing": 4,
+      "answer": "programs",
+      "explanation": "programs — програмууд. «computer programs» — компьютерийн програм; бусад зүйлтэй адил олон тоо."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "prefix": "mo",
+      "missing": 2,
+      "answer": "most",
+      "explanation": "most — ихэнх. «In most countries» — ихэнх улсад гэсэн хэллэг."
+     },
+     {
+      "id": "r19",
+      "number": 19,
+      "prefix": "su",
+      "missing": 2,
+      "answer": "such",
+      "explanation": "such — ийм. «such protection» — өмнөх өгүүлбэрт тайлбарласан ийм хамгаалалт."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "prefix": "la",
+      "missing": 3,
+      "answer": "lasts",
+      "explanation": "lasts — үргэлжилдэг. Хамгаалалт хэр удаан байхыг «for the creator's whole life» заана; «protection» ганц тоо тул -s."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "notice",
+    "heading": "Read a notice.",
+    "text": "NOTICE TO VISITORS\n\nThe Glass and Ceramics Gallery (Room 214) will be closed to visitors from Monday, March 2, through Thursday, March 19, while we install our next exhibition, \"Shaped by Fire.\" All other galleries remain open at their usual times.\n\nGuided tours of the gallery are canceled during this period. If you booked one, our ticket office will contact you about a refund. \"Shaped by Fire\" opens to the public on Friday, March 20. Museum members are invited to a preview evening on March 19 from 6:00 to 8:00 p.m.\n\nOstrander Art Museum",
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+       "To announce that the museum will close for almost three weeks",
+       "To let visitors know that one gallery will be closed for some weeks",
+       "To invite visitors to book guided tours of a new exhibition",
+       "To ask museum members to help prepare a new exhibition"
+      ],
+      "answer": 1,
+      "explanation": "Мэдэгдлийн эхэнд зөвхөн нэг галерей 3-р сарын 2-оос 19 хүртэл хаалттай гэжээ. «All other galleries remain open» гэсэн тул музей бүхэлдээ хаагдана гэсэн A буруу, аялал цуцлагдсан тул C ч буруу.",
+      "evidence": "will be closed to visitors from Monday, March 2, through Thursday, March 19"
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "inference",
+      "prompt": "What can be inferred about the preview evening?",
+      "options": [
+       "Anyone who buys a ticket may attend it.",
+       "It will be held after the exhibition opens to everyone.",
+       "It will last for most of the day on March 19.",
+       "It will happen while the gallery is still closed."
+      ],
+      "answer": 3,
+      "explanation": "Урьдчилсан үзлэг 3-р сарын 19-ний орой болно, харин үзэсгэлэн олон нийтэд 3-р сарын 20-нд нээгдэнэ. Тэгэхээр үзлэг галерей хаалттай хэвээр байх үед болно. Зөвхөн гишүүд уригдсан тул A, оройн 6-8 цагт болох тул C буруу.",
+      "evidence": "Museum members are invited to a preview evening on March 19 from 6:00 to 8:00 p.m."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: Amara Osei\nFrom: Study Abroad Office, Kellerman University\nSubject: Your student visa appointment\n\nDear Amara,\n\nYour visa appointment at the consulate is confirmed for Tuesday, May 12, at 9:30 a.m. Please arrive 20 minutes early, because everyone must pass through a security check. Phones and laptops are not allowed inside, so we recommend leaving them at home.\n\nPlease bring your passport, two recent photos, your acceptance letter from your host university, and proof that you can pay your living costs, such as a bank statement. We have already sent your enrollment form to the consulate, so you do not need to bring a copy.\n\nIf you need to change the date, please do so at least three days in advance through the online booking system.\n\nBest regards,\nLucia Ferreira\nStudy Abroad Office",
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "Why did Lucia Ferreira write to Amara?",
+      "options": [
+       "To confirm an appointment and explain how to prepare for it",
+       "To ask Amara which date she would prefer for her appointment",
+       "To tell Amara that her visa has already been approved",
+       "To remind Amara to send her enrollment form to the consulate"
+      ],
+      "answer": 0,
+      "explanation": "Эхний догол мөрөнд уулзалт 5-р сарын 12-нд «confirmed» буюу баталгаажсан гэж хэлээд, дараа нь хэзээ ирэх, юу авчрахыг тайлбарлажээ. Огноо аль хэдийн тогтсон тул B, виз хараахан олгогдоогүй тул C буруу.",
+      "evidence": "Your visa appointment at the consulate is confirmed for Tuesday, May 12, at 9:30 a.m."
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT something Amara is asked to bring?",
+      "options": [
+       "Her passport",
+       "Two photographs of herself",
+       "A copy of her enrollment form",
+       "Proof that she can pay her living costs"
+      ],
+      "answer": 2,
+      "explanation": "Хоёр дахь догол мөрөнд паспорт, хоёр зураг, хүлээн авсан захидал, амьжиргааны зардлаа төлж чадахыг нотлох баримт авчрахыг хүссэн. Элсэлтийн маягтыг оффис консулд аль хэдийн илгээсэн тул хуулбар авчрах шаардлагагүй гэжээ."
+     },
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "detail",
+      "prompt": "Why is Amara asked to arrive 20 minutes early?",
+      "options": [
+       "So that she can have her photos taken there",
+       "Because everyone must pass a security check",
+       "So that she can leave her laptop with a guard",
+       "Because she must pick up her enrollment form"
+      ],
+      "answer": 1,
+      "explanation": "Эхний догол мөрөнд хүн бүр аюулгүй байдлын шалгалтаар орох тул 20 минутын өмнө ирэхийг хүссэн. Зургаа өөрөө авчрах тул A, утас, зөөврийн компьютераа гэртээ үлдээхийг зөвлөсөн тул C буруу.",
+      "evidence": "Please arrive 20 minutes early, because everyone must pass through a security check."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "social_post",
+    "heading": "Read a post on a community message board.",
+    "text": "Fenwick Street Community Garden\nPosted by Kwame A., 3 hours ago\n\nGood news: one of our 24 plots is free for the rest of the season! It measures 10 by 12 feet and gets sun all day, so it's perfect for tomatoes or peppers. The $30 fee covers water and the use of our shared tools. Plot holders also help at one cleanup day each month. Interested? Send me a message by Friday. If more than one person asks, we'll draw a name.",
+    "questions": [
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "detail",
+      "prompt": "What does the $30 fee pay for?",
+      "options": [
+       "Seeds for tomatoes and peppers",
+       "A larger plot next season",
+       "Help on the monthly cleanup days",
+       "Water and the use of shared tools"
+      ],
+      "answer": 3,
+      "explanation": "Нийтлэлд 30 долларын төлбөр ус болон нийтийн багаж хэрэгслийг хэрэглэх эрхийг багтаана гэжээ. Сар бүрийн цэвэрлэгээнд оролцох нь төлбөрт багтдаг зүйл биш, талбай эзэмшигчийн үүрэг тул C буруу.",
+      "evidence": "The $30 fee covers water and the use of our shared tools."
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "inference",
+      "prompt": "What will happen if several people want the plot?",
+      "options": [
+       "The new gardener will be chosen by chance.",
+       "The first person to send a message will get it.",
+       "The plot will be divided between them.",
+       "The person who pays the most will get it."
+      ],
+      "answer": 0,
+      "explanation": "Сүүлийн өгүүлбэрт нэгээс олон хүн хүсвэл «we'll draw a name» буюу сугалаагаар нэр сонгоно гэжээ. Тиймээс шинэ эзэмшигч санамсаргүйгээр сонгогдоно; түрүүлж бичсэн хүнд өгнө гэсэн B буруу.",
+      "evidence": "If more than one person asks, we'll draw a name."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "schedule",
+    "heading": "Read a schedule.",
+    "text": "UNDERGRADUATE RESEARCH DAY\nThursday, April 16, Linfield Student Center\n\n9:00 to 9:30 a.m. Welcome and coffee (Main Lobby)\n9:30 to 11:00 a.m. Short talks: Life Sciences (Room 120) and Social Sciences (Room 140)\n11:15 a.m. to 12:30 p.m. Poster session (Ballroom)\n12:30 to 1:30 p.m. Lunch for presenters (Room 210)\n1:30 to 2:30 p.m. Keynote talk, \"Asking Better Questions,\" by Dr. Irene Vasquez (Room 120)\n2:45 p.m. Prizes for the best talk and the best poster (Ballroom)\n\nNotes:\n- Each short talk lasts 10 minutes and is followed by 5 minutes of questions.\n- Poster presenters should set up their posters in the Ballroom between 10:30 and 11:00 a.m.\n- All talks and the poster session are free and open to the public.",
+    "questions": [
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "detail",
+      "prompt": "How long does each short talk last, including the time for questions?",
+      "options": [
+       "5 minutes",
+       "10 minutes",
+       "15 minutes",
+       "30 minutes"
+      ],
+      "answer": 2,
+      "explanation": "Тэмдэглэлд богино илтгэл бүр 10 минут үргэлжилж, дараа нь 5 минут асуулт хариулт болно гэжээ. Нийлээд 15 минут болно; 10 минут гэсэн B нь асуултын хугацааг тооцоогүй.",
+      "evidence": "Each short talk lasts 10 minutes and is followed by 5 minutes of questions."
+     },
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "inference",
+      "prompt": "What can be inferred about students who present posters?",
+      "options": [
+       "They will eat lunch in the Ballroom.",
+       "They may miss the last part of the short talks.",
+       "They will set up their posters after lunch.",
+       "They will receive their prizes in Room 120."
+      ],
+      "answer": 1,
+      "explanation": "Постер илтгэгчид 10:30-11:00 цагийн хооронд «Ballroom»-д постероо байрлуулах ёстой, харин богино илтгэлүүд 11:00 цаг хүртэл үргэлжилнэ. Тиймээс тэд илтгэлийн сүүлийн хэсгийг алгасаж магадгүй. Үдийн хоол 210-р өрөөнд болох тул A буруу.",
+      "evidence": "Poster presenters should set up their posters in the Ballroom between 10:30 and 11:00 a.m."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "detail",
+      "prompt": "What is true about the keynote talk?",
+      "options": [
+       "It begins right after the prizes are given.",
+       "It will be held in the Ballroom.",
+       "It is followed by lunch for presenters.",
+       "It lasts for one hour."
+      ],
+      "answer": 3,
+      "explanation": "Хуваарьт гол илтгэл 1:30-аас 2:30 цагийн хооронд 120-р өрөөнд болно гэжээ, өөрөөр хэлбэл нэг цаг үргэлжилнэ. Шагнал гардуулах нь 2:45-д, үдийн хоол гол илтгэлийн өмнө болох тул A, C буруу.",
+      "evidence": "1:30 to 2:30 p.m. Keynote talk"
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Ecology",
+    "title": "Forests at the Edge of the Sea",
+    "paragraphs": [
+     "Along many tropical coasts, where rivers meet the ocean, there are forests that stand in water for part of every day. These are mangrove forests, made up of trees and shrubs that can live in salty, muddy ground. Few other trees could survive there, because salt draws water out of most plants and the wet mud contains very little oxygen for roots to use.",
+     "Mangroves have developed several ways to cope with these conditions. Some species stop most of the salt from entering their roots, while others take it in and later release it through their leaves. Many also have unusual roots. Some grow down from the trunk in wide arches that hold the tree steady in the soft mud. Others stick straight up out of the mud like pencils, allowing the tree to take in air when the tide is low.",
+     "These forests are valuable to wildlife and to people. Their tangled roots provide shelter for young fish, crabs, and shrimp, many of which later move out to the open sea. The roots also slow down waves, which reduces storm damage and protects the shore from erosion. In addition, mangrove mud stores large amounts of carbon. Even so, mangroves in many regions have been cleared to make room for farms and coastal buildings."
+    ],
+    "questions": [
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "factual",
+      "prompt": "According to the passage, why are few trees able to grow where mangroves are found?",
+      "options": [
+       "The ground is salty and poor in oxygen.",
+       "The water there is fresh rather than salty.",
+       "The trees are covered by water at all times.",
+       "The ground is too hard for roots to enter."
+      ],
+      "answer": 0,
+      "explanation": "1-р догол мөрөнд давс ихэнх ургамлаас усыг сорж гаргадаг, нойтон шаварт үндэст хэрэгтэй хүчилтөрөгч маш бага гэжээ. Ой «part of every day» буюу өдөр бүр зөвхөн хэсэг хугацаанд усанд байдаг тул C буруу.",
+      "evidence": "because salt draws water out of most plants and the wet mud contains very little oxygen for roots to use"
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "vocabulary",
+      "prompt": "The word \"cope\" in the passage is closest in meaning to",
+      "options": [
+       "agree",
+       "escape",
+       "deal",
+       "grow"
+      ],
+      "answer": 2,
+      "explanation": "«cope with» гэдэг нь хүнд нөхцөлийг даван туулах, түүнтэй «deal with» хийх гэсэн утгатай. Догол мөр мангр модод давс, хүчилтөрөгчийн дутагдалд хэрхэн дасан зохицдогийг тайлбарлажээ.",
+      "evidence": "Mangroves have developed several ways to cope with these conditions."
+     },
+     {
+      "id": "r33",
+      "number": 33,
+      "kind": "inference",
+      "prompt": "What can be inferred about the mangrove roots that stick up out of the mud?",
+      "options": [
+       "They keep the tree from falling over in the mud.",
+       "They release the salt that the tree has taken in.",
+       "They stay underwater even when the tide is low.",
+       "They are most useful when the water level drops."
+      ],
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд шавраас дээш босоо ургадаг үндэс «when the tide is low» буюу түрлэг буурах үед модонд агаар авах боломж олгодог гэжээ. Модыг тогтвортой барьдаг нь нуман үндэс тул A, давсыг навчаараа ялгаруулдаг тул B буруу.",
+      "evidence": "Others stick straight up out of the mud like pencils, allowing the tree to take in air when the tide is low."
+     },
+     {
+      "id": "r34",
+      "number": 34,
+      "kind": "purpose",
+      "prompt": "Why does the author mention young fish, crabs, and shrimp?",
+      "options": [
+       "To name animals that damage mangrove roots",
+       "To show how mangroves are useful to wildlife",
+       "To identify the animals that clear mangrove forests",
+       "To give examples of animals that never leave the forests"
+      ],
+      "answer": 1,
+      "explanation": "3-р догол мөр «valuable to wildlife» гэж эхлээд, жишээ болгон орооцолдсон үндэс залуу загас, хавч, сам хорхойд хоргодох газар болдгийг дурджээ. Эдгээр амьтад хожим задгай далай руу гардаг тул D буруу.",
+      "evidence": "Their tangled roots provide shelter for young fish, crabs, and shrimp"
+     },
+     {
+      "id": "r35",
+      "number": 35,
+      "kind": "negative_factual",
+      "prompt": "According to the passage, all of the following are benefits of mangrove forests EXCEPT",
+      "options": [
+       "They supply wood for building homes.",
+       "They give shelter to young sea animals.",
+       "They reduce the damage done by storms.",
+       "They store large amounts of carbon."
+      ],
+      "answer": 0,
+      "explanation": "3-р догол мөрөнд амьтдад хоргодох газар өгдөг, шуурганы хохирлыг бууруулдаг, их хэмжээний нүүрстөрөгч хадгалдаг гэж бичсэн. Барилгын мод нийлүүлдэг тухай огт дурдаагүй; «buildings» гэдэг үг зөвхөн ойг огтолж буй шалтгааныг заана."
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "words",
+    "subject": "Physics",
+    "segments": [
+     "A thermometer is a tool that measures temperature, and many simple ones contain a liquid inside a thin glass tube. ",
+     {
+      "q": "l1"
+     },
+     " the ",
+     {
+      "q": "l2"
+     },
+     " is ",
+     {
+      "q": "l3"
+     },
+     ", it ",
+     {
+      "q": "l4"
+     },
+     " and ",
+     {
+      "q": "l5"
+     },
+     " up ",
+     {
+      "q": "l6"
+     },
+     " tube. When ",
+     {
+      "q": "l7"
+     },
+     " cools, ",
+     {
+      "q": "l8"
+     },
+     " liquid ",
+     {
+      "q": "l9"
+     },
+     " and ",
+     {
+      "q": "l10"
+     },
+     ". Numbers printed beside the tube show the temperature in degrees. Today, many thermometers are digital and show the number on a small screen."
+    ],
+    "questions": [
+     {
+      "id": "l1",
+      "number": 36,
+      "prefix": "Wh",
+      "missing": 2,
+      "answer": "When",
+      "explanation": "When — …үед. Өгүүлбэрийн эхэнд нөхцөл заасан «When …, it …» бүтэц ирж байна."
+     },
+     {
+      "id": "l2",
+      "number": 37,
+      "prefix": "liq",
+      "missing": 3,
+      "answer": "liquid",
+      "explanation": "liquid — шингэн. Эхний өгүүлбэрт дурдсан хоолой доторх шингэнийг «the liquid» гэж дахин нэрлэжээ."
+     },
+     {
+      "id": "l3",
+      "number": 38,
+      "prefix": "hea",
+      "missing": 3,
+      "answer": "heated",
+      "explanation": "heated — халаагдсан. «is heated» — халаагдах гэсэн үйлдэгдэх хэв; дараагийн «When it cools» өгүүлбэртэй эсрэг утгатай."
+     },
+     {
+      "id": "l4",
+      "number": 39,
+      "prefix": "exp",
+      "missing": 4,
+      "answer": "expands",
+      "explanation": "expands — тэлэх. Халахад шингэн тэлдэг; «it» гуравдагч бие учир -s төгсгөлтэй."
+     },
+     {
+      "id": "l5",
+      "number": 40,
+      "prefix": "ri",
+      "missing": 3,
+      "answer": "rises",
+      "explanation": "rises — дээшлэх. «up the tube» буюу хоолойгоор дээш гэсэн чиглэл «rises» үгийг заана."
+     },
+     {
+      "id": "l6",
+      "number": 41,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль. Аль хоолой болох нь мэдэгдэж байгаа тул «the tube» гэнэ."
+     },
+     {
+      "id": "l7",
+      "number": 42,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "it",
+      "explanation": "it — энэ (шингэн). Өмнө дурдсан шингэнийг орлох төлөөний үг."
+     },
+     {
+      "id": "l8",
+      "number": 43,
+      "prefix": "t",
+      "missing": 2,
+      "answer": "the",
+      "explanation": "the — тодорхой артикль. «the liquid» — дээр дурдсан нөгөө шингэн."
+     },
+     {
+      "id": "l9",
+      "number": 44,
+      "prefix": "shr",
+      "missing": 4,
+      "answer": "shrinks",
+      "explanation": "shrinks — агших. «expands» (тэлэх)-ийн эсрэг утга; хөрөхөд шингэн агшина."
+     },
+     {
+      "id": "l10",
+      "number": 45,
+      "prefix": "fa",
+      "missing": 3,
+      "answer": "falls",
+      "explanation": "falls — буурах. «rises» (дээшлэх)-ийн эсрэг утга; шингэн доошилно."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "advertisement",
+    "heading": "Read an advertisement.",
+    "text": "FOR SALE: UPRIGHT PIANO\n\nLight brown wooden piano, about 25 years old, in very good condition. All the keys work, and it was tuned last month. The matching bench is included.\n\nPrice: $650 or best offer\n\nWe are selling it because we bought a smaller digital piano. The buyer must arrange to move the piano, which is very heavy. The piano is on the ground floor, so there are no stairs.\n\nCall or text Dmitri at 555-0148 after 5:00 p.m.",
+    "questions": [
+     {
+      "id": "l11",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "What does the buyer get with the piano?",
+      "options": [
+       "Free delivery to the buyer's home",
+       "A free tuning after the sale",
+       "A seat that matches the piano",
+       "A small digital piano"
+      ],
+      "answer": 2,
+      "explanation": "Зар дээр «The matching bench is included» буюу тохирох сандал хамт өгнө гэжээ. Худалдан авагч төгөлдөр хуураа өөрөө зөөх ёстой тул A, хуурыг өнгөрсөн сард тааруулсан тул B буруу.",
+      "evidence": "The matching bench is included."
+     },
+     {
+      "id": "l12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What can be inferred from the advertisement?",
+      "options": [
+       "Dmitri may accept less than $650.",
+       "Dmitri will help carry the piano.",
+       "The piano is on a high floor.",
+       "The piano was tuned 25 years ago."
+      ],
+      "answer": 0,
+      "explanation": "Үнийн мөрөнд «$650 or best offer» гэжээ; энэ нь худалдагч хамгийн сайн саналыг, магадгүй арай бага үнийг ч зөвшөөрч болно гэсэн үг. Худалдан авагч өөрөө зөөх тул B, нэгдүгээр давхарт байгаа тул C буруу.",
+      "evidence": "Price: $650 or best offer"
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "instructions",
+    "heading": "Read a set of instructions.",
+    "text": "HOW TO PICK UP A PACKAGE FROM A PARCELNEST LOCKER\n\n1. When your package is ready, you will get a text message with a six-digit code.\n2. Go to the locker within three days. After three days, the package will be sent back to the post office.\n3. Touch the screen and choose \"Pick Up.\"\n4. Type in your code. One of the locker doors will open.\n5. Take your package and close the door.\n\nProblems? If the door does not open, do not type the code again. Press the Help button on the screen or call 1-800-555-0193 (every day, 8:00 a.m. to 8:00 p.m.).",
+    "questions": [
+     {
+      "id": "l13",
+      "number": 48,
+      "kind": "detail",
+      "prompt": "How will people find out that their package is ready?",
+      "options": [
+       "A worker will call them.",
+       "They will get an email.",
+       "A note will be left at their door.",
+       "They will receive a text message."
+      ],
+      "answer": 3,
+      "explanation": "1-р алхамд илгээмж бэлэн болоход зургаан оронтой код бүхий мессеж ирнэ гэжээ. Утсаар залгах, имэйл илгээх, хаалган дээр тэмдэглэл үлдээх тухай дурдаагүй.",
+      "evidence": "you will get a text message with a six-digit code"
+     },
+     {
+      "id": "l14",
+      "number": 49,
+      "kind": "detail",
+      "prompt": "What happens to a package that is not picked up within three days?",
+      "options": [
+       "It is moved to a different locker.",
+       "It goes back to the post office.",
+       "It is delivered to the person's home.",
+       "It is kept until the person calls."
+      ],
+      "answer": 1,
+      "explanation": "2-р алхамд гурван өдрийн дотор очиж авахгүй бол илгээмжийг шуудангийн газар руу буцааж илгээнэ гэжээ.",
+      "evidence": "After three days, the package will be sent back to the post office."
+     },
+     {
+      "id": "l15",
+      "number": 50,
+      "kind": "detail",
+      "prompt": "What should a person do if the locker door does not open?",
+      "options": [
+       "Type the code in one more time",
+       "Go to the post office to get the package",
+       "Ask for help on the screen or by phone",
+       "Call the help line after 8:00 p.m."
+      ],
+      "answer": 2,
+      "explanation": "«Problems?» хэсэгт хаалга нээгдэхгүй бол кодыг дахин бүү оруул, дэлгэц дээрх «Help» товчийг дар эсвэл утсаар залга гэжээ. Тиймээс A буруу; утасны үйлчилгээ орой 8 цаг хүртэл ажилладаг тул D ч буруу.",
+      "evidence": "Press the Help button on the screen or call 1-800-555-0193"
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "words",
+    "subject": "Urban studies",
+    "segments": [
+     "Gentrification is the process by which wealthier residents move into a lower-income urban neighborhood and gradually change its character. ",
+     {
+      "q": "u1"
+     },
+     " newcomers ",
+     {
+      "q": "u2"
+     },
+     " older ",
+     {
+      "q": "u3"
+     },
+     " and ",
+     {
+      "q": "u4"
+     },
+     " new ",
+     {
+      "q": "u5"
+     },
+     ", property ",
+     {
+      "q": "u6"
+     },
+     " rise. Supporters point to safer streets and better public services, ",
+     {
+      "q": "u7"
+     },
+     " critics ",
+     {
+      "q": "u8"
+     },
+     " that ",
+     {
+      "q": "u9"
+     },
+     " rents ",
+     {
+      "q": "u10"
+     },
+     " displace long-standing residents. Many cities now try to limit displacement through rent controls or by requiring new housing developments to include affordable units."
+    ],
+    "questions": [
+     {
+      "id": "u1",
+      "number": 36,
+      "prefix": "A",
+      "missing": 1,
+      "answer": "As",
+      "explanation": "As — …хэрээр. «As newcomers renovate…, property values rise» — нэг үйл явцын хэрээр нөгөө нь өрнөнө."
+     },
+     {
+      "id": "u2",
+      "number": 37,
+      "prefix": "reno",
+      "missing": 4,
+      "answer": "renovate",
+      "explanation": "renovate — засварлаж шинэчлэх. Шинээр ирэгсэд «older buildings» буюу хуучин барилгуудыг засна."
+     },
+     {
+      "id": "u3",
+      "number": 38,
+      "prefix": "buil",
+      "missing": 5,
+      "answer": "buildings",
+      "explanation": "buildings — барилгууд. «older» тэмдэг нэрийн дараа олон тооны нэр үг ирнэ."
+     },
+     {
+      "id": "u4",
+      "number": 39,
+      "prefix": "op",
+      "missing": 2,
+      "answer": "open",
+      "explanation": "open — нээх. «open new businesses» — шинэ бизнес нээх; «renovate»-тай зэрэгцсэн үйл үг."
+     },
+     {
+      "id": "u5",
+      "number": 40,
+      "prefix": "busin",
+      "missing": 5,
+      "answer": "businesses",
+      "explanation": "businesses — бизнесүүд, аж ахуйн газрууд. «new» тэмдэг нэрийн дараах олон тооны нэр үг."
+     },
+     {
+      "id": "u6",
+      "number": 41,
+      "prefix": "val",
+      "missing": 3,
+      "answer": "values",
+      "explanation": "values — үнэ цэнэ. «property values rise» — үл хөдлөх хөрөнгийн үнэ өсөх; «rise» олон тооны үйл үг."
+     },
+     {
+      "id": "u7",
+      "number": 42,
+      "prefix": "whe",
+      "missing": 4,
+      "answer": "whereas",
+      "explanation": "whereas — харин. Дэмжигчид болон шүүмжлэгчдийн байр суурийг эсрэгцүүлэх холбоос."
+     },
+     {
+      "id": "u8",
+      "number": 43,
+      "prefix": "no",
+      "missing": 2,
+      "answer": "note",
+      "explanation": "note — онцлох, тэмдэглэх. «critics note that…» — шүүмжлэгчид … гэдгийг онцолдог."
+     },
+     {
+      "id": "u9",
+      "number": 44,
+      "prefix": "ris",
+      "missing": 3,
+      "answer": "rising",
+      "explanation": "rising — өсөж буй. «rents»-ийн өмнөх -ing хэлбэрийн тодотгол: өсөн нэмэгдэж буй түрээс."
+     },
+     {
+      "id": "u10",
+      "number": 45,
+      "prefix": "c",
+      "missing": 2,
+      "answer": "can",
+      "explanation": "can — болох, чадах. «displace» үйл үгийн өмнө модаль үйл үг орно: шахан гаргаж болзошгүй."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "History of technology",
+    "title": "From Running Machine to Safety Bicycle",
+    "paragraphs": [
+     "Few machines seem as simple as the bicycle, yet its basic form took most of a century to settle. The earliest ancestor, built by the German inventor Karl Drais in 1817, had two wheels in a line and a handlebar for steering, but no pedals: riders sat on it and pushed against the ground with their feet. Decades then passed before anyone found a practical way to drive the wheels mechanically.",
+     "In the 1860s, makers in France attached pedals directly to the front wheel. Since one turn of the pedals produced exactly one turn of that wheel, the only way to gain speed was to enlarge it, and by the 1870s the high-wheeler, with its enormous front wheel and tiny rear one, had become fashionable. Such machines were fast but precarious. Perched high above the road, a rider who hit a stone could easily be thrown over the handlebars.",
+     "The solution arrived in the 1880s with the so-called safety bicycle, which had two wheels of similar size and a chain linking the pedals to the rear wheel. Because gearing, rather than wheel size, now determined speed, the rider could sit low enough to touch the ground with both feet. Once air-filled rubber tires were added near the end of the decade, the ride became far smoother, and the bicycle had essentially reached its modern shape."
+    ],
+    "questions": [
+     {
+      "id": "u11",
+      "number": 46,
+      "kind": "main_idea",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+       "Why the high-wheeler was popular for so long",
+       "How Karl Drais invented the first bicycle with pedals",
+       "Why early bicycles were more dangerous than cars",
+       "How the bicycle gradually took its modern form"
+      ],
+      "answer": 3,
+      "explanation": "Өгүүлэл 1817 оны дөрөөгүй машинаас эхлээд урд дугуйдаа дөрөөтэй загвар, аюултай өндөр дугуй, эцэст нь гинжтэй «safety bicycle» хүртэлх хөгжлийг өгүүлдэг. Drais-ийн машин дөрөөгүй байсан тул B буруу.",
+      "evidence": "its basic form took most of a century to settle"
+     },
+     {
+      "id": "u12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What can be inferred about the high-wheeler's large front wheel?",
+      "options": [
+       "It made the machine easier to steer around stones.",
+       "It covered more ground with each pedal stroke.",
+       "It was later connected to the pedals by a chain.",
+       "It was designed to keep riders close to the road."
+      ],
+      "answer": 1,
+      "explanation": "2-р догол мөрөнд дөрөөний нэг эргэлт урд дугуйг яг нэг эргүүлдэг тул хурдлахын тулд дугуйг томруулахаас өөр арга байгаагүй гэжээ. Эндээс том дугуй дөрөөний эргэлт бүрт илүү хол зам туулдаг байсныг дүгнэнэ. Гинжийг арын дугуйд холбосон тул C буруу.",
+      "evidence": "Since one turn of the pedals produced exactly one turn of that wheel, the only way to gain speed was to enlarge it"
+     },
+     {
+      "id": "u13",
+      "number": 48,
+      "kind": "vocabulary",
+      "prompt": "The word \"precarious\" in the passage is closest in meaning to",
+      "options": [
+       "unsteady",
+       "expensive",
+       "heavy",
+       "fashionable"
+      ],
+      "answer": 0,
+      "explanation": "«precarious» гэдэг нь найдваргүй, унах аюултай, тогтворгүй гэсэн утгатай. Дараагийн өгүүлбэрт өндөрт суусан унаач чулуу мөргөвөл бариулын дээгүүр шидэгдэж болно гэсэн нь «unsteady»-тэй тохирно.",
+      "evidence": "Such machines were fast but precarious."
+     },
+     {
+      "id": "u14",
+      "number": 49,
+      "kind": "paragraph_relationship",
+      "prompt": "How does the third paragraph relate to the second paragraph?",
+      "options": [
+       "It describes an earlier machine that the high-wheeler replaced.",
+       "It argues that the high-wheeler was safer than people believed.",
+       "It describes how the danger in the second paragraph was removed.",
+       "It explains why French makers stopped building bicycles."
+      ],
+      "answer": 2,
+      "explanation": "2-р догол мөрөнд өндөр дугуйны аюулыг тайлбарласан бол 3-р догол мөр «The solution arrived» гэж эхэлж, ижил хэмжээтэй дугуйтай, гинжтэй шинэ загварыг танилцуулна. Энэ нь өмнөх асуудлын шийдэл юм; хожуу үеийн загвар тул A буруу.",
+      "evidence": "The solution arrived in the 1880s with the so-called safety bicycle"
+     },
+     {
+      "id": "u15",
+      "number": 50,
+      "kind": "factual",
+      "prompt": "According to the passage, why could riders of the safety bicycle sit closer to the ground?",
+      "options": [
+       "Its wheels were made of air-filled rubber.",
+       "It had no pedals to get in the way.",
+       "Its front wheel was larger than the rear one.",
+       "Its speed depended on gearing, not wheel size."
+      ],
+      "answer": 3,
+      "explanation": "3-р догол мөрөнд хурдыг дугуйны хэмжээ бус араа тодорхойлдог болсон учир унаач хоёр хөлөө газарт хүргэхүйц нам суудаг болсон гэжээ. Хоёр дугуй ижил хэмжээтэй тул C, хийтэй дугуйг хожим нэмсэн тул A буруу.",
+      "evidence": "Because gearing, rather than wheel size, now determined speed, the rider could sit low enough to touch the ground with both feet."
+     }
+    ]
+   }
+  ]
+ }
+}

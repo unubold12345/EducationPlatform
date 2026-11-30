@@ -114,7 +114,7 @@
 
 **3. D** "Could you give me a hand with these posters?" 'Give me a hand' is a request for help; D agrees. A and B take 'hand' literally.
 
-**4. B** "What did you think of the campus tour?" 'What did you think of...?' asks for an opinion. A answers where, and C agrees with nothing.
+**4. B** "What did you think of the campus tour?" 'What did you think of...?' asks for an opinion. A answers where and when, and C agrees with nothing.
 
 **5. A** "Shouldn't you be at swimming practice by now?" The speaker is surprised to see the other person; A explains why they are not at practice.
 
@@ -310,7 +310,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 
 1. The changing rooms are down the hall.
 2. Every member gets a free towel.
-3. The swimming pool is open from six in the morning until nine.
+3. The swimming pool is open from six in the morning until nine at night.
 4. You can book a fitness class online or on our phone app.
 5. Please wipe down each machine after you finish using it.
 6. If you'd like a personal training session, you can sign up with any of our coaches.
@@ -341,7 +341,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 
 **11. Here is my final question. Popular tourist destinations sometimes become so crowded that daily life gets harder for the people who live there. Do you think cities should limit the number of tourists who can visit? Why or why not?** (opinion)
 
-> Yes, I think cities should be able to limit tourist numbers when it is really necessary. In very popular places, residents face higher rents, crowded buses, and noise late at night, and some of them finally move away. If that continues, the city loses the local life that made it attractive in the first place. However, I would not close the city to visitors. A better method is to control the busiest places and times, for example by selling a fixed number of tickets for a famous square or museum each day. Cities can also encourage people to come in the quiet season. In this way, tourism still supports local jobs without making life unpleasant for residents.
+> Yes, I think cities should be able to limit tourist numbers when it is really necessary. In very popular places, residents face higher rents, crowded buses, and noise late at night, and some of them eventually move away. If that continues, the city loses the local life that made it attractive in the first place. However, I would not close the city to visitors. A better method is to control the busiest places and times, for example by selling a fixed number of tickets for a famous square or museum each day. Cities can also encourage people to come in the quiet season. In this way, tourism still supports local jobs without making life unpleasant for residents.
 
 | Score | Interview descriptor |
 | --- | --- |

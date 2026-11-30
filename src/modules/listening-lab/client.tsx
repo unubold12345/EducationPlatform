@@ -2,14 +2,11 @@
 import {Fragment,useEffect,useMemo,useRef,useState,useSyncExternalStore,type CSSProperties} from "react";
 import Link from "next/link";
 import type {LabMock} from "@/modules/exam-practice/lab-mocks";
-import {evidenceOf,numberedQuestions,questionCorrect,questionMarks,recordingLines,recordingPhases,totalMarks,type ListeningDrill,type ListeningLine,type LockedDrill,type NumberedQuestion} from "./drills";
+import {evidenceOf,NARRATOR,numberedQuestions,questionCorrect,questionMarks,recordingPhases,totalMarks,type ListeningDrill,type ListeningLine,type LockedDrill,type NumberedQuestion} from "./drills";
 import {blankDrillState,getLab,getServerLab,LISTENING_SPEEDS,setLabDrills,subscribeLab,updateLab,type Answer,type DrillState,type ListeningMode} from "./progress";
-import timingData from "./timings.json";
 import styles from "./listening.module.css";
 
-type Timing={key:string;duration:number;starts:number[]};
-const timings=timingData as Record<string,Timing>;
-const LETTERS="ABCDEFG";
+const LETTERS="ABCDEFGHIJKL";
 const clock=(seconds:number)=>`${Math.floor(seconds/60)}:${String(Math.floor(seconds%60)).padStart(2,"0")}`;
 const scoreOf=(items:NumberedQuestion[],answers:Record<number,Answer>)=>items.reduce((n,q)=>n+questionMarks(q.question,answers[q.index]),0);
 const label=(q:NumberedQuestion)=>q.marks>1?`${q.number}–${q.number+q.marks-1}`:String(q.number);
@@ -25,14 +22,14 @@ function evidenceParts(line:ListeningLine,items:NumberedQuestion[]) {
 }
 
 /**
- * `drills` are the tests this student may open (sent by the server page: Test 1 for everyone, all five with a plan that
+ * `drills` are the tests this student may open (sent by the server page: Test 1 for everyone, all ten with a plan that
  * opens the IELTS Workshop); `locked` lists the others by title only, each part linking to `lockedHref` (sign-in or plans).
  */
 export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam=ielts",lockedNote="",mocks=[]}:{drills:ListeningDrill[];locked?:LockedDrill[];lockedHref?:string;lockedNote?:string;mocks?:LabMock[]}) {
  setLabDrills(drills);
  const lab=useSyncExternalStore(subscribeLab,getLab,getServerLab);
- const drill=drills.find(d=>d.id===lab.drill)??drills[0],timing=timings[drill.id];
- const items=useMemo(()=>numberedQuestions(drill),[drill]),lines=useMemo(()=>recordingLines(drill),[drill]);
+ const drill=drills.find(d=>d.id===lab.drill)??drills[0];
+ const items=useMemo(()=>numberedQuestions(drill),[drill]),lines=drill.lines;
  const marks=totalMarks(drill);
  const state=lab.drills[drill.id]??blankDrillState();
  const exam=lab.mode==="exam"&&!state.checked;
@@ -49,18 +46,19 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
  const openTest=open??drill.test;
  const used=examUsed===drill.id;
  const textVisible=state.checked||(lab.mode==="practice"&&showText);
- const duration=timing?.duration??0;
- const active=timing?timing.starts.findLastIndex(start=>start<=time+0.05):-1;
+ const duration=drill.duration;
+ const active=lines.findLastIndex(line=>line.t<=time+0.05);
  const answered=items.filter(q=>filled(state.answers[q.index])).length;
  // Breaks (reading and checking time) are drawn on the track; the chip names what is playing now.
- const phases=useMemo(()=>timing?recordingPhases(lines,timing.starts,timing.duration):[],[lines,timing]);
+ const phases=useMemo(()=>recordingPhases(drill),[drill]);
  const phase=phases.find(p=>time<p.end)??phases.at(-1);
 
  const setDrill=(change:Partial<DrillState>)=>updateLab(l=>({...l,drills:{...l.drills,[l.drill]:{...(l.drills[l.drill]??blankDrillState()),...change}}}));
  const answer=(index:number,value:Answer)=>{if(!state.checked)setDrill({answers:{...state.answers,[index]:value}});};
- const toggleTwo=(index:number,option:number)=>{
+ // "Choose TWO/THREE": up to as many letters as the item has answers.
+ const toggleMulti=(index:number,option:number,most:number)=>{
   const current=Array.isArray(state.answers[index])?state.answers[index] as number[]:[];
-  answer(index,current.includes(option)?current.filter(v=>v!==option):current.length<2?[...current,option]:current);
+  answer(index,current.includes(option)?current.filter(v=>v!==option):current.length<most?[...current,option]:current);
  };
 
  useEffect(()=>{if(audio.current)audio.current.playbackRate=exam?1:lab.speed;},[lab.speed,exam,drill.id]);
@@ -102,10 +100,10 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
    </div>:<fieldset className={styles.choice}>
     <legend>{question.prompt}</legend>
     {question.options.map((option,o)=>{
-     const chosen=question.kind==="two"?Array.isArray(value)&&value.includes(o):value===o;
-     const correct=question.kind==="two"?question.answers.includes(o):question.answer===o;
+     const chosen=question.kind==="multi"?Array.isArray(value)&&value.includes(o):value===o;
+     const correct=question.kind==="multi"?question.answers.includes(o):question.answer===o;
      return <label key={o} data-correct={state.checked&&correct?"":undefined} data-chosen={chosen?"":undefined}>
-      {question.kind==="two"?<input type="checkbox" checked={chosen} disabled={state.checked} onChange={()=>toggleTwo(index,o)}/>
+      {question.kind==="multi"?<input type="checkbox" checked={chosen} disabled={state.checked} onChange={()=>toggleMulti(index,o,question.answers.length)}/>
        :<input type="radio" name={`${drill.id}-${index}`} checked={chosen} disabled={state.checked} onChange={()=>answer(index,o)}/>}
       <span className={styles.letter}>{LETTERS[o]}</span>{option}
      </label>;
@@ -138,7 +136,7 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
       return <div key={test} className={styles.test} data-locked="">
        <button type="button" className={styles.testHead} aria-expanded={isOpen} aria-controls={`listening-test-${test}`} data-test={test} onClick={()=>setOpen(isOpen?0:test)}>
         <span className={styles.testNo} aria-hidden="true">{test}</span>
-        <span className={styles.testText}><strong>Test {test}</strong><small><span>{shut.length} хэсэг</span></small></span>
+        <span className={styles.testText}><strong><span className={styles.testWord}>Test </span>{test}</strong><small><span>{shut.length} хэсэг</span></small></span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
        </button>
        {isOpen&&<div className={styles.testParts} id={`listening-test-${test}`}>
@@ -155,7 +153,7 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
      return <div key={test} className={styles.test}>
       <button type="button" className={styles.testHead} aria-expanded={isOpen} aria-controls={`listening-test-${test}`} data-test={test} data-current={test===drill.test?"":undefined} onClick={()=>setOpen(isOpen?0:test)}>
        <span className={styles.testNo} aria-hidden="true">{test}</span>
-       <span className={styles.testText}><strong>Test {test}</strong><small>{tried.length>0?`${tried.length}/${parts.length} хэсэг шалгасан`:`${parts.length} хэсэг · ${total} асуулт`}</small></span>
+       <span className={styles.testText}><strong><span className={styles.testWord}>Test </span>{test}</strong><small>{tried.length>0?`${tried.length}/${parts.length} хэсэг шалгасан`:`${parts.length} хэсэг · ${total} асуулт`}</small></span>
        {tried.length>0&&<em data-full={tried.length===parts.length&&best===total?"":undefined}>{best}/{total}</em>}
        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </button>
@@ -250,8 +248,8 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
      {textVisible?<>
       {state.checked&&<p className={styles.muted}>Тэмдэглэсэн хэсэгт хариулт сонсогдсон. Мөр дээр дарж тэр хэсгээс нь дахин сонсоорой.</p>}
       <ol className={styles.lines}>
-       {lines.map((line,i)=><li key={i} data-active={(playing||time>0)&&i===active?"":undefined} data-narrator={line.voice==="narrator"?"":undefined}>
-        <button type="button" onClick={()=>timing&&seek(timing.starts[i],true)} disabled={exam}>
+       {lines.map((line,i)=><li key={i} data-active={(playing||time>0)&&i===active?"":undefined} data-narrator={line.speaker===NARRATOR?"":undefined}>
+        <button type="button" onClick={()=>seek(line.t,true)} disabled={exam}>
          <span className={styles.speaker}>{line.speaker}</span>
          <span>{state.checked?evidenceParts(line,items).map((p,j)=>p.label===null?<Fragment key={j}>{p.text}</Fragment>:<mark key={j}><sup>{p.label}</sup>{p.text}</mark>):line.text}</span>
         </button>

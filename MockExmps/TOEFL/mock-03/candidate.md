@@ -58,7 +58,7 @@ Read a café menu board.
 
 **22.** What can be inferred about the café today?
 
-   - **A** One of its usual items is not for sale.
+   - **A** One of its usual items is unavailable today.
    - **B** It will stop serving food at 3:00 p.m.
    - **C** Every dish on the menu contains cheese.
    - **D** Its drinks cost more in the afternoon.
@@ -91,16 +91,16 @@ Read an email.
 **24.** According to the email, how can students arrange to talk to Dr. Castellano on Friday?
 
    - **A** By sending him an email
-   - **B** By calling the History Department Office
-   - **C** By going to his office in Room 318
+   - **B** By calling the department office
+   - **C** By going to Room 318
    - **D** By signing up on the course website
 
 **25.** Which of the following is NOT mentioned in the email?
 
    - **A** The city where the conference will take place
    - **B** The room where the extra office hours will be held
-   - **C** The length of each video meeting
-   - **D** The reason Dr. Castellano should not be emailed
+   - **C** The length of each video meeting offered on Friday
+   - **D** The reason students should not email Dr. Castellano
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -116,7 +116,7 @@ Read a post in a neighborhood group.
    - **A** Keep their windows closed at night
    - **B** Take the cat to Linden Park
    - **C** Catch the cat as fast as they can
-   - **D** Phone him if they see the cat
+   - **D** Phone him if they see the cat nearby
 
 **27.** What can be inferred about Pepper?
 
@@ -146,9 +146,9 @@ Read an advertisement.
 
 **28.** Which cost is included in the monthly rent?
 
-   - **A** Electricity
-   - **B** Internet service
-   - **C** Heating
+   - **A** Electricity and gas
+   - **B** Internet and cable TV
+   - **C** Water and heating
    - **D** Use of the washing machines
 
 **29.** Who would probably NOT be able to rent this apartment?
@@ -161,8 +161,8 @@ Read an advertisement.
 **30.** What must a person do in order to see the apartment?
 
    - **A** Pay a deposit of $850
-   - **B** Visit on a weekday morning
-   - **C** Sign a twelve-month lease
+   - **B** Visit on a weekday
+   - **C** Sign a year-long lease
    - **D** Arrange a time in advance
 
 ### Read an Academic Passage (Questions 31-35)
@@ -180,7 +180,7 @@ Read an academic passage.
 **31.** What is the passage mainly about?
 
    - **A** Methods that teachers use to help students meet their deadlines
-   - **B** The emotional roots of delaying tasks and ways to reduce it
+   - **B** The emotional roots of delaying tasks and ways to reduce the habit
    - **C** Reasons that time management skills are declining among students
    - **D** The harmful effects of stress and guilt on exam results
 
@@ -194,8 +194,8 @@ Read an academic passage.
 **33.** The word "remedies" in the passage is closest in meaning to
 
    - **A** solutions
-   - **B** warnings
-   - **C** questions
+   - **B** dangers
+   - **C** doubts
    - **D** experiments
 
 **34.** Which of the following is NOT mentioned as a way to reduce procrastination?
@@ -244,16 +244,16 @@ Read a receipt.
 
 **46.** What did the customer buy two of?
 
-   - **A** Desk lamps
+   - **A** Small desk lamps
    - **B** Bath towels
-   - **C** Coffee mugs
-   - **D** Store cards
+   - **C** Mugs
+   - **D** Store credit cards
 
 **47.** What happens if a customer returns an item without the receipt?
 
    - **A** The customer gets the money back.
    - **B** The customer must pay a fee.
-   - **C** The store will not accept the item.
+   - **C** The store will refuse the item.
    - **D** The customer receives store credit.
 
 ### Read in Daily Life (Questions 48-50)
@@ -281,8 +281,8 @@ Read a memo.
 
    - **A** Get a parking card from the front desk
    - **B** Pay a fee for a parking space
-   - **C** Start parking their cars on Mill Street
-   - **D** Tell the manager when they work late
+   - **C** Start parking their cars on Mill Street instead
+   - **D** Tell the manager when they plan to work late
 
 **49.** Who may use the spaces near the back door?
 
@@ -339,14 +339,14 @@ Read an academic passage.
 **48.** The word "ambiguous" in the passage is closest in meaning to
 
    - **A** rare
-   - **B** damaged
+   - **B** split
    - **C** misplaced
    - **D** unclear
 
 **49.** What can be inferred about a tree that shows one very narrow ring?
 
    - **A** It was growing in a tropical region.
-   - **B** That tree alone cannot reveal the cause.
+   - **B** It alone cannot show what caused the ring.
    - **C** It was cut down during that year.
    - **D** It must have lived through a severe drought.
 
@@ -373,7 +373,7 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** About ten minutes ago.
+   - **A** About ten minutes ago, I think.
    - **B** I usually walk in the park.
    - **C** Behind the science lab.
    - **D** It's a blue one.
@@ -381,20 +381,20 @@ Listen to the speaker. Choose the best response.
 **2.** *(recording)*
 
    - **A** Not yet. It's almost done.
-   - **B** Yes, he handed it to me.
+   - **B** Yes, he handed it to me yesterday.
    - **C** It's about trade in ancient Egypt.
-   - **D** By hand, with a blue pen.
+   - **D** By hand, with a pen.
 
 **3.** *(recording)*
 
-   - **A** It's down the hall, second door on the left.
+   - **A** It's down the hall by the elevator.
    - **B** I've kept all of my old notes.
    - **C** No, I've never heard her sing.
    - **D** Sorry. I didn't realize I was so loud.
 
 **4.** *(recording)*
 
-   - **A** It takes about half an hour by road.
+   - **A** About half an hour by road.
    - **B** Every twenty minutes, I think.
    - **C** By bus, most of the time.
    - **D** I ran there this morning.
@@ -408,7 +408,7 @@ Listen to the speaker. Choose the best response.
 
 **6.** *(recording)*
 
-   - **A** I think she's speaking at four o'clock.
+   - **A** I think she's speaking at two.
    - **B** About two hundred guests.
    - **C** Honestly, I expected a bit more.
    - **D** Yes, I thought about it.
@@ -417,13 +417,13 @@ Listen to the speaker. Choose the best response.
 
    - **A** I saved the file on my laptop.
    - **B** Please do. I might be a little late.
-   - **C** The front door is usually locked at night.
+   - **C** The front door is always locked.
    - **D** No, I haven't seen it anywhere.
 
 **8.** *(recording)*
 
    - **A** Yes, I closed the window.
-   - **B** I'd like some fries with that, please.
+   - **B** I'd like some fries, please.
    - **C** It's close to the library.
    - **D** Only in the afternoon, I think.
 
@@ -482,7 +482,7 @@ Listen to the speaker. Choose the best response.
    - **A** It takes too long to cook.
    - **B** They made it for the last dinner.
    - **C** Some of the guests do not eat meat.
-   - **D** Chicken is too expensive this week.
+   - **D** Chicken costs too much this week.
 
 **16.** What will the man do tonight?
 
@@ -499,7 +499,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** She has not taken the required courses.
    - **B** She missed the registration deadline.
-   - **C** The seminar is only for first-year students.
+   - **C** The seminar is for first-year students.
    - **D** The classroom has a limited number of seats.
 
 **18.** What does the professor imply about the woman's chances?
@@ -642,7 +642,7 @@ Listen to the speaker. Choose the best response.
    - **A** At seven thirty.
    - **B** Across the street.
    - **C** By bus.
-   - **D** Two tickets, please.
+   - **D** Tickets, please.
 
 **34.** *(recording)*
 
@@ -656,14 +656,14 @@ Listen to the speaker. Choose the best response.
    - **A** Great. The band played for two hours.
    - **B** At the town hall, I think.
    - **C** I'm fine, thank you.
-   - **D** It starts at eight o'clock.
+   - **D** It starts at eight o'clock sharp.
 
 **36.** *(recording)*
 
-   - **A** It is near my school.
-   - **B** Yes, he is my brother.
+   - **A** It is near my new school.
+   - **B** Yes, he is my older brother.
    - **C** I have one small dog.
-   - **D** My home is very old.
+   - **D** My home is old.
 
 **37.** *(recording)*
 
@@ -700,9 +700,9 @@ Listen to the speaker. Choose the best response.
 **41.** How do the speakers learn where the room is?
 
    - **A** They look at a map.
-   - **B** They ask a teacher.
+   - **B** They ask a teacher for help.
    - **C** They read a sign on a door.
-   - **D** They call a friend.
+   - **D** They go online.
 
 ### Listen to an Announcement (Questions 42-43)
 
@@ -798,7 +798,7 @@ Listen to the speaker. Choose the best response.
    - **A** The company has a poor reputation.
    - **B** Such opportunities are rare.
    - **C** The man should ask for more money.
-   - **D** The job involves working outdoors.
+   - **D** The job is mostly done outdoors.
 
 **37.** What will the man probably do?
 
@@ -831,10 +831,10 @@ Listen to the speaker. Choose the best response.
 
 **40.** What is the talk mainly about?
 
-   - **A** How the Romans designed large domes
-   - **B** Why modern engineers no longer use lime
+   - **A** How the Romans built large domes
+   - **B** Why engineers no longer use lime
    - **C** What makes Roman concrete so durable
-   - **D** How sea water damages modern harbors
+   - **D** How sea water damages harbors
 
 **41.** According to the professor, what happens when sea water enters Roman concrete?
 

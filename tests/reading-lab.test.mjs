@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import {
-  AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, inPassage, matchCount, nextQuestionStart, normaliseGap,
-  parseGeneratedQuestions, parseGeneratedReading, passageWords, promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount, retryMinimum, wordCount,
+  AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, YNNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, inPassage, matchCount, nextQuestionStart, normaliseGap,
+  parseGeneratedQuestions, parseGeneratedReading, passageWords, promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount, retryMinimum, statementLabels, wordCount,
 } from "../src/modules/reading-lab/contracts.ts";
 import { findReadingSample, lockedSample, readingSamples } from "../src/modules/reading-lab/samples.ts";
 import { READING_TOKEN_TTL_MS, ReadingTokenError, openReading, sealReading, validGroups } from "../src/modules/reading-lab/token.ts";
@@ -17,12 +17,17 @@ const SECRET_ENV = "BETTER_AUTH_SECRET";
 /** The answers a perfect student would give, from the key. */
 const perfect = groups => Object.fromEntries(allQuestions(groups).map(question => [question.id, question.kind === "gap" ? question.answers[0] : question.answer]));
 
-test("the five sample tests each contain three passages and forty valid questions", () => {
-  assert.equal(readingSamples.length, 5);
-  assert.equal(new Set(readingSamples.map(sample => sample.id)).size, 5);
+const ORIGINAL_SAMPLES = ["urban-heat", "takhi", "sleep-memory", "paper", "bird-navigation"];
+const ACADEMIC_TESTS = Array.from({ length: 10 }, (_, index) => `academic-${String(index + 1).padStart(2, "0")}`);
+const academicTests = () => readingSamples.filter(sample => ACADEMIC_TESTS.includes(sample.id));
+
+test("the five original sample tests each contain three passages and forty valid questions", () => {
+  // The original five stay first, so the free one and saved answers keep their places; the ten Academic tests follow.
+  assert.deepEqual(readingSamples.map(sample => sample.id), [...ORIGINAL_SAMPLES, ...ACADEMIC_TESTS]);
+  const originals = readingSamples.slice(0, ORIGINAL_SAMPLES.length);
   const seenTfng = new Set();
   const titles = new Set();
-  for (const sample of readingSamples) {
+  for (const sample of originals) {
     const where = sample.id;
     assert.equal(findReadingSample(sample.id), sample);
     assert.equal(sample.sections.length, 3, where);
@@ -92,8 +97,149 @@ test("the five sample tests each contain three passages and forty valid question
   }
   assert.deepEqual([...seenTfng].sort(), [0, 1, 2], "TRUE, FALSE and NOT GIVEN all appear");
   // Choice keys are spread, not always the same letter.
-  const choiceKeys = readingSamples.flatMap(sample => allQuestions(sample.groups).filter(question => question.kind === "choice").map(question => question.answer));
+  const choiceKeys = originals.flatMap(sample => allQuestions(sample.groups).filter(question => question.kind === "choice").map(question => question.answer));
   assert.ok(new Set(choiceKeys).size >= 3);
+});
+
+test("the ten Academic Reading tests quote their proof and use YES / NO, Choose TWO, other word limits and a diagram", () => {
+  const seen = { claims: 0, pick: 0, figure: 0, limits: new Set() };
+  const titles = new Set();
+  for (const sample of academicTests()) {
+    const where = sample.id;
+    assert.equal(findReadingSample(sample.id), sample);
+    assert.equal(sample.sections.length, 3, where);
+    const words = passageWords(sample.paragraphs);
+    assert.ok(words >= 2100 && words <= 2750, `${where}: ${words} words`);
+    const questions = allQuestions(sample.groups);
+    assert.equal(questions.length, 40, where);
+    assert.equal(lockedSample(sample).questions, 40, where);
+    assert.deepEqual(questions.map(question => question.id), questions.map((_, index) => "q" + (index + 1)), where);
+    assert.ok(new Set(sample.groups.map(group => groupType(group))).size >= 6, `${where} mixes at least six question types`);
+    // A Choose TWO group asks one question for both of its numbers; every other prompt is its own.
+    const prompts = sample.groups.filter(group => !group.pick).flatMap(group => group.questions.map(question => question.prompt));
+    assert.equal(new Set(prompts).size, prompts.length, `${where} has no duplicate prompts`);
+    let groupStart = 0;
+    let paragraphStart = 0;
+    for (const section of sample.sections) {
+      assert.ok(!titles.has(section.title), section.title);
+      titles.add(section.title);
+      const paragraphs = sample.paragraphs.slice(paragraphStart, paragraphStart + section.paragraphCount);
+      const groups = sample.groups.slice(groupStart, groupStart + section.groupCount);
+      assert.ok(allQuestions(groups).length >= 12 && allQuestions(groups).length <= 14, section.title);
+      for (const group of groups) {
+        assert.ok(group.instruction.length > 10, where);
+        if (group.claims) {
+          seen.claims++;
+          assert.deepEqual(statementLabels(group), YNNG, where);
+          assert.equal(groupType(group), "Yes / No / Not Given", where);
+          assert.ok(group.questions.every(question => question.kind === "tfng"), where);
+        }
+        if (group.pick) {
+          seen.pick++;
+          assert.equal(group.pick, group.questions.length, where);
+          assert.equal(groupType(group), "Multiple choice", where);
+          assert.ok(group.questions.every(question => question.kind === "match" && question.prompt === group.questions[0].prompt), where);
+          assert.equal(new Set(group.questions.map(question => question.answer)).size, group.pick, `${where} keys ${group.pick} different letters`);
+        }
+        if (group.figure) {
+          seen.figure++;
+          assert.ok(existsSync(new URL("../public" + group.figure.src, import.meta.url)), group.figure.src);
+          assert.ok(group.figure.alt.length > 60 && group.figure.width > 0 && group.figure.height > 0, where);
+        }
+        for (const question of group.questions) {
+          const label = `${where} ${question.id}`;
+          assert.ok(question.explanation.length >= 20 && /[а-яөү]/i.test(question.explanation), `${label} is explained in Mongolian`);
+          if (question.kind === "tfng") {
+            assert.ok([0, 1, 2].includes(question.answer), label);
+            if (question.answer === 2) assert.equal(question.evidence, undefined, label);
+          }
+          if (question.kind !== "tfng" || question.answer !== 2) {
+            assert.ok(question.evidence, `${label} has evidence`);
+            assert.ok(paragraphs.some(paragraph => paragraph.includes(question.evidence)), `${label} evidence is an exact quote from its own passage`);
+          }
+          if (question.kind === "choice") {
+            assert.equal(question.options.length, 4, label);
+            assert.ok(question.answer >= 0 && question.answer < 4, label);
+          }
+          if (question.kind === "match") {
+            assert.ok(question.answer >= 0 && question.answer < matchCount(group, paragraphs.length), label);
+            if (group.labels === "paragraph") {
+              assert.equal(group.paragraphCount, paragraphs.length, label);
+              assert.ok(paragraphs[question.answer].includes(question.evidence), `${label} quotes the keyed paragraph`);
+            }
+            if (group.labels === "roman") {
+              assert.match(question.prompt, /^Paragraph [A-H]$/, label);
+              assert.ok(paragraphs["ABCDEFGH".indexOf(question.prompt.slice(-1))].includes(question.evidence), `${label} quotes its own paragraph`);
+            }
+          }
+          if (question.kind === "gap") {
+            // Short-answer questions are plain questions; every other completion task has one gap.
+            assert.equal(question.prompt.split(GAP).length, group.task === "Short-answer questions" ? 1 : 2, `${label} has the right number of gaps`);
+            const limit = /NO MORE THAN (ONE WORD|TWO WORDS|THREE WORDS)/.exec(group.limit ?? "")?.[1];
+            assert.ok(limit, `${label} states a word limit`);
+            seen.limits.add(limit);
+            assert.ok(inPassage(paragraphs, question.answers[0]), `${label} "${question.answers[0]}" is copied from the passage`);
+            for (const answer of question.answers) assert.ok(wordCount(answer) <= ["ONE WORD", "TWO WORDS", "THREE WORDS"].indexOf(limit) + 1, `${label} "${answer}" fits ${limit}`);
+            assert.ok(question.evidence.toLowerCase().includes(question.answers[0].toLowerCase()), `${label} quotes the sentence holding the answer`);
+          }
+        }
+      }
+      groupStart += section.groupCount;
+      paragraphStart += section.paragraphCount;
+    }
+    assert.equal(groupStart, sample.groups.length, where);
+    assert.equal(paragraphStart, sample.paragraphs.length, where);
+    const full = gradeReading(sample.groups, perfect(sample.groups));
+    assert.equal(full.correct, questions.length, where);
+    assert.equal(full.percent, 100, where);
+    assert.equal(gradeReading(sample.groups, {}).correct, 0, where);
+  }
+  assert.ok(seen.claims >= 5, "writer's views appear in several tests");
+  assert.ok(seen.pick >= 3, "Choose TWO appears in several tests");
+  assert.equal(seen.figure, 1, "one labelled diagram");
+  assert.deepEqual([...seen.limits].sort(), ["ONE WORD", "THREE WORDS", "TWO WORDS"]);
+});
+
+test("a Choose TWO group gives a mark for each right letter in either order, once per letter", () => {
+  const sample = academicTests().find(item => item.groups.some(group => group.pick));
+  const group = sample.groups.find(item => item.pick);
+  const [first, second] = group.questions;
+  const wrongLetter = group.options.findIndex((_, index) => index !== first.answer && index !== second.answer);
+  const answers = perfect(sample.groups);
+  const marks = given => gradeReading(sample.groups, { ...answers, ...given }).results.filter(item => item.id === first.id || item.id === second.id).map(item => item.correct);
+  assert.deepEqual(marks({}), [true, true]);
+  assert.deepEqual(marks({ [first.id]: second.answer, [second.id]: first.answer }), [true, true], "order does not matter");
+  assert.deepEqual(marks({ [first.id]: first.answer, [second.id]: first.answer }), [true, false], "the same letter twice counts once");
+  assert.deepEqual(marks({ [first.id]: wrongLetter, [second.id]: first.answer }), [true, false]);
+  assert.deepEqual(marks({ [first.id]: wrongLetter, [second.id]: "B" }), [false, false], "only chosen option numbers count");
+  const result = gradeReading(sample.groups, answers).results.find(item => item.id === first.id);
+  assert.equal(result.answer, "ABCDEFGH"[first.answer]);
+});
+
+test("a writer's-views group is graded and answered with YES / NO / NOT GIVEN", () => {
+  const sample = academicTests().find(item => item.groups.some(group => group.claims));
+  const group = sample.groups.find(item => item.claims);
+  const question = group.questions[0];
+  const grade = gradeReading(sample.groups, { ...perfect(sample.groups), [question.id]: (question.answer + 1) % 3 });
+  const result = grade.results.find(item => item.id === question.id);
+  assert.equal(result.correct, false);
+  assert.equal(result.answer, YNNG[question.answer]);
+  // True / False groups keep their own labels.
+  const tfng = sample.groups.find(item => item.questions[0].kind === "tfng" && !item.claims);
+  if (tfng) assert.deepEqual(statementLabels(tfng), TFNG);
+});
+
+test("the correct option is not given away by being the longest", () => {
+  // 2026-11-30: the keys were the longest option in 35/59 (original five) and 38/63 (the ten) questions; distractors were rewritten.
+  let longest = 0, total = 0;
+  for (const sample of readingSamples) {
+    const choices = allQuestions(sample.groups).filter(question => question.kind === "choice");
+    const keyLongest = choices.filter(question => question.options.every((option, index) => index === question.answer || option.length < question.options[question.answer].length)).length;
+    assert.ok(keyLongest <= Math.ceil(choices.length / 3), `${sample.id}: the key is longest in ${keyLongest} of ${choices.length}`);
+    longest += keyLongest;
+    total += choices.length;
+  }
+  assert.ok(longest / total <= 0.3, `the key is longest in ${longest} of ${total}`);
 });
 
 test("typed gap answers forgive case, spacing, hyphens, articles and punctuation only", () => {

@@ -18,7 +18,7 @@ test("SAT has standard module counts, timing, pretests, response types and disti
   assert.equal(rw.filter(q=>q.pretest).length,2);assert.equal(math.filter(q=>q.pretest).length,2);
   assert.equal(math.filter(q=>q.kind==="number").length,route==="first"?5:6);
   assert.equal(new Set(math.map(q=>q.domain)).size,4);
-  for(const q of [...rw,...math]){assert.ok(q.explanation.trim());assert.equal(q.answers.length,1);if(q.options){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.options.includes(q.answers[0]));}ids.push(q.id);}
+  for(const q of [...rw,...math]){assert.ok(q.explanation.trim());assert.ok(q.answers.length===1||(q.kind==="number"&&q.answerDisplay===q.answers[0]&&q.answers.slice(1).every(d=>/^0\.\d{3,4}$/.test(d))),q.id);if(q.options){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.options.includes(q.answers[0]));}ids.push(q.id);}
  }
  assert.equal(ids.length,147);assert.equal(new Set(ids).size,147);
 });

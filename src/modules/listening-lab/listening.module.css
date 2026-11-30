@@ -214,11 +214,11 @@ li[data-result="part"] .num { background: #c27a1a; color: #fff; }
   .testParts { padding: 2px 10px 10px; }
 }
 @media (max-width: 900px) {
-  /* Phones: the five tests share one row; the open test's parts scroll sideways beneath it. */
+  /* Phones: the ten tests and the mock chip wrap six to a row; the open test's parts scroll sideways beneath them. */
   .root:not(.mock) .layout { grid-template-columns: minmax(0, 1fr); }
   .root:not(.mock) .drills { flex-wrap: wrap; min-width: 0; overflow: visible; margin: 0; padding: 0; scroll-snap-type: none; }
   .test { display: contents; }
-  .drills .testHead { flex: 1 1 0; min-width: 0; justify-content: center; padding: 9px 6px; }
+  .drills .testHead { flex: 0 0 calc((100% - 40px) / 6); min-width: 0; justify-content: center; padding: 9px 4px; }
   .drills .testHead svg { display: none; }
   .testNo, .testText small { display: none; }
   .testText { display: contents; }
@@ -228,6 +228,10 @@ li[data-result="part"] .num { background: #c27a1a; color: #fff; }
   .drills .testHead em { display: none; }
   .drills .testHead[aria-expanded="true"] { border-color: var(--blue); padding-bottom: 9px; background: color-mix(in srgb, var(--blue) 8%, var(--surface)); }
   .testParts { order: 2; flex: 0 0 100%; display: flex; gap: 8px; min-width: 0; padding-bottom: 4px; overflow-x: auto; scroll-snap-type: x mandatory; }
+}
+/* Narrow phones: a chip shows only the test's number; "Test" stays for screen readers. */
+@media (max-width: 560px) {
+  .testWord { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { .drills .testHead svg { transition: none; } }
 

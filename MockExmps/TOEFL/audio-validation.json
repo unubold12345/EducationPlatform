@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-18",
+  "date": "2026-12-01",
   "status": "needs review",
-  "summary": "459 recordings in 9 forms: files, manifests, hashes, source-text hashes, voices, decoding and durations passed. Whisper round trip: 419 recordings match their script word for word after normalisation; 23 differ in ordinary words (30 word errors in 22718 words, 0.13%) and 17 only in the spelling of names (26 name differences in all).",
+  "summary": "459 recordings in 9 forms: files, manifests, hashes, source-text hashes, voices, decoding and durations passed. Whisper round trip: 419 recordings match their script word for word after normalisation; 23 differ in ordinary words (30 word errors in 22725 words, 0.13%) and 17 only in the spelling of names (26 name differences in all).",
   "problems": [],
   "method": {
     "asr": "faster-whisper small.en (int8, CPU, beam 5, no prompt, no context between windows); files longer than 25 s are cut in the middle of sentence pauses into pieces of at most 25 s, transcribed one by one; a recording that differs is transcribed again with medium.en and the result with fewer word errors kept",
@@ -438,7 +438,7 @@
       "errors": 1,
       "wordErrors": 0,
       "nameErrors": 1,
-      "words": 92,
+      "words": 93,
       "expected": "of pendlow for",
       "heard": "of pendlo for"
     },
@@ -824,16 +824,16 @@
         {
           "id": "listening-m1-19-conversation",
           "file": "mock-01/audio/listening-m1-19-conversation.mp3",
-          "seconds": 40.57,
-          "words": 112,
-          "wordsPerMinute": 186,
+          "seconds": 42.48,
+          "words": 116,
+          "wordsPerMinute": 183,
           "voices": [
             "am_michael",
             "bf_emma"
           ],
-          "revision": 1,
+          "revision": 2,
           "model": "small.en",
-          "heard": "Hi, I dropped my phone yesterday, and now the screen doesn't respond when I touch it. Let me take a look. Hum, the glass isn't cracked, so it's probably the layer underneath. We'd have to replace the whole screen. How much would that cost? For this model, a hundred and twenty dollars. It takes about two hours. Oh, that's more than I expected. I only paid 200 for the phone. I understand. Is it still under warranty? If you bought it less than a year ago, the manufacturer might cover the repair. I got it in March, so that's only eight months. Then I'd call them before you pay us anything.",
+          "heard": "Hi, since yesterday the screen on my phone doesn't respond when I touch it. I haven't dropped it or anything Let me take a look hum. The glass isn't cracked. So it's probably the layer underneath We'd have to replace the whole screen How much would that cost? For this model a hundred and twenty dollars. It takes about two hours. Oh That's more than I expected I only paid $200 for the phone. I understand. Is it still under warranty? If you bought it less than a year ago, the manufacturer might cover the repair. I got it in March, so that's only eight months. Then I'd call them before you pay us anything.",
           "errors": 0,
           "wordErrors": 0,
           "nameErrors": 0,
@@ -1528,11 +1528,11 @@
       "timing": {
         "router": {
           "recordings": 20,
-          "speechSeconds": 408.19,
+          "speechSeconds": 410.1,
           "pauseSeconds": 740,
-          "totalSeconds": 1148.19,
+          "totalSeconds": 1150.1,
           "blueprintMinutes": 18,
-          "ratioToBlueprint": 1.063
+          "ratioToBlueprint": 1.065
         },
         "lower": {
           "recordings": 11,
@@ -4625,15 +4625,15 @@
         {
           "id": "speaking-03-repeat",
           "file": "mock-04/audio/speaking-03-repeat.mp3",
-          "seconds": 4.97,
-          "words": 12,
-          "wordsPerMinute": 177,
+          "seconds": 5.51,
+          "words": 14,
+          "wordsPerMinute": 182,
           "voices": [
             "bm_fable"
           ],
-          "revision": 1,
+          "revision": 2,
           "model": "small.en",
-          "heard": "The swimming pool is open from 6 in the morning until 9.",
+          "heard": "The swimming pool is open from 6 in the morning until 9 at night.",
           "errors": 0,
           "wordErrors": 0,
           "nameErrors": 0,
@@ -4830,11 +4830,11 @@
         },
         "speaking": {
           "recordings": 13,
-          "speechSeconds": 99.62,
+          "speechSeconds": 100.16,
           "pauseSeconds": 250,
-          "totalSeconds": 349.62,
+          "totalSeconds": 350.16,
           "blueprintMinutes": 8,
-          "ratioToBlueprint": 0.728
+          "ratioToBlueprint": 0.729
         }
       }
     },
@@ -6502,19 +6502,19 @@
         {
           "id": "listening-m2-lower-42-announcement",
           "file": "mock-06/audio/listening-m2-lower-42-announcement.mp3",
-          "seconds": 26.15,
-          "words": 92,
-          "wordsPerMinute": 219,
+          "seconds": 26.68,
+          "words": 93,
+          "wordsPerMinute": 216,
           "voices": [
             "bf_emma"
           ],
-          "revision": 2,
+          "revision": 3,
           "model": "small.en",
-          "heard": "Okay, everyone, we are going to stop here in the village of Pendlo for lunch. It is 12.15 now. The bus will leave again at 1.30, so you have just over an hour. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
+          "heard": "Okay, everyone, we are going to stop here in the village of Pendlo for lunch. It is 12.15 now. The bus will leave again at 1.30, so you have an hour and 15 minutes. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
           "errors": 1,
           "wordErrors": 0,
           "nameErrors": 1,
-          "wer": 0.0111,
+          "wer": 0.011,
           "diffs": [
             [
               "of pendlow for",
@@ -6524,11 +6524,11 @@
           ],
           "recheck": {
             "model": "medium.en",
-            "heard": "Okay, everyone, we are going to stop here in the village of Pendlo for lunch. It is 12.15 now. The bus will leave again at 1.30, so you have just over an hour. There is a small restaurant across the street, and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
+            "heard": "Okay, everyone, we are going to stop here in the village of Pendlo for lunch. It is 12.15 now. The bus will leave again at 1.30, so you have an hour and fifteen minutes. There is a small restaurant across the street, and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
             "errors": 1,
             "wordErrors": 0,
             "nameErrors": 1,
-            "wer": 0.0111,
+            "wer": 0.011,
             "diffs": [
               [
                 "of pendlow for",
@@ -7065,11 +7065,11 @@
         },
         "lower": {
           "recordings": 11,
-          "speechSeconds": 145.48,
+          "speechSeconds": 146.02,
           "pauseSeconds": 340,
-          "totalSeconds": 485.48,
+          "totalSeconds": 486.02,
           "blueprintMinutes": 7,
-          "ratioToBlueprint": 1.156
+          "ratioToBlueprint": 1.157
         },
         "upper": {
           "recordings": 7,

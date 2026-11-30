@@ -9,10 +9,11 @@ import {labMocks} from "@/modules/exam-practice/lab-mocks";
 import {hasExamWorkshop,workshopPlanNames} from "@/modules/subscriptions/mock-access";
 export const dynamic="force-dynamic";
 export const metadata:Metadata={title:"Listening Lab · Workshop",robots:{index:false,follow:false}};
-// Open during a timed mock (owner decision 2026-11-07): the drills are original, unrelated to any mock and use no AI.
+// Open during a timed mock (owner decision 2026-11-07): the tests are not any mock's and use no AI. Since 2026-11-30
+// (owner request) they are ten recorded IELTS Listening tests from the owner's pack instead of five synthetic ones.
 // Since 2026-11-19 (owner request) the IELTS mocks' listening is listed under them too; each opens in the lab mock page,
 // which checks the mock's access and closes during a timed sitting like practice mode.
-// Since 2026-11-23 (owner request) only Test 1 is free: Tests 2–5 need a plan that opens the IELTS Workshop. The page
+// Since 2026-11-23 (owner request) only Test 1 is free: Tests 2–10 need a plan that opens the IELTS Workshop. The page
 // sends the browser only the tests the student may open; the others go by title only.
 export default async function ListeningLabPage(){
  if(!listeningLabEnabled())notFound();

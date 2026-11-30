@@ -1,0 +1,985 @@
+{
+ "id": "toefl-reading-03",
+ "number": 3,
+ "summary": "Исгэх процесс, хүн амын тооллого, тариалан эрхэлдэг навч зүсэгч шоргоолж, нохойг гаршуулсан түүх болон өдөр тутмын 6 текст",
+ "passages": [
+  "Ants That Farm",
+  "From Wolf to Dog"
+ ],
+ "minutes": {
+  "router": 20,
+  "lower": 9,
+  "upper": 9
+ },
+ "routing": {
+  "upper": 21,
+  "of": 35
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "words",
+    "subject": "Food science",
+    "segments": [
+     "Fermentation is a process in which tiny living things, such as yeast and bacteria, break down sugars in food. In ",
+     {
+      "q": "r1"
+     },
+     ", yeast ",
+     {
+      "q": "r2"
+     },
+     " on ",
+     {
+      "q": "r3"
+     },
+     " and ",
+     {
+      "q": "r4"
+     },
+     " gas ",
+     {
+      "q": "r5"
+     },
+     " that make the dough rise. ",
+     {
+      "q": "r6"
+     },
+     " turn ",
+     {
+      "q": "r7"
+     },
+     " into ",
+     {
+      "q": "r8"
+     },
+     " by ",
+     {
+      "q": "r9"
+     },
+     " its ",
+     {
+      "q": "r10"
+     },
+     " sugar into acid, which gives yogurt its sour taste. Fermentation also helps preserve food, because the acid it produces stops many harmful microbes from growing."
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "prefix": "br",
+      "missing": 3,
+      "answer": "bread",
+      "explanation": "bread — талх. Өгүүлбэрийн төгсгөлд «the dough rise» гэсэн нь талхны зуурсан гурил хөөхийг заана."
+     },
+     {
+      "id": "r2",
+      "number": 2,
+      "prefix": "fe",
+      "missing": 3,
+      "answer": "feeds",
+      "explanation": "feeds — тэжээгддэг. «feeds on sugar» = элсэн чихрээр тэжээгддэг; ганц тооны эзэнтэй тул -s."
+     },
+     {
+      "id": "r3",
+      "number": 3,
+      "prefix": "su",
+      "missing": 3,
+      "answer": "sugar",
+      "explanation": "sugar — сахар, чихэр. Мөөгөнцөр эхний өгүүлбэрт дурдсан «sugars»-ийг иддэг."
+     },
+     {
+      "id": "r4",
+      "number": 4,
+      "prefix": "prod",
+      "missing": 4,
+      "answer": "produces",
+      "explanation": "produces — үүсгэдэг. «produces gas bubbles» = хийн бөмбөлөг үүсгэнэ."
+     },
+     {
+      "id": "r5",
+      "number": 5,
+      "prefix": "bub",
+      "missing": 4,
+      "answer": "bubbles",
+      "explanation": "bubbles — бөмбөлгүүд. «gas bubbles» = хийн бөмбөлөг; тэдгээр нь зуурмагийг хөөлгөнө."
+     },
+     {
+      "id": "r6",
+      "number": 6,
+      "prefix": "Bact",
+      "missing": 4,
+      "answer": "Bacteria",
+      "explanation": "Bacteria — бактери. Эхний өгүүлбэрт «yeast and bacteria» гэж дурдсан; энд тараг исгэдэг."
+     },
+     {
+      "id": "r7",
+      "number": 7,
+      "prefix": "mi",
+      "missing": 2,
+      "answer": "milk",
+      "explanation": "milk — сүү. «turn milk into yogurt» = сүүг тараг болгох."
+     },
+     {
+      "id": "r8",
+      "number": 8,
+      "prefix": "yog",
+      "missing": 3,
+      "answer": "yogurt",
+      "explanation": "yogurt — тараг. Сүүнээс бактерийн тусламжтай гардаг исгэлэн бүтээгдэхүүн."
+     },
+     {
+      "id": "r9",
+      "number": 9,
+      "prefix": "chan",
+      "missing": 4,
+      "answer": "changing",
+      "explanation": "changing — өөрчлөх. «by changing ... into acid» = ...-г хүчил болгон хувиргаснаар."
+     },
+     {
+      "id": "r10",
+      "number": 10,
+      "prefix": "nat",
+      "missing": 4,
+      "answer": "natural",
+      "explanation": "natural — байгалийн. «its natural sugar» = сүүний өөрийн агуулдаг сахар."
+     }
+    ]
+   },
+   {
+    "type": "words",
+    "subject": "Government",
+    "segments": [
+     "A census is an official count of all the people living in a country at a particular time. In many ",
+     {
+      "q": "r11"
+     },
+     ", it ",
+     {
+      "q": "r12"
+     },
+     " held ",
+     {
+      "q": "r13"
+     },
+     " ten ",
+     {
+      "q": "r14"
+     },
+     ", and ",
+     {
+      "q": "r15"
+     },
+     " household ",
+     {
+      "q": "r16"
+     },
+     " answer questions about age, work, and housing. The ",
+     {
+      "q": "r17"
+     },
+     " are ",
+     {
+      "q": "r18"
+     },
+     " to ",
+     {
+      "q": "r19"
+     },
+     " where ",
+     {
+      "q": "r20"
+     },
+     " schools, roads, and hospitals should be built. Because the count is so large, many countries now let people answer census questions online."
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "prefix": "coun",
+      "missing": 5,
+      "answer": "countries",
+      "explanation": "countries — улс орнууд. «In many» гэсний дараа олон тооны нэр үг ирнэ."
+     },
+     {
+      "id": "r12",
+      "number": 12,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "is",
+      "explanation": "is — «it is held» = (тооллого) явагддаг; үйлдэгдэх хэвийн «be»."
+     },
+     {
+      "id": "r13",
+      "number": 13,
+      "prefix": "ev",
+      "missing": 3,
+      "answer": "every",
+      "explanation": "every — бүр. «every ten years» = арван жил тутамд."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "prefix": "ye",
+      "missing": 3,
+      "answer": "years",
+      "explanation": "years — жилүүд. «ten» гэсэн тооны дараа олон тооны хэлбэр."
+     },
+     {
+      "id": "r15",
+      "number": 15,
+      "prefix": "ea",
+      "missing": 2,
+      "answer": "each",
+      "explanation": "each — бүр, тус бүр. «each household» = өрх бүр."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "prefix": "mu",
+      "missing": 2,
+      "answer": "must",
+      "explanation": "must — заавал ...ёстой. «must answer questions» = асуултад заавал хариулах ёстой."
+     },
+     {
+      "id": "r17",
+      "number": 17,
+      "prefix": "res",
+      "missing": 4,
+      "answer": "results",
+      "explanation": "results — үр дүн. Тооллогын «results» нь дараа нь ашиглагддаг."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "prefix": "us",
+      "missing": 2,
+      "answer": "used",
+      "explanation": "used — ашиглагддаг. «are used to decide» = шийдвэр гаргахад ашиглагддаг."
+     },
+     {
+      "id": "r19",
+      "number": 19,
+      "prefix": "dec",
+      "missing": 3,
+      "answer": "decide",
+      "explanation": "decide — шийдэх. «to decide where» = хаана ...-г шийдэх."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "prefix": "n",
+      "missing": 2,
+      "answer": "new",
+      "explanation": "new — шинэ. «new schools, roads, and hospitals» = шинэ сургууль, зам, эмнэлэг."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "memo",
+    "heading": "Read a memo.",
+    "text": "MEMO\nTo: All staff, Lumen Design Group\nFrom: Victor Achebe, Facilities Manager\nDate: October 6\nSubject: Fire drill on Thursday\n\nWe will hold a fire drill this Thursday, October 9, at 10:30 a.m. When the alarm sounds, stop work, leave your belongings, and walk to the parking lot across Grant Street. Do not use the elevators. The drill should take about 15 minutes. If you have a client meeting at that time, please move it to the afternoon.",
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the purpose of the memo?",
+      "options": [
+       "To announce that the elevators will be repaired",
+       "To ask staff to attend a safety training class",
+       "To tell employees about a practice evacuation",
+       "To report on how well a recent drill went"
+      ],
+      "answer": 2,
+      "explanation": "Санамж бичигт энэ Пүрэв гарагт галын сургуулилт болох тул дохио дуугармагц ажлаа зогсоож гарахыг заасан. Лифт хэрэглэхгүй гэсэн нь засварын тухай биш (A буруу).",
+      "evidence": "We will hold a fire drill this Thursday, October 9, at 10:30 a.m."
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "detail",
+      "prompt": "What should employees with a client meeting at 10:30 a.m. on Thursday do?",
+      "options": [
+       "Move the meeting to later that day",
+       "Hold the meeting in the parking lot",
+       "Invite the client to join the drill",
+       "Report the meeting to Victor Achebe"
+      ],
+      "answer": 0,
+      "explanation": "Санамжийн төгсгөлд тэр үед үйлчлүүлэгчтэй уулзалттай бол «please move it to the afternoon» буюу үдээс хойш шилжүүлэхийг хүссэн.",
+      "evidence": "If you have a client meeting at that time, please move it to the afternoon."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "email",
+    "heading": "Read an email.",
+    "text": "To: Daniela Moreau\nFrom: The Marigold Hotel, Reservations\nSubject: Your updated booking\n\nDear Ms. Moreau,\n\nAs you requested, we have changed your reservation. You will now arrive on Friday, July 11, instead of Thursday, July 10, and leave on Sunday, July 13. Your room is a double room with a city view, at $140 per night. Because you made the change more than 48 hours in advance, there is no fee.\n\nYou mentioned that your flight lands late. Our front desk is open 24 hours, so you may check in at any time. However, if you expect to arrive after midnight, please call us on the day of arrival. Otherwise, the room may be given to another guest.\n\nWe look forward to welcoming you.\n\nReservations Team",
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "Why did the hotel send the email?",
+      "options": [
+       "To offer a guest a room with a better view",
+       "To tell a guest that her flight has been delayed",
+       "To ask a guest to pay a fee for changing dates",
+       "To confirm changes that a guest asked for"
+      ],
+      "answer": 3,
+      "explanation": "Имэйл «As you requested, we have changed your reservation» гэж эхэлдэг: зочны хүссэн өөрчлөлтийг баталгаажуулж байна. 48 цагаас өмнө өөрчилсөн тул төлбөргүй (C буруу).",
+      "evidence": "As you requested, we have changed your reservation."
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "detail",
+      "prompt": "How many nights will Ms. Moreau stay at the hotel?",
+      "options": [
+       "One",
+       "Two",
+       "Three",
+       "Four"
+      ],
+      "answer": 1,
+      "explanation": "Шинэ захиалгаар тэр 7-р сарын 11-нд (Баасан) ирж, 13-нд (Ням) гарна: Баасан, Бямба гарагийн хоёр шөнө. Гурван шөнө нь хуучин захиалгаар (10-нд ирэх) байсан.",
+      "evidence": "You will now arrive on Friday, July 11, instead of Thursday, July 10, and leave on Sunday, July 13."
+     },
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "inference",
+      "prompt": "What can be inferred about guests who arrive after midnight without calling?",
+      "options": [
+       "They must pay an extra charge for checking in late.",
+       "They have to wait until the front desk opens.",
+       "They may find that their room is no longer free.",
+       "They will be moved to a room without a view."
+      ],
+      "answer": 2,
+      "explanation": "2-р догол мөрөнд шөнө дундаас хойш ирэх бол утсаар мэдэгдэх ёстой, эс тэгвэл өрөөг өөр зочинд өгч магадгүй гэжээ. Хүлээн авах хэсэг 24 цаг ажилладаг тул (B) буруу.",
+      "evidence": "Otherwise, the room may be given to another guest."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "text_messages",
+    "heading": "Read a chain of text messages.",
+    "text": "Aiko (6:10 p.m.): Dad's birthday is next Saturday. Should we take him out for dinner?\nRen (6:14 p.m.): Good idea. He loves that Korean barbecue place on Pine Avenue.\nAiko (6:15 p.m.): It's always full on weekends. I'll call tonight and book a table for four at 7:00.\nRen (6:17 p.m.): Four? Is Grandma coming too?\nAiko (6:18 p.m.): Yes, she's staying with us that week. Could you order the cake? I'll pay for dinner.\nRen (6:20 p.m.): Deal. I'll get one from the bakery near my office.",
+    "questions": [
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "inference",
+      "prompt": "Why does Ren write \"Four?\"",
+      "options": [
+       "He did not know that their grandmother would come.",
+       "He thinks that the restaurant table is too small.",
+       "He wants to invite one of his friends to the dinner.",
+       "He believes that their father prefers a quiet meal."
+      ],
+      "answer": 0,
+      "explanation": "Рен «Four? Is Grandma coming too?» гэж гайхаж асуусан, Айко «Yes» гэж хариулсан. Тэгэхээр эмээ нь ирэхийг тэр мэдээгүй байжээ.",
+      "evidence": "Four? Is Grandma coming too?"
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "detail",
+      "prompt": "What will Ren do for the birthday dinner?",
+      "options": [
+       "Call the restaurant to book a table",
+       "Pay for everyone's meal",
+       "Pick up their grandmother",
+       "Buy a cake from a bakery"
+      ],
+      "answer": 3,
+      "explanation": "Айко бялуу захиалахыг хүсэхэд Рен ажлынхаа ойролцоох талх нарийн боовны газраас авна гэсэн. Ширээ захиалах, оройн хоолны мөнгө төлөх нь Айкогийн үүрэг (A, B буруу).",
+      "evidence": "I'll get one from the bakery near my office."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "flyer",
+    "heading": "Read a flyer.",
+    "text": "MUSIC ON THE GREEN\nFree Summer Concerts at Willow Park\n\nEvery Wednesday in July, 7:00 to 8:30 p.m.\n\nJuly 2: The Brass Lanterns (jazz)\nJuly 9: Sofía Marín Trio (Latin guitar)\nJuly 16: Northwind (folk)\nJuly 23: The City Youth Orchestra\nJuly 30: Big Sky Band (country)\n\nBring a blanket or a folding chair. Food trucks will be parked near the main gate from 6:00 p.m. Pets are welcome on a leash.\n\nIf it rains, the concert will move to the Willow Park Community Hall. The hall has room for only 200 people, so please arrive early.",
+    "questions": [
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "detail",
+      "prompt": "What kind of music will be played on July 16?",
+      "options": [
+       "Jazz",
+       "Folk",
+       "Country",
+       "Latin guitar"
+      ],
+      "answer": 1,
+      "explanation": "Хуудсанд 7-р сарын 16-нд «Northwind (folk)» буюу ардын хөгжим тоглоно гэжээ.",
+      "evidence": "July 16: Northwind (folk)"
+     },
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "inference",
+      "prompt": "What can be inferred about the concerts?",
+      "options": [
+       "Tickets must be bought before each concert.",
+       "Dogs and other pets must be left at home.",
+       "Fewer people can attend when the weather is wet.",
+       "Each concert lasts for about three hours."
+      ],
+      "answer": 2,
+      "explanation": "Бороо орвол тоглолт ердөө 200 хүний багтаамжтай танхимд шилжинэ, тиймээс бороотой үед цөөн хүн үзэж чадна. Тоглолт үнэгүй тул (A), 1.5 цаг үргэлжлэх тул (D) буруу.",
+      "evidence": "The hall has room for only 200 people, so please arrive early."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT mentioned in the flyer?",
+      "options": [
+       "Where visitors can park their cars",
+       "What visitors can bring to sit on",
+       "Where visitors can buy food",
+       "Where the concert goes if it rains"
+      ],
+      "answer": 0,
+      "explanation": "Хуудсанд суух хөнжил, сандал, гол хаалганы дэргэдэх хоолны машин, бороотой үеийн танхимыг дурдсан. Машины зогсоолын тухай огт бичээгүй."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Biology",
+    "title": "Ants That Farm",
+    "paragraphs": [
+     "Leafcutter ants, found in warm parts of the Americas, are often seen marching in long lines, each worker carrying a piece of leaf larger than itself. It would be natural to assume that the ants eat these leaves, but they do not. Instead, they carry the pieces into their underground nests, where they use them to grow food.",
+     "Inside the nest, smaller workers chew the leaf fragments into a soft pulp and spread it in special chambers. On this pulp grows a fungus that the ants tend with great care. The fungus breaks down the tough plant material, which the ants cannot digest themselves, and in return it produces tiny swellings rich in nutrients. These swellings are the colony's main food. When a young queen leaves to start a new colony, she carries a small piece of the fungus in her mouth.",
+     "Like human farmers, the ants must deal with pests. A harmful mold can attack their gardens, so the ants carry bacteria on their bodies that produce chemicals which keep the mold under control. Workers also move waste to separate chambers away from the fungus. Thanks to this careful management, a single colony can grow to millions of ants."
+    ],
+    "questions": [
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "factual",
+      "prompt": "According to the passage, what do leafcutter ants do with the leaves they collect?",
+      "options": [
+       "They eat them as soon as they reach the nest.",
+       "They use them to build the walls of the nest.",
+       "They store them as food for the dry season.",
+       "They use them to grow the fungus they eat."
+      ],
+      "answer": 3,
+      "explanation": "1-р догол мөрөнд шоргоолж навчийг иддэггүй, харин «use them to grow food» гэжээ; 2-р догол мөрөнд тэр хүнс нь навчны зутан дээр ургадаг мөөг гэж тайлбарласан.",
+      "evidence": "they carry the pieces into their underground nests, where they use them to grow food"
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "vocabulary",
+      "prompt": "The word \"fragments\" in the passage is closest in meaning to",
+      "options": [
+       "layers",
+       "pieces",
+       "stems",
+       "seeds"
+      ],
+      "answer": 1,
+      "explanation": "«fragments» нь хэлтэрхий, жижиг хэсэг гэсэн утгатай: ажилчид авчирсан навчны хэсгүүдийг зажилдаг. Хамгийн ойр нь «pieces».",
+      "evidence": "smaller workers chew the leaf fragments into a soft pulp"
+     },
+     {
+      "id": "r33",
+      "number": 33,
+      "kind": "purpose",
+      "prompt": "Why does the author mention that a young queen carries a piece of fungus in her mouth?",
+      "options": [
+       "To show that a new colony needs the fungus from the start",
+       "To explain how a queen feeds the workers in the nest",
+       "To describe how the fungus spreads to other insects",
+       "To suggest that queens collect more leaves than workers"
+      ],
+      "answer": 0,
+      "explanation": "2-р догол мөрөнд мөөг нь колонийн гол хүнс гэсэн. Шинэ колони үүсгэх хатан мөөгний хэсгийг авч явдаг нь шинэ колони эхнээсээ энэ мөөгөнд түшиглэдгийг харуулна.",
+      "evidence": "When a young queen leaves to start a new colony, she carries a small piece of the fungus in her mouth."
+     },
+     {
+      "id": "r34",
+      "number": 34,
+      "kind": "inference",
+      "prompt": "What can be inferred about the bacteria on the ants' bodies?",
+      "options": [
+       "They chew the leaves into a soft pulp.",
+       "They are the colony's main source of food.",
+       "The gardens might suffer from mold without them.",
+       "They are kept in chambers away from the fungus."
+      ],
+      "answer": 2,
+      "explanation": "3-р догол мөрөнд бактери хортой хөгцийг хяналтад байлгах бодис ялгаруулдаг гэжээ, тэгэхээр бактери байхгүй бол хөгц цэцэрлэгийг гэмтээж болно. Тусдаа камерт хадгалдаг нь бактери биш, хаягдал (D буруу).",
+      "evidence": "the ants carry bacteria on their bodies that produce chemicals which keep the mold under control"
+     },
+     {
+      "id": "r35",
+      "number": 35,
+      "kind": "negative_factual",
+      "prompt": "Which of the following is NOT mentioned as a task performed by leafcutter ants?",
+      "options": [
+       "Chewing leaves into pulp",
+       "Moving waste to separate chambers",
+       "Carrying leaf pieces to the nest",
+       "Storing seeds for the dry season"
+      ],
+      "answer": 3,
+      "explanation": "Эх бичвэрт навч зөөх (1-р догол мөр), навчийг зажилж зутан болгох (2-р), хаягдлыг тусдаа камерт зөөх (3-р) ажлыг дурдсан. Үр хадгалах тухай огт байхгүй."
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "words",
+    "subject": "Physics",
+    "segments": [
+     "A rainbow is an arc of colors that appears in the sky when sunlight shines through drops of rain. Each ",
+     {
+      "q": "l1"
+     },
+     " acts ",
+     {
+      "q": "l2"
+     },
+     " a ",
+     {
+      "q": "l3"
+     },
+     " prism ",
+     {
+      "q": "l4"
+     },
+     " splits ",
+     {
+      "q": "l5"
+     },
+     " light ",
+     {
+      "q": "l6"
+     },
+     " different colors. Red light ",
+     {
+      "q": "l7"
+     },
+     " the ",
+     {
+      "q": "l8"
+     },
+     " and ",
+     {
+      "q": "l9"
+     },
+     " light ",
+     {
+      "q": "l10"
+     },
+     " the most, so the colors spread out in order. To see a rainbow, you must stand with the Sun behind you and the rain in front of you."
+    ],
+    "questions": [
+     {
+      "id": "l1",
+      "number": 36,
+      "prefix": "dr",
+      "missing": 2,
+      "answer": "drop",
+      "explanation": "drop — дусал. Эхний өгүүлбэрийн «drops of rain»; «Each» гэсний дараа ганц тоо."
+     },
+     {
+      "id": "l2",
+      "number": 37,
+      "prefix": "li",
+      "missing": 2,
+      "answer": "like",
+      "explanation": "like — шиг, адил. «acts like a small prism» = жижиг призм шиг үйлчилнэ."
+     },
+     {
+      "id": "l3",
+      "number": 38,
+      "prefix": "sm",
+      "missing": 3,
+      "answer": "small",
+      "explanation": "small — жижиг. «a small prism» = жижигхэн призм; бороон дусал жижиг."
+     },
+     {
+      "id": "l4",
+      "number": 39,
+      "prefix": "a",
+      "missing": 2,
+      "answer": "and",
+      "explanation": "and — ба, тэгээд. «acts like ... and splits» гэж хоёр үйл үгийг холбоно."
+     },
+     {
+      "id": "l5",
+      "number": 40,
+      "prefix": "wh",
+      "missing": 3,
+      "answer": "white",
+      "explanation": "white — цагаан. «white light» = цагаан гэрэл, нарны гэрэл."
+     },
+     {
+      "id": "l6",
+      "number": 41,
+      "prefix": "in",
+      "missing": 2,
+      "answer": "into",
+      "explanation": "into — болгон, руу. «splits ... into different colors» = өөр өөр өнгө болгон хуваана."
+     },
+     {
+      "id": "l7",
+      "number": 42,
+      "prefix": "be",
+      "missing": 3,
+      "answer": "bends",
+      "explanation": "bends — хазайдаг, хугардаг. Улаан гэрэл хамгийн бага хугардаг; ганц тооны эзэн тул -s."
+     },
+     {
+      "id": "l8",
+      "number": 43,
+      "prefix": "le",
+      "missing": 3,
+      "answer": "least",
+      "explanation": "least — хамгийн бага. «the least ... the most» = хамгийн бага ... хамгийн их."
+     },
+     {
+      "id": "l9",
+      "number": 44,
+      "prefix": "vio",
+      "missing": 3,
+      "answer": "violet",
+      "explanation": "violet — ягаан, нил ягаан. Солонгын нөгөө захын өнгө, улаанаас эсрэг."
+     },
+     {
+      "id": "l10",
+      "number": 45,
+      "prefix": "be",
+      "missing": 3,
+      "answer": "bends",
+      "explanation": "bends — хугардаг. «violet light bends the most» = ягаан гэрэл хамгийн их хугардаг."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "receipt",
+    "heading": "Read a receipt.",
+    "text": "BRANDT'S HARDWARE\n480 Oak Valley Road\nApril 19, 11:42 a.m.\n\nPaint roller set: $14.99\nPainter's tape (2 @ $4.50): $9.00\nWall paint, 1 gallon: $32.00\nPrice match (wall paint): -$4.00\nSubtotal: $51.99\nTax: $3.64\nTOTAL: $55.63\nPaid by: Cash\n\nPRICE MATCH: We will match any lower price from another local store. Show us the other store's ad at the register. Price matches cannot be made after you have paid.",
+    "questions": [
+     {
+      "id": "l11",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "Why was $4.00 taken off the price?",
+      "options": [
+       "The paint was on sale that day.",
+       "Another store had a lower price.",
+       "The customer chose to pay in cash.",
+       "The customer bought two rolls of tape."
+      ],
+      "answer": 1,
+      "explanation": "Баримтад ханын будгийн үнэ «Price match» гэж $4 хасагдсан, доор нь өөр дэлгүүрийн хямд үнийг харуулбал тэр үнээр өгдөг гэжээ.",
+      "evidence": "We will match any lower price from another local store."
+     },
+     {
+      "id": "l12",
+      "number": 47,
+      "kind": "inference",
+      "prompt": "What can be inferred about the customer?",
+      "options": [
+       "The customer got a lower price on the roller set.",
+       "The customer used a price from an online store.",
+       "The customer did not need to show anything.",
+       "The customer asked for it before paying."
+      ],
+      "answer": 3,
+      "explanation": "Баримтад «Price matches cannot be made after you have paid» гэжээ; үнэ тааруулалт хийгдсэн тул худалдан авагч төлөхөөсөө өмнө хүссэн байна. Хямдрал будаг дээр хийгдсэн (A буруу).",
+      "evidence": "Price matches cannot be made after you have paid."
+     }
+    ]
+   },
+   {
+    "type": "daily",
+    "format": "review",
+    "heading": "Read a review.",
+    "text": "Spoke & Gear Bike Repair\nReview by Marcus L. Rating: 4 out of 5\n\nMy bike's back wheel was bent after I hit a hole in the road, so I took it to Spoke & Gear on Tuesday. The mechanic, Yuki, looked at it right away and told me the price before starting: $45 for a new wheel and $20 for labor. She said it would be ready on Thursday, and it was.\n\nThe bike rides perfectly now, and Yuki even fixed my noisy brakes for free. The only problem is that the shop is very small, and I had to wait outside for 20 minutes when I picked up my bike. Still, I will definitely come back.",
+    "questions": [
+     {
+      "id": "l13",
+      "number": 48,
+      "kind": "detail",
+      "prompt": "Why did Marcus take his bike to the shop?",
+      "options": [
+       "One of its wheels was damaged.",
+       "Its brakes had stopped working.",
+       "It needed a regular checkup.",
+       "Its chain kept coming off."
+      ],
+      "answer": 0,
+      "explanation": "Сэтгэгдлийн эхэнд замын нүхэнд орсны дараа арын дугуй нь «bent» буюу муруйсан тул засварт өгсөн гэжээ. Тоормос зүгээр л чимээ гаргадаг байсан (B буруу).",
+      "evidence": "My bike's back wheel was bent after I hit a hole in the road"
+     },
+     {
+      "id": "l14",
+      "number": 49,
+      "kind": "detail",
+      "prompt": "How much did Marcus pay in total for the repair?",
+      "options": [
+       "$20",
+       "$45",
+       "$65",
+       "$85"
+      ],
+      "answer": 2,
+      "explanation": "Шинэ дугуй $45, ажлын хөлс $20, нийт $65. Тоормосыг «for free» засаж өгсөн тул нэмэлт төлбөргүй.",
+      "evidence": "$45 for a new wheel and $20 for labor"
+     },
+     {
+      "id": "l15",
+      "number": 50,
+      "kind": "negative",
+      "prompt": "Which of the following is NOT something Marcus says about the shop?",
+      "options": [
+       "The mechanic told him the price in advance.",
+       "Its prices were lower than at other shops.",
+       "The repair was finished on the promised day.",
+       "There was not much room inside the shop."
+      ],
+      "answer": 1,
+      "explanation": "Маркус үнийг урьдчилан хэлсэн, амласан өдөр (Пүрэв) бэлэн болсон, газар нь жижиг гэж бичсэн. Бусад засварын газраас хямд эсэхийг огт дурдаагүй."
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "words",
+    "subject": "Linguistics",
+    "segments": [
+     "Linguistic relativity is the idea that the language a person speaks influences how that person thinks and perceives the world. The ",
+     {
+      "q": "u1"
+     },
+     " version, ",
+     {
+      "q": "u2"
+     },
+     " that ",
+     {
+      "q": "u3"
+     },
+     " fully ",
+     {
+      "q": "u4"
+     },
+     " thought, ",
+     {
+      "q": "u5"
+     },
+     " now ",
+     {
+      "q": "u6"
+     },
+     " rejected. ",
+     {
+      "q": "u7"
+     },
+     ", experiments ",
+     {
+      "q": "u8"
+     },
+     " milder ",
+     {
+      "q": "u9"
+     },
+     ": speakers ",
+     {
+      "q": "u10"
+     },
+     " languages that use compass directions instead of left and right are unusually good at knowing which way they face. Such findings suggest that language may not limit thought but can make certain distinctions habitual."
+    ],
+    "questions": [
+     {
+      "id": "u1",
+      "number": 36,
+      "prefix": "ext",
+      "missing": 4,
+      "answer": "extreme",
+      "explanation": "extreme — туйлын, хэт. «The extreme version» = онолын хамгийн хатуу хувилбар; «milder» гэсэнтэй эсрэг."
+     },
+     {
+      "id": "u2",
+      "number": 37,
+      "prefix": "clai",
+      "missing": 4,
+      "answer": "claiming",
+      "explanation": "claiming — гэж үздэг, батладаг. «claiming that ...» = ...гэж батлах."
+     },
+     {
+      "id": "u3",
+      "number": 38,
+      "prefix": "lang",
+      "missing": 4,
+      "answer": "language",
+      "explanation": "language — хэл. Догол мөрийн гол сэдэв: хэл сэтгэлгээг бүрэн тодорхойлдог гэсэн туйлын үзэл."
+     },
+     {
+      "id": "u4",
+      "number": 39,
+      "prefix": "deter",
+      "missing": 5,
+      "answer": "determines",
+      "explanation": "determines — тодорхойлдог. «fully determines thought» = сэтгэлгээг бүрэн тодорхойлдог."
+     },
+     {
+      "id": "u5",
+      "number": 40,
+      "prefix": "i",
+      "missing": 1,
+      "answer": "is",
+      "explanation": "is — «is now largely rejected» буюу одоо үндсэндээ үгүйсгэгддэг; үйлдэгдэх хэвийн туслах үйл үг."
+     },
+     {
+      "id": "u6",
+      "number": 41,
+      "prefix": "lar",
+      "missing": 4,
+      "answer": "largely",
+      "explanation": "largely — ихэвчлэн, үндсэндээ. «largely rejected» = үндсэндээ үгүйсгэгдсэн."
+     },
+     {
+      "id": "u7",
+      "number": 42,
+      "prefix": "How",
+      "missing": 4,
+      "answer": "However",
+      "explanation": "However — гэсэн хэдий ч. Өмнөх өгүүлбэрийн эсрэг санааг оруулна."
+     },
+     {
+      "id": "u8",
+      "number": 43,
+      "prefix": "sug",
+      "missing": 4,
+      "answer": "suggest",
+      "explanation": "suggest — илтгэдэг, харуулдаг. «experiments suggest» = туршилтууд ...-г илтгэнэ."
+     },
+     {
+      "id": "u9",
+      "number": 44,
+      "prefix": "eff",
+      "missing": 4,
+      "answer": "effects",
+      "explanation": "effects — нөлөө. «milder effects» = илүү сул нөлөө."
+     },
+     {
+      "id": "u10",
+      "number": 45,
+      "prefix": "o",
+      "missing": 1,
+      "answer": "of",
+      "explanation": "of — «speakers of languages» = ...хэлээр ярьдаг хүмүүс."
+     }
+    ]
+   },
+   {
+    "type": "academic",
+    "subject": "Anthropology",
+    "title": "From Wolf to Dog",
+    "paragraphs": [
+     "Dogs were almost certainly the first animals that humans domesticated, and they were tamed long before anyone planted crops or herded sheep. Genetic studies show that dogs descend from an ancient population of wolves, and a dog buried alongside two people in Germany indicates that the partnership was well established at least fourteen thousand years ago. Exactly where and how it began, however, remains a matter of debate.",
+     "One long-standing view holds that hunters captured wolf pups and raised them deliberately. A competing theory suggests that wolves largely domesticated themselves. According to this account, the boldest and least fearful wolves began scavenging near human camps, where leftover food gave them an advantage. Over many generations, natural selection favored animals that tolerated people, and the population gradually became tamer without anyone intending it.",
+     "Support for the second idea comes partly from a long-running experiment in Russia, begun in the late 1950s, in which foxes were bred only for their friendliness toward humans. Within a few decades, the tame foxes had developed floppy ears, curled tails, and spotted coats, traits that no one had selected directly. The results suggest that choosing for tameness alone can trigger a whole package of changes, which may explain why many domestic animals share similar features."
+    ],
+    "questions": [
+     {
+      "id": "u11",
+      "number": 46,
+      "kind": "main_idea",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+       "Different explanations of how dogs came to live with humans",
+       "The genetic differences between dogs and the wolves alive today",
+       "The methods used to date ancient animal burials",
+       "How scientists in Russia bred foxes to be pets"
+      ],
+      "answer": 0,
+      "explanation": "Эх бичвэр нохойг хэзээ гаршуулсныг дурдаад, анчид чонын бэлтрэг өсгөсөн гэх ба чоно өөрөө гаршсан гэх хоёр онолыг харьцуулдаг. Үнэгний туршилт бол хоёр дахь онолыг дэмжих нотолгоо (D) төдий."
+     },
+     {
+      "id": "u12",
+      "number": 47,
+      "kind": "vocabulary",
+      "prompt": "The word \"trigger\" in the passage is closest in meaning to",
+      "options": [
+       "prevent",
+       "hide",
+       "set off",
+       "slow down"
+      ],
+      "answer": 2,
+      "explanation": "«trigger» нь өдөөх, эхлүүлэх гэсэн утгатай: зөвхөн номхныг сонгох нь олон өөрчлөлтийг өдөөдөг. Хамгийн ойр нь «set off».",
+      "evidence": "choosing for tameness alone can trigger a whole package of changes"
+     },
+     {
+      "id": "u13",
+      "number": 48,
+      "kind": "factual",
+      "prompt": "According to the second theory, what gave the boldest wolves an advantage?",
+      "options": [
+       "Hunters fed them by hand.",
+       "People protected them from other predators.",
+       "They learned to hunt together with humans.",
+       "They could eat food left behind by people."
+      ],
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд зоригтой чононууд хүний хуарангийн ойролцоо хоол хайж, «leftover food gave them an advantage» буюу үлдсэн хоол давуу тал өгсөн гэжээ. Энэ онолоор хүн санаатай тэжээгээгүй (A буруу).",
+      "evidence": "the boldest and least fearful wolves began scavenging near human camps, where leftover food gave them an advantage"
+     },
+     {
+      "id": "u14",
+      "number": 49,
+      "kind": "purpose",
+      "prompt": "Why does the author describe the experiment with foxes?",
+      "options": [
+       "To show that foxes were domesticated before dogs",
+       "To offer evidence for the theory of self-domestication",
+       "To explain how ancient hunters raised wolf pups",
+       "To argue that foxes are easier to train than dogs"
+      ],
+      "answer": 1,
+      "explanation": "3-р догол мөр «Support for the second idea» гэж эхэлдэг: зөвхөн номхныг сонгоход л олон өөрчлөлт гарсан нь чоно өөрөө гаршсан гэх онолыг дэмжих нотолгоо болно.",
+      "evidence": "Support for the second idea comes partly from a long-running experiment in Russia"
+     },
+     {
+      "id": "u15",
+      "number": 50,
+      "kind": "inference",
+      "prompt": "What can be inferred about the floppy ears and curled tails of the tame foxes?",
+      "options": [
+       "They appeared as a side effect of breeding for tameness.",
+       "The researchers chose foxes with these traits on purpose.",
+       "They made the foxes less willing to approach humans.",
+       "They were already common among foxes in the wild."
+      ],
+      "answer": 0,
+      "explanation": "3-р догол мөрөнд эдгээр шинжийг «no one had selected directly» гэжээ; судлаачид зөвхөн номхныг сонгосон тул эдгээр нь дагалдан гарсан үр дагавар. Санаатай сонгосон (B) нь эсрэгээрээ.",
+      "evidence": "traits that no one had selected directly"
+     }
+    ]
+   }
+  ]
+ }
+}

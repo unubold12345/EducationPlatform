@@ -14,6 +14,8 @@ export function inWorkspace(pathname: string) {
   if (pathname.startsWith("/labs/reading/") || pathname.startsWith("/labs/listening/")) return true;
   // TOEFL labs, JLPT/HSK/TOPIK writing and one skill of a mock opened from a lab (Workshop, 2026-11-19).
   if (pathname === "/labs/toefl-listening" || pathname === "/labs/toefl-reading" || pathname === "/labs/toefl-writing" || pathname === "/labs/toefl-speaking" || pathname.startsWith("/labs/writing/") || pathname.startsWith("/labs/mock/")) return true;
+  // The TOEFL Reading Lab's full tests (2026-11-30): /labs/toefl-reading/01 … 10.
+  if (pathname.startsWith("/labs/toefl-reading/")) return true;
   // ЭЕШ subjects (Workshop → ЭЕШ, 2026-11-20).
   if (pathname.startsWith("/labs/eesh/")) return true;
   // SAT workshops (Workshop → SAT, 2026-11-20): /labs/sat-rw, -math, -grammar, -expression, -desmos, -pace, -score.

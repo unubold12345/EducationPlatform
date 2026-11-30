@@ -79,10 +79,10 @@
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | often | 37 | through | 38 | migration | 39 | conquest | 40 | bring |
-| 41 | groups | 42 | contact | 43 | numbers | 44 | use | 45 | for |
+| 41 | groups | 42 | contact | 43 | numerals | 44 | use | 45 | for |
 | 46 | D | 47 | A | 48 | C | 49 | B | 50 | B |
 
-**36-45 (Anthropology).** Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It often occurs through trade, migration, and conquest, which bring different groups into contact. The numbers we use today, for example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.
+**36-45 (Anthropology).** Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It often occurs through trade, migration, and conquest, which bring different groups into contact. The numerals we use today, for example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.
 
 **46. D** (main idea) Paragraphs 1 and 2 present biomimicry and two successes; paragraph 3 begins 'Biomimicry is not a shortcut, however' and gives its limits.
 

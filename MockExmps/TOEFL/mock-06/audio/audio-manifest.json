@@ -1,7 +1,7 @@
 {
   "form": 6,
   "id": "toefl-ibt-06",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 145.48,
+      "speechSeconds": 146.02,
       "pauseSeconds": 340,
-      "totalSeconds": 485.48,
+      "totalSeconds": 486.02,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.156
+      "ratioToBlueprint": 1.157
     },
     "upper": {
       "recordings": 7,
@@ -1483,24 +1483,25 @@
           "voice": "bf_emma"
         }
       },
-      "seconds": 26.147,
-      "pcmSeconds": 26.147,
+      "seconds": 26.68,
+      "pcmSeconds": 26.68,
       "pauseAfterSeconds": 50,
-      "bytes": 209954,
-      "sha256": "1420cf4e521a5ef8ec5b3c4396648630a16dacb24e52e01fe59d530274e0a224",
-      "sourceSha256": "de1c8b6136a36c0c8ea1c1a31f70f9420024cd3b34d2c9f48279256e3d389a8a",
-      "fingerprint": "f21d2acab55fc93c3051d0df1b03ad63476dc30f0b5eb3a1e5e25173ee66814a",
-      "revision": 2,
-      "gain": 0.9363,
+      "bytes": 214178,
+      "sha256": "c7154c35bd8a7a99cd6cf6fc37e52719e417f1f969a049fb8013ba23b205df32",
+      "sourceSha256": "fb9bc0f9e6aeb84b3d546ebdd644dac99568dee82f67e8f90b5977435ad0f187",
+      "fingerprint": "e6195ea9c0b0fe253486c4e6325693b2e3e487fcb565b317e37644dcdae58058",
+      "revision": 3,
+      "gain": 0.9392,
       "segments": [
         {
           "speaker": null,
           "code": "F-UK",
           "voice": "bf_emma",
           "start": 0.3,
-          "seconds": 25.247,
-          "text": "OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen now. The bus will leave again at one thirty, so you have just over an hour. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
+          "seconds": 25.78,
+          "text": "OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen now. The bus will leave again at one thirty, so you have an hour and fifteen minutes. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
           "phonemeFixes": [
+            "teen number keeps its stress on -teen",
             "teen number keeps its stress on -teen"
           ]
         }

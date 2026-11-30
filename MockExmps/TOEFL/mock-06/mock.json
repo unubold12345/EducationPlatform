@@ -136,9 +136,9 @@
           {
             "q": "What should Mr. Karimi do if he is not free on Wednesday afternoon?",
             "options": [
-              "Send an email suggesting two other dates",
-              "Come to the garden center on Monday instead",
-              "Wait for Ms. Solberg to contact him again",
+              "Send an email with two other dates",
+              "Visit the garden center on Monday",
+              "Wait for Ms. Solberg to call again",
               "Telephone Ms. Solberg by Monday"
             ],
             "answer": "D",
@@ -149,10 +149,10 @@
           {
             "q": "Which of the following is NOT mentioned in the email?",
             "options": [
-              "How long the interview will last",
-              "Where visitors can leave their cars",
+              "How long the interview will be",
+              "Where visitors may leave a car",
               "What Mr. Karimi should wear",
-              "Where the interview will take place"
+              "Which room the interview is in"
             ],
             "answer": "C",
             "kind": "negative",
@@ -382,7 +382,7 @@
         "type": "daily_life",
         "format": "webpage",
         "heading": "Read a web page.",
-        "text": "STONEBRIDGE COMMUNITY CENTER\nEvening Language Classes - Fall Term\n\nLearn a new language with friendly teachers! Classes meet once a week for ten weeks, starting the week of September 14.\n\nSpanish for Beginners: Mondays, 6:00-7:30 p.m.\nFrench for Beginners: Tuesdays, 6:00-7:30 p.m.\nJapanese for Beginners: Wednesdays, 7:00-8:30 p.m.\nSpanish Conversation (Level 2): Thursdays, 6:00-7:30 p.m.\n\nCost: $80 per class. The price includes the textbook. Students and people over 65 pay $60.\n\nEach class has room for 12 people. Sign up online or at the front desk by September 7. Not sure about your level? Come to our free open evening on September 2 at 6:00 p.m. and talk to the teachers.",
+        "text": "STONEBRIDGE COMMUNITY CENTER\nEvening Language Classes - Fall Term\n\nLearn a new language with friendly teachers! Classes meet once a week for ten weeks, starting the week of September 14.\n\nSpanish for Beginners: Mondays, 6:00-7:30 p.m.\nFrench for Beginners: Tuesdays, 6:00-7:30 p.m.\nJapanese for Beginners: Wednesdays, 7:00-8:30 p.m.\nSpanish Conversation (Level 2): Thursdays, 6:00-7:30 p.m.\n\nCost: $80 for each ten-week class. The price includes the textbook. Students and people over 65 pay $60.\n\nEach class has room for 12 people. Sign up online or at the front desk by September 7. Not sure about your level? Come to our free open evening on September 2 at 6:00 p.m. and talk to the teachers.",
         "questions": [
           {
             "q": "Which class finishes latest in the evening?",
@@ -430,8 +430,8 @@
       {
         "type": "complete_words",
         "subject": "Anthropology",
-        "text": "Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It of[ten] occurs thr[ough] trade, migr[ation], and conq[uest], which br[ing] different gro[ups] into con[tact]. The num[bers] we u[se] today, f[or] example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.",
-        "gapped": "Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It **(36)** `of _ _ _` occurs **(37)** `thr _ _ _ _` trade, **(38)** `migr _ _ _ _ _`, and **(39)** `conq _ _ _ _`, which **(40)** `br _ _ _` different **(41)** `gro _ _ _` into **(42)** `con _ _ _ _`. The **(43)** `num _ _ _ _` we **(44)** `u _ _` today, **(45)** `f _ _` example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.",
+        "text": "Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It of[ten] occurs thr[ough] trade, migr[ation], and conq[uest], which br[ing] different gro[ups] into con[tact]. The nume[rals] we u[se] today, f[or] example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.",
+        "gapped": "Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It **(36)** `of _ _ _` occurs **(37)** `thr _ _ _ _` trade, **(38)** `migr _ _ _ _ _`, and **(39)** `conq _ _ _ _`, which **(40)** `br _ _ _` different **(41)** `gro _ _ _` into **(42)** `con _ _ _ _`. The **(43)** `nume _ _ _ _` we **(44)** `u _ _` today, **(45)** `f _ _` example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.",
         "answers": [
           "often",
           "through",
@@ -440,11 +440,11 @@
           "bring",
           "groups",
           "contact",
-          "numbers",
+          "numerals",
           "use",
           "for"
         ],
-        "full": "Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It often occurs through trade, migration, and conquest, which bring different groups into contact. The numbers we use today, for example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.",
+        "full": "Cultural diffusion is the process by which ideas, customs, and technologies spread from one society to another. It often occurs through trade, migration, and conquest, which bring different groups into contact. The numerals we use today, for example, were developed in India and reached Europe through the Arab world. Societies rarely copy what they borrow exactly; instead, they adapt new ideas to fit their own needs and traditions.",
         "numbers": [
           36,
           45
@@ -464,8 +464,8 @@
             "q": "What is the passage mainly about?",
             "options": [
               "The history of a popular type of fastener",
-              "Why natural materials are stronger than artificial ones",
-              "How evolution produces new species of plants and animals",
+              "Why natural materials are stronger than man-made ones",
+              "How evolution produces new plant and animal species",
               "The promise and limits of copying nature in engineering"
             ],
             "answer": "D",
@@ -537,7 +537,7 @@
         "prompt": "Where should I leave these lab reports?",
         "options": [
           "I left at about four o'clock.",
-          "They report to the dean.",
+          "They report directly to the dean of science.",
           "Just put them on the desk by the door.",
           "Yes, you really should."
         ],
@@ -551,8 +551,8 @@
         "prompt": "Could you keep an eye on my bag while I get a coffee?",
         "options": [
           "Sure, I'm not going anywhere.",
-          "My eyes are fine, thanks.",
-          "No, I bought it last year.",
+          "My eyes are fine, thanks for asking.",
+          "No, I bought it in town last year.",
           "It's a brown leather one."
         ],
         "answer": "A",
@@ -564,8 +564,8 @@
         "voice": "F-AU",
         "prompt": "I can't believe it's already the end of term.",
         "options": [
-          "No, I don't believe him either.",
-          "The bus terminal is over there.",
+          "No, I don't believe what he said either.",
+          "The bus terminal is just over there.",
           "Please wait until the end.",
           "I know. The weeks have flown by."
         ],
@@ -578,7 +578,7 @@
         "voice": "M-UK",
         "prompt": "Do you want me to print a copy for you as well?",
         "options": [
-          "The printer is on the left.",
+          "The printer is on the left, by the window.",
           "That'd be great, if it's no trouble.",
           "Yes, I feel very well today.",
           "No, I don't drink coffee."
@@ -594,8 +594,8 @@
         "options": [
           "I doubt she has time before Friday.",
           "About twenty minutes ago.",
-          "It's about the French Revolution.",
-          "I asked for a glass of water."
+          "It's about the French Revolution, I think.",
+          "I asked the waiter for a glass of water."
         ],
         "answer": "A",
         "why": "'How about ...?' is a suggestion. A responds to it indirectly, with a reason it may not work.",
@@ -620,10 +620,10 @@
         "voice": "F-UK",
         "prompt": "Didn't you say the seminar was canceled?",
         "options": [
-          "Yes, I can sell it to you.",
+          "Yes, I can sell it to you for ten dollars.",
           "That was last week's, not today's.",
           "No, I didn't see him there.",
-          "Yes, I'd like to say a few words."
+          "Yes, I'd like to say a few words first."
         ],
         "answer": "B",
         "why": "B corrects the misunderstanding: a different seminar was canceled.",
@@ -690,10 +690,10 @@
         "voice": "M-AU",
         "prompt": "I'm afraid I've bitten off more than I can chew with this project.",
         "options": [
-          "You should eat more slowly.",
+          "You should eat more slowly and chew well.",
           "I'm not afraid of dogs.",
           "Could you share the work with someone?",
-          "The cafeteria closes at eight."
+          "The cafeteria closes at eight on weekdays."
         ],
         "answer": "C",
         "why": "'To bite off more than you can chew' is to take on too much. C offers a way to reduce the load; A takes the idiom literally.",
@@ -993,9 +993,9 @@
           {
             "q": "Why are students asked to book a time online?",
             "options": [
-              "So that enough sandwiches can be ordered",
-              "So that their student cards can be checked",
-              "So that the visit takes only ten minutes",
+              "So that enough sandwiches are ordered",
+              "So that their student cards are checked",
+              "So that the visit is only ten minutes",
               "So that they will not have to wait"
             ],
             "answer": "D",
@@ -1121,10 +1121,10 @@
           {
             "q": "Why does the professor mention wax?",
             "options": [
-              "To describe a substance that never freezes",
+              "To describe a substance that never freezes in cold weather",
               "To show how most substances behave when they are solid",
               "To explain what water molecules are made of",
-              "To give an example of a solid that floats"
+              "To give an example of a solid that floats on its own liquid"
             ],
             "answer": "B",
             "kind": "function",
@@ -1135,8 +1135,8 @@
             "q": "According to the professor, what happens to water molecules when water freezes?",
             "options": [
               "They join in a fixed pattern with space between them.",
-              "They move faster and slide past each other.",
-              "They crowd more closely together than before.",
+              "They move much faster and slide easily past each other.",
+              "They crowd more closely together than they did as a liquid.",
               "They break apart into smaller pieces."
             ],
             "answer": "A",
@@ -1194,10 +1194,10 @@
         "voice": "M-AU",
         "prompt": "How old is your little brother?",
         "options": [
-          "He's seven.",
-          "He's my brother.",
-          "He's at school.",
-          "He's very tall."
+          "He's seven years old.",
+          "He's my younger brother.",
+          "He's at school with me.",
+          "He's very tall and thin."
         ],
         "answer": "A",
         "why": "'How old' needs an age.",
@@ -1209,7 +1209,7 @@
         "prompt": "Do you want to play football after class?",
         "options": [
           "I'm in class 3B.",
-          "Yes, I watched it on TV.",
+          "Yes, I watched it on TV last night.",
           "Sorry, I have a piano lesson.",
           "He plays very well."
         ],
@@ -1239,7 +1239,7 @@
           "At half past seven.",
           "At the cinema.",
           "For two hours.",
-          "With my friends."
+          "With my two best friends."
         ],
         "answer": "A",
         "why": "'When' needs a time. B answers where and C how long.",
@@ -1318,8 +1318,8 @@
             "q": "What will the speakers do next?",
             "options": [
               "Walk in the same direction together",
-              "Look at a map of the campus",
-              "Study chemistry in the library",
+              "Look for the lab on a map of the campus",
+              "Study for a chemistry test in the library",
               "Wait for the man's teacher"
             ],
             "answer": "A",
@@ -1333,7 +1333,7 @@
         "type": "announcement",
         "setting": "Listen to an announcement on a tour bus.",
         "voice": "F-UK",
-        "script": "OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen now. The bus will leave again at one thirty, so you have just over an hour. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
+        "script": "OK, everyone, we are going to stop here in the village of Pendlow for lunch. It is twelve fifteen now. The bus will leave again at one thirty, so you have an hour and fifteen minutes. There is a small restaurant across the street and a bakery next to the post office. Please take your money and your phone with you, but you can leave your bags and coats on the bus. I will lock the doors. Please be back on time, because we have a long drive to the lake this afternoon.",
         "questions": [
           {
             "q": "What time will the bus leave the village?",
@@ -1351,7 +1351,7 @@
           {
             "q": "What can the passengers leave on the bus?",
             "options": [
-              "Their phones",
+              "Their mobile phone",
               "Their coats and bags",
               "Their money",
               "Their lunch"
@@ -1466,10 +1466,10 @@
         "voice": "F-US",
         "prompt": "I'm in two minds about applying for the exchange program.",
         "options": [
-          "The exchange rate is good today.",
+          "The exchange rate is good now.",
           "I applied two coats of paint.",
           "Yes, great minds think alike.",
-          "What's holding you back?"
+          "So what's holding you back?"
         ],
         "answer": "D",
         "why": "'In two minds' means undecided, so the natural reply asks what the doubt is.",
@@ -1585,9 +1585,9 @@
             "q": "What is the talk mainly about?",
             "options": [
               "Why some products gain value as more people use them",
-              "How the telephone was invented and sold",
+              "How the telephone was invented and sold around the world",
               "Why new companies should charge low prices",
-              "How governments control very large firms"
+              "How governments control firms that have become very large"
             ],
             "answer": "A",
             "kind": "main_idea",
@@ -1623,10 +1623,10 @@
           {
             "q": "What does the professor imply about a market that is dominated by one giant firm?",
             "options": [
-              "The firm must have broken competition laws.",
+              "The firm must have broken competition laws to grow.",
               "Its product may not be the best one available.",
               "It will soon be replaced by a newer rival.",
-              "It probably offers its service free of charge."
+              "It probably offers its basic service free of charge."
             ],
             "answer": "B",
             "kind": "inference",

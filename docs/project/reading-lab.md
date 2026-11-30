@@ -2,6 +2,10 @@
 
 Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
 
+### Offline IELTS Academic Reading pack
+
+The [offline pack](../../MockExmps/IELTS/academic-reading-pack/README.md) contains ten stand-alone 60-minute Academic Reading papers, each with three original passages and 40 questions. The candidate PDF includes an answer sheet for each paper. The separate key PDF gives paragraph-based explanations. The pack is for local use. IELTS teacher review and difficulty calibration are pending.
+
 ### IELTS Reading Lab (2026-11-09)
 
 - The owner asked for a Reading lab in the Workshop with five example practices and credit-paid practices made from the student's own
@@ -11,17 +15,17 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   (40 questions each; the free half mock too), and the TOEFL tab's `/labs/toefl-reading` lists the nine TOEFL mocks' reading. A card
   opens the mock's practice mode narrowed to reading (`/labs/mock/reading/<slug>`); a locked one links to its briefing. See
   [product-surface](./product-surface.md).
-- Samples (`samples.ts`, `sample-sections/`): five original IELTS Academic Reading tests, each with three passages, 2,150–2,750
+- Samples (`samples.ts`, `sample-sections/`; since 2026-11-30 ten more after them, see "Ten Academic Reading tests"): five original IELTS Academic Reading tests, each with three passages, 2,150–2,750
   words and 40 continuously numbered questions. The original topics (urban heat, the takhi, sleep and memory, the spread of paper
   and bird navigation) are the first passages. Question types include matching headings, information and features, True/False/Not Given,
   multiple choice, sentence completion and summary completion. Every answer has a Mongolian explanation and, except NOT GIVEN,
   an exact quote from its passage. The tests stay open during a timed mock and use no AI. Guests are graded in the browser and
   signed-in students are graded against the server's sample key. [IELTS Academic Reading format](https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading/).
 - Access: the Workspace requires sign-in. The first sample (`FREE_READING_SAMPLES`, Band 5.5–6.5) is open to free accounts. The
-  other four need a plan that opens the IELTS Workshop. The page sends only the samples the student may open (with their key, as
+  others (four, fourteen since 2026-11-30) need a plan that opens the IELTS Workshop. The page sends only the samples the student may open (with their key, as
   before) and the rest as cards (`lockedSample`: title, topic, level, summary, types, counts; dashed, linking to the plans
   or sign-in). The client no longer imports `samples.ts`. `PATCH …/samples/[id]` refuses a locked sample with 403
-  (`requireExamWorkshop`), for the website and the mobile app; `GET /api/mobile/reading-lab` (the mobile agent's area) still lists all five.
+  (`requireExamWorkshop`), for the website and the mobile app; `GET /api/mobile/reading-lab` (the mobile agent's area) still lists all of them.
 - Runner: passage buttons show each sample's question range. All three passages share one optional 60-minute practice timer, and
   single-passage practices use 20 minutes. The split screen puts lettered paragraphs beside the questions, with separate views
   on phones. After checking, the runner shows a score, explanations and numbered evidence within each passage. A saved short
@@ -83,6 +87,54 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   since before this change. Practices already saved keep their order. Checked offline on that saved practice
   (CBBBBBB became e.g. BADCABD, same correct options; T/F/NG and gaps unchanged); no new AI call.
 
+### Ten Academic Reading tests (2026-11-30)
+
+- Owner request: Codex's offline pack (`MockExmps/IELTS/academic-reading-pack/`, two PDFs, untracked in the main checkout and
+  not changed) is now samples 6–15, `academic-01`…`academic-10` (`academic-tests.ts`, data in `academic-tests/NN.json`, generated
+  once from the PDFs; edit the JSON directly). Each has three passages (2,155–2,235 words), 13/13/14 questions and a "Band 7+"
+  card; all need an IELTS Workshop plan, like samples 2–5, and save progress like any sample (`ReadingSampleState`).
+- New optional group fields in `contracts.ts`, shared by runner, grading and PDF:
+  - `claims`: the writer's views, YES / NO / NOT GIVEN (`YNNG`, `statementLabels`); the key is still 0–2.
+  - `pick`: Choose TWO. A match group whose questions share one prompt. `gradeReading` marks each key letter once, in any
+    order; a letter chosen twice counts once. The runner shows checkboxes (`PickItem`, the rest disabled once two are chosen;
+    `answerAll` writes both ids in one change); the PDF prints "38–39." with ☐ boxes.
+  - `task`: names Matching sentence endings and the Table, Flow-chart, Diagram label and Short-answer tasks. Short answers are
+    plain questions with no gap.
+  - `figure`: an image above the group. The only one is `public/reading-lab/prototype-strip.svg` (test 10, Q22–26), drawn here,
+    with alt text.
+  - Word limits are ONE, TWO or THREE words, as each group's `limit` says.
+- Review (Claude Code, Opus 5.5): a key-free Sonnet solve agreed with 397/400 keys. Fixed in the site copy only (the PDFs keep
+  the old text):
+  - two prompts: 06 Q13, and 05 Q5, which overstated "only";
+  - accepted variants for 08 Q5, 07 Q9 and 03 Q7 ("platform", "counter", "mats");
+  - paper 02's "Rival landing crews";
+  - US spellings in 08 and 10.
+  The choice key was the longest option in 38/63 questions. After 26 distractor sets were rewritten it is 15/63, and no key is
+  more than 15% longer than the next option.
+- Mongolian explanations for all 400 questions were drafted by two Sonnet subagents. A script checked that every quote is exact
+  and comes from the keyed paragraph for information and headings questions, that gap quotes hold the answer, and that NOT GIVEN
+  has no quote. No native-speaker or teacher review yet.
+- Codex's five samples (2026-11-27 expansion) were re-solved key-free: 199/200, and the one miss (urban-heat Q6 FALSE) stands.
+  Their choice keys were the longest option in 35/59 questions (9/10 in takhi). Owner request, same day: 53 wrong options in 31
+  questions were rewritten, 23 to move the key's length rank and 8 to break exact ties. Keys, explanations and quotes are unchanged.
+  The key is now longest in 13/59, and in each test no length rank holds more than a quarter of the keys, rounded up (best
+  "always pick the n-th longest": 4/13). A key-free Sonnet solve of the 31 agreed with every key, 30 at high confidence.
+  `tests/reading-lab.test.mjs` now fails if any of the fifteen tests has the key strictly longest in more than a third of its
+  choice questions, or in more than 30% overall.
+- IELTS re-check (owner 2026-12-01, "check again ... until there are nothing to fix"): three keys still stood more than 15%
+  apart in length from every wrong option (sleep-memory Q1 and Q2, academic-09 Q3); two wrong options were reworded in each
+  sleep-memory question and the academic-09 key now reads "It was possible for a room to be divided.". Single-answer keys
+  were D in four of eight in academic-07 (none B) and A, A, A at the end of academic-10; two academic-07 keys and one
+  academic-10 key moved to B by swapping two options (the tests are new, so no saved answer indexes change), and one
+  academic-07 wrong option ("may never be made reliable") that a solver found partly defensible was replaced. A key-free
+  Sonnet solve of the six matched every key. Harper over all fifteen tests and an a/an check before every gap found nothing.
+- Mobile: `GET /api/mobile/reading-lab` lists all fifteen. The app does not read `claims` or `pick`, so YES/NO groups would show
+  TRUE/FALSE labels and Choose TWO would show as two questions. This is the mobile agent's area and was not changed.
+- Checks: `tests/reading-lab.test.mjs` has the ten's rules, Choose TWO grading and YES/NO labels. Hand-run Playwright on this
+  worktree's dev 3007 at 1280 and 390 px:
+  - a free account sees 1 open and 14 locked cards, and `PATCH` of `academic-10` returns 403;
+  - an IELTS Basic account: diagram, YES/NO, the two-box limit, picks kept after a reload, check, feedback, evidence and PDF.
+
 ### TOEFL own practices (2026-11-24)
 
 - Owner request: "add reading from files for TOEFL reading". `/labs/toefl-reading` renders the same `ReadingLab` with
@@ -122,6 +174,56 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   six explanations say «… догол мөрөнд». The model's keys leaned on B again (A2 B4 C3 D1); after spreading A2 B2 C3 D3.
   Left as is: two "inferred" questions are answered by a direct statement, and the Mongolian stays clumsy in places
   ("old rags" as «хуучин өрөм»). No teacher has reviewed the output.
+
+### TOEFL full Reading tests (2026-11-30)
+
+- Owner request: "make 10 real full toefl reading test for toefl reading lab, check the tests after you are done. check until
+  there are no fixes or problems." `/labs/toefl-reading` now starts with «Бүтэн Reading тестүүд»: ten complete TOEFL iBT
+  Reading sections in the January 2026 format, then the nine mocks' reading and the student's own practices as before
+  (`tests` slot in `ReadingLab`; the mock cards keep `data-mock`, the test cards use `data-toefl-test`).
+- Blueprint (as the mocks): Module 1 routing, 20 minutes, 35 questions (Complete the Words ×2, Read in Daily Life ×4 with
+  2/3/2/3 questions, one academic passage with 5); Module 2 Upper from 21 correct answers, else Lower, 9 minutes, 15 questions
+  (Lower: Complete the Words + two daily texts; Upper: Complete the Words + a harder passage). New content only: no topic,
+  text or situation of the nine mocks or of another test (`build.py` cross-checks word overlap and the Complete the Words
+  subjects). Each choice item has a Mongolian explanation; most quote their evidence from the text.
+- Source: `MockExmps/TOEFL-Reading/_source/testNN.py` (constructors in `parts.py`, brief in `AUTHORING.md`); `build.py`
+  validates (blueprint, one-word gaps, Mongolian notes naming the word, key spread 18–33% per letter, the key never the
+  longest or shortest option in more than 36% of items, at least five daily formats, quotes found in the text) and writes
+  `src/modules/reading-lab/toefl-tests/NN.json` (keys included) and the reviewer paper `MockExmps/TOEFL-Reading/test-NN.md`.
+  `--sheets DIR` writes key-free solver sheets and their keys for blind solves.
+- Server: `toefl-tests.ts` (no `server-only`, unit tested) holds the tests, marking and every step of a sitting
+  (`applyTestRequest`: start, save, route, finish, the other Module 2 once as untimed practice, retry; each request carries the
+  attempt count, so a second tab gets 409). Progress is a `ReadingSampleState` row per student and test (`sampleId`
+  `toefl-reading-NN`; no migration), written with an `updatedAt` check and retried. A timed module's answers stop changing
+  20 s after its clock ends, and a late submit is marked from the answers saved in time. The page never sees the Module 1
+  score before Module 2 ends, nor any key before the end (`publicToeflTest`).
+- Access: test 01 is open to every signed-in account; 02–10 need a plan that opens the TOEFL Workshop (`hasExamWorkshop` on
+  the page, `requireExamWorkshop` in `PATCH /api/labs/toefl-reading/tests/[id]`, which also checks origin and session).
+  The tests use no AI and no credits.
+- Runner (`toefl-test-runner.tsx`, client; types only from `toefl-tests.ts`): intro with a clock switch (on by default),
+  one task per page with the mocks' TOEFL letter boxes and split text/questions (`toefl.css`), answers saved 0.6 s after a
+  change, the timer on server time (`now` in every reply), auto-submit when it ends. Results: score out of 50, per module
+  and time, route explained, every item with its explanation, evidence marked in the text by question number, the other
+  Module 2 as practice, retry (best score kept).
+- Tests: `tests/reading-lab-toefl-tests.test.mjs` (blueprint of all ten, no keys in the public test, client imports types
+  only, marking, routing, a whole sitting, the clock rules, request shapes, defensive state reading).
+- Checks (2026-11-30): `build.py` 0 errors, 0 warnings on all ten; a weekday/date checker (every weekday-date pair in a
+  daily text fits one year) and an explanation checker (no explanation calls its key wrong, every gap note names its
+  word), both scratch scripts. Key-free blind solves by Claude Sonnet 5.5: round 1 as tests were finished (455/455 on
+  01-07, 195/195 on 08-10 in round 2), round 2 on all ten after the fixes (648/650; both misses were the solver's own
+  slips), round 3 on the 38 items changed after round 2 (38/38, nothing flagged). Fixes from those notes: the real name
+  Malcolm McLean (02), three weekday/date slips (02, 03, 08), a menu that never said it was a food truck (01), "closed to
+  visitors" for a gallery with a members' preview (06), a weekend show under "Daily shows" (10), gaps that took a second
+  word (05 "so___ rock" → "ha__", 07 "a__ members", 09 "oppo____" → "unl___"), Janis "made the term widely known" (04),
+  "chimpanzees and orangutans" pass the mirror test (05), a weak distractor (03) and three wordings (05, 06). No teacher has reviewed
+  the tests or the Mongolian explanations.
+- Found while checking: TOEFL mock form 04's "Tuesday, June 14" fitted no year near 2026 (fixed to June 16 on
+  2026-12-01); form 08's "Saturday, June 1" fits 2024 and was left. Since 2026-12-01 every sitting also passes the
+  per-sitting length rule (no fixed length guess over 36 %); two distractors were shortened for it (tests 01, 02).
+- Full re-check (2026-12-01): key-free solve 648/650 (solver slips), keyed review of all ten papers. Fixed one
+  overlapping distractor (09 item 28), a missing "a.m." (08), one quote (05) and Mongolian explanations in eight
+  tests (keyboard mistranslated in 10, garbled reasons, passive now "үйлдэгдэх хэв"). Details:
+  `MockExmps/TOEFL-Reading/README.md`.
 
 ### Номын сан (first «Өөрийн ном»): a Pro student's own books (2026-11-23)
 

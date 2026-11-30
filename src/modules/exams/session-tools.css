@@ -27,6 +27,14 @@
 .passage-scale button { min-width: 34px; height: 30px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
 .passage-scale button:disabled { opacity: .4; cursor: default; }
 .exam-passage[data-scaled] p { font-size: 1em; }
+/* Writing Task 1 data tables: narrower side padding so a seven-column table fits the card, and when a table still has to
+   scroll sideways, a hint line and a fade on the side that hides columns. */
+.exam-passage .table-scroll th, .exam-passage .table-scroll td { padding: 12px 10px; }
+.table-scroll-hint { display: block; margin: 22px 0 -14px; font-size: 12.5px; color: var(--muted); }
+.exam-passage .table-scroll[data-more="right"] { mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+.exam-passage .table-scroll[data-more="left"] { mask-image: linear-gradient(to left, #000 calc(100% - 36px), transparent); }
+.exam-passage .table-scroll[data-more="both"] { mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
+.exam-passage .table-scroll[data-more]:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 
 .shortcut-hint { margin: 14px 0 0; font-size: 11.5px; color: var(--muted); }
 .review-domains { display: grid; gap: 10px; margin: 26px 0; padding: 20px 22px; border: 1px solid var(--line); border-radius: 18px; background: color-mix(in srgb, var(--surface) 66%, transparent); }
@@ -44,6 +52,8 @@
   .answer-strike { flex-basis: 30px; }
   .review-domain { grid-template-columns: minmax(0, 1fr) 56px; }
   .review-domain i { grid-column: 1 / -1; grid-row: 2; }
+  .exam-passage .table-scroll table { font-size: 13.5px; }
+  .exam-passage .table-scroll th, .exam-passage .table-scroll td { padding: 10px 6px; }
 }
 
 /* Prompts may put an instruction and its sentence on separate lines. */

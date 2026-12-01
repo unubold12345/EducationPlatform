@@ -2,6 +2,7 @@
   "id": "toefl-ibt-03",
   "format": "TOEFL iBT, January 2026",
   "date": "2026-11-18",
+  "revised": "2026-11-27",
   "minutes": {
     "reading": {
       "router": 20,
@@ -87,29 +88,29 @@
         "text": "THE COPPER KETTLE CAFÉ\nToday's Menu: Thursday\n\nSoup of the day (tomato and basil): $4.50\nGrilled cheese sandwich: $6.00\nChicken wrap with salad: $7.50\nVegetable pasta: $8.00\n\nLUNCH DEAL, 11:30 a.m. to 2:00 p.m.\nAny sandwich or wrap with a cup of soup for $9.00\n\nAll hot drinks are half price after 3:00 p.m.\nSorry, we have no blueberry muffins today.",
         "questions": [
           {
-            "q": "How much will a customer pay for a chicken wrap and a cup of soup at 12:30 p.m.?",
+            "q": "A customer orders a chicken wrap and a cup of soup at 2:30 p.m. How much will the customer pay?",
             "options": [
               "$7.50",
-              "$8.00",
               "$9.00",
+              "$10.50",
               "$12.00"
             ],
-            "answer": "C",
+            "answer": "D",
             "kind": "detail",
-            "why": "At 12:30 the lunch deal applies: 'Any sandwich or wrap with a cup of soup for $9.00'. $12.00 is the two prices added together.",
+            "why": "The lunch deal runs only from '11:30 a.m. to 2:00 p.m.', so at 2:30 the customer pays the two menu prices: $7.50 + $4.50 = $12.00. $9.00 is the deal price; $10.50 is a grilled cheese sandwich with soup.",
             "number": 21
           },
           {
-            "q": "What can be inferred about the café today?",
+            "q": "What can be inferred from the menu board?",
             "options": [
-              "One of its usual items is unavailable today.",
-              "It will stop serving food at 3:00 p.m.",
-              "Every dish on the menu contains cheese.",
-              "Its drinks cost more in the afternoon."
+              "The vegetable pasta can be part of the lunch deal.",
+              "Blueberry muffins are usually sold at the café.",
+              "Hot drinks cost the least during the lunch deal.",
+              "Tomato and basil soup is served there every day."
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "inference",
-            "why": "'Sorry, we have no blueberry muffins today' shows that muffins are normally sold. Drinks are cheaper, not dearer, after 3:00.",
+            "why": "'Sorry, we have no blueberry muffins today' shows that muffins are normally sold. The deal covers 'any sandwich or wrap', not pasta; hot drinks are half price only 'after 3:00 p.m.', so they are cheapest in the late afternoon, not at lunch; 'soup of the day' on 'Today's Menu' means the soup changes.",
             "number": 22
           }
         ]
@@ -118,45 +119,45 @@
         "type": "daily_life",
         "format": "email",
         "heading": "Read an email.",
-        "text": "To: Students in HIST 214\nFrom: Farida Rahimi, History Department Office\nSubject: Change to Dr. Castellano's office hours\n\nDear students,\n\nDr. Castellano will be attending a conference from Tuesday to Thursday next week, so his regular office hours on Wednesday afternoon are canceled for that week only. To make up for this, he will hold extra office hours on Monday, October 13, from 10:00 a.m. to 12:00 p.m. in his usual office, Room 318.\n\nIf you cannot come on Monday, you may book a fifteen-minute video meeting for Friday using the sign-up sheet on the course website. Please do not email Dr. Castellano to arrange a time, since he will have limited internet access while he is away. Regular office hours will start again the following Wednesday.\n\nBest regards,\nFarida Rahimi\nDepartment Assistant",
+        "text": "To: Students in HIST 214\nFrom: Farida Rahimi, History Department Office\nSubject: Change to Dr. Castellano's office hours\n\nDear students,\n\nDr. Castellano will be attending a conference from Tuesday to Thursday next week, so his regular office hours on Wednesday afternoon are canceled for that week only. To make up for this, he will hold extra office hours on Monday of that week, October 12, from 10:00 a.m. to 12:00 p.m. in his usual office, Room 318.\n\nIf you cannot come on Monday, you may book a fifteen-minute video meeting for Friday using the sign-up sheet on the course website. Please do not email Dr. Castellano to arrange a time, since he will have limited internet access while he is away. Regular office hours will start again the following Wednesday.\n\nBest regards,\nFarida Rahimi\nDepartment Assistant",
         "questions": [
           {
             "q": "Why did Ms. Rahimi send the email?",
             "options": [
-              "To invite students to attend a history conference next week",
-              "To explain a one-week change to a professor's office hours",
-              "To announce that a class has been moved to Room 318",
-              "To remind students to register on the course website"
+              "To invite history students to a conference next week",
+              "To announce that a class will now meet in Room 318",
+              "To tell students about a short-term change in office hours",
+              "To ask students to sign up for a regular weekly meeting"
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "purpose",
             "why": "The Wednesday office hours 'are canceled for that week only', and the email gives the replacement times.",
             "number": 23
           },
           {
-            "q": "According to the email, how can students arrange to talk to Dr. Castellano on Friday?",
+            "q": "What should a student who has classes all Monday morning do in order to talk with Dr. Castellano that week?",
             "options": [
-              "By sending him an email",
-              "By calling the department office",
-              "By going to Room 318",
-              "By signing up on the course website"
+              "Send him an email to arrange another time",
+              "Use the course website to book a video meeting",
+              "Go to Room 318 on Wednesday afternoon",
+              "Call Ms. Rahimi at the department office"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "detail",
-            "why": "'You may book a fifteen-minute video meeting for Friday using the sign-up sheet on the course website.' Students are told not to email him.",
+            "why": "The extra office hours are on Monday from 10:00 a.m. to 12:00 p.m. 'If you cannot come on Monday, you may book a fifteen-minute video meeting for Friday using the sign-up sheet on the course website.' Students are told not to email him, and Wednesday is canceled.",
             "number": 24
           },
           {
-            "q": "Which of the following is NOT mentioned in the email?",
+            "q": "During the week of the conference, when can a student meet Dr. Castellano in person?",
             "options": [
-              "The city where the conference will take place",
-              "The room where the extra office hours will be held",
-              "The length of each video meeting offered on Friday",
-              "The reason students should not email Dr. Castellano"
+              "On Monday morning",
+              "On Wednesday afternoon",
+              "On Friday, by appointment",
+              "On Thursday evening"
             ],
             "answer": "A",
-            "kind": "negative",
-            "why": "The email gives the room (318), the meeting length (fifteen minutes) and the reason (limited internet access), but never says where the conference is.",
+            "kind": "inference",
+            "why": "He is at the conference 'from Tuesday to Thursday', the Wednesday hours 'are canceled', and Friday is 'a fifteen-minute video meeting'. That leaves the extra hours 'on Monday of that week... in his usual office'.",
             "number": 25
           }
         ]
@@ -165,32 +166,32 @@
         "type": "daily_life",
         "format": "social_post",
         "heading": "Read a post in a neighborhood group.",
-        "text": "Maple Street Neighbors\nPosted by Tomás R., 40 minutes ago\n\nMISSING CAT: Our cat Pepper got out through an open window last night. He is small and black with one white front paw, and he is wearing a red collar. He is friendly but easily frightened, so please don't run after him. If you see him near Maple Street or Linden Park, call me at 555-0142. Thank you!",
+        "text": "Maple Street Neighbors\nPosted by Tomás R., 40 minutes ago\n\nMISSING CAT: Our cat Pepper got out through an open window last night. He is small and black with one white front paw, and he is wearing a red collar. He is friendly but easily frightened, so please don't run after him. If you see him near Maple Street or Linden Park, call me at 555-0163. Thank you!",
         "questions": [
           {
-            "q": "What does Tomás ask his neighbors to do?",
+            "q": "What does Tomás want a neighbor who sees Pepper to do?",
             "options": [
-              "Keep their windows closed at night",
-              "Take the cat to Linden Park",
-              "Catch the cat as fast as they can",
-              "Phone him if they see the cat nearby"
+              "Bring the cat back to Maple Street",
+              "Leave a window open for the cat",
+              "Phone him and not chase the cat",
+              "Hold the cat by its red collar"
             ],
-            "answer": "D",
+            "answer": "C",
             "kind": "detail",
-            "why": "'If you see him near Maple Street or Linden Park, call me at 555-0142.' He asks people not to run after the cat.",
+            "why": "'Please don't run after him. If you see him near Maple Street or Linden Park, call me.' He does not ask anyone to catch or carry the cat.",
             "number": 26
           },
           {
-            "q": "What can be inferred about Pepper?",
+            "q": "Why does Tomás say that Pepper is easily frightened?",
             "options": [
-              "He has lived outside for many years.",
-              "He might run off if someone chases him.",
-              "He lost his red collar last night.",
-              "He is unfriendly to people he doesn't know."
+              "To warn neighbors that the cat may scratch them",
+              "To explain why people should not chase the cat",
+              "To explain how the cat got out of the window",
+              "To show that the cat does not like people"
             ],
             "answer": "B",
-            "kind": "inference",
-            "why": "He is 'easily frightened, so please don't run after him': chasing him would scare him away.",
+            "kind": "purpose",
+            "why": "'He is friendly but easily frightened, so please don't run after him': the fear is the reason for the request. 'Friendly' rules out a cat that dislikes people.",
             "number": 27
           }
         ]
@@ -202,42 +203,42 @@
         "text": "FOR RENT: BRIGHT ONE-BEDROOM APARTMENT\n48 Alder Lane, second floor\n\n- $850 per month. Water and heating are included; the tenant pays for electricity and internet.\n- Available from August 1. Minimum lease: twelve months.\n- Five-minute walk to the Route 6 bus stop, then fifteen minutes by bus to the university.\n- New refrigerator and stove. Shared washing machines in the basement (coins needed).\n- Small balcony facing the garden.\n- No smoking. Cats are welcome, but sorry, no dogs.\n\nA deposit equal to one month's rent is due when you sign the lease.\n\nViewings: Saturdays, 10:00 a.m. to 1:00 p.m., by appointment only.\nContact Ms. Ilves at 555-0178 or ilves.rentals@aldermail.example.",
         "questions": [
           {
-            "q": "Which cost is included in the monthly rent?",
+            "q": "How much is the deposit that a new tenant must pay?",
             "options": [
-              "Electricity and gas",
-              "Internet and cable TV",
-              "Water and heating",
-              "Use of the washing machines"
+              "$850",
+              "$1,700",
+              "$5,100",
+              "$10,200"
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "detail",
-            "why": "'Water and heating are included; the tenant pays for electricity and internet.' The washing machines need coins.",
+            "why": "The deposit is 'equal to one month's rent', and the rent is '$850 per month'. $10,200 is the rent for the whole twelve-month lease.",
             "number": 28
           },
           {
             "q": "Who would probably NOT be able to rent this apartment?",
             "options": [
-              "A student who needs a home for six months",
-              "A person who owns a cat",
-              "Someone who takes the bus to the university",
-              "A person who wants to move in during August"
+              "A nonsmoker who owns two cats",
+              "A student who will stay for one semester",
+              "A person who travels to campus by bus",
+              "A tenant who can move in only in September"
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "inference",
-            "why": "'Minimum lease: twelve months' rules out a six-month stay. Cats are welcome, a bus stop is nearby, and the apartment is free from August 1.",
+            "why": "'Minimum lease: twelve months' rules out a one-semester stay. Cats are welcome, a bus stop is five minutes away, and 'available from August 1' allows a later move.",
             "number": 29
           },
           {
-            "q": "What must a person do in order to see the apartment?",
+            "q": "Which of the following will a tenant have to pay extra for?",
             "options": [
-              "Pay a deposit of $850",
-              "Visit on a weekday",
-              "Sign a year-long lease",
-              "Arrange a time in advance"
+              "Heating the apartment in winter",
+              "Water used in the kitchen",
+              "Washing clothes in the basement",
+              "Booking a time to see the apartment"
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "Viewings are on Saturdays 'by appointment only'. The deposit is due only when the lease is signed.",
+            "answer": "C",
+            "kind": "inference",
+            "why": "The shared washing machines are marked 'coins needed'. 'Water and heating are included', and nothing says that a viewing costs money.",
             "number": 30
           }
         ]
@@ -255,66 +256,66 @@
           {
             "q": "What is the passage mainly about?",
             "options": [
-              "Methods that teachers use to help students meet their deadlines",
-              "The emotional roots of delaying tasks and ways to reduce the habit",
-              "Reasons that time management skills are declining among students",
-              "The harmful effects of stress and guilt on exam results"
+              "Why poor time management makes students miss deadlines",
+              "How stress and guilt affect the results of exams",
+              "Why enjoyable activities make hard tasks easier",
+              "How feelings drive procrastination and what reduces it"
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "Paragraph 2 explains procrastination as 'a way of managing emotions'; paragraph 3 gives 'practical remedies'.",
+            "why": "Paragraph 2 explains procrastination as 'a way of managing emotions'; paragraph 3 gives 'practical remedies'. Time management is named only as the cause that psychologists now doubt.",
             "number": 31
           },
           {
-            "q": "According to the passage, why do people turn to enjoyable activities instead of a difficult task?",
+            "q": "How does paragraph 3 relate to paragraph 2?",
             "options": [
-              "They have forgotten when the task is due.",
-              "They believe the task is not really important.",
-              "They want quick relief from unpleasant feelings.",
-              "They produce better work when a deadline is close."
+              "It offers solutions that follow from the explanation in paragraph 2.",
+              "It questions the explanation of procrastination given in paragraph 2.",
+              "It describes the study that first led to the view in paragraph 2.",
+              "It adds further causes of the problem described in paragraph 2."
             ],
-            "answer": "C",
-            "kind": "factual",
-            "why": "A difficult task produces 'unpleasant feelings', and turning to something enjoyable 'brings immediate relief'.",
+            "answer": "A",
+            "kind": "paragraph_relationship",
+            "why": "Paragraph 3 opens, 'Understanding this cycle suggests practical remedies': the remedies are drawn from the emotional explanation in paragraph 2.",
             "number": 32
           },
           {
-            "q": "The word \"remedies\" in the passage is closest in meaning to",
+            "q": "The word \"outweighs\" in the passage is closest in meaning to",
             "options": [
-              "solutions",
-              "dangers",
-              "doubts",
-              "experiments"
+              "takes the place of",
+              "matters more than",
+              "depends on",
+              "leads to"
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "vocabulary",
-            "why": "A remedy is a cure or solution; the paragraph goes on to list ways of dealing with the problem.",
+            "why": "To outweigh something is to be greater or more important than it: because the mind values rewards 'that come now', present comfort counts for more than 'a distant deadline'.",
             "number": 33
           },
           {
-            "q": "Which of the following is NOT mentioned as a way to reduce procrastination?",
+            "q": "Why does the author mention a study of students preparing for an exam?",
             "options": [
-              "Breaking a project into smaller parts",
-              "Turning off a phone",
-              "Forgiving oneself for earlier delays",
-              "Promising oneself a reward"
+              "To show that exams are a major cause of anxiety",
+              "To prove that most students put off studying",
+              "To explain how small steps make a task easier",
+              "To support the idea that self-forgiveness helps"
             ],
             "answer": "D",
-            "kind": "negative_factual",
-            "why": "Paragraph 3 mentions small steps, switching off a phone and self-forgiveness. Rewards appear only in paragraph 2, as part of the cause.",
+            "kind": "purpose",
+            "why": "The study follows 'Surprisingly, being kind to oneself also seems to help': students who forgave themselves 'procrastinated less before the next' exam.",
             "number": 34
           },
           {
-            "q": "What can be inferred about students who criticize themselves severely for procrastinating?",
+            "q": "What does the author imply about the belief that procrastinators are simply lazy?",
             "options": [
-              "They usually begin their work earlier the next time.",
-              "They are likely to go on delaying their work.",
-              "They forget deadlines more often than other students.",
-              "They feel less anxious when exams come."
+              "It is supported by the study of students.",
+              "It explains why self-criticism is useful.",
+              "It misses the part that emotions play.",
+              "It applies only to people with poor time management."
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "inference",
-            "why": "'Harsh self-criticism... tends to increase the negative feelings that led to the delay in the first place', so the delay is likely to continue.",
+            "why": "Procrastination 'is often blamed on laziness or poor time management, but... the real cause lies elsewhere': it is 'mainly a way of managing emotions'.",
             "number": 35
           }
         ]
@@ -351,29 +352,29 @@
         "text": "BRIGHTWAY HOME STORE\n212 Harbor Road\nMarch 14, 2:35 p.m.\n\nDesk lamp: $18.00\nBath towels (2): $12.00\nCoffee mug: $5.00\nTOTAL: $35.00\nPaid by card\n\nRETURNS: Bring this receipt within 30 days to get your money back. Without a receipt, we can only give store credit. Sale items cannot be returned.\n\nThank you for shopping with us!",
         "questions": [
           {
-            "q": "What did the customer buy two of?",
+            "q": "What does the receipt say about sale items?",
             "options": [
-              "Small desk lamps",
-              "Bath towels",
-              "Mugs",
-              "Store credit cards"
+              "They cost less if you pay by card.",
+              "They can be returned within 30 days.",
+              "They cannot be taken back.",
+              "They can be exchanged for store credit."
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "detail",
-            "why": "The receipt shows 'Bath towels (2)'. There is one lamp and one mug.",
+            "why": "'Sale items cannot be returned.' The 30 days and the store credit are for other items.",
             "number": 46
           },
           {
-            "q": "What happens if a customer returns an item without the receipt?",
+            "q": "A customer wants to get money back for the desk lamp. What must the customer do?",
             "options": [
-              "The customer gets the money back.",
-              "The customer must pay a fee.",
-              "The store will refuse the item.",
-              "The customer receives store credit."
+              "Return the lamp in the first week",
+              "Ask for store credit at the desk",
+              "Pay for the lamp with the same card",
+              "Bring the receipt within 30 days"
             ],
             "answer": "D",
             "kind": "detail",
-            "why": "'Without a receipt, we can only give store credit.' Money is returned only with the receipt.",
+            "why": "'Bring this receipt within 30 days to get your money back.' Without a receipt the store gives only store credit.",
             "number": 47
           }
         ]
@@ -382,30 +383,30 @@
         "type": "daily_life",
         "format": "memo",
         "heading": "Read a memo.",
-        "text": "MEMO\n\nTo: All employees\nFrom: Grace Mbeki, Office Manager\nDate: May 5\nSubject: New parking rules\n\nStarting Monday, May 12, the parking lot behind our building will have new rules.\n\n1. Every car must show a parking card in the front window. You can pick up your card at the front desk this week. It is free.\n2. The six spaces near the back door are for visitors only. Please do not park there.\n3. The lot will be locked at 8:00 p.m. every evening. If you plan to work late, park on Mill Street instead.\n\nCars without a card may be removed, and the owner will have to pay $60 to get the car back.\n\nThank you for your help.",
+        "text": "MEMO\n\nTo: All employees\nFrom: Grace Mbeki, Office Manager\nDate: May 5\nSubject: New parking rules\n\nStarting Monday, May 11, the parking lot behind our building will have new rules.\n\n1. Every car must show a parking card in the front window. You can pick up your card at the front desk this week. It is free.\n2. The six spaces near the back door are for visitors only. Please do not park there.\n3. The lot will be locked at 8:00 p.m. every evening. If you plan to work late, park on Mill Street instead.\n\nCars without a card may be removed, and the owner will have to pay $60 to get the car back.\n\nThank you for your help.",
         "questions": [
           {
             "q": "What should employees who drive to work do this week?",
             "options": [
-              "Get a parking card from the front desk",
-              "Pay a fee for a parking space",
-              "Start parking their cars on Mill Street instead",
-              "Tell the manager when they plan to work late"
+              "Pay $60 for a parking card",
+              "Move their cars to Mill Street",
+              "Show their cards at the back door",
+              "Get a parking card at the front desk"
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "detail",
-            "why": "'You can pick up your card at the front desk this week. It is free.'",
+            "why": "'You can pick up your card at the front desk this week. It is free.' The $60 is for getting a removed car back.",
             "number": 48
           },
           {
-            "q": "Who may use the spaces near the back door?",
+            "q": "Who may park in the spaces near the back door?",
             "options": [
-              "Employees who work late",
-              "The office manager",
-              "People visiting the company",
-              "Employees with a parking card"
+              "People who come to visit the company",
+              "Employees who plan to work late",
+              "Drivers who do not have a card yet",
+              "The office manager and her staff"
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "detail",
             "why": "'The six spaces near the back door are for visitors only.'",
             "number": 49
@@ -413,12 +414,12 @@
           {
             "q": "Why might an employee park on Mill Street?",
             "options": [
-              "The parking lot is full of visitors' cars.",
+              "The lot is for visitors only after May 11.",
+              "The employee has not picked up a card.",
               "The employee will leave after 8:00 p.m.",
-              "The employee has lost a parking card.",
-              "Parking on that street costs less."
+              "Parking on Mill Street is free this week."
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "inference",
             "why": "The lot is locked at 8:00 p.m.: 'If you plan to work late, park on Mill Street instead.'",
             "number": 50
@@ -461,68 +462,68 @@
         ],
         "questions": [
           {
-            "q": "What is the passage mainly about?",
+            "q": "Which statement best expresses the main idea of the passage?",
             "options": [
-              "How certain trees manage to survive long periods of drought",
-              "Why trees in tropical regions grow faster than those elsewhere",
-              "How the rings in wood supply information about the past",
-              "Which methods archaeologists use to preserve very old timber"
+              "Tree rings are a valuable but imperfect record of past conditions.",
+              "Tree rings have replaced older ways of dating wooden structures.",
+              "Tree rings are of more use to archaeologists than to climate scientists.",
+              "Tree rings can be read only in trees that have already been cut down."
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "main_idea",
-            "why": "The passage explains how rings form, what they record ('far more than age') and the limits of the method.",
+            "why": "The rings 'record far more than age' (paragraphs 1 and 2), yet 'the method is not without shortcomings' (paragraph 3). The passage compares neither older methods nor the two groups of researchers, and it speaks of the pattern 'in a living tree'.",
             "number": 46
           },
           {
-            "q": "According to the passage, what makes it possible to extend the tree-ring record beyond the life of a living tree?",
+            "q": "Why can the ring pattern of a living tree be matched with that of a centuries-old beam?",
             "options": [
-              "Patterns in older wood overlap with those in living trees.",
-              "Tropical trees live much longer than trees in other regions.",
-              "The dark bands in very old wood are easier to count.",
-              "Historic buildings contain written records of past weather."
+              "Old beams were usually cut from trees that are still alive today.",
+              "Wood goes on adding thin rings for a few years after it is cut.",
+              "Trees in one region lay down a similar pattern of good and bad years.",
+              "Builders in the past chose timber that had unusually wide rings."
             ],
-            "answer": "A",
-            "kind": "factual",
-            "why": "'By matching the pattern in a living tree with the overlapping pattern in older wood... researchers can extend the record back thousands of years.'",
+            "answer": "C",
+            "kind": "inference",
+            "why": "'Trees throughout a region therefore share a similar sequence of wide and narrow rings', so the years in which an old tree and a younger one were both alive show the same 'overlapping pattern'.",
             "number": 47
           },
           {
-            "q": "The word \"ambiguous\" in the passage is closest in meaning to",
+            "q": "The word \"shortcomings\" in the passage is closest in meaning to",
             "options": [
-              "rare",
-              "split",
-              "misplaced",
-              "unclear"
+              "exceptions",
+              "flaws",
+              "rivals",
+              "refinements"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "vocabulary",
-            "why": "Something ambiguous can be understood in more than one way; a narrow ring may have several causes.",
+            "why": "A shortcoming is a fault or flaw. The paragraph lists what the method cannot do: it fails with many tropical trees, and a narrow ring does not show its own cause.",
             "number": 48
           },
           {
-            "q": "What can be inferred about a tree that shows one very narrow ring?",
+            "q": "A researcher finds one unusually narrow ring in a sample taken from a single tree. Based on the passage, what should the researcher conclude?",
             "options": [
-              "It was growing in a tropical region.",
-              "It alone cannot show what caused the ring.",
-              "It was cut down during that year.",
-              "It must have lived through a severe drought."
+              "The tree grew in a region that has no distinct seasons.",
+              "The region went through a severe drought in that year.",
+              "More trees must be studied to find the cause.",
+              "The tree was attacked by insects rather than short of water."
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "inference",
-            "why": "A narrow ring may mean a dry year, insects or shade, so scientists 'avoid drawing conclusions from a single tree'.",
+            "why": "A narrow ring 'is ambiguous': drought, insects or shade can each cause it. 'For this reason, scientists avoid drawing conclusions from a single tree and compare samples from many trees instead.'",
             "number": 49
           },
           {
-            "q": "Why does the author mention beams from historic buildings?",
+            "q": "Why does the author mention tropical trees?",
             "options": [
-              "To show that old buildings were stronger than modern ones",
-              "To explain why narrow rings are common in old wood",
-              "To give an example of older wood that researchers use",
-              "To argue that historic buildings deserve better protection"
+              "To point out that the method cannot be used everywhere",
+              "To show where the longest ring records have been found",
+              "To explain why some rings are much darker than others",
+              "To give an example of rings that mislead researchers"
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "purpose",
-            "why": "The beams follow 'such as': they are an example of the 'older wood' whose pattern is matched with living trees.",
+            "why": "The sentence follows 'The method is not without shortcomings': trees that 'grow throughout the year, form no clear annual rings', so there is nothing to count or match. They do not mislead; they give no record.",
             "number": 50
           }
         ]
@@ -536,13 +537,13 @@
         "voice": "M-US",
         "prompt": "Where did you park your bike this morning?",
         "options": [
-          "About ten minutes ago, I think.",
+          "At about eight, before class.",
+          "It's the blue one with a basket.",
           "I usually walk in the park.",
-          "Behind the science lab.",
-          "It's a blue one."
+          "By the science lab, as usual."
         ],
-        "answer": "C",
-        "why": "'Where' needs a place. B only repeats the word 'park'; A answers 'when'.",
+        "answer": "D",
+        "why": "'Where' needs a place. 'At about eight' answers 'when', 'the blue one' answers 'which', and the third reply only repeats the word 'park'.",
         "number": 1
       },
       {
@@ -550,13 +551,13 @@
         "voice": "F-UK",
         "prompt": "Have you handed in your history essay yet?",
         "options": [
-          "Not yet. It's almost done.",
-          "Yes, he handed it to me yesterday.",
-          "It's about trade in ancient Egypt.",
-          "By hand, with a pen."
+          "It's on trade in ancient Egypt.",
+          "He teaches history on Mondays.",
+          "I'm still fixing the last page.",
+          "By hand, with a blue pen."
         ],
-        "answer": "A",
-        "why": "A answers the yes/no question and adds how far the essay is. C answers 'what about'.",
+        "answer": "C",
+        "why": "The key answers indirectly: the essay is not finished, so it has not been handed in. 'It's on trade' answers 'what is it about', and 'He teaches history' is about another person.",
         "number": 2
       },
       {
@@ -564,13 +565,13 @@
         "voice": "M-AU",
         "prompt": "Would you mind keeping your voice down in here?",
         "options": [
-          "It's down the hall by the elevator.",
-          "I've kept all of my old notes.",
-          "No, I've never heard her sing.",
-          "Sorry. I didn't realize I was so loud."
+          "Of course. I'll speak up a bit.",
+          "No, I don't mind the noise.",
+          "Sorry. I didn't realize I was so loud.",
+          "It's down the hall on the left."
         ],
-        "answer": "D",
-        "why": "A request to speak quietly is met with an apology. A and B reuse 'down' and 'keep'.",
+        "answer": "C",
+        "why": "A request to speak quietly is met with an apology. 'I'll speak up' promises the opposite, and 'I don't mind the noise' answers as if the speaker had asked whether noise was a problem.",
         "number": 3
       },
       {
@@ -578,13 +579,13 @@
         "voice": "F-US",
         "prompt": "How often does the shuttle to the train station run?",
         "options": [
-          "About half an hour by road.",
-          "Every twenty minutes, I think.",
-          "By bus, most of the time.",
+          "Three or four times an hour.",
+          "It takes about half an hour.",
+          "It leaves from the main gate.",
           "I ran there this morning."
         ],
-        "answer": "B",
-        "why": "'How often' asks for frequency. A gives a travel time, and C says how the speaker usually travels, not how often the shuttle runs.",
+        "answer": "A",
+        "why": "'How often' asks for frequency. 'It takes about half an hour' answers 'how long' and 'from the main gate' answers 'where'.",
         "number": 4
       },
       {
@@ -592,13 +593,13 @@
         "voice": "M-UK",
         "prompt": "I think I left my umbrella in the lecture hall.",
         "options": [
-          "Let's go back and look for it.",
-          "Yes, the lecture was really long.",
-          "I'd rather sit on the left.",
-          "It hasn't rained much this month."
+          "Thanks. I wondered where it was.",
+          "No, the lecture is in the other hall.",
+          "The hall may still be open. Let's check.",
+          "I'd rather sit on the left."
         ],
-        "answer": "A",
-        "why": "The helpful reaction to a forgotten item is to offer to go back for it.",
+        "answer": "C",
+        "why": "The helpful reaction to a forgotten item is to offer to go back for it. 'Thanks. I wondered where it was' is what the owner would say when someone else found it.",
         "number": 5
       },
       {
@@ -606,13 +607,13 @@
         "voice": "F-AU",
         "prompt": "What did you think of the guest speaker?",
         "options": [
-          "I think she's speaking at two.",
-          "About two hundred guests.",
+          "I think she's on at four o'clock.",
+          "Yes, I thought of her as well.",
           "Honestly, I expected a bit more.",
-          "Yes, I thought about it."
+          "About two hundred guests, I heard."
         ],
         "answer": "C",
-        "why": "The question asks for an opinion. C gives one indirectly: the speaker was disappointing.",
+        "why": "The question asks for an opinion. The key gives one indirectly: the speaker was disappointing. 'She's on at four' answers 'when', and 'Yes' cannot answer a 'what' question.",
         "number": 6
       },
       {
@@ -620,13 +621,13 @@
         "voice": "M-US",
         "prompt": "Would you like me to save you a seat at the front?",
         "options": [
-          "I saved the file on my laptop.",
-          "Please do. I might be a little late.",
-          "The front door is always locked.",
-          "No, I haven't seen it anywhere."
+          "Sure, I'll keep one free for you.",
+          "No, this seat isn't taken.",
+          "I saved it all on my laptop.",
+          "Please do. I may be a bit late."
         ],
-        "answer": "B",
-        "why": "An offer is accepted with 'Please do'. A takes 'save' in its computer sense.",
+        "answer": "D",
+        "why": "An offer is accepted with 'Please do'. 'I'll keep one free for you' turns the offer around, and 'this seat isn't taken' answers a different question.",
         "number": 7
       },
       {
@@ -634,13 +635,13 @@
         "voice": "F-UK",
         "prompt": "Isn't the chemistry lab closed on Fridays?",
         "options": [
-          "Yes, I closed the window.",
-          "I'd like some fries, please.",
-          "It's close to the library.",
-          "Only in the afternoon, I think."
+          "Only in the afternoon, I think.",
+          "Yes, it's close to the library.",
+          "No, the lab report is due Friday.",
+          "Yes, I take chemistry on Fridays."
         ],
-        "answer": "D",
-        "why": "D corrects the speaker's belief: the lab is closed for only part of the day.",
+        "answer": "A",
+        "why": "The key corrects the speaker's belief: the lab is closed for only part of the day. The replies about the lab report and the chemistry class say nothing about whether the lab is open.",
         "number": 8
       },
       {
@@ -648,13 +649,13 @@
         "voice": "M-AU",
         "prompt": "Do you know who's teaching the drawing class next term?",
         "options": [
-          "I heard it's Mr. Banerjee again.",
+          "It's on Tuesdays in the art studio.",
+          "Yes, I've known her for years.",
           "She's drawing a picture of the lake.",
-          "Next term starts in January.",
-          "I've been teaching for two years."
+          "Mr. Banerjee again, from what I hear."
         ],
-        "answer": "A",
-        "why": "'Who' needs a person. Only A names the teacher.",
+        "answer": "D",
+        "why": "'Do you know who...' asks for a person. 'On Tuesdays in the art studio' answers 'when' and 'where'; 'I've known her for years' answers 'Do you know her?'",
         "number": 9
       },
       {
@@ -662,13 +663,13 @@
         "voice": "F-US",
         "prompt": "This coffee machine just took my money and gave me nothing.",
         "options": [
-          "I'll take mine with milk, thanks.",
-          "It's two dollars a cup.",
-          "No, I gave it back to you.",
-          "Tell the front desk about it."
+          "Thanks, but I've just had one.",
+          "It's two dollars a cup, I think.",
+          "The front desk can refund you.",
+          "No, I gave it back to you."
         ],
-        "answer": "D",
-        "why": "The speaker is complaining about a broken machine; D suggests what to do about it.",
+        "answer": "C",
+        "why": "The speaker is complaining about a broken machine; the key says how to get the money back. 'Thanks, but I've just had one' would answer an offer of coffee, and the price was not asked.",
         "number": 10
       },
       {
@@ -676,13 +677,13 @@
         "voice": "M-UK",
         "prompt": "How come you weren't at practice yesterday?",
         "options": [
-          "I usually come here by bus.",
-          "It was held at the gym at six.",
-          "I had a dentist appointment.",
-          "Yes, I try to practice every day."
+          "My shift at work ran late.",
+          "By bus, the same as always.",
+          "It was in the gym at six.",
+          "Yes, I practice every day."
         ],
-        "answer": "C",
-        "why": "'How come' means 'why'. Only C gives a reason.",
+        "answer": "A",
+        "why": "'How come' means 'why'. Only the key gives a reason. 'By bus' takes 'how come' literally, and 'in the gym at six' answers 'where' and 'when'.",
         "number": 11
       },
       {
@@ -690,13 +691,13 @@
         "voice": "F-AU",
         "prompt": "Should I bring anything to the study session tonight?",
         "options": [
-          "It's in room twelve tonight.",
           "Just your notes from last week.",
-          "Yes, I brought it back.",
-          "The session lasted two whole hours."
+          "It's in room twelve at seven.",
+          "Yes, I brought it back yesterday.",
+          "Sure, I'll bring you a copy."
         ],
-        "answer": "B",
-        "why": "B says what to bring. A answers 'where' and C is in the wrong tense.",
+        "answer": "A",
+        "why": "The key says what to bring. 'Room twelve at seven' answers 'where' and 'when', and 'I'll bring you a copy' answers a request, not a question about what the speaker should bring.",
         "number": 12
       },
       {
@@ -744,27 +745,27 @@
           {
             "q": "What is the problem with the man's poster?",
             "options": [
-              "It has not been printed yet.",
-              "It was printed in the wrong size.",
-              "The colors are different from his file.",
-              "It was given to another student."
+              "The file he sent could not be opened.",
+              "It was printed too late for his talk.",
+              "It was handed to another student.",
+              "It came out smaller than he ordered."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "detail",
             "why": "'It was printed in the small size, not the large one you ordered.'",
             "number": 13
           },
           {
-            "q": "What will the man probably do next?",
+            "q": "What can be inferred about the new poster?",
             "options": [
-              "Wait at the print center",
-              "Pay for a second poster",
-              "Give his presentation",
-              "Attend one of his classes"
+              "It will cost the man half the usual price.",
+              "It will be made on the smaller printer.",
+              "It will be ready well before his presentation.",
+              "It will be taken to the man's classroom."
             ],
-            "answer": "D",
-            "kind": "prediction",
-            "why": "'I've got a class now. I'll come back at noon.' The presentation is not until two o'clock.",
+            "answer": "C",
+            "kind": "inference",
+            "why": "Printing 'takes about forty minutes', he will 'come back at noon', and the presentation is 'at two o'clock'. He pays nothing ('It was our mistake'), and the poster waits 'at this desk'.",
             "number": 14
           }
         ]
@@ -812,29 +813,29 @@
         ],
         "questions": [
           {
-            "q": "Why do the speakers decide not to make chicken curry?",
+            "q": "Why does the woman give up her first idea for the dinner?",
             "options": [
-              "It takes too long to cook.",
-              "They made it for the last dinner.",
-              "Some of the guests do not eat meat.",
-              "Chicken costs too much this week."
+              "The man does not like her chicken curry.",
+              "Their pot is too small to make a curry in.",
+              "People have eaten her curry too often.",
+              "Two of the guests do not eat meat."
             ],
-            "answer": "C",
+            "answer": "D",
             "kind": "detail",
-            "why": "'Jonas and Mei don't eat meat, remember?' The woman then suggests a vegetable curry.",
+            "why": "'Jonas and Mei don't eat meat, remember?' She then suggests a vegetable curry. The pot comes up later, and people 'always like' her curry.",
             "number": 15
           },
           {
-            "q": "What will the man do tonight?",
+            "q": "What will the man do for the dinner?",
             "options": [
-              "Ask to borrow a large pot",
-              "Buy vegetables at the market",
-              "Cook rice for eight people",
-              "Invite his neighbor to the dinner"
+              "Make the curry and buy the chickpeas",
+              "Shop for vegetables tomorrow morning",
+              "Ask Jonas and Mei to bring a big pot",
+              "Cook the rice and borrow a large pot"
             ],
-            "answer": "A",
-            "kind": "prediction",
-            "why": "'My neighbor has a huge one. I'll ask her tonight.' The woman, not the man, will shop for vegetables.",
+            "answer": "D",
+            "kind": "inference",
+            "why": "'I could make rice to go with it' and 'My neighbor has a huge one. I'll ask her tonight.' The woman makes the curry and shops for the vegetables.",
             "number": 16
           }
         ]
@@ -882,29 +883,29 @@
         ],
         "questions": [
           {
-            "q": "Why can the professor not add the woman to the seminar right away?",
+            "q": "What does the professor mean when he says he \"can't simply add a chair\"?",
             "options": [
-              "She has not taken the required courses.",
-              "She missed the registration deadline.",
-              "The seminar is for first-year students.",
-              "The classroom has a limited number of seats."
+              "The room cannot hold any more students.",
+              "He is not allowed to change the waiting list.",
+              "He would rather keep the group small.",
+              "The seminar is moving to a smaller room."
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'The room only seats fifteen, so I can't simply add a chair.'",
+            "answer": "A",
+            "kind": "function",
+            "why": "'The room only seats fifteen, so I can't simply add a chair': the limit is the size of the room, not his wishes or a rule about the list.",
             "number": 17
           },
           {
-            "q": "What does the professor imply about the woman's chances?",
+            "q": "Why is the woman likely to get a seat if one opens up?",
             "options": [
-              "She is certain to get a place on Monday.",
-              "Her final-year status will work in her favor.",
-              "She ought to wait and take the seminar next year.",
-              "She would do better in another seminar."
+              "She was the first to join the waiting list.",
+              "She has taken the professor's classes before.",
+              "She asked the professor before anyone else.",
+              "She is close to finishing her degree."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "inference",
-            "why": "She needs the seminar 'to graduate in the spring', and he says 'final-year students come first'. A place is possible, not certain.",
+            "why": "She needs the seminar 'to graduate in the spring', and the professor says 'final-year students come first'. Nothing is said about her place on the list.",
             "number": 18
           }
         ]
@@ -952,29 +953,29 @@
         ],
         "questions": [
           {
-            "q": "Why is the woman returning the shoes?",
+            "q": "According to the man, what makes it possible for the woman to return the shoes?",
             "options": [
-              "They do not fit comfortably.",
-              "They are the wrong color.",
-              "She found them cheaper elsewhere.",
-              "They were damaged when she bought them."
+              "She has not worn them outdoors.",
+              "She is willing to try a larger pair.",
+              "She agreed to wait three to five days.",
+              "One of the shoes has a fault in it."
             ],
             "answer": "A",
-            "kind": "detail",
-            "why": "'They're a little tight... my toes hurt.'",
+            "kind": "inference",
+            "why": "'That's no problem, as long as you haven't worn them outside', and she wore them only 'around the house'. Nothing is faulty: the shoes are only 'a little tight'. 'Three to five days' is how long the refund takes.",
             "number": 19
           },
           {
-            "q": "What does the woman decide to do?",
+            "q": "Why does the woman turn down the larger size?",
             "options": [
-              "Exchange the shoes for a slightly larger pair",
-              "Keep the shoes and wear them at home",
-              "Take a refund instead of another pair",
-              "Come back with her receipt later"
+              "The store has it only in another color.",
+              "She thinks a half size will not help.",
+              "She wants to see what other stores have.",
+              "She needs her money back within three days."
             ],
             "answer": "C",
             "kind": "detail",
-            "why": "Offered a bigger size, she says, 'I'd rather just get my money back.'",
+            "why": "'I'd rather just get my money back. I want to look around some other stores first.' The larger pair is 'in the same color'.",
             "number": 20
           }
         ]
@@ -986,29 +987,29 @@
         "script": "Good morning, everyone, and welcome to the Harrowgate Museum of Natural History. My name's Callum, and I'll be your guide for the next hour. Before we go in, just a few rules. You're welcome to take photos, but please switch off your flash, because bright light can damage some of the older objects. Food and drinks have to stay in your bags. And please keep together as a group, since some of the rooms are quite narrow. If you have any questions, just ask me as we go. All right, let's begin with the dinosaur hall.",
         "questions": [
           {
-            "q": "What is the main purpose of the announcement?",
+            "q": "Why does the guide mention that some of the rooms are narrow?",
             "options": [
-              "To describe the history of the museum",
-              "To sell tickets for a special exhibit",
-              "To tell visitors the rules for a tour",
-              "To introduce a new guide to the staff"
+              "To explain why bags must be left outside",
+              "To warn that taking photos is hard there",
+              "To tell visitors that the tour will be short",
+              "To explain why the group should stay together"
             ],
-            "answer": "C",
-            "kind": "purpose",
-            "why": "'Before we go in, just a few rules', followed by rules on photos, food and staying together.",
+            "answer": "D",
+            "kind": "function",
+            "why": "'Please keep together as a group, since some of the rooms are quite narrow.' Bags are not left outside: food and drinks 'have to stay in your bags'.",
             "number": 21
           },
           {
-            "q": "What does the guide say about taking photographs?",
+            "q": "Which visitor would be breaking one of the guide's rules?",
             "options": [
-              "It is allowed without a flash.",
-              "It is not allowed in narrow rooms.",
-              "It is allowed only in the dinosaur hall.",
-              "It is not allowed anywhere in the museum."
+              "One who drinks water in the dinosaur hall",
+              "One who takes photos with the flash off",
+              "One who asks a question during the tour",
+              "One who carries a snack in a bag"
             ],
             "answer": "A",
-            "kind": "detail",
-            "why": "'You're welcome to take photos, but please switch off your flash.'",
+            "kind": "inference",
+            "why": "'Food and drinks have to stay in your bags.' Photos are allowed without a flash, questions are welcome 'as we go', and a snack kept in a bag follows the rule.",
             "number": 22
           }
         ]
@@ -1020,29 +1021,29 @@
         "script": "OK, before you pack up, a quick change to the research assignment. I know several of you have other papers due this week, so I've decided to move our deadline from this Friday to next Wednesday. There's one more change. Instead of a written report, I'd like each of you to prepare a five-minute presentation with slides. You'll present in class on Wednesday and Thursday, and I'll post the order of speakers online tomorrow. You don't need to hand in anything on paper, but please upload your slides the night before you present.",
         "questions": [
           {
-            "q": "What is the announcement mainly about?",
+            "q": "How has the research assignment changed?",
             "options": [
-              "The topics that students may choose for their papers",
-              "Changes to when and how an assignment will be done",
-              "The results of last week's presentations",
-              "A new rule about uploading files online"
+              "It is due sooner and must include slides.",
+              "It is due later and will be given as a talk.",
+              "It is due on Friday and may be done in pairs.",
+              "It is due later and must be printed out."
             ],
             "answer": "B",
             "kind": "main_idea",
-            "why": "The professor moves the deadline and replaces the written report with a presentation.",
+            "why": "The deadline moves 'from this Friday to next Wednesday', and 'instead of a written report' each student prepares 'a five-minute presentation'. Nothing is handed in on paper.",
             "number": 23
           },
           {
-            "q": "Why did the professor move the deadline?",
+            "q": "What should a student who presents on Thursday do?",
             "options": [
-              "She will be away on Friday.",
-              "The classroom is not available.",
-              "Students asked for more time to prepare their slides.",
-              "Students have other work due at the same time."
+              "Hand in a printed report on Thursday",
+              "Upload the slides on Wednesday night",
+              "Post the order of speakers online",
+              "Upload the slides by Tuesday night"
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'I know several of you have other papers due this week, so I've decided to move our deadline.'",
+            "answer": "B",
+            "kind": "inference",
+            "why": "'Please upload your slides the night before you present': for a Thursday speaker that is Wednesday night. The professor, not the students, posts the order of speakers.",
             "number": 24
           }
         ]
@@ -1056,53 +1057,53 @@
           {
             "q": "What is the talk mainly about?",
             "options": [
-              "Why bats are active only at night",
-              "How bats use sound to find their prey",
-              "How moths protect themselves from birds",
-              "Why bats have poor eyesight"
+              "Why bats hunt only when it is dark",
+              "How moths have learned to hear bats",
+              "Why the eyesight of bats is so poor",
+              "How bats find their prey by using sound"
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "The professor explains echolocation: calls, echoes and what the bat learns from them.",
+            "why": "The professor explains echolocation: calls, echoes and what the bat learns from them. She says bats 'aren't blind'; the moths come only at the end.",
             "number": 25
           },
           {
-            "q": "According to the professor, what does a quick echo tell a bat?",
+            "q": "Why does the professor say that bats aren't blind?",
             "options": [
-              "The insect is large.",
-              "The insect is moving fast.",
-              "Another bat is calling.",
-              "The object is nearby."
+              "To explain how bats see moths at night",
+              "To correct a common false belief",
+              "To show that bats seldom need echolocation",
+              "To compare bats' eyes with human eyes"
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'A quick echo means the moth is close.'",
+            "answer": "B",
+            "kind": "function",
+            "why": "'By the way, bats aren't blind. That's a myth. But in the dark, they rely on something else.' She sets a popular belief right before going on.",
             "number": 26
           },
           {
-            "q": "Why does the professor mention that the calls come faster as a bat approaches an insect?",
+            "q": "A bat hears an echo that takes longer to return than the one before. What does this tell the bat?",
             "options": [
-              "To show that the bat gains detail at the key moment",
-              "To explain why people can sometimes hear bats at night",
-              "To suggest that bats become tired while they are hunting",
-              "To prove that most insects fly faster than bats do"
+              "The insect is larger than it seemed.",
+              "The insect has heard the bat's call.",
+              "The insect is now farther away.",
+              "The feeding buzz is about to begin."
             ],
-            "answer": "A",
-            "kind": "function",
-            "why": "She sums up the faster calls with 'So the bat gets more and more detail exactly when it needs it.'",
+            "answer": "C",
+            "kind": "detail",
+            "why": "'A quick echo means the moth is close. A slower one means it's farther away.'",
             "number": 27
           },
           {
-            "q": "What will the professor probably discuss in the next class?",
+            "q": "What can be inferred about a bat that is calling about two hundred times a second?",
             "options": [
-              "How bats raise their young",
-              "Why some bats eat fruit",
-              "How insects try to escape from bats",
-              "How human hearing differs from a bat's"
+              "It is searching a wide area for food.",
+              "It is very close to catching an insect.",
+              "It is warning other bats to stay away.",
+              "It can be heard easily by people nearby."
             ],
-            "answer": "C",
-            "kind": "prediction",
-            "why": "After describing moths that dive when they hear a bat, she says 'next time, we'll look at this contest between the hunter and the hunted'.",
+            "answer": "B",
+            "kind": "inference",
+            "why": "When 'just searching' a bat calls 'ten or twenty times a second'; 'as it closes in on an insect, the calls come faster and faster, up to two hundred a second'. Most calls are 'too high for human ears'.",
             "number": 28
           }
         ]
@@ -1116,53 +1117,53 @@
           {
             "q": "What is the main topic of the talk?",
             "options": [
-              "Why some countries produce more than others",
-              "How doctors organize their working day",
-              "Why imports are cheaper than local products",
-              "Why trading makes countries better off"
+              "Why countries gain when they specialize and trade",
+              "Why some countries are better at making everything",
+              "How imports affect the workers in local factories",
+              "How David Ricardo changed the way England traded"
             ],
-            "answer": "D",
+            "answer": "A",
             "kind": "main_idea",
-            "why": "The talk opens with 'Why do countries trade at all?' and answers it with comparative advantage.",
+            "why": "The talk opens with 'Why do countries trade at all?' and answers with comparative advantage: 'specializing and trading leaves countries richer'.",
             "number": 29
           },
           {
-            "q": "Why does the professor talk about a doctor and her assistant?",
+            "q": "What point does the professor make with the example of the doctor?",
             "options": [
-              "To illustrate the benefit of focusing on one's best work",
-              "To show that assistants are usually the faster typists",
-              "To explain how medical services are traded between countries",
-              "To argue that doctors should learn to type faster"
+              "Being better at a task is no reason to do it yourself.",
+              "A fast typist can be worth as much as a doctor.",
+              "People should be trained to do more than one job.",
+              "Assistants usually work faster than their employers."
             ],
             "answer": "A",
             "kind": "function",
-            "why": "The doctor types faster but is 'most valuable' seeing patients; 'Countries work the same way.'",
+            "why": "The doctor types faster than her assistant, yet 'every hour she spends typing is an hour she isn't seeing patients, and that's where she's most valuable'. 'Countries work the same way.'",
             "number": 30
           },
           {
-            "q": "According to the professor, who is hurt when cheaper imports arrive?",
+            "q": "What would the professor most likely say about a country that can make every product more efficiently than its neighbors?",
             "options": [
-              "Shoppers who buy imported goods",
-              "Economists who study trade",
-              "Workers in some local factories",
-              "Farmers who export fruit"
+              "It has no reason to import anything.",
+              "It can still gain by trading with them.",
+              "It should keep its factories from closing.",
+              "It will lose more than its neighbors gain."
             ],
-            "answer": "C",
-            "kind": "detail",
-            "why": "'Some local factories close, and those workers pay a real price.'",
+            "answer": "B",
+            "kind": "inference",
+            "why": "'Trade can help both sides even when one country is better at making everything.' Like the doctor, such a country gains 'by concentrating on what it does best... and trading for the rest'.",
             "number": 31
           },
           {
-            "q": "What is the professor's opinion of international trade?",
+            "q": "What is the professor's attitude toward international trade?",
             "options": [
-              "It benefits only wealthy countries.",
-              "Its benefits outweigh its real costs.",
-              "It should be limited to food products.",
-              "It is less useful today than in the past."
+              "It mostly helps countries that are already rich.",
+              "Its costs to workers are too small to matter.",
+              "It is hard to say whether it helps or harms.",
+              "It is good overall, though some people lose out."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "attitude",
-            "why": "'I'm not saying trade is painless... But for the economy as a whole' it 'leaves countries richer'.",
+            "why": "'I'm not saying trade is painless... those workers pay a real price. But for the economy as a whole' it 'leaves countries richer'.",
             "number": 32
           }
         ]
@@ -1174,13 +1175,13 @@
         "voice": "F-AU",
         "prompt": "Where is the nearest bus stop?",
         "options": [
-          "At seven thirty.",
-          "Across the street.",
-          "By bus.",
-          "Tickets, please."
+          "It comes at seven thirty.",
+          "Just across the street.",
+          "The number five bus.",
+          "It takes ten minutes."
         ],
         "answer": "B",
-        "why": "'Where' needs a place. A gives a time.",
+        "why": "'Where' needs a place. The other replies give a time, a bus number and a length of time.",
         "number": 33
       },
       {
@@ -1188,13 +1189,13 @@
         "voice": "M-UK",
         "prompt": "Can I borrow your pen for a minute?",
         "options": [
-          "It's a blue pen.",
-          "For ten minutes.",
-          "No, I can't write it.",
-          "Sure. Here you go."
+          "Thanks. I'll give it back soon.",
+          "No, I didn't write it.",
+          "Sure. Here you go.",
+          "It took about a minute."
         ],
-        "answer": "D",
-        "why": "A request is answered by agreeing and handing the pen over.",
+        "answer": "C",
+        "why": "A request is answered by agreeing and handing the pen over. 'Thanks. I'll give it back soon' is what the person who borrows the pen says.",
         "number": 34
       },
       {
@@ -1203,12 +1204,12 @@
         "prompt": "How was the concert last night?",
         "options": [
           "Great. The band played for two hours.",
-          "At the town hall, I think.",
+          "It was at the town hall.",
           "I'm fine, thank you.",
-          "It starts at eight o'clock sharp."
+          "It starts at eight tonight."
         ],
         "answer": "A",
-        "why": "'How was...?' asks for a description. C answers 'How are you?'",
+        "why": "'How was...?' asks for a description. 'At the town hall' answers 'where', and 'I'm fine' answers 'How are you?'",
         "number": 35
       },
       {
@@ -1216,13 +1217,13 @@
         "voice": "M-AU",
         "prompt": "Do you have any pets at home?",
         "options": [
-          "It is near my new school.",
-          "Yes, he is my older brother.",
-          "I have one small dog.",
-          "My home is old."
+          "Yes, my home is near here.",
+          "No, I left it at home.",
+          "I'd like to see your cat.",
+          "Just one small dog."
         ],
-        "answer": "C",
-        "why": "C tells the speaker about a pet. The other replies do not answer the question.",
+        "answer": "D",
+        "why": "The key tells the speaker about a pet. The other replies do not say whether the person has one.",
         "number": 36
       },
       {
@@ -1230,13 +1231,13 @@
         "voice": "F-UK",
         "prompt": "Let's meet in front of the cinema at six.",
         "options": [
-          "I met him last year.",
-          "It's a very funny movie.",
-          "There are six of us.",
-          "OK. See you there."
+          "I met him there last year.",
+          "Yes, it was a great movie.",
+          "Sure. I'll see you there at six.",
+          "There were six of us."
         ],
-        "answer": "D",
-        "why": "A plan to meet is accepted with 'OK. See you there.'",
+        "answer": "C",
+        "why": "A plan to meet is accepted with 'Sure. I'll see you there at six.' The other replies talk about the past.",
         "number": 37
       },
       {
@@ -1244,13 +1245,13 @@
         "voice": "M-US",
         "prompt": "It's really cold in this room.",
         "options": [
-          "I'll close the window.",
-          "Yes, it's a big room.",
-          "I caught a cold last week.",
-          "The room is on the left."
+          "Yes, I caught a cold last week.",
+          "Thanks, I'd love a cold drink.",
+          "The room is on the second floor.",
+          "I'll close the window."
         ],
-        "answer": "A",
-        "why": "The speaker feels cold; A offers to fix the problem. C uses 'cold' as an illness.",
+        "answer": "D",
+        "why": "The speaker feels cold; the key offers to fix the problem. The first reply uses 'cold' as an illness.",
         "number": 38
       },
       {
@@ -1259,17 +1260,17 @@
         "prompt": "How much is this notebook?",
         "options": [
           "It has eighty pages.",
-          "Two dollars fifty.",
+          "I need two of them.",
           "It's on the top shelf.",
-          "Yes, I'd like one."
+          "Two dollars fifty."
         ],
-        "answer": "B",
-        "why": "'How much is...?' asks for a price.",
+        "answer": "D",
+        "why": "'How much is...?' asks for a price. 'Eighty pages' answers 'how many pages'.",
         "number": 39
       },
       {
         "type": "conversation",
-        "setting": "Listen to a conversation between two students.",
+        "setting": "Listen to a conversation between two students in a university building.",
         "voices": {
           "Man": "M-US",
           "Woman": "F-UK"
@@ -1293,7 +1294,7 @@
           ],
           [
             "Man",
-            "Good idea. Let's see... Room 15 is on the second floor, next to the library."
+            "Oh, good. Let's see... Room 15 is on the second floor, next to the library."
           ],
           [
             "Woman",
@@ -1312,10 +1313,10 @@
           {
             "q": "What are the speakers trying to do?",
             "options": [
-              "Borrow a book from the library",
-              "Meet their math teacher",
+              "Find the library on the second floor",
+              "Meet their new math teacher",
               "Find the room for their class",
-              "Buy a map of the school"
+              "Get a map of the building"
             ],
             "answer": "C",
             "kind": "detail",
@@ -1323,84 +1324,84 @@
             "number": 40
           },
           {
-            "q": "How do the speakers learn where the room is?",
+            "q": "Where is Room 15?",
             "options": [
-              "They look at a map.",
-              "They ask a teacher for help.",
-              "They read a sign on a door.",
-              "They go online."
+              "Upstairs, beside the library",
+              "At the end of the first hall",
+              "Next to Room 12",
+              "Behind the map on the wall"
             ],
             "answer": "A",
             "kind": "detail",
-            "why": "'There's a map on the wall.' The map shows that Room 15 is on the second floor.",
+            "why": "'Room 15 is on the second floor, next to the library.' The numbers in the first hall 'stop at twelve'.",
             "number": 41
           }
         ]
       },
       {
         "type": "announcement",
-        "setting": "Listen to an announcement in a school cafeteria.",
+        "setting": "Listen to an announcement in a university cafeteria.",
         "voice": "M-AU",
         "script": "Attention, students. Starting next Monday, the cafeteria will have new opening hours. Breakfast will be served from seven to nine thirty. Lunch will start at eleven thirty and finish at two. In the evening, the cafeteria will now stay open until eight o'clock, one hour later than before. On Saturdays and Sundays, it will open only for lunch. You can find the new hours on the cafeteria door. Thank you.",
         "questions": [
           {
-            "q": "What is the announcement about?",
+            "q": "What will change next Monday?",
             "options": [
-              "A new menu in the cafeteria",
-              "New hours for the cafeteria",
-              "A cafeteria job for students",
-              "The price of cafeteria meals"
+              "The dishes on the lunch menu",
+              "The price of an evening meal",
+              "The door that students must use",
+              "The times when the cafeteria is open"
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
             "why": "'Starting next Monday, the cafeteria will have new opening hours.'",
             "number": 42
           },
           {
-            "q": "What will happen on weekends?",
+            "q": "How late was the cafeteria open in the evening before the change?",
             "options": [
-              "The cafeteria will be closed all day.",
-              "Breakfast will start later.",
-              "The cafeteria will stay open until eight.",
-              "Only lunch will be served."
+              "Until two o'clock",
+              "Until seven o'clock",
+              "Until eight o'clock",
+              "Until nine thirty"
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'On Saturdays and Sundays, it will open only for lunch.'",
+            "answer": "B",
+            "kind": "inference",
+            "why": "It 'will now stay open until eight o'clock, one hour later than before', so it used to close at seven.",
             "number": 43
           }
         ]
       },
       {
         "type": "announcement",
-        "setting": "Listen to an announcement by a teacher.",
+        "setting": "Listen to an announcement at a university.",
         "voice": "F-US",
-        "script": "Good morning, everyone. I have some news about our school sports day. It will be this Friday on the playing field behind the gym. We start at nine o'clock with the running races, and after lunch there will be a football game between the teachers and the students. Please wear your sports clothes and bring a hat and a bottle of water. If it rains, we will move everything into the gym. Parents are welcome to come and watch.",
+        "script": "Good morning, everyone. I have some news about the university's charity fun run. It will be this Saturday in Riverside Park, and the money will go to the city food bank. The five-kilometer run starts at nine o'clock. Please come to the sign-up table by eight thirty to get your number. It costs ten dollars to join, and every runner gets a free T-shirt. Bring a bottle of water, because it will be a warm day. If it rains, the run will still go ahead. And you can walk if you don't want to run.",
         "questions": [
           {
-            "q": "What will happen after lunch on sports day?",
+            "q": "What should runners do by eight thirty?",
             "options": [
-              "A football game will be played.",
-              "The running races will begin.",
-              "Parents will run in a race together.",
-              "Students will go home early."
+              "Start the five-kilometer run",
+              "Get a number at the sign-up table",
+              "Take ten dollars to the food bank",
+              "Buy a T-shirt and a bottle of water"
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "detail",
-            "why": "'After lunch there will be a football game between the teachers and the students.'",
+            "why": "'Please come to the sign-up table by eight thirty to get your number.' The run itself starts at nine, and the T-shirt is free.",
             "number": 44
           },
           {
-            "q": "What should students bring?",
+            "q": "What will happen if it rains on Saturday?",
             "options": [
-              "A football",
-              "Their lunch",
-              "A hat and water",
-              "A note from their parents"
+              "The run will take place as planned.",
+              "The run will move to another park.",
+              "The runners will get their money back.",
+              "The run will start one hour later."
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "detail",
-            "why": "'Bring a hat and a bottle of water.'",
+            "why": "'If it rains, the run will still go ahead.'",
             "number": 45
           }
         ]
@@ -1412,29 +1413,29 @@
         "script": "Attention, please. This is a platform change for passengers going to Westbridge. The ten fifteen train to Westbridge will now leave from platform six, not platform two. Please go to platform six now. You can use the stairs or the elevator near the ticket office. The train will leave on time, so please do not be late. We are sorry for the change. Thank you.",
         "questions": [
           {
-            "q": "Which platform will the train to Westbridge leave from?",
+            "q": "What should passengers going to Westbridge do now?",
             "options": [
-              "Platform two",
-              "Platform ten",
-              "Platform fifteen",
-              "Platform six"
+              "Stay on platform two",
+              "Move to platform six",
+              "Go to the ticket office",
+              "Take a later train"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "detail",
-            "why": "The train 'will now leave from platform six, not platform two'. Ten fifteen is the time.",
+            "why": "The train 'will now leave from platform six, not platform two. Please go to platform six now.' The ticket office is only where the stairs and elevator are.",
             "number": 46
           },
           {
             "q": "What does the speaker say about the train?",
             "options": [
-              "It will be about fifteen minutes late.",
-              "It will not stop at Westbridge.",
-              "It will leave at the planned time.",
-              "It has been canceled today."
+              "It will leave fifteen minutes late.",
+              "It will not stop at Westbridge today.",
+              "It will wait for late passengers.",
+              "It will leave at the planned time."
             ],
-            "answer": "C",
+            "answer": "D",
             "kind": "detail",
-            "why": "'The train will leave on time.'",
+            "why": "'The train will leave on time, so please do not be late.'",
             "number": 47
           }
         ]
@@ -1446,13 +1447,13 @@
         "voice": "F-UK",
         "prompt": "I don't suppose you could look after my cat this weekend?",
         "options": [
-          "I suppose it looks a bit like yours.",
-          "Yes, the weekend was lovely.",
-          "I would, but I've got family visiting.",
-          "It's after the weekend, I think."
+          "If only I could. My family's coming to stay.",
+          "That's kind of you. She's no trouble at all.",
+          "Yes, I suppose it does look a bit like yours.",
+          "No, I'd never leave a cat alone that long."
         ],
-        "answer": "C",
-        "why": "'I don't suppose you could...?' is a polite request. C refuses politely by giving a reason.",
+        "answer": "A",
+        "why": "'I don't suppose you could...?' is a polite request. The key refuses politely by giving a reason. 'That's kind of you' would answer an offer, which is what the cat's owner would say.",
         "number": 33
       },
       {
@@ -1460,13 +1461,13 @@
         "voice": "M-US",
         "prompt": "That exam wasn't nearly as bad as everyone made out.",
         "options": [
-          "Really? I thought it was awful.",
-          "They made it out of recycled paper, I think.",
-          "Yes, it's nearly eight o'clock already.",
-          "Everyone went out afterwards."
+          "I know. All that worrying for nothing.",
+          "True, it was the worst one so far.",
+          "Yes, almost everyone made it out in time.",
+          "I hope it won't be as bad as they say."
         ],
         "answer": "A",
-        "why": "'Really? I thought it was awful' disagrees: the second speaker found the exam hard. B, C and D repeat 'made out', 'nearly' and 'everyone'.",
+        "why": "The speaker found the exam easier than expected, and the key agrees. 'True, it was the worst one' agrees in form but says the opposite; 'I hope it won't be' treats the exam as still to come.",
         "number": 34
       },
       {
@@ -1474,13 +1475,13 @@
         "voice": "F-AU",
         "prompt": "You might want to back up your files before you install that update.",
         "options": [
-          "I'll move the car back a little.",
-          "No, I don't want to file a complaint.",
-          "The update is printed on the very back page.",
-          "Good point. I learned that the hard way."
+          "Thanks. That saves me doing it myself.",
+          "Good point. I learned that the hard way.",
+          "No, I'd rather you didn't install it.",
+          "I'll back the car up a little."
         ],
-        "answer": "D",
-        "why": "'You might want to' is polite advice. D accepts it and hints at a past loss of files.",
+        "answer": "B",
+        "why": "'You might want to' is polite advice. The key accepts it and hints at a past loss of files. 'That saves me doing it myself' answers an offer, and 'I'd rather you didn't' gets the person wrong.",
         "number": 35
       },
       {
@@ -1534,29 +1535,29 @@
         ],
         "questions": [
           {
-            "q": "What does the woman mean when she says, \"offers like that don't grow on trees\"?",
+            "q": "What does the woman imply when she says, \"offers like that don't grow on trees\"?",
             "options": [
-              "The company has a poor reputation.",
-              "Such opportunities are rare.",
-              "The man should ask for more money.",
-              "The job is mostly done outdoors."
+              "The man should not trust the company's promise.",
+              "The man could easily find a better job later.",
+              "The man may not get such a chance again.",
+              "The man ought to finish his degree first."
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "function",
-            "why": "Something that 'doesn't grow on trees' is hard to come by; she is reminding him how unusual the offer is.",
+            "why": "Offers that 'don't grow on trees' are hard to come by. After doubting that he would finish part-time, she says 'Then again' and reminds him how rare the offer is.",
             "number": 36
           },
           {
-            "q": "What will the man probably do?",
+            "q": "What is the man's main reservation about accepting the job?",
             "options": [
-              "Accept the job and study part-time",
-              "Turn the offer down straight away",
-              "Ask his parents what they would do",
-              "Ask whether the company will wait"
+              "His parents would be disappointed in him.",
+              "He might never complete his degree.",
+              "The company might not keep him for long.",
+              "Studying part-time would cost too much."
             ],
-            "answer": "D",
-            "kind": "prediction",
-            "why": "Asked whether the company would hold the job until he graduates, he says, 'I suppose it can't hurt to ask.'",
+            "answer": "B",
+            "kind": "inference",
+            "why": "'They say I could finish part-time, but realistically, how many people ever do?' and 'I'd hate to be thirty and still two courses short of a degree.' His parents want him to accept.",
             "number": 37
           }
         ]
@@ -1568,29 +1569,29 @@
         "script": "Good afternoon. A reminder from the International Programs Office: our information session on next year's exchange programs is this Thursday at four in Ashby Hall. Please note that the exchange is open only to students who will have completed two full semesters here before they leave, and whose grade average is at least a B. For partner universities where English isn't the main language, you'll also need an intermediate level in the local language, unless your courses are taught in English. Not sure whether you qualify? Come anyway. Advisers will be on hand to look at individual cases. Applications close on the first of March, and late ones won't be considered.",
         "questions": [
           {
-            "q": "According to the speaker, when is the local-language requirement waived?",
+            "q": "Based on the announcement, which student meets the conditions for the exchange?",
             "options": [
-              "When a student's courses are given in English",
-              "When a student has an unusually high grade average",
-              "When a student has completed four semesters",
-              "When an adviser approves a late application"
+              "A second-year student with a B average whose courses abroad are in English",
+              "A third-year student with a C average who speaks the local language well",
+              "A second-year student with an A average who applies in the middle of March",
+              "A third-year student with a B average who is a beginner in the language of his courses"
             ],
             "answer": "A",
-            "kind": "detail",
-            "why": "Students need the local language 'unless your courses are taught in English'.",
+            "kind": "inference",
+            "why": "The exchange needs 'two full semesters here', a grade average of 'at least a B', and the local language 'unless your courses are taught in English'. A C average is too low, applications 'close on the first of March', and a beginner lacks the 'intermediate level'.",
             "number": 38
           },
           {
-            "q": "What does the speaker imply about students who are unsure whether they qualify?",
+            "q": "Why does the speaker say, \"Come anyway\"?",
             "options": [
-              "They should apply after the first of March.",
-              "They will take a language test at the session.",
-              "Their situations may be judged one by one.",
-              "They are unlikely to be accepted."
+              "To remind students that the session is compulsory",
+              "To indicate that unclear cases can be assessed in person",
+              "To warn that late applicants will have to see an adviser",
+              "To suggest that the requirements are seldom enforced"
             ],
-            "answer": "C",
-            "kind": "inference",
-            "why": "'Come anyway. Advisers will be on hand to look at individual cases.'",
+            "answer": "B",
+            "kind": "function",
+            "why": "'Not sure whether you qualify? Come anyway. Advisers will be on hand to look at individual cases.' Late applications 'won't be considered' at all.",
             "number": 39
           }
         ]
@@ -1602,55 +1603,55 @@
         "script": "Here's something that ought to embarrass modern engineers a little. A concrete sea wall built today may start crumbling within fifty years. Yet Roman harbors have sat in salt water for two thousand years, and the Pantheon's concrete dome in Rome is still standing after nearly nineteen centuries. So what did the Romans know that we don't? Well, their recipe was different. Instead of modern cement, they mixed lime with volcanic ash. And in sea water, something remarkable happens. The water seeps in and reacts with the ash, and over time new crystals grow inside the concrete. In other words, the very thing that destroys our concrete made theirs stronger. There's a second clue. Roman concrete is full of tiny white lumps of lime. For years, people wrote these off as sloppy mixing. But recent research suggests they act as a repair kit. When a crack opens and rainwater gets in, it dissolves some of that lime, which then hardens again and seals the crack. Now, before you get carried away, Roman concrete isn't better across the board. It's weaker than ours under heavy loads, and it sets slowly. You couldn't build a skyscraper with it. Still, cement production is a major source of carbon emissions, so a concrete that repairs itself and lasts for centuries is well worth a second look.",
         "questions": [
           {
-            "q": "What is the talk mainly about?",
+            "q": "What is the main purpose of the talk?",
             "options": [
-              "How the Romans built large domes",
-              "Why engineers no longer use lime",
-              "What makes Roman concrete so durable",
-              "How sea water damages harbors"
+              "To explain why Roman concrete outlasts the modern kind",
+              "To argue that modern cement should be replaced with lime",
+              "To describe how the dome of the Pantheon was built",
+              "To show how sea water wears away harbor walls"
             ],
-            "answer": "C",
-            "kind": "main_idea",
-            "why": "The professor asks 'what did the Romans know that we don't?' and gives two reasons their concrete has lasted.",
+            "answer": "A",
+            "kind": "purpose",
+            "why": "The professor asks 'what did the Romans know that we don't?' and gives two reasons their concrete has lasted. He does not call for replacing cement: Roman concrete 'isn't better across the board'.",
             "number": 40
           },
           {
-            "q": "According to the professor, what happens when sea water enters Roman concrete?",
+            "q": "What does the professor imply about sea water?",
             "options": [
-              "The lime is slowly washed out.",
-              "New crystals form and strengthen it.",
-              "The volcanic ash turns into salt.",
-              "Cracks spread through the structure."
+              "It damages every kind of concrete at about the same rate.",
+              "It reaches only the outer surface of Roman walls.",
+              "It harms modern concrete but improved the Roman kind.",
+              "It slowly washes the volcanic ash out of old walls."
             ],
-            "answer": "B",
-            "kind": "detail",
-            "why": "'The water seeps in and reacts with the ash, and over time new crystals grow inside the concrete', which 'made theirs stronger'.",
+            "answer": "C",
+            "kind": "inference",
+            "why": "Sea water 'reacts with the ash, and over time new crystals grow inside the concrete. In other words, the very thing that destroys our concrete made theirs stronger.'",
             "number": 41
           },
           {
-            "q": "Why does the professor mention the white lumps of lime?",
+            "q": "Why does the professor mention that the lumps of lime were once put down to sloppy mixing?",
             "options": [
-              "To show that Roman builders worked carelessly",
-              "To explain why Roman concrete is weak under heavy loads",
-              "To describe how the Romans colored their concrete",
-              "To introduce a feature that lets cracks seal up"
+              "To explain why Roman concrete takes so long to set",
+              "To suggest that Roman builders were poorly trained",
+              "To show that recent research has been careless",
+              "To show that a supposed flaw turned out to be useful"
             ],
             "answer": "D",
             "kind": "function",
-            "why": "People once 'wrote these off as sloppy mixing', but 'they act as a repair kit' that 'seals the crack'.",
+            "why": "'For years, people wrote these off as sloppy mixing. But recent research suggests they act as a repair kit' that 'seals the crack'.",
             "number": 42
           },
           {
-            "q": "What is the professor's attitude toward Roman concrete?",
+            "q": "What would the professor most likely say about using Roman-style concrete today?",
             "options": [
-              "It has real limits, but it deserves further study.",
-              "It should replace modern concrete in all buildings.",
-              "Its reputation is based mostly on myth.",
-              "It is interesting only to historians."
+              "It is worth studying, though not for every structure.",
+              "It should take the place of modern cement at once.",
+              "It would add to the carbon emissions of building.",
+              "It is too weak to be of any practical use."
             ],
             "answer": "A",
             "kind": "attitude",
-            "why": "It 'isn't better across the board', yet it 'is well worth a second look'.",
+            "why": "It 'isn't better across the board... You couldn't build a skyscraper with it. Still... a concrete that repairs itself and lasts for centuries is well worth a second look.'",
             "number": 43
           }
         ]
@@ -1664,53 +1665,53 @@
           {
             "q": "What is the main point of the talk?",
             "options": [
-              "Close friends are the best source of career advice.",
-              "Acquaintances often bring us new information.",
-              "People today have fewer close friends than in the past.",
-              "Most jobs are found through advertisements."
+              "Close friends matter less than they used to.",
+              "Most people find their jobs through relatives.",
+              "Acquaintances are more loyal than close friends.",
+              "Casual contacts are a key source of fresh news."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "'When it comes to fresh information, it's the people at the edge of your social world who tend to deliver.'",
+            "why": "'When it comes to fresh information, it's the people at the edge of your social world who tend to deliver.' She adds that close friends still matter.",
             "number": 44
           },
           {
-            "q": "What did Granovetter find out about people who got jobs through a personal contact?",
+            "q": "Why does the professor call the title of Granovetter's paper \"paradoxical\"?",
             "options": [
-              "Most heard about it from someone they seldom saw.",
-              "Most were helped by a close member of their own family.",
-              "Most had changed jobs several times before.",
-              "Most had contacted the employer directly."
+              "It was chosen before the research had been done.",
+              "It claims that friendships grow weaker over time.",
+              "It contradicts what he found out near Boston.",
+              "It credits weak relationships with a kind of strength."
             ],
-            "answer": "A",
-            "kind": "detail",
-            "why": "'Most said it was someone they saw only occasionally or rarely. Not a close friend.'",
+            "answer": "D",
+            "kind": "function",
+            "why": "The title is 'The Strength of Weak Ties': it joins two words that seem to contradict each other, and the talk shows why acquaintances are nevertheless valuable.",
             "number": 45
           },
           {
-            "q": "According to the professor, why do close friends rarely provide new information?",
+            "q": "Based on the talk, who would be most likely to tell you about a job you had not heard of?",
             "options": [
-              "They are too busy to share it.",
-              "They prefer to keep opportunities for themselves.",
-              "They tend to know the same things that you do.",
-              "They do not understand your interests."
+              "A relative you speak to every day",
+              "A former classmate you meet now and then",
+              "A best friend who works in your field",
+              "A roommate you have lived with for years"
             ],
-            "answer": "C",
-            "kind": "detail",
-            "why": "Close friends 'read the same things and hear the same news', so what they say is usually 'something you already know'.",
+            "answer": "B",
+            "kind": "inference",
+            "why": "Of those who heard through a contact, 'most said it was someone they saw only occasionally or rarely', because an acquaintance 'moves in different circles'. Close friends and family tell you 'something you already know'.",
             "number": 46
           },
           {
             "q": "Why does the professor mention helping someone move house?",
             "options": [
-              "To give an example of a job found through friends",
-              "To suggest that acquaintances are usually generous",
-              "To explain how neighbors can become close friends",
-              "To show that strong ties have their own value"
+              "To show how acquaintances turn into close friends",
+              "To give an example of news that spreads quickly",
+              "To admit that close friends give what acquaintances cannot",
+              "To suggest that weak ties are more reliable in a crisis"
             ],
-            "answer": "D",
+            "answer": "C",
             "kind": "function",
-            "why": "'I'm not suggesting close friends don't matter. They're the ones who'll help you move house'; 'weak ties won't do that'.",
+            "why": "'I'm not suggesting close friends don't matter. They're the ones who'll help you move house... Weak ties won't do that.'",
             "number": 47
           }
         ]
@@ -1769,8 +1770,7 @@
           "does",
           "a basket",
           "of strawberries",
-          "cost",
-          "there"
+          "cost there"
         ],
         "focus": "wh_question",
         "extra": "do",
@@ -1779,10 +1779,9 @@
           "a basket",
           "of strawberries",
           "how much",
-          "there",
-          "cost",
-          "does",
-          "do"
+          "do",
+          "cost there",
+          "does"
         ]
       },
       {
@@ -1998,7 +1997,7 @@
         {
           "kind": "opinion",
           "q": "Now I'd like to hear your opinion. Some people think that eating meals together as a family is less important now than it was in the past, because everyone is so busy. Do you agree with this view? Why or why not?",
-          "model": "No, I don't agree. I think eating together is more important now exactly because everyone is so busy. During the day, the people in a family are in different places, and in the evening they often look at their own screens. A shared meal may be the only time when they really talk to each other. In my family, dinner was the moment when my parents found out what was happening at school, and when my sister and I heard their stories from work. It does not have to happen every day, and the food does not have to be special. Even two or three meals a week can keep a family close."
+          "model": "No, I don't agree. I think eating together is more important now precisely because everyone is so busy. During the day, the people in a family are in different places, and in the evening they often look at their own screens. A shared meal may be the only time when they really talk to each other. In my family, dinner was the moment when my parents found out what was happening at school, and when my sister and I heard their stories from work. It does not have to happen every day, and the food does not have to be special. Even two or three meals a week can keep a family close."
         },
         {
           "kind": "opinion",

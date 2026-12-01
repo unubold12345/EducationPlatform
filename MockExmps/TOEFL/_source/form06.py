@@ -39,27 +39,29 @@ READING_ROUTER = [
         "text": """
 ELEVATOR MAINTENANCE
 
-The passenger elevator in Juniper Court will be out of service on Thursday, October 15, from 8:00 a.m. to 2:00 p.m. for its yearly safety inspection. During these hours, please use the stairs at either end of the hallway. Residents who cannot use the stairs may call the front desk, and a staff member will take them up or down in the service elevator.
+The passenger elevator in Juniper Court will be out of service on Thursday, October 15, from 8:00 a.m. to 2:00 p.m. for its yearly safety inspection. During these hours, please use the stairs at either end of the hallway. Residents who cannot manage the stairs may call the front desk, and a staff member will take them up or down in the service elevator. Furniture deliveries must be booked for another day.
 
 Building Management
 """.strip(),
         "questions": [
             q("What is the purpose of the sign?",
               "To ask residents to report any problems with the elevator",
+              "To announce that the stairs will be closed for an inspection",
               "To tell residents when an elevator will be unavailable",
-              "To announce that the stairs will be closed for inspection",
-              "To introduce a new staff member at the front desk",
-              "B", "purpose",
+              "To explain how to book the service elevator for a delivery",
+              "C", "purpose",
               "The sign says the passenger elevator 'will be out of service' on one day from 8:00 a.m. to "
-              "2:00 p.m."),
-            q("What can be inferred about the service elevator?",
-              "It will be inspected on the same day.",
-              "Residents usually operate it themselves.",
-              "It will be working on Thursday morning.",
-              "It is at the end of the hallway.",
-              "C", "inference",
-              "During the inspection hours 'a staff member will take them up or down in the service elevator', "
-              "so it must be running then. The stairs, not this elevator, are at the ends of the hallway."),
+              "2:00 p.m. The stairs stay open, and deliveries 'must be booked for another day'."),
+            q("A resident who uses a wheelchair has to leave her fourth-floor apartment at 10:00 a.m. on "
+              "Thursday. According to the sign, what should she do?",
+              "Take the stairs at the end of the hallway",
+              "Book the service elevator for another day",
+              "Wait for the inspection to finish at 2:00 p.m.",
+              "Phone the front desk and ask for help",
+              "D", "inference",
+              "10:00 a.m. is inside the inspection hours. 'Residents who cannot manage the stairs may call "
+              "the front desk, and a staff member will take them up or down in the service elevator.' "
+              "Booking another day is for furniture deliveries only."),
         ],
     },
     {
@@ -73,11 +75,11 @@ Subject: Interview for weekend sales assistant
 
 Dear Mr. Karimi,
 
-Thank you for applying for the position of weekend sales assistant. We were impressed by your experience at a flower shop and would like to invite you to an interview on Wednesday, May 6, at 3:30 p.m. It will take place in the office behind the greenhouse and should last about thirty minutes.
+Thank you for applying for the position of weekend sales assistant. We were impressed by your experience at a flower shop and would like to invite you to an interview on Wednesday, May 6, at 3:30 p.m. Please arrive ten minutes early to complete a short form. The interview will take place in the office behind the greenhouse and should last about thirty minutes.
 
 Please bring a photo ID and the names of two people who can describe your work. You do not need to print your application again.
 
-If this time does not suit you, please call me at 555-0142 by Monday, and we will find another one. Visitors can park for free in the lot on Quarry Road.
+If this time does not suit you, please call me at 555-0136 by Monday, and we will find another one. Visitors can park for free in the lot on Quarry Road.
 
 Best regards,
 Ingrid Solberg
@@ -85,29 +87,30 @@ Hiring Manager
 """.strip(),
         "questions": [
             q("Why did Ms. Solberg write to Mr. Karimi?",
-              "To arrange a meeting about a job he applied for",
               "To tell him that he has been chosen for a position",
-              "To ask him to send a list of his past employers",
-              "To explain that the interview has been postponed",
-              "A", "purpose",
+              "To ask him to send his application a second time",
+              "To arrange a meeting about a job he applied for",
+              "To let him know that his interview has been moved",
+              "C", "purpose",
               "She thanks him for applying and would 'like to invite you to an interview'. No job has been "
-              "offered yet."),
-            q("What should Mr. Karimi do if he is not free on Wednesday afternoon?",
-              "Send an email with two other dates",
-              "Visit the garden center on Monday",
-              "Wait for Ms. Solberg to call again",
-              "Telephone Ms. Solberg by Monday",
-              "D", "detail",
-              "'If this time does not suit you, please call me at 555-0142 by Monday.' Monday is the deadline "
-              "for calling, not a new interview day."),
-            q("Which of the following is NOT mentioned in the email?",
-              "How long the interview will be",
-              "Where visitors may leave a car",
-              "What Mr. Karimi should wear",
-              "Which room the interview is in",
-              "C", "negative",
-              "The email gives the length ('about thirty minutes'), the parking ('the lot on Quarry Road') and "
-              "the place ('the office behind the greenhouse'). Clothing is never mentioned."),
+              "offered yet, and he does 'not need to print your application again'."),
+            q("By what time should Mr. Karimi be at the garden center on May 6?",
+              "3:20 p.m.",
+              "3:30 p.m.",
+              "3:40 p.m.",
+              "4:00 p.m.",
+              "A", "detail",
+              "The interview is 'at 3:30 p.m.', and he is asked to 'arrive ten minutes early to complete a "
+              "short form': 3:20 p.m. Four o'clock is about when the thirty-minute interview ends."),
+            q("What can be inferred from the email?",
+              "The interview will be held inside the greenhouse.",
+              "Mr. Karimi has to call by Monday to keep his interview.",
+              "Visitors have to pay to park on Quarry Road.",
+              "Ms. Solberg already has Mr. Karimi's application.",
+              "D", "inference",
+              "'You do not need to print your application again', so she has it. The interview is in 'the "
+              "office behind the greenhouse', he calls only 'if this time does not suit you', and parking is "
+              "'free'."),
         ],
     },
     {
@@ -121,22 +124,22 @@ Noor (8:10 a.m.): No problem. I can come by the lab at 11:30. Does it need new b
 Stefan (8:12 a.m.): I changed them last week. Just bring it back by Thursday evening. I have a quiz on Friday.
 """.strip(),
         "questions": [
-            q("Why does Noor send a message to Stefan?",
-              "To remind him about an exam",
-              "To find out where the chemistry lab is",
-              "To offer him some new batteries",
-              "To ask if she can use something of his",
-              "D", "purpose",
-              "Her own calculator 'stopped working', and she asks whether Stefan still has his: she wants to "
-              "borrow it."),
+            q("What does Stefan mean when he writes, \"I'll be in the chemistry lab until noon, though\"?",
+              "He needs his calculator for the lab work this morning.",
+              "Noor will have to come to him to get the calculator.",
+              "He would rather lend the calculator after Noor's exam.",
+              "Noor should wait and borrow the calculator on Thursday.",
+              "B", "inference",
+              "He has just agreed to lend it ('I don't need it today'), so 'though' adds a difficulty: he "
+              "cannot bring it to her. Noor understands: 'I can come by the lab at 11:30.'"),
             q("What can be inferred about Stefan?",
               "He is taking the same statistics exam as Noor.",
               "He expects to use his calculator on Friday.",
               "He will leave the chemistry lab at 11:30.",
-              "He forgot to put new batteries in the calculator.",
+              "He thinks the calculator needs new batteries.",
               "B", "inference",
-              "'Just bring it back by Thursday evening. I have a quiz on Friday.' He wants it back in time for "
-              "the quiz."),
+              "'Just bring it back by Thursday evening. I have a quiz on Friday.' He does not need it today, "
+              "he is in the lab 'until noon', and he changed the batteries 'last week'."),
         ],
     },
     {
@@ -159,29 +162,32 @@ Important:
 - Unplug the cooker before cleaning it.
 """.strip(),
         "questions": [
-            q("According to the card, how much water should be added to the pot?",
-              "Enough to reach the matching line",
+            q("A user wants to cook three cups of rice. According to the card, how much water should go into "
+              "the pot?",
+              "Three cups, measured with the cup provided",
+              "Enough for the water in the pot to run clear",
               "Two cups of water for every cup of rice",
-              "Enough to make the water run clear",
-              "One full measuring cup for each person",
+              "Enough to reach line 3 inside the pot",
+              "D", "inference",
+              "Step 2: 'Add water up to the line that matches the number of cups (line 2 for two cups)', so "
+              "line 3 for three cups. The cup provided measures the rice, and clear water (step 1) is about "
+              "rinsing."),
+            q("What is the last thing a user does before pressing COOK?",
+              "Closes the lid until it clicks",
+              "Rinses the rice in cold water",
+              "Waits for the orange light",
+              "Switches to KEEP WARM",
               "A", "detail",
-              "Step 2: 'Add water up to the line that matches the number of cups.' Clear water (step 1) is about "
-              "rinsing the rice."),
-            q("What should users do when the green light turns on?",
-              "Press the COOK button again",
-              "Unplug the cooker immediately",
-              "Leave the lid closed for a while",
-              "Add water up to the next line",
-              "C", "detail",
-              "Step 5: when the green light turns on, 'wait ten minutes before opening the lid'."),
+              "Step 3 ends 'close the lid until it clicks', and step 4 is 'Press COOK'. Rinsing is step 1, "
+              "and the orange light comes on only after COOK is pressed."),
             q("Which of the following is NOT an instruction on the card?",
-              "Washing the rice before cooking it",
-              "Stirring the rice while it cooks",
-              "Drying the outside of the pot",
-              "Unplugging the cooker before cleaning it",
+              "Rinsing the rice before it is cooked",
+              "Opening the lid as soon as the rice is ready",
+              "Keeping metal spoons away from the pot",
+              "Disconnecting the cooker before cleaning it",
               "B", "negative",
-              "Rinsing (step 1), drying the pot (step 3) and unplugging (last line) are all on the card. "
-              "Stirring is not."),
+              "Step 5 says the opposite: 'Wait ten minutes before opening the lid.' Rinsing (step 1), 'Never "
+              "use metal spoons' and 'Unplug the cooker before cleaning it' are all on the card."),
         ],
     },
     {
@@ -207,43 +213,47 @@ Important:
         ],
         "questions": [
             q("According to the passage, what happens when bilinguals read a word in one of their languages?",
-              "They translate it silently into the other language.",
-              "They need more time than monolinguals to recognize it.",
+              "They silently translate it into their other language.",
+              "Their other language stays inactive until it is used.",
               "Connected words in their other language are activated too.",
-              "Their other language is switched off until it is needed.",
+              "They recognize it more slowly than monolingual readers do.",
               "C", "factual",
-              "Paragraph 1: 'related words in their other language become active as well, even if that language "
-              "is not being used'."),
-            q('The word "conclusive" in the passage is closest in meaning to',
-              "decisive", "available", "positive", "original",
+              "Paragraph 1: 'related words in their other language become active as well, even if that "
+              "language is not being used'. The 'separate mental boxes' picture 'is wrong'."),
+            q("The word \"conclusive\" in the passage is closest in meaning to",
+              "definitive",
+              "consistent",
+              "available",
+              "favorable",
               "A", "vocabulary",
-              "Conclusive evidence settles a question. The evidence here does not, because 'the debate "
-              "continues'."),
-            q("Which of the following is NOT mentioned in the passage as a possible effect of using two "
-              "languages?",
-              "Being better at ignoring distractions",
-              "Knowing fewer words in each language",
-              "Failing to recall a familiar word more often",
-              "Reading more slowly in both languages",
-              "D", "negative_factual",
-              "Paragraph 2 mentions ignoring distracting information; paragraph 3 mentions fewer words and the "
-              "tip-of-the-tongue feeling. Reading speed is not discussed."),
+              "Conclusive evidence settles a question. The evidence here does not settle it, because 'the "
+              "debate continues'."),
+            q("How does the third paragraph relate to the second paragraph?",
+              "It questions a claim made there and adds some drawbacks.",
+              "It reports further experiments that confirm the same advantage.",
+              "It explains why the brain must hold back one language.",
+              "It returns to the older view that languages are kept apart.",
+              "A", "paragraph_relationship",
+              "Paragraph 2 reports a possible advantage in mental skills. Paragraph 3 begins 'The evidence "
+              "is not conclusive, however', cites studies that 'found no such advantage', and adds 'small "
+              "costs'."),
             q("What can be inferred about the studies with very large groups of participants?",
-              "They were carried out only with bilingual children.",
-              "They weaken the claim that bilingualism improves thinking skills.",
-              "They showed that bilinguals know more words than monolinguals do.",
-              "They proved that the two languages are stored separately.",
+              "They found that the costs of bilingualism outweigh its benefits.",
+              "They weaken the claim that bilingualism sharpens mental skills.",
+              "They showed that bilinguals know more words than monolinguals.",
+              "They confirmed that the two languages are stored separately.",
               "B", "inference",
-              "These studies 'found no such advantage', which is why the evidence for stronger mental skills is "
-              "'not conclusive'."),
-            q('Why does the author mention the feeling that a word is "on the tip of the tongue"?',
-              "To show that bilinguals forget their first language over time",
-              "To explain how the brain selects words in the right language",
-              "To argue that learning a second language is not worth the effort",
-              "To illustrate a small disadvantage of managing two languages",
-              "D", "purpose",
+              "These studies 'found no such advantage', which is why the evidence for stronger mental skills "
+              "is 'not conclusive'. The costs are called 'minor', and bilinguals 'know fewer words in each "
+              "language'."),
+            q("Why does the author mention the feeling that a word is \"on the tip of the tongue\"?",
+              "To describe a task used in experiments on attention",
+              "To give an example of a small cost of using two languages",
+              "To suggest that bilinguals slowly lose their first language",
+              "To argue that a second language is not worth the effort",
+              "B", "purpose",
               "The sentence follows 'Managing two languages also has small costs' and gives two examples of "
-              "those costs."),
+              "those costs. The author ends by calling the costs 'minor compared with the benefit'."),
         ],
     },
 ]
@@ -284,21 +294,21 @@ Please bring this receipt when you collect your clothes. Items not collected wit
 """.strip(),
         "questions": [
             q("When can the customer collect the clothes?",
-              "From 4:00 p.m. on Thursday",
               "On Monday, June 8",
               "Before 4:00 p.m. on Thursday",
-              "On Wednesday, June 10",
-              "A", "detail",
-              "'Ready for pickup: Thursday, June 11, after 4:00 p.m.' Monday is the day the clothes were "
-              "brought in."),
-            q("What does the customer need to bring to the shop?",
-              "A photo ID",
-              "Twenty-nine dollars",
-              "A bag for the clothes",
-              "The receipt",
-              "D", "detail",
-              "'Please bring this receipt when you collect your clothes.' The $29.00 is marked 'Total paid', so "
-              "nothing more is owed."),
+              "After 4:00 p.m. on Thursday",
+              "At 4:00 p.m. on Monday",
+              "C", "detail",
+              "'Ready for pickup: Thursday, June 11, after 4:00 p.m.' Monday, June 8, is the day the clothes "
+              "were brought in."),
+            q("What happens to clothes that are left at the shop for more than 30 days?",
+              "The customer pays $29.00 again.",
+              "They are given to charity.",
+              "They are sent to Larkspur Lane.",
+              "They are cleaned a second time.",
+              "B", "detail",
+              "'Items not collected within 30 days will be given to charity.' The $29.00 is the total "
+              "already paid, and Larkspur Lane is the shop's own address."),
         ],
     },
     {
@@ -323,23 +333,27 @@ Each class has room for 12 people. Sign up online or at the front desk by Septem
         "questions": [
             q("Which class finishes latest in the evening?",
               "Spanish for Beginners",
-              "Japanese for Beginners",
               "French for Beginners",
+              "Japanese for Beginners",
               "Spanish Conversation",
-              "B", "detail",
+              "C", "detail",
               "Japanese runs from 7:00 to 8:30 p.m.; the other three classes end at 7:30 p.m."),
             q("How much does a university student pay for one class?",
-              "$60", "$65", "$80", "$12",
-              "A", "detail",
-              "'Students and people over 65 pay $60.' The full price is $80; 65 is an age and 12 is the class "
-              "size."),
+              "$12",
+              "$65",
+              "$80",
+              "$60",
+              "D", "detail",
+              "'Students and people over 65 pay $60.' The full price is $80; 65 is an age and 12 is the "
+              "class size."),
             q("Why would someone go to the open evening on September 2?",
-              "To pay for a class",
-              "To buy a textbook",
-              "To find out which class is right for them",
+              "To find out which class fits their level",
+              "To pay for a class before the deadline",
+              "To pick up the textbook for a class",
               "To take the first lesson of the term",
-              "C", "inference",
-              "'Not sure about your level? Come to our free open evening ... and talk to the teachers.'"),
+              "A", "inference",
+              "'Not sure about your level? Come to our free open evening ... and talk to the teachers.' The "
+              "deadline for signing up is September 7, and classes start the week of September 14."),
         ],
     },
 ]
@@ -364,59 +378,68 @@ READING_UPPER = [
         "subject": "Engineering",
         "title": "Learning from Nature's Designs",
         "paragraphs": [
-            "Engineers facing a difficult problem sometimes look for an answer in an unexpected place: the "
-            "natural world. This approach is known as biomimicry. Over millions of years, evolution has tested "
-            "countless designs, and those that survive tend to be efficient. Rather than starting from nothing, "
-            "a designer can study how a plant or animal has already solved a similar problem.",
+            "Engineers facing a stubborn problem sometimes look for an answer in the natural world. This "
+            "approach is known as biomimicry. Over millions of years, evolution has in effect tested countless "
+            "designs and discarded most of them, so those that persist tend to do a great deal with very "
+            "little. Rather than starting from nothing, a designer can study how a plant or animal has already "
+            "solved a comparable problem.",
             "The best-known example is Velcro. In the 1940s, the Swiss engineer George de Mestral noticed that "
-            "seeds stuck to his dog's fur after a walk. Under a microscope, he saw that each seed was covered "
-            "with tiny hooks, and he copied the idea to create a new fastener. Decades later, engineers in Japan "
-            "reshaped the nose of a high-speed train to resemble the beak of a kingfisher, a bird that dives "
-            "into water with barely a splash. The redesigned train was quieter when it left tunnels and consumed "
-            "less electricity.",
-            "Biomimicry is not a shortcut, however. Nature builds with materials and methods that factories "
-            "cannot easily reproduce; spider silk, for instance, is remarkably strong for its weight, yet "
-            "producing it in large quantities has proved difficult. Moreover, living things are shaped by the "
-            "need to survive and reproduce, not to serve human purposes, so a natural design usually has to be "
-            "adapted rather than simply copied.",
+            "seeds clung to his dog's fur. Under a microscope, he saw that each seed was covered with tiny "
+            "hooks, and he copied the idea in a new fastener. Decades later, engineers in Japan faced a "
+            "different nuisance: a high-speed train that produced a loud boom whenever it left a tunnel. They "
+            "reshaped its nose to resemble the beak of a kingfisher, a bird that dives into water with barely "
+            "a splash. The redesigned train was not only quieter but also consumed less electricity.",
+            "Biomimicry is not a shortcut, however. Nature builds with materials that factories cannot easily "
+            "reproduce; spider silk is remarkably strong for its weight, yet producing it in large quantities "
+            "has proved elusive. Moreover, living things are shaped by the need to survive and reproduce, not "
+            "to serve human purposes, so a natural design usually has to be adapted rather than copied.",
         ],
         "questions": [
             q("What is the passage mainly about?",
-              "The history of a popular type of fastener",
-              "Why natural materials are stronger than man-made ones",
-              "How evolution produces new plant and animal species",
-              "The promise and limits of copying nature in engineering",
-              "D", "main_idea",
-              "Paragraphs 1 and 2 present biomimicry and two successes; paragraph 3 begins 'Biomimicry is not a "
-              "shortcut, however' and gives its limits."),
-            q("According to the passage, what did George de Mestral see through the microscope?",
-              "Small hooks on the surface of each seed",
-              "A sticky liquid that coated each seed",
-              "Fine hairs that tied the seeds together",
-              "Sharp points that cut into the fur",
-              "A", "factual",
-              "Paragraph 2: 'he saw that each seed was covered with tiny hooks'."),
-            q('The word "resemble" in the passage is closest in meaning to',
-              "protect", "replace", "look like", "move past",
-              "C", "vocabulary",
-              "To resemble something is to look like it; the train's nose was given the shape of the bird's "
-              "beak."),
-            q("What can be inferred about the high-speed train before its nose was reshaped?",
-              "It could not travel through tunnels.",
-              "It was noisy when it came out of tunnels.",
-              "It needed far less electricity than it does now.",
-              "Its nose had been modeled on a different bird.",
-              "B", "inference",
-              "'The redesigned train was quieter when it left tunnels', so the earlier design was louder at "
-              "that moment."),
-            q("Why does the author mention spider silk?",
-              "To give another example of a successful product based on nature",
-              "To show that some natural materials are hard to manufacture",
-              "To compare the strength of silk with that of steel",
-              "To argue that factories should stop using artificial materials",
+              "The promise and the limits of borrowing designs from nature",
+              "The reasons natural materials outperform factory-made ones",
+              "The way two inventions were copied from the features of animals",
+              "The process by which evolution discards inefficient designs",
+              "A", "main_idea",
+              "Paragraphs 1 and 2 present biomimicry and two successes; paragraph 3 begins 'Biomimicry is "
+              "not a shortcut, however' and gives its limits. Evolution's testing is only the reason given "
+              "in paragraph 1."),
+            q("According to the first paragraph, why are nature's designs worth an engineer's attention?",
+              "They can be put to use without being changed.",
+              "They were developed with human uses in mind.",
+              "They rely on materials that are cheap to produce.",
+              "Wasteful designs have mostly been weeded out over time.",
+              "D", "factual",
+              "'Evolution has in effect tested countless designs and discarded most of them, so those that "
+              "persist tend to do a great deal with very little.' Nothing in the paragraph says that the "
+              "designs can be used unchanged, were made for human use, or are cheap to produce."),
+            q("The word \"elusive\" in the passage is closest in meaning to",
+              "hard to achieve",
+              "costly to fund",
+              "slow to improve",
+              "risky to attempt",
+              "A", "vocabulary",
+              "Something elusive is difficult to reach or achieve: factories 'cannot easily reproduce' the "
+              "material, so making it in quantity has not yet been managed. Cost, speed and risk are not "
+              "mentioned."),
+            q("What can be inferred about the redesigned train?",
+              "Its new nose was designed mainly to save electricity.",
+              "It was the first product to be copied from a living thing.",
+              "Fixing its noise problem also brought a second benefit.",
+              "It no longer makes any sound when it leaves a tunnel.",
+              "C", "inference",
+              "The 'nuisance' the engineers faced was the 'loud boom'; the new train 'was not only quieter "
+              "but also consumed less electricity'. It is 'quieter', not silent, and Velcro came 'decades' "
+              "earlier."),
+            q("Why does the author point out that living things are shaped by \"the need to survive and "
+              "reproduce\"?",
+              "To show why evolution produces such efficient designs",
+              "To explain why a natural design seldom suits a human task as it is",
+              "To suggest that engineers should protect the species they study",
+              "To argue that spider silk will never be made in a factory",
               "B", "purpose",
-              "It illustrates 'materials and methods that factories cannot easily reproduce': producing silk "
-              "'in large quantities has proved difficult'."),
+              "The clause leads to its consequence: 'so a natural design usually has to be adapted rather "
+              "than copied'. Efficiency is explained in paragraph 1, by evolution's testing."),
         ],
     },
 ]
@@ -426,81 +449,98 @@ READING_UPPER = [
 # ===============================================================================================================
 LISTENING_ROUTER = [
     lcr("F-UK", "Where should I leave these lab reports?",
-        "I left at about four o'clock.",
-        "They report directly to the dean of science.",
         "Just put them on the desk by the door.",
-        "Yes, you really should.",
-        "C", "'Where' needs a place. A repeats 'leave' as 'left'; B repeats 'report'."),
+        "I left the lab at about four o'clock.",
+        "Yes, I've finished writing all of mine.",
+        "They're due by the end of the week.",
+        "A", "'Where' needs a place. 'They're due by the end of the week' answers when, and 'Yes, I've "
+             "finished' answers a yes/no question; 'I left the lab' only repeats 'leave' and 'lab'."),
     lcr("M-US", "Could you keep an eye on my bag while I get a coffee?",
         "Sure, I'm not going anywhere.",
-        "My eyes are fine, thanks for asking.",
-        "No, I bought it in town last year.",
-        "It's a brown leather one.",
-        "A", "'Keep an eye on' means watch. A agrees to the request; B takes 'eye' literally."),
+        "Thanks, a small one with milk, please.",
+        "No, I didn't see who took your bag.",
+        "My eyes are fine, thanks.",
+        "A", "'Keep an eye on' means watch. The key agrees to the request. 'A small one with milk' "
+             "answers an offer of coffee that was not made, 'I didn't see who took your bag' is about a bag "
+             "already gone, and 'My eyes are fine' takes 'eye' literally."),
     lcr("F-AU", "I can't believe it's already the end of term.",
-        "No, I don't believe what he said either.",
-        "The bus terminal is just over there.",
-        "Please wait until the end.",
-        "I know. The weeks have flown by.",
-        "D", "The speaker is surprised at how fast time has passed; D agrees. B plays on 'term' and "
-             "'terminal'."),
+        "It ends on the twelfth of December.",
+        "No, I don't believe him either.",
+        "I know. Time has flown by.",
+        "Then sign up before it starts.",
+        "C", "The speaker is surprised at how fast time has passed, and the key agrees. Giving the date "
+             "answers 'When does it end?', 'sign up before it starts' is about a term that has not begun, "
+             "and 'believe him' only repeats a word."),
     lcr("M-UK", "Do you want me to print a copy for you as well?",
-        "The printer is on the left, by the window.",
-        "That'd be great, if it's no trouble.",
+        "Sure, I'll print one for you right away.",
+        "The printer is on the second floor.",
         "Yes, I feel very well today.",
-        "No, I don't drink coffee.",
-        "B", "An offer is accepted politely in B. C misuses 'well'; D mishears 'copy' as 'coffee'."),
+        "That'd be great, if it's no trouble.",
+        "D", "An offer is accepted politely in the key. 'I'll print one for you' is what the person "
+             "offering would say, 'on the second floor' answers where, and 'I feel very well' misuses "
+             "'well'."),
     lcr("F-US", "How about asking the tutor to explain it again?",
+        "It's about the French Revolution.",
+        "Sure, I can explain it to her again.",
         "I doubt she has time before Friday.",
-        "About twenty minutes ago.",
-        "It's about the French Revolution, I think.",
-        "I asked the waiter for a glass of water.",
-        "A", "'How about ...?' is a suggestion. A responds to it indirectly, with a reason it may not work."),
+        "Because she was away last week.",
+        "C", "'How about ...?' is a suggestion. The key responds to it indirectly, with a reason it may "
+             "not work. 'I can explain it to her' swaps who explains to whom, 'Because ...' answers why, and "
+             "'It's about' answers a question about the topic."),
     lcr("M-AU", "How much longer do you need the microscope?",
+        "I need it for my biology project.",
         "About thirty centimeters, I think.",
-        "It was quite expensive.",
+        "I've had it since nine this morning.",
         "Give me five more minutes.",
-        "I need it for my biology class.",
-        "C", "'How much longer' asks about time. A gives a length, B a price, and D says why, not how long."),
+        "D", "'How much longer' asks about the time still needed. 'For my biology project' says why, "
+             "'since nine' says how long so far, and 'thirty centimeters' is a length."),
     lcr("F-UK", "Didn't you say the seminar was canceled?",
-        "Yes, I can sell it to you for ten dollars.",
+        "Yes, I'd like to say a few words.",
+        "No, I haven't signed up for it yet.",
+        "Yes, I'll cancel it if you want.",
         "That was last week's, not today's.",
-        "No, I didn't see him there.",
-        "Yes, I'd like to say a few words first.",
-        "B", "B corrects the misunderstanding: a different seminar was canceled."),
+        "D", "The key corrects the misunderstanding: a different seminar was canceled. 'I haven't signed "
+             "up' answers a question about joining, 'I'll cancel it' is about a future action of the wrong "
+             "person, and 'say a few words' only repeats 'say'."),
     lcr("M-US", "The Wi-Fi in this building keeps cutting out.",
         "I cut the picture out of a magazine.",
-        "The building opens at seven.",
-        "No, I keep mine in a drawer.",
         "Try sitting nearer the window.",
-        "D", "A complaint about a weak connection is answered with a practical tip. A takes 'cutting out' "
-             "literally."),
+        "The password is on the bulletin board.",
+        "Yes, it's been much faster lately.",
+        "B", "A complaint about a weak connection is answered with a practical tip. The password answers "
+             "'How do I log in?', 'much faster lately' agrees with the opposite of what was said, and 'cut "
+             "the picture out' takes 'cutting out' literally."),
     lcr("F-AU", "Are you taking the morning section or the afternoon one?",
+        "Yes, I'm taking it this semester.",
+        "I took the afternoon one last year.",
         "Whichever one still has space.",
-        "Yes, I am taking it.",
-        "I took it this morning.",
-        "It's the section on grammar.",
-        "A", "An either/or question cannot be answered with 'yes'. A answers it indirectly: the choice "
-             "depends on which has room."),
+        "It's the section on essay writing.",
+        "C", "An either/or question cannot be answered with 'yes'. The key answers it indirectly: the "
+             "choice depends on which has room. 'Last year' is the wrong time, and 'on essay writing' "
+             "answers 'Which section is it?'"),
     lcr("M-UK", "You haven't heard back from the housing office, have you?",
-        "Yes, I heard it was quite loud.",
-        "The office is behind the gym.",
-        "They've lived in that house for years.",
+        "Yes, I heard the office was quite noisy.",
         "Not a word. I'll call them tomorrow.",
-        "D", "'Not a word' means there has been no reply at all."),
+        "They're open until five on weekdays.",
+        "It's the one behind the gym, I think.",
+        "B", "'Not a word' means there has been no reply at all. The opening hours and 'behind the gym' "
+             "answer when and where, not whether a reply has come; 'heard the office was quite noisy' uses 'heard' "
+             "with another meaning."),
     lcr("F-US", "Who do I talk to about joining the debate team?",
-        "We talked about it for hours last night.",
-        "Try the captain. She's in my class.",
         "Every Thursday at four, in Room 9.",
-        "The team won its third debate in a row.",
-        "B", "'Who' needs a person. C answers when and where."),
+        "We talked about it for hours last night.",
+        "I joined at the start of my first year.",
+        "Try the captain. She's in my class.",
+        "D", "'Who' needs a person. 'Every Thursday at four' answers when and where, and 'I joined ...' "
+             "answers 'When did you join?'"),
     lcr("M-AU", "I'm afraid I've bitten off more than I can chew with this project.",
-        "You should eat more slowly and chew well.",
-        "I'm not afraid of dogs.",
+        "You should eat more slowly.",
+        "Yes, it does sound like a small project.",
+        "I'm glad it turned out to be so easy.",
         "Could you share the work with someone?",
-        "The cafeteria closes at eight on weekdays.",
-        "C", "'To bite off more than you can chew' is to take on too much. C offers a way to reduce the "
-             "load; A takes the idiom literally."),
+        "D", "'To bite off more than you can chew' is to take on too much. The key offers a way to "
+             "reduce the load. 'A small project' and 'so easy' take the remark to mean the opposite, and "
+             "'eat more slowly' takes the idiom literally."),
     {
         "type": "conversation",
         "setting": "Listen to a conversation in a campus bookstore.",
@@ -517,21 +557,22 @@ LISTENING_ROUTER = [
             ("Woman", "Good idea. I'll take the forty dollars and try that."),
         ],
         "questions": [
-            q("Why won't the bookstore buy the economics book?",
-              "It is in poor condition.",
-              "A newer version is about to replace it.",
-              "The store already has too many copies.",
-              "The course is no longer taught.",
-              "B", "detail",
-              "'There's a new edition coming out, so we're not buying that one anymore.'"),
+            q("Why does the man mention next year's reading list?",
+              "To show that a new edition is about to come out",
+              "To explain why the store will pay for the biology book",
+              "To suggest which professors accept the old edition",
+              "To recommend a book that the woman ought to buy",
+              "B", "function",
+              "'The biology one is still on next year's reading list, so I can give you forty dollars for "
+              "it.' The new edition and the professors concern the economics book."),
             q("What will the woman probably do with the economics book?",
-              "Give it to a professor",
-              "Keep it for next semester",
-              "Exchange it for the new edition",
-              "Try to sell it to another student",
+              "Leave it at the store for forty dollars",
+              "Keep it until the new edition arrives",
+              "Show it to one of her professors",
+              "Offer it to other students herself",
               "D", "prediction",
-              "The man suggests a notice on the student board, and she answers, 'Good idea. I'll ... try "
-              "that.'"),
+              "The man suggests 'a notice on the student board', and she answers, 'Good idea. I'll take the "
+              "forty dollars and try that.' The forty dollars is for the biology book."),
         ],
     },
     {
@@ -549,20 +590,24 @@ LISTENING_ROUTER = [
             ("Woman", "Would you? Then all that's left is telling everyone to arrive by six thirty."),
         ],
         "questions": [
-            q("How does the woman plan to get Pilar to the restaurant?",
-              "By saying they will eat before a film",
-              "By asking the man's cousin to drive her",
-              "By telling her about the party early",
-              "By inviting her to help choose a cake",
-              "A", "detail",
-              "'I told her that the two of us are going to see a film, and that we'd eat first.'"),
-            q("What will the man probably do next?",
-              "Book a room at the pizza place",
-              "Go to the bakery",
-              "Ask a relative to make a cake",
-              "Buy tickets for a film",
-              "C", "prediction",
-              "'My cousin makes amazing chocolate cakes. I could ask her tonight.' The room is already booked."),
+            q("What does Pilar expect to do next Saturday?",
+              "Go to a party in the back room of a pizza place",
+              "Meet a group of friends at six thirty",
+              "Have a meal with the woman and then see a film",
+              "Pick up a chocolate cake from the man's cousin",
+              "C", "inference",
+              "'I told her that the two of us are going to see a film, and that we'd eat first.' The party "
+              "is a surprise, so Pilar knows nothing about the room, the guests or the cake."),
+            q("Why does the woman want everyone to arrive by six thirty?",
+              "The back room is booked only until seven.",
+              "The guests should be there before Pilar is.",
+              "The film she chose begins at seven.",
+              "The cake has to be collected on the way.",
+              "B", "inference",
+              "For a surprise party the guests must already be in the room when Pilar arrives, and the room "
+              "is booked 'for seven', so six thirty gives them time to be there first. Nothing is said about "
+              "when the booking ends, the film is only the story told to Pilar, and the man will ask his "
+              "cousin about the cake that night."),
         ],
     },
     {
@@ -583,20 +628,21 @@ LISTENING_ROUTER = [
         ],
         "questions": [
             q("Why was the man asked to pay for the article?",
-              "The library does not subscribe to the journal.",
-              "He had already downloaded too many articles.",
-              "His student account had expired.",
-              "He had not signed in through the library.",
-              "D", "detail",
-              "'Off campus, the publisher doesn't know you're one of our students. You need to ... sign in with "
-              "your student number first.' Whether the library subscribes is still unknown."),
-            q("What does the librarian say the man can do if the library does not have the journal?",
-              "Pay the publisher a reduced price",
-              "Ask the library to obtain a copy for him",
-              "Visit another library in person",
-              "Read the article on a library computer",
+              "He had already read too many free articles.",
+              "The publisher could not tell he was a student.",
+              "The request form had not been filled in yet.",
+              "His student number was no longer valid.",
               "B", "detail",
-              "'Fill in a request form, and we'll get you a copy from another library in a few days.'"),
+              "'Off campus, the publisher doesn't know you're one of our students.' No limit on free "
+              "articles is mentioned, and the request form is for later, if the library does not subscribe."),
+            q("What can be inferred about the article the man wants?",
+              "The librarian is not sure the library subscribes to it.",
+              "It will cost him thirty dollars even on campus.",
+              "It can be read only on the library's own computers.",
+              "Another library has already sent a copy of it.",
+              "A", "inference",
+              "She answers 'And then it's free?' with two cases: 'If we subscribe to that journal, yes. If "
+              "we don't, fill in a request form', so she does not know which one applies."),
         ],
     },
     {
@@ -615,21 +661,22 @@ LISTENING_ROUTER = [
             ("Man", "Yes, please."),
         ],
         "questions": [
-            q("What does the woman say about the blue jacket?",
-              "It is the most expensive one in the shop.",
-              "It is fully waterproof.",
-              "It weighs less than the other jackets.",
-              "It is sold only in a medium size.",
-              "C", "detail",
-              "'This blue one is our lightest.' The green one is the waterproof, more expensive jacket."),
-            q("What does the man imply when he says, \"I'd rather carry a bit more than get soaked\"?",
-              "He prefers the green jacket.",
-              "He wants to take two jackets.",
-              "He thinks both jackets cost too much.",
-              "He will wait for better weather.",
+            q("What does the woman suggest about the blue jacket?",
+              "It is not the best choice for a day of heavy rain.",
+              "It costs thirty dollars more than the green one.",
+              "It is too heavy to carry on a mountain hike.",
+              "It is sold in one size only, a medium.",
               "A", "inference",
+              "Asked whether it would keep him dry all day, she says, 'In a light shower, yes. In heavy "
+              "rain, I'd choose this green one.' The green jacket is the heavier one that costs more."),
+            q("What does the man imply when he says, \"I'd rather carry a bit more than get soaked\"?",
+              "He would like to take both jackets with him.",
+              "The blue jacket costs more than he wants to pay.",
+              "He expects only light showers in the mountains.",
+              "The green jacket's extra weight is worth it.",
+              "D", "inference",
               "The green jacket is heavier ('carry a bit more') but fully waterproof (he will not 'get "
-              "soaked'), so that is his choice."),
+              "soaked'), so he accepts the weight. He has just said the weather 'changes quickly'."),
         ],
     },
     {
@@ -646,19 +693,21 @@ LISTENING_ROUTER = [
         ),
         "questions": [
             q("What is the main purpose of the announcement?",
-              "To thank students who gave blood last week",
+              "To thank the students who gave blood on Wednesday",
+              "To report a change in the sports center's hours",
               "To encourage students to take part in an event",
-              "To explain a change to the sports center's hours",
-              "To ask for volunteers to serve food",
-              "B", "purpose",
-              "It is 'a reminder' about Wednesday's blood-donation drive and ends 'we hope to see you there'."),
-            q("Why are students asked to book a time online?",
-              "So that enough sandwiches are ordered",
-              "So that their student cards are checked",
-              "So that the visit is only ten minutes",
-              "So that they will not have to wait",
-              "D", "detail",
-              "'Please book a time on the union's website so that nobody has to wait in line.'"),
+              "To ask for volunteers to hand out sandwiches",
+              "C", "purpose",
+              "It is 'a reminder' about Wednesday's blood-donation drive and ends 'we hope to see you "
+              "there'. The drive has not happened yet, and the sandwiches are for those who take part."),
+            q("A student books a time at ten o'clock. About when will the student's visit be over?",
+              "At 10:45",
+              "At 10:10",
+              "At 10:30",
+              "At 4:00",
+              "A", "inference",
+              "'The whole visit takes about forty-five minutes, although giving blood itself takes only "
+              "ten.' Ten past ten would be the donation alone; four o'clock is when the drive ends."),
         ],
     },
     {
@@ -674,21 +723,22 @@ LISTENING_ROUTER = [
             "chapter before you come."
         ),
         "questions": [
-            q("What is the professor mainly doing?",
-              "Announcing a change in the rules for a quiz",
-              "Explaining the formulas in chapter six",
-              "Telling students that a quiz has been postponed",
-              "Reminding students to buy the textbook",
-              "A", "main_idea",
-              "'I've decided to make the quiz open-book', followed by what students may and may not use."),
+            q("Why has the professor changed the quiz?",
+              "Students asked for more than twenty minutes.",
+              "He accepts that chapter six has too much to memorize.",
+              "Too many students were using phones and laptops.",
+              "He would like to ask easier questions this time.",
+              "B", "detail",
+              "'Several of you have told me that there are too many formulas to memorize in chapter six, "
+              "and, well, I agree. So I've decided to make the quiz open-book.'"),
             q("What does the professor imply about the open-book quiz?",
-              "It will be shorter than earlier quizzes.",
-              "It will cover more chapters than planned.",
-              "Students will still need to prepare for it.",
-              "Students may share their notes during it.",
-              "C", "inference",
+              "It will be easier than a closed-book quiz.",
+              "Students still need to study the chapter first.",
+              "Students may pass their notes to one another.",
+              "It will last longer than the usual twenty minutes.",
+              "B", "inference",
               "'Don't relax too much ... you won't have time to look everything up. Know where things are in "
-              "the chapter before you come.'"),
+              "the chapter before you come.' He also says he 'can ask harder questions'."),
         ],
     },
     {
@@ -713,37 +763,38 @@ LISTENING_ROUTER = [
         ),
         "questions": [
             q("What is the talk mainly about?",
-              "How farming began in the Andes mountains",
-              "Why wheat was replaced by other crops in South America",
-              "How a new food crop affected European society",
-              "How European armies were fed in wartime",
-              "C", "main_idea",
-              "The professor wants 'to argue that the potato ... changed the history of Europe' and ends with "
-              "its effect on population, factories and cities."),
-            q("According to the professor, why did many Europeans refuse to eat potatoes at first?",
-              "The plant seemed odd and possibly dangerous.",
-              "Potatoes cost more than bread.",
-              "Rulers did not allow farmers to grow them.",
-              "Potatoes spoiled on the long sea journey.",
-              "A", "detail",
-              "'They looked strange, they grew underground, and they belong to the same plant family as some "
-              "poisonous species, so people didn't trust them.'"),
+              "How a crop people once rejected changed European society",
+              "How potato farming first developed in the Andes",
+              "Why wheat grew badly in the north of Europe",
+              "How rulers kept their armies fed in wartime",
+              "A", "main_idea",
+              "The professor wants 'to argue that the potato ... changed the history of Europe' and ends "
+              "with its effect on population, factories and cities: 'Not bad for a vegetable nobody wanted.'"),
+            q("According to the professor, what mainly led Europeans to accept the potato?",
+              "Rulers proved that the plant was not poisonous.",
+              "Spanish ships began to bring it in large amounts.",
+              "Animals that were fed on it stayed healthy.",
+              "People needed a crop that fed more of them.",
+              "D", "detail",
+              "'So what changed people's minds? Hunger, mainly. A field of potatoes can feed far more people "
+              "than the same field planted with wheat.'"),
             q("Why does the professor mention soldiers?",
-              "To explain how potatoes first reached northern Europe",
-              "To show that armies preferred bread to potatoes",
-              "To describe who worked in the new factories",
-              "To give one advantage of a crop that grows underground",
+              "To explain how potatoes first spread across northern Europe",
+              "To show why farmers stored their grain in barns",
+              "To describe who was fed first when food ran short",
+              "To give an advantage of a crop that stays in the ground",
               "D", "function",
               "Soldiers could carry off stored grain, 'but potatoes left in the ground were much harder to "
               "take'."),
-            q("What do many historians believe about Europe's population growth?",
-              "It caused food shortages in the cities.",
-              "It provided labor for growing industries.",
-              "It began before potatoes arrived.",
-              "It was slower in northern Europe.",
-              "B", "detail",
-              "'Many historians think that this growth supplied the workers for Europe's new factories and "
-              "cities.'"),
+            q("What does the professor mean when she says, \"Not bad for a vegetable nobody wanted\"?",
+              "The potato achieved far more than its start suggested.",
+              "Potatoes are still unpopular in parts of Europe.",
+              "Historians have overstated the potato's importance.",
+              "The potato turned out to be less useful than wheat.",
+              "A", "inference",
+              "She has just linked the potato to a growing population and 'Europe's new factories and "
+              "cities', after saying that at first 'almost nobody wanted them'. The remark sums up that "
+              "contrast with approval."),
         ],
     },
     {
@@ -767,84 +818,91 @@ LISTENING_ROUTER = [
         ),
         "questions": [
             q("What is the main topic of the talk?",
-              "How fish find food under the ice in winter",
-              "Why wax melts at a higher temperature than ice",
-              "How lakes in cold regions are formed",
-              "Why frozen water is less dense than liquid water",
-              "D", "main_idea",
-              "The professor asks why ice floats and explains it by the open pattern of molecules in ice, then "
-              "shows why it matters."),
+              "Why water is less dense as a solid than as a liquid",
+              "Why solid wax sinks more quickly than ice does",
+              "How lakes in cold regions freeze solid in winter",
+              "How fish keep warm under a layer of ice",
+              "A", "main_idea",
+              "The professor asks why ice floats and explains it by the open pattern of molecules in ice, "
+              "then shows why it matters. Lakes do not freeze solid: that is what would happen 'if ice "
+              "sank'."),
             q("Why does the professor mention wax?",
-              "To describe a substance that never freezes in cold weather",
-              "To show how most substances behave when they are solid",
-              "To explain what water molecules are made of",
-              "To give an example of a solid that floats on its own liquid",
-              "B", "function",
+              "To give an example of a solid that floats on its liquid",
+              "To explain what makes molecules attract one another",
+              "To show how a typical substance behaves as a solid",
+              "To compare the melting points of two materials",
+              "C", "function",
               "Wax illustrates the normal case: 'the solid form is denser than the liquid, so the solid "
-              "sinks'. Solid wax goes down, so D is the opposite."),
-            q("According to the professor, what happens to water molecules when water freezes?",
-              "They join in a fixed pattern with space between them.",
-              "They move much faster and slide easily past each other.",
-              "They crowd more closely together than they did as a liquid.",
-              "They break apart into smaller pieces.",
-              "A", "detail",
-              "'Each molecule locks onto its neighbors in a fixed, open pattern ... That pattern has a lot of "
-              "empty space in it.'"),
+              "sinks'. Solid wax sinks ('down it goes'), the opposite of floating."),
+            q("Why does the professor compare the molecules in ice to people holding hands at arm's length?",
+              "To show that they keep sliding past one another",
+              "To show that they crowd together as water cools",
+              "To show that their links break when water freezes",
+              "To show that they are joined but held apart",
+              "D", "function",
+              "'Each molecule locks onto its neighbors in a fixed, open pattern ... That pattern has a lot "
+              "of empty space in it.' Sliding and crowding describe liquid water."),
             q("What does the professor imply would happen if ice were denser than liquid water?",
-              "Lakes would never freeze at all.",
-              "Ice cubes would melt more quickly in a glass.",
               "Fish in cold lakes might not survive the winter.",
-              "Lakes would freeze only on the surface.",
-              "C", "inference",
-              "Fish survive because floating ice keeps the water below liquid. 'If ice sank, lakes could freeze "
-              "solid from the bottom up.'"),
+              "Lakes would begin to freeze from the top down.",
+              "Ice would take up more room than liquid water.",
+              "A layer of ice would keep the water below liquid.",
+              "A", "inference",
+              "Fish survive because floating ice keeps the water below liquid. 'If ice sank, lakes could "
+              "freeze solid from the bottom up.' The other three describe what happens now, because ice "
+              "floats."),
         ],
     },
 ]
 
 LISTENING_LOWER = [
-    lcr("M-UK", "What's your favorite subject at school?",
-        "At eight o'clock.",
-        "I like science best.",
-        "It's next to the gym.",
-        "Yes, I go every day.",
-        "B", "The question asks which subject. A gives a time and C a place."),
+    lcr("M-UK", "Has the new printer arrived at the office yet?",
+        "I printed it early this morning.",
+        "Yes, I arrive at nine.",
+        "Not yet. It comes on Monday.",
+        "It's a very small office.",
+        "C", "The question asks whether something has come. 'Not yet' answers it and adds when it will. "
+             "'I arrive at nine' is about the person replying, not the printer."),
     lcr("F-US", "Could you open the door for me, please?",
-        "It's a big door.",
-        "No, it's closed on Sunday.",
-        "I opened it yesterday.",
+        "No, it's closed on Sundays.",
         "Of course. Here you go.",
-        "D", "A polite request is answered by agreeing to help."),
-    lcr("M-AU", "How old is your little brother?",
-        "He's seven years old.",
-        "He's my younger brother.",
-        "He's at school with me.",
-        "He's very tall and thin.",
-        "A", "'How old' needs an age."),
-    lcr("F-UK", "Do you want to play football after class?",
-        "I'm in class 3B.",
-        "Yes, I watched it on TV last night.",
-        "Sorry, I have a piano lesson.",
-        "He plays very well.",
-        "C", "C refuses the invitation politely and gives a reason."),
+        "I opened it yesterday morning.",
+        "Yes, it's a big door.",
+        "B", "A polite request is answered by agreeing to help. 'I opened it yesterday' is about the "
+             "past."),
+    lcr("M-AU", "Is it OK if my sister stays with us this weekend?",
+        "She stayed for a week.",
+        "Sure. She can use the sofa.",
+        "No, I was at home on Sunday.",
+        "Yes, my sister is a nurse.",
+        "B", "One roommate asks the other for permission. 'Sure' gives it. 'She stayed for a week' is "
+             "about the past, and 'my sister is a nurse' is about the wrong person."),
+    lcr("F-UK", "Shall we share a taxi to the station after work?",
+        "The station is near the river.",
+        "Yes, I took a taxi yesterday.",
+        "He drives a taxi at night.",
+        "Sorry, I'm cycling home today.",
+        "D", "The key turns the suggestion down politely and gives a reason. 'I took a taxi yesterday' is "
+             "about the past, and 'near the river' answers where."),
     lcr("M-US", "It's raining. Did you bring an umbrella?",
-        "I like sunny days.",
+        "No, I left it at home.",
         "Yes, I'll bring it tomorrow.",
         "It rained last week, too.",
-        "No, I left it at home.",
-        "D", "The question is about now. D answers it; B talks about tomorrow."),
+        "I like sunny days best.",
+        "A", "The question is about now. The key answers it; 'I'll bring it tomorrow' talks about "
+             "tomorrow."),
     lcr("F-AU", "When does the film start?",
-        "At half past seven.",
         "At the cinema.",
         "For two hours.",
-        "With my two best friends.",
-        "A", "'When' needs a time. B answers where and C how long."),
+        "At half past seven.",
+        "With my roommate.",
+        "C", "'When' needs a time. 'At the cinema' answers where and 'For two hours' how long."),
     lcr("M-UK", "This soup is delicious. Did you make it?",
         "Yes, I'd like some soup.",
+        "No, I'm not hungry yet.",
         "Thanks. My dad taught me.",
-        "No, I'm not hungry.",
-        "It's on the table.",
-        "B", "B accepts the compliment and shows that the speaker did make the soup."),
+        "It's on the kitchen table.",
+        "C", "The key accepts the compliment and shows that the person replying did make the soup."),
     {
         "type": "conversation",
         "setting": "Listen to a conversation between two students.",
@@ -862,16 +920,16 @@ LISTENING_LOWER = [
         "questions": [
             q("Where should the man turn left?",
               "At the library",
-              "At the blue door",
               "At the fountain",
+              "At the blue door",
               "At the white building",
-              "C", "detail",
+              "B", "detail",
               "'Go straight down this path and turn left at the fountain.'"),
             q("What will the speakers do next?",
               "Walk in the same direction together",
-              "Look for the lab on a map of the campus",
-              "Study for a chemistry test in the library",
-              "Wait for the man's teacher",
+              "Look at a map of the campus",
+              "Study chemistry in the library",
+              "Wait for the man's chemistry teacher",
               "A", "prediction",
               "The woman is going to the library next to the lab building: 'We can walk together.'"),
         ],
@@ -890,18 +948,19 @@ LISTENING_LOWER = [
         "questions": [
             q("What time will the bus leave the village?",
               "At twelve fifteen",
-              "At twelve thirty",
-              "At one o'clock",
               "At one thirty",
-              "D", "detail",
-              "'The bus will leave again at one thirty.' Twelve fifteen is the time now."),
-            q("What can the passengers leave on the bus?",
-              "Their mobile phone",
-              "Their coats and bags",
-              "Their money",
-              "Their lunch",
+              "At one fifteen",
+              "At twelve thirty",
               "B", "detail",
-              "'You can leave your bags and coats on the bus.' Money and phones should be taken."),
+              "'The bus will leave again at one thirty.' Twelve fifteen is the time now."),
+            q("What should the passengers take with them?",
+              "Their bags and their coats",
+              "Their money and their phone",
+              "The key to the bus doors",
+              "Their lunch from the bus",
+              "B", "detail",
+              "'Please take your money and your phone with you, but you can leave your bags and coats on the "
+              "bus.'"),
         ],
     },
     {
@@ -917,72 +976,81 @@ LISTENING_LOWER = [
         ),
         "questions": [
             q("What is the announcement mainly about?",
-              "A lunch offer that is available today",
               "A new café that opens on Friday",
               "A change in the café's opening hours",
-              "A cooking lesson for customers",
-              "A", "main_idea",
-              "Most of the announcement describes 'today's special': soup and a sandwich for six dollars."),
+              "A lunch offer that is available today",
+              "A free piece of cake with the soup",
+              "C", "main_idea",
+              "Most of the announcement describes 'today's special': soup and a sandwich for six dollars. "
+              "The free extra is 'a small coffee or tea', not cake."),
             q("Why should customers order the special early?",
-              "It is cheaper before eleven o'clock.",
+              "There are only twenty bowls of soup.",
+              "It costs more after eleven o'clock.",
               "The café closes at two o'clock.",
-              "There is only a limited amount of soup.",
-              "The cake is sold only in the morning.",
-              "C", "detail",
+              "The cake is half price before three.",
+              "A", "detail",
               "'We only have twenty bowls, so please order early.'"),
         ],
     },
     {
         "type": "announcement",
-        "setting": "Listen to an announcement in a classroom.",
+        "setting": "Listen to an announcement at the end of an evening art class.",
         "voice": "F-US",
         "script": (
-            "Before you go home, please listen. Next Tuesday, our class is visiting the city zoo. To come with "
-            "us, you need a permission slip signed by your mother, your father, or another adult at home. I am "
-            "giving you the paper now. Please bring it back to me by Friday. If I don't have your slip, you "
-            "will have to stay at school with Mr. Olsen's class. Also, the trip costs five dollars, so please "
-            "put the money in the envelope with your slip. Any questions?"
+            "Before we finish tonight, a quick word about Saturday. Our evening drawing class is visiting "
+            "the city botanical garden. We will meet at the main gate at ten o'clock, not here at the "
+            "college. A ticket usually costs eight dollars, but our group pays only six, so please bring "
+            "cash. Bring your sketchbook and two pencils, too, because we are going to draw the plants in "
+            "the glass house. We will finish at about one o'clock. If you can't come, please send me an "
+            "email by Friday."
         ),
         "questions": [
-            q("Why is the teacher speaking to the students?",
-              "To tell them the zoo trip is canceled",
-              "To ask them to bring back a signed paper",
-              "To give them their homework for Friday",
-              "To introduce a new teacher",
-              "B", "purpose",
-              "Students need 'a permission slip signed by' an adult: 'Please bring it back to me by Friday.'"),
-            q("What will happen to students who do not bring the slip?",
-              "They will pay five dollars more.",
-              "They will go to the zoo on Friday.",
-              "They will have to call their parents.",
-              "They will stay at school that day.",
+            q("What is the speaker mainly talking about?",
+              "A new drawing class that starts on Friday",
+              "A change in the price of the evening class",
+              "A garden that now closes at one o'clock",
+              "A class visit to a garden on Saturday",
+              "D", "main_idea",
+              "'A quick word about Saturday. Our evening drawing class is visiting the city botanical "
+              "garden.' The rest is where to meet, what it costs and what to bring."),
+            q("How much will each person in the class pay to go in?",
+              "Two dollars",
+              "Eight dollars",
+              "Ten dollars",
+              "Six dollars",
               "D", "detail",
-              "'If I don't have your slip, you will have to stay at school with Mr. Olsen's class.'"),
+              "'A ticket usually costs eight dollars, but our group pays only six.' Ten o'clock is the "
+              "meeting time."),
         ],
     },
 ]
 
 LISTENING_UPPER = [
     lcr("F-AU", "Is there any wiggle room on the deadline for the essay?",
-        "No, the room is fully booked.",
-        "It's about two thousand words long.",
+        "No, the room is fully booked that day.",
+        "It should be about two thousand words.",
+        "Thanks, a few more days would really help.",
         "Only if I see a draft by Monday.",
-        "Yes, the line was dead when I called.",
-        "C", "'Wiggle room' means flexibility. C grants a little, on a condition; A takes 'room' literally "
-             "and D plays on 'deadline'."),
+        "D", "'Wiggle room' means flexibility. The key grants a little, on a condition. 'Thanks, a few "
+             "more days would really help' is what the person asking might say after an extension is offered, 'two "
+             "thousand words' answers a question about length, and 'the room is fully booked' takes 'room' "
+             "literally."),
     lcr("M-UK", "Frankly, I think the committee has missed the point entirely.",
         "Really? Their report seemed sensible to me.",
-        "Yes, they scored one more point than us.",
+        "Yes, they understood exactly what we needed.",
         "I'll miss them when they leave.",
-        "It's pointing toward the parking lot.",
-        "A", "The speaker criticizes the committee; A politely disagrees. B, C and D reuse 'point' or "
-             "'miss' with other meanings."),
+        "They meet on the first Monday of each month.",
+        "A", "The speaker criticizes the committee; the key politely disagrees. 'Yes, they understood "
+             "exactly' agrees and then says the opposite, the meeting day answers a question nobody asked, "
+             "and 'I'll miss them' reuses 'miss' with another meaning."),
     lcr("F-US", "I'm in two minds about applying for the exchange program.",
-        "The exchange rate is good now.",
-        "I applied two coats of paint.",
+        "What's holding you back?",
+        "Congratulations! When do you leave?",
         "Yes, great minds think alike.",
-        "So what's holding you back?",
-        "D", "'In two minds' means undecided, so the natural reply asks what the doubt is."),
+        "I'm glad you're so sure about it.",
+        "A", "'In two minds' means undecided, so the natural reply asks what the doubt is. "
+             "'Congratulations' and 'so sure about it' treat the decision as made, and 'great minds think "
+             "alike' only plays on 'minds'."),
     {
         "type": "conversation",
         "setting": "Listen to a conversation between a student and her thesis supervisor.",
@@ -1003,22 +1071,23 @@ LISTENING_UPPER = [
         ],
         "questions": [
             q("What is the professor's attitude toward the student's new idea?",
-              "He is enthusiastic and wants her to switch immediately.",
-              "He is cautious and wants more evidence before agreeing.",
-              "He is annoyed that she visited the archive without asking.",
-              "He is certain that the letters are not genuine.",
+              "He is keen for her to switch while the material is still unstudied.",
+              "He sees its appeal but wants it tested before she commits to it.",
+              "He believes that four months is too late for any change of topic.",
+              "He prefers the newspapers because they are easier to get hold of.",
               "B", "attitude",
               "'It sounds tempting, I'll grant you. But new material has a way of looking better from a "
-              "distance.' He then asks for two pages before deciding."),
+              "distance.' He then asks for two pages before deciding; he mentions the four months but does "
+              "not refuse."),
             q("What does the professor mean when he says, \"If you can't fill two pages, you have your "
               "answer\"?",
-              "A two-page thesis would be too short to be accepted.",
-              "He will give his own answer after reading two pages.",
-              "Failing to write it would show the new topic is too thin.",
-              "The archive holds only two pages of useful letters.",
+              "He will make the decision for her once he has read the two pages.",
+              "Two pages is all that a third of the letters could support.",
+              "Failing to write them would show that the letters add too little.",
+              "The newspaper coverage would then need only two pages of the thesis.",
               "C", "function",
-              "The two pages must show what the letters 'let you argue that the newspapers don't'. If she "
-              "cannot write them, the letters do not support a thesis."),
+              "The two pages must show what the letters would 'let you argue that the newspapers don't'. If "
+              "she cannot write them, the letters do not justify changing the topic."),
         ],
     },
     {
@@ -1035,20 +1104,24 @@ LISTENING_UPPER = [
             "responsibility for loss or damage, so take valuables home with you."
         ),
         "questions": [
-            q("What will happen to items left in rooms after the final drop-off time?",
-              "They will be moved to the basement for free.",
-              "They will be stored until the next term begins.",
-              "They will be given to other residents.",
-              "They will be removed at the owner's cost.",
-              "D", "detail",
-              "'Anything left in rooms after that will be removed, and you'll be billed for its disposal.'"),
-            q("What does the speaker imply about valuable items?",
-              "They must be packed in a separate box.",
-              "The hall will not pay if they are lost.",
-              "They are kept in the hall office instead.",
-              "They count as one large item.",
-              "B", "inference",
-              "'The hall can't accept responsibility for loss or damage, so take valuables home with you.'"),
+            q("Which resident could use the basement storage in the way the announcement describes?",
+              "One graduating in June who has two labeled boxes",
+              "One returning in autumn with four boxes and two suitcases",
+              "One returning in autumn with three boxes and a bicycle",
+              "One returning in autumn who comes at 2 p.m. on the sixth",
+              "C", "inference",
+              "Storage is for those 'returning in the autumn', the limit is 'four boxes and one large item, "
+              "such as a bicycle or a suitcase', and 'the final drop-off is noon on the sixth'. Two "
+              "suitcases are two large items."),
+            q("What does the speaker imply about belongings kept in the basement?",
+              "Residents store them at their own risk.",
+              "The hall insures them over the summer.",
+              "Fragile things are fine if packed well.",
+              "Residents are billed for each box stored.",
+              "A", "inference",
+              "'The hall can't accept responsibility for loss or damage, so take valuables home with you.' "
+              "Nothing 'breakable will be accepted', and the only bill mentioned is for disposing of things "
+              "left in rooms."),
         ],
     },
     {
@@ -1072,36 +1145,39 @@ LISTENING_UPPER = [
         ),
         "questions": [
             q("What is the talk mainly about?",
+              "How the telephone found its first customers",
+              "Why technically superior products cost more",
               "Why some products gain value as more people use them",
-              "How the telephone was invented and sold around the world",
-              "Why new companies should charge low prices",
-              "How governments control firms that have become very large",
-              "A", "main_idea",
+              "How new platforms earn money from free services",
+              "C", "main_idea",
               "The professor defines a network effect, 'a product becomes more valuable to each user as the "
               "number of users grows', and gives two consequences."),
             q("Why does the professor mention an umbrella?",
               "To give an example of a product that people rarely share",
-              "To show that cheap goods lose value quickly",
-              "To contrast an ordinary good with a networked one",
-              "To explain why some products are sold in pairs",
-              "C", "function",
-              "'With most goods, it makes no difference to me how many other people own one.' The umbrella is "
-              "that ordinary case, unlike the telephone."),
-            q("According to the professor, why do new platforms often offer their service for free?",
-              "To test whether their technology works",
-              "To avoid paying taxes at the beginning",
-              "To prove that they are better than their larger rivals",
-              "To build up a large number of users quickly",
-              "D", "detail",
-              "'Nobody wants to join an empty network, which is why new platforms so often give their service "
-              "away for free ... They're buying a crowd.'"),
-            q("What does the professor imply about a market that is dominated by one giant firm?",
-              "The firm must have broken competition laws to grow.",
-              "Its product may not be the best one available.",
-              "It will soon be replaced by a newer rival.",
-              "It probably offers its basic service free of charge.",
+              "To explain why some goods lose value as they spread",
+              "To illustrate a product that was given away at first",
+              "To set an ordinary good against one with a network effect",
+              "D", "function",
+              "'With most goods, it makes no difference to me how many other people own one.' The umbrella "
+              "is that ordinary case, unlike the telephone."),
+            q("What does the professor mean when he says that new platforms are \"buying a crowd\"?",
+              "They pay other companies for lists of customers.",
+              "They take over smaller rivals in order to grow.",
+              "They give up early income in order to attract users.",
+              "They charge each user for access to everyone else.",
+              "C", "inference",
+              "'Nobody wants to join an empty network, which is why new platforms so often give their "
+              "service away for free at the beginning.' The price they pay for the crowd is the income they "
+              "do not collect."),
+            q("What would the professor most likely say about a new messaging service that works better than "
+              "the market leader?",
+              "It will win as soon as users compare the technology.",
+              "It may still fail because so few people are on it.",
+              "It should stop offering its service for free.",
+              "It shows that the best product usually wins.",
               "B", "inference",
-              "'Don't assume the best product won. Sometimes it's simply the one that got big first.'"),
+              "'A competitor might offer something technically superior and still fail, because what people "
+              "are really paying for isn't the technology. It's access to everyone else.'"),
         ],
     },
     {
@@ -1126,37 +1202,39 @@ LISTENING_UPPER = [
         ),
         "questions": [
             q("What is the talk mainly about?",
-              "Why the Iliad was finally written down",
-              "How modern readers should study Homer's language",
-              "How poets performed long poems without written texts",
-              "Why Balkan singers stopped performing heroic poems",
-              "C", "main_idea",
-              "The professor asks how anyone remembered so long a poem and answers that singers composed as "
-              "they sang, using ready-made phrases."),
-            q("What did Milman Parry do that earlier scholars had not done?",
-              "He translated the Iliad into a modern language.",
-              "He recorded living singers who could not read.",
-              "He counted the number of lines in the poem.",
-              "He taught Balkan singers to read old texts.",
-              "B", "detail",
-              "'Instead of only studying old texts, he traveled to the Balkans, where singers still performed "
-              "... without being able to read, and he recorded them.'"),
-            q("Why does the professor mention \"swift-footed Achilles\"?",
-              "To show that Homer's heroes were skilled athletes",
-              "To point out a mistake in a modern translation",
-              "To explain why modern readers find the poem exciting",
-              "To illustrate the ready-made phrases poets relied on",
-              "D", "function",
-              "It is given as an example of the 'ready-made phrases, each one shaped to fit the rhythm of a "
-              "line'."),
+              "Why the Iliad was eventually written down",
+              "How long poems were composed in performance, without writing",
+              "How Parry showed that poets had extraordinary memories",
+              "Why modern readers find Homer's poems repetitive",
+              "B", "main_idea",
+              "The professor asks how anyone remembered so long a poem and answers that singers 'weren't "
+              "reciting from memory at all. They were composing as they sang', using ready-made phrases."),
+            q("Why does the professor describe what people assumed before Parry's work?",
+              "To set up a view that his recordings overturned",
+              "To show that earlier scholars had recorded singers too",
+              "To explain how the poem was learned word for word",
+              "To praise the memories of the ancient poets",
+              "A", "function",
+              "'The assumption was that poets simply had extraordinary memories and recited the poem word "
+              "for word. Then ... Parry tried something different', and found that the singers 'weren't "
+              "reciting from memory at all'."),
+            q("What does the professor suggest about phrases such as \"rosy-fingered dawn\"?",
+              "They were added later by those who wrote the poem down.",
+              "They may bore a reader, but they were tools for the singer.",
+              "They prove that singers repeated a memorized text.",
+              "They were too long to fit the rhythm of a line.",
+              "B", "inference",
+              "'Readers today may find those repetitions tedious, but for the poet, they were building "
+              "blocks.' Each phrase was 'shaped to fit the rhythm of a line'."),
             q("What can be inferred about the singers Parry recorded?",
-              "They did not think of a poem as a fixed set of words.",
-              "They refused to let their performances be compared.",
-              "They had learned their poems from printed books.",
-              "They changed the story completely each time.",
-              "A", "inference",
-              "They said they sang a story 'exactly the same way', yet no two performances matched: 'the same' "
-              "meant 'the same story, not the same words'."),
+              "They knowingly misled him about their performances.",
+              "They had learned their poems from written copies.",
+              "They gave the story a new plot at each performance.",
+              "They judged sameness by the story, not the wording.",
+              "D", "inference",
+              "They said they sang a story 'exactly the same way', yet no two performances matched: 'For "
+              "them, \"the same\" meant the same story, not the same words.' They were sincere, and they "
+              "could not read."),
         ],
     },
 ]

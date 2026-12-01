@@ -45,6 +45,9 @@ const nextConfig: NextConfig = {
   // `/listening-lab/[file]` reads assets/listening-lab (the Listening Lab's ten recorded tests, about 100 MB) through
   // listening-lab/audio-response.ts; Tests 2–10 need the IELTS Workshop plan, so they are not in public/:
   "/listening-lab/*":["./assets/listening-lab/*.mp3"],
+  // `/api/labs/toefl-listening/tests/[id]/audio` reads assets/toefl-listening (the TOEFL Listening Lab's ten tests)
+  // through toefl-listening/audio-response.ts; a sitting opens its recordings module by module, so they are not in public/:
+  "/api/labs/toefl-listening/tests/*/audio":["./assets/toefl-listening/*.mp3"],
  },
 };
 export default nextConfig;

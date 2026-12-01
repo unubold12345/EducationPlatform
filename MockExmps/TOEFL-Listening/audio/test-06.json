@@ -1,0 +1,1471 @@
+{
+ "test": 6,
+ "generated": "2026-12-01",
+ "generator": "MockExmps/TOEFL-Listening/_source/generate_audio.py",
+ "complete": true,
+ "engine": {
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX onnx/model.onnx (fp32)",
+  "modelSha256": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb",
+  "packages": {
+   "kokoro-onnx": "0.6.1",
+   "onnxruntime": "1.31.1",
+   "numpy": "2.5.4"
+  },
+  "voiceSha256": {
+   "af_bella": "f69d836209b78eb8c66e75e3cda491e26ea838a3674257e9d4e5703cbaf55c8b",
+   "af_heart": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+   "am_fenrir": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+   "am_michael": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1",
+   "bf_emma": "669fe0647f9dd04fcab92f1439a40eeb4c8b4ab1f82e4996fe3d918ce4a63b73",
+   "bf_isabella": "3754352c4aaa46d17f27654ab7518d65b62ad6163a0f55a5f4330c2da2c4e94f",
+   "bm_fable": "f889083196807b4adb15e9204252165f503b8d33d3982e681c52443c49d798f1",
+   "bm_george": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+  }
+ },
+ "settings": {
+  "speed": 1.0,
+  "sampleRate": 24000,
+  "leadSeconds": 0.3,
+  "tailSeconds": 0.6,
+  "sentenceGapSeconds": 0.35,
+  "turnGapSeconds": 0.5,
+  "minSentencePhonemes": 12,
+  "targetRmsDb": -20.0,
+  "peakCeiling": 0.95,
+  "bitrate": "64k",
+  "trim": "kokoro-onnx trim per chunk (60 dB)"
+ },
+ "voiceMap": {
+  "F-US": "af_heart",
+  "M-US": "am_michael",
+  "F-UK": "bf_emma",
+  "M-UK": "bm_george",
+  "F-AU": "bf_isabella",
+  "M-AU": "bm_fable"
+ },
+ "recordings": [
+  {
+   "id": "r-01",
+   "file": "06-r-01.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    1
+   ],
+   "seconds": 3.674,
+   "bytes": 30221,
+   "sha256": "619839254071b2dfc7157ba83f85c0634d2689c477f0c961674c93717c9eaf11",
+   "sourceSha256": "dd290a1d3578408ab80464d4934767038f99904f46caaf902af80481c276984d",
+   "fingerprint": "385e9356d1d5abca7b6fcd95f3e810f1b063cf5e36ad5d112ee2b146cc7dd008",
+   "revision": 1,
+   "gain": 1.2095,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 0.3,
+     "seconds": 2.773,
+     "text": "When does the climbing gym start its beginner sessions?"
+    }
+   ]
+  },
+  {
+   "id": "r-02",
+   "file": "06-r-02.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    2
+   ],
+   "seconds": 4.228,
+   "bytes": 34637,
+   "sha256": "6b1cc1c4a553eed2ad915341ed31c175467c5a6c16258b194e3122f29043237a",
+   "sourceSha256": "6867a999d0187323067cbf925fad6d5e15ccc02b77b9d928d70a106e7e06a4f8",
+   "fingerprint": "e2609d5edc9de72ef8f879e7a391c71fcfd9d0a41f59158ef66267aef6bd973f",
+   "revision": 1,
+   "gain": 1.058,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 0.3,
+     "seconds": 3.328,
+     "text": "How did your audition for the jazz band go?"
+    }
+   ]
+  },
+  {
+   "id": "r-03",
+   "file": "06-r-03.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    3
+   ],
+   "seconds": 4.271,
+   "bytes": 34829,
+   "sha256": "57a5bf4ada2fe51e034006b457b0c1840a5badbf7cf58d9d913f92b7ea3168b7",
+   "sourceSha256": "482450ad0e458fa5549dc68ea8e7bf565bcad65522345a277c073aebe1cba96a",
+   "fingerprint": "dd648aa981e17b26d21ba947eb0465d6db588b01565c6ee8f254916c111d9b7c",
+   "revision": 1,
+   "gain": 0.7244,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 0.3,
+     "seconds": 3.371,
+     "text": "Excuse me, which counter do I go to for a parking sticker?",
+     "phonemeFixes": [
+      "'Excuse me' is the verb, /z/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-04",
+   "file": "06-r-04.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    4
+   ],
+   "seconds": 4.484,
+   "bytes": 36557,
+   "sha256": "5454fbc0f3403ed26d2d3d5233e0b4a99c33fdec7ec592aa1673db9a8760d9af",
+   "sourceSha256": "bdf29948252c2f4183f0ac1bd08f00128de0d4eb49230a917246209fd4d9baf4",
+   "fingerprint": "0aea364daf1cf5a7589b3af2c84a4e670b3dcf6cbe7d4f3b06ead01d6c97dfa3",
+   "revision": 1,
+   "gain": 1.3416,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 3.584,
+     "text": "You wouldn't have a stapler hidden in that desk of yours, would you?"
+    }
+   ]
+  },
+  {
+   "id": "r-05",
+   "file": "06-r-05.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    5
+   ],
+   "seconds": 3.908,
+   "bytes": 31949,
+   "sha256": "4df7b679d9ce57e23c0200f37ee62210d74f3378d6357c36fa092086cc2aad71",
+   "sourceSha256": "d0ae167a69a4af00c3f9c691ee6122e59020f49d8d9fd34d7da5ae3a06d09d8c",
+   "fingerprint": "5a43a1a537ee5527d651330ae2757e9d6f0ddcee5aa3d10f10c186a6eca36178",
+   "revision": 1,
+   "gain": 0.9459,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 0.3,
+     "seconds": 3.008,
+     "text": "I might drop by the pottery sale on my way home tonight."
+    }
+   ]
+  },
+  {
+   "id": "r-06",
+   "file": "06-r-06.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    6
+   ],
+   "seconds": 5.103,
+   "bytes": 41549,
+   "sha256": "417bcfadbcd43dc988e6d7454740f220a9fad7fe2b7288ccd10ceb2d5ac76167",
+   "sourceSha256": "47ba9490fe27e10343b49f90e928fa27209a230c59d1fb7840dc604d3c38243e",
+   "fingerprint": "66719e7cd2b956b0aeab1ef46ecbc1751b3b43d64ac6cbb84cc5e5fcfbbefd1e",
+   "revision": 1,
+   "gain": 1.2718,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 4.203,
+     "text": "Didn't the landlord promise to replace the washing machine by Friday?"
+    }
+   ]
+  },
+  {
+   "id": "r-07",
+   "file": "06-r-07.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    7
+   ],
+   "seconds": 4.505,
+   "bytes": 36749,
+   "sha256": "04851d466a4355792938cc25552ecba2957c83540cbb7e32e8b1c180b2bb0e42",
+   "sourceSha256": "f80ca62b388a8b82a4b9d1a3ae98705dc216182dc167e1e85f0914fc7069b694",
+   "fingerprint": "7287f38b963c41febe02f4d08234a75c9ac89a561c0d33058795842ad5404db1",
+   "revision": 1,
+   "gain": 1.1778,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 0.3,
+     "seconds": 3.605,
+     "text": "This reading list is a bit much for a two-week course, don't you think?"
+    }
+   ]
+  },
+  {
+   "id": "r-08",
+   "file": "06-r-08.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    8
+   ],
+   "seconds": 5.743,
+   "bytes": 46733,
+   "sha256": "a23c6a355e8f68daf404822885be1bb93eded197ef8257673b38a2c8343006e8",
+   "sourceSha256": "8081dccfadd47e367608c6453247ff9111bcbf9ccf0dd3bbe0b85b809919b1eb",
+   "fingerprint": "f8e137976bcd686fa3e22cce3b68bd429354847282617c0b1cdc4fae41e880b1",
+   "revision": 1,
+   "gain": 1.004,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 0.3,
+     "seconds": 4.843,
+     "text": "Any chance you could help me carry the telescope up to the roof after dinner?"
+    }
+   ]
+  },
+  {
+   "id": "r-09",
+   "file": "06-r-09.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    9
+   ],
+   "seconds": 3.737,
+   "bytes": 30605,
+   "sha256": "e15ecc26146b4c5c9e7881e02f76a58a9d6b9fdb08c63c8b31efa1601d033a1e",
+   "sourceSha256": "c8db179c23a59e0e38686a82f89373df5f3d8124e34d7ed6e4e1b87e13bea3c0",
+   "fingerprint": "b1c3e6b37e709b0592c4b568a73faf1da017861c92559d78a22e9427d047403e",
+   "revision": 1,
+   "gain": 0.6804,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 0.3,
+     "seconds": 2.837,
+     "text": "I'm completely at sea with this new expense form."
+    }
+   ]
+  },
+  {
+   "id": "r-10",
+   "file": "06-r-10.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    10
+   ],
+   "seconds": 5.465,
+   "bytes": 44429,
+   "sha256": "f90654e87ab7a39d2895108b0e5244e012ecb69eeec17bcf683d1887fca6aa94",
+   "sourceSha256": "94b52c8fe6b1f480c04081f0c231fd800bf1b6213975ee7ec11173084264ea3f",
+   "fingerprint": "02acd9c0cd52cb4464a6d5d8f6bd693384716d27dc6e6403633874f7ef965128",
+   "revision": 1,
+   "gain": 1.4699,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 4.565,
+     "text": "Is there any way I could send you the lab draft on Monday rather than today?"
+    }
+   ]
+  },
+  {
+   "id": "r-11",
+   "file": "06-r-11.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    11
+   ],
+   "seconds": 4.313,
+   "bytes": 35213,
+   "sha256": "b9cb1f89787e75376031719c7f3f5f441fb7fd5fd871b1a61b0109650ee039d4",
+   "sourceSha256": "10af4e75b3fe023803cbe6bcfde62e972130eef1de89ede31166ac20d9f1205a",
+   "fingerprint": "f1b9ca2327c984c6f2d2de366c98f3eea9c6614b36f2c972548c9081c36ec281",
+   "revision": 1,
+   "gain": 0.984,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 0.3,
+     "seconds": 3.413,
+     "text": "It looks like the rehearsal room's been double-booked with the choir again."
+    }
+   ]
+  },
+  {
+   "id": "r-12",
+   "file": "06-r-12.mp3",
+   "module": "router",
+   "type": "choose_response",
+   "questions": [
+    12
+   ],
+   "seconds": 6.007,
+   "bytes": 48845,
+   "sha256": "647561893ce7a2fd006310153e380c4873ffd1a2e451f752f9ec7d823c6f7589",
+   "sourceSha256": "f03f7cce44aeee72c2244ec80a57931db087cf9f1f2752973713c49dce9d24ca",
+   "fingerprint": "a46228e7604e84736104dddc93b2d013e043e034f261eed00129bbc97dfe6b15",
+   "revision": 1,
+   "gain": 1.1259,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 5.107,
+     "text": "Why don't you ask Priya? She did that internship last summer."
+    }
+   ]
+  },
+  {
+   "id": "r-13",
+   "file": "06-r-13.mp3",
+   "module": "router",
+   "type": "conversation",
+   "questions": [
+    13,
+    14
+   ],
+   "seconds": 56.354,
+   "bytes": 451658,
+   "sha256": "75d9b3dcea209873d27206692c43faf8dcff5164e83ad9237a139215c305bd86",
+   "sourceSha256": "d4f81fc777fef5e46965fe95a1e1ad049d5c6aabd80b8d127b590254226331e1",
+   "fingerprint": "b5890abb312161a0328fd2c8af114b9553d73ae846b49c06142236401d30ef20",
+   "revision": 1,
+   "gain": 1.0781,
+   "segments": [
+    {
+     "speaker": "Student",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 0.3,
+     "seconds": 5.653,
+     "text": "Hi. I'm with the ultimate frisbee club, and I'd like to reserve the north field on Wednesday evenings."
+    },
+    {
+     "speaker": "Employee",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 6.453,
+     "seconds": 8.051,
+     "text": "Wednesdays. Hmm, the soccer team has the north field until seven on Wednesdays. I could give you seven to nine."
+    },
+    {
+     "speaker": "Student",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 15.005,
+     "seconds": 3.209,
+     "text": "That's a bit late. It gets dark by then, doesn't it?"
+    },
+    {
+     "speaker": "Employee",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 18.713,
+     "seconds": 8.67,
+     "text": "The lights stay on until ten, so that's not a problem. Or there's the south field, which is free from five, but there are no lights there."
+    },
+    {
+     "speaker": "Student",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 27.883,
+     "seconds": 5.385,
+     "text": "Then by November we'd lose half our practice. No, let's stay with the north field at seven."
+    },
+    {
+     "speaker": "Employee",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 33.768,
+     "seconds": 5.461,
+     "text": "All right. I'll need a signed form from your faculty adviser before I can confirm it."
+    },
+    {
+     "speaker": "Student",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 39.729,
+     "seconds": 2.261,
+     "text": "Oh. I thought the club president could sign."
+    },
+    {
+     "speaker": "Employee",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 42.491,
+     "seconds": 7.847,
+     "text": "That was last year. Now it has to be the adviser. And I can only hold the slot until Friday."
+    },
+    {
+     "speaker": "Student",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 50.837,
+     "seconds": 4.915,
+     "text": "She's away at a conference until Thursday. I'd better email her the form today, then."
+    }
+   ]
+  },
+  {
+   "id": "r-15",
+   "file": "06-r-15.mp3",
+   "module": "router",
+   "type": "conversation",
+   "questions": [
+    15,
+    16
+   ],
+   "seconds": 56.861,
+   "bytes": 455690,
+   "sha256": "7fc4249d7551690314a8bfe907860eefba2ae252c1c32dfac6bb33dda5ed7012",
+   "sourceSha256": "0ac724a864519cc7ce5a199c97b00d5809745ffef0df8041618c8790c038ec36",
+   "fingerprint": "fb9855404fd50571e8a7f2cd1d5057639ba4bd7dfe4f45de5e07d0cd974cd249",
+   "revision": 1,
+   "gain": 1.1291,
+   "segments": [
+    {
+     "speaker": "Man",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 7.454,
+     "text": "Nadia, are you using your car on Saturday? I bought a secondhand sofa, and I need to get it across town."
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 8.254,
+     "seconds": 8.572,
+     "text": "Saturday morning I'm driving my sister to the airport. I'm back around noon. But Tomas, a sofa won't fit in my car. It's tiny."
+    },
+    {
+     "speaker": "Man",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 17.326,
+     "seconds": 8.073,
+     "text": "It's a two-seater, and the legs come off. I measured. With the back seats down, there's about ten centimeters to spare."
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 25.899,
+     "seconds": 2.325,
+     "text": "Hmm. And the seller's fine with the afternoon?"
+    },
+    {
+     "speaker": "Man",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 28.724,
+     "seconds": 5.342,
+     "text": "She said any time before six. After that she's away for a week."
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 34.566,
+     "seconds": 5.662,
+     "text": "OK. But I'd rather drive it myself. The clutch is a bit tricky, and I don't want you learning on a hill."
+    },
+    {
+     "speaker": "Man",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 40.728,
+     "seconds": 7.591,
+     "text": "Fair enough. That's even better, actually. I'll need someone to hold the other end on the stairs."
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 48.819,
+     "seconds": 3.571,
+     "text": "So that's why you called me. Fine, but you're buying dinner."
+    },
+    {
+     "speaker": "Man",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 52.89,
+     "seconds": 3.371,
+     "text": "Deal. I'll bring blankets so we don't scratch your seats."
+    }
+   ]
+  },
+  {
+   "id": "r-17",
+   "file": "06-r-17.mp3",
+   "module": "router",
+   "type": "conversation",
+   "questions": [
+    17,
+    18
+   ],
+   "seconds": 63.138,
+   "bytes": 505802,
+   "sha256": "dd28f04c6b35fc0d7968403b3e7f56cbbd7f030fc78b3f151bf84369dfe500a3",
+   "sourceSha256": "49c604edb0d777ed2b9c96f6155c0afeccde351a746c48de14c3875defdda982",
+   "fingerprint": "0f34b87686a6dc2e0f99dcfeb13751ed3e794716a3d60714d8d937bf0ba3f263",
+   "revision": 2,
+   "gain": 0.8198,
+   "segments": [
+    {
+     "speaker": "Student",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 5.683,
+     "text": "Professor Sandoval, do you have a minute? It's about my lab partner in the Tuesday section."
+    },
+    {
+     "speaker": "Professor",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 6.483,
+     "seconds": 3.187,
+     "text": "Of course, Lucas. What's going on?"
+    },
+    {
+     "speaker": "Student",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 10.171,
+     "seconds": 9.459,
+     "text": "Well, Kenji is nice enough, but he's missed two of the last four labs. I've ended up collecting all the data alone, and I'd like to switch partners."
+    },
+    {
+     "speaker": "Professor",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 20.13,
+     "seconds": 2.24,
+     "text": "I see. Have you talked to him about it?"
+    },
+    {
+     "speaker": "Student",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 22.87,
+     "seconds": 7.313,
+     "text": "Not really. I sent him a message after the first time, and he apologized. Then it happened again."
+    },
+    {
+     "speaker": "Professor",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 30.683,
+     "seconds": 13.615,
+     "text": "Hmm. I don't usually move people after week five, because everyone's data sets are tied together by then. But there's another option. Maria's partner dropped the course, so she's working alone. I could make you a group of three."
+    },
+    {
+     "speaker": "Student",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 44.799,
+     "seconds": 1.835,
+     "text": "So I'd still be with Kenji?"
+    },
+    {
+     "speaker": "Professor",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 47.133,
+     "seconds": 7.399,
+     "text": "On paper, yes. But the work would no longer depend on one person turning up. And I'll have a word with him myself."
+    },
+    {
+     "speaker": "Student",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 55.032,
+     "seconds": 4.723,
+     "text": "I suppose that could work. Can I think about it until Thursday?"
+    },
+    {
+     "speaker": "Professor",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 60.255,
+     "seconds": 2.283,
+     "text": "Sure. Just tell me before the next lab."
+    }
+   ]
+  },
+  {
+   "id": "r-19",
+   "file": "06-r-19.mp3",
+   "module": "router",
+   "type": "conversation",
+   "questions": [
+    19,
+    20
+   ],
+   "seconds": 58.346,
+   "bytes": 467594,
+   "sha256": "91fe6725c802c2c0727406451174b48cc0ca1f90ba4e46f69096de2eef787a8f",
+   "sourceSha256": "c9e2cde776e1bd95e49299912cfa9267dd43c26a802a225709875adc0a0600be",
+   "fingerprint": "ab412b2e968ddf9d780ea64cbfb852b49a405cf12c4c6e5a9ed1fcfea3a138c8",
+   "revision": 1,
+   "gain": 1.0678,
+   "segments": [
+    {
+     "speaker": "Customer",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 0.3,
+     "seconds": 7.177,
+     "text": "Hello. I'm photographing my cousin's graduation next Saturday, and I need a longer lens. Do you rent them?"
+    },
+    {
+     "speaker": "Clerk",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 7.977,
+     "seconds": 7.019,
+     "text": "We do. The zoom most people take for events is thirty dollars a day, or seventy for a weekend, Friday to Monday."
+    },
+    {
+     "speaker": "Customer",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 15.495,
+     "seconds": 1.152,
+     "text": "And to buy it?"
+    },
+    {
+     "speaker": "Clerk",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 17.147,
+     "seconds": 5.747,
+     "text": "New, it's six hundred and forty. We do have a used one for four hundred, with a six-month guarantee."
+    },
+    {
+     "speaker": "Customer",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 23.395,
+     "seconds": 8.721,
+     "text": "Hmm. Four hundred is tempting. But honestly, I shoot landscapes. I can't remember the last time I needed a zoom."
+    },
+    {
+     "speaker": "Clerk",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 32.616,
+     "seconds": 9.097,
+     "text": "Then I wouldn't buy. Rent it for the weekend, and if you fall in love with it, we take the rental fee off the price, as long as you decide within two weeks."
+    },
+    {
+     "speaker": "Customer",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 42.213,
+     "seconds": 5.363,
+     "text": "Oh, that's good to know. Could I pick it up Thursday instead, to practice a bit?"
+    },
+    {
+     "speaker": "Clerk",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 48.076,
+     "seconds": 3.392,
+     "text": "Thursday would count as an extra day, so a hundred in total."
+    },
+    {
+     "speaker": "Customer",
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 51.968,
+     "seconds": 5.777,
+     "text": "Never mind, then. Friday's fine. I'll practice Friday evening."
+    }
+   ]
+  },
+  {
+   "id": "r-21",
+   "file": "06-r-21.mp3",
+   "module": "router",
+   "type": "announcement",
+   "questions": [
+    21,
+    22
+   ],
+   "seconds": 38.456,
+   "bytes": 308426,
+   "sha256": "763b281e3e029860250aa1b39e1cb7e54bcefe7b50caa64815d199d9d8eb3cbe",
+   "sourceSha256": "99da0186e52d9600ffdde205150ca916ccdeedaf167531618fc4df5824de19de",
+   "fingerprint": "f4c951d2ea652e7e5b1a6ff4e4d8d0110002b5a736654873d76ee899951d3596",
+   "revision": 2,
+   "gain": 0.9579,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 0.3,
+     "seconds": 37.556,
+     "text": "Good morning, everyone, and welcome to day two of the Northern Cities Conference. A quick change before the first sessions begin. Because the projector in the Maple Room failed last night, the housing workshop, which was listed for Maple, will now meet in the Birch Room on the second floor. That means the transport panel moves out of Birch and into the Garden Hall. Times have not changed, and both still begin at nine thirty. The Maple Room itself stays open as a quiet space, but only until the technician arrives at about eleven. Printed programs still show the old rooms, so please trust the screens beside the elevators rather than your booklet. Thank you."
+    }
+   ]
+  },
+  {
+   "id": "r-23",
+   "file": "06-r-23.mp3",
+   "module": "router",
+   "type": "announcement",
+   "questions": [
+    23,
+    24
+   ],
+   "seconds": 38.025,
+   "bytes": 304970,
+   "sha256": "e865ebe45faf8a47dc7c782c82159003c0900d07e60fde2785695fb95eb576df",
+   "sourceSha256": "e7d9365487baac22822a997be2bdfa372e040caaa6c0dac6f30c7ea0cad92826",
+   "fingerprint": "e3df5497e156923a97bf862260bc684f34db1c6a1d78ce638791b1424b0df1b0",
+   "revision": 1,
+   "gain": 1.3293,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 37.125,
+     "text": "One thing about quizzes before we start. There will be six short quizzes this term, and I won't tell you when. Each one covers only the reading for that day, so if you've done the reading, you'll be fine. Now, I know people get sick and buses run late. So at the end of the term I drop your lowest score, and only the best five count. But that's also why there are no make-up quizzes, not even with a doctor's note. If you miss one, that's simply the one I drop. Miss two, and the second is a zero. The quizzes are given in the first ten minutes, so please be on time."
+    }
+   ]
+  },
+  {
+   "id": "r-25",
+   "file": "06-r-25.mp3",
+   "module": "router",
+   "type": "talk",
+   "questions": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "seconds": 87.098,
+   "bytes": 697602,
+   "sha256": "0cca8d0e5cf251f64678385acd1912a8b1bcf0194934056b004026b595bc4303",
+   "sourceSha256": "6e2ee722b27fa5a57385316c2dbc3d21c335071ec8f07b639ba5a594ea53f431",
+   "fingerprint": "5816875e93cb222c5f9033fb9b397893681d9e1d896766f31fa0775b04275a78",
+   "revision": 2,
+   "gain": 0.6345,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 0.3,
+     "seconds": 86.198,
+     "text": "Picture a barn owl gliding over a field at night. It passes a few meters above your head, and you hear nothing at all. So here's today's question. How does a bird with a wingspan of nearly a meter fly in silence? Most birds are noisy fliers. Air rushing over a pigeon's wing breaks into rough swirls, and that makes the rushing sound you know. An owl's wing deals with this in three ways. First, the front edge of the wing feathers has a row of stiff little teeth, like a comb, which breaks the air into smaller, quieter streams. Second, the back edge ends in a soft, ragged fringe. And third, the surface of each feather is covered in something like velvet, which soaks up the sound of feathers rubbing together. Owls also have very large wings for their weight, so they can fly slowly and hardly need to flap. Now, why does silence matter? People usually say it's so the mouse can't hear the owl coming. That's part of it. But remember, many owls hunt mainly by ear. A barn owl can catch a mouse in complete darkness, guided by sound alone. If its own wings were noisy, it couldn't hear the tiny rustle it's listening for. And here's a nice piece of evidence. Owls that catch fish lack most of these features. Their flight is noisier, because a fish under water can't hear them anyway, and the owl isn't listening for it. Quiet feathers have a cost, too. They're so soft that they don't keep rain out very well."
+    }
+   ]
+  },
+  {
+   "id": "r-29",
+   "file": "06-r-29.mp3",
+   "module": "router",
+   "type": "talk",
+   "questions": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "seconds": 101.114,
+   "bytes": 809730,
+   "sha256": "015f93f239018961f35f262b5dacdb1dad8dce1eaf6c084d0a0fea3e79ccfc97",
+   "sourceSha256": "4093e6f4c9c40c0569eb7bf361967b9afefae887eb11b8d6c9ba56292ee857f0",
+   "fingerprint": "82a56dffc25624b18615bca046ce62f2e0c251e94b30a65a0c3ddcf2ca64d502",
+   "revision": 1,
+   "gain": 1.0206,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 0.3,
+     "seconds": 100.214,
+     "text": "Let me start with a strange question. Who invented nothing? I mean the number zero. It feels as if it must always have been there, but it hasn't. The Romans, for example, built roads and bridges without it. There's no zero in Roman numerals at all. Now, we need to separate two ideas. The first is zero as a placeholder, a mark that says this position is empty. That's what tells you the difference between twenty-five and two hundred and five. The Babylonians had such a mark more than two thousand years ago, and the Maya of Central America came up with one of their own. But a placeholder is only punctuation. Nobody added it or subtracted it. The second idea is zero as a number in its own right, and that step was taken in India. By the seventh century, Indian mathematicians had written down rules for it. A number minus itself is zero. A number plus zero stays the same. Dividing by zero, I should say, they never managed to sort out, and frankly it still causes trouble. From India the idea travelled to the Arabic-speaking world, and then, around the year twelve hundred, to Italy, through a book by the mathematician we call Fibonacci. Was Europe grateful? Not at first. Some city officials distrusted the new numerals, because a zero is easy to change into a six or a nine with one stroke of the pen. Merchants kept using them anyway, since the sums were so much quicker."
+    }
+   ]
+  },
+  {
+   "id": "l-33",
+   "file": "06-l-33.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    33
+   ],
+   "seconds": 3.012,
+   "bytes": 24845,
+   "sha256": "13d7446d7a5a1d866fe2ff9f44eea5e73cef090e003d104504c10d297c4589e0",
+   "sourceSha256": "7024bc3be7a2c8b9ee45b918885aaf576c396c1d28f2f1b9d4cbad8be81fd347",
+   "fingerprint": "d1c9385793cde044d8dbc23ffac093ec301da11a31a4fdf654d0fb2b2d1a3eed",
+   "revision": 1,
+   "gain": 1.2389,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 2.112,
+     "text": "Is anyone using this locker?"
+    }
+   ]
+  },
+  {
+   "id": "l-34",
+   "file": "06-l-34.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    34
+   ],
+   "seconds": 2.863,
+   "bytes": 23693,
+   "sha256": "4d884644914248af5da73d0a63ea301a555368f103c244ec0948cea87c456010",
+   "sourceSha256": "aa345a777117fc08546d52aa339f3e349bbbd3532f75eea44a02c6d95d440faa",
+   "fingerprint": "44d324e4772dda24770e5a9505fca89f62371014172e7d2c731cf76da5dfc19d",
+   "revision": 1,
+   "gain": 0.8906,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 0.3,
+     "seconds": 1.963,
+     "text": "Do you have change for a ten-dollar bill?"
+    }
+   ]
+  },
+  {
+   "id": "l-35",
+   "file": "06-l-35.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    35
+   ],
+   "seconds": 3.652,
+   "bytes": 30029,
+   "sha256": "0f252380d794b3ebf6ceb98c01c26b04641166cdcf53c83e94f2f79e193dfaab",
+   "sourceSha256": "80aaff74cb3a600274e4bac69e254a57b1ce0568e86eabd308cc79444cb63975",
+   "fingerprint": "6450120558b241c84c02211026dd5e6adb803ed215f3b2b3349d736d175c526f",
+   "revision": 1,
+   "gain": 1.0847,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 2.752,
+     "text": "I think I left my keys in your car."
+    }
+   ]
+  },
+  {
+   "id": "l-36",
+   "file": "06-l-36.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    36
+   ],
+   "seconds": 3.012,
+   "bytes": 24845,
+   "sha256": "48cc7e16abc53327b83aeeb2cb836cfc73c24705330f05583f9f81761efb7959",
+   "sourceSha256": "38b9b0f4ab3246db3633969fc1d96b494b4506ac58924e4697be64e94383bf05",
+   "fingerprint": "d87a57527b238809421bd10bb31a94c69f5d81ef17142360f79d666c459cf49a",
+   "revision": 1,
+   "gain": 1.2418,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 0.3,
+     "seconds": 2.112,
+     "text": "How do you get home after the late class?"
+    }
+   ]
+  },
+  {
+   "id": "l-37",
+   "file": "06-l-37.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    37
+   ],
+   "seconds": 3.29,
+   "bytes": 27149,
+   "sha256": "61962b4dc27d80c17edc1db693d126406ce8b616b5abf00e51969b7e6c7d606b",
+   "sourceSha256": "9256dd768245fb2c5bb491484135d56a200a84400ae05e55ffd44afb889c7c9e",
+   "fingerprint": "dd1f1c3255fc5d6e3ead050c7454b90b34451b538dff71c60c55a242a6ca59ca",
+   "revision": 1,
+   "gain": 1.023,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 0.3,
+     "seconds": 2.389,
+     "text": "Shall we share a taxi to the airport?"
+    }
+   ]
+  },
+  {
+   "id": "l-38",
+   "file": "06-l-38.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    38
+   ],
+   "seconds": 2.948,
+   "bytes": 24269,
+   "sha256": "2398a3b9a40fe84b38320084fb3830c8b6082062fefc3a0e46f23a94d5014270",
+   "sourceSha256": "4a7e52724ebaa99fe9bc77f922670e30560e8a9e1b37abc4099a838f891c903c",
+   "fingerprint": "31bf8dbf4866e1a1bdc3c01d5ad18b020cf495b92dad40892ebb1a28bc6e5ba9",
+   "revision": 1,
+   "gain": 0.6603,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 0.3,
+     "seconds": 2.048,
+     "text": "I can't find my gloves anywhere."
+    }
+   ]
+  },
+  {
+   "id": "l-39",
+   "file": "06-l-39.mp3",
+   "module": "lower",
+   "type": "choose_response",
+   "questions": [
+    39
+   ],
+   "seconds": 2.863,
+   "bytes": 23693,
+   "sha256": "819386343e0b3672af16be129529178d97f67b74072327f431af1aa9815551c5",
+   "sourceSha256": "04e5fc9746b665b1dd648914c0b336226a234b1a4d9dcaf4e7dd3f92ea7eabe7",
+   "fingerprint": "00f468d679eabfe911df1b813b2b34a685377465b2dfc47d25038802222acb3b",
+   "revision": 1,
+   "gain": 1.1141,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 1.963,
+     "text": "Do you want another slice of cake?"
+    }
+   ]
+  },
+  {
+   "id": "l-40",
+   "file": "06-l-40.mp3",
+   "module": "lower",
+   "type": "conversation",
+   "questions": [
+    40,
+    41
+   ],
+   "seconds": 40.928,
+   "bytes": 328202,
+   "sha256": "a21be80d78cd7b17d4066eca77b11a833fde9a322f201696e210f2d37b75136c",
+   "sourceSha256": "ad2c05cb37d3abd685adc5b3b2ebb57ad2e4a7176ccbe624710f0ced504ed4d6",
+   "fingerprint": "9c0053486c1de4dac1719685c09586a2441f8780a11e4e439b79e462fa7e54c7",
+   "revision": 1,
+   "gain": 0.7544,
+   "segments": [
+    {
+     "speaker": "Woman",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 0.3,
+     "seconds": 3.87,
+     "text": "Look at all these tables. Which clubs do you want to see?"
+    },
+    {
+     "speaker": "Man",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 4.67,
+     "seconds": 3.635,
+     "text": "The chess club, for sure. And maybe the hiking club."
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 8.805,
+     "seconds": 6.609,
+     "text": "Hiking sounds fun. But their sign says they meet on Saturday mornings. Don't you work then?"
+    },
+    {
+     "speaker": "Man",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 15.915,
+     "seconds": 5.308,
+     "text": "Oh, you're right. I work every Saturday until noon. What about you?"
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 21.723,
+     "seconds": 5.363,
+     "text": "I want to try the drama club. They need people to paint the stage, not only actors."
+    },
+    {
+     "speaker": "Man",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 27.586,
+     "seconds": 2.88,
+     "text": "That's good, because you hate speaking in front of people."
+    },
+    {
+     "speaker": "Woman",
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 30.966,
+     "seconds": 6.067,
+     "text": "Exactly. Their table is next to the chess one. Let's go there first, and then get the free popcorn."
+    },
+    {
+     "speaker": "Man",
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 37.533,
+     "seconds": 2.795,
+     "text": "OK. The popcorn line is long anyway."
+    }
+   ]
+  },
+  {
+   "id": "l-42",
+   "file": "06-l-42.mp3",
+   "module": "lower",
+   "type": "announcement",
+   "questions": [
+    42,
+    43
+   ],
+   "seconds": 26.381,
+   "bytes": 211850,
+   "sha256": "9ef3ed2dfb718a992e296e38b4608c185f115b81992ef93347a4847695ee8415",
+   "sourceSha256": "39737ec654ac183c3ddaa72a68cd83a2767d666f00e57b1b8684d1f62bb4469c",
+   "fingerprint": "8260953315cab3a2e492479fe9c4263f9f5d35b82098c2d8e206ebe3ba969565",
+   "revision": 1,
+   "gain": 0.939,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 0.3,
+     "seconds": 25.481,
+     "text": "Attention, shoppers. Because of strong wind this afternoon, the market will close at two o'clock today, not at five. Some of the tents are not safe in this weather. Stalls on the east side will start packing up at one thirty, so please visit them first. The bread and cheese stalls inside the hall will stay open until two. If you ordered a flower box, you can pick it up at the main gate before you leave. We are sorry, and we hope to see you next Saturday."
+    }
+   ]
+  },
+  {
+   "id": "l-44",
+   "file": "06-l-44.mp3",
+   "module": "lower",
+   "type": "announcement",
+   "questions": [
+    44,
+    45
+   ],
+   "seconds": 31.19,
+   "bytes": 250250,
+   "sha256": "547f053b723ffc46b44282be522b2b6f0a5f843860a95c8c79e7e7cf5a26890d",
+   "sourceSha256": "bc417b4ceeeb89bbe1d50b2d5fdeaf033a016367622f0e9091c723b698430b66",
+   "fingerprint": "e08807e261e0536f941fc653b6e6823345eb8c46128cff29b4d43057e26a0da3",
+   "revision": 1,
+   "gain": 0.8794,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 30.29,
+     "text": "Before you go, one thing for Thursday. We are going to paint with real oil colors, and they do not wash out. So please bring an old shirt to put on over your clothes. A big one is best, maybe one from your father or an older brother. Do not buy anything new. If you forget, I have a few aprons, but only six, and there are twenty of you. Also, tie back long hair. You can leave your shirt in the art room cupboard until the end of term."
+    }
+   ]
+  },
+  {
+   "id": "l-46",
+   "file": "06-l-46.mp3",
+   "module": "lower",
+   "type": "announcement",
+   "questions": [
+    46,
+    47
+   ],
+   "seconds": 28.685,
+   "bytes": 230282,
+   "sha256": "37d17de3bbf7a0b2102c4efac82926acb7451145873ae18e94c8402fd42016e9",
+   "sourceSha256": "833c6e08c1cff1c4b8678302780d6f2050579099d66e28f70cbc5366d00a73f4",
+   "fingerprint": "4c420096b881ac18248637827c20c71f12ccecfdfbdd69e83fde1c9f343a3a4e",
+   "revision": 1,
+   "gain": 1.2005,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 0.3,
+     "seconds": 27.785,
+     "text": "Good morning, drivers. Level three of the garage is closed today while workers paint new lines. Please do not park there, even if you see an empty space. Levels one and two are open as usual, and the roof level is also open. If you left your car on level three last night, you can still drive it out, but please do so before ten o'clock. After ten, you will have to wait until six this evening. Drive slowly on the ramp, because workers are walking there."
+    }
+   ]
+  },
+  {
+   "id": "u-33",
+   "file": "06-u-33.mp3",
+   "module": "upper",
+   "type": "choose_response",
+   "questions": [
+    33
+   ],
+   "seconds": 6.617,
+   "bytes": 53645,
+   "sha256": "875bae9511d682a37c3d094362208f4a8b2e8c4dcd4d85e1a0b3f7305c798373",
+   "sourceSha256": "5da2fc302e25c3c7cceda52827b5fd35ea171d24b047f30dcb16d7ac8fae97d4",
+   "fingerprint": "af387f8c469bacf3fae736a3035d02f5fa5377ef52fe8a00b743724f326dca11",
+   "revision": 1,
+   "gain": 0.989,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-UK",
+     "voice": "bf_emma",
+     "start": 0.3,
+     "seconds": 5.717,
+     "text": "I don't suppose the committee would consider extending the deadline, given how late the guidelines came out."
+    }
+   ]
+  },
+  {
+   "id": "u-34",
+   "file": "06-u-34.mp3",
+   "module": "upper",
+   "type": "choose_response",
+   "questions": [
+    34
+   ],
+   "seconds": 6.754,
+   "bytes": 54797,
+   "sha256": "14282fd56717d65d8ade36e0f15a059de0a4b204339bd69c76d1b6ca5ceb5497",
+   "sourceSha256": "5b2ec8f04ee02cd0ed15ff4bf2ec3a083017664016b30057f38c2f36b7145715",
+   "fingerprint": "0333ad5c688f4802e1b464d2692fee7f3a04a009446a881542c85736580673d0",
+   "revision": 1,
+   "gain": 1.2981,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-US",
+     "voice": "am_michael",
+     "start": 0.3,
+     "seconds": 5.854,
+     "text": "Well, that presentation was certainly thorough, wasn't it? I think he covered every footnote."
+    }
+   ]
+  },
+  {
+   "id": "u-35",
+   "file": "06-u-35.mp3",
+   "module": "upper",
+   "type": "choose_response",
+   "questions": [
+    35
+   ],
+   "seconds": 6.447,
+   "bytes": 52301,
+   "sha256": "ce823155fce6e4fdf4ea834448cbf4a40132275b3b3b562a2c9e375a2ff5f864",
+   "sourceSha256": "dc9dd1c0bc1d84c22ced82702d1ebe64a1b0092399e07e70bb495e9d12eb8bba",
+   "fingerprint": "3acad66643666591cdc774243deb75181dedca4a8160492a084e44868fa84203",
+   "revision": 1,
+   "gain": 0.7315,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-AU",
+     "voice": "bf_isabella",
+     "start": 0.3,
+     "seconds": 5.547,
+     "text": "Far be it from me to criticize, but the survey questions do seem to steer people toward one answer."
+    }
+   ]
+  },
+  {
+   "id": "u-36",
+   "file": "06-u-36.mp3",
+   "module": "upper",
+   "type": "conversation",
+   "questions": [
+    36,
+    37
+   ],
+   "seconds": 77.139,
+   "bytes": 617930,
+   "sha256": "d01ddf25d0edd64e2d296f2ef3854bc6e3a362cfdc81bef53a763893c7a7e9bb",
+   "sourceSha256": "8d1e8852ea912776bb8304f203bdca452522d11e53513df6ad619f821555ef8b",
+   "fingerprint": "eece0575d9887fa7b5faeafc4bfdfc0765440e64c58403cf0c22ed69ce91d32c",
+   "revision": 1,
+   "gain": 0.8991,
+   "segments": [
+    {
+     "speaker": "Student",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 11.729,
+     "text": "Thanks for seeing me. It's this gap on my résumé. I left university for a year to help run my parents' restaurant supply business, and I've just been leaving it off."
+    },
+    {
+     "speaker": "Counselor",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 12.529,
+     "seconds": 3.571,
+     "text": "Leaving it off? So an employer sees twelve months of nothing?"
+    },
+    {
+     "speaker": "Student",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 16.601,
+     "seconds": 8.7,
+     "text": "Well, it wasn't a real job. Nobody hired me. My father simply needed someone after his manager quit."
+    },
+    {
+     "speaker": "Counselor",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 25.801,
+     "seconds": 1.899,
+     "text": "Hmm. What did you actually do there?"
+    },
+    {
+     "speaker": "Student",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 28.199,
+     "seconds": 9.681,
+     "text": "Ordering, mostly. Oh, and I moved their invoices from paper to an online system. Late payments dropped by about a third."
+    },
+    {
+     "speaker": "Counselor",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 38.381,
+     "seconds": 2.773,
+     "text": "And you'd call that not a real job. Interesting."
+    },
+    {
+     "speaker": "Student",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 41.654,
+     "seconds": 6.665,
+     "text": "I see what you're getting at. But won't it look as if I only got the position because of my surname?"
+    },
+    {
+     "speaker": "Counselor",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 48.819,
+     "seconds": 8.346,
+     "text": "It might, if all you write is the title. So don't open with the title. Start with what changed because you were there. Numbers travel well."
+    },
+    {
+     "speaker": "Student",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 57.665,
+     "seconds": 4.651,
+     "text": "So, something like, moved billing online and cut late payments by a third."
+    },
+    {
+     "speaker": "Counselor",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 62.815,
+     "seconds": 7.049,
+     "text": "Exactly. And in the interview, say plainly that it was the family firm. People respect that far more than a mystery year."
+    },
+    {
+     "speaker": "Student",
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 70.364,
+     "seconds": 3.904,
+     "text": "I'd never thought of it as the stronger part of my résumé."
+    },
+    {
+     "speaker": "Counselor",
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 74.768,
+     "seconds": 1.771,
+     "text": "Most people in your position don't."
+    }
+   ]
+  },
+  {
+   "id": "u-38",
+   "file": "06-u-38.mp3",
+   "module": "upper",
+   "type": "announcement",
+   "questions": [
+    38,
+    39
+   ],
+   "seconds": 53.812,
+   "bytes": 431306,
+   "sha256": "4cccfc4ccf9452692acf322dcfcc6af25669e5c8cd62f6873864e9724cf9113d",
+   "sourceSha256": "781f25fc335514febd692dcf0ab6a95f1af08679bbd6a8bc2f1999a42bd4b678",
+   "fingerprint": "86aed48d0827bac0ddb3594ee0f0a59ae373b13a0df0bf3d99beb961a759e5de",
+   "revision": 2,
+   "gain": 1.0335,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-UK",
+     "voice": "bm_george",
+     "start": 0.3,
+     "seconds": 52.912,
+     "text": "A reminder from Dining Services about a change that starts next term. Until now, your plan gave you a fixed number of meal swipes each week, and any swipe you didn't use was gone by Sunday night. From next term, every plan becomes a balance in dollars instead. Each time you eat, the price of what you actually take is subtracted, so a coffee and a roll no longer cost you a whole meal. Whatever is left at the end of a term carries over to the next one within the same academic year. It does not carry over the summer, however, and it can't be refunded. One caution. Dining hall prices are about ten percent lower than café prices, so students who mostly eat at the cafés may find the balance runs out before the term does. You can check yours at any register."
+    }
+   ]
+  },
+  {
+   "id": "u-40",
+   "file": "06-u-40.mp3",
+   "module": "upper",
+   "type": "talk",
+   "questions": [
+    40,
+    41,
+    42,
+    43
+   ],
+   "seconds": 107.007,
+   "bytes": 856770,
+   "sha256": "12e1e290ffdefdadda392f89b4bba0540aecd2124dc3f05cb1b8178f5dde10ce",
+   "sourceSha256": "05f02a14ae480a0d7af9e324b80ebf759a1a020bd4183407fc77f63e2bb7bc21",
+   "fingerprint": "9ac202af1e4b466104d32c6b31cb325cecf64db3a859ad07e41d65de8bb7d74c",
+   "revision": 1,
+   "gain": 0.6722,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "F-US",
+     "voice": "af_heart",
+     "start": 0.3,
+     "seconds": 106.107,
+     "text": "Suppose you want to know how people really talk. Not in an interview, but at the kitchen table, when nobody is paying attention to their speech. The obvious method is to record them. And there's the catch. The moment people know a researcher is listening, they start speaking more carefully. So we want to observe how people talk when they aren't being observed. The linguist William Labov gave this problem its name, the observer's paradox. Now, Labov didn't just name it. He looked for ways around it. In one famous study, in New York department stores in the nineteen sixties, he asked sales assistants where to find something he already knew was on the fourth floor. They answered without thinking. Then he pretended he hadn't heard, and they repeated it, this time more carefully. So he got a casual version and a careful version, and nobody knew they were being studied. In longer interviews, he tried something else. He asked people to describe a time when they had been in real danger. His idea was that people caught up in a story stop watching their own speech. For years, that was treated as the way to reach natural speech. But is it? Later researchers raised a fair objection. A dramatic story told to a stranger is a performance too, with its own style. And more broadly, people always shape their speech for whoever is listening, a friend, a boss, a microphone. On this view, there's no single natural way of speaking hiding behind the others. That doesn't make Labov's methods useless, far from it. It means we should say exactly which situation we recorded, and not claim we captured the real thing. Oh, and one practical note. Recording people in secret is no longer acceptable, so today's researchers have to solve the paradox with consent."
+    }
+   ]
+  },
+  {
+   "id": "u-44",
+   "file": "06-u-44.mp3",
+   "module": "upper",
+   "type": "talk",
+   "questions": [
+    44,
+    45,
+    46,
+    47
+   ],
+   "seconds": 110.292,
+   "bytes": 883074,
+   "sha256": "52ff3dee70715226f1535ec50ed46225db21509a86b01f1d91ae9ff6fa067558",
+   "sourceSha256": "0785d13f23a959af3555b8ea3fd726e133136beb839d0d8f457ae6fe820f42fd",
+   "fingerprint": "10407222cad878b359e1b282cdac287f1bfe5565b08965995fd82eb867c70754",
+   "revision": 1,
+   "gain": 0.7326,
+   "segments": [
+    {
+     "speaker": null,
+     "code": "M-AU",
+     "voice": "bm_fable",
+     "start": 0.3,
+     "seconds": 109.392,
+     "text": "Let's begin with a banana. At noon, outside, it looks yellow. Carry it indoors under a warm lamp, and it still looks yellow. Take it into the shade, where the light is quite blue, same thing. Nothing odd there, you might say. A banana is yellow. But here's the puzzle. The light that actually reaches your eye from that banana is very different in each case. Under the lamp it's much more orange. In the shade it's closer to green. A camera with its automatic settings switched off would show you three different bananas. So why don't you see three? This is called color constancy. The visual system doesn't simply report the light coming from an object. It estimates the light falling on the whole scene and, in effect, subtracts it. Now, a tempting explanation is memory. You know bananas are yellow, so you see yellow. And memory does play a small part. In one experiment, people were asked to adjust a picture of a banana until it looked gray, and they went slightly too far, toward blue, as if a truly gray banana still looked a little yellow to them. But memory can't be the main story, because constancy works just as well for objects you've never seen before, even for plain patches of colored paper. What matters most is the surroundings. Show a single patch through a tube, with everything else hidden, and constancy collapses. I should add that the system isn't perfect. Under the orange street lamps used in some car parks, which give out almost one single color of light, you can barely tell a blue car from a green one. With only one color of light, there's simply nothing for the brain to compare."
+    }
+   ]
+  }
+ ]
+}

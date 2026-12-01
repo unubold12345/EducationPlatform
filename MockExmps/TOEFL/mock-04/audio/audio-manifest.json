@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 134.6,
+      "speechSeconds": 139.12,
       "pauseSeconds": 340,
-      "totalSeconds": 474.6,
+      "totalSeconds": 479.12,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.13
+      "ratioToBlueprint": 1.141
     },
     "upper": {
       "recordings": 7,
@@ -1326,23 +1326,23 @@
           "voice": "bm_fable"
         }
       },
-      "seconds": 3.545,
-      "pcmSeconds": 3.545,
+      "seconds": 3.503,
+      "pcmSeconds": 3.503,
       "pauseAfterSeconds": 20,
-      "bytes": 29083,
-      "sha256": "f3096bafe0f6c4a35fa7dd7d2507f7976cababf7e54876109df5ef438c4b5db6",
-      "sourceSha256": "ebd25023a8ebf38a89b13c2a5f220d0e1312c809daca68593f087275ddfbe4ec",
-      "fingerprint": "9e0b9b468aac0f18aa6cc5848171e024e36caa1043d974564b28ef574fda1208",
-      "revision": 1,
-      "gain": 1.3241,
+      "bytes": 28699,
+      "sha256": "4a224d988b287e4af5e961fc0451ed65b5f76b718ebc57b8adc97839662ed512",
+      "sourceSha256": "6355a76dfc1a0095bf9107e884e401ef921b88aec6eb49f10d51632a66496e5a",
+      "fingerprint": "e931ec4debc82d7e763c6675354aec6433619c2721b14b5156f4d661c6d276ee",
+      "revision": 2,
+      "gain": 1.1536,
       "segments": [
         {
           "speaker": null,
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 2.645,
-          "text": "Who is your English teacher this year?"
+          "seconds": 2.603,
+          "text": "Who is the new manager at the bookstore?"
         }
       ]
     },
@@ -1540,23 +1540,23 @@
           "voice": "bf_emma"
         }
       },
-      "seconds": 24.756,
-      "pcmSeconds": 24.756,
+      "seconds": 26.061,
+      "pcmSeconds": 26.061,
       "pauseAfterSeconds": 50,
-      "bytes": 198818,
-      "sha256": "2bbe245252710c59d9179b8f1eb3b0d14ae5bc4662d55064ed3ed801dff320f7",
-      "sourceSha256": "e4b316021a7dceaf9fefd33c75b6e5c38f38471fdab0759a1a168d171398ce66",
-      "fingerprint": "17ee24f6a6a77a89e95164c69acdedd5ef43113612f7dbbaa5fbd4082cd65351",
-      "revision": 1,
-      "gain": 0.9199,
+      "bytes": 209186,
+      "sha256": "f8f0bf6dd9fbc4b1cd7cff538f6596609bcde978ccc43d2524a9407181c49bbc",
+      "sourceSha256": "57c3c98eb6abf70987db83d5b926bb6dca8967c492d167eee167876338cce3e2",
+      "fingerprint": "28eb11f4c53f9fece0567b7ca15082f5ddf4eac38de0a0445ff971a1d68f9d4b",
+      "revision": 2,
+      "gain": 0.958,
       "segments": [
         {
           "speaker": null,
           "code": "F-UK",
           "voice": "bf_emma",
           "start": 0.3,
-          "seconds": 23.856,
-          "text": "Hello, students. The school library is having a book sale this Thursday and Friday. The sale is in the library, from twelve to two, during lunch. We have many old books, and we need space for new ones. Every book costs one dollar. Comic books are fifty cents. Please bring coins, because we cannot take cards. The money will help us buy new computers for the library. Come early for the best books!"
+          "seconds": 25.161,
+          "text": "Good afternoon, and welcome to Stonebridge Public Library. Our yearly book sale starts this Saturday in the meeting room on the first floor. It runs from ten in the morning to four in the afternoon. Most books cost two dollars, and travel guides are only one dollar. Please bring cash, because we cannot take cards. The money from the sale will pay for new chairs in the reading room. If you have books to give us, please leave them at the front desk before Friday."
         }
       ]
     },
@@ -1576,23 +1576,23 @@
           "voice": "am_michael"
         }
       },
-      "seconds": 26.283,
-      "pcmSeconds": 26.283,
+      "seconds": 29.535,
+      "pcmSeconds": 29.535,
       "pauseAfterSeconds": 50,
-      "bytes": 211106,
-      "sha256": "9d0010ab75e09cb9e257fa2ff27a32919e431db80ecf90087abe1344087ee06f",
-      "sourceSha256": "0ddae385c6d8ebb3e53a46841f99c397a4ad84d5650ddbb75952b829e8c2c632",
-      "fingerprint": "f8c446e5e795c8b6653a60ffd7e22f99f54109698ee1561179cf6a35439aa89d",
-      "revision": 1,
-      "gain": 1.2491,
+      "bytes": 237026,
+      "sha256": "3373f11b35dc0a41acd612874d1f269656f959c1fcc346adb7510bd8197b6fbd",
+      "sourceSha256": "1074f7745d9396903ce5552940b187c512a0506cef2a46fa16c887e07958ce00",
+      "fingerprint": "0e00b427b2b8584bb4746480b55f425c00635ce4d0fef70f95325a2478ee6609",
+      "revision": 2,
+      "gain": 1.19,
       "segments": [
         {
           "speaker": null,
           "code": "M-US",
           "voice": "am_michael",
           "start": 0.3,
-          "seconds": 25.383,
-          "text": "Good morning, class. Tomorrow is class photo day. The photographer will come at ten o'clock, so please don't be late for school. We will take the photo outside, in front of the big tree. If it rains, we will use the gym. Please wear your school shirt, the white one. After the group photo, the photographer will take a picture of each student. You will get your photos in two weeks."
+          "seconds": 28.635,
+          "text": "Welcome to registration, everyone. Before you leave today, you need a photo for your student ID card. Photos are taken in room twelve, at the end of this hall. The room is open until five o'clock. Please take off your hat for the picture. It takes only two minutes, and it is free. Your card will be ready on Thursday. You can pick it up at the library desk. You will need the card to borrow books and to enter the gym."
         }
       ]
     },

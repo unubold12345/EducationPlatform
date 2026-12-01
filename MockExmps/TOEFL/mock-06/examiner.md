@@ -104,13 +104,13 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ## Listening Module 2 - Lower
 
-**33.** [M-UK] What's your favorite subject at school?
+**33.** [M-UK] Has the new printer arrived at the office yet?
 
 **34.** [F-US] Could you open the door for me, please?
 
-**35.** [M-AU] How old is your little brother?
+**35.** [M-AU] Is it OK if my sister stays with us this weekend?
 
-**36.** [F-UK] Do you want to play football after class?
+**36.** [F-UK] Shall we share a taxi to the station after work?
 
 **37.** [M-US] It's raining. Did you bring an umbrella?
 
@@ -145,9 +145,9 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement in a classroom.*
+*Listen to an announcement at the end of an evening art class.*
 
-[F-US] Before you go home, please listen. Next Tuesday, our class is visiting the city zoo. To come with us, you need a permission slip signed by your mother, your father, or another adult at home. I am giving you the paper now. Please bring it back to me by Friday. If I don't have your slip, you will have to stay at school with Mr. Olsen's class. Also, the trip costs five dollars, so please put the money in the envelope with your slip. Any questions?
+[F-US] Before we finish tonight, a quick word about Saturday. Our evening drawing class is visiting the city botanical garden. We will meet at the main gate at ten o'clock, not here at the college. A ticket usually costs eight dollars, but our group pays only six, so please bring cash. Bring your sketchbook and two pencils, too, because we are going to draw the plants in the glass house. We will finish at about one o'clock. If you can't come, please send me an email by Friday.
 
 ## Listening Module 2 - Upper
 

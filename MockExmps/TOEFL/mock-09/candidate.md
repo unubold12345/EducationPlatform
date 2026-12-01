@@ -37,25 +37,25 @@ Read a notice.
 
 > OUT OF ORDER  
 >
-> This drink machine is not giving change and may keep your coins. Please do not use it until it has been repaired. A technician is expected on Thursday morning.  
+> This drink machine is not giving change and may keep your coins. Please do not use it until it has been repaired. A technician is expected next Tuesday.  
 >
 > Lost money? Fill in a refund slip at the front desk of Tennant Hall, open on weekdays from 9 a.m. to 4 p.m. Write the amount and the time you used the machine. Refunds are paid in cash on the spot.  
 >
 > Building Services
 
-**21.** What is the main purpose of the notice?
+**21.** A student loses coins in the machine at 5 p.m. on a Friday. When is the earliest that the student can get the money back?
 
-   - **A** To announce that a machine will be removed on Thursday
-   - **B** To warn people about a faulty machine and explain refunds
-   - **C** To explain how to buy drinks without using coins
-   - **D** To ask residents to report problems to a technician
+   - **A** On Friday evening, in cash
+   - **B** On Monday, from 9 a.m.
+   - **C** On Tuesday morning
+   - **D** On Saturday, at the front desk
 
-**22.** What must a person write on a refund slip?
+**22.** What must a person do to receive a refund?
 
-   - **A** The name of the drink that was chosen
-   - **B** The date of the technician's visit
-   - **C** A room number in Tennant Hall
-   - **D** How much money was lost and when
+   - **A** Wait until the technician has repaired the machine
+   - **B** Tell the technician how much money the machine kept
+   - **C** Write down the amount lost and the time the machine was used
+   - **D** Leave a slip so that the money can be sent later
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -63,39 +63,39 @@ Read an email.
 
 > To: Bilal Rahman  
 > From: Marta Kowalczyk, Volunteer Coordinator  
-> Subject: Your shift on Saturday, October 11  
+> Subject: Your shift on Saturday, October 10  
 >
 > Dear Bilal,  
 >
-> Thank you for signing up to help at the Millbrook Food Bank. I am writing to confirm your shift this Saturday, October 11, from 9:00 a.m. to 12:30 p.m. You will be sorting donated cans and packing boxes with two other volunteers.  
+> Thank you for signing up to help at the Millbrook Food Bank. I am writing to confirm your shift this Saturday, October 10, from 9:00 a.m. to 12:30 p.m. You will be sorting donated cans and packing boxes with two other volunteers.  
 >
-> Please come to the side entrance on Tanner Street, not the main door, and arrive ten minutes early so that I can show you around. Wear closed shoes; we will give you gloves and an apron. There is no parking at the building, but bus 14 stops right outside.  
+> Please come to the side entrance on Tanner Street, not the main door, and arrive ten minutes early so that I can show you around before your first shift. Wear closed shoes; we will give you gloves and an apron. There is no parking at the building, but bus 14 stops right outside.  
 >
 > If you cannot come, please call me by Friday noon so that I can find a replacement.  
 >
 > Best regards,  
 > Marta Kowalczyk
 
-**23.** Why did Ms. Kowalczyk write to Bilal?
+**23.** By what time should Bilal reach the food bank on Saturday?
 
-   - **A** To confirm the details of work he agreed to do
-   - **B** To thank him for a donation of canned food
-   - **C** To ask whether he is free this Saturday
-   - **D** To tell him that his shift has been moved
+   - **A** 8:50 a.m.
+   - **B** 9:00 a.m.
+   - **C** 9:10 a.m.
+   - **D** 12:20 p.m.
 
-**24.** Why is Bilal asked to arrive ten minutes early?
+**24.** What can be inferred about Bilal?
 
-   - **A** So that he can find a parking space
-   - **B** So that he can catch bus 14
-   - **C** So that he can be shown the building
-   - **D** So that he can pack the first boxes alone
+   - **A** He will sort the donated cans on his own.
+   - **B** He has to bring an apron from home.
+   - **C** He must find his own replacement if he cancels.
+   - **D** He has not worked at this food bank before.
 
 **25.** Which of the following is Bilal NOT asked to do?
 
-   - **A** Use the entrance on Tanner Street
-   - **B** Bring his own gloves
-   - **C** Wear closed shoes
-   - **D** Phone if he is unable to come
+   - **A** Bring gloves to wear while he works
+   - **B** Go in by the door on Tanner Street
+   - **C** Wear shoes that cover his feet
+   - **D** Phone by Friday noon if he cannot come
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -107,26 +107,26 @@ Read a chain of text messages.
 > Idris (10:19 a.m.): Ha, OK. But she's planning to visit Aunt Celia on Saturday afternoon. I'll ask her to go on Sunday instead.  
 > Salma (10:20 a.m.): Perfect. Thanks!
 
-**26.** Why does Salma send a message to Idris?
+**26.** Why does Salma tell Idris to say that he is going out to buy bread?
 
-   - **A** To ask what their mother would like as a gift
-   - **B** To find out when their aunt is coming to visit
-   - **C** To get his help with a visit she is keeping secret
-   - **D** To tell him that her train will arrive late
+   - **A** To remind him to shop before her train arrives
+   - **B** To make sure there is food in the house for her
+   - **C** To explain why he cannot visit Aunt Celia
+   - **D** To give him an excuse for leaving the house
 
-**27.** What does Idris say he will do?
+**27.** Why will Idris ask their mother to visit Aunt Celia on Sunday?
 
-   - **A** Ask their mother to visit Aunt Celia on Sunday
-   - **B** Visit Aunt Celia on Saturday afternoon
-   - **C** Buy bread on the way to the station
-   - **D** Tell their mother when the train gets in
+   - **A** Because Aunt Celia is busy on Saturday afternoon
+   - **B** Because he needs her to meet the 4:40 train
+   - **C** So that their mother is at home when Salma arrives
+   - **D** So that Salma's train can arrive a day later
 
 ### Read in Daily Life (Questions 28-30)
 
-Read a train timetable.
+Read a train schedule.
 
 > COASTAL LINE: Saltmere Bay to Gannet Point  
-> Weekday timetable (from September 2)  
+> Weekday schedule (from September 2)  
 >
 > Leaves Saltmere Bay - Arrives Gannet Point  
 > 6:15 a.m. - 7:05 a.m.  
@@ -150,19 +150,19 @@ Read a train timetable.
    - **C** The 10:30 a.m. train
    - **D** The 1:10 p.m. train
 
-**29.** What is true about the express trains on weekdays?
+**29.** How is the 5:40 p.m. train on a Saturday different from the 5:40 p.m. train on a Wednesday?
 
-   - **A** They are the only trains that run in the evening.
-   - **B** They cost $2 more than the other trains.
-   - **C** They are the only trains with reserved seats.
-   - **D** They pass two stations without stopping.
+   - **A** It stops at Wren Lake and Dunmore.
+   - **B** It lets passengers reserve a seat.
+   - **C** It is $2 cheaper at the machine.
+   - **D** It is the only train of the day.
 
-**30.** How can passengers avoid paying an extra $2?
+**30.** Which passenger will pay an extra $2?
 
-   - **A** By traveling on a weekend instead of a weekday
-   - **B** By using a station machine before boarding
-   - **C** By choosing a train that is not an express service
-   - **D** By reserving a seat in advance
+   - **A** One who takes a bicycle on the 6:15 a.m. train
+   - **B** One who rides either of the express services
+   - **C** One who pays for a ticket after getting on
+   - **D** One who travels on a Saturday or a Sunday
 
 ### Read an Academic Passage (Questions 31-35)
 
@@ -176,40 +176,40 @@ Read an academic passage.
 >
 > The full two-day weekend arrived later. In 1926, the carmaker Henry Ford gave his factory workers both Saturday and Sunday off without cutting their pay. His motive was partly commercial: people with free time, he reasoned, would spend more money, including on cars. During the economic crisis of the 1930s, shorter weeks were also seen as a way to share scarce work among more people, and by 1940 the forty-hour week had become the legal standard in the United States.
 
-**31.** According to the passage, why did factory owners dislike "Saint Monday"?
+**31.** According to the passage, what did factory owners hope to gain by offering a free Saturday afternoon?
 
-   - **A** Workers demanded higher pay for coming in on Mondays.
-   - **B** It reduced the number of customers on Saturdays.
-   - **C** The law required factories to open six days a week.
-   - **D** They could not tell how many workers would come in.
+   - **A** A share of the money spent on Saturday outings
+   - **B** Workers who would turn up every Monday
+   - **C** Craftsmen willing to be paid for each item made
+   - **D** A longer working day from Tuesday to Friday
 
-**32.** What can be inferred about workers who stayed away on "Saint Monday"?
+**32.** What does the passage suggest about the skilled craftsmen who kept "Saint Monday"?
 
-   - **A** They were paid for the day anyway.
-   - **B** They had no official permission to be absent.
-   - **C** They usually worked on Sundays instead.
-   - **D** They were mostly employed by railway companies.
+   - **A** Their employers had agreed to a shorter week.
+   - **B** They were given Saturday afternoons off as well.
+   - **C** They made up for the lost day by working on Sundays.
+   - **D** Their income depended on output, not on attendance.
 
 **33.** Why does the author mention railway tickets and football matches?
 
-   - **A** To explain why workers were too tired to work on Mondays
-   - **B** To show that factory owners also ran other businesses
-   - **C** To give examples of how businesses gained from the free afternoon
-   - **D** To argue that leisure mattered more than work in early industrial Britain
+   - **A** To explain why workers had stayed away on Mondays
+   - **B** To show how other businesses made money from the free afternoon
+   - **C** To suggest that factory owners soon regretted the trade
+   - **D** To argue that railway companies first proposed the idea
 
 **34.** The word "scarce" in the passage is closest in meaning to
 
-   - **A** hard to find
-   - **B** poorly paid
-   - **C** physically tiring
-   - **D** strictly controlled
+   - **A** low-paid
+   - **B** in short supply
+   - **C** skilled
+   - **D** tiring
 
-**35.** According to the passage, all of the following helped to establish the two-day weekend in the United States EXCEPT
+**35.** How does paragraph 3 relate to paragraph 2?
 
-   - **A** a carmaker's decision about his own factories
-   - **B** the idea that free time would increase spending
-   - **C** pressure from companies that sold train tickets
-   - **D** the wish to spread work among more people
+   - **A** It gives the workers' reaction to the offer made in paragraph 2.
+   - **B** It questions whether the trade in paragraph 2 really took place.
+   - **C** It describes a later step that completed the change begun there.
+   - **D** It explains why the custom in paragraph 2 died out in Britain.
 
 ## Reading Module 2 - Lower
 
@@ -235,21 +235,21 @@ Read an advertisement.
 > - $18 per lesson; the first lesson is free  
 > - Lessons every day except Sunday  
 >
-> Call 555-0142 or visit our desk in the Oakfield Library on Saturdays, 10 a.m. to 2 p.m.
+> Call 555-0159 or visit our desk in the Oakfield Library on Saturdays, 10 a.m. to 2 p.m.
 
 **46.** What is true about the first lesson?
 
-   - **A** It lasts two hours.
-   - **B** It must be online.
-   - **C** It is on a Saturday.
+   - **A** It is given at the library.
+   - **B** It must be taken online.
+   - **C** It is on a Sunday.
    - **D** It costs nothing.
 
-**47.** Who teaches the lessons?
+**47.** When can people visit the Stepwise desk in the Oakfield Library?
 
-   - **A** University students
-   - **B** Local schoolteachers
-   - **C** Parents of older children
-   - **D** Library staff
+   - **A** Every day except Sunday
+   - **B** On weekdays after 10 a.m.
+   - **C** For one hour each day
+   - **D** On Saturdays from 10 to 2
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -263,28 +263,28 @@ Read a set of instructions.
 > 4. On your phone or computer, choose the network called NOVALINK-HOME. Type the password printed on the card under the router.  
 > 5. For safety, change the password the first time you connect.  
 >
-> Is the light still red after ten minutes? Turn the router off, wait thirty seconds, and turn it on again. If this does not help, call 555-0177.
+> Is the light still red after ten minutes? Turn the router off, wait thirty seconds, and turn it on again. If this does not help, call 555-0184.
 
 **48.** Where should the router be placed?
 
-   - **A** On the floor near a door
-   - **B** Inside a closet
+   - **A** On the floor by the wall socket
+   - **B** In a closet in the living room
    - **C** On a shelf in an open area
-   - **D** Behind a sofa
+   - **D** In the box that it came in
 
 **49.** What does a green light most likely mean?
 
-   - **A** The password has been changed.
-   - **B** The router must be turned off.
-   - **C** The white cable is in the wrong place.
-   - **D** The router is ready to use.
+   - **A** The router is ready to use.
+   - **B** The password has been changed.
+   - **C** The router needs to be restarted.
+   - **D** The power cable is not plugged in.
 
-**50.** What should users do first if the light stays red?
+**50.** What should users do first if the light is still red after ten minutes?
 
-   - **A** Call the company
-   - **B** Turn the router off and on again
-   - **C** Change the password
-   - **D** Move the router to another room
+   - **A** Call 555-0184 for help
+   - **B** Type the password again
+   - **C** Switch the router off and on again
+   - **D** Wait another five minutes
 
 ## Reading Module 2 - Upper
 
@@ -308,42 +308,42 @@ Read an academic passage.
 >
 > A well-known study of London taxi drivers illustrates the idea. To earn a license, drivers there must memorize thousands of streets, a task that takes years. Brain scans showed that part of the hippocampus, a region involved in spatial memory, was larger in these drivers than in other adults, and the longer they had been driving, the greater the difference. Plasticity also explains why some patients recover abilities after a stroke: with intensive practice, healthy areas can take over tasks once handled by damaged ones.
 >
-> Yet rewiring is neither effortless nor always beneficial. Connections that are not used grow weaker, so skills fade without practice. The same mechanism can also strengthen unwanted patterns, as when the nervous system "learns" to keep signaling pain after an injury has healed. Nor does every claim made in the name of plasticity deserve trust: commercial "brain-training" games improve performance on the games themselves, but evidence that they sharpen thinking in general remains weak.
+> Yet rewiring is neither effortless nor always beneficial. Connections that are not used grow weaker, so skills fade without practice. The same mechanism can also strengthen unwanted patterns, as when the nervous system "learns" to keep signaling pain after an injury has healed. Nor does every claim made in the name of plasticity deserve trust: commercial "brain-training" games improve performance on the games themselves, but evidence that they sharpen thinking in general remains scant.
 
-**46.** What is the passage mainly about?
+**46.** Which statement best expresses the main idea of the passage?
 
-   - **A** Why children's brains develop faster than adults' brains
-   - **B** The brain's ability to change throughout life, and its limits
-   - **C** How taxi drivers in London are trained and licensed over many years
-   - **D** New treatments that repair damaged brain cells
+   - **A** The adult brain goes on changing, though not always in helpful ways.
+   - **B** Any adult who trains hard enough can rebuild a damaged brain.
+   - **C** Scientists now doubt that childhood has much effect on the brain.
+   - **D** Brain scans have shown that memory depends on a single region.
 
-**47.** According to the passage, what did the study of taxi drivers find?
+**47.** Why does the author point out that the difference was greater in drivers who had driven longer?
 
-   - **A** Drivers with larger brains learned the streets faster.
-   - **B** Drivers forgot the streets soon after they retired.
-   - **C** Most drivers needed several attempts to earn a license.
-   - **D** A region linked to spatial memory was larger in drivers.
+   - **A** To show that older adults have larger brains than younger ones
+   - **B** To suggest that the licensing test has become harder over time
+   - **C** To explain why new drivers need years in order to qualify
+   - **D** To indicate that the work itself, not an inborn trait, caused it
 
-**48.** The word "overturned" in the passage is closest in meaning to
+**48.** The word "scant" in the passage is closest in meaning to
 
-   - **A** disproved
-   - **B** strengthened
-   - **C** ignored
-   - **D** delayed
+   - **A** contested
+   - **B** limited
+   - **C** indirect
+   - **D** unpublished
 
-**49.** What can be inferred about a person who stops playing a musical instrument for many years?
+**49.** Why does the author mention pain that continues after an injury has healed?
 
-   - **A** The person's hippocampus will grow larger.
-   - **B** The person will be unable to relearn the instrument.
-   - **C** The connections that support the skill will weaken.
-   - **D** The skill will stay the same, since adult brains are fixed.
+   - **A** To show how healthy areas take over from damaged ones
+   - **B** To show that the brain's capacity to learn can do harm
+   - **C** To show that connections weaken when they are not used
+   - **D** To show that adults are unable to unlearn a fixed habit
 
-**50.** Why does the author mention "brain-training" games?
+**50.** Which statement about commercial brain-training games would the author most likely accept?
 
-   - **A** To recommend an inexpensive way of improving one's memory
-   - **B** To illustrate a claim about plasticity that lacks good evidence
-   - **C** To show that adults learn games more slowly than children
-   - **D** To explain how stroke patients practice lost skills
+   - **A** They prove that plasticity comes to an end in adulthood.
+   - **B** They fail because players' scores never really improve.
+   - **C** They help stroke patients as much as intensive practice.
+   - **D** They raise game scores, but perhaps not thinking itself.
 
 ---
 
@@ -361,195 +361,195 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** I left it in my locker.
-   - **B** Oh no. I'd better run back and check.
-   - **C** The lab report is due on Friday morning.
-   - **D** No, I don't remember his name.
+   - **A** I think so, but I'd better run back and check.
+   - **B** Yes, I'll be sure to lock it when I leave tonight.
+   - **C** It's the small key with the blue tag.
+   - **D** No, the lab opens at eight on weekdays.
 
 **2.** *(recording)*
 
-   - **A** I'd like a room with a view of the lake.
-   - **B** By bus, most mornings.
-   - **C** Yes, I'd like that very much, thank you.
-   - **D** She's quiet, which suits me fine.
+   - **A** She's quiet, which suits me fine.
+   - **B** I found her through the housing office.
+   - **C** Yes, I'd like to meet her sometime.
+   - **D** We moved in at the start of the month.
 
 **3.** *(recording)*
 
-   - **A** Someone burned toast in the kitchen, I heard.
-   - **B** My alarm clock is on the shelf.
-   - **C** I'm alarmed by the price, too.
-   - **D** The fire station is on Thornby Road, near the park.
+   - **A** At about half past six, I think.
+   - **B** It went off in the science building.
+   - **C** Someone burned toast in the kitchen, I heard.
+   - **D** The alarm clock on my shelf is broken.
 
 **4.** *(recording)*
 
-   - **A** It was quite moving, actually.
-   - **B** I moved in last Thursday.
-   - **C** As far as I know, yes.
-   - **D** Yes, she has a lovely voice.
+   - **A** As far as I know, yes.
+   - **B** It's held in the music room.
+   - **C** Yes, it went better than last week.
+   - **D** It was a very moving performance.
 
 **5.** *(recording)*
 
-   - **A** Cut through the parking lot behind the gym.
-   - **B** Every ten minutes or so.
-   - **C** It's the tallest one on campus.
-   - **D** I'm studying civil engineering in my second year.
+   - **A** It's open until nine on weekdays.
+   - **B** It's the one with the glass front.
+   - **C** Cut across the lawn behind the gym.
+   - **D** I'm in my second year of engineering.
 
 **6.** *(recording)*
 
-   - **A** It finished at five thirty.
-   - **B** I'm sure the reporter will call back soon.
-   - **C** Five copies should be enough for everyone.
-   - **D** Would it help if I checked the figures?
+   - **A** Would it help if I checked the figures?
+   - **B** Good. Then we can all leave on time.
+   - **C** Thanks for getting it to me before five.
+   - **D** Five pages should be plenty.
 
 **7.** *(recording)*
 
-   - **A** The ride is about forty minutes long from here.
-   - **B** There's roadwork on the bridge, apparently.
-   - **C** I usually take the number six.
-   - **D** It's been a long day for me, too.
+   - **A** It takes about forty minutes.
+   - **B** I usually take the number six.
+   - **C** It's been a long day for me, too.
+   - **D** There's roadwork on the bridge, apparently.
 
 **8.** *(recording)*
 
-   - **A** I cut my hand on it last week.
-   - **B** The keys are on the kitchen table by the door.
-   - **C** There's a hardware store two streets down.
-   - **D** Yes, it was cut by ten percent.
+   - **A** It only takes a few minutes.
+   - **B** I think mine cost about three dollars.
+   - **C** Try the hardware store on Dale Street.
+   - **D** The keys are on the kitchen table.
 
 **9.** *(recording)*
 
-   - **A** The extension cord is in the drawer.
-   - **B** The worst part was the ending.
-   - **C** It happened last semester.
-   - **D** I suppose it can't hurt to try.
+   - **A** The worst part was writing the conclusion.
+   - **B** I suppose it can't hurt to try.
+   - **C** Thanks, the extra week made all the difference.
+   - **D** Sure, you can have until Monday.
 
 **10.** *(recording)*
 
-   - **A** Better than usual. We ran out of chairs.
-   - **B** It turned out to be a comedy.
-   - **C** Turn left just after the cinema.
-   - **D** It starts at eight every Tuesday and Thursday.
+   - **A** It turned out to be a comedy.
+   - **B** A bit slow, but the ending was good.
+   - **C** Great. We ran out of chairs.
+   - **D** We meet every Tuesday at eight.
 
 **11.** *(recording)*
 
-   - **A** Yes, that's absolutely fine with me.
-   - **B** It's a really nice place to live.
-   - **C** The library. My place is too noisy.
-   - **D** I met her outside the library.
+   - **A** Yes, that works for me.
+   - **B** The library, if that's OK.
+   - **C** Around four, if that suits you.
+   - **D** We met there last week, I think.
 
 **12.** *(recording)*
 
-   - **A** Don't worry, it isn't broken. I already checked.
-   - **B** Let's go for a walk and clear our heads.
-   - **C** I studied there for two years before I moved.
-   - **D** It could use a new battery.
+   - **A** Let's go for a walk and clear our heads.
+   - **B** Yes, the break did me a lot of good.
+   - **C** Me neither. I haven't opened a book in weeks.
+   - **D** Don't worry, it isn't broken.
 
 ### Listen to a Conversation (Questions 13-14)
 
 *(recording)* Listen to a conversation between a student and a parking office employee.
 
-**13.** Why has the woman's permit not arrived?
+**13.** Why does the man say, "Well, that explains it"?
 
-   - **A** She has not paid for it yet.
-   - **B** The office has run out of parking permits.
-   - **C** It was sent to her previous address.
-   - **D** She ordered it online only this morning.
+   - **A** He has found out why she was charged a fee.
+   - **B** He realizes that she never completed the order.
+   - **C** He understands why she moved in August.
+   - **D** He now sees why the permit never reached her.
 
-**14.** What does the man say the woman must do herself?
+**14.** What will the woman have when she leaves the office?
 
-   - **A** Correct her address online
-   - **B** Print a replacement permit
-   - **C** Pay a fee at the post office
-   - **D** Collect her mail from Birch Street
+   - **A** A refund of the five-dollar fee
+   - **B** A promise that a permit will be mailed
+   - **C** A new permit, but the old address on file
+   - **D** A corrected address, but no permit
 
 ### Listen to a Conversation (Questions 15-16)
 
 *(recording)* Listen to a conversation between two friends.
 
-**15.** Why does the man not like the idea of a pen?
+**15.** Why does the man suggest a book of messages?
 
-   - **A** It would cost too much money for the class.
-   - **B** The teacher probably has many already.
-   - **C** The teacher never writes by hand.
-   - **D** Another class has already bought one for him.
+   - **A** It would cost the class less than a pen.
+   - **B** The teacher could not get one for himself.
+   - **C** The teacher asked for memories of his lessons.
+   - **D** The woman's cousin already prints such books.
 
-**16.** What will the woman probably do next?
+**16.** What does the man imply when he says, "People are slow to reply"?
 
-   - **A** Visit her cousin's print shop to order the book
-   - **B** Buy a fountain pen for the teacher
-   - **C** Send an email to the teacher about the gift
-   - **D** Contact the rest of their class
+   - **A** The teacher may not answer their email.
+   - **B** The print shop needs several weeks.
+   - **C** The woman should have posted earlier.
+   - **D** Collecting the messages could take a while.
 
 ### Listen to a Conversation (Questions 17-18)
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**17.** Why was the student's proposal not approved?
+**17.** What is the professor's opinion of the student's original plan?
 
-   - **A** It was too much work for one person in the time allowed.
-   - **B** Another student had already chosen the same topic.
-   - **C** It did not include any plan to collect data.
-   - **D** It was handed in after the deadline had passed.
+   - **A** It needs a bigger sample to give strong results.
+   - **B** It is good, but too big for one person.
+   - **C** It depends too heavily on short interviews.
+   - **D** It is on a topic that is not worth studying.
 
-**18.** What does the professor suggest?
+**18.** What will the student's new proposal most likely describe?
 
-   - **A** Working with a team of classmates
-   - **B** Choosing a completely different topic
-   - **C** Making the survey smaller and adding interviews
-   - **D** Continuing the project in the following term
+   - **A** A survey of five hundred commuters carried out by a team
+   - **B** A set of interviews that takes the place of the survey
+   - **C** A survey of about sixty riders on one route, with interviews
+   - **D** A study of six bus routes that lasts the whole term
 
 ### Listen to a Conversation (Questions 19-20)
 
 *(recording)* Listen to a conversation in a tailor's shop.
 
-**19.** What extra change does the woman recommend?
+**19.** Why does the woman say, "It's a small job, and it'll look much smarter"?
 
-   - **A** Shortening the jacket at the back
-   - **B** Replacing the buttons on the sleeves
-   - **C** Making the sleeves a little wider
-   - **D** Making the jacket narrower at the waist
+   - **A** To explain how she can finish the suit by Friday
+   - **B** To persuade the man to accept an extra change
+   - **C** To show that the sleeves are easy to shorten
+   - **D** To apologize for the cost of the alterations
 
 **20.** What can be inferred about the woman?
 
-   - **A** She thinks the suit is of poor quality.
-   - **B** She will finish the job faster than she usually does.
-   - **C** She will charge extra because the job has to be done quickly.
-   - **D** She wants the man to buy a new jacket in a smaller size.
+   - **A** She will charge more for the quick service.
+   - **B** She is sure the suit will need no more changes.
+   - **C** She is doing this job sooner than she usually would.
+   - **D** She wants to be paid in full before she starts.
 
 ### Listen to an Announcement (Questions 21-22)
 
 *(recording)* Listen to an announcement in a campus theater.
 
-**21.** What is the main purpose of the announcement?
+**21.** Why does the speaker mention that a silent phone lights up?
 
-   - **A** To remind the audience of the rules before a show
-   - **B** To introduce the actors in tonight's play
-   - **C** To announce that the performance will start late
-   - **D** To invite students to join a theater group
+   - **A** To remind the audience that photos need no flash
+   - **B** To explain why silencing a phone is not enough
+   - **C** To warn that ushers will be watching for phones
+   - **D** To show how the actors know when to begin
 
-**22.** What does the speaker say about taking photographs?
+**22.** What should an audience member who wants a picture of the actors do?
 
-   - **A** It is allowed if the flash is turned off.
-   - **B** It is permitted only from the back of the hall.
-   - **C** It will be possible in the lobby after the show.
-   - **D** It must be approved by an usher.
+   - **A** Take one without a flash during the play
+   - **B** Ask an usher to choose a suitable moment
+   - **C** Use a phone with the sound switched off
+   - **D** Go to the lobby once the play has ended
 
 ### Listen to an Announcement (Questions 23-24)
 
 *(recording)* Listen to an announcement in a classroom.
 
-**23.** What is the professor mainly talking about?
+**23.** What is the professor mainly doing?
 
-   - **A** The results of last year's final evaluation of the course
-   - **B** A change to the date of the midterm exam
-   - **C** A new rule about emailing the professor outside office hours
-   - **D** A chance to comment on the course while it is running
+   - **A** Reporting what last year's students thought of the course
+   - **B** Asking students for comments he can use this semester
+   - **C** Explaining how the official end-of-term evaluation works
+   - **D** Announcing the changes he has decided to make on Monday
 
 **24.** Why does the professor mention worked examples?
 
-   - **A** To explain what will be on the next test
-   - **B** To show that earlier feedback led to a change
-   - **C** To describe a problem with this year's class
-   - **D** To remind students what to bring on Monday
+   - **A** To describe what the survey will ask about
+   - **B** To explain why the survey is anonymous
+   - **C** To remind students what Monday's class will cover
+   - **D** To show that he acts on what students tell him
 
 ### Listen to an Academic Talk (Questions 25-28)
 
@@ -557,31 +557,31 @@ Listen to the speaker. Choose the best response.
 
 **25.** What is the talk mainly about?
 
-   - **A** Why insects prefer some plants to others
-   - **B** Ways in which plants protect themselves from being eaten
-   - **C** How farmers keep caterpillars away from their corn
-   - **D** The effects that caffeine has on the human body
+   - **A** The reasons plants need more energy than animals do
+   - **B** The different means plants have of resisting their eaters
+   - **C** The useful chemicals that people obtain from plants
+   - **D** The way wasps and caterpillars compete for corn plants
 
-**26.** According to the professor, why do some plants produce caffeine?
+**26.** Why does the professor mention coffee and tea?
 
-   - **A** To attract insects that carry pollen
-   - **B** To help their leaves hold water
-   - **C** To grow faster in poor soil
-   - **D** To poison insects that feed on them
+   - **A** To prove that plant poisons have no effect on people
+   - **B** To give a familiar example of a physical defense
+   - **C** To show that something we enjoy is a plant poison
+   - **D** To explain how some plants send out a call for help
 
-**27.** What happens when caterpillars chew on a corn plant?
+**27.** What can be inferred about a corn plant that no caterpillar has attacked?
 
-   - **A** The plant gives off a smell that brings wasps.
-   - **B** The plant's leaves grow tiny hairs.
-   - **C** The caterpillars are poisoned by caffeine.
-   - **D** The plant stops producing chemicals.
+   - **A** It is probably not giving off the scent that draws wasps.
+   - **B** It has used up the energy that it needs for its defenses.
+   - **C** It depends on thorns and a waxy surface for protection.
+   - **D** It keeps a number of wasps close by at all times.
 
-**28.** What is the professor's attitude toward plants that "call for help"?
+**28.** What does the professor mean when she says that a green field is "not as peaceful as it looks"?
 
-   - **A** She doubts that it has been proved.
-   - **B** She thinks it is less effective than thorns.
-   - **C** She finds it especially remarkable.
-   - **D** She worries that it harms useful insects.
+   - **A** Farmers have to work hard to protect their crops.
+   - **B** Wasps make fields like this unsafe for walkers.
+   - **C** Plants in a field compete with one another for light.
+   - **D** Plants and their attackers are in an unseen struggle.
 
 ### Listen to an Academic Talk (Questions 29-32)
 
@@ -589,31 +589,31 @@ Listen to the speaker. Choose the best response.
 
 **29.** What is the main topic of the talk?
 
-   - **A** How stores decide when to hold sales
-   - **B** Why luxury products cost more to make
-   - **C** Why prices just below a round number affect shoppers
-   - **D** How shoppers calculate discounts in their heads
+   - **A** How stores decide on the best dates for their sales
+   - **B** Why round prices are slowly disappearing from stores
+   - **C** Why prices just under a round number influence buyers
+   - **D** How shoppers have learned to ignore the final digit
 
-**30.** According to the professor, what is the left-digit effect?
+**30.** According to the professor's explanation, which price cut would affect shoppers most?
 
-   - **A** People judge a price mainly by its first number.
-   - **B** People remember the last number in a price most easily.
-   - **C** People read prices more slowly than they read words.
-   - **D** People prefer prices that have fewer digits.
+   - **A** From $3.60 to $3.59
+   - **B** From $5.00 to $4.99
+   - **C** From $4.45 to $4.44
+   - **D** From $7.20 to $7.19
 
-**31.** Why does the professor mention a price change from $3.60 to $3.59?
+**31.** Why does the professor describe the experiment with the dress?
 
-   - **A** To prove that even a one-cent discount always raises sales
-   - **B** To give an example of the prices used in luxury stores
-   - **C** To explain how the experiment with the dress was designed
-   - **D** To show that the first digit must change for the effect to work
+   - **A** To show that a nine can beat a lower price
+   - **B** To prove that the first digit matters most of all
+   - **C** To show that catalogs sell more than stores do
+   - **D** To explain why a round price signals quality
 
-**32.** What does the professor imply about an expensive restaurant that used prices ending in ninety-nine?
+**32.** What would the professor most likely say to the owner of a luxury watch store?
 
-   - **A** It would sell more meals than before.
-   - **B** It might make its food seem lower in quality.
-   - **C** It would confuse customers who read quickly.
-   - **D** It would have to change its prices more often.
+   - **A** End every price in a nine to raise sales.
+   - **B** Keep round prices, since a nine suggests a bargain.
+   - **C** Lower the first digit of each price by one.
+   - **D** Test three prices, as the clothing catalog did.
 
 ## Listening Module 2 - Lower
 
@@ -627,70 +627,70 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** At a quarter to eight.
-   - **B** In the dining room.
-   - **C** Some toast and an egg.
+   - **A** Just some toast and an egg.
+   - **B** At a quarter to eight.
+   - **C** In the kitchen, as usual.
    - **D** Yes, I had it early.
 
 **34.** *(recording)*
 
-   - **A** Of course. What size do you need?
-   - **B** Yes, I tried very hard.
-   - **C** They are only forty dollars this week.
-   - **D** No, I walk to school.
+   - **A** Yes, I tried very hard.
+   - **B** They are forty dollars a pair.
+   - **C** Of course. What size do you need?
+   - **D** I bought them last week.
 
 **35.** *(recording)*
 
-   - **A** It's quite heavy.
-   - **B** I ride it to school.
-   - **C** It was a birthday gift.
-   - **D** It's dark green.
+   - **A** It opens at nine every morning.
+   - **B** Almost two years now.
+   - **C** About ten minutes by bike.
+   - **D** I'd like to work there one day.
 
 **36.** *(recording)*
 
-   - **A** She is forty-five.
-   - **B** Good idea. I'll buy the eggs.
-   - **C** The cake was delicious.
-   - **D** He bakes bread every day at home.
+   - **A** Yes, I got ten.
+   - **B** The post office is on Mill Road.
+   - **C** I bought the tickets online.
+   - **D** Yes, the letter arrived on Monday.
 
 **37.** *(recording)*
 
-   - **A** In the top drawer of my desk.
-   - **B** They cost three dollars at the shop.
-   - **C** I cut the paper already.
-   - **D** Yes, you can keep them.
+   - **A** They cost three dollars.
+   - **B** Yes, you can keep them.
+   - **C** In the top drawer of my desk.
+   - **D** I cut the paper already.
 
 **38.** *(recording)*
 
    - **A** Yes, I feel much better today.
    - **B** It's getting dark outside.
-   - **C** Thanks. I practice every evening.
-   - **D** She's from England.
+   - **C** My teacher is from England.
+   - **D** Thanks. I practice every evening.
 
 **39.** *(recording)*
 
    - **A** Yes, very much.
-   - **B** A pear, please.
-   - **C** They are in the basket.
+   - **B** They are in the basket.
+   - **C** A pear, please.
    - **D** I had lunch at noon.
 
 ### Listen to a Conversation (Questions 40-41)
 
-*(recording)* Listen to a conversation between two students.
+*(recording)* Listen to a conversation between two university students.
 
-**40.** Why do the students have a free hour?
+**40.** Why is there no lecture this morning?
 
-   - **A** Their teacher is sick.
-   - **B** Their class ended early.
-   - **C** Their classroom is being cleaned.
-   - **D** They came to school too early.
+   - **A** The professor is at a seminar.
+   - **B** The professor's flight is late.
+   - **C** The lecture room is being painted.
+   - **D** The students have a presentation.
 
-**41.** What will the students do next?
+**41.** What will the students probably do next?
 
-   - **A** Eat in the cafeteria
-   - **B** Go home to get his book
-   - **C** Visit their teacher
-   - **D** Do homework in the library
+   - **A** Have coffee at the student center
+   - **B** Work on a presentation in the library
+   - **C** Go home to get a laptop
+   - **D** Go to the seminar
 
 ### Listen to an Announcement (Questions 42-43)
 
@@ -698,53 +698,53 @@ Listen to the speaker. Choose the best response.
 
 **42.** What is the announcement mainly about?
 
-   - **A** A new bakery in the store
-   - **B** Special prices on some food today
-   - **C** A change in opening hours
-   - **D** Free drinks for shoppers today
+   - **A** A new bakery at the back of the store
+   - **B** A change in the store's closing time
+   - **C** Special offers on bread and fruit
+   - **D** Free milk and cheese for shoppers
 
 **43.** What do shoppers get if they buy two bags of oranges?
 
-   - **A** A loaf of bread
-   - **B** Half of their money back
-   - **C** Another bag for free
-   - **D** A bottle of milk
+   - **A** A loaf of bread at half price
+   - **B** Fifty percent off both bags
+   - **C** A bottle of milk
+   - **D** A third bag at no cost
 
 ### Listen to an Announcement (Questions 44-45)
 
 *(recording)* Listen to an announcement at a sports center.
 
-**44.** How can people sign up for the lessons?
+**44.** Why should people sign up early?
+
+   - **A** The price will go up.
+   - **B** The course starts this week.
+   - **C** Each group is small.
+   - **D** Sign-up closes on Thursday.
+
+**45.** How can people sign up for the course?
 
    - **A** By calling the sports center
-   - **B** By sending an email
-   - **C** By paying at the pool
-   - **D** By writing their name on a list
-
-**45.** Why should people sign up early?
-
-   - **A** The classes are small.
-   - **B** The price will go up.
-   - **C** The pool closes in summer.
-   - **D** Lessons start on Monday.
+   - **B** By paying sixty dollars at the pool
+   - **C** By coming to the first lesson
+   - **D** By adding their name to a list
 
 ### Listen to an Announcement (Questions 46-47)
 
-*(recording)* Listen to an announcement in a classroom.
+*(recording)* Listen to an announcement at a language school for adults.
 
 **46.** Why is the class moving to another room today?
 
-   - **A** The room is too small.
-   - **B** They need computers.
-   - **C** The room is too cold.
-   - **D** Another class is using it.
+   - **A** The usual room is too cold.
+   - **B** The class needs computers today.
+   - **C** Room 15 has more seats.
+   - **D** Another class is in the room.
 
 **47.** What time will the lesson start today?
 
    - **A** At nine o'clock
-   - **B** At nine fifteen
-   - **C** At ten
-   - **D** At nine ten
+   - **B** At nine ten
+   - **C** At nine fifteen
+   - **D** At ten o'clock
 
 ## Listening Module 2 - Upper
 
@@ -758,124 +758,124 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** I can only hold it for a minute.
-   - **B** I know. Last time it took them a month.
-   - **C** The registrar's office is next to the bank.
-   - **D** Take a deep breath before you start.
+   - **A** Great, then I should hear from them today.
+   - **B** I already replied to them this morning.
+   - **C** I can only hold it for a minute.
+   - **D** I know. Last time it took them a month.
 
 **34.** *(recording)*
 
-   - **A** I picked it up from the office on Monday, actually.
-   - **B** Thanks, that's a weight off my mind.
-   - **C** It was the best week of the whole term.
-   - **D** Sorry, I had no idea you were so snowed under.
+   - **A** Sorry, I didn't realize you were swamped.
+   - **B** Any week suits me, so you go ahead and choose.
+   - **C** I'd be glad to help. What exactly do you need?
+   - **D** I picked it up on Monday, actually.
 
 **35.** *(recording)*
 
-   - **A** They are steep. Have you looked into the department grant?
-   - **B** My heart races before every exam, too.
-   - **C** Then I'm glad you signed up in time.
-   - **D** The lab is free on Wednesday afternoons, when nobody has booked it.
+   - **A** Then I'm glad the fees didn't put you off.
+   - **B** So how are you finding the course so far?
+   - **C** They're steep. Have you tried for a grant?
+   - **D** My heart races before every exam, too.
 
 ### Listen to a Conversation (Questions 36-37)
 
 *(recording)* Listen to a conversation between two students.
 
-**36.** What does the man mean when he calls the semester abroad "a glorified vacation"?
+**36.** What does the woman imply when she says, "there's more to university than ticking boxes"?
 
-   - **A** He thinks the woman has earned a holiday.
-   - **B** He believes Lisbon is too expensive to live in.
-   - **C** He doubts that it has much academic value.
-   - **D** He wishes that he could travel with her.
+   - **A** A course can be worth taking even if it earns no credit.
+   - **B** She has not yet checked which courses will transfer.
+   - **C** Her degree has fewer requirements than the man's does.
+   - **D** Portuguese is one of the requirements for her degree.
 
-**37.** What can be inferred about the man at the end of the conversation?
+**37.** What is the man's attitude at the end of the conversation?
 
-   - **A** He is still not convinced by the woman's arguments.
-   - **B** He has decided to apply for the same program.
-   - **C** He agrees that flights are the biggest problem.
-   - **D** He plans to check the woman's grades for her.
+   - **A** He has been won over by the comparison of costs.
+   - **B** He is curious enough to apply for the program.
+   - **C** He is annoyed that she dismissed his cousin's case.
+   - **D** He still doubts that the semester will pay off.
 
 ### Listen to an Announcement (Questions 38-39)
 
 *(recording)* Listen to an announcement from a university's graduate school.
 
-**38.** What is the main purpose of the announcement?
+**38.** Why does the speaker mention that roughly half of all theses are sent back?
 
-   - **A** To announce that a deadline has been extended
-   - **B** To urge students to start a required check early
-   - **C** To explain how a finished thesis will be graded
-   - **D** To introduce new rules for reference lists
+   - **A** To warn that many students do not graduate on time
+   - **B** To explain why the school refuses all extensions
+   - **C** To show why time is needed for a second check
+   - **D** To suggest that the format rules are unusually strict
 
-**39.** What does the speaker imply about students who upload a draft after the tenth?
+**39.** What does the speaker mean by "you're cutting it very fine"?
 
-   - **A** They will have to pay a late fee.
-   - **B** Their format check will be refused.
-   - **C** They may run out of time for corrections.
-   - **D** They can ask for a short extension if needed.
+   - **A** The check will be carried out less carefully.
+   - **B** The checkers will refuse to look at a late draft.
+   - **C** Too little time may be left for corrections.
+   - **D** The thesis will have to be made shorter to pass.
 
 ### Listen to an Academic Talk (Questions 40-43)
 
-*(recording)* Listen to a talk in a astronomy class.
+*(recording)* Listen to a talk in an astronomy class.
 
 **40.** What is the talk mainly about?
 
-   - **A** How black holes form when large stars collapse
-   - **B** Why the center of our galaxy contains so many stars
-   - **C** How X-ray telescopes were first developed
-   - **D** How scientists find objects that cannot be seen directly
+   - **A** Why nothing is able to escape from a black hole
+   - **B** How astronomers establish that an invisible object exists
+   - **C** How two black holes came to collide long ago
+   - **D** What X-rays reveal about the stars near our sun
 
-**41.** How did astronomers work out the mass of the object at the center of our galaxy?
+**41.** Why does the professor say, "Nothing else we know of fits that description"?
 
-   - **A** By studying the orbits of stars near it
-   - **B** By measuring the X-rays coming from it
-   - **C** By counting the stars that had fallen into it
-   - **D** By recording gravitational waves from it
+   - **A** To admit that the mass may have been measured wrongly
+   - **B** To show that such stars exist only in our galaxy
+   - **C** To stress how fast the stars near the center move
+   - **D** To justify calling the unseen object a black hole
 
-**42.** What is the professor's attitude toward the detection of gravitational waves?
+**42.** What can be inferred about a black hole that has no stars or gas close to it?
 
-   - **A** He considers it unreliable.
-   - **B** He thinks it has been overpraised.
-   - **C** He finds it thrilling.
-   - **D** He regards it as routine.
+   - **A** It would glow in X-rays of its own.
+   - **B** Star tracking and X-rays could not reveal it.
+   - **C** It would send out waves for detectors to find.
+   - **D** It would have far less mass than our sun.
 
 **43.** Why does the professor mention wind and trees?
 
-   - **A** To explain how gas moves around a black hole before falling in
-   - **B** To illustrate how an unseen thing is known by its effects
-   - **C** To describe the weather conditions needed for observing the sky
-   - **D** To suggest that black holes are common in nature
+   - **A** To describe how gas spirals in toward a black hole
+   - **B** To show why ripples in space are so hard to detect
+   - **C** To sum up how each method relies on indirect evidence
+   - **D** To admit that the evidence for black holes is weak
 
 ### Listen to an Academic Talk (Questions 44-47)
 
 *(recording)* Listen to a talk in a philosophy class.
 
-**44.** What is the talk mainly about?
+**44.** What is the main purpose of the talk?
 
-   - **A** Whether a thing stays the same when its parts change
-   - **B** The methods ancient Athenians used to repair ships
-   - **C** A disagreement between two historians about Theseus
-   - **D** The reasons the cells of the body are replaced
+   - **A** To use an old puzzle to ask what makes a thing stay the same
+   - **B** To compare two ancient accounts of how a real ship was kept
+   - **C** To teach how the Athenians preserved their wooden monuments
+   - **D** To settle which of the two ships in the story is the real one
 
-**45.** What did Hobbes add to the original story?
+**45.** Why does the professor say, "Now let me spoil your confidence"?
 
-   - **A** The claim that the ship had never existed
-   - **B** The idea that the ship was finally lost at sea
-   - **C** The idea that the old planks were rebuilt into a ship
-   - **D** The fact that the new planks were a different wood
+   - **A** She thinks the class has misunderstood Plutarch.
+   - **B** She is about to give the accepted solution.
+   - **C** She is about to complicate the answer most of them gave.
+   - **D** She wants the students to vote a second time.
 
-**46.** Why does the professor mention the cells of the human body?
+**46.** According to the professor, a person who picks the repaired ship over the rebuilt one believes that
 
-   - **A** To explain why wood decays faster than living tissue
-   - **B** To prove that people become different every few years
-   - **C** To correct a mistake in Plutarch's account
-   - **D** To show that the puzzle also applies to people
+   - **A** an object is nothing more than the matter it is made of
+   - **B** an object's uninterrupted past outweighs its material
+   - **C** the ship with the older planks must be the real one
+   - **D** nothing stays the same once any part of it changes
 
-**47.** What does the professor imply about the puzzle?
+**47.** What is the professor's attitude toward people who say that the puzzle has been solved?
 
-   - **A** Hobbes solved it in the seventeenth century.
-   - **B** It has no generally accepted answer.
-   - **C** Most students already know the right answer.
-   - **D** Philosophers have lost interest in it.
+   - **A** She is wary of their claim.
+   - **B** She thinks Hobbes proved them right.
+   - **C** She expects her students to join them.
+   - **D** She finds them more convincing than Plutarch.
 
 ---
 
@@ -929,9 +929,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **8.** *Did you enjoy the documentary on ocean currents?*
 
-   ______ ______ ______ ______ ______ this year.
+   ______ ______ ______ ______ ______.
 
-   `seen` / `I have` / `it was` / `that` / `the best film`
+   `ever seen` / `I have` / `it was` / `that` / `the best film`
 
 **9.** *How do I apply to change my lab section?*
 

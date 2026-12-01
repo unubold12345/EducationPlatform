@@ -122,28 +122,28 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Conversation (Questions 40-41)
 
-*Listen to a conversation between two students.* Voices: Man = M-US, Woman = F-UK
+*Listen to a conversation between two students in a university building.* Voices: Man = M-US, Woman = F-UK
 
 **Man:** Excuse me. Do you know where Room 15 is? I have a math class there.  
 **Woman:** I'm looking for the same room. It's my first day here.  
 **Man:** Mine, too. I walked down this hall, but the numbers stop at twelve.  
 **Woman:** Maybe it's upstairs. Oh, look. There's a map on the wall.  
-**Man:** Good idea. Let's see... Room 15 is on the second floor, next to the library.  
+**Man:** Oh, good. Let's see... Room 15 is on the second floor, next to the library.  
 **Woman:** Great. The class starts in five minutes.  
 **Man:** Then let's go up together. I'm Kenji, by the way.  
 **Woman:** Nice to meet you. I'm Sofia.  
 
 ### Announcement (Questions 42-43)
 
-*Listen to an announcement in a school cafeteria.*
+*Listen to an announcement in a university cafeteria.*
 
 [M-AU] Attention, students. Starting next Monday, the cafeteria will have new opening hours. Breakfast will be served from seven to nine thirty. Lunch will start at eleven thirty and finish at two. In the evening, the cafeteria will now stay open until eight o'clock, one hour later than before. On Saturdays and Sundays, it will open only for lunch. You can find the new hours on the cafeteria door. Thank you.
 
 ### Announcement (Questions 44-45)
 
-*Listen to an announcement by a teacher.*
+*Listen to an announcement at a university.*
 
-[F-US] Good morning, everyone. I have some news about our school sports day. It will be this Friday on the playing field behind the gym. We start at nine o'clock with the running races, and after lunch there will be a football game between the teachers and the students. Please wear your sports clothes and bring a hat and a bottle of water. If it rains, we will move everything into the gym. Parents are welcome to come and watch.
+[F-US] Good morning, everyone. I have some news about the university's charity fun run. It will be this Saturday in Riverside Park, and the money will go to the city food bank. The five-kilometer run starts at nine o'clock. Please come to the sign-up table by eight thirty to get your number. It costs ten dollars to join, and every runner gets a free T-shirt. Bring a bottle of water, because it will be a warm day. If it rains, the run will still go ahead. And you can walk if you don't want to run.
 
 ### Announcement (Questions 46-47)
 

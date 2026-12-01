@@ -45,19 +45,19 @@ Read a sign.
 >
 > Broken machine? Tell the front desk.
 
-**21.** How do residents pay for a wash?
+**21.** How much does it cost to wash and then dry two loads of clothes?
 
-   - **A** With coins at the machine
-   - **B** With a special card
-   - **C** At the front desk
-   - **D** Through their monthly rent
+   - **A** $5.00
+   - **B** $2.50
+   - **C** $3.00
+   - **D** $4.00
 
-**22.** What may happen to clothes that stay in a dryer for two hours after it stops?
+**22.** A resident comes back two hours after a dryer stopped, and the clothes are no longer in it. Where should the resident look first?
 
-   - **A** They may be thrown away.
-   - **B** They may be taken to the front desk.
-   - **C** Their owner may have to pay for another load.
-   - **D** They may be put on a shelf.
+   - **A** In the lobby, next to the card machine
+   - **B** On the shelf near the laundry room door
+   - **C** At the front desk, with the staff
+   - **D** In a washer that has just finished
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -69,35 +69,35 @@ Read an email.
 >
 > Dear tenants,  
 >
-> As your landlord, I must have every apartment inspected once a year. This year's inspection will take place on Tuesday, October 13, between 9:00 a.m. and 1:00 p.m. An inspector will test the smoke detectors, check the window locks, and look at the heating system. Each visit should take about fifteen minutes.  
+> As your landlord, I must have every apartment inspected once a year. This year's inspection will take place on Tuesday, October 13, between 9:00 a.m. and 1:00 p.m. The inspector will begin on the first floor and reach the upper floors after 11:00. He will test the smoke detectors, check the window locks, and look at the heating system. Each visit takes about fifteen minutes.  
 >
 > You do not need to be at home, because I will come with the inspector and open the door with my key. Before the visit, please clear the space around your heater and keep any pets in a closed room.  
 >
-> If something in your apartment needs repair, such as a dripping faucet, write it on the attached form and leave the form on your kitchen table.  
+> If something else needs repair, such as a dripping faucet, write it on the attached form and leave it on your kitchen table. I will arrange those repairs separately.  
 >
 > Best regards,  
 > Hana Kobayashi
 
 **23.** Why did Ms. Kobayashi write the email?
 
-   - **A** To let tenants know about a coming inspection
-   - **B** To announce that heaters will be replaced
-   - **C** To ask tenants to pay for smoke detectors
-   - **D** To remind tenants that pets are not allowed
+   - **A** To tell tenants on which day their repairs will be done
+   - **B** To ask tenants to stay at home on the morning of October 13
+   - **C** To tell tenants about a yearly check and how to prepare
+   - **D** To warn tenants about a fault in the heating system
 
-**24.** What are tenants asked to do before the visit?
+**24.** A tenant on the third floor would like to be present during the inspection. When should the tenant be at home on October 13?
 
-   - **A** Test their smoke detectors
-   - **B** Give the inspector a key
-   - **C** Move things away from the heater
-   - **D** Arrange to be at home that morning
+   - **A** Between 11:00 a.m. and 1:00 p.m.
+   - **B** Between 9:00 and 11:00 a.m.
+   - **C** For fifteen minutes at 9:00 a.m.
+   - **D** At any time after 1:00 p.m.
 
-**25.** Which of the following will the inspector NOT examine?
+**25.** Which of the following are tenants NOT asked to do?
 
-   - **A** The smoke alarms
-   - **B** The locks on the windows
-   - **C** The heating equipment
-   - **D** The kitchen faucet
+   - **A** Let the inspector into the apartment
+   - **B** Shut their pets in a room
+   - **C** Make room around the heater
+   - **D** Note other problems on a form
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -105,22 +105,22 @@ Read a chain of text messages.
 
 > Tomás (12:10 p.m.): Ms. Reyes's last day at the lab is Friday. Should we get her something from all of us?  
 > Ji-woo (12:13 p.m.): Good idea! She's always borrowing my pen. What about a nice one with her name on it?  
-> Tomás (12:15 p.m.): Perfect. If the six of us give $5 each, that should be enough. Can you order it?  
-> Ji-woo (12:16 p.m.): Sure. It takes two days to add the name, so I'll order it tonight and collect the money tomorrow.
+> Tomás (12:15 p.m.): Perfect. The one in the campus shop is $30, so that's $5 from each of us. Can you order it?  
+> Ji-woo (12:16 p.m.): Sure. Adding the name takes two days, so I'll order and pay for it tonight, and it'll be ready on Thursday. I'll collect the money tomorrow.
 
-**26.** Why does Tomás send the first message?
+**26.** How many people are sharing the cost of the gift?
 
-   - **A** To ask Ji-woo to return his pen
-   - **B** To invite Ji-woo to a party on Friday
-   - **C** To propose buying a gift as a group
-   - **D** To say that he is leaving the lab
+   - **A** Two
+   - **B** Six
+   - **C** Five
+   - **D** Three
 
-**27.** What can be inferred about Ms. Reyes?
+**27.** What can be inferred about the gift?
 
-   - **A** She often uses someone else's pen.
-   - **B** She starts a new job on Friday.
-   - **C** She asked her coworkers for a gift.
-   - **D** She will be away for two days.
+   - **A** It is a pen that Ji-woo already owns.
+   - **B** Ji-woo will pay for it before the others pay her.
+   - **C** It will not be ready until Ms. Reyes has left.
+   - **D** Tomás has already chosen and ordered it.
 
 ### Read in Daily Life (Questions 28-30)
 
@@ -144,26 +144,26 @@ Read a webpage.
 > Registration  
 > Sign up online or at the front desk at least three days before the workshop. Each workshop is limited to 12 people. Members of the center pay 20% less for all workshops. Your fee will be returned if you cancel two or more days in advance.
 
-**28.** Which workshop can people attend without paying?
+**28.** What is the last day on which a person can sign up for Watercolor Landscapes?
 
-   - **A** Bread Baking Basics
-   - **B** Watercolor Landscapes
-   - **C** Knitting for Beginners
-   - **D** Healthy Houseplants
+   - **A** November 8
+   - **B** November 13
+   - **C** November 15
+   - **D** November 12
 
 **29.** How much would a member of the center pay for the bread workshop?
 
    - **A** $5
-   - **B** $20
-   - **C** $23
+   - **B** $23
+   - **C** $20
    - **D** $25
 
-**30.** What is true of every workshop on the page?
+**30.** What do Healthy Houseplants and Knitting for Beginners have in common?
 
-   - **A** It accepts no more than 12 people.
-   - **B** It takes place on a Saturday.
-   - **C** It requires people to bring materials.
-   - **D** It is open only to members.
+   - **A** People must bring something from home.
+   - **B** They take place on the same weekend.
+   - **C** They cost nothing for people to attend.
+   - **D** They run for more than two hours.
 
 ### Read an Academic Passage (Questions 31-35)
 
@@ -179,38 +179,38 @@ Read an academic passage.
 
 **31.** What is the passage mainly about?
 
-   - **A** How to choose plants for a rooftop garden
-   - **B** The advantages and limits of planted rooftops
-   - **C** Why flooding has become common in cities
-   - **D** The history of roof construction in Germany
+   - **A** How German builders invented the grass-covered roof
+   - **B** Why city streets flood more often than they once did
+   - **C** Why planted roofs cost less than ordinary ones
+   - **D** What green roofs offer and what limits their use
 
-**32.** According to the passage, how do green roofs help during storms?
+**32.** According to the passage, why do green roofs lower the risk of flooded streets?
 
-   - **A** They direct rainwater into the rooms below.
-   - **B** They keep rain from reaching the soil.
-   - **C** They store rain and let it go gradually.
-   - **D** They make the city's drains wider.
+   - **A** They carry rainwater away through a drainage layer.
+   - **B** They slow the rate at which rain reaches the drains.
+   - **C** They stop rain from passing the waterproof sheet.
+   - **D** They turn most of the rain into food for plants.
 
 **33.** The word "considerable" in the passage is closest in meaning to
 
-   - **A** large in amount
-   - **B** not clearly known
-   - **C** known to everyone
-   - **D** from recent years
+   - **A** debatable
+   - **B** well known
+   - **C** substantial
+   - **D** immediate
 
-**34.** What can be inferred about older buildings?
+**34.** How does the third paragraph relate to the second?
 
-   - **A** Most of them already have a drainage layer under the roof.
-   - **B** They stay much cooler in summer than buildings with planted roofs.
-   - **C** Their owners are not allowed to receive any payments from the city.
-   - **D** Many would need structural work before plants could be added.
+   - **A** It adds further examples of the benefits listed there.
+   - **B** It sets practical obstacles against those benefits.
+   - **C** It explains how those benefits were first measured.
+   - **D** It shows that only new buildings enjoy those benefits.
 
-**35.** Why does the author mention tax reductions and direct payments?
+**35.** What can be inferred about the cities that pay owners to install green roofs?
 
-   - **A** To argue that green roofs are too expensive to be practical
-   - **B** To explain why older buildings are being replaced
-   - **C** To show how some cities encourage green roofs
-   - **D** To compare German cities with cities in other countries
+   - **A** They have found that planted roofs need no care.
+   - **B** They mostly have buildings too old to carry soil.
+   - **C** They do not allow ordinary roofs on new buildings.
+   - **D** They think cost would otherwise put owners off.
 
 ## Reading Module 2 - Lower
 
@@ -238,21 +238,21 @@ Read an advertisement.
 > - Small blue sofa: $60  
 >
 > All items are in good condition. You must come and pick them up yourself by May 28. Cash only.  
-> Text Dmitri at 555-0142 to choose a time.
+> Text Dmitri at 555-0117 to choose a time.
 
 **46.** Why is Dmitri selling his furniture?
 
-   - **A** He is going to live abroad.
-   - **B** He has bought new furniture.
-   - **C** His apartment is too small.
-   - **D** He needs money for school.
+   - **A** His furniture is in poor condition.
+   - **B** He wants cash to buy a new desk.
+   - **C** He is going to live abroad.
+   - **D** He is moving to a smaller home.
 
-**47.** What must a buyer do?
+**47.** How much does a person pay for the desk and the desk chair together?
 
-   - **A** Pay with a bank card
-   - **B** Buy more than one item
-   - **C** Collect the furniture
-   - **D** Call Dmitri after May 28
+   - **A** $55
+   - **B** $25
+   - **C** $15
+   - **D** $40
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -272,24 +272,24 @@ Read a set of instructions.
 
 **48.** What should you do if a book is missing from the list on the screen?
 
-   - **A** Touch the Finish button twice
-   - **B** Put the books on the table again
-   - **C** Take the book to the front desk
-   - **D** Scan your library card a second time
+   - **A** Touch "Finish" and ask for a receipt
+   - **B** Hold your card under the red light again
+   - **C** Carry the books to the front desk
+   - **D** Remove the books and place them again
 
 **49.** What can a person NOT do at this machine?
 
-   - **A** Borrow up to five books
-   - **B** Get the receipt by email
-   - **C** Choose your own language
-   - **D** Borrow a movie on DVD
+   - **A** Get a receipt by email
+   - **B** Borrow a magazine
+   - **C** Borrow five books at once
+   - **D** Choose a language
 
 **50.** Who needs to talk to a librarian?
 
-   - **A** Someone who owes $15 in fines
-   - **B** Someone who wants a paper receipt
-   - **C** Someone who is borrowing four books
-   - **D** Someone who has a new library card
+   - **A** Someone who wants a paper receipt
+   - **B** Someone who is borrowing five books
+   - **C** Someone who owes $15 in fines
+   - **D** Someone who needs another language
 
 ## Reading Module 2 - Upper
 
@@ -317,38 +317,38 @@ Read an academic passage.
 
 **46.** What is the passage mainly about?
 
-   - **A** The ways in which chimpanzees and humans digest food
-   - **B** The reasons experts find it hard to date ancient fires
-   - **C** The methods used to measure the brain's energy needs
-   - **D** A proposed link between cooking and brain growth
+   - **A** Why chimpanzees never developed brains as large as ours
+   - **B** How ancient hearths settled a debate about early fire
+   - **C** A contested account of how a growing brain was fueled
+   - **D** How meat, rather than cooking, enlarged the human brain
 
-**47.** According to the passage, what is one effect of heating food?
+**47.** In Wrangham's view, how did cooking make a larger brain possible?
 
-   - **A** It removes most of the energy from food.
-   - **B** It lowers the effort of chewing and digestion.
-   - **C** It makes meat much safer to store for long periods.
-   - **D** It causes teeth to grow smaller within a lifetime.
+   - **A** It cut the hours that had to be spent finding food.
+   - **B** It let teeth shrink, which left more room for the brain.
+   - **C** It lowered the energy that the brain consumes at rest.
+   - **D** It raised the net energy gained from the same food.
 
 **48.** The word "surplus" in the passage is closest in meaning to
 
-   - **A** strictly necessary
-   - **B** hidden from others
-   - **C** more than needed
-   - **D** smaller than usual
+   - **A** stored
+   - **B** essential
+   - **C** combined
+   - **D** excess
 
 **49.** Why does the author mention wild chimpanzees?
 
-   - **A** To illustrate how much time eating raw food can take
-   - **B** To show that some animals have learned to use fire
-   - **C** To suggest that their brains are as large as ours
-   - **D** To explain where Wrangham carried out his research
+   - **A** To show that a large brain can be fed on a raw diet
+   - **B** To name the species from which Homo erectus arose
+   - **C** To indicate what a raw diet costs a primate
+   - **D** To give an example of an animal that refuses cooked food
 
-**50.** What does the passage imply about Wrangham's proposal?
+**50.** What does the "gap in the record" suggest about Wrangham's proposal?
 
-   - **A** Nearly all researchers have now rejected it.
-   - **B** Direct evidence for its timing has not been found.
-   - **C** It was based mainly on the study of stone tools.
-   - **D** It claims that cooking began after the brain had grown.
+   - **A** The date it gives for the first cooking lacks firm support.
+   - **B** It has been disproved, since Homo erectus ate food raw.
+   - **C** It places the first hearths before the brain began to grow.
+   - **D** Most researchers now deny that cooking shaped the body.
 
 ---
 
@@ -366,159 +366,159 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** It's made of wool, I think.
-   - **B** About two weeks ago, actually.
-   - **C** At the market by the station.
-   - **D** Yes, I've got it right here.
+   - **A** At the market by the station.
+   - **B** I got it about two weeks ago.
+   - **C** It's much warmer than my old one.
+   - **D** I'll get my jacket and meet you there.
 
 **2.** *(recording)*
 
-   - **A** Sure. I didn't know it was that loud.
-   - **B** It's the third song on their new album.
-   - **C** Turn right just after the bridge.
-   - **D** No, I haven't written it down anywhere.
+   - **A** Sure, I'll turn it up right away.
+   - **B** Sorry, I didn't realize it was so loud.
+   - **C** It's the third song on their new album.
+   - **D** Thanks, I can hear it much better now.
 
 **3.** *(recording)*
 
-   - **A** It's on Clark Street, right next to the bank.
-   - **B** I usually have lunch around noon.
-   - **C** Yes, I knew the place quite well.
-   - **D** A bit salty, but the portions were huge.
+   - **A** It's on Clark Street, next to the bank.
+   - **B** Yes, we'd love to try it sometime.
+   - **C** A bit salty, but the portions were huge.
+   - **D** It opened about a month ago, I think.
 
 **4.** *(recording)*
 
-   - **A** The seminar is in Room 310 this week.
-   - **B** I still have two chapters to go.
-   - **C** Yes, she reads very quickly.
-   - **D** It usually finishes at four o'clock.
+   - **A** Yes, she finished it over the weekend.
+   - **B** The seminar finishes at four, as usual.
+   - **C** I still have two chapters to go.
+   - **D** It's about forty pages, I believe.
 
 **5.** *(recording)*
 
-   - **A** Maybe it's time to replace it.
-   - **B** It lasted from nine until noon.
-   - **C** I'll be there in about an hour.
-   - **D** Yes, the days are getting shorter.
+   - **A** Good, so it's still working well.
+   - **B** Maybe it's time to get a new one.
+   - **C** It took an hour to charge mine, too.
+   - **D** I'll be at the lab in about an hour.
 
 **6.** *(recording)*
 
-   - **A** It's at three in the library.
-   - **B** We're reading chapter nine, I think.
-   - **C** About ten people usually come along.
-   - **D** Amira volunteered, as far as I know.
+   - **A** We're discussing chapter nine, I think.
+   - **B** It's her first time leading a group.
+   - **C** Amira volunteered, as far as I know.
+   - **D** They meet in the library at three.
 
 **7.** *(recording)*
 
-   - **A** Yes, that would be great.
-   - **B** We met at a conference last year.
-   - **C** Thursday works better for me.
-   - **D** I'd rather have the chicken, thanks.
+   - **A** Thursday works better for me.
+   - **B** Yes, that would be great.
+   - **C** We met on a Tuesday, I think.
+   - **D** I'd rather not meet in the library.
 
 **8.** *(recording)*
 
-   - **A** It cost me fifteen dollars.
-   - **B** Go ahead. It's in my bag.
-   - **C** Yes, I charged it yesterday.
-   - **D** I don't mind walking at all.
+   - **A** Go ahead. It's in my bag.
+   - **B** Yes, please. Mine is almost dead.
+   - **C** Thanks. I'll bring it right back.
+   - **D** I charged mine for an hour last night.
 
 **9.** *(recording)*
 
    - **A** A large one with milk, please.
-   - **B** You can take it for free.
-   - **C** I drew the line with a ruler.
+   - **B** Yes, it moved really fast today.
+   - **C** I drew the line at three cups.
    - **D** Let's try the stand outside.
 
 **10.** *(recording)*
 
-   - **A** It was canceled this morning.
-   - **B** Yes, I suppose it's a hard subject.
-   - **C** The lab is on the ground floor.
-   - **D** I'll be there at two tomorrow.
+   - **A** Yes, the lab is on the ground floor.
+   - **B** I suppose chemistry is harder than physics.
+   - **C** It was canceled this morning.
+   - **D** No, you aren't late for it at all.
 
 **11.** *(recording)*
 
-   - **A** He's in his office all afternoon.
-   - **B** It's on pollution in local rivers.
-   - **C** He wants me to narrow it down.
-   - **D** OK, I'll say it again more slowly.
+   - **A** It's about pollution in local rivers.
+   - **B** I proposed it to him last Tuesday.
+   - **C** He said it to the whole class today.
+   - **D** He wants me to narrow it down.
 
 **12.** *(recording)*
 
-   - **A** My hands are quite cold, actually.
-   - **B** Thanks, but I think I can manage.
-   - **C** No, I don't know where they are.
-   - **D** The boxes were moved last week.
+   - **A** Sure, I can help you after lunch.
+   - **B** My hands are quite cold, actually.
+   - **C** Thanks, but I think I can manage.
+   - **D** You're welcome. They weren't heavy.
 
 ### Listen to a Conversation (Questions 13-14)
 
 *(recording)* Listen to a conversation between a student and an employee at the registrar's office.
 
-**13.** Why does the woman go to the registrar's office?
+**13.** Why does the woman mention that she has been sitting in on the lectures?
 
-   - **A** To drop a class she finds too hard
-   - **B** To join a class after the deadline
-   - **C** To pay a fee that she owes
-   - **D** To ask about an instructor's office hours
+   - **A** To show that she has kept up with the course
+   - **B** To ask if she may attend without registering
+   - **C** To explain why she missed the add deadline
+   - **D** To show that the instructor has already agreed
 
-**14.** What will the woman probably do next?
+**14.** What will the woman most likely do on her next visit to the registrar's office?
 
-   - **A** Pay the fee at the counter
-   - **B** Go to a statistics lecture
-   - **C** Fill out a form on the website
-   - **D** Go to see her instructor
+   - **A** Pick up a late-add form to fill in
+   - **B** Hand in the signed form and pay a fee
+   - **C** Ask whether the class still has space
+   - **D** Show her notes from the lectures
 
 ### Listen to a Conversation (Questions 15-16)
 
 *(recording)* Listen to a conversation between two roommates.
 
-**15.** What are the speakers mainly discussing?
+**15.** What does the man mean when he says, "Fair enough"?
 
-   - **A** How to share the cleaning
-   - **B** Where to put a new fridge
-   - **C** Who broke some dishes
-   - **D** When to move out
+   - **A** He accepts that her complaint is reasonable.
+   - **B** He thinks the chores are already shared equally.
+   - **C** He agrees to take out the trash that evening.
+   - **D** He believes she should wash the dishes.
 
-**16.** What will the man do tonight?
+**16.** Why does the man take the bathroom as one of his jobs?
 
-   - **A** Clean the bathroom and the floors
-   - **B** Wash the dishes in the sink
-   - **C** Put up a list of their tasks
-   - **D** Take the trash out to the street
+   - **A** He made most of the mess in it.
+   - **B** The woman dislikes cleaning it.
+   - **C** The woman already takes out the trash.
+   - **D** It was on the list on the fridge.
 
 ### Listen to a Conversation (Questions 17-18)
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**17.** What does the professor like about the student's report?
+**17.** What does the professor mean when he says, "Then the pattern jumps out"?
 
-   - **A** The length of the conclusion
-   - **B** The graph of temperature changes
-   - **C** The way the numbers are presented
-   - **D** The explanation of her method
+   - **A** The trend in her data will be easy to see.
+   - **B** Her numbers will no longer fit her method.
+   - **C** Her prediction will turn out to be wrong.
+   - **D** The table will take less space than text.
 
-**18.** What does the professor suggest the student do with her results?
+**18.** What can be inferred about the conclusion of the student's draft?
 
-   - **A** Show them in a table and a graph
-   - **B** Move them to the method section
-   - **C** Check the numbers again in the lab
-   - **D** Describe them in longer paragraphs
+   - **A** It repeats the numbers from the results.
+   - **B** It is the part she spent the most time on.
+   - **C** It shows that her prediction was wrong.
+   - **D** It does not yet discuss her prediction.
 
 ### Listen to a Conversation (Questions 19-20)
 
 *(recording)* Listen to a conversation at a bicycle repair shop.
 
-**19.** What caused the problem with the man's bicycle?
+**19.** Why does the woman advise against patching the tube?
 
-   - **A** The tire was pumped up too much.
-   - **B** The tube was the wrong size.
-   - **C** Something sharp went into the tire.
-   - **D** The bicycle was left outside all winter.
+   - **A** A patch would take longer than fifteen minutes.
+   - **B** The glass has damaged the tire in two places.
+   - **C** A new tube costs less than another patch.
+   - **D** The tube has already been repaired twice.
 
-**20.** What does the man decide to do?
+**20.** How much will the man pay at the shop today?
 
-   - **A** Have the old tube patched again
-   - **B** Have only the tube replaced
-   - **C** Replace both the tire and the tube
-   - **D** Bring the bicycle back in fifteen minutes
+   - **A** Five dollars
+   - **B** Eight dollars
+   - **C** Thirteen dollars
+   - **D** Fifteen dollars
 
 ### Listen to an Announcement (Questions 21-22)
 
@@ -526,67 +526,67 @@ Listen to the speaker. Choose the best response.
 
 **21.** What is the main purpose of the announcement?
 
-   - **A** To explain why the shuttle has been late
-   - **B** To introduce a new shuttle line to the Arts Center
-   - **C** To tell riders that a route is changing
-   - **D** To ask riders to buy new passes
+   - **A** To apologize for buses that have been running late
+   - **B** To explain a temporary change to one route
+   - **C** To announce that a stop is closing for good
+   - **D** To warn riders that buses will come less often
 
-**22.** Where will the Blue Line stop instead of the Arts Center?
+**22.** What should a passenger who is going to the Arts Center do next week?
 
-   - **A** In front of the bookstore
-   - **B** On Hillcrest Road
-   - **C** At the transportation office
-   - **D** Behind the Arts Center
+   - **A** Wait for the shuttle on Hillcrest Road
+   - **B** Get off on Mill Street and walk
+   - **C** Take a different shuttle line
+   - **D** Ask the driver for a new pass
 
 ### Listen to an Announcement (Questions 23-24)
 
 *(recording)* Listen to an announcement in a classroom.
 
-**23.** What is the announcement mainly about?
+**23.** Why does the professor mention that Dr. Aziz once took the same course?
 
-   - **A** A change to the course reading list
-   - **B** A visitor who will give a talk
-   - **C** A field trip to look at a bridge
-   - **D** A test on engineering materials
+   - **A** To explain why she needs no introduction
+   - **B** To show how much the course has changed
+   - **C** To suggest she will understand the students
+   - **D** To prove that engineers test new materials
 
-**24.** Why will the class meet in the auditorium?
+**24.** What are the students expected to do before next Thursday?
 
-   - **A** The usual room is being repaired.
-   - **B** The speaker needs special equipment.
-   - **C** The talk is open to the public.
-   - **D** Extra students will be there.
+   - **A** Post a question for the guest online
+   - **B** Read an article and prepare a question
+   - **C** Join the other section of the course
+   - **D** Test a new material for the guest
 
 ### Listen to an Academic Talk (Questions 25-28)
 
-*(recording)* Listen to a talk in a astronomy class.
+*(recording)* Listen to a talk in an astronomy class.
 
 **25.** What is the talk mainly about?
 
-   - **A** How Pluto was discovered in 1930
-   - **B** Why Pluto was put in a new category
-   - **C** What the Kuiper Belt is made of
-   - **D** How astronomers measure the size of planets
+   - **A** How the Kuiper Belt was first discovered
+   - **B** Why Pluto is no longer counted as a planet
+   - **C** How gravity pulls a planet into a round shape
+   - **D** Why astronomers disagree about the size of Eris
 
-**26.** Why does the professor mention Eris?
+**26.** What does the professor mean when she says, "Pluto didn't change. Our definition did"?
 
-   - **A** To prove that Pluto is larger than the Moon
-   - **B** To show that Neptune has an unusual orbit
-   - **C** To give an example of an object with a tilted orbit
-   - **D** To explain why a definition became necessary
+   - **A** Pluto's orbit shifted, so the rules were rewritten.
+   - **B** Pluto was always known to be a dwarf planet.
+   - **C** Astronomers first measured Pluto incorrectly.
+   - **D** Pluto's new label comes from a decision people made.
 
-**27.** According to the professor, which test does Pluto fail?
+**27.** Why does the professor mention Eris?
 
-   - **A** Clearing objects from its path
-   - **B** Traveling in an orbit around the Sun
-   - **C** Being pulled into a round shape
-   - **D** Being larger than Earth's Moon
+   - **A** To show that Pluto is the largest body past Neptune
+   - **B** To show why astronomers needed a firm definition
+   - **C** To explain why the orbit of Pluto is tilted
+   - **D** To give an example of a body that passes all three tests
 
-**28.** What does the professor imply about the decision made in 2006?
+**28.** Which description of Pluto fits the definition the professor explains?
 
-   - **A** It will be reversed within a few years.
-   - **B** It was based on a mistake about Pluto's size.
-   - **C** Some astronomers still do not accept it.
-   - **D** It was made without a vote.
+   - **A** It is round but has not cleared its path.
+   - **B** It orbits the Sun but is not round.
+   - **C** It has cleared its path but is too small.
+   - **D** It is round but does not orbit the Sun.
 
 ### Listen to an Academic Talk (Questions 29-32)
 
@@ -594,31 +594,31 @@ Listen to the speaker. Choose the best response.
 
 **29.** What is the talk mainly about?
 
-   - **A** A change in how cars were put together
-   - **B** Why the Model T was redesigned in 1914
-   - **C** How Henry Ford chose and trained engineers
-   - **D** Why the earliest cars broke down so often
+   - **A** Why Ford paid his workers less than other factories
+   - **B** How the engine of the Model T was redesigned
+   - **C** How a new way of organizing work changed car making
+   - **D** Why ordinary families stopped buying the Model T
 
-**30.** According to the professor, what was new about Ford's system?
+**30.** Why does the professor begin the talk with two assembly times?
 
-   - **A** Teams of workers walked around each car.
-   - **B** Each worker learned to do every job.
-   - **C** The car moved, and the workers did not.
-   - **D** Parts were made in a separate factory.
+   - **A** To show that the first cars were badly made
+   - **B** To explain why Ford needed more workers
+   - **C** To show how great the effect of the change was
+   - **D** To compare Ford's factory with its rivals
 
-**31.** What problem did the new system create?
+**31.** What can be inferred about the work on the moving line?
 
-   - **A** Cars became too expensive for families.
-   - **B** Engineers refused to change the factory.
-   - **C** The cars took longer to build.
-   - **D** Many workers left their jobs.
+   - **A** It was simple to do but hard to put up with.
+   - **B** It made workers walk a long way for parts.
+   - **C** It let each worker build a whole car alone.
+   - **D** It was easy enough that nobody needed training.
 
 **32.** What does the professor imply about the five-dollar day?
 
-   - **A** It was lower than the pay at other factories.
-   - **B** It benefited Ford in more than one way.
-   - **C** It forced Ford to raise the price of his cars.
-   - **D** It was introduced before the moving line.
+   - **A** Its main aim was to help workers buy cars.
+   - **B** It pushed up the price of the Model T.
+   - **C** It fixed one problem and had an unplanned benefit.
+   - **D** It came before the moving assembly line.
 
 ## Listening Module 2 - Lower
 
@@ -632,70 +632,70 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** Yes, with cheese, please.
-   - **B** Four dollars fifty.
-   - **C** Every day at noon.
-   - **D** It's very fresh today.
+   - **A** Four dollars fifty.
+   - **B** Yes, with cheese.
+   - **C** They make them every morning.
+   - **D** I had one for lunch today.
 
 **34.** *(recording)*
 
-   - **A** It's a black bag.
-   - **B** Yes, I can swim.
-   - **C** No, it's on the kitchen table.
-   - **D** Sure. Where do you want it?
+   - **A** Thanks, that's very kind of you.
+   - **B** It's a black bag with two handles.
+   - **C** Sure. Where do you want it?
+   - **D** No, I didn't bring one.
 
 **35.** *(recording)*
 
-   - **A** It's on May second.
-   - **B** I'm twenty years old.
-   - **C** At my parents' house.
-   - **D** A cake and some gifts.
+   - **A** I'm twenty-three this year.
+   - **B** It's on May second.
+   - **C** At a restaurant near my office.
+   - **D** We had cake and coffee.
 
 **36.** *(recording)*
 
-   - **A** They're at school today.
-   - **B** No, he isn't my brother.
-   - **C** Yes, just one sister.
-   - **D** My mother is a teacher.
+   - **A** Yes, he's my older brother.
+   - **B** My brother does, yes.
+   - **C** Just one sister.
+   - **D** No, she doesn't have any.
 
 **37.** *(recording)*
 
-   - **A** It was delicious.
-   - **B** At seven last night.
-   - **C** The kitchen is over there.
+   - **A** It was delicious, thanks.
+   - **B** He's having pizza, too.
+   - **C** No, I didn't order any.
    - **D** Great. I'm really hungry.
 
 **38.** *(recording)*
 
-   - **A** It takes twenty minutes.
-   - **B** The number nine does.
-   - **C** It's a very big city.
-   - **D** Two tickets, please.
+   - **A** The number nine does.
+   - **B** It takes about twenty minutes.
+   - **C** Two tickets to the center, please.
+   - **D** Every half hour.
 
 **39.** *(recording)*
 
-   - **A** Very relaxing, thanks.
-   - **B** On Saturday and Sunday.
-   - **C** Next weekend, I think.
-   - **D** It's the end of the week.
+   - **A** On Saturday and Sunday.
+   - **B** I'm going to the lake.
+   - **C** Very relaxing, thanks.
+   - **D** It starts on Friday night.
 
 ### Listen to a Conversation (Questions 40-41)
 
 *(recording)* Listen to a conversation between two classmates.
 
-**40.** What time will the students meet?
+**40.** Why can't the woman meet at two o'clock?
 
-   - **A** At 1:00
-   - **B** At 2:00
-   - **C** At 3:00
-   - **D** At 4:00
+   - **A** The café is closed until three.
+   - **B** She is having lunch with a relative.
+   - **C** The library opens late on Sunday.
+   - **D** She has a history test at that time.
 
 **41.** What will the man bring on Sunday?
 
-   - **A** His notes from class
-   - **B** The history textbook
-   - **C** Lunch for his aunt
-   - **D** A library book
+   - **A** The history textbook
+   - **B** A book from the library
+   - **C** Lunch for the two of them
+   - **D** His notes from class
 
 ### Listen to an Announcement (Questions 42-43)
 
@@ -703,17 +703,17 @@ Listen to the speaker. Choose the best response.
 
 **42.** Why will the pool be closed tomorrow?
 
-   - **A** A class is using it.
-   - **B** The teacher is away.
-   - **C** It is a holiday.
-   - **D** It will be cleaned.
+   - **A** A beginners' class is using it.
+   - **B** The swimming teacher is away.
+   - **C** It is going to be cleaned.
+   - **D** The changing rooms are closed.
 
 **43.** When is the extra class for beginners?
 
-   - **A** Tomorrow at six
-   - **B** Next Monday at five
-   - **C** On Thursday morning
-   - **D** On Wednesday at five
+   - **A** Next Monday at five
+   - **B** On Thursday at six
+   - **C** On Wednesday at five
+   - **D** Tomorrow morning at six
 
 ### Listen to an Announcement (Questions 44-45)
 
@@ -721,35 +721,35 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the announcement mainly about?
 
-   - **A** A club for language practice
-   - **B** A language class for beginners
-   - **C** A trip for students from abroad
-   - **D** A store for notebooks and pens
+   - **A** A language class with a new teacher
+   - **B** A club where students practice languages
+   - **C** A room that students can reserve
+   - **D** A course that students must sign up for
 
 **45.** What should students bring to the meeting?
 
-   - **A** A language textbook
+   - **A** A notebook and a pen
    - **B** A sign-up form
-   - **C** A notebook and a pen
-   - **D** Some money for the fee
+   - **C** A language textbook
+   - **D** Money for the fee
 
 ### Listen to an Announcement (Questions 46-47)
 
-*(recording)* Listen to an announcement in a classroom.
+*(recording)* Listen to an announcement at a campus bookstore.
 
-**46.** What does the teacher ask the students to do?
+**46.** What is the announcement mainly about?
 
-   - **A** Buy a new science book
-   - **B** Write their names in a notebook
-   - **C** Give back their textbooks
-   - **D** Come to class early on Friday
+   - **A** Buying new books at half price
+   - **B** Paying at the front registers
+   - **C** Returning rented textbooks
+   - **D** Getting a new student card
 
-**47.** What should students do if they have lost their book?
+**47.** What happens if a student brings a book back after Friday?
 
-   - **A** Wait until Friday
-   - **B** Look for it in Room 8
-   - **C** Take out any papers
-   - **D** Tell the teacher
+   - **A** The student has to buy the book.
+   - **B** The desk will not accept the book.
+   - **C** The student's card stops working.
+   - **D** The student pays ten dollars a day.
 
 ## Listening Module 2 - Upper
 
@@ -763,92 +763,92 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** Yes, the cover was torn already.
-   - **B** I've already shifted all the furniture.
+   - **A** Thanks, that would really help me out.
+   - **B** You did, and I was really grateful.
    - **C** I would, but I'm away all weekend.
-   - **D** Yes, Saturday was really busy.
+   - **D** I've already shifted all the furniture.
 
 **34.** *(recording)*
 
-   - **A** Speak for yourself. I ran out of time.
-   - **B** No thanks, I've only just had lunch.
-   - **C** Yes, I'll bring some dessert on Friday.
-   - **D** It's on the fifteenth, as far as I know.
+   - **A** It will be, as long as we review.
+   - **B** Speak for yourself. I ran out of time.
+   - **C** No thanks, I've only just had lunch.
+   - **D** Yes, I thought it was awful, too.
 
 **35.** *(recording)*
 
-   - **A** Sure, I'll write to you soon.
-   - **B** I had mine cut just yesterday.
-   - **C** It's right in the center of the campus.
-   - **D** That would be a real loss for students.
+   - **A** That would be a real loss for students.
+   - **B** Really? When did they decide to expand it?
+   - **C** I had mine cut just yesterday.
+   - **D** Then I'll think it over and let you know.
 
 ### Listen to a Conversation (Questions 36-37)
 
 *(recording)* Listen to a conversation between a student and an academic advisor.
 
-**36.** What does the man imply about his engineering lectures?
+**36.** What does the man mean when he says, "That's putting it mildly"?
 
-   - **A** They are too difficult for him to pass.
-   - **B** He goes to them without any enthusiasm.
-   - **C** He has stopped attending them.
-   - **D** They clash with his linguistics course.
+   - **A** His doubts are more serious than she suggests.
+   - **B** He would rather not discuss the matter yet.
+   - **C** She has misunderstood what his email said.
+   - **D** His problem is smaller than it may sound.
 
-**37.** What does the advisor suggest the man do?
+**37.** Why does the advisor propose a minor in linguistics?
 
-   - **A** Finish his engineering degree first
-   - **B** Ask his parents to cover the extra tuition
-   - **C** Change his major before the spring
-   - **D** Try linguistics as a minor before deciding
+   - **A** It would spare him the two extra semesters.
+   - **B** It lets him test his interest before he commits.
+   - **C** It would bring up his grades in engineering.
+   - **D** It has to be declared before a major can change.
 
 ### Listen to an Announcement (Questions 38-39)
 
 *(recording)* Listen to an announcement from a university careers office.
 
-**38.** Why has the career fair been moved to a later date?
+**38.** What does the speaker imply students should do with their résumés?
 
-   - **A** It fell during an exam period.
-   - **B** The sports hall was not available.
-   - **C** Too few employers had signed up.
-   - **D** The careers portal was not ready.
+   - **A** Bring printed copies to the sports hall
+   - **B** Send them to the employers directly
+   - **C** Upload them once the fair is over
+   - **D** Polish them before reserving a slot
 
-**39.** What does the speaker imply about the morning entry slots?
+**39.** Why does the speaker refer to last year's fair?
 
-   - **A** They are reserved for final-year students.
-   - **B** They will be longer than one hour.
-   - **C** They are likely to be taken quickly.
-   - **D** They were not offered last year.
+   - **A** To explain why the date had to change
+   - **B** To show that the hall is too small
+   - **C** To remind students of the old sign-up rules
+   - **D** To urge students to reserve early
 
 ### Listen to an Academic Talk (Questions 40-43)
 
-*(recording)* Listen to a talk in a environmental science class.
+*(recording)* Listen to a talk in an environmental science class.
 
 **40.** What is the main purpose of the talk?
 
-   - **A** To describe the fish that live on coral reefs
-   - **B** To argue that bleached reefs can never recover
-   - **C** To compare algae with other ocean plants
-   - **D** To explain what happens when coral bleaches
+   - **A** To argue that bleached reefs are beyond saving
+   - **B** To describe how algae attack healthy coral
+   - **C** To correct a common belief about bleached coral
+   - **D** To explain why reefs lose their color every summer
 
-**41.** According to the professor, what do the algae give the coral?
+**41.** Why does the professor say this: "Not yet, anyway"?
 
-   - **A** A hard white skeleton
-   - **B** Most of its food
-   - **C** Protection from warm water
-   - **D** A place to shelter
+   - **A** To admit that her first claim was wrong
+   - **B** To show that the photos are out of date
+   - **C** To suggest that bleaching does no harm
+   - **D** To hint that the coral may still die
 
-**42.** Why does the professor say this: "Not yet, anyway"?
+**42.** Why is a bleached coral in danger of dying?
 
-   - **A** To signal that the coral may still die
-   - **B** To admit that she is unsure of the facts
-   - **C** To show that the photos are out of date
-   - **D** To suggest that the reef was never alive
+   - **A** Its skeleton breaks down in the warm water.
+   - **B** The toxic substances stay in its tissue.
+   - **C** It no longer has anywhere to shelter.
+   - **D** It has driven out its main source of food.
 
-**43.** What is the professor's attitude toward reports that a reef has recovered?
+**43.** What would the professor most likely say about a reef that is reported to have recovered?
 
-   - **A** She is confident that they are accurate.
-   - **B** She thinks they exaggerate the damage.
-   - **C** She doubts that the recovery will last.
-   - **D** She finds them too technical for the public.
+   - **A** It shows that the heat waves are becoming milder.
+   - **B** Its recovery may be undone by the next heat wave.
+   - **C** It was probably never bleached in the first place.
+   - **D** It should be fully regrown within a year or two.
 
 ### Listen to an Academic Talk (Questions 44-47)
 
@@ -856,31 +856,31 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the main point of the talk?
 
-   - **A** Parents should correct children's grammar more often.
-   - **B** Children work out grammar rules for themselves.
-   - **C** Children learn nouns earlier than they learn verbs.
-   - **D** Language experiments on young children are unreliable.
+   - **A** Children pick up grammar by copying adults.
+   - **B** Parents seldom notice their children's errors.
+   - **C** The past tense is learned later than plurals.
+   - **D** Children build grammar rules on their own.
 
 **45.** Why does the professor mention the word "goed"?
 
-   - **A** To show that children hear adults make mistakes
-   - **B** To explain why the past tense is taught at school
-   - **C** To give evidence that children are not simply imitating
-   - **D** To illustrate a word that children find hard to pronounce
+   - **A** To show children use forms they have never heard
+   - **B** To show adults sometimes make the same mistakes
+   - **C** To explain why parents correct children's grammar
+   - **D** To give an example of a word from an experiment
 
-**46.** What did the experiment with the imaginary creature show?
+**46.** Why was an invented word used in the experiment the professor describes?
 
-   - **A** Children can make plurals of unfamiliar words.
-   - **B** Children remember drawings better than words.
-   - **C** Children enjoy invented words more than real ones.
-   - **D** Children learn plurals by repeating their parents.
+   - **A** To find out whether children enjoy new words
+   - **B** To test how well children remember drawings
+   - **C** To make sure no child had heard its plural before
+   - **D** To check whether parents had taught the rule
 
-**47.** What does the professor imply about parents' corrections?
+**47.** What does the professor imply about the corrections parents make?
 
-   - **A** They are the main way children learn grammar.
-   - **B** They usually leave young children confused.
-   - **C** They happen more often with older children.
-   - **D** They rarely focus on children's grammar.
+   - **A** They are how children learn most of their grammar.
+   - **B** They make children afraid of saying things wrong.
+   - **C** They cannot explain how children master grammar.
+   - **D** They deal with grammar more often than with facts.
 
 ---
 
@@ -930,7 +930,7 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
    ______ ______ ______ ______ ______?
 
-   `told` / `about your plans` / `your parents` / `you` / `have`
+   `your parents` / `your plans` / `about` / `told` / `have you`
 
 **8.** *I need some advice about applying for the scholarship.*
 

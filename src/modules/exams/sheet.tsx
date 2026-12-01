@@ -3,8 +3,11 @@ import { useState, type ReactNode } from "react";
 import { QuestionStrip, type StripItem } from "./session-tools";
 import "./sheet.css";
 
-/** What the runner draws on every timed stage: mock title, stage position, clock, save state and the stop/skip buttons. */
-export type SheetChrome = { title: string; stageIndex: number; timeline: { title: string }[]; instructions: string; clock: ReactNode; status: string; end: ReactNode };
+/**
+ * What the runner draws on every timed stage: mock title, stage position, clock, save state, the stop button (`end`) and,
+ * for admins, the skip buttons (`admin`). Below 1100 px the sheet folds away, so `admin` moves to the top bar there.
+ */
+export type SheetChrome = { title: string; stageIndex: number; timeline: { title: string }[]; instructions: string; clock: ReactNode; status: string; end: ReactNode; admin?: ReactNode };
 export type SheetGroup = { id: string; title: string; items: StripItem[] };
 
 type Props = {
@@ -50,6 +53,8 @@ export function SheetSitting({ chrome, heading, groups, current = "", onJump, to
         <button type="button" className="exam-sheet-toggle" aria-expanded={open} aria-controls={body} onClick={() => setOpen(!open)}>
           <span className="exam-sheet-word">{items.length ? "Хариу " : "Хэсэг "}</span>{items.length ? `${answered}/${items.length}` : `${chrome.stageIndex + 1}/${chrome.timeline.length}`} {open ? "▴" : "▾"}
         </button>
+        {/* Admin test controls stay in sight when the sheet is folded (owner test run 2026-12-01: hidden behind «Хариу ▾»). */}
+        {chrome.admin ? <div className="exam-sheet-admin">{chrome.admin}</div> : null}
       </div>
       <div className="exam-sheet-body" id={body} data-open={open ? "" : undefined}>
         <ol className="exam-sheet-stages" aria-label="Хэсгүүд">{chrome.timeline.map((stage, i) => <li key={stage.title + i} data-state={i < chrome.stageIndex ? "done" : i === chrome.stageIndex ? "current" : undefined} aria-current={i === chrome.stageIndex ? "step" : undefined}>
@@ -67,7 +72,7 @@ export function SheetSitting({ chrome, heading, groups, current = "", onJump, to
         {note ? <p className="exam-sheet-note">{note}</p> : null}
         {tools ? <div className="exam-sheet-tools">{tools}</div> : null}
         <details className="exam-sheet-directions"><summary>Заавар · Directions</summary><p>{chrome.instructions}</p></details>
-        <div className="exam-sheet-end">{chrome.end}<p>Цаг зогсохгүй · Дууссан хэсэг түгжигдэнэ</p></div>
+        <div className="exam-sheet-end">{chrome.admin ? <span className="exam-sheet-admin-wide">{chrome.admin}</span> : null}{chrome.end}<p>Цаг зогсохгүй · Дууссан хэсэг түгжигдэнэ</p></div>
       </div>
     </aside>
   </div>;

@@ -35,6 +35,8 @@ MockExmps/Free/
 
 # Offline original TOEFL iBT (2026 format) mocks, answer keys and recording scripts. The site uses the built copies in assets/toefl*. Never deployed.
 MockExmps/TOEFL/
+# Offline source of the TOEFL Listening Lab tests (scripts, keys, recording manifests). The site uses the built copies in src/modules/toefl-listening/tests and assets/toefl-listening. Never deployed.
+MockExmps/TOEFL-Listening/
 
 # Reference voice clips for scripts/generate-jlpt-audio-v2.py. Not served.
 assets/jlpt-audio/voices/

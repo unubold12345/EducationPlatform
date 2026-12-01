@@ -1,0 +1,6050 @@
+{
+ "date": "2026-12-01",
+ "status": "needs review",
+ "summary": "380 clips in 10 tests: 325 match their script word for word after normalisation; 55 differ (85 word differences in 30617 words).",
+ "problems": [],
+ "needsHumanEar": [
+  {
+   "test": 1,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 3.97,
+   "wordsPerMinute": 176,
+   "words": 9,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "essay due",
+     "essay is due",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 4.74,
+   "wordsPerMinute": 187,
+   "words": 12,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "i dropped the",
+     "i drop the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 63.56,
+   "wordsPerMinute": 173,
+   "words": 181,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "our loan laptops",
+     "our lone laptops",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 62.05,
+   "wordsPerMinute": 167,
+   "words": 170,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "works",
+     "works eh",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 64.04,
+   "wordsPerMinute": 162,
+   "words": 171,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "his birthday on",
+     "his birthdays on",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 91.6,
+   "wordsPerMinute": 187,
+   "words": 282,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "th distance the",
+     "th distancer the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 111.41,
+   "wordsPerMinute": 151,
+   "words": 279,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "quite right the",
+     "quite the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 59.2,
+   "wordsPerMinute": 181,
+   "words": 176,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "log ah my",
+     "log are my",
+     "word"
+    ],
+    [
+     "my card in",
+     "my cards in",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 60.47,
+   "wordsPerMinute": 177,
+   "words": 176,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "mind leila she",
+     "mind layla she",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 64.4,
+   "wordsPerMinute": 170,
+   "words": 180,
+   "errors": 3,
+   "wordErrors": 2,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "professor hartmann i",
+     "professor hartman i",
+     "name"
+    ],
+    [
+     "context the midterm is",
+     "context mid term is",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 118.13,
+   "wordsPerMinute": 157,
+   "words": 307,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "between waiting and",
+     "between weighting and",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 105.01,
+   "wordsPerMinute": 184,
+   "words": 320,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "nearest few a",
+     "nearest view a",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.19,
+   "wordsPerMinute": 183,
+   "words": 10,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the landlord finally",
+     "the landlords finally",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 65.26,
+   "wordsPerMinute": 151,
+   "words": 162,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "the halvorsen scholarship",
+     "the haveworsen scholarship",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 60.61,
+   "wordsPerMinute": 162,
+   "words": 161,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the tournaments sure",
+     "the tournament sure",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 67.41,
+   "wordsPerMinute": 174,
+   "words": 193,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dr castell i",
+     "dr cassell i",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 110.52,
+   "wordsPerMinute": 180,
+   "words": 329,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "not economists call",
+     "not call",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 5.1,
+   "wordsPerMinute": 228,
+   "words": 16,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the bookshop closing",
+     "the bookshops closing",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 56.9,
+   "wordsPerMinute": 183,
+   "words": 171,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "look reyes box",
+     "look raise box",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 59.07,
+   "wordsPerMinute": 162,
+   "words": 157,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dr ibarra and",
+     "dr ibera and",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 57.02,
+   "wordsPerMinute": 167,
+   "words": 156,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "was 6 more",
+     "was sexy more",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 38.51,
+   "wordsPerMinute": 206,
+   "words": 129,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "and we will",
+     "and will",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 48.17,
+   "wordsPerMinute": 142,
+   "words": 112,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "and paulo",
+     "and paulos",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 31.33,
+   "wordsPerMinute": 177,
+   "words": 90,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "port elena at",
+     "port alina at",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 46.12,
+   "wordsPerMinute": 199,
+   "words": 150,
+   "errors": 4,
+   "wordErrors": 4,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "march the 3",
+     "march 3",
+     "word"
+    ],
+    [
+     "but final year students draw",
+     "but finally a student draw",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 110.35,
+   "wordsPerMinute": 173,
+   "words": 315,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "continents plowed through",
+     "continents ploughed through",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 61.87,
+   "wordsPerMinute": 166,
+   "words": 169,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "simply enroll my",
+     "simply enrol my",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 94.9,
+   "wordsPerMinute": 188,
+   "words": 295,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "they happened to",
+     "they happen to",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 105.95,
+   "wordsPerMinute": 174,
+   "words": 305,
+   "errors": 5,
+   "wordErrors": 5,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the a in",
+     "the in",
+     "word"
+    ],
+    [
+     "roughly 141700 the",
+     "roughly 1400 and 1700 the",
+     "word"
+    ],
+    [
+     "word beet the",
+     "word beat the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 119.47,
+   "wordsPerMinute": 163,
+   "words": 322,
+   "errors": 3,
+   "wordErrors": 3,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "business and the",
+     "business the",
+     "word"
+    ],
+    [
+     "there insure a",
+     "there ensure a",
+     "word"
+    ],
+    [
+     "s people",
+     "s these people",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 4.23,
+   "wordsPerMinute": 162,
+   "words": 9,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the jazz band",
+     "the jai band",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 56.86,
+   "wordsPerMinute": 174,
+   "words": 162,
+   "errors": 6,
+   "wordErrors": 4,
+   "nameErrors": 2,
+   "diffs": [
+    [
+     "a secondhand sofa",
+     "a 2 th hand sofa",
+     "word"
+    ],
+    [
+     "but tomas a",
+     "but to mars a",
+     "name"
+    ],
+    [
+     "the seller fine",
+     "the cellar fine",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 101.11,
+   "wordsPerMinute": 152,
+   "words": 254,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "the maya of",
+     "the mire of",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 67.65,
+   "wordsPerMinute": 154,
+   "words": 171,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "week but",
+     "week eh but",
+     "word"
+    ],
+    [
+     "place would",
+     "place what would",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 61.0,
+   "wordsPerMinute": 167,
+   "words": 167,
+   "errors": 2,
+   "wordErrors": 1,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dev karin moves",
+     "dev corin moves",
+     "name"
+    ],
+    [
+     "i will i",
+     "i wilt i",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 61.95,
+   "wordsPerMinute": 156,
+   "words": 159,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "my great aunt who",
+     "my gray tant who",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 96.68,
+   "wordsPerMinute": 163,
+   "words": 260,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "named rowland hill",
+     "named roland hill",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 70.5,
+   "wordsPerMinute": 178,
+   "words": 206,
+   "errors": 3,
+   "wordErrors": 1,
+   "nameErrors": 2,
+   "diffs": [
+    [
+     "mr castellan could",
+     "mr casselin could",
+     "name"
+    ],
+    [
+     "and jun has",
+     "and john has",
+     "name"
+    ],
+    [
+     "that next time",
+     "that time",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 60.42,
+   "wordsPerMinute": 176,
+   "words": 175,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "today wednesday",
+     "today is wednesday",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 97.28,
+   "wordsPerMinute": 161,
+   "words": 258,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "trees in huge",
+     "trees and huge",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 87.75,
+   "wordsPerMinute": 190,
+   "words": 275,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "cables squeezed towers",
+     "cables squeeze towers",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 42.54,
+   "wordsPerMinute": 159,
+   "words": 110,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the campus bus",
+     "the campers bus",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 50.8,
+   "wordsPerMinute": 162,
+   "words": 135,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "must enroll online",
+     "must enrol online",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 66.03,
+   "wordsPerMinute": 149,
+   "words": 162,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "official storyteller and",
+     "official story retailer and",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 90.42,
+   "wordsPerMinute": 186,
+   "words": 278,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "how some seeds",
+     "how seeds",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 39.78,
+   "wordsPerMinute": 170,
+   "words": 110,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "hi noor do you",
+     "hi no you",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 78.58,
+   "wordsPerMinute": 164,
+   "words": 212,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dr mbeki is",
+     "dr embicke is",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 50.25,
+   "wordsPerMinute": 181,
+   "words": 149,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "20 tons of",
+     "20 tonnes of",
+     "word"
+    ],
+    [
+     "bagged small appliances",
+     "bagged appliances",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 109.57,
+   "wordsPerMinute": 166,
+   "words": 300,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "show attention that",
+     "show a tension that",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.38,
+   "wordsPerMinute": 259,
+   "words": 15,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "like viktor to",
+     "like victor to",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 59.76,
+   "wordsPerMinute": 184,
+   "words": 181,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "10 day notice",
+     "10 days notice",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 59.48,
+   "wordsPerMinute": 157,
+   "words": 153,
+   "errors": 2,
+   "wordErrors": 1,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "jonas huge",
+     "jonah huge",
+     "name"
+    ],
+    [
+     "2 coffees",
+     "2 coffeeser",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 84.69,
+   "wordsPerMinute": 185,
+   "words": 258,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "down to",
+     "down to to",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 77.5,
+   "wordsPerMinute": 159,
+   "words": 203,
+   "errors": 3,
+   "wordErrors": 3,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "order secondhand books",
+     "order 2 th hand books",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 103.35,
+   "wordsPerMinute": 176,
+   "words": 301,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "efficiency gain to",
+     "efficiency gained to",
+     "word"
+    ],
+    [
+     "with coal in",
+     "with cole in",
+     "word"
+    ]
+   ]
+  }
+ ],
+ "recordings": [
+  {
+   "test": 1,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.08,
+   "wordsPerMinute": 248,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 3.14,
+   "wordsPerMinute": 187,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.91,
+   "wordsPerMinute": 199,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.85,
+   "wordsPerMinute": 182,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 3.69,
+   "wordsPerMinute": 215,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 5.0,
+   "wordsPerMinute": 234,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 3.97,
+   "wordsPerMinute": 176,
+   "words": 9,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "essay due",
+     "essay is due",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 5.21,
+   "wordsPerMinute": 209,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 4.12,
+   "wordsPerMinute": 224,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 4.89,
+   "wordsPerMinute": 196,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 3.99,
+   "wordsPerMinute": 194,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 4.74,
+   "wordsPerMinute": 187,
+   "words": 12,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "i dropped the",
+     "i drop the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 63.56,
+   "wordsPerMinute": 173,
+   "words": 181,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "our loan laptops",
+     "our lone laptops",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 62.05,
+   "wordsPerMinute": 167,
+   "words": 170,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "works",
+     "works eh",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 58.93,
+   "wordsPerMinute": 181,
+   "words": 175,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 64.04,
+   "wordsPerMinute": 162,
+   "words": 171,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "his birthday on",
+     "his birthdays on",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 38.79,
+   "wordsPerMinute": 187,
+   "words": 118,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 43.81,
+   "wordsPerMinute": 183,
+   "words": 131,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 91.6,
+   "wordsPerMinute": 187,
+   "words": 282,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "th distance the",
+     "th distancer the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 111.41,
+   "wordsPerMinute": 151,
+   "words": 279,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "quite right the",
+     "quite the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 1,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 3.03,
+   "wordsPerMinute": 225,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.82,
+   "wordsPerMinute": 219,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.18,
+   "wordsPerMinute": 158,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.48,
+   "wordsPerMinute": 228,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 3.4,
+   "wordsPerMinute": 216,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 3.1,
+   "wordsPerMinute": 218,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 2.78,
+   "wordsPerMinute": 192,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 45.31,
+   "wordsPerMinute": 153,
+   "words": 113,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 28.11,
+   "wordsPerMinute": 205,
+   "words": 93,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 39.94,
+   "wordsPerMinute": 144,
+   "words": 94,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 31.54,
+   "wordsPerMinute": 196,
+   "words": 100,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 4.87,
+   "wordsPerMinute": 287,
+   "words": 19,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 5.96,
+   "wordsPerMinute": 202,
+   "words": 17,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 5.23,
+   "wordsPerMinute": 291,
+   "words": 21,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 66.08,
+   "wordsPerMinute": 173,
+   "words": 188,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 55.08,
+   "wordsPerMinute": 156,
+   "words": 141,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 102.88,
+   "wordsPerMinute": 174,
+   "words": 295,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 1,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 109.16,
+   "wordsPerMinute": 161,
+   "words": 290,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 4.38,
+   "wordsPerMinute": 155,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 2.71,
+   "wordsPerMinute": 265,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.78,
+   "wordsPerMinute": 188,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 3.78,
+   "wordsPerMinute": 250,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 4.1,
+   "wordsPerMinute": 244,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 4.23,
+   "wordsPerMinute": 180,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.89,
+   "wordsPerMinute": 241,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 4.36,
+   "wordsPerMinute": 243,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 4.36,
+   "wordsPerMinute": 191,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 3.99,
+   "wordsPerMinute": 291,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.46,
+   "wordsPerMinute": 168,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 4.78,
+   "wordsPerMinute": 216,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 59.2,
+   "wordsPerMinute": 181,
+   "words": 176,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "log ah my",
+     "log are my",
+     "word"
+    ],
+    [
+     "my card in",
+     "my cards in",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 60.47,
+   "wordsPerMinute": 177,
+   "words": 176,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "mind leila she",
+     "mind layla she",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 64.4,
+   "wordsPerMinute": 170,
+   "words": 180,
+   "errors": 3,
+   "wordErrors": 2,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "professor hartmann i",
+     "professor hartman i",
+     "name"
+    ],
+    [
+     "context the midterm is",
+     "context mid term is",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 58.15,
+   "wordsPerMinute": 174,
+   "words": 166,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 48.38,
+   "wordsPerMinute": 158,
+   "words": 125,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 39.16,
+   "wordsPerMinute": 198,
+   "words": 126,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 103.8,
+   "wordsPerMinute": 163,
+   "words": 280,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 96.9,
+   "wordsPerMinute": 171,
+   "words": 274,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 2.39,
+   "wordsPerMinute": 161,
+   "words": 4,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.65,
+   "wordsPerMinute": 206,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.01,
+   "wordsPerMinute": 227,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 3.31,
+   "wordsPerMinute": 174,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 2.52,
+   "wordsPerMinute": 148,
+   "words": 4,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 2.52,
+   "wordsPerMinute": 222,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 3.14,
+   "wordsPerMinute": 187,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 40.21,
+   "wordsPerMinute": 174,
+   "words": 114,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 35.35,
+   "wordsPerMinute": 167,
+   "words": 96,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 32.3,
+   "wordsPerMinute": 170,
+   "words": 89,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 34.74,
+   "wordsPerMinute": 160,
+   "words": 90,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 7.71,
+   "wordsPerMinute": 159,
+   "words": 18,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 6.66,
+   "wordsPerMinute": 219,
+   "words": 21,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 7.07,
+   "wordsPerMinute": 243,
+   "words": 25,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 76.6,
+   "wordsPerMinute": 162,
+   "words": 205,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 50.46,
+   "wordsPerMinute": 176,
+   "words": 145,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 2,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 118.13,
+   "wordsPerMinute": 157,
+   "words": 307,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "between waiting and",
+     "between weighting and",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 2,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 105.01,
+   "wordsPerMinute": 184,
+   "words": 320,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "nearest few a",
+     "nearest view a",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.33,
+   "wordsPerMinute": 271,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 4.46,
+   "wordsPerMinute": 219,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.76,
+   "wordsPerMinute": 210,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 5.26,
+   "wordsPerMinute": 179,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 3.8,
+   "wordsPerMinute": 227,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 4.97,
+   "wordsPerMinute": 191,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.19,
+   "wordsPerMinute": 183,
+   "words": 10,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the landlord finally",
+     "the landlords finally",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 5.27,
+   "wordsPerMinute": 192,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 3.91,
+   "wordsPerMinute": 259,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 4.87,
+   "wordsPerMinute": 227,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.78,
+   "wordsPerMinute": 216,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 5.49,
+   "wordsPerMinute": 196,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 65.26,
+   "wordsPerMinute": 151,
+   "words": 162,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "the halvorsen scholarship",
+     "the haveworsen scholarship",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 60.61,
+   "wordsPerMinute": 162,
+   "words": 161,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the tournaments sure",
+     "the tournament sure",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 63.62,
+   "wordsPerMinute": 157,
+   "words": 164,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 62.41,
+   "wordsPerMinute": 168,
+   "words": 172,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 50.27,
+   "wordsPerMinute": 153,
+   "words": 126,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 40.3,
+   "wordsPerMinute": 209,
+   "words": 137,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 115.95,
+   "wordsPerMinute": 152,
+   "words": 291,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 100.44,
+   "wordsPerMinute": 173,
+   "words": 287,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 3.27,
+   "wordsPerMinute": 177,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.52,
+   "wordsPerMinute": 185,
+   "words": 5,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.33,
+   "wordsPerMinute": 197,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.8,
+   "wordsPerMinute": 221,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 3.03,
+   "wordsPerMinute": 141,
+   "words": 5,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 2.67,
+   "wordsPerMinute": 203,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 3.92,
+   "wordsPerMinute": 139,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 46.69,
+   "wordsPerMinute": 162,
+   "words": 124,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 32.52,
+   "wordsPerMinute": 175,
+   "words": 92,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 29.89,
+   "wordsPerMinute": 205,
+   "words": 99,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 32.49,
+   "wordsPerMinute": 173,
+   "words": 91,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 5.96,
+   "wordsPerMinute": 225,
+   "words": 19,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 8.52,
+   "wordsPerMinute": 173,
+   "words": 22,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 6.77,
+   "wordsPerMinute": 225,
+   "words": 22,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 67.41,
+   "wordsPerMinute": 174,
+   "words": 193,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dr castell i",
+     "dr cassell i",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 58.37,
+   "wordsPerMinute": 156,
+   "words": 149,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 3,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 110.52,
+   "wordsPerMinute": 180,
+   "words": 329,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "not economists call",
+     "not call",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 3,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 121.31,
+   "wordsPerMinute": 150,
+   "words": 302,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.14,
+   "wordsPerMinute": 187,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 3.5,
+   "wordsPerMinute": 207,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.61,
+   "wordsPerMinute": 177,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.06,
+   "wordsPerMinute": 228,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 4.91,
+   "wordsPerMinute": 180,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 4.36,
+   "wordsPerMinute": 226,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.38,
+   "wordsPerMinute": 155,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 3.76,
+   "wordsPerMinute": 273,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 4.7,
+   "wordsPerMinute": 174,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 4.7,
+   "wordsPerMinute": 300,
+   "words": 19,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 5.1,
+   "wordsPerMinute": 228,
+   "words": 16,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the bookshop closing",
+     "the bookshops closing",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 4.95,
+   "wordsPerMinute": 252,
+   "words": 17,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 56.9,
+   "wordsPerMinute": 183,
+   "words": 171,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "look reyes box",
+     "look raise box",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 59.07,
+   "wordsPerMinute": 162,
+   "words": 157,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dr ibarra and",
+     "dr ibera and",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 64.98,
+   "wordsPerMinute": 165,
+   "words": 176,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 57.02,
+   "wordsPerMinute": 167,
+   "words": 156,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "was 6 more",
+     "was sexy more",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 38.51,
+   "wordsPerMinute": 206,
+   "words": 129,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "and we will",
+     "and will",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 44.29,
+   "wordsPerMinute": 187,
+   "words": 135,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 95.09,
+   "wordsPerMinute": 184,
+   "words": 289,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 113.93,
+   "wordsPerMinute": 153,
+   "words": 288,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 2.48,
+   "wordsPerMinute": 228,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 3.29,
+   "wordsPerMinute": 176,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 2.97,
+   "wordsPerMinute": 290,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.97,
+   "wordsPerMinute": 203,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 2.88,
+   "wordsPerMinute": 212,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 3.18,
+   "wordsPerMinute": 210,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 2.59,
+   "wordsPerMinute": 249,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 48.17,
+   "wordsPerMinute": 142,
+   "words": 112,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "and paulo",
+     "and paulos",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 31.33,
+   "wordsPerMinute": 177,
+   "words": 90,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "port elena at",
+     "port alina at",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 33.03,
+   "wordsPerMinute": 183,
+   "words": 98,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 27.89,
+   "wordsPerMinute": 193,
+   "words": 87,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 6.98,
+   "wordsPerMinute": 207,
+   "words": 21,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 6.66,
+   "wordsPerMinute": 250,
+   "words": 24,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 5.68,
+   "wordsPerMinute": 201,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 68.63,
+   "wordsPerMinute": 175,
+   "words": 197,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 46.12,
+   "wordsPerMinute": 199,
+   "words": 150,
+   "errors": 4,
+   "wordErrors": 4,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "march the 3",
+     "march 3",
+     "word"
+    ],
+    [
+     "but final year students draw",
+     "but finally a student draw",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 4,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 122.82,
+   "wordsPerMinute": 157,
+   "words": 319,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 4,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 110.35,
+   "wordsPerMinute": 173,
+   "words": 315,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "continents plowed through",
+     "continents ploughed through",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.63,
+   "wordsPerMinute": 220,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 4.16,
+   "wordsPerMinute": 202,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 2.86,
+   "wordsPerMinute": 214,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.42,
+   "wordsPerMinute": 153,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 3.72,
+   "wordsPerMinute": 213,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 5.53,
+   "wordsPerMinute": 207,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.21,
+   "wordsPerMinute": 218,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 5.1,
+   "wordsPerMinute": 214,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 3.23,
+   "wordsPerMinute": 258,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 5.57,
+   "wordsPerMinute": 205,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.01,
+   "wordsPerMinute": 154,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 4.97,
+   "wordsPerMinute": 221,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 60.18,
+   "wordsPerMinute": 177,
+   "words": 175,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 65.58,
+   "wordsPerMinute": 153,
+   "words": 165,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 61.87,
+   "wordsPerMinute": 166,
+   "words": 169,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "simply enroll my",
+     "simply enrol my",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 57.62,
+   "wordsPerMinute": 170,
+   "words": 161,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 47.6,
+   "wordsPerMinute": 162,
+   "words": 126,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 40.31,
+   "wordsPerMinute": 195,
+   "words": 128,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 107.74,
+   "wordsPerMinute": 163,
+   "words": 291,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 94.9,
+   "wordsPerMinute": 188,
+   "words": 295,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "they happened to",
+     "they happen to",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 2.59,
+   "wordsPerMinute": 178,
+   "words": 5,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.22,
+   "wordsPerMinute": 272,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.5,
+   "wordsPerMinute": 184,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.39,
+   "wordsPerMinute": 201,
+   "words": 5,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 2.78,
+   "wordsPerMinute": 224,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 2.97,
+   "wordsPerMinute": 232,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 2.95,
+   "wordsPerMinute": 176,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 44.61,
+   "wordsPerMinute": 165,
+   "words": 120,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 35.17,
+   "wordsPerMinute": 163,
+   "words": 93,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 27.38,
+   "wordsPerMinute": 211,
+   "words": 93,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 36.14,
+   "wordsPerMinute": 175,
+   "words": 103,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 5.79,
+   "wordsPerMinute": 246,
+   "words": 20,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 7.13,
+   "wordsPerMinute": 231,
+   "words": 24,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 6.43,
+   "wordsPerMinute": 239,
+   "words": 22,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 70.18,
+   "wordsPerMinute": 176,
+   "words": 203,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 54.66,
+   "wordsPerMinute": 158,
+   "words": 142,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 5,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 105.95,
+   "wordsPerMinute": 174,
+   "words": 305,
+   "errors": 5,
+   "wordErrors": 5,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the a in",
+     "the in",
+     "word"
+    ],
+    [
+     "roughly 141700 the",
+     "roughly 1400 and 1700 the",
+     "word"
+    ],
+    [
+     "word beet the",
+     "word beat the",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 5,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 119.47,
+   "wordsPerMinute": 163,
+   "words": 322,
+   "errors": 3,
+   "wordErrors": 3,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "business and the",
+     "business the",
+     "word"
+    ],
+    [
+     "there insure a",
+     "there ensure a",
+     "word"
+    ],
+    [
+     "s people",
+     "s these people",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.67,
+   "wordsPerMinute": 195,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 4.23,
+   "wordsPerMinute": 162,
+   "words": 9,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the jazz band",
+     "the jai band",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 4.27,
+   "wordsPerMinute": 214,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.48,
+   "wordsPerMinute": 234,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 3.91,
+   "wordsPerMinute": 239,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 5.1,
+   "wordsPerMinute": 171,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.51,
+   "wordsPerMinute": 266,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 5.74,
+   "wordsPerMinute": 186,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 3.74,
+   "wordsPerMinute": 211,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 5.47,
+   "wordsPerMinute": 210,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.31,
+   "wordsPerMinute": 229,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 6.01,
+   "wordsPerMinute": 141,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 56.35,
+   "wordsPerMinute": 175,
+   "words": 162,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 56.86,
+   "wordsPerMinute": 174,
+   "words": 162,
+   "errors": 6,
+   "wordErrors": 4,
+   "nameErrors": 2,
+   "diffs": [
+    [
+     "a secondhand sofa",
+     "a 2 th hand sofa",
+     "word"
+    ],
+    [
+     "but tomas a",
+     "but to mars a",
+     "name"
+    ],
+    [
+     "the seller fine",
+     "the cellar fine",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 63.14,
+   "wordsPerMinute": 169,
+   "words": 175,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 58.35,
+   "wordsPerMinute": 159,
+   "words": 152,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 38.46,
+   "wordsPerMinute": 185,
+   "words": 116,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 38.03,
+   "wordsPerMinute": 197,
+   "words": 122,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 87.1,
+   "wordsPerMinute": 192,
+   "words": 276,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 101.11,
+   "wordsPerMinute": 152,
+   "words": 254,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "the maya of",
+     "the mire of",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 6,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 3.01,
+   "wordsPerMinute": 142,
+   "words": 5,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.86,
+   "wordsPerMinute": 245,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.65,
+   "wordsPerMinute": 196,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 3.01,
+   "wordsPerMinute": 256,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 3.29,
+   "wordsPerMinute": 201,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 2.95,
+   "wordsPerMinute": 205,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 2.86,
+   "wordsPerMinute": 214,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 40.93,
+   "wordsPerMinute": 162,
+   "words": 108,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 26.38,
+   "wordsPerMinute": 207,
+   "words": 88,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 31.19,
+   "wordsPerMinute": 178,
+   "words": 90,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 28.69,
+   "wordsPerMinute": 188,
+   "words": 87,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 6.62,
+   "wordsPerMinute": 189,
+   "words": 18,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 6.75,
+   "wordsPerMinute": 154,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 6.45,
+   "wordsPerMinute": 206,
+   "words": 19,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 77.14,
+   "wordsPerMinute": 163,
+   "words": 207,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 53.81,
+   "wordsPerMinute": 166,
+   "words": 146,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 107.01,
+   "wordsPerMinute": 176,
+   "words": 312,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 6,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 110.29,
+   "wordsPerMinute": 164,
+   "words": 299,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.78,
+   "wordsPerMinute": 167,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 2.91,
+   "wordsPerMinute": 269,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 4.51,
+   "wordsPerMinute": 183,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.4,
+   "wordsPerMinute": 274,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 4.78,
+   "wordsPerMinute": 201,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 4.16,
+   "wordsPerMinute": 257,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.65,
+   "wordsPerMinute": 192,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 4.14,
+   "wordsPerMinute": 222,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 4.91,
+   "wordsPerMinute": 209,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 3.69,
+   "wordsPerMinute": 322,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 5.64,
+   "wordsPerMinute": 177,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 3.87,
+   "wordsPerMinute": 283,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 67.65,
+   "wordsPerMinute": 154,
+   "words": 171,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "week but",
+     "week eh but",
+     "word"
+    ],
+    [
+     "place would",
+     "place what would",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 61.0,
+   "wordsPerMinute": 167,
+   "words": 167,
+   "errors": 2,
+   "wordErrors": 1,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dev karin moves",
+     "dev corin moves",
+     "name"
+    ],
+    [
+     "i will i",
+     "i wilt i",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 61.95,
+   "wordsPerMinute": 156,
+   "words": 159,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "my great aunt who",
+     "my gray tant who",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 59.16,
+   "wordsPerMinute": 172,
+   "words": 167,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 42.69,
+   "wordsPerMinute": 161,
+   "words": 112,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 41.46,
+   "wordsPerMinute": 163,
+   "words": 110,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 86.27,
+   "wordsPerMinute": 179,
+   "words": 255,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 96.68,
+   "wordsPerMinute": 163,
+   "words": 260,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "named rowland hill",
+     "named roland hill",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 2.99,
+   "wordsPerMinute": 230,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.88,
+   "wordsPerMinute": 212,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.44,
+   "wordsPerMinute": 189,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.93,
+   "wordsPerMinute": 237,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 2.65,
+   "wordsPerMinute": 240,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 3.48,
+   "wordsPerMinute": 163,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 3.2,
+   "wordsPerMinute": 260,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 37.56,
+   "wordsPerMinute": 165,
+   "words": 101,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 26.62,
+   "wordsPerMinute": 182,
+   "words": 78,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 33.43,
+   "wordsPerMinute": 168,
+   "words": 91,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 25.6,
+   "wordsPerMinute": 194,
+   "words": 80,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 7.3,
+   "wordsPerMinute": 225,
+   "words": 24,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 6.23,
+   "wordsPerMinute": 191,
+   "words": 17,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 8.16,
+   "wordsPerMinute": 182,
+   "words": 22,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 70.5,
+   "wordsPerMinute": 178,
+   "words": 206,
+   "errors": 3,
+   "wordErrors": 1,
+   "nameErrors": 2,
+   "diffs": [
+    [
+     "mr castellan could",
+     "mr casselin could",
+     "name"
+    ],
+    [
+     "and jun has",
+     "and john has",
+     "name"
+    ],
+    [
+     "that next time",
+     "that time",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 7,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 46.96,
+   "wordsPerMinute": 193,
+   "words": 148,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 113.77,
+   "wordsPerMinute": 158,
+   "words": 298,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 7,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 99.79,
+   "wordsPerMinute": 185,
+   "words": 305,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 2.95,
+   "wordsPerMinute": 205,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 3.37,
+   "wordsPerMinute": 218,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.91,
+   "wordsPerMinute": 279,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 5.81,
+   "wordsPerMinute": 208,
+   "words": 17,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 4.06,
+   "wordsPerMinute": 266,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 4.85,
+   "wordsPerMinute": 228,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.55,
+   "wordsPerMinute": 263,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 4.93,
+   "wordsPerMinute": 208,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 4.51,
+   "wordsPerMinute": 183,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 5.0,
+   "wordsPerMinute": 190,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 3.93,
+   "wordsPerMinute": 257,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 5.49,
+   "wordsPerMinute": 235,
+   "words": 18,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 60.42,
+   "wordsPerMinute": 176,
+   "words": 175,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "today wednesday",
+     "today is wednesday",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 58.88,
+   "wordsPerMinute": 161,
+   "words": 156,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 54.67,
+   "wordsPerMinute": 176,
+   "words": 158,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 51.84,
+   "wordsPerMinute": 168,
+   "words": 143,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 44.19,
+   "wordsPerMinute": 168,
+   "words": 121,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 37.04,
+   "wordsPerMinute": 211,
+   "words": 127,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 97.28,
+   "wordsPerMinute": 161,
+   "words": 258,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "trees in huge",
+     "trees and huge",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 87.75,
+   "wordsPerMinute": 190,
+   "words": 275,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "cables squeezed towers",
+     "cables squeeze towers",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 3.99,
+   "wordsPerMinute": 155,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.99,
+   "wordsPerMinute": 230,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 2.73,
+   "wordsPerMinute": 196,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.76,
+   "wordsPerMinute": 194,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 2.69,
+   "wordsPerMinute": 234,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 3.44,
+   "wordsPerMinute": 307,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 3.72,
+   "wordsPerMinute": 170,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 42.54,
+   "wordsPerMinute": 159,
+   "words": 110,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "the campus bus",
+     "the campers bus",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 33.1,
+   "wordsPerMinute": 157,
+   "words": 84,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 26.8,
+   "wordsPerMinute": 211,
+   "words": 91,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 32.27,
+   "wordsPerMinute": 168,
+   "words": 88,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 6.89,
+   "wordsPerMinute": 240,
+   "words": 24,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 7.07,
+   "wordsPerMinute": 175,
+   "words": 18,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 6.13,
+   "wordsPerMinute": 184,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 75.26,
+   "wordsPerMinute": 164,
+   "words": 203,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 50.8,
+   "wordsPerMinute": 162,
+   "words": 135,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "must enroll online",
+     "must enrol online",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 8,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 97.5,
+   "wordsPerMinute": 184,
+   "words": 296,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 8,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 108.33,
+   "wordsPerMinute": 161,
+   "words": 288,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 3.82,
+   "wordsPerMinute": 185,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 3.93,
+   "wordsPerMinute": 238,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.97,
+   "wordsPerMinute": 195,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.42,
+   "wordsPerMinute": 273,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 5.93,
+   "wordsPerMinute": 250,
+   "words": 21,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 4.88,
+   "wordsPerMinute": 151,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.14,
+   "wordsPerMinute": 204,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 4.96,
+   "wordsPerMinute": 148,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 5.38,
+   "wordsPerMinute": 174,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 3.65,
+   "wordsPerMinute": 218,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.85,
+   "wordsPerMinute": 243,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 4.83,
+   "wordsPerMinute": 245,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 63.98,
+   "wordsPerMinute": 171,
+   "words": 180,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 69.62,
+   "wordsPerMinute": 144,
+   "words": 165,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 66.03,
+   "wordsPerMinute": 149,
+   "words": 162,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "official storyteller and",
+     "official story retailer and",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 61.55,
+   "wordsPerMinute": 155,
+   "words": 157,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 36.81,
+   "wordsPerMinute": 197,
+   "words": 118,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 44.15,
+   "wordsPerMinute": 168,
+   "words": 121,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 90.42,
+   "wordsPerMinute": 186,
+   "words": 278,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "how some seeds",
+     "how seeds",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 92.38,
+   "wordsPerMinute": 170,
+   "words": 259,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 2.97,
+   "wordsPerMinute": 203,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 2.82,
+   "wordsPerMinute": 188,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 2.91,
+   "wordsPerMinute": 239,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 3.61,
+   "wordsPerMinute": 199,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 3.12,
+   "wordsPerMinute": 216,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 4.22,
+   "wordsPerMinute": 163,
+   "words": 9,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 2.88,
+   "wordsPerMinute": 212,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 39.78,
+   "wordsPerMinute": 170,
+   "words": 110,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "hi noor do you",
+     "hi no you",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 33.57,
+   "wordsPerMinute": 173,
+   "words": 94,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 26.85,
+   "wordsPerMinute": 197,
+   "words": 85,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 29.48,
+   "wordsPerMinute": 166,
+   "words": 79,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 6.45,
+   "wordsPerMinute": 238,
+   "words": 22,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 5.96,
+   "wordsPerMinute": 249,
+   "words": 21,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 8.24,
+   "wordsPerMinute": 204,
+   "words": 25,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 9,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 78.58,
+   "wordsPerMinute": 164,
+   "words": 212,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "dr mbeki is",
+     "dr embicke is",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 50.25,
+   "wordsPerMinute": 181,
+   "words": 149,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "20 tons of",
+     "20 tonnes of",
+     "word"
+    ],
+    [
+     "bagged small appliances",
+     "bagged appliances",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 109.57,
+   "wordsPerMinute": 166,
+   "words": 300,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "show attention that",
+     "show a tension that",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 9,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 98.04,
+   "wordsPerMinute": 182,
+   "words": 295,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-01",
+   "type": "choose_response",
+   "seconds": 4.06,
+   "wordsPerMinute": 190,
+   "words": 10,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-02",
+   "type": "choose_response",
+   "seconds": 4.42,
+   "wordsPerMinute": 205,
+   "words": 12,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-03",
+   "type": "choose_response",
+   "seconds": 3.61,
+   "wordsPerMinute": 244,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-04",
+   "type": "choose_response",
+   "seconds": 4.8,
+   "wordsPerMinute": 231,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-05",
+   "type": "choose_response",
+   "seconds": 4.14,
+   "wordsPerMinute": 278,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-06",
+   "type": "choose_response",
+   "seconds": 6.51,
+   "wordsPerMinute": 160,
+   "words": 15,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-07",
+   "type": "choose_response",
+   "seconds": 4.76,
+   "wordsPerMinute": 218,
+   "words": 14,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-08",
+   "type": "choose_response",
+   "seconds": 5.4,
+   "wordsPerMinute": 213,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-09",
+   "type": "choose_response",
+   "seconds": 3.48,
+   "wordsPerMinute": 256,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-10",
+   "type": "choose_response",
+   "seconds": 4.65,
+   "wordsPerMinute": 208,
+   "words": 13,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-11",
+   "type": "choose_response",
+   "seconds": 4.38,
+   "wordsPerMinute": 259,
+   "words": 15,
+   "errors": 1,
+   "wordErrors": 0,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "like viktor to",
+     "like victor to",
+     "name"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-12",
+   "type": "choose_response",
+   "seconds": 6.47,
+   "wordsPerMinute": 172,
+   "words": 16,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-13",
+   "type": "conversation",
+   "seconds": 59.76,
+   "wordsPerMinute": 184,
+   "words": 181,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "10 day notice",
+     "10 days notice",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-15",
+   "type": "conversation",
+   "seconds": 59.48,
+   "wordsPerMinute": 157,
+   "words": 153,
+   "errors": 2,
+   "wordErrors": 1,
+   "nameErrors": 1,
+   "diffs": [
+    [
+     "jonas huge",
+     "jonah huge",
+     "name"
+    ],
+    [
+     "2 coffees",
+     "2 coffeeser",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "r-17",
+   "type": "conversation",
+   "seconds": 66.08,
+   "wordsPerMinute": 145,
+   "words": 157,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-19",
+   "type": "conversation",
+   "seconds": 56.46,
+   "wordsPerMinute": 160,
+   "words": 148,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-21",
+   "type": "announcement",
+   "seconds": 40.74,
+   "wordsPerMinute": 179,
+   "words": 119,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-23",
+   "type": "announcement",
+   "seconds": 42.51,
+   "wordsPerMinute": 189,
+   "words": 131,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-25",
+   "type": "talk",
+   "seconds": 103.22,
+   "wordsPerMinute": 157,
+   "words": 267,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "r-29",
+   "type": "talk",
+   "seconds": 84.69,
+   "wordsPerMinute": 185,
+   "words": 258,
+   "errors": 1,
+   "wordErrors": 1,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "down to",
+     "down to to",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "l-33",
+   "type": "choose_response",
+   "seconds": 2.86,
+   "wordsPerMinute": 245,
+   "words": 8,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-34",
+   "type": "choose_response",
+   "seconds": 3.18,
+   "wordsPerMinute": 184,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-35",
+   "type": "choose_response",
+   "seconds": 3.14,
+   "wordsPerMinute": 161,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-36",
+   "type": "choose_response",
+   "seconds": 2.54,
+   "wordsPerMinute": 219,
+   "words": 6,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-37",
+   "type": "choose_response",
+   "seconds": 4.17,
+   "wordsPerMinute": 202,
+   "words": 11,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-38",
+   "type": "choose_response",
+   "seconds": 2.91,
+   "wordsPerMinute": 209,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-39",
+   "type": "choose_response",
+   "seconds": 3.63,
+   "wordsPerMinute": 154,
+   "words": 7,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-40",
+   "type": "conversation",
+   "seconds": 39.58,
+   "wordsPerMinute": 180,
+   "words": 116,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-42",
+   "type": "announcement",
+   "seconds": 29.73,
+   "wordsPerMinute": 185,
+   "words": 89,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-44",
+   "type": "announcement",
+   "seconds": 31.27,
+   "wordsPerMinute": 168,
+   "words": 85,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "l-46",
+   "type": "announcement",
+   "seconds": 26.07,
+   "wordsPerMinute": 207,
+   "words": 87,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "u-33",
+   "type": "choose_response",
+   "seconds": 7.58,
+   "wordsPerMinute": 225,
+   "words": 25,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "u-34",
+   "type": "choose_response",
+   "seconds": 6.17,
+   "wordsPerMinute": 216,
+   "words": 19,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "u-35",
+   "type": "choose_response",
+   "seconds": 6.75,
+   "wordsPerMinute": 216,
+   "words": 21,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "u-36",
+   "type": "conversation",
+   "seconds": 77.5,
+   "wordsPerMinute": 159,
+   "words": 203,
+   "errors": 3,
+   "wordErrors": 3,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "order secondhand books",
+     "order 2 th hand books",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "u-38",
+   "type": "announcement",
+   "seconds": 53.16,
+   "wordsPerMinute": 163,
+   "words": 142,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  },
+  {
+   "test": 10,
+   "id": "u-40",
+   "type": "talk",
+   "seconds": 103.35,
+   "wordsPerMinute": 176,
+   "words": 301,
+   "errors": 2,
+   "wordErrors": 2,
+   "nameErrors": 0,
+   "diffs": [
+    [
+     "efficiency gain to",
+     "efficiency gained to",
+     "word"
+    ],
+    [
+     "with coal in",
+     "with cole in",
+     "word"
+    ]
+   ]
+  },
+  {
+   "test": 10,
+   "id": "u-44",
+   "type": "talk",
+   "seconds": 115.6,
+   "wordsPerMinute": 157,
+   "words": 301,
+   "errors": 0,
+   "wordErrors": 0,
+   "nameErrors": 0,
+   "diffs": []
+  }
+ ]
+}

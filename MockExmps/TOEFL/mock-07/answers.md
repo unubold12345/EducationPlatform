@@ -16,43 +16,43 @@
 | 6 | place | 7 | builds | 8 | many | 9 | until | 10 | rocks |
 | 11 | body | 12 | make | 13 | of | 14 | people | 15 | get |
 | 16 | from | 17 | found | 18 | fresh | 19 | helps | 20 | heal |
-| 21 | B | 22 | D | 23 | A | 24 | C | 25 | B |
-| 26 | C | 27 | A | 28 | D | 29 | B | 30 | A |
-| 31 | C | 32 | A | 33 | D | 34 | B | 35 | C |
+| 21 | A | 22 | C | 23 | B | 24 | B | 25 | A |
+| 26 | C | 27 | D | 28 | A | 29 | D | 30 | D |
+| 31 | B | 32 | C | 33 | D | 34 | B | 35 | A |
 
 **1-10 (Geology).** An earthquake is a sudden shaking of the ground that starts at a fault, a deep crack in the Earth's crust. The rocks on each side of a fault are pushed in different directions, but friction holds them in place. Stress builds for many years until the rocks suddenly slip, and the stored energy travels outward as waves. Scientists record these waves with seismographs, but nobody can yet predict exactly when an earthquake will strike.
 
 **11-20 (Health science).** Vitamins are substances that the human body needs in very small amounts in order to stay healthy. Because the body cannot make most of them, people must get them from food. Vitamin C, found in fresh fruit, helps wounds heal, while vitamin D keeps bones strong. Long before vitamins were discovered, sailors who spent months at sea without fruit or vegetables often developed a disease called scurvy.
 
-**21. B** (purpose) The water 'will be shut off on Thursday, October 16, from 9:00 a.m. to 2:00 p.m.'; the rest of the notice helps residents prepare for that.
+**21. A** (purpose) The water 'will be shut off on Thursday, October 15, from 9:00 a.m. to 2:00 p.m.', and the rest of the notice helps residents get ready. Cloudy water is only something that may follow, and the plumber works in the basement, not in apartments.
 
-**22. D** (detail) 'Let the cold tap run for two minutes before you use it.' Filling containers is for the night before.
+**22. C** (detail) The water returns at 2:00 p.m., so at 3:00 p.m. it is back on: 'When the water returns, it may look cloudy at first. Let the cold tap run for two minutes before you use it.' The stored water is for the hours of the shutoff.
 
-**23. A** (purpose) 'Flight BF 482 will now leave at 4:55 p.m. instead of 2:10 p.m.' Her seat stays the same, and a refund is only one of her options.
+**23. B** (purpose) 'Flight BF 482 will now leave at 4:55 p.m. instead of 2:10 p.m.' Her seat and bag allowance 'remain the same', the flight is not canceled, and she need not do anything if the time suits her.
 
-**24. C** (detail) 'If the new time suits you, you do not need to do anything, since your original ticket is still valid.'
+**24. B** (detail) She 'may move to another Bluefinch flight on the same day at no charge' through 'My Trips on our website by June 7'. 'Changes made by telephone cost $25', and doing nothing keeps her on the 4:55 p.m. flight.
 
-**25. B** (negative) The email gives the reason (a new summer schedule), the deadline (June 7) and the telephone fee ($25). It never gives an arrival time.
+**25. A** (negative) The email gives the reason (a new summer schedule), the deadline (June 7) and the telephone fee ($25). It never gives an arrival time.
 
-**26. C** (purpose) 'Join our new book club!' The café is only the meeting place, and the first book has already been chosen.
+**26. C** (purpose) 'Join our new book club! We'll meet on the first Tuesday of every month.' The café is only the meeting place, and the first book has already been chosen.
 
-**27. A** (inference) 'The public library has plenty of copies, so there's no need to buy one': members can borrow it.
+**27. D** (inference) 'The public library has plenty of copies, so there's no need to buy one': members can borrow it. 'Plenty' rules out a shortage, and 'our first book is short' shows it is already chosen.
 
-**28. D** (inference) The Basic plan covers the gym floor 'Monday to Friday' only. Guest passes and classes belong to the other plans, and the joining fee applies to all plans.
+**28. A** (inference) Students get '10% off the Standard and Premium plans': $32 less $3.20 is $28.80. The $25 joining fee 'is not charged if you sign up for twelve months', so nothing is added.
 
-**29. B** (detail) The fee 'is not charged if you sign up for twelve months'. A student ID gives 10% off the monthly price, not the fee.
+**29. D** (inference) Only Premium includes the 'pool'. The Standard plan already gives the 'gym floor at any time', 'two group classes a week' and a 'free locker'.
 
-**30. A** (negative) Premium lists the pool, unlimited group classes and a free locker. Personal training is not mentioned for any plan.
+**30. D** (inference) Basic covers the gym floor only 'Monday to Friday, 6:00 a.m. to 4:00 p.m.'; the other two plans give the gym floor 'at any time'. The $3 is for a locker, and thirty days' notice is for canceling.
 
-**31. C** (main idea) Paragraphs 1 and 2 explain what a habit is and how repetition builds it; paragraph 3 explains why habits 'are hard to break by willpower alone'.
+**31. B** (main idea) Paragraphs 1 and 2 explain what a habit is and how repetition builds it; paragraph 3 explains why habits 'are hard to break by willpower alone'. The London study is one supporting detail.
 
-**32. A** (factual) 'Volunteers needed about two months, on average, before a new daily behavior felt automatic.' Missing one day 'did not noticeably slow their progress'.
+**32. C** (inference) The study follows the sentence 'This takes longer than many people assume' and supports it: about two months 'on average', and 'some needed far longer'. Two months was an average, not everyone's time, and missing a day 'did not noticeably slow their progress'.
 
-**33. D** (vocabulary) A cue that triggers a behavior starts it, or sets it off.
+**33. D** (vocabulary) A cue that triggers a behavior starts it, or sets it off: in the loop the cue comes first and the routine follows it.
 
 **34. B** (purpose) 'In a new place, the old cues are missing, so old routines are easier to replace.' The example backs up the advice to change the surroundings.
 
-**35. C** (negative factual) The passage says the opposite of C: an old routine tends to return 'especially when a person is tired or under stress'. A, B and D are stated in paragraphs 1, 2 and 3.
+**35. A** (negative factual) The passage says the opposite of the first option: an old routine tends to return 'especially when a person is tired or under stress'. The other three are stated in the passage.
 
 ## Reading Module 2 - Lower
 
@@ -60,19 +60,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | Each | 37 | was | 38 | small | 39 | and | 40 | could |
 | 41 | for | 42 | whole | 43 | or | 44 | carved | 45 | signs |
-| 46 | D | 47 | A | 48 | C | 49 | B | 50 | D |
+| 46 | A | 47 | C | 48 | D | 49 | C | 50 | A |
 
 **36-45 (History).** Hieroglyphs were the picture signs that people in ancient Egypt used for writing. Each sign was a small picture, and it could stand for a whole word or just for a sound. The Egyptians carved these signs into stone walls and wrote them on paper made from a river plant. The skill of reading them was later lost, until a French scholar worked out their meaning in 1822 with the help of the Rosetta Stone.
 
-**46. D** (purpose) 'Can you work for me on Saturday morning?' He will be at his brother's wedding.
+**46. A** (purpose) 'Can you work for me on Saturday morning?' He will be at his brother's wedding.
 
-**47. A** (detail) Mei asks him to tell Ms. Farrow, the manager, and he answers, 'I'll call her right now.'
+**47. C** (detail) Mei asks him to tell Ms. Farrow, the manager, and he answers, 'I'll call her right now.' The class at one is Mei's.
 
-**48. C** (negative) The list has toys, board games and garden tools. Computers are not on it.
+**48. D** (negative) The list has board games, small furniture and garden tools. Computers are not on it.
 
-**49. B** (detail) 'Please bring cash. Sellers cannot take cards.'
+**49. C** (detail) 'Please bring cash. Sellers cannot take cards.' Shoppers should not come early or park in front of driveways, and calling Rosa is for people who want to sell.
 
-**50. D** (detail) 'All the money will go to the animal shelter.'
+**50. A** (detail) 'All the money will go to the animal shelter.'
 
 ## Reading Module 2 - Upper
 
@@ -80,19 +80,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | transport | 37 | and | 38 | communication | 39 | allowed | 40 | to |
 | 41 | goods | 42 | production | 43 | cheapest | 44 | consumers | 45 | enjoy |
-| 46 | B | 47 | D | 48 | A | 49 | C | 50 | B |
+| 46 | D | 47 | B | 48 | A | 49 | B | 50 | C |
 
 **36-45 (Economics).** Globalization is the process by which the economies of different countries become increasingly connected through trade, investment, and technology. Falling transport costs and faster communication have allowed companies to manufacture goods wherever production is cheapest. As a result, consumers often enjoy lower prices and greater variety, although workers in some industries have lost their jobs to foreign competition. Economists therefore continue to debate how the gains from open markets should be shared.
 
-**46. B** (factual) Paragraph 1: Fleming 'could not produce enough of it to treat patients'; the Oxford team solved that more than a decade later.
+**46. D** (inference) Fleming 'could not produce enough of it to treat patients, and for years it remained a laboratory curiosity'. The Oxford team came 'more than a decade later'.
 
-**47. D** (vocabulary) A fatal infection is one that kills; the sentence contrasts such infections with ones that can 'be cured within days'.
+**47. B** (purpose) Already in 1945, when the drug was new, Fleming 'cautioned that careless use of the drug... might allow bacteria to become resistant'; paragraph 3 begins 'His fear proved justified.' He warned against small doses; he did not say doctors used them on purpose.
 
-**48. A** (purpose) Already in 1945 Fleming 'pointed out that careless use of the drug might allow bacteria to become resistant'; paragraph 3 begins 'His fear proved justified.'
+**48. A** (vocabulary) A justified fear is one that there was good reason to have. The next sentences show that what Fleming feared did happen, so the fear was neither exaggerated nor short-lived.
 
-**49. C** (factual) Paragraph 3: a few bacteria carry a trait that lets them survive, and 'these survivors multiply and pass the trait on'.
+**49. B** (factual) 'A few may happen to carry a trait that lets them survive a drug. When an antibiotic kills their competitors, these survivors multiply.' The trait is there before the drug; the drug only removes the bacteria that lack it.
 
-**50. B** (inference) An opening move is only the start of a game. Bacteria keep adapting and few new drugs are appearing, so the contest has not ended.
+**50. C** (inference) An opening move is only the start of a game. The discovery 'seemed to defeat bacterial disease', but resistant strains spread and 'few new antibiotics have appeared', so the contest between medicine and bacteria goes on.
 
 # Listening
 
@@ -100,151 +100,151 @@
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | C | 2 | A | 3 | D | 4 | B | 5 | A |
-| 6 | C | 7 | D | 8 | B | 9 | D | 10 | A |
-| 11 | B | 12 | C | 13 | B | 14 | D | 15 | A |
-| 16 | C | 17 | C | 18 | A | 19 | D | 20 | B |
-| 21 | B | 22 | C | 23 | D | 24 | A | 25 | A |
-| 26 | C | 27 | D | 28 | B | 29 | D | 30 | B |
-| 31 | A | 32 | C |  |  |  |  |  |  |
+| 1 | B | 2 | C | 3 | A | 4 | A | 5 | B |
+| 6 | C | 7 | A | 8 | D | 9 | B | 10 | D |
+| 11 | C | 12 | C | 13 | B | 14 | D | 15 | B |
+| 16 | C | 17 | D | 18 | B | 19 | A | 20 | B |
+| 21 | B | 22 | A | 23 | D | 24 | A | 25 | D |
+| 26 | D | 27 | A | 28 | C | 29 | D | 30 | D |
+| 31 | B | 32 | A |  |  |  |  |  |  |
 
-**1. C** "Have you seen the sign-up sheet for the volleyball tournament?" The speaker is looking for the sheet. C says where it is; A only repeats the sound of 'sign'.
+**1. B** "Have you seen the sign-up sheet for the volleyball tournament?" The speaker is looking for the sheet, and the key says where it is. 'I watched the final' answers 'Have you seen the tournament?', 'I'll sign it' answers a request, and the number of players is another question.
 
-**2. A** "What's that new sandwich place on Mill Street like?" 'What's it like?' asks for an opinion. B confuses it with 'would like'; C says where it is.
+**2. C** "What's that new sandwich place on Mill Street like?" 'What's it like?' asks for an opinion. The first reply confuses it with 'would like'; the others say where the place is and when it opened.
 
-**3. D** "Could you save my seat while I print something?" 'Save my seat' means keep it for me. D agrees to the request, with a condition; A uses another meaning of 'save'.
+**3. A** "Could you save my seat while I print something?" 'Save my seat' means keep it for me; the key agrees, with a condition. 'Thanks, I'd love one' accepts an offer, 'the one nearest the door' answers 'Which seat is yours?', and 'saved the file' is another meaning of 'save'.
 
-**4. B** "When are the lab reports supposed to be handed in?" 'When' needs a time. A answers 'where', and C answers a yes/no question.
+**4. A** "When are the lab reports supposed to be handed in?" 'When' needs a time. The others answer 'where', 'to whom' and a yes/no question.
 
-**5. A** "The heating in our dorm keeps switching itself off." A agrees and says how the speaker deals with the cold room. B uses another meaning of 'switch', and D plays on 'keeps'.
+**5. B** "The heating in our dorm keeps switching itself off." The key agrees and says how the speaker copes with the cold room. 'Thanks, but...' turns down an offer, 'Yes, please' answers 'Shall I switch it off?', and nobody asked when the dorm closes.
 
-**6. C** "Who's bringing the projector for our presentation tomorrow?" 'Who' needs a person. A answers where and when, B answers what about.
+**6. C** "Who's bringing the projector for our presentation tomorrow?" 'Who' needs a person. The others answer where and when, a yes/no question about the past, and what the presentation is about.
 
-**7. D** "Do you want me to print the handouts, or will you do it?" An either/or question needs a choice, not 'yes'. D chooses: the second speaker will print them.
+**7. A** "Do you want me to print the handouts, or will you do it?" An either/or question needs a choice. The key chooses: the second speaker will print them. 'Twenty copies' answers 'how many', and 'They were really clear' is about handouts already read.
 
-**8. B** "Mind if I sit in on your rehearsal this afternoon?" 'Mind if I...?' asks for permission. 'Be my guest' gives it.
+**8. D** "Mind if I sit in on your rehearsal this afternoon?" 'Mind if I...?' asks for permission, and 'Be my guest' gives it. The first reply turns the roles around (it is the first speaker who wants to watch), and the second is about a rehearsal that is over.
 
-**9. D** "Why wasn't Carlos at the seminar this morning?" 'Why wasn't he there?' needs a reason for his absence. B begins with 'because' but explains nothing about Carlos.
+**9. B** "Why wasn't Carlos at the seminar this morning?" 'Why wasn't he there?' needs a reason for his absence. The others say where the seminar was, talk about a later talk, or report an opinion of his.
 
-**10. A** "You look exhausted. Were you up late again?" A confirms it without saying 'yes' and gives the reason. The others reuse 'look' and 'up' with other meanings.
+**10. D** "You look exhausted. Were you up late again?" The key confirms it without saying 'yes' and gives the reason. 'You should try to get more sleep' is what the first speaker might say, not the tired one; the second and third replies reuse 'up', 'look' and 'late'.
 
-**11. B** "I can't decide which elective to take next term." A friend who hears this would ask about the options. 'Election' only sounds like 'elective'.
+**11. C** "I can't decide which elective to take next term." A friend who hears this asks about the options. 'Good choice' and 'I took it' suppose that a course has been chosen; 'election' only sounds like 'elective'.
 
-**12. C** "The bookshop says my textbook won't arrive until after the exam." The speaker has a problem; C offers a solution. B treats bad news as good news.
+**12. C** "The bookshop says my textbook won't arrive until after the exam." The speaker has a problem, and the key offers a solution. The first reply gets the news backwards, and the second is what a customer says to the bookshop.
 
-**13. B** (purpose) 'I got a message saying my grant application is incomplete.'
+**13. B** (detail) The income statement is missing because 'the file was too large, so the system rejected it'. She did scan it, and the office has her form and bank details.
 
-**14. D** (prediction) The man asks for the paper copy before five; she says, 'It's in my room. I'll go and get it now.'
+**14. D** (inference) The deadline is tomorrow, 'but you don't need to upload it again. Bring the paper copy here before five today, and I'll add it myself.' Five o'clock is today's time for the paper copy.
 
-**15. A** (detail) 'He wouldn't stay with you. You'd just come over twice a day to feed him and take him for a walk.'
+**15. B** (inference) 'I'd love to, but my landlord doesn't allow pets': he thinks the dog would stay at his place. The woman corrects him: 'Oh, he wouldn't stay with you.'
 
-**16. C** (prediction) He says, 'You'd better show me where everything is', and she answers, 'Come by on Sunday, and I'll give you the spare key.'
+**16. C** (inference) He is to come 'twice a day', and 'on Wednesday I don't finish work until eight at night'; the woman says the dog is 'used to eating late'. Mornings 'are easy', so the morning visit is not affected.
 
-**17. C** (purpose) 'I was wondering if you could recommend something extra to read.' She found the chapter short, not difficult.
+**17. D** (detail) 'Honestly, it's rather technical for a first-year student... I'd start with something lighter.' It is the textbook chapter that is short, and he still has his copy to lend.
 
-**18. A** (detail) The articles are on the course website: 'Read those first, and if you still want more, come and borrow my copy of the book.'
+**18. B** (function) The student has just said, 'Oh, I never noticed that folder.' 'Hardly anyone does' means that almost nobody notices it.
 
-**19. D** (detail) 'There's some kind of machine humming right outside my window, and I can't sleep.' The noise comes from a machine on the roof next door, not from guests.
+**19. A** (inference) 'It usually switches off at ten', but 'it's nearly eleven, and it's still going'. The unit is 'on the roof next door', so it is not the hotel's.
 
-**20. B** (detail) 'I can move you to a room on the other side of the building... it's much quieter.' The price stays the same.
+**20. B** (detail) 'It's actually a larger room, but there'd be no extra charge.' The room faces the garden, away from the roof next door.
 
-**21. B** (purpose) 'Before we leave the dock, I have a few safety rules for you.'
+**21. B** (purpose) 'Before we leave the dock, I have a few safety rules for you.' Photos and the stairs come up only as part of one rule.
 
-**22. C** (detail) 'Wait until I tell you it's safe to use the stairs.'
+**22. A** (inference) 'Children under twelve must wear one for the whole trip.' Adults are not told to wear one, passengers must stay seated only 'while the boat is turning', and the upper deck is allowed once the guide says it is safe.
 
-**23. D** (main idea) 'Let's sort out the teams for the market research project... I've put you into groups of four.'
+**23. D** (main idea) 'Let's sort out the teams... I've put you into groups of four', then 'your first job is to meet this week and pick a local business'. Only the name of the business is due on Monday, and the teams pick it themselves.
 
-**24. A** (detail) She mixed majors 'on purpose, because you'll each see the problem differently'.
+**24. A** (inference) 'If there's a real scheduling problem in your team, come and see me. Don't just swap on your own.' A change is possible, but only she can make it.
 
-**25. A** (main idea) After explaining that towers sway, the professor asks 'how do they do it?' and gives two answers: shape and weight.
+**25. D** (main idea) After explaining that towers sway and that the problem is 'keeping the people inside comfortable', the professor asks 'how do they do it?' and gives two answers: shape and weight.
 
-**26. C** (detail) 'The real problem for engineers isn't keeping the building up. It's keeping the people inside comfortable, because nobody wants to feel seasick.'
+**26. D** (inference) 'The very tallest can move a meter or more in a storm, and they're designed to. A tower that can bend a little is actually safer than one that can't.'
 
-**27. D** (detail) 'When the wind pushes the tower one way, the ball swings the other way and absorbs much of the movement.'
+**27. A** (purpose) It is her example of the first answer, shape: 'Its outline keeps changing on the way up, so the wind never gets organized.' The steel ball and the visitors belong to Taipei 101.
 
-**28. B** (prediction) 'For next time, I'd like each of you to find one more building that uses a trick like this.'
+**28. C** (detail) 'When the wind pushes the tower one way, the ball swings the other way and absorbs much of the movement.' Breaking up swirls is the job of shape, and the ball 'isn't hidden'.
 
-**29. D** (main idea) The topic is named at the start, 'crop rotation', and the talk explains why it works and how it improved.
+**29. D** (main idea) The topic is named at the start, 'crop rotation', and the talk explains why it works and how it improved. In the four-year rotation grain was still grown in two of the years.
 
-**30. B** (detail) 'It worked, but notice the cost. A third of the land grew nothing.'
+**30. D** (function) 'Farmers long ago knew nothing about nitrogen, but they could see the results.' He does not criticize them: of the three-field system he says, 'It worked.'
 
-**31. A** (detail) Bacteria on the roots of clover 'take nitrogen from the air and put it back into the soil. So the clover was feeding the field.'
+**31. B** (detail) In the three-field system 'a third of the land grew nothing'; the four-year rotation had 'no resting year at all'. It brought more manure, not less, and winter food for the animals.
 
-**32. C** (function) 'Not bad' is understatement: he has just listed the gains ('more food from the same land') that came from merely changing the order of crops.
+**32. A** (inference) 'Clover belongs to the same family as peas and beans, and bacteria living on the roots of these plants take nitrogen from the air and put it back into the soil.'
 
 ## Listening Module 2 - Lower
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | B | 34 | D | 35 | A | 36 | C | 37 | D |
-| 38 | A | 39 | C | 40 | B | 41 | C | 42 | A |
-| 43 | D | 44 | C | 45 | B | 46 | A | 47 | B |
+| 33 | D | 34 | C | 35 | A | 36 | B | 37 | B |
+| 38 | C | 39 | B | 40 | D | 41 | B | 42 | A |
+| 43 | C | 44 | C | 45 | D | 46 | A | 47 | A |
 
-**33. B** "What are you going to wear to the school dance?" 'What... wear' needs clothes. A answers 'when' and D answers 'where'.
+**33. D** "Is it OK if I use the washing machine after you?" The speaker asks a roommate for permission. The key gives it and says when the machine will be free.
 
-**34. D** "Does this bus stop near the swimming pool?" The speaker asks about the bus route. D says yes and adds which stop.
+**34. C** "Does this bus stop near the swimming pool?" The speaker asks about the bus route. The key says yes and adds which stop.
 
-**35. A** "Your new haircut looks great!" The natural reply to a compliment is thanks.
+**35. A** "Your new haircut looks great!" The natural reply to a compliment is thanks. 'I'd like it a bit shorter' is what a customer tells a hairdresser.
 
-**36. C** "How many people are coming to the picnic?" 'How many' needs a number.
+**36. B** "How many people are coming to the picnic?" 'How many' needs a number. The others answer where, when and what.
 
-**37. D** "Could you spell your last name for me, please?" The speaker asks for the spelling of a name; D gives the letters.
+**37. B** "Could you spell your last name for me, please?" The speaker asks for the spelling of a name; the key gives the letters.
 
-**38. A** "I forgot my lunch at home today." A kind reply to this problem is an offer to share.
+**38. C** "I forgot my lunch at home today." A kind reply to this problem is an offer to share.
 
-**39. C** "Whose red backpack is this?" 'Whose' asks about the owner.
+**39. B** "Whose red backpack is this?" 'Whose' asks about the owner.
 
-**40. B** (detail) 'I'm a little nervous. Do I have to sing alone in front of everyone?'
+**40. D** (detail) 'I'm a little nervous. Do I have to sing alone in front of everyone?'
 
-**41. C** (detail) 'Ms. Castillo plays each song on the piano first, and we learn it by listening.'
+**41. B** (prediction) 'Can I come with you tonight?' 'Of course. Let's go!'
 
-**42. A** (detail) 'Because of the heavy snow last night, the school is closed today.'
+**42. A** (detail) 'Because of the heavy snow last night, the college is closed today.'
 
-**43. D** (detail) 'The basketball game this afternoon will be played next Monday instead.'
+**43. C** (detail) 'Please call this number after six this evening for the latest news.' The email before noon is work from instructors.
 
 **44. C** (main idea) 'The museum will close in twenty minutes, at five o'clock.'
 
-**45. B** (detail) 'The gift shop will stay open until five fifteen.'
+**45. D** (detail) 'The gift shop will stay open until five fifteen, so you still have time to buy postcards and books.'
 
-**46. A** (detail) 'The field is too wet after all this rain, so we can't play outside today.'
+**46. A** (detail) 'The lights on the main field aren't working tonight, so we'll train on the small field.'
 
-**47. B** (detail) 'We'll start at four, not at three thirty.' Five o'clock is when practice ends.
+**47. A** (detail) 'Saturday's game is still at two o'clock, but please be here by one fifteen to warm up.' Eight thirty is when tonight's training ends.
 
 ## Listening Module 2 - Upper
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | C | 34 | A | 35 | D | 36 | B | 37 | D |
-| 38 | A | 39 | C | 40 | B | 41 | D | 42 | A |
-| 43 | C | 44 | D | 45 | B | 46 | A | 47 | B |
+| 33 | C | 34 | C | 35 | B | 36 | A | 37 | B |
+| 38 | B | 39 | D | 40 | D | 41 | A | 42 | C |
+| 43 | D | 44 | C | 45 | B | 46 | A | 47 | B |
 
-**33. C** "I gather the committee wasn't exactly thrilled with our budget proposal." 'Wasn't exactly thrilled' is understatement for 'disliked it'. C agrees and goes further; D misses the understatement.
+**33. C** "I gather the committee wasn't exactly thrilled with our budget proposal." 'Wasn't exactly thrilled' is understatement for 'disliked it'. The key agrees and goes further. The first two replies miss the understatement and treat the proposal as approved; the last reuses 'gather' with another meaning.
 
-**34. A** "You couldn't spare five minutes to look over my abstract, could you?" A tentative request for help. 'Go on, then' agrees to it; the others reuse 'spare', 'five minutes' and 'abstract' with other meanings.
+**34. C** "You couldn't spare five minutes to look over my abstract, could you?" A tentative request for help; 'Go on, then' agrees to it. 'No, thanks' turns down an offer that was not made, the second reply speaks as if the abstract had been read already, and the last reuses 'spare'.
 
-**35. D** "If I'd known the seminar would drag on like that, I'd have brought a snack." 'Drag on' means last too long. 'Tell me about it' is an idiom of strong agreement; A answers an offer that was not made.
+**35. B** "If I'd known the seminar would drag on like that, I'd have brought a snack." 'Drag on' means last too long, and the seminar is over. 'Tell me about it' is an idiom of strong agreement. 'Thanks, but...' answers an offer that was not made, and 'it should finish on time' treats the seminar as still to come.
 
-**36. B** (function) To 'rock the boat' is to disturb a calm situation. He fears the email to everyone and looking responsible, so he suggests correcting the file quietly.
+**36. A** (function) To 'rock the boat' is to disturb a calm situation. He fears the email to everyone, so he goes on, 'Couldn't we just quietly correct the file?' He himself suggested the sensor was not recalibrated, so he does not doubt the error.
 
-**37. D** (inference) 'And leave people working with the old version? That's worse.' Half the department has already downloaded the data.
+**37. B** (inference) The woman says, 'Somebody's thesis could be built on those numbers', and he answers, 'When you put it like that, it's hard to argue.' He already knew it was not their shift ('True. Still...').
 
-**38. A** (purpose) 'Starting Monday, the library is changing the way its overnight study rooms work', followed by the rules for card access and bookings.
+**38. B** (inference) 'If you haven't checked in within fifteen minutes of your start time, the booking is released to the next person in line.' Twenty minutes is too late.
 
-**39. C** (inference) The changes 'follow a number of complaints about rooms being held all night by groups who weren't actually using them'.
+**39. D** (function) 'These changes follow a number of complaints about rooms being held all night by groups who weren't actually using them.' The complaints explain the new limits; she neither apologizes nor asks for reports.
 
-**40. B** (main idea) The professor answers her opening question, 'Why is the sky blue?', with the scattering of sunlight by air molecules.
+**40. D** (main idea) The professor answers her opening question, 'Why is the sky blue?', with the scattering of sunlight by air molecules, and uses the same idea for sunsets.
 
-**41. D** (attitude) 'A surprising number will tell you, quite confidently, that the sky reflects the ocean. It doesn't.'
+**41. A** (purpose) 'Most adults can't answer it. A surprising number will tell you, quite confidently, that the sky reflects the ocean. It doesn't.'
 
-**42. A** (detail) 'Short waves are scattered far more strongly than long ones. So blue light ends up bouncing around the whole sky.'
+**42. C** (inference) In her explanation the blue comes from 'gas molecules' in the air: 'when sunlight hits them, it gets scattered'. With no air there are no molecules to send blue light across the sky.
 
-**43. C** (function) 'Some of you are already thinking, hang on, violet is even shorter than blue, so why isn't the sky violet?' She raises the objection herself and answers it.
+**43. D** (function) She voices the objection for the students ('so why isn't the sky violet?'), praises it ('Good') and then answers it. What she said about short waves stands.
 
-**44. D** (main idea) The professor explains how languages are lost (they are not passed on), what is lost with them, and one attempt to stop the decline.
+**44. C** (main idea) The professor explains how languages are lost (they are not passed on), what is lost with them, and one attempt to stop the decline.
 
-**45. B** (detail) 'They die because parents, usually for perfectly sensible reasons, stop passing them on.'
+**45. B** (inference) They stop 'usually for perfectly sensible reasons': speaking the language of school and work to their children 'looks like giving them a head start'.
 
-**46. A** (function) He voices a doubt a listener might have and at once replies, 'Well, consider what goes with them.'
+**46. A** (purpose) He is answering 'Wouldn't life be simpler with fewer languages?': 'consider what goes with them'. The names 'often exist nowhere else and were never written down'.
 
 **47. B** (attitude) 'It doesn't guarantee survival. But it does show that the decline is not a law of nature.'
 
@@ -259,7 +259,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 3. **Which topic did you choose for your talk?** (wh question)
 4. **The evening class is less crowded than the morning one.** (comparison)
 5. **You might want to buy your ticket before the weekend.** (modal)
-6. **Has everyone sent you their slides yet?** (perfect) Unused box: `did`.
+6. **Has everyone sent you their slides yet?** (perfect) Unused box: `have`.
 7. **All assignments must be submitted through the course website.** (passive)
 8. **I can't find the charger that you lent me.** (relative clause) Unused box: `who`.
 9. **Does anyone know how long the repairs will take?** (embedded question) Unused box: `will the repairs`.
@@ -271,7 +271,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 >
 > I am writing because I left something behind in Whitlock Hall yesterday. I attended the public lecture on city gardens, which ended at about 8:30 p.m. When I got home, I realized that my jacket was missing. I went back at once, but the building was already locked.  
 >
-> The jacket is dark green with a gray hood. I was sitting in the fourth row of the lecture hall, near the left aisle, and I believe I hung it over the back of my seat. My house keys are in the inside pocket, on a red key ring, so I am anxious to find it.  
+> The jacket is dark green with a gray hood. I was sitting in the fourth row of the lecture hall, near the left aisle, and I believe I hung it over the back of my seat. My locker key is in the inside pocket, on a red key ring, so I am anxious to get it back.  
 >
 > Could you please tell me whether the jacket has been handed in? If it has, when and where could I collect it? I can come to the building at any time today or tomorrow, and I will bring my student card.  
 >

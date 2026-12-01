@@ -5,7 +5,8 @@
 import { Fragment, useEffect, useRef, useState, type CSSProperties } from "react";
 import { audioPath, listeningParts, listeningPosition } from "./audio-files";
 import type { PublicStage } from "./types";
-import { listeningPartInfo } from "./listening-prompt";
+import { listeningPartInfo, runSegments } from "./listening-prompt";
+import { SharedPassage } from "./listening-shared";
 import { ExamFigureView } from "./figure";
 import styles from "@/modules/listening-lab/listening.module.css";
 
@@ -69,6 +70,7 @@ export function ListeningSection({ attemptId, slug, stage, elapsed, version=1, a
   const questions = stage.questions.slice((selected - 1) * PER_PART, selected * PER_PART);
   const first = (selected - 1) * PER_PART + 1;
   const info = listeningPartInfo(questions.map(q => q.prompt));
+  const texts = info.parsed.map(p => p.text), numbers = questions.map((_, i) => first + i), choice = questions.map(q => q.kind === "choice");
   // A plan-labelling task (Mocks 07 and 10) shows its plan once, above the part's questions.
   const plan = questions.find(q => q.figure)?.figure;
   const answered = (part: number) => stage.questions.slice((part - 1) * PER_PART, part * PER_PART).filter(q => answers[q.id]?.trim()).length;
@@ -96,12 +98,15 @@ export function ListeningSection({ attemptId, slug, stage, elapsed, version=1, a
           {plan ? <ExamFigureView figure={plan} /> : null}
           {info.runs.map(run => <Fragment key={run.from}>
           {run.instruction ? <p className={styles.taskNote} lang="en">{run.instruction}</p> : null}
-          <ol>{questions.slice(run.from, run.to).map((question, j) => {
-            const i = run.from + j, value = answers[question.id] ?? "", number = first + i, flagged = flags.includes(question.id);
+          {runSegments(texts, numbers, choice, run.from, run.to).map(segment => <Fragment key={segment.from}>
+          {segment.passage ? <SharedPassage passage={segment.passage} numbers={numbers.slice(segment.from, segment.to)} /> : null}
+          <ol>{questions.slice(segment.from, segment.to).map((question, j) => {
+            const i = segment.from + j, value = answers[question.id] ?? "", number = first + i, flagged = flags.includes(question.id);
             const prompt = info.parsed[i].text, blank = question.kind !== "choice" && prompt.includes("____");
             return <li key={question.id} data-flagged={flagged ? "" : undefined}>
               <span className={styles.num}>{number}</span>
-              {question.kind === "choice" ? <fieldset className={styles.choice} lang="en">
+              {segment.passage ? <div className={styles.gap} lang="en"><input type="text" value={value} disabled={disabled} autoComplete="off" spellCheck={false} maxLength={120} aria-label={`Question ${number}`} onChange={e => onChange(question.id, e.currentTarget.value)} /></div>
+              : question.kind === "choice" ? <fieldset className={styles.choice} lang="en">
                 <legend>{prompt}</legend>
                 {question.options!.map((option, o) => <label key={option} data-chosen={value === option ? "" : undefined}>
                   <input type="radio" name={question.id} value={option} checked={value === option} disabled={disabled} onChange={() => onChange(question.id, option)} />
@@ -115,6 +120,7 @@ export function ListeningSection({ attemptId, slug, stage, elapsed, version=1, a
               <button type="button" className={styles.flag} aria-pressed={flagged} aria-label={`Question ${number}: ${flagged ? "тэмдэг арилгах" : "дараа харах"}`} onClick={() => onFlag(question.id)} disabled={disabled}>⚑</button>
             </li>;
           })}</ol>
+          </Fragment>)}
           </Fragment>)}
           <div className={styles.actions}>
             {selected > 1 ? <button type="button" className="button secondary small" onClick={() => show(selected - 1)}>← Part {selected - 1}</button> : <span />}

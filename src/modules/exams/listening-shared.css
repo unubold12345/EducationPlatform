@@ -1,0 +1,4 @@
+/* A shared Listening summary paragraph (listening-shared.tsx): each gap is its question number on a short answer line. */
+.listening-shared{margin:6px 0 12px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;line-height:2;font-size:15px}
+.listening-shared-gap{display:inline-block;min-width:64px;margin:0 4px;border-bottom:1.5px solid var(--muted);text-align:center;line-height:1.5}
+.listening-shared-gap b{font-size:13px}

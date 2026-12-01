@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import type { ReactNode } from "react";
 import { Icon } from "./icons";
 import type { PublicExamAttempt } from "@/modules/exams/types";
-import { MockGrades } from "@/modules/exams/ai-grading/panel";
+import { MockGrades, type GradeBands } from "@/modules/exams/ai-grading/panel";
 import { ChineseText, HskImage, HskMaterial, HskQuestion, hskOptionLabels, hskPart, transcriptLines } from "@/modules/exams/hsk/view";
 import { hskLevel } from "@/modules/exams/hsk/catalog";
 import { KoreanText, topikChars } from "@/modules/exams/topik/text";
@@ -53,8 +53,10 @@ function Recordings({ attempt, stages, label }: { attempt: PublicExamAttempt; st
 }
 
 /** The panel under the score: whatever this programme's result shows beyond the shared review. */
-export function ReviewExtras({ attempt, examiner, self, readings, onReadings }: {
+export function ReviewExtras({ attempt, examiner, self, readings, onReadings, onBands }: {
   attempt: PublicExamAttempt; examiner: boolean; self: SelfScores; readings: boolean; onReadings: (value: boolean) => void;
+  /** IELTS and TOEFL: the AI bands, once graded, for the section cards above. */
+  onBands?: (bands: GradeBands) => void;
 }) {
   const report = attempt.report!;
   if (attempt.program === "hsk") {
@@ -98,14 +100,14 @@ export function ReviewExtras({ attempt, examiner, self, readings, onReadings }: 
           <div className="wsp-section-score"><span>Listening</span><strong>{listening?.correct ?? 0} <small>/ {listening?.total ?? 47}</small></strong><small>Module 2: {listeningUpper ? "Upper" : "Lower"}</small></div>
           <div className="wsp-section-score"><span>Build a Sentence</span><strong>{build.filter(review => review.correct).length} <small>/ {build.length}</small></strong><small>Writing · зөв өгүүлбэр</small></div>
         </div>
-        <MockGrades attempt={attempt} />
+        <MockGrades attempt={attempt} onBands={onBands} />
         <p className="wsp-extras-note toefl-note">Зөв хариултын тоо (raw). ETS-ийн 1–6 band болон 0–120 оноонд хөрвүүлэхгүй: ETS албан хөрвүүлэлтийн хүснэгт нийтэлдэггүй. {(!readingUpper || !listeningUpper) ? "Lower модуль нь ойролцоогоор B1 ба түүнээс доош түвшний дадлага. " : ""}Энэ бол ETS-ийн материал биш; TOEFL, TOEFL iBT нь ETS-ийн бүртгэлтэй тэмдэг.</p>
       </Panel>
       <Recordings attempt={attempt} stages={speakingStages} label={stageId => stageId.includes("repeat") ? "Listen and Repeat " + stageId.split("-").pop() : "Interview " + stageId.split("-").pop()} />
     </>;
   }
   if (attempt.program === "ielts") return <>
-    <section className="wsp-section wsp-extras" aria-label="IELTS AI үнэлгээ"><div className="wsp-extras-card"><MockGrades attempt={attempt} /></div></section>
+    <section className="wsp-section wsp-extras" aria-label="IELTS AI үнэлгээ"><div className="wsp-extras-card"><MockGrades attempt={attempt} onBands={onBands} /></div></section>
     <Recordings attempt={attempt} label={stageId => stageId.replace("ielts-", "")} />
     {examiner ? <section className="wsp-section wsp-extras" aria-label="Speaking Lab тайлан"><MockSpeakingReport attemptId={attempt.id} reviews={report.reviews} /></section> : null}
   </>;

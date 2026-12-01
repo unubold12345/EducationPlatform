@@ -146,9 +146,9 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement in a classroom.*
+*Listen to an announcement by an orientation leader at a university.*
 
-[M-UK] OK, class, here are a few details about Thursday's trip to the science museum. The bus leaves from the front of the school at eight thirty, so please be here by eight fifteen. We'll have lunch at the museum. You can buy food in the café or bring your own. Don't forget your notebook, because you'll need to answer some questions about the exhibits. We should be back by three o'clock.
+[M-UK] Good morning, everyone, and welcome to orientation week. I'm Tomas, one of your orientation leaders. On Wednesday, we're taking new students on a day trip to the old harbor town of Westbay. The bus leaves from the main gate at nine, so please be there by ten to nine. The trip is free, but there are only forty seats. To get one, write your name on the list at the welcome desk before five today. We'll be walking a lot, so wear comfortable shoes. Lunch isn't included, but there are cheap cafés by the harbor. We'll be back on campus around four.
 
 ## Listening Module 2 - Upper
 

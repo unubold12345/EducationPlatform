@@ -1,7 +1,7 @@
 {
   "form": 5,
   "id": "toefl-ibt-05",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 143.09,
+      "speechSeconds": 143.89,
       "pauseSeconds": 340,
-      "totalSeconds": 483.09,
+      "totalSeconds": 483.89,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.15
+      "ratioToBlueprint": 1.152
     },
     "upper": {
       "recordings": 7,
@@ -1259,23 +1259,23 @@
           "voice": "bm_george"
         }
       },
-      "seconds": 3.588,
-      "pcmSeconds": 3.588,
+      "seconds": 3.439,
+      "pcmSeconds": 3.439,
       "pauseAfterSeconds": 20,
-      "bytes": 29467,
-      "sha256": "9ba8a24b1ac0a36b318c4feb9bd21ae119f5ab5f0b6da89b18c22cd0d8281378",
-      "sourceSha256": "d614144b71d2f4210a0e08faa1a6f0104bb661fe06325592716870484a11084a",
-      "fingerprint": "3dc994e8dd3d8ca13a8dfdb0a4f40ce07e37fe467c5b1d8f2e80d6323db78a51",
-      "revision": 1,
-      "gain": 0.9848,
+      "bytes": 28315,
+      "sha256": "1f335d6d2499f73991de0d5102c71e7395f7ab6987c81545f972757a56599aaf",
+      "sourceSha256": "e024c508575800a3f4437cf5d9f4cd1615267312d1f82242d940c230ebe2faf3",
+      "fingerprint": "d6e03dbcf8ccf72f4ae1d2c62dc378dceb4d139a7adcad707aa1ebec3b3ef594",
+      "revision": 2,
+      "gain": 1.0273,
       "segments": [
         {
           "speaker": null,
           "code": "M-UK",
           "voice": "bm_george",
           "start": 0.3,
-          "seconds": 2.688,
-          "text": "What did you do after school yesterday?"
+          "seconds": 2.539,
+          "text": "Have you paid the electricity bill yet?"
         }
       ]
     },
@@ -1532,23 +1532,23 @@
           "voice": "bm_fable"
         }
       },
-      "seconds": 32.522,
-      "pcmSeconds": 32.521,
+      "seconds": 33.473,
+      "pcmSeconds": 33.473,
       "pauseAfterSeconds": 50,
-      "bytes": 261026,
-      "sha256": "d24784915ba954c4fbc2565d60f5a5738100fa0bfe99420e1908cfe8ddf0cdd5",
-      "sourceSha256": "7633f38682f8b05503e7a80e65c8c35be96c6ed796b809257f7fee790fc9eb34",
-      "fingerprint": "0e026b5bccb21cb6829d5218013c65340d044be7f7597c69a63c36efea5493e7",
-      "revision": 1,
-      "gain": 0.8547,
+      "bytes": 268514,
+      "sha256": "87584ea5bdbcb993e01d8d1fb77a8453896a4bfd202639de8ff89bf9c5dfcd5b",
+      "sourceSha256": "609c830ceb31881d9d5b74b9297b2ebdf77a325b8e2546f01387d96962defa32",
+      "fingerprint": "132704cba1a4bd5839735e5ea5ee3d45a8ab4835ed6cdf69aa86a4e09c18a755",
+      "revision": 2,
+      "gain": 0.9108,
       "segments": [
         {
           "speaker": null,
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 31.621,
-          "text": "Hello, everyone. Our spring concert is next Friday at six thirty in the school hall. The school band and the choir will both perform. Tickets go on sale tomorrow. You can buy them at lunchtime in the music room. They cost four dollars for adults and two dollars for students. Each family can buy up to five tickets, because the hall is small. Please don't wait until Friday. Last year, the tickets were gone in three days!"
+          "seconds": 32.573,
+          "text": "Good evening, everyone. Here is some news from the front desk. The City Community Orchestra will give its spring concert next Friday at seven thirty, here in the main hall. Tickets go on sale tomorrow at the front desk. They cost twelve dollars, or eight dollars if you are a member of the center. Each person can buy up to four tickets, because the hall has only two hundred seats. Please don't wait until Friday. Last year, every ticket was sold in three days."
         }
       ]
     },

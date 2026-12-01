@@ -1,7 +1,7 @@
 {
   "form": 8,
   "id": "toefl-ibt-08",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 136.27,
+      "speechSeconds": 138.76,
       "pauseSeconds": 340,
-      "totalSeconds": 476.27,
+      "totalSeconds": 478.76,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.134
+      "ratioToBlueprint": 1.14
     },
     "upper": {
       "recordings": 7,
@@ -1406,87 +1406,87 @@
           "voice": "af_heart"
         }
       },
-      "seconds": 36.09,
-      "pcmSeconds": 36.09,
+      "seconds": 37.665,
+      "pcmSeconds": 37.665,
       "pauseAfterSeconds": 50,
-      "bytes": 289442,
-      "sha256": "07d10c79ea65c19b5f4ee3516777a55c7ba0a4bfb668becca0424f377daacb91",
-      "sourceSha256": "6558c00d635dac1c3d056e1a43432d61f0aff5ffdddc11d9f64eecd739d2d26c",
-      "fingerprint": "09ef5c7a839dab1d7c559ae5f95a8d77b053ab71c93a40e0a21d1bc99e41bd85",
-      "revision": 1,
-      "gain": 1.1884,
+      "bytes": 302114,
+      "sha256": "862e4bcfa581c7641f5f0d81312024239982c055bc2dc406b81742ebd583b02a",
+      "sourceSha256": "6b9886f6322326bada6aa9bb10e00a7208722f0010cfc486bbd737f58225320e",
+      "fingerprint": "e05f2aa3dbfad4ff7b26ba777d8a753e0129e98a81a2754f1fff2c6dfdd7907e",
+      "revision": 2,
+      "gain": 1.0283,
       "segments": [
         {
           "speaker": "Man",
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 7.207,
-          "text": "Hi, Camila. I wasn't in history class on Monday. Can I borrow your notes?"
+          "seconds": 5.171,
+          "text": "Hi, Noor. I wasn't at the training session on Monday. Did I miss a lot?"
         },
         {
           "speaker": "Woman",
           "code": "F-US",
           "voice": "af_heart",
-          "start": 8.007,
-          "seconds": 1.131,
-          "text": "Sure. Were you sick?"
+          "start": 5.971,
+          "seconds": 1.323,
+          "text": "A little. Where were you?"
         },
         {
           "speaker": "Man",
           "code": "M-AU",
           "voice": "bm_fable",
-          "start": 9.637,
+          "start": 7.794,
+          "seconds": 5.385,
+          "text": "I had to visit a customer in another city. What was the training about?"
+        },
+        {
+          "speaker": "Woman",
+          "code": "F-US",
+          "voice": "af_heart",
+          "start": 13.679,
           "seconds": 4.382,
-          "text": "No, I had to go to the dentist. Did I miss a lot?"
-        },
-        {
-          "speaker": "Woman",
-          "code": "F-US",
-          "voice": "af_heart",
-          "start": 14.519,
-          "seconds": 3.563,
-          "text": "A little. We started a new chapter, and the teacher gave us homework."
+          "text": "The new system for booking meeting rooms. We all start using it next week."
         },
         {
           "speaker": "Man",
           "code": "M-AU",
           "voice": "bm_fable",
-          "start": 18.582,
-          "seconds": 1.707,
-          "text": "Oh no. What is it?"
+          "start": 18.561,
+          "seconds": 2.112,
+          "text": "Oh no. Is it difficult?"
         },
         {
           "speaker": "Woman",
           "code": "F-US",
           "voice": "af_heart",
-          "start": 20.789,
-          "seconds": 4.297,
-          "text": "We have to answer five questions on page forty. It's due on Friday."
+          "start": 21.173,
+          "seconds": 4.071,
+          "text": "Not really. There's a short guide. I can send it to you."
         },
         {
           "speaker": "Man",
           "code": "M-AU",
           "voice": "bm_fable",
-          "start": 25.585,
-          "seconds": 3.221,
-          "text": "OK. Can I take a photo of your notes now?"
+          "start": 25.743,
+          "seconds": 2.859,
+          "text": "Thanks. Could you also show me how it works?"
         },
         {
           "speaker": "Woman",
           "code": "F-US",
           "voice": "af_heart",
-          "start": 29.307,
-          "seconds": 3.721,
-          "text": "Sorry, my notebook is at home. I'll bring it tomorrow morning."
+          "start": 29.102,
+          "seconds": 4.988,
+          "text": "Sure, but not today. I'm busy until five. How about tomorrow at ten?"
         },
         {
           "speaker": "Man",
           "code": "M-AU",
           "voice": "bm_fable",
-          "start": 33.527,
-          "seconds": 1.963,
-          "text": "Great. Thanks a lot."
+          "start": 34.59,
+          "seconds": 2.475,
+          "text": "Perfect. I'll come to your desk."
         }
       ]
     },
@@ -1542,23 +1542,23 @@
           "voice": "am_michael"
         }
       },
-      "seconds": 28.523,
-      "pcmSeconds": 28.523,
+      "seconds": 28.728,
+      "pcmSeconds": 28.728,
       "pauseAfterSeconds": 50,
-      "bytes": 228962,
-      "sha256": "0701ba6b42fcc01f94b46231fb99c5ad89a80ee7e983f1916cc73c004a777755",
-      "sourceSha256": "7e1f7bbedfd6cde74510e4f02943f3ff9cff8db51d83feabb0746b6affda052f",
-      "fingerprint": "7aeb33413675bdb688ffdb997095ecf156d1f98d3b5fd2c15f4c1e3e9ac1184f",
-      "revision": 1,
-      "gain": 1.2349,
+      "bytes": 230498,
+      "sha256": "29b67c81785696f594c4267a50ec93454f295f596467a99ea17c655cff62bc88",
+      "sourceSha256": "931c6df957ae4535524fe5eadd0b64b390c888f4f7feb4fd6742706d6df1e2c1",
+      "fingerprint": "98baad6b1cadcbfb0df9bf977c7c37a952be0ffc97d220e46073f90429a18722",
+      "revision": 2,
+      "gain": 1.2321,
       "segments": [
         {
           "speaker": null,
           "code": "M-US",
           "voice": "am_michael",
           "start": 0.3,
-          "seconds": 27.623,
-          "text": "Good afternoon, students. This is a message for everyone who takes bus number seven. Bus seven has a flat tire and will be about thirty minutes late today. Please do not wait outside in the rain. Go to the library and wait there. A teacher will come and tell you when the bus arrives. If you need to call your parents, you may use the phone in the school office. All other buses are leaving at the normal time."
+          "seconds": 27.828,
+          "text": "Good afternoon, everyone. This is a message for staff who take the five-thirty shuttle bus to the train station. The bus is stuck in traffic and will be about twenty minutes late today. Please do not wait outside in the cold. You can wait in the lobby, and the guard will tell you when the bus arrives. If you need to catch an early train, there is a city bus stop across the street. The six-thirty shuttle will leave at the normal time."
         }
       ]
     },
@@ -1578,23 +1578,23 @@
           "voice": "bf_isabella"
         }
       },
-      "seconds": 26.659,
-      "pcmSeconds": 26.659,
+      "seconds": 27.363,
+      "pcmSeconds": 27.363,
       "pauseAfterSeconds": 50,
-      "bytes": 213986,
-      "sha256": "a465483a988f7c35f17e0e7ff97beba0a85a61304ca254668e1d21e5565c8037",
-      "sourceSha256": "6320789f10be4f09c2f9ff7667bef0f9b0a61eea35b80f09fa4038e00d32902a",
-      "fingerprint": "114f78e761bacaae2e9144c524c29abfa316aaf78856439b6c8cac4e9b1a5614",
-      "revision": 1,
-      "gain": 0.671,
+      "bytes": 219746,
+      "sha256": "fe71e3b0e6994c5d7e81b98f6ea117ec6d52ba377c405edc6e313fb11e053357",
+      "sourceSha256": "51b6347fe1372f0aaa49c6c23a462e448dde3b63a1c2e60d05fea09002a3ac13",
+      "fingerprint": "ca83f08487e72c5b361b06db2364f5c151436497704746ffc867ac944ff4b202",
+      "revision": 2,
+      "gain": 0.7082,
       "segments": [
         {
           "speaker": null,
           "code": "F-AU",
           "voice": "bf_isabella",
           "start": 0.3,
-          "seconds": 25.759,
-          "text": "Attention, please, everyone. There is a small change to today's lunch menu. We are sorry, but the chicken curry is not available, because our delivery did not arrive this morning. Instead, we are serving vegetable pasta with a green salad. The price is the same, four dollars. The soup of the day is still tomato, and there are fresh apples and bananas for dessert. Chicken curry will be back on the menu tomorrow. Thank you."
+          "seconds": 26.463,
+          "text": "Attention, please, everyone. There is a change to today's lunch menu in the staff canteen. We are sorry, but there is no grilled fish today, because our oven is being repaired. Instead, we are serving rice with vegetables and a fried egg. The price is the same, five dollars. Soup and sandwiches are available as usual, and the coffee bar is open until four o'clock. Grilled fish will be back on the menu on Thursday. Thank you."
         }
       ]
     },

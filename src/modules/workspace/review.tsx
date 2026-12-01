@@ -17,6 +17,7 @@ import { AttachButton, ImageStrip, SentImages, imageFiles, useImageAttachments }
 import { IMAGE_ONLY_REQUEST } from "@/modules/ai-images/contracts";
 import { SkippedNotice } from "@/modules/exams/admin-skip";
 import { ReviewExtras, programQuestion, selfPoints, type SelfScores } from "./review-extras";
+import type { GradeBands } from "@/modules/exams/ai-grading/panel";
 
 type Review = NonNullable<PublicExamAttempt["report"]>["reviews"][number];
 type Status = "correct" | "wrong" | "blank" | "pending";
@@ -69,6 +70,8 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
   // TOPIK Writing self-scores (this page only, never saved) and HSK pinyin, shared by the panel and the questions.
   const [self, setSelf] = useState<SelfScores>({});
   const [readings, setReadings] = useState(true);
+  // IELTS/TOEFL AI bands by section title, from the grades panel, so a graded Writing or Speaking card shows its band.
+  const [bands, setBands] = useState<GradeBands>({});
   const pendingLabel = attempt.program === "topik" ? "Бичих" : statusLabels.pending;
   const visible = reviews.filter(review => filter === "all" || statusOf(review) === filter);
   // The filtered questions under their sections, in paper order; a question no section claims goes under «Бусад».
@@ -117,10 +120,11 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
     <section className="wsp-sections" aria-label="Хэсэг бүрийн үр дүн">{report.sections.map(section => <div key={section.title} className="wsp-section-score">
       <span lang={attempt.program === "jlpt" ? "ja" : undefined}>{section.title}</span>
       {section.total ? <><strong>{round(section.earned)} <small>/ {section.points}</small></strong><i className="wsp-bar" aria-hidden="true"><b style={{ width: (section.points ? Math.round((section.earned / section.points) * 100) : 0) + "%" }} /></i><small>{section.correct} / {section.total} зөв</small></>
+        : bands[section.title] ? <><strong>{bands[section.title]}</strong><small>{section.pending} хариу · AI үнэлгээ</small></>
         : <><strong className="wsp-muted">{pendingLabel}</strong><small>{section.pending} хариу · {attempt.program === "topik" ? "жишиг хариутай харьцуулна" : "AI-аас санал авч болно"}</small></>}
     </div>)}</section>
 
-    <ReviewExtras attempt={attempt} examiner={examiner} self={self} readings={readings} onReadings={setReadings} />
+    <ReviewExtras attempt={attempt} examiner={examiner} self={self} readings={readings} onReadings={setReadings} onBands={setBands} />
 
     {weakest.length ? <section className="wsp-section" aria-labelledby="weak-heading">
       <div className="wsp-section-head"><h2 id="weak-heading">Анхаарах чадварууд</h2><span className="wsp-muted">Хамгийн сул нь эхэндээ</span></div>

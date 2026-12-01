@@ -1,7 +1,7 @@
 {
   "form": 2,
   "id": "toefl-ibt-02",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 130.74,
+      "speechSeconds": 134.15,
       "pauseSeconds": 340,
-      "totalSeconds": 470.74,
+      "totalSeconds": 474.15,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.121
+      "ratioToBlueprint": 1.129
     },
     "upper": {
       "recordings": 7,
@@ -1590,23 +1590,23 @@
           "voice": "am_michael"
         }
       },
-      "seconds": 25.622,
-      "pcmSeconds": 25.622,
+      "seconds": 29.027,
+      "pcmSeconds": 29.027,
       "pauseAfterSeconds": 50,
-      "bytes": 205730,
-      "sha256": "c3bd007f76c3688dcc28456ca08d1e5314a02f6130201eeec9eef4a3ac76660b",
-      "sourceSha256": "9f9ef0121db9cb3ea5dbce4c7edf31ae01200438ac8abdde8415c99543365589",
-      "fingerprint": "d3c131cc5eab9717601b0fd4dee27356b4f14b91067efd0226d8524d4498836d",
-      "revision": 1,
-      "gain": 1.2352,
+      "bytes": 232994,
+      "sha256": "2a74e88a013cd0e173f43f23ca6bc667decb887841f1730207a0200da42654e6",
+      "sourceSha256": "9c5e19efd6344ecf3b37d8421851ff0c0f59720003a601bf6056658c8662c8a7",
+      "fingerprint": "18c8b5b2cdb58cb65ecea66613e2b0e580b6eeb4f8e3708bd87a57f91578bf69",
+      "revision": 2,
+      "gain": 1.1995,
       "segments": [
         {
           "speaker": null,
           "code": "M-US",
           "voice": "am_michael",
           "start": 0.3,
-          "seconds": 24.722,
-          "text": "Before you go, please listen. This Friday is the last day of the term, so you need to return your science textbooks. Bring them to me here in Room 8 before lunch. Please look inside your book first and take out any papers. Also, check that your name is still on the cover. If you have lost your book, tell me today. A new one costs twenty dollars. Thank you, everyone."
+          "seconds": 28.127,
+          "text": "Attention, students. This is a reminder from the textbook rental desk. All rented books must come back by this Friday at five o'clock. Please bring them to the return desk at the back of the store, not to the front registers. Have your student card ready, because we scan it first. If you return a book late, there is a fee of ten dollars a day. If you would like to keep a book, you can buy it at the desk for half price. Thank you."
         }
       ]
     },

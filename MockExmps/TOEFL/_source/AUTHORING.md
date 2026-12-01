@@ -18,8 +18,13 @@ only split that reproduces both of ETS's totals: Lower path 19/10/10/8 and Upper
 Writing (linear): 10 Build a Sentence, 1 Write an Email, 1 Write for an Academic Discussion.
 Speaking (linear): 7 Listen and Repeat sentences, 4 Take an Interview questions.
 
-Level: Module 1 mixes A2 to C1. Lower modules are A1 to B1 (short sentences, concrete everyday content, direct
+Level: Module 1 mixes A2 to C1. Lower modules are A2 to B1 (short sentences, concrete everyday content, direct
 questions). Upper modules are B2 to C2 (denser texts, idiom, implied meaning, attitude and function questions).
+
+The test taker is an adult or an older teenager applying to a university. Every text and recording, in the Lower
+modules too, is set in adult life: a campus, a workplace, a shop, a clinic, public transport, a community class.
+Never a children's school (a teacher addressing pupils, permission slips, a school bus, "class 3B", parents signing)
+and never small talk only a child would have ("How old is your little brother?").
 
 ## 2. Task rules
 
@@ -116,19 +121,29 @@ amount a strong speaker says in 45 seconds.
    part of the text. No option is true but "less good". Negative questions have three options clearly in the text.
 4. **No outside knowledge.** Every question can be answered from the text or recording alone, and cannot be
    answered without it.
-5. **Keys are spread.** Plan the letters before writing options. Per module of 12 or more questions each letter
-   takes 15 to 36 %; over a whole section about a quarter each; never four identical keys in a row.
-   **Length gives nothing away** (2026-12-01): in each sitting (Module 1 + Lower, Module 1 + Upper) of Reading and of
-   Listening, "always pick the longest option", the 2nd longest, the 3rd or the shortest may each score at most
-   36 % (ties split); `build.py` refuses more. Plan a target length rank per item as you plan the letters. Avoid the
-   two shapes found in the first nine forms: the key as the longest, most qualified option (up to 71 % in form 01
-   Listening), and the key trimmed to second-longest beside one long near miss and two short absurd options (up to
-   72 % in form 04 Reading). Very short options (prices, numbers, one word) are best left the same length.
-6. **Listening is written for the ear.** Short clauses, contractions, natural fillers ("Well,", "Hmm."), no lists
+5. **Keys follow the plan.** `key_plan.py` gives the answer letter of every four-option question of every form
+   (drawn by `make_key_plan.py` so that no two forms share a pattern); the builder refuses any other letter. Put
+   the key where the plan says before you write the distractors.
+6. **Length is no clue.** In each module the key is the single longest option in 10 to 38 % of the questions and
+   the single shortest in 10 to 38 % (the builder counts characters). Since 2026-12-01 also, in each sitting (Module 1
+   + Lower, Module 1 + Upper) of Reading and of Listening, "always pick the longest option", the 2nd longest, the 3rd
+   or the shortest may each score at most 36 % (ties split); `build.py` refuses more. Do not get there by padding:
+   write four options of similar length and let the key be longest, shortest or in the middle about equally often.
+   Very short options (prices, numbers, one word) are best left the same length.
+7. **Distractors earn their place.** A wrong option is built from the text or recording: something that was said
+   but answers a different question, the first half of a statement without its "but", a detail of the wrong
+   person, time or place, a reasonable guess that a careful reader can rule out with one specific line. An option
+   about something never mentioned is allowed once per question at most. In Choose a Response at least two wrong
+   replies stay on the prompt's topic and fail for meaning (wrong function, wrong person, answers a question that
+   was not asked); at most one may rest on a sound-alike word. Module 1 keeps roughly a third of its questions
+   direct; the rest need two details combined, a paraphrase, or an inference. Upper modules have no question that
+   can be answered by matching a word in the option to the same word in the text. Vocabulary questions in Upper
+   modules test a B2 to C1 word, and each wrong option fits the sentence grammatically.
+8. **Listening is written for the ear.** Short clauses, contractions, natural fillers ("Well,", "Hmm."), no lists
    of more than three items, no abbreviations or symbols.
-7. **Fair and international.** No topic that needs local cultural knowledge, nothing about religion, party
+9. **Fair and international.** No topic that needs local cultural knowledge, nothing about religion, party
    politics, violence, disasters with victims, alcohol or medical advice. Mix names from many backgrounds.
-8. **Spelling** is American in printed text (color, center, canceled).
+10. **Spelling** is American in printed text (color, center, canceled).
 
 ## 4. Self-check before you report
 
@@ -156,6 +171,9 @@ amount a strong speaker says in 45 seconds.
 ## 6. Content plan for forms 02 to 09
 
 Each form uses only its own row. "R:" marks Module 1, "L:" Lower, "U:" Upper. Details inside a situation are yours.
+The rows record the first plan (2026-11-18). In the revision of 2026-11-27 every Lower listening item set in a
+children's school was replaced by an adult setting (rule under "Level" in section 1); the form files are
+authoritative for what each form holds now.
 
 ### Form 02
 - Complete the Words: R: photosynthesis (Biology); supply and demand (Economics). L: volcanoes (Geology). U: confirmation bias (Psychology).

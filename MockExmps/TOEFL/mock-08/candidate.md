@@ -43,21 +43,21 @@ Read a sign.
 > - Cooking is allowed only at the grills in the picnic area near the north gate.  
 > - Please carry your trash out with you. There are no trash cans beyond this point.  
 >
-> Questions or emergencies: call the ranger station at 555-0142.
+> Questions or emergencies: call the ranger station at 555-0126.
 
-**21.** According to the sign, which of the following is NOT allowed in the park?
+**21.** Which of these visitors is following the park's rules?
 
-   - **A** Walking a dog on a leash
-   - **B** Cooking at a picnic-area grill
-   - **C** Riding a bicycle on a forest trail
-   - **D** Staying in the park until sunset
+   - **A** A cyclist taking a shortcut along a forest trail
+   - **B** A family cooking over a small fire beside the pond
+   - **C** A runner whose dog runs free on the paved loop
+   - **D** A group grilling their lunch in the picnic area
 
-**22.** What can be inferred about visitors who walk past the sign into the park?
+**22.** What can be inferred about the park?
 
-   - **A** They will have to keep their trash until they leave.
-   - **B** They will pay a fee at the ranger station.
-   - **C** They will find trash cans beside the paved loop.
-   - **D** They will not be allowed to bring food with them.
+   - **A** Its forest trails are closed to people with dogs.
+   - **B** Its rangers empty the trash cans in the picnic area.
+   - **C** Cyclists may use it only at certain hours of the day.
+   - **D** Nobody is supposed to be inside it after dark.
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -79,24 +79,24 @@ Read an email.
 
 **23.** Why did Dr. Halvorsen write this email?
 
-   - **A** To announce that a trip has been moved to Saturday
-   - **B** To tell students what they need to know before a trip
-   - **C** To explain how a five-page report will be graded
-   - **D** To ask students to pay for their seats on the bus
+   - **A** To give students the practical details of an upcoming class trip
+   - **B** To announce that a field trip has been moved to Saturday
+   - **C** To explain how the report on the formations will be graded
+   - **D** To remind students to return equipment they borrowed
 
-**24.** What will students receive from the department?
+**24.** Which of the following will a student NOT have to bring from home on Saturday?
 
-   - **A** A field notebook and a pencil
-   - **B** A packed lunch and some water
-   - **C** A pair of sturdy shoes
-   - **D** A hand lens and a hard hat
+   - **A** Drinking water
+   - **B** A field notebook
+   - **C** A hand lens
+   - **D** A pencil
 
 **25.** What will most likely happen to a student who reaches the parking lot at 7:40 a.m. on Saturday?
 
-   - **A** The student will have to write a report.
-   - **B** The student will sit at the back of the bus.
-   - **C** The student will be lent the last hard hat.
-   - **D** The student will have to come back Thursday.
+   - **A** The student will be lent a hard hat and join the group late.
+   - **B** The student will ride on the bus that returns at 4:00 p.m.
+   - **C** The student will have to write about the formations.
+   - **D** The student will have until Thursday noon to tell Dr. Halvorsen.
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -108,19 +108,19 @@ Read a chain of text messages.
 > Tariq (3:10 p.m.): Great. I'll wait in the car outside door 4. Parking in the garage costs a fortune.  
 > Ingrid (3:11 p.m.): Perfect. I'll text you as soon as we land.
 
-**26.** Why does Ingrid send the first message?
+**26.** How much later than planned will Ingrid's flight land?
 
-   - **A** To say that she will arrive later than planned
-   - **B** To ask Tariq to carry her bag at the airport
-   - **C** To tell Tariq that her flight has been canceled
-   - **D** To find out where Tariq is going to park his car
+   - **A** 25 minutes
+   - **B** 40 minutes
+   - **C** 1 hour 15 minutes
+   - **D** 1 hour 25 minutes
 
 **27.** What can be inferred about Tariq?
 
-   - **A** He will leave work earlier than he had planned.
-   - **B** He will help Ingrid collect a suitcase.
-   - **C** He will meet Ingrid inside the terminal.
-   - **D** He does not want to pay for airport parking.
+   - **A** He had planned to stay at the office late today.
+   - **B** He would rather not pay to park at the airport.
+   - **C** He expects Ingrid to wait a while for her luggage.
+   - **D** He will text Ingrid when he gets to door 4.
 
 ### Read in Daily Life (Questions 28-30)
 
@@ -141,26 +141,26 @@ Read a product page on a shopping website.
 >
 > Customer rating: 4.6 out of 5 (1,208 reviews)
 
-**28.** Which of the following is NOT stated about the headphones?
+**28.** What can be inferred about a customer who wants to charge the headphones from a wall socket?
 
-   - **A** They can be folded.
-   - **B** They are sold in more than one color.
-   - **C** They can be used while they are charging.
-   - **D** Their noise canceling feature can be turned off.
+   - **A** The cable in the box is too short for that.
+   - **B** The customer may have to buy one more item.
+   - **C** Charging in this way takes up to 30 hours.
+   - **D** The headphones cannot be charged in that way.
 
-**29.** A customer returns working headphones in the original box, with all accessories, two weeks after delivery. What will happen?
+**29.** A customer who paid the sale price returns working headphones in the original box, with all accessories, two weeks after delivery. How much will be refunded?
 
-   - **A** The full price will be returned to the customer.
-   - **B** The customer will be refunded $6 less than what was paid.
-   - **C** The return will be refused since nothing is broken.
-   - **D** The customer will have to pay for a new box.
+   - **A** $119.00
+   - **B** $89.00
+   - **C** $95.00
+   - **D** $83.00
 
 **30.** What is true about the price of $89.00?
 
-   - **A** It includes a wall charger.
-   - **B** It applies only to the black headphones.
-   - **C** It is the regular price of the headphones.
-   - **D** It is available only until Sunday.
+   - **A** It will stop being offered after Sunday.
+   - **B** It is too low to qualify for free shipping.
+   - **C** It covers the headphones and a wall charger.
+   - **D** It applies to only one of the three colors.
 
 ### Read an Academic Passage (Questions 31-35)
 
@@ -176,38 +176,38 @@ Read an academic passage.
 
 **31.** What is the passage mainly about?
 
-   - **A** Why people increasingly prefer to spend their free time at home
-   - **B** Informal gathering places and their role in community life
-   - **C** How small cafés compete with large chain stores
-   - **D** The effect of online forums on local businesses
+   - **A** Why suburbs built around the car have so few public parks
+   - **B** How online forums came to replace neighborhood cafés
+   - **C** Why people prefer informal settings to home and work
+   - **D** What third places give communities and why they may be fading
 
 **32.** Why does the author mention a student and a company director?
 
-   - **A** To show that third places are popular with people of all ages
-   - **B** To suggest that third places are useful for finding a job
-   - **C** To illustrate that rank matters little in a third place
-   - **D** To explain why prices in third places must be kept low
+   - **A** To show that third places attract people of every age
+   - **B** To suggest that regulars often find useful contacts there
+   - **C** To illustrate that status is set aside in such places
+   - **D** To explain why such places have to keep prices low
 
 **33.** The word "linger" in the passage is closest in meaning to
 
-   - **A** stay
-   - **B** pay
-   - **C** choose
-   - **D** return
+   - **A** remain
+   - **B** browse
+   - **C** gather
+   - **D** relax
 
 **34.** What does the author imply about online forums?
 
-   - **A** They are the main reason that chain stores have spread so widely.
-   - **B** They are more welcoming to newcomers than cafés are.
-   - **C** They are used mostly by people who live in suburbs.
-   - **D** They provide only some of the benefits of third places.
+   - **A** They have drawn many regulars away from cafés and libraries.
+   - **B** They supply some of what third places give, but not all.
+   - **C** They let strangers meet by chance more often than cafés do.
+   - **D** They work best for people living in car-based suburbs.
 
-**35.** Which of the following is NOT mentioned as a feature of third places?
+**35.** How does the third paragraph relate to the second?
 
-   - **A** Low prices
-   - **B** Long opening hours
-   - **C** Comfortable furniture
-   - **D** A group of regular visitors
+   - **A** It explains why the settings praised in paragraph 2 may be vanishing.
+   - **B** It gives further examples of the benefits listed in paragraph 2.
+   - **C** It argues that the features listed in paragraph 2 are out of date.
+   - **D** It shows how forums build the trust described in paragraph 2.
 
 ## Reading Module 2 - Lower
 
@@ -234,17 +234,17 @@ Read a memo.
 
 **46.** Why did the office manager write the memo?
 
-   - **A** To ask staff to remove their food before a cleaning
-   - **B** To tell staff that a new refrigerator is coming on Friday
-   - **C** To invite staff to have lunch together in the break room
-   - **D** To report that someone's lunch box has disappeared
+   - **A** To ask staff to take their food home before a cleaning
+   - **B** To tell staff to stop bringing lunch boxes and bottles
+   - **C** To explain who will clean the refrigerator next week
+   - **D** To invite staff to help clean the break room
 
-**47.** What should staff do starting next week?
+**47.** What will happen to a lunch box that is still in the refrigerator at 4:00 on Friday?
 
-   - **A** Clean the refrigerator every Friday afternoon
-   - **B** Put their name and the date on their food
-   - **C** Take their lunch boxes home every day
-   - **D** Stop keeping drink bottles in the break room
+   - **A** It will be thrown away.
+   - **B** It will be taken to the office manager.
+   - **C** It will be marked with a name and the date.
+   - **D** It will be left on a table in the break room.
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -257,7 +257,7 @@ Read a letter.
 >
 > Dear Ms. Banerjee,  
 >
-> Welcome to Larkfield Apartments! We are happy that you are moving into Apartment 3B on Saturday, June 1.  
+> Welcome to Larkfield Apartments! We are happy that you are moving into Apartment 3B on Monday, June 1.  
 >
 > You can pick up your keys at the office on the first floor between 9:00 a.m. and 5:00 p.m. Please bring a photo ID. Rent is due on the first day of each month. You can pay online or at the office.  
 >
@@ -274,24 +274,24 @@ Read a letter.
 
 **48.** What should Ms. Banerjee bring when she picks up her keys?
 
-   - **A** The rent for the first month
-   - **B** A copy of this letter
-   - **C** Her own lock for the laundry room
-   - **D** An ID that has her picture on it
+   - **A** A letter from Mr. Varga
+   - **B** An ID that shows her photo
+   - **C** A list of needed repairs
+   - **D** A card for the laundry room
 
-**49.** Which of the following is NOT mentioned in the letter?
+**49.** When is the laundry room closed?
 
-   - **A** The hours of the laundry room
-   - **B** The days when trash is picked up
-   - **C** The place where residents can park
-   - **D** The ways that rent can be paid
+   - **A** At 6:00 in the morning
+   - **B** At 7:30 in the morning
+   - **C** At noon on a Tuesday
+   - **D** At 9:00 in the evening
 
 **50.** Why would Ms. Banerjee call 555-0176?
 
-   - **A** To pay her rent by telephone
-   - **B** To report that something is broken
-   - **C** To reserve a time in the laundry room
-   - **D** To ask for a different apartment
+   - **A** To pay her rent for the month
+   - **B** To find out when trash is collected
+   - **C** To report that something needs fixing
+   - **D** To ask where the laundry room is
 
 ## Reading Module 2 - Upper
 
@@ -319,38 +319,38 @@ Read an academic passage.
 
 **46.** What is the main idea of the passage?
 
-   - **A** Antibiotics should be replaced by treatments that do not harm gut bacteria.
-   - **B** Many bacteria in the body are helpful partners, but the balance can be upset.
-   - **C** Scientists once misjudged bacteria because they had no means of counting them.
-   - **D** The immune system depends entirely on vitamins made in the intestine.
+   - **A** Antibiotics do more harm than good because they kill helpful bacteria.
+   - **B** Scientists now doubt that bacteria play any real part in causing disease.
+   - **C** A less varied gut community has been shown to bring on many illnesses.
+   - **D** The body depends on its bacteria, although the alliance between them can be upset.
 
 **47.** The word "indispensable" in the passage is closest in meaning to
 
-   - **A** essential
-   - **B** unseen
-   - **C** commonplace
-   - **D** replaceable
+   - **A** abundant
+   - **B** resilient
+   - **C** dormant
+   - **D** vital
 
-**48.** According to the passage, which of the following is NOT something that gut bacteria do?
+**48.** What does the author mean by saying that gut bacteria "leave little room for harmful species to gain a foothold"?
 
-   - **A** Digest plant fibers that human enzymes cannot
-   - **B** Produce certain vitamins
-   - **C** Leave little room for harmful species
-   - **D** Remove antibiotics from the body
+   - **A** Harmful species struggle to settle where space and food are already taken.
+   - **B** Harmful species are destroyed by the vitamins that the residents produce.
+   - **C** The intestine is too narrow for more than a few species to live there.
+   - **D** The residents seek out harmful species and feed on them.
 
-**49.** What can be inferred about the author's view of antibiotics?
+**49.** What can be inferred about a person who has just finished a course of antibiotics?
 
-   - **A** They are more dangerous than the diseases they are meant to treat.
-   - **B** They are valuable despite the harm they do to useful bacteria.
-   - **C** They should be given only to young children.
-   - **D** They increase the variety of bacteria in the gut.
+   - **A** The person's gut bacteria will no longer be able to make vitamin K.
+   - **B** The person's gut may hold fewer kinds of bacteria for some time.
+   - **C** The person will probably develop a condition linked to low diversity.
+   - **D** The person's immune system must learn again which microbes are safe.
 
-**50.** Why does the author state that such links "do not prove that one causes the other"?
+**50.** Why does the author add that researchers "caution that such links do not prove that one causes the other"?
 
-   - **A** To argue that research on the microbiome has largely failed
-   - **B** To suggest that low diversity may actually protect people
-   - **C** To caution that a connection is not yet a proven cause
-   - **D** To show that the effects of antibiotics disappear within a few months
+   - **A** To suggest that the studies linking the two were badly designed
+   - **B** To show that antibiotics are safer than the previous sentence implies
+   - **C** To keep readers from concluding that low diversity makes people ill
+   - **D** To argue that the variety of gut bacteria has no bearing on health
 
 ---
 
@@ -368,159 +368,159 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** It's supplied by a company in town.
-   - **B** Yes, I'll pick you up at eight.
-   - **C** I was planning to stop by after lunch.
-   - **D** The coat rack is right by the door.
+   - **A** Yes, I'll pick you up outside the lab at eight.
+   - **B** The supply room is downstairs, next to the lab.
+   - **C** I was planning to stop by there after lunch.
+   - **D** She already has one that fits her.
 
 **2.** *(recording)*
 
-   - **A** Just past the main reception, on your left.
-   - **B** It opens at nine on weekdays.
-   - **C** She's been a careers adviser for years.
-   - **D** About half an hour, as a rule.
+   - **A** It opens at nine on weekdays, I think.
+   - **B** They helped me rewrite my résumé last term.
+   - **C** She's worked in the careers office for years.
+   - **D** Just past the main reception, on your left.
 
 **3.** *(recording)*
 
-   - **A** No thanks, I've just had one.
-   - **B** They lent me twenty dollars last week.
-   - **C** Yes, I'd love a cup of coffee.
-   - **D** Don't worry. I've got another copy at home.
+   - **A** No thanks, I've just had a cup.
+   - **B** Don't worry. I've got another copy.
+   - **C** That's kind, but I took notes of my own.
+   - **D** Sure, you can keep them until Friday.
 
 **4.** *(recording)*
 
-   - **A** By pressing the green button outside.
+   - **A** By turning the key twice to the left.
    - **B** The cleaners are still in there, I think.
-   - **C** It comes with two keys.
-   - **D** At the end of the corridor.
+   - **C** It's the second door past the elevators.
+   - **D** Yes, I locked my bike outside the building.
 
 **5.** *(recording)*
 
-   - **A** Not at all. Take your time.
-   - **B** No, the door isn't mine, thanks.
-   - **C** They were in the boxes all along.
-   - **D** Yes, it's a lovely old door.
+   - **A** Not at all. Take your time with them.
+   - **B** Thanks, but I can manage them on my own.
+   - **C** No, I don't mind if you close it.
+   - **D** They were in the boxes all along.
 
 **6.** *(recording)*
 
-   - **A** They came out of the lab together.
-   - **B** In the main hall, I believe.
-   - **C** Not until the end of next week, apparently.
-   - **D** There were four students in the group.
+   - **A** On the bulletin board outside the main hall.
+   - **B** Not until the end of next week, apparently.
+   - **C** We got a far better grade than we expected.
+   - **D** We handed it in a couple of days late.
 
 **7.** *(recording)*
 
-   - **A** No, the surface is quite smooth.
-   - **B** I was up until three finishing my essay.
-   - **C** Good night. See you tomorrow.
-   - **D** I'm looking for the exit, actually.
+   - **A** You're right, you should go to bed earlier.
+   - **B** Good night. See you in the morning.
+   - **C** No, the surface is actually quite smooth.
+   - **D** I was up until three finishing my essay.
 
 **8.** *(recording)*
 
-   - **A** The seats at the back are more comfortable.
-   - **B** She let them leave a little early.
-   - **C** Yes, I'm sitting next to the window.
-   - **D** There's no harm in asking her.
+   - **A** Yes, she let me hand it in a day late.
+   - **B** Of course. I'd be happy to let you sit in.
+   - **C** There's no harm in asking her.
+   - **D** The seats near the front always fill up first.
 
 **9.** *(recording)*
 
-   - **A** I might have some change in my bag.
-   - **B** It takes about five minutes to get there.
-   - **C** I took the early train this morning.
-   - **D** She collects coins from other countries.
+   - **A** I know. That's why I always pay by card there.
+   - **B** I might have some change in my bag.
+   - **C** Yes, it gives change in coins.
+   - **D** It takes about five minutes to get there.
 
 **10.** *(recording)*
 
-   - **A** Because I simply ran out of time yesterday.
-   - **B** I usually run before breakfast.
-   - **C** They finished first in the relay.
-   - **D** Good point. I'll raise it at Monday's meeting.
+   - **A** Because I ran out of time yesterday afternoon.
+   - **B** Sure, I'll tell you what I think of it.
+   - **C** Good point. I'll raise it on Monday.
+   - **D** I usually go for a run before breakfast.
 
 **11.** *(recording)*
 
-   - **A** My hand is much better, thank you.
-   - **B** The weekend was very relaxing.
-   - **C** As long as we have it by Monday noon.
-   - **D** Yes, I filled it in with a pen.
+   - **A** Yes, I handed mine in last Friday.
+   - **B** Sure, you can pick one up at the front desk.
+   - **C** The weekend was very relaxing, thanks.
+   - **D** As long as we have it by noon on Monday.
 
 **12.** *(recording)*
 
    - **A** Let's toss a coin to decide, then.
    - **B** Here, let me have a look at it.
-   - **C** The tail lights are broken again.
-   - **D** I made it on time yesterday.
+   - **C** Yes, it's very easy to follow, isn't it?
+   - **D** Then take the one that leaves after it.
 
 ### Listen to a Conversation (Questions 13-14)
 
 *(recording)* Listen to a conversation between a student and a university employee.
 
-**13.** What does the man have to provide in addition to the fee?
+**13.** Why does the woman mention the lost and found at the sports center?
 
-   - **A** A form signed by one of his professors
-   - **B** A different ID that shows his photo
-   - **C** A note from the lost and found
-   - **D** The number printed on his old card
+   - **A** To tell the man where replacement cards are printed
+   - **B** To explain where his old card was handed in
+   - **C** To point out where he must show his photo ID
+   - **D** To suggest he may not need a new card after all
 
-**14.** What can be inferred about the man's old card?
+**14.** What will happen if the man finds his old card next week?
 
-   - **A** It was handed in at the sports center.
-   - **B** It will keep working for ten more minutes.
-   - **C** It can be exchanged for a refund of the fee.
-   - **D** It will be useless even if he finds it.
+   - **A** It will be of no use to him.
+   - **B** It will open doors but not pay for meals.
+   - **C** He can hand it in and get his fifteen dollars back.
+   - **D** His meal plan balance will move back onto it.
 
 ### Listen to a Conversation (Questions 15-16)
 
 *(recording)* Listen to a conversation between two friends.
 
-**15.** Which cost is the man most worried about?
+**15.** How much will each of the four friends pay for fuel?
 
-   - **A** Meals
-   - **B** Fuel
-   - **C** The campsite
-   - **D** Car rental
+   - **A** A hundred and twenty dollars
+   - **B** Twenty dollars
+   - **C** Forty dollars
+   - **D** Thirty dollars
 
-**16.** What does the woman suggest they do?
+**16.** What does the woman suggest in order to deal with the man's main worry?
 
-   - **A** Stay at a cheaper campsite
-   - **B** Eat out only on the last night
-   - **C** Buy food in advance and cook it themselves
-   - **D** Invite two more friends to share the fuel cost
+   - **A** Buying food before they go and cooking it themselves
+   - **B** Choosing a campsite that charges per car
+   - **C** Eating out on the last night only
+   - **D** Splitting the cost of the fuel four ways
 
 ### Listen to a Conversation (Questions 17-18)
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**17.** Why does the professor mention the woman's internship plans?
+**17.** Why does the professor ask about the woman's internship plans?
 
-   - **A** To suggest that she has applied too late
-   - **B** To warn her that she will be too busy for electives
-   - **C** To recommend a research institute that he knows
-   - **D** To show that one course fits her goals better
+   - **A** To find out whether she has applied to enough institutes
+   - **B** To steer her toward the course that best serves her goals
+   - **C** To warn her that an internship leaves no time for electives
+   - **D** To suggest that Film Studies would impress an institute
 
-**18.** What will the woman probably do?
+**18.** What does the woman mean when she says, "Then I suppose the fun will have to wait"?
 
-   - **A** Enroll in both electives this spring
-   - **B** Take the visualization course first
-   - **C** Take the film course before her internship
-   - **D** Give up the idea of studying film
+   - **A** She will leave Film Studies for a later term.
+   - **B** She will put off her internship until the fall.
+   - **C** She expects Data Visualization to be offered again.
+   - **D** She has decided to take neither elective this spring.
 
 ### Listen to a Conversation (Questions 19-20)
 
 *(recording)* Listen to a conversation in a furniture store.
 
-**19.** Why does the woman turn down the Thursday delivery?
+**19.** Why does the woman agree to pay twenty dollars more?
 
-   - **A** It would cost twenty dollars more.
-   - **B** The drivers do not climb stairs on weekdays.
-   - **C** She has to be at work that morning.
-   - **D** The bookcase will not be ready by then.
+   - **A** Her apartment is on the fourth floor, with no elevator.
+   - **B** She wants the drivers to put the bookcase together.
+   - **C** The earliest delivery slot clashes with her working hours.
+   - **D** The desk and the bookcase will not fit in her car.
 
-**20.** What will happen shortly before the furniture arrives?
+**20.** What can be inferred about the delivery?
 
-   - **A** The woman will get a phone call.
-   - **B** The woman will pay an assembly fee.
-   - **C** The drivers will measure the stairs.
-   - **D** The store will send her a new bill.
+   - **A** It will reach the woman between eight and noon.
+   - **B** The drivers will leave the furniture at the entrance.
+   - **C** The store will phone her the day before it comes.
+   - **D** She will not need to assemble the bookcase.
 
 ### Listen to an Announcement (Questions 21-22)
 
@@ -528,35 +528,35 @@ Listen to the speaker. Choose the best response.
 
 **21.** What is the main purpose of the announcement?
 
-   - **A** To tell visitors that the library is about to close
-   - **B** To ask visitors to return books to the second floor
-   - **C** To advertise a discount on a new novel
-   - **D** To let visitors know about an event starting soon
+   - **A** To let visitors know that the library closes at seven
+   - **B** To ask visitors to buy a book before they go upstairs
+   - **C** To encourage visitors to go to an event that starts soon
+   - **D** To warn visitors that they are being recorded in the library
 
-**22.** Why does the speaker suggest going upstairs now?
+**22.** What can be inferred about people who want a signed copy of the book?
 
-   - **A** The reading has already started upstairs.
-   - **B** There may not be a seat for everyone.
-   - **C** Tickets are being sold at the door.
-   - **D** The stairs will be closed at seven.
+   - **A** They will have to wait until the reading is over.
+   - **B** They must reserve one of the sixty chairs.
+   - **C** They can pick one up free at the table by the stairs.
+   - **D** They will have to pay to get into the reading.
 
 ### Listen to an Announcement (Questions 23-24)
 
 *(recording)* Listen to an announcement at the end of a class.
 
-**23.** What is the professor mainly explaining?
+**23.** What is the professor mainly doing?
 
-   - **A** What to do in place of Tuesday's class
-   - **B** Why the final quiz has been moved online this term
-   - **C** How to sign up for a conference next week
-   - **D** Why Thursday's class has been canceled
+   - **A** Inviting students to a conference next Tuesday
+   - **B** Describing how Thursday's quiz will be graded
+   - **C** Reminding students of a deadline they have missed
+   - **D** Explaining what replaces a class he cannot teach
 
-**24.** What does the professor say about the quiz?
+**24.** A student watches the video twice on Tuesday and takes the quiz on Thursday morning. What can be inferred?
 
-   - **A** It can be repeated to improve a score.
-   - **B** It must be finished before the video is watched.
-   - **C** It will be used to record attendance.
-   - **D** It is due before the usual class time on Tuesday.
+   - **A** The student broke the rule about watching the video.
+   - **B** The student may retake the quiz to raise the score.
+   - **C** The student did the quiz after the deadline.
+   - **D** The student completed the module as required.
 
 ### Listen to an Academic Talk (Questions 25-28)
 
@@ -564,31 +564,31 @@ Listen to the speaker. Choose the best response.
 
 **25.** What is the talk mainly about?
 
-   - **A** How Chinese shipbuilders designed larger ships
-   - **B** Why sea trade in the Mediterranean stopped in winter
-   - **C** How a navigation tool changed when ships could sail
-   - **D** How ancient sailors learned to read the stars
+   - **A** How an instrument freed sailors from relying on clear skies
+   - **B** Why Chinese sailors reached Europe in the eleven hundreds
+   - **C** How captains steered by the coast, the sun and the stars
+   - **D** Why Mediterranean trade used to stop for the winter
 
-**26.** According to the professor, what did captains usually do in winter before they had the compass?
+**26.** Why does the professor describe what captains used to do in winter?
 
-   - **A** They kept their ships in the harbor.
-   - **B** They sailed only during the night.
-   - **C** They chose routes far from the coast.
-   - **D** They switched to smaller, faster boats.
+   - **A** To show the problem that the compass went on to solve
+   - **B** To explain why ships of the time were built so small
+   - **C** To suggest that sailors of the time lacked courage
+   - **D** To compare Mediterranean captains with Chinese ones
 
-**27.** What was the compass first used for in China?
+**27.** What can be inferred about the compass in Europe?
 
-   - **A** Guiding trading ships along the coast
-   - **B** Predicting storms and cloudy weather
-   - **C** Finding the way on long journeys by road
-   - **D** Work on land, like laying out buildings
+   - **A** It was invented there separately from the one in China.
+   - **B** It is recorded there later than its first use at sea in China.
+   - **C** It was first used there for laying out new buildings.
+   - **D** It let European ships sail faster than Chinese ones.
 
-**28.** Why does the professor say that the compass "didn't make ships any faster or any bigger"?
+**28.** According to the professor, how did the compass lead to more trade?
 
-   - **A** To argue that the compass was less important than people believe
-   - **B** To stress that its real value was letting sailors trust their direction
-   - **C** To explain why European ships were slower than Chinese ships
-   - **D** To suggest that shipbuilding stopped improving after the compass arrived
+   - **A** Ships grew large enough to carry far more goods.
+   - **B** Ships could sail in cloudy months, so a year held more trips.
+   - **C** Ships could reach China directly across the open ocean.
+   - **D** Merchants no longer had to hire experienced captains.
 
 ### Listen to an Academic Talk (Questions 29-32)
 
@@ -596,31 +596,31 @@ Listen to the speaker. Choose the best response.
 
 **29.** What is the main point of the talk?
 
-   - **A** Shoppers prefer stores that carry a small number of products.
-   - **B** Too many options can make it harder to choose.
-   - **C** Experiments carried out in stores are often unreliable.
-   - **D** People feel regret mainly when they buy food.
+   - **A** Shoppers buy more when a display is large and varied.
+   - **B** A well-known experiment on choice has been proved wrong.
+   - **C** People come to regret most of what they buy in stores.
+   - **D** Beyond a certain number, extra options can make choosing harder.
 
-**30.** What happened at the table with twenty-four kinds of jam?
+**30.** What does the professor imply about the display of twenty-four jams?
 
-   - **A** Fewer shoppers stopped there than at the small display.
-   - **B** About a third of the shoppers bought a jar.
-   - **C** Shoppers bought several jars at a time.
-   - **D** Many shoppers stopped, but very few bought.
+   - **A** It was visited by fewer shoppers than the small display.
+   - **B** It led about a third of its visitors to buy a jar.
+   - **C** It was better at drawing a crowd than at selling jam.
+   - **D** It was taken away because it confused the shoppers.
 
-**31.** Why does the professor mention later studies?
+**31.** Why does the professor say, "Now, I should be honest with you"?
 
-   - **A** To admit that the effect does not appear in every situation
-   - **B** To show that the original experiment was carried out carelessly
-   - **C** To prove that regret is the true cause of the effect
-   - **D** To encourage students to repeat the experiment themselves
+   - **A** To admit that he described the experiment wrongly
+   - **B** To bring in evidence that limits the claim he has made
+   - **C** To confess that he finds shopping difficult himself
+   - **D** To warn that the next point will be on the exam
 
-**32.** What would the professor most likely say about a store that doubles its already large selection?
+**32.** In which situation would the professor expect a large selection to cause the most difficulty?
 
-   - **A** It will certainly lose most of its customers.
-   - **B** It will attract fewer people to its displays.
-   - **C** The extra variety may not increase its sales.
-   - **D** Its customers will learn what they really like.
+   - **A** A regular customer looking for a favorite brand
+   - **B** A shopper comparing six clearly different items
+   - **C** An expert choosing among many familiar products
+   - **D** A first-time buyer facing many very similar products
 
 ## Listening Module 2 - Lower
 
@@ -636,22 +636,22 @@ Listen to the speaker. Choose the best response.
 
    - **A** At half past twelve.
    - **B** Cheese and tomato.
-   - **C** In my school bag.
-   - **D** Three dollars.
+   - **C** From the café downstairs.
+   - **D** Three dollars and fifty cents.
 
 **34.** *(recording)*
 
-   - **A** It's right next to the window.
-   - **B** Ten copies, please.
-   - **C** No, I didn't see the show.
-   - **D** Sure. First, put your paper here.
+   - **A** It's next to the window.
+   - **B** Sure. First, put your paper here.
+   - **C** Ten copies, please.
+   - **D** No, I didn't see the show.
 
 **35.** *(recording)*
 
-   - **A** I think it's Bao's.
-   - **B** It's raining outside.
-   - **C** It's under the chair.
-   - **D** Yes, it is.
+   - **A** It's raining outside.
+   - **B** It's under the chair.
+   - **C** Yes, it is.
+   - **D** I think it's Bao's.
 
 **36.** *(recording)*
 
@@ -662,42 +662,42 @@ Listen to the speaker. Choose the best response.
 
 **37.** *(recording)*
 
-   - **A** Congratulations! That's great news.
-   - **B** I'll drive you to school.
-   - **C** Yes, please pass the salt.
-   - **D** It starts at nine o'clock sharp.
+   - **A** It starts at nine o'clock.
+   - **B** Yes, I can drive you there.
+   - **C** Congratulations! That's great news.
+   - **D** Yes, please pass the salt.
 
 **38.** *(recording)*
 
    - **A** Yes, I do.
    - **B** The bus stop is over there.
-   - **C** He walks to school every day.
+   - **C** He walks to work every day.
    - **D** Let's walk. It's a nice day.
 
 **39.** *(recording)*
 
    - **A** It's a brown coat.
    - **B** Because the heater isn't working.
-   - **C** My mom bought it last winter.
+   - **C** I bought it last winter.
    - **D** Yes, I am.
 
 ### Listen to a Conversation (Questions 40-41)
 
-*(recording)* Listen to a conversation between two classmates.
+*(recording)* Listen to a conversation between two coworkers.
 
-**40.** Why did the man miss the class?
+**40.** Why did the man miss the training session?
 
-   - **A** He was sick.
-   - **B** He was doing his homework.
-   - **C** He was at the dentist.
-   - **D** He was on a school trip.
+   - **A** He was visiting a customer.
+   - **B** He was busy until five o'clock.
+   - **C** He was booking a meeting room.
+   - **D** He was at another training session.
 
-**41.** What will the woman do tomorrow?
+**41.** What will happen tomorrow at ten?
 
-   - **A** Bring her notebook to school
-   - **B** Hand in her homework
-   - **C** Take a photo of the questions on page forty
-   - **D** Go to see the dentist
+   - **A** The man will visit a customer.
+   - **B** Everyone will start using the new system.
+   - **C** The woman will go to a training session.
+   - **D** The woman will show the man the system.
 
 ### Listen to an Announcement (Questions 42-43)
 
@@ -706,52 +706,52 @@ Listen to the speaker. Choose the best response.
 **42.** What is the announcement about?
 
    - **A** The opening of a new ice cream shop
-   - **B** A change in the zoo's opening hours
-   - **C** A talk about the fish that live in the ocean
-   - **D** An animal feeding that people can watch
+   - **B** An animal feeding that people can watch
+   - **C** A change in the zoo's opening hours
+   - **D** A talk about fish that live in the ocean
 
 **43.** What does the speaker ask visitors not to do?
 
-   - **A** Take photos of the penguins
-   - **B** Knock on the glass window
-   - **C** Ask the zookeepers questions
-   - **D** Bring ice cream to the pool
+   - **A** Knock on the window
+   - **B** Ask the keepers questions
+   - **C** Stand near the ice cream shop
+   - **D** Watch the penguins while they eat
 
 ### Listen to an Announcement (Questions 44-45)
 
-*(recording)* Listen to an announcement at a school.
+*(recording)* Listen to an announcement at a company.
 
-**44.** Why is bus number seven late?
+**44.** Why is the shuttle bus late?
 
-   - **A** The driver is sick.
-   - **B** The road is closed because of rain.
-   - **C** One of its tires is flat.
-   - **D** It went to the wrong school.
+   - **A** The driver is sick today.
+   - **B** The weather is too cold.
+   - **C** It left the train station late.
+   - **D** It is stuck in heavy traffic.
 
-**45.** Where should the students wait for the bus?
+**45.** Where should staff wait for the shuttle?
 
-   - **A** In the school library
-   - **B** Inside the school office
-   - **C** At the bus stop outside
-   - **D** In their own classrooms
+   - **A** In the lobby
+   - **B** Outside the main door
+   - **C** At the city bus stop
+   - **D** At the train station
 
 ### Listen to an Announcement (Questions 46-47)
 
-*(recording)* Listen to an announcement in a school cafeteria.
+*(recording)* Listen to an announcement in the staff canteen of a hospital.
 
 **46.** What is the speaker announcing?
 
    - **A** A higher price for lunch
-   - **B** A change to today's lunch
-   - **C** A new time for lunch
-   - **D** A cooking lesson tomorrow
+   - **B** A new time for lunch
+   - **C** The closing of the coffee bar
+   - **D** A change to today's lunch
 
-**47.** Why is there no chicken curry today?
+**47.** Why is there no grilled fish today?
 
-   - **A** The cook is away.
-   - **B** Students did not like it.
-   - **C** A delivery did not come.
-   - **D** It was all sold yesterday.
+   - **A** The fish was not delivered.
+   - **B** The cook is away until Thursday.
+   - **C** The oven is not working today.
+   - **D** Too few people ordered it.
 
 ## Listening Module 2 - Upper
 
@@ -765,92 +765,92 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** Yes, I heard the whole concert this morning.
-   - **B** The moon was really bright and full last night.
-   - **C** No, she wants us to cut it by a third.
-   - **D** The article is on the shared drive.
+   - **A** Great. I knew she'd love what we wrote.
+   - **B** Yes, I hear she writes about astronomy.
+   - **C** Right. She wants us to cut it by a third.
+   - **D** She's been the editor for about a year now.
 
 **34.** *(recording)*
 
-   - **A** Typical. I suppose we'll be here till midnight.
-   - **B** Yes, I finished early as well.
-   - **C** The waiter will be with us in just a moment.
-   - **D** That's far too much for me.
+   - **A** Well done. I didn't expect you to finish so soon.
+   - **B** That's far too much to pay for a server.
+   - **C** Yes, it's been running perfectly all week.
+   - **D** Typical. I suppose we'll be here till midnight.
 
 **35.** *(recording)*
 
-   - **A** I couldn't find the right word either.
-   - **B** Yes, she writes extremely well.
-   - **C** No, I put it back on her desk.
-   - **D** I'd be glad to. I'm seeing her on Friday.
+   - **A** I'd be glad to. I'm seeing her on Friday.
+   - **B** No, she didn't say a word about you.
+   - **C** Thanks. Her recommendation should really help me.
+   - **D** I couldn't think of the right word either.
 
 ### Listen to a Conversation (Questions 36-37)
 
 *(recording)* Listen to a conversation between an intern and his supervisor.
 
-**36.** What does the woman imply about the man's weekly reports?
+**36.** What is the woman's attitude toward the man's habit of polishing his reports?
 
-   - **A** She would rather get them on Mondays.
-   - **B** He has been handing them in late.
-   - **C** They are too rough for the director.
-   - **D** He should improve them on weekends.
+   - **A** She is annoyed that the reports still contain errors.
+   - **B** She values the effort but wants the reports sooner.
+   - **C** She thinks it explains why his summaries are so clear.
+   - **D** She would like him to do it on Thursdays instead.
 
 **37.** What does the woman mean when she says, "Consider yourself asked"?
 
-   - **A** She will ask the director to invite him to meetings.
-   - **B** She wants him to ask more questions about his reports.
-   - **C** He needs permission before he speaks in a meeting.
-   - **D** He should feel free to share his ideas from now on.
+   - **A** She has asked the director to let him attend meetings.
+   - **B** She is inviting him to speak up in meetings.
+   - **C** She expects him to ask before he shares an idea.
+   - **D** She wants his ideas in writing, as in his summaries.
 
 ### Listen to an Announcement (Questions 38-39)
 
 *(recording)* Listen to a recorded announcement from a university office.
 
-**38.** What is the main purpose of the announcement?
+**38.** What is the speaker's main purpose?
 
-   - **A** To prepare users for a planned interruption to email
-   - **B** To report that some messages were lost over the weekend
-   - **C** To introduce a new online learning platform
-   - **D** To ask students to open new email accounts
+   - **A** To help users get ready for a planned break in email service
+   - **B** To apologize for messages that went missing over the last weekend
+   - **C** To explain how to sign in to a new email account
+   - **D** To announce that the learning platform is changing servers
 
-**39.** According to the speaker, which items might be lost?
+**39.** Which of these people most needs to act before Saturday night?
 
-   - **A** Messages that arrive on Saturday night
-   - **B** Files kept on the learning platform
-   - **C** Unsent messages saved as drafts
-   - **D** Receipts for submitted assignments
+   - **A** Someone whose classmates will email her that night
+   - **B** Someone who hands in coursework on the learning platform
+   - **C** Someone who only reads email on weekday mornings
+   - **D** Someone with a half-written message not yet sent
 
 ### Listen to an Academic Talk (Questions 40-43)
 
-*(recording)* Listen to a talk in a environmental science class.
+*(recording)* Listen to a talk in an environmental science class.
 
 **40.** What is the talk mainly about?
 
-   - **A** How air conditioning has changed life in cities
-   - **B** Why summer temperatures are rising around the world
-   - **C** How Luke Howard recorded the weather in London
-   - **D** Why cities are warmer than the areas around them
+   - **A** How air conditioners have changed the design of cities
+   - **B** What makes cities hotter than the land around them
+   - **C** Why heat waves have become more common in recent years
+   - **D** How an amateur first measured the weather in London
 
-**41.** According to the professor, why is the temperature gap usually widest at night?
+**41.** Why does the professor mention Luke Howard?
 
-   - **A** Traffic is heaviest during the evening.
-   - **B** Dark surfaces give back the day's heat.
-   - **C** Plants stop cooling the air after sunset.
-   - **D** Air conditioners are switched off at night.
+   - **A** To credit the person who named the effect
+   - **B** To argue that amateurs measure weather better than experts
+   - **C** To show how long the effect has been known
+   - **D** To explain why London is warmer than other cities
 
-**42.** Why does the professor use the word "ironically" when he mentions air conditioners?
+**42.** What does the professor imply that many people wrongly assume?
 
-   - **A** Machines meant for cooling add heat to the city.
-   - **B** Most people in the hottest cities cannot afford them.
-   - **C** They work badly in tall buildings.
-   - **D** They were first designed for cold climates.
+   - **A** That dark roofs cool down as soon as the sun sets
+   - **B** That cities differ most from the countryside at midday
+   - **C** That plants make the air around them warmer
+   - **D** That tall buildings let heat escape to the sky
 
-**43.** What is the professor's opinion of planting trees and using reflective surfaces?
+**43.** What would the professor most likely say about a plan to give a city's buildings paler roofs?
 
-   - **A** They cost too much to be practical.
-   - **B** They will solve the problem completely.
-   - **C** They are useful, though limited.
-   - **D** They are worthwhile only in small towns.
+   - **A** It is worth doing, although its effect will be modest.
+   - **B** It would put an end to the heat island effect.
+   - **C** It would only help if air conditioners were banned as well.
+   - **D** It would make the city warmer after sunset.
 
 ### Listen to an Academic Talk (Questions 44-47)
 
@@ -858,31 +858,31 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the talk mainly about?
 
-   - **A** How fossils form and why so few living things become one
-   - **B** Where scientists should search to find new fossils
-   - **C** How fossils of sea animals differ from those of land animals
+   - **A** Where scientists should dig to find new fossils
+   - **B** How minerals turn an animal's soft parts into stone
+   - **C** Why fossils are rare and what that means for the evidence
    - **D** How scientists work out the age of a fossil
 
-**45.** According to the professor, why is quick burial important?
+**45.** Why does the professor say, "And we're not done"?
 
-   - **A** It presses the bones into a flat shape.
-   - **B** It keeps the body warm and dry.
-   - **C** It adds minerals to the bones at once.
-   - **D** It keeps out scavengers and oxygen.
+   - **A** To remind students that the topic continues next week
+   - **B** To show that scientists still argue about how minerals form
+   - **C** To introduce a second way in which soft parts are preserved
+   - **D** To signal that a fossil must get past still more obstacles
 
-**46.** What can be inferred about animals without hard parts, such as jellyfish?
+**46.** Which animal would the professor consider most likely to be found as a fossil?
 
-   - **A** They did not exist until fairly recent times.
-   - **B** They decay more slowly than animals with hard shells.
-   - **C** They are poorly represented among known fossils.
-   - **D** They were usually buried faster than other animals.
+   - **A** A soft-bodied animal that drifted far out in the open sea
+   - **B** A small bird that nested in a mountain forest
+   - **C** A shelled animal that lived on a muddy lake bottom
+   - **D** A large animal that died on a dry, windy plain
 
 **47.** What does the professor mean by comparing the fossil record to "a guest list with most of the names missing"?
 
-   - **A** Scientists have lost many fossils that were collected in the past.
-   - **B** Fossils show us only a small, uneven sample of past life.
-   - **C** Most fossils have not yet been given scientific names.
-   - **D** Only the best-known species have been studied carefully.
+   - **A** Known fossils are a small, unrepresentative sample of past life.
+   - **B** Most fossils have been dug up but not yet named.
+   - **C** Many fossils collected in the past have since been lost.
+   - **D** Fossils tell us who lived but not what they looked like.
 
 ---
 

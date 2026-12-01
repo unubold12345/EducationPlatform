@@ -37,23 +37,23 @@ Read a notice.
 
 > NOTICE TO ALL RESIDENTS OF LARKSPUR COURT  
 >
-> The water in the building will be shut off on Thursday, October 16, from 9:00 a.m. to 2:00 p.m. so that a plumber can replace a leaking pipe in the basement. Please fill a few containers the night before for drinking and cooking. When the water returns, it may look cloudy at first. Let the cold tap run for two minutes before you use it.  
+> The water in the building will be shut off on Thursday, October 15, from 9:00 a.m. to 2:00 p.m. so that a plumber can replace a leaking pipe in the basement. Please fill a few containers the night before for drinking and cooking. When the water returns, it may look cloudy at first. Let the cold tap run for two minutes before you use it.  
 >
 > Building Management
 
 **21.** What is the main purpose of the notice?
 
-   - **A** To ask residents to report leaking pipes in their apartments
-   - **B** To warn residents that they will have no water for several hours
-   - **C** To explain why water bills will be higher in October
-   - **D** To tell residents that the basement will be closed on Thursday
+   - **A** To prepare residents for several hours without running water
+   - **B** To explain why the water in the building has looked cloudy
+   - **C** To ask residents to let a plumber into their apartments
+   - **D** To warn residents that the basement will be closed all week
 
-**22.** What should residents do when the water comes back on?
+**22.** A resident comes home at 3:00 p.m. on October 15 and wants a glass of tap water. What does the notice tell this resident to do?
 
-   - **A** Fill several containers with drinking water
-   - **B** Call the plumber if the water is cloudy
-   - **C** Wait until 2:00 p.m. before they cook
-   - **D** Let the cold water run for a short time
+   - **A** Use only stored water, because the taps stay off until the evening
+   - **B** Call Building Management if the water does not look clear
+   - **C** Let the cold water run for a couple of minutes first
+   - **D** Wait until the plumber says that the new pipe is safe
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -75,24 +75,24 @@ Read an email.
 
 **23.** Why did the airline write to Ms. Kobayashi?
 
-   - **A** To inform her that her flight will depart later than planned
-   - **B** To confirm that her request for a refund was accepted
-   - **C** To tell her that her seat on the flight has been changed
-   - **D** To remind her to check in on the airline's website
+   - **A** To confirm that her seat and bag allowance have been updated
+   - **B** To let her know that her flight will leave later than planned
+   - **C** To offer her a refund for a flight that has been canceled
+   - **D** To tell her that she must rebook on the website by June 7
 
-**24.** What should Ms. Kobayashi do if she is satisfied with the new departure time?
+**24.** Ms. Kobayashi decides that she would rather take an earlier flight on June 14. How can she change her flight without paying anything?
 
-   - **A** She should reply to the email by June 7.
-   - **B** She should print a new ticket from the website.
-   - **C** She does not have to take any action.
-   - **D** She should call the airline to confirm her seat.
+   - **A** By phoning Customer Care at least a week before the flight
+   - **B** By choosing another flight in My Trips no later than June 7
+   - **C** By doing nothing, because her original ticket is still valid
+   - **D** By writing back to Customer Care before the day of the flight
 
 **25.** Which of the following is NOT mentioned in the email?
 
-   - **A** The reason for the new departure time
-   - **B** The time the flight will arrive in Seattle
-   - **C** The last day to choose a different option
-   - **D** The cost of making a change by telephone
+   - **A** The time the flight is due to land in Seattle
+   - **B** The reason the departure time was changed
+   - **C** The last day for choosing another option
+   - **D** The charge for making a change by telephone
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -105,17 +105,17 @@ Read a post in a neighborhood group.
 
 **26.** Why did Tomás write the post?
 
-   - **A** To recommend a café that has opened in the neighborhood
-   - **B** To ask neighbors to give books to the public library
-   - **C** To invite people to take part in a new reading group
-   - **D** To find out which book his neighbors want to read first
+   - **A** To recommend the back room of a café for meetings
+   - **B** To ask neighbors to lend him copies of a short book
+   - **C** To invite neighbors to join a monthly reading group
+   - **D** To find out which book the group should read first
 
-**27.** What does Tomás suggest about the first book?
+**27.** What does Tomás imply about the first book?
 
-   - **A** Members can read it without paying for it.
-   - **B** It will be handed out at the first meeting.
-   - **C** It was written by someone from Riverbend.
-   - **D** It is on sale in the back room of the café.
+   - **A** He will hand out copies of it at the first meeting.
+   - **B** The public library has only a few copies of it left.
+   - **C** The members will choose it when they meet on Tuesday.
+   - **D** People can read it without having to pay for it.
 
 ### Read in Daily Life (Questions 28-30)
 
@@ -143,26 +143,26 @@ Read a webpage.
 > - Students with a valid ID receive 10% off the Standard and Premium plans.  
 > - You may cancel at any time with thirty days' written notice.
 
-**28.** What can be inferred about a member who has the Basic plan?
+**28.** A student with a valid ID signs up for twelve months on the Standard plan. How much does the student pay to Ironbridge Fitness in the first month?
 
-   - **A** The member may bring along a guest once a month.
-   - **B** The member does not pay a joining fee.
-   - **C** The member can take two classes a week.
-   - **D** The member cannot use the gym on weekends.
+   - **A** $28.80
+   - **B** $32.00
+   - **C** $53.80
+   - **D** $57.00
 
-**29.** How can a new member avoid paying the joining fee?
+**29.** Which of these people would need the Premium plan?
 
-   - **A** By showing a valid student ID
-   - **B** By agreeing to a one-year membership
-   - **C** By choosing the Premium plan
-   - **D** By giving thirty days' written notice
+   - **A** Someone who wants to use the gym floor on Saturday evenings
+   - **B** Someone who takes a group class every Monday and Thursday
+   - **C** Someone who wants a locker without paying for each visit
+   - **D** Someone who plans to swim before work twice a week
 
-**30.** Which of the following is NOT included in the Premium plan?
+**30.** A Basic member wants to start exercising at 7:00 p.m. on Wednesdays. What does the webpage suggest this member has to do?
 
-   - **A** Personal training sessions
-   - **B** Use of the swimming pool
-   - **C** A locker at no extra cost
-   - **D** As many group classes as the member wants
+   - **A** Pay an extra $3 for each evening visit
+   - **B** Give thirty days' written notice first
+   - **C** Sign up for twelve months of the Basic plan
+   - **D** Move to the Standard or the Premium plan
 
 ### Read an Academic Passage (Questions 31-35)
 
@@ -178,38 +178,38 @@ Read an academic passage.
 
 **31.** What is the passage mainly about?
 
-   - **A** Why some people are born with more willpower than others
-   - **B** How scientists measure behavior that is automatic
-   - **C** How habits are built and why they are hard to change
-   - **D** Why bad habits are more common than good ones
+   - **A** Why willpower matters more than surroundings in changing behavior
+   - **B** How habits are formed and why they resist deliberate change
+   - **C** How a London study measured the time needed to form a habit
+   - **D** Why people who move house tend to have fewer habits
 
-**32.** According to the passage, what did the study of volunteers show?
+**32.** What does the author suggest by describing the London study?
 
-   - **A** Forming a habit took about two months on average.
-   - **B** Most volunteers gave up before the study had ended.
-   - **C** Missing a single day forced volunteers to start again.
-   - **D** Rewards had little effect on how quickly habits formed.
+   - **A** A volunteer who skipped one day had to begin all over again.
+   - **B** Every volunteer needed about two months to form a habit.
+   - **C** People tend to expect a new habit to settle in too quickly.
+   - **D** Repetition mattered less to the volunteers than rewards did.
 
 **33.** The word "triggers" in the passage is closest in meaning to
 
-   - **A** follows
-   - **B** prevents
-   - **C** rewards
+   - **A** interrupts
+   - **B** rewards
+   - **C** follows
    - **D** sets off
 
 **34.** Why does the author mention people who have just moved?
 
-   - **A** To show that moving to a new home is a stressful experience
-   - **B** To support the idea that habits weaken when their cues are absent
-   - **C** To argue that willpower is stronger in unfamiliar places
-   - **D** To give an example of a habit that takes months to form
+   - **A** To show that stress makes old routines come back more quickly
+   - **B** To support the claim that a habit weakens without its cue
+   - **C** To suggest that willpower is stronger in unfamiliar places
+   - **D** To give an example of a routine that takes months to build
 
 **35.** According to the passage, all of the following are true of habits EXCEPT:
 
-   - **A** They are carried out with little thought.
-   - **B** They grow stronger through repetition.
-   - **C** They fade when a person is tired.
-   - **D** They are linked to particular cues.
+   - **A** They tend to weaken when a person is tired.
+   - **B** They are performed with little conscious thought.
+   - **C** They grow stronger each time the routine brings a reward.
+   - **D** They often come back when a familiar cue appears.
 
 ## Reading Module 2 - Lower
 
@@ -235,17 +235,17 @@ Read a chain of text messages.
 
 **46.** Why does Dario write to Mei?
 
-   - **A** To invite her to a wedding
-   - **B** To ask when her class starts
-   - **C** To tell her that the store is closed on Saturday
-   - **D** To ask her to work in his place
+   - **A** To ask her to work his Saturday shift
+   - **B** To invite her to his brother's wedding
+   - **C** To find out when her class finishes
+   - **D** To say the manager changed his shift
 
-**47.** What will Dario do next?
+**47.** What will Dario do right after this chat?
 
-   - **A** Phone the manager
-   - **B** Go to his class
-   - **C** Call Mei back
-   - **D** Send Mei the new schedule
+   - **A** Go to a class at one o'clock
+   - **B** Start work at eight o'clock
+   - **C** Call Ms. Farrow, the manager
+   - **D** Ask Mei to call the manager
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -268,28 +268,28 @@ Read a flyer.
 > - Lemonade and cookies will be sold at number 14. All the money will go to the animal shelter.  
 > - Nothing will be sold before 8:00 a.m., so please do not come early.  
 >
-> Do you want to sell something, too? Call Rosa at 555-0142 before May 6.
+> Do you want to sell something, too? Call Rosa at 555-0153 before May 6.
 
 **48.** What is NOT on the list of things for sale?
 
-   - **A** Toys
-   - **B** Garden tools
-   - **C** Computers
-   - **D** Board games
+   - **A** Garden tools
+   - **B** Board games
+   - **C** Small furniture
+   - **D** Laptop computers
 
-**49.** What should shoppers bring to the sale?
+**49.** What does the flyer tell shoppers to do?
 
-   - **A** A credit card to pay with
-   - **B** Cash to pay the sellers
-   - **C** Bags to carry their things
-   - **D** A ticket for free parking
+   - **A** Come before 8:00 a.m. to find a bargain
+   - **B** Park their cars in front of driveways
+   - **C** Bring cash to pay for what they buy
+   - **D** Call Rosa before they come to the sale
 
 **50.** What will happen to the money from the lemonade and cookies?
 
-   - **A** It will pay for parking at the school.
-   - **B** It will be shared by the twelve families.
-   - **C** It will be given to Rosa.
-   - **D** It will help an animal shelter.
+   - **A** It will go to an animal shelter.
+   - **B** It will go to Elm Street School.
+   - **C** It will go to the family at number 14.
+   - **D** It will go to the twelve families.
 
 ## Reading Module 2 - Upper
 
@@ -309,46 +309,46 @@ Read an academic passage.
 
 > **Penicillin and the Rise of Resistance**
 >
-> In 1928, the Scottish scientist Alexander Fleming returned from a holiday to find that mold had grown on one of the dishes in which he was raising bacteria. Around the mold, the bacteria had died. Fleming named the substance responsible penicillin, but he could not produce enough of it to treat patients. That step was taken more than a decade later by a team at Oxford that included Howard Florey and Ernst Chain, and by the mid-1940s factories were turning out the drug in enormous quantities.
+> In 1928, Alexander Fleming returned from a holiday to find that mold had grown on a dish in which he was raising bacteria. Around the mold, the bacteria had died. Fleming named the substance responsible penicillin, but he could not produce enough of it to treat patients, and for years it remained a laboratory curiosity. The obstacle was overcome more than a decade later by a team at Oxford led by Howard Florey, and by the mid-1940s the drug was being made in bulk.
 >
-> Penicillin transformed medicine. Infections that had often been fatal could now be cured within days. Yet Fleming himself sounded a warning. Accepting the Nobel Prize in 1945, he pointed out that careless use of the drug might allow bacteria to become resistant to it.
+> Penicillin transformed medicine. Infections that had often been fatal could now be cured within days. Yet Fleming sounded a warning. Accepting the Nobel Prize in 1945, he cautioned that careless use of the drug, especially in doses too small to kill every microbe, might allow bacteria to become resistant to it.
 >
-> His fear proved justified. In any large population of bacteria, a few may happen to carry a trait that lets them survive a drug. When an antibiotic kills their competitors, these survivors multiply and pass the trait on. The more widely antibiotics are used, therefore, the more chances resistant strains have to spread. Today some infections no longer respond to drugs that once cured them easily, and few new antibiotics have reached the market in recent decades. The discovery that seemed to defeat bacterial disease turned out to be only the opening move in a much longer contest.
+> His fear proved justified. In any large population of bacteria, a few may happen to carry a trait that lets them survive a drug. When an antibiotic kills their competitors, these survivors multiply and pass the trait on. The more widely antibiotics are used, the more chances resistant strains have to spread. Today some infections no longer respond to drugs that once cured them, and few new antibiotics have appeared in recent decades. The discovery that seemed to defeat bacterial disease turned out to be only the opening move in a much longer contest.
 
-**46.** According to the passage, why was penicillin not used to treat patients soon after its discovery?
+**46.** What can be inferred about penicillin in the years just after 1928?
 
-   - **A** Doctors doubted that a common mold could cure infections.
-   - **B** Fleming was unable to make it in sufficient amounts.
-   - **C** The first tests on bacteria gave disappointing results.
-   - **D** Factories were busy producing other medicines.
+   - **A** Fleming was unsure whether the mold had killed the bacteria.
+   - **B** The Oxford team had already begun giving it to patients.
+   - **C** Doctors refused to rely on a drug that came from a mold.
+   - **D** It interested scientists but was of no practical use to doctors.
 
-**47.** The word "fatal" in the passage is closest in meaning to
+**47.** Why does the author mention what Fleming said when he accepted the Nobel Prize?
 
-   - **A** painful
-   - **B** common
-   - **C** lasting
-   - **D** deadly
+   - **A** To show that he claimed credit for the work done at Oxford
+   - **B** To show that the danger was foreseen while the drug was new
+   - **C** To explain why doctors in the 1940s kept their doses small
+   - **D** To suggest that he came to regret discovering the drug
 
-**48.** Why does the author mention what Fleming said when he accepted the Nobel Prize?
+**48.** The word "justified" in the passage is closest in meaning to
 
-   - **A** To show that the risk of resistance was recognized very early
-   - **B** To prove that Fleming deserved more credit than the Oxford team
-   - **C** To explain how penicillin came to be produced in factories
-   - **D** To suggest that the prize was awarded too soon
+   - **A** well founded
+   - **B** exaggerated
+   - **C** long-standing
+   - **D** short-lived
 
-**49.** According to the passage, how does resistance spread among bacteria?
+**49.** Which of the following statements about resistance is supported by paragraph 3?
 
-   - **A** Bacteria learn to avoid the places where drugs are used.
-   - **B** Antibiotics lose their strength when stored for too long.
-   - **C** Surviving bacteria reproduce and hand down their advantage.
-   - **D** Mold gradually stops making the substance that kills bacteria.
+   - **A** An antibiotic causes bacteria to develop a new protective trait.
+   - **B** An antibiotic favors bacteria that could already survive it.
+   - **C** Resistant bacteria appear only where a drug is used carelessly.
+   - **D** Resistant bacteria outgrow the others even when no drug is used.
 
-**50.** What does the author imply by describing penicillin as "the opening move in a much longer contest"?
+**50.** What does the author imply by describing penicillin as "only the opening move in a much longer contest"?
 
-   - **A** Scientists competed fiercely to be the first to discover it.
-   - **B** The struggle between medicine and bacteria is still going on.
-   - **C** Other antibiotics had been discovered before penicillin.
-   - **D** Bacterial disease will soon be defeated completely.
+   - **A** Fleming's discovery mattered less than the work that followed it.
+   - **B** Newer antibiotics will in time make resistance disappear.
+   - **C** Bacteria kept adapting, so the drug's victory was never final.
+   - **D** Rival scientists spent decades trying to improve on penicillin.
 
 ---
 
@@ -366,159 +366,159 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** Yes, I signed the letter yesterday.
-   - **B** The tournament was really exciting last year.
-   - **C** It's pinned to the board by the gym door.
-   - **D** We need six players on each side.
+   - **A** Yes, I watched the final. We lost.
+   - **B** It's pinned up by the gym door.
+   - **C** Sure, I'll sign it when I've finished.
+   - **D** They need six players on each team.
 
 **2.** *(recording)*
 
-   - **A** Not bad, though the portions are rather small.
-   - **B** Yes, I'd like a cheese sandwich, please.
-   - **C** It's just past the bridge, on the left-hand side.
-   - **D** I usually have lunch at about one.
+   - **A** I'd like the chicken one, with no onions.
+   - **B** It's just past the bridge, on the left.
+   - **C** Not bad, though the portions are small.
+   - **D** It opened about two weeks ago, I think.
 
 **3.** *(recording)*
 
-   - **A** No thanks, I've already saved the file twice.
-   - **B** I think the printer is upstairs, by the library.
-   - **C** It's a comfortable chair, isn't it?
-   - **D** Sure, but I have to leave in ten minutes.
+   - **A** Sure, but I'm leaving in ten minutes.
+   - **B** Thanks, I'd love one by the window.
+   - **C** Yes, I saved the file before printing.
+   - **D** Yes, it's the one nearest the door.
 
 **4.** *(recording)*
 
-   - **A** In the box outside Room 210.
-   - **B** Not until the end of next week.
-   - **C** Yes, I handed mine in already.
-   - **D** They're supposed to be ten pages long.
+   - **A** Not until the end of next week.
+   - **B** In the box outside Room 210.
+   - **C** To the teaching assistant, I think.
+   - **D** Yes, I handed mine in yesterday.
 
 **5.** *(recording)*
 
-   - **A** I know. I've started working in the library instead.
-   - **B** No, I switched to a different course last term.
-   - **C** No, the dorm doesn't close until midnight.
-   - **D** I kept it in the drawer by the door.
+   - **A** Thanks, but I'm warm enough as I am.
+   - **B** I know. I study in the library now.
+   - **C** Yes, please switch it off when you leave.
+   - **D** No, the dorm stays open until midnight.
 
 **6.** *(recording)*
 
-   - **A** It's in Room 12 at half past nine.
-   - **B** It's about the history of jazz.
+   - **A** It's in Room 12, at half past nine.
+   - **B** Yes, the projector worked well last time.
    - **C** Lena said she'd borrow one.
-   - **D** Yes, the presentation went very well.
+   - **D** It's about the history of jazz.
 
 **7.** *(recording)*
 
-   - **A** Yes, I'd like that one, please.
-   - **B** The printer is on the second floor, I think.
-   - **C** They were really useful handouts, thank you.
-   - **D** Leave it to me. You've done enough.
+   - **A** Leave it to me. You've done enough.
+   - **B** Twenty copies should be plenty.
+   - **C** They were really clear. Thank you.
+   - **D** Yes, I'd like that one, please.
 
 **8.** *(recording)*
 
-   - **A** I usually sit near the back.
-   - **B** Be my guest. We start at three.
-   - **C** The rehearsal went well, thank you.
-   - **D** The afternoon show is sold out.
+   - **A** No, I'd be glad to watch you rehearse.
+   - **B** Thanks. I think the rehearsal went well.
+   - **C** Yes, I usually sit near the back.
+   - **D** Be my guest. We start at three.
 
 **9.** *(recording)*
 
-   - **A** It was held in the main hall downstairs.
-   - **B** Because it starts at nine tomorrow morning.
-   - **C** Yes, he gave a great talk.
-   - **D** His train was canceled, apparently.
+   - **A** It was held in the main hall, I think.
+   - **B** His train was canceled, apparently.
+   - **C** Yes, he's giving the talk next week.
+   - **D** He said it was the best one so far.
 
 **10.** *(recording)*
 
-   - **A** Until three, finishing my chemistry homework.
-   - **B** No, I looked for it everywhere this morning.
-   - **C** I'll wake you up early tomorrow, I promise.
-   - **D** Yes, it's up on the top shelf.
+   - **A** Yes, you should try to get more sleep.
+   - **B** No, I'll wake you up early, I promise.
+   - **C** I looked everywhere, but it was too late.
+   - **D** Until three, working on my chemistry report.
 
 **11.** *(recording)*
 
-   - **A** Yes, the student union election is next week.
-   - **B** Well, which ones are you choosing between?
-   - **C** I took the bus this morning.
-   - **D** It took me two terms to finish.
+   - **A** Good choice. I heard that one is excellent.
+   - **B** Yes, I think the election is next Tuesday.
+   - **C** Well, which ones are you choosing between?
+   - **D** I took it last term, and it wasn't hard.
 
 **12.** *(recording)*
 
-   - **A** I'd like to order the same thing.
-   - **B** Great! Then you'll have plenty of time.
+   - **A** Good, so it'll be here in time for the exam.
+   - **B** I'd like to order the same book, please.
    - **C** You can share my copy until it comes.
-   - **D** The exam is in the main hall.
+   - **D** The exam is in the main hall, I believe.
 
 ### Listen to a Conversation (Questions 13-14)
 
 *(recording)* Listen to a conversation at a university financial aid office.
 
-**13.** Why does the woman go to the office?
+**13.** Why was the woman's application marked incomplete?
 
-   - **A** She wants to change her bank details.
-   - **B** She was told that her application was not complete.
-   - **C** She needs more time to finish a form.
-   - **D** She cannot find the paper copy of a document.
+   - **A** She forgot to scan one of the documents.
+   - **B** A file she sent was turned away by the system.
+   - **C** Her bank details did not match her form.
+   - **D** She uploaded her form after the deadline.
 
-**14.** What will the woman probably do next?
+**14.** What does the man imply about the deadline?
 
-   - **A** Scan the document a second time
-   - **B** Ask her parents for a new statement
-   - **C** Upload a smaller file from her computer
-   - **D** Fetch a document from her room
+   - **A** It has been moved to five o'clock tomorrow.
+   - **B** It applies only to documents sent online.
+   - **C** It has passed, but he can make an exception.
+   - **D** She can still meet it without another upload.
 
 ### Listen to a Conversation (Questions 15-16)
 
 *(recording)* Listen to a conversation between two friends.
 
-**15.** What does the woman want the man to do?
+**15.** Why does the man hesitate at first?
 
-   - **A** Visit her home to take care of her dog
-   - **B** Keep her dog at his apartment for a week
-   - **C** Travel with her to a graduation
-   - **D** Ask his landlord to allow pets
+   - **A** He will be away at a graduation next week.
+   - **B** He assumes the dog would have to live with him.
+   - **C** He finishes work too late to feed a dog.
+   - **D** He has never been to the woman's home.
 
-**16.** What will the man probably do on Sunday?
+**16.** What can be inferred about Wednesday?
 
-   - **A** Take the dog to his own apartment
-   - **B** Talk to his landlord about keeping the dog
-   - **C** Go to the woman's place for instructions
-   - **D** Drive the woman to the graduation
+   - **A** The man will ask a friend to feed the dog.
+   - **B** The woman will come home early that evening.
+   - **C** The man's second visit will be after 8 p.m.
+   - **D** The dog will miss its walk in the morning.
 
 ### Listen to a Conversation (Questions 17-18)
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**17.** Why does the student go to see the professor?
+**17.** Why does the professor not recommend the classic book right away?
 
-   - **A** To ask for help with a difficult chapter
-   - **B** To borrow a book for an assignment
-   - **C** To get suggestions for further reading
-   - **D** To find out how to use the course website
+   - **A** It deals with ocean currents only briefly.
+   - **B** His own copy is on loan to a colleague.
+   - **C** It cannot be found on the course website.
+   - **D** He thinks it may be too hard for her for now.
 
-**18.** What does the professor suggest the student do first?
+**18.** What does the professor mean when he says, "Hardly anyone does"?
 
-   - **A** Read some articles posted online
-   - **B** Borrow his copy of a technical book
-   - **C** Read the textbook chapter again
-   - **D** Write to the author of the articles
+   - **A** Few first-year students read technical books.
+   - **B** Most students overlook the Optional folder.
+   - **C** Few students think the chapter is too short.
+   - **D** Most students never ask for extra reading.
 
 ### Listen to a Conversation (Questions 19-20)
 
 *(recording)* Listen to a conversation at a hotel front desk.
 
-**19.** What is the woman's problem?
+**19.** What can be inferred about the air-conditioning unit?
 
-   - **A** Her room is too warm.
-   - **B** Her window will not close.
-   - **C** The guests next door are talking loudly.
-   - **D** A noise is keeping her awake.
+   - **A** It has stayed on later than it normally does.
+   - **B** It belongs to the hotel and is being repaired.
+   - **C** It is in the room directly above the woman's.
+   - **D** It will be switched off at eleven o'clock.
 
-**20.** What does the man offer to do?
+**20.** What will the woman get if she accepts the man's offer?
 
-   - **A** Turn off the air-conditioning unit
-   - **B** Move the woman to a quieter room
-   - **C** Lower the price of the woman's room
-   - **D** Wake the woman before her interview
+   - **A** A smaller, quieter room at a lower price
+   - **B** A bigger room for what she already pays
+   - **C** A room that faces the roof next door
+   - **D** A garden room for a small extra charge
 
 ### Listen to an Announcement (Questions 21-22)
 
@@ -526,17 +526,17 @@ Listen to the speaker. Choose the best response.
 
 **21.** What is the main purpose of the announcement?
 
-   - **A** To describe the sights along the river
-   - **B** To tell passengers how to stay safe on board
-   - **C** To explain why the tour is leaving late
-   - **D** To sell tickets for seats on the upper deck
+   - **A** To tell passengers where to stand for the best photos
+   - **B** To go over the safety rules before the boat sets off
+   - **C** To warn passengers that the river is rough today
+   - **D** To ask adults to wear life jackets on the stairs
 
-**22.** What must passengers do before they go to the upper deck?
+**22.** According to the announcement, which passenger is breaking a rule?
 
-   - **A** Put on a life jacket
-   - **B** Leave their cameras at their seats
-   - **C** Wait for the guide's permission
-   - **D** Show their tickets again
+   - **A** A ten-year-old who takes off a life jacket halfway through
+   - **B** An adult who leaves a life jacket under the seat all trip
+   - **C** A passenger who stands up while the boat is going straight
+   - **D** A passenger who goes upstairs for photos when told it is safe
 
 ### Listen to an Announcement (Questions 23-24)
 
@@ -544,81 +544,81 @@ Listen to the speaker. Choose the best response.
 
 **23.** What is the professor mainly doing?
 
-   - **A** Describing the results of a research project
-   - **B** Asking students to choose their own partners
-   - **C** Announcing a new date for a project
-   - **D** Explaining how project teams have been arranged
+   - **A** Asking students to pick partners from other majors
+   - **B** Reminding students that the project is due on Monday
+   - **C** Describing the local business each team will study
+   - **D** Explaining how teams were formed and what to do first
 
-**24.** Why did the professor put students from different majors together?
+**24.** What does the professor imply about changing teams?
 
-   - **A** So that each team would have a range of viewpoints
-   - **B** So that every team would be the same size
-   - **C** So that students could meet at convenient times
-   - **D** So that weaker students would get extra help
+   - **A** Any change has to be arranged through her.
+   - **B** Students may swap if the majors stay mixed.
+   - **C** Swaps are allowed once the list is posted.
+   - **D** No change will be made for any reason.
 
 ### Listen to an Academic Talk (Questions 25-28)
 
-*(recording)* Listen to a talk in a architecture class.
+*(recording)* Listen to a talk in an architecture class.
 
 **25.** What is the talk mainly about?
 
-   - **A** Ways of reducing the movement of tall buildings in wind
-   - **B** Reasons why modern towers are taller than older ones
-   - **C** The history of the world's most famous skyscrapers
-   - **D** How engineers measure the speed of the wind
+   - **A** Why very tall buildings are less safe in storms than short ones
+   - **B** How wind speed is measured at the top of a skyscraper
+   - **C** Why square towers are no longer built in windy cities
+   - **D** How designers limit the swaying that people feel in towers
 
-**26.** According to the professor, what is the main challenge for engineers?
+**26.** What does the professor imply about a tower that sways in a storm?
 
-   - **A** Stopping the building from falling over
-   - **B** Keeping the windows from breaking
-   - **C** Making sure people inside do not feel sick
-   - **D** Making the elevators run smoothly
+   - **A** It was built with too little steel near the top.
+   - **B** It should be closed until the wind has dropped.
+   - **C** It has lost the heavy ball that hangs inside it.
+   - **D** It is doing what its engineers meant it to do.
 
-**27.** How does the steel ball in Taipei 101 reduce swaying?
+**27.** Why does the professor mention the Burj Khalifa?
 
-   - **A** It makes the top of the tower lighter.
-   - **B** It breaks the wind into small swirls.
-   - **C** It ties the tower to the ground with cables.
-   - **D** It swings in the opposite direction to the tower.
+   - **A** To illustrate how a tower's shape can disrupt the wind
+   - **B** To show that even the tallest tower sways by a meter
+   - **C** To compare its steel ball with the one in Taipei 101
+   - **D** To name a tower whose top floors visitors can see
 
-**28.** What does the professor ask the students to do?
+**28.** How does the steel ball in Taipei 101 help the building?
 
-   - **A** Visit a tall building on a windy day
-   - **B** Find another building that uses a similar method
-   - **C** Calculate how far a tower moves in a storm
-   - **D** Draw a tower with rounded corners
+   - **A** It stops the wind from forming swirls around the tower.
+   - **B** It is kept out of sight so that visitors stay calm.
+   - **C** It moves against the tower's motion and steadies it.
+   - **D** It makes the tower too heavy for the wind to move.
 
 ### Listen to an Academic Talk (Questions 29-32)
 
-*(recording)* Listen to a talk in a agriculture class.
+*(recording)* Listen to a talk in an agriculture class.
 
 **29.** What is the main topic of the talk?
 
-   - **A** Why wheat became the most important crop in Europe
-   - **B** How medieval villages shared their farmland
-   - **C** How farm animals were kept alive through the winter
-   - **D** Why farmers change the crop grown in a field
+   - **A** Why wheat needs more nitrogen than other grain crops
+   - **B** How medieval villages shared land among their farmers
+   - **C** How clover and turnips took the place of wheat in England
+   - **D** How changing the crop in a field keeps the land productive
 
-**30.** According to the professor, what was the disadvantage of the three-field system?
+**30.** Why does the professor say that farmers long ago "knew nothing about nitrogen"?
 
-   - **A** It required too many farm animals.
-   - **B** Part of the land produced no food each year.
-   - **C** It allowed insects to spread easily between fields.
-   - **D** It could be used only for growing wheat and barley.
+   - **A** To explain why medieval harvests were so small
+   - **B** To criticize the three-field system as unscientific
+   - **C** To show that poor soil was not yet a problem then
+   - **D** To stress that they went by results, not by theory
 
-**31.** What does the professor say about clover?
+**31.** What advantage did the four-year rotation have over the three-field system?
 
-   - **A** It helps return nitrogen to the soil.
-   - **B** It removes more nitrogen than wheat does.
-   - **C** It was left in the field to rest for a year.
-   - **D** It protects other crops from insects.
+   - **A** It let farmers grow wheat in every field each year.
+   - **B** It kept all of the land in use every year.
+   - **C** It made manure unnecessary for the soil.
+   - **D** It ended the need to feed animals in winter.
 
-**32.** Why does the professor say this: "Not bad for a simple change of plan"?
+**32.** What can be inferred about peas and beans?
 
-   - **A** To admit that the four-year rotation had some weaknesses
-   - **B** To suggest that farmers disliked changing their methods
-   - **C** To stress how much was gained from a small idea
-   - **D** To remind students that the plan is no longer used
+   - **A** Growing them would add nitrogen to a field.
+   - **B** They take as much nitrogen from soil as wheat.
+   - **C** They were the main winter food of farm animals.
+   - **D** They were grown in the resting field in the Middle Ages.
 
 ## Listening Module 2 - Lower
 
@@ -632,88 +632,88 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** At seven o'clock on Friday.
-   - **B** My blue dress, I think.
-   - **C** I can't dance very well.
-   - **D** It's in the school gym.
+   - **A** It's in the basement, next to the dryer.
+   - **B** I washed them yesterday.
+   - **C** Yes, I use it every Sunday.
+   - **D** Sure. I'll be done in ten minutes.
 
 **34.** *(recording)*
 
-   - **A** I swim there every Saturday.
-   - **B** It's two dollars for students.
-   - **C** Yes, I can stop now.
-   - **D** Yes, it's the third stop.
+   - **A** It's two dollars for adults.
+   - **B** I go swimming every Saturday.
+   - **C** Yes, it's the third stop.
+   - **D** The pool closes at nine tonight.
 
 **35.** *(recording)*
 
-   - **A** Thanks! I got it done yesterday.
-   - **B** Yes, I look for it every day.
-   - **C** It's next to the bank.
-   - **D** I'd like it shorter, please.
+   - **A** Thanks! I had it cut yesterday.
+   - **B** Yes, I'd like it a bit shorter.
+   - **C** The salon is next to the bank.
+   - **D** It takes about half an hour.
 
 **36.** *(recording)*
 
    - **A** In the park by the lake.
-   - **B** At twelve thirty.
-   - **C** About ten, I think.
+   - **B** About ten, I think.
+   - **C** At half past twelve.
    - **D** Fruit and cold drinks.
 
 **37.** *(recording)*
 
-   - **A** Nice to meet you, too.
-   - **B** It's my first day here.
-   - **C** I'm from Portugal.
-   - **D** Sure. It's M-O-R-A-L-E-S.
+   - **A** Yes, that's my last name.
+   - **B** Sure. It's M-O-R-A-L-E-S.
+   - **C** It's my first day here.
+   - **D** I'm from Portugal, actually.
 
 **38.** *(recording)*
 
-   - **A** You can have half of my sandwich.
-   - **B** I usually eat at one o'clock.
-   - **C** Yes, lunch was very good.
-   - **D** My home is near the school.
+   - **A** I usually eat at about one.
+   - **B** Yes, lunch was very good today.
+   - **C** You can have half of my sandwich.
+   - **D** My home is near the office.
 
 **39.** *(recording)*
 
    - **A** It's red and black.
-   - **B** It's under the chair.
-   - **C** I think it's Omar's.
-   - **D** Yes, it is.
+   - **B** I think it's Omar's.
+   - **C** It's under the chair.
+   - **D** Yes, it's a backpack.
 
 ### Listen to a Conversation (Questions 40-41)
 
-*(recording)* Listen to a conversation between two students.
+*(recording)* Listen to a conversation between two neighbors.
 
-**40.** Why is the man nervous about joining the choir?
+**40.** What is the man worried about?
 
-   - **A** He does not know where the choir practices.
-   - **B** He thinks he may have to sing by himself.
-   - **C** He does not like the songs.
-   - **D** He is too busy on Tuesdays.
+   - **A** Paying for music lessons
+   - **B** Finding the community center
+   - **C** Practicing twice a week
+   - **D** Singing by himself in front of others
 
-**41.** How do choir members learn a new song?
+**41.** What will the man probably do next?
 
-   - **A** They read the music at home.
-   - **B** They sing it alone for the teacher first.
-   - **C** They listen to the teacher play it.
-   - **D** They watch a video of it.
+   - **A** Take a piano lesson
+   - **B** Go to the practice with the woman
+   - **C** Learn to read music at home
+   - **D** Wait until next Tuesday
 
 ### Listen to an Announcement (Questions 42-43)
 
-*(recording)* Listen to a recorded telephone message from a school.
+*(recording)* Listen to a recorded telephone message from a community college.
 
-**42.** Why is the school closed today?
+**42.** Why is the college closed today?
 
-   - **A** There was a lot of snow.
-   - **B** The buses are being repaired.
-   - **C** It is a holiday.
-   - **D** The teachers have a meeting.
+   - **A** It snowed heavily during the night.
+   - **B** The parking lots are being rebuilt.
+   - **C** A job fair is using the main hall.
+   - **D** The instructors have a meeting.
 
-**43.** What will happen to the basketball game?
+**43.** How can callers find out whether the college will open tomorrow?
 
-   - **A** It will be played tomorrow.
-   - **B** It will be played at another school.
-   - **C** It will start at six o'clock.
-   - **D** It will be played on a different day.
+   - **A** By checking their email before noon
+   - **B** By going to the main hall at six
+   - **C** By phoning the same number this evening
+   - **D** By asking at the job fair
 
 ### Listen to an Announcement (Questions 44-45)
 
@@ -721,35 +721,35 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the announcement mainly about?
 
-   - **A** A new show at the museum
-   - **B** A sale in the gift shop
-   - **C** The museum's closing time
-   - **D** A lost coat
+   - **A** A sale on postcards and books
+   - **B** A bag found in the cloakroom
+   - **C** The museum closing for the day
+   - **D** New opening hours from tomorrow
 
-**45.** What can visitors still do after five o'clock?
+**45.** What can visitors do until five fifteen?
 
-   - **A** Look at the rooms on the ground floor
-   - **B** Buy things in the gift shop
-   - **C** Leave bags in the cloakroom
-   - **D** Get tickets for tomorrow
+   - **A** Visit rooms on the ground floor
+   - **B** Buy tickets for tomorrow morning
+   - **C** Leave a bag in the cloakroom
+   - **D** Shop for postcards and books
 
 ### Listen to an Announcement (Questions 46-47)
 
-*(recording)* Listen to an announcement by a sports coach.
+*(recording)* Listen to the coach of an adult amateur football club before evening training.
 
-**46.** Why is practice in the gym today?
+**46.** Why is the team using the small field tonight?
 
-   - **A** The field is wet.
-   - **B** It is too cold outside.
-   - **C** The volleyball team is on the field.
-   - **D** The coach is late.
+   - **A** The main field has no lights tonight.
+   - **B** The main field is too wet to play on.
+   - **C** Another club is using the main field.
+   - **D** The small field is closer to the parking lot.
 
-**47.** What time will practice start?
+**47.** When should the players arrive on Saturday?
 
-   - **A** At three thirty, as usual
-   - **B** At four this afternoon
-   - **C** At five o'clock
-   - **D** At four thirty
+   - **A** At one fifteen
+   - **B** At two o'clock
+   - **C** At eight thirty
+   - **D** At half past one
 
 ## Listening Module 2 - Upper
 
@@ -763,24 +763,24 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** Yes, we gathered in the main hall at noon.
-   - **B** The thriller starts at eight, I believe.
+   - **A** Good. Then we can start spending next month.
+   - **B** Yes, I'm thrilled they approved it so quickly.
    - **C** That's putting it mildly. They sent it back.
-   - **D** I'm so glad to hear they liked it.
+   - **D** We gathered the figures from last year's report.
 
 **34.** *(recording)*
 
-   - **A** Go on, then. Send it over before lunch.
-   - **B** No, I couldn't find a spare one anywhere.
-   - **C** It took me about five minutes to walk here.
-   - **D** Abstract art has never really appealed to me.
+   - **A** No, thanks. I've already written mine.
+   - **B** Yes, it took about five minutes to read.
+   - **C** Go on, then. Send it over before lunch.
+   - **D** I couldn't find a spare copy anywhere.
 
 **35.** *(recording)*
 
    - **A** Thanks, but I've only just had lunch.
-   - **B** Yes, he dragged the chairs to the back.
-   - **C** I didn't know you had brought any.
-   - **D** Tell me about it. I was starving.
+   - **B** Tell me about it. I was starving.
+   - **C** Don't worry, it should finish on time.
+   - **D** Yes, he dragged the chairs to the back.
 
 ### Listen to a Conversation (Questions 36-37)
 
@@ -788,67 +788,67 @@ Listen to the speaker. Choose the best response.
 
 **36.** What does the man mean when he says he would "rather not be the one to rock the boat"?
 
-   - **A** He thinks the sensor should not be moved.
-   - **B** He is reluctant to cause trouble by reporting the error.
-   - **C** He believes the error is too small to matter.
-   - **D** He wants the woman to take the blame for the mistake.
+   - **A** He is reluctant to stir up trouble by reporting the error.
+   - **B** He doubts that the Thursday readings are really wrong.
+   - **C** He thinks the sensor should be left exactly as it is.
+   - **D** He wants to finish his shift before he deals with it.
 
-**37.** Why does the woman object to correcting the file quietly?
+**37.** Why does the man finally agree to report the error?
 
-   - **A** The supervisor would notice the change at once.
-   - **B** They do not know what the correct values are.
-   - **C** It would take too long to fix every reading.
-   - **D** Others would keep using the faulty version.
+   - **A** He learns that the mistake was made on someone else's shift.
+   - **B** He accepts that other people's work may rest on bad data.
+   - **C** He realizes that Dr. Castellan has probably noticed it.
+   - **D** He finds that the file cannot be corrected without a trace.
 
 ### Listen to an Announcement (Questions 38-39)
 
 *(recording)* Listen to an announcement in a university library.
 
-**38.** What is the main purpose of the announcement?
+**38.** A student has a room booked from 1:00 a.m. and arrives at 1:20. What can be inferred?
 
-   - **A** To explain new rules for late-night library use
-   - **B** To announce that the library will close earlier at night
-   - **C** To invite students to get a library card
-   - **D** To apologize for noise in the study rooms
+   - **A** The student may now stay only until three o'clock.
+   - **B** The room may already have gone to someone else.
+   - **C** The student has to tap a card twice to get in.
+   - **D** The student can bring one guest to share the room.
 
-**39.** What can be inferred about the reason for the new rules?
+**39.** Why does the speaker mention complaints at the end of the announcement?
 
-   - **A** Too few students were using the library at night.
-   - **B** Guests had damaged equipment in the study rooms.
-   - **C** Some students kept rooms they were not really using.
-   - **D** The library could not afford to keep every floor open.
+   - **A** To apologize for the way rooms were handled before
+   - **B** To warn that the rules may soon become stricter
+   - **C** To ask students to report groups that misuse rooms
+   - **D** To give the reason the library is making the changes
 
 ### Listen to an Academic Talk (Questions 40-43)
 
 *(recording)* Listen to a talk in a physics class.
 
-**40.** What is the talk mainly about?
+**40.** What is the professor's main purpose?
 
-   - **A** How the human eye tells colors apart
-   - **B** How scattered sunlight gives the sky its color
-   - **C** Why the ocean and the sky are the same color
-   - **D** How a physicist measured the length of light waves
+   - **A** To show why children ask better questions than adults do
+   - **B** To describe how Rayleigh measured the length of light waves
+   - **C** To compare the colors of the sky and of the ocean
+   - **D** To explain a familiar sight through the scattering of light
 
-**41.** What is the professor's attitude toward the idea that the sky reflects the ocean?
+**41.** Why does the professor mention the belief that the sky reflects the ocean?
 
-   - **A** She thinks it is partly correct.
-   - **B** She is unsure whether it has been tested.
-   - **C** She finds it a useful way to teach children.
-   - **D** She considers it a widespread mistake.
+   - **A** To show how confidently people give a wrong explanation
+   - **B** To introduce the idea that water scatters light as air does
+   - **C** To present the explanation that Rayleigh later improved
+   - **D** To show that the question has more than one right answer
 
-**42.** According to the professor, why does blue light reach our eyes from every part of the sky?
+**42.** What would the professor most likely say about the daytime sky seen from a place with no air at all?
 
-   - **A** Air molecules scatter short waves more than long ones.
-   - **B** Blue light travels faster than red light.
-   - **C** The sun produces far more blue light than any other color.
-   - **D** Blue waves are too long to pass through the air.
+   - **A** It would look violet instead of blue.
+   - **B** It would look red, as it does at sunset.
+   - **C** It would not be blue, as nothing scatters the light.
+   - **D** It would be a deeper blue, as no light is lost.
 
-**43.** Why does the professor bring up violet light?
+**43.** Why does the professor say this: "Now, some of you are already thinking, hang on, violet is even shorter than blue"?
 
-   - **A** To correct a mistake in Rayleigh's mathematics
-   - **B** To show that sunsets contain every color
-   - **C** To answer a question students are likely to ask
-   - **D** To prove that human eyes cannot see short waves
+   - **A** To correct an error in what she said about short waves
+   - **B** To check whether the students remember Rayleigh's name
+   - **C** To move on from the daytime sky to the subject of sunsets
+   - **D** To raise an objection that a careful listener might make
 
 ### Listen to an Academic Talk (Questions 44-47)
 
@@ -856,31 +856,31 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the talk mainly about?
 
-   - **A** How linguists count the world's languages
-   - **B** Why children learn languages faster than adults
-   - **C** How the Māori language spread to Hawaii
-   - **D** Why languages disappear and why it matters
+   - **A** How linguists estimate the number of living languages
+   - **B** Why parents find it hard to raise children in two languages
+   - **C** Why languages vanish, why it matters and what can be done
+   - **D** How Māori preschools became a model for those in Hawaii
 
-**45.** According to the professor, what usually causes a language to disappear?
+**45.** What does the professor imply about parents who do not pass their language on?
 
-   - **A** Its speakers are forbidden to use it.
-   - **B** It is no longer taught to the next generation.
-   - **C** Its vocabulary becomes too old-fashioned.
-   - **D** Its last speakers move to other countries.
+   - **A** They are made to give it up by their children's schools.
+   - **B** They are acting reasonably in their children's interest.
+   - **C** They do not realize that the language is in danger.
+   - **D** They expect their children to pick it up later in life.
 
-**46.** Why does the professor say this: "So what, you might say. Wouldn't life be simpler with fewer languages?"
+**46.** Why does the professor mention names for plants, animals and kinds of weather?
 
-   - **A** To raise an objection that he then answers
-   - **B** To show that he agrees with this view
-   - **C** To ask the students to vote on the question
-   - **D** To suggest that the estimates are exaggerated
+   - **A** To show what knowledge disappears along with a language
+   - **B** To explain why some languages were never written down
+   - **C** To prove that old communities had larger vocabularies
+   - **D** To describe how linguists gather evidence about the mind
 
-**47.** What is the professor's view of the language nests?
+**47.** What would the professor most likely say about a community that opens a language nest?
 
-   - **A** They have solved the problem in New Zealand.
-   - **B** They are encouraging, though not a certain solution.
-   - **C** They work only for languages with written records.
-   - **D** They are too expensive to copy in other places.
+   - **A** Its language is now certain to survive.
+   - **B** It has a chance, but no guarantee.
+   - **C** It is copying an idea that has failed.
+   - **D** It should use the school language, too.
 
 ---
 
@@ -922,9 +922,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **6.** *Our group presentation is on Thursday morning.*
 
-   ______ ______ ______ ______ ______?
+   ______ ______ ______ ______?
 
-   `you` / `has` / `did` / `sent` / `their slides yet` / `everyone`
+   `their slides yet` / `has` / `have` / `sent you` / `everyone`
 
 **7.** *How do we hand in the final essay?*
 
@@ -952,7 +952,7 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 ## Write an Email (Question 11) · 7 minutes
 
-Yesterday evening you attended a public lecture in a university building. When you got home, you realized that you had left your jacket on your seat, and your keys were in one of its pockets. You went back, but the building was already locked. You decide to write to the building coordinator, Ms. Okonkwo.
+Yesterday evening you attended a public lecture in a university building. When you got home, you realized that you had left your jacket on your seat, and your locker key was in one of its pockets. You went back, but the building was already locked. You decide to write to the building coordinator, Ms. Okonkwo.
 
 Write an email to Ms. Okonkwo. In your email, do the following:
 

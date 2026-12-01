@@ -122,17 +122,17 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Conversation (Questions 40-41)
 
-*Listen to a conversation between two classmates.* Voices: Man = M-AU, Woman = F-US
+*Listen to a conversation between two coworkers.* Voices: Man = M-AU, Woman = F-US
 
-**Man:** Hi, Camila. I wasn't in history class on Monday. Can I borrow your notes?  
-**Woman:** Sure. Were you sick?  
-**Man:** No, I had to go to the dentist. Did I miss a lot?  
-**Woman:** A little. We started a new chapter, and the teacher gave us homework.  
-**Man:** Oh no. What is it?  
-**Woman:** We have to answer five questions on page forty. It's due on Friday.  
-**Man:** OK. Can I take a photo of your notes now?  
-**Woman:** Sorry, my notebook is at home. I'll bring it tomorrow morning.  
-**Man:** Great. Thanks a lot.  
+**Man:** Hi, Noor. I wasn't at the training session on Monday. Did I miss a lot?  
+**Woman:** A little. Where were you?  
+**Man:** I had to visit a customer in another city. What was the training about?  
+**Woman:** The new system for booking meeting rooms. We all start using it next week.  
+**Man:** Oh no. Is it difficult?  
+**Woman:** Not really. There's a short guide. I can send it to you.  
+**Man:** Thanks. Could you also show me how it works?  
+**Woman:** Sure, but not today. I'm busy until five. How about tomorrow at ten?  
+**Man:** Perfect. I'll come to your desk.  
 
 ### Announcement (Questions 42-43)
 
@@ -142,15 +142,15 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 44-45)
 
-*Listen to an announcement at a school.*
+*Listen to an announcement at a company.*
 
-[M-US] Good afternoon, students. This is a message for everyone who takes bus number seven. Bus seven has a flat tire and will be about thirty minutes late today. Please do not wait outside in the rain. Go to the library and wait there. A teacher will come and tell you when the bus arrives. If you need to call your parents, you may use the phone in the school office. All other buses are leaving at the normal time.
+[M-US] Good afternoon, everyone. This is a message for staff who take the five-thirty shuttle bus to the train station. The bus is stuck in traffic and will be about twenty minutes late today. Please do not wait outside in the cold. You can wait in the lobby, and the guard will tell you when the bus arrives. If you need to catch an early train, there is a city bus stop across the street. The six-thirty shuttle will leave at the normal time.
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement in a school cafeteria.*
+*Listen to an announcement in the staff canteen of a hospital.*
 
-[F-AU] Attention, please, everyone. There is a small change to today's lunch menu. We are sorry, but the chicken curry is not available, because our delivery did not arrive this morning. Instead, we are serving vegetable pasta with a green salad. The price is the same, four dollars. The soup of the day is still tomato, and there are fresh apples and bananas for dessert. Chicken curry will be back on the menu tomorrow. Thank you.
+[F-AU] Attention, please, everyone. There is a change to today's lunch menu in the staff canteen. We are sorry, but there is no grilled fish today, because our oven is being repaired. Instead, we are serving rice with vegetables and a fried egg. The price is the same, five dollars. Soup and sandwiches are available as usual, and the coffee bar is open until four o'clock. Grilled fish will be back on the menu on Thursday. Thank you.
 
 ## Listening Module 2 - Upper
 

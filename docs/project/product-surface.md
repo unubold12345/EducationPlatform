@@ -84,3 +84,45 @@ timeouts «… хугацаа хэтэрлээ», never «алга» or «хэт
 short imperative (Алхам бүрээ хадгалаарай, Эхэлснээ үргэлжлүүл). Mock exam content is out of scope. Antigravity started the
 pass and Claude Code finished it. Not yet converted: `src/modules/dashboard/**` (Pro perks claim) and the mobile briefing API
 (`src/app/api/mobile/exams/briefing`, «давтаарай»).
+
+## TOEFL full Listening tests (2026-12-01)
+
+- Owner request: "make 10 full listenings for toefl listening workshop, make it real test like harder, check it after then
+  fix the problem until there is no more". `/labs/toefl-listening` now starts with «Бүтэн Listening тестүүд»: ten complete
+  TOEFL iBT Listening sections in the January 2026 format with their own recordings, then the nine mocks' listening as
+  before (`LabMockPage` took a `before` slot and a `mocksTitle`).
+- Blueprint (as the mocks): Module 1 routing, 32 questions (12 Choose a Response, 4 conversations, 2 announcements, 2
+  academic talks); Module 2 Upper from 20 correct answers, else Lower, 15 questions each. Harder than the mocks on purpose:
+  longer recordings, indirect Choose a Response keys, distractors that were said in the recording, paraphrased keys, Upper
+  talks with inference, function and attitude questions. A module's clock is its recordings once plus 20 s per Choose a
+  Response item, 25 s per question of a set and 2 s per page, rounded up to half a minute (Module 1 about 23 min, Upper
+  12:30-13:00, Lower 8:30-9:00), set by the build from the recordings' lengths.
+- Source: `MockExmps/TOEFL-Listening/_source/testNN.py` (constructors `parts.py`, spec and content plan `AUTHORING.md`).
+  `build.py` validates (blueprint, lengths, scripts without digits or symbols, quotes inside one turn, Mongolian
+  explanations, key spread, the per-sitting length rule, no script or prompt close to a mock's or another test's) and writes
+  `src/modules/toefl-listening/tests/NN.json` (keys and scripts; server only) and the reviewer paper `test-NN.md`;
+  `generate_audio.py` records with the mocks' Kokoro engine into `assets/toefl-listening/NN-<clip>.mp3` (380 files, 183
+  min, 85 MB; manifests in the pack's `audio/`); `validate_audio.py` is the Whisper round trip. The build refuses a
+  recording older than its script. Details and what was checked: `MockExmps/TOEFL-Listening/README.md`.
+- Server: `toefl-listening/tests.ts` (no `server-only`, unit tested) mirrors the Reading Lab tests' sitting rules
+  (`applyTestRequest`: start, save, route, finish, the other Module 2 once as untimed practice, retry; attempt count in
+  every request; late saves ignored 20 s after a module's clock) and adds `openModules` (which recordings a sitting may
+  hear: none before the start, Module 1, then the routed module, everything after the end) and `reviewOf` (scripts and
+  talk topics of marked modules only). Progress is a `ReadingSampleState` row per student and test (`sampleId`
+  `toefl-listening-NN`; no migration). `GET /api/labs/toefl-listening/tests/[id]/audio?clip=r-13` serves one recording
+  with byte ranges after the session, plan and `openModules` checks (own function bundle, `next.config.ts`);
+  `PATCH /api/labs/toefl-listening/tests/[id]` changes progress (origin, session, plan).
+- Access: test 01 is open to every signed-in account; 02-10 need a plan that opens the TOEFL Workshop (page, API and
+  recordings each check). No AI, no credits.
+- Runner (`test-runner.tsx`, client, types only from `tests.ts`; frame styles from the Reading tests): the intro's switch
+  chooses exam conditions (default: module clock on server time, each recording starts by itself and plays once with no
+  controls, a set's questions open when its recording ends, no way back, auto-submit when the clock ends) or untimed
+  practice (audio controls, any order). The page reached and the recordings heard are kept in the browser
+  (`localStorage`), so a reload does not replay a recording. Results: score out of 47, per module and time, every item
+  with its Mongolian explanation, the scripts with evidence marked by question number, each recording to hear again, the
+  other Module 2 as practice, retry (best score kept).
+- Tests: `tests/toefl-listening-tests.test.mjs` (blueprint and clocks of all ten, every recording against its manifest
+  and script, length rule and key spread, nothing secret in the public test, clip and id allowlists, recordings and
+  scripts opening with the sitting, a whole sitting, the clock rules, request shapes, defensive state reading).
+- Not done: no teacher has reviewed the tests or the Mongolian explanations; nobody has listened to the recordings; the
+  mobile API does not list these tests.

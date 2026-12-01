@@ -1,7 +1,7 @@
 {
   "form": 9,
   "id": "toefl-ibt-09",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 141.65,
+      "speechSeconds": 148.1,
       "pauseSeconds": 340,
-      "totalSeconds": 481.64,
+      "totalSeconds": 488.11,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.147
+      "ratioToBlueprint": 1.162
     },
     "upper": {
       "recordings": 7,
@@ -1236,23 +1236,23 @@
           "voice": "bm_fable"
         }
       },
-      "seconds": 2.969,
-      "pcmSeconds": 2.969,
+      "seconds": 3.567,
+      "pcmSeconds": 3.567,
       "pauseAfterSeconds": 20,
-      "bytes": 24475,
-      "sha256": "dd1ee5a7161a14fb916f0d3fa211cf7d0629c30bd254b4d72121f6073b2bca22",
-      "sourceSha256": "1aea312d95fbb29143b380804c3fa86142e4e75ff82fc1c34e8b27a4f5c1c873",
-      "fingerprint": "7d34d2925fbd05edb9cd758c0c9654e2843d12c7b82f72e20768a037fd30a479",
-      "revision": 1,
-      "gain": 1.2743,
+      "bytes": 29275,
+      "sha256": "89d4f3fd637ab08e000f3c4e6ae1df1376a229ec8e173eecf94a6fb4c7530172",
+      "sourceSha256": "16158f921260d1eb59ad5bfad2154bd7c7f34c0f590595c5c32bfeaeccc01756",
+      "fingerprint": "07c5ac5d67a787233d547e1936b82fd3ea2dcbf79c0b887df017ffb163f71054",
+      "revision": 2,
+      "gain": 1.2904,
       "segments": [
         {
           "speaker": null,
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 2.069,
-          "text": "What color is your new bike?"
+          "seconds": 2.667,
+          "text": "How long have you worked at the flower shop?"
         }
       ]
     },
@@ -1271,23 +1271,23 @@
           "voice": "af_heart"
         }
       },
-      "seconds": 2.863,
-      "pcmSeconds": 2.863,
+      "seconds": 2.372,
+      "pcmSeconds": 2.372,
       "pauseAfterSeconds": 20,
-      "bytes": 23707,
-      "sha256": "6fdb142da62a37d0f8d35ccc721bf93c8c0e52a06c689013ae580a29c3934d15",
-      "sourceSha256": "11b41cd3aaf88afeb2887f68e42b9e5a2bcdcfa7ea6ba432d9b34345a672509c",
-      "fingerprint": "d5592ee3ca27c6456154b2395b558f862d75093e33aae8611dcfb93b60d9e238",
-      "revision": 1,
-      "gain": 1.1667,
+      "bytes": 19675,
+      "sha256": "0d984f7377488da2bb6dbca003f1e6c5e0d4ef4335200dbf3650d8f0fd40fe7c",
+      "sourceSha256": "52191ea1993c1b85f4434e1b1af9b924337445ab537860c443444a557cf35a21",
+      "fingerprint": "05513a3bd4732d1245ff0c83aac49426dca4b3f5a97fa3ee28734dfe1f266a09",
+      "revision": 3,
+      "gain": 1.1302,
       "segments": [
         {
           "speaker": null,
           "code": "F-US",
           "voice": "af_heart",
           "start": 0.3,
-          "seconds": 1.963,
-          "text": "Let's make a cake for Mom's birthday."
+          "seconds": 1.472,
+          "text": "Have you bought the stamps yet?"
         }
       ]
     },
@@ -1416,80 +1416,80 @@
           "voice": "am_michael"
         }
       },
-      "seconds": 33.828,
-      "pcmSeconds": 33.828,
+      "seconds": 38.893,
+      "pcmSeconds": 38.893,
       "pauseAfterSeconds": 50,
-      "bytes": 271394,
-      "sha256": "453affad29f62c1f1248572266f3bbbe8735cdd315a483a5a7cacf3c466119e2",
-      "sourceSha256": "81d4dc3d6fc20669abfd6785ef32b3c70c00999c5fa20c242b2f114955f2dc5f",
-      "fingerprint": "086864b00bd06670069735702421027ebefef353c855359a39945b16e50fd9bf",
-      "revision": 1,
-      "gain": 0.7911,
+      "bytes": 311906,
+      "sha256": "09b7550ab9d39cb051b05be4899b20902469e4c4a4ef16b8f3a1a58f3fe8431f",
+      "sourceSha256": "954f38d2d9feff4caba2ac06e1ff133ded673df842528dd5098b87b083e694d5",
+      "fingerprint": "d36b9257a87636d5cbbcf7568c787b135eec70e5aa51773ed816ca348a21f130",
+      "revision": 2,
+      "gain": 0.5398,
       "segments": [
         {
           "speaker": "Woman",
           "code": "F-AU",
           "voice": "bf_isabella",
           "start": 0.3,
-          "seconds": 5.641,
-          "text": "Did you see the note on the door? Mr. Banda is sick today, so there's no history class.",
-          "spoken": "Did you see the note on the door? Mister Banda is sick today, so there's no history class."
+          "seconds": 6.217,
+          "text": "Did you see the email? Dr. Banda's flight was delayed, so there's no economics lecture this morning.",
+          "spoken": "Did you see the email? Doctor Banda's flight was delayed, so there's no economics lecture this morning."
         },
         {
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 6.441,
-          "seconds": 3.806,
-          "text": "Really? So we have a free hour. What do you want to do?"
+          "start": 7.017,
+          "seconds": 4.894,
+          "text": "Really? So we're free until the seminar at twelve. What do you want to do?"
         },
         {
           "speaker": "Woman",
           "code": "F-AU",
           "voice": "bf_isabella",
-          "start": 10.747,
-          "seconds": 3.337,
-          "text": "I'm hungry. Let's go to the cafeteria."
+          "start": 12.411,
+          "seconds": 4.382,
+          "text": "I need a coffee. Let's go to the café in the student center."
         },
         {
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 14.583,
-          "seconds": 3.584,
-          "text": "It doesn't open until twelve, and it's only ten thirty."
+          "start": 17.293,
+          "seconds": 2.974,
+          "text": "It's closed this week. They're painting it."
         },
         {
           "speaker": "Woman",
           "code": "F-AU",
           "voice": "bf_isabella",
-          "start": 18.667,
-          "seconds": 4.617,
-          "text": "Oh, right. Then how about the library? We can start our science homework."
+          "start": 20.767,
+          "seconds": 4.787,
+          "text": "Oh, right. Then how about the library? We can work on our group presentation."
         },
         {
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 23.784,
-          "seconds": 3.614,
-          "text": "Good idea. But I left my science book at home."
+          "start": 26.054,
+          "seconds": 3.251,
+          "text": "Good idea. But my laptop is at home."
         },
         {
           "speaker": "Woman",
           "code": "F-AU",
           "voice": "bf_isabella",
-          "start": 27.898,
-          "seconds": 3.038,
-          "text": "That's OK. We can share mine."
+          "start": 29.805,
+          "seconds": 4.958,
+          "text": "That's OK. We can share mine, or use one of the library computers."
         },
         {
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 31.436,
-          "seconds": 1.792,
-          "text": "Thanks. And after that, lunch!"
+          "start": 35.263,
+          "seconds": 3.029,
+          "text": "Thanks. And we can get a coffee from the machine on the way."
         }
       ]
     },
@@ -1545,23 +1545,23 @@
           "voice": "bm_fable"
         }
       },
-      "seconds": 35.615,
-      "pcmSeconds": 35.615,
+      "seconds": 36.903,
+      "pcmSeconds": 36.903,
       "pauseAfterSeconds": 50,
-      "bytes": 285602,
-      "sha256": "15ff9c286673fda559f479a87b7ddd816c2e5b68c90cdac0dcdaf684592a824a",
-      "sourceSha256": "a86f6d98eae152491675f2d0cbb322479f1cf595cbc42c60437d2ed3c2998e70",
-      "fingerprint": "bcdf43928a69e2fcd0686145101eadba673bb427e510870aeb49598925c97140",
-      "revision": 1,
-      "gain": 0.9292,
+      "bytes": 295970,
+      "sha256": "9d4ab1c1f61aa743b5535d22c044394acd00c6a1e4005bb876363e7234dee3a1",
+      "sourceSha256": "c2155944a24aaf70160a2a29dbd9616d1f4ed069c42b873a64cc46e857397048",
+      "fingerprint": "2687af99c6c10eea8673bc36c9dc98a1d58911cf2cf4e05d093cf4215db62bed",
+      "revision": 2,
+      "gain": 0.8642,
       "segments": [
         {
           "speaker": null,
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 34.715,
-          "text": "Good afternoon, parents and swimmers. Sign-up for summer swimming lessons starts this Monday. Lessons are for children from five to twelve years old, and they take place on Tuesday and Thursday afternoons. Each class has only eight children, so please sign up early. You can put your name on the list at the front desk of the sports center. You can't sign up by phone. The cost is forty dollars for eight lessons. Children need to bring a towel and a swimming cap. See you at the pool!"
+          "seconds": 36.003,
+          "text": "Good evening, everyone. Here is some news from Halden Sports Center. Our new swimming course for adult beginners starts next month. The lessons are on Tuesday and Thursday evenings, from seven to eight. Each group has only eight people, so please sign up early. You can put your name on the list at the front desk. You can't sign up by phone. The cost is sixty dollars for eight lessons. You don't need to know how to swim, but please bring a towel and a swimming cap. We hope to see you at the pool!"
         }
       ]
     },

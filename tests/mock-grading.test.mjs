@@ -131,6 +131,8 @@ test("prompts send the student's words as data and ask for Mongolian feedback", 
   for (const messages of [ieltsWritingMessages(writingItems(state)[1]), ieltsSpeakingMessages(ieltsSpeaking(state))]) {
     assert.match(messages[0].content, /no lists, no corrections/);
     assert.doesNotMatch(messages[0].content, /"strengths"|"corrections"|"improvements"/);
+    // The site makes the band from the criteria, so the note names no band of its own (2026-12-01).
+    assert.match(messages[0].content, /Do not write any overall band number in the summary/);
   }
 });
 

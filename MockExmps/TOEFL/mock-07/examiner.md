@@ -109,7 +109,7 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ## Listening Module 2 - Lower
 
-**33.** [M-US] What are you going to wear to the school dance?
+**33.** [M-US] Is it OK if I use the washing machine after you?
 
 **34.** [F-UK] Does this bus stop near the swimming pool?
 
@@ -125,24 +125,24 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Conversation (Questions 40-41)
 
-*Listen to a conversation between two students.* Voices: Man = M-AU, Woman = F-US
+*Listen to a conversation between two neighbors.* Voices: Man = M-AU, Woman = F-US
 
-**Man:** Hi, Nadia. Are you going to choir practice?  
-**Woman:** Yes. It starts in ten minutes. Why?  
+**Man:** Hi, Nadia. Are you on your way to choir practice?  
+**Woman:** Yes. It starts in ten minutes at the community center. Why?  
 **Man:** I'd like to join, but I'm a little nervous. Do I have to sing alone in front of everyone?  
 **Woman:** No, not at all. New members just sing with the group.  
 **Man:** That's good. I can't read music, though.  
-**Woman:** That's OK. Ms. Castillo plays each song on the piano first, and we learn it by listening.  
+**Woman:** That's OK. Our director plays each song on the piano first, and we learn it by listening.  
 **Man:** And when do you practice?  
-**Woman:** Every Tuesday and Thursday after school, in the music room.  
-**Man:** Great. Can I come with you today?  
+**Woman:** Every Tuesday and Thursday at seven, after most of us finish work.  
+**Man:** Great. Can I come with you tonight?  
 **Woman:** Of course. Let's go!  
 
 ### Announcement (Questions 42-43)
 
-*Listen to a recorded telephone message from a school.*
+*Listen to a recorded telephone message from a community college.*
 
-[F-UK] Good morning. This is a message for all students and parents of Hillcrest School. Because of the heavy snow last night, the school is closed today, Tuesday. The roads are not safe for the school buses. Teachers will put today's homework on the school website by ten o'clock. The basketball game this afternoon will be played next Monday instead. We hope to open again tomorrow. Please check the website tonight after six for news.
+[F-UK] Thank you for calling Larchmont Community College. This is a recorded message for Tuesday. Because of the heavy snow last night, the college is closed today, and all day and evening classes are canceled. The parking lots have not been cleared yet. Your instructors will send you work by email before noon. Tonight's job fair in the main hall will be held next Tuesday instead. We expect to open again tomorrow. Please call this number after six this evening for the latest news.
 
 ### Announcement (Questions 44-45)
 
@@ -152,9 +152,9 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement by a sports coach.*
+*Listen to the coach of an adult amateur football club before evening training.*
 
-[M-AU] OK, team, listen up. The field is too wet after all this rain, so we can't play outside today. Practice will be in the gym instead. Go and change your shoes, because you can't wear your soccer shoes on the gym floor. Wear clean sneakers, please. We'll start at four, not at three thirty, because the volleyball team is using the gym first. We'll finish at five as usual. And don't forget your water bottles!
+[M-AU] OK, everyone, listen up. Thanks for coming straight from work. The lights on the main field aren't working tonight, so we'll train on the small field behind the parking lot. We can only have it until eight thirty, so we'll finish half an hour early. Saturday's game is still at two o'clock, but please be here by one fifteen to warm up. And one more thing. Club fees for this season are due by Friday. You can pay me tonight, or you can pay online. Right, let's get started.
 
 ## Listening Module 2 - Upper
 

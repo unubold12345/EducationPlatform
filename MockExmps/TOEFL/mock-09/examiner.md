@@ -111,9 +111,9 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 **34.** [F-UK] Can I try these shoes on, please?
 
-**35.** [M-AU] What color is your new bike?
+**35.** [M-AU] How long have you worked at the flower shop?
 
-**36.** [F-US] Let's make a cake for Mom's birthday.
+**36.** [F-US] Have you bought the stamps yet?
 
 **37.** [M-US] Where do you keep the scissors?
 
@@ -123,16 +123,16 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Conversation (Questions 40-41)
 
-*Listen to a conversation between two students.* Voices: Woman = F-AU, Man = M-US
+*Listen to a conversation between two university students.* Voices: Woman = F-AU, Man = M-US
 
-**Woman:** Did you see the note on the door? Mr. Banda is sick today, so there's no history class.  
-**Man:** Really? So we have a free hour. What do you want to do?  
-**Woman:** I'm hungry. Let's go to the cafeteria.  
-**Man:** It doesn't open until twelve, and it's only ten thirty.  
-**Woman:** Oh, right. Then how about the library? We can start our science homework.  
-**Man:** Good idea. But I left my science book at home.  
-**Woman:** That's OK. We can share mine.  
-**Man:** Thanks. And after that, lunch!  
+**Woman:** Did you see the email? Dr. Banda's flight was delayed, so there's no economics lecture this morning.  
+**Man:** Really? So we're free until the seminar at twelve. What do you want to do?  
+**Woman:** I need a coffee. Let's go to the café in the student center.  
+**Man:** It's closed this week. They're painting it.  
+**Woman:** Oh, right. Then how about the library? We can work on our group presentation.  
+**Man:** Good idea. But my laptop is at home.  
+**Woman:** That's OK. We can share mine, or use one of the library computers.  
+**Man:** Thanks. And we can get a coffee from the machine on the way.  
 
 ### Announcement (Questions 42-43)
 
@@ -144,11 +144,11 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 *Listen to an announcement at a sports center.*
 
-[M-AU] Good afternoon, parents and swimmers. Sign-up for summer swimming lessons starts this Monday. Lessons are for children from five to twelve years old, and they take place on Tuesday and Thursday afternoons. Each class has only eight children, so please sign up early. You can put your name on the list at the front desk of the sports center. You can't sign up by phone. The cost is forty dollars for eight lessons. Children need to bring a towel and a swimming cap. See you at the pool!
+[M-AU] Good evening, everyone. Here is some news from Halden Sports Center. Our new swimming course for adult beginners starts next month. The lessons are on Tuesday and Thursday evenings, from seven to eight. Each group has only eight people, so please sign up early. You can put your name on the list at the front desk. You can't sign up by phone. The cost is sixty dollars for eight lessons. You don't need to know how to swim, but please bring a towel and a swimming cap. We hope to see you at the pool!
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement in a classroom.*
+*Listen to an announcement at a language school for adults.*
 
 [F-US] Hello, everyone. Before you sit down, please listen. Our English lesson today is not in this room, because the heater here is broken and it's too cold. We are moving to Room 15 on the second floor, next to the computer room. Please take your books and your coats with you. We will start ten minutes late, at nine ten, so you have time to walk there. Tomorrow we will be back in our usual room. OK, let's go.
 

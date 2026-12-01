@@ -2,6 +2,7 @@
   "id": "toefl-ibt-08",
   "format": "TOEFL iBT, January 2026",
   "date": "2026-11-18",
+  "revised": "2026-11-27",
   "minutes": {
     "reading": {
       "router": 20,
@@ -84,32 +85,32 @@
         "type": "daily_life",
         "format": "notice",
         "heading": "Read a sign.",
-        "text": "WELCOME TO KESTREL POND PARK\nOpen every day from sunrise to sunset\n\n- Dogs are welcome but must be kept on a leash.\n- Bicycles may be ridden on the paved loop only, not on the forest trails.\n- Cooking is allowed only at the grills in the picnic area near the north gate.\n- Please carry your trash out with you. There are no trash cans beyond this point.\n\nQuestions or emergencies: call the ranger station at 555-0142.",
+        "text": "WELCOME TO KESTREL POND PARK\nOpen every day from sunrise to sunset\n\n- Dogs are welcome but must be kept on a leash.\n- Bicycles may be ridden on the paved loop only, not on the forest trails.\n- Cooking is allowed only at the grills in the picnic area near the north gate.\n- Please carry your trash out with you. There are no trash cans beyond this point.\n\nQuestions or emergencies: call the ranger station at 555-0126.",
         "questions": [
           {
-            "q": "According to the sign, which of the following is NOT allowed in the park?",
+            "q": "Which of these visitors is following the park's rules?",
             "options": [
-              "Walking a dog on a leash",
-              "Cooking at a picnic-area grill",
-              "Riding a bicycle on a forest trail",
-              "Staying in the park until sunset"
+              "A cyclist taking a shortcut along a forest trail",
+              "A family cooking over a small fire beside the pond",
+              "A runner whose dog runs free on the paved loop",
+              "A group grilling their lunch in the picnic area"
             ],
-            "answer": "C",
-            "kind": "negative",
-            "why": "Bicycles may be ridden 'on the paved loop only, not on the forest trails'. Leashed dogs, cooking at the picnic-area grills and visits until sunset are all permitted.",
+            "answer": "D",
+            "kind": "inference",
+            "why": "'Cooking is allowed only at the grills in the picnic area.' Bicycles are 'not' allowed 'on the forest trails', cooking is allowed nowhere else, and dogs 'must be kept on a leash'.",
             "number": 21
           },
           {
-            "q": "What can be inferred about visitors who walk past the sign into the park?",
+            "q": "What can be inferred about the park?",
             "options": [
-              "They will have to keep their trash until they leave.",
-              "They will pay a fee at the ranger station.",
-              "They will find trash cans beside the paved loop.",
-              "They will not be allowed to bring food with them."
+              "Its forest trails are closed to people with dogs.",
+              "Its rangers empty the trash cans in the picnic area.",
+              "Cyclists may use it only at certain hours of the day.",
+              "Nobody is supposed to be inside it after dark."
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "inference",
-            "why": "'Please carry your trash out with you. There are no trash cans beyond this point.'",
+            "why": "The park is 'open every day from sunrise to sunset', so it is already closed when darkness falls. Leashed dogs are welcome everywhere, there are 'no trash cans beyond this point', and the rule for bicycles is about where they go, not when.",
             "number": 22
           }
         ]
@@ -123,40 +124,40 @@
           {
             "q": "Why did Dr. Halvorsen write this email?",
             "options": [
-              "To announce that a trip has been moved to Saturday",
-              "To tell students what they need to know before a trip",
-              "To explain how a five-page report will be graded",
-              "To ask students to pay for their seats on the bus"
+              "To give students the practical details of an upcoming class trip",
+              "To announce that a field trip has been moved to Saturday",
+              "To explain how the report on the formations will be graded",
+              "To remind students to return equipment they borrowed"
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "purpose",
-            "why": "The email gives the departure time and place, what to wear and bring, and what to do if a student cannot come. Nothing has been moved, and no payment is mentioned.",
+            "why": "The email gives the departure time and place, what to wear and bring, and what to do if a student cannot come. Nothing has been moved, grading is not discussed, and the equipment has not been lent yet.",
             "number": 23
           },
           {
-            "q": "What will students receive from the department?",
+            "q": "Which of the following will a student NOT have to bring from home on Saturday?",
             "options": [
-              "A field notebook and a pencil",
-              "A packed lunch and some water",
-              "A pair of sturdy shoes",
-              "A hand lens and a hard hat"
+              "Drinking water",
+              "A field notebook",
+              "A hand lens",
+              "A pencil"
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'The department will lend each of you a hand lens and a hard hat.' Students bring the notebook, pencil, lunch and water themselves.",
+            "answer": "C",
+            "kind": "negative",
+            "why": "'The department will lend each of you a hand lens and a hard hat, so you only need to pack your field notebook and a pencil.' Students are also told to bring 'at least one liter of water'.",
             "number": 24
           },
           {
             "q": "What will most likely happen to a student who reaches the parking lot at 7:40 a.m. on Saturday?",
             "options": [
-              "The student will have to write a report.",
-              "The student will sit at the back of the bus.",
-              "The student will be lent the last hard hat.",
-              "The student will have to come back Thursday."
+              "The student will be lent a hard hat and join the group late.",
+              "The student will ride on the bus that returns at 4:00 p.m.",
+              "The student will have to write about the formations.",
+              "The student will have until Thursday noon to tell Dr. Halvorsen."
             ],
-            "answer": "A",
+            "answer": "C",
             "kind": "inference",
-            "why": "The bus leaves at 7:30 'sharp' and 'cannot wait for anyone who is late', and 'students who miss the trip must write a five-page report'.",
+            "why": "The bus leaves at 7:30 'sharp' and 'cannot wait for anyone who is late', and 'students who miss the trip must write a five-page report on the formations instead'. Thursday noon has already passed by Saturday.",
             "number": 25
           }
         ]
@@ -168,29 +169,29 @@
         "text": "Ingrid (3:05 p.m.): Bad news. My flight from Denver is delayed. We're now landing at 6:40, not 5:15.\nTariq (3:07 p.m.): No problem. I'll just leave the office later. Do you have a checked bag?\nIngrid (3:08 p.m.): Only a carry-on, so I'll be out quickly.\nTariq (3:10 p.m.): Great. I'll wait in the car outside door 4. Parking in the garage costs a fortune.\nIngrid (3:11 p.m.): Perfect. I'll text you as soon as we land.",
         "questions": [
           {
-            "q": "Why does Ingrid send the first message?",
+            "q": "How much later than planned will Ingrid's flight land?",
             "options": [
-              "To say that she will arrive later than planned",
-              "To ask Tariq to carry her bag at the airport",
-              "To tell Tariq that her flight has been canceled",
-              "To find out where Tariq is going to park his car"
+              "25 minutes",
+              "40 minutes",
+              "1 hour 15 minutes",
+              "1 hour 25 minutes"
             ],
-            "answer": "A",
-            "kind": "purpose",
-            "why": "Her flight is delayed, not canceled: 'We're now landing at 6:40, not 5:15.'",
+            "answer": "D",
+            "kind": "detail",
+            "why": "'We're now landing at 6:40, not 5:15': from 5:15 to 6:40 is one hour and twenty-five minutes.",
             "number": 26
           },
           {
             "q": "What can be inferred about Tariq?",
             "options": [
-              "He will leave work earlier than he had planned.",
-              "He will help Ingrid collect a suitcase.",
-              "He will meet Ingrid inside the terminal.",
-              "He does not want to pay for airport parking."
+              "He had planned to stay at the office late today.",
+              "He would rather not pay to park at the airport.",
+              "He expects Ingrid to wait a while for her luggage.",
+              "He will text Ingrid when he gets to door 4."
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "inference",
-            "why": "He will 'wait in the car outside door 4' because 'parking in the garage costs a fortune'. He leaves the office later, and Ingrid has only a carry-on.",
+            "why": "He will 'wait in the car outside door 4' because 'parking in the garage costs a fortune'. He now has to 'leave the office later' than he meant to, Ingrid has 'only a carry-on', and it is Ingrid who will text him.",
             "number": 27
           }
         ]
@@ -202,42 +203,42 @@
         "text": "PELICA TONE 2 WIRELESS HEADPHONES\n$89.00 (regular price $119.00) - sale ends Sunday\n\n- Up to 30 hours of listening on one charge\n- Noise canceling that you can switch on or off\n- Folding design with a soft travel pouch\n- Colors: black, sand, forest green\n- In the box: headphones, charging cable, pouch. A wall charger is sold separately.\n\nShipping: free on orders over $50. Delivery takes 3 to 5 business days.\n\nReturns: If you are not satisfied, send the headphones back within 30 days of delivery for a refund. They must be in the original box with all accessories. Return shipping is free if the product is faulty. Otherwise, a $6 fee is taken from your refund.\n\nCustomer rating: 4.6 out of 5 (1,208 reviews)",
         "questions": [
           {
-            "q": "Which of the following is NOT stated about the headphones?",
+            "q": "What can be inferred about a customer who wants to charge the headphones from a wall socket?",
             "options": [
-              "They can be folded.",
-              "They are sold in more than one color.",
-              "They can be used while they are charging.",
-              "Their noise canceling feature can be turned off."
-            ],
-            "answer": "C",
-            "kind": "negative",
-            "why": "The page mentions the folding design, three colors and noise canceling 'that you can switch on or off'. Nothing is said about using the headphones while they charge.",
-            "number": 28
-          },
-          {
-            "q": "A customer returns working headphones in the original box, with all accessories, two weeks after delivery. What will happen?",
-            "options": [
-              "The full price will be returned to the customer.",
-              "The customer will be refunded $6 less than what was paid.",
-              "The return will be refused since nothing is broken.",
-              "The customer will have to pay for a new box."
+              "The cable in the box is too short for that.",
+              "The customer may have to buy one more item.",
+              "Charging in this way takes up to 30 hours.",
+              "The headphones cannot be charged in that way."
             ],
             "answer": "B",
             "kind": "inference",
-            "why": "The return is within 30 days, so there is a refund, but return shipping is free only 'if the product is faulty. Otherwise, a $6 fee is taken from your refund.'",
+            "why": "The box holds 'headphones, charging cable, pouch. A wall charger is sold separately.' Thirty hours is the listening time, and nothing is said about the length of the cable.",
+            "number": 28
+          },
+          {
+            "q": "A customer who paid the sale price returns working headphones in the original box, with all accessories, two weeks after delivery. How much will be refunded?",
+            "options": [
+              "$119.00",
+              "$89.00",
+              "$95.00",
+              "$83.00"
+            ],
+            "answer": "D",
+            "kind": "inference",
+            "why": "The return is within 30 days, so there is a refund, but return shipping is free only 'if the product is faulty. Otherwise, a $6 fee is taken from your refund': $89 minus $6 is $83.",
             "number": 29
           },
           {
             "q": "What is true about the price of $89.00?",
             "options": [
-              "It includes a wall charger.",
-              "It applies only to the black headphones.",
-              "It is the regular price of the headphones.",
-              "It is available only until Sunday."
+              "It will stop being offered after Sunday.",
+              "It is too low to qualify for free shipping.",
+              "It covers the headphones and a wall charger.",
+              "It applies to only one of the three colors."
             ],
-            "answer": "D",
+            "answer": "A",
             "kind": "detail",
-            "why": "'Sale ends Sunday.' The wall charger is sold separately, and $89 is the sale price, not the regular price of $119.",
+            "why": "'Sale ends Sunday.' Shipping is 'free on orders over $50', the wall charger 'is sold separately', and the page does not limit the price to one color.",
             "number": 30
           }
         ]
@@ -255,23 +256,23 @@
           {
             "q": "What is the passage mainly about?",
             "options": [
-              "Why people increasingly prefer to spend their free time at home",
-              "Informal gathering places and their role in community life",
-              "How small cafés compete with large chain stores",
-              "The effect of online forums on local businesses"
+              "Why suburbs built around the car have so few public parks",
+              "How online forums came to replace neighborhood cafés",
+              "Why people prefer informal settings to home and work",
+              "What third places give communities and why they may be fading"
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "The passage defines third places (paragraph 1), describes their features and benefits (paragraph 2) and explains why they may be disappearing (paragraph 3).",
+            "why": "The passage defines third places (paragraph 1), describes their features and benefits (paragraph 2) and explains why they may be disappearing (paragraph 3). Forums are only 'a partial substitute', and the passage never says that people prefer third places to home or work.",
             "number": 31
           },
           {
             "q": "Why does the author mention a student and a company director?",
             "options": [
-              "To show that third places are popular with people of all ages",
-              "To suggest that third places are useful for finding a job",
-              "To illustrate that rank matters little in a third place",
-              "To explain why prices in third places must be kept low"
+              "To show that third places attract people of every age",
+              "To suggest that regulars often find useful contacts there",
+              "To illustrate that status is set aside in such places",
+              "To explain why such places have to keep prices low"
             ],
             "answer": "C",
             "kind": "purpose",
@@ -281,40 +282,40 @@
           {
             "q": "The word \"linger\" in the passage is closest in meaning to",
             "options": [
-              "stay",
-              "pay",
-              "choose",
-              "return"
+              "remain",
+              "browse",
+              "gather",
+              "relax"
             ],
             "answer": "A",
             "kind": "vocabulary",
-            "why": "To linger is to stay somewhere longer than necessary; chain stores instead 'move customers through quickly'.",
+            "why": "To linger is to stay somewhere longer than necessary. The sentence sets it against moving customers 'through quickly', so the contrast is between leaving soon and remaining.",
             "number": 33
           },
           {
             "q": "What does the author imply about online forums?",
             "options": [
-              "They are the main reason that chain stores have spread so widely.",
-              "They are more welcoming to newcomers than cafés are.",
-              "They are used mostly by people who live in suburbs.",
-              "They provide only some of the benefits of third places."
+              "They have drawn many regulars away from cafés and libraries.",
+              "They supply some of what third places give, but not all.",
+              "They let strangers meet by chance more often than cafés do.",
+              "They work best for people living in car-based suburbs."
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "inference",
             "why": "Forums are 'a partial substitute', and 'a screen cannot fully replace the chance meetings' of a shared physical space.",
             "number": 34
           },
           {
-            "q": "Which of the following is NOT mentioned as a feature of third places?",
+            "q": "How does the third paragraph relate to the second?",
             "options": [
-              "Low prices",
-              "Long opening hours",
-              "Comfortable furniture",
-              "A group of regular visitors"
+              "It explains why the settings praised in paragraph 2 may be vanishing.",
+              "It gives further examples of the benefits listed in paragraph 2.",
+              "It argues that the features listed in paragraph 2 are out of date.",
+              "It shows how forums build the trust described in paragraph 2."
             ],
-            "answer": "C",
-            "kind": "negative_factual",
-            "why": "Paragraph 2 mentions low prices, doors that 'stay open for long hours' and 'a group of regulars'. Furniture is not discussed.",
+            "answer": "A",
+            "kind": "paragraph_relationship",
+            "why": "Paragraph 2 lists what third places do for a community; paragraph 3 opens with 'Many observers worry that these settings are disappearing' and gives the reasons (car-based suburbs, chain stores).",
             "number": 35
           }
         ]
@@ -353,10 +354,10 @@
           {
             "q": "Why did the office manager write the memo?",
             "options": [
-              "To ask staff to remove their food before a cleaning",
-              "To tell staff that a new refrigerator is coming on Friday",
-              "To invite staff to have lunch together in the break room",
-              "To report that someone's lunch box has disappeared"
+              "To ask staff to take their food home before a cleaning",
+              "To tell staff to stop bringing lunch boxes and bottles",
+              "To explain who will clean the refrigerator next week",
+              "To invite staff to help clean the break room"
             ],
             "answer": "A",
             "kind": "purpose",
@@ -364,16 +365,16 @@
             "number": 46
           },
           {
-            "q": "What should staff do starting next week?",
+            "q": "What will happen to a lunch box that is still in the refrigerator at 4:00 on Friday?",
             "options": [
-              "Clean the refrigerator every Friday afternoon",
-              "Put their name and the date on their food",
-              "Take their lunch boxes home every day",
-              "Stop keeping drink bottles in the break room"
+              "It will be thrown away.",
+              "It will be taken to the office manager.",
+              "It will be marked with a name and the date.",
+              "It will be left on a table in the break room."
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "detail",
-            "why": "'Starting next week, please write your name and the date on everything you put in the refrigerator.'",
+            "why": "'Anything still inside at 4:00 will be thrown away, including lunch boxes and bottles.'",
             "number": 47
           }
         ]
@@ -382,45 +383,45 @@
         "type": "daily_life",
         "format": "letter",
         "heading": "Read a letter.",
-        "text": "Larkfield Apartments\n18 Juniper Street\n\nMay 20\n\nDear Ms. Banerjee,\n\nWelcome to Larkfield Apartments! We are happy that you are moving into Apartment 3B on Saturday, June 1.\n\nYou can pick up your keys at the office on the first floor between 9:00 a.m. and 5:00 p.m. Please bring a photo ID. Rent is due on the first day of each month. You can pay online or at the office.\n\nHere are a few things to know:\n- The laundry room is in the basement. It is open from 7:00 a.m. to 10:00 p.m.\n- Trash is collected on Tuesdays and Fridays.\n- Please keep noise low after 10:00 p.m.\n\nIf something in your apartment needs to be repaired, please call me at 555-0176.\n\nBest wishes,\nOskar Varga\nBuilding Manager",
+        "text": "Larkfield Apartments\n18 Juniper Street\n\nMay 20\n\nDear Ms. Banerjee,\n\nWelcome to Larkfield Apartments! We are happy that you are moving into Apartment 3B on Monday, June 1.\n\nYou can pick up your keys at the office on the first floor between 9:00 a.m. and 5:00 p.m. Please bring a photo ID. Rent is due on the first day of each month. You can pay online or at the office.\n\nHere are a few things to know:\n- The laundry room is in the basement. It is open from 7:00 a.m. to 10:00 p.m.\n- Trash is collected on Tuesdays and Fridays.\n- Please keep noise low after 10:00 p.m.\n\nIf something in your apartment needs to be repaired, please call me at 555-0176.\n\nBest wishes,\nOskar Varga\nBuilding Manager",
         "questions": [
           {
             "q": "What should Ms. Banerjee bring when she picks up her keys?",
             "options": [
-              "The rent for the first month",
-              "A copy of this letter",
-              "Her own lock for the laundry room",
-              "An ID that has her picture on it"
+              "A letter from Mr. Varga",
+              "An ID that shows her photo",
+              "A list of needed repairs",
+              "A card for the laundry room"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "detail",
-            "why": "'Please bring a photo ID.' Rent is due on the first of the month and can be paid online.",
+            "why": "'Please bring a photo ID.'",
             "number": 48
           },
           {
-            "q": "Which of the following is NOT mentioned in the letter?",
+            "q": "When is the laundry room closed?",
             "options": [
-              "The hours of the laundry room",
-              "The days when trash is picked up",
-              "The place where residents can park",
-              "The ways that rent can be paid"
+              "At 6:00 in the morning",
+              "At 7:30 in the morning",
+              "At noon on a Tuesday",
+              "At 9:00 in the evening"
             ],
-            "answer": "C",
-            "kind": "negative",
-            "why": "The letter gives the laundry hours, the trash days (Tuesdays and Fridays) and two ways to pay rent. Parking is not mentioned.",
+            "answer": "A",
+            "kind": "detail",
+            "why": "The laundry room 'is open from 7:00 a.m. to 10:00 p.m.', so it is closed at 6:00 a.m.",
             "number": 49
           },
           {
             "q": "Why would Ms. Banerjee call 555-0176?",
             "options": [
-              "To pay her rent by telephone",
-              "To report that something is broken",
-              "To reserve a time in the laundry room",
-              "To ask for a different apartment"
+              "To pay her rent for the month",
+              "To find out when trash is collected",
+              "To report that something needs fixing",
+              "To ask where the laundry room is"
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "inference",
-            "why": "'If something in your apartment needs to be repaired, please call me at 555-0176.'",
+            "why": "'If something in your apartment needs to be repaired, please call me at 555-0176.' Rent is paid 'online or at the office', and the letter already gives the trash days and the place of the laundry room.",
             "number": 50
           }
         ]
@@ -463,66 +464,66 @@
           {
             "q": "What is the main idea of the passage?",
             "options": [
-              "Antibiotics should be replaced by treatments that do not harm gut bacteria.",
-              "Many bacteria in the body are helpful partners, but the balance can be upset.",
-              "Scientists once misjudged bacteria because they had no means of counting them.",
-              "The immune system depends entirely on vitamins made in the intestine."
+              "Antibiotics do more harm than good because they kill helpful bacteria.",
+              "Scientists now doubt that bacteria play any real part in causing disease.",
+              "A less varied gut community has been shown to bring on many illnesses.",
+              "The body depends on its bacteria, although the alliance between them can be upset."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "Paragraph 1 says most microbes are harmless and many indispensable, paragraph 2 lists what they do for us, and paragraph 3 begins 'This partnership can be disturbed'.",
+            "why": "Paragraph 1 says most microbes are harmless and many indispensable, paragraph 2 lists what they do for us, and paragraph 3 begins 'This partnership can be disturbed'. Antibiotics 'save lives', and links to illness 'do not prove that one causes the other'.",
             "number": 46
           },
           {
             "q": "The word \"indispensable\" in the passage is closest in meaning to",
             "options": [
-              "essential",
-              "unseen",
-              "commonplace",
-              "replaceable"
+              "abundant",
+              "resilient",
+              "dormant",
+              "vital"
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "vocabulary",
-            "why": "Something indispensable cannot be done without; the next paragraph lists tasks 'that human cells cannot' do.",
+            "why": "Something indispensable cannot be done without; the next paragraph lists tasks that 'human cells cannot' perform and that these bacteria carry out for us.",
             "number": 47
           },
           {
-            "q": "According to the passage, which of the following is NOT something that gut bacteria do?",
+            "q": "What does the author mean by saying that gut bacteria \"leave little room for harmful species to gain a foothold\"?",
             "options": [
-              "Digest plant fibers that human enzymes cannot",
-              "Produce certain vitamins",
-              "Leave little room for harmful species",
-              "Remove antibiotics from the body"
+              "Harmful species struggle to settle where space and food are already taken.",
+              "Harmful species are destroyed by the vitamins that the residents produce.",
+              "The intestine is too narrow for more than a few species to live there.",
+              "The residents seek out harmful species and feed on them."
             ],
-            "answer": "D",
-            "kind": "negative_factual",
-            "why": "Paragraph 2 mentions breaking down fibers, manufacturing vitamins and leaving 'little room for harmful species'. Nothing says that the bacteria remove antibiotics.",
+            "answer": "A",
+            "kind": "factual",
+            "why": "The effect comes 'simply by occupying space and consuming nutrients': newcomers find no place and nothing to live on. The bacteria do not attack them, and vitamins are a separate point.",
             "number": 48
           },
           {
-            "q": "What can be inferred about the author's view of antibiotics?",
+            "q": "What can be inferred about a person who has just finished a course of antibiotics?",
             "options": [
-              "They are more dangerous than the diseases they are meant to treat.",
-              "They are valuable despite the harm they do to useful bacteria.",
-              "They should be given only to young children.",
-              "They increase the variety of bacteria in the gut."
+              "The person's gut bacteria will no longer be able to make vitamin K.",
+              "The person's gut may hold fewer kinds of bacteria for some time.",
+              "The person will probably develop a condition linked to low diversity.",
+              "The person's immune system must learn again which microbes are safe."
             ],
             "answer": "B",
             "kind": "inference",
-            "why": "'Antibiotics, although they save lives, do not discriminate between harmful bacteria and beneficial ones': the author grants the benefit and names the cost.",
+            "why": "'A course of treatment may reduce the diversity of the gut community for months.' Low diversity is only 'linked' to conditions, and the immune system's lesson belongs to 'early childhood'.",
             "number": 49
           },
           {
-            "q": "Why does the author state that such links \"do not prove that one causes the other\"?",
+            "q": "Why does the author add that researchers \"caution that such links do not prove that one causes the other\"?",
             "options": [
-              "To argue that research on the microbiome has largely failed",
-              "To suggest that low diversity may actually protect people",
-              "To caution that a connection is not yet a proven cause",
-              "To show that the effects of antibiotics disappear within a few months"
+              "To suggest that the studies linking the two were badly designed",
+              "To show that antibiotics are safer than the previous sentence implies",
+              "To keep readers from concluding that low diversity makes people ill",
+              "To argue that the variety of gut bacteria has no bearing on health"
             ],
             "answer": "C",
             "kind": "purpose",
-            "why": "The final sentence makes the same point: whether an altered microbiome 'produces an illness or merely accompanies it remains ... an open question'.",
+            "why": "The final sentence makes the same point: whether an altered microbiome 'produces an illness or merely accompanies it remains ... an open question'. The author neither attacks the studies nor denies that diversity matters.",
             "number": 50
           }
         ]
@@ -536,13 +537,13 @@
         "voice": "M-US",
         "prompt": "Have you picked up your lab coat from the supply room yet?",
         "options": [
-          "It's supplied by a company in town.",
-          "Yes, I'll pick you up at eight.",
-          "I was planning to stop by after lunch.",
-          "The coat rack is right by the door."
+          "Yes, I'll pick you up outside the lab at eight.",
+          "The supply room is downstairs, next to the lab.",
+          "I was planning to stop by there after lunch.",
+          "She already has one that fits her."
         ],
         "answer": "C",
-        "why": "C means 'not yet' and says when the speaker will go. B misuses 'pick up'; A and D only echo 'supply' and 'coat'.",
+        "why": "'I was planning to stop by there after lunch' means 'not yet' and says when the speaker will go. 'I'll pick you up' uses 'pick up' with another meaning, the reply about where the supply room is answers a question that was not asked, and 'She already has one' is about someone else.",
         "number": 1
       },
       {
@@ -550,13 +551,13 @@
         "voice": "F-UK",
         "prompt": "Whereabouts is the careers office?",
         "options": [
-          "Just past the main reception, on your left.",
-          "It opens at nine on weekdays.",
-          "She's been a careers adviser for years.",
-          "About half an hour, as a rule."
+          "It opens at nine on weekdays, I think.",
+          "They helped me rewrite my résumé last term.",
+          "She's worked in the careers office for years.",
+          "Just past the main reception, on your left."
         ],
-        "answer": "A",
-        "why": "'Whereabouts' asks for a location. B gives a time and D a length of time.",
+        "answer": "D",
+        "why": "'Whereabouts' asks for a location. The other replies give an opening time, an experience of the office and a fact about a person who works there.",
         "number": 2
       },
       {
@@ -564,13 +565,13 @@
         "voice": "M-AU",
         "prompt": "I'm afraid I spilled coffee on the notes you lent me.",
         "options": [
-          "No thanks, I've just had one.",
-          "They lent me twenty dollars last week.",
-          "Yes, I'd love a cup of coffee.",
-          "Don't worry. I've got another copy at home."
+          "No thanks, I've just had a cup.",
+          "Don't worry. I've got another copy.",
+          "That's kind, but I took notes of my own.",
+          "Sure, you can keep them until Friday."
         ],
-        "answer": "D",
-        "why": "The speaker is apologizing for damaging the notes, and D accepts the apology. A and C treat the remark as an offer of coffee.",
+        "answer": "B",
+        "why": "The speaker is apologizing for damaging the notes, and 'Don't worry' accepts the apology. 'No thanks' treats the remark as an offer of coffee, 'That's kind' as an offer of notes, and 'Sure, you can keep them' as a request to borrow them longer.",
         "number": 3
       },
       {
@@ -578,13 +579,13 @@
         "voice": "F-US",
         "prompt": "How come the seminar room is locked?",
         "options": [
-          "By pressing the green button outside.",
+          "By turning the key twice to the left.",
           "The cleaners are still in there, I think.",
-          "It comes with two keys.",
-          "At the end of the corridor."
+          "It's the second door past the elevators.",
+          "Yes, I locked my bike outside the building."
         ],
         "answer": "B",
-        "why": "'How come' means 'why', so a reason is needed. A answers 'how' and D answers 'where'.",
+        "why": "'How come' means 'why', so a reason is needed. 'By turning the key' answers 'how', 'the second door' answers 'where', and the bike is a different thing that was locked.",
         "number": 4
       },
       {
@@ -592,13 +593,13 @@
         "voice": "M-UK",
         "prompt": "Would you mind holding the door while I bring these boxes in?",
         "options": [
-          "Not at all. Take your time.",
-          "No, the door isn't mine, thanks.",
-          "They were in the boxes all along.",
-          "Yes, it's a lovely old door."
+          "Not at all. Take your time with them.",
+          "Thanks, but I can manage them on my own.",
+          "No, I don't mind if you close it.",
+          "They were in the boxes all along."
         ],
         "answer": "A",
-        "why": "'Not at all' means 'I don't mind', so A agrees to the request. The other replies only repeat words from it.",
+        "why": "'Not at all' means 'I don't mind', so it agrees to the request. 'Thanks, but I can manage' answers an offer of help, not a request for it, and 'I don't mind if you close it' answers a request for permission to shut the door.",
         "number": 5
       },
       {
@@ -606,13 +607,13 @@
         "voice": "F-AU",
         "prompt": "When are the results of the group project coming out?",
         "options": [
-          "They came out of the lab together.",
-          "In the main hall, I believe.",
+          "On the bulletin board outside the main hall.",
           "Not until the end of next week, apparently.",
-          "There were four students in the group."
+          "We got a far better grade than we expected.",
+          "We handed it in a couple of days late."
         ],
-        "answer": "C",
-        "why": "'When' needs a time. B gives a place and D a number.",
+        "answer": "B",
+        "why": "'When' needs a time in the future. The bulletin board answers 'where', a grade cannot be known before the results come out, and 'a couple of days late' is about when the project was handed in.",
         "number": 6
       },
       {
@@ -620,13 +621,13 @@
         "voice": "M-US",
         "prompt": "You look exhausted. Rough night?",
         "options": [
-          "No, the surface is quite smooth.",
-          "I was up until three finishing my essay.",
-          "Good night. See you tomorrow.",
-          "I'm looking for the exit, actually."
+          "You're right, you should go to bed earlier.",
+          "Good night. See you in the morning.",
+          "No, the surface is actually quite smooth.",
+          "I was up until three finishing my essay."
         ],
-        "answer": "B",
-        "why": "'Rough night?' asks whether the listener slept badly, and B explains why. A takes 'rough' literally.",
+        "answer": "D",
+        "why": "'Rough night?' asks whether the listener slept badly, and 'I was up until three' explains why. 'You should go to bed earlier' gives advice to the wrong person, 'Good night' treats the remark as a goodbye, and 'the surface is actually quite smooth' takes 'rough' literally.",
         "number": 7
       },
       {
@@ -634,13 +635,13 @@
         "voice": "F-UK",
         "prompt": "Do you think Dr. Castellano would let me sit in on her lecture?",
         "options": [
-          "The seats at the back are more comfortable.",
-          "She let them leave a little early.",
-          "Yes, I'm sitting next to the window.",
-          "There's no harm in asking her."
+          "Yes, she let me hand it in a day late.",
+          "Of course. I'd be happy to let you sit in.",
+          "There's no harm in asking her.",
+          "The seats near the front always fill up first."
         ],
-        "answer": "D",
-        "why": "'Sit in on' means to attend as a visitor. D gives an opinion: it is worth asking. A and C take 'sit' literally.",
+        "answer": "C",
+        "why": "'Sit in on' means to attend as a visitor. 'There's no harm in asking her' gives an opinion: it is worth asking. 'I'd be happy to let you' would be Dr. Castellano's own answer, 'she let me hand it in' is about a different favor, and the seats take 'sit' literally.",
         "number": 8
       },
       {
@@ -648,13 +649,13 @@
         "voice": "M-AU",
         "prompt": "The vending machine on this floor only takes coins.",
         "options": [
+          "I know. That's why I always pay by card there.",
           "I might have some change in my bag.",
-          "It takes about five minutes to get there.",
-          "I took the early train this morning.",
-          "She collects coins from other countries."
+          "Yes, it gives change in coins.",
+          "It takes about five minutes to get there."
         ],
-        "answer": "A",
-        "why": "The remark implies a problem with paying, and A offers coins ('change'). B and C repeat 'take' with other meanings.",
+        "answer": "B",
+        "why": "The remark points to a problem with paying, and 'I might have some change' offers coins. Paying by card is impossible at a machine that 'only takes coins', giving change is not what was said, and 'It takes about five minutes' uses 'take' with another meaning.",
         "number": 9
       },
       {
@@ -662,13 +663,13 @@
         "voice": "F-US",
         "prompt": "Why don't you run your idea by the rest of the team first?",
         "options": [
-          "Because I simply ran out of time yesterday.",
-          "I usually run before breakfast.",
-          "They finished first in the relay.",
-          "Good point. I'll raise it at Monday's meeting."
+          "Because I ran out of time yesterday afternoon.",
+          "Sure, I'll tell you what I think of it.",
+          "Good point. I'll raise it on Monday.",
+          "I usually go for a run before breakfast."
         ],
-        "answer": "D",
-        "why": "'Why don't you...?' is a suggestion, and 'run it by' someone means to ask for their opinion. D accepts the suggestion; A answers as if a reason were wanted.",
+        "answer": "C",
+        "why": "'Why don't you...?' is a suggestion, and to 'run an idea by' people is to ask for their opinion. 'Good point' accepts the suggestion. 'Because I ran out of time' gives a reason about yesterday, which a suggestion does not ask for, and 'I'll tell you what I think' would fit only if the speaker had offered her own idea.",
         "number": 10
       },
       {
@@ -676,13 +677,13 @@
         "voice": "M-UK",
         "prompt": "Is it all right if I hand in the form after the weekend?",
         "options": [
-          "My hand is much better, thank you.",
-          "The weekend was very relaxing.",
-          "As long as we have it by Monday noon.",
-          "Yes, I filled it in with a pen."
+          "Yes, I handed mine in last Friday.",
+          "Sure, you can pick one up at the front desk.",
+          "The weekend was very relaxing, thanks.",
+          "As long as we have it by noon on Monday."
         ],
-        "answer": "C",
-        "why": "The speaker asks permission to submit something late; C gives it, with a condition.",
+        "answer": "D",
+        "why": "The speaker asks permission to submit something late; 'As long as we have it by noon on Monday' gives it, with a condition. 'I handed mine in' is about the wrong person, and 'you can pick one up' answers a request for a blank form.",
         "number": 11
       },
       {
@@ -692,11 +693,11 @@
         "options": [
           "Let's toss a coin to decide, then.",
           "Here, let me have a look at it.",
-          "The tail lights are broken again.",
-          "I made it on time yesterday."
+          "Yes, it's very easy to follow, isn't it?",
+          "Then take the one that leaves after it."
         ],
         "answer": "B",
-        "why": "'Can't make heads or tails of' means 'cannot understand'. B offers help; A and C take the idiom literally.",
+        "why": "'Can't make heads or tails of' means 'cannot understand'. 'Let me have a look' offers help. 'Toss a coin' takes the idiom literally, 'easy to follow' agrees with the opposite of what was said, and 'take the one that leaves after it' would answer someone who had missed a bus.",
         "number": 12
       },
       {
@@ -742,29 +743,29 @@
         ],
         "questions": [
           {
-            "q": "What does the man have to provide in addition to the fee?",
+            "q": "Why does the woman mention the lost and found at the sports center?",
             "options": [
-              "A form signed by one of his professors",
-              "A different ID that shows his photo",
-              "A note from the lost and found",
-              "The number printed on his old card"
+              "To tell the man where replacement cards are printed",
+              "To explain where his old card was handed in",
+              "To point out where he must show his photo ID",
+              "To suggest he may not need a new card after all"
             ],
-            "answer": "B",
-            "kind": "detail",
-            "why": "'A replacement costs fifteen dollars, and I'll need to see another photo ID.' He shows his driver's license.",
+            "answer": "D",
+            "kind": "function",
+            "why": "She asks 'have you tried the lost and found...? Cards often turn up there' before she names the fee: if the card were there, he would not have to buy a replacement.",
             "number": 13
           },
           {
-            "q": "What can be inferred about the man's old card?",
+            "q": "What will happen if the man finds his old card next week?",
             "options": [
-              "It was handed in at the sports center.",
-              "It will keep working for ten more minutes.",
-              "It can be exchanged for a refund of the fee.",
-              "It will be useless even if he finds it."
+              "It will be of no use to him.",
+              "It will open doors but not pay for meals.",
+              "He can hand it in and get his fifteen dollars back.",
+              "His meal plan balance will move back onto it."
             ],
-            "answer": "D",
+            "answer": "A",
             "kind": "inference",
-            "why": "'Your old card stops working right away. If you find it later, it won't open any doors.'",
+            "why": "'Your old card stops working right away. If you find it later, it won't open any doors', and the meal plan balance 'moves to the new card'.",
             "number": 14
           }
         ]
@@ -808,29 +809,29 @@
         ],
         "questions": [
           {
-            "q": "Which cost is the man most worried about?",
+            "q": "How much will each of the four friends pay for fuel?",
             "options": [
-              "Meals",
-              "Fuel",
-              "The campsite",
-              "Car rental"
+              "A hundred and twenty dollars",
+              "Twenty dollars",
+              "Forty dollars",
+              "Thirty dollars"
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "detail",
-            "why": "'It's the food that worries me.' Fuel is thirty dollars each, and the campsite is 'next to nothing'.",
+            "why": "'Roughly a hundred and twenty dollars, I reckon. Split four ways, that's thirty each.' Twenty dollars is the campsite's price for one night.",
             "number": 15
           },
           {
-            "q": "What does the woman suggest they do?",
+            "q": "What does the woman suggest in order to deal with the man's main worry?",
             "options": [
-              "Stay at a cheaper campsite",
-              "Eat out only on the last night",
-              "Buy food in advance and cook it themselves",
-              "Invite two more friends to share the fuel cost"
+              "Buying food before they go and cooking it themselves",
+              "Choosing a campsite that charges per car",
+              "Eating out on the last night only",
+              "Splitting the cost of the fuel four ways"
             ],
-            "answer": "C",
-            "kind": "detail",
-            "why": "'Let's take the camp stove and cook. We could do one big shop before we leave.'",
+            "answer": "A",
+            "kind": "inference",
+            "why": "His worry is 'the food': 'Last time we ate out every night, and we spent far too much.' Her answer is 'let's take the camp stove and cook. We could do one big shop before we leave.'",
             "number": 16
           }
         ]
@@ -882,29 +883,29 @@
         ],
         "questions": [
           {
-            "q": "Why does the professor mention the woman's internship plans?",
+            "q": "Why does the professor ask about the woman's internship plans?",
             "options": [
-              "To suggest that she has applied too late",
-              "To warn her that she will be too busy for electives",
-              "To recommend a research institute that he knows",
-              "To show that one course fits her goals better"
+              "To find out whether she has applied to enough institutes",
+              "To steer her toward the course that best serves her goals",
+              "To warn her that an internship leaves no time for electives",
+              "To suggest that Film Studies would impress an institute"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "function",
             "why": "Research institutes will 'expect you to present numbers clearly', and 'the visualization course teaches exactly that'.",
             "number": 17
           },
           {
-            "q": "What will the woman probably do?",
+            "q": "What does the woman mean when she says, \"Then I suppose the fun will have to wait\"?",
             "options": [
-              "Enroll in both electives this spring",
-              "Take the visualization course first",
-              "Take the film course before her internship",
-              "Give up the idea of studying film"
+              "She will leave Film Studies for a later term.",
+              "She will put off her internship until the fall.",
+              "She expects Data Visualization to be offered again.",
+              "She has decided to take neither elective this spring."
             ],
-            "answer": "B",
-            "kind": "prediction",
-            "why": "Film runs every term, so she can take it in the fall: 'Then I suppose the fun will have to wait.'",
+            "answer": "A",
+            "kind": "function",
+            "why": "She called film 'more fun'. Film 'runs every term' and she 'could take it in the fall', while visualization is 'only offered in the spring', so she will take visualization now.",
             "number": 18
           }
         ]
@@ -952,29 +953,29 @@
         ],
         "questions": [
           {
-            "q": "Why does the woman turn down the Thursday delivery?",
+            "q": "Why does the woman agree to pay twenty dollars more?",
             "options": [
-              "It would cost twenty dollars more.",
-              "The drivers do not climb stairs on weekdays.",
-              "She has to be at work that morning.",
-              "The bookcase will not be ready by then."
+              "Her apartment is on the fourth floor, with no elevator.",
+              "She wants the drivers to put the bookcase together.",
+              "The earliest delivery slot clashes with her working hours.",
+              "The desk and the bookcase will not fit in her car."
             ],
             "answer": "C",
-            "kind": "detail",
-            "why": "'I work on Thursday mornings.' The extra twenty dollars is for the weekend delivery that she chooses.",
+            "kind": "inference",
+            "why": "The next free slot is Thursday morning, but 'I work on Thursday mornings', so she takes Saturday although 'weekend delivery is twenty dollars extra'. The stairs and the assembly cost nothing more, and the car is why she wants delivery at all.",
             "number": 19
           },
           {
-            "q": "What will happen shortly before the furniture arrives?",
+            "q": "What can be inferred about the delivery?",
             "options": [
-              "The woman will get a phone call.",
-              "The woman will pay an assembly fee.",
-              "The drivers will measure the stairs.",
-              "The store will send her a new bill."
+              "It will reach the woman between eight and noon.",
+              "The drivers will leave the furniture at the entrance.",
+              "The store will phone her the day before it comes.",
+              "She will not need to assemble the bookcase."
             ],
-            "answer": "A",
-            "kind": "detail",
-            "why": "'They'll phone you half an hour before they arrive.'",
+            "answer": "D",
+            "kind": "inference",
+            "why": "'The drivers carry everything up, and they'll put the bookcase together too.' It comes on Saturday afternoon, and the call comes 'half an hour before they arrive'.",
             "number": 20
           }
         ]
@@ -988,27 +989,27 @@
           {
             "q": "What is the main purpose of the announcement?",
             "options": [
-              "To tell visitors that the library is about to close",
-              "To ask visitors to return books to the second floor",
-              "To advertise a discount on a new novel",
-              "To let visitors know about an event starting soon"
+              "To let visitors know that the library closes at seven",
+              "To ask visitors to buy a book before they go upstairs",
+              "To encourage visitors to go to an event that starts soon",
+              "To warn visitors that they are being recorded in the library"
             ],
-            "answer": "D",
+            "answer": "C",
             "kind": "purpose",
-            "why": "'In fifteen minutes, at seven o'clock, the novelist Esther Quigley will read from her new book.'",
+            "why": "'In fifteen minutes, at seven o'clock, the novelist Esther Quigley will read from her new book... we suggest going up now.' Seven is when the reading starts, and buying the book is optional.",
             "number": 21
           },
           {
-            "q": "Why does the speaker suggest going upstairs now?",
+            "q": "What can be inferred about people who want a signed copy of the book?",
             "options": [
-              "The reading has already started upstairs.",
-              "There may not be a seat for everyone.",
-              "Tickets are being sold at the door.",
-              "The stairs will be closed at seven."
+              "They will have to wait until the reading is over.",
+              "They must reserve one of the sixty chairs.",
+              "They can pick one up free at the table by the stairs.",
+              "They will have to pay to get into the reading."
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "inference",
-            "why": "'There are only sixty chairs, so we suggest going up now.' The reading is free and starts in fifteen minutes.",
+            "why": "'Afterward, Ms. Quigley will answer questions and sign copies of the book, which you can buy at the table by the stairs.' The reading itself is free.",
             "number": 22
           }
         ]
@@ -1020,29 +1021,29 @@
         "script": "One last thing before you go. I'll be away at a conference next Tuesday, so we won't meet in this room. Instead, I've put an online module on the course site. It has a forty-minute video lecture and a short quiz. The quiz counts as your attendance for the day, so make sure you finish it by Wednesday at midnight. You can watch the video whenever you like, and as often as you like, but you can take the quiz only once. We'll be back here as usual on Thursday.",
         "questions": [
           {
-            "q": "What is the professor mainly explaining?",
+            "q": "What is the professor mainly doing?",
             "options": [
-              "What to do in place of Tuesday's class",
-              "Why the final quiz has been moved online this term",
-              "How to sign up for a conference next week",
-              "Why Thursday's class has been canceled"
+              "Inviting students to a conference next Tuesday",
+              "Describing how Thursday's quiz will be graded",
+              "Reminding students of a deadline they have missed",
+              "Explaining what replaces a class he cannot teach"
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "Tuesday's class will not meet: 'Instead, I've put an online module on the course site.'",
+            "why": "He will be away on Tuesday: 'Instead, I've put an online module on the course site.' Thursday's class meets 'as usual', and the deadline is still ahead.",
             "number": 23
           },
           {
-            "q": "What does the professor say about the quiz?",
+            "q": "A student watches the video twice on Tuesday and takes the quiz on Thursday morning. What can be inferred?",
             "options": [
-              "It can be repeated to improve a score.",
-              "It must be finished before the video is watched.",
-              "It will be used to record attendance.",
-              "It is due before the usual class time on Tuesday."
+              "The student broke the rule about watching the video.",
+              "The student may retake the quiz to raise the score.",
+              "The student did the quiz after the deadline.",
+              "The student completed the module as required."
             ],
             "answer": "C",
-            "kind": "detail",
-            "why": "'The quiz counts as your attendance for the day.' It can be taken only once and is due on Wednesday at midnight.",
+            "kind": "inference",
+            "why": "The quiz must be finished 'by Wednesday at midnight', so Thursday morning is too late. The video may be watched 'as often as you like', and the quiz can be taken 'only once'.",
             "number": 24
           }
         ]
@@ -1056,53 +1057,53 @@
           {
             "q": "What is the talk mainly about?",
             "options": [
-              "How Chinese shipbuilders designed larger ships",
-              "Why sea trade in the Mediterranean stopped in winter",
-              "How a navigation tool changed when ships could sail",
-              "How ancient sailors learned to read the stars"
+              "How an instrument freed sailors from relying on clear skies",
+              "Why Chinese sailors reached Europe in the eleven hundreds",
+              "How captains steered by the coast, the sun and the stars",
+              "Why Mediterranean trade used to stop for the winter"
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "main_idea",
-            "why": "The professor describes navigation before the compass and then how the compass let sailors 'hold a course under a gray sky', which made the sailing season longer.",
+            "why": "The professor describes navigation before the compass and then how the compass let sailors 'hold a course under a gray sky', which made the sailing season longer. Steering by the stars and the winter break are only the background.",
             "number": 25
           },
           {
-            "q": "According to the professor, what did captains usually do in winter before they had the compass?",
+            "q": "Why does the professor describe what captains used to do in winter?",
             "options": [
-              "They kept their ships in the harbor.",
-              "They sailed only during the night.",
-              "They chose routes far from the coast.",
-              "They switched to smaller, faster boats."
+              "To show the problem that the compass went on to solve",
+              "To explain why ships of the time were built so small",
+              "To suggest that sailors of the time lacked courage",
+              "To compare Mediterranean captains with Chinese ones"
             ],
             "answer": "A",
-            "kind": "detail",
-            "why": "'Mostly, they stayed home. Ships sat in the harbor for months.'",
+            "kind": "function",
+            "why": "In cloudy winters captains 'stayed home. Ships sat in the harbor for months. Now, the magnetic compass changed that.'",
             "number": 26
           },
           {
-            "q": "What was the compass first used for in China?",
+            "q": "What can be inferred about the compass in Europe?",
             "options": [
-              "Guiding trading ships along the coast",
-              "Predicting storms and cloudy weather",
-              "Finding the way on long journeys by road",
-              "Work on land, like laying out buildings"
+              "It was invented there separately from the one in China.",
+              "It is recorded there later than its first use at sea in China.",
+              "It was first used there for laying out new buildings.",
+              "It let European ships sail faster than Chinese ones."
             ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'At first it was used on land, for things like laying out buildings, not for travel.'",
+            "answer": "B",
+            "kind": "inference",
+            "why": "'By the early eleven hundreds, Chinese sailors were using it at sea, and by the end of that century it shows up in European writings too.' Laying out buildings was its first use in China, and the compass 'didn't make ships any faster'.",
             "number": 27
           },
           {
-            "q": "Why does the professor say that the compass \"didn't make ships any faster or any bigger\"?",
+            "q": "According to the professor, how did the compass lead to more trade?",
             "options": [
-              "To argue that the compass was less important than people believe",
-              "To stress that its real value was letting sailors trust their direction",
-              "To explain why European ships were slower than Chinese ships",
-              "To suggest that shipbuilding stopped improving after the compass arrived"
+              "Ships grew large enough to carry far more goods.",
+              "Ships could sail in cloudy months, so a year held more trips.",
+              "Ships could reach China directly across the open ocean.",
+              "Merchants no longer had to hire experienced captains."
             ],
             "answer": "B",
-            "kind": "function",
-            "why": "She continues: 'What it gave sailors was confidence. They could hold a course under a gray sky, out of sight of land.'",
+            "kind": "detail",
+            "why": "Sailors 'could hold a course under a gray sky... So the sailing season grew longer, merchants could fit more voyages into a year, and trade expanded.' The compass did not make ships 'any bigger'.",
             "number": 28
           }
         ]
@@ -1116,53 +1117,53 @@
           {
             "q": "What is the main point of the talk?",
             "options": [
-              "Shoppers prefer stores that carry a small number of products.",
-              "Too many options can make it harder to choose.",
-              "Experiments carried out in stores are often unreliable.",
-              "People feel regret mainly when they buy food."
+              "Shoppers buy more when a display is large and varied.",
+              "A well-known experiment on choice has been proved wrong.",
+              "People come to regret most of what they buy in stores.",
+              "Beyond a certain number, extra options can make choosing harder."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "The professor concludes that 'past a certain point, adding options stops helping, and sometimes it gets in the way'.",
+            "why": "The professor concludes that 'past a certain point, adding options stops helping, and sometimes it gets in the way'. Later studies limit the effect; they do not overturn it.",
             "number": 29
           },
           {
-            "q": "What happened at the table with twenty-four kinds of jam?",
+            "q": "What does the professor imply about the display of twenty-four jams?",
             "options": [
-              "Fewer shoppers stopped there than at the small display.",
-              "About a third of the shoppers bought a jar.",
-              "Shoppers bought several jars at a time.",
-              "Many shoppers stopped, but very few bought."
-            ],
-            "answer": "D",
-            "kind": "detail",
-            "why": "'The big display attracted more shoppers', but only 'about three percent' of them bought a jar.",
-            "number": 30
-          },
-          {
-            "q": "Why does the professor mention later studies?",
-            "options": [
-              "To admit that the effect does not appear in every situation",
-              "To show that the original experiment was carried out carelessly",
-              "To prove that regret is the true cause of the effect",
-              "To encourage students to repeat the experiment themselves"
-            ],
-            "answer": "A",
-            "kind": "function",
-            "why": "'Later studies haven't always found this effect. It seems to appear mainly when the options are hard to tell apart and you don't already know what you like.'",
-            "number": 31
-          },
-          {
-            "q": "What would the professor most likely say about a store that doubles its already large selection?",
-            "options": [
-              "It will certainly lose most of its customers.",
-              "It will attract fewer people to its displays.",
-              "The extra variety may not increase its sales.",
-              "Its customers will learn what they really like."
+              "It was visited by fewer shoppers than the small display.",
+              "It led about a third of its visitors to buy a jar.",
+              "It was better at drawing a crowd than at selling jam.",
+              "It was taken away because it confused the shoppers."
             ],
             "answer": "C",
             "kind": "inference",
-            "why": "Big displays attract people, but 'past a certain point, adding options stops helping'. He does not say that choice is bad, so A is too strong.",
+            "why": "'The big display attracted more shoppers', but only 'about three percent' of them bought a jar, against 'about thirty percent' at the table of six.",
+            "number": 30
+          },
+          {
+            "q": "Why does the professor say, \"Now, I should be honest with you\"?",
+            "options": [
+              "To admit that he described the experiment wrongly",
+              "To bring in evidence that limits the claim he has made",
+              "To confess that he finds shopping difficult himself",
+              "To warn that the next point will be on the exam"
+            ],
+            "answer": "B",
+            "kind": "function",
+            "why": "He goes on: 'Later studies haven't always found this effect. It seems to appear mainly when the options are hard to tell apart and you don't already know what you like.'",
+            "number": 31
+          },
+          {
+            "q": "In which situation would the professor expect a large selection to cause the most difficulty?",
+            "options": [
+              "A regular customer looking for a favorite brand",
+              "A shopper comparing six clearly different items",
+              "An expert choosing among many familiar products",
+              "A first-time buyer facing many very similar products"
+            ],
+            "answer": "D",
+            "kind": "inference",
+            "why": "The effect appears 'mainly when the options are hard to tell apart and you don't already know what you like': many similar products and a buyer with no experience.",
             "number": 32
           }
         ]
@@ -1176,11 +1177,11 @@
         "options": [
           "At half past twelve.",
           "Cheese and tomato.",
-          "In my school bag.",
-          "Three dollars."
+          "From the café downstairs.",
+          "Three dollars and fifty cents."
         ],
         "answer": "B",
-        "why": "'What's in...?' asks what the sandwich is made of.",
+        "why": "'What's in...?' asks what the sandwich is made of. The other replies give a time, a place and a price.",
         "number": 33
       },
       {
@@ -1188,13 +1189,13 @@
         "voice": "M-UK",
         "prompt": "Can you show me how to use this photocopier?",
         "options": [
-          "It's right next to the window.",
+          "It's next to the window.",
+          "Sure. First, put your paper here.",
           "Ten copies, please.",
-          "No, I didn't see the show.",
-          "Sure. First, put your paper here."
+          "No, I didn't see the show."
         ],
-        "answer": "D",
-        "why": "The speaker asks for help, and D agrees and starts to explain.",
+        "answer": "B",
+        "why": "The speaker asks for help, and 'Sure. First, put your paper here' agrees and starts to explain.",
         "number": 34
       },
       {
@@ -1202,12 +1203,12 @@
         "voice": "F-US",
         "prompt": "Whose umbrella is this?",
         "options": [
-          "I think it's Bao's.",
           "It's raining outside.",
           "It's under the chair.",
-          "Yes, it is."
+          "Yes, it is.",
+          "I think it's Bao's."
         ],
-        "answer": "A",
+        "answer": "D",
         "why": "'Whose' asks about the owner.",
         "number": 35
       },
@@ -1222,7 +1223,7 @@
           "Paints and brushes."
         ],
         "answer": "C",
-        "why": "'How many' needs a number. A gives a place and B a time.",
+        "why": "'How many' needs a number. 'In the room by the stairs' gives a place and 'On Tuesday afternoons' a time.",
         "number": 36
       },
       {
@@ -1230,12 +1231,12 @@
         "voice": "F-UK",
         "prompt": "I passed my driving test this morning!",
         "options": [
+          "It starts at nine o'clock.",
+          "Yes, I can drive you there.",
           "Congratulations! That's great news.",
-          "I'll drive you to school.",
-          "Yes, please pass the salt.",
-          "It starts at nine o'clock sharp."
+          "Yes, please pass the salt."
         ],
-        "answer": "A",
+        "answer": "C",
         "why": "The natural reply to good news is to congratulate the speaker.",
         "number": 37
       },
@@ -1246,11 +1247,11 @@
         "options": [
           "Yes, I do.",
           "The bus stop is over there.",
-          "He walks to school every day.",
+          "He walks to work every day.",
           "Let's walk. It's a nice day."
         ],
         "answer": "D",
-        "why": "A question with 'or' needs a choice, not 'yes'. D chooses walking and gives a reason.",
+        "why": "A question with 'or' needs a choice, not 'yes'. 'Let's walk' chooses walking and gives a reason.",
         "number": 38
       },
       {
@@ -1260,7 +1261,7 @@
         "options": [
           "It's a brown coat.",
           "Because the heater isn't working.",
-          "My mom bought it last winter.",
+          "I bought it last winter.",
           "Yes, I am."
         ],
         "answer": "B",
@@ -1269,7 +1270,7 @@
       },
       {
         "type": "conversation",
-        "setting": "Listen to a conversation between two classmates.",
+        "setting": "Listen to a conversation between two coworkers.",
         "voices": {
           "Man": "M-AU",
           "Woman": "F-US"
@@ -1277,66 +1278,66 @@
         "script": [
           [
             "Man",
-            "Hi, Camila. I wasn't in history class on Monday. Can I borrow your notes?"
+            "Hi, Noor. I wasn't at the training session on Monday. Did I miss a lot?"
           ],
           [
             "Woman",
-            "Sure. Were you sick?"
+            "A little. Where were you?"
           ],
           [
             "Man",
-            "No, I had to go to the dentist. Did I miss a lot?"
+            "I had to visit a customer in another city. What was the training about?"
           ],
           [
             "Woman",
-            "A little. We started a new chapter, and the teacher gave us homework."
+            "The new system for booking meeting rooms. We all start using it next week."
           ],
           [
             "Man",
-            "Oh no. What is it?"
+            "Oh no. Is it difficult?"
           ],
           [
             "Woman",
-            "We have to answer five questions on page forty. It's due on Friday."
+            "Not really. There's a short guide. I can send it to you."
           ],
           [
             "Man",
-            "OK. Can I take a photo of your notes now?"
+            "Thanks. Could you also show me how it works?"
           ],
           [
             "Woman",
-            "Sorry, my notebook is at home. I'll bring it tomorrow morning."
+            "Sure, but not today. I'm busy until five. How about tomorrow at ten?"
           ],
           [
             "Man",
-            "Great. Thanks a lot."
+            "Perfect. I'll come to your desk."
           ]
         ],
         "questions": [
           {
-            "q": "Why did the man miss the class?",
+            "q": "Why did the man miss the training session?",
             "options": [
-              "He was sick.",
-              "He was doing his homework.",
-              "He was at the dentist.",
-              "He was on a school trip."
+              "He was visiting a customer.",
+              "He was busy until five o'clock.",
+              "He was booking a meeting room.",
+              "He was at another training session."
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "detail",
-            "why": "'No, I had to go to the dentist.'",
+            "why": "'I had to visit a customer in another city.' It is the woman who is 'busy until five' today.",
             "number": 40
           },
           {
-            "q": "What will the woman do tomorrow?",
+            "q": "What will happen tomorrow at ten?",
             "options": [
-              "Bring her notebook to school",
-              "Hand in her homework",
-              "Take a photo of the questions on page forty",
-              "Go to see the dentist"
+              "The man will visit a customer.",
+              "Everyone will start using the new system.",
+              "The woman will go to a training session.",
+              "The woman will show the man the system."
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "prediction",
-            "why": "'My notebook is at home. I'll bring it tomorrow morning.' The homework is due on Friday.",
+            "why": "He asks, 'Could you also show me how it works?' and she answers, 'How about tomorrow at ten?' Everyone starts using the system 'next week'.",
             "number": 41
           }
         ]
@@ -1351,11 +1352,11 @@
             "q": "What is the announcement about?",
             "options": [
               "The opening of a new ice cream shop",
+              "An animal feeding that people can watch",
               "A change in the zoo's opening hours",
-              "A talk about the fish that live in the ocean",
-              "An animal feeding that people can watch"
+              "A talk about fish that live in the ocean"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "main_idea",
             "why": "'It is almost feeding time for our penguins... You can watch from the big window.'",
             "number": 42
@@ -1363,82 +1364,82 @@
           {
             "q": "What does the speaker ask visitors not to do?",
             "options": [
-              "Take photos of the penguins",
-              "Knock on the glass window",
-              "Ask the zookeepers questions",
-              "Bring ice cream to the pool"
+              "Knock on the window",
+              "Ask the keepers questions",
+              "Stand near the ice cream shop",
+              "Watch the penguins while they eat"
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "detail",
-            "why": "'Please do not knock on the glass, because loud noises scare the birds.'",
+            "why": "'Please do not knock on the glass, because loud noises scare the birds.' Visitors are invited to watch and to ask questions afterward.",
             "number": 43
           }
         ]
       },
       {
         "type": "announcement",
-        "setting": "Listen to an announcement at a school.",
+        "setting": "Listen to an announcement at a company.",
         "voice": "M-US",
-        "script": "Good afternoon, students. This is a message for everyone who takes bus number seven. Bus seven has a flat tire and will be about thirty minutes late today. Please do not wait outside in the rain. Go to the library and wait there. A teacher will come and tell you when the bus arrives. If you need to call your parents, you may use the phone in the school office. All other buses are leaving at the normal time.",
+        "script": "Good afternoon, everyone. This is a message for staff who take the five-thirty shuttle bus to the train station. The bus is stuck in traffic and will be about twenty minutes late today. Please do not wait outside in the cold. You can wait in the lobby, and the guard will tell you when the bus arrives. If you need to catch an early train, there is a city bus stop across the street. The six-thirty shuttle will leave at the normal time.",
         "questions": [
           {
-            "q": "Why is bus number seven late?",
+            "q": "Why is the shuttle bus late?",
             "options": [
-              "The driver is sick.",
-              "The road is closed because of rain.",
-              "One of its tires is flat.",
-              "It went to the wrong school."
+              "The driver is sick today.",
+              "The weather is too cold.",
+              "It left the train station late.",
+              "It is stuck in heavy traffic."
             ],
-            "answer": "C",
+            "answer": "D",
             "kind": "detail",
-            "why": "'Bus seven has a flat tire and will be about thirty minutes late today.'",
+            "why": "'The bus is stuck in traffic and will be about twenty minutes late today.'",
             "number": 44
           },
           {
-            "q": "Where should the students wait for the bus?",
+            "q": "Where should staff wait for the shuttle?",
             "options": [
-              "In the school library",
-              "Inside the school office",
-              "At the bus stop outside",
-              "In their own classrooms"
+              "In the lobby",
+              "Outside the main door",
+              "At the city bus stop",
+              "At the train station"
             ],
             "answer": "A",
             "kind": "detail",
-            "why": "'Go to the library and wait there.' The office is where they can use the phone.",
+            "why": "'Please do not wait outside in the cold. You can wait in the lobby.' The city bus stop is for people who cannot wait for the shuttle.",
             "number": 45
           }
         ]
       },
       {
         "type": "announcement",
-        "setting": "Listen to an announcement in a school cafeteria.",
+        "setting": "Listen to an announcement in the staff canteen of a hospital.",
         "voice": "F-AU",
-        "script": "Attention, please, everyone. There is a small change to today's lunch menu. We are sorry, but the chicken curry is not available, because our delivery did not arrive this morning. Instead, we are serving vegetable pasta with a green salad. The price is the same, four dollars. The soup of the day is still tomato, and there are fresh apples and bananas for dessert. Chicken curry will be back on the menu tomorrow. Thank you.",
+        "script": "Attention, please, everyone. There is a change to today's lunch menu in the staff canteen. We are sorry, but there is no grilled fish today, because our oven is being repaired. Instead, we are serving rice with vegetables and a fried egg. The price is the same, five dollars. Soup and sandwiches are available as usual, and the coffee bar is open until four o'clock. Grilled fish will be back on the menu on Thursday. Thank you.",
         "questions": [
           {
             "q": "What is the speaker announcing?",
             "options": [
               "A higher price for lunch",
-              "A change to today's lunch",
               "A new time for lunch",
-              "A cooking lesson tomorrow"
+              "The closing of the coffee bar",
+              "A change to today's lunch"
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "main_idea",
-            "why": "'There is a small change to today's lunch menu': pasta is served instead of chicken curry, at the same price.",
+            "why": "'There is a change to today's lunch menu': rice with vegetables is served instead of grilled fish, at the same price.",
             "number": 46
           },
           {
-            "q": "Why is there no chicken curry today?",
+            "q": "Why is there no grilled fish today?",
             "options": [
-              "The cook is away.",
-              "Students did not like it.",
-              "A delivery did not come.",
-              "It was all sold yesterday."
+              "The fish was not delivered.",
+              "The cook is away until Thursday.",
+              "The oven is not working today.",
+              "Too few people ordered it."
             ],
             "answer": "C",
             "kind": "detail",
-            "why": "It is not available 'because our delivery did not arrive this morning'.",
+            "why": "There is no grilled fish 'because our oven is being repaired'.",
             "number": 47
           }
         ]
@@ -1450,13 +1451,13 @@
         "voice": "M-UK",
         "prompt": "From what I hear, the editor wasn't exactly over the moon about our article.",
         "options": [
-          "Yes, I heard the whole concert this morning.",
-          "The moon was really bright and full last night.",
-          "No, she wants us to cut it by a third.",
-          "The article is on the shared drive."
+          "Great. I knew she'd love what we wrote.",
+          "Yes, I hear she writes about astronomy.",
+          "Right. She wants us to cut it by a third.",
+          "She's been the editor for about a year now."
         ],
         "answer": "C",
-        "why": "'Wasn't exactly over the moon' is understatement for 'disliked it'. C confirms this and adds the consequence. B takes the idiom literally.",
+        "why": "'Wasn't exactly over the moon' is understatement for 'disliked it'. 'Right. She wants us to cut it by a third' confirms this and adds the consequence. 'Great. I knew she'd love what we wrote' hears praise where there was none, and astronomy takes 'the moon' literally.",
         "number": 33
       },
       {
@@ -1464,13 +1465,13 @@
         "voice": "F-US",
         "prompt": "So much for finishing early. The server's down again.",
         "options": [
-          "Typical. I suppose we'll be here till midnight.",
-          "Yes, I finished early as well.",
-          "The waiter will be with us in just a moment.",
-          "That's far too much for me."
+          "Well done. I didn't expect you to finish so soon.",
+          "That's far too much to pay for a server.",
+          "Yes, it's been running perfectly all week.",
+          "Typical. I suppose we'll be here till midnight."
         ],
-        "answer": "A",
-        "why": "'So much for...' means that a hope has been ruined, and A shares the frustration. C takes 'server' to mean a waiter; B misses the irony.",
+        "answer": "D",
+        "why": "'So much for...' means that a hope has been ruined, and 'Typical' shares the frustration. 'Well done' misses the irony and treats the work as finished, and 'running perfectly' contradicts 'down again'.",
         "number": 34
       },
       {
@@ -1478,13 +1479,13 @@
         "voice": "M-AU",
         "prompt": "You couldn't put in a good word for me with Professor Thackeray, could you?",
         "options": [
-          "I couldn't find the right word either.",
-          "Yes, she writes extremely well.",
-          "No, I put it back on her desk.",
-          "I'd be glad to. I'm seeing her on Friday."
+          "I'd be glad to. I'm seeing her on Friday.",
+          "No, she didn't say a word about you.",
+          "Thanks. Her recommendation should really help me.",
+          "I couldn't think of the right word either."
         ],
-        "answer": "D",
-        "why": "'Put in a good word for me' means 'recommend me'. D agrees to do so; A and C take 'word' and 'put' literally.",
+        "answer": "A",
+        "why": "'Put in a good word for me' means 'recommend me'. 'I'd be glad to' agrees to do so. 'Thanks' would be said by the person receiving the favor, and the other two replies take 'word' literally.",
         "number": 35
       },
       {
@@ -1534,29 +1535,29 @@
         ],
         "questions": [
           {
-            "q": "What does the woman imply about the man's weekly reports?",
+            "q": "What is the woman's attitude toward the man's habit of polishing his reports?",
             "options": [
-              "She would rather get them on Mondays.",
-              "He has been handing them in late.",
-              "They are too rough for the director.",
-              "He should improve them on weekends."
+              "She is annoyed that the reports still contain errors.",
+              "She values the effort but wants the reports sooner.",
+              "She thinks it explains why his summaries are so clear.",
+              "She would like him to do it on Thursdays instead."
             ],
             "answer": "B",
-            "kind": "inference",
-            "why": "'They do tend to reach me on Monday rather than Friday' is a polite way of saying that they are due on Friday and arrive late; she needs them before she briefs the director.",
+            "kind": "attitude",
+            "why": "'I appreciate the care. But a rough report on Friday is worth more to me than a perfect one on Monday.' She never mentions errors, and her praise for the summaries is a separate point.",
             "number": 36
           },
           {
             "q": "What does the woman mean when she says, \"Consider yourself asked\"?",
             "options": [
-              "She will ask the director to invite him to meetings.",
-              "She wants him to ask more questions about his reports.",
-              "He needs permission before he speaks in a meeting.",
-              "He should feel free to share his ideas from now on."
+              "She has asked the director to let him attend meetings.",
+              "She is inviting him to speak up in meetings.",
+              "She expects him to ask before he shares an idea.",
+              "She wants his ideas in writing, as in his summaries."
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "function",
-            "why": "He says he has 'been waiting to be asked' to speak. Her reply is that invitation, so he should now contribute in meetings.",
+            "why": "He says he has 'been waiting to be asked' to speak. Her reply is that invitation: 'in team meetings, I'd love to hear more from you'.",
             "number": 37
           }
         ]
@@ -1568,29 +1569,29 @@
         "script": "This is a message from the Information Technology office. University email will be unavailable from ten o'clock this Saturday night until roughly six on Sunday morning while we move all accounts to a new server. Messages sent to you during that window won't be lost. They'll be held and delivered once service resumes. However, anything stored only in your drafts folder may not survive the move, so please send those items or save them elsewhere beforehand. If you're expecting something time-sensitive, such as a job offer or a submission receipt, we strongly advise giving the sender an alternative address. The online learning platform is not affected.",
         "questions": [
           {
-            "q": "What is the main purpose of the announcement?",
+            "q": "What is the speaker's main purpose?",
             "options": [
-              "To prepare users for a planned interruption to email",
-              "To report that some messages were lost over the weekend",
-              "To introduce a new online learning platform",
-              "To ask students to open new email accounts"
+              "To help users get ready for a planned break in email service",
+              "To apologize for messages that went missing over the last weekend",
+              "To explain how to sign in to a new email account",
+              "To announce that the learning platform is changing servers"
             ],
             "answer": "A",
             "kind": "purpose",
-            "why": "Email 'will be unavailable' on Saturday night, and the speaker explains what users should do beforehand.",
+            "why": "Email 'will be unavailable' on Saturday night, and the speaker explains what users should do 'beforehand'. Nothing has been lost yet, and the learning platform 'is not affected'.",
             "number": 38
           },
           {
-            "q": "According to the speaker, which items might be lost?",
+            "q": "Which of these people most needs to act before Saturday night?",
             "options": [
-              "Messages that arrive on Saturday night",
-              "Files kept on the learning platform",
-              "Unsent messages saved as drafts",
-              "Receipts for submitted assignments"
+              "Someone whose classmates will email her that night",
+              "Someone who hands in coursework on the learning platform",
+              "Someone who only reads email on weekday mornings",
+              "Someone with a half-written message not yet sent"
             ],
-            "answer": "C",
-            "kind": "detail",
-            "why": "'Anything stored only in your drafts folder may not survive the move.' Incoming messages 'won't be lost', and the learning platform is not affected.",
+            "answer": "D",
+            "kind": "inference",
+            "why": "'Anything stored only in your drafts folder may not survive the move, so please send those items or save them elsewhere beforehand.' Incoming messages 'won't be lost', the outage ends on Sunday morning, and the learning platform is not affected.",
             "number": 39
           }
         ]
@@ -1604,53 +1605,53 @@
           {
             "q": "What is the talk mainly about?",
             "options": [
-              "How air conditioning has changed life in cities",
-              "Why summer temperatures are rising around the world",
-              "How Luke Howard recorded the weather in London",
-              "Why cities are warmer than the areas around them"
+              "How air conditioners have changed the design of cities",
+              "What makes cities hotter than the land around them",
+              "Why heat waves have become more common in recent years",
+              "How an amateur first measured the weather in London"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "main_idea",
             "why": "The professor defines the urban heat island effect ('cities tend to be warmer than the countryside around them') and then goes through its causes.",
             "number": 40
           },
           {
-            "q": "According to the professor, why is the temperature gap usually widest at night?",
+            "q": "Why does the professor mention Luke Howard?",
             "options": [
-              "Traffic is heaviest during the evening.",
-              "Dark surfaces give back the day's heat.",
-              "Plants stop cooling the air after sunset.",
-              "Air conditioners are switched off at night."
+              "To credit the person who named the effect",
+              "To argue that amateurs measure weather better than experts",
+              "To show how long the effect has been known",
+              "To explain why London is warmer than other cities"
             ],
-            "answer": "B",
-            "kind": "detail",
-            "why": "Asphalt and dark roofs 'soak up sunlight all day, and then... give that heat back after sunset. That's why the gap... is usually widest at night'.",
+            "answer": "C",
+            "kind": "function",
+            "why": "'It's hardly a new discovery, by the way. An amateur weather-watcher named Luke Howard measured it in London some two hundred years ago.' He is not said to have named it.",
             "number": 41
           },
           {
-            "q": "Why does the professor use the word \"ironically\" when he mentions air conditioners?",
+            "q": "What does the professor imply that many people wrongly assume?",
             "options": [
-              "Machines meant for cooling add heat to the city.",
-              "Most people in the hottest cities cannot afford them.",
-              "They work badly in tall buildings.",
-              "They were first designed for cold climates."
+              "That dark roofs cool down as soon as the sun sets",
+              "That cities differ most from the countryside at midday",
+              "That plants make the air around them warmer",
+              "That tall buildings let heat escape to the sky"
             ],
-            "answer": "A",
-            "kind": "function",
-            "why": "Air conditioners 'cool the inside of a building by dumping heat outside', so 'the hotter a city gets, the more it heats itself'.",
+            "answer": "B",
+            "kind": "inference",
+            "why": "'The gap between city and countryside is usually widest at night, not at noon, which surprises people': they expect the opposite.",
             "number": 42
           },
           {
-            "q": "What is the professor's opinion of planting trees and using reflective surfaces?",
+            "q": "What would the professor most likely say about a plan to give a city's buildings paler roofs?",
             "options": [
-              "They cost too much to be practical.",
-              "They will solve the problem completely.",
-              "They are useful, though limited.",
-              "They are worthwhile only in small towns."
+              "It is worth doing, although its effect will be modest.",
+              "It would put an end to the heat island effect.",
+              "It would only help if air conditioners were banned as well.",
+              "It would make the city warmer after sunset."
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "attitude",
-            "why": "Both 'help'. 'Neither is a miracle cure, but in a heat wave, even a degree or two matters.'",
+            "why": "Trees and 'paler, more reflective surfaces both help. Neither is a miracle cure, but in a heat wave, even a degree or two matters.'",
             "number": 43
           }
         ]
@@ -1664,51 +1665,51 @@
           {
             "q": "What is the talk mainly about?",
             "options": [
-              "How fossils form and why so few living things become one",
-              "Where scientists should search to find new fossils",
-              "How fossils of sea animals differ from those of land animals",
+              "Where scientists should dig to find new fossils",
+              "How minerals turn an animal's soft parts into stone",
+              "Why fossils are rare and what that means for the evidence",
               "How scientists work out the age of a fossil"
             ],
-            "answer": "A",
+            "answer": "C",
             "kind": "main_idea",
-            "why": "The professor walks through the 'chain of unlikely things' a fossil needs and concludes that the fossil record is very incomplete.",
+            "why": "The professor walks through the 'chain of unlikely things' a fossil needs and then asks 'what that means for the evidence': the fossil record is very incomplete.",
             "number": 44
           },
           {
-            "q": "According to the professor, why is quick burial important?",
+            "q": "Why does the professor say, \"And we're not done\"?",
             "options": [
-              "It presses the bones into a flat shape.",
-              "It keeps the body warm and dry.",
-              "It adds minerals to the bones at once.",
-              "It keeps out scavengers and oxygen."
+              "To remind students that the topic continues next week",
+              "To show that scientists still argue about how minerals form",
+              "To introduce a second way in which soft parts are preserved",
+              "To signal that a fossil must get past still more obstacles"
             ],
             "answer": "D",
-            "kind": "detail",
-            "why": "Burial 'keeps scavengers away and cuts off oxygen, which slows decay'. Minerals arrive only 'over a very long time'.",
+            "kind": "function",
+            "why": "She has described burial and mineral replacement; she adds that the stone 'has to survive millions of years underground, and then erosion has to bring it back to the surface'.",
             "number": 45
           },
           {
-            "q": "What can be inferred about animals without hard parts, such as jellyfish?",
+            "q": "Which animal would the professor consider most likely to be found as a fossil?",
             "options": [
-              "They did not exist until fairly recent times.",
-              "They decay more slowly than animals with hard shells.",
-              "They are poorly represented among known fossils.",
-              "They were usually buried faster than other animals."
+              "A soft-bodied animal that drifted far out in the open sea",
+              "A small bird that nested in a mountain forest",
+              "A shelled animal that lived on a muddy lake bottom",
+              "A large animal that died on a dry, windy plain"
             ],
             "answer": "C",
             "kind": "inference",
-            "why": "'The soft parts usually vanish', and a jellyfish 'had far worse odds' of being found than creatures with hard parts.",
+            "why": "We are most likely to find 'those with hard parts that lived in or near water', buried quickly 'by mud at the bottom of a lake'. On dry land 'the weather breaks down' the bones.",
             "number": 46
           },
           {
             "q": "What does the professor mean by comparing the fossil record to \"a guest list with most of the names missing\"?",
             "options": [
-              "Scientists have lost many fossils that were collected in the past.",
-              "Fossils show us only a small, uneven sample of past life.",
-              "Most fossils have not yet been given scientific names.",
-              "Only the best-known species have been studied carefully."
+              "Known fossils are a small, unrepresentative sample of past life.",
+              "Most fossils have been dug up but not yet named.",
+              "Many fossils collected in the past have since been lost.",
+              "Fossils tell us who lived but not what they looked like."
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "function",
             "why": "The record 'isn't a photograph of past life': most organisms left no fossil, and those that did were mainly ones with hard parts that lived in or near water.",
             "number": 47

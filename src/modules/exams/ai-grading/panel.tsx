@@ -15,7 +15,10 @@ const busy = (view: GradeView | null | undefined) => !view || view.status === "r
  * there, so opening the results again only reads it. Bands and scores are practice estimates, not official scores.
  * The grade is scores and a short note; an IELTS essay's detail is the Essay Studio's paid reviews below it.
  */
-export function MockGrades({ attempt }: { attempt: PublicExamAttempt }) {
+/** A finished grade as the result page's section cards show it: the IELTS band or the TOEFL average out of 5. */
+export type GradeBands = Partial<Record<string, string>>;
+
+export function MockGrades({ attempt, onBands }: { attempt: PublicExamAttempt; onBands?: (bands: GradeBands) => void }) {
   const endpoint = "/api/mock-attempts/" + attempt.id + "/grade";
   const [data, setData] = useState<Grades | null>(null);
   const [error, setError] = useState("");
@@ -63,10 +66,15 @@ export function MockGrades({ attempt }: { attempt: PublicExamAttempt }) {
   // Listening and Reading tiles show at once and the other two show a spinner.
   const parts = data?.parts ?? (["writing", "speaking"] as GradePart[]).filter(part => attempt.report?.sections.some(section => section.title === PART_NAME[part] && section.pending > 0));
   const grades = data?.grades ?? {};
-  if (!parts.length && attempt.program !== "ielts") return null;
   const writing = grades.writing?.status === "done" ? grades.writing.result as WritingGrade : null;
   const speaking = grades.speaking?.status === "done" ? grades.speaking.result as SpeakingGrade : null;
-  const state = (part: GradePart) => error && !data ? <p className={styles.failed}>{error}</p> : <PartState view={grades[part]} onRetry={() => retry(part)} />;
+  // Until the first read answers, a saved grade is not known yet: say "loading", not "grading" (owner test run 2026-12-01).
+  const state = (part: GradePart) => error && !data ? <p className={styles.failed}>{error}</p> : !data ? <p className={styles.working} role="status"><span aria-hidden="true" />Ачаалж байна…</p> : <PartState view={grades[part]} onRetry={() => retry(part)} />;
+  // The page's Writing and Speaking cards above show the band too, by section title.
+  const bandOf = (grade: WritingGrade | SpeakingGrade | null) => !grade ? undefined : grade.program === "ielts" ? String(grade.band) : `${grade.average} / 5`;
+  const writingBand = bandOf(writing), speakingBand = bandOf(speaking);
+  useEffect(() => { onBands?.({ [PART_NAME.writing]: writingBand, [PART_NAME.speaking]: speakingBand }); }, [onBands, writingBand, speakingBand]);
+  if (!parts.length && attempt.program !== "ielts") return null;
 
   return <section className={styles.panel} aria-labelledby="ai-grade-title">
     <h2 id="ai-grade-title">{attempt.program === "ielts" ? "Үр дүн ба AI үнэлгээ" : "AI үнэлгээ"}</h2>

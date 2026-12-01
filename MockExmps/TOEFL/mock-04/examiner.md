@@ -116,7 +116,7 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 **37.** [F-UK] It's really hot in here today.
 
-**38.** [M-AU] Who is your English teacher this year?
+**38.** [M-AU] Who is the new manager at the bookstore?
 
 **39.** [F-US] Would you like to come to my party on Saturday?
 
@@ -142,15 +142,15 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 44-45)
 
-*Listen to an announcement at a school.*
+*Listen to an announcement at a public library.*
 
-[F-UK] Hello, students. The school library is having a book sale this Thursday and Friday. The sale is in the library, from twelve to two, during lunch. We have many old books, and we need space for new ones. Every book costs one dollar. Comic books are fifty cents. Please bring coins, because we cannot take cards. The money will help us buy new computers for the library. Come early for the best books!
+[F-UK] Good afternoon, and welcome to Stonebridge Public Library. Our yearly book sale starts this Saturday in the meeting room on the first floor. It runs from ten in the morning to four in the afternoon. Most books cost two dollars, and travel guides are only one dollar. Please bring cash, because we cannot take cards. The money from the sale will pay for new chairs in the reading room. If you have books to give us, please leave them at the front desk before Friday.
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement in a classroom.*
+*Listen to an announcement at a university registration day.*
 
-[M-US] Good morning, class. Tomorrow is class photo day. The photographer will come at ten o'clock, so please don't be late for school. We will take the photo outside, in front of the big tree. If it rains, we will use the gym. Please wear your school shirt, the white one. After the group photo, the photographer will take a picture of each student. You will get your photos in two weeks.
+[M-US] Welcome to registration, everyone. Before you leave today, you need a photo for your student ID card. Photos are taken in room twelve, at the end of this hall. The room is open until five o'clock. Please take off your hat for the picture. It takes only two minutes, and it is free. Your card will be ready on Thursday. You can pick it up at the library desk. You will need the card to borrow books and to enter the gym.
 
 ## Listening Module 2 - Upper
 

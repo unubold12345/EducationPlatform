@@ -25,7 +25,10 @@ HERE = Path(__file__).resolve().parent
 PACK = HERE.parent
 sys.path.insert(0, str(HERE))
 
+from key_plan import KEY_PLAN  # noqa: E402  (answer letters per form; see make_key_plan.py)
+
 DATE = "2026-11-18"
+REVISED = "2026-11-27"  # harder items, planned answer letters, balanced option lengths
 LETTERS = "ABCD"
 FORMS = range(1, 10)
 
@@ -280,6 +283,39 @@ def check_monologue(task: dict, where: str, rep: Report, low: int, high: int, co
         check_question(q, f"{where} q{i}", LISTENING_KINDS, rep)
 
 
+def article(noun: str) -> str:
+    """'a' or 'an' for a lowercase noun phrase ('an art history class')."""
+    return "an" if noun[:1].lower() in "aeiou" else "a"
+
+
+def check_plan(keys: list[str], planned: str | None, where: str, rep: Report) -> None:
+    """The answer letters must be the ones key_plan.py drew, so that no two forms share a pattern."""
+    if planned is None:
+        rep.err(where, "no row in key_plan.py; run make_key_plan.py")
+    elif "".join(keys) != planned:
+        wrong = [str(i) for i, (a, b) in enumerate(zip(keys, planned), 1) if a != b]
+        rep.err(where, f"keys {''.join(keys)} differ from the plan {planned} at question(s) {', '.join(wrong)} "
+                       "(counted inside the module, four-option questions only)")
+
+
+def check_lengths(questions: list[dict], where: str, rep: Report) -> None:
+    """Option length must not point to the key: it is the single longest (or shortest) option about as often as
+    chance allows. Forms 01, 06, 07 and 09 once had the longest option right in 15-24 of 32 router questions."""
+    if len(questions) < 12:
+        return
+    longest = shortest = 0
+    for q in questions:
+        lengths = [len(o) for o in q["options"]]
+        right = lengths[LETTERS.index(q["answer"])]
+        longest += right == max(lengths) and lengths.count(right) == 1
+        shortest += right == min(lengths) and lengths.count(right) == 1
+    for label, count in (("longest", longest), ("shortest", shortest)):
+        share = count / len(questions)
+        if not 0.10 <= share <= 0.38:
+            rep.err(where, f"the key is the single {label} option in {count} of {len(questions)} questions "
+                           f"({share:.0%}; 10-38 % allowed): rewrite options so that length is no clue")
+
+
 def check_keys(keys: list[str], where: str, rep: Report, low: float = 0.15, high: float = 0.36) -> None:
     if not keys:
         return
@@ -440,7 +476,9 @@ def validate(form: dict, rep: Report) -> None:
             rep.err(tag, f"missing '{key}'")
             return
 
+    planned = KEY_PLAN.get(form["number"], {})
     reading_keys: list[str] = []
+    reading_questions: list[dict] = []
     for module, plan in READING_PLAN.items():
         tasks = form["reading"].get(module, [])
         if [t.get("type") for t in tasks] != [p.split(":")[0] for p in plan]:
@@ -456,8 +494,12 @@ def validate(form: dict, rep: Report) -> None:
             else:
                 check_academic(task, where, rep)
             module_keys += [q.get("answer", "?") for q in task.get("questions", [])]
+            reading_questions += [q for q in task.get("questions", []) if q.get("answer") in LETTERS
+                                  and len(q.get("options") or []) == 4]
         check_keys(module_keys, f"{tag} reading {module}", rep)
+        check_plan(module_keys, planned.get("reading", {}).get(module), f"{tag} reading {module}", rep)
         reading_keys += module_keys
+    check_lengths(reading_questions, f"{tag} reading (all modules)", rep)
     check_keys(reading_keys, f"{tag} reading (all modules)", rep, 0.18, 0.33)
     formats = [t.get("format") for m in READING_PLAN for t in form["reading"].get(m, []) if t.get("type") == "daily_life"]
     if len(set(formats)) < 5:
@@ -471,6 +513,7 @@ def validate(form: dict, rep: Report) -> None:
             rep.err(f"{tag} listening {module}", "task order does not match the blueprint")
             continue
         module_keys = []
+        module_questions: list[dict] = []
         for i, task in enumerate(tasks, 1):
             where = f"{tag} listening {module} task {i}"
             if task["type"] == "choose_response":
@@ -487,7 +530,12 @@ def validate(form: dict, rep: Report) -> None:
                 check_monologue(task, where, rep, 170, 250, 4, "subject")
                 voices.append(task.get("voice"))
             module_keys += [q.get("answer", "?") for q in task.get("questions", [])]
+            module_questions += [q for q in ([task] if task["type"] == "choose_response" else
+                                             task.get("questions", []))
+                                 if q.get("answer") in LETTERS and len(q.get("options") or []) == 4]
         check_keys(module_keys, f"{tag} listening {module}", rep)
+        check_plan(module_keys, planned.get("listening", {}).get(module), f"{tag} listening {module}", rep)
+        check_lengths(module_questions, f"{tag} listening {module}", rep)
         listening_keys += module_keys
     check_keys(listening_keys, f"{tag} listening (all modules)", rep, 0.19, 0.31)
     accents = Counter(v.split("-")[1] for v in voices if v in VOICES)
@@ -695,7 +743,7 @@ def render_candidate(form: dict) -> str:
                          "talk": "Listen to an Academic Talk"}[kind]
                 a, b = task["questions"][0]["number"], task["questions"][-1]["number"]
                 md.append(f"### {title} (Questions {a}-{b})\n")
-                context = task.get("setting") or f"Listen to a talk in a {task['subject'].lower()} class."
+                context = task.get("setting") or f"Listen to a talk in {article(task['subject'])} {task['subject'].lower()} class."
                 md.append(f"*(recording)* {context}\n")
                 for q in task["questions"]:
                     md.append(f"**{q['number']}.** {q['q']}\n\n{options_md(q['options'])}\n")
@@ -1016,6 +1064,7 @@ def main() -> int:
             "answers.md": render_answers(numbered),
             "examiner.md": render_examiner(numbered),
             "mock.json": json.dumps({"id": f"toefl-ibt-{n:02d}", "format": "TOEFL iBT, January 2026", "date": DATE,
+                                     "revised": REVISED,
                                      "minutes": MINUTES, "routing": ROUTING, **numbered},
                                     ensure_ascii=False, indent=2) + "\n",
         }

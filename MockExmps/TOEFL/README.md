@@ -9,6 +9,35 @@ the offline recordings (synthetic, made 2026-11-18) are listed in [AUDIO.md](AUD
 Form 01 is the reference form. Forms 02-09 follow its structure exactly with different content, written to
 [_source/AUTHORING.md](_source/AUTHORING.md).
 
+**Revised 2026-11-27** after a review of all nine forms (no wrong key was found; the forms were too easy and their
+answers too predictable):
+
+- Questions and answer options were rewritten to be harder, above all in the Upper modules: wrong options now come
+  from the text or recording, Choose a Response distractors stay on the topic, and Upper questions ask for
+  inference, function and attitude instead of look-ups. Texts and recordings are unchanged except as listed below.
+- Answer letters follow `_source/key_plan.py` (drawn by `make_key_plan.py`): no two forms agree on more than 40 % of
+  a module's letters or share its first four. Before, seven forms opened each Listening module with the same letters.
+- Option length no longer points to the key (the builder allows the key to be the single longest, or shortest,
+  option in 10 to 38 % of a module). Before, the longest option was right in up to 24 of 32 router questions.
+- Listening Lower items set in a children's school were replaced by adult settings: 25 recordings were made again
+  (one or more per form, all in Module 2 Lower, plus one Listen and Repeat sentence in form 04).
+- "Listen to a talk in a art history class" is now "an"; phone numbers no longer repeat between forms; three Build
+  a Sentence items that could be assembled a second way were rewritten (form 02 item 7, 03 item 3, 07 item 6).
+- Complete the Words, the writing and speaking prompts and all Module 1 and Upper recordings are as before.
+- A second review of the rewritten forms (2026-11-28) again found no wrong key, but twelve items where a wrong
+  option was defensible or the key needed an assumption, four explanations that no longer matched their options
+  and six sets whose questions were out of the recording's order. All were corrected (printed text only, apart
+  from one Lower prompt in form 09 that was recorded again and Build a Sentence item 8 of form 09), and every
+  form was then answered once more without the key: 136 or 137 of 137 per form, the three misses being solver
+  slips against a clear key.
+- A third, adversarial review (each wrong option argued for) found no wrong key, one arguable option (form 01)
+  and four Lower sets with questions out of the recording's order; these and a few wording points were corrected,
+  printed text only. The four forms whose questions moved (01, 04, 05, 09) were answered again without the key
+  and every multiple-choice key matched.
+- A sign-off review of the corrected text then ended, for every form, with nothing to fix: no wrong or
+  defensible second answer, no unproven key, no explanation or question order at odds with the paper or
+  recording (form 02 in the third review, the other eight in the fourth). Style preferences were out of scope.
+
 | Form | Paper | Academic passages | Academic talks | Discussion question |
 | --- | --- | --- | --- | --- |
 | 01 | [candidate](mock-01/candidate.md) | City noise and birdsong; the decoy effect | Sea otters and kelp; time zones; spaced study; painted statues | Free public transportation |
@@ -66,32 +95,49 @@ records the audio hashes too.
   independent model run (Claude Sonnet 5.5, one run per form). It agreed with the key on 134 to 137 items per
   form. Each disagreement was resolved: seven Build a Sentence items that could be assembled a second way and two
   loose answer options were rewritten, the others were solver slips against a clear key. Rewritten items were
-  checked by the builder but not solved a second time. A
-  second blind solve (2026-11-29, Claude Sonnet 5.5 without the key; every Build a Sentence difference in 01-06 came from a sheet that left out the given ending and spare chip, so 07-09 were solved from sheets that show them as the site does): all 1,233 keys stand. Fixed on screen only, no recording changed: a second valid order in 07 Build a Sentence 6 (spare chip now "did"), a refusal-like distractor in 02 Choose a Response 33, a correct reply copied between 02 and 03 (03 Choose a Response 34), loose wording in 02 Listening 47, 04 Listening 36, 07 Read in Daily Life 47 and 09 Listening 16, and Luxembourg's free transport (for everyone; Tallinn's is for residents) in the 01 discussion prompt. Left as is: simplified history in talks (01 sea otters "in the eighteen hundreds"), weekday dates that fit 2025 in form 03 and 2026 elsewhere.
-- Answer lengths (2026-12-01, owner request "if there is fix needed in toefl, fix it"): the option lengths gave keys
-  away. Always picking the longest option scored up to 71 % in a sitting (form 01 Listening; 01, 06, 07, 09 over a
-  third), always the second longest up to 72 % (form 04 Reading; the key trimmed beside one long near miss). The
-  options of 230 of the 783 choice items were re-lengthened (mostly distractors; 18 keys reworded, 2 explanations updated), so no fixed
-  length guess scores over 36 % in any sitting; `build.py` now refuses more (`check_rank_strategies`), and
-  `tests/toefl.test.mjs` checks the site files. Keys, letters, scripts and recordings are unchanged. A key-free
-  re-solve of the 230 items (Claude Sonnet 5.5) matched every key; one distractor it flagged as a possible reply was
-  reworded (09 Listening, lab fees). Also fixed: form 04's dental appointment "Tuesday, June 14" (no year near 2026)
-  is now June 16. A second-word screen of all 360 Complete the Words gaps (dictionary candidates judged in context
-  by Claude Sonnet 5.5) found none.
-- Full re-check (2026-12-01, owner: "check again ... until there is nothing to fix"; Claude Code, Opus 5.5 with
-  Claude Sonnet 5.5 checkers): a key-free solve of all 1,233 items (1,230; the three misses were the solver's
-  grammar or letter-count slips), a keyed review of each whole mock (texts, scripts, keys, explanations, writing
-  and speaking models) and a Harper grammar scan (no real error). Fixed: second valid Build a Sentence orders in
-  05-5 ("You" now given, box "can catch"), 07-7 ("All" given) and 08-5 (box "installed on"); arguable distractors in
-  01 Listening 45, 05 Listening 26 and 09 Listening 22; keys worded more exactly in 03 Reading 49, 08 Reading 29 and
-  46 and 09 Reading 27, a vague option in 03 Reading 31; explanations in 01, 03, 07 and 08; 06 Complete the Words
-  "numerals" (the digits, not numbers, came from India) and "$80 for each ten-week class"; the interview models of
-  04 and 05. Three recordings were remade with their scripts (generator and Whisper check as in
-  [AUDIO.md](AUDIO.md)): 01 phone repair (a dropped phone is not a warranty case; the man now says he did not drop
-  it), 04 Listen and Repeat 3 ("until nine at night"), 06 tour bus ("an hour and fifteen minutes", not "just over an
-  hour"). Every changed item was solved and reviewed again (two more rounds) until nothing was found. Left as is:
-  British and Australian wording from British and Australian voices, "No," agreeing with a negative statement
-  (08 Listening 33), distractors that are unsupported rather than false (04 Reading 24).
+  checked by the builder but not solved a second time.
+- After the revision of 2026-11-27 every form was answered again without the key by a new independent run
+  (Claude Sonnet 5.5): 135 to 137 of 137 agreed per form. The disagreements were solver slips on four letter gaps
+  (forms 05, 07, 09), one answer option that was also defensible (form 02, rewritten) and one Build a Sentence
+  item with a second order (form 07, rewritten); the two rewritten items were not solved again.
+- Switched in on 2026-12-01 (owner: "look at fable toefl rewrite and compare currents, if fable's mocks are good,
+  change it"; Claude Code, Opus 5.5, with Claude Sonnet 5.5 checkers). The revision had stayed uncommitted, so until
+  then the site files were built from the pre-revision items, which had meanwhile been solved key-free twice,
+  reviewed in full and re-lengthened (2026-11-29 to 12-01, commit `16265cf`). In a blind comparison of 99 items
+  paired across the two versions the revision was judged better in 73 (the old item in 8, no difference in 18) and
+  harder in 75; neither had an unfair item. The old fixes to text that the revision kept were carried over: form 01
+  phone repair line and Luxembourg prompt, 04 dental date and an interview model, the Build a Sentence items 05-5,
+  07-7 and 08-5, 06 "numerals", "$80 for each ten-week class" and the tour bus, 07 "swapped shifts" (with the phone
+  repair and tour bus recordings those fixes had remade; 04 Listen and Repeat 3 had the same fix in both). The
+  re-lengthened old options were not, as the revision rewrote them: `build.py` now applies both length rules (the
+  revision's, and no fixed length rank above 36 % in a sitting, Module 1 with Lower or Upper), met after four option
+  edits (01, 04 twice, 05).
+- Checks of the forms as switched: a key-free solve of all 1,233 items (four misses: two solver slips, one Build a
+  Sentence answer without the comma that no box shows, which the site grades as right, and form 04's dental
+  questions, still dated June 13 and 14 after the carried-over fix moved the email to June 16), a keyed review of
+  each whole mock, scans for weekday and date pairs and for length tells, a Harper grammar scan (no real error) and
+  the Whisper round trip ([AUDIO.md](AUDIO.md)). Fixed, printed text only: dates that fit no year near 2026 (04) or
+  only 2025 (03 twice, 05, 07, 09); a defensible second option in 04 Listening 31, 05 Listening 15 and 09 Listening
+  22; keys worded more exactly in 01 Listening 15 (and its stem), 05 Listening 15 (no flat number to assume) and 05
+  Reading 33, and 01 Listening Upper 43 (no clue in the key, a new distractor); 09 Reading 24 ("before your first
+  shift" now backs its key); questions back in the recording's order in 01 Listening Upper 41-42, 04 Listening 17-18
+  and 05 Listening 19-20 (keys keep the plan's letters); the 07 flight stem; the 09 drink-machine notice (technician
+  "next Tuesday"); the 07 email (a locker key, as the writer got home); explanations in 01, 04 and 08. Every changed
+  item was solved without the key and reviewed again until nothing was found. Left as is: British wording in lines
+  spoken by British and Australian voices; 03's presentations "on Wednesday and Thursday" after a deadline of "next
+  Wednesday" (recorded, no key depends on it); distractors that are close but false (02 Reading Upper 47, 04
+  Listening 26, 05 Reading 29).
+- Second full check (2026-12-01, owner: "check the fable version and fix the problems, until there is nothing";
+  Claude Code, Opus 5.5, with Claude Sonnet 5.5 checkers): an adversarial keyed review of all nine forms (each wrong
+  option argued for as an appeal would), a new key-free solve of all 1,233 items (five misses, all solver slips
+  against a clear key), a script that matches every quoted phrase of an explanation against its option, line or text,
+  and scans for doubled words, stray quotes and option punctuation. Fixed, printed text only: a second Build a
+  Sentence order in 05-10 ("by Friday" now given after the boxes), wrong options that could be argued for in 04
+  Listening 20 and 09 Listening 5, and ten explanations that quoted an option or line inexactly or leaned on
+  "presumably" (02 twice, 03, 05, 06 twice, 07 twice, 08 twice). After the owner asked again: a weak wrong option in
+  07 Listening 3, a stiff "No, ..." key reworded in 08 Upper Listening 33, and two idioms in 09 Listening
+  explanations quoted as spoken. 04-10 keeps its comma-free boxes: the unit test uses it as the comma case. The
+  changed items were checked again until nothing was found.
 - Short items that several forms had written almost identically (response prompts, Build a Sentence replies) were
   found with a word-overlap scan and rewritten; no pair of forms now shares one.
 - Academic passages, talks and Complete the Words paragraphs were read once by the author of form 01 for factual

@@ -1,7 +1,7 @@
 {
   "form": 3,
   "id": "toefl-ibt-03",
-  "generated": "2026-11-18",
+  "generated": "2026-12-01",
   "generator": "MockExmps/TOEFL/_source/generate_audio.py",
   "complete": true,
   "engine": {
@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 138.9,
+      "speechSeconds": 143.65,
       "pauseSeconds": 340,
-      "totalSeconds": 478.9,
+      "totalSeconds": 483.65,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.14
+      "ratioToBlueprint": 1.152
     },
     "upper": {
       "recordings": 7,
@@ -1404,15 +1404,15 @@
           "voice": "bf_emma"
         }
       },
-      "seconds": 37.203,
-      "pcmSeconds": 37.203,
+      "seconds": 36.384,
+      "pcmSeconds": 36.384,
       "pauseAfterSeconds": 50,
-      "bytes": 298466,
-      "sha256": "24ffe8b9c0f4d5aede9b8985589b54b51550c520656d8c943d8f7a72547f3e01",
-      "sourceSha256": "7e7a7aabee334b016a8bbef9ee9e103f5dc0ea50473fcb3683d0b035c09be6a1",
-      "fingerprint": "5d685f8a300f115fb40c04f3293d160f864b5b68589bee3a0a48ec8d432db00f",
-      "revision": 2,
-      "gain": 1.0231,
+      "bytes": 291746,
+      "sha256": "fb64a17ed76fd67bf671d1d80f438dd1c36ad8a75a06733e63d350ba750fb6a8",
+      "sourceSha256": "a4617919a1c61024de7a68c87547f0ed69945aee2b4541b1a90c7a1b81783fbd",
+      "fingerprint": "51e0eabd432fa3af8953a7cfeb9bc7c39ff783361a0096344940207b98de141f",
+      "revision": 3,
+      "gain": 1.0288,
       "segments": [
         {
           "speaker": "Man",
@@ -1455,8 +1455,8 @@
           "code": "M-US",
           "voice": "am_michael",
           "start": 19.709,
-          "seconds": 6.545,
-          "text": "Good idea. Let's see... Room 15 is on the second floor, next to the library.",
+          "seconds": 5.726,
+          "text": "Oh, good. Let's see... Room 15 is on the second floor, next to the library.",
           "phonemeFixes": [
             "teen number keeps its stress on -teen"
           ]
@@ -1465,7 +1465,7 @@
           "speaker": "Woman",
           "code": "F-UK",
           "voice": "bf_emma",
-          "start": 26.754,
+          "start": 25.935,
           "seconds": 2.283,
           "text": "Great. The class starts in five minutes."
         },
@@ -1473,7 +1473,7 @@
           "speaker": "Man",
           "code": "M-US",
           "voice": "am_michael",
-          "start": 29.537,
+          "start": 28.717,
           "seconds": 3.827,
           "text": "Then let's go up together. I'm Kenji, by the way."
         },
@@ -1481,7 +1481,7 @@
           "speaker": "Woman",
           "code": "F-UK",
           "voice": "bf_emma",
-          "start": 33.864,
+          "start": 33.045,
           "seconds": 2.739,
           "text": "Nice to meet you. I'm Sofia."
         }
@@ -1539,23 +1539,23 @@
           "voice": "af_heart"
         }
       },
-      "seconds": 24.781,
-      "pcmSeconds": 24.781,
+      "seconds": 30.345,
+      "pcmSeconds": 30.345,
       "pauseAfterSeconds": 50,
-      "bytes": 199010,
-      "sha256": "398492919efac46a541c426ab282b03d535ef2905882a9d1a9f8e158c11ef4fc",
-      "sourceSha256": "4453766fbb0de4edd4c03fde005c8e37f4e5eba472bb70489a618381a1411d00",
-      "fingerprint": "b486baad8cf6af121da9d499508d0de7fea1d39dbdbd5b597b63b559459724c8",
-      "revision": 1,
-      "gain": 1.0934,
+      "bytes": 243554,
+      "sha256": "a9ec88fbbf1760c0813c3b09f7570783f788f6729a727710cbcf7df652fc2cb4",
+      "sourceSha256": "4c13d71ad101a3cdf3d37569e73b49645e19b781613f3070513299bc52b6ad53",
+      "fingerprint": "ebeb275c201839c1d5476bfdcc1d5240daedc36586251bc0de906bcfc0632fc2",
+      "revision": 2,
+      "gain": 1.1403,
       "segments": [
         {
           "speaker": null,
           "code": "F-US",
           "voice": "af_heart",
           "start": 0.3,
-          "seconds": 23.881,
-          "text": "Good morning, everyone. I have some news about our school sports day. It will be this Friday on the playing field behind the gym. We start at nine o'clock with the running races, and after lunch there will be a football game between the teachers and the students. Please wear your sports clothes and bring a hat and a bottle of water. If it rains, we will move everything into the gym. Parents are welcome to come and watch."
+          "seconds": 29.445,
+          "text": "Good morning, everyone. I have some news about the university's charity fun run. It will be this Saturday in Riverside Park, and the money will go to the city food bank. The five-kilometer run starts at nine o'clock. Please come to the sign-up table by eight thirty to get your number. It costs ten dollars to join, and every runner gets a free T-shirt. Bring a bottle of water, because it will be a warm day. If it rains, the run will still go ahead. And you can walk if you don't want to run."
         }
       ]
     },

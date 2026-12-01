@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { examDefinitions, findExam } from "../src/modules/exams/definitions.ts";
 import { createExamState, isCorrect, makeReport } from "../src/modules/exams/engine.ts";
 import { IELTS_REAL_AUDIO_REVISION, audioPath, audioSetOf, listeningFile, listeningParts, listeningPosition } from "../src/modules/exams/audio-files.ts";
-import { listeningPartInfo } from "../src/modules/exams/listening-prompt.ts";
+import { listeningPartInfo, passagePieces, runSegments } from "../src/modules/exams/listening-prompt.ts";
 import { realListeningScripts } from "../src/modules/exams/ielts-real.ts";
 import { mockPractice } from "../src/modules/exam-practice/form.ts";
 
@@ -161,4 +161,28 @@ test("common-word keys take the article forms; names keep their capital", () => 
   assert.equal(isCorrect(item(36), "carbohydrate"), true);
   assert.match(item(1).answers[0], /^John Pettersson$/);
   assert.match(findExam(slugOf("01")).stages[0].questions[30].answers[0], /^Norway$/);
+});
+
+test("a summary shared by several gap questions is printed once (owner test run 2026-12-01)", () => {
+  const listening = paper => JSON.parse(readFileSync(new URL(`src/modules/exams/ielts-real/${paper}.json`, root), "utf8")).listening;
+  const shared = paper => {
+    const found = [];
+    for (let part = 0; part < 4; part++) {
+      const questions = listening(paper).slice(part * 10, part * 10 + 10), info = listeningPartInfo(questions.map(question => question.prompt));
+      const texts = info.parsed.map(parsed => parsed.text), numbers = questions.map((_, i) => part * 10 + 1 + i), choice = questions.map(question => question.kind === "choice");
+      for (const run of info.runs) for (const segment of runSegments(texts, numbers, choice, run.from, run.to)) {
+        assert.equal(segment.from >= run.from && segment.to <= run.to, true);
+        if (!segment.passage) continue;
+        const own = numbers.slice(segment.from, segment.to);
+        assert.deepEqual(passagePieces(segment.passage, own).filter(piece => typeof piece !== "string").map(piece => piece.gap), own.map(String));
+        found.push(`${own[0]}-${own.at(-1)}`);
+      }
+    }
+    return found;
+  };
+  assert.deepEqual(shared("02"), ["16-20", "21-25"]);
+  assert.deepEqual(shared("01"), ["21-22", "23-25", "26-27"]);
+  // Numbering that does not match the gaps stays one question per row.
+  assert.deepEqual(runSegments(["A ____ then (5).", "A (3) then ____."], [3, 4], [false, false]), [{ from: 0, to: 2, passage: null }]);
+  assert.deepEqual(passagePieces("Go (4) and (9).", [4]), ["Go ", { gap: "4" }, " and ", "(9)", "."]);
 });

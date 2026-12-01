@@ -4,7 +4,8 @@
 // Answers, checks and retries still go through the workspace's existing server calls.
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import type { PracticeQuestion, PracticeReveal } from "./types";
-import { listeningPartInfo } from "@/modules/exams/listening-prompt";
+import { listeningPartInfo, runSegments } from "@/modules/exams/listening-prompt";
+import { SharedPassage } from "@/modules/exams/listening-shared";
 import { ExamFigureView } from "@/modules/exams/figure";
 import styles from "@/modules/listening-lab/listening.module.css";
 
@@ -90,6 +91,7 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
   const part = current.audioPart ?? parts[0];
   const inPart = questions.filter(q => (q.audioPart ?? 1) === part);
   const info = listeningPartInfo(inPart.map(q => q.prompt ?? ""));
+  const texts = info.parsed.map(p => p.text), numbers = inPart.map(q => q.label), choice = inPart.map(q => q.kind === "choice");
   // A plan-labelling task (IELTS Mocks 07 and 10) shows its plan once, above the part's questions.
   const plan = inPart.find(q => q.figure)?.figure;
   const open = inPart.filter(q => !reveals[q.id]), checked = inPart.filter(q => reveals[q.id]);
@@ -114,8 +116,10 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
           {plan ? <ExamFigureView figure={plan} /> : null}
           {info.runs.map(run => <Fragment key={run.from}>
           {run.instruction ? <p className={styles.taskNote} lang="en">{run.instruction}</p> : null}
-          <ol>{inPart.slice(run.from, run.to).map((question, j) => {
-            const index = run.from + j, value = responses[question.id] ?? "", reveal = reveals[question.id], flagged = flags.includes(question.id);
+          {runSegments(texts, numbers, choice, run.from, run.to).map(segment => <Fragment key={segment.from}>
+          {segment.passage ? <SharedPassage passage={segment.passage} numbers={numbers.slice(segment.from, segment.to)} /> : null}
+          <ol>{inPart.slice(segment.from, segment.to).map((question, j) => {
+            const index = segment.from + j, value = responses[question.id] ?? "", reveal = reveals[question.id], flagged = flags.includes(question.id);
             const result = reveal ? (reveal.correct ? "good" : "bad") : undefined, active = question.id === current.id;
             const prompt = info.parsed[index].text, blank = question.kind !== "choice" && prompt.includes("____");
             const input = <input type="text" value={value} disabled={Boolean(reveal)} autoComplete="off" spellCheck={false} maxLength={160} aria-label={`Question ${question.label}`}
@@ -123,7 +127,8 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
             return <li key={question.id} data-result={result} data-flagged={flagged ? "" : undefined} data-active={active ? "" : undefined} onClick={() => { if (!active) onSelect(question.id); }}>
               <span className={styles.num}>{question.label}</span>
               <div className={styles.qbody}>
-                {question.kind === "choice" ? <fieldset className={styles.choice} lang="en">
+                {segment.passage ? <div className={styles.gap} lang="en">{input}</div>
+                : question.kind === "choice" ? <fieldset className={styles.choice} lang="en">
                   <legend>{prompt}</legend>
                   {(question.options ?? []).map((option, o) => <label key={option} data-chosen={value === option ? "" : undefined} data-correct={reveal && reveal.answer === option ? "" : undefined}>
                     <input type="radio" name={question.id} value={option} checked={value === option} disabled={Boolean(reveal)} onChange={() => onChange(question.id, option)} />
@@ -141,6 +146,7 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
               <button type="button" className={styles.flag} aria-pressed={flagged} aria-label={`Question ${question.label}: ${flagged ? "тэмдэг арилгах" : "дараа харах"}`} onClick={e => { e.stopPropagation(); onFlag(question.id); }}>⚑</button>
             </li>;
           })}</ol>
+          </Fragment>)}
           </Fragment>)}
           <div className={styles.actions}>
             {open.length ? <>

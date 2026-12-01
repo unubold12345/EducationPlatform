@@ -16,43 +16,43 @@
 | 6 | roots | 7 | each | 8 | light | 9 | turns | 10 | materials |
 | 11 | many | 12 | want | 13 | item | 14 | is | 15 | to |
 | 16 | its | 17 | contrast | 18 | supply | 19 | greater | 20 | demand |
-| 21 | B | 22 | D | 23 | A | 24 | C | 25 | D |
-| 26 | C | 27 | A | 28 | D | 29 | B | 30 | A |
-| 31 | B | 32 | C | 33 | A | 34 | D | 35 | C |
+| 21 | A | 22 | B | 23 | C | 24 | A | 25 | A |
+| 26 | B | 27 | B | 28 | D | 29 | C | 30 | A |
+| 31 | D | 32 | B | 33 | C | 34 | B | 35 | D |
 
 **1-10 (Biology).** Photosynthesis is the process by which green plants make their own food. Their leaves take in carbon dioxide from the air, and their roots absorb water from the soil. Inside each leaf, light energy turns these materials into sugar. During this process, the plant also releases oxygen into the air. Because animals eat plants and breathe oxygen, almost all life on Earth depends on photosynthesis.
 
 **11-20 (Economics).** The law of supply and demand explains how prices are set in a market. When many people want an item that is hard to find, its price rises. In contrast, when supply is greater than demand, sellers lower their prices to attract buyers. Over time, these changes push the price toward a level at which the amount offered matches the amount people wish to buy.
 
-**21. B** (detail) 'The machines take the Merritt laundry card only, not coins.'
+**21. A** (inference) 'Washers: $1.50 per load. Dryers: $1.00 per load.' One load washed and dried is $2.50, so two loads are $5.00. $3.00 is two washes only, and $2.50 is one load.
 
-**22. D** (inference) 'Items left for more than one hour may be moved to the shelf by the door.' Two hours is more than one.
+**22. B** (inference) 'Items left for more than one hour may be moved to the shelf by the door.' Two hours is more than one. The lobby is where money is added to a card, and the front desk is for reporting a broken machine.
 
-**23. A** (purpose) 'This year's inspection will take place on Tuesday, October 13'; the rest explains what will happen and how to prepare.
+**23. C** (purpose) 'I must have every apartment inspected once a year. This year's inspection will take place on Tuesday, October 13'; the second paragraph says how to prepare. Repairs will be arranged 'separately', tenants 'do not need to be at home', and the heating is only checked.
 
-**24. C** (detail) 'Please clear the space around your heater.' The inspector tests the detectors, the landlord has a key, and tenants 'do not need to be at home'.
+**24. A** (inference) The inspection runs 'between 9:00 a.m. and 1:00 p.m.', and the inspector will 'reach the upper floors after 11:00'. The hours before 11:00 are for the first floor.
 
-**25. D** (negative) The inspector will test the smoke detectors, check the window locks and look at the heating. A faucet is only an example of a repair a tenant may report on the form.
+**25. A** (negative) The landlord will 'open the door with my key', so tenants need not let anyone in. The other three are requested: 'clear the space around your heater', 'keep any pets in a closed room', 'write it on the attached form'.
 
-**26. C** (purpose) 'Should we get her something from all of us?' It is Ms. Reyes, not Tomás, who is leaving.
+**26. B** (inference) The pen costs $30 and 'that's $5 from each of us', so six people are paying. 'Two' is the number of days needed to add the name, and 'five' is each person's share in dollars.
 
-**27. A** (inference) 'She's always borrowing my pen.' The two days are the time needed to add her name to the gift.
+**27. B** (inference) Ji-woo will 'order and pay for it tonight' but 'collect the money tomorrow', so she pays first. The pen is ordered from the campus shop, it is 'ready on Thursday' while Ms. Reyes's last day is Friday, and Tomás asks 'Can you order it?'
 
-**28. D** (detail) Healthy Houseplants is marked 'Free'; the other three have a price.
+**28. D** (inference) The workshop is on 'Sunday, Nov. 15', and people must sign up 'at least three days before the workshop', so November 12 is the last possible day. November 13 would be only two days before.
 
-**29. B** (inference) The workshop costs $25 and members 'pay 20% less', which is $5 off, so $20.
+**29. C** (inference) The workshop costs $25 and members 'pay 20% less', which is $5 off, so $20.
 
-**30. A** (detail) 'Each workshop is limited to 12 people.' Two are on Sundays, and two provide all materials.
+**30. A** (detail) 'Bring one plant from home' and 'Bring your own needles'. They are on Nov. 14 and Nov. 22, only the plant workshop is free, and each lasts exactly two hours (2:00 to 4:00; 11:00 to 1:00).
 
-**31. B** (main idea) Paragraph 2 sets out the benefits; paragraph 3 begins 'Nevertheless, green roofs are not suitable everywhere' and gives the drawbacks.
+**31. D** (main idea) Paragraph 2 sets out the benefits; paragraph 3 begins 'Nevertheless, green roofs are not suitable everywhere' and gives the drawbacks. Grass roofs are 'centuries old', and a green roof 'costs more to install'.
 
-**32. C** (factual) 'The soil and plants hold much of the rain and release it slowly.'
+**32. B** (factual) 'The soil and plants hold much of the rain and release it slowly, which reduces the pressure on city drains.' The drainage layer and the waterproof sheet are only named as parts of the roof.
 
-**33. A** (vocabulary) Considerable means large in amount or importance; the paragraph then lists several major benefits.
+**33. C** (vocabulary) Considerable means large in amount or importance; the paragraph then lists three major benefits, none of which is presented as doubtful, familiar or quick.
 
-**34. D** (inference) 'Wet soil is heavy, and many older buildings would have to be strengthened before they could carry it.'
+**34. B** (paragraph relationship) It opens with 'Nevertheless, green roofs are not suitable everywhere' and then gives weight, cost and care. Older buildings can still carry a green roof once 'strengthened', so the benefits are not limited to new ones.
 
-**35. C** (purpose) The sentence begins 'For these reasons' (the weight and the cost) and says the money goes 'to owners who install them'.
+**35. D** (inference) A green roof 'costs more to install than an ordinary one... For these reasons, some cities offer tax reductions or direct payments': the money answers the extra cost. Requiring green roofs is what 'others' do, and the plants 'need occasional care'.
 
 ## Reading Module 2 - Lower
 
@@ -60,19 +60,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | below | 37 | ground | 38 | is | 39 | hot | 40 | rock |
 | 41 | into | 42 | magma | 43 | lighter | 44 | the | 45 | around |
-| 46 | A | 47 | C | 48 | B | 49 | D | 50 | A |
+| 46 | C | 47 | D | 48 | D | 49 | B | 50 | C |
 
 **36-45 (Geology).** A volcano is an opening in the surface of the Earth. Deep below the ground, it is so hot that rock melts into a thick liquid called magma. Because magma is lighter than the rock around it, it slowly rises toward the surface. When it breaks through, the volcano erupts, and the liquid rock, now called lava, flows over the land. Over thousands of years, layers of cooled lava can build a tall mountain.
 
-**46. A** (purpose) 'I am moving to another country at the end of May, so everything must go!'
+**46. C** (purpose) 'I am moving to another country at the end of May, so everything must go!' The items are 'in good condition'.
 
-**47. C** (detail) 'You must come and pick them up yourself by May 28. Cash only.'
+**47. D** (detail) The desk is $40 and the chair is 'free if you buy the desk', so the two cost $40. $55 adds the chair's usual price.
 
-**48. B** (detail) Step 4: 'If a title is missing, take the books off the table and try again.'
+**48. D** (detail) Step 4: 'If a title is missing, take the books off the table and try again.'
 
-**49. D** (negative) 'DVDs and magazines cannot be borrowed at this machine.' The other three are in steps 1, 3 and 5.
+**49. B** (negative) 'DVDs and magazines cannot be borrowed at this machine.' The other three are in steps 5, 3 and 1.
 
-**50. A** (inference) The machine will not accept the card of anyone who owes 'more than $10 in fines', and $15 is more than $10.
+**50. C** (inference) The machine will not accept the card of anyone who owes 'more than $10 in fines', and $15 is more than $10. The machine itself offers paper receipts, five items and a choice of language.
 
 ## Reading Module 2 - Upper
 
@@ -80,19 +80,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | notice | 37 | remember | 38 | that | 39 | with | 40 | opinions |
 | 41 | ignoring | 42 | instance | 43 | manager | 44 | expects | 45 | worker |
-| 46 | D | 47 | B | 48 | C | 49 | A | 50 | B |
+| 46 | C | 47 | D | 48 | D | 49 | C | 50 | A |
 
 **36-45 (Psychology).** Confirmation bias is the tendency to favor information that supports what a person already believes. People notice and remember evidence that agrees with their opinions while ignoring facts that challenge them. For instance, a manager who expects a worker to fail may see only that person's mistakes. Because the bias usually operates unconsciously, researchers are trained to look deliberately for evidence that could prove their own ideas wrong.
 
-**46. D** (main idea) The passage presents Wrangham's answer to how the brain was fed ('they learned to cook'), explains it, and then gives the objections.
+**46. C** (main idea) The passage asks how our ancestors fed 'such a demanding organ', presents Wrangham's answer ('they learned to cook') and then the skeptics' objection: 'The debate remains open.' Meat is only one of the 'other changes' some researchers prefer.
 
-**47. B** (factual) With cooked food the body 'spends less effort chewing and digesting it'.
+**47. D** (inference) 'The body obtains more energy from a cooked meal than from the same meal raw and spends less effort chewing and digesting it', and that 'surplus energy allowed the brain to expand'. The hours saved were spent chewing, not searching; smaller teeth are named only as a feature of Homo erectus.
 
-**48. C** (vocabulary) Surplus energy is energy left over beyond what the body needs, that is, more than needed.
+**48. D** (vocabulary) Surplus energy is energy left over beyond what is needed, here the energy no longer spent on chewing and digesting; that is, excess energy.
 
-**49. A** (purpose) 'Wild chimpanzees spend several hours a day simply chewing'; cooking 'freed early humans from this burden'.
+**49. C** (purpose) 'Wild chimpanzees spend several hours a day simply chewing'; cooking 'freed early humans from this burden'. The chimpanzees show the price of eating everything raw.
 
-**50. B** (inference) 'Clear traces of controlled fire... are much younger than the first Homo erectus fossils', so nothing yet shows fire at the time the theory requires. The debate 'remains open'.
+**50. A** (inference) 'Clear traces of controlled fire... are much younger than the first Homo erectus fossils', so nothing yet shows fire at the time the theory requires. But 'the debate remains open' and 'few doubt that cooking... reshaped the human body'.
 
 # Listening
 
@@ -100,153 +100,153 @@
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | C | 2 | A | 3 | D | 4 | B | 5 | A |
-| 6 | D | 7 | C | 8 | B | 9 | D | 10 | A |
-| 11 | C | 12 | B | 13 | B | 14 | D | 15 | A |
-| 16 | C | 17 | D | 18 | A | 19 | C | 20 | B |
-| 21 | C | 22 | A | 23 | B | 24 | D | 25 | B |
-| 26 | D | 27 | A | 28 | C | 29 | A | 30 | C |
-| 31 | D | 32 | B |  |  |  |  |  |  |
+| 1 | A | 2 | B | 3 | C | 4 | C | 5 | B |
+| 6 | C | 7 | A | 8 | A | 9 | D | 10 | C |
+| 11 | D | 12 | C | 13 | A | 14 | B | 15 | A |
+| 16 | B | 17 | A | 18 | D | 19 | D | 20 | C |
+| 21 | B | 22 | B | 23 | C | 24 | B | 25 | B |
+| 26 | D | 27 | B | 28 | A | 29 | C | 30 | C |
+| 31 | A | 32 | C |  |  |  |  |  |  |
 
-**1. C** "Where did you get that jacket?" 'Where' needs a place. A describes the jacket, B answers 'when', and D only repeats 'get'.
+**1. A** "Where did you get that jacket?" 'Where' needs a place. 'About two weeks ago' answers 'when', 'much warmer' answers what the jacket is like, and the last reply only repeats 'get' and 'jacket'.
 
-**2. A** "Could you turn the music down a little?" A request to lower the volume is answered by agreeing to do it. C and D only repeat 'turn' and 'down'.
+**2. B** "Could you turn the music down a little?" A request to lower the volume is answered with an apology that accepts it. 'Turn it up' does the opposite, 'the third song' answers a question about which song, and 'Thanks' belongs to the person who made the request.
 
-**3. D** "How was the food at that new noodle place?" 'How was the food?' asks for an opinion. A answers 'where', and C plays on 'new' and 'knew'.
+**3. C** "How was the food at that new noodle place?" 'How was the food?' asks for an opinion from someone who has eaten there. 'On Clark Street' answers 'where', 'a month ago' answers 'when', and 'Yes, we'd love to try it' answers an invitation.
 
-**4. B** "Have you finished the reading for tomorrow's seminar?" B means 'not yet' without saying 'no'. C changes the person, and D is about when the seminar ends.
+**4. C** "Have you finished the reading for tomorrow's seminar?" 'Two chapters to go' means 'not yet' without saying 'no'. 'She finished it' is about another person, 'finishes at four' is about when the seminar ends, and 'forty pages' answers 'how long'.
 
-**5. A** "My laptop battery barely lasts an hour these days." The speaker is complaining about a weak battery; A offers a sensible suggestion. B, C and D only repeat 'last', 'an hour' and 'days'.
+**5. B** "My laptop battery barely lasts an hour these days." The speaker is complaining about a weak battery, so a suggestion fits. 'Good' treats the complaint as good news, 'to charge mine, too' is about charging time, which was not mentioned, and the last reply only repeats 'an hour'.
 
-**6. D** "Who's leading the discussion group this week?" 'Who' needs a person. A answers when and where, B what, C how many.
+**6. C** "Who's leading the discussion group this week?" 'Who' needs a person. 'Chapter nine' answers 'what', 'in the library at three' answers 'where' and 'when', and 'her first time' talks about a leader nobody has named yet.
 
-**7. C** "Would you rather meet on Tuesday or Thursday?" The speaker offers two days, so the reply must pick one; 'Yes' picks neither. D repeats 'rather' but chooses food.
+**7. A** "Would you rather meet on Tuesday or Thursday?" The speaker offers two days, so the reply must pick one; 'Yes' picks neither. 'We met on a Tuesday' is about the past, and 'not meet in the library' is about the place.
 
-**8. B** "Do you mind if I borrow your charger for a minute?" 'Go ahead' gives permission and says where the charger is.
+**8. A** "Do you mind if I borrow your charger for a minute?" 'Go ahead' gives permission and says where the charger is. 'Yes, please' accepts an offer, and 'Thanks. I'll bring it right back' is what the borrower would say next; 'I charged mine' only repeats a word.
 
-**9. D** "This line for coffee is taking forever." The speaker is complaining about the wait, so the natural reply proposes another place. C takes 'line' literally.
+**9. D** "This line for coffee is taking forever." The speaker is complaining about the wait, so the natural reply proposes another place. 'A large one' is an order to the server, 'Yes, it moved really fast' agrees with the opposite of what was said, and 'drew the line' uses another meaning of 'line'.
 
-**10. A** "Aren't you supposed to be in chemistry lab right now?" The speaker is surprised to see the other person; A explains why he or she is not in the lab.
+**10. C** "Aren't you supposed to be in chemistry lab right now?" The speaker is surprised to see the other person; 'It was canceled' explains why he or she is not in the lab. 'On the ground floor' answers 'where', 'you aren't late' is about the wrong person, and 'I suppose' only sounds like 'supposed'.
 
-**11. C** "What did Professor Hale say about your proposal?" The question asks for the professor's comment. B gives the topic of the proposal instead.
+**11. D** "What did Professor Hale say about your proposal?" The question asks for the professor's comment. 'Pollution in local rivers' is the topic of the proposal, 'last Tuesday' answers 'when', and 'to the whole class' answers 'to whom'.
 
-**12. B** "Let me know if you need a hand moving those boxes." 'Need a hand' is an offer of help; B politely turns it down. A takes 'hand' literally.
+**12. C** "Let me know if you need a hand moving those boxes." 'Need a hand' is an offer of help, politely turned down by 'I can manage'. 'I can help you' offers help back to the person who offered, 'You're welcome' answers thanks, and 'My hands are quite cold' takes 'hand' literally.
 
-**13. B** (purpose) 'I'd like to add Statistics 210, but the website says the add period ended on Friday.'
+**13. A** (function) She adds 'Actually, I've been sitting in on the lectures since the first week', and the man answers 'That'll help': it supports her late request. The instructor has not signed anything yet.
 
-**14. D** (prediction) The form must be signed by the instructor, and she says 'Her office hours start at two, so I'll go straight there.' The fee is paid later, with the form.
+**14. B** (inference) 'If she signs it, bring it back here by Wednesday', and the twenty-five dollars is due 'when you hand in the form'. She already has the form and has already said there is space.
 
-**15. A** (main idea) The man suggests they 'split things up properly', and they divide the bathroom, trash, dishes and floors.
+**15. A** (function) It answers 'I feel like I'm the only one who ever takes out the trash.' He accepts the point, adds his own complaint about the dishes and proposes to 'split things up properly', so the chores were not yet shared fairly.
 
-**16. C** (prediction) 'I'll put a list on the fridge tonight.' The other options are tasks they share out, not plans for tonight.
+**16. B** (inference) The woman says 'It's the bathroom I can't stand', and he answers 'Then I'll take the bathroom and the trash'. The list has not been written yet.
 
-**17. D** (detail) 'Your method section is excellent. Anyone could repeat the experiment from it.' The graph does not exist yet, and he criticizes the numbers and the conclusion.
+**17. A** (function) He 'got lost' in numbers written as 'long paragraphs'; with a table and a graph the reader sees the pattern at once.
 
-**18. A** (detail) 'A table, and maybe a graph of the temperature changes. Then the pattern jumps out.'
+**18. D** (inference) 'It's only two sentences. Tell me whether the results matched your prediction, and why': that is what is missing. The part she 'spent ages on' is the method section.
 
-**19. C** (detail) 'There's a tiny piece of glass stuck in the tire.'
+**19. D** (detail) 'I could, but this tube already has two patches on it. I'd put in a new one.'
 
-**20. B** (detail) He agrees to the new tube ('That's fine') but says of the tire, 'I'll think about that next month. Just the tube today, please.'
+**20. C** (inference) The tube is 'eight dollars, plus five for the work', and he wants 'Just the tube today', not a new tire: thirteen dollars.
 
-**21. C** (purpose) 'The Blue Line shuttle will follow a different route because Hillcrest Road is being repaired.'
+**21. B** (purpose) 'The Blue Line shuttle will follow a different route because Hillcrest Road is being repaired', and 'the road work should last about six weeks'. Buses 'will still come every fifteen minutes'.
 
-**22. A** (detail) 'Instead, it will stop on Mill Street, in front of the bookstore.'
+**22. B** (inference) The shuttle 'will not stop at the Arts Center. Instead, it will stop on Mill Street... about a three-minute walk away.' Hillcrest Road is the road being repaired.
 
-**23. B** (main idea) 'Next Thursday, we'll have a guest in class', an engineer who will give a talk.
+**23. C** (function) 'She took this very course twelve years ago, so she knows exactly what you're going through.'
 
-**24. D** (inference) They will meet there 'because the other section is joining us', so the audience will be larger.
+**24. B** (detail) 'Please read the short article I posted online, and come with at least one question for her.' It is the article, not the question, that is online.
 
 **25. B** (main idea) The professor asks 'what happened to number nine?' and explains the new definition that made Pluto a dwarf planet.
 
-**26. D** (function) 'If Pluto's a planet, then Eris is too, and maybe dozens of others. Where do you stop?' The vote on a definition followed.
+**26. D** (inference) Nothing happened to Pluto itself; in two thousand six the International Astronomical Union 'voted on an official definition', and under it Pluto is 'now called a dwarf planet'. For decades it 'was simply the ninth planet'.
 
-**27. A** (detail) Pluto 'passes the first two tests' but 'shares its neighborhood with all those icy bodies, so it fails the third'. Size compared with the Moon is not one of the tests.
+**27. B** (function) 'If Pluto's a planet, then Eris is too, and maybe dozens of others. Where do you stop?' The vote on a definition followed. Eris is only 'about the same size as Pluto', and nothing is said about which tests it passes.
 
-**28. C** (inference) 'Not everybody was happy about that... and some astronomers still argue the definition should change.'
+**28. A** (detail) A planet must orbit the Sun, be round and have 'cleared other objects out of its path'. 'Pluto passes the first two tests' but 'shares its neighborhood with all those icy bodies, so it fails the third'.
 
-**29. A** (main idea) 'What changed was how the work moved': the talk describes the moving line and its results.
+**29. C** (main idea) 'What changed? Not the car. What changed was how the work moved': the talk describes the moving line and its results.
 
-**30. C** (detail) 'They put the car on a moving line and had it travel past the workers. Each person stood in one spot.' A describes the old system.
+**30. C** (function) 'More than twelve hours' fell to 'an hour and a half' about a year later; then he asks 'What changed?' The numbers set up the size of the improvement he goes on to explain.
 
-**31. D** (detail) 'The work was so dull and so tiring that workers kept quitting.'
+**31. A** (inference) Each person 'did one small job, over and over', yet the work was 'so dull and so tiring that workers kept quitting'. Walking around and fetching parts was the old system, and Ford 'had to keep hiring and training new ones'.
 
-**32. B** (inference) It kept workers ('People stayed'), and 'his own workers could now buy the cars they were building', so it also created customers.
+**32. C** (inference) It was Ford's 'answer' to workers quitting ('It worked. People stayed.'), and, 'as it happened', his workers could now buy the cars: a side effect, not the aim.
 
 ## Listening Module 2 - Lower
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | B | 34 | D | 35 | A | 36 | C | 37 | D |
-| 38 | B | 39 | A | 40 | C | 41 | A | 42 | D |
-| 43 | B | 44 | A | 45 | C | 46 | C | 47 | D |
+| 33 | A | 34 | C | 35 | B | 36 | C | 37 | D |
+| 38 | A | 39 | C | 40 | B | 41 | D | 42 | C |
+| 43 | A | 44 | B | 45 | A | 46 | C | 47 | D |
 
-**33. B** "How much is a sandwich here?" 'How much' asks for a price.
+**33. A** "How much is a sandwich here?" 'How much' asks for a price. 'Yes, with cheese' answers a yes-or-no question, and the other replies say when the sandwiches are made and what the speaker ate.
 
-**34. D** "Can you help me carry this bag?" The speaker asks for help; D agrees and asks where to put the bag.
+**34. C** "Can you help me carry this bag?" The speaker asks for help; 'Sure' agrees and asks where to put the bag. 'Thanks' is what the person asking would say afterwards.
 
-**35. A** "When is your birthday?" 'When' needs a date. B gives an age and C a place.
+**35. B** "When is your birthday?" 'When' needs a date. 'Twenty-three' gives an age and 'at a restaurant' a place.
 
-**36. C** "Do you have any brothers or sisters?" C answers the question about brothers and sisters directly.
+**36. C** "Do you have any brothers or sisters?" 'Just one sister' answers the question about the listener's own family. 'He's my older brother' says who somebody is, and the other two replies are about a different person.
 
-**37. D** "Let's have pizza tonight." A suggestion is accepted with 'Great'. A and B are about the past.
+**37. D** "Let's have pizza tonight." A suggestion is accepted with 'Great'. 'It was delicious' and 'I didn't order any' are about the past, and 'He's having pizza' is about another person.
 
-**38. B** "Which bus goes to the city center?" 'Which bus' needs the name or number of a bus. A answers 'how long'.
+**38. A** "Which bus goes to the city center?" 'Which bus' needs the name or number of a bus. 'Twenty minutes' answers 'how long' and 'every half hour' answers 'how often'.
 
-**39. A** "How was your weekend?" 'How was...?' asks for an opinion about something in the past.
+**39. C** "How was your weekend?" 'How was...?' asks for an opinion about something in the past. 'I'm going to the lake' is about the future.
 
-**40. C** (detail) The woman asks 'Can we meet at three?' and the man answers 'Three is fine.'
+**40. B** (detail) 'I have lunch with my aunt at one. Can we meet at three?'
 
-**41. A** (detail) 'I'll bring my notes from class.' The woman will bring the textbook.
+**41. D** (detail) 'I'll bring my notes from class.' The woman will bring the textbook.
 
-**42. D** (detail) 'The swimming pool will be closed tomorrow, Wednesday, for cleaning.'
+**42. C** (detail) 'The swimming pool will be closed tomorrow, Wednesday, for cleaning.' The changing rooms 'are open as usual'.
 
-**43. B** (detail) 'The teacher will give an extra class next Monday at five.'
+**43. A** (detail) 'The teacher will give an extra class next Monday at five.' Thursday at six is when the pool opens again.
 
-**44. A** (main idea) It invites students to 'the first meeting of the Language Exchange Club'.
+**44. B** (main idea) It invites students to 'the first meeting of the Language Exchange Club', where partners help each other. 'You don't need to sign up.'
 
-**45. C** (detail) 'Just bring a notebook and a pen.' There is no sign-up and no fee.
+**45. A** (detail) 'Just bring a notebook and a pen.' There is no sign-up and no fee.
 
-**46. C** (main idea) 'You need to return your science textbooks.'
+**46. C** (main idea) 'This is a reminder from the textbook rental desk. All rented books must come back by this Friday at five o'clock.'
 
-**47. D** (detail) 'If you have lost your book, tell me today.'
+**47. D** (detail) 'If you return a book late, there is a fee of ten dollars a day.' Buying the book is a choice, not a penalty.
 
 ## Listening Module 2 - Upper
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | C | 34 | A | 35 | D | 36 | B | 37 | D |
-| 38 | A | 39 | C | 40 | D | 41 | B | 42 | A |
-| 43 | C | 44 | B | 45 | C | 46 | A | 47 | D |
+| 33 | C | 34 | B | 35 | A | 36 | A | 37 | B |
+| 38 | D | 39 | D | 40 | C | 41 | D | 42 | D |
+| 43 | B | 44 | D | 45 | A | 46 | C | 47 | C |
 
-**33. C** "Any chance you could cover my shift on Saturday?" To 'cover a shift' is to work in someone's place. C refuses politely with a reason; A and B take 'cover' and 'shift' literally, and D talks about a Saturday that is already over.
+**33. C** "Any chance you could cover my shift on Saturday?" To 'cover a shift' is to work in someone's place. 'I would, but...' refuses politely with a reason. 'Thanks, that would really help' belongs to the person asking, 'You did' answers a question about the past, and 'shifted the furniture' takes 'shift' literally.
 
-**34. A** "That midterm was a piece of cake, wasn't it?" 'A piece of cake' means very easy. 'Speak for yourself' disagrees: the exam was hard for the second speaker.
+**34. B** "That midterm was a piece of cake, wasn't it?" 'A piece of cake' means very easy. 'Speak for yourself' disagrees: the exam was hard for the second speaker. 'It will be' treats a finished exam as a future one, 'Yes... awful, too' agrees with something the speaker did not say, and 'No thanks' takes the cake literally.
 
-**35. D** "Apparently, they're thinking of cutting the funding for the writing center." The speaker reports worrying news; D reacts to what the cut would mean. B takes 'cutting' literally.
+**35. A** "Apparently, they're thinking of cutting the funding for the writing center." The speaker reports worrying news, and 'a real loss' reacts to what the cut would mean. 'Expand it' is the opposite of what was said, 'I'll think it over' answers a request for a decision, and 'I had mine cut' takes 'cutting' literally.
 
-**36. B** (inference) 'I've been dragging myself to every lecture': he attends, but unwillingly. His grades are 'solid', so difficulty is not the problem.
+**36. A** (function) The advisor says he is 'having second thoughts'; he answers that this understates it and adds 'I've been dragging myself to every lecture since September.'
 
-**37. D** (detail) 'Before you burn any bridges, why not declare a minor this term? If you're still hooked by spring, we'll file the paperwork.'
+**37. B** (inference) 'Before you burn any bridges, why not declare a minor this term? If you're still hooked by spring, we'll file the paperwork.' He calls it 'a trial run'. The extra semesters and tuition would still follow a later switch.
 
-**38. A** (detail) 'Owing to a clash with final-year exams, the fair has been pushed back.' The hall 'is unchanged'.
+**38. D** (inference) Students 'upload a résumé' when they reserve, and 'employers will see your résumé in advance, so make sure it's the version you'd want them to read': it must be ready before booking.
 
-**39. C** (inference) 'Judging by last year, the morning ones won't last long', so students who want one should book soon after noon on Friday.
+**39. D** (function) 'Slots open this Friday at noon, and judging by last year, the morning ones won't last long': a hint to book quickly. The date changed because of 'a clash with final-year exams'.
 
-**40. D** (purpose) The professor corrects the idea that bleached coral is dead ('Here's what's going on') and describes the process and its outcome. B is wrong because a reef 'can bounce back from one bad summer'.
+**40. C** (purpose) 'I'd like to clear up a misconception': people 'assume they're looking at dead coral. They're not.' The rest explains what bleaching really is. A reef 'can bounce back from one bad summer', so it is not beyond saving.
 
-**41. B** (detail) 'The algae, through photosynthesis, supply most of the coral's food.' Shelter is what the coral gives the algae.
+**41. D** (function) Bleached coral is alive but 'essentially starving'; if the water does not cool, 'the coral dies'. 'Not yet' points ahead to that risk.
 
-**42. A** (function) Bleached coral is alive but 'essentially starving'; if the water does not cool, 'the coral dies'. 'Not yet' points ahead to that risk.
+**42. D** (inference) The algae 'supply most of the coral's food'; the coral responds to the toxins by 'evicting them', so 'a bleached coral is alive, but it's essentially starving'. Shelter is what the coral gives the algae.
 
-**43. C** (attitude) 'This is where I struggle to sound optimistic... I'd encourage you to ask: recovered for how long?'
+**43. B** (attitude) Recovery 'takes a decade or so', but heat waves now arrive 'every few years, which simply doesn't leave enough time'; hence her question 'recovered for how long?'
 
-**44. B** (main idea) 'The child can't be copying. What she's done is work out a rule'; 'children aren't parrots'.
+**44. D** (main idea) 'The child can't be copying. What she's done is work out a rule'; 'children aren't parrots. They're more like little scientists.'
 
-**45. C** (function) 'No adult says goed. The child can't be copying.'
+**45. A** (function) 'No adult says goed. The child can't be copying.' The invented word in the experiment is 'wug'.
 
-**46. A** (detail) The children said 'wugs' although 'they'd never heard that word in their lives, so they couldn't have memorized its plural'.
+**46. C** (inference) 'They'd never heard that word in their lives, so they couldn't have memorized its plural': saying 'wugs' could only come from a rule.
 
-**47. D** (inference) Corrections tend 'to be about facts, not grammar', so they cannot be the source of children's grammar.
+**47. C** (inference) Corrections tend 'to be about facts, not grammar': 'Say something true in broken grammar, and you'll get a smile.' So correction cannot be the source of children's grammar.
 
 # Writing
 

@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 146.02,
+      "speechSeconds": 149.16,
       "pauseSeconds": 340,
-      "totalSeconds": 486.02,
+      "totalSeconds": 489.16,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.157
+      "ratioToBlueprint": 1.165
     },
     "upper": {
       "recordings": 7,
@@ -1138,23 +1138,23 @@
           "voice": "bm_george"
         }
       },
-      "seconds": 3.247,
-      "pcmSeconds": 3.247,
+      "seconds": 3.951,
+      "pcmSeconds": 3.951,
       "pauseAfterSeconds": 20,
-      "bytes": 26779,
-      "sha256": "e80e4b88e9a23d6b176a440caf0f81abf6e0d790d0dd5916afc7899ef3026751",
-      "sourceSha256": "8e7c4e958109441f278f46a4212d66cd57d0554e4ece1d648fa886ad566e4565",
-      "fingerprint": "d21d3dca26c5731b8c445f60ad7a759d49b47abd0c04058481004eda52ecd21a",
-      "revision": 1,
-      "gain": 1.0176,
+      "bytes": 32347,
+      "sha256": "fb9033fa50ab3ca030dcecfaaf8043e223ccc8d3045de5c397c2d8909ac45b6f",
+      "sourceSha256": "51a9fbb7d165d06c5ad1f2eb01015baab44b7c0dc777cd0dda28db934f158313",
+      "fingerprint": "9b7cb4a1270b8a588e483e03735f57ca7c2fb08cc10ae84e785f8c1ae0b483ee",
+      "revision": 2,
+      "gain": 0.9929,
       "segments": [
         {
           "speaker": null,
           "code": "M-UK",
           "voice": "bm_george",
           "start": 0.3,
-          "seconds": 2.347,
-          "text": "What's your favorite subject at school?"
+          "seconds": 3.051,
+          "text": "Has the new printer arrived at the office yet?"
         }
       ]
     },
@@ -1208,23 +1208,23 @@
           "voice": "bm_fable"
         }
       },
-      "seconds": 3.161,
-      "pcmSeconds": 3.161,
+      "seconds": 4.505,
+      "pcmSeconds": 4.505,
       "pauseAfterSeconds": 20,
-      "bytes": 26011,
-      "sha256": "092e581c1f364e800958faec8cb374e38b40d171c1c869f0d113c45990b1861d",
-      "sourceSha256": "7166e2a0ac8543b740c974912d7b179dcc379e0f90ca8157508d74cc230e2b3a",
-      "fingerprint": "2bd47bb6cc6e64ec493298b31ac30122f12828ec3f017fd39f3bf323b0b7aa8f",
-      "revision": 1,
-      "gain": 1.2665,
+      "bytes": 36763,
+      "sha256": "309cdc5e302279b33fefb954c4a0b660de2b4ec4d298016fa90a0dad890b7c82",
+      "sourceSha256": "c5b4c8ba3c5f368c840b37f40a4e4e69b0d319dcd427beeca2e4ae63d016bd95",
+      "fingerprint": "97310f272bfedd59b26142621a48b260c32a49b0c8c8493cda3ece50c4985d0d",
+      "revision": 2,
+      "gain": 1.3166,
       "segments": [
         {
           "speaker": null,
           "code": "M-AU",
           "voice": "bm_fable",
           "start": 0.3,
-          "seconds": 2.261,
-          "text": "How old is your little brother?"
+          "seconds": 3.605,
+          "text": "Is it OK if my sister stays with us this weekend?"
         }
       ]
     },
@@ -1243,23 +1243,23 @@
           "voice": "bf_emma"
         }
       },
-      "seconds": 3.012,
-      "pcmSeconds": 3.012,
+      "seconds": 3.417,
+      "pcmSeconds": 3.417,
       "pauseAfterSeconds": 20,
-      "bytes": 24859,
-      "sha256": "778dfa4e26862cdab4a675ad0a6976b9809589d39ce173e948abbb18a0eac37e",
-      "sourceSha256": "15ba53e174f24432096f37dfbdd7e236a815c1244aefda3f9517c5f1c3d5d3e4",
-      "fingerprint": "04bf5daf0458f52b527c3f9b30031db54604963df3b1a1ca65e31f725fb5e6f3",
-      "revision": 1,
-      "gain": 0.8829,
+      "bytes": 28123,
+      "sha256": "41fb89d1dc768040ec8396c9ab76d1243e1f6816580f65d758d77e1053c38098",
+      "sourceSha256": "f7c3a2511dbb575348c907da6aba3a1ba071062771281480c3a2bdd9feeb7f2e",
+      "fingerprint": "258af088853d87ec41fd302cc0dbd9cf41aee4021e59d128c30e5562c43eaf19",
+      "revision": 3,
+      "gain": 0.9125,
       "segments": [
         {
           "speaker": null,
           "code": "F-UK",
           "voice": "bf_emma",
           "start": 0.3,
-          "seconds": 2.112,
-          "text": "Do you want to play football after class?"
+          "seconds": 2.517,
+          "text": "Shall we share a taxi to the station after work?"
         }
       ]
     },
@@ -1559,24 +1559,23 @@
           "voice": "af_heart"
         }
       },
-      "seconds": 27.819,
-      "pcmSeconds": 27.819,
+      "seconds": 28.515,
+      "pcmSeconds": 28.515,
       "pauseAfterSeconds": 50,
-      "bytes": 223394,
-      "sha256": "bc800062b48a7034c84935aa10253507f5f63970fac970e2b2f2ba9f5d2ac631",
-      "sourceSha256": "47a766bad8f80fee55725892b6800a5cac386f1c7eabad8d330d73a899948847",
-      "fingerprint": "2cd16cba3454b9495ab650e57b3d183f73885b420e51a37be7d0143fa68f1ecd",
-      "revision": 1,
-      "gain": 1.1895,
+      "bytes": 228962,
+      "sha256": "74811597838cf0f9e9ecd899a913537cf57a01e2cd4103cbe7c33b9d8f151264",
+      "sourceSha256": "e0eb37980d96c3bca77672a46f7c31a25206d8ba2bf625495632918d27e3191e",
+      "fingerprint": "6199ffb5071ee1dd08f47fe1a63dea579d6572a358ca125d4b3e86d385e621ea",
+      "revision": 2,
+      "gain": 1.1889,
       "segments": [
         {
           "speaker": null,
           "code": "F-US",
           "voice": "af_heart",
           "start": 0.3,
-          "seconds": 26.919,
-          "text": "Before you go home, please listen. Next Tuesday, our class is visiting the city zoo. To come with us, you need a permission slip signed by your mother, your father, or another adult at home. I am giving you the paper now. Please bring it back to me by Friday. If I don't have your slip, you will have to stay at school with Mr. Olsen's class. Also, the trip costs five dollars, so please put the money in the envelope with your slip. Any questions?",
-          "spoken": "Before you go home, please listen. Next Tuesday, our class is visiting the city zoo. To come with us, you need a permission slip signed by your mother, your father, or another adult at home. I am giving you the paper now. Please bring it back to me by Friday. If I don't have your slip, you will have to stay at school with Mister Olsen's class. Also, the trip costs five dollars, so please put the money in the envelope with your slip. Any questions?"
+          "seconds": 27.615,
+          "text": "Before we finish tonight, a quick word about Saturday. Our evening drawing class is visiting the city botanical garden. We will meet at the main gate at ten o'clock, not here at the college. A ticket usually costs eight dollars, but our group pays only six, so please bring cash. Bring your sketchbook and two pencils, too, because we are going to draw the plants in the glass house. We will finish at about one o'clock. If you can't come, please send me an email by Friday."
         }
       ]
     },

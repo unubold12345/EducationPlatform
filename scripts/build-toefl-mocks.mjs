@@ -81,7 +81,7 @@ function readingModule(form, module, items) {
 }
 
 const scriptText = item => Array.isArray(item.script) ? item.script.map(([speaker, line]) => `${speaker}: ${line}`).join("\n") : item.script;
-const settingOf = item => item.setting ?? (item.type === "talk" ? `Listen to a talk in a ${item.subject.toLocaleLowerCase("en")} class.` : "");
+const settingOf = item => item.setting ?? (item.type === "talk" ? `Listen to a talk in ${/^[aeiou]/i.test(item.subject) ? "an" : "a"} ${item.subject.toLocaleLowerCase("en")} class.` : "");
 const setTitle = { conversation: "Listen to a Conversation", announcement: "Listen to an Announcement", talk: "Listen to an Academic Talk" };
 
 /** One listening module: its groups and questions, and the clip timeline that sets each question's answer window. */
@@ -217,7 +217,9 @@ for (const form of FORMS) {
       instructions: "10 minutes. Write a post for the class discussion. Your response is saved for review; it is not scored automatically." },
     ...speaking,
   ];
-  const definition = { slug, version: 1, audioRevision: 1, program: "toefl", title: `TOEFL iBT · Mock ${pad(form)}`,
+  // version 2 (2026-11-27): harder questions, planned answer letters, adult Lower listening. Clips keep their names, so
+  // a sitting that was open across that deploy hears the new Lower recordings beside its old snapshot questions.
+  const definition = { slug, version: 2, audioRevision: 1, program: "toefl", title: `TOEFL iBT · Mock ${pad(form)}`,
     description: `Original practice form in the January 2026 TOEFL iBT format: adaptive Reading and Listening, Writing and Speaking. Theme: ${pack.theme}.`,
     sources: SOURCES, notes: ["Not ETS material. TOEFL and TOEFL iBT are registered trademarks of ETS.", "Synthetic voices. Raw counts only; no band score."], stages };
 

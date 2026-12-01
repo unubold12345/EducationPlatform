@@ -46,6 +46,10 @@
 .exam-sheet-end{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
 .exam-sheet-end .text-link{background:none;border:0;font-size:12px;padding:0}
 .exam-sheet-end>p{flex-basis:100%;margin:0;font-size:11px;color:var(--muted)}
+/* Admin skip buttons: in the open column on wide screens, in the top bar once the sheet folds (below 1100 px). */
+.exam-sheet-admin-wide{display:contents}
+.exam-sheet-admin{display:none}
+.exam-sheet-admin .text-link{background:none;border:0;font-size:12px;padding:0}
 
 /* The page itself: the programme sections drop their own part tabs and answer sheets (the column above replaces them). */
 .sheet-main .exam-question-layout{margin-top:0}
@@ -64,6 +68,11 @@
   .sheet-main [data-listening-player][data-exam]{top:calc(var(--wsp-top,0px) + 62px)}
   .exam-sheet-body{display:none;max-height:calc(100dvh - var(--wsp-top,0px) - 70px);overflow:auto;overscroll-behavior:contain;padding-bottom:8px}
   .exam-sheet-body[data-open]{display:block}
+  /* A confirm dialog opened from the sheet (stop) stays visible even if the sheet folds under it. */
+  .exam-sheet-body:has(dialog[open]){display:block}
+  .exam-sheet-top>.exam-sheet-admin{display:flex;grid-column:1/-1;justify-content:flex-end;padding-top:6px;column-gap:16px}
+  .exam-sheet-end>.exam-sheet-admin-wide{display:none}
+  .sheet-sit:has(.exam-sheet-admin) .sheet-main [data-listening-player][data-exam]{top:calc(var(--wsp-top,0px) + 86px)}
   .exam-sheet-stages{grid-auto-flow:column;justify-content:start;gap:14px}
   .exam-sheet .question-strip{grid-template-columns:repeat(auto-fill,minmax(36px,1fr))}
   .sheet-main{padding:18px 24px 0}

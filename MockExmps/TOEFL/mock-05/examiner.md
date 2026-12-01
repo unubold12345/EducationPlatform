@@ -112,7 +112,7 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 **35.** [F-AU] Can you help me move this table to the window?
 
-**36.** [M-UK] What did you do after school yesterday?
+**36.** [M-UK] Have you paid the electricity bill yet?
 
 **37.** [F-US] Happy birthday, Ana! This is for you.
 
@@ -141,9 +141,9 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 44-45)
 
-*Listen to an announcement at a school.*
+*Listen to an announcement at a community center.*
 
-[M-AU] Hello, everyone. Our spring concert is next Friday at six thirty in the school hall. The school band and the choir will both perform. Tickets go on sale tomorrow. You can buy them at lunchtime in the music room. They cost four dollars for adults and two dollars for students. Each family can buy up to five tickets, because the hall is small. Please don't wait until Friday. Last year, the tickets were gone in three days!
+[M-AU] Good evening, everyone. Here is some news from the front desk. The City Community Orchestra will give its spring concert next Friday at seven thirty, here in the main hall. Tickets go on sale tomorrow at the front desk. They cost twelve dollars, or eight dollars if you are a member of the center. Each person can buy up to four tickets, because the hall has only two hundred seats. Please don't wait until Friday. Last year, every ticket was sold in three days.
 
 ### Announcement (Questions 46-47)
 

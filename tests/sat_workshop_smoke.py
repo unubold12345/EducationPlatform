@@ -39,8 +39,15 @@ def fits(page):
 def dots(page):
  return page.get_by_role('list',name='Асуултууд').get_by_role('button')
 def practice(page):
- # A topic opens on its first tab (Дүрэм or Арга); the questions are on «Дасгал».
- page.get_by_role('tab',name=re.compile('^Дасгал')).click()
+ # A topic opens on its first tab (Дүрэм or Арга); the questions are on «Дасгал». The R&W and Math labs have no tabs
+ # (owner 2026-12-01: exercises only), so there is nothing to click.
+ tab=page.get_by_role('tab',name=re.compile('^Дасгал'))
+ if tab.count():tab.click()
+def exercises_only(page,summary):
+ # The R&W and Math labs (2026-12-01): no lead, no Арга tab, no topic summary; the first question shows at once.
+ expect(page.get_by_role('tablist',name='Сэдвийн хэсэг')).to_have_count(0);expect(page.get_by_role('tab',name='Арга')).to_have_count(0)
+ expect(page.get_by_role('button',name='Дасгал хийх')).to_have_count(0);expect(dots(page).first).to_be_visible()
+ html=page.content();assert summary not in html and 'Албан ёсны Digital SAT' not in html,page.url
 def topic_links(page):
  # The numbered topic path beside the topic (a strip that scrolls sideways on a narrow page).
  return page.get_by_role('navigation',name='Сэдвүүд').locator('a')
@@ -129,7 +136,7 @@ with sync_playwright() as p:
  # mocks' modules below; the free mock opens in the lab, a mock without access goes to its briefing.
  gp.goto(BASE+'/labs/sat-rw');expect(gp.get_by_role('heading',level=1)).to_have_text('Reading & Writing лаб')
  expect(gp.get_by_role('heading',name='Үгийн утга контекстэд')).to_be_visible()
- practice(gp);expect(dots(gp)).to_have_count(6)
+ exercises_only(gp,'Текстийн логикт яг тохирох үгийг сонгох');expect(dots(gp)).to_have_count(6)
  topics=gp.get_by_role('navigation',name='Сэдвүүд');expect(topic_links(gp)).to_have_count(16)
  for group in ['Асуултын төрлөөр','Дасгал тест 1','Дасгал тест 2','Дасгал тест 3']:expect(topics.get_by_text(group,exact=True)).to_have_count(1)
  html=gp.content();assert 'Wild Bactrian camels' in html and 'Хоёр цэгийн ард бүгд тэсвэр' not in html
@@ -143,7 +150,7 @@ with sync_playwright() as p:
  gp.goto(BASE+'/labs/sat-math');expect(gp.get_by_role('heading',level=1)).to_have_text('Math лаб')
  expect(gp.get_by_role('heading',name='Шугаман тэгшитгэл ба функц')).to_be_visible()
  # Desmos stays closed on the Math lab until its button is clicked (owner 2026-11-23), then stays open from item to item.
- practice(gp);desmos=gp.locator(ITEM).get_by_role('button',name='Desmos',exact=True);expect(desmos).to_have_attribute('aria-pressed','false')
+ exercises_only(gp,'Нэг хувьсагчтай тэгшитгэл, налалт');desmos=gp.locator(ITEM).get_by_role('button',name='Desmos',exact=True);expect(desmos).to_have_attribute('aria-pressed','false')
  expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(0)
  desmos.click();expect(desmos).to_have_attribute('aria-pressed','true');expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(1)
  second=gp.locator(ITEM).get_by_role('button',name='Дасгал 2',exact=True);second.click();expect(second).to_have_attribute('aria-current','step');expect(gp.locator('iframe[title="Desmos graphing calculator"]')).to_have_count(1)

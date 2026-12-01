@@ -157,11 +157,11 @@
     },
     "lower": {
       "recordings": 11,
-      "speechSeconds": 136.9,
+      "speechSeconds": 150.09,
       "pauseSeconds": 340,
-      "totalSeconds": 476.9,
+      "totalSeconds": 490.09,
       "blueprintMinutes": 7,
-      "ratioToBlueprint": 1.135
+      "ratioToBlueprint": 1.167
     },
     "upper": {
       "recordings": 7,
@@ -1565,26 +1565,23 @@
           "voice": "bm_george"
         }
       },
-      "seconds": 26.565,
-      "pcmSeconds": 26.565,
+      "seconds": 39.753,
+      "pcmSeconds": 39.753,
       "pauseAfterSeconds": 50,
-      "bytes": 213218,
-      "sha256": "bfcc5a7ac02851cfe2a1323244a59eddb5a36574b252e33479ab0109ce0a259f",
-      "sourceSha256": "33916c5ca9577da0335a828794bd870c3f271d509ed4a6e30fd16711d1946366",
-      "fingerprint": "29955138658293aa9aa14d0088b977888a450888bac373b6ffa6778f6c4ddd5b",
-      "revision": 2,
-      "gain": 1.007,
+      "bytes": 318818,
+      "sha256": "cea130d08392f999afecfd5ee843ce981c2d3a1c3c7bc0c673c4b117ef3648f1",
+      "sourceSha256": "93441a547abbbc2496e086dbf180348d8e459841b9e5c048814d37df5af3dace",
+      "fingerprint": "3d7ca31f1d82bef1a5e6127f30a2f92ad9479533d75589e48d5c5b7fef992af5",
+      "revision": 3,
+      "gain": 1.0129,
       "segments": [
         {
           "speaker": null,
           "code": "M-UK",
           "voice": "bm_george",
           "start": 0.3,
-          "seconds": 25.665,
-          "text": "OK, class, here are a few details about Thursday's trip to the science museum. The bus leaves from the front of the school at eight thirty, so please be here by eight fifteen. We'll have lunch at the museum. You can buy food in the café or bring your own. Don't forget your notebook, because you'll need to answer some questions about the exhibits. We should be back by three o'clock.",
-          "phonemeFixes": [
-            "teen number keeps its stress on -teen"
-          ]
+          "seconds": 38.853,
+          "text": "Good morning, everyone, and welcome to orientation week. I'm Tomas, one of your orientation leaders. On Wednesday, we're taking new students on a day trip to the old harbor town of Westbay. The bus leaves from the main gate at nine, so please be there by ten to nine. The trip is free, but there are only forty seats. To get one, write your name on the list at the welcome desk before five today. We'll be walking a lot, so wear comfortable shoes. Lunch isn't included, but there are cheap cafés by the harbor. We'll be back on campus around four."
         }
       ]
     },

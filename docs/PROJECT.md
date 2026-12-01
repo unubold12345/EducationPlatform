@@ -35,7 +35,7 @@ LawTest/Lexlab is a separate service; this project only links to <https://lexlab
 | Reading Lab | `/labs/ielts-reading`, `/labs/toefl-reading` | Fifteen full IELTS Reading samples (the five originals and, since 2026-11-30, ten Academic tests from Codex's pack; three passages and 40 questions each), the IELTS mocks' reading and credit-paid practices from the student's material. TOEFL offers the nine mocks' reading and own practices (Complete the Words, Academic Passage) | [reading-lab](./project/reading-lab.md) |
 | Book library | `/labs/library`, `/labs/library/<book>`, `/labs/library/<book>/<n>` | Workshop → Номын сан in the IELTS, TOEFL and SAT tabs, any Pro plan: own EPUB/PDF books, 3–5 slots, a page per book and per part, chapter questions and words | [reading-lab](./project/reading-lab.md) |
 | Speaking Lab, Essay Studio | `/labs/ielts-speaking`, `/labs/ielts-writing`, `/labs/toefl-speaking`, `/labs/toefl-writing` | AI partner/examiner (also inside IELTS mocks), hosted speech provider; writing feedback with Harper spelling; TOEFL Listen and Repeat, Take an Interview, Build a Sentence, Email and Discussion on the ETS 0–5 scale | [speaking-writing-labs](./project/speaking-writing-labs.md) |
-| Listening Lab, workshops | `/labs/ielts-listening`, `/labs/toefl-listening`, `/labs/mock/<skill>/<slug>`, `/workshops/<slug>` | Ten recorded IELTS Listening tests and the IELTS mocks' listening; the nine TOEFL mocks' listening; one skill of a mock opened in practice mode; four guided IELTS workshops | [product-surface](./project/product-surface.md) |
+| Listening Lab, workshops | `/labs/ielts-listening`, `/labs/toefl-listening`, `/labs/mock/<skill>/<slug>`, `/workshops/<slug>` | Ten recorded IELTS Listening tests and the IELTS mocks' listening; ten full TOEFL Listening tests (Module 1 + routed Module 2, own recordings, test 01 free) and the nine TOEFL mocks' listening; one skill of a mock opened in practice mode; four guided IELTS workshops | [product-surface](./project/product-surface.md) |
 | Admin | `/admin`, `/admin/users/[id]`, `/admin/content/[key]` | Members, subscriptions, payments, prices, credits, content fixes and versioned publishing, audits, system status | [admin-content](./project/admin-content.md) |
 | Homepage, theme | `/`, `theme.css`, `globals.css` | Marketing page, light/dark theme, stylesheet layout, browser-only scratchpad | [ui-homepage](./project/ui-homepage.md), [HOMEPAGE_MEDIA.md](./HOMEPAGE_MEDIA.md) |
 
@@ -64,7 +64,7 @@ LawTest/Lexlab is a separate service; this project only links to <https://lexlab
 | `src/app` | Pages and route handlers; `src/components`, `src/lib` (auth, session, API, config, email, db) |
 | `src/modules/exams` | Sitting lifecycle, timers, scoring engine; `entrance/`, `hsk/`, `toefl/`, `topik/`, `free/` sub-catalogues; `exam-practice` is practice mode |
 | `src/modules/{subscriptions,credits}` | Plans, picks, access rule, purchases; credit prices, buckets and ledger |
-| `src/modules/{workspace,vocabulary,my-exams,reading-lab,workshops,listening-lab,tutor}` | The feature of the same name |
+| `src/modules/{workspace,vocabulary,my-exams,reading-lab,workshops,listening-lab,toefl-listening,tutor}` | The feature of the same name |
 | `src/modules/{documents,ai-images}` | Shared bounded file extraction and image-input rules for AI features |
 | `src/modules/notifications` | Inbox service, notice texts and rules, the rail bell |
 | `src/modules/{content,admin}` | Drafts and published versions; admin services, reports, exports, audit |

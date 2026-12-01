@@ -138,7 +138,10 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   its letters in alphabetical order, one per item; a typed list keys answers in the order heard (each instruction says
   so; the engine marks items one by one, so letters in another order score nothing). A part with several tasks prints
   each task's instruction above its own questions (`listeningPartInfo(...).runs`, timed and practice views; 34 of the
-  48 parts, 7 with different word limits). Mock 02's sheet capitalised every typed key, so its fixes file keys the
+  48 parts, 7 with different word limits). A summary or notes task is stored as one prompt per gap (the whole paragraph,
+  its own gap "____", the others "(17)"); consecutive gaps whose paragraphs match print it once with numbered answer lines,
+  then one box per question (`runSegments`, `listening-shared.tsx`; 01 Part 3, 02 Parts 2–3); numbering that does not
+  match stays one question per row. Mock 02's sheet capitalised every typed key, so its fixes file keys the
   common words in lower case and the article forms apply ("a decline"); names keep their capital. Every mock was
   blind-solved key-free by Sonnet agents and each difference resolved; a second key-free solve of the built sets
   (2026-11-30) found no wrong key (480 of 480; the one difference, 05 Q25, was the solver missing Brad's disagreement). `tests/ielts-real-listening.test.mjs` checks the
@@ -528,15 +531,19 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
   `answers.md`, `examiner.md` (recording scripts with US/UK/AU voice codes) and `mock.json`; `_source/AUTHORING.md` is the
   writing spec. Details, what was checked and the pack's own decisions (module split, routing at about 60 %, raw scores only):
   `MockExmps/TOEFL/README.md` and `SOURCES.md`.
-- Review (2026-11-29): a second blind solve (2026-11-29, Claude Sonnet 5.5 without the key; every Build a Sentence difference in 01-06 came from a sheet that left out the given ending and spare chip, so 07-09 were solved from sheets that show them as the site does): all 1,233 keys stand. Fixed on screen only, no recording changed: a second valid order in 07 Build a Sentence 6 (spare chip now "did"), a refusal-like distractor in 02 Choose a Response 33, a correct reply copied between 02 and 03 (03 Choose a Response 34), loose wording in 02 Listening 47, 04 Listening 36, 07 Read in Daily Life 47 and 09 Listening 16, and Luxembourg's free transport (for everyone; Tallinn's is for residents) in the 01 discussion prompt. Left as is: simplified history in talks (01 sea otters "in the eighteen hundreds"), weekday dates that fit 2025 in form 03 and 2026 elsewhere.
-- Review (2026-12-01): option lengths gave keys away (always the longest option: up to 71 % of a Listening sitting;
-  always the second longest: up to 72 % of a Reading sitting). 230 of 783 choice items were re-lengthened, on screen
-  only; every sitting is now at most 36 % for any fixed length rank, enforced by the pack's `build.py` and
-  `tests/toefl.test.mjs`. Key-free re-solve 230/230; form 04 date slip fixed. Details: `MockExmps/TOEFL/README.md`.
-- Full re-check (2026-12-01): key-free solve of all 1,233 items (1,230, solver slips only) and a keyed review of each
-  mock. Fixed three second Build a Sentence orders (05-5, 07-7, 08-5), three arguable distractors, five key wordings,
-  explanations, two precision slips in 06 and the 04/05 interview models; three recordings remade with their
-  scripts (01 phone repair, 04 Listen and Repeat 3, 06 tour bus). Changed items re-checked until clean.
+- Revision of 2026-11-27 (definition `version` 2): questions and options rewritten to be harder (most in the Upper modules),
+  answer letters drawn by `_source/make_key_plan.py` into `key_plan.py` so no two forms share a pattern, option length
+  balanced, Listening Lower moved from school scenes to adult settings (25 clips recorded again). The builder enforces the
+  plan and the length balance. Clip file names did not change: a sitting open across that deploy hears the new Lower clips
+  beside its snapshot's old questions. Details: `MockExmps/TOEFL/README.md`.
+- Switched in on 2026-12-01 (the revision had stayed uncommitted; until then the site files came from the pre-revision items,
+  reviewed and re-lengthened on 2026-11-29 to 12-01 in `16265cf`). A blind comparison of 99 paired items preferred the
+  revision in 73 (old 8, same 18). The old fixes to text the revision kept were carried over; `build.py` applies both length
+  rules (the revision's per module, and at most 36 % for any fixed length rank per sitting, also in `tests/toefl.test.mjs`).
+  A key-free solve and a keyed review of all nine forms led to date, option, question-order and explanation fixes (printed
+  text only), re-checked until clean. A second full pass (adversarial reviews, a new key-free solve, a script matching
+  every explanation quote to its source) fixed one more Build a Sentence order (05-10), three weak or arguable wrong options, a
+  stiff key and twelve inexact explanation quotes.
 - Offline recordings (2026-11-18): `mock-NN/audio/` has one MP3 per spoken item (51 per form: Choose a Response prompts,
   conversations, announcements, talks, the two speaking scenario lines, Listen and Repeat sentences, interview questions)
   and `audio-manifest.json` (voice per speaker, duration, file and source-text SHA-256, revision). `_source/generate_audio.py`
@@ -607,7 +614,10 @@ no other open sitting) once per part; `GET` reads the saved grades. Included in 
   the transcript and labelled so. TOEFL: email and discussion 0–5 (ETS rubric); interview answers 0–5 each; Listen and Repeat
   scored on the site by word edit distance against the sentence (no AI). Fewer than 5 written / 8 spoken words = 0 without a call.
 - The grade is scores and a short note only (owner 2026-11-18): criterion bands or 0–5 scores and one or two Mongolian sentences
-  per task or part; no lists or corrections (older saved grades with them show only the note).
+  per task or part; no lists or corrections (older saved grades with them show only the note). The IELTS prompts tell the model
+  not to name a band in the note (the site computes it; a test run's note said 6.5 beside Band 7).
+- The page: until the first `GET` answers, the tiles say «Ачаалж байна…» (not "grading"); a graded part's band (TOEFL: score
+  / 5) also replaces «Хяналт» on its Writing or Speaking section card above (`onBands`).
 - Detailed reviews of IELTS essays (owner 2026-11-18): under the grade, each Writing task offers the Essay Studio's two reviews at
   the studio's price: "Бүрэн үнэлгээ" (DeepSeek, `writing-review` credits, 50+ words) and "Шинжээчийн үнэлгээ" (Claude, the
   plan's monthly reviews, 100+ words; free accounts see the plans link). `GET/POST /api/mock-attempts/[id]/essay-review`
@@ -664,7 +674,8 @@ SAT, IELTS, TOEFL, HSK and TOPIK sittings (as JLPT), study split for practice in
   themselves. Left: stage heading and page. Right, sticky: clock, save state, Pinyin (HSK), stages, numbered answer sheet per
   part/task (HSK parts, TOEFL Reading tasks, TOPIK one 답안지 row, SAT/IELTS the stage) that jumps to a question; Listening
   sheets only show progress where the page follows the recording (IELTS, TOEFL); calculator, directions, stop. Under
-  1100 px it is a sticky top bar whose sheet opens on demand. The old toolbar, meta row, question map, footer, HSK part tabs,
+  1100 px it is a sticky top bar whose sheet opens on demand; the admin skip buttons (`chrome.admin`) then move into that bar,
+  and a confirm opened from the sheet keeps it visible. The old toolbar, meta row, question map, footer, HSK part tabs,
   TOPIK side sheet and TOEFL page tabs are gone.
 - Practice (`exam-practice/workspace.tsx`, `practice.css`; `eesh-*` keep the old layout): left rail with form, score, save
   state, parts with progress bars, filter, answer grid with legend, retry-wrong, ふりがな/Pinyin, calculator, links and the

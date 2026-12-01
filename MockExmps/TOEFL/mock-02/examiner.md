@@ -149,9 +149,9 @@ Voice codes: F/M = woman/man, US/UK/AU = accent. Read or synthesise every script
 
 ### Announcement (Questions 46-47)
 
-*Listen to an announcement in a classroom.*
+*Listen to an announcement at a campus bookstore.*
 
-[M-US] Before you go, please listen. This Friday is the last day of the term, so you need to return your science textbooks. Bring them to me here in Room 8 before lunch. Please look inside your book first and take out any papers. Also, check that your name is still on the cover. If you have lost your book, tell me today. A new one costs twenty dollars. Thank you, everyone.
+[M-US] Attention, students. This is a reminder from the textbook rental desk. All rented books must come back by this Friday at five o'clock. Please bring them to the return desk at the back of the store, not to the front registers. Have your student card ready, because we scan it first. If you return a book late, there is a fee of ten dollars a day. If you would like to keep a book, you can buy it at the desk for half price. Thank you.
 
 ## Listening Module 2 - Upper
 

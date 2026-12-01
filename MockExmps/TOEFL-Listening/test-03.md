@@ -1,0 +1,701 @@
+# TOEFL Listening Lab - Test 03
+
+## Module 1 (routing)
+
+### 1. Choose a Response
+
+> Who should I ask about renting a locker at the gym?
+
+1. (choose the best response)
+   A. They're fifteen dollars for the whole semester, I think.
+   B. Right next to the showers.
+   C. I usually go before breakfast.
+   D. The man at the front counter handles all of that. ✓
+   *response* · «Who» гэж шүүгээ түрээслэх талаар хэнээс асуухыг лавлаж байна. Зөвхөн D хүнийг заасан: үүдний лангууны ажилтан. A үнэ, B байршил, C хэзээ явдгаа хэлсэн нь өөр асуултын хариу.
+
+### 2. Choose a Response
+
+> What's the easiest way to get to the art museum from here?
+
+2. (choose the best response)
+   A. It closes at five on weekdays.
+   B. Take the green line three stops, then walk across the square. ✓
+   C. The modern paintings, on the top floor of the east wing.
+   D. About twelve dollars for adults.
+   *response* · Эрэгтэй музей рүү хэрхэн хамгийн амархан хүрэхийг асууж байна. Зөвхөн B замыг зааж байна: ногоон шугамаар гурван буудал яваад талбайг гатална. A хаах цаг, D тасалбарын үнэ, C үзмэрийн тухай.
+
+### 3. Choose a Response
+
+> Have you chosen a topic for your geography poster yet?
+
+3. (choose the best response)
+   A. It's due the week after the break.
+   B. I hung it beside the classroom door.
+   C. I'm torn between two. ✓
+   D. Geography is on the third floor.
+   *response* · Эмэгтэй зурагт хуудасныхаа сэдвийг сонгосон уу гэж асууж байна. C «хоёр сэдвийн дунд эргэлзэж байна» гэж хараахан шийдээгүйгээ хэлсэн. A хугацаа, D анги хаана байгааг хэлсэн, B бол бэлэн болсон хуудасны тухай.
+
+### 4. Choose a Response
+
+> I think I'll sit this one out. My knee's been acting up.
+
+4. (choose the best response)
+   A. Fair enough. Rest it, and join us next week. ✓
+   B. There's an empty seat right here by the window, if you like.
+   C. He's been acting in that play for almost two years.
+   D. My knee is fine, thanks.
+   *response* · «Sit this one out» гэдэг нь энэ удаа оролцохгүй гэсэн хэлц, «acting up» нь өвдөг нь өвдөөд байгаа гэсэн үг. A үүнийг ойлгож, амраагаад дараа долоо хоногт ир гэж байна. B «sit»-ийг суух гэж, C «acting»-ийг жүжиглэх гэж шууд утгаар нь авсан.
+
+### 5. Choose a Response
+
+> You're not still using that cracked old suitcase, are you?
+
+5. (choose the best response)
+   A. The crack is in the wall, not the floor.
+   B. It's survived six trips so far, so I see no reason to stop. ✓
+   C. It suits you very well.
+   D. The case was closed last year, as far as I remember.
+   *response* · Эмэгтэй хагархай хуучин чемоданаа одоо болтол хэрэглэж байгаа юм биш биз гэж гайхаж, шүүмжилж байна. B «тийм» гэж хэлэлгүй, зургаан аялал даасан тул болих шалтгаан алга гэж хэрэглэж байгаагаа хамгаалж байна. C, D нь «suit», «case» гэсэн үгээр төөрөгдүүлнэ.
+
+### 6. Choose a Response
+
+> I could really do with another pair of eyes on this budget spreadsheet.
+
+6. (choose the best response)
+   A. I've got my glasses on, so I can see them fine.
+   B. I spread it on toast.
+   C. The budget was cut again.
+   D. Send it over. I'm free after two. ✓
+   *response* · «Could do with another pair of eyes» гэдэг нь хэн нэгэн давхар хянаж өгөөсэй гэсэн шууд бус хүсэлт. D илгээчих, хоёр цагаас хойш завтай гэж туслахаар болж байна. A «eyes»-ийг шууд утгаар нь авсан, B «spread» гэсэн төстэй үгээр төөрөгдүүлнэ.
+
+### 7. Choose a Response
+
+> Guess what? The landlord's finally agreed to replace the oven.
+
+7. (choose the best response)
+   A. I guess it's around four hundred dollars.
+   B. She agreed to meet us at the station.
+   C. It's about time. ✓
+   D. It's in the place of the old bookshelf.
+   *response* · Эмэгтэй байрны эзэн зуухыг солихоор эцэст нь зөвшөөрсөн гэсэн сайн мэдээ дуулгаж байна. C «аль хэдийн болох ёстой байсан юм» гэж хариу үйлдэл үзүүлж байна. A «guess»-ийг таамаглах гэж авч үнэ хэлсэн, D «replace»-ийг байрлал гэж ойлгосон.
+
+### 8. Choose a Response
+
+> Do you think Mira will turn up for rehearsal after what happened last night?
+
+8. (choose the best response)
+   A. I wouldn't count on it. She was pretty upset. ✓
+   B. Could you turn it up? I can hardly hear the violins.
+   C. It happened at about half past nine, as far as I know.
+   D. Turn left at the theater.
+   *response* · «Turn up» гэдэг нь ирэх, хүрэлцэн ирэх гэсэн үг. A «үгүй» гэж шууд хэлэхгүй ч «найдахгүй байна, тэр нэлээд бухимдсан» гэж ирэхгүй байх гэсэн санаагаа илэрхийлж байна. B «turn up»-ыг дуу чангалах гэж, C хэзээ болсныг хэлсэн.
+
+### 9. Choose a Response
+
+> Didn't you tell me this café had the best pastries in town?
+
+9. (choose the best response)
+   A. I told him to meet us outside the bakery at four o'clock.
+   B. The town is about an hour away.
+   C. It did, until the baker left in the spring. ✓
+   D. I'd like the cheese one, please.
+   *response* · Эмэгтэй энэ кафегийн боов хамгийн сайн гэж чи хэлээгүй билүү гэж сэтгэл дундуур асууж байна. C өмнө нь тийм байсан, харин хавар талхчин нь явсан гэж тайлбарлаж байна. D захиалга өгч байгаа хариу, A өөр хүнд хэлсэн үгийн тухай.
+
+### 10. Choose a Response
+
+> I was hoping to borrow your tent again, if it's not too much trouble.
+
+10. (choose the best response)
+   A. The trouble started when it began to rain.
+   B. Any time. It's in the garage. ✓
+   C. We went camping there twice last August.
+   D. I borrowed too much money last year.
+   *response* · «I was hoping to ..., if it's not too much trouble» гэдэг нь майхнаа дахин зээлүүлээч гэсэн маш эелдэг хүсэлт. B хэзээ ч болно, гаражид байгаа гэж зөвшөөрч байна. A «trouble», D «borrow» гэсэн үгийг өөр нөхцөлд давтсан.
+
+### 11. Choose a Response
+
+> Between you and me, I think the new schedule is a recipe for disaster.
+
+11. (choose the best response)
+   A. I agree, but nobody asked us before they printed it. ✓
+   B. The recipe needs two eggs and some flour.
+   C. It's between the bank and the bakery.
+   D. My schedule is free on Monday.
+   *response* · «Between you and me» нь бид хоёрын хооронд гэсэн үг, «a recipe for disaster» нь бүтэлгүйтэх нь гарцаагүй гэсэн хэлц. A санал нийлж, гэхдээ хэн ч биднээс асуугаагүй гэж байна. B «recipe»-ийг хоолны жор гэж, C «between»-ийг байршил гэж шууд утгаар нь авсан.
+
+### 12. Choose a Response
+
+> You wouldn't know whether the bakery on Hill Street opens on Sundays, would you?
+
+12. (choose the best response)
+   A. I knew the baker's daughter in high school.
+   B. It's the steepest street in the whole city.
+   C. A loaf of rye.
+   D. Only until noon, I believe. ✓
+   *response* · «You wouldn't know whether ..., would you?» гэдэг нь ням гарагт ажилладаг эсэхийг эелдгээр асуусан асуулт. D «тийм» гэж хэлэлгүй, зөвхөн үд хүртэл гэж хариулсан. A «know»-г хүн таних гэж авсан, C юу авахыг хэлсэн.
+
+### 13-14. Conversation - Listen to a conversation at a university records office.
+
+> **Student:** Hi. I need an official transcript sent to the Halvorsen Scholarship Fund. Their deadline is this Friday.
+>
+> **Clerk:** Friday. Let's see. Our normal processing time is five working days, and today's Tuesday.
+>
+> **Student:** Oh no. So it wouldn't get there until next week?
+>
+> **Clerk:** Not by regular mail, no. But does the fund accept electronic transcripts? Those go out the same day.
+>
+> **Student:** I'm not sure. The instructions just say, an official transcript.
+>
+> **Clerk:** Then I'd check with them before you pay. If they insist on paper, there's a rush service. It's twenty-five dollars instead of ten, and we'd hand you a sealed envelope tomorrow afternoon. You'd have to mail it yourself, though.
+>
+> **Student:** And the electronic one?
+>
+> **Clerk:** Ten dollars, same as usual.
+>
+> **Student:** Hmm. I can't afford to guess wrong. I'll call the fund right now and come back.
+>
+> **Clerk:** Good idea. We're open until four thirty. Oh, and bring your student number. I can't look you up by name alone.
+
+13. What is the student's problem?
+   A. The usual service is too slow for a deadline she has to meet. ✓
+   B. She cannot afford the fee for an official transcript.
+   C. The office cannot find her by name.
+   D. Her scholarship was rejected.
+   *detail* · Тэтгэлгийн сангийн эцсийн хугацаа энэ баасан гараг, харин дүнгийн хуудсыг ердийн журмаар ажлын таван өдөрт гаргадаг, өнөөдөр мягмар гараг. Тэгэхээр ердийн үйлчилгээгээр амжихгүй; мөнгөний асуудал яригдаагүй. · «Our normal processing time is five working days, and today's Tuesday.»
+
+14. What does the student mean when she says, "I can't afford to guess wrong"?
+   A. She does not have enough money for the rush service.
+   B. She has already made one mistake on her application.
+   C. A mistake could make her miss the deadline. ✓
+   D. She thinks the clerk's advice may be unreliable.
+   *inference* · Энд «can't afford» нь мөнгө хүрэхгүй гэсэн үг биш, эрсдэл хийж болохгүй гэсэн утгатай. Сан цахим хувилбар авах эсэхийг мэдэхгүй тул буруу хэлбэр сонговол хугацаандаа амжихгүй, тиймээс эхлээд утсаар лавлана. · «I can't afford to guess wrong. I'll call the fund right now and come back.»
+
+### 15-16. Conversation - Listen to a conversation between two friends.
+
+> **Man:** Can I tell you something before I tell the coach? I'm thinking of quitting debate.
+>
+> **Woman:** What? You're our best speaker. Where's this coming from?
+>
+> **Man:** Money, mostly. The bookstore offered me twelve more hours a week, and my rent goes up in January.
+>
+> **Woman:** I get that. But twelve hours on top of classes? When would you sleep?
+>
+> **Man:** That's why something has to go. Debate takes two evenings plus the weekend tournaments.
+>
+> **Woman:** The tournaments, sure. But what if you only came to Tuesday practice and skipped the travel? Rosa did that last year.
+>
+> **Man:** Would the coach go for that? He's always saying, all in or all out.
+>
+> **Woman:** He says that, and then he let Rosa do it. He just doesn't advertise it.
+>
+> **Man:** Huh. I didn't know that. I'd miss the regional final, though.
+>
+> **Woman:** You'd miss everything if you quit.
+>
+> **Man:** True. All right, I'll ask him about Tuesdays only, before I answer the bookstore.
+
+15. Why is the man considering leaving the debate team?
+   A. He is tired of traveling to tournaments every weekend.
+   B. He needs the time to earn more money. ✓
+   C. He disagrees with the coach about how the team should be run.
+   D. His grades are falling.
+   *detail* · Эрэгтэй гол шалтгаан нь мөнгө гэсэн: номын дэлгүүр долоо хоногт арван хоёр цаг нэмж ажиллахыг санал болгосон, нэгдүгээр сараас байрны түрээс нь өснө. Тэмцээнд явахаас залхсан гэж хэлээгүй. · «The bookstore offered me twelve more hours a week, and my rent goes up in January.»
+
+16. What does the woman imply about the coach?
+   A. He treats the best speakers better than the other members of the team.
+   B. He dislikes students who have jobs.
+   C. He already knows about the man's plan.
+   D. He is more flexible in practice than his words suggest. ✓
+   *inference* · Дасгалжуулагч «бүрэн оролц, эсвэл бүү оролц» гэж ярьдаг ч Розад зөвхөн мягмар гарагийн бэлтгэлд ирэхийг зөвшөөрсөн, зүгээр л зарладаггүй гэж эмэгтэй хэлсэн. Тэгэхээр үгээсээ илүү уян хатан. · «He says that, and then he let Rosa do it. He just doesn't advertise it.»
+
+### 17-18. Conversation - Listen to a conversation between a student and a professor.
+
+> **Student:** Professor Okonjo, thanks for seeing me. I missed my presentation on Monday because of my grandmother's ninetieth birthday. I did email you last week.
+>
+> **Professor:** You did, and I said we'd find a time. The trouble is, every remaining class already has four presentations.
+>
+> **Student:** Could I do it in your office hours? Just for you?
+>
+> **Professor:** I'd rather not. Half the grade is how you handle questions from the audience, and I'm a poor substitute for twenty classmates.
+>
+> **Student:** I see. What about recording it?
+>
+> **Professor:** Same problem. Hmm. Here's a thought. Thursday's class ends with a ten-minute review. I could drop that and give you the slot, if you can shorten your talk from twelve minutes to eight, with two for questions.
+>
+> **Student:** Eight minutes. I'd have to cut the case study.
+>
+> **Professor:** Or summarize it in one slide. Frankly, most talks improve when they lose four minutes.
+>
+> **Student:** All right. Thursday, eight minutes. I'll send you the new slides by Wednesday night.
+
+17. Why does the professor reject the idea of a presentation in her office?
+   A. Her office hours are already full of other appointments this week.
+   B. The student would have an unfair advantage over his classmates.
+   C. No audience would be there to ask questions. ✓
+   D. The talk would run longer than the time she can spare.
+   *detail* · Дүнгийн тал нь сонсогчдын асуултад хэрхэн хариулахаас хамаардаг бөгөөд профессор ганцаараа хорин оюутныг орлож чадахгүй гэсэн. Бичлэг хийх саналыг ч мөн адил шалтгаанаар татгалзсан. · «Half the grade is how you handle questions from the audience, and I'm a poor substitute for twenty classmates.»
+
+18. What does the professor imply when she says, "most talks improve when they lose four minutes"?
+   A. The student's original talk was badly organized and far too long.
+   B. Shortening the presentation need not make it worse and may make it better. ✓
+   C. The case study is the weakest part.
+   D. She wants to finish class early on Thursday.
+   *inference* · Оюутан найман минутад багтаахын тулд жишээ судалгаагаа хасах болно гэж санаа зовсон. Профессор үүнийг нэг слайдад хураангуйлж болно гээд, ихэнх илтгэл богиносохоороо сайжирдаг гэж тайвшруулсан; түүний илтгэлийг муу гэж хэлээгүй. · «Frankly, most talks improve when they lose four minutes.»
+
+### 19-20. Conversation - Listen to a conversation in a hardware store.
+
+> **Customer:** Hi. I'd like to paint my bedroom. It's a rented room, about three meters by four. How much paint do I need?
+>
+> **Assistant:** One large can covers two coats in a room that size. What color are the walls now?
+>
+> **Customer:** A sort of dark green. I want a pale yellow.
+>
+> **Assistant:** Ah. Then yellow straight over green won't work. The green would show through. You'll need a coat of white primer first.
+>
+> **Customer:** So that's two products. How much altogether?
+>
+> **Assistant:** The primer's eighteen dollars, and the paint's thirty-two. Fifty in total. Can I ask, has your landlord agreed to this?
+>
+> **Customer:** She said I can paint, as long as I paint it back before I move out.
+>
+> **Assistant:** Back to dark green? Then, honestly, you'd be buying all of this twice.
+>
+> **Customer:** Oh. I hadn't thought of that.
+>
+> **Assistant:** You could ask her whether a neutral color could stay. Landlords often prefer an off-white to dark green anyway.
+>
+> **Customer:** That's worth a phone call. I'll hold off buying anything today.
+
+19. Why does the assistant say that the customer needs primer?
+   A. The walls of rented rooms are usually in poor condition.
+   B. Primer is cheaper than a second can of paint.
+   C. The landlord requires it.
+   D. The new color is too light to hide the present one. ✓
+   *detail* · Хар ногоон ханан дээр цайвар шар будгийг шууд түрхвэл ногоон нь нэвт харагдана гэж худалдагч хэлсэн. Тиймээс эхлээд цагаан суурь будаг түрхэх хэрэгтэй. · «Then yellow straight over green won't work. The green would show through.»
+
+20. What will the customer probably do next?
+   A. Ask her landlord whether a color could stay ✓
+   B. Buy the primer today and the yellow paint later
+   C. Paint the room dark green instead of yellow
+   D. Look for another store
+   *prediction* · Нүүхдээ буцааж ногоон болгох ёстой бол бүгдийг хоёр удаа худалдаж авах болно. Худалдагч саармаг өнгийг үлдээж болох эсэхийг байрны эзнээс асуухыг зөвлөсөн; үйлчлүүлэгч утасдахаар шийдэж, өнөөдөр юм авахгүй гэсэн. · «That's worth a phone call. I'll hold off buying anything today.»
+
+### 21-22. Announcement - Listen to an announcement at a tram stop.
+
+> Attention, please. This is a service announcement for the number four tram line. This Saturday and Sunday, the tracks between Market Hall and Riverside will be replaced, so no trams will run on that part of the line. Trams from the north will end at Market Hall. From there, replacement buses will carry passengers to Riverside, leaving every ten minutes from the stop outside the bakery, not from the tram platform. Your tram ticket is valid on the buses. Please allow about fifteen extra minutes for your journey. One more thing. The buses cannot stop at Mill Lane, because the street is too narrow. Passengers for Mill Lane should get off at Canal Street and walk back. Normal service resumes on Monday at five a.m.
+
+21. What is the main purpose of the announcement?
+   A. To announce a permanent change to the number four route
+   B. To explain how to travel during repair work ✓
+   C. To tell passengers that tram tickets will cost more
+   D. To open a new bus stop
+   *purpose* · Амралтын хоёр өдөр зам солих тул трамвай шугамын нэг хэсэгт явахгүй, оронд нь автобус явна гэж тайлбарласан. Өөрчлөлт түр зуурынх: даваа гарагт ердийн үйлчилгээ сэргэнэ. · «From there, replacement buses will carry passengers to Riverside»
+
+22. What should passengers who are going to Mill Lane do this weekend?
+   A. Stay on the tram past Market Hall until it reaches Mill Lane
+   B. Wait for a smaller bus
+   C. Leave the bus at another stop and go the rest on foot ✓
+   D. Buy a separate bus ticket
+   *detail* · Гудамж нарийн тул автобус Милл Лэйнд зогсож чадахгүй. Тийшээ явах зорчигчид Канал гудамжинд бууж, буцаж алхах ёстой. Трамвайн тасалбар автобусанд хүчинтэй тул тусдаа тасалбар хэрэггүй. · «Passengers for Mill Lane should get off at Canal Street and walk back.»
+
+### 23-24. Announcement - Listen to an announcement in a classroom.
+
+> A few words about the oral exam, since some of you are nervous. Each of you has a fifteen-minute slot next week. The sign-up list is on my door. When you come in, you'll draw one card from a set of eight topics. They're the eight on the review sheet, so nothing will surprise you. You then get five minutes to prepare, with a blank sheet of paper, but no books and no phone. Then you talk for about five minutes, and I ask follow-up questions. Now, please don't memorize a speech. If it sounds recited, I'll interrupt and take you somewhere else. And if you don't know something, say so and reason it through aloud. I give credit for how you think, not only for what you remember.
+
+23. What is the main purpose of the announcement?
+   A. To describe an exam's procedure ✓
+   B. To give students the eight topics they must memorize
+   C. To explain why the written exam was canceled
+   D. To ask students to sign up for office hours
+   *purpose* · Профессор аман шалгалт хэрхэн явагдахыг дарааллаар нь тайлбарласан: карт сугалах, таван минут бэлдэх, ярих, нэмэлт асуултад хариулах. Сэдвүүд давтлагын хуудсанд байгаа бөгөөд цээжлэхийг харин ч хориглосон. · «When you come in, you'll draw one card from a set of eight topics.»
+
+24. What can be inferred about a student who recites a prepared speech during the exam?
+   A. The student will receive full credit for good preparation.
+   B. The student will be asked to draw a second card.
+   C. The student will lose the five minutes of preparation.
+   D. The professor will steer the student toward material he or she did not rehearse. ✓
+   *inference* · Профессор цээжилсэн юм шиг сонсогдвол яриаг тасалж, өөр тийш аваачна гэж анхааруулсан. Өөрөөр хэлбэл бэлдээгүй хэсгээс нь асууна; хоёр дахь карт сугалуулах тухай яриагүй. · «If it sounds recited, I'll interrupt and take you somewhere else.»
+
+### 25-28. Academic Talk - Listen to part of a talk in an oceanography class.
+
+> Here's a question children ask, and adults usually can't answer. Rivers are fresh. Rivers pour into the sea. So why is the sea salty? Let's start with rain. Rainwater picks up a little carbon dioxide from the air, which makes it very slightly acidic. When it falls on rock, it slowly dissolves tiny amounts of minerals, and rivers carry those minerals to the ocean. Now, you can't taste them in river water. The amounts are far too small. But think about what happens next. The sun evaporates water from the sea surface. The water leaves. The salts don't. That water falls again as rain, dissolves a little more rock, and returns. So for billions of years, the ocean has been receiving salts and giving back only fresh water. Rivers aren't the only source, by the way. Hot springs on the sea floor and undersea volcanoes add minerals too. Now, a sharp student might object here. If salt keeps arriving, shouldn't the sea get saltier every year? It doesn't, as far as we can tell. The ocean has stayed at roughly thirty-five grams of salt per liter for a very long time, because salts also leave. Some are locked into sediments on the sea floor. Some are taken up by living things. And that explains one more puzzle. River water is rich in calcium, yet seawater is dominated by sodium and chloride, the ingredients of table salt. Why? Because shellfish and corals pull calcium out to build their shells, and it ends up as limestone. Sodium and chloride, on the other hand, have few ways out. So they stay dissolved for millions of years, and they end up making up most of the salt.
+
+25. What is the talk mainly about?
+   A. Why rivers in different places taste unlike one another
+   B. How rain becomes acidic
+   C. Why corals need calcium to grow
+   D. How the ocean acquired its salt and why the amount stays stable ✓
+   *main_idea* · Илтгэгч далай яагаад шорвог вэ гэсэн асуултаар эхэлж, эрдэс бодис гол мөрнөөр орж ирдэг, ус ууршихад давс үлддэг, мөн давс тунадас, амьд биед шингэж гардаг тул хэмжээ нь тогтвортой байдгийг тайлбарласан.
+
+26. According to the professor, why does river water not taste salty?
+   A. Its minerals settle on the riverbed before they can be tasted.
+   B. Its dissolved minerals are too dilute to notice. ✓
+   C. Rain washes the salt away faster than rivers can collect it.
+   D. It contains no minerals.
+   *detail* · Гол мөрөн ууссан эрдсийг далай руу зөөдөг ч хэмжээ нь хэтэрхий бага тул амтлагддаггүй. Эрдэс огт байхгүй гэсэн D буруу. · «Now, you can't taste them in river water. The amounts are far too small.»
+
+27. Why does the professor mention what a sharp student might say?
+   A. To praise a member of the class who asked a difficult question last week
+   B. To correct an error in the textbook
+   C. To raise an objection that the next part of the talk answers ✓
+   D. To show that the question has no answer
+   *function* · Илтгэгч «давс байнга орж ирдэг бол далай жил бүр улам шорвог болох ёстой биш үү» гэсэн эсэргүүцлийг өөрөө дэвшүүлээд, давс бас гардаг гэж шууд хариулсан. Энэ бол дараагийн тайлбар руу шилжих арга. · «If salt keeps arriving, shouldn't the sea get saltier every year?»
+
+28. What can be inferred about sodium in the ocean?
+   A. Few natural processes remove it. ✓
+   B. Rivers carry more of it than they carry calcium.
+   C. Shellfish take it in to build their shells.
+   D. Most of it comes from undersea volcanoes.
+   *inference* · Кальцийг хясаа, шүр хальсаа бүтээхэд авч гаргадаг бол натри, хлорид гарах зам цөөн тул сая сая жил ууссан хэвээр хуримтлагддаг. Голын усанд харин кальци их байдаг гэсэн тул B буруу. · «Sodium and chloride, on the other hand, have few ways out.»
+
+### 29-32. Academic Talk - Listen to part of a talk in a linguistics class.
+
+> Take a look at the word alphabet itself. Alpha, beta. The first two Greek letters. But those names mean nothing in Greek. They come from an older language, where the first letter was called aleph, meaning ox, and the second was bet, meaning house. That language was spoken by the Phoenicians, a trading people on the eastern coast of the Mediterranean, roughly three thousand years ago. Now, the Phoenicians didn't invent writing, and they didn't even invent the idea of an alphabet. That came earlier, from people who borrowed a few Egyptian picture signs to stand for single sounds. What the Phoenicians did was spread it. And why did it spread so well? Compare it with the alternatives. An Egyptian or Mesopotamian scribe had to learn hundreds of signs, which took years of schooling. The Phoenician system had twenty-two. A merchant could learn it in weeks and keep his own accounts. So wherever Phoenician ships went, the letters went too. A few centuries later, the Greeks picked it up. But they hit a problem. Phoenician letters stood only for consonants. That works tolerably in a language like Phoenician. It works badly in Greek. So the Greeks took a few letters for sounds they didn't have, and reused them as vowels. Aleph, a consonant, became alpha, the vowel. That was the real breakthrough, I'd argue, a script that records nearly every sound of speech. From the Greeks it passed to Italy, and the Romans gave us the letters we write with today. Meanwhile, to the east, the same Phoenician letters developed into the Hebrew and Arabic scripts. One small set of signs, and most of the world's alphabets descend from it.
+
+29. What is the talk mainly about?
+   A. How the Phoenicians came to dominate Mediterranean trade
+   B. Why Egyptian writing was so difficult for scribes to master
+   C. How one writing system spread and was adapted ✓
+   D. What the names of letters mean
+   *main_idea* · Илтгэгч Финикчүүдийн хорин хоёр үсэгтэй бичиг худалдаачдаар дамжин тархаж, Грекчүүд эгшиг нэмж, улмаар Ром, Еврей, Араб бичиг болон хувирсныг ярьсан. Үсгийн нэрийн утга бол зөвхөн оршил жишээ.
+
+30. According to the professor, why did the Phoenician script spread so successfully?
+   A. Its small number of signs made it quick for ordinary traders to learn. ✓
+   B. It was the first system of writing that was ever invented anywhere.
+   C. It could record vowels as well as consonants.
+   D. Egyptian scribes taught it abroad.
+   *detail* · Египет, Месопотамийн бичээч хэдэн зуун тэмдэгт сурахад олон жил зарцуулдаг байсан бол Финик бичиг ердөө хорин хоёр үсэгтэй, худалдаачин хэдхэн долоо хоногт сурч чаддаг байв. Эгшгийг хожим Грекчүүд нэмсэн тул C буруу. · «A merchant could learn it in weeks and keep his own accounts.»
+
+31. Why does the professor mention the words for ox and house?
+   A. To explain what Phoenician merchants usually traded
+   B. To show the letter names are borrowed ✓
+   C. To show that Greek and Phoenician were closely related
+   D. To prove that early letters were drawn as pictures
+   *function* · «Альфа», «бета» гэсэн нэр Грек хэлэнд ямар ч утгагүй, харин Финик хэлэнд үхэр, байшин гэсэн утгатай үг байсан. Үүгээр Грек үсгийн нэр өөр хэлнээс зээлсэн болохыг харуулсан. · «But those names mean nothing in Greek.»
+
+32. What does the professor consider the most important step in the history of the alphabet?
+   A. The Roman redesign of the shapes of the Greek letters
+   B. The first use of Egyptian signs
+   C. The spread of letters to Arabia
+   D. The Greek decision to turn some letters into vowels ✓
+   *attitude* · Грекчүүд өөрсдөд нь хэрэггүй хэдэн гийгүүлэгч үсгийг эгшиг болгон ашигласан. Илтгэгч үүнийг «жинхэнэ нээлт» гэж өөрийн бодлоор онцолсон, учир нь ингэснээр бичиг ярианы бараг бүх авиаг тэмдэглэдэг болсон. · «That was the real breakthrough, I'd argue, a script that records nearly every sound of speech.»
+
+## Module 2 - Lower
+
+### 33. Choose a Response
+
+> Does this train go to the airport?
+
+33. (choose the best response)
+   A. You need the one on platform two. ✓
+   B. My flight leaves at seven in the evening.
+   C. I trained for it all through the summer.
+   D. By taxi.
+   *response* · Эрэгтэй энэ галт тэрэг нисэх буудал руу явдаг уу гэж асууж байна. A «үгүй» гэж хэлэхгүй ч хоёрдугаар тавцангийн галт тэрэг хэрэгтэй гэж зааж өгсөн. C-д «train» нь бэлтгэл хийх гэсэн өөр утгатай.
+
+### 34. Choose a Response
+
+> What happened to your hand?
+
+34. (choose the best response)
+   A. Please hand it to me when you finish.
+   B. It happens every year.
+   C. I burned it on the oven door last night. ✓
+   D. On the left one.
+   *response* · Эмэгтэй гар чинь яасан бэ гэж асууж байна. C өчигдөр орой зуухны хаалганд түлсэн гэж болсон явдлыг хэлсэн. A-д «hand» нь өгөх гэсэн үйл үг, B зөвхөн «happen» гэсэн үгийг давтсан.
+
+### 35. Choose a Response
+
+> Can you recommend a good place for breakfast?
+
+35. (choose the best response)
+   A. I usually eat at about seven thirty.
+   B. Try the café on First. ✓
+   C. Eggs and toast, most mornings.
+   D. It was very good, thank you.
+   *response* · Эрэгтэй өглөөний цай уух сайн газар зааж өгөөч гэж байна. B нэгэн кафег санал болгосон. A хэдэн цагт, C юу иддэгээ хэлсэн нь өөр асуултын хариу.
+
+### 36. Choose a Response
+
+> I think this milk has gone bad.
+
+36. (choose the best response)
+   A. It went to the wrong address, so they sent it back.
+   B. The bad news came on Monday.
+   C. Two liters, please.
+   D. Throw it out. I'll buy more later. ✓
+   *response* · «Has gone bad» гэдэг нь сүү муудсан гэсэн үг. D асгачих, дараа шинийг авна гэж тохирох хариу өгсөн. A «gone»-ыг явсан гэж, B «bad»-ыг муу мэдээ гэж өөр утгаар авсан.
+
+### 37. Choose a Response
+
+> What's your brother studying?
+
+37. (choose the best response)
+   A. He studies in the library until it closes.
+   B. About four hours every single evening.
+   C. Engineering, in his second year. ✓
+   D. In Toronto.
+   *response* · «What» гэж ах чинь ямар мэргэжлээр сурдгийг асууж байна. Зөвхөн C мэргэжлийг хэлсэн: инженер. A хаана, B хэдэн цаг хичээллэдэг, D аль хотод гэдгийг хэлсэн.
+
+### 38. Choose a Response
+
+> Are you free on Thursday evening?
+
+38. (choose the best response)
+   A. It's free for students.
+   B. I have choir until eight, but after that I am. ✓
+   C. Thursday comes after Wednesday, doesn't it?
+   D. It was a lovely evening.
+   *response* · Эмэгтэй пүрэв гарагийн орой завтай юу гэж асууж байна. B найм хүртэл найрал дуутай, түүний дараа завтай гэж хариулсан. A-д «free» нь үнэгүй гэсэн өөр утгатай.
+
+### 39. Choose a Response
+
+> I love your scarf. Is it new?
+
+39. (choose the best response)
+   A. It was my mother's. ✓
+   B. I knew it was going to be cold.
+   C. The news starts at six tonight.
+   D. I'd love a cup of tea, thanks.
+   *response* · Эрэгтэй ороолтыг магтаад, шинэ үү гэж асууж байна. A «үгүй» гэж хэлэлгүй, ээжийнх байсан гэж шинэ биш гэдгийг ойлгуулсан. B, C нь «new»-тэй төстэй сонсогддог «knew», «news» гэсэн үгээр төөрөгдүүлнэ.
+
+### 40-41. Conversation - Listen to a conversation between two students.
+
+> **Man:** Oh, come on. I put in two dollars, and nothing came out.
+>
+> **Woman:** Did you press the button for the juice?
+>
+> **Man:** Three times. The machine just kept my money.
+>
+> **Woman:** That happened to me last month. Don't hit it. There's a sticker on the side with a phone number.
+>
+> **Man:** I don't want to wait on the phone for two dollars.
+>
+> **Woman:** You don't have to call. You can also go to the front desk in this building. They write down your name and give the money back.
+>
+> **Man:** Really? Right away?
+>
+> **Woman:** Yes. But go before five. The desk closes then.
+>
+> **Man:** It's four forty now. I'll go at once. Do you want anything from the café on my way back?
+>
+> **Woman:** A tea would be nice. Thanks.
+
+40. What is the man's problem?
+   A. He does not have enough coins to buy the juice he wants.
+   B. He cannot find the front desk.
+   C. His phone is not working.
+   D. A machine took his money and gave him nothing. ✓
+   *detail* · Эрэгтэй хоёр доллар хийсэн ч юу ч гараагүй, автомат мөнгийг нь зүгээр л авчихсан гэж хэлсэн. Мөнгө нь хүрээгүй биш, машин эвдэрсэн. · «The machine just kept my money.»
+
+41. What will the man do next?
+   A. Call the number on the sticker
+   B. See the staff at the desk ✓
+   C. Hit the side of the machine
+   D. Buy some juice at the café
+   *prediction* · Эрэгтэй утсаар хүлээхийг хүсээгүй. Эмэгтэй үүдний ширээн дээр мөнгийг шууд буцааж өгдөг, таваас өмнө оч гэхэд эрэгтэй одоо дөрөв дөч болж байна, даруй явъя гэсэн. · «It's four forty now. I'll go at once.»
+
+### 42-43. Announcement - Listen to an announcement to a tour group at a hotel.
+
+> Good evening, everyone. Before you go to your rooms, a few words about tomorrow. Breakfast is in the dining room on the ground floor, from six thirty to eight. That is earlier than usual, because our bus leaves for the lake at eight fifteen. So please don't come down at eight and expect a long breakfast. Bring your room key. The staff will ask for your room number. If you want to sleep longer, tell me tonight, and the kitchen will pack a breakfast box for the bus. See you in the morning.
+
+42. Why is the guide speaking to the group?
+   A. To describe tomorrow's visit to the lake
+   B. To give room keys to the group
+   C. To tell the group when and where breakfast will be served ✓
+   D. To cancel tomorrow's bus trip to the lake
+   *purpose* · Хөтөч маргаашийн өглөөний цай нэг давхрын хоолны өрөөнд зургаа хагасаас найм хүртэл гэдгийг, яагаад эрт болохыг хэлсэн. Нуурын аяллыг тайлбарлаагүй, зөвхөн автобус хөдлөх цагийг дурдсан. · «Breakfast is in the dining room on the ground floor, from six thirty to eight.»
+
+43. What should people do if they want to sleep late?
+   A. Speak to the guide this evening ✓
+   B. Come to the dining room at eight fifteen
+   C. Ask the kitchen staff in the morning
+   D. Take a later bus
+   *detail* · Удаан унтмаар хүн өнөө орой хөтөчид хэлэх ёстой, тэгвэл гал тогоо автобусанд идэх өглөөний цайны хайрцаг бэлдэж өгнө. Найм арван тав бол автобус хөдлөх цаг. · «If you want to sleep longer, tell me tonight»
+
+### 44-45. Announcement - Listen to an announcement in a classroom.
+
+> Good news, class. Next Friday, our school will hold a spelling contest. Everyone in this class can join. You don't have to, but I hope you will. Here is how to get ready. Today I'll give you a list of one hundred words. In the contest, you'll hear twenty of them, and you write each one down. This time you write the words down. You don't spell them aloud. The three best spellers from each class go to the school final in May. If you want to join, put your name on the sheet by Wednesday.
+
+44. What is the teacher mainly talking about?
+   A. A list of words for this week's homework
+   B. The results of last week's spelling test
+   C. A school trip that will happen in May
+   D. An event students may enter ✓
+   *main_idea* · Багш ирэх баасан гарагт болох зөв бичгийн уралдааны тухай, хэрхэн бэлдэх, яаж бүртгүүлэхийг хэлсэн. Оролцох нь заавал биш, сайн дурынх. Үгийн жагсаалт бол гэрийн даалгавар биш, бэлтгэлийн материал.
+
+45. What will students do in the contest?
+   A. Say the letters of one hundred words aloud
+   B. Read twenty words from a list
+   C. Write down words that are spoken to them ✓
+   D. Choose the three best spellers
+   *detail* · Уралдаанд сурагчид хорин үг сонсоод, тус бүрийг бичнэ. Багш энэ удаа чангаар үсэглэхгүй, бичнэ гэдгийг тусгайлан хэлсэн тул A буруу. · «In the contest, you'll hear twenty of them, and you write each one down.»
+
+### 46-47. Announcement - Listen to an announcement at a sports center.
+
+> Hello, members. Please note that the climbing wall is closed today and tomorrow. Every six months, an engineer checks all the ropes and holds, and that takes two days. The wall will open again on Thursday morning. If you booked a climbing lesson for today or tomorrow, you don't need to do anything. We have moved your lesson to the same time next week. If that time doesn't suit you, come to the front desk and we'll find another. The gym and the pool are open as usual.
+
+46. Why is the climbing wall closed?
+   A. An engineer is building new holds for the wall.
+   B. It is having a regular safety check. ✓
+   C. Someone was hurt there.
+   D. The ropes were stolen.
+   *detail* · Зургаан сар тутам инженер бүх олс, бариулыг шалгадаг бөгөөд энэ нь хоёр өдөр үргэлжилдэг. Шинэ бариул хийж байгаа биш, байгааг нь шалгаж байгаа. · «Every six months, an engineer checks all the ropes and holds»
+
+47. What has happened to climbing lessons that were booked for today?
+   A. They will take place in the gym or the pool.
+   B. They have been canceled.
+   C. They must be booked again at the front desk.
+   D. They have been moved to the same hour a week later. ✓
+   *detail* · Өнөөдөр, маргаашийн хичээлийг ирэх долоо хоногийн яг тэр цагт шилжүүлсэн тул юу ч хийх шаардлагагүй. Үүдний ширээнд зөвхөн тэр цаг таарахгүй хүн очно. · «We have moved your lesson to the same time next week.»
+
+## Module 2 - Upper
+
+### 33. Choose a Response
+
+> I'm not saying the keynote was dull, but I did notice half the front row checking their phones.
+
+33. (choose the best response)
+   A. I'd say the front row is the best place to check your phone.
+   B. That's a generous way of putting it. I nearly dozed off. ✓
+   C. The key was in my pocket.
+   D. Half past nine, in the main hall.
+   *response* · «I'm not saying it was dull, but ...» гэдэг нь үнэндээ илтгэл уйтгартай байсан гэсэн далд шүүмжлэл. B «чи бүр зөөлөн хэлж байна, би бараг унтчихсан» гэж санал нийлж, шүүмжийг улам тодруулж байна. C «keynote»-ийн «key»-г түлхүүр гэж авсан.
+
+### 34. Choose a Response
+
+> Had I realized the grant application ran to forty pages, I might not have been so quick to volunteer to proofread it.
+
+34. (choose the best response)
+   A. I volunteered there for forty days last summer, actually.
+   B. The volunteers ran forty kilometers for the charity.
+   C. It was granted in the spring, as far as I know.
+   D. Shall I take the second half? ✓
+   *response* · «Had I realized ..., I might not have ...» гэдэг нь дөчин хуудас гэдгийг мэдсэн бол хянахаар сайн дураараа зүтгэхгүй байсан гэсэн харамсал, далд гомдол. D ачааг нь хуваалцаж, хоёр дахь хагасыг нь авъя гэж санал болгож байна. B «ran»-ыг гүйх гэж ойлгосон.
+
+### 35. Choose a Response
+
+> With respect, I'm not sure a Friday afternoon is the ideal moment to announce a pay freeze to the whole staff.
+
+35. (choose the best response)
+   A. It froze on Friday, so we all stayed inside the office.
+   B. I respect the staff a great deal.
+   C. You may be right. Would Monday's meeting be a wiser choice? ✓
+   D. The afternoon pay is slightly higher.
+   *response* · «With respect, I'm not sure ...» гэдэг нь цалин царцаах тухай баасан гарагийн үдээс хойш зарлах нь буруу гэсэн эелдэг эсэргүүцэл. C үүнийг хүлээн авч, даваа гарагийн хурал дээр зарлавал ямар вэ гэж асууж байна. A «freeze»-ийг хөлдөх гэж шууд утгаар нь авсан.
+
+### 36-37. Conversation - Listen to a conversation between a graduate student and his thesis supervisor.
+
+> **Student:** Dr. Castell, I finished the analysis last night. There's no difference between the two groups. Six months of work, and I've found nothing.
+>
+> **Supervisor:** Sit down, Jonas. First, are you confident in the result? No errors in the data?
+>
+> **Student:** I checked everything twice. And we had ninety people, more than the earlier study had.
+>
+> **Supervisor:** Then I wouldn't call it nothing. The earlier study claimed that background music improves memory for word lists. You repeated it carefully, with a bigger sample, and the effect wasn't there. That's a finding.
+>
+> **Student:** It doesn't feel like one. Who publishes a paper saying, we saw no effect?
+>
+> **Supervisor:** More journals than you'd think, these days. And a thesis isn't judged on whether the hypothesis came out your way. It's judged on whether the work can be trusted.
+>
+> **Student:** So I just write it up as it is?
+>
+> **Supervisor:** Write it up honestly, and add a chapter on why your result might differ from theirs. Their group was tested in the evening, wasn't it? Yours in the morning. Start there.
+>
+> **Student:** I hadn't considered that. I'll draft that chapter first.
+
+36. What is the supervisor's attitude toward the student's result?
+   A. She regards it as a legitimate contribution. ✓
+   B. She suspects that it was caused by errors in his data.
+   C. She is disappointed but tries hard not to show it.
+   D. She finds it unsurprising.
+   *attitude* · Оюутан юу ч олсонгүй гэж гутарсан ч удирдагч «би үүнийг юу ч биш гэж хэлэхгүй», өмнөх судалгааг том түүврээр нягт давтаад нөлөө илрээгүй нь өөрөө үр дүн гэж хэлсэн. Алдааг эхэнд зөвхөн лавлаж асуусан. · «You repeated it carefully, with a bigger sample, and the effect wasn't there. That's a finding.»
+
+37. What does the supervisor imply when she mentions the time of day at which each group was tested?
+   A. The student should repeat his whole experiment in the evening instead.
+   B. The earlier researchers were careless.
+   C. A difference in conditions might account for the two studies' conflicting results. ✓
+   D. Morning is the better time to study.
+   *inference* · Удирдагч оюутны үр дүн яагаад өмнөх судалгаанаас ялгаатай байж болох тухай бүлэг нэмэхийг зөвлөөд, тэд орой, оюутан өглөө туршсан гэдгээс эхэл гэсэн. Өөрөөр хэлбэл нөхцөлийн ялгаа зөрүүг тайлбарлаж магадгүй. · «add a chapter on why your result might differ from theirs»
+
+### 38-39. Announcement - Listen to an announcement in a research methods class.
+
+> Good afternoon. I'm from the Research Ethics Office, and I'll be brief. Many of you will collect data from people this term, through surveys or interviews. Starting this semester, every student who does so must first complete our online training module. It takes roughly two hours, and it ends with a short test. Why the change? Last year several class surveys asked for names alongside quite personal answers, and stored them where anyone in the group could open them. Nobody meant harm, but that is exactly how harm happens. So here is the rule. No certificate, no data collection, and your instructor will ask to see it. There is one exception. If you only analyze data that is already public, such as published statistics, you don't need the training. If you're unsure which case applies to you, ask us before you start, not afterward.
+
+38. What is the main purpose of the announcement?
+   A. To report that students misused personal information on purpose last year
+   B. To invite students to take part in a survey
+   C. To explain how to analyze public statistics
+   D. To announce a requirement for students who gather data from people ✓
+   *purpose* · Зарлагч энэ улирлаас хүмүүсээс судалгаа, ярилцлагаар мэдээлэл цуглуулах оюутан бүр эхлээд цахим сургалтад хамрагдах ёстой гэж мэдэгдсэн. Өнгөрсөн жилийн алдаа санаатай биш байсан гэж хэлсэн тул A буруу. · «every student who does so must first complete our online training module»
+
+39. What can be inferred about a student whose project relies only on published census figures?
+   A. The student must still show a certificate to the instructor.
+   B. The student may skip the module. ✓
+   C. The student should ask classmates to share their data.
+   D. The student needs only the short test at the end.
+   *inference* · Зөвхөн нийтэд аль хэдийн ил болсон өгөгдөл, жишээ нь хэвлэгдсэн статистикт дүн шинжилгээ хийх оюутанд сургалт шаардлагагүй. Хүн амын тооллогын хэвлэгдсэн тоо бол яг ийм өгөгдөл. · «If you only analyze data that is already public, such as published statistics, you don't need the training.»
+
+### 40-43. Academic Talk - Listen to part of a talk in a behavioral economics class.
+
+> Imagine you've paid sixty dollars for a concert ticket. On the night, it's pouring with rain, you're exhausted, and you'd honestly prefer to stay home. Do you go? Most people say yes. And when you ask why, they say, because otherwise I've wasted sixty dollars. Now look at that reasoning. The sixty dollars is gone whether you go or not. Economists call it a sunk cost, and the standard advice is simple. Ignore it. Only future costs and benefits should count. Letting past spending drive present choices is what we call the sunk cost fallacy. And it's easy to demonstrate. In a classic study from the nineteen eighties, a university theater sold season tickets. Some buyers, chosen at random, paid full price. Others got a discount. Same seats, same plays. Yet over the following months, the people who'd paid more turned up to more performances. Scale that up, and you get companies pouring money into failing projects because, well, we've already invested so much. So is it simply a mistake? This is where I'd ask you to slow down. First, notice that the effect in the theater study faded. By the second half of the season, the two groups attended about equally. Second, some researchers argue that honoring past investments isn't always foolish. If you abandon things the moment they become unpleasant, you'll never finish a degree, or a marathon. A rule like, don't waste what you've paid for, may serve us well most of the time, even though it misfires with a concert ticket. And third, there's reputation. A manager who cancels a project is admitting an error, and that has a real cost for the manager, even when it's the right call for the firm. So I'd put it this way. The logic of ignoring sunk costs is sound. Calling everyone who fails to follow it irrational is too quick.
+
+40. What is the main purpose of the talk?
+   A. To explain a reasoning error and ask whether it is always an error ✓
+   B. To show that companies waste more money on failing projects than individuals do
+   C. To describe how a university theater increased attendance by changing its prices
+   D. To teach students how to budget
+   *purpose* · Илтгэгч эхлээд живсэн зардлын алдаа гэж юу болохыг жишээгээр тайлбарлаад, дараа нь «энэ зүгээр л алдаа юу» гэж асууж, гурван эсрэг үндэслэл гаргасан. Театрын судалгаа бол жишээ, гол сэдэв биш. · «So is it simply a mistake? This is where I'd ask you to slow down.»
+
+41. What happened in the theater study that the professor describes?
+   A. People with discounted tickets attended far more often than the others.
+   B. Both groups stopped attending by midseason.
+   C. People who had paid the full price came to more plays, at least at first. ✓
+   D. Full-price buyers asked for refunds.
+   *detail* · Бүтэн үнээр авсан хүмүүс дараагийн саруудад илүү олон тоглолтод ирсэн боловч улирлын хоёрдугаар хагаст хоёр бүлэг ойролцоо болсон. Тиймээс «эхэндээ» гэсэн тодотголтой C зөв. · «the people who'd paid more turned up to more performances»
+
+42. Why does the professor mention finishing a degree or a marathon?
+   A. To give examples of goals that most people abandon
+   B. To suggest persistence can pay off ✓
+   C. To show that students are prone to the fallacy
+   D. To compare physical effort with mental effort
+   *function* · Зарим судлаач өмнөх хөрөнгө оруулалтаа хүндлэх нь үргэлж тэнэг хэрэг биш гэж үздэг. Хэцүү болох бүрд хаядаг бол хүн хэзээ ч зэрэг хамгаалж, марафон дуусгаж чадахгүй гэсэн жишээгээр тууштай байхын ашгийг харуулсан. · «If you abandon things the moment they become unpleasant, you'll never finish a degree, or a marathon.»
+
+43. What does the professor imply about a manager who keeps a failing project going?
+   A. The manager has probably never heard of the sunk cost fallacy.
+   B. The manager is acting in the firm's interest.
+   C. The manager expects the project to succeed.
+   D. The manager may be protecting his or her own standing. ✓
+   *inference* · Төслийг зогсоох нь алдаагаа хүлээн зөвшөөрч байгаа хэрэг бөгөөд компанид зөв шийдвэр байсан ч менежерт өөрт нь бодит хохиролтой. Тиймээс үргэлжлүүлж буй менежер нэр хүндээ хамгаалж байж магадгүй. · «A manager who cancels a project is admitting an error, and that has a real cost for the manager, even when it's the right call for the firm.»
+
+### 44-47. Academic Talk - Listen to part of a talk in an archaeology class.
+
+> In nineteen oh one, sponge divers working on an ancient shipwreck near the Greek island of Antikythera brought up a lump of corroded bronze about the size of a shoebox. For months nobody paid it much attention. The statues from the wreck were far more glamorous. Then the lump split open, and inside were gear wheels. Tiny, precise, with triangular teeth. Now, why was that so startling? Because the ship went down more than two thousand years ago, and nothing else with gearing this fine survives from the following thousand years. So what was it for? For decades, scholars could only guess. The breakthrough came when the fragments were examined with X-rays, and later with powerful scanners that could make out text hidden inside the corrosion. It turns out that the device was a kind of calendar computer. You turned a handle, and pointers showed the position of the sun and the moon, the phase of the moon, even the dates of coming eclipses. One dial counted the four-year cycle of the great athletic games. Thirty gears survive. But here's where we have to be careful. You'll see handsome reconstructions, in museums and online, showing the planets circling on the front. The inscriptions do mention the planets. The gears that would have driven them, though, are lost. So those models are educated proposals, not recovered facts, and specialists disagree about them. We don't know who built it, either. Some link it to the tradition of Archimedes, but that's a guess. What I find most sobering is this. A machine so refined can't have been the first of its kind. There must have been earlier, cruder ones. And every one of them has vanished. That should make us humble about how much of ancient technology we've simply lost.
+
+44. What is the talk mainly about?
+   A. How sponge divers located an ancient shipwreck
+   B. What an ancient device did and how much about it remains uncertain ✓
+   C. Why Greek statues are so highly valued by museums
+   D. How X-ray scanners can make hidden text visible
+   *main_idea* · Илтгэгч Антикитерийн механизм нар, сарны байрлал, хиртэлтийг үзүүлдэг хуанлийн тооцоолуур байсныг тайлбарлаад, гаригийн хэсэг, хэн бүтээсэн зэрэг юу нь одоо болтол тодорхойгүйг онцолсон.
+
+45. How did researchers finally learn what the device was for?
+   A. By using imaging to find writing inside the fragments ✓
+   B. By comparing it with similar machines from other ancient shipwrecks
+   C. By building a working copy
+   D. By reading Archimedes' notes
+   *detail* · Хэдэн арван жил эрдэмтэд зөвхөн таамаглаж байсан. Хэлтэрхийг рентгенээр, дараа нь зэврэлтийн доторх бичээсийг ялгаж чаддаг хүчирхэг сканнераар шинжилснээр эргэлт гарсан. Түүнтэй төстэй өөр машин олдоогүй. · «The breakthrough came when the fragments were examined with X-rays, and later with powerful scanners that could make out text hidden inside the corrosion.»
+
+46. What is the professor's attitude toward reconstructions that show the planets?
+   A. They are careless and ought to be removed from museums.
+   B. They are confirmed by the thirty surviving gears.
+   C. They are pure fantasy.
+   D. They are reasonable but unproven. ✓
+   *attitude* · Бичээст гаригуудыг дурдсан ч тэднийг хөдөлгөх араанууд алга болсон. Тиймээс илтгэгч эдгээр загварыг «мэдлэгт суурилсан санал, сэргээгдсэн баримт биш» гэж нэрлэсэн: үндэслэлтэй ч батлагдаагүй. · «So those models are educated proposals, not recovered facts, and specialists disagree about them.»
+
+47. What does the professor imply by saying that the machine cannot have been the first of its kind?
+   A. Other examples are still waiting to be found in the wreck.
+   B. The builders copied a design from another civilization.
+   C. Much earlier technology has been lost. ✓
+   D. Ancient records describe many machines like it.
+   *inference* · Ийм нарийн машинаас өмнө илүү бүдүүлэг хувилбарууд байсан байх ёстой ч бүгд ор мөргүй алга болсон. Илтгэгч эндээс эртний технологийн хичнээн ихийг бид алдсаныг даруухнаар бодох хэрэгтэй гэж дүгнэсэн. · «There must have been earlier, cruder ones. And every one of them has vanished.»

@@ -16,43 +16,43 @@
 | 6 | are | 7 | and | 8 | while | 9 | outer | 10 | consist |
 | 11 | strong | 12 | helps | 13 | identify | 14 | product | 15 | and |
 | 16 | its | 17 | customers | 18 | pay | 19 | for | 20 | familiar |
-| 21 | C | 22 | A | 23 | B | 24 | D | 25 | A |
-| 26 | A | 27 | D | 28 | C | 29 | B | 30 | D |
-| 31 | B | 32 | C | 33 | A | 34 | D | 35 | C |
+| 21 | D | 22 | D | 23 | A | 24 | C | 25 | C |
+| 26 | D | 27 | B | 28 | B | 29 | D | 30 | A |
+| 31 | D | 32 | C | 33 | A | 34 | B | 35 | A |
 
 **1-10 (Astronomy).** The solar system is made up of the Sun and everything that travels around it. The Sun's gravity holds each planet in a regular path called an orbit. The inner planets are small and rocky, while the outer ones consist mainly of gas and ice. Moons, asteroids, and comets also belong to the system. The Sun is by far its largest member and holds more than 99 percent of the total mass.
 
 **11-20 (Marketing).** A brand is the name, design, and reputation that set one company's products apart from those of its competitors. A strong brand helps buyers identify a product quickly and trust its quality. Because loyal customers often pay more for a familiar name, companies work hard to build one. They advertise widely and register their names and logos as trademarks so that rivals cannot copy them.
 
-**21. C** (negative) Bicycles may be ridden 'on the paved loop only, not on the forest trails'. Leashed dogs, cooking at the picnic-area grills and visits until sunset are all permitted.
+**21. D** (inference) 'Cooking is allowed only at the grills in the picnic area.' Bicycles are 'not' allowed 'on the forest trails', cooking is allowed nowhere else, and dogs 'must be kept on a leash'.
 
-**22. A** (inference) 'Please carry your trash out with you. There are no trash cans beyond this point.'
+**22. D** (inference) The park is 'open every day from sunrise to sunset', so it is already closed when darkness falls. Leashed dogs are welcome everywhere, there are 'no trash cans beyond this point', and the rule for bicycles is about where they go, not when.
 
-**23. B** (purpose) The email gives the departure time and place, what to wear and bring, and what to do if a student cannot come. Nothing has been moved, and no payment is mentioned.
+**23. A** (purpose) The email gives the departure time and place, what to wear and bring, and what to do if a student cannot come. Nothing has been moved, grading is not discussed, and the equipment has not been lent yet.
 
-**24. D** (detail) 'The department will lend each of you a hand lens and a hard hat.' Students bring the notebook, pencil, lunch and water themselves.
+**24. C** (negative) 'The department will lend each of you a hand lens and a hard hat, so you only need to pack your field notebook and a pencil.' Students are also told to bring 'at least one liter of water'.
 
-**25. A** (inference) The bus leaves at 7:30 'sharp' and 'cannot wait for anyone who is late', and 'students who miss the trip must write a five-page report'.
+**25. C** (inference) The bus leaves at 7:30 'sharp' and 'cannot wait for anyone who is late', and 'students who miss the trip must write a five-page report on the formations instead'. Thursday noon has already passed by Saturday.
 
-**26. A** (purpose) Her flight is delayed, not canceled: 'We're now landing at 6:40, not 5:15.'
+**26. D** (detail) 'We're now landing at 6:40, not 5:15': from 5:15 to 6:40 is one hour and twenty-five minutes.
 
-**27. D** (inference) He will 'wait in the car outside door 4' because 'parking in the garage costs a fortune'. He leaves the office later, and Ingrid has only a carry-on.
+**27. B** (inference) He will 'wait in the car outside door 4' because 'parking in the garage costs a fortune'. He now has to 'leave the office later' than he meant to, Ingrid has 'only a carry-on', and it is Ingrid who will text him.
 
-**28. C** (negative) The page mentions the folding design, three colors and noise canceling 'that you can switch on or off'. Nothing is said about using the headphones while they charge.
+**28. B** (inference) The box holds 'headphones, charging cable, pouch. A wall charger is sold separately.' Thirty hours is the listening time, and nothing is said about the length of the cable.
 
-**29. B** (inference) The return is within 30 days, so there is a refund, but return shipping is free only 'if the product is faulty. Otherwise, a $6 fee is taken from your refund.'
+**29. D** (inference) The return is within 30 days, so there is a refund, but return shipping is free only 'if the product is faulty. Otherwise, a $6 fee is taken from your refund': $89 minus $6 is $83.
 
-**30. D** (detail) 'Sale ends Sunday.' The wall charger is sold separately, and $89 is the sale price, not the regular price of $119.
+**30. A** (detail) 'Sale ends Sunday.' Shipping is 'free on orders over $50', the wall charger 'is sold separately', and the page does not limit the price to one color.
 
-**31. B** (main idea) The passage defines third places (paragraph 1), describes their features and benefits (paragraph 2) and explains why they may be disappearing (paragraph 3).
+**31. D** (main idea) The passage defines third places (paragraph 1), describes their features and benefits (paragraph 2) and explains why they may be disappearing (paragraph 3). Forums are only 'a partial substitute', and the passage never says that people prefer third places to home or work.
 
 **32. C** (purpose) The example follows directly from the statement that 'a visitor's job title or income counts for little'.
 
-**33. A** (vocabulary) To linger is to stay somewhere longer than necessary; chain stores instead 'move customers through quickly'.
+**33. A** (vocabulary) To linger is to stay somewhere longer than necessary. The sentence sets it against moving customers 'through quickly', so the contrast is between leaving soon and remaining.
 
-**34. D** (inference) Forums are 'a partial substitute', and 'a screen cannot fully replace the chance meetings' of a shared physical space.
+**34. B** (inference) Forums are 'a partial substitute', and 'a screen cannot fully replace the chance meetings' of a shared physical space.
 
-**35. C** (negative factual) Paragraph 2 mentions low prices, doors that 'stay open for long hours' and 'a group of regulars'. Furniture is not discussed.
+**35. A** (paragraph relationship) Paragraph 2 lists what third places do for a community; paragraph 3 opens with 'Many observers worry that these settings are disappearing' and gives the reasons (car-based suburbs, chain stores).
 
 ## Reading Module 2 - Lower
 
@@ -60,19 +60,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | rains | 37 | almost | 38 | day | 39 | plants | 40 | fast |
 | 41 | year | 42 | tall | 43 | form | 44 | roof | 45 | leaves |
-| 46 | A | 47 | B | 48 | D | 49 | C | 50 | B |
+| 46 | A | 47 | A | 48 | B | 49 | A | 50 | C |
 
 **36-45 (Ecology).** Tropical rainforests are warm, wet forests found near the equator. It rains there almost every day, so plants grow fast all year. The tall trees form a roof of leaves that blocks most of the sunlight. Below this roof, the ground is dark and damp. Although rainforests cover only a small part of the Earth's land, they are home to more than half of its plant and animal species.
 
 **46. A** (purpose) The refrigerator 'will be cleaned this Friday', so staff should 'take your food home before then'.
 
-**47. B** (detail) 'Starting next week, please write your name and the date on everything you put in the refrigerator.'
+**47. A** (detail) 'Anything still inside at 4:00 will be thrown away, including lunch boxes and bottles.'
 
-**48. D** (detail) 'Please bring a photo ID.' Rent is due on the first of the month and can be paid online.
+**48. B** (detail) 'Please bring a photo ID.'
 
-**49. C** (negative) The letter gives the laundry hours, the trash days (Tuesdays and Fridays) and two ways to pay rent. Parking is not mentioned.
+**49. A** (detail) The laundry room 'is open from 7:00 a.m. to 10:00 p.m.', so it is closed at 6:00 a.m.
 
-**50. B** (inference) 'If something in your apartment needs to be repaired, please call me at 555-0176.'
+**50. C** (inference) 'If something in your apartment needs to be repaired, please call me at 555-0176.' Rent is paid 'online or at the office', and the letter already gives the trash days and the place of the laundry room.
 
 ## Reading Module 2 - Upper
 
@@ -80,19 +80,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | typically | 37 | with | 38 | observation | 39 | leads | 40 | to |
 | 41 | they | 42 | an | 43 | and | 44 | data | 45 | either |
-| 46 | B | 47 | A | 48 | D | 49 | B | 50 | C |
+| 46 | D | 47 | D | 48 | A | 49 | B | 50 | C |
 
 **36-45 (Science studies).** The scientific method is the systematic process that researchers use to investigate questions about the natural world. It typically begins with an observation that leads researchers to propose a hypothesis. Next, they design an experiment and collect data that either support or contradict the hypothesis. If repeated experiments by independent scientists give the same result, the hypothesis gains support; if not, it must be revised or abandoned. In this way, scientific knowledge always remains open to correction.
 
-**46. B** (main idea) Paragraph 1 says most microbes are harmless and many indispensable, paragraph 2 lists what they do for us, and paragraph 3 begins 'This partnership can be disturbed'.
+**46. D** (main idea) Paragraph 1 says most microbes are harmless and many indispensable, paragraph 2 lists what they do for us, and paragraph 3 begins 'This partnership can be disturbed'. Antibiotics 'save lives', and links to illness 'do not prove that one causes the other'.
 
-**47. A** (vocabulary) Something indispensable cannot be done without; the next paragraph lists tasks 'that human cells cannot' do.
+**47. D** (vocabulary) Something indispensable cannot be done without; the next paragraph lists tasks that 'human cells cannot' perform and that these bacteria carry out for us.
 
-**48. D** (negative factual) Paragraph 2 mentions breaking down fibers, manufacturing vitamins and leaving 'little room for harmful species'. Nothing says that the bacteria remove antibiotics.
+**48. A** (factual) The effect comes 'simply by occupying space and consuming nutrients': newcomers find no place and nothing to live on. The bacteria do not attack them, and vitamins are a separate point.
 
-**49. B** (inference) 'Antibiotics, although they save lives, do not discriminate between harmful bacteria and beneficial ones': the author grants the benefit and names the cost.
+**49. B** (inference) 'A course of treatment may reduce the diversity of the gut community for months.' Low diversity is only 'linked' to conditions, and the immune system's lesson belongs to 'early childhood'.
 
-**50. C** (purpose) The final sentence makes the same point: whether an altered microbiome 'produces an illness or merely accompanies it remains ... an open question'.
+**50. C** (purpose) The final sentence makes the same point: whether an altered microbiome 'produces an illness or merely accompanies it remains ... an open question'. The author neither attacks the studies nor denies that diversity matters.
 
 # Listening
 
@@ -100,153 +100,153 @@
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | C | 2 | A | 3 | D | 4 | B | 5 | A |
-| 6 | C | 7 | B | 8 | D | 9 | A | 10 | D |
-| 11 | C | 12 | B | 13 | B | 14 | D | 15 | A |
-| 16 | C | 17 | D | 18 | B | 19 | C | 20 | A |
-| 21 | D | 22 | B | 23 | A | 24 | C | 25 | C |
-| 26 | A | 27 | D | 28 | B | 29 | B | 30 | D |
-| 31 | A | 32 | C |  |  |  |  |  |  |
+| 1 | C | 2 | D | 3 | B | 4 | B | 5 | A |
+| 6 | B | 7 | D | 8 | C | 9 | B | 10 | C |
+| 11 | D | 12 | B | 13 | D | 14 | A | 15 | D |
+| 16 | A | 17 | B | 18 | A | 19 | C | 20 | D |
+| 21 | C | 22 | A | 23 | D | 24 | C | 25 | A |
+| 26 | A | 27 | B | 28 | B | 29 | D | 30 | C |
+| 31 | B | 32 | D |  |  |  |  |  |  |
 
-**1. C** "Have you picked up your lab coat from the supply room yet?" C means 'not yet' and says when the speaker will go. B misuses 'pick up'; A and D only echo 'supply' and 'coat'.
+**1. C** "Have you picked up your lab coat from the supply room yet?" 'I was planning to stop by there after lunch' means 'not yet' and says when the speaker will go. 'I'll pick you up' uses 'pick up' with another meaning, the reply about where the supply room is answers a question that was not asked, and 'She already has one' is about someone else.
 
-**2. A** "Whereabouts is the careers office?" 'Whereabouts' asks for a location. B gives a time and D a length of time.
+**2. D** "Whereabouts is the careers office?" 'Whereabouts' asks for a location. The other replies give an opening time, an experience of the office and a fact about a person who works there.
 
-**3. D** "I'm afraid I spilled coffee on the notes you lent me." The speaker is apologizing for damaging the notes, and D accepts the apology. A and C treat the remark as an offer of coffee.
+**3. B** "I'm afraid I spilled coffee on the notes you lent me." The speaker is apologizing for damaging the notes, and 'Don't worry' accepts the apology. 'No thanks' treats the remark as an offer of coffee, 'That's kind' as an offer of notes, and 'Sure, you can keep them' as a request to borrow them longer.
 
-**4. B** "How come the seminar room is locked?" 'How come' means 'why', so a reason is needed. A answers 'how' and D answers 'where'.
+**4. B** "How come the seminar room is locked?" 'How come' means 'why', so a reason is needed. 'By turning the key' answers 'how', 'the second door' answers 'where', and the bike is a different thing that was locked.
 
-**5. A** "Would you mind holding the door while I bring these boxes in?" 'Not at all' means 'I don't mind', so A agrees to the request. The other replies only repeat words from it.
+**5. A** "Would you mind holding the door while I bring these boxes in?" 'Not at all' means 'I don't mind', so it agrees to the request. 'Thanks, but I can manage' answers an offer of help, not a request for it, and 'I don't mind if you close it' answers a request for permission to shut the door.
 
-**6. C** "When are the results of the group project coming out?" 'When' needs a time. B gives a place and D a number.
+**6. B** "When are the results of the group project coming out?" 'When' needs a time in the future. The bulletin board answers 'where', a grade cannot be known before the results come out, and 'a couple of days late' is about when the project was handed in.
 
-**7. B** "You look exhausted. Rough night?" 'Rough night?' asks whether the listener slept badly, and B explains why. A takes 'rough' literally.
+**7. D** "You look exhausted. Rough night?" 'Rough night?' asks whether the listener slept badly, and 'I was up until three' explains why. 'You should go to bed earlier' gives advice to the wrong person, 'Good night' treats the remark as a goodbye, and 'the surface is actually quite smooth' takes 'rough' literally.
 
-**8. D** "Do you think Dr. Castellano would let me sit in on her lecture?" 'Sit in on' means to attend as a visitor. D gives an opinion: it is worth asking. A and C take 'sit' literally.
+**8. C** "Do you think Dr. Castellano would let me sit in on her lecture?" 'Sit in on' means to attend as a visitor. 'There's no harm in asking her' gives an opinion: it is worth asking. 'I'd be happy to let you' would be Dr. Castellano's own answer, 'she let me hand it in' is about a different favor, and the seats take 'sit' literally.
 
-**9. A** "The vending machine on this floor only takes coins." The remark implies a problem with paying, and A offers coins ('change'). B and C repeat 'take' with other meanings.
+**9. B** "The vending machine on this floor only takes coins." The remark points to a problem with paying, and 'I might have some change' offers coins. Paying by card is impossible at a machine that 'only takes coins', giving change is not what was said, and 'It takes about five minutes' uses 'take' with another meaning.
 
-**10. D** "Why don't you run your idea by the rest of the team first?" 'Why don't you...?' is a suggestion, and 'run it by' someone means to ask for their opinion. D accepts the suggestion; A answers as if a reason were wanted.
+**10. C** "Why don't you run your idea by the rest of the team first?" 'Why don't you...?' is a suggestion, and to 'run an idea by' people is to ask for their opinion. 'Good point' accepts the suggestion. 'Because I ran out of time' gives a reason about yesterday, which a suggestion does not ask for, and 'I'll tell you what I think' would fit only if the speaker had offered her own idea.
 
-**11. C** "Is it all right if I hand in the form after the weekend?" The speaker asks permission to submit something late; C gives it, with a condition.
+**11. D** "Is it all right if I hand in the form after the weekend?" The speaker asks permission to submit something late; 'As long as we have it by noon on Monday' gives it, with a condition. 'I handed mine in' is about the wrong person, and 'you can pick one up' answers a request for a blank form.
 
-**12. B** "I can't make heads or tails of this bus timetable." 'Can't make heads or tails of' means 'cannot understand'. B offers help; A and C take the idiom literally.
+**12. B** "I can't make heads or tails of this bus timetable." 'Can't make heads or tails of' means 'cannot understand'. 'Let me have a look' offers help. 'Toss a coin' takes the idiom literally, 'easy to follow' agrees with the opposite of what was said, and 'take the one that leaves after it' would answer someone who had missed a bus.
 
-**13. B** (detail) 'A replacement costs fifteen dollars, and I'll need to see another photo ID.' He shows his driver's license.
+**13. D** (function) She asks 'have you tried the lost and found...? Cards often turn up there' before she names the fee: if the card were there, he would not have to buy a replacement.
 
-**14. D** (inference) 'Your old card stops working right away. If you find it later, it won't open any doors.'
+**14. A** (inference) 'Your old card stops working right away. If you find it later, it won't open any doors', and the meal plan balance 'moves to the new card'.
 
-**15. A** (detail) 'It's the food that worries me.' Fuel is thirty dollars each, and the campsite is 'next to nothing'.
+**15. D** (detail) 'Roughly a hundred and twenty dollars, I reckon. Split four ways, that's thirty each.' Twenty dollars is the campsite's price for one night.
 
-**16. C** (detail) 'Let's take the camp stove and cook. We could do one big shop before we leave.'
+**16. A** (inference) His worry is 'the food': 'Last time we ate out every night, and we spent far too much.' Her answer is 'let's take the camp stove and cook. We could do one big shop before we leave.'
 
-**17. D** (function) Research institutes will 'expect you to present numbers clearly', and 'the visualization course teaches exactly that'.
+**17. B** (function) Research institutes will 'expect you to present numbers clearly', and 'the visualization course teaches exactly that'.
 
-**18. B** (prediction) Film runs every term, so she can take it in the fall: 'Then I suppose the fun will have to wait.'
+**18. A** (function) She called film 'more fun'. Film 'runs every term' and she 'could take it in the fall', while visualization is 'only offered in the spring', so she will take visualization now.
 
-**19. C** (detail) 'I work on Thursday mornings.' The extra twenty dollars is for the weekend delivery that she chooses.
+**19. C** (inference) The next free slot is Thursday morning, but 'I work on Thursday mornings', so she takes Saturday although 'weekend delivery is twenty dollars extra'. The stairs and the assembly cost nothing more, and the car is why she wants delivery at all.
 
-**20. A** (detail) 'They'll phone you half an hour before they arrive.'
+**20. D** (inference) 'The drivers carry everything up, and they'll put the bookcase together too.' It comes on Saturday afternoon, and the call comes 'half an hour before they arrive'.
 
-**21. D** (purpose) 'In fifteen minutes, at seven o'clock, the novelist Esther Quigley will read from her new book.'
+**21. C** (purpose) 'In fifteen minutes, at seven o'clock, the novelist Esther Quigley will read from her new book... we suggest going up now.' Seven is when the reading starts, and buying the book is optional.
 
-**22. B** (inference) 'There are only sixty chairs, so we suggest going up now.' The reading is free and starts in fifteen minutes.
+**22. A** (inference) 'Afterward, Ms. Quigley will answer questions and sign copies of the book, which you can buy at the table by the stairs.' The reading itself is free.
 
-**23. A** (main idea) Tuesday's class will not meet: 'Instead, I've put an online module on the course site.'
+**23. D** (main idea) He will be away on Tuesday: 'Instead, I've put an online module on the course site.' Thursday's class meets 'as usual', and the deadline is still ahead.
 
-**24. C** (detail) 'The quiz counts as your attendance for the day.' It can be taken only once and is due on Wednesday at midnight.
+**24. C** (inference) The quiz must be finished 'by Wednesday at midnight', so Thursday morning is too late. The video may be watched 'as often as you like', and the quiz can be taken 'only once'.
 
-**25. C** (main idea) The professor describes navigation before the compass and then how the compass let sailors 'hold a course under a gray sky', which made the sailing season longer.
+**25. A** (main idea) The professor describes navigation before the compass and then how the compass let sailors 'hold a course under a gray sky', which made the sailing season longer. Steering by the stars and the winter break are only the background.
 
-**26. A** (detail) 'Mostly, they stayed home. Ships sat in the harbor for months.'
+**26. A** (function) In cloudy winters captains 'stayed home. Ships sat in the harbor for months. Now, the magnetic compass changed that.'
 
-**27. D** (detail) 'At first it was used on land, for things like laying out buildings, not for travel.'
+**27. B** (inference) 'By the early eleven hundreds, Chinese sailors were using it at sea, and by the end of that century it shows up in European writings too.' Laying out buildings was its first use in China, and the compass 'didn't make ships any faster'.
 
-**28. B** (function) She continues: 'What it gave sailors was confidence. They could hold a course under a gray sky, out of sight of land.'
+**28. B** (detail) Sailors 'could hold a course under a gray sky... So the sailing season grew longer, merchants could fit more voyages into a year, and trade expanded.' The compass did not make ships 'any bigger'.
 
-**29. B** (main idea) The professor concludes that 'past a certain point, adding options stops helping, and sometimes it gets in the way'.
+**29. D** (main idea) The professor concludes that 'past a certain point, adding options stops helping, and sometimes it gets in the way'. Later studies limit the effect; they do not overturn it.
 
-**30. D** (detail) 'The big display attracted more shoppers', but only 'about three percent' of them bought a jar.
+**30. C** (inference) 'The big display attracted more shoppers', but only 'about three percent' of them bought a jar, against 'about thirty percent' at the table of six.
 
-**31. A** (function) 'Later studies haven't always found this effect. It seems to appear mainly when the options are hard to tell apart and you don't already know what you like.'
+**31. B** (function) He goes on: 'Later studies haven't always found this effect. It seems to appear mainly when the options are hard to tell apart and you don't already know what you like.'
 
-**32. C** (inference) Big displays attract people, but 'past a certain point, adding options stops helping'. He does not say that choice is bad, so A is too strong.
+**32. D** (inference) The effect appears 'mainly when the options are hard to tell apart and you don't already know what you like': many similar products and a buyer with no experience.
 
 ## Listening Module 2 - Lower
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | B | 34 | D | 35 | A | 36 | C | 37 | A |
-| 38 | D | 39 | B | 40 | C | 41 | A | 42 | D |
-| 43 | B | 44 | C | 45 | A | 46 | B | 47 | C |
+| 33 | B | 34 | B | 35 | D | 36 | C | 37 | C |
+| 38 | D | 39 | B | 40 | A | 41 | D | 42 | B |
+| 43 | A | 44 | D | 45 | A | 46 | D | 47 | C |
 
-**33. B** "What's in your sandwich today?" 'What's in...?' asks what the sandwich is made of.
+**33. B** "What's in your sandwich today?" 'What's in...?' asks what the sandwich is made of. The other replies give a time, a place and a price.
 
-**34. D** "Can you show me how to use this photocopier?" The speaker asks for help, and D agrees and starts to explain.
+**34. B** "Can you show me how to use this photocopier?" The speaker asks for help, and 'Sure. First, put your paper here' agrees and starts to explain.
 
-**35. A** "Whose umbrella is this?" 'Whose' asks about the owner.
+**35. D** "Whose umbrella is this?" 'Whose' asks about the owner.
 
-**36. C** "How many students are in your art class?" 'How many' needs a number. A gives a place and B a time.
+**36. C** "How many students are in your art class?" 'How many' needs a number. 'In the room by the stairs' gives a place and 'On Tuesday afternoons' a time.
 
-**37. A** "I passed my driving test this morning!" The natural reply to good news is to congratulate the speaker.
+**37. C** "I passed my driving test this morning!" The natural reply to good news is to congratulate the speaker.
 
-**38. D** "Do you want to walk or take the bus?" A question with 'or' needs a choice, not 'yes'. D chooses walking and gives a reason.
+**38. D** "Do you want to walk or take the bus?" A question with 'or' needs a choice, not 'yes'. 'Let's walk' chooses walking and gives a reason.
 
 **39. B** "Why are you wearing a coat inside?" 'Why' needs a reason.
 
-**40. C** (detail) 'No, I had to go to the dentist.'
+**40. A** (detail) 'I had to visit a customer in another city.' It is the woman who is 'busy until five' today.
 
-**41. A** (prediction) 'My notebook is at home. I'll bring it tomorrow morning.' The homework is due on Friday.
+**41. D** (prediction) He asks, 'Could you also show me how it works?' and she answers, 'How about tomorrow at ten?' Everyone starts using the system 'next week'.
 
-**42. D** (main idea) 'It is almost feeding time for our penguins... You can watch from the big window.'
+**42. B** (main idea) 'It is almost feeding time for our penguins... You can watch from the big window.'
 
-**43. B** (detail) 'Please do not knock on the glass, because loud noises scare the birds.'
+**43. A** (detail) 'Please do not knock on the glass, because loud noises scare the birds.' Visitors are invited to watch and to ask questions afterward.
 
-**44. C** (detail) 'Bus seven has a flat tire and will be about thirty minutes late today.'
+**44. D** (detail) 'The bus is stuck in traffic and will be about twenty minutes late today.'
 
-**45. A** (detail) 'Go to the library and wait there.' The office is where they can use the phone.
+**45. A** (detail) 'Please do not wait outside in the cold. You can wait in the lobby.' The city bus stop is for people who cannot wait for the shuttle.
 
-**46. B** (main idea) 'There is a small change to today's lunch menu': pasta is served instead of chicken curry, at the same price.
+**46. D** (main idea) 'There is a change to today's lunch menu': rice with vegetables is served instead of grilled fish, at the same price.
 
-**47. C** (detail) It is not available 'because our delivery did not arrive this morning'.
+**47. C** (detail) There is no grilled fish 'because our oven is being repaired'.
 
 ## Listening Module 2 - Upper
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | C | 34 | A | 35 | D | 36 | B | 37 | D |
-| 38 | A | 39 | C | 40 | D | 41 | B | 42 | A |
-| 43 | C | 44 | A | 45 | D | 46 | C | 47 | B |
+| 33 | C | 34 | D | 35 | A | 36 | B | 37 | B |
+| 38 | A | 39 | D | 40 | B | 41 | C | 42 | B |
+| 43 | A | 44 | C | 45 | D | 46 | C | 47 | A |
 
-**33. C** "From what I hear, the editor wasn't exactly over the moon about our article." 'Wasn't exactly over the moon' is understatement for 'disliked it'. C confirms this and adds the consequence. B takes the idiom literally.
+**33. C** "From what I hear, the editor wasn't exactly over the moon about our article." 'Wasn't exactly over the moon' is understatement for 'disliked it'. 'Right. She wants us to cut it by a third' confirms this and adds the consequence. 'Great. I knew she'd love what we wrote' hears praise where there was none, and astronomy takes 'the moon' literally.
 
-**34. A** "So much for finishing early. The server's down again." 'So much for...' means that a hope has been ruined, and A shares the frustration. C takes 'server' to mean a waiter; B misses the irony.
+**34. D** "So much for finishing early. The server's down again." 'So much for...' means that a hope has been ruined, and 'Typical' shares the frustration. 'Well done' misses the irony and treats the work as finished, and 'running perfectly' contradicts 'down again'.
 
-**35. D** "You couldn't put in a good word for me with Professor Thackeray, could you?" 'Put in a good word for me' means 'recommend me'. D agrees to do so; A and C take 'word' and 'put' literally.
+**35. A** "You couldn't put in a good word for me with Professor Thackeray, could you?" 'Put in a good word for me' means 'recommend me'. 'I'd be glad to' agrees to do so. 'Thanks' would be said by the person receiving the favor, and the other two replies take 'word' literally.
 
-**36. B** (inference) 'They do tend to reach me on Monday rather than Friday' is a polite way of saying that they are due on Friday and arrive late; she needs them before she briefs the director.
+**36. B** (attitude) 'I appreciate the care. But a rough report on Friday is worth more to me than a perfect one on Monday.' She never mentions errors, and her praise for the summaries is a separate point.
 
-**37. D** (function) He says he has 'been waiting to be asked' to speak. Her reply is that invitation, so he should now contribute in meetings.
+**37. B** (function) He says he has 'been waiting to be asked' to speak. Her reply is that invitation: 'in team meetings, I'd love to hear more from you'.
 
-**38. A** (purpose) Email 'will be unavailable' on Saturday night, and the speaker explains what users should do beforehand.
+**38. A** (purpose) Email 'will be unavailable' on Saturday night, and the speaker explains what users should do 'beforehand'. Nothing has been lost yet, and the learning platform 'is not affected'.
 
-**39. C** (detail) 'Anything stored only in your drafts folder may not survive the move.' Incoming messages 'won't be lost', and the learning platform is not affected.
+**39. D** (inference) 'Anything stored only in your drafts folder may not survive the move, so please send those items or save them elsewhere beforehand.' Incoming messages 'won't be lost', the outage ends on Sunday morning, and the learning platform is not affected.
 
-**40. D** (main idea) The professor defines the urban heat island effect ('cities tend to be warmer than the countryside around them') and then goes through its causes.
+**40. B** (main idea) The professor defines the urban heat island effect ('cities tend to be warmer than the countryside around them') and then goes through its causes.
 
-**41. B** (detail) Asphalt and dark roofs 'soak up sunlight all day, and then... give that heat back after sunset. That's why the gap... is usually widest at night'.
+**41. C** (function) 'It's hardly a new discovery, by the way. An amateur weather-watcher named Luke Howard measured it in London some two hundred years ago.' He is not said to have named it.
 
-**42. A** (function) Air conditioners 'cool the inside of a building by dumping heat outside', so 'the hotter a city gets, the more it heats itself'.
+**42. B** (inference) 'The gap between city and countryside is usually widest at night, not at noon, which surprises people': they expect the opposite.
 
-**43. C** (attitude) Both 'help'. 'Neither is a miracle cure, but in a heat wave, even a degree or two matters.'
+**43. A** (attitude) Trees and 'paler, more reflective surfaces both help. Neither is a miracle cure, but in a heat wave, even a degree or two matters.'
 
-**44. A** (main idea) The professor walks through the 'chain of unlikely things' a fossil needs and concludes that the fossil record is very incomplete.
+**44. C** (main idea) The professor walks through the 'chain of unlikely things' a fossil needs and then asks 'what that means for the evidence': the fossil record is very incomplete.
 
-**45. D** (detail) Burial 'keeps scavengers away and cuts off oxygen, which slows decay'. Minerals arrive only 'over a very long time'.
+**45. D** (function) She has described burial and mineral replacement; she adds that the stone 'has to survive millions of years underground, and then erosion has to bring it back to the surface'.
 
-**46. C** (inference) 'The soft parts usually vanish', and a jellyfish 'had far worse odds' of being found than creatures with hard parts.
+**46. C** (inference) We are most likely to find 'those with hard parts that lived in or near water', buried quickly 'by mud at the bottom of a lake'. On dry land 'the weather breaks down' the bones.
 
-**47. B** (function) The record 'isn't a photograph of past life': most organisms left no fossil, and those that did were mainly ones with hard parts that lived in or near water.
+**47. A** (function) The record 'isn't a photograph of past life': most organisms left no fossil, and those that did were mainly ones with hard parts that lived in or near water.
 
 # Writing
 

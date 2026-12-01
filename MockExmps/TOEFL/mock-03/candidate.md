@@ -49,19 +49,19 @@ Read a café menu board.
 > All hot drinks are half price after 3:00 p.m.  
 > Sorry, we have no blueberry muffins today.
 
-**21.** How much will a customer pay for a chicken wrap and a cup of soup at 12:30 p.m.?
+**21.** A customer orders a chicken wrap and a cup of soup at 2:30 p.m. How much will the customer pay?
 
    - **A** $7.50
-   - **B** $8.00
-   - **C** $9.00
+   - **B** $9.00
+   - **C** $10.50
    - **D** $12.00
 
-**22.** What can be inferred about the café today?
+**22.** What can be inferred from the menu board?
 
-   - **A** One of its usual items is unavailable today.
-   - **B** It will stop serving food at 3:00 p.m.
-   - **C** Every dish on the menu contains cheese.
-   - **D** Its drinks cost more in the afternoon.
+   - **A** The vegetable pasta can be part of the lunch deal.
+   - **B** Blueberry muffins are usually sold at the café.
+   - **C** Hot drinks cost the least during the lunch deal.
+   - **D** Tomato and basil soup is served there every day.
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -73,7 +73,7 @@ Read an email.
 >
 > Dear students,  
 >
-> Dr. Castellano will be attending a conference from Tuesday to Thursday next week, so his regular office hours on Wednesday afternoon are canceled for that week only. To make up for this, he will hold extra office hours on Monday, October 13, from 10:00 a.m. to 12:00 p.m. in his usual office, Room 318.  
+> Dr. Castellano will be attending a conference from Tuesday to Thursday next week, so his regular office hours on Wednesday afternoon are canceled for that week only. To make up for this, he will hold extra office hours on Monday of that week, October 12, from 10:00 a.m. to 12:00 p.m. in his usual office, Room 318.  
 >
 > If you cannot come on Monday, you may book a fifteen-minute video meeting for Friday using the sign-up sheet on the course website. Please do not email Dr. Castellano to arrange a time, since he will have limited internet access while he is away. Regular office hours will start again the following Wednesday.  
 >
@@ -83,24 +83,24 @@ Read an email.
 
 **23.** Why did Ms. Rahimi send the email?
 
-   - **A** To invite students to attend a history conference next week
-   - **B** To explain a one-week change to a professor's office hours
-   - **C** To announce that a class has been moved to Room 318
-   - **D** To remind students to register on the course website
+   - **A** To invite history students to a conference next week
+   - **B** To announce that a class will now meet in Room 318
+   - **C** To tell students about a short-term change in office hours
+   - **D** To ask students to sign up for a regular weekly meeting
 
-**24.** According to the email, how can students arrange to talk to Dr. Castellano on Friday?
+**24.** What should a student who has classes all Monday morning do in order to talk with Dr. Castellano that week?
 
-   - **A** By sending him an email
-   - **B** By calling the department office
-   - **C** By going to Room 318
-   - **D** By signing up on the course website
+   - **A** Send him an email to arrange another time
+   - **B** Use the course website to book a video meeting
+   - **C** Go to Room 318 on Wednesday afternoon
+   - **D** Call Ms. Rahimi at the department office
 
-**25.** Which of the following is NOT mentioned in the email?
+**25.** During the week of the conference, when can a student meet Dr. Castellano in person?
 
-   - **A** The city where the conference will take place
-   - **B** The room where the extra office hours will be held
-   - **C** The length of each video meeting offered on Friday
-   - **D** The reason students should not email Dr. Castellano
+   - **A** On Monday morning
+   - **B** On Wednesday afternoon
+   - **C** On Friday, by appointment
+   - **D** On Thursday evening
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -109,21 +109,21 @@ Read a post in a neighborhood group.
 > Maple Street Neighbors  
 > Posted by Tomás R., 40 minutes ago  
 >
-> MISSING CAT: Our cat Pepper got out through an open window last night. He is small and black with one white front paw, and he is wearing a red collar. He is friendly but easily frightened, so please don't run after him. If you see him near Maple Street or Linden Park, call me at 555-0142. Thank you!
+> MISSING CAT: Our cat Pepper got out through an open window last night. He is small and black with one white front paw, and he is wearing a red collar. He is friendly but easily frightened, so please don't run after him. If you see him near Maple Street or Linden Park, call me at 555-0163. Thank you!
 
-**26.** What does Tomás ask his neighbors to do?
+**26.** What does Tomás want a neighbor who sees Pepper to do?
 
-   - **A** Keep their windows closed at night
-   - **B** Take the cat to Linden Park
-   - **C** Catch the cat as fast as they can
-   - **D** Phone him if they see the cat nearby
+   - **A** Bring the cat back to Maple Street
+   - **B** Leave a window open for the cat
+   - **C** Phone him and not chase the cat
+   - **D** Hold the cat by its red collar
 
-**27.** What can be inferred about Pepper?
+**27.** Why does Tomás say that Pepper is easily frightened?
 
-   - **A** He has lived outside for many years.
-   - **B** He might run off if someone chases him.
-   - **C** He lost his red collar last night.
-   - **D** He is unfriendly to people he doesn't know.
+   - **A** To warn neighbors that the cat may scratch them
+   - **B** To explain why people should not chase the cat
+   - **C** To explain how the cat got out of the window
+   - **D** To show that the cat does not like people
 
 ### Read in Daily Life (Questions 28-30)
 
@@ -144,26 +144,26 @@ Read an advertisement.
 > Viewings: Saturdays, 10:00 a.m. to 1:00 p.m., by appointment only.  
 > Contact Ms. Ilves at 555-0178 or ilves.rentals@aldermail.example.
 
-**28.** Which cost is included in the monthly rent?
+**28.** How much is the deposit that a new tenant must pay?
 
-   - **A** Electricity and gas
-   - **B** Internet and cable TV
-   - **C** Water and heating
-   - **D** Use of the washing machines
+   - **A** $850
+   - **B** $1,700
+   - **C** $5,100
+   - **D** $10,200
 
 **29.** Who would probably NOT be able to rent this apartment?
 
-   - **A** A student who needs a home for six months
-   - **B** A person who owns a cat
-   - **C** Someone who takes the bus to the university
-   - **D** A person who wants to move in during August
+   - **A** A nonsmoker who owns two cats
+   - **B** A student who will stay for one semester
+   - **C** A person who travels to campus by bus
+   - **D** A tenant who can move in only in September
 
-**30.** What must a person do in order to see the apartment?
+**30.** Which of the following will a tenant have to pay extra for?
 
-   - **A** Pay a deposit of $850
-   - **B** Visit on a weekday
-   - **C** Sign a year-long lease
-   - **D** Arrange a time in advance
+   - **A** Heating the apartment in winter
+   - **B** Water used in the kitchen
+   - **C** Washing clothes in the basement
+   - **D** Booking a time to see the apartment
 
 ### Read an Academic Passage (Questions 31-35)
 
@@ -179,38 +179,38 @@ Read an academic passage.
 
 **31.** What is the passage mainly about?
 
-   - **A** Methods that teachers use to help students meet their deadlines
-   - **B** The emotional roots of delaying tasks and ways to reduce the habit
-   - **C** Reasons that time management skills are declining among students
-   - **D** The harmful effects of stress and guilt on exam results
+   - **A** Why poor time management makes students miss deadlines
+   - **B** How stress and guilt affect the results of exams
+   - **C** Why enjoyable activities make hard tasks easier
+   - **D** How feelings drive procrastination and what reduces it
 
-**32.** According to the passage, why do people turn to enjoyable activities instead of a difficult task?
+**32.** How does paragraph 3 relate to paragraph 2?
 
-   - **A** They have forgotten when the task is due.
-   - **B** They believe the task is not really important.
-   - **C** They want quick relief from unpleasant feelings.
-   - **D** They produce better work when a deadline is close.
+   - **A** It offers solutions that follow from the explanation in paragraph 2.
+   - **B** It questions the explanation of procrastination given in paragraph 2.
+   - **C** It describes the study that first led to the view in paragraph 2.
+   - **D** It adds further causes of the problem described in paragraph 2.
 
-**33.** The word "remedies" in the passage is closest in meaning to
+**33.** The word "outweighs" in the passage is closest in meaning to
 
-   - **A** solutions
-   - **B** dangers
-   - **C** doubts
-   - **D** experiments
+   - **A** takes the place of
+   - **B** matters more than
+   - **C** depends on
+   - **D** leads to
 
-**34.** Which of the following is NOT mentioned as a way to reduce procrastination?
+**34.** Why does the author mention a study of students preparing for an exam?
 
-   - **A** Breaking a project into smaller parts
-   - **B** Turning off a phone
-   - **C** Forgiving oneself for earlier delays
-   - **D** Promising oneself a reward
+   - **A** To show that exams are a major cause of anxiety
+   - **B** To prove that most students put off studying
+   - **C** To explain how small steps make a task easier
+   - **D** To support the idea that self-forgiveness helps
 
-**35.** What can be inferred about students who criticize themselves severely for procrastinating?
+**35.** What does the author imply about the belief that procrastinators are simply lazy?
 
-   - **A** They usually begin their work earlier the next time.
-   - **B** They are likely to go on delaying their work.
-   - **C** They forget deadlines more often than other students.
-   - **D** They feel less anxious when exams come.
+   - **A** It is supported by the study of students.
+   - **B** It explains why self-criticism is useful.
+   - **C** It misses the part that emotions play.
+   - **D** It applies only to people with poor time management.
 
 ## Reading Module 2 - Lower
 
@@ -242,19 +242,19 @@ Read a receipt.
 >
 > Thank you for shopping with us!
 
-**46.** What did the customer buy two of?
+**46.** What does the receipt say about sale items?
 
-   - **A** Small desk lamps
-   - **B** Bath towels
-   - **C** Mugs
-   - **D** Store credit cards
+   - **A** They cost less if you pay by card.
+   - **B** They can be returned within 30 days.
+   - **C** They cannot be taken back.
+   - **D** They can be exchanged for store credit.
 
-**47.** What happens if a customer returns an item without the receipt?
+**47.** A customer wants to get money back for the desk lamp. What must the customer do?
 
-   - **A** The customer gets the money back.
-   - **B** The customer must pay a fee.
-   - **C** The store will refuse the item.
-   - **D** The customer receives store credit.
+   - **A** Return the lamp in the first week
+   - **B** Ask for store credit at the desk
+   - **C** Pay for the lamp with the same card
+   - **D** Bring the receipt within 30 days
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -267,7 +267,7 @@ Read a memo.
 > Date: May 5  
 > Subject: New parking rules  
 >
-> Starting Monday, May 12, the parking lot behind our building will have new rules.  
+> Starting Monday, May 11, the parking lot behind our building will have new rules.  
 >
 > 1. Every car must show a parking card in the front window. You can pick up your card at the front desk this week. It is free.  
 > 2. The six spaces near the back door are for visitors only. Please do not park there.  
@@ -279,24 +279,24 @@ Read a memo.
 
 **48.** What should employees who drive to work do this week?
 
-   - **A** Get a parking card from the front desk
-   - **B** Pay a fee for a parking space
-   - **C** Start parking their cars on Mill Street instead
-   - **D** Tell the manager when they plan to work late
+   - **A** Pay $60 for a parking card
+   - **B** Move their cars to Mill Street
+   - **C** Show their cards at the back door
+   - **D** Get a parking card at the front desk
 
-**49.** Who may use the spaces near the back door?
+**49.** Who may park in the spaces near the back door?
 
-   - **A** Employees who work late
-   - **B** The office manager
-   - **C** People visiting the company
-   - **D** Employees with a parking card
+   - **A** People who come to visit the company
+   - **B** Employees who plan to work late
+   - **C** Drivers who do not have a card yet
+   - **D** The office manager and her staff
 
 **50.** Why might an employee park on Mill Street?
 
-   - **A** The parking lot is full of visitors' cars.
-   - **B** The employee will leave after 8:00 p.m.
-   - **C** The employee has lost a parking card.
-   - **D** Parking on that street costs less.
+   - **A** The lot is for visitors only after May 11.
+   - **B** The employee has not picked up a card.
+   - **C** The employee will leave after 8:00 p.m.
+   - **D** Parking on Mill Street is free this week.
 
 ## Reading Module 2 - Upper
 
@@ -322,40 +322,40 @@ Read an academic passage.
 >
 > The method is not without shortcomings. Many tropical trees, which grow throughout the year, form no clear annual rings. Moreover, a narrow ring is ambiguous: it may reflect a dry year, but an insect attack or the shade of a taller neighbor can stunt growth as well. For this reason, scientists avoid drawing conclusions from a single tree and compare samples from many trees instead.
 
-**46.** What is the passage mainly about?
+**46.** Which statement best expresses the main idea of the passage?
 
-   - **A** How certain trees manage to survive long periods of drought
-   - **B** Why trees in tropical regions grow faster than those elsewhere
-   - **C** How the rings in wood supply information about the past
-   - **D** Which methods archaeologists use to preserve very old timber
+   - **A** Tree rings are a valuable but imperfect record of past conditions.
+   - **B** Tree rings have replaced older ways of dating wooden structures.
+   - **C** Tree rings are of more use to archaeologists than to climate scientists.
+   - **D** Tree rings can be read only in trees that have already been cut down.
 
-**47.** According to the passage, what makes it possible to extend the tree-ring record beyond the life of a living tree?
+**47.** Why can the ring pattern of a living tree be matched with that of a centuries-old beam?
 
-   - **A** Patterns in older wood overlap with those in living trees.
-   - **B** Tropical trees live much longer than trees in other regions.
-   - **C** The dark bands in very old wood are easier to count.
-   - **D** Historic buildings contain written records of past weather.
+   - **A** Old beams were usually cut from trees that are still alive today.
+   - **B** Wood goes on adding thin rings for a few years after it is cut.
+   - **C** Trees in one region lay down a similar pattern of good and bad years.
+   - **D** Builders in the past chose timber that had unusually wide rings.
 
-**48.** The word "ambiguous" in the passage is closest in meaning to
+**48.** The word "shortcomings" in the passage is closest in meaning to
 
-   - **A** rare
-   - **B** split
-   - **C** misplaced
-   - **D** unclear
+   - **A** exceptions
+   - **B** flaws
+   - **C** rivals
+   - **D** refinements
 
-**49.** What can be inferred about a tree that shows one very narrow ring?
+**49.** A researcher finds one unusually narrow ring in a sample taken from a single tree. Based on the passage, what should the researcher conclude?
 
-   - **A** It was growing in a tropical region.
-   - **B** It alone cannot show what caused the ring.
-   - **C** It was cut down during that year.
-   - **D** It must have lived through a severe drought.
+   - **A** The tree grew in a region that has no distinct seasons.
+   - **B** The region went through a severe drought in that year.
+   - **C** More trees must be studied to find the cause.
+   - **D** The tree was attacked by insects rather than short of water.
 
-**50.** Why does the author mention beams from historic buildings?
+**50.** Why does the author mention tropical trees?
 
-   - **A** To show that old buildings were stronger than modern ones
-   - **B** To explain why narrow rings are common in old wood
-   - **C** To give an example of older wood that researchers use
-   - **D** To argue that historic buildings deserve better protection
+   - **A** To point out that the method cannot be used everywhere
+   - **B** To show where the longest ring records have been found
+   - **C** To explain why some rings are much darker than others
+   - **D** To give an example of rings that mislead researchers
 
 ---
 
@@ -373,87 +373,87 @@ Listen to the speaker. Choose the best response.
 
 **1.** *(recording)*
 
-   - **A** About ten minutes ago, I think.
-   - **B** I usually walk in the park.
-   - **C** Behind the science lab.
-   - **D** It's a blue one.
+   - **A** At about eight, before class.
+   - **B** It's the blue one with a basket.
+   - **C** I usually walk in the park.
+   - **D** By the science lab, as usual.
 
 **2.** *(recording)*
 
-   - **A** Not yet. It's almost done.
-   - **B** Yes, he handed it to me yesterday.
-   - **C** It's about trade in ancient Egypt.
-   - **D** By hand, with a pen.
+   - **A** It's on trade in ancient Egypt.
+   - **B** He teaches history on Mondays.
+   - **C** I'm still fixing the last page.
+   - **D** By hand, with a blue pen.
 
 **3.** *(recording)*
 
-   - **A** It's down the hall by the elevator.
-   - **B** I've kept all of my old notes.
-   - **C** No, I've never heard her sing.
-   - **D** Sorry. I didn't realize I was so loud.
+   - **A** Of course. I'll speak up a bit.
+   - **B** No, I don't mind the noise.
+   - **C** Sorry. I didn't realize I was so loud.
+   - **D** It's down the hall on the left.
 
 **4.** *(recording)*
 
-   - **A** About half an hour by road.
-   - **B** Every twenty minutes, I think.
-   - **C** By bus, most of the time.
+   - **A** Three or four times an hour.
+   - **B** It takes about half an hour.
+   - **C** It leaves from the main gate.
    - **D** I ran there this morning.
 
 **5.** *(recording)*
 
-   - **A** Let's go back and look for it.
-   - **B** Yes, the lecture was really long.
-   - **C** I'd rather sit on the left.
-   - **D** It hasn't rained much this month.
+   - **A** Thanks. I wondered where it was.
+   - **B** No, the lecture is in the other hall.
+   - **C** The hall may still be open. Let's check.
+   - **D** I'd rather sit on the left.
 
 **6.** *(recording)*
 
-   - **A** I think she's speaking at two.
-   - **B** About two hundred guests.
+   - **A** I think she's on at four o'clock.
+   - **B** Yes, I thought of her as well.
    - **C** Honestly, I expected a bit more.
-   - **D** Yes, I thought about it.
+   - **D** About two hundred guests, I heard.
 
 **7.** *(recording)*
 
-   - **A** I saved the file on my laptop.
-   - **B** Please do. I might be a little late.
-   - **C** The front door is always locked.
-   - **D** No, I haven't seen it anywhere.
+   - **A** Sure, I'll keep one free for you.
+   - **B** No, this seat isn't taken.
+   - **C** I saved it all on my laptop.
+   - **D** Please do. I may be a bit late.
 
 **8.** *(recording)*
 
-   - **A** Yes, I closed the window.
-   - **B** I'd like some fries, please.
-   - **C** It's close to the library.
-   - **D** Only in the afternoon, I think.
+   - **A** Only in the afternoon, I think.
+   - **B** Yes, it's close to the library.
+   - **C** No, the lab report is due Friday.
+   - **D** Yes, I take chemistry on Fridays.
 
 **9.** *(recording)*
 
-   - **A** I heard it's Mr. Banerjee again.
-   - **B** She's drawing a picture of the lake.
-   - **C** Next term starts in January.
-   - **D** I've been teaching for two years.
+   - **A** It's on Tuesdays in the art studio.
+   - **B** Yes, I've known her for years.
+   - **C** She's drawing a picture of the lake.
+   - **D** Mr. Banerjee again, from what I hear.
 
 **10.** *(recording)*
 
-   - **A** I'll take mine with milk, thanks.
-   - **B** It's two dollars a cup.
-   - **C** No, I gave it back to you.
-   - **D** Tell the front desk about it.
+   - **A** Thanks, but I've just had one.
+   - **B** It's two dollars a cup, I think.
+   - **C** The front desk can refund you.
+   - **D** No, I gave it back to you.
 
 **11.** *(recording)*
 
-   - **A** I usually come here by bus.
-   - **B** It was held at the gym at six.
-   - **C** I had a dentist appointment.
-   - **D** Yes, I try to practice every day.
+   - **A** My shift at work ran late.
+   - **B** By bus, the same as always.
+   - **C** It was in the gym at six.
+   - **D** Yes, I practice every day.
 
 **12.** *(recording)*
 
-   - **A** It's in room twelve tonight.
-   - **B** Just your notes from last week.
-   - **C** Yes, I brought it back.
-   - **D** The session lasted two whole hours.
+   - **A** Just your notes from last week.
+   - **B** It's in room twelve at seven.
+   - **C** Yes, I brought it back yesterday.
+   - **D** Sure, I'll bring you a copy.
 
 ### Listen to a Conversation (Questions 13-14)
 
@@ -461,107 +461,107 @@ Listen to the speaker. Choose the best response.
 
 **13.** What is the problem with the man's poster?
 
-   - **A** It has not been printed yet.
-   - **B** It was printed in the wrong size.
-   - **C** The colors are different from his file.
-   - **D** It was given to another student.
+   - **A** The file he sent could not be opened.
+   - **B** It was printed too late for his talk.
+   - **C** It was handed to another student.
+   - **D** It came out smaller than he ordered.
 
-**14.** What will the man probably do next?
+**14.** What can be inferred about the new poster?
 
-   - **A** Wait at the print center
-   - **B** Pay for a second poster
-   - **C** Give his presentation
-   - **D** Attend one of his classes
+   - **A** It will cost the man half the usual price.
+   - **B** It will be made on the smaller printer.
+   - **C** It will be ready well before his presentation.
+   - **D** It will be taken to the man's classroom.
 
 ### Listen to a Conversation (Questions 15-16)
 
 *(recording)* Listen to a conversation between two friends.
 
-**15.** Why do the speakers decide not to make chicken curry?
+**15.** Why does the woman give up her first idea for the dinner?
 
-   - **A** It takes too long to cook.
-   - **B** They made it for the last dinner.
-   - **C** Some of the guests do not eat meat.
-   - **D** Chicken costs too much this week.
+   - **A** The man does not like her chicken curry.
+   - **B** Their pot is too small to make a curry in.
+   - **C** People have eaten her curry too often.
+   - **D** Two of the guests do not eat meat.
 
-**16.** What will the man do tonight?
+**16.** What will the man do for the dinner?
 
-   - **A** Ask to borrow a large pot
-   - **B** Buy vegetables at the market
-   - **C** Cook rice for eight people
-   - **D** Invite his neighbor to the dinner
+   - **A** Make the curry and buy the chickpeas
+   - **B** Shop for vegetables tomorrow morning
+   - **C** Ask Jonas and Mei to bring a big pot
+   - **D** Cook the rice and borrow a large pot
 
 ### Listen to a Conversation (Questions 17-18)
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**17.** Why can the professor not add the woman to the seminar right away?
+**17.** What does the professor mean when he says he "can't simply add a chair"?
 
-   - **A** She has not taken the required courses.
-   - **B** She missed the registration deadline.
-   - **C** The seminar is for first-year students.
-   - **D** The classroom has a limited number of seats.
+   - **A** The room cannot hold any more students.
+   - **B** He is not allowed to change the waiting list.
+   - **C** He would rather keep the group small.
+   - **D** The seminar is moving to a smaller room.
 
-**18.** What does the professor imply about the woman's chances?
+**18.** Why is the woman likely to get a seat if one opens up?
 
-   - **A** She is certain to get a place on Monday.
-   - **B** Her final-year status will work in her favor.
-   - **C** She ought to wait and take the seminar next year.
-   - **D** She would do better in another seminar.
+   - **A** She was the first to join the waiting list.
+   - **B** She has taken the professor's classes before.
+   - **C** She asked the professor before anyone else.
+   - **D** She is close to finishing her degree.
 
 ### Listen to a Conversation (Questions 19-20)
 
 *(recording)* Listen to a conversation in a shoe store.
 
-**19.** Why is the woman returning the shoes?
+**19.** According to the man, what makes it possible for the woman to return the shoes?
 
-   - **A** They do not fit comfortably.
-   - **B** They are the wrong color.
-   - **C** She found them cheaper elsewhere.
-   - **D** They were damaged when she bought them.
+   - **A** She has not worn them outdoors.
+   - **B** She is willing to try a larger pair.
+   - **C** She agreed to wait three to five days.
+   - **D** One of the shoes has a fault in it.
 
-**20.** What does the woman decide to do?
+**20.** Why does the woman turn down the larger size?
 
-   - **A** Exchange the shoes for a slightly larger pair
-   - **B** Keep the shoes and wear them at home
-   - **C** Take a refund instead of another pair
-   - **D** Come back with her receipt later
+   - **A** The store has it only in another color.
+   - **B** She thinks a half size will not help.
+   - **C** She wants to see what other stores have.
+   - **D** She needs her money back within three days.
 
 ### Listen to an Announcement (Questions 21-22)
 
 *(recording)* Listen to an announcement by a museum guide.
 
-**21.** What is the main purpose of the announcement?
+**21.** Why does the guide mention that some of the rooms are narrow?
 
-   - **A** To describe the history of the museum
-   - **B** To sell tickets for a special exhibit
-   - **C** To tell visitors the rules for a tour
-   - **D** To introduce a new guide to the staff
+   - **A** To explain why bags must be left outside
+   - **B** To warn that taking photos is hard there
+   - **C** To tell visitors that the tour will be short
+   - **D** To explain why the group should stay together
 
-**22.** What does the guide say about taking photographs?
+**22.** Which visitor would be breaking one of the guide's rules?
 
-   - **A** It is allowed without a flash.
-   - **B** It is not allowed in narrow rooms.
-   - **C** It is allowed only in the dinosaur hall.
-   - **D** It is not allowed anywhere in the museum.
+   - **A** One who drinks water in the dinosaur hall
+   - **B** One who takes photos with the flash off
+   - **C** One who asks a question during the tour
+   - **D** One who carries a snack in a bag
 
 ### Listen to an Announcement (Questions 23-24)
 
 *(recording)* Listen to an announcement in a classroom.
 
-**23.** What is the announcement mainly about?
+**23.** How has the research assignment changed?
 
-   - **A** The topics that students may choose for their papers
-   - **B** Changes to when and how an assignment will be done
-   - **C** The results of last week's presentations
-   - **D** A new rule about uploading files online
+   - **A** It is due sooner and must include slides.
+   - **B** It is due later and will be given as a talk.
+   - **C** It is due on Friday and may be done in pairs.
+   - **D** It is due later and must be printed out.
 
-**24.** Why did the professor move the deadline?
+**24.** What should a student who presents on Thursday do?
 
-   - **A** She will be away on Friday.
-   - **B** The classroom is not available.
-   - **C** Students asked for more time to prepare their slides.
-   - **D** Students have other work due at the same time.
+   - **A** Hand in a printed report on Thursday
+   - **B** Upload the slides on Wednesday night
+   - **C** Post the order of speakers online
+   - **D** Upload the slides by Tuesday night
 
 ### Listen to an Academic Talk (Questions 25-28)
 
@@ -569,63 +569,63 @@ Listen to the speaker. Choose the best response.
 
 **25.** What is the talk mainly about?
 
-   - **A** Why bats are active only at night
-   - **B** How bats use sound to find their prey
-   - **C** How moths protect themselves from birds
-   - **D** Why bats have poor eyesight
+   - **A** Why bats hunt only when it is dark
+   - **B** How moths have learned to hear bats
+   - **C** Why the eyesight of bats is so poor
+   - **D** How bats find their prey by using sound
 
-**26.** According to the professor, what does a quick echo tell a bat?
+**26.** Why does the professor say that bats aren't blind?
 
-   - **A** The insect is large.
-   - **B** The insect is moving fast.
-   - **C** Another bat is calling.
-   - **D** The object is nearby.
+   - **A** To explain how bats see moths at night
+   - **B** To correct a common false belief
+   - **C** To show that bats seldom need echolocation
+   - **D** To compare bats' eyes with human eyes
 
-**27.** Why does the professor mention that the calls come faster as a bat approaches an insect?
+**27.** A bat hears an echo that takes longer to return than the one before. What does this tell the bat?
 
-   - **A** To show that the bat gains detail at the key moment
-   - **B** To explain why people can sometimes hear bats at night
-   - **C** To suggest that bats become tired while they are hunting
-   - **D** To prove that most insects fly faster than bats do
+   - **A** The insect is larger than it seemed.
+   - **B** The insect has heard the bat's call.
+   - **C** The insect is now farther away.
+   - **D** The feeding buzz is about to begin.
 
-**28.** What will the professor probably discuss in the next class?
+**28.** What can be inferred about a bat that is calling about two hundred times a second?
 
-   - **A** How bats raise their young
-   - **B** Why some bats eat fruit
-   - **C** How insects try to escape from bats
-   - **D** How human hearing differs from a bat's
+   - **A** It is searching a wide area for food.
+   - **B** It is very close to catching an insect.
+   - **C** It is warning other bats to stay away.
+   - **D** It can be heard easily by people nearby.
 
 ### Listen to an Academic Talk (Questions 29-32)
 
-*(recording)* Listen to a talk in a economics class.
+*(recording)* Listen to a talk in an economics class.
 
 **29.** What is the main topic of the talk?
 
-   - **A** Why some countries produce more than others
-   - **B** How doctors organize their working day
-   - **C** Why imports are cheaper than local products
-   - **D** Why trading makes countries better off
+   - **A** Why countries gain when they specialize and trade
+   - **B** Why some countries are better at making everything
+   - **C** How imports affect the workers in local factories
+   - **D** How David Ricardo changed the way England traded
 
-**30.** Why does the professor talk about a doctor and her assistant?
+**30.** What point does the professor make with the example of the doctor?
 
-   - **A** To illustrate the benefit of focusing on one's best work
-   - **B** To show that assistants are usually the faster typists
-   - **C** To explain how medical services are traded between countries
-   - **D** To argue that doctors should learn to type faster
+   - **A** Being better at a task is no reason to do it yourself.
+   - **B** A fast typist can be worth as much as a doctor.
+   - **C** People should be trained to do more than one job.
+   - **D** Assistants usually work faster than their employers.
 
-**31.** According to the professor, who is hurt when cheaper imports arrive?
+**31.** What would the professor most likely say about a country that can make every product more efficiently than its neighbors?
 
-   - **A** Shoppers who buy imported goods
-   - **B** Economists who study trade
-   - **C** Workers in some local factories
-   - **D** Farmers who export fruit
+   - **A** It has no reason to import anything.
+   - **B** It can still gain by trading with them.
+   - **C** It should keep its factories from closing.
+   - **D** It will lose more than its neighbors gain.
 
-**32.** What is the professor's opinion of international trade?
+**32.** What is the professor's attitude toward international trade?
 
-   - **A** It benefits only wealthy countries.
-   - **B** Its benefits outweigh its real costs.
-   - **C** It should be limited to food products.
-   - **D** It is less useful today than in the past.
+   - **A** It mostly helps countries that are already rich.
+   - **B** Its costs to workers are too small to matter.
+   - **C** It is hard to say whether it helps or harms.
+   - **D** It is good overall, though some people lose out.
 
 ## Listening Module 2 - Lower
 
@@ -639,124 +639,124 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** At seven thirty.
-   - **B** Across the street.
-   - **C** By bus.
-   - **D** Tickets, please.
+   - **A** It comes at seven thirty.
+   - **B** Just across the street.
+   - **C** The number five bus.
+   - **D** It takes ten minutes.
 
 **34.** *(recording)*
 
-   - **A** It's a blue pen.
-   - **B** For ten minutes.
-   - **C** No, I can't write it.
-   - **D** Sure. Here you go.
+   - **A** Thanks. I'll give it back soon.
+   - **B** No, I didn't write it.
+   - **C** Sure. Here you go.
+   - **D** It took about a minute.
 
 **35.** *(recording)*
 
    - **A** Great. The band played for two hours.
-   - **B** At the town hall, I think.
+   - **B** It was at the town hall.
    - **C** I'm fine, thank you.
-   - **D** It starts at eight o'clock sharp.
+   - **D** It starts at eight tonight.
 
 **36.** *(recording)*
 
-   - **A** It is near my new school.
-   - **B** Yes, he is my older brother.
-   - **C** I have one small dog.
-   - **D** My home is old.
+   - **A** Yes, my home is near here.
+   - **B** No, I left it at home.
+   - **C** I'd like to see your cat.
+   - **D** Just one small dog.
 
 **37.** *(recording)*
 
-   - **A** I met him last year.
-   - **B** It's a very funny movie.
-   - **C** There are six of us.
-   - **D** OK. See you there.
+   - **A** I met him there last year.
+   - **B** Yes, it was a great movie.
+   - **C** Sure. I'll see you there at six.
+   - **D** There were six of us.
 
 **38.** *(recording)*
 
-   - **A** I'll close the window.
-   - **B** Yes, it's a big room.
-   - **C** I caught a cold last week.
-   - **D** The room is on the left.
+   - **A** Yes, I caught a cold last week.
+   - **B** Thanks, I'd love a cold drink.
+   - **C** The room is on the second floor.
+   - **D** I'll close the window.
 
 **39.** *(recording)*
 
    - **A** It has eighty pages.
-   - **B** Two dollars fifty.
+   - **B** I need two of them.
    - **C** It's on the top shelf.
-   - **D** Yes, I'd like one.
+   - **D** Two dollars fifty.
 
 ### Listen to a Conversation (Questions 40-41)
 
-*(recording)* Listen to a conversation between two students.
+*(recording)* Listen to a conversation between two students in a university building.
 
 **40.** What are the speakers trying to do?
 
-   - **A** Borrow a book from the library
-   - **B** Meet their math teacher
+   - **A** Find the library on the second floor
+   - **B** Meet their new math teacher
    - **C** Find the room for their class
-   - **D** Buy a map of the school
+   - **D** Get a map of the building
 
-**41.** How do the speakers learn where the room is?
+**41.** Where is Room 15?
 
-   - **A** They look at a map.
-   - **B** They ask a teacher for help.
-   - **C** They read a sign on a door.
-   - **D** They go online.
+   - **A** Upstairs, beside the library
+   - **B** At the end of the first hall
+   - **C** Next to Room 12
+   - **D** Behind the map on the wall
 
 ### Listen to an Announcement (Questions 42-43)
 
-*(recording)* Listen to an announcement in a school cafeteria.
+*(recording)* Listen to an announcement in a university cafeteria.
 
-**42.** What is the announcement about?
+**42.** What will change next Monday?
 
-   - **A** A new menu in the cafeteria
-   - **B** New hours for the cafeteria
-   - **C** A cafeteria job for students
-   - **D** The price of cafeteria meals
+   - **A** The dishes on the lunch menu
+   - **B** The price of an evening meal
+   - **C** The door that students must use
+   - **D** The times when the cafeteria is open
 
-**43.** What will happen on weekends?
+**43.** How late was the cafeteria open in the evening before the change?
 
-   - **A** The cafeteria will be closed all day.
-   - **B** Breakfast will start later.
-   - **C** The cafeteria will stay open until eight.
-   - **D** Only lunch will be served.
+   - **A** Until two o'clock
+   - **B** Until seven o'clock
+   - **C** Until eight o'clock
+   - **D** Until nine thirty
 
 ### Listen to an Announcement (Questions 44-45)
 
-*(recording)* Listen to an announcement by a teacher.
+*(recording)* Listen to an announcement at a university.
 
-**44.** What will happen after lunch on sports day?
+**44.** What should runners do by eight thirty?
 
-   - **A** A football game will be played.
-   - **B** The running races will begin.
-   - **C** Parents will run in a race together.
-   - **D** Students will go home early.
+   - **A** Start the five-kilometer run
+   - **B** Get a number at the sign-up table
+   - **C** Take ten dollars to the food bank
+   - **D** Buy a T-shirt and a bottle of water
 
-**45.** What should students bring?
+**45.** What will happen if it rains on Saturday?
 
-   - **A** A football
-   - **B** Their lunch
-   - **C** A hat and water
-   - **D** A note from their parents
+   - **A** The run will take place as planned.
+   - **B** The run will move to another park.
+   - **C** The runners will get their money back.
+   - **D** The run will start one hour later.
 
 ### Listen to an Announcement (Questions 46-47)
 
 *(recording)* Listen to an announcement in a train station.
 
-**46.** Which platform will the train to Westbridge leave from?
+**46.** What should passengers going to Westbridge do now?
 
-   - **A** Platform two
-   - **B** Platform ten
-   - **C** Platform fifteen
-   - **D** Platform six
+   - **A** Stay on platform two
+   - **B** Move to platform six
+   - **C** Go to the ticket office
+   - **D** Take a later train
 
 **47.** What does the speaker say about the train?
 
-   - **A** It will be about fifteen minutes late.
-   - **B** It will not stop at Westbridge.
-   - **C** It will leave at the planned time.
-   - **D** It has been canceled today.
+   - **A** It will leave fifteen minutes late.
+   - **B** It will not stop at Westbridge today.
+   - **C** It will wait for late passengers.
+   - **D** It will leave at the planned time.
 
 ## Listening Module 2 - Upper
 
@@ -770,92 +770,92 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** I suppose it looks a bit like yours.
-   - **B** Yes, the weekend was lovely.
-   - **C** I would, but I've got family visiting.
-   - **D** It's after the weekend, I think.
+   - **A** If only I could. My family's coming to stay.
+   - **B** That's kind of you. She's no trouble at all.
+   - **C** Yes, I suppose it does look a bit like yours.
+   - **D** No, I'd never leave a cat alone that long.
 
 **34.** *(recording)*
 
-   - **A** Really? I thought it was awful.
-   - **B** They made it out of recycled paper, I think.
-   - **C** Yes, it's nearly eight o'clock already.
-   - **D** Everyone went out afterwards.
+   - **A** I know. All that worrying for nothing.
+   - **B** True, it was the worst one so far.
+   - **C** Yes, almost everyone made it out in time.
+   - **D** I hope it won't be as bad as they say.
 
 **35.** *(recording)*
 
-   - **A** I'll move the car back a little.
-   - **B** No, I don't want to file a complaint.
-   - **C** The update is printed on the very back page.
-   - **D** Good point. I learned that the hard way.
+   - **A** Thanks. That saves me doing it myself.
+   - **B** Good point. I learned that the hard way.
+   - **C** No, I'd rather you didn't install it.
+   - **D** I'll back the car up a little.
 
 ### Listen to a Conversation (Questions 36-37)
 
 *(recording)* Listen to a conversation between two students.
 
-**36.** What does the woman mean when she says, "offers like that don't grow on trees"?
+**36.** What does the woman imply when she says, "offers like that don't grow on trees"?
 
-   - **A** The company has a poor reputation.
-   - **B** Such opportunities are rare.
-   - **C** The man should ask for more money.
-   - **D** The job is mostly done outdoors.
+   - **A** The man should not trust the company's promise.
+   - **B** The man could easily find a better job later.
+   - **C** The man may not get such a chance again.
+   - **D** The man ought to finish his degree first.
 
-**37.** What will the man probably do?
+**37.** What is the man's main reservation about accepting the job?
 
-   - **A** Accept the job and study part-time
-   - **B** Turn the offer down straight away
-   - **C** Ask his parents what they would do
-   - **D** Ask whether the company will wait
+   - **A** His parents would be disappointed in him.
+   - **B** He might never complete his degree.
+   - **C** The company might not keep him for long.
+   - **D** Studying part-time would cost too much.
 
 ### Listen to an Announcement (Questions 38-39)
 
 *(recording)* Listen to an announcement from a university office.
 
-**38.** According to the speaker, when is the local-language requirement waived?
+**38.** Based on the announcement, which student meets the conditions for the exchange?
 
-   - **A** When a student's courses are given in English
-   - **B** When a student has an unusually high grade average
-   - **C** When a student has completed four semesters
-   - **D** When an adviser approves a late application
+   - **A** A second-year student with a B average whose courses abroad are in English
+   - **B** A third-year student with a C average who speaks the local language well
+   - **C** A second-year student with an A average who applies in the middle of March
+   - **D** A third-year student with a B average who is a beginner in the language of his courses
 
-**39.** What does the speaker imply about students who are unsure whether they qualify?
+**39.** Why does the speaker say, "Come anyway"?
 
-   - **A** They should apply after the first of March.
-   - **B** They will take a language test at the session.
-   - **C** Their situations may be judged one by one.
-   - **D** They are unlikely to be accepted.
+   - **A** To remind students that the session is compulsory
+   - **B** To indicate that unclear cases can be assessed in person
+   - **C** To warn that late applicants will have to see an adviser
+   - **D** To suggest that the requirements are seldom enforced
 
 ### Listen to an Academic Talk (Questions 40-43)
 
-*(recording)* Listen to a talk in a engineering class.
+*(recording)* Listen to a talk in an engineering class.
 
-**40.** What is the talk mainly about?
+**40.** What is the main purpose of the talk?
 
-   - **A** How the Romans built large domes
-   - **B** Why engineers no longer use lime
-   - **C** What makes Roman concrete so durable
-   - **D** How sea water damages harbors
+   - **A** To explain why Roman concrete outlasts the modern kind
+   - **B** To argue that modern cement should be replaced with lime
+   - **C** To describe how the dome of the Pantheon was built
+   - **D** To show how sea water wears away harbor walls
 
-**41.** According to the professor, what happens when sea water enters Roman concrete?
+**41.** What does the professor imply about sea water?
 
-   - **A** The lime is slowly washed out.
-   - **B** New crystals form and strengthen it.
-   - **C** The volcanic ash turns into salt.
-   - **D** Cracks spread through the structure.
+   - **A** It damages every kind of concrete at about the same rate.
+   - **B** It reaches only the outer surface of Roman walls.
+   - **C** It harms modern concrete but improved the Roman kind.
+   - **D** It slowly washes the volcanic ash out of old walls.
 
-**42.** Why does the professor mention the white lumps of lime?
+**42.** Why does the professor mention that the lumps of lime were once put down to sloppy mixing?
 
-   - **A** To show that Roman builders worked carelessly
-   - **B** To explain why Roman concrete is weak under heavy loads
-   - **C** To describe how the Romans colored their concrete
-   - **D** To introduce a feature that lets cracks seal up
+   - **A** To explain why Roman concrete takes so long to set
+   - **B** To suggest that Roman builders were poorly trained
+   - **C** To show that recent research has been careless
+   - **D** To show that a supposed flaw turned out to be useful
 
-**43.** What is the professor's attitude toward Roman concrete?
+**43.** What would the professor most likely say about using Roman-style concrete today?
 
-   - **A** It has real limits, but it deserves further study.
-   - **B** It should replace modern concrete in all buildings.
-   - **C** Its reputation is based mostly on myth.
-   - **D** It is interesting only to historians.
+   - **A** It is worth studying, though not for every structure.
+   - **B** It should take the place of modern cement at once.
+   - **C** It would add to the carbon emissions of building.
+   - **D** It is too weak to be of any practical use.
 
 ### Listen to an Academic Talk (Questions 44-47)
 
@@ -863,31 +863,31 @@ Listen to the speaker. Choose the best response.
 
 **44.** What is the main point of the talk?
 
-   - **A** Close friends are the best source of career advice.
-   - **B** Acquaintances often bring us new information.
-   - **C** People today have fewer close friends than in the past.
-   - **D** Most jobs are found through advertisements.
+   - **A** Close friends matter less than they used to.
+   - **B** Most people find their jobs through relatives.
+   - **C** Acquaintances are more loyal than close friends.
+   - **D** Casual contacts are a key source of fresh news.
 
-**45.** What did Granovetter find out about people who got jobs through a personal contact?
+**45.** Why does the professor call the title of Granovetter's paper "paradoxical"?
 
-   - **A** Most heard about it from someone they seldom saw.
-   - **B** Most were helped by a close member of their own family.
-   - **C** Most had changed jobs several times before.
-   - **D** Most had contacted the employer directly.
+   - **A** It was chosen before the research had been done.
+   - **B** It claims that friendships grow weaker over time.
+   - **C** It contradicts what he found out near Boston.
+   - **D** It credits weak relationships with a kind of strength.
 
-**46.** According to the professor, why do close friends rarely provide new information?
+**46.** Based on the talk, who would be most likely to tell you about a job you had not heard of?
 
-   - **A** They are too busy to share it.
-   - **B** They prefer to keep opportunities for themselves.
-   - **C** They tend to know the same things that you do.
-   - **D** They do not understand your interests.
+   - **A** A relative you speak to every day
+   - **B** A former classmate you meet now and then
+   - **C** A best friend who works in your field
+   - **D** A roommate you have lived with for years
 
 **47.** Why does the professor mention helping someone move house?
 
-   - **A** To give an example of a job found through friends
-   - **B** To suggest that acquaintances are usually generous
-   - **C** To explain how neighbors can become close friends
-   - **D** To show that strong ties have their own value
+   - **A** To show how acquaintances turn into close friends
+   - **B** To give an example of news that spreads quickly
+   - **C** To admit that close friends give what acquaintances cannot
+   - **D** To suggest that weak ties are more reliable in a crisis
 
 ---
 
@@ -911,9 +911,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **3.** *I'm going to the farmers' market on Saturday morning.*
 
-   ______ ______ ______ ______ ______ ______?
+   ______ ______ ______ ______ ______?
 
-   `a basket` / `of strawberries` / `how much` / `there` / `cost` / `does` / `do`
+   `a basket` / `of strawberries` / `how much` / `do` / `cost there` / `does`
 
 **4.** *The microwave in our kitchen stopped working yesterday.*
 

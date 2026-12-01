@@ -37,24 +37,24 @@ Read a note.
 
 > TO EVERYONE WHO SHARES THIS FRIDGE  
 >
-> It is getting hard to find space in here, and some things have clearly been forgotten. Starting this week, I will clear out the fridge every Friday at 6:00 p.m. Anything without a name and a date on it will be thrown away, including the container. So please label whatever you want to keep. Stickers and a pen are in the drawer under the microwave.  
+> It is getting hard to find space in here, and some things have clearly been forgotten. Starting this week, I will clear out the fridge every Friday at 6:00 p.m. Anything that does not have both a name and a date on it will be thrown away, including the container. So please label whatever you want to keep. Stickers and a pen are in the drawer under the microwave.  
 >
 > Thanks!  
 > Tomasz, Room 12
 
 **21.** Why did Tomasz write the note?
 
-   - **A** To find the owner of some forgotten food
-   - **B** To announce a weekly clean-out of the refrigerator
-   - **C** To complain that some of his food has been taken by others
-   - **D** To tell residents that the refrigerator will be replaced
+   - **A** To announce a new weekly routine
+   - **B** To find out who has left food behind
+   - **C** To ask for help with cleaning on Fridays
+   - **D** To say where spare containers are kept
 
-**22.** What does Tomasz ask the people who share the refrigerator to do?
+**22.** A resident puts a box of food in the fridge on Thursday with only her name on it. What will probably happen to it on Friday evening?
 
-   - **A** Keep their food in the drawer under the microwave
-   - **B** Take all of their food out by Friday evening
-   - **C** Tell him which containers belong to them
-   - **D** Put a name and a date on their food
+   - **A** Tomasz will write the missing date on it.
+   - **B** The food will be removed, but the box will be kept.
+   - **C** Both the food and the box will be thrown out.
+   - **D** It will stay, because it shows whose it is.
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -66,35 +66,35 @@ Read an email.
 >
 > Dear Ms. Carvalho,  
 >
-> A technician will come to your apartment on Thursday, June 12, to install your internet service. He will arrive between 1:00 and 4:00 p.m. and will call you about 30 minutes before he reaches your building.  
+> A technician will come to your apartment on Thursday, June 11, to install your internet service. The technician will arrive between 1:00 and 4:00 p.m. and will call you about 30 minutes before reaching your building.  
 >
 > An adult must be at home during the visit. Please also clear the area around the wall socket where the cable enters the apartment. You do not need to buy any equipment: the technician will bring a router, which is included in your plan.  
 >
-> If this time does not suit you, you can change it on our website up to 24 hours before the visit. After that, a $25 fee applies for a missed appointment.  
+> If this time does not suit you, you can change it on our website up to 24 hours before the visit. After that, the time cannot be changed, and a $25 fee applies for a missed appointment.  
 >
 > Kind regards,  
 > BrightLine Customer Care
 
 **23.** What is the main purpose of the email?
 
-   - **A** To give details about an upcoming service appointment
-   - **B** To apologize for a delay in installing an internet service
-   - **C** To offer a customer a faster internet plan
-   - **D** To ask a customer to return some equipment
+   - **A** To confirm that a router has been shipped
+   - **B** To warn a customer about a missed appointment
+   - **C** To set out the arrangements for a home visit
+   - **D** To ask a customer to pick an installation date
 
-**24.** What will the technician do before he arrives?
+**24.** What can be inferred about a customer who decides on the morning of June 11 to move the visit?
 
-   - **A** Send a message with the exact price
-   - **B** Ask Ms. Carvalho to buy a router
-   - **C** Contact Ms. Carvalho by phone
-   - **D** Change the time on the website
+   - **A** The customer can pay $25 to choose a new time.
+   - **B** The customer should call the technician 30 minutes ahead.
+   - **C** The customer can still use the website to do it.
+   - **D** The customer has left it too late.
 
 **25.** What is suggested about the router?
 
-   - **A** Ms. Carvalho must collect it from a store.
-   - **B** Ms. Carvalho will not be charged extra for it.
-   - **C** It will be delivered before the visit.
-   - **D** It has to be returned after one year.
+   - **A** Ms. Carvalho should place it beside the wall socket.
+   - **B** It will arrive about 30 minutes before the technician.
+   - **C** It can be ordered on the website the day before.
+   - **D** Its cost is covered by the service she chose.
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -107,17 +107,17 @@ Read a post in an online student group.
 
 **26.** Why is Kenji selling the tickets?
 
-   - **A** He bought too many by mistake.
-   - **B** He needs money for a wedding gift.
-   - **C** The concert was moved to a different day.
-   - **D** He has a family event at the same time.
+   - **A** A family event falls on the day of the concert.
+   - **B** His brother has decided not to go with him.
+   - **C** The concert has been moved to Saturday.
+   - **D** He needs $35 for a wedding present.
 
-**27.** What can be inferred about the tickets?
+**27.** What can be inferred from the post?
 
-   - **A** Kenji will lose money on them.
-   - **B** They must be picked up in person.
-   - **C** Kenji prefers to sell them one at a time.
-   - **D** They are for seats in different rows.
+   - **A** The buyer has to collect the tickets from Kenji in person.
+   - **B** Kenji will get back less than he spent.
+   - **C** Kenji will send the tickets before any money arrives.
+   - **D** Kenji's brother will use one of the two tickets.
 
 ### Read in Daily Life (Questions 28-30)
 
@@ -133,33 +133,33 @@ Read a schedule.
 >
 > SUNDAY  
 > 11:00 a.m. Documentary Shorts (75 minutes)  
-> 3:00 p.m. Workshop: Make a Film on Your Phone (2 hours), 20 places, sign up at the box office  
+> 3:00 p.m. Workshop: Make a Film on Your Phone (2 hours), $10, 20 places, sign up at the box office  
 > 6:00 p.m. Award Winners (80 minutes), free entry  
 >
 > Tickets: $8 per screening, $6 for students with ID  
-> Weekend pass: $30 for all screenings (the workshop is not included)  
+> Weekend pass: $24 for all screenings, $18 for students (the workshop is not included)  
 > Doors open 20 minutes before each screening. Latecomers are seated only during breaks.
 
-**28.** Which event can people attend without paying?
+**28.** A student with ID plans to watch both Sunday screenings and nothing else. How much will the student pay in total?
 
-   - **A** Animated Shorts
-   - **B** Student Films
-   - **C** Award Winners
-   - **D** Documentary Shorts
+   - **A** $16
+   - **B** $12
+   - **C** $6
+   - **D** $0
 
-**29.** What can be inferred about the workshop?
+**29.** What can be inferred about a visitor who holds a weekend pass?
 
-   - **A** Only a limited number of people can take part.
-   - **B** It is open only to student filmmakers.
-   - **C** It is covered by the weekend pass.
-   - **D** It will be taught by the festival directors.
+   - **A** The visitor must pay separately to join the workshop.
+   - **B** The visitor may sit down at once after arriving late.
+   - **C** The visitor has no need to sign up for the workshop.
+   - **D** The visitor paid less than three single tickets cost.
 
-**30.** Which of the following is NOT mentioned in the schedule?
+**30.** Which of the following is NOT stated in the schedule?
 
-   - **A** A lower price for students
-   - **B** A program suitable for all ages
-   - **C** A rule for people who arrive late
-   - **D** A place to buy food and drinks
+   - **A** How long the talk with the directors lasts
+   - **B** How many people can join the workshop
+   - **C** When the doors open for a screening
+   - **D** What a student pays for a weekend pass
 
 ### Read an Academic Passage (Questions 31-35)
 
@@ -175,38 +175,38 @@ Read an academic passage.
 
 **31.** According to the passage, what led Ikeda to propose a fifth taste?
 
-   - **A** A disagreement with scientists outside Japan
-   - **B** A flavor in kelp broth that the four tastes did not explain
-   - **C** The discovery of new receptors on the tongue
-   - **D** An experiment showing how drying changes the flavor of vegetables
+   - **A** His success in isolating an amino acid from kelp
+   - **B** A quality in a broth that the known tastes did not account for
+   - **C** The finding that the tongue has receptors for glutamate
+   - **D** A wish to show that savory food signals protein
 
 **32.** The word "distinct" in the passage is closest in meaning to
 
-   - **A** pleasant
-   - **B** ancient
-   - **C** separate
-   - **D** powerful
+   - **A** natural
+   - **B** valuable
+   - **C** recent
+   - **D** separate
 
-**33.** What can be inferred about sweetness and umami?
+**33.** Why does the author mention sweetness?
 
-   - **A** Each tells the body something about a food.
-   - **B** Each was first identified by the same researcher.
-   - **C** Each is detected by the same group of receptors.
-   - **D** Each becomes stronger when a food is dried.
+   - **A** To show that umami is a blend of sweet and salty tastes
+   - **B** To explain why the receptors for glutamate were found so late
+   - **C** To argue that sweet foods contain very little protein
+   - **D** To suggest that umami, like sweetness, signals a nutrient
 
-**34.** Which of the following is NOT mentioned as a source of glutamate?
+**34.** How does the third paragraph relate to the first two?
 
-   - **A** Ripe tomatoes
-   - **B** Aged cheese
-   - **C** Mushrooms
-   - **D** Citrus fruits
+   - **A** It adds evidence that finally settled the debate over umami.
+   - **B** It turns from how umami was established to how it is used.
+   - **C** It questions whether Ikeda deserves credit for the discovery.
+   - **D** It explains why the tongue's receptors respond to glutamate.
 
-**35.** Why does the author mention soy sauce and grated Parmesan?
+**35.** What can be inferred from the passage about dried mushrooms?
 
-   - **A** To show that umami is stronger in Asian cooking than in European cooking
-   - **B** To argue that cooks should stop using salt
-   - **C** To illustrate how glutamate-rich ingredients improve a dish
-   - **D** To explain how Ikeda tested his idea in a kitchen
+   - **A** They were the main ingredient of the broth Ikeda studied.
+   - **B** They lose most of their glutamate during drying.
+   - **C** They make it unnecessary to add any salt to a meal.
+   - **D** They probably taste more savory than fresh ones.
 
 ## Reading Module 2 - Lower
 
@@ -231,17 +231,17 @@ Read a chain of text messages.
 
 **46.** Why does Farid write to Lucia?
 
-   - **A** To ask where the flower shop is
-   - **B** To say that he missed his train
-   - **C** To tell her about a new arrival time
-   - **D** To thank her for carrying his bag
+   - **A** To ask which exit he should use
+   - **B** To say that his train will be late
+   - **C** To tell her that he will arrive sooner
+   - **D** To ask her to bring his suitcase
 
 **47.** What can be inferred about Lucia?
 
-   - **A** She will come to the station by car.
-   - **B** She works at a shop near the north exit.
-   - **C** She will take the bus home with Farid.
-   - **D** She is on the same train as Farid.
+   - **A** She will drive to the station.
+   - **B** She is busy until 4:40 today.
+   - **C** She took an earlier train than Farid.
+   - **D** She has a big blue suitcase with her.
 
 ### Read in Daily Life (Questions 48-50)
 
@@ -263,7 +263,7 @@ Read a letter.
 >
 > You can return items at the front desk or put them in the box outside the main door at any time. You can pay at the front desk or on our website. Please note that you cannot borrow new items while you owe more than $5.00.  
 >
-> If you think this letter is a mistake, please call us at 555-0142.  
+> If you think this letter is a mistake, please call us at 555-0135.  
 >
 > Sincerely,  
 > Rosa Delgado  
@@ -271,24 +271,24 @@ Read a letter.
 
 **48.** Why did the library send this letter?
 
-   - **A** To tell Ms. Novak that her library card will expire soon
-   - **B** To tell Ms. Novak that she has kept two items too long
-   - **C** To ask Ms. Novak to pay for a lost book
-   - **D** To invite Ms. Novak to an Italian class
+   - **A** To tell Ms. Novak that two items are overdue
+   - **B** To ask Ms. Novak to pay for a lost audio CD
+   - **C** To explain how to borrow items on the website
+   - **D** To remind Ms. Novak that a book is due on March 3
 
-**49.** Where can Ms. Novak leave the items when the library is closed?
+**49.** How can Ms. Novak stop the fine from growing?
 
-   - **A** At the front desk inside the library
-   - **B** At the circulation office upstairs
-   - **C** On the library's website
-   - **D** In the box outside the main door
+   - **A** By paying $7.00 at the front desk
+   - **B** By calling the number in the letter
+   - **C** By paying on the library's website
+   - **D** By taking the two late items back to the library
 
 **50.** What can be inferred about Ms. Novak?
 
-   - **A** She has already paid part of her fine.
-   - **B** She cannot borrow library items right now.
-   - **C** She returned one of the two items last week.
-   - **D** She has lost one of the two items.
+   - **A** She cannot borrow any new items right now.
+   - **B** She has already paid $5.00 of her fine.
+   - **C** She brought the audio CD back on February 17.
+   - **D** She borrowed both items on the same day.
 
 ## Reading Module 2 - Upper
 
@@ -308,46 +308,46 @@ Read an academic passage.
 
 > **The First Paper Money**
 >
-> Paper money was born from an inconvenience. In the Chinese region of Sichuan about a thousand years ago, everyday coins were made of iron, and a large purchase could require a load of coins too heavy to carry. So merchants left their coins with trusted shops and received paper receipts in return. Because a receipt could be exchanged for coins at any time, people soon began to trade the receipts themselves.
+> Paper money was born from an inconvenience. In the Chinese region of Sichuan about a thousand years ago, everyday coins were made of iron, and a large purchase could require a load of coins too heavy to carry. Merchants therefore deposited their coins with trusted shops and received paper receipts in return. Because a receipt could be exchanged for coins at any time, people soon began to trade the receipts themselves rather than the metal they stood for.
 >
 > In the 1020s the government of the Song dynasty took over the system and began issuing official notes, generally regarded as the first paper money issued by a state. The idea astonished later visitors. When the Venetian traveler Marco Polo described China in the thirteenth century, he wrote with amazement about sheets of paper that people accepted as readily as silver or gold.
 >
-> Yet the invention carried a danger. Coins are limited by the supply of metal, but paper can be printed at almost no cost. When rulers needed funds, they issued more and more notes, and each note bought less than before. Repeated episodes of this kind eventually led China to abandon paper notes and rely on silver for several centuries. Paper money, it turned out, depends less on paper than on trust in whoever prints it.
+> Yet the invention carried a danger. Coins are limited by the supply of metal, whereas paper can be printed at almost no cost. Rulers short of funds found the temptation hard to resist: they issued more and more notes, and each note bought less than before. Repeated episodes of this kind eventually led China to abandon paper notes and rely on silver for several centuries. Paper money, it turned out, depends less on paper than on trust in whoever prints it.
 
-**46.** What is the passage mainly about?
+**46.** Which statement best expresses the main idea of the passage?
 
-   - **A** Why iron coins were replaced by silver ones across China
-   - **B** How Marco Polo introduced paper money to European traders
-   - **C** Why merchants in Sichuan refused to trust official notes
-   - **D** How paper money began in China and where its risk lay
+   - **A** Paper money spread from China to Europe once travelers had seen that it worked.
+   - **B** Paper money solved a practical problem but proved easy for its issuers to misuse.
+   - **C** Paper money failed in China because merchants never trusted the state's notes.
+   - **D** Paper money was invented by a government that had run short of metal.
 
-**47.** According to the passage, why did merchants in Sichuan begin using paper receipts?
+**47.** What can be inferred about the receipts described in the first paragraph?
 
-   - **A** The government had forbidden the use of iron coins.
-   - **B** Coins for large payments were too heavy.
-   - **C** Paper was much cheaper to produce than metal coins.
-   - **D** Foreign traders refused to accept iron coins.
+   - **A** They were first printed by Song officials for the use of local merchants.
+   - **B** They came to be worth more than the coins left in the shops.
+   - **C** They changed hands because people were sure coins stood behind them.
+   - **D** They could be used only by the merchant who had made the deposit.
 
-**48.** The word "abandon" in the passage is closest in meaning to
+**48.** The word "readily" in the passage is closest in meaning to
 
-   - **A** give up
-   - **B** improve
-   - **C** hide
-   - **D** copy
+   - **A** widely
+   - **B** willingly
+   - **C** cautiously
+   - **D** officially
 
-**49.** What can be inferred from the passage about coins made of metal?
+**49.** According to the passage, what made paper notes riskier than coins?
 
-   - **A** They were never used again after the 1020s.
-   - **B** They were preferred by visitors from Europe.
-   - **C** A ruler cannot easily make too many of them.
-   - **D** They lose value faster than paper notes do.
+   - **A** Their quantity was not held in check by any scarce material.
+   - **B** Their value rose and fell with the price of silver.
+   - **C** They were trusted by foreign visitors less than metal was.
+   - **D** They wore out and were costly to print again.
 
-**50.** Why does the author mention Marco Polo?
+**50.** Why does the author end the passage by saying that paper money "depends less on paper than on trust in whoever prints it"?
 
-   - **A** To identify the traveler who first designed paper notes
-   - **B** To show how remarkable paper money seemed to outsiders
-   - **C** To explain how paper receipts first reached Sichuan
-   - **D** To prove that silver was more valuable than gold
+   - **A** To explain why Marco Polo doubted what he saw in China
+   - **B** To argue that notes should once more be exchangeable for coins
+   - **C** To sum up what China's experience of overprinting showed
+   - **D** To suggest that silver was trusted no more than paper was
 
 ---
 
@@ -366,158 +366,158 @@ Listen to the speaker. Choose the best response.
 **1.** *(recording)*
 
    - **A** It's on the third floor.
-   - **B** Yes, I opened it for you earlier.
+   - **B** It opened two years ago.
    - **C** Only in the morning, I think.
-   - **D** I took chemistry in my first year.
+   - **D** Saturday's lab was on acids.
 
 **2.** *(recording)*
 
    - **A** Sure. Here, take this one.
-   - **B** The class ended just a moment ago.
-   - **C** I can't open the door either.
-   - **D** No, I didn't land there.
+   - **B** Thanks, I'll give it back after class.
+   - **C** It only took a moment to write.
+   - **D** I'd love one. Mine just ran out.
 
 **3.** *(recording)*
 
-   - **A** I made it at home last night.
-   - **B** Yes, I've seen the classroom.
-   - **C** It lasted about fifty minutes.
+   - **A** I made it with two classmates.
+   - **B** It was about deep-sea fishing.
+   - **C** We watched it on Tuesday.
    - **D** Slow at first, but it got better.
 
 **4.** *(recording)*
 
-   - **A** About ten pages long.
-   - **B** A week from Monday.
-   - **C** On the Roman Empire.
-   - **D** Yes, I do my essays early.
+   - **A** A week from Monday.
+   - **B** It took me a week to write.
+   - **C** On the fall of the Roman Empire.
+   - **D** Yes, he does know a lot of history.
 
 **5.** *(recording)*
 
    - **A** Let me try. Sometimes it sticks.
-   - **B** Yes, it's quite close to the door.
-   - **C** The shop closes at nine on Sundays.
-   - **D** I got it at the window.
+   - **B** Thanks, it was cold in here.
+   - **C** Sure, I'll open it for you.
+   - **D** Yes, it's close to the door.
 
 **6.** *(recording)*
 
-   - **A** I saved the file already.
-   - **B** It's a lecture on climate change.
-   - **C** No, the seats there were all blue.
-   - **D** Please do. I may be a bit late.
+   - **A** Sure, I'll save you one near the front.
+   - **B** It's a lecture on climate change, I think.
+   - **C** Please do. I may be a bit late.
+   - **D** I saved my notes on the laptop.
 
 **7.** *(recording)*
 
    - **A** It's across from the gym.
-   - **B** Because I wasn't hungry this morning.
-   - **C** There's a conference on campus.
-   - **D** Yes, the crowd was extremely loud.
+   - **B** There's a conference on campus.
+   - **C** Because I skipped breakfast this morning.
+   - **D** Let's go there before it gets crowded.
 
 **8.** *(recording)*
 
-   - **A** The lab is closed on Fridays.
-   - **B** Just once, at the welcome event.
-   - **C** No, I haven't finished the report.
-   - **D** Yes, I'll meet you at the lab later.
+   - **A** Just once, at the welcome event.
+   - **B** Nice to meet you. Which lab are you in?
+   - **C** No, we haven't finished the lab report.
+   - **D** I don't have a lab partner yet.
 
 **9.** *(recording)*
 
-   - **A** The project is due next week.
-   - **B** Yes, it works on weekends.
-   - **C** The seminar is down the hall.
-   - **D** I'll let the technician know.
+   - **A** I'll let the technician know.
+   - **B** Great, then we can show the slides.
+   - **C** It's in the seminar room down the hall.
+   - **D** The project is working out well so far.
 
 **10.** *(recording)*
 
-   - **A** Sure. Is seven all right?
-   - **B** They're in my other backpack.
-   - **C** It's over on the left.
-   - **D** I went over there last night.
+   - **A** They went over them last night.
+   - **B** I thought it went pretty well.
+   - **C** Sure. Is seven all right?
+   - **D** About twenty pages of notes.
 
 **11.** *(recording)*
 
-   - **A** It usually costs less to travel by coach.
-   - **B** Tell me about it. I got mine used.
-   - **C** Yes, I believe it's in the main library.
-   - **D** The text arrived this morning.
+   - **A** Tell me about it. I got mine used.
+   - **B** Around ninety dollars, I think.
+   - **C** Thanks, I'll pay you back Friday.
+   - **D** I believe it's in the library.
 
 **12.** *(recording)*
 
-   - **A** Yes, it's the first time.
-   - **B** It's a present from Dana.
-   - **C** She is. I'm right after her.
-   - **D** The first slide is blank.
+   - **A** Yes, that's what we decided.
+   - **B** It was a present from Dana.
+   - **C** We're presenting on water pollution.
+   - **D** She is. I'm right after her.
 
 ### Listen to a Conversation (Questions 13-14)
 
 *(recording)* Listen to a conversation at a campus health center.
 
-**13.** Why does the man need an appointment?
+**13.** Why does the woman mention a new patient form?
 
-   - **A** He hurt his shoulder while he was rowing.
-   - **B** He needs a form signed to join a team.
-   - **C** He wants to change his doctor.
-   - **D** He missed a check-up last year.
+   - **A** The rowing team requires one from every member.
+   - **B** A student card is not enough to book a check-up.
+   - **C** The man has never used the health center before.
+   - **D** The man will not have time to fill it in on Thursday.
 
 **14.** What will the man probably do on Thursday?
 
-   - **A** Go to the health center at a quarter past two
-   - **B** Leave his lab class before it finishes
-   - **C** Return the signed form to his team
-   - **D** Get to the health center by four twenty
+   - **A** Leave his lab early to be there by two fifteen
+   - **B** Reach the health center at about four twenty
+   - **C** Go from his lab to rowing practice at four thirty
+   - **D** Collect the team's form at the health center
 
 ### Listen to a Conversation (Questions 15-16)
 
 *(recording)* Listen to a conversation between two neighbors.
 
-**15.** Why does the woman visit the man?
+**15.** What can be inferred about the man?
 
-   - **A** To bring him a package left at her door
-   - **B** To ask whether he has seen her package
-   - **C** To complain about a plant on the stairs
-   - **D** To introduce the new building manager
+   - **A** He lives in the flat above the woman's.
+   - **B** He had not noticed that his order was missing.
+   - **C** He has already asked the manager for bigger numbers.
+   - **D** He lives on a lower floor than the woman.
 
-**16.** What does the man say he will do?
+**16.** What does the man intend to do about the problem?
 
-   - **A** Call the delivery company
-   - **B** Move the plant near his door
-   - **C** Ask for larger door numbers
-   - **D** Order a different lamp
+   - **A** Move the plant that hides a number
+   - **B** Ask for door numbers that are easier to see
+   - **C** Complain to the delivery company
+   - **D** Check the tracking page for his next order
 
 ### Listen to a Conversation (Questions 17-18)
 
 *(recording)* Listen to a conversation between a student and a professor.
 
-**17.** Why did the man miss the quiz?
+**17.** Why does the man mention a photo?
 
-   - **A** He went to the wrong classroom.
-   - **B** He forgot which day it was on.
-   - **C** He was waiting at the professor's office.
-   - **D** His bus stopped working on the way.
+   - **A** To back up his account of what happened
+   - **B** To ask the professor to contact the bus company
+   - **C** To show that he reached campus during the quiz
+   - **D** To explain why he will take an earlier bus
 
-**18.** What does the professor mean when she says, "Things like that can't be helped"?
+**18.** What will the man do tomorrow at three?
 
-   - **A** She is unable to help him prepare for the quiz.
-   - **B** She does not blame him for being absent.
-   - **C** She thinks the bus company should apologize.
-   - **D** She believes he should have left home earlier.
+   - **A** Retake the quiz that the class took this morning
+   - **B** Show the professor the bus company's notice
+   - **C** Take a quiz on two chapters he has not yet studied
+   - **D** Take a new quiz on the same material
 
 ### Listen to a Conversation (Questions 19-20)
 
 *(recording)* Listen to a conversation at a bakery.
 
-**19.** Which cake does the woman order?
+**19.** How much will the woman probably pay before she leaves the bakery today?
 
-   - **A** A chocolate cake
-   - **B** A carrot cake
-   - **C** A lemon cake
-   - **D** A cake with nuts
+   - **A** Ten dollars
+   - **B** Twenty dollars
+   - **C** Twenty-four dollars
+   - **D** Forty-eight dollars
 
-**20.** What will the woman probably do next?
+**20.** Why does the woman mention that two guests cannot eat nuts?
 
-   - **A** Pay half of the price
-   - **B** Choose a different flavor
-   - **C** Call her grandmother
-   - **D** Take the cake home
+   - **A** To ask for a second, smaller cake
+   - **B** To change her order to another flavor
+   - **C** To explain why she did not pick carrot
+   - **D** To make sure her cake will suit them
 
 ### Listen to an Announcement (Questions 21-22)
 
@@ -525,17 +525,17 @@ Listen to the speaker. Choose the best response.
 
 **21.** What is the main purpose of the announcement?
 
-   - **A** To tell passengers that a train has been canceled
-   - **B** To report a late train and a platform change
-   - **C** To ask passengers to exchange their tickets
-   - **D** To announce the opening of an information desk
+   - **A** To explain how a signal on the line failed
+   - **B** To tell passengers to reserve their seats again
+   - **C** To give a train's new time and platform
+   - **D** To send all Clearwater passengers to a desk
 
-**22.** Who should go to the information desk?
+**22.** What should a passenger with a reserved seat who is ending the journey at Clearwater do?
 
-   - **A** Passengers who have lost their tickets
-   - **B** Passengers who want to reserve a seat
-   - **C** Passengers who are still waiting on platform two
-   - **D** Passengers who must catch another train later
+   - **A** Ask staff for a different seat
+   - **B** Wait on platform two until ten past ten
+   - **C** Exchange the ticket for a later service
+   - **D** Go to platform six and use the same seat
 
 ### Listen to an Announcement (Questions 23-24)
 
@@ -543,17 +543,17 @@ Listen to the speaker. Choose the best response.
 
 **23.** What is the professor mainly doing?
 
-   - **A** Describing the schedule for a class trip to a quarry
-   - **B** Returning notebooks that she graded last week
-   - **C** Explaining how she will check students' notebooks
-   - **D** Teaching students how to sketch rock samples
+   - **A** Reminding students what to bring to the quarry
+   - **B** Explaining what she will look for in the notebooks
+   - **C** Telling students how their sketches will be graded
+   - **D** Asking students to rewrite any untidy entries
 
-**24.** What does the professor ask students not to do?
+**24.** What does the professor imply about a notebook with untidy pages?
 
-   - **A** Copy old pages to make them tidy
-   - **B** Add missing dates to their entries
-   - **C** Hand in their notebooks on Tuesday
-   - **D** Label the sketches in their entries
+   - **A** It should be copied out neatly by Tuesday.
+   - **B** It is fine as long as no entry lacks anything.
+   - **C** It will lose points for its poor drawings.
+   - **D** It will be kept until after the quarry trip.
 
 ### Listen to an Academic Talk (Questions 25-28)
 
@@ -561,63 +561,63 @@ Listen to the speaker. Choose the best response.
 
 **25.** What is the talk mainly about?
 
-   - **A** How a hurricane forms and keeps going
-   - **B** How hurricanes differ from thunderstorms
-   - **C** Why hurricanes are becoming more frequent
-   - **D** How scientists measure wind speed at sea
+   - **A** How a hurricane starts, grows and dies down
+   - **B** Why hurricanes are stronger than thunderstorms
+   - **C** How the Earth's rotation creates tropical storms
+   - **D** Why warm oceans now produce more storms
 
-**26.** According to the professor, what happens when water vapor turns into liquid?
+**26.** Why does the professor say, "The storm feeds itself"?
 
-   - **A** The wind slows down.
-   - **B** The sea cools down.
-   - **C** Heat is released.
-   - **D** The storm stops rising.
+   - **A** To explain why hurricanes travel toward land
+   - **B** To show that a formed hurricane no longer needs warm water
+   - **C** To describe how the Earth's rotation keeps it turning
+   - **D** To sum up a cycle in which rising air draws in more fuel
 
-**27.** Why do hurricanes not form at the equator?
+**27.** According to the professor, why do hurricanes not form at the equator?
 
-   - **A** The ocean is too cold there.
-   - **B** There is not enough wet air.
-   - **C** Storms there move over land too quickly.
-   - **D** The turning effect is too weak there.
+   - **A** The Earth's rotation has too little effect there.
+   - **B** The sea surface is below twenty-seven degrees there.
+   - **C** Rising air cools too quickly there.
+   - **D** Storms there are cut off from wet air.
 
-**28.** Why does the professor compare a hurricane to an engine?
+**28.** Based on the talk, which of the following would most likely make a hurricane lose strength?
 
-   - **A** To explain why hurricanes make so much noise
-   - **B** To stress that it needs a source of energy
-   - **C** To show that hurricanes can be controlled
-   - **D** To describe how fast a hurricane travels
+   - **A** Crossing a stretch of unusually warm ocean
+   - **B** Drawing in more wet air beneath the rising air
+   - **C** Drifting from tropical water over a cooler sea
+   - **D** Giving off more heat as vapor turns to droplets
 
 ### Listen to an Academic Talk (Questions 29-32)
 
-*(recording)* Listen to a talk in a art history class.
+*(recording)* Listen to a talk in an art history class.
 
 **29.** What is the main topic of the talk?
 
-   - **A** The life of a famous architect in Florence
-   - **B** Why early painters preferred large figures
-   - **C** How windows were shown in early paintings
-   - **D** A method that let painters show depth
+   - **A** How two architects designed buildings in Florence
+   - **B** A system that let painters create a sense of depth
+   - **C** Why early painters drew important figures large
+   - **D** Why painters began comparing pictures with buildings
 
-**30.** According to the professor, what is the vanishing point?
+**30.** Why does the professor show the two paintings at the start of the talk?
 
-   - **A** The largest figure in a painting
-   - **B** The spot where parallel lines meet
-   - **C** The place where the painter must stand
-   - **D** The exact center of a real building
+   - **A** To prove that later painters simply drew with more skill
+   - **B** To let students see the difference perspective made
+   - **C** To compare two works that Brunelleschi painted
+   - **D** To show how a road looks different from a room
 
-**31.** Why does the professor mention Leon Battista Alberti?
+**31.** What does the professor imply about painters in the thirteen hundreds?
 
-   - **A** To identify who recorded the rules of perspective
-   - **B** To name the painter of the picture on the left
-   - **C** To give an example of an artist who rejected perspective
-   - **D** To explain who paid for Brunelleschi's work
+   - **A** They lacked the drawing ability of later painters.
+   - **B** They knew the rules of perspective but ignored them.
+   - **C** They sized figures by importance, not by distance.
+   - **D** They avoided showing buildings in their pictures.
 
-**32.** What does the professor imply about painters in the 1300s?
+**32.** According to the professor, what happens at the vanishing point of a painting?
 
-   - **A** They were not interested in painting people.
-   - **B** They copied their buildings from Florence.
-   - **C** They did not use size to show distance.
-   - **D** They refused to paint rooms and streets.
+   - **A** Lines that are parallel in reality come together.
+   - **B** Objects far from the viewer are shown full size.
+   - **C** The most important figure is placed.
+   - **D** The painting begins to look like an open window.
 
 ## Listening Module 2 - Lower
 
@@ -631,70 +631,70 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** At nine o'clock every morning.
-   - **B** Next to the main office.
-   - **C** Yes, I have a new computer.
-   - **D** It's very fast.
+   - **A** It opens at nine o'clock.
+   - **B** Yes, I have a new computer.
+   - **C** Next to the main office.
+   - **D** The computers are very fast.
 
 **34.** *(recording)*
 
-   - **A** It's very hot in here today.
-   - **B** I have two cups at home.
+   - **A** I drink two cups a day.
+   - **B** Two dollars, I think.
    - **C** Yes, I like green tea.
-   - **D** Two dollars, I think.
+   - **D** It's very hot in here today.
 
 **35.** *(recording)*
 
-   - **A** Sure. Let me take this end.
-   - **B** It's made of a very dark wood.
-   - **C** I moved here in May last year.
-   - **D** Yes, it's a table.
+   - **A** I moved here in May.
+   - **B** The window is open.
+   - **C** Sure. Let me take this end.
+   - **D** It's a very nice table.
 
 **36.** *(recording)*
 
-   - **A** I'm going to the beach.
-   - **B** At half past three.
-   - **C** I visited my aunt.
-   - **D** Yes, I did it yesterday.
+   - **A** The lights are in the kitchen.
+   - **B** It was forty dollars last month.
+   - **C** She gets paid every month.
+   - **D** Not yet. I'll do it tonight.
 
 **37.** *(recording)*
 
-   - **A** Yes, I can do it for you tomorrow.
-   - **B** Oh, thank you! That's so kind.
-   - **C** I'm twenty-one years old this year.
-   - **D** Yes, it's my bag.
+   - **A** Yes, I can do it for you.
+   - **B** You're welcome, Ana.
+   - **C** Oh, thank you! That's so kind.
+   - **D** I bought it for my sister.
 
 **38.** *(recording)*
 
    - **A** No, it stopped an hour ago.
-   - **B** I like the rain.
-   - **C** It's just outside the front door.
-   - **D** My coat is in the car outside.
+   - **B** It rained a lot last winter.
+   - **C** My home is near the station.
+   - **D** It's a twenty-minute walk.
 
 **39.** *(recording)*
 
-   - **A** In Room 5, on the second floor.
-   - **B** Art is my favorite subject.
-   - **C** For two years.
-   - **D** Mr. Banerjee. He's great.
+   - **A** In Room 5, upstairs.
+   - **B** Mr. Banerjee. He's great.
+   - **C** For about two years.
+   - **D** We paint with watercolors.
 
 ### Listen to a Conversation (Questions 40-41)
 
 *(recording)* Listen to a conversation between two students.
 
-**40.** What time does the match start?
+**40.** Why does the man want to arrive early?
 
-   - **A** At two o'clock
+   - **A** To get good places to sit
+   - **B** To buy tickets at the main gate
+   - **C** To pick up a student card
+   - **D** To meet the North College team
+
+**41.** What time will the two students meet?
+
+   - **A** At three o'clock
    - **B** At two thirty
-   - **C** At three o'clock
-   - **D** At three thirty
-
-**41.** What does the man tell the woman to bring?
-
-   - **A** Something warm to wear
-   - **B** Money for the tickets
-   - **C** Food for the match
-   - **D** An umbrella for the rain
+   - **C** At three thirty
+   - **D** At two o'clock
 
 ### Listen to an Announcement (Questions 42-43)
 
@@ -702,35 +702,35 @@ Listen to the speaker. Choose the best response.
 
 **42.** What is the announcement mainly about?
 
-   - **A** Swimming lessons for children
-   - **B** A new café at the pool
-   - **C** The price of a ticket
-   - **D** Rules for using the pool
+   - **A** The opening of a new café
+   - **B** Lessons for good swimmers
+   - **C** Rules for people who use the pool
+   - **D** A change in the closing time
 
-**43.** Why should people not run next to the pool?
+**43.** What should people do if they are not sure about the deep end?
 
-   - **A** The pool is very deep.
-   - **B** The floor is wet.
-   - **C** The lifeguard is busy.
-   - **D** The café is closed.
+   - **A** Take a shower first
+   - **B** Stay in the café area
+   - **C** Walk next to the pool
+   - **D** Talk to a lifeguard
 
 ### Listen to an Announcement (Questions 44-45)
 
-*(recording)* Listen to an announcement at a school.
+*(recording)* Listen to an announcement at a community center.
 
 **44.** What is the announcement mainly about?
 
-   - **A** Tickets for a school concert
-   - **B** A new teacher for the school choir
-   - **C** Lunchtime rules in the hall
-   - **D** A trip for the school band
+   - **A** Tickets for a concert at the center
+   - **B** A music class for new members
+   - **C** New hours at the front desk
+   - **D** Free seats for orchestra members
 
-**45.** Why can each family buy only five tickets?
+**45.** How much does a ticket cost for a member of the center?
 
-   - **A** The tickets cost a lot.
-   - **B** The concert is very short.
-   - **C** The hall is not very big.
-   - **D** The band is very small.
+   - **A** Three dollars
+   - **B** Four dollars
+   - **C** Twelve dollars
+   - **D** Eight dollars
 
 ### Listen to an Announcement (Questions 46-47)
 
@@ -738,17 +738,17 @@ Listen to the speaker. Choose the best response.
 
 **46.** What is the announcement about?
 
-   - **A** A sale at the bookstore
-   - **B** A bag that someone lost
-   - **C** A broken escalator
-   - **D** New opening hours
+   - **A** A sale on backpacks at the bookstore
+   - **B** A water bottle left at the service desk
+   - **C** A new desk on the second floor
+   - **D** A bag that was found in the mall
 
-**47.** What must the owner do at the desk?
+**47.** Where should the owner of the backpack go?
 
-   - **A** Show a receipt from a store
-   - **B** Pay a small fee first
-   - **C** Fill in a long form
-   - **D** Say what is in the bag
+   - **A** To the escalators on the second floor
+   - **B** To the desk beside the bookstore
+   - **C** To the bookstore on the second floor
+   - **D** To the main entrance of the mall
 
 ## Listening Module 2 - Upper
 
@@ -762,42 +762,42 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** No, I suppose the cover is torn.
-   - **B** The letter arrived yesterday.
-   - **C** Send it over. I'm free after nine.
-   - **D** Yes, I was up all night reading.
+   - **A** Thanks, I'd really appreciate a second pair of eyes.
+   - **B** Send it over. I'm free after nine.
+   - **C** I suppose they'll let you know within a week.
+   - **D** It's addressed to the hiring manager, isn't it?
 
 **34.** *(recording)*
 
-   - **A** What a relief. I'm way behind.
-   - **B** I pushed it back against the wall.
-   - **C** No, the room is at the back.
-   - **D** I heard the rumor was about her.
+   - **A** Really? I can't possibly be ready a week early.
+   - **B** So that's why everyone did so poorly on it.
+   - **C** I pushed mine back against the wall.
+   - **D** What a relief. I'm way behind.
 
 **35.** *(recording)*
 
-   - **A** I think they fixed the price last week.
-   - **B** The library opens at eight every day, I think.
-   - **C** Yes, I'll have it fixed by now.
-   - **D** I know. I've kept my coat on all day.
+   - **A** I know. I've kept my coat on all day.
+   - **B** Yes, it's so much warmer since they did.
+   - **C** Good idea. I'll turn it down a little.
+   - **D** By now, I'd say about two hours.
 
 ### Listen to a Conversation (Questions 36-37)
 
 *(recording)* Listen to a conversation between two students.
 
-**36.** What does the man imply about the woman's idea of writing the section herself?
+**36.** What is the man's attitude toward the woman's idea of writing the section herself?
 
-   - **A** It would take more time than they have.
-   - **B** It would reward Dmitri for doing nothing.
-   - **C** It would make the report much better.
-   - **D** It would annoy their professor.
+   - **A** He agrees that it is the quickest way out.
+   - **B** He worries that it would upset the professor.
+   - **C** He understands the urge but sees a cost to them.
+   - **D** He doubts that she knows the topic well.
 
-**37.** What does the man mean when he says he would rather not "go over his head"?
+**37.** What does the man mean when he says, "I'd rather not go over his head before we've even asked"?
 
-   - **A** He thinks the report is too hard for Dmitri.
-   - **B** He wants to avoid missing the Friday deadline.
-   - **C** He refuses to do any of Dmitri's work.
-   - **D** He prefers to talk to Dmitri before the professor.
+   - **A** The task may be more than Dmitri can manage right now.
+   - **B** The professor should not be told even if Friday passes.
+   - **C** They should wait for the professor to notice the delay.
+   - **D** Dmitri should be approached before the professor is.
 
 ### Listen to an Announcement (Questions 38-39)
 
@@ -805,17 +805,17 @@ Listen to the speaker. Choose the best response.
 
 **38.** What is the main purpose of the announcement?
 
-   - **A** To explain a new way of applying for scholarships
-   - **B** To announce a new scholarship for next year
-   - **C** To warn students that the deadline has changed
-   - **D** To describe how to write a personal statement
+   - **A** To announce that the deadline has been changed
+   - **B** To explain a change in how applications are handed in
+   - **C** To introduce three scholarships offered next year
+   - **D** To remind referees to send their letters by post
 
-**39.** Why does the speaker advise students to contact their referee early?
+**39.** What does the speaker imply when she tells students to "chase up your referee in good time"?
 
-   - **A** Referees have to create their own portal accounts.
-   - **B** Letters sent by post often arrive late.
-   - **C** An application cannot be sent without the letter.
-   - **D** The office needs time to check each letter.
+   - **A** A late letter would hold up the whole application.
+   - **B** Referees must upload letters from their own accounts.
+   - **C** Letters of over five hundred words will be refused.
+   - **D** The portal closes to referees on March first.
 
 ### Listen to an Academic Talk (Questions 40-43)
 
@@ -823,63 +823,63 @@ Listen to the speaker. Choose the best response.
 
 **40.** What is the talk mainly about?
 
-   - **A** Why octopuses live on coral reefs
-   - **B** How octopuses alter their color so quickly
-   - **C** How octopuses' eyes differ from human eyes
-   - **D** Why octopuses are difficult to study
+   - **A** Why octopuses need camouflage on a reef
+   - **B** What lies behind an octopus's rapid color change
+   - **C** How octopus skin detects light without eyes
+   - **D** Why chemical signals are slower than nerves
 
-**41.** According to the professor, what happens when the muscles around a chromatophore tighten?
+**41.** Why does the professor describe a chromatophore as "a little elastic bag of pigment"?
 
-   - **A** The pigment drains away into the blood.
-   - **B** The bag shrinks to a small dot.
-   - **C** The skin becomes thicker.
-   - **D** The pigment is spread out and shows.
+   - **A** To explain why the pigment travels through the blood
+   - **B** To show that octopus skin stretches more than other skin
+   - **C** To help students picture how stretching reveals color
+   - **D** To suggest that each organ holds several pigments
 
-**42.** Why is the octopus's color change faster than that of many other animals?
+**42.** Why does the professor mention other animals that change color?
 
-   - **A** Its signals travel along nerves, not in blood.
-   - **B** Its skin holds far more pigment than theirs does.
-   - **C** Its skin muscles are much stronger than theirs.
-   - **D** Its eyes detect more colors than theirs.
+   - **A** To show that color change is common among sea animals
+   - **B** To argue that chemical signals are more exact than nerves
+   - **C** To explain where an octopus's pigment comes from
+   - **D** To bring out why nerve control makes the octopus fast
 
-**43.** What is the professor's attitude toward the idea that the skin detects light?
+**43.** What would the professor most likely say about the claim that octopus skin can sense light?
 
-   - **A** She is certain that it is correct.
-   - **B** She thinks it has been disproved.
-   - **C** She finds it appealing but unproven.
-   - **D** She considers it irrelevant to color change.
+   - **A** It explains why octopuses are color-blind.
+   - **B** It has been ruled out by studies of their eyes.
+   - **C** It is a promising answer that still lacks proof.
+   - **D** It shows that their eyes play no part in camouflage.
 
 ### Listen to an Academic Talk (Questions 44-47)
 
-*(recording)* Listen to a talk in a anthropology class.
+*(recording)* Listen to a talk in an anthropology class.
 
 **44.** What is the talk mainly about?
 
-   - **A** How shell jewelry was made on Pacific islands
-   - **B** Why shopping has replaced gift giving
-   - **C** How gifts create lasting ties between people
-   - **D** Why the professor dislikes receiving presents
+   - **A** How Trobriand Islanders made and traded shell jewelry
+   - **B** Why buying is replacing giving in modern societies
+   - **C** The view that gifts bind people through obligation
+   - **D** How Mauss collected his evidence on Pacific islands
 
 **45.** Why does the professor mention the jar of jam?
 
-   - **A** To illustrate the feeling of debt a gift creates
-   - **B** To show that homemade gifts are the most appreciated
-   - **C** To explain how the professor met a neighbor
-   - **D** To compare food with shell necklaces
+   - **A** To give a personal instance of the duty Mauss described
+   - **B** To show that homemade gifts mean more than bought ones
+   - **C** To admit that he seldom returns his neighbors' gifts
+   - **D** To contrast a neighbor's gift with island exchanges
 
-**46.** What does the professor say about the shell objects exchanged in the Trobriand Islands?
+**46.** What does the professor imply about the shell necklaces and armbands?
 
-   - **A** They were used as money to buy food and tools.
-   - **B** They did not stay with one owner for long.
-   - **C** They were made by the men who sailed.
-   - **D** They became more useful over time.
+   - **A** They served as money for buying food and tools.
+   - **B** They were prized because owners kept them for life.
+   - **C** They lost their meaning once ordinary trade began.
+   - **D** They mattered for the ties they kept alive.
 
-**47.** What does the professor imply about paying for something in a shop?
+**47.** What does the professor mean when he says, "You'll know what you've signed up for"?
 
-   - **A** It is a modern form of the island exchanges.
-   - **B** It usually costs more than giving a gift.
-   - **C** It makes people trust each other more.
-   - **D** It leaves no tie between the two sides.
+   - **A** Students should turn down presents they did not ask for.
+   - **B** A gift is an agreement that both sides must sign.
+   - **C** Taking a present commits you to giving one in return.
+   - **D** Unwanted presents are best passed on to someone else.
 
 ---
 
@@ -945,9 +945,9 @@ Move the words in the boxes to create a grammatical sentence. Each blank takes o
 
 **10.** *I emailed the landlord twice about the broken window.*
 
-   What will you do ______ ______ ______ ______ ______?
+   What will you do ______ ______ ______ ______ by Friday?
 
-   `he` / `does not` / `if` / `reply` / `by Friday`
+   `he` / `does not` / `if` / `reply`
 
 ## Write an Email (Question 11) · 7 minutes
 

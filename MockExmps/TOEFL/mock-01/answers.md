@@ -16,43 +16,43 @@
 | 6 | between | 7 | visits | 8 | flower | 9 | collect | 10 | pollen |
 | 11 | time | 12 | money | 13 | limited | 14 | cannot | 15 | everything |
 | 16 | want | 17 | student | 18 | spends | 19 | evening | 20 | work |
-| 21 | A | 22 | C | 23 | B | 24 | C | 25 | D |
-| 26 | D | 27 | A | 28 | B | 29 | C | 30 | A |
-| 31 | C | 32 | B | 33 | D | 34 | A | 35 | B |
+| 21 | A | 22 | D | 23 | C | 24 | B | 25 | C |
+| 26 | B | 27 | D | 28 | A | 29 | B | 30 | C |
+| 31 | A | 32 | D | 33 | D | 34 | A | 35 | C |
 
 **1-10 (Biology).** Pollination is the transfer of pollen from the male part of a flower to the female part. Many plants depend on insects, birds, or wind to carry pollen between flowers. When a bee visits a flower to collect nectar, pollen sticks to its body. The bee then leaves some of this pollen on the next flower it visits. Without pollinators, many of the fruits and vegetables that people eat could not be produced.
 
 **11-20 (Economics).** In economics, opportunity cost is the value of the best alternative that is given up when a choice is made. Because time and money are limited, people cannot have everything they want. A student who spends an evening at work gives up several hours of study. Economists use this idea to explain why individuals, companies, and governments must compare the benefits of different options before acting.
 
-**21. A** (purpose) The notice says the bike room 'will be closed' for three days while racks are installed.
+**21. A** (purpose) The room 'will be closed' while new racks are installed, and residents are told: 'Please remove your bicycle by Sunday evening.' The new racks go in the room, not behind the building.
 
-**22. C** (detail) Bikes left in the room 'will be moved to the outdoor racks behind the building'.
+**22. D** (inference) 'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed and the new racks are not ready until Thursday.
 
-**23. B** (purpose) Two books were shipped, but The Night Garden is 'temporarily out of stock'; the email sets out his choices.
+**23. C** (purpose) The Night Garden is 'temporarily out of stock', and the store asks him to 'let us know which option you prefer'. Nothing has been removed, and waiting is 'at no extra shipping cost'.
 
-**24. C** (detail) 'If we do not hear from you, we will send the book when it becomes available.'
+**24. B** (inference) 'If we do not hear from you, we will send the book when it becomes available', and new copies are expected on May 20.
 
-**25. D** (negative) He may wait, replace the title or cancel for a refund. Faster delivery for a fee is never mentioned.
+**25. C** (negative) He may wait 'at no extra shipping cost', 'replace it with another title' or cancel 'for a full refund'. Two books 'were shipped this morning', so one package is not possible or offered.
 
-**26. D** (purpose) She says they are out of rice and she needs it for dinner, so she wants Leo to buy some.
+**26. B** (purpose) 'We're out of rice, and I need it for dinner tonight.' It is Leo who asks whether anything else is needed.
 
-**27. A** (inference) 'I just paid, but I can go back in' shows that his shopping was already done.
+**27. D** (inference) 'I just paid, but I can go back in' shows he was done. Twenty minutes is the time until he is home, and he answers 'OK' when Maya says she will start on the vegetables.
 
-**28. B** (inference) Weekdays from 6:00 to 8:00 a.m. are for lap swimming only; lessons are on Saturdays.
+**28. A** (inference) Adults pay $5, children under 12 pay $3 and children under 3 are free: $5 + $3 + $0 = $8.
 
-**29. C** (detail) The pass 'includes one free guest visit'.
+**29. B** (inference) The pass is $40. Ten adult visits at $5 cost $50. Four adult visits cost $20, twelve visits by a child under 12 cost $36, and children under 3 are free.
 
-**30. A** (detail) 'Lockers are free, but you must bring your own lock.' The $2 fee is for towels.
+**30. C** (inference) 'The pool closes for 30 minutes whenever lightning is reported', and on Sundays it closes for the day at 6:00 p.m., before the 30 minutes are over.
 
-**31. C** (factual) Paragraph 1: birds rely on song to attract mates and defend territory, and 'a song that cannot be heard is of little use'.
+**31. A** (factual) Paragraph 1: birds 'rely on song to attract mates and defend their territory', and 'a song that cannot be heard is of little use'. The noise itself is 'low-pitched'.
 
-**32. B** (vocabulary) To modify something is to change it; the birds change their songs.
+**32. D** (vocabulary) To modify something is to change it in some way: the birds change the pitch, volume or timing of their songs.
 
-**33. D** (negative factual) Paragraph 2 mentions higher pitch, louder song and singing at night. Nest location is not discussed.
+**33. D** (inference) Paragraph 3: females of some species prefer lower-pitched songs, 'so males that adapt may be heard but judged less attractive'. It is the species that 'cannot adjust' that disappear.
 
-**34. A** (inference) Paragraph 3: females of some species prefer lower-pitched songs, so males that adapt 'may be heard but judged less attractive'.
+**34. A** (purpose) Paragraph 2: 'some, such as European robins, sing at night, when the streets are quieter', one more of the adjustments the paragraph lists.
 
-**35. B** (paragraph relationship) Paragraph 2 lists the adjustments; paragraph 3 begins 'Such flexibility has limits' and lists their costs.
+**35. C** (paragraph relationship) Paragraph 2 lists the adjustments; paragraph 3 begins 'Such flexibility has limits, however' and names what they cost: energy, rest and attractiveness.
 
 ## Reading Module 2 - Lower
 
@@ -60,19 +60,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | sunlight | 37 | water | 38 | seas | 39 | lakes | 40 | evaporate |
 | 41 | rise | 42 | rising | 43 | cools | 44 | forms | 45 | which |
-| 46 | C | 47 | B | 48 | D | 49 | A | 50 | C |
+| 46 | A | 47 | A | 48 | B | 49 | C | 50 | C |
 
 **36-45 (Earth science).** The water cycle describes how water moves continuously between the oceans, the atmosphere, and the land. Energy from sunlight causes water in seas and lakes to evaporate and rise into the air. The rising vapor cools and forms clouds, which return water as rain or snow. Rivers and underground streams then carry the water back to the sea, and the process begins again.
 
-**46. C** (purpose) She found a scarf and explains where its owner can collect it.
+**46. A** (purpose) She found a scarf and says: 'I gave it to the staff at the front desk inside the library, so you can pick it up there.'
 
-**47. B** (detail) Priya gave the scarf to the front desk staff: 'you can pick it up there'.
+**47. A** (detail) 'Just tell them where you think you lost it.' 'Them' is the staff at the front desk.
 
-**48. D** (negative) Volunteers plant flowers, paint picnic tables and collect litter. The boathouse is only the meeting place.
+**48. B** (negative) Volunteers 'plant flowers', 'paint the picnic tables' and 'collect litter along the lake path'. The boathouse is only where they meet.
 
-**49. A** (detail) 'Bring a water bottle.' Gloves, tools and lunch are provided.
+**49. C** (detail) 'Bring a water bottle.' 'Gloves and tools are provided', and 'a free lunch will be served'.
 
-**50. C** (inference) If it rains, the event moves to Sunday, April 19, the following day, at the same time.
+**50. C** (inference) 'If it rains, the event will be held on Sunday, April 19, at the same time', and volunteers 'meet at the boathouse at 8:45 a.m. to sign in'.
 
 ## Reading Module 2 - Upper
 
@@ -80,19 +80,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | tell | 37 | what | 38 | considered | 39 | acceptable | 40 | offensive |
 | 41 | everyday | 42 | norms | 43 | never | 44 | taught | 45 | gradually |
-| 46 | B | 47 | D | 48 | A | 49 | C | 50 | B |
+| 46 | C | 47 | B | 48 | B | 49 | C | 50 | D |
 
 **36-45 (Sociology).** Social norms are the unwritten rules that guide how people behave in a particular group or society. They tell members what is considered polite, acceptable, or offensive in everyday situations. Although most norms are never formally taught, children gradually learn them by watching adults. People who break a norm may not be punished by law, but they often face disapproval from those around them.
 
-**46. B** (main idea) The whole passage explains the decoy effect: an option 'almost no one wants' changes which of the other options people choose.
+**46. C** (main idea) The passage defines the decoy as an option 'almost no one wants' whose purpose is 'to make one of the other options look better by comparison', then illustrates and explains it.
 
-**47. D** (factual) Paragraph 2: 'Sales of the large coffee typically rise, even though hardly anyone buys the medium.'
+**47. B** (inference) With a medium at $4.50, the $5 large 'suddenly looks like a bargain, since it costs only slightly more than the medium'; the decoy 'is not really meant to be sold'.
 
-**48. A** (vocabulary) A bargain is something sold at a good price; the large looks cheap next to the medium.
+**48. B** (vocabulary) To sway a decision is to influence it: the third option pushes shoppers toward one of the other two.
 
-**49. C** (purpose) The sentence stresses that only the comparison changed, not how much coffee anyone needs.
+**49. C** (purpose) Nobody needs more coffee than before; the only thing that changed is the set of options, which is the point of the decoy effect.
 
-**50. B** (inference) Paragraph 3: 'simply knowing about the technique is usually enough to resist it'.
+**50. D** (inference) 'People rarely judge value in absolute terms... buyers look for easy comparisons, and the decoy supplies one.'
 
 # Listening
 
@@ -100,153 +100,153 @@
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | B | 2 | C | 3 | A | 4 | D | 5 | B |
-| 6 | C | 7 | D | 8 | A | 9 | C | 10 | B |
-| 11 | A | 12 | D | 13 | A | 14 | C | 15 | B |
-| 16 | D | 17 | B | 18 | A | 19 | C | 20 | D |
-| 21 | A | 22 | B | 23 | D | 24 | C | 25 | C |
-| 26 | B | 27 | D | 28 | A | 29 | D | 30 | A |
-| 31 | B | 32 | C |  |  |  |  |  |  |
+| 1 | B | 2 | C | 3 | C | 4 | D | 5 | C |
+| 6 | D | 7 | C | 8 | D | 9 | A | 10 | C |
+| 11 | A | 12 | C | 13 | D | 14 | B | 15 | C |
+| 16 | D | 17 | A | 18 | B | 19 | C | 20 | B |
+| 21 | B | 22 | C | 23 | D | 24 | B | 25 | D |
+| 26 | A | 27 | D | 28 | A | 29 | C | 30 | B |
+| 31 | A | 32 | B |  |  |  |  |  |  |
 
-**1. B** "Do you know when the campus bookstore closes today?" The speaker wants a closing time. Only B gives one.
+**1. B** "Do you know when the campus bookstore closes today?" The speaker wants today's closing time. The other replies give an opening time, talk about a past visit or give the hours of a different building.
 
-**2. C** "How did your presentation go this morning?" 'How did it go?' asks for an evaluation. A answers when/where, B answers what about.
+**2. C** "How did your presentation go this morning?" 'How did it go?' asks for an evaluation of something finished. The others describe a future talk, encourage the wrong person or say how long it lasted.
 
-**3. A** "Would you mind if I opened the window?" 'Not at all' gives permission after 'Would you mind...?'
+**3. C** "Would you mind if I opened the window?" 'Go ahead' gives the permission that was asked for. 'Never mind, I'll ask someone else' is what the person asking might say, and closing is the opposite action.
 
-**4. D** "I can't find my student ID anywhere." A helpful reply to a lost item is a suggestion about where to look.
+**4. D** "I can't find my student ID anywhere." A helpful reply to someone who has lost something is a question that helps trace it. 'You can show it' assumes the card is there; 'Thanks' belongs to the person who lost it.
 
-**5. B** "Why don't we take a short break?" 'Why don't we...?' is a suggestion, not a request for a reason; B accepts it.
+**5. C** "Why don't we take a short break?" 'Why don't we...?' is a suggestion, and 'Sure' accepts it. The replies in the past tense answer questions that were not asked.
 
-**6. C** "Whose turn is it to book the study room?" The question asks who should do it. C answers indirectly: it is the first speaker's turn.
+**6. D** "Whose turn is it to book the study room?" 'Whose turn' asks who should do it. Only 'Not mine. I did it last week' says anything about whose turn it is; the others give a length of time, compare rooms, or are about a book.
 
-**7. D** "The elevator is out of order again." 'Out of order' means broken, so the natural reaction is to use the stairs.
+**7. C** "The elevator is out of order again." 'Out of order' means broken, so the natural reaction is to take the stairs. 'Good' and 'they finally repaired it' treat the elevator as working.
 
-**8. A** "Did you manage to get tickets for the concert?" A means 'no' without saying it. B and D only repeat the sound of 'manage'.
+**8. D** "Did you manage to get tickets for the concert?" The speaker asks whether the listener got tickets. 'Only two' answers yes with a detail. 'Leave mine' would be said by the person asking, and the concert has not happened yet.
 
-**9. C** "How long have you been waiting for the bus?" 'How long' asks about time. C answers with an informal measure of time; B gives a distance.
+**9. A** "How long have you been waiting for the bus?" 'How long have you been waiting?' asks about time up to now. The others give the length of the ride, a future plan and a distance.
 
-**10. B** "Shouldn't we let Professor Lee know we'll be late?" The speaker suggests informing the professor; B says this has been done.
+**10. C** "Shouldn't we let Professor Lee know we'll be late?" The speaker suggests telling the professor; 'I emailed her' says it has been done. The first reply turns the message around (she told me), and the last is about another week.
 
-**11. A** "This printer jams every time I use it." The speaker complains about a machine; A offers a practical alternative.
+**11. A** "This printer jams every time I use it." The speaker complains about a machine, and the reply points to a better one. 'That's why I always use this one' gives a problem as a reason to choose the printer.
 
-**12. D** "Do you want to get lunch before the lecture or after?" An either/or question needs a choice, not 'yes'. D chooses 'after' and gives a reason.
+**12. C** "Do you want to get lunch before the lecture or after?" An either/or question needs a choice, not 'yes'. 'After' chooses and gives a reason; the reply about yesterday is in the wrong tense.
 
-**13. A** (purpose) She received an email that her book was ready but cannot find it on the hold shelf.
+**13. D** (purpose) 'I got an email saying the book I requested is ready, but I can't find it on the hold shelf.' She learns about the Science Library only later.
 
-**14. C** (prediction) 'I can ask them to send it over.' The email will come later, when the book arrives.
+**14. B** (inference) She says it right after 'That's on the other side of campus', and the man answers, 'You don't need to go yourself.'
 
-**15. B** (detail) The forecast is 'heavy rain all morning' on Saturday. The woman works on Sunday, not Saturday.
+**15. C** (detail) 'I have to work until three on Sunday.' The rain is forecast for Saturday morning.
 
-**16. D** (detail) 'Let's do that' refers to the photography exhibit; the hike is saved for next weekend.
+**16. D** (inference) The man suggests the exhibit 'on Saturday', and the woman answers, 'Let's do that and save the hike for next weekend.'
 
-**17. B** (detail) 'It's quite broad for a ten-page paper.'
+**17. A** (detail) 'It's quite broad for a ten-page paper. You'd have to cover a hundred and fifty years.' One kind of transportation is the solution, not the problem.
 
-**18. A** (function) After agreeing that streetcars are a better topic, she points him to a source he can use for it.
+**18. B** (function) She mentions them just after agreeing that streetcars 'would work much better', and the student at once sees how to use them: 'I could compare the routes from different decades.'
 
-**19. C** (detail) 'The screen on my phone doesn't respond when I touch it.' The woman says the glass is not cracked, and he has not dropped it.
+**19. C** (function) 'If you bought it less than a year ago, the manufacturer might cover the repair.' To cover a repair is to pay for it; the phone is only eight months old.
 
-**20. D** (detail) The phone may still be under warranty: 'I'd call them [the manufacturer] before you pay us anything.'
+**20. B** (prediction) He confirms the phone is eight months old, and the woman says, 'Then I'd call them before you pay us anything.'
 
-**21. A** (purpose) The exam is at the regular time but in Room 204 of the Chemistry Building.
+**21. B** (purpose) 'The exam will not be held in our usual classroom. Instead, we'll meet in Room 204 of the Chemistry Building at the regular class time.'
 
-**22. B** (detail) 'I'll post a map on the course website tonight.'
+**22. C** (inference) 'You may bring a calculator, but phones must be turned off and put away.' The other three students do what the professor says or allows.
 
-**23. D** (detail) It closes 'so that new carpet can be installed'.
+**23. D** (main idea) 'The third floor will close at five p.m. today'; the other floors stay open 'until our regular closing time of ten o'clock'.
 
-**24. C** (detail) 'Please take all of your belongings with you, as the area will be locked overnight.'
+**24. B** (inference) 'Computers and printers are still available on the first and second floors until our regular closing time of ten o'clock.'
 
-**25. C** (main idea) The otter is the professor's example of a keystone species, one with a very large effect on its environment.
+**25. D** (main idea) The otter is the professor's example of a keystone species, 'an animal that has a much larger effect on its environment than you'd expect from its numbers'.
 
-**26. B** (detail) Urchins 'feed on kelp, a giant seaweed'.
+**26. A** (detail) 'Sea otters eat a lot of sea urchins', and hunters 'killed most of them for their fur. Without otters, the number of urchins exploded.'
 
-**27. D** (detail) 'The number of urchins exploded. The urchins ate the kelp right down to the sea floor.'
+**27. D** (function) Kelp 'grew back' where otters returned; 'in places where otters never returned, the barrens are still there'. The contrast supports the claim that otters make the difference.
 
-**28. A** (function) Kelp came back where otters returned and did not where they stayed away; the contrast supports the claim.
+**28. A** (inference) Urchins 'feed on kelp' and otters eat urchins; without otters the urchins 'ate the kelp right down to the sea floor'.
 
-**29. D** (main idea) The talk moves from local sun time to the problem railroads created and the time zones that solved it.
+**29. C** (main idea) The talk moves from local sun time to the trouble it caused the railroads and the time zones that solved it.
 
-**30. A** (detail) 'Every town set its clocks by the sun. Noon was simply the moment when the sun was highest.'
+**30. B** (inference) 'For most of history, nobody cared, because nobody could travel fast enough to notice.' Each town had its own time, set by the sun.
 
-**31. B** (detail) 'Nobody cared, because nobody could travel fast enough to notice.'
+**31. A** (function) He says it right after 'every station kept its own local time', and goes on to 'dozens of different local times' and 'missed connections'.
 
-**32. C** (attitude) 'Some people complained... but the system was so practical that cities quickly adopted it.'
+**32. B** (attitude) 'Some people complained that the railroads were changing the natural time, but the system was so practical that cities quickly adopted it.'
 
 ## Listening Module 2 - Lower
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | C | 34 | A | 35 | B | 36 | D | 37 | A |
-| 38 | C | 39 | B | 40 | D | 41 | B | 42 | A |
-| 43 | C | 44 | D | 45 | C | 46 | B | 47 | A |
+| 33 | B | 34 | B | 35 | A | 36 | C | 37 | A |
+| 38 | D | 39 | C | 40 | A | 41 | D | 42 | D |
+| 43 | B | 44 | C | 45 | B | 46 | A | 47 | A |
 
-**33. C** "What time does the library open on Sundays?" 'What time' needs a time.
+**33. B** "What time does the library open on Sundays?" 'What time does it open?' needs an opening time. The first reply gives a closing time.
 
-**34. A** "Is this seat taken?" The speaker wants to sit down; A says the seat is free.
+**34. B** "Is this seat taken?" The speaker wants to sit down, and the reply says the seat is free.
 
-**35. B** "Thanks for helping me carry those boxes." A polite reply to thanks.
+**35. A** "Thanks for helping me carry those boxes." 'Any time' is a polite reply to thanks. The help has already been given, so the replies that ask for help or refuse it do not fit.
 
-**36. D** "Where can I buy a bus pass?" 'Where' needs a place. A gives a price and B a frequency.
+**36. C** "Where can I buy a bus pass?" 'Where' needs a place. The others give a price, a frequency and a time.
 
-**37. A** "Would you like some more tea?" An offer is accepted with 'Yes, please'.
+**37. A** "Would you like some more tea?" An offer is accepted or refused. 'No, I haven't made any yet' would be said by the person offering, not by the guest.
 
-**38. C** "How do you usually get to class?" 'How do you get to...?' asks about transport.
+**38. D** "How do you usually get to class?" 'How do you get to...?' asks about transport, not about the time, the place or grades.
 
-**39. B** "I'm sorry I'm late." The natural reply to an apology is to accept it.
+**39. C** "I'm sorry I'm late." The natural reply to an apology is to accept it.
 
-**40. D** (detail) 'I'm new, and I wasn't sure I had the right room.'
+**40. A** (detail) 'I'm new, and I wasn't sure I had the right room.' She is early, and she has played with her grandfather.
 
-**41. B** (detail) 'On Thursdays we give free lessons for beginners.'
+**41. D** (detail) 'On Thursdays we give free lessons for beginners.'
 
-**42. A** (main idea) It is a reminder about tomorrow's fire drill and what residents should do.
+**42. D** (main idea) 'We will have a fire drill tomorrow morning at ten o'clock', followed by what residents should do.
 
-**43. C** (detail) 'Everyone should meet in the parking lot behind the building.'
+**43. B** (detail) 'Please do not go back inside until a staff member tells you it is safe.' Fifteen minutes is only about how long the drill takes.
 
-**44. D** (detail) Tickets are free but limited: 'please pick up your ticket at the club office before Thursday'.
+**44. C** (detail) 'We're showing a comedy from Brazil with English subtitles.' The movie is on Friday.
 
-**45. C** (detail) 'If you'd like to bring a dish to share, you're very welcome to.'
+**45. B** (detail) 'Tickets are free, but seats are limited, so please pick up your ticket at the club office before Thursday.'
 
-**46. B** (detail) The bus leaves at eight thirty, 'so please be here by eight fifteen'.
+**46. A** (detail) 'To get one, write your name on the list at the welcome desk before five today.' The trip is free.
 
-**47. A** (detail) 'You'll need to answer some questions about the exhibits.'
+**47. A** (detail) 'Lunch isn't included, but there are cheap cafés by the harbor.'
 
 ## Listening Module 2 - Upper
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | D | 34 | B | 35 | A | 36 | C | 37 | B |
-| 38 | A | 39 | D | 40 | B | 41 | D | 42 | C |
-| 43 | A | 44 | C | 45 | A | 46 | D | 47 | C |
+| 33 | A | 34 | B | 35 | C | 36 | D | 37 | B |
+| 38 | C | 39 | A | 40 | B | 41 | A | 42 | B |
+| 43 | D | 44 | D | 45 | C | 46 | D | 47 | C |
 
-**33. D** "You wouldn't happen to have the notes from Tuesday's seminar, would you?" A polite, indirect request for notes. D explains indirectly that the speaker cannot help.
+**33. A** "You wouldn't happen to have the notes from Tuesday's seminar, would you?" A polite, indirect request for notes. 'I skipped that one myself' explains indirectly that the listener cannot help. 'I wouldn't mind borrowing them' is the asker's line, not the answer.
 
-**34. B** "I've been thinking of dropping statistics this term." 'Dropping' a course means leaving it. B gives sensible advice; A and C take 'drop' literally.
+**34. B** "I've been thinking of dropping statistics this term." 'Dropping' a course means leaving it. The key raises a consequence of leaving. Signing up and staying are the opposite of what she is considering, and the first reply takes 'drop' literally.
 
-**35. A** "Is the scholarship deadline really this Friday?" A confirms the date by naming the source of the information.
+**35. C** "Is the scholarship deadline really this Friday?" The speaker wants the date confirmed, and the key confirms it by naming the source. The others talk about the form, about interviews and about another person.
 
-**36. C** (function) To be 'on the fence' is to be undecided; she goes on to weigh both options.
+**36. D** (function) The man asks, 'Couldn't you stay with your cousin?' She answers that the cousin is moving 'right in the middle of the program', so the free room would not last.
 
-**37. B** (inference) 'It pays, and I could live at home', unlike the unpaid internship in an expensive city.
+**37. B** (inference) He contrasts what a job adds to a résumé with what the summer would actually be like, and she agrees: 'That's exactly what keeps me up at night.'
 
-**38. A** (detail) It was postponed 'because her flight was canceled'.
+**38. C** (purpose) The lecture 'has been postponed'; the speaker gives the new day, says places are kept and names the new room. Nobody has to register again.
 
-**39. D** (inference) It moves to a larger auditorium because interest was 'far greater than we anticipated', and there is a waiting list.
+**39. A** (inference) The event moves to 'the larger auditorium', yet a seat that is given up 'can be offered to someone on the waiting list', so demand still exceeds the seats.
 
-**40. B** (main idea) With the same total time, 'spreading it out wins'; this is the spacing effect.
+**40. B** (main idea) With the 'same amount of time', 'spreading it out wins, and it isn't close'; he ends with 'study less at a time, but more often'.
 
-**41. D** (function) 'It was first described in the eighteen eighties by Hermann Ebbinghaus.'
+**41. A** (inference) 'When you come back to material after a gap, you've forgotten some of it, so your brain has to work to rebuild the memory. That effort is what strengthens it.'
 
-**42. C** (detail) After a gap 'your brain has to work to rebuild the memory. That effort is what strengthens it.'
+**42. B** (function) 'Everything feels familiar, but that feeling is misleading. You're recognizing the material, not recalling it.'
 
-**43. A** (inference) Cramming 'feels more productive', but the familiar feeling is 'misleading' and most is gone a week later.
+**43. D** (function) The talk has shown that recalling something after a gap strengthens memory; he playfully asks the class to remember his conclusion in exactly that way. Nothing suggests that he is running late.
 
-**44. C** (main idea) People assumed the statues were meant to be white; in fact most were painted.
+**44. D** (main idea) 'For centuries, people assumed the Greeks wanted their statues white. They didn't. Most ancient statues were originally painted.'
 
-**45. A** (detail) 'After two thousand years of sun, rain, and burial in the ground, most of it simply wore away.' Ultraviolet light is how researchers find traces of paint (D), and the cleaning was done by later collectors, not the Greeks (B).
+**45. C** (function) The detail is that collectors 'actually cleaned them off', the traces of paint that survived: admirers of the statues removed evidence of how they really looked.
 
-**46. D** (detail) 'Researchers shine ultraviolet light on the stone, which makes invisible traces of pigment glow.'
+**46. D** (inference) 'Some collectors in the eighteenth and nineteenth centuries actually cleaned them off, because by then pure white marble had come to represent classical beauty.'
 
-**47. C** (inference) She asks whether the reaction 'tells us about the Greeks' taste or about our own'.
+**47. C** (attitude) 'Ask yourself whether that reaction tells us about the Greeks' taste or about our own.' She does not doubt the evidence behind the reconstructions.
 
 # Writing
 

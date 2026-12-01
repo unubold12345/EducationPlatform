@@ -39,6 +39,10 @@ use the JLPT/HSK/TOPIK word-deck layout (`components/book-page.tsx`, `book-clien
 path (groups, progress rings, locks; a sideways strip under 960 px, scrolled to the current topic), the topic head and the
 tabs Арга (Дүрэм for transitions) and Дасгал: the deck quiz, one question at a time with choice cards, a passage over 240
 characters or a table on the left, Desmos beside the question on the Math page (behind its button) and the Desmos page (open at first); then the previous and next topic.
+The R&W and Math labs show exercises only (owner 2026-12-01: "just show exercises without any instruction like ielts and toefl
+workshops, keep the desmos"; `exercisesOnly` on `SatLessonPage`): no hero lead or «Дасгал хийх», no Арга tab and no topic
+summary, so a set shows its title, type and count, then the questions at once; Math keeps the «Desmos» button. The sets'
+`points`, `tip` and `summary` stay in the data, unused there. Transitions and Desmos keep their Дүрэм / Арга tab.
 Changing topic keeps the page where it is (owner 2026-11-24: "when changing tests, page is going to top"): the path's links,
 the lesson's previous / next and «Дараах сэдэв →» use `scroll={false}`, and when the reader was below the start of the path
 and lesson, `BookPath` brings that start into view (`.layout` keeps a scroll margin under the Workspace bar). The grammar

@@ -16,19 +16,19 @@
       },
       "reading_keys": {
         "A": 6,
-        "C": 7,
-        "B": 7,
-        "D": 5
+        "D": 5,
+        "C": 8,
+        "B": 6
       },
       "listening_keys": {
-        "B": 15,
-        "C": 16,
-        "A": 16,
-        "D": 15
+        "B": 16,
+        "C": 17,
+        "D": 15,
+        "A": 14
       },
       "academic_passage_words": [
         202,
-        198
+        200
       ],
       "talk_words": [
         209,
@@ -36,7 +36,7 @@
         221,
         216
       ],
-      "listening_script_words": 2136
+      "listening_script_words": 2167
     },
     "02": {
       "valid": true,
@@ -52,16 +52,16 @@
         "upper": 15
       },
       "reading_keys": {
+        "A": 5,
         "B": 6,
-        "D": 6,
-        "A": 7,
-        "C": 6
+        "C": 7,
+        "D": 7
       },
       "listening_keys": {
-        "C": 16,
-        "A": 16,
-        "D": 16,
-        "B": 14
+        "A": 15,
+        "B": 15,
+        "C": 19,
+        "D": 13
       },
       "academic_passage_words": [
         213,
@@ -73,7 +73,7 @@
         222,
         222
       ],
-      "listening_script_words": 2149
+      "listening_script_words": 2164
     },
     "03": {
       "valid": true,
@@ -89,16 +89,16 @@
         "upper": 15
       },
       "reading_keys": {
-        "C": 6,
-        "A": 6,
-        "B": 7,
-        "D": 6
+        "D": 5,
+        "B": 6,
+        "C": 8,
+        "A": 6
       },
       "listening_keys": {
-        "C": 16,
-        "A": 16,
-        "D": 16,
-        "B": 14
+        "D": 18,
+        "C": 14,
+        "A": 17,
+        "B": 13
       },
       "academic_passage_words": [
         212,
@@ -110,7 +110,7 @@
         222,
         220
       ],
-      "listening_script_words": 2219
+      "listening_script_words": 2235
     },
     "04": {
       "valid": true,
@@ -126,16 +126,16 @@
         "upper": 15
       },
       "reading_keys": {
-        "A": 6,
-        "C": 6,
         "D": 6,
-        "B": 7
+        "B": 6,
+        "A": 5,
+        "C": 8
       },
       "listening_keys": {
-        "C": 16,
-        "A": 16,
-        "D": 15,
-        "B": 15
+        "C": 13,
+        "B": 16,
+        "D": 17,
+        "A": 16
       },
       "academic_passage_words": [
         202,
@@ -147,7 +147,7 @@
         224,
         235
       ],
-      "listening_script_words": 2218
+      "listening_script_words": 2242
     },
     "05": {
       "valid": true,
@@ -163,20 +163,20 @@
         "upper": 15
       },
       "reading_keys": {
-        "B": 7,
+        "A": 8,
+        "C": 6,
         "D": 6,
-        "A": 6,
-        "C": 6
+        "B": 5
       },
       "listening_keys": {
-        "C": 15,
+        "C": 17,
         "A": 16,
-        "D": 16,
-        "B": 15
+        "D": 15,
+        "B": 14
       },
       "academic_passage_words": [
         198,
-        209
+        222
       ],
       "talk_words": [
         214,
@@ -184,7 +184,7 @@
         215,
         225
       ],
-      "listening_script_words": 2239
+      "listening_script_words": 2246
     },
     "06": {
       "valid": true,
@@ -200,20 +200,20 @@
         "upper": 15
       },
       "reading_keys": {
-        "B": 7,
         "C": 6,
-        "A": 6,
-        "D": 6
+        "D": 5,
+        "A": 7,
+        "B": 7
       },
       "listening_keys": {
-        "C": 15,
-        "A": 15,
+        "A": 16,
+        "C": 14,
         "D": 16,
         "B": 16
       },
       "academic_passage_words": [
         210,
-        216
+        229
       ],
       "talk_words": [
         216,
@@ -221,7 +221,7 @@
         216,
         222
       ],
-      "listening_script_words": 2227
+      "listening_script_words": 2238
     },
     "07": {
       "valid": true,
@@ -237,20 +237,20 @@
         "upper": 15
       },
       "reading_keys": {
-        "B": 7,
-        "D": 6,
-        "A": 6,
-        "C": 6
+        "A": 7,
+        "C": 6,
+        "B": 6,
+        "D": 6
       },
       "listening_keys": {
-        "C": 15,
-        "A": 16,
-        "D": 15,
-        "B": 16
+        "B": 18,
+        "C": 14,
+        "A": 15,
+        "D": 15
       },
       "academic_passage_words": [
         225,
-        228
+        229
       ],
       "talk_words": [
         236,
@@ -258,7 +258,7 @@
         241,
         239
       ],
-      "listening_script_words": 2412
+      "listening_script_words": 2444
     },
     "08": {
       "valid": true,
@@ -274,16 +274,16 @@
         "upper": 15
       },
       "reading_keys": {
-        "C": 6,
-        "A": 6,
-        "B": 7,
-        "D": 6
+        "D": 7,
+        "A": 8,
+        "C": 5,
+        "B": 5
       },
       "listening_keys": {
-        "C": 16,
-        "A": 16,
-        "D": 15,
-        "B": 15
+        "C": 14,
+        "D": 17,
+        "B": 17,
+        "A": 14
       },
       "academic_passage_words": [
         217,
@@ -295,7 +295,7 @@
         225,
         238
       ],
-      "listening_script_words": 2267
+      "listening_script_words": 2279
     },
     "09": {
       "valid": true,
@@ -311,16 +311,16 @@
         "upper": 15
       },
       "reading_keys": {
-        "B": 7,
-        "D": 6,
+        "B": 6,
+        "C": 6,
         "A": 6,
-        "C": 6
+        "D": 7
       },
       "listening_keys": {
-        "B": 15,
-        "D": 15,
-        "A": 16,
-        "C": 16
+        "A": 14,
+        "C": 19,
+        "D": 12,
+        "B": 17
       },
       "academic_passage_words": [
         220,
@@ -332,7 +332,7 @@
         224,
         225
       ],
-      "listening_script_words": 2315
+      "listening_script_words": 2342
     }
   },
   "errors": [],

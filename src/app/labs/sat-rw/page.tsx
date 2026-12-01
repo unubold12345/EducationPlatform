@@ -10,8 +10,10 @@ export const metadata: Metadata = { title: "SAT Reading & Writing · Workshop", 
 // Workshop → SAT → Reading & Writing лаб (owner requests 2026-11-20). On top, exercise sets by official question type
 // (original look-alikes of the 2023+ practice tests; first set for everyone, the rest with the SAT plan; ?topic= picks the
 // set). Below, the R&W modules of the SAT mocks, each opened with its own mock access (practice mode narrowed to R&W).
+// Since 2026-12-01 (owner: "just show exercises without any instruction like ielts and toefl workshops") a set shows its
+// title and exercises only, no Арга tab.
 export default async function SatReadingWritingPage({ searchParams }: { searchParams: Promise<{ topic?: string }> }) {
   const session = await getSession();
-  return <SatLessonPage book="rw" path="/labs/sat-rw" topic={(await searchParams).topic} belowLabel="Mock-уудын модулиуд"
+  return <SatLessonPage book="rw" path="/labs/sat-rw" topic={(await searchParams).topic} exercisesOnly belowLabel="Mock-уудын модулиуд"
     below={<LabMockSection title="Mock-уудын Reading & Writing модулиуд" mocks={await labMocks(session?.user.id, "sat", "rw")} />} />;
 }

@@ -1,0 +1,1665 @@
+{
+ "id": "toefl-listening-08",
+ "number": 8,
+ "summary": "Хаан эрвээхэйн нүүдэл, дүүжин гүүр ачааг хэрхэн даадаг, төлөвлөгөөт хуучрал, оддын зайг параллаксаар хэмжих",
+ "talks": [
+  "The monarch butterfly migration",
+  "How suspension bridges carry loads",
+  "Planned obsolescence",
+  "Measuring star distances by parallax"
+ ],
+ "seconds": {
+  "router": 1350,
+  "lower": 540,
+  "upper": 750
+ },
+ "routing": {
+  "upper": 20,
+  "of": 32
+ },
+ "modules": {
+  "router": [
+   {
+    "type": "response",
+    "clip": "r-01",
+    "seconds": 2.948,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Which floor is the map collection on?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r1",
+      "number": 1,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "It opens at nine on weekdays.",
+       "Yes, I collected them last week.",
+       "They're mostly maps of the coast.",
+       "The fourth, right next to the reading room."
+      ],
+      "answer": 3,
+      "explanation": "Газрын зургийн цуглуулга хэддүгээр давхарт байдгийг асууж байна. Зөвхөн D давхрыг хэлсэн: «дөрөвдүгээр давхарт, уншлагын танхимын хажууд». A нь цаг, C нь ямар зураг гэдэгт хариулсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-02",
+    "seconds": 3.375,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "How long does the ferry to the island take?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r2",
+      "number": 2,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "It leaves from the pier behind the fish market.",
+       "A little under an hour, usually.",
+       "Eight dollars each way, or twelve return.",
+       "I took it twice last year."
+      ],
+      "answer": 1,
+      "explanation": "«How long...?» гэж арал руу гатлага онгоцоор хэр удаан явдгийг асууж байна. B нь «ихэвчлэн цаг хүрэхгүй» гэж хугацааг хэлсэн. A нь хаанаас хөдөлдөг, C нь үнэ гэсэн өөр асуултын хариу."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-03",
+    "seconds": 3.908,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Did you get a chance to try the bread I left on your desk?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r3",
+      "number": 3,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "Yes, there's a good chance of snow later this week.",
+       "The desk by the window is free.",
+       "I did. There's not a crumb of it left.",
+       "It's my turn to try now."
+      ],
+      "answer": 2,
+      "explanation": "Ширээн дээр орхисон талхыг амсаж үзсэн эсэхийг асууж байна. C нь «үзсэн, үйрмэг ч үлдээгүй» гэж их таалагдсанаа илэрхийлсэн. A нь «chance»-ийг «магадлал», D нь «try»-г өөр утгаар давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-04",
+    "seconds": 5.807,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "You haven't by any chance come across a green water bottle in the lab, have you?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r4",
+      "number": 4,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "Is that the one by the sink?",
+       "I came across the bridge on my way to the lab.",
+       "The water in the lab is safe to drink.",
+       "There's a slim chance it'll turn green."
+      ],
+      "answer": 0,
+      "explanation": "«come across» нь «санамсаргүй олж харах» гэсэн утгатай: эрэгтэй ногоон усны саваа хайж байна. A нь «угаалтуурын дэргэд байгаа тэр үү» гэж харснаа шууд бусаар хэлсэн. B нь «come across»-ыг «гатлах» гэж шууд ойлгосон урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-05",
+    "seconds": 4.058,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "I can't say I'm looking forward to another three-hour bus ride."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r5",
+      "number": 5,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I look forward to hearing from you again soon.",
+       "At least we got window seats.",
+       "It leaves from stop three at about eight.",
+       "I can't say it in under three hours."
+      ],
+      "answer": 1,
+      "explanation": "«I can't say I'm looking forward to...» нь «... огт хүсэхгүй байна» гэсэн зөөлөн гомдол. B нь «ядаж цонхны талын суудал таарсан шүү дээ» гэж тайтгаруулсан. A нь «look forward»-ыг, D нь «can't say»-г давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-06",
+    "seconds": 4.847,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Shouldn't someone let the caterers know that twelve of us don't eat meat?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r6",
+      "number": 6,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "No, I haven't eaten there since the twelfth of May.",
+       "The cat was let out twelve minutes ago.",
+       "I'll meet you both at twelve.",
+       "Rosa rang them yesterday to sort it out."
+      ],
+      "answer": 3,
+      "explanation": "Эрэгтэй арван хоёр хүн мах иддэггүйг хоол бэлтгэгчдэд хэлэх хэрэгтэй биш үү гэж сануулж байна. D нь «Роза өчигдөр залгаад зохицуулчихсан» гэж аль хэдийн хийгдсэнийг хэлсэн. C-д «meet» нь «meat»-тэй адил сонсогддог урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-07",
+    "seconds": 4.548,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "That's the third time this week the bike pump's gone missing from the shed."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r7",
+      "number": 7,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I've been missing the third lecture all week, I'm afraid.",
+       "Thanks, but mine goes faster with thin tires.",
+       "Maybe we should chain it to the wall.",
+       "It shed its leaves in May."
+      ],
+      "answer": 2,
+      "explanation": "Дугуйн шахуурга энэ долоо хоногт гурав дахь удаагаа алга болсон гэж гомдоллож байна. C нь «хананд гинжээр бэхэлбэл яасан юм бэ» гэсэн шийдэл санал болгосон. A нь «missing», D нь «shed» гэдэг үгийг өөр утгаар давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-08",
+    "seconds": 4.932,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "If you ask me, we're cutting it awfully fine by leaving at six."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r8",
+      "number": 8,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "The film doesn't start until half past seven, though.",
+       "I asked for mine to be cut very fine.",
+       "I'd ask for the fine to be cut in half.",
+       "It was a fine evening for a walk."
+      ],
+      "answer": 0,
+      "explanation": "«cutting it fine» нь «цаг тулгаж байна» гэсэн хэлц: зургаад гарвал амжихгүй байх гэж санаа зовж байна. A нь «кино долоо хагасаас л эхэлнэ шүү дээ» гэж шууд бусаар санал зөрсөн. B, D нь «cut», «fine»-ыг шууд утгаар авсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-09",
+    "seconds": 4.505,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Word is the bookshop's giving away last year's calendars for nothing."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r9",
+      "number": 9,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I'd better get down there, then.",
+       "I gave my word that I would be there by ten.",
+       "The calendar says it's a holiday next Monday.",
+       "It was a year ago today."
+      ],
+      "answer": 0,
+      "explanation": "«Word is...» нь «... гэсэн яриа байна» гэсэн үг: номын дэлгүүр өнгөрсөн жилийн календарийг үнэгүй тарааж байгаа гэнэ. A нь «тэгвэл би очсон нь дээр» гэсэн зохимжтой хариу. B нь «word»-ыг «амлалт» гэж авсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-10",
+    "seconds": 4.996,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Remind me, was it you or Farid who offered to take the minutes?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r10",
+      "number": 10,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "It only takes ten minutes to get there on foot.",
+       "He reminded me twice.",
+       "Me, I'm afraid. I've been regretting it ever since.",
+       "Yes, he took it off the shelf."
+      ],
+      "answer": 2,
+      "explanation": "«take the minutes» нь хурлын тэмдэглэл хөтлөх гэсэн үг; хэн хөтлөхөөр болсныг асууж байна. C нь «харамсалтай нь би, тэр цагаас хойш харамсаж л явна» гэж хариулсан. A нь «minutes»-ийг «минут» гэж ойлгосон урхи; хоёр хүний аль нь гэсэн асуултад «Yes» тохирохгүй."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-11",
+    "seconds": 3.929,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "There's no point waiting for the rain to ease off, is there?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "r11",
+      "number": 11,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I pointed at the one with the blue umbrella.",
+       "Not really. Let's make a run for it.",
+       "It's easy enough to wait for the bus there.",
+       "The train leaves from the east platform."
+      ],
+      "answer": 1,
+      "explanation": "Эмэгтэй бороо намдахыг хүлээгээд нэмэргүй биз дээ гэж санал нийлэхийг хүлээж байна. B нь «нээрээ тийм, гүйгээд гарцгаая» гэж зөвшөөрсөн. A нь «point», C нь «ease»-тэй төстэй «easy» гэсэн үгийн урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "r-12",
+    "seconds": 5.487,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "You'd be doing me a huge favor if you could water my tomatoes while I'm away."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r12",
+      "number": 12,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "It's my favorite kind of sauce for pasta, actually.",
+       "The water was far too cold for me.",
+       "I was away for most of July.",
+       "Just show me where you keep the watering can."
+      ],
+      "answer": 3,
+      "explanation": "Эрэгтэй эзгүй байх хугацаанд улаан лоолийг нь услахыг эелдгээр гуйж байна. D нь «услагуураа хаана байдгийг л зааж өг» гэж шууд бусаар зөвшөөрсөн. A нь «favor»-тэй төстэй «favorite», B нь «water» гэдэг үгийн урхи."
+     }
+    ]
+   },
+   {
+    "type": "conversation",
+    "clip": "r-13",
+    "seconds": 60.424,
+    "setting": "Listen to a conversation between a student and an adviser at an international student office.",
+    "transcript": [
+     {
+      "speaker": "Student",
+      "text": "Hello. I've been offered a job at the campus language lab, and I was told I need permission from this office first."
+     },
+     {
+      "speaker": "Adviser",
+      "text": "That's right, for international students. How many hours are we talking about?"
+     },
+     {
+      "speaker": "Student",
+      "text": "Twelve a week during the term. They'd like fifteen, but I said twelve."
+     },
+     {
+      "speaker": "Adviser",
+      "text": "Either is fine. The limit is twenty hours a week while classes are in session."
+     },
+     {
+      "speaker": "Student",
+      "text": "And is it true that I have to wait a full year before working?"
+     },
+     {
+      "speaker": "Adviser",
+      "text": "No, that rule is for jobs off campus. On campus, you can start as soon as we've signed your form. I'll need a letter from the lab saying what the job is."
+     },
+     {
+      "speaker": "Student",
+      "text": "I have an email from the lab manager. Would that do?"
+     },
+     {
+      "speaker": "Adviser",
+      "text": "I'm afraid it has to be a signed letter. Once I have it, the approval takes two working days."
+     },
+     {
+      "speaker": "Student",
+      "text": "They want me to start on Monday, and today's Wednesday. I'll ask her for the letter this afternoon."
+     },
+     {
+      "speaker": "Adviser",
+      "text": "If it's here by tomorrow noon, Monday is still possible."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r13",
+      "number": 13,
+      "kind": "detail",
+      "prompt": "What had the student misunderstood?",
+      "options": [
+       "How soon she may begin working",
+       "How many hours a week she may work during the term",
+       "Which office has to approve a job at the language lab",
+       "Whether a job on campus needs any approval"
+      ],
+      "answer": 0,
+      "explanation": "Оюутан ажиллахын өмнө бүтэн жил хүлээх ёстой гэж сонссон байсан ч зөвлөх «тэр дүрэм кампусаас гадуурх ажилд хамаарна, кампус дотор маягтад гарын үсэг зурмагц эхэлж болно» гэсэн. Цагийн хязгаарыг тэр буруу ойлгоогүй, зөвхөн асуусан.",
+      "evidence": "No, that rule is for jobs off campus. On campus, you can start as soon as we've signed your form."
+     },
+     {
+      "id": "r14",
+      "number": 14,
+      "kind": "prediction",
+      "prompt": "What will the student probably do this afternoon?",
+      "options": [
+       "Forward the lab manager's email to the adviser's office",
+       "Tell the lab she can work fifteen hours",
+       "Request a signed letter from the lab manager",
+       "Come back to collect her approval"
+      ],
+      "answer": 2,
+      "explanation": "Имэйл хангалтгүй, гарын үсэгтэй захидал хэрэгтэй гэсэн тул оюутан «өнөөдөр үдээс хойш түүнээс захидал гуйя» гэсэн. Зөвшөөрөл гарахад ажлын хоёр өдөр шаардагдах тул өнөөдөр авах боломжгүй.",
+      "evidence": "I'll ask her for the letter this afternoon."
+     }
+    ]
+   },
+   {
+    "type": "conversation",
+    "clip": "r-15",
+    "seconds": 58.88,
+    "setting": "Listen to a conversation between two students.",
+    "transcript": [
+     {
+      "speaker": "Woman",
+      "text": "Right, the potluck's at six on Saturday, and the hall kitchen has exactly one oven. What are you making?"
+     },
+     {
+      "speaker": "Man",
+      "text": "My grandmother's baked rice. It needs forty minutes at a high heat."
+     },
+     {
+      "speaker": "Woman",
+      "text": "And my spinach pie needs fifty, but at a lower temperature. So they can't go in together."
+     },
+     {
+      "speaker": "Man",
+      "text": "Could yours go first? Pie is fine lukewarm, isn't it? Rice isn't."
+     },
+     {
+      "speaker": "Woman",
+      "text": "True. So pie in at four thirty, out at five twenty, then your rice until six."
+     },
+     {
+      "speaker": "Man",
+      "text": "Hold on. Yuki asked to warm her dumplings as well."
+     },
+     {
+      "speaker": "Woman",
+      "text": "She told me she's steaming them on the stove now, so the oven's ours."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. Although, if the rice comes out exactly at six, people will be standing around hungry."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Then I'll start the pie at four fifteen, and everything moves up a quarter of an hour."
+     },
+     {
+      "speaker": "Man",
+      "text": "Perfect. I'll bring the foil. Last year someone's dish dried out completely."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That was mine, thank you very much."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r15",
+      "number": 15,
+      "kind": "detail",
+      "prompt": "Why will the woman's dish go into the oven first?",
+      "options": [
+       "It has to be cooked at a higher temperature than the rice.",
+       "It is still good when it is no longer hot.",
+       "It takes less time to bake than the man's dish does.",
+       "Yuki needs the oven after her."
+      ],
+      "answer": 1,
+      "explanation": "Эрэгтэй «бялуу бүлээн байсан ч зүгээр биз дээ, будаа бол тийм биш» гэхэд эмэгтэй зөвшөөрсөн. Бялуу бага температурт, тавин минут буюу будаанаас удаан болдог тул A, C буруу; Юки зуухан дээр жигнэх болсон.",
+      "evidence": "Could yours go first? Pie is fine lukewarm, isn't it? Rice isn't."
+     },
+     {
+      "id": "r16",
+      "number": 16,
+      "kind": "inference",
+      "prompt": "What does the woman mean when she says, \"That was mine, thank you very much\"?",
+      "options": [
+       "She is thanking the man for remembering her dish.",
+       "She wants the man to return foil that he borrowed.",
+       "She is reminding him that the oven was her idea.",
+       "She is telling him, half joking, that the dried-out dish was her own."
+      ],
+      "answer": 3,
+      "explanation": "Эрэгтэй «өнгөрсөн жил хэн нэгний хоол бүр хатчихсан» гэхэд эмэгтэй ингэж хариулсан. «thank you very much» энд талархал биш, тэр хоол өөрийнх нь байсныг хагас тоглоомоор, бага зэрэг гомдсон аятай хэлж байгаа хэрэг.",
+      "evidence": "Last year someone's dish dried out completely."
+     }
+    ]
+   },
+   {
+    "type": "conversation",
+    "clip": "r-17",
+    "seconds": 54.671,
+    "setting": "Listen to a conversation between a student and a professor.",
+    "transcript": [
+     {
+      "speaker": "Student",
+      "text": "Professor Halloran, may I ask about my participation grade? I got a six out of ten, and I haven't missed a single class."
+     },
+     {
+      "speaker": "Professor",
+      "text": "I know you haven't, Mateo. Attendance isn't the issue. In seven weeks, I think you've spoken twice."
+     },
+     {
+      "speaker": "Student",
+      "text": "I do the reading. I just need time to put a thought together, and by then the discussion has moved on."
+     },
+     {
+      "speaker": "Professor",
+      "text": "That's more common than you'd think. Here's an idea. Before each class, post one of your points on the discussion board. I count that as participation. And I'll sometimes open the class with your point and ask you to add a sentence."
+     },
+     {
+      "speaker": "Student",
+      "text": "So I'd know in advance that I'd be called on."
+     },
+     {
+      "speaker": "Professor",
+      "text": "Exactly. No surprises. Would that be bearable?"
+     },
+     {
+      "speaker": "Student",
+      "text": "More than bearable. Could the earlier weeks be regraded?"
+     },
+     {
+      "speaker": "Professor",
+      "text": "No, those stand. But the second half counts for more, so a six needn't stay a six."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r17",
+      "number": 17,
+      "kind": "detail",
+      "prompt": "What is the reason for the student's low grade?",
+      "options": [
+       "He has missed several classes.",
+       "He has not been doing the assigned reading before class.",
+       "He has rarely contributed to class discussions.",
+       "His comments were off the topic."
+      ],
+      "answer": 2,
+      "explanation": "Профессор «ирц бол асуудал биш. Долоон долоо хоногт та хоёр л удаа ярьсан байх» гэсэн. Оюутан нэг ч хичээл таслаагүй, уншлагаа хийдэг тул A, B буруу.",
+      "evidence": "In seven weeks, I think you've spoken twice."
+     },
+     {
+      "id": "r18",
+      "number": 18,
+      "kind": "inference",
+      "prompt": "What does the professor imply by saying that \"a six needn't stay a six\"?",
+      "options": [
+       "She will regrade the early weeks if he posts enough comments online.",
+       "His overall mark can still rise.",
+       "She gave him the wrong grade by mistake and will correct it.",
+       "A six is already a good grade for a quiet student."
+      ],
+      "answer": 1,
+      "explanation": "Өмнөх долоо хоногуудын дүн хэвээр үлдэх ч «хоёрдугаар хагас илүү жинтэй» тул одооноос идэвхтэй оролцвол нийт оролцооны дүн өсөх боломжтой гэсэн үг. Дахин дүгнэхгүй гэж шууд хэлсэн тул A буруу.",
+      "evidence": "But the second half counts for more, so a six needn't stay a six."
+     }
+    ]
+   },
+   {
+    "type": "conversation",
+    "clip": "r-19",
+    "seconds": 51.842,
+    "setting": "Listen to a conversation at a phone store.",
+    "transcript": [
+     {
+      "speaker": "Customer",
+      "text": "Hi. I'm here for six weeks on a research visit, and I need a local number. What do you have without a contract?"
+     },
+     {
+      "speaker": "Clerk",
+      "text": "Two prepaid options. The basic one is twenty dollars for thirty days, with five gigabytes of data. The larger one is thirty-five, with twenty gigabytes."
+     },
+     {
+      "speaker": "Customer",
+      "text": "I mostly connect through the university network. Five would probably do. But thirty days doesn't cover six weeks."
+     },
+     {
+      "speaker": "Clerk",
+      "text": "There's a fifteen-dollar top-up that adds two weeks to either plan."
+     },
+     {
+      "speaker": "Customer",
+      "text": "Right. I'll take the basic one with the top-up. Can I add the top-up later, or does it have to be today?"
+     },
+     {
+      "speaker": "Clerk",
+      "text": "Any time before the thirty days end. After that the number is canceled."
+     },
+     {
+      "speaker": "Customer",
+      "text": "Then I'll pay for both now, so I can't forget."
+     },
+     {
+      "speaker": "Clerk",
+      "text": "Sensible. I'll set up the plan and the top-up together, then."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r19",
+      "number": 19,
+      "kind": "detail",
+      "prompt": "Why does the man choose the basic plan rather than the larger one?",
+      "options": [
+       "It includes cheaper calls to his family abroad.",
+       "It lasts two weeks longer than the larger plan.",
+       "It can be canceled at any time.",
+       "He has internet access elsewhere, so he needs little data."
+      ],
+      "answer": 3,
+      "explanation": "Эрэгтэй «би ихэвчлэн их сургуулийн сүлжээгээр холбогддог, тав нь хүрэх байх» гэсэн, өөрөөр хэлбэл их дата хэрэггүй. Хоёр багц хоёулаа гучин хоног үйлчилдэг, нэмэлт нь алинд нь ч хоёр долоо хоног нэмдэг тул B буруу.",
+      "evidence": "I mostly connect through the university network. Five would probably do."
+     },
+     {
+      "id": "r20",
+      "number": 20,
+      "kind": "inference",
+      "prompt": "Why does the man decide to pay for the top-up immediately?",
+      "options": [
+       "He might otherwise lose his number.",
+       "The top-up costs more if it is bought after thirty days.",
+       "The clerk offers a lower price for buying both at once.",
+       "He is leaving in two weeks."
+      ],
+      "answer": 0,
+      "explanation": "Нэмэлтийг гучин хоног дуусахаас өмнө авах ёстой, «үүнээс хойш дугаар цуцлагдана» гэж худалдагч хэлсэн. Эрэгтэй мартахаас сэргийлж одоо төлсөн, эс бөгөөс дугаараа алдаж болзошгүй. Үнийн өсөлт, хөнгөлөлтийн тухай яриагүй.",
+      "evidence": "Any time before the thirty days end. After that the number is canceled."
+     }
+    ]
+   },
+   {
+    "type": "announcement",
+    "clip": "r-21",
+    "seconds": 44.195,
+    "setting": "Listen to an announcement at a planetarium.",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Welcome to the Lakeside Planetarium. Tonight's show, Journey to the Outer Planets, begins at seven thirty and runs for forty-five minutes. Please note that once the lights go down, the doors stay shut. The dome has to be completely dark, and it takes your eyes several minutes to adjust, so even a moment of light from the corridor spoils the view for everyone. If you arrive late, you won't be admitted, but your ticket can be exchanged at the desk for the nine o'clock show, as long as seats remain. For the same reason, if you leave during the show, you can't come back in. Phones must be switched off, not just silenced, because their screens light up the dome."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r21",
+      "number": 21,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the announcement?",
+      "options": [
+       "To advertise a second show that has been added to tonight's program",
+       "To explain why nobody may enter or re-enter once the show has started",
+       "To describe what the audience will see tonight",
+       "To ask people to hand in their phones"
+      ],
+      "answer": 1,
+      "explanation": "Зарлагч гэрэл унтармагц хаалга хаалттай байх, хоцорсон хүнийг оруулахгүй, гарсан хүн буцаж орохгүй гэдгийг, шалтгаан нь бөмбөгөр танхим тас харанхуй байх ёстойг тайлбарласан. Утсыг хураахгүй, зөвхөн унтраахыг хүссэн.",
+      "evidence": "Please note that once the lights go down, the doors stay shut."
+     },
+     {
+      "id": "r22",
+      "number": 22,
+      "kind": "detail",
+      "prompt": "What can people who arrive after seven thirty do?",
+      "options": [
+       "Wait in the corridor until their eyes have adjusted to the dark",
+       "Enter quietly through the door at the very back of the dome",
+       "Swap their tickets for a later show if there is room",
+       "Ask for their money back"
+      ],
+      "answer": 2,
+      "explanation": "Хоцорсон хүнийг оруулахгүй ч «суудал үлдсэн бол тасалбараа есөн цагийн үзүүлбэрээр сольж болно» гэсэн. Мөнгө буцаах тухай яриагүй, ямар ч хаалгаар орох боломжгүй.",
+      "evidence": "your ticket can be exchanged at the desk for the nine o'clock show, as long as seats remain"
+     }
+    ]
+   },
+   {
+    "type": "announcement",
+    "clip": "r-23",
+    "seconds": 37.044,
+    "setting": "Listen to an announcement in a classroom.",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "One requirement that's a little unusual. In the first three weeks, each of you has to come to my office hours once. It only needs to be five minutes, and you don't need a question. I do this because, every year, the students who most need help are the ones who never come, and by the time I learn their names it's week ten. If I've met you once, coming back is easier. My hours are Tuesdays and Thursdays from two to four. If you have a class at both times, email me and we'll find another slot. A video call counts only if you live off campus. The visit is worth two percent of your grade, simply for turning up."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r23",
+      "number": 23,
+      "kind": "purpose",
+      "prompt": "What is the professor mainly doing?",
+      "options": [
+       "Introducing a required short visit and explaining why",
+       "Changing the days and times of her office hours for the rest of the term",
+       "Offering extra help to weak students",
+       "Explaining how grades are calculated"
+      ],
+      "answer": 0,
+      "explanation": "Профессор эхний гурван долоо хоногт оюутан бүр нэг удаа өрөөнд нь ирэх ёстой гэсэн шаардлагыг танилцуулж, яагаад ингэдгээ тайлбарласан. Цагийн хуваариа өөрчлөөгүй, зөвхөн хэлж өгсөн.",
+      "evidence": "In the first three weeks, each of you has to come to my office hours once."
+     },
+     {
+      "id": "r24",
+      "number": 24,
+      "kind": "inference",
+      "prompt": "What does the professor imply about students who are struggling?",
+      "options": [
+       "They usually email her instead of coming to her office.",
+       "They tend to have classes during her office hours.",
+       "They ask questions that take too long to answer.",
+       "They often avoid seeking help."
+      ],
+      "answer": 3,
+      "explanation": "«Жил бүр тусламж хамгийн их хэрэгтэй оюутнууд нь хэзээ ч ирдэггүй хүмүүс байдаг» гэсэн нь хоцорч яваа оюутнууд тусламж хүсэхээс ихэвчлэн зайлсхийдэг гэсэн санаа. Иймээс тэр бүгдийг нэг удаа заавал ирүүлж байна.",
+      "evidence": "the students who most need help are the ones who never come"
+     }
+    ]
+   },
+   {
+    "type": "talk",
+    "clip": "r-25",
+    "seconds": 97.278,
+    "setting": "Listen to part of a talk in a biology class.",
+    "subject": "Biology",
+    "title": "The monarch butterfly migration",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Every autumn, something happens in North America that still amazes me. Millions of monarch butterflies leave the northern United States and southern Canada and fly south, some of them more than four thousand kilometers, to a few patches of mountain forest in central Mexico. They spend the winter there, hanging from the fir trees in huge clusters. Now, here's what makes this different from a bird migration. A bird that flies south has often made the trip before, or travels with birds that have. Not one of these butterflies has ever seen Mexico. Let me explain. Monarchs born in early summer survive only a few weeks. They mate, lay eggs on milkweed plants, and die. But the generation born at the end of summer is different. Those butterflies don't breed right away. They can survive for eight months or so, long enough to fly south, spend the winter, and start back north in spring. They get only part of the way. They lay eggs in the southern states and die, and it's their children and grandchildren who finish the journey. So the butterflies that arrive in Mexico each autumn are several generations removed from the ones that left it. How do they find the way? We know they steer by the sun, and that they correct for its movement across the sky using a kind of internal clock. Whether they also sense the earth's magnetic field is still being studied. What isn't in doubt is that the route is inherited, not learned. Nobody shows them."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r25",
+      "number": 25,
+      "kind": "main_idea",
+      "prompt": "What is the talk mainly about?",
+      "options": [
+       "How monarchs survive the cold in the mountain forests of central Mexico",
+       "Why monarch numbers have fallen in recent years",
+       "How milkweed plants protect young monarchs from the animals that eat them",
+       "How butterflies complete a journey none of them has made before"
+      ],
+      "answer": 3,
+      "explanation": "Илтгэгч хаан эрвээхэйн нүүдлийг хэд хэдэн үе дамжин гүйцэтгэдэг, Мексикт ирж буй эрвээхэйнүүд тэнд хэзээ ч очиж байгаагүй атлаа замаа олдгийг тайлбарласан. Тоо толгой цөөрсөн, сүүн өвс хамгаалдаг тухай яриагүй."
+     },
+     {
+      "id": "r26",
+      "number": 26,
+      "kind": "detail",
+      "prompt": "How is the generation born at the end of summer different from earlier ones?",
+      "options": [
+       "It feeds on fir trees instead of on milkweed plants during the journey.",
+       "It delays breeding and survives far longer.",
+       "It is born in Mexico.",
+       "It flies only at night."
+      ],
+      "answer": 1,
+      "explanation": "Зуны эхэнд төрсөн эрвээхэй хэдхэн долоо хоног амьдардаг бол зуны сүүлчийн үе «шууд үрждэггүй», найман сар орчим амьдарч чаддаг. Гацуур модонд тэд зөвхөн өвөлждөг, иддэг гэж хэлээгүй.",
+      "evidence": "Those butterflies don't breed right away. They can survive for eight months or so"
+     },
+     {
+      "id": "r27",
+      "number": 27,
+      "kind": "function",
+      "prompt": "Why does the professor mention birds that fly south?",
+      "options": [
+       "To show that birds and butterflies follow the same routes to Mexico",
+       "To explain how monarchs learned to steer by the position of the sun",
+       "To stress that monarchs have no experienced guide",
+       "To suggest that birds are the monarchs' main enemies on the way"
+      ],
+      "answer": 2,
+      "explanation": "Шувуу бол урьд нь тэр замаар явсан эсвэл явж үзсэн шувуудтай хамт нисдэг. Илтгэгч үүнтэй харьцуулж, эдгээр эрвээхэйн нэг нь ч Мексикийг харж байгаагүй, замчлах туршлагатай хэн ч байхгүйг онцолсон.",
+      "evidence": "A bird that flies south has often made the trip before, or travels with birds that have."
+     },
+     {
+      "id": "r28",
+      "number": 28,
+      "kind": "inference",
+      "prompt": "What does the professor imply about the monarchs' possible magnetic sense?",
+      "options": [
+       "Scientists have not yet settled whether it plays a part in navigation.",
+       "It has been shown to matter more to them than the position of the sun.",
+       "It works only when the sky is cloudy.",
+       "It is learned from the older generation."
+      ],
+      "answer": 0,
+      "explanation": "Нарыг баримжаалдаг нь тодорхой гэсэн бол дэлхийн соронзон орныг мэдэрдэг эсэх нь «одоо ч судлагдаж байгаа» гэж хэлсэн. Тэгэхээр энэ асуулт хараахан шийдэгдээгүй.",
+      "evidence": "Whether they also sense the earth's magnetic field is still being studied."
+     }
+    ]
+   },
+   {
+    "type": "talk",
+    "clip": "r-29",
+    "seconds": 87.751,
+    "setting": "Listen to part of a talk in an engineering class.",
+    "subject": "Engineering",
+    "title": "How suspension bridges carry loads",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Let's talk about how a suspension bridge actually holds itself up. I'll start with a question. When a truck drives across, where does its weight go? Follow it with me. The truck presses down on the roadway, which we call the deck. The deck hangs from hundreds of vertical steel ropes. Those ropes pass the weight up to the two great main cables, the ones that sweep from tower to tower. The main cables are being pulled, stretched. Engineers say they're in tension. And they in turn pull down on the tops of the towers, so the towers are being squeezed, which we call compression. Finally, at each end of the bridge, the cables are fixed into enormous blocks of concrete, the anchorages, which stop the whole thing from sliding inward. So, pulled cables, squeezed towers. Why build this way? Because steel is extremely strong when you pull it, a thin cable can carry a huge load, and that lets you cross a very wide stretch of water without any supports in the middle. By the way, a main cable isn't one solid piece. It's thousands of wires, each only a few millimeters thick, bundled together. Now, the design has a weakness. A hanging deck is light and flexible, and that makes it sensitive to wind. In nineteen forty, a new bridge in the American state of Washington twisted itself apart in a wind that was strong but not unusual, only months after it opened. Nobody was hurt, but engineers learned the lesson. Since then, decks have been made stiffer, and their shapes are tested in wind tunnels first."
+     }
+    ],
+    "questions": [
+     {
+      "id": "r29",
+      "number": 29,
+      "kind": "main_idea",
+      "prompt": "What is the talk mainly about?",
+      "options": [
+       "Why a bridge in Washington collapsed in nineteen forty",
+       "How steel cables are made from thousands of thin wires bundled together",
+       "How a suspension bridge passes its load to the ground",
+       "Why towers are built of concrete"
+      ],
+      "answer": 2,
+      "explanation": "Илтгэгч ачааны машины жин тавцангаас босоо татлага, гол кабель, цамхаг, бэхэлгээний блок руу хэрхэн дамждагийг дарааллаар нь тайлбарласан. Вашингтоны гүүр, утасны багц нь зөвхөн нэмэлт жишээ."
+     },
+     {
+      "id": "r30",
+      "number": 30,
+      "kind": "detail",
+      "prompt": "According to the professor, what do the anchorages do?",
+      "options": [
+       "They hold the cable ends in place.",
+       "They support the middle of the deck from below.",
+       "They squeeze the towers so that they stay upright.",
+       "They protect the cables from strong winds."
+      ],
+      "answer": 0,
+      "explanation": "Гүүрний хоёр үзүүрт кабелиуд асар том бетон блок буюу бэхэлгээнд бэхлэгдсэн байдаг бөгөөд тэдгээр нь бүх бүтцийг дотогш гулсахаас хамгаалдаг. Дунд хэсэгт ямар ч тулгуур байхгүй гэсэн тул B буруу.",
+      "evidence": "the cables are fixed into enormous blocks of concrete, the anchorages, which stop the whole thing from sliding inward"
+     },
+     {
+      "id": "r31",
+      "number": 31,
+      "kind": "detail",
+      "prompt": "Why can a suspension bridge cross a wide stretch of water without supports in the middle?",
+      "options": [
+       "Its towers are squeezed rather than stretched.",
+       "Steel resists pulling so well that slender cables can bear the whole deck.",
+       "Its deck is made much stiffer and heavier than an ordinary road.",
+       "Its concrete blocks are extremely heavy."
+      ],
+      "answer": 1,
+      "explanation": "«Ган татах хүчинд маш бат бөх тул нарийн кабель асар их ачаа даадаг», иймээс дунд нь тулгуургүйгээр өргөн усыг гаталж болдог гэж хэлсэн. Тавцан нь харин хөнгөн, уян хатан гэсэн тул C буруу.",
+      "evidence": "Because steel is extremely strong when you pull it, a thin cable can carry a huge load"
+     },
+     {
+      "id": "r32",
+      "number": 32,
+      "kind": "function",
+      "prompt": "Why does the professor mention the bridge in Washington?",
+      "options": [
+       "To give an example of a bridge whose main cables were too thin",
+       "To show that concrete anchorages can slide inward over time",
+       "To criticize the tests done in wind tunnels",
+       "To illustrate the risk of a light, flexible deck"
+      ],
+      "answer": 3,
+      "explanation": "Илтгэгч «энэ загвар сул талтай»: дүүжин тавцан хөнгөн, уян тул салхинд мэдрэмтгий гээд, үүний жишээ болгож нээгдээд хэдхэн сарын дараа салхинд мушгиран нурсан гүүрийг дурдсан. Кабель нарийн байсан гэж хэлээгүй.",
+      "evidence": "A hanging deck is light and flexible, and that makes it sensitive to wind."
+     }
+    ]
+   }
+  ],
+  "lower": [
+   {
+    "type": "response",
+    "clip": "l-33",
+    "seconds": 3.993,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Does the canteen sell hot soup on Mondays?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "l33",
+      "number": 33,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "Only in winter.",
+       "I usually eat with my class.",
+       "It was too hot to drink.",
+       "Monday is my busiest day."
+      ],
+      "answer": 0,
+      "explanation": "Гуанз даваа гарагт халуун шөл зардаг эсэхийг асууж байна. A нь «зөвхөн өвөл» гэж хариулсан. C нь «hot», D нь «Monday» гэдэг үгийг давтсан ч асуултад хариулаагүй."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "l-34",
+    "seconds": 2.991,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Your sister plays the drums, doesn't she?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "l34",
+      "number": 34,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "The drum is on the top shelf, I think.",
+       "My brother is learning the guitar.",
+       "Yes, in a band with her friends.",
+       "We played cards all night."
+      ],
+      "answer": 2,
+      "explanation": "Эгч чинь бөмбөр тоглодог биз дээ гэж лавлаж байна. C нь «тийм, найзуудтайгаа хамтлагт тоглодог» гэж баталсан. A нь «drum», D нь «play» гэдэг үгийг давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "l-35",
+    "seconds": 2.735,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "I forgot to bring a pencil."
+     }
+    ],
+    "questions": [
+     {
+      "id": "l35",
+      "number": 35,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I got it for my birthday last year.",
+       "Take one of mine.",
+       "I bring my lunch every day.",
+       "It is red."
+      ],
+      "answer": 1,
+      "explanation": "Харандаа авчрахаа мартсан хүнд B нь «минийхээс нэгийг ав» гэж тусалсан. A-д «got» нь «forgot»-той төстэй сонсогддог, C нь «bring» гэдэг үгийг давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "l-36",
+    "seconds": 2.756,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Why is the gym door locked?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "l36",
+      "number": 36,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "It's next to the pool.",
+       "I go there on Fridays.",
+       "Because I like sports.",
+       "They're cleaning the floor."
+      ],
+      "answer": 3,
+      "explanation": "«Why...?» гэж заалны хаалга яагаад түгжээтэй байгааг асууж байна. D нь «шалыг нь цэвэрлэж байгаа» гэж шалтгааныг хэлсэн. C нь «Because»-ээр эхэлсэн ч өөр зүйлийн шалтгаан."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "l-37",
+    "seconds": 2.692,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Can you take a photo of us?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "l37",
+      "number": 37,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "Yes, I took the bus here this morning.",
+       "It's a photo of my dog.",
+       "Of course. Stand closer.",
+       "We are four."
+      ],
+      "answer": 2,
+      "explanation": "Бидний зургийг авч өгөөч гэсэн хүсэлт. C нь «тэгэлгүй яах вэ, ойртоод зогс» гэж зөвшөөрсөн. A-д «took», «bus» нь «take», «us»-тай төстэй сонсогддог урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "l-38",
+    "seconds": 3.439,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "It's my first day here, and I don't know anyone."
+     }
+    ],
+    "questions": [
+     {
+      "id": "l38",
+      "number": 38,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "Come and sit with us.",
+       "I know the answer to number one.",
+       "Yes, the first day of the week.",
+       "Not today."
+      ],
+      "answer": 0,
+      "explanation": "Эмэгтэй энд анхны өдрөө ирсэн, хэнийг ч танихгүй гэж байна. A нь «нааш ир, бидэнтэй суу» гэж урьсан. B нь «know», C нь «first day» гэдэг үгийг давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "l-39",
+    "seconds": 3.716,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "How much homework did the teacher give us?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "l39",
+      "number": 39,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "She gave me a pen.",
+       "At home, after dinner.",
+       "It was very expensive.",
+       "Just two pages of math, I think."
+      ],
+      "answer": 3,
+      "explanation": "Багш хэр их гэрийн даалгавар өгснийг асууж байна. D нь «математикийн хоёр хуудас л байх» гэж хэмжээг хэлсэн. C нь «How much»-ийг үнэ гэж ойлгосон урхи."
+     }
+    ]
+   },
+   {
+    "type": "conversation",
+    "clip": "l-40",
+    "seconds": 42.537,
+    "setting": "Listen to a conversation between two students at a bus stop.",
+    "transcript": [
+     {
+      "speaker": "Woman",
+      "text": "Oh no, it's raining hard. Should we wait for the campus bus?"
+     },
+     {
+      "speaker": "Man",
+      "text": "The sign says the next one comes in twenty minutes. Class starts in fifteen."
+     },
+     {
+      "speaker": "Woman",
+      "text": "So the bus is no good. But if we walk, we'll get wet. I didn't bring a coat."
+     },
+     {
+      "speaker": "Man",
+      "text": "I have a big umbrella. We can share it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Thanks. How long is the walk?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Ten minutes if we go through the science building. We stay dry for half of the way."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Good idea. But my shoes are new."
+     },
+     {
+      "speaker": "Man",
+      "text": "Then walk on the left side. The path is higher there, and there's less water."
+     },
+     {
+      "speaker": "Woman",
+      "text": "OK. Let's go before it gets worse."
+     }
+    ],
+    "questions": [
+     {
+      "id": "l40",
+      "number": 40,
+      "kind": "detail",
+      "prompt": "Why do the students decide not to take the bus?",
+      "options": [
+       "The bus stop is too far from their classroom.",
+       "It would make them late.",
+       "The bus does not run when it rains hard.",
+       "The woman forgot to bring her bus card."
+      ],
+      "answer": 1,
+      "explanation": "Дараагийн автобус хорин минутын дараа ирэх бол хичээл арван таван минутын дараа эхэлнэ. Тиймээс автобус хүлээвэл хоцорно. Эмэгтэй автобусны карт биш, хүрмээ авчраагүй.",
+      "evidence": "The sign says the next one comes in twenty minutes. Class starts in fifteen."
+     },
+     {
+      "id": "l41",
+      "number": 41,
+      "kind": "detail",
+      "prompt": "What does the man suggest to keep the woman's shoes dry?",
+      "options": [
+       "Taking her shoes off inside the science building",
+       "Waiting until the rain stops",
+       "Using the higher part of the path",
+       "Standing under his umbrella at the bus stop"
+      ],
+      "answer": 2,
+      "explanation": "Эмэгтэй гутал нь шинэ гэхэд эрэгтэй «зүүн талаар яв, тэнд зам өндөр, ус бага» гэсэн. Шүхэр бол норохгүйн тулд хуваалцах зүйл, гуталтай холбоогүй.",
+      "evidence": "Then walk on the left side. The path is higher there, and there's less water."
+     }
+    ]
+   },
+   {
+    "type": "announcement",
+    "clip": "l-42",
+    "seconds": 33.098,
+    "setting": "Listen to an announcement by a sports coach.",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Listen up, team. Your new uniforms are here. You can pick them up from my office tomorrow, between three and five. Each of you gets one shirt and one pair of shorts. Socks are not included, so please buy white ones yourself. Try the shirt on before you leave. If it is the wrong size, I can change it tomorrow, but not after that, because the extra ones go back to the shop on Thursday. And bring your signed form. No form, no uniform."
+     }
+    ],
+    "questions": [
+     {
+      "id": "l42",
+      "number": 42,
+      "kind": "main_idea",
+      "prompt": "What is the coach mainly talking about?",
+      "options": [
+       "Where to buy white socks",
+       "A game on Thursday",
+       "A new team form",
+       "How to get the new uniforms"
+      ],
+      "answer": 3,
+      "explanation": "Дасгалжуулагч шинэ хувцсыг маргааш гурваас тавын хооронд өрөөнөөс нь авах, өмсөж үзэх, маягтаа авчрах зэргийг хэлж байна. Пүрэв гараг бол илүү гарсан хувцас дэлгүүрт буцах өдөр, тоглолт биш."
+     },
+     {
+      "id": "l43",
+      "number": 43,
+      "kind": "detail",
+      "prompt": "Why should players try on their shirts in the office?",
+      "options": [
+       "A wrong size can be changed only then.",
+       "The coach wants to take a photo of the whole team.",
+       "The shorts are all one size.",
+       "The shop is closed."
+      ],
+      "answer": 0,
+      "explanation": "Размер таарахгүй бол «маргааш сольж өгч чадна, харин түүнээс хойш үгүй», учир нь илүү хувцас пүрэв гарагт дэлгүүрт буцна. Тиймээс тэр дор нь өмсөж үзэх хэрэгтэй.",
+      "evidence": "If it is the wrong size, I can change it tomorrow, but not after that"
+     }
+    ]
+   },
+   {
+    "type": "announcement",
+    "clip": "l-44",
+    "seconds": 26.795,
+    "setting": "Listen to an announcement on a campus radio station.",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Good morning from Campus Radio. Here is some good news for coffee lovers. All this week, the café in the student center gives you a free coffee if you bring your own cup. The offer is for one coffee a day, before ten in the morning. Paper cups from home do not count. It must be a cup you can wash and fill again. Tea and hot chocolate are not part of the offer, but they are half price with your own cup. So wake up early, and save some trees."
+     }
+    ],
+    "questions": [
+     {
+      "id": "l44",
+      "number": 44,
+      "kind": "detail",
+      "prompt": "What do students need to do to get a free coffee?",
+      "options": [
+       "Listen to the radio station every morning this week",
+       "Buy a tea or a hot chocolate first",
+       "Bring a cup that can be reused",
+       "Come after ten"
+      ],
+      "answer": 2,
+      "explanation": "Өөрийн аягатай ирвэл кофе үнэгүй, гэхдээ гэрээс авчирсан цаасан аяга тооцохгүй, «угаагаад дахин дүүргэж болдог аяга» байх ёстой. Санал нь арван цагаас өмнө хүчинтэй тул D буруу.",
+      "evidence": "It must be a cup you can wash and fill again."
+     },
+     {
+      "id": "l45",
+      "number": 45,
+      "kind": "detail",
+      "prompt": "What does the speaker say about tea?",
+      "options": [
+       "It is free for students before ten in the morning.",
+       "It costs less with your own cup.",
+       "It is sold only in paper cups this week.",
+       "It is not served at the café anymore."
+      ],
+      "answer": 1,
+      "explanation": "Цай, халуун шоколад үнэгүй саналд ороогүй ч «өөрийн аягатай бол хагас үнэтэй» гэсэн. Үнэгүй нь зөвхөн кофе.",
+      "evidence": "they are half price with your own cup"
+     }
+    ]
+   },
+   {
+    "type": "announcement",
+    "clip": "l-46",
+    "seconds": 32.265,
+    "setting": "Listen to an announcement in a classroom.",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Good morning, class. Before you sit down, please look at the board. From today, we have a new seating plan. Find your name and go to that desk. I did not choose the seats because of your grades. I simply want you to work with new people. You will keep these seats for four weeks, and then we will change again. If you cannot see the board from your new seat, tell me after class, and I will move you forward. Please do not swap seats by yourselves."
+     }
+    ],
+    "questions": [
+     {
+      "id": "l46",
+      "number": 46,
+      "kind": "detail",
+      "prompt": "Why did the teacher make a new seating plan?",
+      "options": [
+       "So students work with different classmates",
+       "So students with low grades sit near the front of the room",
+       "So the room looks tidy",
+       "So everyone can see"
+      ],
+      "answer": 0,
+      "explanation": "Багш «суудлыг дүнгээр чинь сонгоогүй. Би зүгээр л та нарыг шинэ хүмүүстэй ажиллаасай гэж хүсэж байна» гэсэн. Тэгэхээр зорилго нь өөр хүүхдүүдтэй хамтарч ажиллуулах.",
+      "evidence": "I simply want you to work with new people."
+     },
+     {
+      "id": "l47",
+      "number": 47,
+      "kind": "detail",
+      "prompt": "What should a student do if the board is hard to see?",
+      "options": [
+       "Swap seats with a friend",
+       "Wait four weeks",
+       "Move forward quietly",
+       "Talk to the teacher afterward"
+      ],
+      "answer": 3,
+      "explanation": "Шинэ суудлаасаа самбар харагдахгүй бол «хичээлийн дараа надад хэл, би урагшлуулж суулгана» гэсэн. Өөрсдөө суудлаа солихыг хориглосон тул A, C буруу.",
+      "evidence": "tell me after class, and I will move you forward"
+     }
+    ]
+   }
+  ],
+  "upper": [
+   {
+    "type": "response",
+    "clip": "u-33",
+    "seconds": 6.895,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "I hate to be the one to bring it up, but the lab fridge is starting to resemble a science experiment of its own."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u33",
+      "number": 33,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I brought mine up from the basement this morning, as it happens.",
+       "Point taken. I'll clear out my shelf tonight.",
+       "The experiment went rather well.",
+       "No, it resembles my old one."
+      ],
+      "answer": 1,
+      "explanation": "Эмэгтэй лабораторийн хөргөгч «өөрөө шинжлэх ухааны туршилт шиг болж эхэллээ» гэж хошигнон, доторх хуучирсан хоолыг цэвэрлэх хэрэгтэйг далдуур сануулж байна. B нь шүүмжийг хүлээн авч, «өнөө орой тавиураа цэвэрлэе» гэсэн. A нь «bring up»-ыг шууд утгаар авсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "u-34",
+    "seconds": 7.065,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "You might want to hold off on booking those flights until the grant decision is actually in writing."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u34",
+      "number": 34,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I held it for her while she was writing the booking down.",
+       "The flight was held up for nearly two hours in the end.",
+       "It was granted in March.",
+       "You think they might still turn us down?"
+      ],
+      "answer": 3,
+      "explanation": "«You might want to hold off on...» нь «... хийхээ түр азнавал дээр» гэсэн болгоомжилсон зөвлөгөө: тэтгэлгийн шийдвэр албан бичгээр гараагүй байна. D нь далд санааг нь ойлгож, «татгалзаж магадгүй гэж бодож байна уу» гэж асуусан. A, B нь «hold»-ыг өөр утгаар давтсан урхи."
+     }
+    ]
+   },
+   {
+    "type": "response",
+    "clip": "u-35",
+    "seconds": 6.127,
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "For someone who claims to dislike public speaking, you certainly didn't look uncomfortable up there."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u35",
+      "number": 35,
+      "kind": "response",
+      "prompt": "",
+      "options": [
+       "I'd rather speak to someone in the public library.",
+       "The chairs up there are not comfortable.",
+       "Believe me, my knees were shaking behind that desk.",
+       "No, I dislike the way it looks."
+      ],
+      "answer": 2,
+      "explanation": "Эмэгтэй «олны өмнө ярих дургүй гэдэг хүний хувьд чи тайзан дээр огт тавгүй харагдсангүй» гэж тойруу замаар магтаж байна. C нь «итгээрэй, ширээний ард өвдөг минь чичирч байсан» гэж даруухнаар хариулсан. B нь «uncomfortable»-ыг сандлын тухай гэж ойлгосон урхи."
+     }
+    ]
+   },
+   {
+    "type": "conversation",
+    "clip": "u-36",
+    "seconds": 75.263,
+    "setting": "Listen to a conversation between a student and a research librarian.",
+    "transcript": [
+     {
+      "speaker": "Student",
+      "text": "I've found a perfect source for my paper on city noise and sleep. It's a report with exactly the statistics I need."
+     },
+     {
+      "speaker": "Librarian",
+      "text": "Perfect is a word that makes me nervous. Who published it?"
+     },
+     {
+      "speaker": "Student",
+      "text": "Something called the Quiet Homes Institute. It looks very professional. There are charts, footnotes, everything."
+     },
+     {
+      "speaker": "Librarian",
+      "text": "Mm. Charts are cheap. Did you check who funds the institute?"
+     },
+     {
+      "speaker": "Student",
+      "text": "No, should I have?"
+     },
+     {
+      "speaker": "Librarian",
+      "text": "Well, I did a quick search while you were talking. Its main sponsor is a company that sells sound insulation for windows."
+     },
+     {
+      "speaker": "Student",
+      "text": "Oh. But that doesn't automatically make the numbers wrong, does it?"
+     },
+     {
+      "speaker": "Librarian",
+      "text": "Not at all. It's a reason to check them, not a reason to throw them away. Where do the footnotes go?"
+     },
+     {
+      "speaker": "Student",
+      "text": "Most of them point to the institute's own earlier reports."
+     },
+     {
+      "speaker": "Librarian",
+      "text": "A source that mostly cites itself is asking you to take its word for it."
+     },
+     {
+      "speaker": "Student",
+      "text": "So I can't cite it."
+     },
+     {
+      "speaker": "Librarian",
+      "text": "I didn't say that. Find the two or three studies it cites that are independent, and go to those. If they agree, cite them directly, and mention the report only as an example of how the industry presents the issue."
+     },
+     {
+      "speaker": "Student",
+      "text": "That's more work than I'd planned."
+     },
+     {
+      "speaker": "Librarian",
+      "text": "It usually is."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u36",
+      "number": 36,
+      "kind": "inference",
+      "prompt": "What does the librarian imply when he says, \"Charts are cheap\"?",
+      "options": [
+       "A polished look proves nothing.",
+       "The report cost little to produce and is therefore of low quality.",
+       "The student should add some charts to her own paper.",
+       "The library can print the charts for a small fee."
+      ],
+      "answer": 0,
+      "explanation": "Оюутан тайланг диаграмм, зүүлттэй, «их мэргэжлийн харагдаж байна» гэхэд номын санч ингэж хариулаад хэн санхүүжүүлдгийг асуусан. Диаграмм хийх амархан тул гоё харагдах нь найдвартайн баталгаа биш гэсэн үг.",
+      "evidence": "Charts are cheap. Did you check who funds the institute?"
+     },
+     {
+      "id": "u37",
+      "number": 37,
+      "kind": "detail",
+      "prompt": "What does the librarian recommend that the student do with the report?",
+      "options": [
+       "Leave it out of her paper, because its sponsor profits from its conclusions",
+       "Cite it as her main source but mention who funds it",
+       "Follow it back to independent studies and rely on those instead",
+       "Ask the institute for its raw data"
+      ],
+      "answer": 2,
+      "explanation": "Номын санч тайланг хаяхыг ч, гол эх сурвалж болгохыг ч зөвлөөгүй: иш татсан хараат бус хоёр гурван судалгааг олж, тэдгээрийг шууд иш тат, харин тайланг зөвхөн салбарынхан асуудлыг хэрхэн харуулдгийн жишээ болгон дурд гэсэн. «Иш татаж болохгүй гэж би хэлээгүй» гэсэн тул A буруу.",
+      "evidence": "Find the two or three studies it cites that are independent, and go to those."
+     }
+    ]
+   },
+   {
+    "type": "announcement",
+    "clip": "u-38",
+    "seconds": 50.804,
+    "setting": "Listen to an announcement from a university accounts office.",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "The following message is from the Student Accounts Office. Beginning this fall, students may pay tuition in four monthly installments, not in one sum at the start of the term. To join the plan, you must enroll online by the fifteenth of August and pay a one-time fee of forty dollars. Installments are then due on the first of each month, from September to December. No interest is charged. However, if a payment arrives more than five days late, a thirty-dollar charge is added, and after a second late payment the plan is canceled and the full balance becomes due at once. Students with an unpaid balance cannot register for spring courses. Scholarships are applied first, so your installments cover only what remains. Questions can be sent through the student portal."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u38",
+      "number": 38,
+      "kind": "purpose",
+      "prompt": "What is the main purpose of the announcement?",
+      "options": [
+       "To warn students that tuition must now be paid before the fifteenth of August",
+       "To announce an increase in the fees charged for paying late",
+       "To explain how scholarships are paid out",
+       "To describe a new option for spreading tuition payments"
+      ],
+      "answer": 3,
+      "explanation": "Энэ намраас сургалтын төлбөрийг нэг дор биш, сар бүрийн дөрвөн хэсэгт хувааж төлж болох шинэ боломжийг, түүний нөхцөлийг танилцуулж байна. Наймдугаар сарын арван тав бол төлбөрийн биш, бүртгүүлэх эцсийн хугацаа.",
+      "evidence": "students may pay tuition in four monthly installments, not in one sum at the start of the term"
+     },
+     {
+      "id": "u39",
+      "number": 39,
+      "kind": "inference",
+      "prompt": "What can be inferred about a student who pays late twice?",
+      "options": [
+       "She will be charged interest on what she still owes.",
+       "She will lose the plan and have to settle the rest right away.",
+       "She will lose her scholarship for the term.",
+       "She will pay a forty-dollar fee again."
+      ],
+      "answer": 1,
+      "explanation": "«Хоёр дахь удаагаа хоцорвол төлөвлөгөө цуцлагдаж, үлдэгдэл бүхэлдээ тэр даруй төлөгдөх ёстой болно» гэсэн. Хүү тооцохгүй гэж тодорхой хэлсэн тул A буруу.",
+      "evidence": "after a second late payment the plan is canceled and the full balance becomes due at once"
+     }
+    ]
+   },
+   {
+    "type": "talk",
+    "clip": "u-40",
+    "seconds": 97.496,
+    "setting": "Listen to part of a talk in a business class.",
+    "subject": "Business",
+    "title": "Planned obsolescence",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Here's a question to start with. Should a company make a product that lasts as long as possible? The engineer in you says yes. But think like a seller for a moment. If my light bulb lasts forty years, I sell you one bulb. This tension has a name, planned obsolescence, meaning the deliberate design of a product so that it needs replacing sooner than it otherwise would. The classic case is from the nineteen twenties. The world's major bulb manufacturers formed a cartel and agreed that their lamps would burn for about a thousand hours and no more, although longer-lasting bulbs were already on sale. Members whose bulbs lasted too long actually paid fines. That's physical obsolescence. There's a second kind, which is about style. Around the same time, car makers began changing the look of their models every year. Last year's car ran perfectly well. It simply looked old. Now, it's tempting to see a plot everywhere, and I want to push back on that a little. First, durability costs money. A phone built to last fifteen years would be heavier and dearer, and many buyers would honestly prefer the cheaper one. Second, some things are replaced because better ones arrive, and nobody planned that. And third, the bulb makers did have an engineering argument. A bulb that burns hotter gives more light for the electricity but fails sooner, so a thousand hours was a defensible compromise. Still, notice the fines. You don't fine people for a compromise they'd choose anyway. So my view is that the practice is real, but it can only survive where competitors agree not to compete, or where the customer can't easily judge how long a thing will last."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u40",
+      "number": 40,
+      "kind": "main_idea",
+      "prompt": "What is the talk mainly about?",
+      "options": [
+       "How a group of bulb makers controlled prices in the nineteen twenties",
+       "Why modern phones do not last as long as older ones",
+       "What planned obsolescence is and when it can work",
+       "How car makers persuaded people to buy a new model every year"
+      ],
+      "answer": 2,
+      "explanation": "Илтгэгч төлөвлөгөөт хуучрал гэж юу болохыг чийдэн, автомашины жишээгээр тайлбарлаж, эцэст нь энэ нь ямар нөхцөлд л оршин тогтнож чадахыг дүгнэсэн. Чийдэнгийн картель үнийг биш, шатах хугацааг хязгаарласан."
+     },
+     {
+      "id": "u41",
+      "number": 41,
+      "kind": "detail",
+      "prompt": "What does the professor say about the yearly changes to car models?",
+      "options": [
+       "They made older cars seem dated without making them work worse.",
+       "They were introduced because the engines of earlier cars failed quickly.",
+       "They were required by an agreement among the major car manufacturers.",
+       "They made cars far cheaper."
+      ],
+      "answer": 0,
+      "explanation": "«Өнгөрсөн жилийн машин төгс сайн явдаг байсан. Зүгээр л хуучин харагддаг байв» гэсэн. Энэ бол эвдрэлтэй биш, хэв маягтай холбоотой хоёр дахь төрлийн хуучрал. Тохиролцоо нь чийдэн үйлдвэрлэгчдийнх.",
+      "evidence": "Last year's car ran perfectly well. It simply looked old."
+     },
+     {
+      "id": "u42",
+      "number": 42,
+      "kind": "function",
+      "prompt": "Why does the professor mention that members of the cartel paid fines?",
+      "options": [
+       "To show that the cartel was eventually punished by the authorities for its actions",
+       "To explain why bulbs became dearer",
+       "To prove that hotter bulbs fail sooner",
+       "To argue that the limit was enforced, not simply sensible engineering"
+      ],
+      "answer": 3,
+      "explanation": "Мянган цаг нь инженерийн хувьд хамгаалж болох тохиролцоо байсан ч илтгэгч «торгуулийг анзаар. Өөрсдөө сонгох байсан шийдлийн төлөө хүнийг торгодоггүй» гэсэн. Торгуулийг картель гишүүддээ ногдуулсан, эрх баригчид биш.",
+      "evidence": "You don't fine people for a compromise they'd choose anyway."
+     },
+     {
+      "id": "u43",
+      "number": 43,
+      "kind": "attitude",
+      "prompt": "What is the professor's opinion about planned obsolescence?",
+      "options": [
+       "It is largely a myth invented by people who dislike large companies.",
+       "It does happen, but only where rivals collude or buyers cannot judge durability.",
+       "It is found in nearly every modern product.",
+       "It benefits buyers by lowering prices."
+      ],
+      "answer": 1,
+      "explanation": "Илтгэгч «миний бодлоор энэ үзэгдэл бодитой, гэхдээ өрсөлдөгчид өрсөлдөхгүй байхаар тохирсон, эсвэл худалдан авагч эд хэр удаан эдлэгдэхийг дүгнэж чадахгүй газарт л оршин тогтноно» гэсэн. Хаа сайгүй хуйвалдаан харахыг ч, огт байхгүй гэхийг ч тэр дэмжээгүй.",
+      "evidence": "the practice is real, but it can only survive where competitors agree not to compete"
+     }
+    ]
+   },
+   {
+    "type": "talk",
+    "clip": "u-44",
+    "seconds": 108.333,
+    "setting": "Listen to part of a talk in an astronomy class.",
+    "subject": "Astronomy",
+    "title": "Measuring star distances by parallax",
+    "transcript": [
+     {
+      "speaker": null,
+      "text": "Hold your thumb out at arm's length. Close one eye, then switch eyes. Your thumb seems to jump against the wall behind it. That jump is called parallax, and it's how we first measured the distance to a star. Here's the idea. Your two eyes are a few centimeters apart, and that's enough to shift a nearby thumb. For a star, we need a much longer baseline, so we use the earth's orbit. We photograph a star in January, and again in July, when the earth is on the opposite side of the sun. A nearby star shifts slightly against the far more distant ones. Measure the angle, and since we know the size of the orbit, simple geometry gives the distance. Simple in principle, that is. The angles are absurdly small. For even the nearest star, the shift is about the width of a small coin seen from four kilometers away. Now, a bit of history, because it's instructive. Ancient Greek astronomers knew that if the earth moved, the stars ought to show this shift. They looked, saw none, and many concluded the earth stands still. Their logic was perfectly sound. What misled them was a hidden assumption, that the stars were fairly near. In fact they're so remote that the shift was far beyond any instrument of the time, and it wasn't finally measured until eighteen thirty-eight. So the absence of evidence told them something true, only not what they thought. One limitation. Beyond a certain distance the angle becomes too small even for us. Space telescopes have pushed that limit out enormously, but for other galaxies we rely on different methods, and those methods were themselves calibrated using parallax."
+     }
+    ],
+    "questions": [
+     {
+      "id": "u44",
+      "number": 44,
+      "kind": "main_idea",
+      "prompt": "What is the talk mainly about?",
+      "options": [
+       "How a star's apparent shift reveals its distance, and what limits the method",
+       "Why ancient astronomers believed that the earth stood still in space",
+       "How space telescopes photograph other galaxies",
+       "Why human eyes are a few centimeters apart"
+      ],
+      "answer": 0,
+      "explanation": "Илтгэгч эрхий хурууны жишээгээр параллаксыг тайлбарлаж, одны харагдах шилжилтээр зайг хэрхэн тооцдог, өнцөг хэт бага болоход арга хэрхэн хязгаарлагддагийг ярьсан. Грекчүүдийн түүх нь зөвхөн сургамжтай жишээ."
+     },
+     {
+      "id": "u45",
+      "number": 45,
+      "kind": "detail",
+      "prompt": "Why are a star's positions compared six months apart?",
+      "options": [
+       "So that the star has had time to move a measurable distance on its own",
+       "So that the viewing points are far apart",
+       "So that the star can be photographed against the summer sky",
+       "So that the sun does not block the view of the star"
+      ],
+      "answer": 1,
+      "explanation": "Одны хувьд «илүү урт суурь шугам хэрэгтэй, тиймээс дэлхийн тойрог замыг ашигладаг»: нэгдүгээр, долдугаар сард дэлхий нарны эсрэг хоёр талд байдаг. Шилжилт нь од өөрөө хөдөлснөөс биш, ажиглах цэг өөрчлөгдсөнөөс үүсдэг тул A буруу.",
+      "evidence": "For a star, we need a much longer baseline, so we use the earth's orbit."
+     },
+     {
+      "id": "u46",
+      "number": 46,
+      "kind": "inference",
+      "prompt": "What does the professor imply about the Greek astronomers who concluded that the earth stands still?",
+      "options": [
+       "They lacked the mathematical skill to calculate the angle that they had observed.",
+       "They ignored the evidence in front of them.",
+       "They reasoned correctly from a mistaken belief about distance.",
+       "They never tried to test their ideas."
+      ],
+      "answer": 2,
+      "explanation": "Илтгэгч «тэдний логик төгс зөв байсан. Тэднийг төөрөгдүүлсэн зүйл бол одод нэлээд ойрхон гэсэн далд таамаглал» гэсэн. Тэд шилжилтийг хайж үзсэн ч олоогүй тул B, D буруу; өнцгийг огт ажиглаагүй тул A буруу.",
+      "evidence": "Their logic was perfectly sound. What misled them was a hidden assumption, that the stars were fairly near."
+     },
+     {
+      "id": "u47",
+      "number": 47,
+      "kind": "function",
+      "prompt": "Why does the professor mention that other methods were calibrated using parallax?",
+      "options": [
+       "To explain why parallax cannot be applied to stars inside our own galaxy",
+       "To suggest that those other methods are more accurate than parallax is",
+       "To criticize the cost of space telescopes",
+       "To show that farther measurements still depend on parallax"
+      ],
+      "answer": 3,
+      "explanation": "Параллакс тодорхой зайнаас цааш хэрэглэгдэхгүй ч бусад галактикийн зайг хэмжих аргуудыг параллаксаар тохируулсан гэж хэлсэн. Ингэснээр хязгаартай хэдий ч энэ арга холын хэмжилтийн суурь хэвээр байгааг харуулсан.",
+      "evidence": "those methods were themselves calibrated using parallax"
+     }
+    ]
+   }
+  ]
+ }
+}

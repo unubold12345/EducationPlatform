@@ -16,43 +16,43 @@
 | 6 | that | 7 | not | 8 | destroy | 9 | invader | 10 | while |
 | 11 | coal | 12 | oil | 13 | sources | 14 | not | 15 | out |
 | 16 | the | 17 | also | 18 | far | 19 | carbon | 20 | when |
-| 21 | A | 22 | C | 23 | D | 24 | B | 25 | A |
-| 26 | B | 27 | D | 28 | C | 29 | A | 30 | B |
-| 31 | C | 32 | A | 33 | D | 34 | B | 35 | C |
+| 21 | D | 22 | B | 23 | B | 24 | A | 25 | D |
+| 26 | A | 27 | C | 28 | A | 29 | D | 30 | C |
+| 31 | C | 32 | B | 33 | B | 34 | C | 35 | B |
 
 **1-10 (Biology).** The immune system is the body's defense against bacteria, viruses, and other causes of disease. White blood cells travel through the body and search for anything that does not belong. Some of these cells destroy the invader directly, while others produce antibodies that mark it for removal. After an infection, the body keeps special cells that remember the germ, so it can respond faster the next time.
 
 **11-20 (Environmental science).** Renewable energy comes from natural sources that are constantly renewed, such as sunlight, wind, and flowing water. Unlike coal and oil, these sources will not run out in the future. They also release far less carbon dioxide when they are used to make electricity. However, sunshine and wind are not constant, so engineers are developing larger batteries that can store electricity until it is needed.
 
-**21. A** (purpose) 'Parking is not allowed on either side of the street during these hours', that is, Thursday from 7:00 a.m. to noon.
+**21. D** (purpose) 'Parking is not allowed on either side of the street during these hours', that is, Thursday from 7:00 a.m. to noon. The garage is free only for residents with a permit, and nothing is said about collecting a towed car.
 
-**22. C** (detail) Such vehicles 'will be towed at the owner's expense'. The garage is only where drivers may park for free.
+**22. B** (inference) Permit holders 'may use the Marsh Road garage free of charge from 6:00 p.m. on Wednesday until noon on Thursday'. The regular rate is for 'other drivers', and 7:00 a.m. is when parking on Alder Street stops.
 
-**23. D** (detail) 'Please arrive fifteen minutes early to update your patient form.' The $25 is charged only for a late cancellation.
+**23. B** (detail) The appointment is at 2:30 p.m., and he is asked to 'arrive fifteen minutes early', so by 2:15.
 
-**24. B** (inference) 'Our office has moved since your last visit' shows that he has been there before.
+**24. A** (inference) 'Our office has moved since your last visit' shows that he has been a patient before. The message itself confirms the visit, the $40 is only for late changes, and parking 'is free for patients'.
 
-**25. A** (negative) The email gives the new address, asks for the insurance card and explains the 24-hour rule. The length of the visit is never mentioned.
+**25. D** (inference) Changes must be made 'at least 48 hours in advance', and Monday is less than 48 hours before Tuesday at 2:30 p.m.: 'Appointments changed or canceled later than that are charged a $40 fee.'
 
-**26. B** (purpose) 'Could we move our tutoring session from 4:00 to 5:30?' Her lab is running late.
+**26. A** (inference) 'I have soccer practice at 6:00, so 5:30 is too tight.' The lab that is running late is Nadia's, and it is Nadia who must bring the Chapter 6 problems.
 
-**27. D** (inference) 'Bring the practice problems from Chapter 6. We'll start with those.' They already have a usual table.
+**27. C** (inference) Nadia asks, 'Same table on the third floor of the library?', so they have used that table before. The lab is hers alone, the practice is his alone, and Chapter 6 is where they will start.
 
-**28. C** (detail) The Family plan has all Individual benefits 'plus two free guest passes each year'. The other three belong to every plan.
+**28. A** (inference) Two Individual memberships cost $60 + $60 = $120, and a Family membership costs $110, which is $10 less.
 
-**29. A** (inference) 'Members enter special exhibitions at half price. These are not included in free admission.'
+**29. D** (inference) A student ID 'must be shown at every visit', and 'Members enter special exhibitions at half price. These are not included in free admission.' Guest passes belong to the Family plan, and first Fridays are members-only evenings.
 
-**30. B** (negative) Anyone may 'join online or at the ticket desk'. The price ($35), the ID rule and the Individual benefits (10% off) are all stated.
+**30. C** (negative) Guest passes come only with the Family plan ('plus two free guest passes'). The newsletter is listed under Individual, and the notes on special exhibitions and members-only evenings apply to all members.
 
-**31. C** (main idea) Paragraph 1 defines loanwords, paragraph 2 explains borrowing out of need and paragraph 3 borrowing out of prestige.
+**31. C** (main idea) Paragraph 1 defines loanwords, paragraph 2 explains borrowing out of need and how the words change, and paragraph 3 adds borrowing out of prestige. Reshaping is one detail of paragraph 2, and French never replaced English.
 
-**32. A** (inference) The reason given is 'since a borrowed word is never given back': a real loan is returned, a loanword is not.
+**32. B** (inference) The reason given is 'since a borrowed word is never given back': a real loan is returned, a loanword is not. The changes in pronunciation come later and are not linked to the term.
 
-**33. D** (vocabulary) To encounter something is to meet or come across it; the speakers met these foods for the first time.
+**33. B** (vocabulary) To adopt a name is to take it over and start using it: English speakers used the Japanese and Turkish names 'along with the products'. They did not translate or replace them.
 
-**34. B** (factual) Paragraph 2: 'Their pronunciation is adjusted to fit the sound system of the new language.'
+**34. C** (paragraph relationship) Paragraph 2 says borrowing happens 'when a language lacks a name for something new'. Paragraph 3 begins 'Not all borrowing fills a gap' and ends 'Borrowing... reflects prestige as well as need': a second reason, not a rejection of the first.
 
-**35. C** (purpose) Paragraph 3 opens 'Not all borrowing fills a gap': French words came in 'even where native words already existed'.
+**35. B** (inference) 'French was the language of England's rulers, and thousands of French words entered English even where native words already existed', which shows 'prestige as well as need'. Cow and sheep are still in use, and beef and mutton did not name anything new.
 
 ## Reading Module 2 - Lower
 
@@ -60,19 +60,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | carried | 37 | spices | 38 | other | 39 | across | 40 | and |
 | 41 | mountains | 42 | traders | 43 | not | 44 | the | 45 | way |
-| 46 | B | 47 | D | 48 | A | 49 | D | 50 | C |
+| 46 | D | 47 | A | 48 | C | 49 | B | 50 | D |
 
 **36-45 (History).** The Silk Road was a network of trade routes that connected China with Europe for many centuries. Traders carried silk, spices, and other goods across deserts and high mountains. Most traders did not travel the whole way. Instead, goods were passed from one merchant to another in busy market towns. Ideas and inventions, such as the art of making paper, also moved along these routes.
 
-**46. B** (detail) 'The only problem was the noise... it was hard to hear my friends.'
+**46. D** (detail) 'The only problem was the noise... it was hard to hear my friends.' The soup was hot, the bread fresh and the waiter quick.
 
-**47. D** (inference) 'I will go again, but next time I will sit outside.'
+**47. A** (detail) 'I will go again, but next time I will sit outside.'
 
-**48. A** (detail) The box that is checked is 'Item is damaged'.
+**48. C** (detail) The box that is checked is 'Item is damaged'. The other two reasons on the form are not checked.
 
-**49. D** (negative) Steps 1, 3 and 4 give the other three. The return label is 'free', so the customer does not pay for sending.
+**49. B** (negative) Steps 1 and 4 and the last paragraph give the other three. The return label is 'free', so the customer does not pay for it.
 
-**50. C** (detail) 'Your money will be returned to your card about 7 days after we receive the item.'
+**50. D** (detail) 'Your money will be returned to your card about 7 days after we receive the item.' Thirty days is the time allowed for sending the box.
 
 ## Reading Module 2 - Upper
 
@@ -80,19 +80,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36 | prices | 37 | each | 38 | of | 39 | buys | 40 | than |
 | 41 | did | 42 | usually | 43 | inflation | 44 | tracking | 45 | cost |
-| 46 | B | 47 | D | 48 | A | 49 | C | 50 | B |
+| 46 | C | 47 | C | 48 | A | 49 | D | 50 | C |
 
 **36-45 (Economics).** Inflation is a general rise in the prices of goods and services across an economy over time. As prices climb, each unit of currency buys less than it did before. Economists usually measure inflation by tracking the cost of a fixed basket of everyday items. When wages fail to keep pace, households can afford less. Central banks therefore try to keep inflation low and steady, often by raising or lowering interest rates.
 
-**46. B** (purpose) The comparison follows 'that faint glow is drowned out by the star it circles': the firefly is the planet, the lighthouse the star.
+**46. C** (purpose) The comparison follows 'that faint glow is drowned out by the star it circles': the firefly is the planet, the lighthouse the star. It is about brightness, not about distance or about why planets only reflect light.
 
-**47. D** (factual) The transit method 'monitors a star's brightness': 'the light dims by a tiny fraction at regular intervals'. Color shifts belong to the wobble method.
+**47. C** (factual) 'If a planet happens to pass between the star and Earth, the light dims by a tiny fraction.' The pull on the star and the shift in color belong to the wobble method, and neither method sees the planet's own glow.
 
-**48. A** (vocabulary) The next sentence shows that both methods favor one kind of planet, so 'not neutral' means not unbiased.
+**48. A** (vocabulary) The next sentence shows that both methods favor large planets close to their stars, so 'not neutral' means not unbiased. The passage does not say that the methods are unreliable or inexact.
 
-**49. C** (inference) A small, distant planet gives a weaker wobble and shallower, rarer dips, so such worlds are 'simply harder to detect'.
+**49. D** (inference) Large, close planets give the strongest signals, 'so giant planets in tight orbits dominated the early lists', and the catalog 'reflects the limits of their instruments as much as the true population of planets'.
 
-**50. B** (main idea) Paragraphs 1 and 2 explain the difficulty and the two indirect methods; paragraph 3 explains why the catalog 'reflects the limits of their instruments'.
+**50. C** (inference) 'Worlds resembling Earth may be common; they are simply harder to detect.' 'Neither method is neutral' rules out ranking one above the other, and 'harder' does not mean impossible.
 
 # Listening
 
@@ -100,153 +100,153 @@
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | C | 2 | A | 3 | D | 4 | B | 5 | A |
-| 6 | D | 7 | C | 8 | B | 9 | D | 10 | A |
-| 11 | C | 12 | B | 13 | B | 14 | D | 15 | A |
-| 16 | C | 17 | D | 18 | A | 19 | C | 20 | B |
-| 21 | A | 22 | C | 23 | D | 24 | B | 25 | B |
-| 26 | D | 27 | A | 28 | C | 29 | C | 30 | A |
-| 31 | B | 32 | D |  |  |  |  |  |  |
+| 1 | C | 2 | B | 3 | D | 4 | D | 5 | C |
+| 6 | B | 7 | A | 8 | C | 9 | A | 10 | B |
+| 11 | A | 12 | D | 13 | D | 14 | A | 15 | C |
+| 16 | D | 17 | D | 18 | A | 19 | D | 20 | B |
+| 21 | A | 22 | B | 23 | A | 24 | B | 25 | A |
+| 26 | D | 27 | D | 28 | C | 29 | C | 30 | B |
+| 31 | B | 32 | A |  |  |  |  |  |  |
 
-**1. C** "Where did you put the charger for the laptop?" 'Where' needs a place. D only repeats the sound of 'charge'.
+**1. C** "Where did you put the charger for the laptop?" 'Where did you put...?' needs a place. 'For about an hour' answers 'how long', 'when I got the laptop' answers 'when', and 'You can put it back' is what the person asking might say.
 
-**2. A** "Have you had a chance to look over my essay yet?" A answers indirectly: the reading has started but is not finished. B, C and D reuse 'chance', 'over' and 'look'.
+**2. B** "Have you had a chance to look over my essay yet?" 'I'm about halfway through it' answers indirectly: the reading has started but is not finished. The essay is the speaker's own, so 'you can look it over' and 'I wrote it' turn the roles around; the last reply only repeats 'chance'.
 
-**3. D** "Could you give me a hand with these posters?" 'Give me a hand' is a request for help; D agrees. A and B take 'hand' literally.
+**3. D** "Could you give me a hand with these posters?" 'Give me a hand' is a request for help, and 'Sure. Where do you want them?' agrees. 'I handed mine in' plays on the word 'hand'; 'Thanks, that would be a big help' is what the person asking would say; the film festival answers 'What are they for?'.
 
-**4. B** "What did you think of the campus tour?" 'What did you think of...?' asks for an opinion. A answers where and when, and C agrees with nothing.
+**4. D** "What did you think of the campus tour?" 'What did you think of...?' asks for an opinion of something already seen. 'It starts at the main gate' answers 'where', 'Yes, I thought so, too' agrees with nothing, and the advice about a map is for someone who has not taken the tour yet.
 
-**5. A** "Shouldn't you be at swimming practice by now?" The speaker is surprised to see the other person; A explains why they are not at practice.
+**5. C** "Shouldn't you be at swimming practice by now?" The speaker is surprised to see the other person; 'It was canceled' explains why they are not at practice. 'You should hurry up' is about the wrong person, and the other two answer 'how often' and 'where'.
 
-**6. D** "How often do you go back to your hometown?" 'How often' asks about frequency. A gives a length of time and C a place.
+**6. B** "How often do you go back to your hometown?" 'How often' asks about frequency. 'About five hours' is a length of time, 'I grew up there' answers 'Where are you from?', and the last reply only repeats 'often'.
 
-**7. C** "I heard the cafeteria is raising its prices again." A natural reaction to unwelcome news. A plays on 'prices' and 'prize'.
+**7. A** "I heard the cafeteria is raising its prices again." A natural reaction to unwelcome news. The opening time is a different piece of news, 'I'll have the soup' is said to cafeteria staff, and 'prize' only sounds like 'prices'.
 
-**8. B** "Would it be all right if I turned in the assignment tomorrow?" The speaker asks for permission. B gives it with a condition, without saying 'yes'.
+**8. C** "Would it be all right if I turned in the assignment tomorrow?" The speaker asks for permission. 'As long as it's on my desk by noon' gives it with a condition, without saying 'yes'. 'Thanks, I'll have it done by then' is what the student would say next, 'it was all right' answers a question about the past, and 'Turn right' only repeats sounds.
 
-**9. D** "Which bus should I take to get downtown?" 'Which bus' needs a bus. A answers 'how long' and C uses the wrong tense.
+**9. A** "Which bus should I take to get downtown?" 'Which bus' needs a bus. 'About half an hour' answers 'how long', 'I took it downtown last night' names no bus, and the umbrella only repeats 'should... take'.
 
-**10. A** "This room is freezing. Is the heating on?" The speaker is cold; A offers to find out. B confuses 'heating' with 'meeting'.
+**10. B** "This room is freezing. Is the heating on?" The speaker is cold; 'Let me check the thermostat' offers to find out. 'Thanks, I'm warm enough' would come from the person who is cold, opening a window would make things worse, and 'freezer' only sounds like 'freezing'.
 
-**11. C** "When is the last day to sign up for the trip?" 'When' needs a time. A is a place; B and D reuse 'last' and 'sign'.
+**11. A** "When is the last day to sign up for the trip?" 'When' needs a time. The desk answers 'where', 'three days' answers 'how long' and plays on 'last', and a 'When' question cannot be answered with 'Yes'.
 
-**12. B** "You've done a great job on these slides." The remark is a compliment, and B accepts it. A and C take 'job' and 'slides' literally.
+**12. D** "You've done a great job on these slides." The remark is a compliment, and 'Thanks. They took me all weekend' accepts it. 'Yes, you really have' praises the wrong person, 'I haven't seen them' cannot be said by the person who made them, and the other reply takes 'job' literally.
 
-**13. B** (detail) His room is next to the laundry room: 'The machines run until midnight, and I can't sleep.'
+**13. D** (inference) Room changes 'only start in the third week of the semester', and the man asks, 'So I have to wait until next Monday?' The third week begins next Monday, so this is the second week.
 
-**14. D** (prediction) 'You can fill out the request form today... Here's the form.' The move itself must wait, and there is no fee.
+**14. A** (inference) 'You can fill out the request form today, and you'll be first on the list.' The form can be handed in now, 'the first change is free', and 'we do have a few empty rooms'.
 
-**15. A** (detail) 'My cousin's graduation is at eleven.' The paper is the man's reason for giving up Sunday.
+**15. C** (inference) The man agrees to cover her Saturday morning ('I suppose I could') if someone takes his Sunday evening shift, and she says, 'I can do Sunday evening.' The woman on Saturday and the man on Sunday is the schedule before the swap.
 
-**16. C** (prediction) The manager wants every swap recorded: 'Then let's go and see her now.'
+**16. D** (inference) 'She wants every swap written in the schedule book before Friday', and the man says, 'let's go and see her now, before she leaves.' Sunday evening is already covered by the woman.
 
-**17. D** (detail) 'Your final number is right, but you didn't show any of your steps.'
+**17. D** (inference) 'The instructions said to show all work', and she answers, 'I did the steps on scrap paper.' He means that this work, which is not on the quiz, cannot earn points. Her 'final number is right', and he does change the grade later.
 
-**18. A** (detail) 'I took off two points, and your answer is actually correct. That's my mistake.'
+**18. A** (inference) She came about question four, which stays as it is. The assistant himself finds that on question seven 'I took off two points, and your answer is actually correct', so the grade goes from six to eight.
 
-**19. C** (detail) 'Her birthday isn't until the end of the month, so there's plenty of time.' He never says the price is a problem.
+**19. D** (inference) 'Standard delivery is twenty-two dollars', and he says, 'there's plenty of time. Standard should be fine.' Forty-five dollars and three days describe express delivery, and the end of the month is his sister's birthday.
 
-**20. B** (detail) 'I'll need you to fill in this customs form. Just list the contents and their value.'
+**20. B** (inference) He asks whether he must write the exact price, and she answers, 'A rough figure is fine.' She asks for the form after he chooses standard delivery, and he must 'list the contents', so the photo album as well as the books.
 
-**21. A** (purpose) 'We're moving it upstairs to the dance studio at the usual time.'
+**21. A** (purpose) 'We're moving it upstairs to the dance studio at the usual time', and 'We'll be back in the gym the week after.' The class still meets, at the same time.
 
-**22. C** (detail) 'There are no mats up there, so please pick one up from the cupboard by the front desk on your way.'
+**22. B** (detail) 'There are no mats up there, so please pick one up from the cupboard by the front desk on your way.' The smaller studio only means that people will be 'closer together'.
 
-**23. D** (main idea) 'Safety goggles are required for everyone. No goggles, no experiment.'
+**23. A** (main idea) 'Safety goggles are required for everyone. No goggles, no experiment.' The bookstore is only one place to get a pair, and 'regular glasses don't count'.
 
-**24. B** (function) There are 'only six' spare pairs for thirty students: 'So please don't rely on those.'
+**24. B** (inference) There are 'only six' spare pairs 'and there are thirty of you. So please don't rely on those.' Eight dollars is the bookstore price, and 'open at the sides' describes regular glasses.
 
-**25. B** (main idea) The placebo effect: 'What does the work isn't the pill. It's your expectation that you're going to feel better.'
+**25. A** (main idea) The placebo effect: 'What does the work isn't the pill. It's your expectation that you're going to feel better', and 'the change is real'.
 
-**26. D** (detail) 'A placebo they're told is expensive works better than one they think is cheap.'
+**26. D** (function) Both examples follow 'The details of the treatment matter' and lead to 'it's really the meaning we attach to the treatment that counts'. The pills contain no medicine, and the people are only told that the placebo is expensive.
 
-**27. A** (function) 'Placebos mostly affect things we feel... A sugar pill won't mend a broken bone.'
+**27. D** (detail) 'When people expect pain relief, their brains actually release natural painkilling chemicals. So the change is real.' The pill has 'nothing in it at all', and 'a sugar pill won't mend a broken bone'.
 
-**28. C** (inference) 'Only if the drug beats the placebo can they say it really works': the drug must do more than expectation does.
+**28. C** (inference) 'Only if the drug beats the placebo can they say it really works.' A drug that only equals the placebo has not passed that test.
 
-**29. C** (main idea) The professor's puzzle is hot afternoons and cold nights in the Sahara: 'So where does all that heat go?'
+**29. C** (main idea) The professor's puzzle is hot afternoons and cold nights in the Sahara: 'So where does all that heat go?' His answer is that nothing holds it in. Sand 'doesn't hold much heat', and the rainforest has the 'same sun'.
 
-**30. A** (detail) They 'absorb the heat and send part of it back down. They work like a blanket.'
+**30. B** (function) Water vapor and clouds 'absorb the heat and send part of it back down. They work like a blanket.' It is the cloudy night that 'feels milder than a clear one'.
 
-**31. B** (detail) 'It doesn't hold much heat, and it loses it quickly once the sun goes down.'
+**31. B** (inference) Clouds 'absorb the heat and send part of it back down', which is 'why a cloudy night usually feels milder than a clear one'. The desert is cold because 'there's no blanket'; with clouds there would be one. Clouds mean moisture, so the air would not be drier.
 
-**32. D** (function) It is the contrast case: 'The air there is full of moisture, so the nights are only a little cooler than the days.'
+**32. A** (detail) First, 'desert air is extremely dry, and the sky is almost always clear', so heat 'leaks away into space'. Then 'a second reason. Sand itself': 'it doesn't hold much heat, and it loses it quickly'. Wind is never mentioned.
 
 ## Listening Module 2 - Lower
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | B | 34 | D | 35 | A | 36 | C | 37 | A |
-| 38 | D | 39 | B | 40 | C | 41 | A | 42 | D |
-| 43 | B | 44 | C | 45 | A | 46 | B | 47 | C |
+| 33 | A | 34 | D | 35 | D | 36 | A | 37 | B |
+| 38 | B | 39 | C | 40 | A | 41 | D | 42 | B |
+| 43 | C | 44 | C | 45 | A | 46 | C | 47 | B |
 
-**33. B** "How much are these pencils?" 'How much are...?' asks for a price.
+**33. A** "How much are these pencils?" 'How much are...?' asks for a price. 'I need two' answers 'how many', and 'in my bag' answers 'where'.
 
-**34. D** "Can you close the door, please?" A polite request is answered by agreeing to do it.
+**34. D** "Can you close the door, please?" A polite request is answered by agreeing to do it. 'I closed it yesterday' is about the past, and 'next to the window' answers 'where'.
 
-**35. A** "When does the next train leave?" 'When' needs a time. B answers 'where from'.
+**35. D** "When does the next train leave?" 'When' needs a time. 'From platform two' answers 'where from', and 'the city center' answers 'where to'.
 
-**36. C** "Do you live with your family?" C answers the question about where the person lives.
+**36. A** "Do you live with your family?" 'No, I live with two friends' answers the question about the person's home now. 'I lived there for a year' is about the past, and a big family is not an answer.
 
-**37. A** "It's really hot in here today." The speaker feels hot; A suggests a way to cool the room.
+**37. B** "It's really hot in here today." The speaker feels hot; 'Let's turn on the fan' suggests a way to cool the room. A warm coat would make things worse.
 
-**38. D** "Who is your English teacher this year?" 'Who' needs a person. A answers 'when' and B 'where'.
+**38. B** "Who is the new manager at the bookstore?" 'Who' needs a person. 'On Mondays and Thursdays' answers 'when', and 'next to the bank' answers 'where'.
 
-**39. B** "Would you like to come to my party on Saturday?" An invitation is accepted with 'I'd love to'.
+**39. C** "Would you like to come to my party on Saturday?" An invitation is accepted with 'I'd love to'. 'It was a great party' is about the past, and 'you can come with me' turns the invitation around.
 
-**40. C** (detail) The man does not like space movies, so the woman says, 'The comedy, then.'
+**40. A** (detail) The man says, 'I don't really like space movies', so the woman says, 'The comedy, then.' The comedy starts later, at eight, and it was her sister who saw it.
 
-**41. A** (detail) 'On Tuesdays, students pay only six', and 'today is Tuesday'.
+**41. D** (detail) 'On Tuesdays, students pay only six', and 'today is Tuesday'. Nine dollars is the usual price.
 
-**42. D** (main idea) 'The store will close in fifteen minutes.'
+**42. B** (detail) 'Please finish your shopping and bring your items to the checkout now.' The café 'is already closed', and it is carts that are left by the front doors.
 
-**43. B** (detail) 'If you have a shopping cart, please leave it by the front doors.'
+**43. C** (detail) 'The café on the second floor is already closed.' Eight is when the store opens tomorrow morning.
 
-**44. C** (detail) 'We have many old books, and we need space for new ones.'
+**44. C** (detail) 'The money from the sale will pay for new chairs in the reading room.' The meeting room is where the sale takes place.
 
-**45. A** (detail) 'The money will help us buy new computers for the library.'
+**45. A** (detail) 'If you have books to give us, please leave them at the front desk before Friday.'
 
-**46. B** (detail) 'We will take the photo outside, in front of the big tree.' The gym is only for rain.
+**46. C** (detail) 'Before you leave today, you need a photo for your student ID card.' The photo is free, and the card is ready only on Thursday.
 
-**47. C** (detail) 'Please wear your school shirt, the white one.'
+**47. B** (detail) 'Your card will be ready on Thursday. You can pick it up at the library desk.' Room twelve, at the end of the hall, is where the photos are taken.
 
 ## Listening Module 2 - Upper
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | C | 34 | A | 35 | D | 36 | B | 37 | D |
-| 38 | A | 39 | C | 40 | D | 41 | B | 42 | A |
-| 43 | C | 44 | B | 45 | A | 46 | C | 47 | D |
+| 33 | A | 34 | D | 35 | D | 36 | C | 37 | D |
+| 38 | B | 39 | C | 40 | A | 41 | B | 42 | B |
+| 43 | D | 44 | C | 45 | B | 46 | A | 47 | D |
 
-**33. C** "I'm completely swamped with this grant report." 'Swamped' means overloaded with work, so the natural reply is an offer of help. A takes the word literally.
+**33. A** "I'm completely swamped with this grant report." 'Swamped' means overloaded with work, so the natural reply is an offer of help. 'You're free for lunch' takes the remark to mean the opposite, 'Congratulations' treats a report still being written as a grant already won, and the last reply takes 'swamp' literally.
 
-**34. A** "You're not seriously thinking of handing it in like that, are you?" The question implies criticism of the work; A asks what the problem is.
+**34. D** "You're not seriously thinking of handing it in like that, are you?" The question implies criticism of the work; 'Why, what's wrong with it?' asks what the problem is. 'He has always been a serious student' is about someone else, the due date answers a question about when, and 'hand you' takes 'handing in' literally.
 
-**35. D** "It looks as though the dean has finally come round to our proposal." 'Come round to' means to accept an idea after resisting it; D reacts to that news. A treats it as a visit.
+**35. D** "It looks as though the dean has finally come round to our proposal." 'Come round to' means to accept an idea after resisting it; 'About time' reacts to that good news. 'What a shame' treats it as a rejection, 'start writing one' ignores that the proposal exists, and 'She came round at about six' treats the phrase as a visit.
 
-**36. B** (function) He fears a question he cannot answer; she replies that even she says 'I haven't looked into it yet' 'more often than you'd think'.
+**36. C** (function) He fears a question he cannot answer; she replies that she says 'I haven't looked into it yet' herself 'more often than you'd think'. The point is that such an answer is normal, not that questions can be avoided.
 
-**37. D** (inference) 'Nobody expects a finished study', and he should do it now, 'while the stakes are low'.
+**37. D** (inference) She has just said that 'nobody expects a finished study at a student conference', and 'stakes' are what a person stands to lose. A student conference is therefore the place to practice speaking 'in front of a room full of strangers'.
 
-**38. A** (detail) 'The system crashed within minutes of opening, when several thousand students logged in at once. To avoid a repeat...'
+**38. B** (function) 'The system crashed within minutes of opening, when several thousand students logged in at once. To avoid a repeat, registration will no longer open to everyone at the same moment.' The crash is the justification for time slots.
 
-**39. C** (inference) Slots depend on credits completed, 'with final-year students going first', so fewer credits means a later slot.
+**39. C** (inference) 'Logging in ahead of your slot won't work... but you may register at any point after it begins.' Final-year students go first, so a second-year student comes after them.
 
-**40. D** (main idea) The pasture story, the overfishing example and Ostrom's findings all concern the tragedy of the commons.
+**40. A** (main idea) The pasture story and the overfishing example explain the tragedy of the commons; Ostrom's findings show that it 'is a real risk. It just isn't destiny.' Ostrom's conclusion differs from Hardin's.
 
-**41. B** (function) She continues: 'Each person acts sensibly, and together they wreck the thing they depend on.'
+**41. B** (function) 'Swap the pasture for the open ocean, and the cows for fishing boats, and you have a fair description of overfishing': the story of the herders also describes something happening now.
 
-**42. A** (attitude) 'That's where I think he was too gloomy': Ostrom showed that communities can manage a resource themselves.
+**42. B** (attitude) She presents the tragedy as 'a real risk', but Hardin 'saw essentially two ways out', and of these she says, 'that's where I think he was too gloomy'. She adds a third that Ostrom found: communities that manage the resource themselves.
 
-**43. C** (detail) 'Many had managed common resources for centuries. They made their own rules, kept an eye on one another, and punished cheats.'
+**43. D** (inference) Ostrom found communities that 'had managed common resources for centuries. They made their own rules, kept an eye on one another, and punished cheats.' Private property and government regulation are Hardin's two ways out, and the tragedy remains 'a real risk'.
 
-**44. B** (main idea) The professor explains the chemistry of bioluminescence and then 'what the light is for'.
+**44. C** (main idea) The professor gives the chemistry briefly ('fairly simple') and then says, 'What's more interesting is what the light is for': a lure, an escape, a disguise, a hidden flashlight.
 
-**45. A** (inference) The glowing lure hangs 'in front of its mouth', so a fish that comes to look becomes a meal.
+**45. B** (inference) He says 'down there it's not the exception. It's the rule': producing light is the usual thing among deep-sea creatures, not a rarity. He does not say that every animal needs it.
 
-**46. C** (detail) 'By lighting its belly to match, the hatchetfish erases its own shadow. It hides by shining.'
+**46. A** (function) 'Seen from below, a fish is a dark shape against that glow. By lighting its belly to match, the hatchetfish erases its own shadow.' The other three describe the shrimp, the anglerfish and the dragonfish.
 
-**47. D** (function) The red light is something 'most of their neighbors can't see at all', so only the dragonfish benefits from it.
+**47. D** (inference) Red light is something 'most of their neighbors can't see at all. In effect, they hunt with a private flashlight': the dragonfish sees, and the others do not know. It is blue that 'travels farthest'.
 
 # Writing
 

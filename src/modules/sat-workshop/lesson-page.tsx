@@ -17,25 +17,24 @@ export const SAT_LESSON_STORE = "sat-lessons-v1";
 /**
  * A SAT lesson book on the server, laid out like the JLPT/HSK/TOPIK word decks (owner 2026-11-21: those workshops are "really
  * well designed so simple and good layout"): hero, numbered topic path, the topic with the tabs Арга (or Дүрэм) / Дасгал, the
- * previous and next topic, then `below` (the mocks' modules, the formula sheet). With `tool` (Desmos) the calculator sits
- * beside each question, open at first unless `toolOpen` is false (then only after its button is clicked). With
- * `exercisesOnly` (the R&W and Math labs, owner 2026-12-01: "just show exercises without any instruction like ielts and
- * toefl workshops") there is no lead, no Арга tab and no topic summary: the topic's title, then its exercises. Guests and
- * every signed-in student see the first topic; the SAT plan opens the rest. Only open topics' rules and questions reach the
+ * previous and next topic, then `below` (the formula sheet). With `tool` (Desmos) the calculator sits beside each
+ * question, open at first unless `toolOpen` is false (then only after its button is clicked). The R&W and Math labs left
+ * this layout on 2026-12-01 for test cards (test-page.tsx). Guests and every signed-in student see the first topic; the SAT
+ * plan opens the rest. Only open topics' rules and questions reach the
  * browser, never an answer. A timed sitting closes the page.
  */
-export async function SatLessonPage({ book: bookId, path, topic: asked, tool, toolOpen, below, belowLabel, exercisesOnly = false }: {
-  book: LessonBookId; path: string; topic: unknown; tool?: ReactNode; toolOpen?: boolean; below?: ReactNode; belowLabel?: string; exercisesOnly?: boolean;
+export async function SatLessonPage({ book: bookId, path, topic: asked, tool, toolOpen, below, belowLabel }: {
+  book: LessonBookId; path: string; topic: unknown; tool?: ReactNode; toolOpen?: boolean; below?: ReactNode; belowLabel?: string;
 }) {
   const book = lessonBook(bookId), session = await getSession();
   const sitting = session && !practiceDuringMockAllowed() ? await activeTimedSitting(session.user.id) : null;
   const plan = session ? await hasSatWorkshop(session.user.id) : false;
   const total = book.topics.reduce((sum, topic) => sum + topic.items.length, 0), prefix = `${bookId}/`;
   const back = { href: "/workspace/workshop?exam=sat", label: "Workshop" };
-  const hero = <BookHero eyebrow={`SAT · ${book.eyebrow}`} title={book.title} lead={exercisesOnly ? undefined : book.lead}
+  const hero = <BookHero eyebrow={`SAT · ${book.eyebrow}`} title={book.title} lead={book.lead}
     stats={[{ label: "Сэдэв", value: book.topics.length }, { label: "Дасгал", value: total }, { label: "Зөв", value: <BookDone store={SAT_LESSON_STORE} prefix={prefix} /> }]}
     actions={sitting ? undefined : <>
-      {exercisesOnly ? null : <TabButton to="practice" className={bookButton.primary}><Icon name="bolt" size={17} />Дасгал хийх</TabButton>}
+      <TabButton to="practice" className={bookButton.primary}><Icon name="bolt" size={17} />Дасгал хийх</TabButton>
       {below && belowLabel ? <a className={bookButton.secondary} href="#book-below">{belowLabel}</a> : null}</>}
     ring={<BookRing store={SAT_LESSON_STORE} prefix={prefix} total={total} />} />;
   if (sitting) return <BookPage back={back} hero={hero}><SittingNotice href={sitting.href} what="SAT workshop" /></BookPage>;
@@ -57,13 +56,13 @@ export async function SatLessonPage({ book: bookId, path, topic: asked, tool, to
   return <BookPage back={back} hero={hero} below={below}
     path={<BookPath label="Сэдвүүд" topics={topics} current={chosen.id} path={path} book={bookId} store={SAT_LESSON_STORE} />}>
     <LessonHead eyebrow={`${index + 1}-р сэдэв${chosen.group ? ` · ${chosen.group}` : ""}`} title={chosen.title}
-      meta={<><span lang="en">{chosen.tag}</span> · {chosen.items.length} дасгал</>} summary={exercisesOnly ? undefined : chosen.summary}
-      extra={chosen.note && !exercisesOnly ? <ul className={styles.uses}><li>{chosen.note}</li></ul> : undefined} />
-    {exercisesOnly ? runner : <BookTabs key={chosen.id} tabs={[
+      meta={<><span lang="en">{chosen.tag}</span> · {chosen.items.length} дасгал</>} summary={chosen.summary}
+      extra={chosen.note ? <ul className={styles.uses}><li>{chosen.note}</li></ul> : undefined} />
+    <BookTabs key={chosen.id} tabs={[
       { id: "rules", label: rulesLabel, content: <RuleCards points={shown?.points} tip={shown?.tip} locked={lockedNote}
         action={<TabButton to="practice" className={bookButton.primary}>Дасгал хийх →</TabButton>} /> },
       { id: "practice", label: "Дасгал", count: chosen.items.length, content: runner },
-    ]} />}
+    ]} />
     <LessonNav prev={link(index - 1)} next={next} />
   </BookPage>;
 }

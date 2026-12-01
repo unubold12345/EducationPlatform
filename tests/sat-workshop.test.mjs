@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { SAT_WORKSHOPS, needTable, routeCut, sectionTotal, splitTarget } from "../src/modules/sat-workshop/catalog.ts";
 import { LESSON_BOOK_IDS, checkItem, findTopic, freeTopic, lessonBook, lockedTopic, numberValue, publicTopic } from "../src/modules/sat-workshop/lessons.ts";
+import { math as skillSets } from "../src/modules/sat-workshop/practice-math.ts";
 import { satSectionScore } from "../src/modules/pro-perks/scores.ts";
 import { findAnyPlan, findSubscriptionPlan, planWorkshopFor } from "../src/modules/subscriptions/plans.ts";
 import { WORKSHOP_EXAMS } from "../src/modules/language-decks/catalog.ts";
@@ -108,13 +109,17 @@ test("the lesson check is the server's: same origin, signed in, the plan after t
   const page = text("src/modules/sat-workshop/lesson-page.tsx");
   assert.match(page, /shown = open \? publicTopic\(chosen\) : null/);
   assert.match(page, /<LessonRunner [^>]*items=\{shown\.items\}/);
+  // The R&W and Math labs' module page (test cards since 2026-12-01) does the same.
+  const testPage = text("src/modules/sat-workshop/test-page.tsx");
+  assert.match(testPage, /shown = open \? publicTopic\(chosen\) : null/);
+  assert.match(testPage, /<LessonRunner [^>]*items=\{shown\.items\}/);
   // The shared study pieces (2026-11-21) count as SAT client files too.
   const files = [...readdirSync(new URL("../src/modules/sat-workshop/", import.meta.url)).filter(name => name.includes(".")).map(name => "src/modules/sat-workshop/" + name), "src/components/lesson-runner.tsx"];
   for (const file of files) {
     const source = text(file);
     if (!source.startsWith('"use client"')) continue;
     // Type-only imports are erased; a value import of lessons.ts would bundle lessons-data.ts (the keys) into the browser.
-    assert.doesNotMatch(source.replace(/import type [^;]+;/g, ""), /from "\.\/(service|lessons-data|lessons|lesson-page)"/, file);
+    assert.doesNotMatch(source.replace(/import type [^;]+;/g, ""), /from "\.\/(service|lessons-data|lessons|lesson-page|test-page)"/, file);
   }
 });
 
@@ -149,11 +154,13 @@ test("the score planner reads the progress page's curve: Module 1 cut, right ans
   }
 });
 
-test("the R&W and Math labs' exercise sets: official question types, balanced keys, tables without keys (owner request 2026-11-20)", () => {
-  // Original look-alikes of the 2023+ Digital SAT practice tests (College Board's own tests are not copied).
+test("the R&W and Math labs hold the practice tests only: balanced keys, tables without keys (owner requests 2026-11-20, 2026-12-01)", () => {
+  // Original look-alikes of the 2023+ Digital SAT practice tests (College Board's own tests are not copied). The sets by
+  // question type or skill left the labs on 2026-12-01 (owner: "just show sat's rw and math example tests like ielts and
+  // toefl", then "remove those too"); practice-rw.ts and practice-math.ts stay in the repo, unused.
   const tests = [1, 2, 3].flatMap(test => ["m1", "easy", "hard"].map(route => `t${test}-${route}`));
-  assert.deepEqual(lessonBook("rw").topics.map(topic => topic.id), ["words", "structure", "cross-text", "central", "evidence", "data", "inferences", ...tests]);
-  assert.deepEqual(lessonBook("math").topics.map(topic => topic.id), ["linear", "systems", "expressions", "nonlinear", "ratios", "data", "geometry", "trig", ...tests]);
+  assert.deepEqual(lessonBook("rw").topics.map(topic => topic.id), tests);
+  assert.deepEqual(lessonBook("math").topics.map(topic => topic.id), tests);
   const count = id => lessonBook(id).topics.reduce((sum, topic) => sum + topic.items.length, 0);
   // The Workshop tiles name the counts.
   assert.match(SAT_WORKSHOPS.find(workshop => workshop.id === "rw").tag, new RegExp(`· 3 тест · ${count("rw")} дасгал$`));
@@ -172,18 +179,21 @@ test("the R&W and Math labs' exercise sets: official question types, balanced ke
   }
   // Blanks in the R&W passages are written as on the test.
   for (const topic of lessonBook("rw").topics) for (const item of topic.items) assert.doesNotMatch(item.passage ?? "", /___ [:;,.]/, item.id);
-  // A table reaches the page; the key and the explanation do not.
-  const data = findTopic("math", "data");
-  const shown = publicTopic(data.topic).items.find(item => item.id === "t2");
+  // A table reaches the page; the key and the explanation do not (the retired skill sets hold the only tables).
+  const data = skillSets.topics.find(topic => topic.id === "data");
+  const shown = publicTopic(data).items.find(item => item.id === "t2");
   assert.deepEqual(shown.table.rows.at(-1), ["Total", "108", "92", "200"]);
   assert.ok(!("answers" in shown) && !("why" in shown));
-  assert.equal(checkItem(data.topic, "t2", "0.4348").correct, true);
-  assert.equal(checkItem(data.topic, "t2", "10/23").correct, true);
-  assert.equal(checkItem(data.topic, "t2", "0.43").correct, false);
-  // Both lab pages are lesson pages with the mocks' modules below; Math has the Desmos calculator beside its sets.
+  assert.equal(checkItem(data, "t2", "0.4348").correct, true);
+  assert.equal(checkItem(data, "t2", "10/23").correct, true);
+  assert.equal(checkItem(data, "t2", "0.43").correct, false);
+  assert.equal(findTopic("math", "data"), undefined);
+  // Both lab pages are test-card pages with the mocks' modules below; Math has the Desmos calculator beside a question.
   const rwPage = text("src/app/labs/sat-rw/page.tsx"), mathPage = text("src/app/labs/sat-math/page.tsx");
-  assert.match(rwPage, /<SatLessonPage book="rw"[\s\S]*<LabMockSection [^>]*labMocks\(session\?\.user\.id, "sat", "rw"\)/);
-  assert.match(mathPage, /<SatLessonPage book="math"[\s\S]*tool=\{<DesmosPanel \/>\}[\s\S]*labMocks\(session\?\.user\.id, "sat", "math"\)/);
+  assert.match(rwPage, /<SatTestsPage book="rw"[\s\S]*labMocks\(session\?\.user\.id, "sat", "rw"\)/);
+  assert.match(mathPage, /<SatTestsPage book="math"[\s\S]*tool=\{<DesmosPanel \/>\}[\s\S]*labMocks\(session\?\.user\.id, "sat", "math"\)/);
+  // No topic path and no rules tab on these pages.
+  assert.doesNotMatch(text("src/modules/sat-workshop/test-page.tsx"), /BookPath|BookTabs|RuleCards/);
 });
 
 test("three practice tests in each lab: Module 1 and both Module 2 routes, in the official order (owner request 2026-11-21, \"3x147\")", () => {
@@ -202,9 +212,9 @@ test("three practice tests in each lab: Module 1 and both Module 2 routes, in th
       for (const position of [0, 1, 2, 3]) assert.ok(choices.filter(item => item.answer === position).length / choices.length >= 0.15, `${book} ${topic.id} key ${"ABCD"[position]}`);
       for (const item of choices) assert.equal(new Set(item.options).size, 4, item.id);
     }
-    // The type and skill sets come first, under their own heading; the first one stays free.
-    assert.ok(lessonBook(book).topics.slice(0, -9).every(topic => topic.group === (book === "rw" ? "Асуултын төрлөөр" : "Ур чадвараар")));
-    assert.equal(freeTopic(lessonBook(book).topics.findIndex(topic => topic.id === "t1-m1")), false);
+    // Practice Test 1's Module 1 is the free module.
+    assert.equal(lessonBook(book).topics.length, 9);
+    assert.ok(freeTopic(lessonBook(book).topics.findIndex(topic => topic.id === "t1-m1")));
   }
   // R&W modules follow the test's order: Words in Context first, then the other Craft and Structure and Information and
   // Ideas questions, Standard English Conventions as items 15–21, transitions 22–24 and notes 25–27; all choice items.
@@ -233,8 +243,7 @@ test("R&W and Expression option lengths do not give the key away, per module and
     return [0, 1, 2, 3].map(rank => rank >= below && rank < below + ties ? 1 / ties : 0);
   };
   const groups = [
-    ["type sets", lessonBook("rw").topics.filter(topic => !/^t\d-/.test(topic.id))],
-    ...lessonBook("rw").topics.filter(topic => /^t\d-/.test(topic.id)).map(topic => [topic.id, [topic]]),
+    ...lessonBook("rw").topics.map(topic => [topic.id, [topic]]),
     ["expression", lessonBook("expression").topics],
   ];
   for (const [label, topics] of groups) {

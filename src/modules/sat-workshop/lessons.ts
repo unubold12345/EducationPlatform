@@ -14,7 +14,7 @@ export type LessonItem =
   | { id: string; kind: "choice"; prompt: string; passage?: string; table?: LessonTable; options: string[]; answer: number; why: string }
   | { id: string; kind: "number"; prompt: string; passage?: string; table?: LessonTable; answers: string[]; why: string };
 /**
- * `group` heads the topic list in the labs ("Асуултын төрлөөр", "Дасгал тест 1", …); lesson workshops have none. `note` is a
+ * `group` names a lab module's practice test ("Дасгал тест 1", …); lesson workshops have none. `note` is a
  * line under the summary (the English grammar books: where the topic shows up in the mocks); SAT books have none.
  */
 export type LessonTopic = { id: string; group?: string; title: string; tag: string; summary: string; note?: string; points: LessonPoint[]; tip: string; items: LessonItem[] };

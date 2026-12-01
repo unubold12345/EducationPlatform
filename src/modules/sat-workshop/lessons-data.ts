@@ -214,12 +214,13 @@ const desmos: LessonBook = {
   ],
 };
 
-// The R&W and Math labs: sets by question type or skill (practice-rw.ts, practice-math.ts), then three practice tests with
-// Module 1 and both Module 2 routes each (practice-tests/), headed by group in the topic list.
-const labBook = (book: LessonBook, group: string, tests: LessonBook["topics"], lead: string): LessonBook =>
-  ({ ...book, lead, topics: [...book.topics.map(topic => ({ ...topic, group })), ...tests] });
-const rwLab = labBook(rw, "Асуултын төрлөөр", [...T1_RW, ...T2_RW, ...T3_RW],
-  "Албан ёсны Digital SAT-ийн (2023 оноос хойш) Reading & Writing-ийн асуултын төрөл бүрээр шинээр бичсэн дасгал, дараа нь 3 бүтэн дасгал тест: Module 1 ба Module 2-ын хөнгөн, хүнд хувилбар, тус бүр 27 асуулт. Бүгд монгол тайлбартай. Доор нь mock-уудын R&W модулиуд цаггүй.");
-const mathLab = labBook(math, "Ур чадвараар", [...T1_MATH, ...T2_MATH, ...T3_MATH],
-  "Албан ёсны Digital SAT-ийн (2023 оноос хойш) Math-ийн 4 хэсгийн ур чадвараар шинээр бичсэн дасгал, дараа нь 3 бүтэн дасгал тест: Module 1 ба Module 2-ын хөнгөн, хүнд хувилбар, тус бүр 22 бодлого. Хажууд нь шалгалтын Desmos. Доор нь mock-уудын Math модулиуд цаггүй.");
+// The R&W and Math labs: three practice tests with Module 1 and both Module 2 routes each (practice-tests/), shown as test
+// cards (test-page.tsx). The sets by question type or skill (practice-rw.ts, practice-math.ts) left the labs on 2026-12-01
+// (owner: "just show sat's rw and math example tests like ielts and toefl", then "remove those too"); their files stay,
+// and the books keep their title and eyebrow.
+const labBook = (book: LessonBook, tests: LessonBook["topics"], lead: string): LessonBook => ({ ...book, lead, topics: tests });
+const rwLab = labBook(rw, [...T1_RW, ...T2_RW, ...T3_RW],
+  "Албан ёсны Digital SAT-ийн (2023 оноос хойш) бүтэцтэй 3 дасгал тест, доор нь mock-уудын R&W модулиуд цаггүй.");
+const mathLab = labBook(math, [...T1_MATH, ...T2_MATH, ...T3_MATH],
+  "Албан ёсны Digital SAT-ийн (2023 оноос хойш) бүтэцтэй 3 дасгал тест, хажууд нь шалгалтын Desmos, доор нь mock-уудын Math модулиуд цаггүй.");
 export const LESSON_BOOKS: Record<LessonBookId, LessonBook> = { rw: rwLab, math: mathLab, expression, desmos };

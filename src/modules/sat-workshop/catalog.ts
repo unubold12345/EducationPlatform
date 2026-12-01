@@ -4,8 +4,8 @@
 
 /**
  * How a workshop opens:
- * - lab: exercise sets by official question type (the lessons rule below), then the SAT mocks' modules, each mock with its
- *   own access (the free mock, a purchase or the SAT plan).
+ * - lab: three practice tests as cards, one a module (the lessons rule below: the first module free), then the SAT mocks'
+ *   modules, each mock with its own access (the free mock, a purchase or the SAT plan).
  * - lessons: rules with short practice; the first topic is open to every signed-in student, the rest need the SAT plan.
  * - pace: one module of a mock the student may practise, whole, against the real module's time (the shared trainer,
  *   /labs/pace/sat, since 2026-11-24).
@@ -15,10 +15,10 @@ export type SatWorkshopAccess = "lab" | "lessons" | "pace" | "open";
 export type SatWorkshop = { id: string; href: string; title: string; tag: string; text: string; cta: string; access: SatWorkshopAccess; tone: "blue" | "green" | "violet" | "amber" };
 
 export const SAT_WORKSHOPS: readonly SatWorkshop[] = [
-  { id: "rw", href: "/labs/sat-rw", title: "Reading & Writing лаб", tag: "Reading & Writing · 3 тест · 285 дасгал", tone: "amber", access: "lab", cta: "Уншиж эхлэх ↗",
-    text: "Асуултын төрөл бүрээр дасгал, 3 бүтэн дасгал тест (Module 1, Module 2-ын хөнгөн ба хүнд хувилбар), дээр нь mock-уудын R&W модулиуд." },
-  { id: "math", href: "/labs/sat-math", title: "Math лаб", tag: "Math · 3 тест · 246 дасгал", tone: "blue", access: "lab", cta: "Бодож эхлэх ↗",
-    text: "Ур чадвар бүрээр Desmos-той дасгал, 3 бүтэн дасгал тест (Module 1, Module 2-ын хөнгөн ба хүнд хувилбар), дээр нь mock-уудын Math модулиуд." },
+  { id: "rw", href: "/labs/sat-rw", title: "Reading & Writing лаб", tag: "Reading & Writing · 3 тест · 243 дасгал", tone: "amber", access: "lab", cta: "Уншиж эхлэх ↗",
+    text: "3 бүтэн дасгал тест (Module 1, Module 2-ын хөнгөн ба хүнд хувилбар), дээр нь mock-уудын R&W модулиуд." },
+  { id: "math", href: "/labs/sat-math", title: "Math лаб", tag: "Math · 3 тест · 198 дасгал", tone: "blue", access: "lab", cta: "Бодож эхлэх ↗",
+    text: "Desmos-той 3 бүтэн дасгал тест (Module 1, Module 2-ын хөнгөн ба хүнд хувилбар), дээр нь mock-уудын Math модулиуд." },
   { id: "grammar", href: "/labs/sat-grammar", title: "Англи хэлний дүрэм", tag: "Standard English Conventions", tone: "green", access: "lessons", cta: "Дүрэм үзэх ↗",
     text: "Англи хэлний бүх дүрэм A1-ээс C1 хүртэл. SAT mock-д гарсан дүрмийг тэмдэглэсэн, сэдэв бүрийг тэр mock-уудын Standard English Conventions асуултаар давтана." },
   { id: "expression", href: "/labs/sat-expression", title: "Шилжилт ба тэмдэглэл", tag: "Expression of Ideas", tone: "violet", access: "lessons", cta: "Дасгал хийх ↗",

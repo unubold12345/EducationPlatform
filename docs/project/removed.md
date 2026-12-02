@@ -107,3 +107,14 @@ script, `scripts/purge-dornod.mjs`, itself deleted on 2026-12-02 (in git history
   from yesterday until today's check-in arrives. Opening the Workspace counts; no AI, credits or rewards are attached.
 - Dates on these pages are written out in Mongolian (`mnDate`, `mnWeekday`), because browsers lack Mongolian date data and
   `Intl` "mn-MN" falls back to English.
+
+### Dead styles and components (second pass, 2026-12-02)
+
+Owner request. 227 class names that no page, component or content file uses were removed from 17 stylesheets (about
+1,300 lines): the old admin shell, tutor panel, plans and pricing hero, profile cover, English archive, the official-paper
+briefing and answer-sheet view (`math-paper.css` keeps only the maths text and figure rules), the ЭЕШ review and results
+blocks, the HSK, JLPT, TOPIK and TOEFL results wrappers and the SAT pacing tool's side column. Deleted files (in git
+history): `src/components/education-backdrop.tsx`, `home-atmosphere.tsx` and `program-card.tsx`, `src/app/home-atmosphere.css`
+(its one live rule, `.home-page { position: relative; z-index: 1 }`, moved into `home-sheet.css`) and
+`src/modules/exams/entrance/index.ts`. Class names that pages build at runtime stay: `hsk-items-*`, `hsk-options-*`,
+`topik-options-*`, `topik-s0`–`s2`, the Speaking Lab's `phase-*` and `mood-*`, and My Exams' `status*`.

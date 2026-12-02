@@ -8,7 +8,6 @@
 /* Remove the decorative marketing shell from admin only. */
 body:has(.admin-page)::before,
 body:has(.admin-page)::after { display: none; }
-body:has(.admin-page) .education-backdrop { display: none; }
 body:has(.admin-page) .site-footer { display: none; }
 body:has(.admin-page) .header-inner { max-width: none; }
 

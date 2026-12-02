@@ -18,11 +18,6 @@
 
 .practice-audio { margin-bottom: 18px; display: grid; gap: 10px; }
 .practice-audio audio { width: 100%; }
-.practice-pages .official-page-image { display: block; }
-.practice-pages { overflow: auto; }
-.practice-rendered { margin: 16px 0 18px; line-height: 1.75; }
-.practice-rendered .paper-question { border: 0; padding: 0; margin: 0; background: none; box-shadow: none; }
-.practice-digits { margin-top: 6px; }
 /* Question diagrams (stored SVGs: ЭЕШ physics 640 px, biology up to 1800 px wide) keep their natural size but never run
    past the card. Until 2026-11-26 they had no rule here, so a physics diagram widened a 390 px phone page to 716 px. The
    frame matches the timed session's; there is no height cap, since some maths and physics diagrams are three times as

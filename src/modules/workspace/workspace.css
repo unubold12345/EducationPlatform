@@ -121,9 +121,9 @@
 
 :root[data-ws-rail="collapsed"] .wsp { --wsp-rail: 76px; }
 
-/* The Workspace stands on its own: no site header or footer, and no marketing aurora, grid or sketches.
+/* The Workspace stands on its own: no site header or footer.
    Hidden only while the shell is on the page, so a 404 under /exams still shows the site chrome. */
-body:has(.wsp) .site-header, body:has(.wsp) .site-footer, body:has(.wsp) .education-backdrop { display: none; }
+body:has(.wsp) .site-header, body:has(.wsp) .site-footer { display: none; }
 body:has(.wsp) { background: #ebeae6; }
 :root[data-theme="dark"] body:has(.wsp) { background: #0a0a0a; }
 /* Номын сан highlights (2026-11-28), painted with the CSS Custom Highlight API by reading-lab/library-reader.tsx. Global:
@@ -805,14 +805,12 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 
 /* Exam library, collections, hubs and briefings keep their structure but take the Workspace's calmer type. */
 .wsp-content .eyebrow { color: var(--wsp-muted); font-size: 11.5px; font-weight: 600; letter-spacing: .06em; }
-.wsp-content .page-intro h1,
 .wsp-content .jlpt-hub-head h1,
 .wsp-content .exam-briefing-copy h1,
 .wsp-content .eesh-hub h1,
 .wsp-content .eesh-briefing h1 { font-size: clamp(28px, 3.2vw, 38px); font-weight: 720; line-height: 1.12; letter-spacing: -.02em; }
 .wsp-content .library-list .exam-card h2 { font-size: clamp(24px, 2.4vw, 30px); font-weight: 720; letter-spacing: -.02em; }
 .wsp-content .briefing-section-head h2 { font-size: 22px; font-weight: 700; }
-.wsp-content .library-topline { margin-bottom: 18px; }
 
 /* ---------- Phones and narrow windows ---------- */
 

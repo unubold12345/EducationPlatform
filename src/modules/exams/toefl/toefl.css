@@ -1,5 +1,5 @@
 /* TOEFL iBT hub, briefing, sitting, practice and results. Scoped under .toefl-*; one accent colour from the site tokens. */
-.toefl-hub,.toefl-work,.toefl-results,.toefl-practice{--toefl-accent:var(--blue);min-width:0}
+.toefl-hub,.toefl-work,.toefl-practice{--toefl-accent:var(--blue);min-width:0}
 .toefl-hub-head{max-width:780px;margin:30px 0}.toefl-hub-head h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.toefl-hub-head>p{color:var(--muted);line-height:1.8}
 .toefl-trademark{margin:28px 0 0}
 .toefl-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -73,10 +73,6 @@
 .toefl-editor{display:grid;gap:8px;min-width:0}.toefl-editor textarea{width:100%;min-height:360px;font:inherit;line-height:1.7;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:inherit}
 .toefl-speak-card{border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:12px}.toefl-speak-card h2{margin:0;font-size:22px}
 .toefl-speaking{display:grid;gap:16px}
-
-/* Results. */
-.toefl-review-text{white-space:pre-line;line-height:1.75}
-.toefl-recordings>div{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 
 @media (max-width:900px){.toefl-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.toefl-split,.toefl-writing{grid-template-columns:1fr}.toefl-text{max-height:none}}
 @media (max-width:560px){.toefl-cards{grid-template-columns:1fr}.toefl-words p{font-size:16px;padding:14px;line-height:2.4}.toefl-slot{min-width:64px}}

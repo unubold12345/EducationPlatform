@@ -1,6 +1,6 @@
 /* HSK 1–2 hub, briefing, sitting, practice and results. Scoped under .hsk-*; colours come from the site tokens. */
-.hsk-hub,.hsk-work,.hsk-results,.practice-session{--hsk-accent:var(--blue)}
-.hsk-hub,.hsk-work,.hsk-results{min-width:0}
+.hsk-hub,.hsk-work,.practice-session{--hsk-accent:var(--blue)}
+.hsk-hub,.hsk-work{min-width:0}
 .hsk-hub-head{max-width:760px;margin:30px 0}.hsk-hub-head h1{font-size:clamp(32px,5vw,58px);margin:10px 0}.hsk-hub-head>p{color:var(--muted);line-height:1.8}
 .wsp-content .hsk-hub-head h1{font-size:clamp(28px,3.2vw,38px);font-weight:720;line-height:1.12;letter-spacing:-.02em}
 /* Level tabs, as on the JLPT hub (owner 2026-11-28). */
@@ -99,8 +99,6 @@
 
 /* Results. */
 .hsk-score-line{font-size:16px}.hsk-score-line strong{font-size:22px}
-.hsk-recommend{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 20px}
-.hsk-review-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px}
 .hsk-review>p{line-height:1.8}
 .hsk-transcript p{margin:6px 0}
 

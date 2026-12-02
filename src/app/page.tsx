@@ -1,4 +1,3 @@
-import "./home-atmosphere.css";
 import "./home-lexlab.css";
 import "./home-sheet.css";
 import { HomeSheet } from "@/components/home-sheet";

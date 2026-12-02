@@ -1,6 +1,6 @@
 /* TOPIK Ⅰ–Ⅱ hub, briefing, sitting, practice and results. Scoped under .topik-*; colours come from the site tokens (one accent: --blue). */
-.topik-hub,.topik-work,.topik-results,.practice-topik{--topik-accent:var(--blue);--topik-ko:'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo','Nanum Gothic',sans-serif}
-.topik-hub,.topik-work,.topik-results{min-width:0}
+.topik-hub,.topik-work,.practice-topik{--topik-accent:var(--blue);--topik-ko:'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo','Nanum Gothic',sans-serif}
+.topik-hub,.topik-work{min-width:0}
 [lang=ko],.topik-text,.topik-doc,.topik-chart{font-family:var(--topik-ko,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif);word-break:keep-all;overflow-wrap:anywhere}
 
 /* Hub and briefing. */
@@ -128,10 +128,8 @@
 
 /* Results and practice. */
 .topik-score-line{font-size:18px;line-height:1.7}.topik-score-line strong{color:var(--topik-accent)}
-.topik-recommend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .topik-review>summary{cursor:pointer}
 .topik-review .topik-question,.topik-review .topik-writing-review{margin:12px 0}
-.topik-explanation{line-height:1.8}
 .topik-transcript p{margin:0 0 4px;line-height:1.8}
 .topik-model,.topik-rubric{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:12px 0}
 .topik-model h3,.topik-rubric h3{margin:0 0 8px;font-size:15px}.topik-model p,.topik-rubric p{margin:0 0 6px;line-height:1.85}

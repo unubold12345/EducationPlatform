@@ -36,7 +36,7 @@ Part of the [project guide](../PROJECT.md).
   Restore the 2026-11-16 page: `artifacts/design-backups/design-backup-2026-11-20-home/restore.ps1` (old page files and the two browser
   tests that assert the homepage).
 - No atmosphere layer, backdrop sketches or scroll reveals since 2026-11-25 (owner: "anti AI slop"): `HomeMotion` is a plain
-  wrapper, `home-atmosphere.tsx`/`.css` and `education-backdrop.tsx` are no longer rendered. The hero sits on the stone page
+  wrapper, `home-atmosphere.tsx`/`.css` and `education-backdrop.tsx` were deleted on 2026-12-02. The hero sits on the stone page
   (no navy card or glows): sample question left, site details right, the seven exams as a ruled strip below. On 2026-11-26
   the owner dropped the slogan headline, turned down a sample result card and an exam booklet, then asked for plain text
   about the site, not motivation. The h1 is the count («260 бүтэн mock, 7 шалгалт.», from `totalMocks` and `homeExams`);

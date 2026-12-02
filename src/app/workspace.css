@@ -33,9 +33,6 @@
   --ws-info-bg: #1f1b3a;
 }
 
-/* Work pages drop the marketing sketches so the content stands on a calm page. */
-body:has(.ws) .education-backdrop { display: none; }
-
 .ws h1, .ws h2, .ws h3 { letter-spacing: -.007em; }
 
 .ws-card {

@@ -6,11 +6,11 @@ Current state, delivery rules and next actions, read every session. **Budget: un
 
 ## 1. Current state
 
-- App version: **0.8.1** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
+- App version: **0.8.2** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
 - Branch and only remote: `codex/education-foundation` on `unubold12345/EducationPlatform` (public; see Open items). Never reuse LawTest's remote.
 - Hosted: <https://education-platform-seven-neon.vercel.app>, Vercel project `prj_MTzsdRQuLeMAjpUnvhScHcYnF37n`, region `sin1`.
-  A push to the branch deploys to production. Latest push: **v0.8.1** (repository reorganized, 2026-12-02), on `3634952`
-  v0.8.0.
+  A push to the branch deploys to production. Latest push: **v0.8.2** (second dead-code pass, 2026-12-02), on `4a27d04`
+  v0.8.1.
 - Hosted database: Singapore Neon through its pooled address (migrations too). The old US Neon database is read-only for
   rollback; do not resume writes to it.
 - Hosted flags `true`: `AUTH_HOSTED_PILOT`, `AUTH_HOSTED_DEMO_ACCOUNTS`, `SPEAKING_LAB_ENABLED`, `AUTH_HOSTED_GMAIL`,
@@ -120,8 +120,8 @@ npm run admin:grant -- qa-demo-01@example.invalid
 ## 7. Recent
 
 Full entries, with attribution and verification limits, are at the top of [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md).
+- **2026-12-02 · Claude Code (Opus 5.5) · Second dead-code pass** ([removed](./project/removed.md#dead-styles-and-components-second-pass-2026-12-02)): owner request. 227 unused classes left 17 stylesheets (~1,300 lines) and five unused files went; runtime-built class names stay. `npm run check -- ui core entrance billing` passed. Pushed as v0.8.2.
 - **2026-12-02 · Claude Code (Opus 5.5) · v0.8.1: repository reorganized** ([docs index](./README.md)): owner request. `MockExmps/` has one lowercase folder per exam; `scripts/` is in build, audio, accounts, maintenance, media; docs have an index, an archive and one file per exam. Removed the roadmap planner, its credit action, dead exercise CSS and `purge-dornod.mjs`; tables kept. Builders: same output. `check:all`: 25 of 27 suites pass, `language_decks` on a copy with the current sample count; `admin` and `publishing` fail on local data ([limits](./project/limits.md#found-not-fixed)).
 - **2026-12-02 · Claude Code (Opus 5.5) · v0.8.0: app version and roadmap** ([versioning](./project/versioning.md)): owner request. The app is 0.8.0; every push bumps PATCH, subject `v0.8.N · `; 0.9 = content audit, 1.0 = real auth and payment. Checks: `git diff --check`, secret scan, `npm run check:push`.
 - **2026-12-02 · Claude Code (Fable 5.2) · TOPIK Workshop: 20 full tests** ([language-reading](./project/language-reading.md#topik-full-tests-owner-request-2026-12-02)): owner request. TOPIK Ⅰ/Ⅱ × 5 읽기 + 5 듣기, every paper task type at half length, on `/labs/reading|listening/topik`, TOPIK plan. 185 recordings in new VoxCPM2 voices. Module `topik-tests`, pack `MockExmps/topik-workshop-tests`. Key-free solves 475/475, Whisper 1,332 lines clean; no listener or native review; TOPIK Ⅱ options still guessable (50–53% after new passages). `CHECK_PORT=3017 npm run check -- decks` passed. Not committed.
 - **2026-12-02 · Claude Code (Fable 5.2) · HSK Workshop: 20 full tests** ([language-reading](./project/language-reading.md#hsk-full-tests-owner-request-2026-12-02)): owner request. HSK 1/2 × 5 阅读 + 5 听力 in the HSK 3.0 parts, harder than the mocks, on `/labs/reading|listening/hsk`, HSK plan. 165 recordings in new VoxCPM2 voices (not the mocks' Kokoro). Module `hsk-tests`, pack `MockExmps/hsk-workshop-tests`. Key-free solves 448/450, Whisper 755 lines clean; no listener or native review. `CHECK_PORT=3017 npm run check -- decks` passed. Not committed.
-- **2026-12-01 · JLPT N5 kana screenshot review.** Agent: Codex (GPT-6). Six sentences fit the short kana setting and the Japanese and romaji read correctly. The passage is loosely connected, and sentence 5 translates a general outer garment too specifically as a coat. Compared the screenshot to the generator prompt. Screenshot only. No product changes.

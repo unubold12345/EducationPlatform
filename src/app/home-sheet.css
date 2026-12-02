@@ -1,6 +1,6 @@
 /* Homepage since 2026-11-20 (home-sheet.tsx); light hero on the stone page since 2026-11-25 (no navy card, glows or
    atmosphere layer). Restore: artifacts/design-backups/design-backup-2026-11-25-manrope/restore.ps1. */
-.home-page { font-size: 15px; }
+.home-page { position: relative; z-index: 1; font-size: 15px; }
 .home-page :is(#programs, #plans, #workspace, #workshop, #questions, .home-exam) { scroll-margin-top: 92px; }
 .home-page .text-link { color: var(--blue); font-size: 13px; }
 

@@ -127,9 +127,6 @@
 .fcValue { left: 0; height: 8px; margin-top: -4px; border-radius: 0 4px 4px 0; background: var(--wsp-accent); }
 .fcTick { width: 2px; height: 16px; margin-top: -8px; background: var(--wsp-ink); }
 .fcNotes { display: grid; gap: 4px; margin: 0; padding-left: 18px; color: var(--wsp-muted); font-size: 12.5px; }
-.forecastLink { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 18px; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--wsp-accent) 35%, var(--wsp-line)); border-radius: 16px; background: var(--wsp-accent-soft); }
-.forecastLink strong { display: block; color: var(--wsp-ink); font-size: 15.5px; }
-.forecastLink p { margin: 2px 0 0; color: var(--wsp-text); font-size: 13.5px; }
 @media (max-width: 860px) { .fcMakeup { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {
   .fcTopic { grid-template-columns: minmax(0, 1fr); }
@@ -137,7 +134,6 @@
   .fcChance { width: auto; flex: 1 1 auto; max-width: 180px; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 8px; text-align: left; }
   .fcDomains li { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }
   .fcTrack { grid-column: 1 / -1; grid-row: 2; }
-  .forecastLink { grid-template-columns: minmax(0, 1fr); }
   .fcPosition { grid-template-columns: 44px minmax(0, 1fr); }
 }
 
@@ -239,17 +235,11 @@
 .yearTag { display: inline-block; margin-right: 4px; padding: 0 8px; border-radius: 999px; background: var(--wsp-accent); color: var(--on-accent); font-variant-numeric: tabular-nums; }
 
 /* Pacing trainer (pace.tsx). */
-.paceBar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; color: var(--wsp-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
-.paceBar strong { color: var(--wsp-ink); }
-.paceClock { color: var(--wsp-ink); font-size: 18px; font-weight: 700; }
-.paceClock[data-over] { color: var(--wsp-bad); }
-.paceClock small, .paceBar small { color: var(--wsp-muted); font-size: 12.5px; font-weight: 500; }
 .drill > .progress { max-width: none; }
 .advice { display: grid; gap: 6px; margin: 0; padding: 12px 14px 12px 32px; border-radius: 12px; background: var(--wsp-accent-soft); color: var(--wsp-ink); font-size: 13.5px; }
 .cellNote { display: block; color: var(--wsp-muted); font-size: 12px; font-weight: 500; }
 
 /* Score planner (plan-view.tsx). */
-.planWrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .planTarget { display: grid; gap: 6px; padding: 16px 18px; border: 1px solid var(--wsp-line); border-radius: 16px; background: var(--wsp-card); }
 .planTarget label { color: var(--wsp-muted); font-size: 12.5px; font-weight: 650; }
 .planSlider { display: flex; align-items: center; gap: 14px; }
@@ -373,7 +363,6 @@
   .split { grid-template-columns: minmax(0, 1fr) 330px; }
   .splitSide { grid-column: 2; grid-row: 1; position: sticky; top: 16px; max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain; }
   .splitMain { grid-column: 1; grid-row: 1; }
-  .splitSide .paceBar { flex-direction: column; align-items: flex-start; }
 }
 @container (max-width: 720px) {
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }

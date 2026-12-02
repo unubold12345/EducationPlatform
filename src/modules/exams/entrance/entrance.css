@@ -70,9 +70,7 @@
 
 /* ---------- Sitting shell ---------- */
 body:has(.eesh-sit) .site-header,
-body:has(.eesh-sit) .site-footer,
-body:has(.eesh-sit) .education-backdrop,
-body:has(.eesh-sit) .home-atmosphere { display: none; }
+body:has(.eesh-sit) .site-footer { display: none; }
 .eesh-sit { min-height: 100vh; background: var(--white); }
 .eesh-sit-bar { position: sticky; top: 0; z-index: 30; display: grid; grid-template-columns: 38px minmax(0, 1fr) auto auto; align-items: center; gap: 16px; padding: 10px max(18px, calc((100vw - 1120px) / 2)); border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--white) 86%, transparent); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); }
 .eesh-sit-back { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); font-size: 15px; }
@@ -185,9 +183,9 @@ body:has(.eesh-sit) .home-atmosphere { display: none; }
 .eesh-bank li span { flex: 0 0 18px; font-family: var(--font-mono); font-size: 11px; color: var(--blue); }
 .eesh-bank li .rich-text { min-width: 0; }
 
-.exam-figure, .eesh-figure { margin: 20px auto; display: grid; place-items: center; }
-.exam-figure.image-figure, .eesh-figure { padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; width: 100%; max-width: 560px; }
-.exam-figure.image-figure img, .eesh-figure img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: contain; }
+.exam-figure { margin: 20px auto; display: grid; place-items: center; }
+.exam-figure.image-figure { padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; width: 100%; max-width: 560px; }
+.exam-figure.image-figure img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: contain; }
 
 /* ---------- Page nav ---------- */
 .eesh-page-nav { display: flex; justify-content: space-between; gap: 12px; }
@@ -220,53 +218,6 @@ body:has(.eesh-sit) .home-atmosphere { display: none; }
 .eesh-sheet-note { margin-top: 20px; font-size: 11px; color: var(--muted); line-height: 1.7; }
 @keyframes eesh-fade { from { opacity: 0; } }
 @keyframes eesh-slide { from { transform: translateX(24px); opacity: .5; } }
-
-/* ---------- Results ---------- */
-.eesh-results { max-width: 980px; margin: 0 auto; padding: 44px 18px 60px; }
-.eesh-result-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 30px; align-items: end; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
-.eesh-result-head h1 { margin: 10px 0 12px; font-size: clamp(34px, 5vw, 54px); line-height: .98; letter-spacing: -.035em; }
-.eesh-result-sub { margin: 0; font-size: 13px; color: var(--muted); }
-.eesh-score { display: grid; justify-items: end; gap: 2px; min-width: 190px; }
-.eesh-score strong { font-size: clamp(54px, 8vw, 78px); line-height: .9; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
-.eesh-score > span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
-.eesh-score-bar { width: 100%; height: 5px; margin-top: 12px; border-radius: 99px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; }
-.eesh-score-bar i { display: block; height: 100%; border-radius: 99px; background: var(--blue); }
-.eesh-score small { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-.eesh-skills { display: grid; gap: 10px; margin: 28px 0; padding: 20px 22px; border: 1px solid var(--line); border-radius: 18px; background: color-mix(in srgb, var(--surface) 66%, transparent); }
-.eesh-skill { display: grid; grid-template-columns: minmax(0, 1fr) minmax(80px, 1.5fr) auto; align-items: center; gap: 14px; }
-.eesh-skill > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
-.eesh-skill strong { font-size: 12.5px; }
-.eesh-skill span { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-.eesh-skill:last-child > span { text-align: right; white-space: nowrap; }
-.eesh-skill i { display: block; height: 6px; border-radius: 99px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; }
-.eesh-skill i b { display: block; height: 100%; border-radius: 99px; background: var(--blue); }
-.eesh-result-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; margin: 28px 0 40px; }
-.eesh-result-link { font-size: 12.5px; color: var(--muted); }
-.eesh-review-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
-.eesh-review-head h2 { margin: 0; font-size: 22px; }
-.eesh-review-filter { display: flex; flex-wrap: wrap; gap: 6px; }
-.eesh-review-filter button { padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px; background: transparent; color: var(--muted); font: inherit; font-size: 11px; cursor: pointer; }
-.eesh-review-filter button[aria-pressed="true"] { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 13%, transparent); color: var(--ink); }
-.eesh-review-list { display: grid; gap: 8px; }
-.eesh-review { border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--surface) 62%, transparent); }
-.eesh-review > summary { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 13px 16px; cursor: pointer; list-style: none; }
-.eesh-review > summary::-webkit-details-marker { display: none; }
-.eesh-review > summary > span:first-child { padding: 3px 7px; border-radius: 5px; font-size: 12px; font-weight: 600; }
-.eesh-review-number { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-.eesh-review-preview { min-width: 0; font-size: 12.5px; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.eesh-review-points { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); white-space: nowrap; }
-.eesh-review-body { padding: 4px 18px 20px; border-top: 1px solid var(--line); }
-.eesh-review-prompt { margin: 16px 0; font-size: 14.5px; line-height: 1.8; }
-.eesh-review-instructions { margin: 16px 0 6px; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--blue) 6%, transparent); font-size: 13px; line-height: 1.75; white-space: pre-line; }
-.eesh-review-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
-.eesh-review-answers > div { padding: 12px 14px; border: 1px solid var(--line); border-radius: 11px; background: color-mix(in srgb, var(--paper) 44%, transparent); }
-.eesh-review-answers dt { font-size: 12px; color: var(--muted); }
-.eesh-review-answers dd { margin: 5px 0 0; font-size: 13.5px; line-height: 1.65; overflow-wrap: anywhere; }
-.eesh-explanation { margin: 14px 0 0; padding: 14px 16px; border-radius: 11px; background: color-mix(in srgb, var(--paper) 62%, transparent); font-size: 13px; line-height: 1.85; }
-.eesh-review-passage { margin: 14px 0; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--paper) 50%, transparent); font-size: 12.5px; }
-.eesh-review-passage summary { cursor: pointer; font-weight: 600; }
-.eesh-review-passage p { margin: 12px 0 0; line-height: 1.8; white-space: pre-line; }
-.eesh-result-note { margin-top: 26px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
@@ -312,15 +263,6 @@ body:has(.eesh-sit) .home-atmosphere { display: none; }
   .eesh-bank ol { grid-template-columns: minmax(0, 1fr); }
   .eesh-sheet { width: 100%; padding: 18px 14px 26px; }
   .eesh-sheet-buttons { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .eesh-results { padding: 30px 14px 50px; }
-  .eesh-result-head { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .eesh-score { justify-items: start; }
-  .eesh-score-bar { max-width: 260px; }
-  .eesh-skill { grid-template-columns: minmax(0, 1fr) auto; }
-  .eesh-skill i { grid-column: 1 / -1; grid-row: 2; }
-  .eesh-review > summary { grid-template-columns: auto auto minmax(0, 1fr); }
-  .eesh-review-points { display: none; }
-  .eesh-review-answers { grid-template-columns: minmax(0, 1fr); }
   .eesh-sit .math-scratchpad { padding: 0 12px; }
 }
 @media (max-width: 360px) {

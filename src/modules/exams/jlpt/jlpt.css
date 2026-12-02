@@ -1,9 +1,8 @@
-.jlpt-hub,.jlpt-work,.jlpt-results,.jlpt-sit{--jlpt-accent:var(--blue);min-width:0}
+.jlpt-hub,.jlpt-work,.jlpt-sit{--jlpt-accent:var(--blue);min-width:0}
 .jlpt-hub-head{max-width:760px;margin:30px 0}.jlpt-hub-head h1{font-size:clamp(32px,5vw,58px);margin:10px 0}.jlpt-hub-head>p{color:var(--muted);line-height:1.8}
 .jlpt-levels{display:flex;gap:10px;margin:28px 0}.jlpt-levels a{border:1px solid var(--line);padding:12px 24px;border-radius:12px}.jlpt-levels a[aria-current=page]{border-color:var(--jlpt-accent);background:color-mix(in srgb,var(--jlpt-accent) 12%,transparent)}
 .jlpt-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.jlpt-card{display:flex;flex-direction:column;gap:14px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel,var(--paper))}.jlpt-card h2{font-size:24px;margin:0}.jlpt-card p{font-size:14px;color:var(--muted);line-height:1.7;margin:0}.jlpt-card dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}.jlpt-card dt{font-size:11px;color:var(--muted)}.jlpt-card dd{margin:3px 0 0;font-weight:600}.jlpt-card .button{margin-top:auto}.jlpt-card progress{width:100%;accent-color:var(--jlpt-accent)}
 .jlpt-japanese{font-family:'Noto Sans JP','Yu Gothic','Meiryo',sans-serif;line-height:2.2;overflow-wrap:anywhere;white-space:pre-wrap;letter-spacing:.015em}.jlpt-japanese rt{font-size:.54em;line-height:1.4}.jlpt-target{text-decoration:underline;text-underline-offset:5px;font-weight:600}
-.jlpt-recommend{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.jlpt-results .exam-review p{white-space:pre-wrap;line-height:2}
 
 /* Timed sitting: question page + sticky answer-sheet column (2026-11-19). */
 .jlpt-session .error-message{margin-top:16px}

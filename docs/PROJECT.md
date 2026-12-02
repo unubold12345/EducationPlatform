@@ -10,6 +10,7 @@ Students prepare through full timed mocks, untimed practice on the same mocks, I
 with AI tools. Not affiliated with the College Board, IELTS or the Mongolian ЕШ; content is original practice material, mostly
 awaiting teacher review. It is a hosted test pilot: payments are simulated, scores are raw (no SAT scaled score), except IELTS/TOEFL Writing and Speaking, which AI grades after the mock (practice bands).
 LawTest/Lexlab is a separate service; this project only links to <https://lexlab.site/plan>.
+Version **0.8** (`package.json`); next: 0.9 content audit, 1.0 real auth and payment ([versioning](./project/versioning.md)).
 
 ## Product surface
 

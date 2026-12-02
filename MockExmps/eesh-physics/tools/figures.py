@@ -122,6 +122,19 @@ def arrow(
     )
 
 
+def _nice_axis(lo: float, hi: float, most: int = 6) -> tuple[float, float, int]:
+    """The smallest round step that covers lo..hi in at most `most` intervals: the new ends and the interval count."""
+    span = hi - lo
+    magnitude = 10 ** math.floor(math.log10(span / most))
+    for factor in (1, 2, 2.5, 5, 10, 20, 25, 50):
+        step = factor * magnitude
+        start = math.floor(lo / step + 1e-9) * step
+        count = math.ceil((hi - start) / step - 1e-9)
+        if count <= most:
+            return start, start + count * step, max(count, 1)
+    return lo, hi, 5
+
+
 def graph_frame(
     xlabel: str,
     ylabel: str,
@@ -135,30 +148,36 @@ def graph_frame(
     y1: float = 40,
     ticks: bool = True,
 ):
-    """Axes, grid and (unless ticks=False) four evenly spaced value labels per axis."""
+    """Axes, grid and (unless ticks=False) value labels. With labels, each axis runs in round steps (1, 2, 2.5 or 5 × 10ⁿ)
+    from a multiple of the step to the next one past the data, and the grid lines sit on the labelled values."""
     if xmax == xmin:
         xmax = xmin + 1
     if ymax == ymin:
         ymax = ymin + 1
+    if ticks:
+        xmin, xmax, nx = _nice_axis(xmin, xmax)
+        ymin, ymax, ny = _nice_axis(ymin, ymax)
+    else:
+        nx = ny = 5
     body = []
-    for i in range(1, 5):
-        gx = x0 + (x1 - x0) * i / 5
-        gy = y0 - (y0 - y1) * i / 5
+    for i in range(1, nx):
+        gx = x0 + (x1 - x0) * i / nx
         body.append(line(gx, y0, gx, y1, "grid"))
+    for i in range(1, ny):
+        gy = y0 - (y0 - y1) * i / ny
         body.append(line(x0, gy, x1, gy, "grid"))
     body.append(arrow(x0, y0, x1 + 8, y0))
     body.append(arrow(x0, y0, x0, y1 - 8))
     body.append(text((x0 + x1) / 2, y0 + 42, xlabel, 13))
     body.append(text(x0 - 52, (y0 + y1) / 2, ylabel, 13, rotate=-90))
-    for i in range(5 if ticks else 0):
-        value = xmin + (xmax - xmin) * i / 4
-        px = x0 + (x1 - x0) * i / 4
+    for i in range(nx + 1 if ticks else 0):
+        px = x0 + (x1 - x0) * i / nx
         body.append(line(px, y0, px, y0 + 5, "s"))
-        body.append(text(px, y0 + 18, _num(value), 11))
-        value = ymin + (ymax - ymin) * i / 4
-        py = y0 - (y0 - y1) * i / 4
+        body.append(text(px, y0 + 18, _num(xmin + (xmax - xmin) * i / nx), 11))
+    for i in range(ny + 1 if ticks else 0):
+        py = y0 - (y0 - y1) * i / ny
         body.append(line(x0 - 5, py, x0, py, "s"))
-        body.append(text(x0 - 9, py + 4, _num(value), 11, "end"))
+        body.append(text(x0 - 9, py + 4, _num(ymin + (ymax - ymin) * i / ny), 11, "end"))
 
     def mapper(x: float, y: float) -> tuple[float, float]:
         px = x0 + (x - xmin) / (xmax - xmin) * (x1 - x0)
@@ -175,12 +194,16 @@ def _series(points: list[list[float]], mapper) -> str:
 
 def _point_labels(points: list[list[float]], mapper, color: str = "#111827") -> str:
     body = []
-    for p in points:
-        px, py = mapper(float(p[0]), float(p[1]))
+    placed = [mapper(float(p[0]), float(p[1])) for p in points]
+    for i, p in enumerate(points):
+        px, py = placed[i]
         body.append(circle(px, py, 4, "s"))
         anchor = "start" if px < 500 else "end"
-        dx = 7 if anchor == "start" else -7
-        dy = -7 if py > 35 else 16
+        dx = 9 if anchor == "start" else -9
+        # Below the point where the line rises away from it (a corner or valley), so the line never crosses the label.
+        near = [placed[j][1] for j in (i - 1, i + 1) if 0 <= j < len(placed)]
+        valley = any(y < py - 2 for y in near) and not any(y > py + 2 for y in near)
+        dy = 18 if (valley and py < 280) or py <= 35 else -10
         body.append(
             text(px + dx, py + dy, f"({_num(float(p[0]))}, {_num(float(p[1]))})", 10, anchor, fill=color)
         )
@@ -250,12 +273,14 @@ def _capacitor(x: float, y: float, gap: float = 10) -> str:
     return line(x - gap, y - 22, x - gap, y + 22, "s") + line(x + gap, y - 22, x + gap, y + 22, "s")
 
 
-def _battery(x: float, y: float) -> str:
+def _battery(x: float, y: float, top: float, bottom: float) -> str:
+    """A cell on a vertical wire from top to bottom: the long (+) plate above the short one, the wire broken between them."""
     return (
-        line(x - 10, y - 16, x - 10, y + 16, "s")
-        + line(x + 10, y - 9, x + 10, y + 9, "s")
-        + line(x - 10, y - 24, x + 10, y - 24, "s")
-        + line(x - 10, y + 24, x + 10, y + 24, "s")
+        line(x, top, x, y - 6, "s")
+        + line(x - 18, y - 6, x + 18, y - 6, "s")
+        + line(x - 10, y + 6, x + 10, y + 6, "s")
+        + line(x, y + 6, x, bottom, "s")
+        + text(x + 26, y - 10, "+", 12)
     )
 
 
@@ -479,10 +504,11 @@ def render_svg(fig: dict) -> str:
             if i - 1 in curves:
                 track = [mapper(va + (vb - va) * j / 40, pa * va / (va + (vb - va) * j / 40)) for j in range(41)]
                 body += polyline(track)
-                body += arrow(*track[-6], *track[-1], color="#1d4ed8", head=6)
+                body += arrow(*track[14], *track[24], color="#1d4ed8", head=7)
             else:
-                body += line(*mapper(va, pa), *mapper(vb, pb), "s")
-                body += arrow(*mapper(va, pa), *mapper(vb, pb), color="#1d4ed8", head=6)
+                (ax, ay), (bx, by) = mapper(va, pa), mapper(vb, pb)
+                body += line(ax, ay, bx, by, "s")
+                body += arrow(ax + (bx - ax) * 0.35, ay + (by - ay) * 0.35, ax + (bx - ax) * 0.6, ay + (by - ay) * 0.6, color="#1d4ed8", head=7)
         for i, p in enumerate(points):
             px, py = mapper(*p)
             body += circle(px, py, 4, "s")
@@ -552,9 +578,12 @@ def render_svg(fig: dict) -> str:
         h = float(fig.get("height_m", 0))
         v0 = float(fig.get("initial_speed", 0))
         body = poly([(80, 300), (560, 300), (400, 100)], "sb")
-        body += rect(330, 170, 45, 30, "sg")
-        body += arrow(350, 200, 300, 250, color="#1d4ed8", head=7)
-        body += text(300, 270, f"v0 = {v0:g} м/с", 12, fill="#1d4ed8")
+        ux, uy, nx, ny = -0.848, 0.530, -0.530, -0.848  # down the slope, and out of it
+        base1, base2 = (400 + ux * 12, 100 + uy * 12), (400 + ux * 54, 100 + uy * 54)
+        body += poly([base1, base2, (base2[0] + nx * 28, base2[1] + ny * 28), (base1[0] + nx * 28, base1[1] + ny * 28)], "sg")
+        start = (base2[0] + nx * 14 + ux * 6, base2[1] + ny * 14 + uy * 6)
+        body += arrow(start[0], start[1], start[0] + ux * 70, start[1] + uy * 70, color="#1d4ed8", head=7)
+        body += text(start[0] + ux * 70 - 8, start[1] + uy * 70 - 10, f"v0 = {v0:g} м/с", 12, "end", fill="#1d4ed8")
         body += line(400, 100, 400, 300, "dash")
         body += text(416, 200, f"h = {h:g} м", 12, "start")
         body += text(250, 320, "гөлгөр налуу", 11, fill="#4b5563")
@@ -576,21 +605,24 @@ def render_svg(fig: dict) -> str:
         body = rect(100, 140, 400, 16, "sb")
         body += line(100, 190, 440, 190, "dash")
         body += text(300, 120, f"L = {length:g} м", 12)
-        body += text(300, 220, f"ΔT = {dt:g} °C", 12)
-        body += arrow(510, 170, 550, 170, color="#b91c1c", head=7)
+        # Heating lengthens the wire (arrow outward), cooling shortens it (arrow back towards the wire).
+        cooling = bool(fig.get("cooling"))
+        body += text(300, 220, f"ΔT = {'−' if cooling else ''}{dt:g} °C", 12)
+        body += arrow(550, 170, 510, 170, color="#b91c1c", head=7) if cooling else arrow(510, 170, 550, 170, color="#b91c1c", head=7)
         body += text(560, 158, "ΔL", 11, fill="#b91c1c")
     elif kind == "thermometer":
         celsius = float(fig.get("celsius", 0))
         top, bottom = 60, 280
         body = rect(300, top, 40, bottom - top, "sb", 18)
         body += circle(320, 300, 30, "sb")
-        frac = max(0.0, min(1.0, (celsius + 20) / 120))
+        lo, hi, steps = _nice_axis(min(-20.0, celsius), max(100.0, celsius))
+        frac = (celsius - lo) / (hi - lo)
         level = bottom - frac * (bottom - top - 20)
         body += f'<rect x="306" y="{level:.1f}" width="28" height="{300 - level:.1f}" fill="#ef4444" stroke="none" rx="10"/>'
-        for t in range(-20, 101, 20):
-            y = bottom - (t + 20) / 120 * (bottom - top - 20)
+        for i in range(steps + 1):
+            y = bottom - i / steps * (bottom - top - 20)
             body += line(345, y, 360, y, "s")
-            body += text(368, y + 4, f"{t}", 10, "start")
+            body += text(368, y + 4, _num(lo + (hi - lo) * i / steps), 10, "start")
         body += text(250, 300, f"{celsius:g} °C", 14)
     elif kind == "calorimeter":
         ht = float(fig.get("hot_temp_c", 0))
@@ -664,28 +696,31 @@ def render_svg(fig: dict) -> str:
     elif kind == "capacitor_circuit":
         caps = fig.get("capacitances_uf", [])
         volts = float(fig.get("voltage_v", 0))
-        body = line(120, 90, 520, 90, "s") + line(120, 270, 520, 270, "s")
-        body += _battery(120, 180)
+        # Capacitors in parallel across the cell: each branch is a vertical wire broken by two horizontal plates.
+        right = 270 + 120 * (len(caps[:2]) - 1)
+        body = line(120, 90, right, 90, "s") + line(120, 270, right, 270, "s")
+        body += _battery(120, 180, 90, 270)
         for i, cap in enumerate(caps[:2]):
             x = 270 + i * 120
-            body += line(x, 90, x, 135, "s") + _capacitor(x, 180) + line(x, 225, x, 270, "s")
-            body += text(x + 18, 185, f"{float(cap):g} мкФ", 11, "start")
+            body += line(x, 90, x, 172, "s") + line(x - 20, 172, x + 20, 172, "s") + line(x - 20, 188, x + 20, 188, "s") + line(x, 188, x, 270, "s")
+            body += text(x + 28, 185, f"{float(cap):g} мкФ", 11, "start")
+            if 0 < x < right:
+                body += circle(x, 90, 3.5, "t") + circle(x, 270, 3.5, "t")
         body += text(320, 320, f"U = {volts:g} В", 12)
     elif kind == "resistor_network":
         r1 = fig.get("r1", 0)
         r2 = fig.get("r2", 0)
         r3 = fig.get("r3", 0)
-        body = rect(100, 70, 440, 210, "s")
-        body += _battery(100, 175)
-        body += _resistor(210, 70, 100)
-        body += text(260, 55, f"R1 = {float(r1):g} Ом", 11)
-        body += line(310, 70, 400, 70, "s") + line(400, 70, 400, 120, "s")
-        body += _resistor(400, 130, 70) + line(400, 190, 400, 230, "s")
-        body += _resistor(400, 240, 70)
-        body += line(470, 130, 520, 130, "s") + line(520, 130, 520, 240, "s")
-        body += line(470, 240, 520, 240, "s")
-        body += text(450, 115, f"R2 = {float(r2):g} Ом", 10)
-        body += text(450, 275, f"R3 = {float(r3):g} Ом", 10)
+        # R1 in series with R2 ∥ R3: the two branches run between the buses x=360 and x=500, the right bus returns to the cell.
+        body = _battery(100, 175, 70, 290)
+        body += line(100, 70, 210, 70, "s") + _resistor(210, 70, 100) + line(310, 70, 360, 70, "s")
+        body += text(260, 50, f"R1 = {float(r1):g} Ом", 11)
+        body += line(360, 70, 360, 230, "s") + line(500, 130, 500, 290, "s") + line(100, 290, 500, 290, "s")
+        for y in (130, 230):
+            body += line(360, y, 395, y, "s") + _resistor(395, y, 70) + line(465, y, 500, y, "s")
+        body += circle(360, 130, 3.5, "t") + circle(500, 230, 3.5, "t")
+        body += text(430, 110, f"R2 = {float(r2):g} Ом", 10)
+        body += text(430, 262, f"R3 = {float(r3):g} Ом", 10)
     elif kind == "wave_reflection":
         end = fig.get("end", "бэхэлсэн")
         pulse = fig.get("pulse")
@@ -803,32 +838,39 @@ def render_svg(fig: dict) -> str:
         body += text(210, 288, f"λ = {wl:g} м", 11)
         body += text(320, 325, f"{n:g} хэлбэлзэл / {t:g} с", 12)
     elif kind == "refraction":
+        # The setting only: the incident ray at the stated angle to the normal. The reflected and refracted rays are what the
+        # options describe, so they are not drawn.
         n1_less = bool(fig.get("n1_less", True))
+        a = math.radians(float(fig.get("angle_deg", 40)))
+        sx, sy = 320 - 165 * math.sin(a), 200 - 165 * math.cos(a)
         body = line(50, 200, 590, 200, "s")
-        body += line(320, 70, 320, 320, "dash")
-        body += line(150, 70, 320, 200, "sblue")
-        body += arrow(180, 92, 300, 188, color="#1d4ed8", head=7)
-        if n1_less:
-            body += line(320, 200, 420, 320, "sblue")
-            body += text(450, 320, "n2 > n1", 11, "start")
-        else:
-            body += line(320, 200, 500, 320, "sblue")
-            body += text(510, 320, "n2 < n1", 11, "start")
-        body += text(120, 185, f"n1 · {fig['from']}" if fig.get("from") else "n1", 12, "start")
-        body += text(520, 225, f"n2 · {fig['to']}" if fig.get("to") else "n2", 12, "end")
-        body += text(320, 60, "хэвийн", 10)
+        body += line(320, 50, 320, 330, "dash")
+        body += line(sx, sy, 320, 200, "sblue")
+        body += arrow(sx + (320 - sx) * 0.35, sy + (200 - sy) * 0.35, sx + (320 - sx) * 0.62, sy + (200 - sy) * 0.62, color="#1d4ed8", head=7)
+        arc = [(320 - 46 * math.sin(a * i / 12), 200 - 46 * math.cos(a * i / 12)) for i in range(13)]
+        body += polyline(arc)
+        body += text(320 - 58 * math.sin(a + 0.3) - 4, 200 - 58 * math.cos(a + 0.3) + 4, f"{fig.get('angle_deg', '')}°", 11, "end")
+        body += text(70, 185, f"n1 · {fig['from']}" if fig.get("from") else "n1", 12, "start")
+        body += text(570, 230, f"n2 · {fig['to']}" if fig.get("to") else "n2", 12, "end")
+        body += text(570, 320, "n1 < n2" if n1_less else "n1 > n2", 11, "end")
+        body += text(330, 44, "нормаль", 10, "start")
     elif kind == "illuminance":
         i = float(fig.get("intensity_cd", 0))
         dist = float(fig.get("distance_m", 0))
         body = line(80, 300, 560, 300, "s")
         body += line(180, 300, 180, 80, "s")
         body += circle(180, 70, 18, "sg")
-        body += line(180, 88, 180, 300, "dash")
-        for x in (360, 420, 480):
+        # Every version asks for the point straight below the source, so the distance is the vertical one; it used to
+        # be drawn along the ground, which read as a horizontal distance from the pole.
+        for x in (300, 390):
             body += arrow(180, 88, x, 300, color="#f59e0b", head=6)
-        body += text(100, 90, f"I = {i:g} кд", 12)
-        body += arrow(180, 320, 480, 320, head=7)
-        body += text(330, 338, f"r = {dist:g} м", 12)
+        body += arrow(180, 88, 180, 296, color="#f59e0b", head=6)
+        body += circle(180, 300, 4, "sb")
+        body += line(110, 88, 160, 88, "dash")
+        body += arrow(130, 194, 130, 92, head=7)
+        body += arrow(130, 194, 130, 296, head=7)
+        body += text(122, 198, f"r = {dist:g} м", 12, "end")
+        body += text(208, 66, f"I = {i:g} кд", 12, "start")
     elif kind == "energy_levels":
         body = _energy_levels(fig)
     elif kind == "nuclide":

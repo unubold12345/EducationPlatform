@@ -116,11 +116,27 @@ function convertBody(text: string, script: boolean): string {
   return structure(symbols(text, script), script).replace(/;/g, ";\\,");
 }
 
+/** A matrix written as nested lists, [[x,−3],[−2,y]] or the column [[3],[−3]]: two or more rows of one length. */
+const matrixLiteral = /\[\[[^[\]]+\](?:,\s*\[[^[\]]+\])*\]/g;
+function matrixTex(literal: string, script: boolean): string | null {
+  const rows = literal.slice(2, -2).split(/\],\s*\[/).map(row => row.split(",").map(cell => cell.trim()));
+  if (rows.some(row => row.length !== rows[0].length || row.some(cell => !cell))) return null;
+  return "\\begin{pmatrix}" + rows.map(row => row.map(cell => optionTex(cell, script)).join("&")).join("\\\\") + "\\end{pmatrix}";
+}
+
 /** Convert legacy, plain-text option values for display only. Stored answers never change. */
 export function optionTex(text: string, script = false): string {
   // Braces in the sources are set braces (A={1,…,101}); in TeX they group, so they are escaped (once: this recurses).
   // A text that already holds TeX commands (\frac{1}{2}, typed in My exams material) keeps its braces as groups.
   if (!/\\[A-Za-z]/.test(text)) text = text.replace(/(?<!\\)([{}])/g, "\\$1");
+  // Matrices are typeset first and kept aside like the scripts below (slot ), so no later rule reaches into them.
+  const matrices: string[] = [];
+  text = text.replace(matrixLiteral, literal => {
+    const tex = matrixTex(literal, script);
+    if (tex === null) return literal;
+    matrices.push(tex);
+    return "" + String.fromCharCode(0xE100 + matrices.length - 1);
+  });
   // A leading superscript marks a root index in the source (⁵√x); it must become \sqrt[5]{x},
   // because a bare ^{5} has no base and KaTeX rejects it.
   const nestedRoot = /^([⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)√\(([\s\S]*)\)$/.exec(text);
@@ -139,7 +155,8 @@ export function optionTex(text: string, script = false): string {
     body += (mark === "^" ? "\uE000" : "\uE003") + String.fromCharCode(0xE100 + kept.length - 1);
     i = group.end - 1;
   }
-  return convertBody(body, script).replace(/[\uE000\uE003]([\uE100-\uF8FF])/g, (slot, index: string) => kept[index.charCodeAt(0) - 0xE100] ?? slot);
+  return convertBody(body, script).replace(/[\uE000\uE003]([\uE100-\uF8FF])/g, (slot, index: string) => kept[index.charCodeAt(0) - 0xE100] ?? slot)
+    .replace(/\uE004([\uE100-\uF8FF])/g, (slot, index: string) => matrices[index.charCodeAt(0) - 0xE100] ?? slot);
 }
 
 export function mathHtml(tex: string): string {
@@ -269,7 +286,7 @@ function splitParts(marked: string, fractions: boolean): MathPart[] {
 /** Prose with formulas inside: explicit $…$ TeX, plain numeric fractions (decimals too), and powers and subscripts written in plain text. */
 export function mathSegments(text: string): MathPart[] {
   if (!text.includes("$")) {
-    text = text.replace(/\[\[([-\d]+),\s*([-\d]+)\],\s*\[([-\d]+),\s*([-\d]+)\]\]/g, (_, a, b, c, d) => `$\\begin{pmatrix}${a}&${b}\\\\${c}&${d}\\end{pmatrix}$`)
+    text = text.replace(matrixLiteral, literal => { const tex = matrixTex(literal, false); return tex === null ? literal : "$" + tex + "$"; })
       .replace(/\(([A-Za-z\d²³⁴⁵⁻+−*· =]+)\)\/\(([A-Za-z\d²³⁴⁵⁻+−*· =]+)\)/g, (_, numerator: string, denominator: string) => `$\\dfrac{${optionTex(numerator)}}{${optionTex(denominator)}}$`);
   }
   // Powers and subscripts are marked outside explicit $…$ only, and before fractions are split out, so 2^(1/3) stays one formula.
@@ -279,11 +296,19 @@ export function mathSegments(text: string): MathPart[] {
 
 /** How MathText shows a prompt or explanation: one formula, a leading formula with a Mongolian ending, or prose with formulas inside. */
 export function mathParts(text: string): MathPart[] {
-  if (formulaOnly(text)) return [{ text, math: true, literal: false }];
+  if (formulaOnly(text)) return sentences(text);
   const lead = leadingMath(text);
   // The ending of a leading-formula prompt was plain text; only its powers and subscripts are typeset, nothing else changes.
-  if (lead) return [{ text: lead.math, math: true, literal: false }, ...splitParts(markScripts(lead.rest), false)];
+  if (lead) return [...sentences(lead.math), ...splitParts(markScripts(lead.rest), false)];
   return mathSegments(text);
+}
+
+/**
+ * A formula run that holds two sentences (f(x)=4^(8x−5)+33. f⁻¹(97)…) is two formulas with the full stop and space between
+ * them as text: KaTeX drops spaces, so one formula would read "+33.f⁻¹(97)". A decimal point has no space after it.
+ */
+function sentences(math: string): MathPart[] {
+  return math.split(/(\.\s+)/).map((piece, index) => ({ text: piece, math: index % 2 === 0, literal: false })).filter(part => part.text);
 }
 
 /**

@@ -24,7 +24,13 @@ def half_up(value, places=2):
 
 def nums(values):
     """A list of numbers as printed for students: 55, 98, 47 (not [55.0, 98.0, 47.0])."""
-    return ', '.join(f'{v:g}' for v in values)
+    return ', '.join(f'{v:g}'.replace('-', '−') for v in values)
+
+def approx(name, value):
+    """A computed value and its rounding to 0.01: «χ² = 0.80» when it is exact, «χ² = 1.0667 ≈ 1.07» when it is not."""
+    rounded = half_up(value)
+    if abs(value - float(rounded)) < 1e-9: return f'{name} = {rounded}'
+    return f'{name} = {round(value, 4):g} ≈ {rounded}'
 
 def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -135,7 +141,10 @@ def make(stem, correct, wrong, explanation, visual=None, evidence=None):
 def numeric(stem, value, explanation, visual=None, evidence=None):
     value=round(value,4)
     top=1 if 0<value<1 else 100 if 'хувь' in stem else None
-    ok=lambda v:v>=0 and v!=value and (top is None or v<=top)
+    # A third of a clean key (25 → 8.3333) is an easy tell beside 12.5, 20 and 24, so it is offered only when the
+    # key itself is not a clean hundredth.
+    clean=lambda v:abs(round(v,2)-v)<1e-9
+    ok=lambda v:v>=0 and v!=value and (top is None or v<=top) and (clean(v) or not clean(value))
     below=[v for v in dict.fromkeys(round(v,4) for v in [value/2,value-5,value-1,value/3,value-10]) if ok(v) and v<value]
     above=[v for v in dict.fromkeys(round(v,4) for v in [value*2,value+5,value+10,value+1,value*3,(1+value)/2]) if ok(v) and v>value]
     rng=random.Random(int(hashlib.sha256(stem.encode('utf-8')).hexdigest()[:12],16))
@@ -829,6 +838,7 @@ MAPS = {
 }
 
 def subtask(label, prompt, answer, explanation, points=1):
+    if isinstance(answer, float) and answer.is_integer(): answer = int(answer)
     return {'id':label,'prompt':prompt,'answer':str(answer),'points':points,'explanation':explanation}
 
 def matching_task(number, title, pairs, variant, extras=None, visual=None):
@@ -839,7 +849,8 @@ def matching_task(number, title, pairs, variant, extras=None, visual=None):
     rng.shuffle(choices)
     parts=[subtask('abcdef'[i],a,choices.index(b)+1,a+' → '+b+'.') for i,(a,b) in enumerate(pairs)]
     return {'id':f'2.{number}','type':'matching','points':6,'topic':title,
-            'prompt':title+'\n(a–f)-ийг 1–'+str(len(choices))+' сонголттой зөв тохируул. Сонголт бүрийг нэг удаа хэрэглэнэ.',
+            'prompt':title+'\n(a–f)-ийг 1–'+str(len(choices))+' сонголттой зөв тохируул. '
+                     +(f'Сонголт бүрийг нэгээс илүүгүй удаа хэрэглэнэ; {len(extras)} сонголт илүүдэнэ.' if extras else 'Сонголт бүрийг нэг удаа хэрэглэнэ.'),
             'choices':{str(i+1):x for i,x in enumerate(choices)},'parts':parts,
             'visual':visual or table(['Тэмдэг','Өгөгдөл'],[['abcdef'[i],p[0]] for i,p in enumerate(pairs)])}
 
@@ -863,14 +874,14 @@ def chi_task(v,number=2,ratio=(3,1),kinds=None):
         expected=[total*r/sum(ratio) for r in ratio]
         observed=[expected[0]-dev,expected[1]+dev]
         chi=sum((o-e)**2/e for o,e in zip(observed,expected))
-        answers=[observed[1],expected[0],dev,dev*dev,float(half_up(dev*dev/expected[0])),float(half_up(chi))]
+        answers=[observed[1],expected[0],dev,dev*dev,half_up(dev*dev/expected[0]),half_up(chi)]
         prompts=['Ажиглагдсан рецессив бодгалийн тоо','Хүлээгдсэн доминант бодгалийн тоо','Рецессив O−E','Доминант (O−E)²','Доминант (O−E)²/E (0.01 хүртэл)','χ² нийт (0.01 хүртэл)']
     else:
         total=[200,240,280][v-1]
         expected=[total*r/sum(ratio) for r in ratio]
         observed=[expected[0]+5,expected[1]-2,expected[2]-3]
         chi=sum((o-e)**2/e for o,e in zip(observed,expected))
-        answers=[float(half_up(chi)),len(ratio)-1,5.99,expected[0],expected[1],expected[2]]
+        answers=[half_up(chi),len(ratio)-1,5.99,expected[0],expected[1],expected[2]]
         prompts=['χ² нийт (0.01 хүртэл)','Чөлөөний зэрэг','p=0.05 түвшний хүснэгтийн босго','I фенотипийн E','II фенотипийн E','III фенотипийн E']
     names=kinds or ['Доминант','Рецессив']
     if len(names)!=len(ratio):names=['I','II','III']
@@ -878,7 +889,7 @@ def chi_task(v,number=2,ratio=(3,1),kinds=None):
     visual=table(['Фенотип','Ажиглагдсан O','Онолын жин'],rows)
     return {'id':f'2.{number}','type':'numeric','topic':'Хи-квадрат','points':6,
             'prompt':f'{["Буурцагны үр","Эрдэнэ шишийн үр","Цэцгийн үр"][v-1]}-ийн туршилтын хүснэгтээр χ²=Σ(O−E)²/E тооц. E=N×онолын жин/жингийн нийлбэр. Тоог зөвхөн эцэст нь 0.01 хүртэл тоймло. df=ангиллын тоо−1. p=0.05 босго: df1=3.84, df2=5.99, df3=7.81.',
-            'parts':[subtask('abcdef'[i],p,a,f'O = {nums(observed)}; E = {nums(expected)}; χ² = {round(chi,6):g} ≈ {half_up(chi)}.') for i,(p,a) in enumerate(zip(prompts,answers))],
+            'parts':[subtask('abcdef'[i],p,a,f'O = {nums(observed)}; E = {nums(expected)}; {approx("χ²", chi)}.') for i,(p,a) in enumerate(zip(prompts,answers))],
             'visual':visual,'calculation':{'operation':'chi_square','observed':observed,'expected':expected,'result':chi}}
 
 def pedigree(v,number=3):
@@ -895,7 +906,7 @@ def pedigree(v,number=3):
 
 def part2(year,v):
     pollution=[('Нүүрстөрөгчийн дутуу исэл','O₂ зөөх чадварыг бууруулна'),('SO₂','Хүчиллэг хур тунадас'),('Нитрат, фосфат','Эвтрофикаци'),('Мөнгөн ус','Мэдрэлийн тогтолцооны хор'),('Чанга дуу','Сонсголын гэмтэл'),('Ионжуулагч цацраг','ДНХ гэмтэх эрсдэл')]
-    digestive=[('Амны хөндий','Шүлсний амилаза цардуулыг задална'),('Улаан хоолой','Перистальтикаар хоол дамжуулна'),('Элэг','Цөс үүсгэнэ'),('Ходоод','Пепсинээр уураг задална'),('Нойр булчирхай','Хоол боловсруулах энзим ялгаруулна'),('Бүдүүн гэдэс','Ус эргэн шимэгдэнэ')]
+    digestive=[('Амны хөндий','Шүлсний амилаза цардуулыг задална'),('Улаан хоолой','Перистальтикаар хоол дамжуулна'),('Элэг','Цөс үүсгэнэ'),('Ходоод','Пепсинээр уураг задална'),('Нойр булчирхай','Трипсин, липазыг нарийн гэдсэнд ялгаруулна'),('Бүдүүн гэдэс','Ус эргэн шимэгдэнэ')]
     endocrine=[('Гипоталамус','Өнчин тархины урд хэсгийг удирдах'),('Өнчин тархины арын хэсэг','АДГ цусанд ялгаруулах'),('Өнчин тархины урд хэсэг','Өсөлтийн даавар ялгаруулах'),('Боргоцой булчирхай','Хоногийн хэмнэлийн мелатонин'),('Бага тархи','Хөдөлгөөнийг зохицуулах'),('Их тархины гадар','Ухамсарт үйл ажиллагаа')]
     if year in [2020,2021,2023]:
         # These are honestly labelled provisional tasks: a full official Part II was not recovered.
@@ -903,7 +914,7 @@ def part2(year,v):
         for task in tasks:task['referenceMatchStatus']='provisional: official Part II unavailable'
         return tasks
     if year==2022:
-        return [matching_task(1,'Мэдрэл, дааврын зохицуулга',endocrine,v,['Бөөрний дээд булчирхайн холтослогт үйлчлэх','Умайн салстыг хадгалах']),genetics_terms(v),matching_task(3,'Бохирдол ба үр дагавар',pollution,v),matching_task(4,'Хоол боловсруулах эрхтэн',digestive,v,visual=scheme([a for a,b in digestive]))]
+        return [matching_task(1,'Мэдрэл, дааврын зохицуулга',endocrine,v,['Инсулин ялгаруулж цусны глюкозыг бууруулах','Умайн салстыг хадгалах']),genetics_terms(v),matching_task(3,'Бохирдол ба үр дагавар',pollution,v),matching_task(4,'Хоол боловсруулах эрхтэн',digestive,v)]
     if year==2024:
         return [respiration_matching(v),chi_task(v),pedigree(v),matching_task(4,'Экологийн ойлголтууд',[
             ('Аюулд өртөх магадлал ба хохирлын хэмжүүр','Экологийн эрсдэл'),('Бодит хор учруулж болзошгүй нөхцөл','Экологийн аюул'),('Хүн, байгалийн тэнцвэр ноцтой алдагдах','Экологийн хямрал'),('Хорт бодис зөвшөөрөх хэмжээнээс ихсэх','Химийн бохирдол'),('Амьдрах орчны ерөнхий бохирдол','Биосферийн бохирдол'),('Экологийн хэвийн байдлыг хамгаалсан нөхцөл','Экологийн аюулгүй байдал')],v)]
@@ -913,11 +924,11 @@ def part2(year,v):
         # Use the 1 - Σ(n/N)^2 convention explicitly; do not silently mix Simpson definitions.
         da=1-sum((n/sum(counts))**2 for n in counts);db=1-sum((n/sum(other))**2 for n in other)
         ta={'id':'2.1','type':'digit-coded','topic':'Симпсоны олон янз байдлын индекс','points':6,
-            'prompt':'Хоёр талбайн дөрвөн зүйлийн тоог хүснэгтэд өгөв. Энэ даалгаварт D=1−Σ(n/N)² томьёог хэрэглэ. N нь талбайн нийт бодгалийн тоо. D-ийг 0.01 хүртэл тоймлоод A талбайн [a.bc], B талбайн [d.ef] цифрүүдийг бөглө.',
+            'prompt':'Хоёр талбайн дөрвөн зүйлийн тоог хүснэгтэд өгөв. Энэ даалгаварт D=1−Σ(n/N)² томьёог хэрэглэ. N нь талбайн нийт бодгалийн тоо. D-ийг 0.01 хүртэл тоймлоод (мянганы орон 5 бол дээш) A талбайн [a.bc], B талбайн [d.ef] цифрүүдийг бөглө.',
             'parts':[], 'visual':table(['Зүйл','A талбай','B талбай'],[[i+1,a,b] for i,(a,b) in enumerate(zip(counts,other))]),
             'calculation':{'operation':'simpson','countsA':counts,'countsB':other,'resultA':da,'resultB':db}}
         digits=half_up(da).replace('.','')+half_up(db).replace('.','')
-        ta['parts']=[subtask(l,'A талбайн [a.bc], B талбайн [d.ef]: '+l,d,f'DA = {round(da,6):g} ≈ {half_up(da)}; DB = {round(db,6):g} ≈ {half_up(db)}; 0.01 хүртэл тоймлоно (5 бол дээш).') for l,d in zip('abcdef',digits)]
+        ta['parts']=[subtask(l,'A талбайн [a.bc], B талбайн [d.ef]: '+l,d,f'{approx("DA", da)}; {approx("DB", db)}; 0.01 хүртэл тоймлоно (5 бол дээш).') for l,d in zip('abcdef',digits)]
         # Same six missing products, but different number of glucose molecules in each mock.
         scale=v
         products=[2,4,2,2,2,6]
@@ -956,7 +967,7 @@ def part2(year,v):
         digits=half_up(chi).replace('.','')+'2'+str(int(bounds[0]*10))+str(int(bounds[1]*10))
         tc={'id':'2.3','type':'digit-coded','topic':'Олон аллель ба хи-квадрат','points':6,
             'prompt':'Нэг локусын Ea, Eb, e аллельтэй: EaEb→ab, Eae/EaEa→a, Ebe/EbEb→b, ee→e. Eae × EaEb үр төлд a:b:ab=2:1:1 хүлээгдэнэ. χ²=Σ(O−E)²/E-г 0.01 хүртэл тоймло: [a.bc]. Чөлөөний зэрэг [d]. Хүснэгтээс p магадлалын мужийг ол: [0.e]<p<[0.f]. df=2 мөрийн p: 0.9,0.8,0.7,0.5,0.3,0.2,0.1; харгалзах χ²: 0.21,0.45,0.71,1.39,2.41,3.22,4.61.',
-            'parts':[subtask(l,'[a.bc], df=[d], [0.e]<p<[0.f]: '+l,d,f'E = {nums(expected)}; χ² = {round(chi,6):g} ≈ {half_up(chi)}; df = 2; {bounds[0]} < p < {bounds[1]}.') for l,d in zip('abcdef',digits)],
+            'parts':[subtask(l,'[a.bc], df=[d], [0.e]<p<[0.f]: '+l,d,f'E = {nums(expected)}; {approx("χ²", chi)}; df = 2; {bounds[0]} < p < {bounds[1]}.') for l,d in zip('abcdef',digits)],
             'visual':table(['Фенотип','Ажиглагдсан тоо'],[[name,int(count)] for name,count in zip(['a','b','ab'],observed)]),
             'calculation':{'operation':'chi_square','observed':observed,'expected':expected,'result':chi}}
         # Nine distinct values, no ties. New abundances and one different rank permutation per form.
@@ -965,7 +976,7 @@ def part2(year,v):
         xs=[100+v*10-5*r for r in rank1];ys=[80+v*10-4*r for r in rank2]
         td={'id':'2.4','type':'numeric','topic':'Спирманы корреляци','points':6,
             'prompt':'Есөн квадрат дахь хоёр зүйлийн элбэгшлийг хүснэгтэд өгөв. Хамгийн олон бодгальд 1-р эрэмбэ өг. Тэнцсэн утга байхгүй. rs=1−6ΣD²/(n³−n). Коэффициентийг 0.01 хүртэл тоймло.',
-            'parts':[subtask(l,p,a,f'R1 = {nums(rank1)}; R2 = {nums(rank2)}; D = {nums(diff)}; ΣD² = {sq}; rs = {round(rs,6):g} ≈ {half_up(rs)}.') for l,p,a in zip('abcdef',['Квадратын тоо n','3-р квадратын I зүйлийн эрэмбэ','3-р квадратын II зүйлийн эрэмбэ','ΣD²','n³−n','rs'],[9,3,rank2[2],sq,720,float(half_up(rs))])],
+            'parts':[subtask(l,p,a,f'R1 = {nums(rank1)}; R2 = {nums(rank2)}; D = {nums(diff)}; ΣD² = {sq}; {approx("rs", rs)}.') for l,p,a in zip('abcdef',['Квадратын тоо n','3-р квадратын I зүйлийн эрэмбэ','3-р квадратын II зүйлийн эрэмбэ','ΣD²','n³−n','rs'],[9,3,rank2[2],sq,720,float(half_up(rs))])],
             'visual':table(['Квадрат','I зүйлийн тоо','II зүйлийн тоо'],[[i+1,a,b] for i,(a,b) in enumerate(zip(xs,ys))]),
             'calculation':{'operation':'spearman','x':xs,'y':ys,'rank1':rank1,'rank2':rank2,'sumD2':sq,'result':rs}}
         return [ta,tb,tc,td]
@@ -986,7 +997,7 @@ def specialized(year, number, v):
         return numeric(f'Нийт нас баралт {totals} сая, нэг халдварт өвчнөөр {a:g} сая хүн нас барсан гэсэн зохиомол хүснэгт байна. Тус өвчний эзлэх хувь хэд вэ?',4,f'{a:g}/{totals}×100=4%.',table(['Нийт / сая','Өвчин X / сая'],[[totals,a]]),{'operation':'percent','numerator':a,'denominator':totals,'result':4})
     if (year,number) in [(2022,41)]:
         recessive=[72,84,96][v-1]
-        return numeric(f'Туулайн T нь давамгай, t рецессив. Tt × Tt эвцэлдүүлгийн онолын 3:1 харьцаа яг биелж, {recessive} цагаан төл гарсан бол бараан төл хэд вэ?',recessive*3,f'Давамгай:рецессив=3:1; {recessive}×3={recessive*3}.',None,{'operation':'multiply','operands':[recessive,3],'result':recessive*3})
+        return numeric(f'Туулайн бараан зүсийн T аллель нь цагаан зүсийн t аллелиас давамгай. Tt × Tt эвцэлдүүлгийн онолын 3:1 харьцаа яг биелж, {recessive} цагаан төл гарсан бол бараан төл хэд вэ?',recessive*3,f'Давамгай:рецессив=3:1; {recessive}×3={recessive*3}.',None,{'operation':'multiply','operands':[recessive,3],'result':recessive*3})
     if (year,number)==(2024,20):
         o2=[8,12,16][v-1];co2=o2
         return numeric(f'Соёолсон үрийн амьсгалд {o2} мл O₂ хэрэглэж {co2} мл CO₂ үүсэв. RQ=V(CO₂)/V(O₂)-г ол.',1,f'{co2}/{o2}=1.',table(['O₂ / мл','CO₂ / мл'],[[o2,co2]]),{'operation':'divide','operands':[co2,o2],'result':1})
@@ -1259,7 +1270,7 @@ def build():
                   'completionStatus':'draft-requires-reference-and-fidelity-review',
                   'limitations':source['gaps']+['Some MCQ slots are topic-level adaptations, not exact parallel items.','Part II response packaging may differ from official digit grouping.'],
                   'answerProvenance':'Answers and explanations authored by Codex (GPT-6); unofficial. No reference-site answer CSS used.',
-                  'instructions':['80 минут. Нийт 100 оноо.','I хэсгийн даалгавар бүрт A–E-ээс нэг хариу сонго.','II хэсэгт хариуг өгөгдсөн нэгж, нарийвчлалаар бич.','Зураг нь бодит хэмжээсээр биш.','Энэ бол хянан магадлаагүй бэлтгэлийн хувилбар.'],
+                  'instructions':['80 минут. Нийт 100 оноо.','I хэсгийн даалгавар бүрт A–E-ээс нэг хариу сонго.','II хэсэгт хариуг өгөгдсөн нэгж, нарийвчлалаар бич.','Зураг нь бодит хэмжээсээр биш.'],
                   'sections':[{'id':'I','title':'Сонгох даалгавар','points':76,'questions':questions},
                               {'id':'II','title':'Задгай / харгалзуулах даалгавар','points':24,'tasks':tasks}]}
             path=out/f'mock-{v:02d}.json'

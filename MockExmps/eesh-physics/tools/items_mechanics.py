@@ -2321,6 +2321,7 @@ STATE_POWERS = {"p": {"T": 1, "V": -1}, "V": {"T": 1, "p": -1}, "T": {"p": 1, "V
 MKT_WORDS = {"n": "молекулын концентрацийг", "v": "молекулуудын дундаж квадрат хурдыг", "m": "молекулын массыг",
              "E": "молекулуудын хөдөлгөөний дундаж кинетик энергийг"}
 MKT_POWERS = {"n": 1, "v": 2, "m": 1, "E": 1}
+MKT_SYMBOLS = {"n": "n", "v": "v²", "m": "m0", "E": "Ē"}
 MKT_PAIRS = [("n", "v"), ("n", "E"), ("m", "v"), ("n", "m"), ("v",), ("E",), ("n",)]
 R_TEXT = "R = 8.31 Ж/(моль·К)"
 R_GAS = F(831, 100)
@@ -2399,10 +2400,13 @@ def g_state(rng: random.Random, year: int, k: int) -> dict:
             change = f"Бусад хэмжигдэхүүнийг тогтмол байлгаж {MKT_WORDS[pair[0]]} {scaled(f1, True)}"
         answer, wrong = factor_options(factor, [f1 * f2, 1 / factor, f1 * f2 * f2 if len(pair) == 2 else f1 * f1, f1])
         return result | {
-            "prompt": f"Идеал хийн {change} хийн даралт хэрхэн өөрчлөгдөх вэ?" if len(pair) == 2
+            "prompt": f"Бусад хэмжигдэхүүнийг тогтмол байлгаж идеал хийн {change} хийн даралт хэрхэн өөрчлөгдөх вэ?" if len(pair) == 2
             else f"{change} идеал хийн даралт хэрхэн өөрчлөгдөх вэ?",
             "answer": answer, "wrong": wrong, "rank": False,
-            "solution": f"p = (1/3)·n·m0·v² = (2/3)·n·Ē тул p' = {ratio(factor)}·p: {low(answer)}.",
+            # The speed is the root-mean-square one, so its factor counts squared (a solver read 3 times as v² ÷ 3).
+            "solution": f"p = (1/3)·n·m0·v² = (2/3)·n·Ē, v нь дундаж квадрат хурд. "
+                        + ", ".join(f"{MKT_SYMBOLS[q]} {ratio(f ** MKT_POWERS[q])} дахин" for q, f in zip(pair, (f1, f2)))
+                        + f" өөрчлөгдөх тул p' = {ratio(factor)}·p: {low(answer)}.",
         }
     if kind == "numeric":
         _, p1, v1, t1, v2, t2 = data

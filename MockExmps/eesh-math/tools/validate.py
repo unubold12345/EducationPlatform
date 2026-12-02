@@ -15,7 +15,8 @@ checked=0
 SUP={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-'}
 def num(value):
     # Reads both the older Python spellings and the notation students see: x², 5⁷, 6!, √(x−3), 256π/3.
-    t=str(value).replace('−','-').replace('^','**').replace('·','*')
+    # A percentage option (−0.1%) is checked as its number of percent.
+    t=str(value).strip().removesuffix('%').replace('−','-').replace('^','**').replace('·','*')
     t=re.sub(r'[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+',lambda m:'**('+''.join(SUP[c] for c in m.group(0))+')',t)
     t=re.sub(r'(\d+)!',r'factorial(\1)',t).replace('π',' pi ')
     t=re.sub(r'√(\d+)',r' sqrt(\1)',t).replace('√(',' sqrt(')

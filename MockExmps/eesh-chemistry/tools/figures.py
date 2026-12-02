@@ -239,6 +239,7 @@ def flow(nodes, edges, w, h, size=13):
         off = rest[0] if rest else 0
         ax, ay, aw, ah, _ = nodes[a]
         bx, by, bw, bh, _ = nodes[b]
+        ay0, by0 = ay, by
         ay, by = ay + off, by + off
         if off and abs((ax + aw / 2) - (bx + bw / 2)) < 5:
             ax, bx, ay, by = ax + off, bx + off, ay - off, by - off
@@ -255,10 +256,21 @@ def flow(nodes, edges, w, h, size=13):
             x1 = ax + aw if bx > ax else ax
             x2 = bx if bx > ax else bx + bw
             y1, y2 = ay + ah / 2, by + bh / 2
+            if off:
+                # A pair of opposite arrows: move each line off its partner along the perpendicular (off < 0 towards the
+                # top) and set its label on that outer side, so each label sits by its own arrow, not across the pair.
+                y1, y2 = ay0 + ah / 2, by0 + bh / 2
+                length = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** .5
+                nx, ny = -(y2 - y1) / length, (x2 - x1) / length
+                if (ny or nx) * off < 0:
+                    nx, ny = -nx, -ny
+                x1, y1, x2, y2 = x1 + nx * abs(off), y1 + ny * abs(off), x2 + nx * abs(off), y2 + ny * abs(off)
             body.append(line(x1, y1, x2, y2, arrow=True))
-            if lab:
-                body.append(text((x1 + x2) / 2 + (6 if off <= 0 else -6), (y1 + y2) / 2 + (-6 if off <= 0 else 16), lab, 12,
-                                 anchor='start' if off <= 0 else 'end'))
+            if lab and off:
+                lx, ly = (x1 + x2) / 2 + nx * 8, (y1 + y2) / 2 + ny * 8
+                body.append(text(lx, ly + (11 if ny > 0 else 0), lab, 12, anchor='end' if nx < 0 else 'start'))
+            elif lab:
+                body.append(text((x1 + x2) / 2 + 6, (y1 + y2) / 2 - 6, lab, 12, anchor='start'))
         else:  # vertical
             xx = ax + aw / 2 if abs((ax + aw / 2) - (bx + bw / 2)) < 5 else bx + bw / 2
             if by > ay:
@@ -266,8 +278,8 @@ def flow(nodes, edges, w, h, size=13):
             else:
                 y1, y2 = ay, by + bh
             body.append(line(xx, y1, xx, y2, arrow=True))
-            if lab:
-                body.append(text(xx + 8, (y1 + y2) / 2 + 4, lab, 12, anchor='start'))
+            if lab:  # the left line of an opposite pair (off < 0) takes its label on the left
+                body.append(text(xx - 8 if off < 0 else xx + 8, (y1 + y2) / 2 + 4, lab, 12, anchor='end' if off < 0 else 'start'))
     return svg(w, h, '\n'.join(body))
 
 

@@ -477,7 +477,9 @@ function buildScience(subject, rawMock, year, number, yearDir) {
         id: `${slug}-${taskId}-${letter}`, number: `${printed}${letter}`, groupId: taskId, kind: "number", matcher: "numeric",
         points: Number(item.points) || 0, domain: scienceDomain(subject, task.topic, task.skill),
         prompt: /^\(?[a-h]\)?$/i.test(prompt) ? `(${letter}) нүд` : prompt,
-        answers: [answer], answerDisplay: clean(item.answer), explanation: clean(item.explanation),
+        // `accept` lists other values a cell may hold, such as the unrounded result (6.96 for a cell keyed 7).
+        answers: [...new Set([answer, ...(item.accept ?? []).map(value => asciiNumber(clean(value)).replace(",", "."))])],
+        answerDisplay: clean(item.answer), explanation: clean(item.explanation),
       });
     }
   }
@@ -493,7 +495,7 @@ function buildScience(subject, rawMock, year, number, yearDir) {
     title: `ЭЕШ · ${spec.label} · ${year} · ${form}`,
     description: `${year} оны ЭЕШ-ийн ${spec.genitive} бүтэцтэй, энэ сайтад зориулж зохиосон дадлагын шалгалт. ${choiceCount} сонгох, ${taskCount} бүтээх даалгавар; ${spec.minutes} минут.`,
     durationMinutes: spec.minutes, points: total, calculator: false, instructions, groups, questions,
-    sourceNote: "Даалгавар, хариу, тайлбарыг энэ сайтад зориулж зохиосон; албан ЭЕШ-ийн асуулт, зураг, түлхүүр ашиглаагүй. Багшийн хяналт хүлээгдэж байна.",
+    sourceNote: "Даалгавар, хариу, тайлбарыг энэ сайтад зориулж зохиосон; албан ЭЕШ-ийн асуулт, зураг, түлхүүр ашиглаагүй.",
   });
 }
 

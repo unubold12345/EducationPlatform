@@ -7,6 +7,9 @@ import math,re
 from fractions import Fraction as F
 
 SCHEMA='education.math.figure.v1'
+def shifted(c):
+    """x−c as a student reads it in a legend: x−3, x+2, x (c may be a Fraction: x−3/2)."""
+    return 'x' if c==0 else f'x−{c}' if c>0 else f'x+{-c}'
 SOURCE_DIAGRAMS={
  2015:{'10','16','19','24','29','32','2.1','2.3'},
  2016:{'14','34','35','36','2.4'},
@@ -138,7 +141,7 @@ def figure_for(year,v,q):
   if n=='5':
    theta=15+5*v;s=triangle('Тэгш өнцөгт гурвалжин',points=[(0,0),(6,0),(0,6*math.tan(math.radians(theta)))]);s.angle('B','A','C',right=True);s.angle('A','B','C',f'{theta}°')
   elif n=='10':
-   s=triangle(points=[(0,0),(3,0),(4,4*math.sqrt(3))]);s.measure('A','B',3*k);s.measure('A','C',8*k);s.angle('B','A','C','60°')
+   s=triangle(names='PQR',points=[(0,0),(3,0),(4,4*math.sqrt(3))]);s.measure('P','Q',3*k);s.measure('P','R',8*k);s.angle('Q','P','R','60°')
   elif n=='12':
    s=Scene('Төвтэй хоёр дугуй');s.point('O',(0,0));s.circle('O',3);s.circle('O',.75,fill='shade');s.point('R',(3,0),'');s.point('r',(0,.75),'');s.measure('O','R',k);s.measure('O','r',F(k,4))
   elif n=='16':
@@ -148,7 +151,7 @@ def figure_for(year,v,q):
   elif n=='24':
    s=cone(r=3,h=4.8,cylinder=True);s.point('U',(-2.4,1.8,0));s.point('V',(2.4,1.8,0));s.point('U1',(-2.4,1.8,4.8),'U₁');s.point('V1',(2.4,1.8,4.8),'V₁');s.polygon(['U','V','V1','U1'],'shade');s.measure('R','R1',8*k);s.measure('O','R',5*k);s.relation('parallel',segments=[['O','H'],['U','U1']]);s.relation('square',vertices=['U','V','V1','U1'])
   elif n=='29':
-   s=coordinate_polygon([(0,0),(10,0),(30,3),(10,3)],list('PQRS'));s.data['coordinateSystem']='schematic';s.data['notToScale']=True;s.line('P','R');s.line('Q','S');s.point('O',(10,1));s.measure('Q','O',k);s.measure('O','S',2*k);s.measure('P','Q',10*k)
+   s=coordinate_polygon([(3,6),(9,6),(12,0),(0,0)],list('PQRS'));s.data['coordinateSystem']='schematic';s.data['notToScale']=True;s.line('P','R');s.line('Q','S');s.point('O',(6,4));s.measure('Q','O',k);s.measure('O','S',2*k);s.measure('P','Q',10*k)
   elif n=='32':
    s=coordinate_polygon([(0,1),(1,k+1),(2*k+2,1)]);s.point('M',(k+1,1));s.line('B','M');s.relation('midpoint',point='M',segment=['A','C'])
   elif n=='2.1':
@@ -217,8 +220,8 @@ def figure_for(year,v,q):
   elif n=='2.4':
    s=cone();s.measure('O','H',k);s.measure('L','R',k+3);base=[];top=[]
    for i in range(3):
-    xy=[1.45*math.cos(2*math.pi*i/3),1.45*math.sin(2*math.pi*i/3)];a='ABC'[i];s.point(a,xy+[0]);s.point(a+'1',xy+[3.1],a+'₁');base.append(a);top.append(a+'1');s.line(a,a+'1')
-   s.polygon(base);s.polygon(top);s.measure('A','B','x');s.relation('regular_triangular_prism_in_cone',base=base,top=top,coneApex='H')
+    xy=[1.45*math.cos(2*math.pi*i/3+1.31),1.45*math.sin(2*math.pi*i/3+1.31)];a='ABC'[i];s.point(a,xy+[0]);s.point(a+'1',xy+[3.1],a+'₁');base.append(a);top.append(a+'1');s.line(a,a+'1')
+   s.polygon(base);s.polygon(top);s.measure('C','A','x');s.relation('regular_triangular_prism_in_cone',base=base,top=top,coneApex='H')
  elif year==2019:
   if n=='7':
    s=cone(r=k,h=k+2,cylinder=True);s.measure('O','R',k);s.measure('O','H',k+2);s.polygon(['L','R','R1','L1'],'shade')
@@ -309,7 +312,7 @@ def figure_for(year,v,q):
   elif n=='7':
    s=cuboid(k,k+2,k+1,('A','B','C','D','E','F','G','H'));s.line('B','G',arrow=True);s.line('A','E',arrow=True);s.data['coordinateSystem']='cartesian'
   elif n=='12':
-   a=k;b=k+1;s=coordinate_polygon([(-2*a,0),(0,2*b),(2*a,-2*b)]);s.data['coordinateSystem']='schematic';s.data['notToScale']=True;s.point('O',(0,0));s.point('N',(a,0));s.point('M',(0,-b));s.line('A','N');s.line('B','M');s.polygon(['O','N','C','M'],'shade');s.angle('N','O','B',right=True);s.measure('A','N',3*a);s.measure('B','M',3*b)
+   a=k;b=k+1;s=coordinate_polygon([(-2*a,0),(0,2*b),(2*a,-2*b)]);s.data['coordinateSystem']='schematic';s.data['notToScale']=True;s.point('O',(0,0));s.point('N',(a,0));s.point('M',(0,-b));s.line('A','N');s.line('B','M');s.polygon(['O','N','C','M'],'shade');s.angle('N','O','B',right=True);s.measure('A','N',f'AN={3*a}');s.measure('B','M',f'BM={3*b}')
   elif n=='18':
    s=Scene('Будсан цагираг');s.point('O',(0,0));s.circle('O',3);s.circle('O',3*k/(k+2));s.data['shadedRegions']=[{'kind':'annular_sector','center':'O','innerRadius':3*k/(k+2),'outerRadius':3,'startDegrees':135,'endDegrees':225},{'kind':'annular_sector','center':'O','innerRadius':3*k/(k+2),'outerRadius':3,'startDegrees':315,'endDegrees':405}];s.data['givenRadii']=[str(k),str(k+2)];s.curve([(-3/math.sqrt(2),-3/math.sqrt(2)),(3/math.sqrt(2),3/math.sqrt(2))]);s.curve([(-3/math.sqrt(2),3/math.sqrt(2)),(3/math.sqrt(2),-3/math.sqrt(2))])
   elif n=='25':
@@ -329,7 +332,7 @@ def figure_for(year,v,q):
    for u,w in [('D','A'),('A','B'),('B','C'),('C','D'),('H','E'),('E','F'),('F','G'),('G','H'),('D','H'),('A','E'),('B','F'),('C','G')]:s.line(u,w)
    s.polygon(['A','C','H'],'shade');scale=v+1;s.measure('D','A',f'{2*scale}√5');s.measure('D','C',f'{2*scale}√11');s.measure('D','H',f'{scale}√5')
   elif n=='2.4':
-   h=v;scale=v+1;s=plot([('y=f(x)',lambda x:scale*abs((x-h)**2-7*(x-h))/2),('l',lambda x:scale*(x-h+9)/2)],h-1.5,h+9.5,(-3,scale*10));s.point('T',(h+3,6*scale));s.relation('tangent_to_curve',point='T',curveLabel='y=f(x)',lineLabel='l')
+   h=v;scale=v+1;s=plot([('y=f(x)',lambda x:scale*abs((x-h)**2-7*(x-h))/2),('шүргэгч',lambda x:scale*(x-h+9)/2)],h-1.5,h+9.5,(-3,scale*10));s.point('T',(h+3,6*scale));s.relation('tangent_to_curve',point='T',curveLabel='y=f(x)',lineLabel='шүргэгч')
  elif year==2025:
   if n=='13':
    b=k if v%2 else -k;s=plot([('y=ax+b',lambda x:x+b)],-k-2,k+2,(-k-4,k+4));s.data['choicePanels']=[{'option':letter,'description':text,'geometry':{'kind':'parabola','opening':'up' if 'Дээш' in text else 'down','roots':'zero_only' if 'цорын' in text else 'zero_and_negative' if 'сөрөг' in text else 'zero_and_positive'}} for letter,text in q['options'].items()]
@@ -346,11 +349,11 @@ def figure_for(year,v,q):
   elif n=='33':
    a=k+1;b=k;L=math.sqrt(a*a+b*b-a*b);A=(0,0);B=(a,0);C=(b/2,b*math.sqrt(3)/2);s=triangle(points=[A,B,C]);P=((b*B[0]+a*C[0])/(a+b),(b*B[1]+a*C[1])/(a+b));s.point('P',P);s.point('Q',(a/2,0));s.line('A','P');s.line('P','Q',arrow=True);s.relation('angle_bisector',vertex='A',ray=['A','P'],sides=[['A','B'],['A','C']]);s.relation('midpoint',point='Q',segment=['A','B']);s.relation('ratio',segments=[['A','B'],['A','C']],values=[a,b])
   elif n=='36':
-   s=plot([('y=x−h+4',lambda x:x-v+4),('y=e^(x−h−1/2)',lambda x:math.exp(x-v-.5))],v-4,v+2,(0,6));s.data['constructionRequests']=[{'kind':'horizontal_connector','pointOnEachCurve':True,'height':'variable','maximum':'not marked'}]
+   s=plot([(f'y={shifted(v-4)}',lambda x:x-v+4),(f'y=e^({shifted(F(2*v+1,2))})',lambda x:math.exp(x-v-.5))],v-4,v+2,(0,6));s.data['constructionRequests']=[{'kind':'horizontal_connector','pointOnEachCurve':True,'height':'variable','maximum':'not marked'}]
   elif n=='2.1':
    h=v;s=plot([('y=f(x)',lambda x:-(x-h)**2/2+50)],h-12,h+12,(-15,55));s.point('A',(h-10,0));s.point('B',(h+10,0));s.point('C',(0,(100-h*h)/2));s.data['constructionRequests']=[{'kind':'absolute_value_graph','curveLabel':'y=f(x)'},{'kind':'horizontal_line','height':'variable'}]
   elif n=='2.3':
-   a=k+5;s=plot([('y=√(ax)',lambda x:math.sqrt(a*x)),('y=x',lambda x:x)],0,a*1.15);s.point('T',(a,a));s.data['givenTangencyAbscissa']=a;s.data['constructionRequests']=[{'kind':'tangent_line','point':'T','equation':'not supplied as answer'},{'kind':'solid_of_revolution','axis':'Ox','betweenCurves':['y=√(ax)','y=x']}]
+   a=k+5;s=plot([(f'y=√({a}x)',lambda x:math.sqrt(a*x)),('y=x',lambda x:x)],0,a*1.15);s.point('T',(a,a));s.data['givenTangencyAbscissa']=a;s.data['constructionRequests']=[{'kind':'tangent_line','point':'T','equation':'not supplied as answer'},{'kind':'solid_of_revolution','axis':'Ox','betweenCurves':[f'y=√({a}x)','y=x']}]
   elif n=='2.4':
    s=Scene('Бага сууриараа нийлсэн хоёр огтлогдсон конус','3d');s.point('O0',(0,0,0),'');s.point('O1',(0,0,3),'');s.point('O2',(0,0,6),'');s.circle('O0',4);s.circle('O1',3);s.circle('O2',4)
    for sign in [-1,1]:
@@ -374,7 +377,7 @@ def figure_for(year,v,q):
   elif n=='2.2':
    s=cuboid(6,6,6);s.point('N',(6,3,6));s.point('M',(6,6,2));s.polygon(['A','N','M'],'shade');s.relation('midpoint',point='N',segment=['B1','C1']);s.relation('ratio',segments=[['C1','M'],['M','C']],values=[2,1]);s.measure('M','N',5*(v+1));s.data['constructionRequests']=[{'kind':'plane_section','through':['A','N','M'],'solid':'cube','fullPolygon':'to construct; not supplied as answer'}]
   elif n=='2.3':
-   a=v+4;alpha=3*a;s=plot([('y=αx−3x²',lambda x:alpha*x-3*x*x),('y=tx',lambda x:(alpha-6.5)*x)],0,a,(-1,alpha*a*.3));s.data['parameterNotes']={'t':'illustrative slope, unspecified; intersection abscissa is not labelled'}
+   a=v+4;alpha=3*a;s=plot([(f'y={alpha}x−3x²',lambda x:alpha*x-3*x*x),('y=tx',lambda x:(alpha-6.5)*x)],0,a,(-1,alpha*a*.3));s.data['parameterNotes']={'t':'illustrative slope, unspecified; intersection abscissa is not labelled'}
 
  # Preserve and standardize the existing statistical diagrams as renderable data too.
  if s is None and q.get('figure'):

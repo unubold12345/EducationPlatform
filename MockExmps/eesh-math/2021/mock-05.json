@@ -57,7 +57,7 @@
       },
       "answer": "E",
       "answerValue": "5.2×10^4",
-      "solution": "Стандарт хэлбэрийн үржигдэхүүн 1≤a<10."
+      "solution": "Стандарт хэлбэрийн үржигдэхүүн 1≤5.2<10."
     },
     {
       "number": "3",
@@ -111,7 +111,7 @@
       },
       "answer": "C",
       "answerValue": "∛49",
-      "solution": "a^(m/n)=ⁿ√(a^m)."
+      "solution": "7^(2/3)=∛(7²)=∛49."
     },
     {
       "number": "6",
@@ -119,7 +119,7 @@
       "skill": "Linear function parameter",
       "type": "multiple_choice",
       "points": 1,
-      "prompt": "f(x)=7x+a график M(−1,8) цэгийг дайрна. a-г ол.",
+      "prompt": "f(x)=7x+a график M(−1; 8) цэгийг дайрна. a-г ол.",
       "options": {
         "A": "11",
         "B": "13",
@@ -129,7 +129,7 @@
       },
       "answer": "D",
       "answerValue": "15",
-      "solution": "k+1=−k+a."
+      "solution": "8=−7+a тул a=15."
     },
     {
       "number": "7",
@@ -137,7 +137,7 @@
       "skill": "Point distance",
       "type": "multiple_choice",
       "points": 1,
-      "prompt": "M(−7, 7√2)-ээс координатын эх хүртэлх зайг ол.",
+      "prompt": "M(−7; 7√2)-ээс координатын эх хүртэлх зайг ол.",
       "options": {
         "A": "7√3",
         "B": "21",
@@ -147,7 +147,7 @@
       },
       "answer": "A",
       "answerValue": "7√3",
-      "solution": "d=√(k²+2k²)=k√3.",
+      "solution": "Зай=√(49+98)=√147=7√3.",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -191,7 +191,7 @@
         },
         "displayPolicy": "optional_illustration",
         "answerLabelsIncluded": false,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Цэг ба координатын эх</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"287.78\" y1=\"260.00\" x2=\"287.78\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><line x1=\"132.22\" y1=\"260.00\" x2=\"287.78\" y2=\"260.00\" stroke-dasharray=\"5 4\"/><line x1=\"287.78\" y1=\"260.00\" x2=\"132.22\" y2=\"40.00\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><rect x=\"133.22\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"135.22\" y=\"275.00\">-7</text><rect x=\"155.44\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"157.44\" y=\"275.00\">-6</text><rect x=\"177.66\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"179.66\" y=\"275.00\">-5</text><rect x=\"199.89\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"201.89\" y=\"275.00\">-4</text><rect x=\"222.11\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"224.11\" y=\"275.00\">-3</text><rect x=\"244.34\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"246.34\" y=\"275.00\">-2</text><rect x=\"266.56\" y=\"263.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"268.56\" y=\"275.00\">-1</text><rect x=\"288.78\" y=\"263.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"275.00\">0</text><rect x=\"288.78\" y=\"263.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"275.00\">0</text><rect x=\"288.78\" y=\"240.78\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"252.78\">1</text><rect x=\"288.78\" y=\"218.55\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"230.55\">2</text><rect x=\"288.78\" y=\"196.33\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"208.33\">3</text><rect x=\"288.78\" y=\"174.11\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"186.11\">4</text><rect x=\"288.78\" y=\"151.88\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"163.88\">5</text><rect x=\"288.78\" y=\"129.66\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"141.66\">6</text><rect x=\"288.78\" y=\"107.44\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"119.44\">7</text><rect x=\"288.78\" y=\"85.21\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"97.21\">8</text><rect x=\"288.78\" y=\"62.99\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"290.78\" y=\"74.99\">9</text><rect x=\"290.78\" y=\"242.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"292.78\" y=\"254.00\">O</text><rect x=\"135.22\" y=\"22.00\" width=\"66\" height=\"16\" fill=\"white\"/><text x=\"137.22\" y=\"34.00\">M(−7,7√2)</text></g></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Цэг ба координатын эх</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"287.78\" y1=\"260.00\" x2=\"287.78\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><line x1=\"132.22\" y1=\"260.00\" x2=\"287.78\" y2=\"260.00\" stroke-dasharray=\"5 4\"/><line x1=\"287.78\" y1=\"260.00\" x2=\"132.22\" y2=\"40.00\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><line x1=\"132.22\" y1=\"257.00\" x2=\"132.22\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"132.22\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−7</text><line x1=\"154.44\" y1=\"257.00\" x2=\"154.44\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"154.44\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−6</text><line x1=\"176.66\" y1=\"257.00\" x2=\"176.66\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"176.66\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><line x1=\"198.89\" y1=\"257.00\" x2=\"198.89\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"198.89\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><line x1=\"221.11\" y1=\"257.00\" x2=\"221.11\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"221.11\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><line x1=\"243.34\" y1=\"257.00\" x2=\"243.34\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"243.34\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><line x1=\"265.56\" y1=\"257.00\" x2=\"265.56\" y2=\"263.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"265.56\" y=\"275.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><line x1=\"284.78\" y1=\"237.78\" x2=\"290.78\" y2=\"237.78\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"241.78\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"284.78\" y1=\"215.55\" x2=\"290.78\" y2=\"215.55\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"219.55\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"284.78\" y1=\"193.33\" x2=\"290.78\" y2=\"193.33\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"197.33\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><line x1=\"284.78\" y1=\"171.11\" x2=\"290.78\" y2=\"171.11\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"175.11\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><line x1=\"284.78\" y1=\"148.88\" x2=\"290.78\" y2=\"148.88\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"152.88\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><line x1=\"284.78\" y1=\"126.66\" x2=\"290.78\" y2=\"126.66\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"130.66\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">6</text><line x1=\"284.78\" y1=\"104.44\" x2=\"290.78\" y2=\"104.44\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"108.44\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">7</text><line x1=\"284.78\" y1=\"82.21\" x2=\"290.78\" y2=\"82.21\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"86.21\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">8</text><line x1=\"284.78\" y1=\"59.99\" x2=\"290.78\" y2=\"59.99\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"281.78\" y=\"63.99\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">9</text><circle cx=\"287.78\" cy=\"260.00\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"290.78\" y=\"242.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"292.78\" y=\"254.00\">O</text><circle cx=\"132.22\" cy=\"40.00\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"135.22\" y=\"22.00\" width=\"66\" height=\"16\" fill=\"white\"/><text x=\"137.22\" y=\"34.00\">M(−7,7√2)</text></g></svg>"
       }
     },
     {
@@ -228,7 +228,7 @@
       },
       "answer": "B",
       "answerValue": "−√15/8",
-      "solution": "cos²α=1−sin²α; II мөчид cos сөрөг."
+      "solution": "cos²α=1−sin²α=1−49/64=15/64; II мөчид cos сөрөг тул cos α=−√15/8."
     },
     {
       "number": "10",
@@ -246,7 +246,7 @@
       },
       "answer": "E",
       "answerValue": "-7/8",
-      "solution": "f′(x)=−k x^(−3/2); 4^(3/2)=8."
+      "solution": "f′(x)=−7x^(−3/2); 4^(3/2)=8 тул f′(4)=−7/8."
     },
     {
       "number": "11",
@@ -272,7 +272,7 @@
       "skill": "Interquartile range",
       "type": "multiple_choice",
       "points": 2,
-      "prompt": "Оноонууд [47, 49, 51, 64, 66, 76, 76, 80, 106]. Медианыг хоёр хагаст оруулахгүйгээр квартил хоорондын далайцыг ол.",
+      "prompt": "Оноонууд 47, 49, 51, 64, 66, 76, 76, 80, 106. Медианыг хоёр хагаст оруулахгүйгээр квартил хоорондын далайцыг ол.",
       "options": {
         "A": "26",
         "B": "28",
@@ -282,7 +282,7 @@
       },
       "answer": "B",
       "answerValue": "28",
-      "solution": "Q1=(42+k+44+k)/2=43+k; Q3=(69+k+73+k)/2=71+k."
+      "solution": "Q1=(49+51)/2=50; Q3=(76+80)/2=78; далайц 78−50=28."
     },
     {
       "number": "13",
@@ -300,7 +300,7 @@
       },
       "answer": "C",
       "answerValue": "3",
-      "solution": "Эхний модуль a−k, хоёр дахь k+3−a."
+      "solution": "Эхний модуль a−7, хоёр дахь 10−a; нийлбэр 3."
     },
     {
       "number": "14",
@@ -336,7 +336,7 @@
       },
       "answer": "C",
       "answerValue": "-7",
-      "solution": "Ижил суурьт шилжүүлбэл x+k=2y; эхний тэгшитгэлээс x=y−k. y=0,x=−k."
+      "solution": "Ижил суурьт шилжүүлбэл x+7=2y; эхний тэгшитгэлээс x=y−7. y=0,x=−7."
     },
     {
       "number": "16",
@@ -354,7 +354,7 @@
       },
       "answer": "B",
       "answerValue": "[−1; 3]",
-      "solution": "Орой x=k мужид орно; төгсгөлүүдийн утга 0,3."
+      "solution": "Орой x=7 мужид орно; төгсгөлүүдийн утга 0,3."
     },
     {
       "number": "17",
@@ -372,7 +372,7 @@
       },
       "answer": "B",
       "answerValue": "-11",
-      "solution": "Үлдэгдэл P(−1)=−2+1−k−3."
+      "solution": "Үлдэгдэл P(−1)=−2+1−7−3=−11."
     },
     {
       "number": "18",
@@ -426,7 +426,7 @@
       },
       "answer": "E",
       "answerValue": "240°",
-      "solution": "Нумын урт 2πr тул θ=360r/l=240°.",
+      "solution": "Суурийн тойргийн урт 2π·14 тул θ=360·14/21=240°.",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -554,7 +554,7 @@
       },
       "answer": "A",
       "answerValue": "x³−15x²+47x+63",
-      "solution": "(x+1)(x−k)(x−k−2)-г үржүүл."
+      "solution": "(x+1)(x−7)(x−9)-г үржүүл."
     },
     {
       "number": "22",
@@ -572,7 +572,7 @@
       },
       "answer": "D",
       "answerValue": "{6; 8}",
-      "solution": "u=x−k. u<−1/2 үед 2−3u=5→u=−1; −1/2≤u<3 үед u+4=5→u=1."
+      "solution": "u=x−7. u<−1/2 үед 2−3u=5→u=−1; −1/2≤u<3 үед u+4=5→u=1."
     },
     {
       "number": "23",
@@ -580,7 +580,7 @@
       "skill": "Differential equation initial value",
       "type": "multiple_choice",
       "points": 2,
-      "prompt": "dy/dx=2x−7, муруй P(−1,2)-ийг дайрна. y-г ол.",
+      "prompt": "dy/dx=2x−7, муруй P(−1; 2)-ийг дайрна. y-г ол.",
       "options": {
         "A": "x²−7x−8",
         "B": "x²+7x−6",
@@ -590,7 +590,7 @@
       },
       "answer": "D",
       "answerValue": "x²−7x−6",
-      "solution": "y=x²−kx+C; 2=1+k+C."
+      "solution": "y=x²−7x+C; 2=1+7+C тул C=−6."
     },
     {
       "number": "24",
@@ -626,7 +626,7 @@
       },
       "answer": "E",
       "answerValue": "(a+7b)/8",
-      "solution": "C=A+k(B−A)/(k+1).",
+      "solution": "C=A+7(B−A)/8.",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -755,7 +755,7 @@
       "skill": "Rational expression cancellation",
       "type": "multiple_choice",
       "points": 3,
-      "prompt": "(2/(x−9)+((x−7)²−6(x−7))/((x−7)²−4)) ÷ ((2(x−7)−4)/((x−7)²−(x−7)−6))-г хялбарчил. Анхны илэрхийлэл тодорхой утгуудыг ав.",
+      "prompt": "(2/(x−9)+(x²−20x+91)/(x²−14x+45)) ÷ ((2x−18)/(x²−15x+50))-г хялбарчил. Илэрхийлэл тодорхойлогдох x-үүдийг авч үз.",
       "options": {
         "A": "(x−5)/2",
         "B": "(x−10)/2",
@@ -765,7 +765,7 @@
       },
       "answer": "B",
       "answerValue": "(x−10)/2",
-      "solution": "u=x−k; эхний хаалт (u−2)/(u+2), хуваагч 2(u−2)/[(u−3)(u+2)]. Нийт (u−3)/2."
+      "solution": "u=x−7 гэвэл илэрхийлэл (2/(u−2)+(u²−6u)/(u²−4)) ÷ ((2u−4)/(u²−u−6)) болно. Эхний хаалт (u−2)/(u+2), хуваагч 2(u−2)/((u−3)(u+2)) тул хариу (u−3)/2=(x−10)/2."
     },
     {
       "number": "28",
@@ -783,7 +783,7 @@
       },
       "answer": "B",
       "answerValue": "105",
-      "solution": "c/M−c/(M+a)=p/100; c=pM(M+a)/(100a)."
+      "solution": "Зэс c гэвэл c/140−c/175=15/100; c=15·140·175/(100·35)=105."
     },
     {
       "number": "29",
@@ -791,7 +791,7 @@
       "skill": "Coordinate transformation matrix",
       "type": "multiple_choice",
       "points": 3,
-      "prompt": "Гурвалжны оройнууд [(7, 1), (10, 1), (10, 3)], дүрсийн оройнууд харгалзан [(-1, 7), (-1, 10), (-3, 10)]. Хувиргалтын матрицыг ол.",
+      "prompt": "Гурвалжны оройнууд (7; 1), (10; 1), (10; 3), дүрсийн оройнууд харгалзан (−1; 7), (−1; 10), (−3; 10). Хувиргалтын матрицыг ол.",
       "options": {
         "A": "[[0,1],[1,0]]",
         "B": "[[−1,0],[0,1]]",
@@ -902,7 +902,7 @@
         },
         "displayPolicy": "question_figure",
         "answerLabelsIncluded": false,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Координатын дүрс</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"124.44\" y1=\"260.00\" x2=\"124.44\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><polygon points=\"295.56,260.00 368.89,260.00 368.89,211.11\" fill=\"none\"/><polygon points=\"100.00,113.33 100.00,40.00 51.11,40.00\" fill=\"none\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><rect x=\"125.44\" y=\"263.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"275.00\">1</text><rect x=\"125.44\" y=\"238.56\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"250.56\">2</text><rect x=\"125.44\" y=\"214.11\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"226.11\">3</text><rect x=\"125.44\" y=\"189.67\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"201.67\">4</text><rect x=\"125.44\" y=\"165.22\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"177.22\">5</text><rect x=\"125.44\" y=\"140.78\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"152.78\">6</text><rect x=\"125.44\" y=\"116.33\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"128.33\">7</text><rect x=\"125.44\" y=\"91.89\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"103.89\">8</text><rect x=\"125.44\" y=\"67.44\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"79.44\">9</text><rect x=\"125.44\" y=\"43.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"127.44\" y=\"55.00\">10</text><rect x=\"298.56\" y=\"242.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"300.56\" y=\"254.00\">A</text><rect x=\"371.89\" y=\"242.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"373.89\" y=\"254.00\">B</text><rect x=\"371.89\" y=\"193.11\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"373.89\" y=\"205.11\">C</text><rect x=\"103.00\" y=\"95.33\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"105.00\" y=\"107.33\">A′</text><rect x=\"103.00\" y=\"22.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"105.00\" y=\"34.00\">B′</text><rect x=\"54.11\" y=\"22.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"56.11\" y=\"34.00\">C′</text></g></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Координатын дүрс</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"124.44\" y1=\"284.44\" x2=\"124.44\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><polygon points=\"295.56,260.00 368.89,260.00 368.89,211.11\" fill=\"none\"/><polygon points=\"100.00,113.33 100.00,40.00 51.11,40.00\" fill=\"none\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><line x1=\"121.44\" y1=\"260.00\" x2=\"127.44\" y2=\"260.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"264.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"121.44\" y1=\"235.56\" x2=\"127.44\" y2=\"235.56\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"239.56\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"121.44\" y1=\"211.11\" x2=\"127.44\" y2=\"211.11\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"215.11\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><line x1=\"121.44\" y1=\"186.67\" x2=\"127.44\" y2=\"186.67\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"190.67\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><line x1=\"121.44\" y1=\"162.22\" x2=\"127.44\" y2=\"162.22\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"166.22\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><line x1=\"121.44\" y1=\"137.78\" x2=\"127.44\" y2=\"137.78\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"141.78\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">6</text><line x1=\"121.44\" y1=\"113.33\" x2=\"127.44\" y2=\"113.33\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"117.33\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">7</text><line x1=\"121.44\" y1=\"88.89\" x2=\"127.44\" y2=\"88.89\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"92.89\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">8</text><line x1=\"121.44\" y1=\"64.44\" x2=\"127.44\" y2=\"64.44\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"68.44\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">9</text><line x1=\"121.44\" y1=\"40.00\" x2=\"127.44\" y2=\"40.00\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"118.44\" y=\"44.00\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">10</text><circle cx=\"295.56\" cy=\"260.00\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"298.56\" y=\"242.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"300.56\" y=\"254.00\">A</text><circle cx=\"368.89\" cy=\"260.00\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"371.89\" y=\"242.00\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"373.89\" y=\"254.00\">B</text><circle cx=\"368.89\" cy=\"211.11\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"371.89\" y=\"193.11\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"373.89\" y=\"205.11\">C</text><circle cx=\"100.00\" cy=\"113.33\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"103.00\" y=\"95.33\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"105.00\" y=\"107.33\">A′</text><circle cx=\"100.00\" cy=\"40.00\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"103.00\" y=\"22.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"105.00\" y=\"34.00\">B′</text><circle cx=\"51.11\" cy=\"40.00\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"54.11\" y=\"22.00\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"56.11\" y=\"34.00\">C′</text></g></svg>"
       }
     },
     {
@@ -921,7 +921,7 @@
       },
       "answer": "C",
       "answerValue": "187",
-      "solution": "Эерэг гишүүдийг нэмэхэд нийлбэр өсөж, сөрөг гишүүнээс эхлэн буурна. Сүүлийн эерэг гишүүний индекс n=k+4."
+      "solution": "Эерэг гишүүдийг нэмэхэд нийлбэр өсөж, сөрөг гишүүнээс эхлэн буурна. Сүүлийн эерэг гишүүний индекс n=11."
     },
     {
       "number": "31",
@@ -929,7 +929,7 @@
       "skill": "Parallel vectors parameters",
       "type": "multiple_choice",
       "points": 3,
-      "prompt": "a=(7,p,−2p), b=(10,p+4,3), c=(p−1,2,q). b−a нь c-тэй параллель бол (p,q)-г ол.",
+      "prompt": "a=(7; p; −2p), b=(10; p+4; 3), c=(p−1; 2; q). b−a нь c-тэй параллель бол (p; q)-г ол.",
       "options": {
         "A": "(5/2; 16)",
         "B": "(7; -17/2)",
@@ -957,7 +957,7 @@
       },
       "answer": "E",
       "answerValue": "5/2",
-      "solution": "Тэмдэг солигдох x=k дээр салга: 1²/2+2²/2=5/2."
+      "solution": "Тэмдэг солигдох x=7 дээр салга: 1²/2+2²/2=5/2."
     },
     {
       "number": "33",
@@ -965,7 +965,7 @@
       "skill": "Right triangle circumradius perimeter",
       "type": "multiple_choice",
       "points": 3,
-      "prompt": "Тойрогт багтсан тэгш өнцөгт гурвалжны тойргийн радиус 7, периметр 14+7√6. Талбайг ол.",
+      "prompt": "Тэгш өнцөгт гурвалжныг багтаасан тойргийн радиус 7, периметр 14+7√6. Талбайг ол.",
       "options": {
         "A": "49/2",
         "B": "25",
@@ -975,7 +975,7 @@
       },
       "answer": "A",
       "answerValue": "49/2",
-      "solution": "Гипотенуз 2k, катетуудын нийлбэр k√6. 2ab=(a+b)²−(a²+b²)=2k²; S=ab/2=k²/2.",
+      "solution": "Гипотенуз 14, катетуудын нийлбэр 7√6. Катетуудыг a,b гэвэл 2ab=(a+b)²−(a²+b²)=294−196=98; S=ab/2=49/2.",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -1064,7 +1064,7 @@
       "skill": "Cube volume cut",
       "type": "multiple_choice",
       "points": 3,
-      "prompt": "Нэгж кубын оройг A(0,0,0),B(1,0,0),C(1,1,0),D(0,1,0) гэж, дээд оройнуудыг ₁ гэж тэмдэглэ. A₁N:NB₁=D₁M:MC₁=1:7. NMBC хавтгайгаар тасалсан B B₁ N C C₁ M призм ба үлдсэн биетийн эзлэхүүний харьцааг ол.",
+      "prompt": "Нэгж кубын оройг A(0; 0; 0), B(1; 0; 0), C(1; 1; 0), D(0; 1; 0) гэж, дээд оройнуудыг ₁ гэж тэмдэглэ. A₁N:NB₁=D₁M:MC₁=1:7. NMBC хавтгайгаар тасалсан B B₁ N C C₁ M призм ба үлдсэн биетийн эзлэхүүний харьцааг ол.",
       "options": {
         "A": "1:7",
         "B": "1:15",
@@ -1074,7 +1074,7 @@
       },
       "answer": "E",
       "answerValue": "7:9",
-      "solution": "Урд огтлолын B B₁ N гурвалжны талбай k/[2(k+1)], нийт огтлол 1. Харьцаа k:(k+2).",
+      "solution": "Урд огтлолын B B₁ N гурвалжны талбай 7/16, нийт огтлол 1. Харьцаа 7:9.",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -1318,7 +1318,7 @@
       "skill": "Reflection in oblique line",
       "type": "multiple_choice",
       "points": 3,
-      "prompt": "(9,1) цэгийг y=3x+5 шулууны хувьд тэгш хэмээр хувирга. Дүрс цэгийг ол.",
+      "prompt": "(9; 1) цэгийг y=3x+5 шулууны хувьд тэгш хэмээр хувирга. Дүрс цэгийг ол.",
       "options": {
         "A": "(-43/5; 36/5)",
         "B": "(-53/5; 36/5)",
@@ -1328,7 +1328,7 @@
       },
       "answer": "C",
       "answerValue": "(-48/5; 36/5)",
-      "solution": "3x−y+k−2=0. d=(3x−y+k−2)/10; дүрс=(x−6d,y+2d).",
+      "solution": "3x−y+5=0. d=(3·9−1+5)/10=31/10; дүрс=(9−6·(31/10), 1+2·(31/10))=(−48/5; 36/5).",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -1765,7 +1765,7 @@
         },
         "displayPolicy": "optional_illustration",
         "answerLabelsIncluded": false,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Функцийн график</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"139.44\" y1=\"260.00\" x2=\"139.44\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><line x1=\"99.12\" y1=\"239.84\" x2=\"320.88\" y2=\"239.84\" stroke-dasharray=\"5 4\"/><polyline points=\"99.12,260.00 99.87,257.73 100.63,255.46 101.39,253.20 102.14,250.93 102.90,248.66 103.65,246.39 104.41,244.12 105.17,241.86 105.92,239.59 106.68,237.32 107.43,235.05 108.19,232.78 108.95,230.52 109.70,228.25 110.46,225.98 111.21,223.71 111.97,221.44 112.73,219.18 113.48,216.91 114.24,214.64 114.99,212.37 115.75,210.10 116.51,207.84 117.26,205.57 118.02,203.30 118.77,201.03 119.53,198.76 120.29,196.49 121.04,194.23 121.80,191.96 122.55,189.69 123.31,187.42 124.07,185.15 124.82,182.89 125.58,180.62 126.33,178.35 127.09,176.08 127.85,173.81 128.60,171.55 129.36,169.28 130.11,167.01 130.87,164.74 131.63,162.47 132.38,160.21 133.14,157.94 133.89,155.67 134.65,153.40 135.41,151.13 136.16,148.87 136.92,146.60 137.67,144.33 138.43,142.06 139.19,139.79 139.94,137.53 140.70,135.26 141.45,132.99 142.21,130.72 142.97,128.45 143.72,126.19 144.48,123.92 145.23,121.65 145.99,119.38 146.75,117.11 147.50,114.85 148.26,112.58 149.01,110.31 149.77,108.04 150.53,105.77 151.28,103.51 152.04,101.24 152.79,98.97 153.55,96.70 154.31,94.43 155.06,92.16 155.82,89.90 156.58,87.63 157.33,85.36 158.09,83.09 158.84,80.82 159.60,78.56 160.36,76.29 161.11,74.02 161.87,71.75 162.62,69.48 163.38,67.22 164.14,64.95 164.89,62.68 165.65,60.41 166.40,58.14 167.16,55.88 167.92,53.61 168.67,51.34 169.43,49.07 170.18,46.80 170.94,44.54 171.70,42.27 172.45,40.00\" fill=\"none\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><rect x=\"20.00\" y=\"8.00\" width=\"45\" height=\"16\" fill=\"white\"/><text x=\"22.00\" y=\"20.00\">y=3x+5</text><rect x=\"100.12\" y=\"242.84\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"102.12\" y=\"254.84\">-2</text><rect x=\"140.44\" y=\"242.84\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"142.44\" y=\"254.84\">0</text><rect x=\"180.76\" y=\"242.84\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"182.76\" y=\"254.84\">2</text><rect x=\"221.08\" y=\"242.84\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"223.08\" y=\"254.84\">4</text><rect x=\"261.40\" y=\"242.84\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"263.40\" y=\"254.84\">6</text><rect x=\"301.72\" y=\"242.84\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"303.72\" y=\"254.84\">8</text><rect x=\"140.44\" y=\"242.84\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"142.44\" y=\"254.84\">0</text><rect x=\"140.44\" y=\"202.52\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"142.44\" y=\"214.52\">2</text><rect x=\"140.44\" y=\"162.20\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"142.44\" y=\"174.20\">4</text><rect x=\"140.44\" y=\"121.88\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"142.44\" y=\"133.88\">6</text><rect x=\"140.44\" y=\"81.56\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"142.44\" y=\"93.56\">8</text><rect x=\"323.88\" y=\"201.68\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"325.88\" y=\"213.68\">A</text></g></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Функцийн график</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"139.44\" y1=\"260.00\" x2=\"139.44\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><line x1=\"99.12\" y1=\"239.84\" x2=\"320.88\" y2=\"239.84\" stroke-dasharray=\"5 4\"/><polyline points=\"99.12,260.00 99.87,257.73 100.63,255.46 101.39,253.20 102.14,250.93 102.90,248.66 103.65,246.39 104.41,244.12 105.17,241.86 105.92,239.59 106.68,237.32 107.43,235.05 108.19,232.78 108.95,230.52 109.70,228.25 110.46,225.98 111.21,223.71 111.97,221.44 112.73,219.18 113.48,216.91 114.24,214.64 114.99,212.37 115.75,210.10 116.51,207.84 117.26,205.57 118.02,203.30 118.77,201.03 119.53,198.76 120.29,196.49 121.04,194.23 121.80,191.96 122.55,189.69 123.31,187.42 124.07,185.15 124.82,182.89 125.58,180.62 126.33,178.35 127.09,176.08 127.85,173.81 128.60,171.55 129.36,169.28 130.11,167.01 130.87,164.74 131.63,162.47 132.38,160.21 133.14,157.94 133.89,155.67 134.65,153.40 135.41,151.13 136.16,148.87 136.92,146.60 137.67,144.33 138.43,142.06 139.19,139.79 139.94,137.53 140.70,135.26 141.45,132.99 142.21,130.72 142.97,128.45 143.72,126.19 144.48,123.92 145.23,121.65 145.99,119.38 146.75,117.11 147.50,114.85 148.26,112.58 149.01,110.31 149.77,108.04 150.53,105.77 151.28,103.51 152.04,101.24 152.79,98.97 153.55,96.70 154.31,94.43 155.06,92.16 155.82,89.90 156.58,87.63 157.33,85.36 158.09,83.09 158.84,80.82 159.60,78.56 160.36,76.29 161.11,74.02 161.87,71.75 162.62,69.48 163.38,67.22 164.14,64.95 164.89,62.68 165.65,60.41 166.40,58.14 167.16,55.88 167.92,53.61 168.67,51.34 169.43,49.07 170.18,46.80 170.94,44.54 171.70,42.27 172.45,40.00\" fill=\"none\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><rect x=\"20.00\" y=\"8.00\" width=\"45\" height=\"16\" fill=\"white\"/><text x=\"22.00\" y=\"20.00\">y=3x+5</text><line x1=\"99.12\" y1=\"236.84\" x2=\"99.12\" y2=\"242.84\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"99.12\" y=\"254.84\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><line x1=\"179.76\" y1=\"236.84\" x2=\"179.76\" y2=\"242.84\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"179.76\" y=\"254.84\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"220.08\" y1=\"236.84\" x2=\"220.08\" y2=\"242.84\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"220.08\" y=\"254.84\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><line x1=\"260.40\" y1=\"236.84\" x2=\"260.40\" y2=\"242.84\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"260.40\" y=\"254.84\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">6</text><line x1=\"300.72\" y1=\"236.84\" x2=\"300.72\" y2=\"242.84\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"300.72\" y=\"254.84\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">8</text><line x1=\"136.44\" y1=\"199.52\" x2=\"142.44\" y2=\"199.52\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"133.44\" y=\"203.52\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"136.44\" y1=\"159.20\" x2=\"142.44\" y2=\"159.20\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"133.44\" y=\"163.20\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><line x1=\"136.44\" y1=\"118.88\" x2=\"142.44\" y2=\"118.88\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"133.44\" y=\"122.88\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">6</text><line x1=\"136.44\" y1=\"78.56\" x2=\"142.44\" y2=\"78.56\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"133.44\" y=\"82.56\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">8</text><circle cx=\"320.88\" cy=\"219.68\" r=\"2.8\" fill=\"#172b4d\"/><rect x=\"323.88\" y=\"201.68\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"325.88\" y=\"213.68\">A</text></g></svg>"
       }
     },
     {
@@ -1784,7 +1784,7 @@
       },
       "answer": "B",
       "answerValue": "(−7; 8)",
-      "solution": "Хамгийн бага утга a+k(k+1)−a²>0 ⇔ (a+k)(a−k−1)<0."
+      "solution": "Хамгийн бага утга a+56−a²>0 ⇔ (a+7)(a−8)<0."
     },
     {
       "number": "2.1",
@@ -1815,7 +1815,7 @@
           "answer": "1911√3/4"
         }
       ],
-      "solution": "PR²=(3k)²+(8k)²−2·3k·8k·1/2=49k². R=PR/(2sin60°). ∠PSR=120°; PS=3k. Талбай=(3·8/4+3·5/4)k²√3=39k²√3/4.",
+      "solution": "PR²=21²+56²−21·56=2401, PR=49. Радиус=PR/(2sin60°)=49√3/3. ∠PSR=120°; PS=21. Талбай=1911√3/4.",
       "figure": {
         "schema": "education.math.figure.v1",
         "kind": "scene",
@@ -1941,11 +1941,11 @@
       "skill": "Sampling without replacement distribution",
       "type": "structured_response",
       "points": 7,
-      "prompt": "Таван ялгаатай бөмбөлөг дээр [7, 8, 9, 7, 8] тоонууд бичжээ. Хоёрыг зэрэг жигд сонгож, дугааруудын нийлбэрийг X гэв.",
+      "prompt": "Таван ялгаатай бөмбөлөг дээр 7, 8, 9, 7, 8 тоонууд бичжээ. Хоёрыг зэрэг жигд сонгож, дугааруудын нийлбэрийг X гэв.",
       "parts": [
         {
           "id": "1",
-          "prompt": "X=15 байх боломжийн тоо",
+          "prompt": "X=15 байх хосын тоо",
           "answer": "4"
         },
         {
@@ -1955,8 +1955,15 @@
         },
         {
           "id": "3",
-          "prompt": "X-ийн ялгаатай боломжит утгууд",
-          "answer": "(14; 15; 16; 17)"
+          "prompt": "X-ийн ялгаатай боломжит утгууд (өсөх дарааллаар)",
+          "answer": "14; 15; 16; 17",
+          "accept": [
+            "(14; 15; 16; 17)",
+            "x=14; x=15; x=16; x=17",
+            "17; 16; 15; 14",
+            "(17; 16; 15; 14)",
+            "x=17; x=16; x=15; x=14"
+          ]
         },
         {
           "id": "4",
@@ -1977,27 +1984,49 @@
         {
           "id": "1",
           "prompt": "Уламжлал",
-          "answer": "(x−1)(x−4)"
+          "answer": "(x−1)(x−4)",
+          "accept": [
+            "x²−5x+4",
+            "(x−4)(x−1)"
+          ]
         },
         {
           "id": "2",
-          "prompt": "Сэжигтэй цэгүүд",
-          "answer": "(1; 4)"
+          "prompt": "Сэжигтэй цэгүүдийн x",
+          "answer": "1; 4",
+          "accept": [
+            "(1; 4)",
+            "x=1; x=4",
+            "1 ба 4",
+            "4; 1",
+            "(4; 1)",
+            "x=4; x=1",
+            "4 ба 1"
+          ]
         },
         {
           "id": "3",
-          "prompt": "Экстремум утгууд",
-          "answer": "(8; 7/2)"
+          "prompt": "Экстремум утгууд (максимум; минимум)",
+          "answer": "(8; 7/2)",
+          "accept": [
+            "8; 7/2"
+          ]
         },
         {
           "id": "4",
           "prompt": "Буурах завсар",
-          "answer": "(1; 4)"
+          "answer": "(1; 4)",
+          "accept": [
+            "1<x<4"
+          ]
         },
         {
           "id": "5",
           "prompt": "f(x)=c гурван ялгаатай бодит шийдтэй байх c",
-          "answer": "(7/2; 8)"
+          "answer": "(7/2; 8)",
+          "accept": [
+            "7/2<c<8"
+          ]
         }
       ],
       "solution": "Уламжлалын тэмдэг +,−,+. x=1 максимум, x=4 минимум. Хэвтээ шулуун экстремум утгуудын хооронд л гурван огтлолцолтой.",
@@ -2959,7 +2988,7 @@
         },
         "displayPolicy": "question_figure",
         "answerLabelsIncluded": false,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Функцийн график</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"160.10\" y1=\"260.00\" x2=\"160.10\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><line x1=\"139.03\" y1=\"245.96\" x2=\"280.97\" y2=\"245.96\" stroke-dasharray=\"5 4\"/><polyline points=\"139.03,260.00 139.65,253.92 140.26,247.96 140.88,242.13 141.49,236.42 142.11,230.83 142.72,225.36 143.34,220.00 143.95,214.77 144.56,209.66 145.18,204.66 145.79,199.77 146.41,195.00 147.02,190.34 147.64,185.80 148.25,181.36 148.87,177.04 149.48,172.82 150.09,168.71 150.71,164.71 151.32,160.81 151.94,157.02 152.55,153.33 153.17,149.74 153.78,146.26 154.40,142.87 155.01,139.59 155.62,136.40 156.24,133.31 156.85,130.32 157.47,127.42 158.08,124.62 158.70,121.90 159.31,119.28 159.92,116.76 160.54,114.32 161.15,111.97 161.77,109.71 162.38,107.53 163.00,105.44 163.61,103.44 164.23,101.52 164.84,99.68 165.45,97.92 166.07,96.24 166.68,94.65 167.30,93.13 167.91,91.69 168.53,90.32 169.14,89.03 169.76,87.82 170.37,86.67 170.98,85.60 171.60,84.61 172.21,83.68 172.83,82.82 173.44,82.02 174.06,81.30 174.67,80.64 175.29,80.05 175.90,79.51 176.51,79.05 177.13,78.64 177.74,78.29 178.36,78.01 178.97,77.78 179.59,77.61 180.20,77.50 180.82,77.44 181.43,77.43 182.04,77.48 182.66,77.59 183.27,77.74 183.89,77.94 184.50,78.19 185.12,78.49 185.73,78.84 186.34,79.24 186.96,79.67 187.57,80.16 188.19,80.68 188.80,81.25 189.42,81.86 190.03,82.50 190.65,83.19 191.26,83.91 191.87,84.67 192.49,85.47 193.10,86.30 193.72,87.16 194.33,88.06 194.95,88.99 195.56,89.94 196.18,90.93 196.79,91.95 197.40,92.99 198.02,94.06 198.63,95.15 199.25,96.27 199.86,97.41 200.48,98.57 201.09,99.76 201.71,100.96 202.32,102.18 202.93,103.42 203.55,104.68 204.16,105.95 204.78,107.24 205.39,108.54 206.01,109.85 206.62,111.18 207.24,112.51 207.85,113.86 208.46,115.21 209.08,116.57 209.69,117.94 210.31,119.31 210.92,120.69 211.54,122.06 212.15,123.45 212.76,124.83 213.38,126.21 213.99,127.59 214.61,128.97 215.22,130.35 215.84,131.72 216.45,133.08 217.07,134.45 217.68,135.80 218.29,137.14 218.91,138.48 219.52,139.80 220.14,141.12 220.75,142.42 221.37,143.70 221.98,144.98 222.60,146.23 223.21,147.47 223.82,148.70 224.44,149.90 225.05,151.08 225.67,152.25 226.28,153.39 226.90,154.50 227.51,155.60 228.13,156.67 228.74,157.71 229.35,158.72 229.97,159.71 230.58,160.67 231.20,161.60 231.81,162.49 232.43,163.36 233.04,164.19 233.66,164.98 234.27,165.74 234.88,166.47 235.50,167.15 236.11,167.80 236.73,168.41 237.34,168.98 237.96,169.50 238.57,169.98 239.18,170.42 239.80,170.81 240.41,171.16 241.03,171.46 241.64,171.71 242.26,171.92 242.87,172.07 243.49,172.17 244.10,172.22 244.71,172.22 245.33,172.16 245.94,172.05 246.56,171.88 247.17,171.65 247.79,171.36 248.40,171.02 249.02,170.61 249.63,170.14 250.24,169.61 250.86,169.02 251.47,168.36 252.09,167.63 252.70,166.84 253.32,165.98 253.93,165.05 254.55,164.05 255.16,162.98 255.77,161.84 256.39,160.62 257.00,159.33 257.62,157.97 258.23,156.53 258.85,155.01 259.46,153.41 260.08,151.74 260.69,149.98 261.30,148.14 261.92,146.22 262.53,144.21 263.15,142.12 263.76,139.95 264.38,137.69 264.99,135.34 265.60,132.90 266.22,130.37 266.83,127.75 267.45,125.04 268.06,122.24 268.68,119.34 269.29,116.34 269.91,113.25 270.52,110.07 271.13,106.78 271.75,103.40 272.36,99.91 272.98,96.33 273.59,92.64 274.21,88.84 274.82,84.95 275.44,80.95 276.05,76.84 276.66,72.62 277.28,68.29 277.89,63.86 278.51,59.31 279.12,54.66 279.74,49.88 280.35,45.00 280.97,40.00\" fill=\"none\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><rect x=\"20.00\" y=\"8.00\" width=\"45\" height=\"16\" fill=\"white\"/><text x=\"22.00\" y=\"20.00\">y=f(x)</text><rect x=\"140.03\" y=\"248.96\" width=\"17\" height=\"16\" fill=\"white\"/><text x=\"142.03\" y=\"260.96\">-1</text><rect x=\"161.10\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"163.10\" y=\"260.96\">0</text><rect x=\"182.17\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"184.17\" y=\"260.96\">1</text><rect x=\"203.23\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"205.23\" y=\"260.96\">2</text><rect x=\"224.30\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"226.30\" y=\"260.96\">3</text><rect x=\"245.36\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"247.36\" y=\"260.96\">4</text><rect x=\"266.43\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"268.43\" y=\"260.96\">5</text><rect x=\"161.10\" y=\"248.96\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"163.10\" y=\"260.96\">0</text><rect x=\"161.10\" y=\"206.82\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"163.10\" y=\"218.82\">2</text><rect x=\"161.10\" y=\"164.69\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"163.10\" y=\"176.69\">4</text><rect x=\"161.10\" y=\"122.56\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"163.10\" y=\"134.56\">6</text><rect x=\"161.10\" y=\"80.43\" width=\"11\" height=\"16\" fill=\"white\"/><text x=\"163.10\" y=\"92.43\">8</text></g></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\"><title>Функцийн график</title><rect width=\"420\" height=\"300\" fill=\"white\"/><g stroke=\"#172b4d\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\"><line x1=\"90.46\" y1=\"260.00\" x2=\"90.46\" y2=\"40.00\" stroke-dasharray=\"5 4\"/><line x1=\"40.00\" y1=\"245.96\" x2=\"380.00\" y2=\"245.96\" stroke-dasharray=\"5 4\"/><polyline points=\"40.00,260.00 41.47,253.92 42.94,247.96 44.42,242.13 45.89,236.42 47.36,230.83 48.83,225.36 50.30,220.00 51.77,214.77 53.25,209.66 54.72,204.66 56.19,199.77 57.66,195.00 59.13,190.34 60.61,185.80 62.08,181.36 63.55,177.04 65.02,172.82 66.49,168.71 67.97,164.71 69.44,160.81 70.91,157.02 72.38,153.33 73.85,149.74 75.32,146.26 76.80,142.87 78.27,139.59 79.74,136.40 81.21,133.31 82.68,130.32 84.16,127.42 85.63,124.62 87.10,121.90 88.57,119.28 90.04,116.76 91.52,114.32 92.99,111.97 94.46,109.71 95.93,107.53 97.40,105.44 98.87,103.44 100.35,101.52 101.82,99.68 103.29,97.92 104.76,96.24 106.23,94.65 107.71,93.13 109.18,91.69 110.65,90.32 112.12,89.03 113.59,87.82 115.06,86.67 116.54,85.60 118.01,84.61 119.48,83.68 120.95,82.82 122.42,82.02 123.90,81.30 125.37,80.64 126.84,80.05 128.31,79.51 129.78,79.05 131.26,78.64 132.73,78.29 134.20,78.01 135.67,77.78 137.14,77.61 138.61,77.50 140.09,77.44 141.56,77.43 143.03,77.48 144.50,77.59 145.97,77.74 147.45,77.94 148.92,78.19 150.39,78.49 151.86,78.84 153.33,79.24 154.81,79.67 156.28,80.16 157.75,80.68 159.22,81.25 160.69,81.86 162.16,82.50 163.64,83.19 165.11,83.91 166.58,84.67 168.05,85.47 169.52,86.30 171.00,87.16 172.47,88.06 173.94,88.99 175.41,89.94 176.88,90.93 178.35,91.95 179.83,92.99 181.30,94.06 182.77,95.15 184.24,96.27 185.71,97.41 187.19,98.57 188.66,99.76 190.13,100.96 191.60,102.18 193.07,103.42 194.55,104.68 196.02,105.95 197.49,107.24 198.96,108.54 200.43,109.85 201.90,111.18 203.38,112.51 204.85,113.86 206.32,115.21 207.79,116.57 209.26,117.94 210.74,119.31 212.21,120.69 213.68,122.06 215.15,123.45 216.62,124.83 218.10,126.21 219.57,127.59 221.04,128.97 222.51,130.35 223.98,131.72 225.45,133.08 226.93,134.45 228.40,135.80 229.87,137.14 231.34,138.48 232.81,139.80 234.29,141.12 235.76,142.42 237.23,143.70 238.70,144.98 240.17,146.23 241.65,147.47 243.12,148.70 244.59,149.90 246.06,151.08 247.53,152.25 249.00,153.39 250.48,154.50 251.95,155.60 253.42,156.67 254.89,157.71 256.36,158.72 257.84,159.71 259.31,160.67 260.78,161.60 262.25,162.49 263.72,163.36 265.19,164.19 266.67,164.98 268.14,165.74 269.61,166.47 271.08,167.15 272.55,167.80 274.03,168.41 275.50,168.98 276.97,169.50 278.44,169.98 279.91,170.42 281.39,170.81 282.86,171.16 284.33,171.46 285.80,171.71 287.27,171.92 288.74,172.07 290.22,172.17 291.69,172.22 293.16,172.22 294.63,172.16 296.10,172.05 297.58,171.88 299.05,171.65 300.52,171.36 301.99,171.02 303.46,170.61 304.94,170.14 306.41,169.61 307.88,169.02 309.35,168.36 310.82,167.63 312.29,166.84 313.77,165.98 315.24,165.05 316.71,164.05 318.18,162.98 319.65,161.84 321.13,160.62 322.60,159.33 324.07,157.97 325.54,156.53 327.01,155.01 328.48,153.41 329.96,151.74 331.43,149.98 332.90,148.14 334.37,146.22 335.84,144.21 337.32,142.12 338.79,139.95 340.26,137.69 341.73,135.34 343.20,132.90 344.68,130.37 346.15,127.75 347.62,125.04 349.09,122.24 350.56,119.34 352.03,116.34 353.51,113.25 354.98,110.07 356.45,106.78 357.92,103.40 359.39,99.91 360.87,96.33 362.34,92.64 363.81,88.84 365.28,84.95 366.75,80.95 368.23,76.84 369.70,72.62 371.17,68.29 372.64,63.86 374.11,59.31 375.58,54.66 377.06,49.88 378.53,45.00 380.00,40.00\" fill=\"none\"/></g><g font-family=\"Segoe UI, sans-serif\" font-size=\"13\" fill=\"#172b4d\"><rect x=\"20.00\" y=\"8.00\" width=\"45\" height=\"16\" fill=\"white\"/><text x=\"22.00\" y=\"20.00\">y=f(x)</text><line x1=\"40.00\" y1=\"242.96\" x2=\"40.00\" y2=\"248.96\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"40.00\" y=\"260.96\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><line x1=\"140.93\" y1=\"242.96\" x2=\"140.93\" y2=\"248.96\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"140.93\" y=\"260.96\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"191.39\" y1=\"242.96\" x2=\"191.39\" y2=\"248.96\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"191.39\" y=\"260.96\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"241.86\" y1=\"242.96\" x2=\"241.86\" y2=\"248.96\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"241.86\" y=\"260.96\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><line x1=\"292.32\" y1=\"242.96\" x2=\"292.32\" y2=\"248.96\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"292.32\" y=\"260.96\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><line x1=\"342.78\" y1=\"242.96\" x2=\"342.78\" y2=\"248.96\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"342.78\" y=\"260.96\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><line x1=\"87.46\" y1=\"203.82\" x2=\"93.46\" y2=\"203.82\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"84.46\" y=\"207.82\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"87.46\" y1=\"161.69\" x2=\"93.46\" y2=\"161.69\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"84.46\" y=\"165.69\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><line x1=\"87.46\" y1=\"119.56\" x2=\"93.46\" y2=\"119.56\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"84.46\" y=\"123.56\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">6</text><line x1=\"87.46\" y1=\"77.43\" x2=\"93.46\" y2=\"77.43\" stroke=\"#172b4d\" stroke-width=\"1\"/><text x=\"84.46\" y=\"81.43\" font-size=\"11\" fill=\"#5e6c84\" text-anchor=\"end\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">8</text></g></svg>"
       }
     },
     {
@@ -2993,10 +3022,19 @@
         {
           "id": "5",
           "prompt": "f ба f⁻¹ графикуудын огтлолцлын x утгууд",
-          "answer": "(8; 11)"
+          "answer": "8; 11",
+          "accept": [
+            "(8; 11)",
+            "x=8; x=11",
+            "8 ба 11",
+            "11; 8",
+            "(11; 8)",
+            "x=11; x=8",
+            "11 ба 8"
+          ]
         }
       ],
-      "solution": "u=x−k, v=y−k гэвэл v=(2u−4)/(u−3). Урвууг v-ээс u-г бодож олно. Тогтмол цэгүүд u=1,4; f(f(x))=x-ийн бусад шийд байхгүй."
+      "solution": "u=x−7, v=y−7 гэвэл v=(2u−4)/(u−3). Урвууг v-ээс u-г бодож олно. Тогтмол цэгүүд u=1,4 тул x=8, 11; f(f(x))=x-ийн бусад шийд байхгүй."
     }
   ],
   "figureSchema": "education.math.figure.v1"

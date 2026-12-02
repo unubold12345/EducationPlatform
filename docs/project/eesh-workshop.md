@@ -179,7 +179,8 @@ Part of the [project guide](../PROJECT.md).
 - **Томьёоны хуудас** (`/formulas`, not English): `formulas-data.ts`, 83 sections and 563 formulas (maths 30/229, physics
   15/114, chemistry 26/166, biology 12/54), ranked by the topic order of the insights, each linking its drill. Drafted by a
   subagent; not teacher-reviewed, and the page says so. Hardy–Weinberg sits under `genetics` (where the packs tag it),
-  trigonometry uses `tg`/`arctg`, physics uses N for mechanical and P for electric power.
+  trigonometry uses `tg`/`arctg`, physics uses N for mechanical and P for electric power. Every formula was checked on
+  2026-12-02; the hydraulic-press note put the gain on the small piston and now reads F₂ = F₁·S₂/S₁.
 - **Subject tools** (`/tools`, not maths), browser-only on the site's own data, nothing stored:
   - Chemistry (`chem.ts`, `elements.ts` with 88 elements): balancing with the student's own coefficients and an atom table
     (exact rational row reduction, so no rounding), molar mass with each element's share (standard atomic weights; the page

@@ -214,6 +214,33 @@ test("whole formulas, leading formulas, explicit TeX and plain fractions keep th
   assert.deepEqual(mathParts("Энгийн өгүүлбэр"), [{ text: "Энгийн өгүүлбэр", math: false, literal: false }]);
 });
 
+test("a formula run of two sentences keeps its full stop and space; a decimal point does not split it", () => {
+  assert.deepEqual(mathParts("f(x)=4^(8x−5)+33. f⁻¹(97)-ийг ол."), [
+    { text: "f(x)=4^(8x−5)+33", math: true, literal: false },
+    { text: ". ", math: false, literal: false },
+    { text: "f⁻¹(97)", math: true, literal: false },
+    { text: "-ийг ол.", math: false, literal: false },
+  ]);
+  assert.deepEqual(mathParts("x=0.5+2.25"), [{ text: "x=0.5+2.25", math: true, literal: false }]);
+  assert.equal(mathParts("A = ηQ1 = 0.3·100 = 30. Q2 = Q1 − A = 70 кЖ.").filter(part => part.math).length, 2);
+});
+
+test("nested lists are matrices, letters and column vectors included; a ragged list is left as it is", () => {
+  assert.equal(optionTex("[[0,−1],[1,0]]"), "\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}");
+  assert.equal(optionTex("A=[[x,−3],[−2,y]]"), "A=\\begin{pmatrix}x&-3\\\\-2&y\\end{pmatrix}");
+  assert.equal(optionTex("A[[x],[y]]=[[3],[−3]]"), "A\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}3\\\\-3\\end{pmatrix}");
+  assert.equal(optionTex("[[x^2,1],[0,x]]"), "\\begin{pmatrix}x^2&1\\\\0&x\\end{pmatrix}");
+  assert.equal(optionTex("[[1,2],[3]]"), "[[1,2],[3]]");
+  // A row matrix times a column matrix (2019 Q2).
+  assert.equal(optionTex("[[−3, 2]]·[[4],[5]]"), "\\begin{pmatrix}-3&2\\end{pmatrix}·\\begin{pmatrix}4\\\\5\\end{pmatrix}");
+  assert.doesNotThrow(() => mathHtml(optionTex("[[−3, 2]]·[[4],[5]]")));
+  const prompt = mathParts("A=[[x,−3],[−2,y]], A−3A⁻¹=5I. x²+y²-г ол.");
+  assert.equal(optionTex(prompt[0].text), "A=\\begin{pmatrix}x&-3\\\\-2&y\\end{pmatrix}, A-3A^{-1}=5I");
+  assert.doesNotThrow(() => mathHtml(optionTex(prompt[0].text)));
+  const prose = mathParts("(3,1),(1,4) төгсгөлтэй хэрчмийг [[0,−1],[1,0]] матрицаар хувиргана.");
+  assert.deepEqual(prose.filter(part => part.math).map(part => part.text), ["\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}"]);
+});
+
 test("no ЭЕШ maths or physics text shows a raw caret or subscript, a split decimal fraction, an italic log or sin, or is refused by KaTeX", () => {
   // A fraction cut out of a decimal (6/0 then .4, 6. then 28/10), a power on a whole fraction, a function name left italic.
   const badTex = /\\dfrac\{[^{}]*\}\{[^{}]*\}(?:\.\d|\^)|\d\.\\dfrac|(?<![\\A-Za-z{])(?:log|ln|lg|sin|cos|tan|cot|tg|ctg)(?![A-Za-z]{2})/;

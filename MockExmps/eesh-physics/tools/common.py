@@ -133,7 +133,11 @@ def numeric_wrongs(answer: str, unit: str, candidates, places: int = 2) -> list[
     on bare ×4 and ÷4 multiples of the key."""
     key = Fraction(_number_unit(answer)[0]) if _number_unit(answer) else Fraction(1)
     values = [Fraction(value) for value in candidates if value is not None]
-    values += [key * 2, key / 2, key * 3, key / 3]
+    # Bare multiples of the key fill up the list. A multiple that would print rounded (500 Ж ÷ 3 = 166.667 Ж) is
+    # an easy tell next to round values, so those come last and only when nothing else is left.
+    multiples = [key * 2, key / 2, key * 3, key / 3, key * 4, key / 4, key * 10, key / 10]
+    exact = lambda value: (value * 10 ** places).denominator == 1
+    values += [value for value in multiples if exact(value)] + [value for value in multiples if not exact(value)]
     texts = []
     for value in values:
         text = f"{num(value, places)} {unit}".strip()

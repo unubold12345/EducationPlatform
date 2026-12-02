@@ -48,6 +48,14 @@ def list_lines(text):
     return '\n'.join(out)
 
 
+def molar_volume(text):
+    """«Стандарт нөхцөл» is 25 °C and 100 kPa here (24.8 дм³/моль), «хэвийн нөхцөл» 0 °C (22.4 л/моль). Both values lead
+    to an option, so a prompt at standard conditions states its molar volume."""
+    if re.search(r'стандарт нөхцөл', text, re.I) and '24.8' not in text:
+        text = text.rstrip() + ' (Стандарт нөхцөлд хийн моль эзлэхүүн 24.8 дм³/моль.)'
+    return text
+
+
 def norm_options(o):
     if isinstance(o, dict):
         return o
@@ -99,7 +107,7 @@ def build_year(year):
             q = {
                 'id': str(n), 'type': 'multiple-choice', 'points': mcq_points(n, getattr(mod, 'POINTS', None)),
                 'skill': it['skill'], 'referenceItem': str(it.get('ref', n)),
-                'prompt': list_lines(it['q']),
+                'prompt': molar_volume(list_lines(it['q'])),
             }
             if it.get('cols'):
                 q['optionColumns'] = it['cols']
@@ -118,8 +126,9 @@ def build_year(year):
                     'referenceItem': t['ref'], 'prompt': t['prompt']}
             if t.get('choices'):
                 task['choices'] = t['choices']
-            task['parts'] = [{'id': pid, 'prompt': pp, 'answer': str(ans), 'points': 1, 'explanation': ex}
-                             for pid, pp, ans, ex in t['parts']]
+            task['parts'] = [{'id': pid, 'prompt': pp, 'answer': str(ans), 'points': 1, 'explanation': ex,
+                              **({'accept': list(more[0])} if more and more[0] else {})}
+                             for pid, pp, ans, ex, *more in t['parts']]
             if t.get('provisional'):
                 task['provisional'] = True
             if t.get('fig'):

@@ -1,5 +1,5 @@
 """Offline content authoring helpers; never imported by the application."""
-import json, math, random, re
+import itertools, json, math, random, re
 from fractions import Fraction as F
 from pathlib import Path
 import sympy as S
@@ -19,7 +19,46 @@ def pretty(text):
     t = re.sub(r'\bI\b', 'i', t)
     t = re.sub(r'(?<=[\d)a-zA-Zπ])\*(?=[a-zA-Z(√π])', '', t)
     return t.replace('*', '·').replace('-', '−')
+class Values(tuple):
+    """Several values asked for together (the x of two intersections, the critical points): the key lists them without
+    brackets, and multi() accepts any order, with brackets, as x=…; x=… and, for two, joined with «ба»."""
+    def __new__(cls, items, name='x'):
+        self = super().__new__(cls, items)
+        self.name = name
+        return self
+def interval(lo, hi, var='x', left='(', right=')'):
+    """A part's key for an interval, (lo; hi), and the inequality a student may write instead (lo<x<hi, lo≤x≤hi)."""
+    signs = {'(': '<', '[': '≤', ')': '<', ']': '≤'}
+    lo, hi = val(lo), val(hi)
+    return f'{left}{lo}; {hi}{right}', {'accept': [f'{lo}{signs[left]}{var}{signs[right]}{hi}']}
+def coefficient(c, term):
+    """c·term after another term, written the way students read it: +x, −x, +3x, −3x (never +1x or +-3x)."""
+    if c == 0: return ''
+    sign = '+' if c > 0 else '−'
+    return sign + ('' if abs(c) == 1 else str(abs(c))) + term
+def shifted(c, var='x'):
+    """var−c written simply: x−3, x+2, x (never x−0 or x−-2)."""
+    return var if c == 0 else f'{var}−{val(c)}' if c > 0 else f'{var}+{val(-c)}'
+def squared(c, var='x'):
+    """(var−c)² written simply: (x−3)², (x+2)², x²."""
+    return f'{var}²' if c == 0 else f'({shifted(c, var)})²'
+def complex_text(re_, im):
+    """a+bi as students write it: 1+i, 7/5−(9/5)i, −2i, 3."""
+    re_, im = S.nsimplify(re_), S.nsimplify(im)
+    val = lambda x: globals()['val'](x).replace('-', '−')
+    if im == 0: return val(re_)
+    size = abs(im)
+    body = 'i' if size == 1 else (f'{val(size)}i' if size.is_integer else f'({val(size)})i')
+    if re_ == 0: return body if im > 0 else '−' + body
+    return val(re_) + ('+' if im > 0 else '−') + body
+def mval(n):
+    """A number for running text, with the Unicode minus: −3, −1/2."""
+    return val(n).replace('-', '−')
+def constant(c):
+    """A constant term after another term: +3, −2, nothing for 0."""
+    return '' if c == 0 else signed(c)
 def val(v):
+    if isinstance(v, Values): return '; '.join(map(val, v))
     if isinstance(v, (list, tuple)): return '(' + '; '.join(map(val,v)) + ')'
     text = str(v)
     return pretty(text) if SYNTAX.search(text) else text
@@ -33,6 +72,27 @@ def simplest(expr):
             except Exception: pass
     # Shortest first; then a leading positive term (2−√3, not −√3+2); then descending powers (x³−7x²…).
     return min(forms, key=lambda form: (len(form[0]), form[0].startswith('−'), form[1], form[0]))[0]
+# One coordinate: a number (3, −1.5, 3√2, 3/2) or a letter (a, p) with a coefficient, or a sum of them (t+1, −2p, p−1).
+_ATOM = r'(?:[\d.√/]+[a-z]?|[a-z])(?![a-z(])'
+_COORD = rf'[−-]?{_ATOM}(?:[+−-]{_ATOM})*'
+COORDINATES = re.compile(rf'(?<![A-Za-zА-Яа-яЁёӨөҮү₀-₉∠])([A-Z][₀-₉′]?)?\(({_COORD}),\s?({_COORD})(?:,\s?({_COORD}))?\)')
+def coordinates(text):
+    """Points and vectors written as the papers write them: A(3; −1), (5; 1), a=(3; p; −2p), not A(3,−1). Prompts only.
+    A function value f(1,2), an angle ∠(a,b) and a binomial coefficient C(82,j), C(n,3) keep their comma."""
+    def point(m):
+        name, args = m.group(1) or '', [g for g in m.groups()[1:] if g]
+        if name == 'C' and len(args) == 2 and (args[0] in ('n', 'm') or args[1] in ('i', 'j', 'k', 'r')):
+            return m.group(0)
+        return name + '(' + '; '.join(g.replace('-', '−') for g in args) + ')'
+    text = COORDINATES.sub(point, text)
+    return re.sub(r'(?<=[\da-z]\)),(?=[A-Za-z][₀-₉′]?=?\()', ', ', text)  # A(0; 1), B(1; 4), a=(3; 1)
+def plain_lists(text):
+    """Data written as Python lists ([3, 6, 9], ['2/5', '1/5'], [(3, 1), (6, 1)]) as students write them: 3, 6, 9."""
+    text = re.sub(r"\['([^'\[\]]*)'((?:, '[^'\[\]]*')*)\]", lambda m: (m.group(1) + m.group(2)).replace("'", ''), text)
+    # A list of points: (3; 1), (−1; 3), the coordinates separated by «;» as everywhere else in the papers.
+    point = lambda m: '(' + '; '.join(c.strip().replace('-', '−') for c in m.group(1).split(',')) + ')'
+    text = re.sub(r'\[(\([^()\[\]]*\)(?:, \([^()\[\]]*\))+)\]', lambda m: re.sub(r'\(([^()]*)\)', point, m.group(1)), text)
+    return re.sub(r'(?<!\[)\[(-?\d+(?:\.\d+)?(?:, -?\d+(?:\.\d+)?)+)\](?!\])', lambda m: m.group(1).replace('-', '−'), text)
 def spacing(text):
     """Spaces the source text dropped: 'Оргил50' → 'Оргил 50', 'радиусr' → 'радиус r', 'бага,их' → 'бага, их'."""
     text = re.sub(r'(?<=[а-яөүёА-ЯӨҮЁ]{2})(?=[0-9a-zA-Zπ√])', ' ', text)
@@ -100,11 +160,23 @@ class Paper:
     def multi(self,n,skill,prompt,parts,solution,figure=None):
         # A part is (prompt, answer) or (prompt, answer, {'accept': [...], 'exactForm': True}): other accepted
         # spellings, and a flag for tasks whose written form is the point (factorise, rationalise).
+        # A point or ordered pair (a tuple) is also right without its brackets; a Values list in any order and spelling.
         built=[]
         for i,part in enumerate(parts):
             item=dict(id=str(i+1),prompt=part[0],answer=val(part[1]))
             extra=part[2] if len(part)>2 else {}
-            if extra.get('accept'): item['accept']=[val(a) for a in extra['accept']]
+            accept=[val(a) for a in extra.get('accept',[])]
+            if isinstance(part[1],Values):
+                items=[val(a) for a in part[1]]
+                # Any order for two or three values; a longer list in increasing or decreasing order.
+                orders=itertools.permutations(items) if len(items)<=3 else (items,items[::-1])
+                for order in orders:
+                    accept+=['; '.join(order),'('+'; '.join(order)+')','; '.join(f'{part[1].name}={a}' for a in order)]
+                    if len(order)==2: accept.append(' ба '.join(order))
+            elif isinstance(part[1],tuple):
+                accept.append('; '.join(map(val,part[1])))
+            accept=[a for a in dict.fromkeys(accept) if a!=item['answer']]
+            if accept: item['accept']=accept
             if extra.get('exactForm'): item['exactForm']=True
             built.append(item)
         self.items.append(dict(number=n,referenceQuestion=n,skill=skill,type='structured_response',points=7,prompt=prompt,parts=built,solution=solution,**({'figure':figure} if figure else {})))
@@ -122,7 +194,8 @@ class Paper:
         # Prompts and explanations only (never answers or options): restore the spaces the transcriptions dropped.
         for q in d['questions']:
             for field in ('prompt','solution'): q[field]=spacing(q[field])
-            for part in q.get('parts',[]): part['prompt']=spacing(part['prompt'])
+            q['prompt']=coordinates(plain_lists(q['prompt']))
+            for part in q.get('parts',[]): part['prompt']=coordinates(plain_lists(spacing(part['prompt'])))
         from figures import enrich
         from render_figures import attach_svg
         d=attach_svg(enrich(d))

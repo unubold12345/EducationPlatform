@@ -96,3 +96,27 @@ stopping): [assessments](../assessments.md).
   editions; 2022–2026 Mathematics and English references are third-party copies/transcriptions,
   not official БҮТ files. Every paper says it is practice content, and explanations are the site's own.
   Teacher review and student-based difficulty calibration remain pending.
+- Audit 2026-12-02 (Claude Code, Opus 5.5; owner: "check every eysh mock exams and workshops, fix, check again"):
+  every paper and the five free ЭЕШ papers were solved blind by independent solvers from the printed text and figures,
+  and every disagreement with the key was checked by hand; keys held, the fixes were to wording, figures and grading.
+  - Mathematics/Physics: explanations name the paper's own numbers instead of letters (k, h, v); figure labels and
+    legends say what the prompt says (y=x−3, not y=x−h+4); distractors that only a rounded multiple of the key
+    could produce come last; the Lorentz-force direction task also takes «зүүн тийш»; 2017 «Нэг косинусын хэлбэр»
+    also takes the equal phase −5π/3. A typed `*` or `·` before a letter or bracket is the implicit product in
+    `normaliseMath` (4*pi*x, (r+1)*(2r−1)), so exact-form tasks no longer refuse it; between numbers it stays.
+  - Physics: the illuminance figure draws the source's height, not a distance along the ground; the gas-pressure
+    explanations say v is the root-mean-square speed and give each factor (v² 1/9). `generate.py` no longer gives two
+    forms of one year the same version (2017 P3/P5 shared task 2.2): such a use takes the least-used version not yet in
+    that year, and a pinned 2024/2026 slot that repeats its year is re-picked after the rest, so only 18 items changed
+    (checked by hand, figures included).
+  - Chemistry: Kc tasks say f is rounded to a whole number and also take the unrounded mantissa (3.2 beside 3);
+    a prompt «стандарт нөхцөлд» states 24.8 дм³/моль (both 22.4 and 24.8 led to an option); offset arrows in the
+    task 2.4 schemes and the 2023 Q3 phase diagram no longer cross their labels (`figures.py` `flow()`).
+  - Biology: matching tasks with spare options say how many are spare and that each is used at most once; the 2022
+    endocrine spare is insulin (the ACTH-like one fitted a part); Q41 names the dominant colour; the pancreas option
+    names trypsin and lipase; the 2022 digestive task shows the organ table (its flow scheme numbered organs 1–6
+    like the options); the Simpson task states half-up rounding at the thousandths.
+  - English: one 2023 phrasal-verb distractor (give … out to charity) became «back».
+  - Review and Practice: the review marks the keyed option by value (`answerValues` on the report; older reports
+    take it from the sitting snapshot), so a printed key with a bank label («4. regular») no longer leaves Part II
+    unmarked; it prints the paper's own option labels (1–5) and the Practice tutor sees them too.

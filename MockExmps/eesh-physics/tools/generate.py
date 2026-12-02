@@ -214,7 +214,8 @@ def q01(rng: random.Random, year: int, k: int) -> dict:
     if k % 2 == 0:
         reading, unit, error = f"{float(length):.1f}", "см", Fraction(1, 20)
         below = [Fraction(1, 1000), Fraction(1, 200), Fraction(1, 100), Fraction(1, 50)]
-        above = [Fraction(1, 10), Fraction(1, 5), Fraction(1, 2), Fraction(1)]
+        # Not ±0.1 см: a full division is a second convention, so only the half division may be offered.
+        above = [Fraction(1, 5), Fraction(1, 2), Fraction(1), Fraction(2)]
         solution = (
             "1 мм хуваалттай шугамчнаас уншихад үнэмлэхүй алдаа нь хуваалтын хагас, "
             "өөрөөр хэлбэл 0.5 мм = 0.05 см байна."
@@ -222,7 +223,7 @@ def q01(rng: random.Random, year: int, k: int) -> dict:
     else:
         reading, unit, error = str(int(length * 10)), "мм", Fraction(1, 2)
         below = [Fraction(1, 100), Fraction(1, 20), Fraction(1, 10), Fraction(1, 5)]
-        above = [Fraction(1), Fraction(2), Fraction(5), Fraction(10)]
+        above = [Fraction(2), Fraction(5), Fraction(10), Fraction(20)]
         solution = "1 мм хуваалттай шугамчнаас уншихад үнэмлэхүй алдаа нь хуваалтын хагас буюу 0.5 мм байна."
     return {
         "skill": "Хэмжилтийн үнэмлэхүй алдаа",
@@ -734,7 +735,7 @@ def q12(rng: random.Random, year: int, k: int) -> dict:
             f"ΔL = αLΔT = {alpha}·10⁻⁶·{length}·{change} м = {num(millimetres)} мм"
             + (f" = {num(value)} см." if unit == "см" else ".")
         ),
-        "figure": {"kind": "thermal_expansion", "length_m": length, "delta_t": change},
+        "figure": {"kind": "thermal_expansion", "length_m": length, "delta_t": change, **({} if heating else {"cooling": True})},
     }
 
 
@@ -2124,7 +2125,7 @@ def q40(rng: random.Random, year: int, k: int) -> dict:
             + ("Оптик нягт орчин руу нэвтрэхэд хугарсан туяа нормаль руу ойртоно."
                if less else "Оптик сийрэг орчин руу нэвтрэхэд хугарсан туяа нормалаас холдоно (тусах өнцөг хязгаар өнцгөөс бага).")
         ),
-        "figure": {"kind": "refraction", "from": first, "to": second, "n1_less": less},
+        "figure": {"kind": "refraction", "from": first, "to": second, "n1_less": less, "angle_deg": angle},
     }
 
 
@@ -2679,7 +2680,8 @@ def s23(rng: random.Random, year: int, k: int) -> dict:
             f"q = {sci_exact(q, 'q')} Кл цэнэгтэй бөөм оруулахад R радиустай тойргоор хөдлөв."
         ),
         "parts": [
-            {"prompt": "Соронзон орны зүгээс энэ цэнэгт бөөмд үйлчлэх Лоренцын хүч [a] чиглэлд үйлчилнэ.", "answer": "тойргийн төв рүү"},
+            {"prompt": "Соронзон орны зүгээс энэ цэнэгт бөөмд үйлчлэх Лоренцын хүч [a] чиглэлд үйлчилнэ.", "answer": "тойргийн төв рүү",
+             "accept": ["зүүн", "зүүн тийш", "зүүн тийшээ", "зүүн тийш чиглэнэ", "төв рүү, зүүн тийш"]},
             {"prompt": "Лоренцын хүчний хэмжээ [b] Н.", "answer": sci_exact(force, "F")},
             {"prompt": "Цэнэгт бөөм соронзон орон дотор [c] см радиустай тойргоор хөдөлнө.", "answer": num(radius_cm)},
             {"prompt": f"Бөөмийн тойргоор нэг бүтэн эргэх хугацаа T = [d]·π·{power} с болно.", "answer": coefficient},
@@ -2871,6 +2873,7 @@ def assign_versions(uses: list[dict]) -> dict:
         counts: dict = {}
         taken: set = set()
         in_paper: dict = {}
+        in_year: dict = {}
 
         def key(use: dict, k: int) -> str:
             # The version is a function of (year, k), unless the item's stream draws it.
@@ -2885,32 +2888,48 @@ def assign_versions(uses: list[dict]) -> dict:
             counts[version] = counts.get(version, 0) + 1
             taken.add(k)
             in_paper.setdefault((use["year"], use["variant"]), set()).add(version)
+            in_year.setdefault(use["year"], set()).add(version)
             use["k"] = k
 
         rest = []
+        again = []
         for use in group:
             if use["year"] in LEGACY_YEARS and legacy_template(use["order"]) == template:
-                take(use, slot(use["year"], use["variant"], use["order"]))
+                k = slot(use["year"], use["variant"], use["order"])
+                # A kept slot whose version another form of that year already has is chosen again after the rest,
+                # so that no other paper's choice moves.
+                if key(use, k) in in_year.get(use["year"], set()):
+                    again.append(use)
+                take(use, k)
             else:
                 rest.append(use)
         random.Random(zlib.crc32(template.encode())).shuffle(rest)
         for use in rest:
             paper = in_paper.get((use["year"], use["variant"]), set())
-            best, best_count = None, None
+            # A version another form of the same year already has comes last: a student working through a year's five
+            # forms met the same task twice (2017 P3 and P5 task 2.2 before 2026-12-03).
+            year = in_year.get(use["year"], set())
+            best, best_rank = None, None
             for k in range(CANDIDATES):
                 if k in taken:
                     continue
                 version = key(use, k)
                 if version in paper:
                     continue
-                count = counts.get(version, 0)
-                if best is None or count < best_count:
-                    best, best_count = k, count
-                    if count == 0:
+                rank = (version in year, counts.get(version, 0))
+                if best is None or rank < best_rank:
+                    best, best_rank = k, rank
+                    if rank == (False, 0):
                         break
             if best is None:
                 raise ValueError(f"{template}: no free version for {use}")
             take(use, best)
+        for use in again:
+            year = in_year[use["year"]]
+            options = [k for k in range(CANDIDATES) if k not in taken and key(use, k) not in year]
+            if options:
+                counts[key(use, use["k"])] -= 1
+                take(use, min(options, key=lambda k: counts.get(key(use, k), 0)))
         worst[template] = max(counts.values())
     return worst
 

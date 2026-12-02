@@ -110,7 +110,7 @@
         "src": "/exam-assets/eesh/chemistry/eesh-chemistry-2025-c2/q1.svg",
         "alt": "1-р даалгаврын зураг",
         "width": 230,
-        "height": 230
+        "height": 229
       }
     },
     {
@@ -474,7 +474,7 @@
         "src": "/exam-assets/eesh/chemistry/eesh-chemistry-2025-c2/q13.svg",
         "alt": "13-р даалгаврын зураг",
         "width": 670,
-        "height": 125
+        "height": 138
       }
     },
     {
@@ -663,7 +663,7 @@
         "src": "/exam-assets/eesh/chemistry/eesh-chemistry-2025-c2/q19.svg",
         "alt": "19-р даалгаврын зураг",
         "width": 380,
-        "height": 165
+        "height": 141
       }
     },
     {
@@ -726,7 +726,7 @@
         "src": "/exam-assets/eesh/chemistry/eesh-chemistry-2025-c2/q21.svg",
         "alt": "21-р даалгаврын зураг",
         "width": 560,
-        "height": 90
+        "height": 126
       }
     },
     {
@@ -789,7 +789,7 @@
         "src": "/exam-assets/eesh/chemistry/eesh-chemistry-2025-c2/q23.svg",
         "alt": "23-р даалгаврын зураг",
         "width": 330,
-        "height": 260
+        "height": 309
       }
     },
     {
@@ -999,7 +999,7 @@
         "src": "/exam-assets/eesh/chemistry/eesh-chemistry-2025-c2/q30.svg",
         "alt": "30-р даалгаврын зураг",
         "width": 200,
-        "height": 121
+        "height": 126
       }
     },
     {
@@ -1529,7 +1529,8 @@
       "domain": "Урвалын хурд, тэнцвэр",
       "prompt": "Kc = f × 10⁻ᵍ: f",
       "answers": [
-        "7"
+        "7",
+        "6.96"
       ],
       "answerDisplay": "7",
       "explanation": "(8.0×10⁻³)²/0.092 = 6.96 × 10⁻⁴ ≈ 7 × 10⁻⁴."
@@ -1559,7 +1560,8 @@
       "domain": "Урвалын хурд, тэнцвэр",
       "prompt": "Диссоциацад ороогүй HF-ийн концентрац (h × 10⁻² моль дм⁻³)",
       "answers": [
-        "9"
+        "9",
+        "9.2"
       ],
       "answerDisplay": "9",
       "explanation": "0.10 − 0.008 = 0.092 ≈ 9 × 10⁻²."
@@ -1806,5 +1808,5 @@
     }
   ],
   "passages": [],
-  "sourceNote": "Даалгавар, хариу, тайлбарыг энэ сайтад зориулж зохиосон; албан ЭЕШ-ийн асуулт, зураг, түлхүүр ашиглаагүй. Багшийн хяналт хүлээгдэж байна."
+  "sourceNote": "Даалгавар, хариу, тайлбарыг энэ сайтад зориулж зохиосон; албан ЭЕШ-ийн асуулт, зураг, түлхүүр ашиглаагүй."
 }

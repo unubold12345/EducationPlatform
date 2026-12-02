@@ -128,11 +128,13 @@ def equilibrium_task(sysd, conds):
     p = -math.log10(x)
     ph = r1(p)  # pH for acids, pOH for bases (keeps a single digit)
     calc = (f"{c:g} моль дм⁻³ концентрацтай {sysd['name']}-ийн {a * 100:g}% нь ионжсон.\n"
-            f"2. {ion} ионы концентрац (e × 10{sup(sysd['exp'])} моль дм⁻³)-ыг тооцоолно уу.\n3. Тэнцвэрийн тогтмол Kc (f × 10⁻ᵍ)-г тооцоолно уу"
+            f"2. {ion} ионы концентрац (e × 10{sup(sysd['exp'])} моль дм⁻³)-ыг тооцоолно уу.\n3. Тэнцвэрийн тогтмол Kc (f × 10⁻ᵍ)-г тооцоолно уу; f-ийг бүхэл тоо болтол тоймлоно"
             + (' (усны концентрацыг тогтмол гэж үзнэ)' if sysd['kind'] == 'base' else '') + '.\n4. Уусмалын '
             + ('pH' if sysd['kind'] == 'acid' else 'pOH') + ' (h)-ийг бүхэл тоогоор тооцоолно уу.')
     parts += [('e', f'[{ion}] = e × 10{sup(sysd["exp"])}', e, f'{c:g} × {a:g} = {sci_text(x)}.'),
-              ('f', 'Kc = f × 10⁻ᵍ: f', f, f'Kc = ({sci_text(x)})²/({c:g} − {sci_text(x)}) = {sci_text(K)}.'),
+              # The cell takes f rounded to a whole number; the unrounded mantissa (3.20 for 3.20 × 10⁻⁸) is right too.
+              ('f', 'Kc = f × 10⁻ᵍ: f', f, f'Kc = ({sci_text(x)})²/({c:g} − {sci_text(x)}) = {sci_text(K)}.',
+               [f'{K * 10 ** g:.2f}'.rstrip('0').rstrip('.')] if abs(K * 10 ** g - f) > 1e-9 else []),
               ('g', 'Kc = f × 10⁻ᵍ: g', g, f'{f} × 10{sup(-g)}.'),
               ('h', 'pH' if sysd['kind'] == 'acid' else 'pOH', ph, f'{"pH" if sysd["kind"] == "acid" else "pOH"} = {p:.2f} → бүхэлчилнэ.')]
     assert g <= 9 and 0 <= e <= 9, (sysd['name'], e, g)

@@ -201,7 +201,7 @@ export function mockPractice(definition: ExamDefinition): PracticeSource {
     reveal(id, result) {
       const question = questionFor(id);
       const transcript = transcriptFor(id);
-      return { ...result, answer: question.answerDisplay ?? question.answers.join(" / "), ...(definition.program==="jlpt"||definition.program==="hsk"||((definition.program==="toefl"||definition.program==="topik")&&question.kind==="choice")?{answerValue:question.answers[0]}:{}), explanation: question.explanation, points: pointsOf(question), ...(transcript ? { transcript } : {}) };
+      return { ...result, answer: question.answerDisplay ?? question.answers.join(" / "), ...(definition.program==="jlpt"||definition.program==="hsk"||question.kind==="choice"?{answerValue:question.answers[0]}:{}), explanation: question.explanation, points: pointsOf(question), ...(transcript ? { transcript } : {}) };
     },
     material(id) {
       const question = questionFor(id);
@@ -209,7 +209,9 @@ export function mockPractice(definition: ExamDefinition): PracticeSource {
       const passage = question.passage ? passages.find(item => item.title === question.passage)?.text ?? question.passage : undefined;
       // HSK pictures reach the assistant as their descriptions, with the printed Chinese and pinyin.
       const context = [summary.instructions, summary.context, hskDescription(summary), topikDescription(summary)].filter(Boolean).join("\n\n");
-      return { section: sections.find(section => section.id === summary.section)!.title, domain: question.domain, prompt: question.prompt, options: hskChoices(summary) ?? topikChoices(summary) ?? question.options, passage: passage || undefined, context: context || undefined };
+      // Printed labels (ЭЕШ English banks number their words 1–5) go with each option, as the learner sees them.
+      const labelled = summary.optionLabels && question.options?.map((option, i) => `${summary.optionLabels![i] ?? i + 1}. ${option}`);
+      return { section: sections.find(section => section.id === summary.section)!.title, domain: question.domain, prompt: question.prompt, options: hskChoices(summary) ?? topikChoices(summary) ?? labelled ?? question.options, passage: passage || undefined, context: context || undefined };
     },
   };
 }

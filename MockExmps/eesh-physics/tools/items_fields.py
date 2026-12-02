@@ -3026,6 +3026,8 @@ def nature_versions() -> tuple:
     groups["phenomenon"] = [("phenomenon", index) for index in range(len(PHENOMENA))]
     groups["dispersion"] = [("dispersion", index) for index in range(len(DISPERSION))]
     for first, second in itertools.combinations(range(len(COLOURS)), 2):
+        if {COLOURS[first], COLOURS[second]} == {"Цэнхэр", "Хөх"}:
+            continue
         for asked in ("refract", "speed"):
             groups["pair"].append(("pair", first, second, asked))
     for index in range(len(ADDITION)):

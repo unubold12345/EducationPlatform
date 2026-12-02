@@ -127,7 +127,7 @@ export type PublicStage = Omit<ExamStage, "questions" | "variants"> & { question
 export type ExamReport = {
   sections: { title: string; correct: number; total: number; pending: number; points: number; earned: number }[];
   /** `section` indexes `sections` (pretest items included); absent when no section claims the question. */
-  reviews: { id: string; groupId?: string; section?: number; number?: string; domain: string; prompt: string; passage?: string; selected: string; answer: string; explanation: string; correct: boolean | null; pretest: boolean; figure?: ExamFigure; points: number; earned: number | null;
+  reviews: { id: string; groupId?: string; section?: number; number?: string; domain: string; prompt: string; passage?: string; selected: string; answer: string; answerValues?: string[]; explanation: string; correct: boolean | null; pretest: boolean; figure?: ExamFigure; points: number; earned: number | null;
     /** The shared task text, figure and reading/listening material for a grouped page. */
     instructions?: string; context?: string; contextTitle?: string; transcript?: string;
     /** HSK pictures, pinyin and choices for the review. */

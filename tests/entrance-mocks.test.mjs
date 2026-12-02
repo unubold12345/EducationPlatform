@@ -119,6 +119,11 @@ test("typed answers accept equivalent mathematics without accepting a different 
   assert.equal(isCorrect(interval, interval.answers[0]), true);
   assert.equal(isCorrect(interval, interval.answers[0].replaceAll(";", ",").replaceAll("−", "-")), true);
   assert.notEqual(normaliseMath(interval.answers[0]), normaliseMath("(0; 0)"));
+  // A typed multiplication sign before a letter or bracket is the implicit product; between numbers it stays.
+  assert.equal(normaliseMath("2·cos(4*π*x+π/3)"), normaliseMath("2cos(4πx+π/3)"));
+  assert.equal(normaliseMath("(r+1)*(2r−1)"), normaliseMath("(r+1)(2r−1)"));
+  assert.notEqual(normaliseMath("2*3"), normaliseMath("23"));
+  assert.notEqual(normaliseMath("3*-2"), normaliseMath("3-2"));
   const fraction = math.stages[0].questions.find(question => question.kind === "number" && question.answers[0] === "10/7");
   assert.ok(fraction, "fraction question");
   assert.equal(isCorrect(fraction, "1.42857"), true);
@@ -159,6 +164,25 @@ test("a fully correct paper reports 100 marks and keeps the shared task material
   }
   assert.ok(part?.instructions);
   assert.ok(part?.figure);
+});
+
+test("Review and Practice mark the keyed option even when the printed key carries its bank label", () => {
+  // ЭЕШ English prints the key as "2. develop" while the option's value is "develop" (Codex review findings 37 and 43).
+  const definition = entranceDefinition("eesh-english-2024-e1");
+  const choices = definition.stages[0].questions.filter(question => question.kind === "choice");
+  const labelled = choices.filter(question => question.answerDisplay && !question.options.includes(question.answerDisplay));
+  assert.ok(labelled.length > 0, "an English choice with a labelled key");
+  const report = makeReport(createExamState(definition, 0));
+  const source = mockPractice(definition);
+  for (const question of choices) {
+    const review = report.reviews.find(item => item.id === question.id);
+    assert.ok(review.answerValues?.length && review.answerValues.every(value => question.options.includes(value)), question.id);
+    const reveal = source.reveal(question.id, source.grade(question.id, question.answers[0]));
+    assert.ok(question.options.includes(reveal.answerValue), question.id);
+  }
+  // The tutor sees the printed bank numbers too, so its feedback can name the label the learner types.
+  const banked = labelled.find(question => question.optionLabels);
+  assert.deepEqual(source.material(banked.id).options, banked.options.map((option, i) => `${banked.optionLabels[i]}. ${option}`));
 });
 
 test("practice forms carry every imported paper and grade their own printed answers", () => {

@@ -419,7 +419,7 @@ const physics: FormulaSection[] = [
       { tex: String.raw`\sum\vec F=0,\quad \sum M=0`, note: "Биеийн тэнцвэрийн хоёр нөхцөл." },
       { tex: String.raw`F=\sqrt{F_1^2+F_2^2+2F_1F_2\cos\alpha}`, note: "Хоорондоо α өнцөг үүсгэсэн хоёр хүчний тэнцүүлэгч." },
       { tex: String.raw`x_c=\frac{m_1x_1+m_2x_2+\dots}{m_1+m_2+\dots}`, note: "Хүндийн (массын) төвийн координат." },
-      { tex: String.raw`p=\frac{F}{S},\quad \frac{F_1}{S_1}=\frac{F_2}{S_2}`, note: "Даралт (Па); шингэнт шахуурга: бага поршень дээрх хүч S₂/S₁ дахин өснө." },
+      { tex: String.raw`p=\frac{F}{S},\quad \frac{F_1}{S_1}=\frac{F_2}{S_2}`, note: "Даралт (Па); шингэнт шахуурга: S₁ бага, S₂ их поршень бол их поршень дээрх хүч F₂ = F₁·S₂/S₁ болж өснө." },
       { tex: String.raw`p=\rho gh,\quad F_A=\rho gV`, note: "Шингэний даралт; Архимедийн хүч (ρ — шингэний нягт, V — живсэн хэсгийн эзлэхүүн)." },
       { tex: String.raw`F=\frac{P}{2}`, note: "Хөдөлгөөнт дамар хүчинд 2 дахин хожиж, замд 2 дахин алдана; механикийн алтан дүрэм." },
     ],

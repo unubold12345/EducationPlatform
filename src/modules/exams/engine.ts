@@ -46,7 +46,8 @@ export function normaliseMath(value:string) {
     .replace(/√/g,"sqrt").replace(/sqrt\(([0-9a-z./]+)\)/g,"sqrt$1")
     .replace(/≤/g,"<=").replace(/≥/g,">=").replace(/≠/g,"!=").replace(/±/g,"+-")
     .replace(/[{}]/g,char=>char==="{"?"(":")")
-    .replace(/,/g,";").replace(/\s+/g,"").replace(/\.$/,"");
+    // A written sign before a letter or bracket is the implicit product (2·cos x, 4*pi*x, (r+1)*(2r-1)).
+    .replace(/,/g,";").replace(/\s+/g,"").replace(/\*(?=[a-z(])/g,"").replace(/\.$/,"");
 }
 export function normaliseText(value:string) {
   return value.normalize("NFKC").trim().toLocaleLowerCase("en").replace(/ё/g,"е").replace(/[−–—]/g,"-").replace(/\s+/g," ").replace(/[.!?]+$/,"");
@@ -170,7 +171,7 @@ export function makeReport(state:ExamState):ExamReport {
       const group=stage.groups?.find(item=>item.id===q.groupId);
       const shared=group&&(group.pageMode==="group"||group.kind==="listening")?group:undefined;
       const figure=q.figure??shared?.figure;
-      reviews.push({...(q.listening?{transcript:q.listening.script}:{}),...(q.hsk?{hsk:q.hsk}:{}),...(group?.hsk?{hskGroup:group.hsk}:{}),...(q.topik?{topik:q.topik}:{}),...(group?.topik?{topikGroup:group.topik}:{}),id:q.id,groupId:q.groupId,domain:q.domain,prompt:q.prompt,passage:state.definition.stages.flatMap(s=>s.passages??[]).find(p=>p.title===q.passage)?.text ?? q.passage,selected:state.responses[q.id]??"",answer:q.answerDisplay??q.answers.join(" / "),explanation:q.explanation,correct,pretest:!!q.pretest,...(figure?{figure}:{}),points,earned:correct===null?null:correct?points:0,number:q.number,...(shared?.instructions?{instructions:shared.instructions}:{}),...(shared?.context?{context:shared.context}:{}),...(shared?.contextTitle?{contextTitle:shared.contextTitle}:{})});
+      reviews.push({...(q.listening?{transcript:q.listening.script}:{}),...(q.hsk?{hsk:q.hsk}:{}),...(group?.hsk?{hskGroup:group.hsk}:{}),...(q.topik?{topik:q.topik}:{}),...(group?.topik?{topikGroup:group.topik}:{}),id:q.id,groupId:q.groupId,domain:q.domain,prompt:q.prompt,passage:state.definition.stages.flatMap(s=>s.passages??[]).find(p=>p.title===q.passage)?.text ?? q.passage,selected:state.responses[q.id]??"",answer:q.answerDisplay??q.answers.join(" / "),...(q.kind==="choice"?{answerValues:q.answers}:{}),explanation:q.explanation,correct,pretest:!!q.pretest,...(figure?{figure}:{}),points,earned:correct===null?null:correct?points:0,number:q.number,...(shared?.instructions?{instructions:shared.instructions}:{}),...(shared?.context?{context:shared.context}:{}),...(shared?.contextTitle?{contextTitle:shared.contextTitle}:{})});
     }
   }
   // ЭЕШ papers report marks by subject skill; SAT and IELTS keep their existing section names.

@@ -53,7 +53,7 @@ function download(attempt: PublicExamAttempt) {
  * The result of one finished mock (every programme opens here when it ends): scores, the programme's own details,
  * weakest skills, every question with its key, and an AI coach beside it. `examiner`: the Speaking Lab is enabled.
  */
-export function ReviewView({ attempt, options, finishedLabel, examiner = false }: { attempt: PublicExamAttempt; options: Record<string, string[]>; finishedLabel: string; examiner?: boolean }) {
+export function ReviewView({ attempt, options, labels, finishedLabel, examiner = false }: { attempt: PublicExamAttempt; options: Record<string, string[]>; labels?: Record<string, string[]>; finishedLabel: string; examiner?: boolean }) {
   const report = attempt.report!;
   const kind: TextKind = attempt.program === "jlpt" ? "ja" : attempt.program === "hsk" ? "zh" : attempt.program === "topik" ? "ko" : attempt.program === "entrance" && attempt.subject !== "english" ? "math" : "en";
   const lang = kind === "ja" ? "ja" : kind === "zh" ? "zh-CN" : kind === "ko" ? "ko" : kind === "math" ? "mn" : "en";
@@ -155,7 +155,8 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
           const status = statusOf(review);
           const index = reviews.indexOf(review);
           const choices = options[review.id];
-          const answers = review.answer.split(" / ");
+          // The keyed option values: the printed key can carry a label ("2. develop") that matches no option.
+          const answers = review.answerValues ?? review.answer.split(" / ");
           const figure = questionFigure(review);
           const special = programQuestion(attempt, review, { self, readings, onSelf: (number, value) => setSelf(current => ({ ...current, [number]: value })) });
           const own = selfPoints(attempt, review, self);
@@ -176,7 +177,7 @@ export function ReviewView({ attempt, options, finishedLabel, examiner = false }
             {choices ? <ul className="wsp-choices">{choices.map((choice, i) => {
               const right = answers.includes(choice), mine = review.selected === choice;
               return <li key={i} className={(right ? "is-right " : "") + (mine && !right ? "is-mine" : "")}>
-                <span className="wsp-choice-letter">{LETTERS[i] ?? i + 1}</span><span className="wsp-choice-text" lang={lang}><Answer text={choice} kind={kind} /></span>
+                <span className="wsp-choice-letter">{labels?.[review.id]?.[i] ?? LETTERS[i] ?? i + 1}</span><span className="wsp-choice-text" lang={lang}><Answer text={choice} kind={kind} /></span>
                 {right ? <span className="wsp-choice-mark"><Icon name="check" size={16} />Зөв</span> : mine ? <span className="wsp-choice-mark">Таны сонголт</span> : null}
               </li>;
             })}</ul> : <dl className="wsp-answers">

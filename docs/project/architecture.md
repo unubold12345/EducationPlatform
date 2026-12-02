@@ -1,6 +1,6 @@
 # Architecture, data and scaling
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 8). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 | Path | Responsibility |
 | --- | --- |
@@ -17,12 +17,12 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 8). "Section 
 | `assets/jlpt` | Private JLPT definitions and audio provenance; answers/scripts stripped before client delivery |
 | `public/exam-assets/eesh` | Generated SVG diagrams for the imported papers; answer-free |
 | `MockExmps` | Offline authoring packs and validation tools; never served, built or deployed |
-| `scripts/build-entrance-mocks.mjs` | Converter from `MockExmps` to ЭЕШ site content, diagrams and catalogue (name the subjects to rebuild) |
-| `scripts/build-ielts-mocks.mjs` | Converter from the local `MockExmps/IELTS` pack to IELTS Mocks 07–12, their visuals and 48 kbps audio |
+| `scripts/build/build-entrance-mocks.mjs` | Converter from `MockExmps` to ЭЕШ site content, diagrams and catalogue (name the subjects to rebuild) |
+| `scripts/build/build-ielts-mocks.mjs` | Converter from the local `MockExmps/ielts` pack to IELTS Mocks 07–12, their visuals and 48 kbps audio |
 | `public/ielts-mocks` | Answer-free IELTS Writing visuals and Listening plans |
 | `src/modules/exams/hsk` | HSK 1–2 catalogue, loader, sitting, practice audio, results and picture/pinyin views |
 | `assets/hsk`, `assets/hsk-audio` | Private HSK definitions with keys; Mandarin tracks, hashes and provenance |
-| `scripts/build-hsk-mocks.mjs`, `scripts/generate-hsk-audio.py`, `scripts/generate-hsk2-audio.py` | HSK 1–2 pack converter (definitions, pictures, catalogue) and the local Mandarin audio generators |
+| `scripts/build/build-hsk-mocks.mjs`, `scripts/audio/generate-hsk-audio.py`, `scripts/audio/generate-hsk2-audio.py` | HSK 1–2 pack converter (definitions, pictures, catalogue) and the local Mandarin audio generators |
 | `reference/official-papers` | Withdrawn official papers, kept as a format guide only; never served, built or deployed |
 | `reference/retired-site-mocks` | Retired site mocks (the first four Mathematics forms and the old English set); never built |
 | `src/modules/workspace` | Workspace shell, home, AI chat (contract, service, account-stored threads and their browser import), review and styles |
@@ -31,10 +31,9 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 8). "Section 
 | `src/modules/vocabulary` | Vocabulary limits and request shapes, AI scan contract, server-stored word bank with decks and study progress, the Leitner schedule, quiz builder and UI |
 | `src/modules/my-exams` | Upload-to-exam contract, server generation, account-stored exams (`MyExam`), sittings and grading, the import of older browser-stored exams and the runner |
 | `src/modules/reading-lab` | Reading Lab: five sample passages, question contract and marking, AI generation, account storage and progress rules (`state.ts`), the one-time import of sealed browser practices and the split-screen runner |
-| `src/modules/roadmap` | Unused study roadmap rules (pure `plan.ts`, `structure.ts`) and its server service; the page and the streak are removed |
 | `src/modules/subscriptions` | Plans (on sale and retired), plan months, the one mock-access rule, Гадаад хэл picks, purchases, entitlements and legacy grants |
 | `src/modules/exams/free`, `assets/free-mocks`, `assets/free-audio` | The free half-length mocks: client-safe catalogue, loader, hub tiles, private definitions and their recordings |
-| `scripts/build-free-mocks.mjs`, `scripts/generate-free-audio.py` | Free-mock converter from `MockExmps/Free` (definitions, figures, catalogue) and local audio generator |
+| `scripts/build/build-free-mocks.mjs`, `scripts/audio/generate-free-audio.py` | Free-mock converter from `MockExmps/free` (definitions, figures, catalogue) and local audio generator |
 | `src/modules/credits` | AI credit price list from DeepSeek prices, free/plan-term/purchased credit buckets, hold/refund ledger, the credit pack purchase and cost badges |
 | `src/modules/admin` | Admin services, reporting, exports and audit |
 | `src/modules/tutor` | DeepSeek prompt contracts, quotas and provider calls |
@@ -63,8 +62,8 @@ Before writing framework-specific code, read the installed Next.js guides in
 - Monitoring: `GET /api/health` returns `{ok, database, databaseMs}` (200, or 503 when the database
   is unreachable) for an external uptime monitor. `/admin?tab=settings` shows database latency,
   sign-ins, active users, live exams, the busiest rate-limit keys and when to upgrade.
-- Load test: `node scripts/load-test.mjs --setup --students 100` once, then
-  `node scripts/load-test.mjs --students 100 --minutes 5`. It signs in a class at once from one IP,
+- Load test: `node scripts/maintenance/load-test.mjs --setup --students 100` once, then
+  `node scripts/maintenance/load-test.mjs --students 100 --minutes 5`. It signs in a class at once from one IP,
   opens pages, unlocks and starts a mock with simulated payment, and autosaves every 10 s. It refuses
   non-local targets unless `LOAD_TEST_ALLOW_REMOTE=1` (approved staging only; never production). Local
   results run on single-connection PGlite and one Node process, so treat them as a floor, not as

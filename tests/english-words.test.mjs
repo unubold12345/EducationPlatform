@@ -8,7 +8,7 @@ import {
 
 const text = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const deck = level => JSON.parse(text(`assets/language-decks/english-${level}.json`));
-const list = level => text(`MockExmps/Decks/english-vocabulary/${level}.txt`).replace(/^﻿/, "").split(/\r?\n/).filter(line => line.trim())
+const list = level => text(`MockExmps/decks/english-vocabulary/${level}.txt`).replace(/^﻿/, "").split(/\r?\n/).filter(line => line.trim())
   .map(line => line.split("|").map(part => part.trim()));
 const words = level => deck(level).lessons.flatMap(lesson => lesson.words);
 const cyrillic = /[А-Яа-яЁёӨөҮү]/, foreign = /[A-Za-z⺀-鿿᠀-᢯]/;
@@ -24,7 +24,7 @@ test("each level is 1,500 words in 30 lessons of 50, built from its list in orde
     for (const lesson of built.lessons) assert.equal(lesson.title, `${lesson.words[0].term} – ${lesson.words.at(-1).term}`);
     const source = list(level);
     assert.equal(source.length, 1500, level);
-    assert.deepEqual(words(level).map(word => [word.term, word.translation, word.meaning, word.definition]), source, `${level}: run node scripts/build-english-decks.mjs`);
+    assert.deepEqual(words(level).map(word => [word.term, word.translation, word.meaning, word.definition]), source, `${level}: run node scripts/build/build-english-decks.mjs`);
     for (const word of words(level)) {
       assert.equal(word.id, createHash("sha1").update(word.term).digest("hex").slice(0, 10), word.term);
       assert.ok(!seen.has(word.term.toLowerCase()), `${word.term} is in both levels`);

@@ -3,7 +3,7 @@
     import sys; sys.path.insert(0, str(ROOT / "scripts" / "lib")); from ai_call import ai_post_json
     data = ai_post_json("deepseek", "https://api.deepseek.com/chat/completions", body, key, source="script:build_pinyin")
 
-Sends one JSON POST, then hands the outcome to `node scripts/ai-usage.mjs record`, which prices it with the site's rules
+Sends one JSON POST, then hands the outcome to `node scripts/maintenance/ai-usage.mjs record`, which prices it with the site's rules
 (src/modules/ai-usage/core.ts) and stores it in the local AiCall table (or artifacts/ai-usage-unsaved.jsonl). Returns the
 parsed answer; raises like urllib does. The key is sent only to the provider, never to the log.
 """
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def _record(call: dict) -> None:
     try:
-        subprocess.run(["node", str(ROOT / "scripts" / "ai-usage.mjs"), "record"], input=json.dumps(call).encode(), cwd=ROOT, timeout=60, check=False)
+        subprocess.run(["node", str(ROOT / "scripts" / "maintenance" / "ai-usage.mjs"), "record"], input=json.dumps(call).encode(), cwd=ROOT, timeout=60, check=False)
     except Exception as error:  # never lose the row silently
         (ROOT / "artifacts").mkdir(exist_ok=True)
         with open(ROOT / "artifacts" / "ai-usage-unrecorded-python.jsonl", "a", encoding="utf-8") as file:

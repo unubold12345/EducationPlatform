@@ -96,7 +96,7 @@ test("every recording exists, matches its manifest and its script, and nothing e
   const expected = new Set();
   for (const item of toeflListeningTests) {
     const number = String(item.number).padStart(2, "0");
-    const manifest = JSON.parse(text(`MockExmps/TOEFL-Listening/audio/test-${number}.json`));
+    const manifest = JSON.parse(text(`MockExmps/toefl-listening-lab/audio/test-${number}.json`));
     const records = new Map(manifest.recordings.map(record => [record.id, record]));
     for (const part of ["router", "lower", "upper"]) for (const task of item.modules[part]) {
       const found = clipFile(item, task.clip);
@@ -177,7 +177,7 @@ test("access and ids: the first test is free, unknown ids and clips are refused"
   assert.match(route, /apiUser\(request\)/);
   assert.match(text("src/modules/toefl-listening/audio-response.ts"), /apiUser\(request\)/);
   assert.match(text("next.config.ts"), /"\/api\/labs\/toefl-listening\/tests\/\*\/audio":\["\.\/assets\/toefl-listening\/\*\.mp3"\]/);
-  assert.match(text(".vercelignore"), /^MockExmps\/TOEFL-Listening\/$/m);
+  assert.match(text(".vercelignore"), /^MockExmps\/toefl-listening-lab\/$/m);
 });
 
 test("marking and routing at 20", () => {

@@ -97,7 +97,7 @@ export function mathModule(route: "first" | "lower" | "higher") {
     return { ...satGridAnswers(q), pretest: i === 5 || i === 18 };
   }), route === "first" ? 0 : route === "lower" ? 5 : 10);
 }
-/** Mock 01's SVG figures by question ID, for scripts/build-sat-figures.mjs and its test. */
+/** Mock 01's SVG figures by question ID, for scripts/build/build-sat-figures.mjs and its test. */
 export function mathFigures(): { id: string; figure: SatFigure }[] {
   return Object.entries(figures).map(([key, figure]) => ({ id: `sat-math-${key}-v1`, figure }));
 }

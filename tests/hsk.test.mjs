@@ -14,7 +14,7 @@ const hash=body=>createHash('sha256').update(body).digest('hex');
 const stable=value=>JSON.stringify(value,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const han=/[一-鿿]/;
 
-// The HSK 3.0 paper (2026) as built from MockExmps/HSK3: groups, their layouts and sizes, stages and minutes.
+// The HSK 3.0 paper (2026) as built from MockExmps/hsk-mocks: groups, their layouts and sizes, stages and minutes.
 const PAPER={
  1:{points:40,minutes:40,stages:['hsk-l','hsk-r'],seconds:[900,1500],counts:[20,20],tracks:4,
   groups:['hsk-l-1','hsk-l-2','hsk-l-3','hsk-l-4','hsk-r-1','hsk-r-2','hsk-r-3','hsk-r-4'],
@@ -180,7 +180,7 @@ test('HSK 3.0 Mandarin tracks (four for HSK 1, three for HSK 2) match the pack, 
  for(const meta of hskMocks){
   const paper=PAPER[meta.level];
   const manifest=json('assets/hsk-audio/'+meta.slug+'-audio.json');
-  const sets=json(`MockExmps/HSK3/${meta.slug}/mock.json`).stages.find(s=>s.id==='hsk-l').sets;
+  const sets=json(`MockExmps/hsk-mocks/${meta.slug}/mock.json`).stages.find(s=>s.id==='hsk-l').sets;
   assert.equal(manifest.paper,'HSK 3.0');assert.equal(manifest.humanListeningReview,false);
   assert.equal(manifest.parts.length,paper.tracks);assert.deepEqual(listeningParts(meta.slug),manifest.parts.map(p=>p.seconds));
   assert.ok(manifest.parts.reduce((sum,p)=>sum+p.seconds,0)<paper.seconds[0]-60);
@@ -211,7 +211,7 @@ test('HSK 3.0 Mandarin tracks (four for HSK 1, three for HSK 2) match the pack, 
 
 test('HSK slugs, pictures and audio stay out of the offline packs, and the packs stay out of deployment',()=>{
  const ignore=readFileSync('.vercelignore','utf8');
- for(const pack of ['HSK','HSK2','HSK3'])assert.match(ignore,new RegExp('^MockExmps/'+pack+'/$','m'));
+ for(const pack of ['hsk1-legacy','hsk2-legacy','hsk-mocks'])assert.match(ignore,new RegExp('^MockExmps/'+pack+'/$','m'));
  const config=readFileSync('next.config.ts','utf8');
  assert.ok(config.includes('"./assets/hsk/*.json"'));assert.ok(config.includes('"/api/mock-attempts/*/audio/hsk":["./assets/hsk-audio/*.mp3"]'));
  for(const meta of hskMocks)assert.ok(!JSON.stringify(meta).match(/answer|script/i));

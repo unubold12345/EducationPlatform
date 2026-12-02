@@ -5,7 +5,7 @@ import { apiFailure, apiUser } from "@/lib/api";
 import { recordingResponse } from "@/modules/exams/audio-range";
 import { jlptTestClip } from "./service";
 
-// The JLPT Workshop listening recordings (MockExmps/JLPT-Tests/_source/generate_audio.py) live in assets/jlpt-tests,
+// The JLPT Workshop listening recordings (MockExmps/jlpt-workshop-tests/_source/generate_audio.py) live in assets/jlpt-tests,
 // not public/, so a URL alone opens nothing. Only the `/api/labs/jlpt-tests/[id]/audio` route imports this, so only
 // it bundles that folder (next.config.ts). The file name comes from the test's own clip list (`clipFile`), never
 // from the request text.

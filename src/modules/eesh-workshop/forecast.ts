@@ -1,5 +1,5 @@
 // The ЭЕШ Workshop's 2027 forecast (owner request 2026-11-20: a predicted next-year paper and "what exercises can be in",
-// accurate or not). Built with the insights by scripts/build-eesh-insights.mjs (method: scripts/eesh-insights/forecast.mjs).
+// accurate or not). Built with the insights by scripts/build/build-eesh-insights.mjs (method: scripts/build/eesh-insights/forecast.mjs).
 // Topic names, chances, points and exercise-type labels only: no question text or answers.
 import data from "./forecast.json" with { type: "json" };
 import { isEntranceSubject, type EntranceSubject } from "../exams/entrance/subjects.ts";

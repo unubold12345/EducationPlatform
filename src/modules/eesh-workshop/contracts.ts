@@ -1,6 +1,6 @@
 // ЭЕШ Workshop (owner request 2026-11-20): how each subject's paper changed year by year, which topics recur, and a
 // cross-year drill of one topic. Client-safe shapes and pure rules; the numbers come from insights.json, built by
-// scripts/build-eesh-insights.mjs, and the drill's answers stay on the server (practice check API).
+// scripts/build/build-eesh-insights.mjs, and the drill's answers stay on the server (practice check API).
 import type { ExamFigure } from "../exams/types.ts";
 import type { EntranceSubject } from "../exams/entrance/subjects.ts";
 import type { PracticeQuestion } from "../exam-practice/types.ts";

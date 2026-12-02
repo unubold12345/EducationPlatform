@@ -1,5 +1,5 @@
 // SAT Math figures (2026-11-30): the SVG files are generated from src/modules/exams/sat-figures.ts by
-// scripts/build-sat-figures.mjs. These tests fail when a file is missing, stale or unsafe, or when a question's
+// scripts/build/build-sat-figures.mjs. These tests fail when a file is missing, stale or unsafe, or when a question's
 // figure does not match its file.
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -19,8 +19,8 @@ const satQuestions = () => examDefinitions.filter(exam => exam.program === "sat"
 test("every generated SAT figure is on disk, current and a plain SVG with a title", () => {
   assert.equal(new Set(files.map(file => file.path)).size, files.length);
   for (const file of files) {
-    assert.ok(existsSync(file.path), `${file.path} is missing: run node scripts/build-sat-figures.mjs`);
-    assert.equal(readFileSync(file.path, "utf8"), file.svg, `${file.path} is stale: run node scripts/build-sat-figures.mjs`);
+    assert.ok(existsSync(file.path), `${file.path} is missing: run node scripts/build/build-sat-figures.mjs`);
+    assert.equal(readFileSync(file.path, "utf8"), file.svg, `${file.path} is stale: run node scripts/build/build-sat-figures.mjs`);
     assert.match(file.svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 (\d+) (\d+)" width="\1" height="\2" role="img"><title>[^<]{20,}<\/title>/, file.path);
     assert.doesNotMatch(file.svg, /<script|javascript:|foreignObject|<image|href=|\son[a-z]+=/i, file.path);
   }

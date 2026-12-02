@@ -1,6 +1,6 @@
 # AI credits and image input
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### AI credits (2026-11-09)
 
@@ -10,9 +10,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   provider `max_tokens` the service sends; input = a generous prompt estimate, all priced as cache misses); its fixed cost is
   the budget's cost rounded up: chat 5, review coach 6, practice assistant 5, SAT math tutor 3, Essay Studio ideas 3 /
   grammar 5 / feedback 6, Speaking Lab reply 3 / report 9, vocabulary import 4–47 (sold with a margin, below), file-to-exam 10–80 (two credits a question, sold with a margin, below) and its retry 5–40,
-  Reading Lab practice 4–17 (priced by length, below) and its retry 2–8, roadmap structure 5–8 (`roadmapCredits`: 2,500 prompt tokens plus a reply
-  budget of 2,800 + 55 per plan week, which is also that call's `max_tokens`; the length is known before the call, so the price
-  is exact up front: 5 up to 13 weeks, 6 to 28, 7 to 43, 8 beyond).
+  Reading Lab practice 4–17 (priced by length, below) and its retry 2–8.
   Changing a price or budget there changes the charge, the badges and the plans page together.
 - Vocabulary import is sold with a margin (owner rule 2026-11-11: an AI action should earn, not only cover its DeepSeek cost),
   and priced by what the student receives rather than by tokens. `vocabularyImportCredits` = 3 credits + 0.5 per new word for
@@ -160,7 +158,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
 - Scripts use `aiFetch` from `scripts/lib/ai-call.mjs` (origin `script`, source `script:<file>`, agent from
   `AI_USAGE_AGENT`). It writes to the local database only (a non-localhost URL is refused) and falls back to the unsaved
   file. Python scripts use `ai_post_json` from `scripts/lib/ai_call.py`, which pipes each outcome to
-  `node scripts/ai-usage.mjs record`. `AI_USAGE_LOG=off` turns recording off for unit tests that stub `fetch`.
+  `node scripts/maintenance/ai-usage.mjs record`. `AI_USAGE_LOG=off` turns recording off for unit tests that stub `fetch`.
 - Balance check: `npm run ai:usage -- balance`, and the admin tab at most every 5 minutes, read DeepSeek's free
   `GET /user/balance` into `AiBalance`. For each pair of readings the tab compares the money that left the account with the
   DeepSeek cost recorded between them; a gap above $0.01 per segment is shown as unrecorded spend, and a rise is a top-up.

@@ -1,6 +1,6 @@
 // The English word decks of the IELTS, TOEFL and SAT Workshop tabs (owner request 2026-11-28: Codex's academic word lists in
 // the Workshop, with an option to add the words to the Vocabulary bank). Client-safe: names and shapes only. The words are
-// plan-gated content read on the server from assets/language-decks/english-<level>.json (scripts/build-english-decks.mjs).
+// plan-gated content read on the server from assets/language-decks/english-<level>.json (scripts/build/build-english-decks.mjs).
 //
 // One shared pool for the three exams: Basic holds 1,500 core academic words and opens with any IELTS, TOEFL or SAT plan;
 // Pro adds 1,500 advanced words (none repeated from Basic) and opens with a Pro plan of those exams.

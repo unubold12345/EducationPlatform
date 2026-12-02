@@ -1,5 +1,5 @@
 // SAT-style figures as small, self-contained SVG files: black-on-white line drawings like the Digital SAT's, drawn to
-// scale, with no script, font file or remote resource. `scripts/build-sat-figures.mjs` writes them to
+// scale, with no script, font file or remote resource. `scripts/build/build-sat-figures.mjs` writes them to
 // public/sat-mocks/<question id>.svg and `tests/sat-figures.test.mjs` checks the files still match. A figure never
 // prints an answer: an unknown side or angle is left blank or marked x, as the question says.
 export type SatFigure = { svg: string; alt: string; width: number; height: number };

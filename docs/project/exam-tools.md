@@ -1,6 +1,6 @@
 # Practice mode, timed sitting tools and the SAT math tutor
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Practice mode and its assistant
 
@@ -8,7 +8,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   exam (matching plan or per-exam purchase), checked on every read, save, check, audio and AI request. The owner asked for this
   on 2026-11-06.
 - SAT practice covers all 147 authored items, both Module 2 routes included. IELTS has replayable audio, the part's transcript
-  after a check, both Writing tasks and all Speaking prompts (with the AI examiner where the Speaking Lab is enabled; section 7,
+  after a check, both Writing tasks and all Speaking prompts (with the AI examiner where the Speaking Lab is enabled; [speaking-writing-labs](./speaking-writing-labs.md),
   "AI examiner in the IELTS mocks"); recordings are not stored here. ЭЕШ Mathematics and Physics
   have Mongolian prompts, the scratchpad and the imported paper's section structure; ЭЕШ English shows its conversation,
   word bank or reading passage beside the question and keeps the printed Part II choices.

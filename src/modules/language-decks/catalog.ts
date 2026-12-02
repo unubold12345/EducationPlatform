@@ -1,5 +1,5 @@
 // The JLPT/HSK/TOPIK word decks (Workshop → JLPT / HSK / TOPIK). Client-safe: names and shapes only. The words are private,
-// plan-gated content read on the server from assets/language-decks/<id>.json (built by scripts/build-language-decks.mjs).
+// plan-gated content read on the server from assets/language-decks/<id>.json (built by scripts/build/build-language-decks.mjs).
 
 export const LANGUAGE_EXAMS = ["jlpt", "hsk", "topik"] as const;
 export type LanguageExam = (typeof LANGUAGE_EXAMS)[number];

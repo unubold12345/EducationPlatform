@@ -1,6 +1,6 @@
 # Known limits
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 11). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 - See `OPERATIONS.md` for the current Git and hosted deployment state. A source push does not prove
   a hosted deployment or enable Google/email without the corresponding provider settings.
@@ -33,7 +33,19 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 11). "Section
   feedback rather than an official result, and scanned documents are refused because there is no OCR.
 - Reading Lab samples are original practice texts awaiting teacher review; generated practices are unreviewed AI drafts made only
   from the student's material, and their scores are self-study feedback saved on the account, not band scores.
-- The study roadmap is a rule-based schedule, not an adaptive or teacher-made plan; it links to mocks the student may still need to buy.
 - Personal-data retention, account deletion policy, email deliverability and accessibility audits
   remain to be completed.
 - This is a hosted test pilot, not a production education service.
+
+## Found, not fixed
+
+- The Reading Lab library scrolls sideways at 320 px with a saved practice.
+- The mobile app shows Reading Lab YES/NO groups as TRUE/FALSE and Choose TWO as two questions.
+- The mobile hub route (`api/mobile/exams/programs/[program]`) labels HSK 2 mocks "HSK 1" and counts progress by `hsk1-` ids.
+- The mobile API has no TOEFL or TOPIK program.
+- Checkout prints the IELTS format line for TOEFL mocks.
+- `tests/language_decks_smoke.py` still expects 5 IELTS Reading samples (1 open, 4 locked for a free account); there are 15
+  since 2026-11-30 (1 open, 14 locked).
+- The `admin` and `publishing` suites fail on this PC's database: its newest published `sat-full-01` (version 255,
+  2026-11-29) predates the 2026-11-30 SAT changes, so a fix or save built from it fails the editor's shape check
+  against the current source. That published copy is also what the local site serves for Mock 01 until it is republished.

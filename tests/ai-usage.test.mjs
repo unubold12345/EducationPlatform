@@ -85,7 +85,7 @@ function files(dir, out = []) {
 }
 
 test("every provider request in the app and scripts goes through the AI usage log", () => {
-  const RECORDERS = ["src/modules/ai-usage/server.ts", "scripts/lib/ai-call.mjs", "scripts/lib/ai_call.py", "scripts/ai-usage.mjs"];
+  const RECORDERS = ["src/modules/ai-usage/server.ts", "scripts/lib/ai-call.mjs", "scripts/lib/ai_call.py", "scripts/maintenance/ai-usage.mjs"];
   const PROVIDER = /api\.deepseek\.com|api\.anthropic\.com|api\.deepinfra\.com|\/chat\/completions|\/v1\/inference\//;
   const offenders = [];
   for (const file of [...files("src"), ...files("scripts"), ...files("MockExmps")]) {

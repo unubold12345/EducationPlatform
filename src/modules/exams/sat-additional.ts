@@ -38,7 +38,7 @@ const parabolas: Record<number, { k: number; roots: [number, number] }> = {
 export function additionalMath(paper: number, route: Route): ExamQuestion[] {
   return mathItems(paper, route).map(item => item.question);
 }
-/** The SVG figures of one route, by question ID, for scripts/build-sat-figures.mjs and its test. */
+/** The SVG figures of one route, by question ID, for scripts/build/build-sat-figures.mjs and its test. */
 export function additionalMathFigures(paper: number, route: Route): { id: string; figure: SatFigure }[] {
   return mathItems(paper, route).flatMap(item => item.figure ? [{ id: item.question.id, figure: item.figure }] : []);
 }

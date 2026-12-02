@@ -1,6 +1,6 @@
 {
   "name": "education-platform",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "private": true,
   "scripts": {
     "dev": "next dev -p 3001",
@@ -17,9 +17,9 @@
     "db:start": "prisma dev --name education-platform --detach",
     "db:stop": "prisma dev stop education-platform",
     "db:migrate": "prisma migrate deploy",
-    "demo:accounts": "node scripts/create-demo-accounts.mjs",
-    "admin:grant": "node --import tsx scripts/grant-local-admin.mjs",
-    "ai:usage": "node scripts/ai-usage.mjs",
+    "demo:accounts": "node scripts/accounts/create-demo-accounts.mjs",
+    "admin:grant": "node --import tsx scripts/accounts/grant-local-admin.mjs",
+    "ai:usage": "node scripts/maintenance/ai-usage.mjs",
     "db:generate": "prisma generate",
     "postinstall": "prisma generate"
   },

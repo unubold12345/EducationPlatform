@@ -70,7 +70,7 @@ test('Japanese tracks per audio revision match authored scripts, hashes, item ti
  for(const [revision,folder] of [[1,'assets/exams'],[2,'assets/jlpt-audio']]){
   for(const meta of jlptMocks.filter(mock=>revision===2||mock.number<=3)){
    const manifest=json((revision===1?'assets/jlpt/':'assets/jlpt-audio/')+meta.slug+'-audio.json');
-   const offline=json(`MockExmps/JLPT/${meta.level}/mock-${String(meta.number).padStart(2,'0')}/mock.json`);
+   const offline=json(`MockExmps/jlpt-mocks/${meta.level}/mock-${String(meta.number).padStart(2,'0')}/mock.json`);
    assert.equal(manifest.parts.length,4);assert.deepEqual(listeningParts(meta.slug,revision),manifest.parts.map(p=>p.seconds));
    assert.ok(manifest.parts.reduce((sum,p)=>sum+p.seconds,0)<(meta.level==='N5'?1800:2100));
    assert.equal(audioSetOf(meta.slug,revision),revision===1?'base':'jlpt');

@@ -1,6 +1,6 @@
 # Local development and verification
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 9-10). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 Requirements: Node.js 24.x, npm 11 or newer, and a local PostgreSQL-compatible PGlite instance
 managed by the project scripts.
@@ -15,9 +15,9 @@ npm run dev
 ```
 
 The imported ЭЕШ content is already generated in `assets/entrance-mocks` and `public/exam-assets/eesh`.
-After editing the offline packs in `MockExmps`, run `node scripts/build-entrance-mocks.mjs <subjects>` and commit the
+After editing the offline packs in `MockExmps`, run `node scripts/build/build-entrance-mocks.mjs <subjects>` and commit the
 regenerated JSON, SVG and catalogue. The script validates 194 forms, 100-point totals and diagram files.
-IELTS Mocks 07–12: `node scripts/build-ielts-mocks.mjs` (needs ffmpeg/ffprobe and the local `MockExmps/IELTS` pack);
+IELTS Mocks 07–12: `node scripts/build/build-ielts-mocks.mjs` (needs ffmpeg/ffprobe and the local `MockExmps/ielts` pack);
 it re-encodes a recording only when its source hash changes.
 
 Open <http://localhost:3001>. Local services:
@@ -59,3 +59,14 @@ credentials. Its launcher is ignored by git and absent on this PC.
 `npm run check`, `check:push` and `check:all` (`scripts/check.mjs`) run lint, typecheck, unit tests and browser suites by area.
 [OPERATIONS.md](../OPERATIONS.md) section 3 says which to run. Fixtures under `tests/` may alter only reserved QA rows and advance
 deadlines; they must never add a runtime bypass, shorten a public exam or change a real learner's data.
+
+### Check groups
+
+Groups: `core` (routing, sessions, layout, exam engine) · `vocabulary` · `decks` (JLPT/HSK decks, Workshop tabs) · `myexams` (exam from file) · `entrance` (ЭЕШ mocks, hub,
+withdrawn-paper 404s) · `mocks` (added SAT/IELTS forms, Гадаад хэл picks) · `free` (free mocks, their audio) · `jlpt` · `hsk` · `sat` (SAT Workshop)
+(also the `/exams` grid) · `practice` (practice mode, assistant, sitting tools) · `admin` (admin, publishing) · `billing` (plans,
+prices, checkout, access, picks) · `account` (profile, password, demo accounts) · `ui` (theme, global CSS, chrome, homepage, copy) ·
+`writing` (Essay Studio) · `notifications` (inbox, announcements) · `topik` (TOPIK mocks and audio; not the Workshop tab). Reading Lab and the mock AI examiner have no browser suite.
+
+Not runnable here: `auth_recovery_smoke.py` (`artifacts/start-auth-recovery.mjs` is not on this machine).
+`vocabulary_smoke` cannot pass on `next dev` (StrictMode closes `modal.tsx`). No pauses between suites (sign-up allows 60 per minute).

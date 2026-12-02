@@ -1,5 +1,5 @@
 // IELTS Academic 01–12 Listening, revision of 2026-11-29 (owner request): each mock's four Listening parts are
-// replaced by one of the owner's recorded sets (MockExmps/IELTS/real-listening, kept local). ./ielts-real/NN.json
+// replaced by one of the owner's recorded sets (MockExmps/ielts/real-listening, kept local). ./ielts-real/NN.json
 // holds the forty questions, the part titles and the four scripts, transcribed with Whisper large-v3 and checked
 // against the keys. Applied last in definitions.ts: the form gets the next content version, audio revision 4
 // (assets/ielts-real-audio) and fresh Listening IDs; Reading, Writing and Speaking are unchanged. Open and finished

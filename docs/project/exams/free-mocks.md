@@ -1,0 +1,34 @@
+# Free half-length mocks
+
+Part of the [project guide](../../PROJECT.md). Rules shared by every mock (sitting, grading, results, briefings,
+stopping): [assessments](../assessments.md).
+
+## Free half-length mocks (2026-11-13)
+
+- The owner asked for the offline free pack (`MockExmps/free`, prepared 2026-11-12) on the site. Ten mocks, about half a full mock
+  each: `eesh-{math,physics,chemistry,biology,english}-free` (50 points; 50/50/50/40/40 minutes), `sat-free` (one module of each
+  section, no break or routing, 67 minutes), `ielts-academic-free` (Listening Parts 1–2, Reading Passages 1–2, Writing Task 1, Speaking
+  Parts 1–2; 84 minutes), `jlpt-n5-free` (45 minutes), `jlpt-n4-free` (58) and `hsk1-free` (10 + 10 items, 17 minutes).
+- Access: every signed-in, verified account, with retakes and practice, no plan or purchase; never sold (`createMockOrder` refuses them),
+  never picked, and not counted in the paid mock totals or collections (`findExam` resolves them by slug only).
+- Review before release (2026-11-13, owner request): two Claude Opus 5.5 subagents re-derived every key and found none wrong; they fixed
+  four ambiguous ЭЕШ English items, an ambiguous Biology sub-question, SAT/IELTS/JLPT/HSK ambiguities and wording in the generators, and
+  the pack was rebuilt (`python -B MockExmps/free/_source/build.py`; `grade_with_engine.mjs`: every key full marks, empty 0). Physics 2.1c
+  now asks for the magnitude.
+- Build: `node scripts/build/build-free-mocks.mjs` writes `assets/free-mocks/<slug>.json` (private; ЭЕШ keeps the stored-paper shape and is
+  wrapped by `storedEntranceDefinition`), `ielts-academic-free-listening.json` (scripts by part, for practice after a check),
+  `public/exam-assets/free/<slug>/*.svg` (own folder, because the ЭЕШ and HSK builds wipe theirs; the HSK worked examples are shared) and
+  the client-safe `src/modules/exams/free/catalog.json`.
+- Audio: `scripts/audio/generate-free-audio.py` (setup in its header; same Kokoro voices, pace and per-item structure as the paid IELTS v2,
+  JLPT and HSK generators) writes 14 tracks to `assets/free-audio` (48 kbps mono, 11.8 MB, hashes in its `manifest.json`) and
+  `src/modules/exams/free/audio-catalog.json`. Recorded lengths leave checking time: IELTS 567 s of 900, N5 444 of 900, N4 561 of
+  1,080, HSK 387 of 480. A Whisper-small round trip found every IELTS answer and 0.82–1.00 JLPT kana recall; HSK item 1 (小猫, woman's
+  voice) was misheard. Nobody has listened yet.
+- Site details: each programme hub shows its free mock as the first tile (the `/exams` strip was removed on 2026-11-14); briefings say free and half-length; the HSK result scales
+  each section to 100 by its item count (×10 here); the free IELTS Speaking ends after Part 2 (stage `ielts-speaking-2-final`, which the
+  examiner closes with the end-of-test line). Admins can fix them like any mock. Teacher and native-speaker review remain pending.
+- IELTS answer lengths (2026-12-01): every Listening choice key was the shortest option (4 of 4) and three of six Reading keys
+  were clearly the longest. Eight wrong options in `MockExmps/free/_source/ielts.py` were shortened or lengthened (Listening 11, 12,
+  14; Reading 11, 13, 24, 25); keys, explanations and the scripts are unchanged, so no audio was regenerated. The briefing
+  said "no band score" beside "Оноо + AI band"; it now says Listening and Reading give raw scores and Writing and Speaking an
+  AI practice band. The pack and `assets/free-mocks/ielts-academic-free.json` were rebuilt; no other free mock changed.

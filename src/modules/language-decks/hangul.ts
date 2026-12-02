@@ -1,12 +1,12 @@
 // Hangul for the TOPIK Workshop (Workshop → TOPIK): syllable (de)composition, the learner chart's letters, and a
-// pronunciation-based romanization. Pure and client-safe; scripts/build-topik-decks.mjs imports it too.
+// pronunciation-based romanization. Pure and client-safe; scripts/build/build-topik-decks.mjs imports it too.
 //
 // romanize() writes Revised Romanization letters (the official Korean system, 2000) after the main sound changes inside
 // a word: linking a final consonant into a following vowel, the seven final sounds, nasalization, ㄹ→ㄴ, ㄴ+ㄹ→ㄹㄹ,
 // aspiration with ㅎ and palatalization (같이 → gachi). Like Revised Romanization it does not mark tensification
 // (읽다 → ikda), and it applies the rules across the syllables of a written word, so a compound such as 맛없다 reads
 // "maseopda" where the standard pronunciation is [마덥따]. The decks show the dictionary pronunciation in Hangul next to it,
-// and scripts/build-topik-decks.mjs romanizes such words from a respelling in the draft (`sounds`: 마덦다 → madeopda).
+// and scripts/build/build-topik-decks.mjs romanizes such words from a respelling in the draft (`sounds`: 마덦다 → madeopda).
 
 const BASE = 0xac00, LAST = 0xd7a3;
 export const INITIALS = ["ㄱ", "ㄲ", "ㄴ", "ㄷ", "ㄸ", "ㄹ", "ㅁ", "ㅂ", "ㅃ", "ㅅ", "ㅆ", "ㅇ", "ㅈ", "ㅉ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ"] as const;

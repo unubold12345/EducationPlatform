@@ -2,7 +2,7 @@
 // level (TOPIK Ⅰ, TOPIK Ⅱ) five 듣기 and five 읽기 papers with every task type of the paper-based TOPIK at about half
 // its length, new items, harder than the mocks. A reading paper runs on its own time (40 / 35 minutes); a listening
 // paper has one recording per question or paired set, in its own voices, and a clock of the recordings plus answer
-// pauses. The content is built from `MockExmps/TOPIK-Tests/_source/*.py` by its `build.py` into `tests/*.json` (keys,
+// pauses. The content is built from `MockExmps/topik-workshop-tests/_source/*.py` by its `build.py` into `tests/*.json` (keys,
 // explanations and scripts included): only server code imports this file; the browser gets `publicTopikTest`, the
 // stored state's public view and, once a test is marked, its scripts. No "server-only" and no "use client", so the
 // rules can be unit tested. The sitting rules are the JLPT and HSK Workshop tests', over this paper's own shape.

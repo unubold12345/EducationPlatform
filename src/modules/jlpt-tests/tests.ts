@@ -2,7 +2,7 @@
 // others … real harder"): per level (N5, N4) five 文法・読解 papers and five 聴解 papers in the real blueprint, new
 // content, harder than the mocks. A reading paper runs on its real time (40 / 55 minutes); a listening paper has one
 // recording per question (its own voices) and a clock of the recordings plus the real answer pauses. The content is
-// built from `MockExmps/JLPT-Tests/_source/*.py` by its `build.py` into `tests/*.json` (keys, explanations and scripts
+// built from `MockExmps/jlpt-workshop-tests/_source/*.py` by its `build.py` into `tests/*.json` (keys, explanations and scripts
 // included): only server code imports this file; the browser gets `publicJlptTest`, the stored state's public view
 // and, once a test is marked, its scripts. No "server-only" and no "use client", so the rules can be unit tested.
 // The sitting rules mirror the TOEFL Lab tests (`toefl-listening/tests.ts`) without modules or routing.

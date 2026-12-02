@@ -4,7 +4,7 @@
 // talks = 32 questions), then Module 2 Upper from 20 correct answers or Lower below that (15 questions). Both second
 // modules are written; after the test the student may also work through the other one. Each module's clock is its
 // recordings plus the mocks' answer windows (`seconds`, set by the build from the recordings' lengths). The content is
-// built from `MockExmps/TOEFL-Listening/_source/testNN.py` by its `build.py` into `tests/NN.json` (keys and scripts
+// built from `MockExmps/toefl-listening-lab/_source/testNN.py` by its `build.py` into `tests/NN.json` (keys and scripts
 // included): only server code imports this file; the browser gets `publicListeningTest`, the stored state's public
 // view and, once a module is marked, its scripts. No "server-only" and no "use client", so the rules can be unit
 // tested. The sitting rules mirror the Reading Lab's tests (`reading-lab/toefl-tests.ts`).

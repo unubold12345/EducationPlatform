@@ -1,4 +1,4 @@
-// IELTS Academic Mocks 07–12, generated from the offline pack by scripts/build-ielts-mocks.mjs.
+// IELTS Academic Mocks 07–12, generated from the offline pack by scripts/build/build-ielts-mocks.mjs.
 // Server-side only, like the other definitions: the JSON holds answers and Listening scripts.
 import forms from "./ielts-forms.json" with { type: "json" };
 import type { ExamDefinition, ExamQuestion } from "./types.ts";

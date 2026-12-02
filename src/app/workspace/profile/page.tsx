@@ -23,7 +23,7 @@ function initials(name: string) {
 // The profile moved from /profile into the Workspace on 2026-11-08; /profile redirects here.
 // Layout since 2026-11-26 (owner picked "overview board" over a settings list and a member card): one screen, no tabs.
 // A name strip with three counts on top, then plans and exam access on the left and the account rows on the right, each
-// row opening its own form. Restore the tabbed page: artifacts/design-backup-2026-11-26-profile/restore.ps1.
+// row opening its own form. Restore the tabbed page: artifacts/design-backups/design-backup-2026-11-26-profile/restore.ps1.
 export default async function ProfilePage({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const query = await searchParams;
   const user = await requireUser("/workspace/profile");

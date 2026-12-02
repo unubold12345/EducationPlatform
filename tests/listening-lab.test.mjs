@@ -5,7 +5,7 @@ import {existsSync,readFileSync} from "node:fs";
 import {numberedQuestions,totalMarks,recordingPhases,evidenceOf,gapCorrect,questionMarks,questionCorrect,normalizeListeningAnswer,NARRATOR,BREAK_GAP} from "../src/modules/listening-lab/drills.ts";
 import {listeningDrills,listeningTests} from "../src/modules/listening-lab/drill-data.ts";
 
-// The ten recorded tests (owner request 2026-11-30), built and checked by scripts/build-listening-lab.mjs.
+// The ten recorded tests (owner request 2026-11-30), built and checked by scripts/build/build-listening-lab.mjs.
 const CLIPPED="test-4-part-4";
 test("ten full tests: Parts 1–4 each, 10 question numbers per part, numbered like IELTS",()=>{
  assert.deepEqual(listeningTests.map(t=>t.test),[1,2,3,4,5,6,7,8,9,10]);
@@ -24,7 +24,7 @@ test("every recording matches its hash and every transcript line has a speaker a
  for(const t of listeningTests)for(const part of t.parts){
   const id=`test-${t.test}-part-${part.part}`,file=new URL(`../assets/listening-lab/${id}.mp3`,import.meta.url);
   assert.ok(existsSync(file),`${id}: recording missing from assets/listening-lab`);
-  assert.equal(createHash("sha256").update(readFileSync(file)).digest("hex"),part.audio.sha256,`${id}: run node scripts/build-listening-lab.mjs check --write`);
+  assert.equal(createHash("sha256").update(readFileSync(file)).digest("hex"),part.audio.sha256,`${id}: run node scripts/build/build-listening-lab.mjs check --write`);
   assert.ok(part.lines.length>10,id);
   part.lines.forEach((line,i)=>{
    assert.ok(line.speaker.trim()&&line.text.trim(),`${id} line ${i}`);

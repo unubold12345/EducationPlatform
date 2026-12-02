@@ -1,7 +1,7 @@
 /* Exam tickets (2026-11-20, page.tsx). Every programme is a boarding pass: body (destination, exam code, time, sections)
    and a torn-off stub in its shade of the one blue (mock count, price, the way in). Two notches cut by a mask mark the
    perforation. The layout follows the canvas width (the Workspace rail can be open or collapsed), not the window.
-   Restore the previous row layout: artifacts/design-backup-2026-11-20-exams/restore.ps1. */
+   Restore the previous row layout: artifacts/design-backups/design-backup-2026-11-20-exams/restore.ps1. */
 .library-page { padding-top: 34px; container: library / inline-size; --navy: #1d1c1a; --navy-stub: #33312d; --on-navy: #6db3ff; }
 /* Dark (2026-11-26, AI Studio greys): buttons turn off-white there, so the stubs take a raised grey and keep their white type; the
    plans ticket is filled a step lighter than the others, with no hue (the dark accent has none). */

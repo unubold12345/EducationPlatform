@@ -120,7 +120,7 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
 - Twenty original papers, harder than the mocks: per level (N5, N4) five 文法・読解 papers (N5 22 questions / 40 min,
   N4 29 / 55 min: 文法形式, 文の組み立て ★, 文章の文法, 短文, 中文, 情報検索) and five 聴解 papers (N5 24, N4 28: 課題理解,
   ポイント理解, 発話表現, 即時応答) with one recording per question in their own voices (VoxCPM2 voice design; not the mocks'
-  speakers). Source, build and recording pipeline: `MockExmps/JLPT-Tests/README.md`.
+  speakers). Source, build and recording pipeline: `MockExmps/jlpt-workshop-tests/README.md`.
 - Cards sit on `/labs/reading/jlpt` (between the AI reader and «Mock-ийн уншлага», `#tests`) and at the top of
   `/labs/listening/jlpt`; a card opens `/labs/reading/jlpt/n5-01` or `/labs/listening/jlpt/n4-03`
   (`src/app/labs/{reading,listening}/[exam]/[test]/page.tsx`). All twenty need the JLPT plan (`studyGate`; no free
@@ -147,7 +147,7 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
   HSK 2 25 / 30 min: picture bank, gap, two sentence-match banks, text + ★) and five 听力 papers (HSK 1 20: word →
   picture, sentence → word, dialogues → picture bank, dialogue → question; HSK 2 25: sentence → picture, two picture
   banks, ten dialogue → question). No worked examples and no Writing part. Source, build and recording pipeline:
-  `MockExmps/HSK-Tests/README.md`.
+  `MockExmps/hsk-workshop-tests/README.md`.
 - Recordings in their own voices, as the owner asked ("voices different from mock exams"): VoxCPM2 voice design (a
   woman narrator, two women, two men), not the mocks' Kokoro speakers; one recording per question, one per
   picture-bank part, everything read twice as on the real recording (`assets/hsk-tests`, 165 files).
@@ -172,7 +172,7 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
   notices, a bar or line chart, ordering, sentence insertion, paired texts) and five 듣기 papers (Ⅰ 20 questions,
   everything read twice; Ⅱ 25, questions 1–10 read once and 11–25 twice; picture and graph options, paired
   interviews, debates and lectures). No worked examples and no 쓰기. Source, build and recording pipeline:
-  `MockExmps/TOPIK-Tests/README.md`.
+  `MockExmps/topik-workshop-tests/README.md`.
 - Recordings in their own voices: VoxCPM2 voice design (a man narrator, two women, two men), not the mocks'
   speakers; one recording per question or paired set (`assets/topik-tests`, 185 files, 46 MB).
 - Cards sit on `/labs/reading/topik` and `/labs/listening/topik`; a card opens `/labs/reading/topik/topik1-01` or

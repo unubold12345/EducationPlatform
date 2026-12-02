@@ -1,6 +1,6 @@
 # Workspace shell, AI chat and review
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Workspace (2026-11-08)
 
@@ -20,7 +20,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   active plans, open single-exam access. Below, «Багц ба эрх» (plan rows, then «Нэг шалгалтын эрх» only when there are
   purchases) beside «Бүртгэл»: name, email (verify button), password and Google rows, where Засах/Солих opens that row's
   form under it (`components/profile-edit-row.tsx`). Shared demo accounts see the rows without edit buttons. One column
-  below 980 px. Restore the tabbed page: `artifacts/design-backup-2026-11-26-profile/restore.ps1`.
+  below 980 px. Restore the tabbed page: `artifacts/design-backups/design-backup-2026-11-26-profile/restore.ps1`.
 - Home programme cards: each exam has its own drawing in `src/modules/workspace/art.tsx` (2026-11-23, owner request: cards reused
   images): SAT answer sheet, IELTS four-skill band sheet, TOEFL headphones, ЭЕШ parabola, JLPT kana/kanji tiles, HSK 汉字 with pinyin
   and tone marks, TOPIK ㅎ+ㅏ+ㄴ = 한. Colours and fonts are the `.wsp-art` rules in `workspace.css`.
@@ -88,7 +88,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   catches the rest). All folds start closed, opening one closes the others (`<details name>`), and the status filter applies
   inside them, hiding a section with nothing left. The list's intro line, the AI chat's privacy lines and the mock
   briefings' "not an official exam" line were removed the same day on owner request. Restore the flat list:
-  `artifacts/design-backup-2026-11-26-review-sections/restore.ps1`. The server builds the coach's context from the student's own SUBMITTED snapshot via
+  `artifacts/design-backups/design-backup-2026-11-26-review-sections/restore.ps1`. The server builds the coach's context from the student's own SUBMITTED snapshot via
   `ownMock`; the page sends only the attempt and question ids. Replies render as a small Markdown subset through React text.
   The coach panel (sticky right column from 1180px) has no fixed height since 2026-11-26 (owner: it ran the full window
   height beside closed folds): empty, it is only as tall as its note; with a question it opens at 560px (or the window,
@@ -99,7 +99,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   (`.wsp-review-questions`), so the coach's top meets the first section fold. The coach's privacy sentence (credit chip
   kept), the IELTS/TOEFL grading note, and the essay-report lead and fine lines are gone. An empty «Speaking бичлэгүүд»
   shows one large mic (`.wsp-recordings-empty`) instead of a sentence. Restore:
-  `artifacts/design-backup-2026-11-28-review/restore.ps1`.
+  `artifacts/design-backups/design-backup-2026-11-28-review/restore.ps1`.
 
 ### Student dashboard (2026-11-20)
 

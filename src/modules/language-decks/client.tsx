@@ -17,7 +17,7 @@ import styles from "./deck-page.module.css";
 // The deck page (redesign 2026-11-18, owner: "update design and layout", layout left to us): a progress hero with
 // today's review and the quiz maker, a lesson path, and the open lesson as word cards (or flashcards). The quiz is the
 // Workshop quiz (drill-session.tsx); flashcards are the Vocabulary page's StudyCard. Previous layout:
-// artifacts/design-backup-2026-11-18. Kanji decks (2026-11-19) use the same page: a card shows the kanji, its on and kun
+// artifacts/design-backups/design-backup-2026-11-18. Kanji decks (2026-11-19) use the same page: a card shows the kanji, its on and kun
 // readings and meaning, and opens its example words; nothing reads a lone kanji aloud, since it has several readings.
 // HSK word decks (2026-11-19, owner: the characters come from the vocabulary, so they are a filter here, not decks of their
 // own) add a «Ханз» view: the characters first met in the lesson's words, drawn like kanji cards with pinyin, opening the

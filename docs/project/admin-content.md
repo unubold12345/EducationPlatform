@@ -1,6 +1,6 @@
 # Content, admin and reporting
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 6). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 - `/admin` is protected and offers an overview (metrics, this month's AI line, an attention list, newest users
   and latest admin actions), users, attempts (mocks / withdrawn official papers), subscriptions, payments (plan

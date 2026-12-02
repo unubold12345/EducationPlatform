@@ -72,7 +72,7 @@ test('no sitting rewards a length guess: always the longest, 2nd, 3rd or shortes
 
 test('the build is repeatable and copies every recording unchanged',()=>{
  const before=readFileSync('src/modules/exams/toefl/catalog.json','utf8')+readFileSync('src/modules/exams/toefl/timeline.json','utf8')+readFileSync('assets/toefl/toefl-05.json','utf8');
- execFileSync(process.execPath,['scripts/build-toefl-mocks.mjs'],{stdio:'pipe'});
+ execFileSync(process.execPath,['scripts/build/build-toefl-mocks.mjs'],{stdio:'pipe'});
  const after=readFileSync('src/modules/exams/toefl/catalog.json','utf8')+readFileSync('src/modules/exams/toefl/timeline.json','utf8')+readFileSync('assets/toefl/toefl-05.json','utf8');
  assert.equal(after,before);
  const manifest=JSON.parse(readFileSync('assets/toefl-audio/manifest.json','utf8'));

@@ -1,6 +1,6 @@
 # Removed and withdrawn features (history; code left behind)
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 2, 3, 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Removed: Workspace Library («Номын сан») and students' own books
 
@@ -27,7 +27,7 @@ against their return. Workshops, the Speaking Lab and the Essay Studio stay, in 
 
 The tables (`Attempt`, `AttemptItem`, `Exam`, `ExamItem`, `Question`, `QuestionVersion`, `Topic`, `Subject`, `Program`)
 remain in the schema, unused, because a dropping migration would delete hosted data during the Vercel build.
-`scripts/purge-exercises.mjs` previews, and with `--apply` permanently deletes, their rows and old exercise content
+`scripts/maintenance/purge-exercises.mjs` previews, and with `--apply` permanently deletes, their rows and old exercise content
 versions; hosted databases also need `--confirm-host=<hostname>`. Mocks, workshops, purchases, plans, accounts
 and audit history are not touched. A later migration can drop the empty tables.
 
@@ -45,16 +45,18 @@ purchases stay in the database untouched; students no longer see them, and admin
 
 The owner removed both Dornod Online Test 4 papers completely on 2026-10-29: their routes, catalog
 entries, layouts, keys, original PDFs and bundled images are deleted, and `tests/dornod-removal.test.mjs`
-guards against their return. Local attempts, purchases and content rows were deleted with the guarded
-`scripts/purge-dornod.mjs` (dry run by default, `--apply` to delete; local database only).
+guards against their return. Local attempts, purchases and content rows were deleted with a guarded one-off
+script, `scripts/purge-dornod.mjs`, itself deleted on 2026-12-02 (in git history).
 
 ### Study roadmap and daily streak (both removed)
 
 - **Roadmap removed 2026-11-13 (owner request).** The `/workspace/roadmap` page, `/api/workspace/roadmap`, the rail tab, Home's
   today panel and the page's client and CSS module are gone (copies in ignored `artifacts/removed-roadmap-page-2026-11-13.tar`).
   **Streak removed 2026-11-14 (owner request):** `streak.ts`, `streak-client.tsx`, `POST /api/workspace/streak`, the rail row,
-  Home's card and their CSS are gone; the `StudyDay` table and its rows stay (no migration). Left in place and now unused: `plan.ts`, `structure.ts`, the
-  planner functions in `service.ts`, the `roadmap` credit action and the `StudyPlan` and `StudyDay` tables (their migrations stay). The bullets below describe the page and the streak as they were.
+  Home's card and their CSS are gone; the `StudyDay` table and its rows stay (no migration). **Planner removed 2026-12-02 (owner
+  request):** `src/modules/roadmap` (`plan.ts`, `structure.ts`, `service.ts`) and the `roadmap` credit action are deleted (in git
+  history). The `StudyPlan` and `StudyDay` tables and their migrations stay; old local `roadmap` charges no longer appear in the
+  admin's per-action credit table. The bullets below describe the page, the planner and the streak as they were.
 
 - The owner asked for a roadmap page where students enter their exam date and get a plan, plus a daily login streak.
   `/workspace/roadmap` is a Workspace rail tab ("Төлөвлөгөө") and a sign-in return path; Home shows today's tasks beside the streak.

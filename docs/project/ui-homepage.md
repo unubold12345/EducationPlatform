@@ -1,6 +1,6 @@
 # Homepage, theme, stylesheets and scratchpad
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Homepage, theme and scratchpad
 
@@ -33,7 +33,7 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
     The folding limits table («Багцуудын хязгаарыг харьцуулах») was removed on 2026-11-27 (owner); `/workspace/plans` still
     list each plan's limits.
   - FAQ (`#questions`), a light closing panel and the Lexlab link.
-  Restore the 2026-11-16 page: `artifacts/design-backup-2026-11-20-home/restore.ps1` (old page files and the two browser
+  Restore the 2026-11-16 page: `artifacts/design-backups/design-backup-2026-11-20-home/restore.ps1` (old page files and the two browser
   tests that assert the homepage).
 - No atmosphere layer, backdrop sketches or scroll reveals since 2026-11-25 (owner: "anti AI slop"): `HomeMotion` is a plain
   wrapper, `home-atmosphere.tsx`/`.css` and `education-backdrop.tsx` are no longer rendered. The hero sits on the stone page
@@ -45,10 +45,10 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   `entranceMocks`, the five subjects) and Workspace (AI assistant, vocabulary, exams from your own file, a Workshop per
   exam). The buttons are unchanged; the free-account row keeps the free half mocks and monthly AI credits (its exam count
   was dropped as a repeat of the h1). Phones show the text before the question. Restore the old
-  headline: `artifacts/design-backup-2026-11-26-hero/restore.ps1`; the result card and the booklet:
-  `artifacts/design-backup-2026-11-26-hero-card/` and `artifacts/design-backup-2026-11-26-hero-booklet/`.
-  Media and prompts: `docs/HOMEPAGE_MEDIA.md`;
-  optimised images/videos: `public/home/`. `scripts/home-loops/capture.py` uses local disposable QA accounts only; no live
+  headline: `artifacts/design-backups/design-backup-2026-11-26-hero/restore.ps1`; the result card and the booklet:
+  `artifacts/design-backups/design-backup-2026-11-26-hero-card/` and `artifacts/design-backups/design-backup-2026-11-26-hero-booklet/`.
+  Media and prompts: `docs/project/homepage-media.md`;
+  optimised images/videos: `public/home/`. `scripts/media/home-loops/capture.py` uses local disposable QA accounts only; no live
   AI calls. Artwork is selected by `HOME_ART_STYLE` in `src/components/home-art.ts` (`editorial`; the `handdrawn` set stays
   on disk). The product loops are not shown since 2026-11-27. TOEFL and
   TOPIK have no photo of their own.
@@ -87,18 +87,18 @@ Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section 
   (`.wsp-art`) still follow the off-white accent.
   Exam tickets: grey stubs `#222222` (stub edge `#2e2e2e`) with white type, the plans ticket `#262626`.
   Same tokens in `theme.css` and the Workspace (`workspace.css`); `tests/theme_smoke.py` checks the page and button.
-  Restore the AI Studio greys: `artifacts/design-backup-2026-11-28-dark-black/restore.ps1` (it also puts back the
+  Restore the AI Studio greys: `artifacts/design-backups/design-backup-2026-11-28-dark-black/restore.ps1` (it also puts back the
   theme test's `rgb(31, 31, 31)` page check); the warm graphite and colourless drawings:
-  `artifacts/design-backup-2026-11-26-grey/restore.ps1`; the true
-  blue accent: `artifacts/design-backup-2026-11-26-dark-ink/restore.ps1`; the blue-black palette:
-  `artifacts/design-backup-2026-11-26-dark/restore.ps1`.
+  `artifacts/design-backups/design-backup-2026-11-26-grey/restore.ps1`; the true
+  blue accent: `artifacts/design-backups/design-backup-2026-11-26-dark-ink/restore.ps1`; the blue-black palette:
+  `artifacts/design-backups/design-backup-2026-11-26-dark/restore.ps1`.
 - Question text and answer text share one setting: `--qa-size` 16px, `--qa-weight` 500, `--qa-leading` 1.6 (JLPT, HSK and
   TOPIK papers use `--qa-size-cjk` 18px for both); every renderer's stem and option rules point at these tokens.
   Maths inside them stays in KaTeX's own fonts at 1.1em (owner, 2026-11-25, after a side-by-side with Manrope maths):
   KaTeX builds ≠ from a private glyph only its font has (Manrope showed ≡) and places powers from its own letter metrics,
   so a Manrope swap crowds m², t² and fakes italics. `math-paper.css` also keeps short formulas from overflowing (3px
   right padding, `.base` at max-content), which used to draw a stray scrollbar under answers such as 3/10.
-  Restore the previous look: `artifacts/design-backup-2026-11-25-manrope/restore.ps1`.
+  Restore the previous look: `artifacts/design-backups/design-backup-2026-11-25-manrope/restore.ps1`.
 - The 2026 interface layer lives in `src/app/theme.css`, loaded after `globals.css`. It is
   built on the stone/off-white palette above, with matching charcoal surfaces in dark mode, and styles the sticky solid header/footer,
   homepage hero, cards, auth, dashboard, exam surfaces, admin and mobile navigation without

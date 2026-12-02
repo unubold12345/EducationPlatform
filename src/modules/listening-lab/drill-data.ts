@@ -1,7 +1,7 @@
 // The ten recorded IELTS Listening tests (4 parts each) of the Workshop Listening Lab; see drills.ts for the format and
 // helpers. ./tests/NN.json is Lab Test NN: the owner's offline pack test it came from, and per part the title, the
 // recording's cut and hash, the transcript lines with times and the question groups with keys and evidence
-// (scripts/build-listening-lab.mjs cuts the audio, drafts and checks them). Imported by the server page, the audio route
+// (scripts/build/build-listening-lab.mjs cuts the audio, drafts and checks them). Imported by the server page, the audio route
 // and the unit tests, never by the browser code, so a locked test's questions, answers and transcript stay on the server
 // (owner 2026-11-23: only Test 1 free).
 import t01 from "./tests/01.json" with {type:"json"};

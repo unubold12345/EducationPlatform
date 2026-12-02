@@ -1,4 +1,4 @@
-// Regression tests for the 2026-11-13 mock review fixes (docs/MOCK_REVIEW.md): grading that marked right
+// Regression tests for the 2026-11-13 mock review fixes (docs/archive/reviews/2026-11-13-mock-review.md): grading that marked right
 // answers wrong (or any answer right), and the content defects fixed in the generators.
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -10,12 +10,12 @@ import { entranceMocks } from "../src/modules/exams/entrance/catalog.ts";
 
 const question = (slug, number) => findExam(slug).stages[0].questions.find(item => item.number === number);
 const papers = subject => entranceMocks.filter(mock => mock.subject === subject).map(mock => findExam(mock.slug));
-// Since 2026-11-20 each Physics year follows its own paper (MockExmps/Physics/<year>/blueprint.json), so a check written for
+// Since 2026-11-20 each Physics year follows its own paper (MockExmps/eesh-physics/<year>/blueprint.json), so a check written for
 // a 2026 item runs on the papers whose position uses that item: "44" for Part I, "task-2" for Part II task 2.2.
 const physicsPlans = new Map();
 function physicsTemplate(exam, position) {
   const year = /^eesh-physics-(\d{4})-/.exec(exam.slug)[1];
-  if (!physicsPlans.has(year)) physicsPlans.set(year, JSON.parse(readFileSync(`MockExmps/Physics/${year}/blueprint.json`, "utf8")));
+  if (!physicsPlans.has(year)) physicsPlans.set(year, JSON.parse(readFileSync(`MockExmps/eesh-physics/${year}/blueprint.json`, "utf8")));
   const plan = physicsPlans.get(year), task = /^task-(\d)$/.exec(position);
   return task ? plan.partII[Number(task[1]) - 1].template : plan.partI[Number(position) - 1].template;
 }

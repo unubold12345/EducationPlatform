@@ -1,0 +1,1099 @@
+{
+  "title": "ЭЕШ English mock 2018 · Mock 1",
+  "subject": "English",
+  "exam": "ЭЕШ (Элсэлтийн ерөнхий шалгалт)",
+  "year": 2018,
+  "mockNumber": 1,
+  "theme": "Everyday life, inventions and volunteering",
+  "referenceVariant": {
+    "year": 2018,
+    "variant": "A",
+    "folder": "MockExmps/eesh-english/2018/reference-variant-A"
+  },
+  "status": "Original practice content written by Claude Code (Opus 5.5) on 2026-11-06 to mirror the official paper's structure, task types, timing and level. Not copied from БҮТ papers. Teacher review pending. Not used on the website.",
+  "durationMinutes": 80,
+  "totalPoints": 100,
+  "note": "Part III is a listening task. No audio is provided; a teacher or a text-to-speech tool reads audioScript aloud twice.",
+  "parts": [
+    {
+      "part": "PART I",
+      "sections": [
+        {
+          "title": "SECTION 1: GRAMMAR",
+          "minutes": 8,
+          "tasks": [
+            {
+              "title": "Grammar",
+              "instructions": "Read the following sentences. Choose the correct answer for each gap. /12 x 1 = 12 points/",
+              "questions": [
+                {
+                  "number": 1,
+                  "stem": "Tuya bought ___ umbrella and ___ pair of boots for the rainy season.",
+                  "options": {
+                    "A": "an / a",
+                    "B": "a / a",
+                    "C": "the / an",
+                    "D": "an / ___",
+                    "E": "a / an"
+                  },
+                  "answer": "A",
+                  "points": 1,
+                  "explanation": "“umbrella” эгшиг авиагаар эхэлдэг тул өмнө нь “an”, “pair” гийгүүлэгч авиагаар эхэлдэг тул “a” тавина; хоёулаа анх дурдагдаж буй ганц тооны зүйл учраас тодорхойгүй артикль “an / a” орно."
+                },
+                {
+                  "number": 2,
+                  "stem": "The concert starts ___ 7 p.m. ___ Friday.",
+                  "options": {
+                    "A": "at / in",
+                    "B": "in / on",
+                    "C": "at / on",
+                    "D": "on / at",
+                    "E": "in / at"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "Цагийн яг агшны өмнө “at” (“at 7 p.m.”), долоо хоногийн гарагийн өмнө “on” (“on Friday”) угтвар үг хэрэглэдэг тул “at / on”."
+                },
+                {
+                  "number": 3,
+                  "stem": "Saraa is a careful driver. She always drives ___.",
+                  "options": {
+                    "A": "slow",
+                    "B": "carefully",
+                    "C": "careless",
+                    "D": "hardly",
+                    "E": "careful"
+                  },
+                  "answer": "B",
+                  "points": 1,
+                  "explanation": "Хоосон зайд орох үг “drives” үйл үгийг тодотгох тул тэмдэг нэр “careful” биш, “-ly” дагавартай дайвар үг “carefully” (болгоомжтой) орно; өмнөх “a careful driver” гэсэн нь утгыг нь баталж байна."
+                },
+                {
+                  "number": 4,
+                  "stem": "There ___ a lot of noise outside, and the neighbours ___ a party again.",
+                  "options": {
+                    "A": "is / is having",
+                    "B": "are / is having",
+                    "C": "is / are having",
+                    "D": "are / are having",
+                    "E": "was / has"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "“noise” тоологдохгүй нэр үг учраас “There is” болно; харин “the neighbours” олон тоо бөгөөд үдэшлэг яг одоо болж байгаа тул одоо үргэлжилж буй цаг “are having” хэрэглэнэ."
+                },
+                {
+                  "number": 5,
+                  "stem": "Since 2015, the number of tourists in Mongolia ___ steadily.",
+                  "options": {
+                    "A": "grow",
+                    "B": "had grown",
+                    "C": "to be grown",
+                    "D": "has grown",
+                    "E": "growing"
+                  },
+                  "answer": "D",
+                  "points": 1,
+                  "explanation": "“Since 2015” нь өнгөрсөнд эхэлж одоо хүртэл үргэлжилж буй өөрчлөлтийг заадаг тул одоо төгссөн цаг хэрэгтэй; “the number of …” ганц тооны үйл үгтэй тохирдог тул “has grown”."
+                },
+                {
+                  "number": 6,
+                  "stem": "While we ___ dinner, the lights suddenly ___ out.",
+                  "options": {
+                    "A": "had / went",
+                    "B": "were having / were going",
+                    "C": "have had / were going",
+                    "D": "are having / go",
+                    "E": "were having / went"
+                  },
+                  "answer": "E",
+                  "points": 1,
+                  "explanation": "“While” нь үргэлжилж байсан үйлийг заадаг тул оройн хоол идэж байсныг өнгөрсөн үргэлжилсэн цаг “were having”, гэрэл гэнэт (“suddenly”) унтарсныг өнгөрсөн энгийн цаг “went” илэрхийлнэ."
+                },
+                {
+                  "number": 7,
+                  "stem": "Let's take a taxi to the station, ___?",
+                  "options": {
+                    "A": "do we",
+                    "B": "will we",
+                    "C": "don't we",
+                    "D": "shall we",
+                    "E": "are we"
+                  },
+                  "answer": "D",
+                  "points": 1,
+                  "explanation": "“Let's” (…-цгаая) гэж санал болгосон өгүүлбэрийн хавсралт асуулт үргэлж “shall we” байдаг; “do we”, “don't we” зэрэг нь ийм өгүүлбэрт хэрэглэгддэггүй."
+                },
+                {
+                  "number": 8,
+                  "stem": "Don't call me at 9 tomorrow morning. I ___ my driving test at that time.",
+                  "options": {
+                    "A": "would take",
+                    "B": "will have been taken",
+                    "C": "will have taken",
+                    "D": "would be taking",
+                    "E": "will be taking"
+                  },
+                  "answer": "E",
+                  "points": 1,
+                  "explanation": "Маргааш өглөө 9 цагт (“at that time”) жолооны шалгалт өгөх үйл яг тэр агшинд үргэлжилж байх тул ирээдүйн үргэлжилсэн цаг “will be taking” орно."
+                },
+                {
+                  "number": 9,
+                  "stem": "If she ___ harder, she ___ the scholarship.",
+                  "options": {
+                    "A": "studied / would get",
+                    "B": "studies / would get",
+                    "C": "has studied / will get",
+                    "D": "studied / will get",
+                    "E": "study / would have got"
+                  },
+                  "answer": "A",
+                  "points": 1,
+                  "explanation": "Тэр одоогоор хангалттай шамдахгүй байгаа тул “If she … harder” нь бодит бус нөхцөл; 2-р төрлийн нөхцөлт өгүүлбэрт “If” хэсэгт өнгөрсөн энгийн цаг “studied”, гол хэсэгт “would get” орно."
+                },
+                {
+                  "number": 10,
+                  "stem": "Ann: When ___ the Great Wall of China built?\nBen: Most of the wall we see today ___ during the Ming dynasty.",
+                  "options": {
+                    "A": "is / built",
+                    "B": "was / was built",
+                    "C": "was / has built",
+                    "D": "has / was built",
+                    "E": "were / was building"
+                  },
+                  "answer": "B",
+                  "points": 1,
+                  "explanation": "Цагаан хэрэм өөрөө юм хийгээгүй, харин хүмүүс түүнийг барьсан тул хоёр зайд хоёуланд нь өнгөрсөн цагийн үйлдэгдэх хэв хэрэгтэй: асуултад “When was … built?”, хариултад “Most of the wall … was built” болно."
+                },
+                {
+                  "number": 11,
+                  "stem": "My grandmother gave me a ___ bag.",
+                  "options": {
+                    "A": "lovely, small, old, leather",
+                    "B": "leather, old, small, lovely",
+                    "C": "old, small, lovely, leather",
+                    "D": "lovely, leather, small, old",
+                    "E": "small, lovely, leather, old"
+                  },
+                  "answer": "A",
+                  "points": 1,
+                  "explanation": "Тэмдэг нэрийг үнэлгээ (“lovely”) → хэмжээ (“small”) → нас (“old”) → материал (“leather”) гэсэн дарааллаар бичдэг тул “lovely, small, old, leather”."
+                },
+                {
+                  "number": 12,
+                  "stem": "We stayed at home ___ it was raining heavily.",
+                  "options": {
+                    "A": "because",
+                    "B": "although",
+                    "C": "so",
+                    "D": "because of",
+                    "E": "despite"
+                  },
+                  "answer": "A",
+                  "points": 1,
+                  "explanation": "Хоосон зайны дараа бүтэн өгүүлбэр (“it was raining heavily”) ирж, гэртээ үлдсэн шалтгааныг заасан тул “because” орно; “because of”, “despite” нь зөвхөн нэр үг, нэр үгийн хэллэгийн өмнө ордог."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SECTION 2: VOCABULARY",
+          "minutes": 12,
+          "tasks": [
+            {
+              "title": "Task 1",
+              "instructions": "Read the sentences and choose the correct word for each blank. /10 x 2 = 20 points/",
+              "questions": [
+                {
+                  "number": 13,
+                  "stem": "Dulmaa never gives up, even when a task is very difficult. She is ___.",
+                  "options": {
+                    "A": "determined",
+                    "B": "generous",
+                    "C": "jealous",
+                    "D": "polite",
+                    "E": "shy"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "“never gives up” (хэзээ ч бууж өгдөггүй) гэсэн нь Дулмааг “determined” (шийдэмгий, зорилгодоо хүрэхээр зүтгэдэг) хүн болохыг харуулна; “generous” нь өгөөмөр, “jealous” нь атаархсан гэсэн утгатай."
+                },
+                {
+                  "number": 14,
+                  "stem": "Regular exercise is ___ for staying healthy.",
+                  "options": {
+                    "A": "expensive",
+                    "B": "extinct",
+                    "C": "eventual",
+                    "D": "essential",
+                    "E": "exhausted"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "“for staying healthy” (эрүүл байхын тулд) гэсэн утгад “essential” (зайлшгүй шаардлагатай, нэн чухал) тохирно; “extinct” нь устаж үгүй болсон, “exhausted” нь туйлдсан гэсэн утгатай."
+                },
+                {
+                  "number": 15,
+                  "stem": "Driving without a licence is ___ in most countries.",
+                  "options": {
+                    "A": "illegible",
+                    "B": "illegal",
+                    "C": "illiterate",
+                    "D": "impolite",
+                    "E": "irregular"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Жолооны үнэмлэхгүй (“without a licence”) жолоодох нь хуулиар хориотой тул “illegal” (хууль бус); “illegible” нь бичиг уншигдахааргүй, “illiterate” нь бичиг үсэг мэддэггүй гэсэн утгатай."
+                },
+                {
+                  "number": 16,
+                  "stem": "Chess is a great ___ activity because it trains your memory and logic.",
+                  "options": {
+                    "A": "physical",
+                    "B": "outdoor",
+                    "C": "mental",
+                    "D": "emotional",
+                    "E": "musical"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“it trains your memory and logic” (ой тогтоолт, логикийг хөгжүүлдэг) гэсэн тайлбараас шатар оюуны буюу “mental” үйл ажиллагаа болох нь тодорхой; “physical” нь бие махбодын гэсэн утгатай."
+                },
+                {
+                  "number": 17,
+                  "stem": "The museum has a large ___ of ancient coins from the Silk Road period.",
+                  "options": {
+                    "A": "election",
+                    "B": "direction",
+                    "C": "collection",
+                    "D": "connection",
+                    "E": "correction"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“a large … of ancient coins” нь музейд цуглуулж хадгалсан олон эртний зоосыг хэлж байгаа тул “collection” (цуглуулга); “election” нь сонгууль, “correction” нь залруулга."
+                },
+                {
+                  "number": 18,
+                  "stem": "Please turn ___ the TV. I can't hear the news.",
+                  "options": {
+                    "A": "out",
+                    "B": "off",
+                    "C": "down",
+                    "D": "up",
+                    "E": "in"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "“I can't hear the news” (мэдээ сонсогдохгүй байна) гэсэн тул дууг чангалах хэрэгтэй: “turn up” нь дууг ихэсгэх, харин “turn down” нь багасгах, “turn off” нь унтраах гэсэн утгатай."
+                },
+                {
+                  "number": 19,
+                  "stem": "Our flight was delayed, so we had to put ___ the meeting until Monday.",
+                  "options": {
+                    "A": "out",
+                    "B": "off",
+                    "C": "up",
+                    "D": "on",
+                    "E": "in"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "“put off” хэлц үйл үг нь хойшлуулах гэсэн утгатай; “until Monday” (Даваа гараг хүртэл) гэсэн нь уулзалтыг цуцлаагүй, харин хойш тавьсныг харуулна."
+                },
+                {
+                  "number": 20,
+                  "stem": "Could you buy a ___ of milk and a ___ of chocolate on your way home?",
+                  "options": {
+                    "A": "bar / carton",
+                    "B": "loaf / jar",
+                    "C": "slice / can",
+                    "D": "carton / bar",
+                    "E": "jar / loaf"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Сүүг цаасан хайрцгаар (“a carton of milk”), шоколадыг хавтангаар (“a bar of chocolate”) хэмждэг тул “carton / bar” гэж нөхнө."
+                },
+                {
+                  "number": 21,
+                  "stem": "The Trans-Mongolian Railway is one of the most famous train ___ in the world.",
+                  "options": {
+                    "A": "voyages",
+                    "B": "flights",
+                    "C": "cruises",
+                    "D": "routes",
+                    "E": "expeditions"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Галт тэрэгний явдаг тогтсон зам, чиглэлийг “routes” гэнэ; “voyages”, “cruises” нь далайн аялал, “flights” нь нислэг тул “train” гэдэг үгтэй зохицохгүй."
+                },
+                {
+                  "number": 22,
+                  "stem": "All students must ___ the safety meeting on Friday.",
+                  "options": {
+                    "A": "visit",
+                    "B": "participate",
+                    "C": "present",
+                    "D": "arrive",
+                    "E": "attend"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Хурал, хичээлд суухыг “attend” гэж шууд тусагдахуунтай хэрэглэдэг; “participate” бол “in” угтвар үг шаарддаг тул “participate the safety meeting” гэж болохгүй."
+                }
+              ]
+            },
+            {
+              "title": "Task 2",
+              "instructions": "Choose the correct word to complete the conversations. /3 x 2 = 6 points/",
+              "questions": [
+                {
+                  "number": 23,
+                  "stem": "Bat: Why are you smiling so much today?\nOyun: I've just heard that I won the essay competition. I'm really ___!",
+                  "options": {
+                    "A": "delighted",
+                    "B": "jealous",
+                    "C": "upset",
+                    "D": "nervous",
+                    "E": "bored"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Оюун “I won the essay competition” гэж баяртай мэдээ хуваалцаж байгаа тул “delighted” (маш их баярласан) орно; “upset”, “nervous” нь сөрөг сэтгэл хөдлөлийг илэрхийлнэ."
+                },
+                {
+                  "number": 24,
+                  "stem": "Customer: Excuse me, how much is this jacket?\nAssistant: It's on sale. There's a 30% ___ today.",
+                  "options": {
+                    "A": "refund",
+                    "B": "receipt",
+                    "C": "discount",
+                    "D": "budget",
+                    "E": "salary"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“It's on sale” (хямдралтай байна) гэсэн тул үнийн хөнгөлөлт буюу “discount” орж 30 хувийн хямдрал гэсэн утга гарна; “refund” нь мөнгө буцаан олголт, “receipt” нь төлбөрийн баримт."
+                },
+                {
+                  "number": 25,
+                  "stem": "Nomin: The roads were closed all morning.\nErdene: Yes, heavy snow and strong wind caused a ___ in the mountains, and lots of drivers were stuck.",
+                  "options": {
+                    "A": "drought",
+                    "B": "blizzard",
+                    "C": "flood",
+                    "D": "heatwave",
+                    "E": "famine"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "“heavy snow and strong wind” (их цас, хүчтэй салхи) хамт болох үзэгдлийг “blizzard” (цасан шуурга) гэнэ; “drought” нь ган, “flood” нь үер, “famine” нь өлсгөлөн."
+                }
+              ]
+            },
+            {
+              "title": "Task 3",
+              "instructions": "Choose the correct prefix to build the antonym of the adjectives. /2 x 2 = 4 points/",
+              "questions": [
+                {
+                  "number": 26,
+                  "stem": "________ --- possible",
+                  "options": {
+                    "A": "un",
+                    "B": "dis",
+                    "C": "in",
+                    "D": "ir",
+                    "E": "im"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“p” үсгээр эхэлсэн тэмдэг нэрийн өмнө үгүйсгэх утгатай “im-” угтвар ордог: “possible” → “impossible” (боломжгүй)."
+                },
+                {
+                  "number": 27,
+                  "stem": "________ --- honest",
+                  "options": {
+                    "A": "il",
+                    "B": "un",
+                    "C": "ir",
+                    "D": "im",
+                    "E": "dis"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“honest” (шударга) гэдгийн эсрэг утгатай үгийг “dis-” угтвараар бүтээдэг: “dishonest” (шударга бус); “unhonest” гэсэн үг англи хэлэнд байдаггүй."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SECTION 3: COMMUNICATION",
+          "minutes": 10,
+          "tasks": [
+            {
+              "title": "Conversation 1",
+              "instructions": "Read the conversations and choose the best answers for them. There are 2 blanks in the conversation (28-29). Fill in the blanks from the given options. /5 x 2 = 10 points/",
+              "text": "Tom: Excuse me, is this the right platform for the train to Darkhan?\nClerk: Yes, but I'm afraid it's running about forty minutes late.\nTom: Forty minutes? 28. _________\nClerk: There was a problem with the line near Zuunkharaa this morning.\nTom: I see. Is there somewhere I can wait?\nClerk: Yes, there's a waiting room next to the ticket office, and a café upstairs.\nTom: Great. And when does the next train after this one leave?\nClerk: 29. _________\nTom: Thanks. I'll take this one then. I can't wait that long.",
+              "questions": [
+                {
+                  "number": 28,
+                  "options": {
+                    "A": "How much is the ticket?",
+                    "B": "Where is the train?",
+                    "C": "Why is it late?",
+                    "D": "What time is it now?",
+                    "E": "Can I buy a ticket here?"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "Дараагийн мөрөнд ажилтан “There was a problem with the line near Zuunkharaa this morning” гэж хоцорсон шалтгааныг тайлбарласан тул Том “Why is it late?” гэж асуусан нь тохирно."
+                },
+                {
+                  "number": 29,
+                  "options": {
+                    "A": "Not until six this evening.",
+                    "B": "It leaves from platform 2.",
+                    "C": "It takes about four hours.",
+                    "D": "It's very comfortable.",
+                    "E": "Yes, it's a fast train."
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Том “I can't wait that long” (тэгтэл удаан хүлээж чадахгүй) гэсэн тул дараагийн галт тэрэг их оройтож явна гэсэн хариулт хэрэгтэй: “Not until six this evening.” (өнөө орой зургаан цагаас өмнө явахгүй)."
+                },
+                {
+                  "number": 30,
+                  "stem": "Where is the conversation taking place?",
+                  "options": {
+                    "A": "On a train.",
+                    "B": "In a café.",
+                    "C": "At a railway station.",
+                    "D": "At a bus stop.",
+                    "E": "At an airport."
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“is this the right platform for the train to Darkhan”, “a waiting room next to the ticket office” гэсэн хэллэгүүд яриа “At a railway station” буюу галт тэрэгний буудал дээр болж байгааг харуулна."
+                }
+              ]
+            },
+            {
+              "title": "Conversation 2",
+              "instructions": "",
+              "text": "Anu: Look at this old photo! It's our class trip to Khövsgöl Lake.\nBold: Wow, we were so young. I remember we swam in the freezing water every morning.\nAnu: And we sang songs around the fire until midnight. Those were the best days of my life.\nBold: I really miss them. Everyone is so busy now; we hardly ever see each other.\nAnu: Why don't we organize a reunion this summer?\nBold: That's a wonderful idea! I'll message everyone tonight.",
+              "questions": [
+                {
+                  "number": 31,
+                  "stem": "Bold feels ___ when he looks at the photo.",
+                  "options": {
+                    "A": "angry",
+                    "B": "jealous",
+                    "C": "frightened",
+                    "D": "confused",
+                    "E": "nostalgic"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Болд “I really miss them” гэж ангийнхантайгаа өнгөрүүлсэн сайхан өдрүүдээ санагалзаж байгаа тул “nostalgic” (өнгөрсөн цагаа дурсан санагалзсан) мэдрэмжтэй байна."
+                },
+                {
+                  "number": 32,
+                  "stem": "At the end, Bold is ___ about Anu's idea.",
+                  "options": {
+                    "A": "disappointed",
+                    "B": "doubtful",
+                    "C": "enthusiastic",
+                    "D": "indifferent",
+                    "E": "worried"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "Ану уулзалт зохион байгуулахыг санал болгоход Болд “That's a wonderful idea! I'll message everyone tonight.” гэж хариулсан нь түүнийг “enthusiastic” (урам зоригтой) байгааг харуулна."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SECTION 4: READING",
+          "minutes": 20,
+          "tasks": [
+            {
+              "title": "Passage 1",
+              "instructions": "Read the passage and choose the correct answers. /4 x 2 = 8 points/",
+              "text": "For thousands of years, people had to find ways to keep food from going bad. Before the invention of the refrigerator, families dried meat and fish in the sun, or preserved vegetables with salt. In cold countries, people cut large blocks of ice from frozen lakes in winter and stored **them** in underground rooms covered with straw. The ice could last until late summer, but it was heavy, expensive and difficult to transport.\n\nIn the 1800s, inventors began to experiment with machines that could produce cold air. The first home refrigerators appeared in the early twentieth century, but they were large, noisy and very costly. Only wealthy families could afford one. By the 1950s, however, factories were producing them in large numbers, and prices fell <u>sharply</u>.\n\nThe refrigerator changed far more than the kitchen. Because food stayed fresh for longer, people no longer needed to shop every day. Supermarkets grew larger, and farmers could send fresh products to distant cities. Today it is hard to imagine a home without a refrigerator, yet it has been common for less than a hundred years.",
+              "questions": [
+                {
+                  "number": 33,
+                  "stem": "What is the passage mainly about?",
+                  "options": {
+                    "A": "It is about how ice was cut from frozen lakes.",
+                    "B": "It is about the most expensive inventions of the 1950s.",
+                    "C": "It is about why supermarkets became larger.",
+                    "D": "It is about how farmers sell products in cities.",
+                    "E": "It is about the history of the refrigerator and how it changed daily life."
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Эх хөргөгчөөс өмнө хоол хүнсийг хэрхэн хадгалдаг байсан, хөргөгч хэрхэн бий болж түгсэн, мөн “The refrigerator changed far more than the kitchen” гэж өдөр тутмын амьдралд үзүүлсэн нөлөөг өгүүлдэг."
+                },
+                {
+                  "number": 34,
+                  "stem": "At first, only rich families had refrigerators because ___",
+                  "options": {
+                    "A": "they cost a lot of money.",
+                    "B": "factories produced too many of them.",
+                    "C": "they needed ice from lakes.",
+                    "D": "they were noisy.",
+                    "E": "supermarkets did not sell them."
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "2-р догол мөрөнд анхны хөргөгчүүд “large, noisy and very costly” байсан тул “Only wealthy families could afford one” гэжээ; өөрөөр хэлбэл “they cost a lot of money”, харин чимээ нь шалтгаан биш."
+                },
+                {
+                  "number": 35,
+                  "stem": "The pronoun \"them\" in bold in paragraph 1 refers to ___.",
+                  "options": {
+                    "A": "people",
+                    "B": "blocks of ice",
+                    "C": "lakes",
+                    "D": "vegetables",
+                    "E": "underground rooms"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "1-р догол мөрөнд “people cut large blocks of ice from frozen lakes in winter and stored them in underground rooms” гэсэн тул газар доорх өрөөнд хадгалсан зүйл нь том мөсөн хэсгүүд буюу “blocks of ice”."
+                },
+                {
+                  "number": 36,
+                  "stem": "The word \"sharply\" in paragraph 2 is closest in meaning to ___.",
+                  "options": {
+                    "A": "slowly",
+                    "B": "painfully",
+                    "C": "dramatically",
+                    "D": "slightly",
+                    "E": "clearly"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“prices fell sharply” нь үнэ огцом, их хэмжээгээр буурсан гэсэн утгатай тул “dramatically” ойролцоо; “slightly” (бага зэрэг), “slowly” (аажмаар) нь эсрэг санааг илэрхийлнэ."
+                }
+              ]
+            },
+            {
+              "title": "Passage 2",
+              "instructions": "Read the text and choose the correct answers. There are 3 blanks in the text (37-39). Fill in the blanks from the given options. /4 x 2 = 8 points/",
+              "text": "Dear Grandma,\n\nGreetings from Seoul! We 37. _________ here three days ago, and we are enjoying every minute. The city is huge and very modern, but there are also beautiful old palaces. Yesterday we visited Gyeongbokgung Palace and watched the changing of the guard. Tomorrow we are going to 38. _________ the famous street markets, and on Saturday we plan to climb Namsan Mountain.\n\nOur hotel is small but comfortable, and the staff are very friendly. 39. _________ we tried Korean barbecue for the first time, and Nara ate so much that she could hardly walk back to the hotel!\n\nBataa's cousin lives near the university, so we're having lunch with him on Sunday. After that we'll have a quiet last day before we fly home.\n\nI hope your knee is better. We'll bring you some green tea.\n\nLots of love,\nSaraa and Nara",
+              "questions": [
+                {
+                  "number": 37,
+                  "options": {
+                    "A": "arrive",
+                    "B": "are arriving",
+                    "C": "have arrived",
+                    "D": "had arrived",
+                    "E": "arrived"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“three days ago” гэсэн өнгөрсөн тодорхой цагийг заах хэллэг байгаа тул өнгөрсөн энгийн цаг “arrived” хэрэглэнэ; “ago” гэсэн үгтэй одоо төгссөн цаг “have arrived” хэрэглэдэггүй."
+                },
+                {
+                  "number": 38,
+                  "options": {
+                    "A": "expect",
+                    "B": "explain",
+                    "C": "explore",
+                    "D": "expand",
+                    "E": "express"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "Алдартай гудамжны захуудыг (“the famous street markets”) тойрон үзэж сонирхох гэсэн утгад “explore” тохирно; “expand” (тэлэх), “express” (илэрхийлэх), “expect” (хүлээх) нь утга зохицохгүй."
+                },
+                {
+                  "number": 39,
+                  "options": {
+                    "A": "Tomorrow",
+                    "B": "Last night",
+                    "C": "Next week",
+                    "D": "Tonight",
+                    "E": "In the future"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Өгүүлбэрийн үйл үгс “tried”, “ate” өнгөрсөн цагт байгаа тул өнгөрсөн хугацааг заах “Last night” тохирно; “Tomorrow”, “Tonight”, “Next week” нь ирээдүйг заадаг."
+                },
+                {
+                  "number": 40,
+                  "stem": "The writers are ___ in Seoul.",
+                  "options": {
+                    "A": "bored because there is nothing to see",
+                    "B": "worried about their grandmother's health",
+                    "C": "planning to live there permanently",
+                    "D": "having a busy but enjoyable trip",
+                    "E": "staying with Bataa's cousin"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Захидалд ордон үзсэн, зах, ууланд явах төлөвлөгөөгөө бичээд “we are enjoying every minute” гэсэн нь тэд завгүй ч хөгжилтэй аялж байгааг харуулна; тэд Батаагийн үеэлийнд биш, зочид буудалд байрласан."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "PART II",
+      "minutes": 20,
+      "tasks": [
+        {
+          "id": "2.1",
+          "instructions": "Read the questions (a-e) and complete them with the appropriate words (1-7). /5 x 1 = 5 points/ (5 min)",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "What time ___ your train leave tomorrow?",
+              "explanation": "Галт тэрэгний хуваарь мэтийн тогтмол хөтөлбөрийг маргаашийнх ч гэсэн одоо энгийн цагаар асуудаг; “your train” 3-р биеийн ганц тоо тул туслах үйл үг “does” орно."
+            },
+            {
+              "label": "b",
+              "text": "How long ___ you lived in this city?",
+              "explanation": "“How long … lived” гэдэг нь өнгөрсөнд эхэлж одоо хүртэл үргэлжилж буй байдлыг асууж байгаа тул одоо төгссөн цаг “have … lived” бүтнэ."
+            },
+            {
+              "label": "c",
+              "text": "Why ___ you at school yesterday? Were you ill?",
+              "explanation": "“yesterday” өнгөрсөн цагийг, “Were you ill?” гэсэн дараагийн асуулт нь сургууль дээр ирээгүйг илтгэх тул “be” үйл үгийн үгүйсгэсэн хэлбэр “weren't” орно."
+            },
+            {
+              "label": "d",
+              "text": "Who ___ playing the piano when I came in?",
+              "explanation": "“when I came in” (намайг орж ирэхэд) үргэлжилж байсан үйлийг асууж байгаа тул өнгөрсөн үргэлжилсэн цаг хэрэгтэй; “Who” ганц тоогоор тохирдог тул “was playing”."
+            },
+            {
+              "label": "e",
+              "text": "What ___ you do if you won the lottery?",
+              "explanation": "“if you won the lottery” нь бодит бус таамаг буюу 2-р төрлийн нөхцөлт өгүүлбэр тул асуулт хэсэгт “would” орно: “What would you do …?”"
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "would"
+            },
+            {
+              "number": 2,
+              "text": "weren't"
+            },
+            {
+              "number": 3,
+              "text": "does"
+            },
+            {
+              "number": 4,
+              "text": "was"
+            },
+            {
+              "number": 5,
+              "text": "have"
+            },
+            {
+              "number": 6,
+              "text": "are"
+            },
+            {
+              "number": 7,
+              "text": "did"
+            }
+          ],
+          "answer": {
+            "a": 3,
+            "b": 5,
+            "c": 2,
+            "d": 4,
+            "e": 1
+          },
+          "answerDigits": "35241"
+        },
+        {
+          "id": "2.2",
+          "instructions": "Read the incomplete sentences (a-e) and fill in the gaps with the appropriate words (1-7). /5 x 1 = 5 points/ (5 min)",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "Please be ___ in the library.",
+              "explanation": "“be” үйл үгийн дараа тэмдэг нэр орох ба номын санд чимээгүй байх ёстой тул “quiet” (нам гүм, чимээгүй); үсгээрээ төстэй “quite” (нэлээд) нь дайвар үг."
+            },
+            {
+              "label": "b",
+              "text": "I need some ___ about which university to choose.",
+              "explanation": "“some” гэсний дараа нэр үг шаардлагатай; “advice” (зөвлөгөө) нь тоологдохгүй нэр үг, харин “advise” (зөвлөх) нь үйл үг тул энд тохирохгүй."
+            },
+            {
+              "label": "c",
+              "text": "These jeans are too ___; I need a belt.",
+              "explanation": "“I need a belt” (бүс хэрэгтэй) гэдгээс өмд хэт сул байгаа нь тодорхой тул “loose” (сул, томдсон); “lose” нь гээх гэсэн үйл үг."
+            },
+            {
+              "label": "d",
+              "text": "The film was ___ good, but the ending was boring.",
+              "explanation": "“good” тэмдэг нэрийн өмнө түүнийг сулруулж тодотгох дайвар үг “quite” (нэлээд, багагүй) орно; “but the ending was boring” гэдэг нь кино төгс биш байсныг харуулна."
+            },
+            {
+              "label": "e",
+              "text": "Don't ___ your passport while you are travelling.",
+              "explanation": "“Don't” гэсний дараа үйл үгийн үндсэн хэлбэр орно; паспортоо гээх гэсэн утгатай үйл үг “lose”, харин “loose” нь сул гэсэн тэмдэг нэр."
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "lose"
+            },
+            {
+              "number": 2,
+              "text": "loose"
+            },
+            {
+              "number": 3,
+              "text": "advice"
+            },
+            {
+              "number": 4,
+              "text": "advise"
+            },
+            {
+              "number": 5,
+              "text": "quite"
+            },
+            {
+              "number": 6,
+              "text": "quiet"
+            },
+            {
+              "number": 7,
+              "text": "quit"
+            }
+          ],
+          "answer": {
+            "a": 6,
+            "b": 3,
+            "c": 2,
+            "d": 5,
+            "e": 1
+          },
+          "answerDigits": "63251"
+        },
+        {
+          "id": "2.3",
+          "instructions": "Match the beginnings of the sentences (a-e) with the appropriate endings (1-7). /5 x 1 = 5 points/ (5 min)",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "I couldn't open the door …",
+              "explanation": "Хаалгыг онгойлгож чадаагүй шалтгааныг “because” хэсэг тайлбарлана: “I couldn't open the door … because I had left my keys at the office.” Түлхүүрээ орхисон нь түүнээс өмнө болсон тул өнгөрсөн төгссөн цаг хэрэглэжээ."
+            },
+            {
+              "label": "b",
+              "text": "The shop was closed when we arrived, …",
+              "explanation": "Дэлгүүр хаалттай байсны үр дагаврыг “so” (тиймээс) холбоос үг илэрхийлнэ: “The shop was closed when we arrived, … so we had to come back the next day.”"
+            },
+            {
+              "label": "c",
+              "text": "You will pass the exam easily …",
+              "explanation": "“You will pass” гэсэн ирээдүй энгийн цагтай гол хэсэгт одоо энгийн цагтай нөхцөл нийлж 1-р төрлийн нөхцөлт өгүүлбэр болно: “… if you revise a little every day.”"
+            },
+            {
+              "label": "d",
+              "text": "She has been learning English …",
+              "explanation": "“has been learning” (одоо төгссөн үргэлжилсэн цаг) үйл хэзээнээс эхэлснийг “since” үгээр заадаг: “She has been learning English … since she was six years old.” Харин “for two hours ago” гэж хэлдэггүй."
+            },
+            {
+              "label": "e",
+              "text": "The man who lives next door …",
+              "explanation": "“The man who lives next door” (хажуу айлд амьдардаг эр) өгүүлэгдэхүүнд 3-р биеийн ганц тооны үйл үг дутуу байгаа тул “… works as a pilot for an international airline.” гэж төгсөнө."
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "… since she was six years old."
+            },
+            {
+              "number": 2,
+              "text": "… works as a pilot for an international airline."
+            },
+            {
+              "number": 3,
+              "text": "… because I had left my keys at the office."
+            },
+            {
+              "number": 4,
+              "text": "… if you revise a little every day."
+            },
+            {
+              "number": 5,
+              "text": "… so we had to come back the next day."
+            },
+            {
+              "number": 6,
+              "text": "… for two hours ago."
+            },
+            {
+              "number": 7,
+              "text": "… as soon as she had finished the book."
+            }
+          ],
+          "answer": {
+            "a": 3,
+            "b": 5,
+            "c": 4,
+            "d": 1,
+            "e": 2
+          },
+          "answerDigits": "35412"
+        },
+        {
+          "id": "2.4",
+          "instructions": "Match the jobs (a-e) with their duties (1-7). /5 x 1 = 5 points/ (5 min)",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "An architect …",
+              "explanation": "“architect” (архитектор) барилгын зураг төсөл боловсруулж, барилга зөв баригдаж байгаа эсэхийг хянадаг: “… designs buildings and checks that they are built correctly.”"
+            },
+            {
+              "label": "b",
+              "text": "A pharmacist …",
+              "explanation": "“pharmacist” (эм зүйч) эмийн санд эм бэлтгэж, өвчтөнд олгодог мэргэжилтэн тул “… prepares and gives out medicines to patients.”"
+            },
+            {
+              "label": "c",
+              "text": "A pilot …",
+              "explanation": "“pilot” (нисгэгч) онгоц жолоодож, зорчигчдын аюулгүй байдлыг хариуцдаг: “… flies aircraft and is responsible for the safety of passengers.”"
+            },
+            {
+              "label": "d",
+              "text": "A lawyer …",
+              "explanation": "“lawyer” (хуульч, өмгөөлөгч) хуулийн зөвлөгөө өгч, шүүх дээр хүмүүсийг төлөөлдөг: “… gives legal advice and represents people in court.”"
+            },
+            {
+              "label": "e",
+              "text": "A vet …",
+              "explanation": "“vet” нь “veterinarian” буюу малын эмч гэдгийн товчлол бөгөөд өвчтэй, гэмтсэн амьтдыг эмчилдэг: “… treats animals that are sick or injured.”"
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "… prepares and gives out medicines to patients."
+            },
+            {
+              "number": 2,
+              "text": "… flies aircraft and is responsible for the safety of passengers."
+            },
+            {
+              "number": 3,
+              "text": "… treats animals that are sick or injured."
+            },
+            {
+              "number": 4,
+              "text": "… designs buildings and checks that they are built correctly."
+            },
+            {
+              "number": 5,
+              "text": "… gives legal advice and represents people in court."
+            },
+            {
+              "number": 6,
+              "text": "… repairs engines and other parts of cars."
+            },
+            {
+              "number": 7,
+              "text": "… teaches young children to read and write."
+            }
+          ],
+          "answer": {
+            "a": 4,
+            "b": 1,
+            "c": 2,
+            "d": 5,
+            "e": 3
+          },
+          "answerDigits": "41253"
+        }
+      ]
+    },
+    {
+      "part": "PART III",
+      "sections": [
+        {
+          "title": "LISTENING",
+          "minutes": 10,
+          "tasks": [
+            {
+              "title": "Listening",
+              "instructions": "You are going to listen to a woman interviewing a student. Read each question and choose the correct answer. You have 1 minute and 30 seconds to look through the questions before you listen. You will listen to the passage twice only, so listen carefully. /6 x 2 = 12 points/",
+              "audioScript": "Interviewer: Good afternoon. I'm writing an article for the university magazine about students who do volunteer work. Can I ask you a few questions?\nStudent: Sure, no problem.\nInterviewer: First, could you tell me your name?\nStudent: It's Anna Delgado. That's D-E-L-G-A-D-O.\nInterviewer: Thank you. So, Anna, what kind of volunteer work do you do?\nStudent: I help at an animal shelter near the city centre. I feed the dogs, clean their cages and take them for walks.\nInterviewer: How often do you go there?\nStudent: At the moment, about twice a week, usually on Tuesdays and Saturdays. Last year I went almost every day, but now I have a part-time job in a bookshop, so I don't have as much time.\nInterviewer: Do you do anything else in your free time?\nStudent: I play volleyball for the university team, and I sometimes paint, although I'm not very good at it.\nInterviewer: Why did you start volunteering?\nStudent: Well, I've always loved animals, but we live in a small flat, so my family can't keep a pet. Volunteering is the next best thing.\nInterviewer: And what are your plans for the future?\nStudent: I'd like to study veterinary medicine after I finish my degree in biology.\nInterviewer: And what are you doing after this interview?\nStudent: I'm going straight to the shelter. A new group of puppies arrived this morning!\nInterviewer: Well, thank you, Anna, and good luck.",
+              "questions": [
+                {
+                  "number": 41,
+                  "stem": "Why is the woman interviewing the student?",
+                  "options": {
+                    "A": "She wants to adopt a dog.",
+                    "B": "She is doing a survey about part-time jobs.",
+                    "C": "She works at the animal shelter.",
+                    "D": "She is a biology teacher.",
+                    "E": "She is writing an article about student volunteers."
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Ярилцлагын эхэнд эмэгтэй “I'm writing an article for the university magazine about students who do volunteer work” гэж зорилгоо хэлсэн тул сайн дурын ажил хийдэг оюутнуудын тухай нийтлэл бичиж байна."
+                },
+                {
+                  "number": 42,
+                  "stem": "What is the student's name?",
+                  "options": {
+                    "A": "Anna DELGARDO",
+                    "B": "Anna DELGADO",
+                    "C": "Anna DALGADO",
+                    "D": "Anna DELLGADO",
+                    "E": "Anna DELGATO"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Оюутан “It's Anna Delgado. That's D-E-L-G-A-D-O.” гэж овгоо үсэглэсэн тул “Anna DELGADO”; “DELGARDO”, “DELGATO” зэрэгт үсэг нэмэгдсэн буюу солигдсон байна."
+                },
+                {
+                  "number": 43,
+                  "stem": "Last year, Anna went to the shelter ___.",
+                  "options": {
+                    "A": "once a week",
+                    "B": "twice a week",
+                    "C": "on Tuesdays only",
+                    "D": "almost every day",
+                    "E": "at weekends only"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Анна “Last year I went almost every day” гэсэн; одоо номын дэлгүүрт цагийн ажил хийдэг болсон тул долоо хоногт хоёр л удаа очдог."
+                },
+                {
+                  "number": 44,
+                  "stem": "Why doesn't Anna's family have a pet?",
+                  "options": {
+                    "A": "They live in a small flat.",
+                    "B": "Pets are too expensive.",
+                    "C": "Anna is allergic to dogs.",
+                    "D": "She has no free time.",
+                    "E": "Her parents don't like animals."
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Анна “we live in a small flat, so my family can't keep a pet” гэж тайлбарласан; тэд амьтанд дургүй биш, харин байр нь жижиг учраас тэжээвэр амьтангүй."
+                },
+                {
+                  "number": 45,
+                  "stem": "What is Anna going to do after the interview?",
+                  "options": {
+                    "A": "Go to her job at the bookshop.",
+                    "B": "Go to the animal shelter.",
+                    "C": "Play volleyball.",
+                    "D": "Study for a biology exam.",
+                    "E": "Paint a picture."
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Ярилцлагын төгсгөлд Анна “I'm going straight to the shelter” гэж хэлсэн, учир нь өнөө өглөө амьтны асрамжийн газарт шинэ гөлөгнүүд ирсэн."
+                },
+                {
+                  "number": 46,
+                  "stem": "Anna does all of the following activities EXCEPT ___.",
+                  "options": {
+                    "A": "playing volleyball",
+                    "B": "working in a bookshop",
+                    "C": "painting",
+                    "D": "walking dogs",
+                    "E": "playing in a band"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Анна волейбол тоглодог, номын дэлгүүрт ажилладаг, зураг зурдаг, нохдыг салхинд гаргадаг (“take them for walks”) ч “playing in a band” буюу хамтлагт тоглох тухай сонсголын бичвэрт огт дурдаагүй."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answerKey": {
+    "1": "A",
+    "2": "C",
+    "3": "B",
+    "4": "C",
+    "5": "D",
+    "6": "E",
+    "7": "D",
+    "8": "E",
+    "9": "A",
+    "10": "B",
+    "11": "A",
+    "12": "A",
+    "13": "A",
+    "14": "D",
+    "15": "B",
+    "16": "C",
+    "17": "C",
+    "18": "D",
+    "19": "B",
+    "20": "D",
+    "21": "D",
+    "22": "E",
+    "23": "A",
+    "24": "C",
+    "25": "B",
+    "26": "E",
+    "27": "E",
+    "28": "C",
+    "29": "A",
+    "30": "C",
+    "31": "E",
+    "32": "C",
+    "33": "E",
+    "34": "A",
+    "35": "B",
+    "36": "C",
+    "37": "E",
+    "38": "C",
+    "39": "B",
+    "40": "D",
+    "2.1": "35241",
+    "2.2": "63251",
+    "2.3": "35412",
+    "2.4": "41253",
+    "41": "E",
+    "42": "B",
+    "43": "D",
+    "44": "A",
+    "45": "B",
+    "46": "E"
+  }
+}

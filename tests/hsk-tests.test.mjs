@@ -140,7 +140,7 @@ test("each listening recording is there, as built: the file, its length and its 
   assert.equal(clipFile(reading, "q01"), null);
   assert.deepEqual(readdirSync(AUDIO).filter(name => name.endsWith(".mp3")).sort(), [...used].sort());
   // The recordings are the ones the offline manifests describe.
-  const manifest = JSON.parse(text("MockExmps/HSK-Tests/audio/hsk-listening-1-01.json"));
+  const manifest = JSON.parse(text("MockExmps/hsk-workshop-tests/audio/hsk-listening-1-01.json"));
   for (const [clip, entry] of Object.entries(manifest.clips)) {
     assert.equal(createHash("sha256").update(readFileSync(new URL(entry.file, AUDIO))).digest("hex"), entry.sha256, clip);
   }
@@ -173,7 +173,7 @@ test("only the server's test module and its service read the test files", () => 
   assert.match(text("src/modules/hsk-tests/audio-response.ts"), /^import "server-only";/);
   assert.match(text("src/modules/hsk-tests/service.ts"), /hasLanguageStudy\(userId, "hsk"\)/);
   assert.match(text("next.config.ts"), /"\/api\/labs\/hsk-tests\/\*\/audio":\["\.\/assets\/hsk-tests\/\*\.mp3"\]/);
-  assert.match(text(".vercelignore"), /^MockExmps\/HSK-Tests\/$/m);
+  assert.match(text(".vercelignore"), /^MockExmps\/hsk-workshop-tests\/$/m);
   for (const page of ["src/app/labs/reading/[exam]/[test]/page.tsx", "src/app/labs/listening/[exam]/[test]/page.tsx"]) {
     assert.match(text(page), /studyGate\(user\.id, "hsk", /);
     assert.match(text(page), /<HskTestRunner test=\{publicHskTest\(test\)\}/);

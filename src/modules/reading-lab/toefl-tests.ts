@@ -3,7 +3,7 @@
 // Module 1 (routing; 2 Complete the Words, 4 Read in Daily Life texts, 1 academic passage = 35 questions, 20 minutes),
 // then Module 2 Upper from 21 correct answers or Lower below that (15 questions, 9 minutes). Both second modules are
 // written; after the test the student may also work through the other one. The content is built from
-// `MockExmps/TOEFL-Reading/_source/testNN.py` by its `build.py` into `toefl-tests/NN.json` (keys included): only server
+// `MockExmps/toefl-reading-lab/_source/testNN.py` by its `build.py` into `toefl-tests/NN.json` (keys included): only server
 // code imports this file; the browser gets `publicToeflTest` and the stored state's public view. No "server-only" and no
 // "use client", so the rules can be unit tested.
 import t01 from "./toefl-tests/01.json" with { type: "json" };

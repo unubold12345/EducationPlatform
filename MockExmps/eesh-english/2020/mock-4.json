@@ -1,0 +1,1091 @@
+{
+  "title": "ЭЕШ English mock 2020 · Mock 4",
+  "subject": "English",
+  "exam": "ЭЕШ (Элсэлтийн ерөнхий шалгалт)",
+  "year": 2020,
+  "mockNumber": 4,
+  "theme": "Health, sport and a team captain debate",
+  "referenceVariant": {
+    "year": 2020,
+    "variant": "A",
+    "folder": "MockExmps/eesh-english/2020/reference-variant-A"
+  },
+  "status": "Original practice content written by Claude Code (Opus 5.5) on 2026-11-06 to mirror the official paper's structure, task types, timing and level. Not copied from БҮТ papers. Teacher review pending. Not used on the website.",
+  "durationMinutes": 80,
+  "totalPoints": 100,
+  "note": "The 2020 official paper has no listening part; this mock follows that.",
+  "parts": [
+    {
+      "part": "PART I",
+      "sections": [
+        {
+          "title": "SECTION 1. GRAMMAR",
+          "points": 26,
+          "minutes": 15,
+          "tasks": [
+            {
+              "title": "Task 1",
+              "instructions": "Read the following sentences and choose the correct answer for each gap. /12*1=12/",
+              "questions": [
+                {
+                  "number": 1,
+                  "stem": "I have ___ homework to do tonight.",
+                  "options": {
+                    "A": "many",
+                    "B": "a lot of",
+                    "C": "a",
+                    "D": "an",
+                    "E": "few"
+                  },
+                  "answer": "B",
+                  "points": 1,
+                  "explanation": "“homework” (гэрийн даалгавар) тоологдохгүй нэр үг тул “many”, “few”, “a”, “an” тохирохгүй; тоологдох, тоологдохгүй аль алинд хэрэглэгддэг “a lot of” (их, олон) орно."
+                },
+                {
+                  "number": 2,
+                  "stem": "The school year in Mongolia starts ___ 1st September.",
+                  "options": {
+                    "A": "in",
+                    "B": "at",
+                    "C": "on",
+                    "D": "to",
+                    "E": "for"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "Сар, өдөртэй тодорхой огнооны өмнө “on” угтвар үг хэрэглэнэ: “on 1st September” (9-р сарын 1-нд); зөвхөн сарын нэр байвал “in September” гэнэ."
+                },
+                {
+                  "number": 3,
+                  "stem": "It's faster to go there ___ foot than by bus.",
+                  "options": {
+                    "A": "by",
+                    "B": "in",
+                    "C": "at",
+                    "D": "with",
+                    "E": "on"
+                  },
+                  "answer": "E",
+                  "points": 1,
+                  "explanation": "Явганаар явахыг “on foot” гэж “on” угтвар үгээр илэрхийлдэг тогтсон хэллэг; бусад тээврийн хэрэгсэлд “by bus” гэх мэтээр “by” хэрэглэдэг ч “by foot” гэдэггүй."
+                },
+                {
+                  "number": 4,
+                  "stem": "You ___ eat so much sugar. It's bad for your teeth.",
+                  "options": {
+                    "A": "couldn't",
+                    "B": "needn't",
+                    "C": "don't have to",
+                    "D": "shouldn't",
+                    "E": "wouldn't"
+                  },
+                  "answer": "D",
+                  "points": 1,
+                  "explanation": "“It's bad for your teeth” (шүдэнд муу) гэсэн нь зөвлөгөө өгч байгааг харуулна; ямар нэг зүйл хийхгүй байхыг зөвлөхдөө “shouldn't” хэрэглэнэ, “needn't” нь шаардлагагүй гэсэн утгатай."
+                },
+                {
+                  "number": 5,
+                  "stem": "My sister swims ___ than I do.",
+                  "options": {
+                    "A": "fast",
+                    "B": "the fastest",
+                    "C": "faster",
+                    "D": "more faster",
+                    "E": "fastest"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "Хоёр хүний сэлэлтийг “than” ашиглан харьцуулж байгаа тул нэг үетэй “fast” тэмдэг нэр “-er” дагавар авч “faster” болно; “more faster” гэж давхар хэрэглэдэггүй."
+                },
+                {
+                  "number": 6,
+                  "stem": "Shh! The baby ___, and Grandma ___ a book.",
+                  "options": {
+                    "A": "sleeps / reads",
+                    "B": "slept / reads",
+                    "C": "is sleeping / is reading",
+                    "D": "is sleeping / reads",
+                    "E": "sleeps / is reading"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "“Shh!” гэж чимээгүй байхыг сануулж байгаа нь хүүхэд яг одоо унтаж байгааг илтгэнэ; одоо болж буй хоёр үйлийг одоо үргэлжилж буй цагаар “is sleeping / is reading” гэнэ."
+                },
+                {
+                  "number": 7,
+                  "stem": "There ___ be a cinema here, but now it's a shopping centre.",
+                  "options": {
+                    "A": "use to",
+                    "B": "used to",
+                    "C": "uses to",
+                    "D": "was used to",
+                    "E": "is used"
+                  },
+                  "answer": "B",
+                  "points": 1,
+                  "explanation": "Өмнө нь кино театр байсан, одоо худалдааны төв болсон тул өнгөрсөнд байсан ч одоо байхгүй зүйлийг “There used to be …” бүтцээр илэрхийлнэ, тиймээс “used to”."
+                },
+                {
+                  "number": 8,
+                  "stem": "My uncle plays ___ guitar in ___ band.",
+                  "options": {
+                    "A": "the / ___",
+                    "B": "a / the",
+                    "C": "___ / a",
+                    "D": "the / a",
+                    "E": "a / a"
+                  },
+                  "answer": "D",
+                  "points": 1,
+                  "explanation": "Хөгжмийн зэмсэг тоглохыг “play the guitar” гэж тодорхой артикльтай хэлдэг; “band” нь анх дурдагдаж буй, олон хамтлагийн нэг тул “a” авна, тиймээс “the / a”."
+                },
+                {
+                  "number": 9,
+                  "stem": "Would you mind ___ the window?",
+                  "options": {
+                    "A": "open",
+                    "B": "to open",
+                    "C": "opened",
+                    "D": "opening",
+                    "E": "opens"
+                  },
+                  "answer": "D",
+                  "points": 1,
+                  "explanation": "“Would you mind …?” (…-ж өгөхгүй юу) гэсэн эелдэг хүсэлтийн дараа герунд ордог тул “opening the window” (цонх нээх); “to open” хэлбэр “mind” үйл үгийн дараа орохгүй."
+                },
+                {
+                  "number": 10,
+                  "stem": "Tom cut ___ while he was cooking.",
+                  "options": {
+                    "A": "him",
+                    "B": "his",
+                    "C": "himself",
+                    "D": "hisself",
+                    "E": "he"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "Том хоол хийж байхдаа өөрийгөө зүссэн буюу үйлдэгч, тусагдахуун нь нэг хүн тул эргэх төлөөний үг “himself” орно; “hisself” гэсэн хэлбэр англи хэлэнд байхгүй."
+                },
+                {
+                  "number": 11,
+                  "stem": "He can't swim, ___?",
+                  "options": {
+                    "A": "can he",
+                    "B": "can't he",
+                    "C": "does he",
+                    "D": "is he",
+                    "E": "could he"
+                  },
+                  "answer": "A",
+                  "points": 1,
+                  "explanation": "“can't” гэсэн сөрөг өгүүлбэрт эерэг хавсралт асуулт ордог бөгөөд ижил модаль үйл үгийг давтана: “He can't swim, can he?”, тиймээс “can he”."
+                },
+                {
+                  "number": 12,
+                  "stem": "The football World Cup ___ every four years.",
+                  "options": {
+                    "A": "holds",
+                    "B": "has held",
+                    "C": "is held",
+                    "D": "held",
+                    "E": "is holding"
+                  },
+                  "answer": "C",
+                  "points": 1,
+                  "explanation": "Хөлбөмбөгийн дэлхийн аварга шалгаруулах тэмцээнийг “every four years” (дөрвөн жил тутам) тогтмол зохион байгуулдаг тул одоо энгийн цагийн үйлдэгдэх хэв “is held” орно."
+                }
+              ]
+            },
+            {
+              "title": "Task 2",
+              "instructions": "Read the sentences and select the correct answer for each blank. /4*2=8/",
+              "questions": [
+                {
+                  "number": 13,
+                  "stem": "\"I don't like fish,\" my brother said. My brother said that ___.",
+                  "options": {
+                    "A": "he doesn't liked fish.",
+                    "B": "he didn't like fish.",
+                    "C": "I didn't like fish.",
+                    "D": "he won't like fish.",
+                    "E": "he hasn't liked fish."
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Шууд бус ярианд одоо энгийн цагийн “don't like” нь өнгөрсөн энгийн цагийн “didn't like” болж, “I” нь “he” болж өөрчлөгдөнө: “he didn't like fish”."
+                },
+                {
+                  "number": 14,
+                  "stem": "If you ___ harder, you ___ the race.",
+                  "options": {
+                    "A": "train / would win",
+                    "B": "trained / will win",
+                    "C": "would train / won",
+                    "D": "trained / would win",
+                    "E": "had trained / win"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Бодит бус, төсөөллийн нөхцөлийг 2-р төрлийн нөхцөлт өгүүлбэрээр илэрхийлнэ: “If you trained harder” (илүү шаргуу бэлтгэл хийвэл), гол хэсэгт “would win”, тиймээс “trained / would win”."
+                },
+                {
+                  "number": 15,
+                  "stem": "She wore a warm coat ___ she wouldn't feel cold.",
+                  "options": {
+                    "A": "in order to",
+                    "B": "so that",
+                    "C": "because",
+                    "D": "because of",
+                    "E": "although"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Хоосон зайны дараа “she wouldn't feel cold” гэсэн бүтэн өгүүлбэр байгаа тул зорилгыг “so that” (…-гүйн тулд) холбоно; “in order to” бол араасаа үйл үгийн үндсэн хэлбэр авдаг."
+                },
+                {
+                  "number": 16,
+                  "stem": "The doctor ___ treated me was very kind.",
+                  "options": {
+                    "A": "which",
+                    "B": "whose",
+                    "C": "where",
+                    "D": "who",
+                    "E": "what"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "“The doctor” хүн бөгөөд дараах “treated me” үйл үгийн өгүүлэгдэхүүн болж байгаа тул хүнийг заадаг харьцангуй төлөөний үг “who” орно; “which” нь амьтан, юмсад хэрэглэгдэнэ."
+                }
+              ]
+            },
+            {
+              "title": "Task 3",
+              "instructions": "Identify one underlined part that should be corrected in the sentences. Underlined parts are marked [A ...], [B ...] and so on. /3*2=6/",
+              "questions": [
+                {
+                  "number": 17,
+                  "stem": "My brother [A play] football [B every] [C Saturday] [D with] his [E friends].",
+                  "options": {
+                    "A": "play",
+                    "B": "every",
+                    "C": "Saturday",
+                    "D": "with",
+                    "E": "friends"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "“My brother” 3-р бие, ганц тоо бөгөөд “every Saturday” нь давтагддаг үйлийг заах тул одоо энгийн цагт үйл үг “-s” авч “play” биш “plays” болно."
+                },
+                {
+                  "number": 18,
+                  "stem": "We [A were] [B very] [C tired] [D because of] we had walked [E all day].",
+                  "options": {
+                    "A": "were",
+                    "B": "very",
+                    "C": "tired",
+                    "D": "because of",
+                    "E": "all day"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Хоосон зайны араас “we had walked all day” гэсэн бүтэн өгүүлбэр ирж байгаа тул “because of” биш “because” байх ёстой; “because of” зөвхөн нэр үг, нэр үгийн хэллэгийн өмнө ордог."
+                },
+                {
+                  "number": 19,
+                  "stem": "I [A haven't] [B seen] him [C since] [D two] [E years].",
+                  "options": {
+                    "A": "haven't",
+                    "B": "seen",
+                    "C": "since",
+                    "D": "two",
+                    "E": "years"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“two years” нь хугацааны үргэлжлэлийг заадаг тул одоо төгссөн цагт “since” биш “for” хэрэглэнэ: “I haven't seen him for two years”; “since” нь эхлэх цэгийг (“since Monday”) заана."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SECTION 2. VOCABULARY",
+          "points": 32,
+          "minutes": 20,
+          "tasks": [
+            {
+              "title": "Task 1",
+              "instructions": "Read the sentences and complete the gaps with the most appropriate word. /9*2=18/",
+              "questions": [
+                {
+                  "number": 20,
+                  "stem": "Could you buy a ___ of toothpaste?",
+                  "options": {
+                    "A": "loaf",
+                    "B": "tube",
+                    "C": "bunch",
+                    "D": "slice",
+                    "E": "jar"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Шүдний оо зөөлөн гуурсан саванд байдаг тул “a tube of toothpaste” (нэг шүдний оо) гэнэ; “jar” нь бөөрөнхий шилэн сав, “loaf” нь талх, “bunch” нь баглаа."
+                },
+                {
+                  "number": 21,
+                  "stem": "She has a ___ face covered in small brown spots.",
+                  "options": {
+                    "A": "bald",
+                    "B": "curly",
+                    "C": "wavy",
+                    "D": "freckled",
+                    "E": "straight"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "“covered in small brown spots” (жижиг бор толботой) гэсэн нь “freckled” (сэвхтэй) нүүрийг заана; “curly”, “wavy”, “straight”, “bald” нь үсийг тодорхойлох үгс."
+                },
+                {
+                  "number": 22,
+                  "stem": "Bold is very ___; he never gives up when things get difficult.",
+                  "options": {
+                    "A": "determined",
+                    "B": "lazy",
+                    "C": "careless",
+                    "D": "shy",
+                    "E": "bossy"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "“he never gives up when things get difficult” (хэцүү үед ч бууж өгдөггүй) гэсэн нь “determined” (шийдэмгий, тууштай) зантайг харуулна; “lazy”, “careless” эсрэг утгатай."
+                },
+                {
+                  "number": 23,
+                  "stem": "The storm ___ many roofs in the village.",
+                  "options": {
+                    "A": "erupted",
+                    "B": "exploded",
+                    "C": "melted",
+                    "D": "damaged",
+                    "E": "invented"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Шуурга дээврүүдийг эвдэж гэмтээсэн тул “damaged” (гэмтээсэн) тохирно; “erupted” галт ууланд, “exploded” тэсрэх бөмбөгөнд, “melted” мөс, цасанд хэрэглэгддэг."
+                },
+                {
+                  "number": 24,
+                  "stem": "The first light bulb that worked for a long time was ___ by Thomas Edison's team.",
+                  "options": {
+                    "A": "discovered",
+                    "B": "explored",
+                    "C": "invented",
+                    "D": "found",
+                    "E": "appeared"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“light bulb” (гэрлийн чийдэн) бол хүний гараар бүтээсэн төхөөрөмж тул “invented” (зохион бүтээгдсэн) орно; харин “discovered” нь алт, пенициллин шиг угаас байсан зүйлд хэрэглэгдэнэ."
+                },
+                {
+                  "number": 25,
+                  "stem": "The customer ___ about the cold food.",
+                  "options": {
+                    "A": "suggested",
+                    "B": "promised",
+                    "C": "denied",
+                    "D": "admitted",
+                    "E": "complained"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“complain about” нь …-д гомдоллох гэсэн хоршоо: хүйтэн хоолонд сэтгэл дундуур байсан үйлчлүүлэгч гомдол гаргасан тул “complained”; “suggested”, “promised” нь “about”-той ийм утгаар хэрэглэгддэггүй."
+                },
+                {
+                  "number": 26,
+                  "stem": "We use ___ to separate items in a list, like 'apples, oranges and bananas'.",
+                  "options": {
+                    "A": "colons",
+                    "B": "full stops",
+                    "C": "question marks",
+                    "D": "commas",
+                    "E": "exclamation marks"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "Жагсаалтын зүйлсийг хооронд нь “commas” (таслал) ашиглан тусгаарладаг: “apples, oranges and bananas”; “colons” (хоёр цэг) нь жагсаалтын өмнө тавигддаг."
+                },
+                {
+                  "number": 27,
+                  "stem": "The sheep were ___ in the field.",
+                  "options": {
+                    "A": "roaring",
+                    "B": "quacking",
+                    "C": "barking",
+                    "D": "hissing",
+                    "E": "bleating"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Хонины майлахыг “bleating” гэдэг: “The sheep were bleating in the field”; “roaring” нь арслан, “quacking” нь нугас, “hissing” нь могойн дуу."
+                },
+                {
+                  "number": 28,
+                  "stem": "___ is a fake email that tries to steal your password or bank details.",
+                  "options": {
+                    "A": "Gaming",
+                    "B": "Blogging",
+                    "C": "Streaming",
+                    "D": "Chatting",
+                    "E": "Phishing"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "Нууц үг, банкны мэдээллийг хулгайлах гэсэн хуурамч и-мэйлийг “Phishing” (фишинг, цахим залилан) гэнэ; “Streaming”, “Blogging”, “Chatting” нь энгийн онлайн үйлдэл."
+                }
+              ]
+            },
+            {
+              "title": "Task 2",
+              "instructions": "Complete the sentences with the correct particle of the phrasal verbs. /4*2=8/",
+              "questions": [
+                {
+                  "number": 29,
+                  "stem": "I need to work ___ more often. I'm not very fit.",
+                  "options": {
+                    "A": "in",
+                    "B": "off",
+                    "C": "on",
+                    "D": "up",
+                    "E": "out"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“work out” хэлц үйл үг нь биеийн тамирын дасгал хийх гэсэн утгатай; “I'm not very fit” (бие бялдар сайнгүй) гэсэн нь дасгал хийх хэрэгтэйг харуулна."
+                },
+                {
+                  "number": 30,
+                  "stem": "Don't give ___! You're almost at the finish line.",
+                  "options": {
+                    "A": "off",
+                    "B": "out",
+                    "C": "over",
+                    "D": "away",
+                    "E": "up"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“give up” нь бууж өгөх, хийж буйгаа орхих гэсэн утгатай хэлц үйл үг; “You're almost at the finish line” (бараг барианд ирлээ) гэж урамшуулж байгаа тул “Don't give up!”."
+                },
+                {
+                  "number": 31,
+                  "stem": "The doctor told me to cut ___ on salt.",
+                  "options": {
+                    "A": "up",
+                    "B": "down",
+                    "C": "off",
+                    "D": "out",
+                    "E": "in"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Эмч давсны хэрэглээг (“on salt”) багасгахыг зөвлөсөн тул …-ыг цөөлөх гэсэн утгатай “cut down on” хэлц үйл үг орно; “cut off” нь огтлох, “cut up” нь жижиглэх."
+                },
+                {
+                  "number": 32,
+                  "stem": "She got ___ the flu in a few days and was back at school on Monday.",
+                  "options": {
+                    "A": "on",
+                    "B": "over",
+                    "C": "off",
+                    "D": "up",
+                    "E": "into"
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "“get over” хэлц үйл үг нь өвчнөөс эдгэх гэсэн утгатай; томуунаас (“the flu”) хэдхэн хоногт эдгэрээд Даваа гарагт сургуульдаа ирсэн тул “got over”."
+                }
+              ]
+            },
+            {
+              "title": "Task 3",
+              "instructions": "Find out the appropriate meaning to the underlined parts (idioms) of the sentences. /3*2=6/",
+              "questions": [
+                {
+                  "number": 33,
+                  "stem": "I was so nervous before the race that I had <u>butterflies in my stomach</u>.",
+                  "options": {
+                    "A": "Felt sick from food",
+                    "B": "Was hungry",
+                    "C": "Felt very nervous",
+                    "D": "Felt happy",
+                    "E": "Had a stomach ache"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "“butterflies in my stomach” (гэдсэнд эрвээхэй) хэвшмэл хэллэг нь маш их сандарч, түгших гэсэн утгатай; “I was so nervous before the race” гэж өгүүлбэр өөрөө тайлбарласан тул “Felt very nervous”."
+                },
+                {
+                  "number": 34,
+                  "stem": "After the long hike, I <u>slept like a log</u>.",
+                  "options": {
+                    "A": "Slept very badly",
+                    "B": "Slept outside",
+                    "C": "Didn't sleep",
+                    "D": "Slept on wood",
+                    "E": "Slept very well and deeply"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“slept like a log” (дүнз шиг унтсан) хэвшмэл хэллэг нь хөдөлгөөнгүй, гүн нойрсохыг илэрхийлнэ; урт явган аялалын дараа ядарсан тул “Slept very well and deeply”."
+                },
+                {
+                  "number": 35,
+                  "stem": "Our coach told us to <u>break a leg</u> before the final.",
+                  "options": {
+                    "A": "Rest",
+                    "B": "Be careful not to fall",
+                    "C": "Play roughly",
+                    "D": "Good luck",
+                    "E": "Stop playing"
+                  },
+                  "answer": "D",
+                  "points": 2,
+                  "explanation": "“break a leg” нь тоглолт, тэмцээний өмнө амжилт хүсэх хэвшмэл хэллэг тул “Good luck”; шууд утгаараа хөл хугалах гэсэн ч дасгалжуулагч ийм утгаар хэлээгүй."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SECTION 3. COMMUNICATION",
+          "points": 10,
+          "minutes": 10,
+          "tasks": [
+            {
+              "title": "Conversation",
+              "instructions": "Read the conversation and choose the best answer for questions 36-37, and complete blanks 38-40 from the given options. /5*2=10/",
+              "text": "Coach: OK, team. Today we're choosing a new captain. Nara and Bilguun want the job. Nara, tell us why you'd be a good captain.\nNara: I've played on this team for three years, so I know everyone well. I'm calm under pressure, and I always come to training on time.\nCoach: Thank you. Bilguun?\nBilguun: I'm the top scorer this season, and I'm very competitive. I want us to win the championship.\nCoach: How do you deal with players who make mistakes? Nara?\nNara: I try to encourage them. Everyone makes mistakes. 38. _______\nCoach: And you, Bilguun?\nBilguun: Sometimes I shout a bit, I admit. But I only want the team to improve.\nCoach: What would you do if the team lost three games in a row?\nBilguun: 39. _______ More practice, more running.\nNara: I'd talk to everyone and find out what's wrong first. 40. _______\nCoach: Thank you both. We'll vote after training.",
+              "questions": [
+                {
+                  "number": 36,
+                  "stem": "What is the conversation about?",
+                  "options": {
+                    "A": "It is about choosing a team captain.",
+                    "B": "It is about a championship final.",
+                    "C": "It is about a training plan.",
+                    "D": "It is about players who make mistakes.",
+                    "E": "It is about losing games."
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Дасгалжуулагч “Today we're choosing a new captain” гэж эхлүүлээд Нара, Билгүүн хоёроос яагаад ахлагч болох ёстойг асуусан тул “It is about choosing a team captain.”"
+                },
+                {
+                  "number": 37,
+                  "stem": "Nara is a player who is ___.",
+                  "options": {
+                    "A": "calm, punctual and encouraging",
+                    "B": "new to the team this year",
+                    "C": "someone who shouts at other players",
+                    "D": "the top scorer and very competitive",
+                    "E": "only interested in running"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Нара “I'm calm under pressure, and I always come to training on time” гэж хэлээд алдаа гаргасан тоглогчдыг “I try to encourage them” гэсэн тул “calm, punctual and encouraging”."
+                },
+                {
+                  "number": 38,
+                  "stem": "38.",
+                  "options": {
+                    "A": "I never make mistakes.",
+                    "B": "The important thing is to learn from them.",
+                    "C": "Players who make mistakes should leave.",
+                    "D": "I usually shout at them.",
+                    "E": "Mistakes don't matter at all."
+                  },
+                  "answer": "B",
+                  "points": 2,
+                  "explanation": "Нара алдаа гаргасан тоглогчдыг урамшуулдаг гээд “Everyone makes mistakes” гэсэн тул санаагаа үргэлжлүүлсэн “The important thing is to learn from them.” орно; “I usually shout at them.” түүний хэлсэнтэй зөрчилдөнө."
+                },
+                {
+                  "number": 39,
+                  "stem": "39.",
+                  "options": {
+                    "A": "I'd make everyone train harder.",
+                    "B": "I'd find a new team.",
+                    "C": "I'd stop playing.",
+                    "D": "I'd let everyone rest for a month.",
+                    "E": "I'd blame the coach."
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Билгүүн хоосон зайны дараа “More practice, more running” гэж тайлбарласан тул илүү шаргуу бэлтгэл хийлгэнэ гэсэн “I'd make everyone train harder.” тохирно."
+                },
+                {
+                  "number": 40,
+                  "stem": "40.",
+                  "options": {
+                    "A": "Maybe the problem isn't training at all.",
+                    "B": "I'd leave the team.",
+                    "C": "Losing is fun.",
+                    "D": "I don't care.",
+                    "E": "Shouting always helps."
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Нара “I'd talk to everyone and find out what's wrong first” гэж асуудлын шалтгааныг эхлээд олно гэсэн тул “Maybe the problem isn't training at all.” гэж Билгүүнээс өөр байр суурийг илэрхийлнэ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SECTION 4. READING",
+          "points": 12,
+          "minutes": 15,
+          "tasks": [
+            {
+              "title": "Reading",
+              "instructions": "Read the text and choose the best answers. /6*2=12/",
+              "passageTitle": "How to avoid sports injuries",
+              "text": "Regular exercise is one of the best things you can do for your health. However, every year thousands of young people are hurt while playing sports. Many of these injuries could be avoided with a little preparation.\n\nBefore you start …\n• Warm up for at least ten minutes. Light jogging and stretching increase blood flow to your muscles and make **<u>them</u>** less likely to tear.\n• Wear the right shoes for your sport. Running shoes, for example, are designed to absorb the shock when your feet hit the ground.\n• Drink water before, during and after exercise, especially on hot days.\n\nWhile you are playing …\n• Don't push yourself too hard if you feel pain. Pain is your body's way of telling you that something is wrong.\n• Use safety equipment, such as helmets and knee pads, when you cycle or skate.\n\nAfter exercise, cool down slowly with gentle stretching. And remember: rest is important too. Muscles get stronger while you are resting, not while you are training.",
+              "questions": [
+                {
+                  "number": 41,
+                  "stem": "What is the main purpose of the text?",
+                  "options": {
+                    "A": "Telling a story about a footballer",
+                    "B": "Selling running shoes",
+                    "C": "Giving advice",
+                    "D": "Describing a sports competition",
+                    "E": "Explaining how muscles grow"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "Эх нь бэртэл гэмтлээс сэргийлэх аргуудыг “Warm up for at least ten minutes”, “Use safety equipment” гэх мэт зөвлөмжөөр жагсаасан тул гол зорилго нь “Giving advice”."
+                },
+                {
+                  "number": 42,
+                  "stem": "Warming up helps because it ___.",
+                  "options": {
+                    "A": "increases blood flow to the muscles",
+                    "B": "makes your shoes comfortable",
+                    "C": "stops you sweating",
+                    "D": "makes you tired",
+                    "E": "makes you run faster"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Эхэд “Light jogging and stretching increase blood flow to your muscles” гэж бичсэн тул халаалт нь булчинд цусны урсгалыг нэмэгдүүлдэг: “increases blood flow to the muscles”."
+                },
+                {
+                  "number": 43,
+                  "stem": "Running shoes are designed to ___.",
+                  "options": {
+                    "A": "keep your feet warm",
+                    "B": "look fashionable",
+                    "C": "absorb the shock when your feet hit the ground",
+                    "D": "make you taller",
+                    "E": "protect you from rain"
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "Эхэд “Running shoes, for example, are designed to absorb the shock when your feet hit the ground” гэж бичсэн тул гүйлтийн гутал хөл газарт тусах цохилтыг шингээдэг."
+                },
+                {
+                  "number": 44,
+                  "stem": "The pronoun them in bold and underlined in the text refers to ___.",
+                  "options": {
+                    "A": "young people",
+                    "B": "shoes",
+                    "C": "injuries",
+                    "D": "sports",
+                    "E": "muscles"
+                  },
+                  "answer": "E",
+                  "points": 2,
+                  "explanation": "“Light jogging and stretching increase blood flow to your muscles and make them less likely to tear” өгүүлбэрт “them” нь урагдах магадлал нь багасах булчинг буюу “muscles” гэдгийг заана."
+                },
+                {
+                  "number": 45,
+                  "stem": "According to the text, which of the following is not true?",
+                  "options": {
+                    "A": "Warm up for ten minutes.",
+                    "B": "Wear a helmet when you cycle.",
+                    "C": "Keep playing even if you feel pain.",
+                    "D": "Cool down slowly.",
+                    "E": "Drink water on hot days."
+                  },
+                  "answer": "C",
+                  "points": 2,
+                  "explanation": "Эхэд “Don't push yourself too hard if you feel pain” гэж зөвлөсөн тул өвдөлт мэдэрсэн ч тоглосоор байх нь буруу; иймд “Keep playing even if you feel pain.” гэсэн нь эхэд нийцэхгүй."
+                },
+                {
+                  "number": 46,
+                  "stem": "According to the text, muscles get stronger ___.",
+                  "options": {
+                    "A": "while you are resting",
+                    "B": "while you are training",
+                    "C": "when you drink water",
+                    "D": "when you feel pain",
+                    "E": "when you warm up"
+                  },
+                  "answer": "A",
+                  "points": 2,
+                  "explanation": "Сүүлийн догол мөрөнд “Muscles get stronger while you are resting, not while you are training” гэж бичсэн тул булчин “while you are resting” хүчирхэгждэг."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "PART II",
+      "points": 20,
+      "minutes": 20,
+      "tasks": [
+        {
+          "id": "2.1",
+          "instructions": "Fill in the blanks (a-e) with suitable linking words (1-7). There are two extra items that you don't need to use. /5*1=5/",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "He went to the gym every day ……… get stronger.",
+              "explanation": "Хоосон зайны дараа “get stronger” гэсэн үйл үгийн үндсэн хэлбэр байгаа тул өдөр бүр биеийн тамирын заал явсны зорилгыг “in order to” (…-ын тулд) илэрхийлнэ."
+            },
+            {
+              "label": "b",
+              "text": "……… she had a cold, she still won the race.",
+              "explanation": "Ханиад хүрсэн байсан ч уралдаанд түрүүлсэн нь эсрэгцсэн санаа бөгөөд “she still won” дахь “still” нь үүнийг онцолж байгаа тул “although” орно."
+            },
+            {
+              "label": "c",
+              "text": "You can't enter the pool ……… you wear a swimming cap.",
+              "explanation": "“unless” нь “if … not” (…-гүй бол) гэсэн утгатай: сэлэлтийн малгай өмсөхгүй бол усан санд орж болохгүй, “You can't enter the pool … you wear a swimming cap”."
+            },
+            {
+              "label": "d",
+              "text": "I couldn't play in the match ……… I had hurt my knee.",
+              "explanation": "Өвдгөө гэмтээсэн нь тоглолтод оролцож чадаагүйн шалтгаан тул “because” (учир нь) орно: “I couldn't play in the match … I had hurt my knee”."
+            },
+            {
+              "label": "e",
+              "text": "It was raining heavily, ……… the game was cancelled.",
+              "explanation": "Хүчтэй бороо орсон нь шалтгаан, тоглолт цуцлагдсан нь үр дүн тул таслалын дараа үр дагаврыг заадаг “so” орно: “It was raining heavily, … the game was cancelled”."
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "so"
+            },
+            {
+              "number": 2,
+              "text": "because"
+            },
+            {
+              "number": 3,
+              "text": "although"
+            },
+            {
+              "number": 4,
+              "text": "unless"
+            },
+            {
+              "number": 5,
+              "text": "before"
+            },
+            {
+              "number": 6,
+              "text": "when"
+            },
+            {
+              "number": 7,
+              "text": "in order to"
+            }
+          ],
+          "answer": {
+            "a": 7,
+            "b": 3,
+            "c": 4,
+            "d": 2,
+            "e": 1
+          },
+          "answerDigits": "73421"
+        },
+        {
+          "id": "2.2",
+          "instructions": "Match the words (a-e) with their definitions (1-7). There are two extra items that you don't need to use. /5*1=5/",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "A referee is ………",
+              "explanation": "Тоглолтын үеэр тоглогчид дүрмээ мөрдөж байгаа эсэхийг хянадаг хүнийг “A referee” (шүүгч) гэнэ: “a person who makes sure players follow the rules during a game”."
+            },
+            {
+              "label": "b",
+              "text": "A trophy is ………",
+              "explanation": "Тэмцээний ялагчид гардуулдаг цом, шагналыг “A trophy” (цом) гэдэг: “a cup or prize given to the winner”; түрүүлсэн баг үүнийг өргөж баяраа тэмдэглэдэг."
+            },
+            {
+              "label": "c",
+              "text": "A stadium is ………",
+              "explanation": "“A stadium” (цэнгэлдэх хүрээлэн) бол хүмүүс суудалд сууж спортын тэмцээн үздэг том барилга: “a large building with seats where people watch sports”."
+            },
+            {
+              "label": "d",
+              "text": "A coach is ………",
+              "explanation": "Баг, тамирчинг бэлтгэдэг хүнийг “A coach” (дасгалжуулагч) гэнэ: “a person who trains a team or an athlete”; харин “a person who plays in goal” нь хаалгач тул илүү үлдэнэ."
+            },
+            {
+              "label": "e",
+              "text": "A spectator is ………",
+              "explanation": "Спортын тэмцээнийг ирж үздэг хүнийг “A spectator” (үзэгч) гэдэг: “a person who watches a sports event”; тэр тоглогч биш, талбайн гаднаас ажиглагч."
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "……… a person who trains a team or an athlete."
+            },
+            {
+              "number": 2,
+              "text": "……… a cup or prize given to the winner."
+            },
+            {
+              "number": 3,
+              "text": "……… a person who watches a sports event."
+            },
+            {
+              "number": 4,
+              "text": "……… a person who plays in goal."
+            },
+            {
+              "number": 5,
+              "text": "……… a person who makes sure players follow the rules during a game."
+            },
+            {
+              "number": 6,
+              "text": "……… a large building with seats where people watch sports."
+            },
+            {
+              "number": 7,
+              "text": "……… a short rest in the middle of a game."
+            }
+          ],
+          "answer": {
+            "a": 5,
+            "b": 2,
+            "c": 6,
+            "d": 1,
+            "e": 3
+          },
+          "answerDigits": "52613"
+        },
+        {
+          "id": "2.3",
+          "instructions": "Match the situations (a-e) with the suggestions (1-7). There are two extra items that you don't need to use. /5*1=5/",
+          "points": 5,
+          "pointsPerItem": 1,
+          "items": [
+            {
+              "label": "a",
+              "text": "I ran a marathon without training and hurt my legs.",
+              "explanation": "Бэлтгэлгүйгээр марафонд гүйж хөлөө гэмтээсэн тул “You should have trained for months before the race.” (уралдааны өмнө хэдэн сар бэлтгэл хийх ёстой байсан) гэсэн зөвлөгөө тохирно."
+            },
+            {
+              "label": "b",
+              "text": "My friend was sick, but he played in the match and got worse.",
+              "explanation": "Найз нь өвчтэй байхдаа тоглоод улам муудсан тул “He should have stayed at home and rested.” (гэртээ амрах ёстой байсан) гэж хэлнэ; “He” нь тэр найзыг заадаг."
+            },
+            {
+              "label": "c",
+              "text": "I forgot my water bottle, and I felt dizzy during the race.",
+              "explanation": "Усны саваа мартаж, уралдааны үеэр толгой эргэсэн тул “You should have brought some water.” (ус авч явах ёстой байсан) гэсэн зөвлөгөө тохирно."
+            },
+            {
+              "label": "d",
+              "text": "I saw a player who was badly hurt, but I continued playing.",
+              "explanation": "Хүнд гэмтсэн тоглогчийг хараад тоглосоор байсан хүнд “I would have stopped and called for help.” (би бол зогсоод тусламж дуудах байсан) гэж хэлэх нь зохимжтой."
+            },
+            {
+              "label": "e",
+              "text": "Our team lost because two players were late.",
+              "explanation": "Хоёр тоглогч хоцорсноос болж баг ялагдсан тул “They should have arrived on time.” (тэд цагтаа ирэх ёстой байсан) гэсэн шүүмжлэл тохирно; “They” нь хоцорсон тоглогчдыг заана."
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "They should have arrived on time."
+            },
+            {
+              "number": 2,
+              "text": "I would have stopped and called for help."
+            },
+            {
+              "number": 3,
+              "text": "You should have trained for months before the race."
+            },
+            {
+              "number": 4,
+              "text": "I would have won the race."
+            },
+            {
+              "number": 5,
+              "text": "He should have stayed at home and rested."
+            },
+            {
+              "number": 6,
+              "text": "You should have bought new shoes."
+            },
+            {
+              "number": 7,
+              "text": "You should have brought some water."
+            }
+          ],
+          "answer": {
+            "a": 3,
+            "b": 5,
+            "c": 7,
+            "d": 2,
+            "e": 1
+          },
+          "answerDigits": "35721"
+        },
+        {
+          "id": "2.4",
+          "instructions": "Read the incomplete conversation at a pharmacy and fill in the gaps with the appropriate parts (1-7). There are two extra items that you don't need to use. /5*1=5/",
+          "points": 5,
+          "pointsPerItem": 1,
+          "text": "Pharmacist: Hello. How can I help you?\nCustomer: Hi. a. _______\nPharmacist: How long have you had it?\nCustomer: b. _______\nPharmacist: Do you have a temperature?\nCustomer: No, I don't think so.\nPharmacist: Then try these tablets. c. _______\nCustomer: Can I take them with food?\nPharmacist: d. _______ But don't take more than six a day.\nCustomer: OK. e. _______\nPharmacist: That's 8,000 tugriks.",
+          "items": [
+            {
+              "label": "a",
+              "text": "a.",
+              "explanation": "Эм зүйч “How long have you had it?” гэж зовиурын хугацааг асуусан тул өмнө нь үйлчлүүлэгч юунд зовж байгаагаа хэлсэн байна: “I've got a bad headache.”"
+            },
+            {
+              "label": "b",
+              "text": "b.",
+              "explanation": "“How long have you had it?” (хэдий удаж байна) гэсэн асуултад хугацааны эхлэлийг заасан “Since yesterday morning.” (өчигдөр өглөөнөөс хойш) гэж хариулна."
+            },
+            {
+              "label": "c",
+              "text": "c.",
+              "explanation": "Эм зүйч шахмал эм өгөхдөө хэрхэн уухыг “Take two, three times a day.” гэж зааварласан нь дараагийн “don't take more than six a day” гэсэнтэй (өдөрт 3 удаа 2-оор, нийт 6) нийцнэ."
+            },
+            {
+              "label": "d",
+              "text": "d.",
+              "explanation": "“Can I take them with food?” гэсэн асуултад зөвшөөрөөд “But don't take more than six a day” гэж анхааруулсан тул “Yes, that's fine.” орно."
+            },
+            {
+              "label": "e",
+              "text": "e.",
+              "explanation": "Эм зүйч “That's 8,000 tugriks.” гэж үнийг хэлсэн тул үйлчлүүлэгч өмнө нь “How much are they?” (эдгээр хэд вэ) гэж үнэ асуусан байна."
+            }
+          ],
+          "choices": [
+            {
+              "number": 1,
+              "text": "Take two, three times a day."
+            },
+            {
+              "number": 2,
+              "text": "Yes, that's fine."
+            },
+            {
+              "number": 3,
+              "text": "I've got a bad headache."
+            },
+            {
+              "number": 4,
+              "text": "Since yesterday morning."
+            },
+            {
+              "number": 5,
+              "text": "How much are they?"
+            },
+            {
+              "number": 6,
+              "text": "I'll see a dentist."
+            },
+            {
+              "number": 7,
+              "text": "Every day at the gym."
+            }
+          ],
+          "answer": {
+            "a": 3,
+            "b": 4,
+            "c": 1,
+            "d": 2,
+            "e": 5
+          },
+          "answerDigits": "34125"
+        }
+      ]
+    }
+  ],
+  "answerKey": {
+    "1": "B",
+    "2": "C",
+    "3": "E",
+    "4": "D",
+    "5": "C",
+    "6": "C",
+    "7": "B",
+    "8": "D",
+    "9": "D",
+    "10": "C",
+    "11": "A",
+    "12": "C",
+    "13": "B",
+    "14": "D",
+    "15": "B",
+    "16": "D",
+    "17": "A",
+    "18": "D",
+    "19": "C",
+    "20": "B",
+    "21": "D",
+    "22": "A",
+    "23": "D",
+    "24": "C",
+    "25": "E",
+    "26": "D",
+    "27": "E",
+    "28": "E",
+    "29": "E",
+    "30": "E",
+    "31": "B",
+    "32": "B",
+    "33": "C",
+    "34": "E",
+    "35": "D",
+    "36": "A",
+    "37": "A",
+    "38": "B",
+    "39": "A",
+    "40": "A",
+    "41": "C",
+    "42": "A",
+    "43": "C",
+    "44": "E",
+    "45": "C",
+    "46": "A",
+    "2.1": "73421",
+    "2.2": "52613",
+    "2.3": "35721",
+    "2.4": "34125"
+  }
+}

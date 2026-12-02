@@ -1,15 +1,16 @@
 # EducationPlatform — Operations
 
-Current state, delivery rules and next actions. **Budget: this file stays under 130 lines and 12 KB**; it is read at the start of
-every session. Product facts: [PROJECT.md](./PROJECT.md) and `docs/project/`. Past work: [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md)
+Current state, delivery rules and next actions, read every session. **Budget: under 130 lines and 12 KB.** Product facts:
+[PROJECT.md](./PROJECT.md); every doc: [README](./README.md). Past work: [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md)
 (search it, do not read it whole); log to 2026-11-05: `git show 2928af3:docs/OPERATIONS.md`.
 
 ## 1. Current state
 
-- App version: **0.8.0** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
+- App version: **0.8.1** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
 - Branch and only remote: `codex/education-foundation` on `unubold12345/EducationPlatform` (public; see Open items). Never reuse LawTest's remote.
 - Hosted: <https://education-platform-seven-neon.vercel.app>, Vercel project `prj_MTzsdRQuLeMAjpUnvhScHcYnF37n`, region `sin1`.
-  A push to the branch deploys to production. Latest pushed code: `69d0789`, recorded Listening in IELTS 01–12, on `8811bcb` IELTS/TOEFL review fixes (2026-11-30, Claude Code (Opus 5.5) at the owner's request; Vercel `dpl_4iurwATDd3ZLWDjMRzXjcfyCWsQQ` READY in about 4.5 min, no migration, hosted health ok, signed-out 401s and redirects, no runtime errors; signed-in pages not checked hosted); previous push `ddf6ab3` (Монгол / English switch).
+  A push to the branch deploys to production. Latest push: **v0.8.1** (repository reorganized, 2026-12-02), on `3634952`
+  v0.8.0.
 - Hosted database: Singapore Neon through its pooled address (migrations too). The old US Neon database is read-only for
   rollback; do not resume writes to it.
 - Hosted flags `true`: `AUTH_HOSTED_PILOT`, `AUTH_HOSTED_DEMO_ACCOUNTS`, `SPEAKING_LAB_ENABLED`, `AUTH_HOSTED_GMAIL`,
@@ -26,15 +27,19 @@ every session. Product facts: [PROJECT.md](./PROJECT.md) and `docs/project/`. Pa
 
 Owner actions:
 1. Make the repository private. `reference/` holds the withdrawn БҮТ papers; 2018 A and 2019 A print a no-copying notice.
-2. Set the real plan prices (2026-11-20 placeholders): every exam's plan ₮29,900, SAT/IELTS/TOEFL Pro ₮49,900 (2026-11-22), three months ₮79,900 / ₮133,900 (about 11% off); say when JLPT, HSK and TOPIK get a Pro. 7-day mock purchases stay.
-3. Audio: listen to the free mocks (HSK free item 1 was misheard by Whisper) and to JLPT audio revision 2 (VoxCPM2 narrator, 2026-11-16; forms 04–06 added 2026-11-19 with new Kokoro dialogue takes), and to the TOPIK mocks (VoxCPM2, 2026-11-18; forms 04–06 2026-11-24; all twelve also need a Korean teacher's review) and HSK forms 04–06 (Kokoro, 2026-11-19; they also need a Chinese teacher's review). JLPT forms 04–06 also need a Japanese teacher's review; the mobile API (`src/app/api/mobile/exams/**`, `home`) still says 3 JLPT mocks per level and has no 04–06 themes.
+2. Set the real plan prices (placeholders since 2026-11-20, listed in [pricing-access](./project/pricing-access.md)); say when
+   JLPT, HSK and TOPIK get a Pro. 7-day mock purchases stay.
+3. Audio and teacher reads: listen to the free mocks (Whisper misheard HSK free item 1), JLPT audio revision 2 and forms
+   04–06, all twelve TOPIK mocks and HSK forms 04–06; each also needs a teacher of the language. The mobile API
+   (`src/app/api/mobile/exams/**`, `home`) still says 3 JLPT mocks per level.
 4. Complete one real Google sign-in with an owner-controlled account (only the authorization start is verified).
 5. Buy a sender domain if wanted, then switch to Resend ([troubleshooting](./project/troubleshooting.md)).
 6. Listen to one Speaking Lab partner on the hosted site from a phone. The DeepInfra key was pasted into a chat; consider replacing it.
-7. Old exercise rows stay in Neon by owner choice (2026-11-05); keep the tables, no dropping migration unless asked
-   (`scripts/purge-exercises.mjs` is available).
-8. TOEFL: the nine forms are on the site (2026-11-18) with synthetic recordings nobody has listened to; listen to the ones `MockExmps/TOEFL/AUDIO.md` flags and get a teacher's read (the 2026-11-27 rewrite of questions and of 25 Lower clips needs that read most).
-9. Give the hosted site its own DeepSeek key: local and hosted share one, so `/admin?tab=ai` counts the other side's spend as unrecorded. The tab reaches the hosted site only after an authorized deploy.
+7. Unused tables stay by owner choice: old exercise rows (2026-11-05), `StudyPlan`/`StudyDay` of the removed roadmap
+   (2026-12-02). No dropping migration unless asked (`scripts/maintenance/purge-exercises.mjs` is available).
+8. TOEFL: nobody has listened to the nine forms' synthetic recordings; listen to those `MockExmps/toefl-mocks/AUDIO.md` flags
+   and get a teacher's read, above all of the 2026-11-27 rewrite (questions and 25 Lower clips).
+9. Give the hosted site its own DeepSeek key: local and hosted share one, so `/admin?tab=ai` counts the other side's spend as unrecorded.
 
 For agents:
 - Not verified on the hosted site: signed-in dashboard, admin, plans, picks, retries, free sittings, or a real sitting.
@@ -43,11 +48,7 @@ For agents:
   `AI_USAGE_AGENT="<tool> (<model>)"`, so it lands in the AI usage log; a bare provider `fetch` fails `tests/ai-usage.test.mjs`.
 - Never run live: `tutor_smoke.py`; the practice assistant beyond one SAT reply; exam-from-file with a structure request.
   Real provider calls need owner approval.
-- Unused code kept on purpose (ask before deleting): roadmap planner, `roadmap` credit action, `StudyPlan`/`StudyDay` tables.
-- Found, not fixed: the Reading Lab library scrolls sideways at 320 px with a saved practice. The mobile app shows Reading Lab YES/NO groups as TRUE/FALSE and Choose TWO as two questions. The mobile hub route (`api/mobile/exams/programs/[program]`) labels HSK 2 mocks "HSK 1" and counts progress by `hsk1-` ids. The mobile API has no TOEFL or TOPIK program. Checkout prints the IELTS format line for TOEFL mocks.
-- Not runnable here: `auth_recovery_smoke.py` (`artifacts/start-auth-recovery.mjs` is not on this machine).
-  `vocabulary_smoke` cannot pass on `next dev` (StrictMode closes `modal.tsx`).
-- Cleanup: unused exercise CSS in `theme.css`, `globals.css`, `programs.css`.
+- Found, not fixed (Reading Lab at 320 px, mobile app API, checkout): [limits](./project/limits.md#found-not-fixed).
 - Teacher review is pending for all imported ЭЕШ papers and every other mock; 2022–2026 Mathematics and English references are
   third-party copies. Later: production billing, data retention, account deletion, accessibility audit.
 
@@ -71,16 +72,14 @@ restarts, database changes, commits or pushes, and remove the row when done. Nev
 | Shared presentation only (footer, header chrome, type, spacing, colour, copy) | `npm run check -- ui`, then open one marketing page, one exam page and `/login` at 1440/390/320 | 30–40 s |
 | A browser area changed | `npm run check -- <group>` | 15 s to 2 min |
 | Before an authorized push | `npm run check:push` (build + core); add affected groups | 1.5 min |
-| Behaviour across routes (server/API, data or migrations, auth/session, route or layout structure, exam lifecycle/timers/grading, payments/entitlements, publishing, shared component logic) | `npm run check:all` | 5.5 min |
+| Behaviour across routes (server/API, data, migrations, auth, layout structure, exam lifecycle, payments, publishing, shared logic) | `npm run check:all` | 5.5 min |
 
-Groups: `core` (routing, sessions, layout, exam engine) · `vocabulary` · `decks` (JLPT/HSK decks, Workshop tabs) · `myexams` (exam from file) · `entrance` (ЭЕШ mocks, hub,
-withdrawn-paper 404s) · `mocks` (added SAT/IELTS forms, Гадаад хэл picks) · `free` (free mocks, their audio) · `jlpt` · `hsk` · `sat` (SAT Workshop)
-(also the `/exams` grid) · `practice` (practice mode, assistant, sitting tools) · `admin` (admin, publishing) · `billing` (plans,
-prices, checkout, access, picks) · `account` (profile, password, demo accounts) · `ui` (theme, global CSS, chrome, homepage, copy) ·
-`writing` (Essay Studio) · `notifications` (inbox, announcements) · `topik` (TOPIK mocks and audio; not the Workshop tab). Reading Lab and the mock AI examiner have no browser suite. When unsure, run the affected group, not every group.
+Groups: `core` · `vocabulary` · `decks` · `myexams` · `entrance` · `mocks` · `free` · `jlpt` · `hsk` · `sat` · `practice` ·
+`admin` · `billing` · `account` · `ui` · `writing` · `notifications` · `topik`; what each covers: [local-dev](./project/local-dev.md#check-groups).
+When unsure, run the affected group, not every group.
 
 Manual only, with owner approval: `tutor_smoke`, `speaking_lab_smoke` (real providers), `hosted_demo_smoke` (after a deployment),
-`auth_recovery_smoke` (3002). No pauses between suites (sign-up allows 60 per minute). Inspect screenshots when UI changes. Never
+`auth_recovery_smoke` (3002). Inspect screenshots when UI changes. Never
 weaken an assertion to pass; change one only when intended behaviour changed. Report only checks actually run.
 
 **Invariants.** Keep owner, plan, exam, active-exam, quota, same-origin, ownership, bounded-body and verified-email checks on
@@ -89,14 +88,14 @@ bypasses (sole exception: admin skip, [assessments](./project/assessments.md)), 
 keys stay server-side; never send secrets, identity or scratch work to a model. The five demo addresses never become admins or
 change shared data. Do not read LawTest/Lexlab code or data. Never fabricate scores, delivery, deployments or test results.
 
-**Docs.** Keep the startup set small: `AGENTS.md`, this file, `PROJECT.md` and `ACTIVE_WORK.md` are read every session, so nothing
-detailed goes in them. Put how a feature works in its `docs/project/<topic>.md` file (update the text in place; do not append dated
-change notes). Add a `Recent` entry here of at most 600 characters: agent and model, outcome, checks run, what is unverified. No
-play-by-play. `Recent` holds five entries; move the oldest, unchanged, to the top of `OPERATIONS_HISTORY.md`.
+**Docs.** `AGENTS.md`, this file, `PROJECT.md` and `ACTIVE_WORK.md` are read every session: nothing detailed goes in them.
+How a feature works goes in its `docs/project/` file (one exam: `project/exams/`), updated in place, no dated change notes; a
+new doc gets a line in [README](./README.md). Add a `Recent` entry of at most 600 characters: agent and model, outcome, checks
+run, what is unverified; no play-by-play. `Recent` holds five entries; move the oldest, unchanged, to the top of `OPERATIONS_HISTORY.md`.
 
 ## 4. Known problems
 
-One line each; causes and fixes in [project/troubleshooting.md](./project/troubleshooting.md).
+One line each; causes and fixes in [troubleshooting](./project/troubleshooting.md).
 - **Local database drops** (`P1017`, `P1001`, `ECONNREFUSED`, `{"database":"down"}`): `npm run db:stop`, wait, `npm run db:start`; never reset. `P2028`/`08P01`: rerun once.
 - **Database port drift**: `.env` and fixtures expect 51214; if Prisma moved it, fix `server.json` with owner approval.
 - **Only one app on the local database** (PGlite has one connection): stop other previews before running suites.
@@ -107,7 +106,7 @@ One line each; causes and fixes in [project/troubleshooting.md](./project/troubl
 
 ## 5. Provider notes
 
-Gmail, Resend and hosted Google setup: [project/troubleshooting.md](./project/troubleshooting.md). Never print, commit or paste
+Gmail, Resend and hosted Google setup: [troubleshooting](./project/troubleshooting.md). Never print, commit or paste
 secret values. Hosted and real-provider checks need explicit owner authorization.
 
 ## 6. Commands
@@ -121,8 +120,8 @@ npm run admin:grant -- qa-demo-01@example.invalid
 ## 7. Recent
 
 Full entries, with attribution and verification limits, are at the top of [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md).
-- **2026-12-02 · Claude Code (Opus 5.5) · v0.8.0: app version and roadmap** ([versioning](./project/versioning.md)): owner request. The app is 0.8.0 in `package.json`. Rule: every push bumps PATCH and its commit subject starts with `v0.8.N · `. Roadmap: 0.8 → 0.9 checks and fixes all website content; 0.9 → 1.0 brings proper authentication and real payment. Checks: `git diff --check`, secret scan, `npm run check:push`.
-- **2026-12-02 · Claude Code (Fable 5.2) · TOPIK Workshop: 20 full tests** ([language-reading](./project/language-reading.md#topik-full-tests-owner-request-2026-12-02)): owner request. TOPIK Ⅰ/Ⅱ × 5 읽기 + 5 듣기, every paper task type at half length, on `/labs/reading|listening/topik`, TOPIK plan. 185 recordings in new VoxCPM2 voices. Module `topik-tests`, pack `MockExmps/TOPIK-Tests`. Key-free solves 475/475, Whisper 1,332 lines clean; no listener or native review; TOPIK Ⅱ options still guessable (50–53% after new passages). `CHECK_PORT=3017 npm run check -- decks` passed. Not committed.
-- **2026-12-02 · Claude Code (Fable 5.2) · HSK Workshop: 20 full tests** ([language-reading](./project/language-reading.md#hsk-full-tests-owner-request-2026-12-02)): owner request. HSK 1/2 × 5 阅读 + 5 听力 in the HSK 3.0 parts, harder than the mocks, on `/labs/reading|listening/hsk`, HSK plan. 165 recordings in new VoxCPM2 voices (not the mocks' Kokoro). Module `hsk-tests`, pack `MockExmps/HSK-Tests`. Key-free solves 448/450, Whisper 755 lines clean; no listener or native review. `CHECK_PORT=3017 npm run check -- decks` passed. Not committed.
+- **2026-12-02 · Claude Code (Opus 5.5) · v0.8.1: repository reorganized** ([docs index](./README.md)): owner request. `MockExmps/` has one lowercase folder per exam; `scripts/` is in build, audio, accounts, maintenance, media; docs have an index, an archive and one file per exam. Removed the roadmap planner, its credit action, dead exercise CSS and `purge-dornod.mjs`; tables kept. Builders: same output. `check:all`: 25 of 27 suites pass, `language_decks` on a copy with the current sample count; `admin` and `publishing` fail on local data ([limits](./project/limits.md#found-not-fixed)).
+- **2026-12-02 · Claude Code (Opus 5.5) · v0.8.0: app version and roadmap** ([versioning](./project/versioning.md)): owner request. The app is 0.8.0; every push bumps PATCH, subject `v0.8.N · `; 0.9 = content audit, 1.0 = real auth and payment. Checks: `git diff --check`, secret scan, `npm run check:push`.
+- **2026-12-02 · Claude Code (Fable 5.2) · TOPIK Workshop: 20 full tests** ([language-reading](./project/language-reading.md#topik-full-tests-owner-request-2026-12-02)): owner request. TOPIK Ⅰ/Ⅱ × 5 읽기 + 5 듣기, every paper task type at half length, on `/labs/reading|listening/topik`, TOPIK plan. 185 recordings in new VoxCPM2 voices. Module `topik-tests`, pack `MockExmps/topik-workshop-tests`. Key-free solves 475/475, Whisper 1,332 lines clean; no listener or native review; TOPIK Ⅱ options still guessable (50–53% after new passages). `CHECK_PORT=3017 npm run check -- decks` passed. Not committed.
+- **2026-12-02 · Claude Code (Fable 5.2) · HSK Workshop: 20 full tests** ([language-reading](./project/language-reading.md#hsk-full-tests-owner-request-2026-12-02)): owner request. HSK 1/2 × 5 阅读 + 5 听力 in the HSK 3.0 parts, harder than the mocks, on `/labs/reading|listening/hsk`, HSK plan. 165 recordings in new VoxCPM2 voices (not the mocks' Kokoro). Module `hsk-tests`, pack `MockExmps/hsk-workshop-tests`. Key-free solves 448/450, Whisper 755 lines clean; no listener or native review. `CHECK_PORT=3017 npm run check -- decks` passed. Not committed.
 - **2026-12-01 · JLPT N5 kana screenshot review.** Agent: Codex (GPT-6). Six sentences fit the short kana setting and the Japanese and romaji read correctly. The passage is loosely connected, and sentence 5 translates a general outer garment too specifically as a coat. Compared the screenshot to the generator prompt. Screenshot only. No product changes.
-- **2026-12-01 · Claude Code (Fable 5.2) · JLPT Workshop: 20 full tests** ([language-reading](./project/language-reading.md#jlpt-full-tests-owner-request-2026-12-01)): owner asked for real, harder JLPT reading and listening tests. N5/N4 × 5 文法・読解 + 5 聴解 on `/labs/reading|listening/jlpt`, JLPT plan, server-marked, 260 own recordings (VoxCPM2, new voices). Key-free solves matched 374/375 (N4 listening by its author's solver). Ran `CHECK_PORT=3017 npm run check -- decks`: passed. Recordings checked by Whisper only, not by ear. 3001 rebuilt from `preview-3001c` + this work, uncommitted.

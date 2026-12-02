@@ -9,7 +9,6 @@ import { VOCABULARY_LIMITS } from "../vocabulary/contracts.ts";
 import { AI_IMAGE_LIMITS } from "../ai-images/contracts.ts";
 import { READING_LIMITS, passageWords } from "../reading-lab/contracts.ts";
 import { MY_EXAM_LIMITS } from "../my-exams/contracts.ts";
-import { STRUCTURE_LIMITS } from "../roadmap/structure.ts";
 import { READING_LENGTHS, type ReadingLength } from "../language-reading/contracts.ts";
 import { BOOK_LIMITS } from "../reading-lab/books.ts";
 
@@ -44,7 +43,7 @@ export type AiAction =
   | "chat" | "review-coach" | "practice-assistant" | "math-tutor"
   | "writing-ideas" | "writing-grammar" | "writing-feedback" | "writing-review"
   | "speaking-turn" | "speaking-report"
-  | "vocabulary-import" | "exam" | "exam-retry" | "exam-10" | "exam-20" | "reading-practice" | "reading-retry" | "roadmap"
+  | "vocabulary-import" | "exam" | "exam-retry" | "exam-10" | "exam-20" | "reading-practice" | "reading-retry"
   | "language-reading" | "book-extra-words" | "book-summary" | "book-passage";
 
 /**
@@ -95,8 +94,6 @@ export const AI_ACTIONS: Record<AiAction, ActionBudget> = {
   // New questions on a saved practice's own passage (`readingRetryCredits` below): the longest stored passage and
   // the questions it replaces in, the most questions out, no passage written.
   "reading-retry": { label: "Шинэ асуулт үүсгэх (хямд)", area: "Reading Lab", inputTokens: 17340, outputTokens: 5400 },
-  // Priced by the plan's length (`roadmapCredits` below); this budget is the longest plan, a year of weeks.
-  "roadmap": { label: "AI төлөвлөгөө зохиох", area: "Бэлтгэлийн төлөвлөгөө", inputTokens: 2500, outputTokens: 2800 + 55 * STRUCTURE_LIMITS.maxWeeks },
   // A JLPT/HSK/TOPIK reading text (Workshop → Унших дасгал; `languageReadingCredits` below): the rules, the allowed kanji or
   // HSK words and the sampled hints in, the longest text out (15 sentences, each word with its reading).
   "language-reading": { label: "Унших текст үүсгэх", area: "Унших дасгал (JLPT/HSK/TOPIK)", inputTokens: 5000, outputTokens: 300 + 240 * 15 },
@@ -346,7 +343,7 @@ export function readingRetryOutputTokens(questions: number) {
 
 /**
  * A JLPT/HSK/TOPIK reading text (owner request 2026-11-19: "generates reading content, charges credit"). The length the
- * student picks is known before the call, so the price is exact up front, like the roadmap's: twice the DeepSeek peak list
+ * student picks is known before the call, so the price is exact up front: twice the DeepSeek peak list
  * cost of the prompt budget and the reply budget of that length (`languageReadingOutputTokens`, also the call's
  * `max_tokens`). Short 8, medium 10, long 13. A retry after a reply that broke the level's script rules is not charged
  * again; two calls of one length still cost less than its price.
@@ -442,30 +439,6 @@ export function isAiAction(value: unknown): value is AiAction {
   return typeof value === "string" && Object.hasOwn(AI_ACTIONS, value);
 }
 
-/**
- * What DeepSeek bills for a roadmap structure: the planner's rules and the plan's facts in, the phases with their
- * routines plus one theme per week out. `roadmapOutputTokens` is also that call's `max_tokens`, so the price below
- * is the most the call can cost. The length is known before the call (the weeks to the exam date), so the price is
- * exact up front and nothing is settled afterwards.
- */
-export const ROADMAP_RATE = {
-  /** The rules, the JSON shape, the plan's facts, the skill results and the student's note. */
-  promptTokens: AI_ACTIONS["roadmap"].inputTokens,
-  /** The headline, the diagnosis, the tactics and up to five phases with their routines. */
-  replyTokens: 2800,
-  /** One weekly theme. */
-  tokensPerWeek: 55,
-} as const;
-
-/** The reply budget, and the provider's `max_tokens`, for a plan of `weeks` weeks. */
-export function roadmapOutputTokens(weeks: number) {
-  return ROADMAP_RATE.replyTokens + Math.max(1, bounded(weeks, STRUCTURE_LIMITS.maxWeeks)) * ROADMAP_RATE.tokensPerWeek;
-}
-/** Credits for an AI-written structure of a plan `weeks` weeks long: 5 up to 13 weeks, 6 to 28, 7 to 43, 8 beyond. */
-export function roadmapCredits(weeks: number) {
-  return creditsForTokens(ROADMAP_RATE.promptTokens, roadmapOutputTokens(weeks));
-}
-
 /** The lowest and highest charge of an action; equal for every fixed-price action. */
 export function creditRange(action: AiAction) {
   const max = CREDIT_COSTS[action];
@@ -474,7 +447,6 @@ export function creditRange(action: AiAction) {
   if (action === "exam-retry") return { min: examRetryCredits(0, MY_EXAM_LIMITS.minQuestions), max };
   if (action === "reading-practice") return { min: readingPracticeCredits(READING_LIMITS.minSourceChars, READING_LIMITS.passageWords.min, READING_LIMITS.questions.min), max };
   if (action === "reading-retry") return { min: readingRetryCredits(READING_LIMITS.minSourceChars, READING_LIMITS.passageWords.min, READING_LIMITS.questions.min), max };
-  if (action === "roadmap") return { min: roadmapCredits(1), max };
   if (action === "language-reading") return { min: languageReadingCredits("short"), max };
   if (action === "book-extra-words") return { min: bookExtraCredits(BOOK_LIMITS.freeWords + 1), max };
   if (action === "book-summary") return { min: bookSummaryCredits(0, false), max };

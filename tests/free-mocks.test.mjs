@@ -1,5 +1,5 @@
-// The free half-length mocks (owner request 2026-11-13): one per exam, built from MockExmps/Free by
-// scripts/build-free-mocks.mjs, open to every signed-in account and never sold.
+// The free half-length mocks (owner request 2026-11-13): one per exam, built from MockExmps/free by
+// scripts/build/build-free-mocks.mjs, open to every signed-in account and never sold.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";

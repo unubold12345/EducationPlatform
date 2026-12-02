@@ -1,5 +1,5 @@
 {
-  "generator": "scripts/generate-free-audio.py",
+  "generator": "scripts/audio/generate-free-audio.py",
   "source": "Original synthetic practice audio for the free half-length mocks; Kokoro-82M v1.0, Apache-2.0",
   "modelUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
   "model": {
@@ -9,12 +9,12 @@
   },
   "voiceTables": "node_modules/kokoro-js/voices/<voice>.bin",
   "packs": {
-    "MockExmps/Free/ielts/ielts-academic-free-listening.json": "93a4f7c144eb4e92a7689e0d1e104ab536d457960625301f28fb54098d70a0d6",
-    "MockExmps/Free/ielts/ielts-academic-free.json": "f5c875791f1649b74894af5a8606da5a276cb8195a17d0b5b0dd6bd2d33c6a6d",
-    "MockExmps/Free/jlpt/jlpt-n5-free.json": "c3ce5dcb2dbf097ef87e953a1084e9f951f52147cb5c5843ad9a1cac3fcd6608",
-    "MockExmps/Free/jlpt/jlpt-n4-free.json": "eb4d5110390020219edcc10297c46be44124b0dc30cf29abd06165126ac51313",
-    "MockExmps/Free/hsk/hsk1-free.json": "751e39d89724ae9d79018d0a22c242e28f48fc5e8a161211e47791f1f559d5fa",
-    "MockExmps/HSK/mock-01/mock.json": "95f399fa3c9e5ec6c023b8cc37cc4f696f8221a84bc7b0f19882cd6cca3c1461"
+    "MockExmps/free/ielts/ielts-academic-free-listening.json": "93a4f7c144eb4e92a7689e0d1e104ab536d457960625301f28fb54098d70a0d6",
+    "MockExmps/free/ielts/ielts-academic-free.json": "f5c875791f1649b74894af5a8606da5a276cb8195a17d0b5b0dd6bd2d33c6a6d",
+    "MockExmps/free/jlpt/jlpt-n5-free.json": "c3ce5dcb2dbf097ef87e953a1084e9f951f52147cb5c5843ad9a1cac3fcd6608",
+    "MockExmps/free/jlpt/jlpt-n4-free.json": "eb4d5110390020219edcc10297c46be44124b0dc30cf29abd06165126ac51313",
+    "MockExmps/free/hsk/hsk1-free.json": "751e39d89724ae9d79018d0a22c242e28f48fc5e8a161211e47791f1f559d5fa",
+    "MockExmps/hsk1-legacy/mock-01/mock.json": "95f399fa3c9e5ec6c023b8cc37cc4f696f8221a84bc7b0f19882cd6cca3c1461"
   },
   "delivery": {
     "ielts-academic-free": "One pace (1.0); 0.45 s after a turn, 1.0 s after narration; the script file's pause rows; spelled names read letter by letter, \"in 1987\" as a year.",
@@ -65,7 +65,7 @@
         "Caller": "am_michael"
       },
       "speed": 1.0,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "ielts-academic-free-part-2.mp3": {
@@ -80,7 +80,7 @@
         "Coordinator": "bf_isabella"
       },
       "speed": 1.0,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n5-free-part-1.mp3": {
@@ -96,7 +96,7 @@
         "man": "jm_kumo"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n5-free-part-2.mp3": {
@@ -112,7 +112,7 @@
         "woman": "jf_tebukuro"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n5-free-part-3.mp3": {
@@ -126,7 +126,7 @@
         "narrator": "jf_alpha"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n5-free-part-4.mp3": {
@@ -142,7 +142,7 @@
         "woman": "jf_tebukuro"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n4-free-part-1.mp3": {
@@ -158,7 +158,7 @@
         "man": "jm_kumo"
       },
       "speed": 1.0,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n4-free-part-2.mp3": {
@@ -174,7 +174,7 @@
         "woman": "jf_tebukuro"
       },
       "speed": 1.0,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n4-free-part-3.mp3": {
@@ -188,7 +188,7 @@
         "narrator": "jf_alpha"
       },
       "speed": 1.0,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "jlpt-n4-free-part-4.mp3": {
@@ -204,7 +204,7 @@
         "man": "jm_kumo"
       },
       "speed": 1.0,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "hsk1-free-part-1.mp3": {
@@ -220,7 +220,7 @@
         "man": "zm_yunxi"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "hsk1-free-part-2.mp3": {
@@ -236,7 +236,7 @@
         "man": "zm_yunxi"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "hsk1-free-part-3.mp3": {
@@ -252,7 +252,7 @@
         "man": "zm_yunxi"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     },
     "hsk1-free-part-4.mp3": {
@@ -268,7 +268,7 @@
         "man": "zm_yunxi"
       },
       "speed": 0.9,
-      "generator": "scripts/generate-free-audio.py",
+      "generator": "scripts/audio/generate-free-audio.py",
       "date": "2026-11-14"
     }
   },

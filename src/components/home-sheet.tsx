@@ -15,7 +15,7 @@ import { entranceMocks } from "@/modules/exams/entrance/catalog";
 
 // Homepage since 2026-11-20 (owner: new layout, no typing headline, more detail; same colours and background).
 // The first screen is a sample question to answer; the rest is the exams' real structure, the Workspace, plans by goal
-// and questions. Restore the previous page: artifacts/design-backup-2026-11-20-home/restore.ps1. The product films and
+// and questions. Restore the previous page: artifacts/design-backups/design-backup-2026-11-20-home/restore.ps1. The product films and
 // the plan-limits table were removed 2026-11-27 (owner); the films' media stays in public/home.
 type Plans = Awaited<ReturnType<typeof pricedPlans>>;
 type Plan = Plans[number];
@@ -25,7 +25,7 @@ const mnt = (value: number) => "₮" + value.toLocaleString("en-US");
 const labelHidden = (part: { label: string; minutes: number }) => part.minutes * 3.2 < part.label.length * 6.4 + 14;
 // Hero text (owner 2026-11-26: "texts, but with our website details, not motivation text"; a result card and an exam
 // booklet were tried the same day): the mock count, then what the site does, one line each. Counts and the ЭЕШ years
-// come from the catalogues. Restore the old headline: artifacts/design-backup-2026-11-26-hero/restore.ps1.
+// come from the catalogues. Restore the old headline: artifacts/design-backups/design-backup-2026-11-26-hero/restore.ps1.
 const eeshYears = entranceMocks.map(mock => mock.year);
 const EESH_YEARS = `${Math.min(...eeshYears)}–${Math.max(...eeshYears)}`;
 

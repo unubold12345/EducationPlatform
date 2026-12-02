@@ -78,8 +78,8 @@
 /* Dark palette, near-black since 2026-11-28 (owner: "more black darker color"), the site's dark tokens in theme.css:
    rail #050505 below the #0a0a0a page, cards #161616, lines #303030 (#262626 before 2026-11-28's "a bit lighter"). Primary buttons are the text colour, and the accent
    has no hue (off-white, owner 2026-11-26): fills of it carry --on-accent dark ink. --wsp-soft stays above 4.5:1 on the
-   cards. Restore the AI Studio greys: artifacts/design-backup-2026-11-28-dark-black/restore.ps1; the warm graphite:
-   artifacts/design-backup-2026-11-26-grey/restore.ps1. */
+   cards. Restore the AI Studio greys: artifacts/design-backups/design-backup-2026-11-28-dark-black/restore.ps1; the warm graphite:
+   artifacts/design-backups/design-backup-2026-11-26-grey/restore.ps1. */
 :root[data-theme="dark"] .wsp {
   --wsp-side: #050505;
   --wsp-bg: #0a0a0a;

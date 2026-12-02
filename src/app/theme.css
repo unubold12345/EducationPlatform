@@ -37,16 +37,16 @@
 
 /* Dark palette: near-black since 2026-11-28 (owner: "more black darker color"): page #0a0a0a, raised #161616, lines
    #303030 (owner: "a bit lighter", from #262626), with the same off-white text, no accent hue and primary buttons in the text colour, as light mode's are ink.
-   No glows. Restore the AI Studio greys (#1f1f1f page, #2a2a2a cards): artifacts/design-backup-2026-11-28-dark-black/restore.ps1;
-   the warm graphite: artifacts/design-backup-2026-11-26-grey/restore.ps1; the blue-black palette:
-   artifacts/design-backup-2026-11-26-dark/restore.ps1. */
+   No glows. Restore the AI Studio greys (#1f1f1f page, #2a2a2a cards): artifacts/design-backups/design-backup-2026-11-28-dark-black/restore.ps1;
+   the warm graphite: artifacts/design-backups/design-backup-2026-11-26-grey/restore.ps1; the blue-black palette:
+   artifacts/design-backups/design-backup-2026-11-26-dark/restore.ps1. */
 :root[data-theme="dark"] {
   color-scheme: dark;
   --ink: #eceae4;
   --muted: #a29e95;
   /* No colour (owner 2026-11-26, after a periwinkle read as purple and a true blue was disliked): the accent is an
      off-white a step below the text, 12.8:1 on the charcoal cards, with dark ink on accent fills (14:1).
-     Restore the true blue #4d8df5: artifacts/design-backup-2026-11-26-dark-ink/restore.ps1. */
+     Restore the true blue #4d8df5: artifacts/design-backups/design-backup-2026-11-26-dark-ink/restore.ps1. */
   --blue: #e4e1da;
   --blue-dark: #ffffff;
   --sky: #222222;
@@ -222,8 +222,6 @@ main, .site-footer { position: relative; z-index: 1; }
 .skip-link { border-radius: 8px; background: var(--ink); color: var(--white); font-size: 12px; }
 :root[data-theme="dark"] .skip-link { background: var(--ink); color: var(--white); }
 
-
-
 /* ---------- Type and primitives ---------- */
 
 /* Manrope on a 1.25 step (13 / 16 / 20 / 25 / 31 / 39 / 49 / 61). Headings tight and heavy; body text is not. */
@@ -389,38 +387,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .launch-panel::before { content: none; }
 .launch-panel::after { content: none; }
 .launch-panel > * { position: relative; z-index: 1; }
-.launch-heading { margin-bottom: 16px; }
-.launch-heading .eyebrow { margin: 0; }
-.launch-icon { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; font-size: 14px; color: var(--muted); }
+
 .launch-panel h2 { font-size: 26px; letter-spacing: -.022em; }
 .launch-panel > p { margin: 9px 0 22px; font-size: 11.5px; line-height: 1.75; max-width: 34ch; }
-.launch-option {
-  gap: 13px;
-  padding: 14px;
-  margin-top: 8px;
-  border: 1px solid color-mix(in srgb, var(--line) 88%, transparent);
-  border-radius: 15px;
-  background: color-mix(in srgb, var(--white) 46%, transparent);
-  transition: border-color .16s, background .16s, transform .16s;
-}
-.launch-option:hover { border-color: color-mix(in srgb, var(--blue) 55%, var(--line)); background: color-mix(in srgb, var(--surface-hover) 88%, transparent); transform: translateX(2px); }
-.launch-symbol {
-  width: 44px;
-  height: 44px;
-  border-radius: 13px;
-  background: color-mix(in srgb, var(--blue) 13%, var(--surface));
-  border: 1px solid color-mix(in srgb, var(--blue) 18%, transparent);
-  font-size: 11px;
-}
-.launch-symbol.ielts { background: color-mix(in srgb, var(--blue) 16%, var(--surface)); color: var(--blue); border-color: color-mix(in srgb, var(--blue) 18%, transparent); }
-.launch-option strong { font-size: 13.5px; }
-.launch-option small { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .02em; margin-top: 5px; }
-.launch-arrow { font-size: 16px; opacity: .7; transition: transform .16s, opacity .16s; }
-.launch-option:hover .launch-arrow { transform: translate(2px, -2px); opacity: 1; color: var(--blue); }
-.launch-practice { padding: 17px 2px 15px; }
-.launch-practice strong { font-size: 11.5px; }
-.launch-practice small { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .04em; }
-.launch-note { padding-top: 15px; font-size: 11.5px; line-height: 1.7; }
 
 .home-ticker {
   display: flex;
@@ -605,37 +574,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .library-heading { margin: 46px 0 20px; align-items: end; }
 .library-heading h2 { font-size: clamp(26px, 2.8vw, 36px); }
 .library-heading > p { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .1em; }
-.exercise-list { border-top: 1px solid var(--line); }
-.exercise-row { grid-template-columns: 38px minmax(0, 1fr) auto; gap: 22px; padding: 24px 4px; border-bottom: 1px solid var(--line); }
-.exercise-row:hover { background: color-mix(in srgb, var(--surface) 50%, transparent); }
-.exercise-count { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--muted); }
-.exercise-row h3 { font-size: 21px; letter-spacing: -.015em; }
-.exercise-row p:not(.eyebrow) { font-size: 12.5px; margin: 7px 0 11px; }
-.exercise-meta { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .05em; color: var(--muted); }
-.exercise-open { font-size: 12px; color: var(--blue); }
+
 .workshop-grid { gap: 14px; }
 .workshop-link { border-radius: 20px; padding: 24px; background: color-mix(in srgb, var(--surface) 70%, transparent); transition: border-color .18s, background .18s, transform .18s; }
 .workshop-link:hover { background: var(--surface); transform: translateY(-2px); }
 .workshop-link h3 { font-size: 19px; }
-.practice-guidance, .dashboard-library, .next-step {
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: color-mix(in srgb, var(--surface) 60%, transparent);
-  padding: 26px;
-}
-.program-exam-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 24px 26px;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--surface) 62%, transparent);
-  margin: 20px 0;
-}
-.program-exam-banner h2 { font-size: 21px; }
-.program-exam-banner p { font-size: 12px; margin-top: 7px; line-height: 1.8; }
 
 /* ---------- Exams ---------- */
 
@@ -771,30 +714,15 @@ body:has(.exam-session) .education-backdrop { display: none; }
 
 .practice-page { padding-top: 44px; }
 .practice-heading h1 { font-size: clamp(34px, 4vw, 48px); }
-.practice-shell { grid-template-columns: 170px 1fr; gap: 34px; }
-.question-nav { position: sticky; top: 100px; }
-.question-numbers button { width: 42px; height: 42px; border-radius: 12px; background: color-mix(in srgb, var(--surface) 62%, transparent); font-family: var(--font-mono); font-size: 11px; transition: border-color .15s, background .15s; }
-.question-numbers button:hover { border-color: color-mix(in srgb, var(--blue) 45%, var(--line)); }
-.question-numbers button.answered { background: color-mix(in srgb, var(--blue) 10%, var(--surface)); }
-.question-numbers button.current { border: 1.5px solid var(--blue); color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, var(--surface)); }
-.question-panel { border: 1px solid var(--line); border-radius: 24px; padding: 30px; background: color-mix(in srgb, var(--surface) 82%, transparent); box-shadow: var(--ring); }
-.question-meta { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0; }
-.question-panel h2 { font-family: inherit; font-size: var(--qa-size); font-weight: var(--qa-weight); line-height: var(--qa-leading); letter-spacing: 0; }
-.result-summary { border: 1px solid var(--line); border-radius: 22px; background: var(--surface); padding: 30px; }
-.result-summary h2 { font-size: 27px; }
-.result-summary .score { font-size: 52px; font-weight: 600; letter-spacing: -.03em; color: var(--blue); }
-.result-summary .score > span { font-size: 22px; }
+
 .review { border-radius: 18px; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 66%, transparent); }
-.review-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0; }
 .correct { color: #6fd3a9; background: #0e241c; }
 .incorrect { color: #f0b27c; background: #2a1d10; }
 :root[data-theme="light"] .correct { color: #176a4b; background: #e6f5ee; }
 :root[data-theme="light"] .incorrect { color: #8a4a10; background: #fff1e0; }
 .review .explanation { border-radius: 12px; background: color-mix(in srgb, var(--paper) 80%, transparent); }
-.save-status { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0; }
-.guest-save-prompt { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
-.empty-state { border: 1px dashed var(--line); border-radius: 20px; background: color-mix(in srgb, var(--surface) 50%, transparent); }
 
 /* ---------- Auth ---------- */
 
@@ -842,7 +770,6 @@ body:has(.exam-session) .education-backdrop { display: none; }
 :root[data-theme="light"] .error-message { background: #fff1f2; color: #9c1c2b; border-color: #f0c9cd; }
 
 /* ---------- Dashboard ---------- */
-
 
 /* ---------- Plans / checkout ---------- */
 
@@ -899,19 +826,8 @@ body:has(.exam-session) .education-backdrop { display: none; }
 .profile-form input { border-radius: 12px; }
 .profile-privacy { font-size: 11.5px; }
 
-/* ---------- Official papers + English archive ---------- */
+/* ---------- English archive ---------- */
 
-.official-facts { gap: 10px; margin: 24px 0; }
-.official-facts > div { border: 1px solid var(--line); border-radius: 16px; padding: 18px; background: color-mix(in srgb, var(--surface) 60%, transparent); }
-.official-facts strong { font-size: 28px; font-weight: 600; letter-spacing: -.02em; }
-.official-facts span { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0; }
-.paper-toolbar { border-bottom: 1px solid var(--line); }
-.paper-toolbar h1 { font-size: 23px; letter-spacing: -.018em; }
-.paper-clock { color: var(--blue); }
-.paper-original, .paper-answer-sheet { border: 1px solid var(--line); border-radius: 18px; background: color-mix(in srgb, var(--surface) 68%, transparent); }
-.paper-choice { border-radius: 8px; background: color-mix(in srgb, var(--paper) 60%, transparent); }
-.paper-choice input { inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
-.paper-choice > label { position: relative; }
 .english-variation { border-radius: 16px; background: color-mix(in srgb, var(--surface) 62%, transparent); transition: border-color .18s, background .18s, transform .18s; }
 .english-variation:hover { transform: translateY(-2px); background: var(--surface); }
 .english-year-nav a { border-radius: 999px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .06em; }
@@ -1103,9 +1019,6 @@ body:has(.exam-session) .education-backdrop { display: none; }
   .program-detail h1 { font-size: 38px; }
   .detail-description { font-size: 13px; }
   .library-heading { margin-top: 32px; }
-  .exercise-row { grid-template-columns: 26px minmax(0, 1fr); gap: 12px; padding: 19px 0; }
-  .exercise-row h3 { font-size: 18px; }
-  .exercise-open { grid-column: 2; }
   .exam-grid { gap: 12px; }
   .exam-card { padding: 22px; border-radius: 20px; }
   .exam-card h2 { font-size: 27px; }
@@ -1121,14 +1034,7 @@ body:has(.exam-session) .education-backdrop { display: none; }
   .exam-clock > span { font-size: 20px; }
   .exam-session-meta { font-size: 11.5px; padding: 10px 16px; }
   .exam-passage, .exam-answer-panel { padding: 19px; border-radius: 16px; }
-  .practice-shell { grid-template-columns: 1fr; gap: 18px; }
-  .question-nav { position: static; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-  .question-numbers { margin: 0; }
-  .question-numbers button { width: 40px; height: 40px; }
-  .question-panel { padding: 20px; border-radius: 20px; }
-  .result-summary { padding: 22px; border-radius: 18px; }
-  .result-summary .score { font-size: 38px; }
-  .result-summary h2 { font-size: 21px; }
+
   .auth-page { padding: 30px 0 46px; gap: 24px; }
   .auth-intro h1 { font-size: 36px; }
   .auth-intro > p:last-child { margin-top: 14px; font-size: 12px; }
@@ -1144,10 +1050,7 @@ body:has(.exam-session) .education-backdrop { display: none; }
   .profile-identity { position: static; }
   .profile-cover { height: 86px; }
   .settings-card { padding: 20px; border-radius: 18px; }
-  .official-facts { grid-template-columns: 1fr 1fr; }
-  .official-facts > div { padding: 15px; }
-  .official-facts strong { font-size: 23px; }
-  .paper-original, .paper-answer-sheet { padding: 12px; border-radius: 14px; }
+
   .speaking-invitation { padding: 26px 20px; gap: 22px; border-radius: 20px; }
   .admin-shell { grid-template-columns: 1fr; gap: 14px; }
   .admin-sidebar { position: static; border-radius: 16px; padding: 10px; }

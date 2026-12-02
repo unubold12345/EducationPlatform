@@ -35,13 +35,13 @@ Part of the [project guide](../PROJECT.md).
       the column (`eesh.module.css`; 640–900 px figures had overflowed a phone).
   - **Weak topics**: the student's accuracy per topic, taken from every ЭЕШ practice answer they have checked.
 
-### Data (`scripts/build-eesh-insights.mjs`)
+### Data (`scripts/build/build-eesh-insights.mjs`)
 
 - **Inputs**:
   - The served papers (`assets/entrance-mocks`) give formats, domain points and drill counts.
   - The offline packs give the skill each item tests: `MockExmps/<Subject>/<year>/blueprint.json` per year for the rankings,
     and `mock-0N.json` per form for the question → topic index.
-  - The grouping in `scripts/eesh-insights/topics.json` maps 427 maths, 177 chemistry, 119 biology and 102 physics skills
+  - The grouping in `scripts/build/eesh-insights/topics.json` maps 427 maths, 177 chemistry, 119 biology and 102 physics skills
     to 30 / 26 / 23 / 15 topics (physics gained astronomy, «Одон орон, орчлон ертөнц», with the per-year papers).
   - The maths, chemistry and biology grouping was drafted by a Sonnet subagent and checked by script for full coverage.
     Some calls could go either way: optimisation of solids sits under derivatives, Newton cooling under exponentials, and
@@ -56,7 +56,7 @@ Part of the [project guide](../PROJECT.md).
     Rebuild after an ЭЕШ paper or pack changes.
 - **Caveats shown on the pages**:
   - The figures come from this site's mocks, not official statistics.
-  - Physics mocks follow each year's own paper since 2026-11-20 (`MockExmps/Physics/<year>/blueprint.json`), so physics is
+  - Physics mocks follow each year's own paper since 2026-11-20 (`MockExmps/eesh-physics/<year>/blueprint.json`), so physics is
     compared by year like the others. Its note says 2016 follows variant D, 2024 (no paper found) copies 2026, and the
     2015, 2017, 2021 and 2022 Part II tasks copy 2026's. `COPIED` in the build lists 2024: it stays in the charts and the
     drill but not in the forecast.
@@ -105,7 +105,7 @@ Part of the [project guide](../PROJECT.md).
     alternatives, the exercise types and the latest year's topic.
   - **Чиглэлийн оноо**: predicted points per area, the latest year as a tick, and the backtest's mean error as a band.
   - **Хэр найдвартай вэ?**: the backtest table and the caveats.
-- **Method** (`scripts/eesh-insights/forecast.mjs`, run by the insights build into `src/modules/eesh-workshop/forecast.json`):
+- **Method** (`scripts/build/eesh-insights/forecast.mjs`, run by the insights build into `src/modules/eesh-workshop/forecast.json`):
   - Each year becomes positions: Part I questions and Part II tasks. Every known year votes for the topic, area and skill
     at each position of the latest paper, recent years weighted more.
   - Years with a different question count are lined up by sequence alignment on their topics. Each position is shrunk
@@ -130,7 +130,7 @@ Part of the [project guide](../PROJECT.md).
   - Area points are off by ±1.8–5.8 on average.
   - The top pick at each position is weaker: maths 25%, chemistry 34%, physics 66%, English 67%, biology 69%. Topics move between
     numbers, so the page says the position list is less reliable than the make-up.
-- **Exercise types**: the skill tags translated to Mongolian in `scripts/eesh-insights/skills-mn.json` (427 maths, 169
+- **Exercise types**: the skill tags translated to Mongolian in `scripts/build/eesh-insights/skills-mn.json` (427 maths, 169
   chemistry and 119 biology labels).
   - Drafted by Sonnet subagents. The build fails on a skill with no label. Not teacher-reviewed, and the page says so
     without naming any tool.

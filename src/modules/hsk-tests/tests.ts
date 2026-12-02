@@ -2,7 +2,7 @@
 // exams"): per level (HSK 1, HSK 2) five 听力 and five 阅读 papers in the HSK 3.0 parts, new items, harder than the
 // mocks. A reading paper runs on its real time (25 / 30 minutes); a listening paper has one recording per question
 // (one per picture-bank part), in its own voices, and a clock of the recordings plus answer pauses. The content is
-// built from `MockExmps/HSK-Tests/_source/*.py` by its `build.py` into `tests/*.json` (keys, explanations and scripts
+// built from `MockExmps/hsk-workshop-tests/_source/*.py` by its `build.py` into `tests/*.json` (keys, explanations and scripts
 // included): only server code imports this file; the browser gets `publicHskTest`, the stored state's public view
 // and, once a test is marked, its scripts. No "server-only" and no "use client", so the rules can be unit tested.
 // The sitting rules are the JLPT Workshop tests' (`jlpt-tests/tests.ts`), over this paper's own shape.

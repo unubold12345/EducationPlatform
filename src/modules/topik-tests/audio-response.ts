@@ -5,7 +5,7 @@ import { apiFailure, apiUser } from "@/lib/api";
 import { recordingResponse } from "@/modules/exams/audio-range";
 import { topikTestClip } from "./service";
 
-// The TOPIK Workshop listening recordings (MockExmps/TOPIK-Tests/_source/generate_audio.py) live in assets/topik-tests,
+// The TOPIK Workshop listening recordings (MockExmps/topik-workshop-tests/_source/generate_audio.py) live in assets/topik-tests,
 // not public/, so a URL alone opens nothing. Only the `/api/labs/topik-tests/[id]/audio` route imports this, so only
 // it bundles that folder (next.config.ts). The file name comes from the test's own clip list (`clipFile`), never
 // from the request text.

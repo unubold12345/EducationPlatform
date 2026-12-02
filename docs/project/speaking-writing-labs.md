@@ -1,6 +1,6 @@
 # IELTS Speaking Lab, the mock AI examiner and Essay Studio (also TOEFL)
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### IELTS Speaking Lab
 

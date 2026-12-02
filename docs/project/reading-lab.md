@@ -1,10 +1,10 @@
 # IELTS Reading Lab
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Offline IELTS Academic Reading pack
 
-The [offline pack](../../MockExmps/IELTS/academic-reading-pack/README.md) contains ten stand-alone 60-minute Academic Reading papers, each with three original passages and 40 questions. The candidate PDF includes an answer sheet for each paper. The separate key PDF gives paragraph-based explanations. The pack is for local use. IELTS teacher review and difficulty calibration are pending.
+The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contains ten stand-alone 60-minute Academic Reading papers, each with three original passages and 40 questions. The candidate PDF includes an answer sheet for each paper. The separate key PDF gives paragraph-based explanations. The pack is for local use. IELTS teacher review and difficulty calibration are pending.
 
 ### IELTS Reading Lab (2026-11-09)
 
@@ -89,7 +89,7 @@ The [offline pack](../../MockExmps/IELTS/academic-reading-pack/README.md) contai
 
 ### Ten Academic Reading tests (2026-11-30)
 
-- Owner request: Codex's offline pack (`MockExmps/IELTS/academic-reading-pack/`, two PDFs, untracked in the main checkout and
+- Owner request: Codex's offline pack (`MockExmps/ielts/academic-reading-pack/`, two PDFs, untracked in the main checkout and
   not changed) is now samples 6–15, `academic-01`…`academic-10` (`academic-tests.ts`, data in `academic-tests/NN.json`, generated
   once from the PDFs; edit the JSON directly). Each has three passages (2,155–2,235 words), 13/13/14 questions and a "Band 7+"
   card; all need an IELTS Workshop plan, like samples 2–5, and save progress like any sample (`ReadingSampleState`).
@@ -186,10 +186,10 @@ The [offline pack](../../MockExmps/IELTS/academic-reading-pack/README.md) contai
   (Lower: Complete the Words + two daily texts; Upper: Complete the Words + a harder passage). New content only: no topic,
   text or situation of the nine mocks or of another test (`build.py` cross-checks word overlap and the Complete the Words
   subjects). Each choice item has a Mongolian explanation; most quote their evidence from the text.
-- Source: `MockExmps/TOEFL-Reading/_source/testNN.py` (constructors in `parts.py`, brief in `AUTHORING.md`); `build.py`
+- Source: `MockExmps/toefl-reading-lab/_source/testNN.py` (constructors in `parts.py`, brief in `AUTHORING.md`); `build.py`
   validates (blueprint, one-word gaps, Mongolian notes naming the word, key spread 18–33% per letter, the key never the
   longest or shortest option in more than 36% of items, at least five daily formats, quotes found in the text) and writes
-  `src/modules/reading-lab/toefl-tests/NN.json` (keys included) and the reviewer paper `MockExmps/TOEFL-Reading/test-NN.md`.
+  `src/modules/reading-lab/toefl-tests/NN.json` (keys included) and the reviewer paper `MockExmps/toefl-reading-lab/test-NN.md`.
   `--sheets DIR` writes key-free solver sheets and their keys for blind solves.
 - Server: `toefl-tests.ts` (no `server-only`, unit tested) holds the tests, marking and every step of a sitting
   (`applyTestRequest`: start, save, route, finish, the other Module 2 once as untimed practice, retry; each request carries the
@@ -223,7 +223,7 @@ The [offline pack](../../MockExmps/IELTS/academic-reading-pack/README.md) contai
 - Full re-check (2026-12-01): key-free solve 648/650 (solver slips), keyed review of all ten papers. Fixed one
   overlapping distractor (09 item 28), a missing "a.m." (08), one quote (05) and Mongolian explanations in eight
   tests (keyboard mistranslated in 10, garbled reasons, passive now "үйлдэгдэх хэв"). Details:
-  `MockExmps/TOEFL-Reading/README.md`.
+  `MockExmps/toefl-reading-lab/README.md`.
 
 ### Номын сан (first «Өөрийн ном»): a Pro student's own books (2026-11-23)
 

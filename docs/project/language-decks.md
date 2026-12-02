@@ -5,8 +5,8 @@ Part of the [project guide](../PROJECT.md).
 ### Offline English Workshop vocabulary
 
 The IELTS Academic, TOEFL iBT and SAT Workshops share a prepared 3,000-headword vocabulary pool.
-[Basic](../../MockExmps/Decks/english-vocabulary/basic.txt) holds 1,500 core academic words.
-[Pro](../../MockExmps/Decks/english-vocabulary/pro.txt) adds 1,500 advanced academic words and terms from common passage topics.
+[Basic](../../MockExmps/decks/english-vocabulary/basic.txt) holds 1,500 core academic words.
+[Pro](../../MockExmps/decks/english-vocabulary/pro.txt) adds 1,500 advanced academic words and terms from common passage topics.
 Each UTF-8 file has one line per word in alphabetical order: `word | Mongolian translation | Mongolian meaning`. Codex wrote the
 Basic meanings and 731 of the Pro ones; Claude Code wrote the other 769 Pro entries in the same style after Codex reached its
 usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-28; see the next section.
@@ -15,7 +15,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
 
 - Owner request: Codex's lists in the Workshop, with an option to add the words to the Vocabulary bank. Code in
   `src/modules/english-words/`.
-- Build: `node scripts/build-english-decks.mjs` (no AI) checks the lists (1,500 each, no word in both, alphabetical, Cyrillic-only
+- Build: `node scripts/build/build-english-decks.mjs` (no AI) checks the lists (1,500 each, no word in both, alphabetical, Cyrillic-only
   Mongolian fields) and writes `assets/language-decks/english-basic.json` and `english-pro.json`: 30 lessons of 50 words in list
   order, titled by their first and last word; ids are the term's sha1, like the other decks. `--check` only checks. Lessons are
   alphabetical, not by topic: the owner did not choose, and topic lessons would need the words grouped first.
@@ -79,16 +79,16 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   lesson's terms redrafts the whole lesson). pykakasi flags there were its own misreadings; 17 meanings/examples were
   hand-fixed (Latin letters inside Cyrillic, typos, the 用 example reading the romaji check caught). Kanji decks: see below. HSK lists are the HSK 3.0
   (2026) level 1 and 2 word lists (hsk.wordswing.com/vocabulary; 2026-11-19, owner request; 300 + 200 words; 花 and 过 are listed
-  twice at HSK 2, so 198 entries; 点 is in both levels; their senses are in `notes`), which the HSK 3.0 mock pack (`MockExmps/HSK3`) validates
+  twice at HSK 2, so 198 entries; 点 is in both levels; their senses are in `notes`), which the HSK 3.0 mock pack (`MockExmps/hsk-mocks`) validates
   against. The rebuild reused the drafted entry of every word already drafted in either HSK deck and drafted only the new
   words (DeepSeek); a word with a `notes` sense is always redrafted, and an HSK example must be in characters only (a build
   check, after one lesson came back in pinyin). Ten entries were hand-fixed (它们, 前, 万, 时, 游, 间, 坏, 花, 门票, 有时). JLPT has had no official list since 2010: the N5/N4 lists are
-  author-selected core words (`scripts/language-decks/lists.mjs`), not an official syllabus.
+  author-selected core words (`scripts/build/language-decks/lists.mjs`), not an official syllabus.
 - Kanji decks (2026-11-19, owner request): `jlpt-kanji-n5` (104 kanji, 9 lessons) and `jlpt-kanji-n4` (174 more, 14;
-  none repeats N5), kind `kanji` in the catalog, author-selected from common study lists (`scripts/language-decks/kanji.mjs`;
+  none repeats N5), kind `kanji` in the catalog, author-selected from common study lists (`scripts/build/language-decks/kanji.mjs`;
   no official list since 2010). Same page, access, progress and review route as the word decks (`isStudyDeck`). An entry is
   the kanji, `on` (katakana) and `kun` (hiragana, okurigana in parentheses: た(べる)), a Mongolian meaning and 2–3 example
-  words. DeepSeek drafts readings, meaning and two example words per lesson into `MockExmps/Decks/jlpt-kanji-<level>.json`;
+  words. DeepSeek drafts readings, meaning and two example words per lesson into `MockExmps/decks/jlpt-kanji-<level>.json`;
   the build takes example words from the reviewed N5/N4 word decks first (regular reading and only learned kanji first, so
   今日 きょう is not 日's first example) and fills the rest from the drafts (40 N5 / 108 N4 drafted words). The first example
   is longer than the kanji and holds it once. Quiz domain `kanji`: meaning, kanji choice, pairs, typing any one reading (kana
@@ -98,14 +98,14 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   昨日) are real words. Two N4 word glosses lost Russian wording (地下, 講堂).
 - HSK characters (2026-11-19, owner request after the HSK 3.0 move): HSK 3.0 asks for 246 characters to read at HSK 1 and
   371 by HSK 2 (plus 100 to write by hand). The official character lists were not available, so the characters are those of
-  the deck word lists (`scripts/language-decks/hanzi.mjs`: every character of the HSK 1 words, then the new ones of the HSK 2
+  the deck word lists (`scripts/build/language-decks/hanzi.mjs`: every character of the HSK 1 words, then the new ones of the HSK 2
   words), 248 rather than 246 at HSK 1. They are nothing new to learn, so the owner asked for them as a filter in the HSK word
   decks rather than decks of their own, and dropped writing as useless: there are no character decks, no handwriting list
   and no writing drill. Each lesson of `hsk-1`/`hsk-2` has `chars` (the characters first met in that lesson's words: 248 and
   123), shown by a «Ханз» tab between Үгс and Карт: kanji-style cards with pinyin (hidden with the reading toggle) and a
   meaning; a card opens up to three deck words that hold it (voiced, the longest once-words first). Reading only: no progress,
   cards or quiz of their own, and nothing reads a lone character aloud. DeepSeek drafts pinyin and a Mongolian meaning per
-  lesson into `MockExmps/Decks/hsk-hanzi-<level>.json`; the build checks every reading against the syllables of the deck words
+  lesson into `MockExmps/decks/hsk-hanzi-<level>.json`; the build checks every reading against the syllables of the deck words
   (`pinyin.json`): each must be one the words use and each toned one they use must be listed, with the character's own tone
   (一 yī, 不 bù, 友 yǒu in 朋友). Fixed with it: the tone drill split 可能 as kěn·éng (`build_pinyin.py` now tries a split
   without a vowel-initial later syllable first), and the kanji example panel no longer clips its first letter.
@@ -120,17 +120,17 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
 - Progress: `LanguageDeckProgress` (migration `20261118120000_language_deck_progress`), one row per graded word, same Leitner
   fields as `VocabularyWord`. Word ids are the first 10 hex characters of sha1(term), so list edits keep progress. A review
   takes at most 60 grades, only words in that deck.
-- Content: `node --env-file=.env.local scripts/build-language-decks.mjs --draft` drafts missing lessons with DeepSeek (reading,
-  Mongolian meaning, example, example reading and meaning) into `MockExmps/Decks/<deck>.json` (offline, for teacher review;
+- Content: `node --env-file=.env.local scripts/build/build-language-decks.mjs --draft` drafts missing lessons with DeepSeek (reading,
+  Mongolian meaning, example, example reading and meaning) into `MockExmps/decks/<deck>.json` (offline, for teacher review;
   edits there survive re-runs); the plain run validates and writes `assets/language-decks/` (private, traced by
-  `next.config.ts`). `MockExmps/Decks/check_readings.py` compares readings with pykakasi / pypinyin: on 2026-11-18 all 69
+  `next.config.ts`). `MockExmps/decks/check_readings.py` compares readings with pykakasi / pypinyin: on 2026-11-18 all 69
   differences were the dictionaries' (other readings of a kanji, neutral tones, tone sandhi). Meanings and examples are
   drafts awaiting teacher review. The page no longer says so (owner request, 2026-11-26); the kanji and character tabs keep
   their one-line hints without the draft clause.
 - Romaji (JLPT decks, 2026-11-18): a second toggle, off by default, kept per browser. Word romaji comes from the kana
   (`src/modules/language-decks/romaji.ts`, Hepburn: gakkou, kin'en, matcha); example romaji is drafted by DeepSeek and kept
   only when it is within 0.85 similarity of the kana's own romaji. Typed answers also accept si/ti/tu/hu/zi, nn and so on.
-  `MockExmps/Decks/check_example_readings.py` (pykakasi) flags example readings that drift; on 2026-11-18 it found and fixed
+  `MockExmps/decks/check_example_readings.py` (pykakasi) flags example readings that drift; on 2026-11-18 it found and fixed
   ガスの火 (read がすのがす) and 九時 (read きゅうじ); the other 42 flags were pykakasi's own misreadings.
 
 ### Kana workshop (`/labs/kana`, JLPT tab, 2026-11-18)
@@ -144,7 +144,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   answer moves on by itself, a wrong one shows the answer and Дараах; keys 1–4 and Enter. Results: score, %, time, the
   missed letters, Алдсанаа давтах / Дахин / Буцах. One grade per letter goes to its own chart's review route.
   Engine `kana-test.ts`, screen `kana-quiz.tsx`. The `kana` domain of `drill.ts` is no longer used by any page.
-- Data: `scripts/language-decks/kana.mjs` (rows, look-alikes), built without AI into `assets/language-decks/kana-*.json`.
+- Data: `scripts/build/language-decks/kana.mjs` (rows, look-alikes), built without AI into `assets/language-decks/kana-*.json`.
   Each row is a lesson; a kana's romaji is its meaning, so the shared cards and quiz ask kana ↔ romaji. Typing romaji accepts
   other spellings (`meaningAnswers`); typing the kana from its romaji needs the kana.
 - The two charts are decks `kana-hiragana` / `kana-katakana` (kind `kana`): same access, progress table and review route as
@@ -155,7 +155,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
 - Same layout: tone drill bar, then sections Аялгуу (four tones and neutral, contour drawing, 妈麻马骂吗, sandhi rules for
   3+3, 不, 一) and the initials × finals chart in four groups (a·o·e, i, u, ü), 405 syllables. A cell plays one common
   character with that reading (browser voices read characters, not pinyin).
-- Data: `uv run --with pypinyin python MockExmps/Decks/build_pinyin.py [--draft]` writes `MockExmps/Decks/pinyin.json`:
+- Data: `uv run --with pypinyin python MockExmps/decks/build_pinyin.py [--draft]` writes `MockExmps/decks/pinyin.json`:
   syllables that some character is read as (pypinyin), minus eight rare ones; example characters drafted by DeepSeek and kept
   only when pypinyin confirms the reading; drill words = the HSK 1/2 deck words split one syllable per character (erhua words
   skipped; 477 since 2026-11-19, without the ten words that have only neutral syllables, such as 的, 们, 吗, which gave
@@ -178,7 +178,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   rings, and the lesson as word cards, a Карт tab (StudyCard) and previous/next. An open card keeps its grid place; its
   example opens as a full-width panel (`#deck-word-example`) after the last card of its row, with a pointer under the card
   (the column count is measured from the grid). Spanning the card across the row had left earlier cards alone on theirs. The shared
-  Vocabulary quiz is no longer used here. Old layout and a restore script: `artifacts/design-backup-2026-11-18/`.
+  Vocabulary quiz is no longer used here. Old layout and a restore script: `artifacts/design-backups/design-backup-2026-11-18/`.
 - Widths: the deck page fills the Workspace content area up to 1440 px (`.page.page` in `deck-page.module.css`); the Kana,
   Hangul and Pinyin pages go to 1120 px (`decks.module.css`). Both use a doubled class because the shared `.wsp-page` cap
   (1000 px) otherwise wins, which had left the word cards about 600 px beside the lesson path on every desktop.
@@ -199,7 +199,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   word (입학 → ipak, 같이 → gachi), no tensification. Where the rules miss the dictionary pronunciation, a draft word gives a
   respelling `sounds` (닭고기 → dakgogi, 맛없다 → madeopda, ㄴ-insertion 금융 → geumnyung, 집안일 → jibannil), also applied to
   its example. The dictionary pronunciation in Hangul shows in brackets where it differs from the spelling ([직짱]).
-- Decks: drafts in `MockExmps/Decks/topik-1.json` and `topik-2.json`, built with `node scripts/build-topik-decks.mjs` (no
+- Decks: drafts in `MockExmps/decks/topik-1.json` and `topik-2.json`, built with `node scripts/build/build-topik-decks.mjs` (no
   AI; also writes `hangul.json`). TOPIK publishes no word list, so both are author-selected by topic (written by Claude
   subagents): TOPIK Ⅰ 513 words in 18 lessons (levels 1–2), TOPIK Ⅱ 513 in 18 (levels 3–4, the last three lessons essay and
   lecture words), no word in both. The builder lists pronunciations that differ from its rules for review; on 2026-11-18 all

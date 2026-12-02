@@ -5,10 +5,10 @@ import { readFileSync } from "node:fs";
 import { LANGUAGE_DECKS, WORKSHOP_EXAMS, isDeckWordId, isStudyDeck } from "../src/modules/language-decks/catalog.ts";
 import { buildQuiz, checkTyped, speechFor } from "../src/modules/vocabulary/quiz.ts";
 import { subscriptionPlans, legacyPlans } from "../src/modules/subscriptions/plans.ts";
-import { DECKS } from "../scripts/language-decks/lists.mjs";
-import { KANA_SCRIPTS } from "../scripts/language-decks/kana.mjs";
-import { KANJI_DECKS } from "../scripts/language-decks/kanji.mjs";
-import { HSK_CHARACTERS } from "../scripts/language-decks/hanzi.mjs";
+import { DECKS } from "../scripts/build/language-decks/lists.mjs";
+import { KANA_SCRIPTS } from "../scripts/build/language-decks/kana.mjs";
+import { KANJI_DECKS } from "../scripts/build/language-decks/kanji.mjs";
+import { HSK_CHARACTERS } from "../scripts/build/language-decks/hanzi.mjs";
 import { kanaToRomaji, romajiVariants, toHiragana } from "../src/modules/language-decks/romaji.ts";
 import { markTone, spellTones, toneChoices } from "../src/modules/language-decks/tones.ts";
 import { inWorkspace, workspaceTab } from "../src/modules/workspace/paths.ts";
@@ -17,7 +17,7 @@ const text = path => readFileSync(new URL("../" + path, import.meta.url), "utf8"
 const asset = id => JSON.parse(text(`assets/language-decks/${id}.json`));
 
 test("every deck file matches its list: same lessons and terms, stable ids, complete entries", () => {
-  // TOPIK decks have their own build (scripts/build-topik-decks.mjs) and test (tests/topik.test.mjs).
+  // TOPIK decks have their own build (scripts/build/build-topik-decks.mjs) and test (tests/topik.test.mjs).
   assert.deepEqual(LANGUAGE_DECKS.filter(deck => deck.kind === "words" && deck.exam !== "topik").map(deck => deck.id), DECKS.map(deck => deck.id));
   const sizes = {};
   for (const deck of DECKS) {
@@ -148,8 +148,8 @@ test("HSK decks hold the HSK 3.0 syllabus (300 + 198 entries) that the HSK 3.0 m
   const notes = DECKS.find(deck => deck.id === "hsk-2").notes;
   for (const term of two.filter(term => one.includes(term))) assert.ok(notes[term], term);
   // The pack reads these lists (no copy of its own) and its last build found no word outside them.
-  assert.match(text("MockExmps/HSK3/_source/build.py"), /deck_terms\("hsk-1"\)/);
-  const report = JSON.parse(text("MockExmps/HSK3/validation-report.json"));
+  assert.match(text("MockExmps/hsk-mocks/_source/build.py"), /deck_terms\("hsk-1"\)/);
+  const report = JSON.parse(text("MockExmps/hsk-mocks/validation-report.json"));
   assert.equal(Object.keys(report.forms).length, 12);
   for (const form of Object.values(report.forms)) assert.deepEqual(form.errors, []);
 });

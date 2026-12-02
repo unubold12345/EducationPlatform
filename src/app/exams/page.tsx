@@ -11,7 +11,7 @@ export const metadata:Metadata={title:"Бүтэн шалгалтууд"};
 // rows on desktop"). Each programme is a boarding pass: the destination is who the exam is for, the big code is the exam, a
 // few fields give time, sections and levels, and the torn-off stub holds the mock count, the price and the way in. Counts and
 // section lengths come from the homepage table (home-data.ts). Restore the row layout:
-// artifacts/design-backup-2026-11-20-exams/restore.ps1.
+// artifacts/design-backups/design-backup-2026-11-20-exams/restore.ps1.
 const subjectsLine = "Математик, физик, хими, биологи, англи хэл";
 const skillName = Object.fromEntries(partKinds.map(item => [item.kind, item.label]));
 

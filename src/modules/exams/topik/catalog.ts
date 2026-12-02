@@ -1,5 +1,5 @@
 import data from './catalog.json' with { type: 'json' };
-/** Client-safe TOPIK Ⅰ and Ⅱ catalogue written by scripts/build-topik-mocks.mjs (no answers or listening scripts). */
+/** Client-safe TOPIK Ⅰ and Ⅱ catalogue written by scripts/build/build-topik-mocks.mjs (no answers or listening scripts). */
 export const topikMocks = data as {slug:string;level:1|2;number:number;title:string;theme:string;topics:string;themeEn:string;questions:number;minutes:number;recordedMinutes:number;audio:boolean}[];
 export const topikSlugs = () => topikMocks.map(mock=>mock.slug);
 /** The TOPIK level of a mock slug: 1 for TOPIK Ⅰ (topik1-mock-01), 2 for TOPIK Ⅱ. */

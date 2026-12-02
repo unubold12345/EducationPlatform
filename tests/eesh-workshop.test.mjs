@@ -29,7 +29,7 @@ const seeded = seed => () => ((seed = (seed * 1103515245 + 12345) % 2147483648) 
 const practiceOf = slug => mockPractice(findExam(slug)).form.questions;
 
 test("the ЭЕШ insights are built from the current papers and packs", () => {
-  const run = spawnSync(process.execPath, ["scripts/build-eesh-insights.mjs", "--check"], { encoding: "utf8" });
+  const run = spawnSync(process.execPath, ["scripts/build/build-eesh-insights.mjs", "--check"], { encoding: "utf8" });
   assert.equal(run.status, 0, run.stderr || run.stdout);
 });
 

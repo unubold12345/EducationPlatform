@@ -1,4 +1,4 @@
-// The built ЭЕШ insights (scripts/build-eesh-insights.mjs). No question text or answers: formats, points, topic names.
+// The built ЭЕШ insights (scripts/build/build-eesh-insights.mjs). No question text or answers: formats, points, topic names.
 // Read by the subject pages and the drill on the server; client components get only the parts they show.
 import data from "./insights.json" with { type: "json" };
 import index from "./topic-index.json" with { type: "json" };

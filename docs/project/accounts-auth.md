@@ -1,6 +1,6 @@
 # Accounts, authentication and email
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 5). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Modes and gates
 

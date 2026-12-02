@@ -1,6 +1,6 @@
 # Vocabulary
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 7). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 ### Vocabulary (2026-11-09, reorganized 2026-11-11)
 

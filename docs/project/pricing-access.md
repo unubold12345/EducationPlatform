@@ -1,6 +1,6 @@
 # Pricing, plans, picks and the access rule
 
-Part of the [project guide](../PROJECT.md) (was PROJECT.md section 4). "Section N" in the text means that old numbering; the guide maps it to files.
+Part of the [project guide](../PROJECT.md).
 
 Pro coaching (owner rule 2026-11-20): per exam — SAT Pro (plus the SAT drills), IELTS Pro and TOEFL Pro each coach their own exam; the retired Англи хэл / Ази хэл / Гадаад хэл Pro keep theirs until they end: [pro-perks](./pro-perks.md).
 
@@ -26,7 +26,7 @@ placeholder ("for now just put all of them in example 29900"): Basic 29,900 a mo
 
 Plan prices (each length) and the credit packs above are the defaults; admins can change them in `/admin?tab=pricing`. Each plan also adds
 AI credits for every month of the plan (ЭЕШ 1,200, each Basic 1,200, each Pro 3,000), kept until the plan ends, on top of 100 free credits a month;
-see "AI credits" in section 7. A three-month plan adds them at the start of each of its three plan months, like three renewals. Migration
+see [ai-credits](./ai-credits.md). A three-month plan adds them at the start of each of its three plan months, like three renewals. Migration
 `20261117100000_basic_plan_sales_and_pack_list` moves any admin-set ЭЕШ / Pro price or ЭЕШ credit row to the new figures (rows that do not exist
 follow the code defaults).
 
@@ -50,7 +50,7 @@ follow the code defaults).
   1 / 3 month switch (showing the largest saving), then the free account beside that exam's Basic (and Pro) and that exam's comparison
   table; a retired plan still running marks its exams' tabs (its one-line note was removed on owner request, 2026-11-26). Links only, so it stays server-rendered. A signed-in student starts on the exam
   of their plan; anything else falls back to ЭЕШ for one month. On phones the tabs are one row that scrolls sideways and the paid cards come
-  before the free one. The old layout is kept in `artifacts/design-backup-2026-11-20-plans` (`restore.ps1`).
+  before the free one. The old layout is kept in `artifacts/design-backups/design-backup-2026-11-20-plans` (`restore.ps1`).
 - **Plan sales.** `PlanPrice.saleAmountMnt` / `saleEndsAt`: an admin sets a sale price below the regular one (whole hundreds) and an optional last
   day (end of that day in Ulaanbaatar); `chargedPrice` returns the sale price while it runs, never a higher one. `pricedPlans()` / `pricedPlan()`
   return `amountMnt` (what is charged), `regularMnt` and `onSale`; orders store the charged amount and confirmation compares it again (a sale

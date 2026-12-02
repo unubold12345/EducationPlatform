@@ -73,4 +73,4 @@ with a reason (TOEFL wf1 keeps the test's stem format).
 filter, tabs, free and plan accounts, Mock tab, no sideways scroll at 390 and 320 px), `tests/eesh_workshop_smoke.py` (ЭЕШ
 overview hero and Workshop cards, back links, ЭЕШ filter), `tests/language_decks_smoke.py` (TOEFL tile). At 320 px the three
 tab labels wrap: `.lesson` has one `minmax(0, 1fr)` column, since an auto track grew to the tab bar's width. Backup and `restore.ps1` of the pre-redesign workshops:
-`artifacts/design-backup-2026-11-21-workshops/`.
+`artifacts/design-backups/design-backup-2026-11-21-workshops/`.

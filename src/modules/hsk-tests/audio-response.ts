@@ -5,7 +5,7 @@ import { apiFailure, apiUser } from "@/lib/api";
 import { recordingResponse } from "@/modules/exams/audio-range";
 import { hskTestClip } from "./service";
 
-// The HSK Workshop listening recordings (MockExmps/HSK-Tests/_source/generate_audio.py) live in assets/hsk-tests,
+// The HSK Workshop listening recordings (MockExmps/hsk-workshop-tests/_source/generate_audio.py) live in assets/hsk-tests,
 // not public/, so a URL alone opens nothing. Only the `/api/labs/hsk-tests/[id]/audio` route imports this, so only
 // it bundles that folder (next.config.ts). The file name comes from the test's own clip list (`clipFile`), never
 // from the request text.

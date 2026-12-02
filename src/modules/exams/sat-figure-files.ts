@@ -1,17 +1,17 @@
-// Every SAT Math figure file and where it is written. scripts/build-sat-figures.mjs writes them; tests/sat-figures.test.mjs
+// Every SAT Math figure file and where it is written. scripts/build/build-sat-figures.mjs writes them; tests/sat-figures.test.mjs
 // checks the files on disk still match. Mocks 01–09 are served from public/sat-mocks/. The free half mock's go to
-// MockExmps/Free/_source/sat_figures/, which MockExmps/Free/_source/sat.py copies into the offline pack, and from there
-// scripts/build-free-mocks.mjs to the free mocks' public folder.
+// MockExmps/free/_source/sat_figures/, which MockExmps/free/_source/sat.py copies into the offline pack, and from there
+// scripts/build/build-free-mocks.mjs to the free mocks' public folder.
 import { additionalMathFigures } from "./sat-additional.ts";
 import { angleTriangle, lineGraph, rectangle, rightTriangle, type SatFigure } from "./sat-figures.ts";
 import { mathFigures } from "./sat-math.ts";
 
 export const SAT_FIGURE_DIR = "public/sat-mocks";
-export const SAT_FREE_FIGURE_DIR = "MockExmps/Free/_source/sat_figures";
+export const SAT_FREE_FIGURE_DIR = "MockExmps/free/_source/sat_figures";
 /** Site-authored forms 02–09 (additional-definitions.ts). */
 const PAPERS = [2, 3, 4, 5, 6, 7, 8, 9];
 
-/** The free half mock's figures, by its question IDs in MockExmps/Free/_source/sat.py. */
+/** The free half mock's figures, by its question IDs in MockExmps/free/_source/sat.py. */
 const freeFigures: { id: string; figure: SatFigure }[] = [
   { id: "sat-math-free-2", figure: lineGraph({ points: [[0, 4], [2, 10]], alt: "A line in the xy-plane through the marked points (0, 4) and (2, 10)." }) },
   { id: "sat-math-free-6", figure: angleTriangle({ left: 48, right: 67, texts: { left: "48°", right: "67°", top: "x°" }, alt: "A triangle with base angles of 48° and 67°; the third angle is marked x°." }) },

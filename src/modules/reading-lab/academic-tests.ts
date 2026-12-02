@@ -1,5 +1,5 @@
 // Ten IELTS Academic Reading tests for the Reading Lab (owner request 2026-11-30): Codex's offline pack
-// (`MockExmps/IELTS/academic-reading-pack/`, two PDFs) imported after a key-free review. Each file holds three passages and
+// (`MockExmps/ielts/academic-reading-pack/`, two PDFs) imported after a key-free review. Each file holds three passages and
 // 40 questions in the lab's own shape; the samples list numbers the questions. Besides the lab's usual tasks they use the
 // writer's views (YES / NO / NOT GIVEN, `claims`), Choose TWO (`pick`), sentence endings, a word bank, tables, a flow
 // chart, a diagram and short answers (`task` names them). The explanations are in Mongolian, with an exact quote from the

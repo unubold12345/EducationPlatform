@@ -160,7 +160,7 @@ test('TOPIK listening audio: four parts per mock, own route set, item timings in
 });
 
 test('TOPIK stays out of the offline pack and deployment, and is sold with its own plan',()=>{
- const ignore=readFileSync('.vercelignore','utf8');assert.match(ignore,/^MockExmps\/TOPIK\/$/m);assert.match(ignore,/^assets\/topik-audio\/voices\/$/m);
+ const ignore=readFileSync('.vercelignore','utf8');assert.match(ignore,/^MockExmps\/topik-mocks\/$/m);assert.match(ignore,/^assets\/topik-audio\/voices\/$/m);
  for(const meta of topikMocks)assert.ok(!JSON.stringify(meta).match(/answer|script/i));
  assert.deepEqual(subscriptionPlans.filter(plan=>planCovers(plan,'topik')).map(plan=>plan.program),['topik_basic']);
  for(const program of ['jlpt_basic','hsk_basic','ielts_pro','entrance'])assert.ok(!planCovers(subscriptionPlans.find(plan=>plan.program===program),'topik'),program);

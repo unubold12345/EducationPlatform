@@ -3,7 +3,8 @@
 Workspace: `C:/Users/Hitech/Desktop/codes/educationplatform`.
 
 Read [docs/OPERATIONS.md](./docs/OPERATIONS.md) first, then [docs/PROJECT.md](./docs/PROJECT.md). Both are short on
-purpose. Feature detail is in `docs/project/<topic>.md`: open only the files for the area your task touches, and search
+purpose. Feature detail is in `docs/project/<topic>.md` (one file per exam in `docs/project/exams/`; every doc is listed in
+[docs/README.md](./docs/README.md)): open only the files for the area your task touches, and search
 `docs/OPERATIONS_HISTORY.md` instead of reading it whole.
 These two files replace the former `HANDOFF.md`, `readme.md`, `rules.md`, `start.md` and detailed
 `AGENTS.md`; do not recreate or update those retired files.

@@ -1,5 +1,5 @@
 // Node-only private content for the free half-length mocks (keys and listening scripts); never import it from a
-// client component. Written by scripts/build-free-mocks.mjs into assets/free-mocks, traced into every server route.
+// client component. Written by scripts/build/build-free-mocks.mjs into assets/free-mocks, traced into every server route.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { ExamDefinition } from "../types.ts";

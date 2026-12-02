@@ -2,7 +2,7 @@
 // 2026-11-30; they replace the five original synthetic tests). Each drill is one part of a test (10 question numbers),
 // played from its own recording, cut where the narrator says "Section N", so the reading and checking time is in it.
 // The transcript is Whisper large-v3, corrected and given speakers by hand; every line has its start and end time.
-// The tests are in drill-data.ts (./tests/NN.json, built and checked by scripts/build-listening-lab.mjs), which only the
+// The tests are in drill-data.ts (./tests/NN.json, built and checked by scripts/build/build-listening-lab.mjs), which only the
 // server imports: the page sends the browser the tests the student may open (Test 1 for everyone; all ten with a plan
 // that opens the IELTS Workshop, owner 2026-11-23).
 

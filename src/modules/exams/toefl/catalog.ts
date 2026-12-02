@@ -1,6 +1,6 @@
 import data from './catalog.json' with { type: 'json' };
 import timelineData from './timeline.json' with { type: 'json' };
-/** Client-safe TOEFL iBT catalogue written by scripts/build-toefl-mocks.mjs (no answers, scripts or model answers). */
+/** Client-safe TOEFL iBT catalogue written by scripts/build/build-toefl-mocks.mjs (no answers, scripts or model answers). */
 export type ToeflMock = {slug:string;number:number;title:string;theme:string;questions:{reading:number;listening:number;writing:number;speaking:number};minutes:{lower:number;higher:number}};
 export const toeflMocks = data as ToeflMock[];
 export const toeflSlugs = () => toeflMocks.map(mock=>mock.slug);

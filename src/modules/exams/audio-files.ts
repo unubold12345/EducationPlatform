@@ -1,10 +1,10 @@
 import revisedData from "./ielts-audio-v2.json" with { type: "json" };
 const revisedAudio=revisedData as Record<string,{prefix:string;seconds:number[]}>;
-// IELTS 02–06 audio revision 3 (scripts/generate-ielts-audio-v3.py, 2026-11-29): Part 3 re-recorded so that each
+// IELTS 02–06 audio revision 3 (scripts/audio/generate-ielts-audio-v3.py, 2026-11-29): Part 3 re-recorded so that each
 // student's line is its own turn; Parts 1, 2 and 4 play the revision-2 files.
 import v3Data from "./ielts-audio-v3.json" with { type: "json" };
 const audioV3=v3Data as Record<string,{files:string[];seconds:number[]}>;
-// IELTS 01–12 Listening revision 4 (2026-11-29): the owner's recorded Listening sets (MockExmps/IELTS/real-listening),
+// IELTS 01–12 Listening revision 4 (2026-11-29): the owner's recorded Listening sets (MockExmps/ielts/real-listening),
 // four part files per mock in assets/ielts-real-audio, served by `…/audio/real`. Only attempts and practice forms with
 // audio revision 4 or later use them; earlier attempts keep the recordings their snapshot names.
 import realData from "./ielts-real-audio.json" with { type: "json" };
@@ -12,7 +12,7 @@ const realAudio=realData as Record<string,{prefix:string;seconds:number[]}>;
 export const IELTS_REAL_AUDIO_REVISION=4;
 const realListening=(slug:string,version:number)=>version>=IELTS_REAL_AUDIO_REVISION&&Object.hasOwn(realAudio,slug);
 import formsData from "./ielts-forms-audio.json" with { type: "json" };
-// Mocks 07–12 (scripts/build-ielts-mocks.mjs) have one recording set each, so no audio revision applies.
+// Mocks 07–12 (scripts/build/build-ielts-mocks.mjs) have one recording set each, so no audio revision applies.
 const formsAudio=Object.values(formsData as Record<string,{prefix:string;seconds:number[]}>);
 import jlptData from './jlpt/audio-catalog.json' with { type: 'json' };
 import hskData from './hsk/audio-catalog.json' with { type: 'json' };
@@ -20,19 +20,19 @@ import freeData from './free/audio-catalog.json' with { type: 'json' };
 import topikData from './topik/audio-catalog.json' with { type: 'json' };
 type ItemTimings=Record<string,{seconds:number[];questions:Record<string,{start:number;end:number;part:number}>}>;
 const jlptAudio = jlptData as ItemTimings;
-// JLPT audio revision 2 (scripts/generate-jlpt-audio-v2.py, VoxCPM2 via VoiceStudio) in assets/jlpt-audio. Attempts
+// JLPT audio revision 2 (scripts/audio/generate-jlpt-audio-v2.py, VoxCPM2 via VoiceStudio) in assets/jlpt-audio. Attempts
 // snapshot `audioRevision`; one without it (started before revision 2) keeps the Kokoro tracks in assets/exams.
 import jlptV2Data from './jlpt/audio-catalog-v2.json' with { type: 'json' };
 const jlptAudioV2 = jlptV2Data as ItemTimings;
 // Forms 04–06 (2026-11-19) were recorded only as revision 2, so they never fall back to the revision 1 folder.
 const jlptRevised = (slug:string,version:number)=>Object.hasOwn(jlptAudioV2,slug)&&(version>=2||!Object.hasOwn(jlptAudio,slug));
-// HSK 1 and 2, HSK 3.0 paper (scripts/generate-hsk3-audio.py): four (HSK 1) or three (HSK 2) part tracks per mock in
+// HSK 1 and 2, HSK 3.0 paper (scripts/audio/generate-hsk3-audio.py): four (HSK 1) or three (HSK 2) part tracks per mock in
 // assets/hsk-audio, each item read twice.
 const hskAudio = hskData as ItemTimings;
-// The free half-length mocks (scripts/generate-free-audio.py): IELTS Parts 1–2, JLPT N5/N4 and HSK 1 tracks in
+// The free half-length mocks (scripts/audio/generate-free-audio.py): IELTS Parts 1–2, JLPT N5/N4 and HSK 1 tracks in
 // assets/free-audio, with the same per-item timings as the paid JLPT and HSK catalogues.
 const freeAudio = freeData as ItemTimings;
-// TOPIK Ⅰ and Ⅱ (scripts/generate-topik-audio.py, VoxCPM2 via VoiceStudio): four part tracks per mock in assets/topik-audio.
+// TOPIK Ⅰ and Ⅱ (scripts/audio/generate-topik-audio.py, VoxCPM2 via VoiceStudio): four part tracks per mock in assets/topik-audio.
 // Every TOPIK mock uses this set, so a form whose recording is not made yet never falls back to another folder.
 const topikAudio = topikData as ItemTimings;
 const isTopik = (slug:string)=>/^topik[12]-mock-0[1-9]$/.test(slug);

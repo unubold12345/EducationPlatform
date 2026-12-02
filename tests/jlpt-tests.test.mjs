@@ -100,7 +100,7 @@ test("each listening question has its recording, as built: the file, its length 
   assert.equal(clipFile(reading, "q01"), null);
   assert.deepEqual(readdirSync(AUDIO).filter(name => name.endsWith(".mp3")).sort(), [...used].sort());
   // The recordings are the ones the offline manifests describe.
-  const manifest = JSON.parse(text("MockExmps/JLPT-Tests/audio/jlpt-listening-n5-01.json"));
+  const manifest = JSON.parse(text("MockExmps/jlpt-workshop-tests/audio/jlpt-listening-n5-01.json"));
   for (const [clip, entry] of Object.entries(manifest.clips)) {
     assert.equal(createHash("sha256").update(readFileSync(new URL(entry.file, AUDIO))).digest("hex"), entry.sha256, clip);
   }
@@ -134,7 +134,7 @@ test("only the server's test module and its service read the test files", () => 
   assert.match(text("src/modules/jlpt-tests/service.ts"), /^import "server-only";/);
   assert.match(text("src/modules/jlpt-tests/audio-response.ts"), /^import "server-only";/);
   assert.match(text("next.config.ts"), /"\/api\/labs\/jlpt-tests\/\*\/audio":\["\.\/assets\/jlpt-tests\/\*\.mp3"\]/);
-  assert.match(text(".vercelignore"), /^MockExmps\/JLPT-Tests\/$/m);
+  assert.match(text(".vercelignore"), /^MockExmps\/jlpt-workshop-tests\/$/m);
 });
 
 test("marking: the key gives full marks, per 問題 scores add up, the reply brings what was only heard", () => {

@@ -2,56 +2,56 @@
 reference/
 
 # Offline Mathematics reference booklets and answer-bearing review mocks.
-MockExmps/Math/
+MockExmps/eesh-math/
 
 # English ЭЕШ practice mocks with answers and the official Variant A pages they are compared with.
-MockExmps/English/
+MockExmps/eesh-english/
 
 # Physics mock papers and the official 2026 reference PDF. Never deployed.
-MockExmps/Physics/
+MockExmps/eesh-physics/
 
 # Offline original JLPT mocks, answer keys and examiner scripts. Never deployed.
-MockExmps/JLPT/
+MockExmps/jlpt-mocks/
 
 # Offline biology authoring drafts, answers and reference papers. Never deployed.
-MockExmps/Biology/
+MockExmps/eesh-biology/
 
 # Offline chemistry mocks, answer keys and official reference papers. Never deployed.
-MockExmps/Chemistry/
+MockExmps/eesh-chemistry/
 
 # Offline IELTS authoring pack, scripts and keys. Never deployed.
-MockExmps/IELTS/
+MockExmps/ielts/
 
 # Offline original HSK 1 mocks, answer keys, scripts and printable PDFs. Never deployed.
-MockExmps/HSK/
+MockExmps/hsk1-legacy/
 
 # Offline original HSK 2 mocks, answer keys and listening scripts. Never deployed.
-MockExmps/HSK2/
+MockExmps/hsk2-legacy/
 # Offline HSK 3.0 pack (HSK 1 and HSK 2 forms composed from the two packs above). Never deployed.
-MockExmps/HSK3/
+MockExmps/hsk-mocks/
 
 # Free half-length mocks for every exam, with answer keys and listening scripts. Not yet on the site. Never deployed.
-MockExmps/Free/
+MockExmps/free/
 
 # Offline original TOEFL iBT (2026 format) mocks, answer keys and recording scripts. The site uses the built copies in assets/toefl*. Never deployed.
-MockExmps/TOEFL/
+MockExmps/toefl-mocks/
 # Offline source of the TOEFL Listening Lab tests (scripts, keys, recording manifests). The site uses the built copies in src/modules/toefl-listening/tests and assets/toefl-listening. Never deployed.
-MockExmps/TOEFL-Listening/
+MockExmps/toefl-listening-lab/
 # Offline source of the JLPT Workshop tests (keys, scripts, recording manifests, reference voices). The site uses the built copies in src/modules/jlpt-tests/tests and assets/jlpt-tests. Never deployed.
-MockExmps/JLPT-Tests/
+MockExmps/jlpt-workshop-tests/
 # The same for the HSK Workshop tests (built copies: src/modules/hsk-tests/tests, public/hsk-tests, assets/hsk-tests). Never deployed.
-MockExmps/HSK-Tests/
+MockExmps/hsk-workshop-tests/
 # The same for the TOPIK Workshop tests (built copies: src/modules/topik-tests/tests, public/topik-tests, assets/topik-tests). Never deployed.
-MockExmps/TOPIK-Tests/
+MockExmps/topik-workshop-tests/
 
-# Reference voice clips for scripts/generate-jlpt-audio-v2.py. Not served.
+# Reference voice clips for scripts/audio/generate-jlpt-audio-v2.py. Not served.
 assets/jlpt-audio/voices/
 
 # Offline original TOPIK I and II forms, answer keys, listening scripts, picture sources and the structure spec. The site uses the built copies in assets/topik*. Never deployed.
-MockExmps/TOPIK/
+MockExmps/topik-mocks/
 
-# Reference voice clips for scripts/generate-topik-audio.py. Not served.
+# Reference voice clips for scripts/audio/generate-topik-audio.py. Not served.
 assets/topik-audio/voices/
 
 # Offline sources of the TOEFL Reading Lab tests and their keyed review papers. The site uses src/modules/reading-lab/toefl-tests/. Never deployed.
-MockExmps/TOEFL-Reading/
+MockExmps/toefl-reading-lab/

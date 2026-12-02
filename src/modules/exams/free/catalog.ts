@@ -3,8 +3,8 @@ import type { EntranceSubject, ExamProgram } from "../types.ts";
 
 /**
  * The free half-length mocks (owner request 2026-11-13): one per exam, open to every signed-in account at no
- * cost, with unlimited retakes and practice. Client-safe catalogue written by scripts/build-free-mocks.mjs from the
- * offline pack in MockExmps/Free (no answers or listening scripts); the definitions live in assets/free-mocks.
+ * cost, with unlimited retakes and practice. Client-safe catalogue written by scripts/build/build-free-mocks.mjs from the
+ * offline pack in MockExmps/free (no answers or listening scripts); the definitions live in assets/free-mocks.
  */
 export type FreeMock = {
   slug: string; program: ExamProgram; subject?: EntranceSubject; level?: "N5" | "N4";

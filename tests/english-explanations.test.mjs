@@ -1,6 +1,6 @@
-// ЭЕШ English mocks explain every key in Mongolian (docs/MOCK_REVIEW.md, Medium: all 2,665 items had an empty
-// explanation). The text lives in MockExmps/English/_source/explanations and reaches the site through build.py and
-// scripts/build-entrance-mocks.mjs.
+// ЭЕШ English mocks explain every key in Mongolian (docs/archive/reviews/2026-11-13-mock-review.md, Medium: all 2,665 items had an empty
+// explanation). The text lives in MockExmps/eesh-english/_source/explanations and reaches the site through build.py and
+// scripts/build/build-entrance-mocks.mjs.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

@@ -94,7 +94,7 @@ r2; Desmos sliders k2. A second Sonnet pass read every Mongolian explanation aga
 (t1-easy q20, 3/7 vs 3/5). Expression keys were spread over A–D (they were A/B or B/C only).
 
 **R&W choice rewrite (2026-11-30, owner: "fix the fixes, then check again"):** the R&W and Expression choices were reworked
-as the mocks' were ([assessments](./assessments.md)). Before, the key was the longest choice in 44–75% of items per module or
+as the mocks' were ([assessments](./exams/sat.md)). Before, the key was the longest choice in 44–75% of items per module or
 set group and 139 keys were over 1.15× the longest wrong choice. 177 items changed (key letters kept; long keys trimmed,
 weak wrong choices rewritten to fail only on the passage, explanations updated): now no key is over 1.15× and always picking
 the k-th longest choice scores 15–34% in every group (guard in `tests/sat-workshop.test.mjs`). A passage-free Sonnet screen

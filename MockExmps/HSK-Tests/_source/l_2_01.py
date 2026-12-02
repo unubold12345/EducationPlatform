@@ -1,0 +1,55 @@
+"""HSK 2 听力 Test 01 (Claude Code, Fable 5.2, 2026-12-02). Format: AUTHORING.md. The right answer is always first."""
+
+TEST = {
+    'skill': 'listening', 'level': 2, 'number': 1,
+    'summary': 'Гэр бүл, сургууль, шалгалт, цаг, төрсөн өдөр',
+    'L1': [
+        ('我姐姐不喜欢唱歌，她的爱好是跳舞。', 'Wǒ jiějie bù xǐhuan chàng gē, tā de àihào shì tiàowǔ.', [('dancing', 'Two people dancing'), ('singing', 'A woman singing into a microphone'), ('painting', 'A woman painting at an easel')], 'Эгч нь дуулах дургүй, сонирхол нь бүжиг.'),
+        ('明天有考试，哥哥今天晚上没看电视，正在房间里看书呢。', 'Míngtiān yǒu kǎoshì, gēge jīntiān wǎnshang méi kàn diànshì, zhèngzài fángjiān li kàn shū ne.', [('student', 'A student reading at a desk'), ('home_tv', 'A person watching television at home'), ('cooking', 'A person cooking in a kitchen')], 'Ах нь зурагт үзээгүй, өрөөндөө ном уншиж байна.'),
+        ('我丈夫每天早上五点半出去跑步，跑完再去上班。', 'Wǒ zhàngfu měi tiān zǎoshang wǔ diǎn bàn chūqu pǎobù, pǎo wán zài qù shàngbān.', [('running', 'A person running in a park'), ('office', 'A person working at a computer at night'), ('swimming', 'A person swimming in a pool')], 'Нөхөр нь өглөө бүр гүйдэг.'),
+        ('开学第一天，老师让我们一个一个地介绍自己。', 'Kāixué dì-yī tiān, lǎoshī ràng wǒmen yí ge yí ge de jièshào zìjǐ.', [('classroom', 'A teacher and students in a classroom'), ('kids_playing', 'Two children playing with a ball outside'), ('exam', 'A student writing a test at a desk')], 'Хичээлийн эхний өдөр ангидаа өөрсдийгөө танилцуулж байна.'),
+        ('弟弟昨天晚上上网上到两点，现在还在睡觉呢。', 'Dìdi zuótiān wǎnshang shàngwǎng shàng dào liǎng diǎn, xiànzài hái zài shuìjiào ne.', [('sleeping', 'A person asleep in bed'), ('computer', 'A desktop computer'), ('getting_up', 'A person getting out of bed in the morning')], 'Дүү нь одоо хүртэл унтаж байна.'),
+    ],
+    'L2a': {
+        'items': [
+            ([('男', '坐在外面椅子上的那两位是谁？', 'Zuò zài wàimiàn yǐzi shang de nà liǎng wèi shì shéi?'), ('女', '是我爷爷和奶奶，他们每天下午都出来坐一会儿。', 'Shì wǒ yéye hé nǎinai, tāmen měi tiān xiàwǔ dōu chūlai zuò yíhuìr.')], ('grandparents', 'An old couple sitting on a bench'), 'Гадаа сууж буй хоёр нь өвөө, эмээ.'),
+            ([('女', '这是你妹妹吗？她几岁了？', 'Zhè shì nǐ mèimei ma? Tā jǐ suì le?'), ('男', '对，她个子很小，但是已经七岁了。', 'Duì, tā gèzi hěn xiǎo, dànshì yǐjīng qī suì le.')], ('siblings', 'A tall boy standing beside a small girl'), 'Хүү жижигхэн биетэй охин дүүгийнхээ тухай ярьж байна.'),
+            ([('男', '你的书包呢？怎么没拿？', 'Nǐ de shūbāo ne? Zěnme méi ná?'), ('女', '我忘在教室里了，现在就回去拿。', 'Wǒ wàng zài jiàoshì li le, xiànzài jiù huíqu ná.')], ('schoolbag', 'A school backpack'), 'Цүнхээ ангидаа мартсан.'),
+            ([('女', '考试的时候别说话，自己做自己的题。', 'Kǎoshì de shíhou bié shuōhuà, zìjǐ zuò zìjǐ de tí.'), ('男', '好的，老师。', 'Hǎo de, lǎoshī.')], ('exam', 'A student writing a test at a desk'), 'Шалгалтын үеэр ярьж болохгүй гэж багш хэлсэн.'),
+            ([('男', '今天你二十岁了，生日快乐！', 'Jīntiān nǐ èrshí suì le, shēngrì kuàilè!'), ('女', '谢谢你们都来，我今天太高兴了。', 'Xièxie nǐmen dōu lái, wǒ jīntiān tài gāoxìng le.')], ('birthday', 'A girl in a party hat beside a birthday cake'), 'Төрсөн өдрийн мэнд хүргэж байна.'),
+        ],
+        'spare': ('pencil', 'Two pencils on a notebook'),
+    },
+    'L2b': {
+        'items': [
+            ([('男', '新来的汉语老师教得怎么样？', 'Xīn lái de Hànyǔ lǎoshī jiāo de zěnmeyàng?'), ('女', '很好，她写的字很漂亮，大家都喜欢上她的课。', 'Hěn hǎo, tā xiě de zì hěn piàoliang, dàjiā dōu xǐhuan shàng tā de kè.')], ('teacher', 'A teacher at a blackboard'), 'Шинэ хятад хэлний багшийн тухай ярьж байна.'),
+            ([('男', '教室的门怎么开着？', 'Jiàoshì de mén zěnme kāi zhe?'), ('女', '里面太热了，是我打开的。', 'Lǐmiàn tài rè le, shì wǒ dǎkāi de.')], ('door', 'An open door'), 'Ангийн хаалга онгорхой байгаа тухай.'),
+            ([('女', '你怎么每天六点就起床？', 'Nǐ zěnme měi tiān liù diǎn jiù qǐchuáng?'), ('男', '因为我家离学校很远，路上要一个小时。', 'Yīnwèi wǒ jiā lí xuéxiào hěn yuǎn, lùshang yào yí ge xiǎoshí.')], ('getting_up', 'A person getting out of bed in the morning'), 'Зургаан цагт босдог гэсэн.'),
+            ([('男', '喂，妈妈，我今天晚一点儿回家，同学过生日。', 'Wèi, māma, wǒ jīntiān wǎn yìdiǎnr huí jiā, tóngxué guò shēngrì.'), ('女', '知道了，别太晚，到家前给我打个电话。', 'Zhīdào le, bié tài wǎn, dào jiā qián gěi wǒ dǎ ge diànhuà.')], ('phone_call', 'A person making a phone call'), 'Хүү ээж рүүгээ утсаар ярьж байна.'),
+            ([('女', '你晚上还喝咖啡？不想睡觉了吗？', 'Nǐ wǎnshang hái hē kāfēi? Bù xiǎng shuìjiào le ma?'), ('男', '没关系，我喝了咖啡也能睡得很好。', 'Méi guānxi, wǒ hē le kāfēi yě néng shuì de hěn hǎo.')], ('coffee', 'A cup of coffee'), 'Орой кофе ууж байгаа тухай.'),
+        ],
+        'spare': ('bus', 'A bus'),
+    },
+    'L3': [
+        ([('男', '你哥哥比你大几岁？', 'Nǐ gēge bǐ nǐ dà jǐ suì?'), ('女', '大三岁。我今年二十，我弟弟比我小五岁。', 'Dà sān suì. Wǒ jīnnián èrshí, wǒ dìdi bǐ wǒ xiǎo wǔ suì.')], ('女的弟弟今年多大？', 'Nǚ de dìdi jīnnián duō dà?'),
+         [('十五岁', 'shíwǔ suì'), ('二十三岁', 'èrshísān suì'), ('二十岁', 'èrshí suì')], 'Тэр 20 настай, дүү нь 5 насаар дүү: 15 настай.'),
+        ([('女', '你们班男同学多还是女同学多？', 'Nǐmen bān nán tóngxué duō háishi nǚ tóngxué duō?'), ('男', '男同学多。我们班有十八个男同学，女同学比男同学少六个。', 'Nán tóngxué duō. Wǒmen bān yǒu shíbā ge nán tóngxué, nǚ tóngxué bǐ nán tóngxué shǎo liù ge.')], ('他们班有多少个女同学？', 'Tāmen bān yǒu duōshao ge nǚ tóngxué?'),
+         [('十二个', "shí'èr ge"), ('十八个', 'shíbā ge'), ('二十四个', 'èrshísì ge')], 'Эрэгтэй 18, эмэгтэй нь 6-аар цөөн: 12.'),
+        ([('女', '快一点儿，考试九点就开始了。', 'Kuài yìdiǎnr, kǎoshì jiǔ diǎn jiù kāishǐ le.'), ('男', '我知道。这次要考一个半小时，考完我们一起去吃午饭吧。', 'Wǒ zhīdào. Zhè cì yào kǎo yí ge bàn xiǎoshí, kǎo wán wǒmen yìqǐ qù chī wǔfàn ba.')], ('考试几点考完？', 'Kǎoshì jǐ diǎn kǎo wán?'),
+         [('十点半', 'shí diǎn bàn'), ('九点', 'jiǔ diǎn'), ('九点半', 'jiǔ diǎn bàn')], '9 цагт эхлээд цаг хагас үргэлжилнэ: 10:30-д дуусна.'),
+        ([('女', '你这次考得怎么样？', 'Nǐ zhè cì kǎo de zěnmeyàng?'), ('男', '不太好，有三个题不会做，还有一个题做错了。', 'Bú tài hǎo, yǒu sān ge tí bú huì zuò, hái yǒu yí ge tí zuò cuò le.')], ('男的有几个题没做对？', 'Nán de yǒu jǐ ge tí méi zuò duì?'),
+         [('四个', 'sì ge'), ('三个', 'sān ge'), ('一个', 'yí ge')], 'Гурвыг нь чадаагүй, нэгийг буруу хийсэн: дөрөв.'),
+        ([('男', '你女儿上高中了吧？', "Nǐ nǚ'ér shàng gāozhōng le ba?"), ('女', '还没有，她明年上高中，我儿子今年已经上大学了。', 'Hái méiyǒu, tā míngnián shàng gāozhōng, wǒ érzi jīnnián yǐjīng shàng dàxué le.')], ('女的家里谁是大学生？', 'Nǚ de jiā li shéi shì dàxuéshēng?'),
+         [('儿子', 'érzi'), ('女儿', "nǚ'ér"), ('丈夫', 'zhàngfu')], 'Охин нь ирэх жил ахлах ангид орно, хүү нь их сургуульд орсон.'),
+        ([('男', '我们哪天去看爷爷？', 'Wǒmen nǎ tiān qù kàn yéye?'), ('女', '我星期六要上班，星期天吧。', 'Wǒ xīngqīliù yào shàngbān, xīngqītiān ba.'), ('男', '星期天我要踢球，下星期一晚上怎么样？', 'Xīngqītiān wǒ yào tī qiú, xià xīngqīyī wǎnshang zěnmeyàng?'), ('女', '好，就那天吧。', 'Hǎo, jiù nà tiān ba.')], ('他们哪天去看爷爷？', 'Tāmen nǎ tiān qù kàn yéye?'),
+         [('星期一', 'xīngqīyī'), ('星期六', 'xīngqīliù'), ('星期天', 'xīngqītiān')], 'Бямба, ням хоёуланд нь болохгүй тул даваа гарагт очно.'),
+        ([('女', '请问您姓什么？', 'Qǐngwèn nín xìng shénme?'), ('男', '我姓李，这位是我妻子，她姓张，那位是她的同学王女士。', 'Wǒ xìng Lǐ, zhè wèi shì wǒ qīzi, tā xìng Zhāng, nà wèi shì tā de tóngxué Wáng nǚshì.')], ('男的妻子姓什么？', 'Nán de qīzi xìng shénme?'),
+         [('姓张', 'xìng Zhāng'), ('姓李', 'xìng Lǐ'), ('姓王', 'xìng Wáng')], 'Эхнэр нь Жан овогтой; Ли бол нөхөр нь, Ван бол найз нь.'),
+        ([('男', '你怎么学汉语学得这么快？', 'Nǐ zěnme xué Hànyǔ xué de zhème kuài?'), ('女', '我丈夫是中国人，我们在家每天都说汉语。', 'Wǒ zhàngfu shì Zhōngguó rén, wǒmen zài jiā měi tiān dōu shuō Hànyǔ.')], ('女的为什么汉语学得快？', 'Nǚ de wèi shénme Hànyǔ xué de kuài?'),
+         [('每天在家说', 'měi tiān zài jiā shuō'), ('在中国上学', 'zài Zhōngguó shàngxué'), ('老师教得好', 'lǎoshī jiāo de hǎo')], 'Нөхөр нь хятад хүн тул гэртээ өдөр бүр хятадаар ярьдаг.'),
+        ([('女', '你从小就住在北京吗？', 'Nǐ cóngxiǎo jiù zhù zài Běijīng ma?'), ('男', '不是，我小时候住在上海，上大学的时候来的北京，已经八年了。', 'Bú shì, wǒ xiǎoshíhou zhù zài Shànghǎi, shàng dàxué de shíhou lái de Běijīng, yǐjīng bā nián le.')], ('男的什么时候来的北京？', 'Nán de shénme shíhou lái de Běijīng?'),
+         [('上大学时', 'shàng dàxué shí'), ('小时候', 'xiǎoshíhou'), ('去年', 'qùnián')], 'Багадаа Шанхайд амьдарч байгаад их сургуульд орохдоо Бээжинд ирсэн.'),
+        ([('男', '小红，下课后你能教我这几个词吗？', 'Xiǎo Hóng, xiàkè hòu nǐ néng jiāo wǒ zhè jǐ ge cí ma?'), ('女', '下课后我要帮老师拿东西。晚上我给你打电话，在电话里教你吧。', 'Xiàkè hòu wǒ yào bāng lǎoshī ná dōngxi. Wǎnshang wǒ gěi nǐ dǎ diànhuà, zài diànhuà li jiāo nǐ ba.')], ('女的什么时候教男的？', 'Nǚ de shénme shíhou jiāo nán de?'),
+         [('今天晚上', 'jīntiān wǎnshang'), ('下课后', 'xiàkè hòu'), ('明天', 'míngtiān')], 'Хичээлийн дараа завгүй тул орой утсаар заана.'),
+    ],
+}

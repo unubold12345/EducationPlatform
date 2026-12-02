@@ -318,6 +318,139 @@ with sync_playwright() as p:
   if path=='/labs/pinyin': page.get_by_role('navigation',name='Хүснэгтийн хэсэг').get_by_role('button',name='i',exact=True).click()
   assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),path+': no horizontal page scroll'
   page.screenshot(path=str(ART/f'language-{name}-phone.png'),full_page=True)
+ # JLPT Workshop tests (2026-12-01): ten 文法・読解 and ten 聴解 papers behind the JLPT plan. Cards on the two workshop pages,
+ # a reading paper taken to its marked result, a listening paper whose recordings open at the start, and the API's guards.
+ page.set_viewport_size({'width':1280,'height':900});JT=BASE+'/api/labs/jlpt-tests/'
+ paper=json.loads((ROOT/'src'/'modules'/'jlpt-tests'/'tests'/'reading-n4-02.json').read_text(encoding='utf-8'))
+ key={q['id']:q['answer'] for g in paper['groups'] for s in g['sets'] for q in s['questions']};assert len(key)==29
+ outsider=browser.new_context();signup(outsider,'No JLPT');subscribe(outsider,'hsk_basic')
+ assert outsider.request.patch(JT+'jlpt-reading-n4-02',headers=ORIGIN,data={'action':'start','timed':True,'attempts':0}).status==403
+ assert outsider.request.get(JT+'jlpt-listening-n5-01/audio?clip=q01').status==403
+ op=outsider.new_page();op.goto(BASE+'/labs/reading/jlpt/n4-02');expect(op.get_by_text('JLPT багцад багтана').first).to_be_visible();assert op.locator('[data-start]').count()==0;outsider.close()
+ page.goto(BASE+'/labs/listening/jlpt');expect(page.locator('[data-jlpt-test^="jlpt-listening-"]')).to_have_count(10)
+ page.goto(BASE+'/labs/reading/jlpt');expect(page.locator('[data-jlpt-test^="jlpt-reading-"]')).to_have_count(10)
+ page.locator('[data-jlpt-test="jlpt-reading-n4-02"]').click();expect(page).to_have_url(BASE+'/labs/reading/jlpt/n4-02')
+ assert '"explanation"' not in page.content() and '"answer"' not in page.content()
+ assert basic.request.patch(JT+'jlpt-reading-n4-02',data={'action':'start','timed':True,'attempts':0}).status==403,'origin'
+ assert basic.request.patch(JT+'jlpt-reading-n4-02',headers=ORIGIN,data={'action':'save','answers':{},'attempts':0}).status==409,'not started'
+ assert basic.request.patch(JT+'jlpt-reading-n9-01',headers=ORIGIN,data={'action':'retry','attempts':0}).status==404
+ page.locator('[data-start]').click();expect(page.get_by_role('timer')).to_be_visible()
+ assert basic.request.patch(JT+'jlpt-reading-n4-02',headers=ORIGIN,data={'action':'save','answers':{'q01':7},'attempts':0}).status==400
+ assert basic.request.patch(JT+'jlpt-reading-n4-02',headers=ORIGIN,data={'action':'save','answers':{},'attempts':0,'result':{}}).status==400
+ pages=page.get_by_role('navigation',name='Хуудсууд').get_by_role('button').count();count=0
+ for at in range(pages):
+  for item in page.locator('.jlpt-item').all():
+   qid=item.get_attribute('id')[3:];count+=1;item.locator('label').nth(key[qid] if count>3 else (key[qid]+1)%4).click()
+  if at<pages-1: page.locator('[data-next]').click()
+ assert count==29;expect(page.get_by_text('29/29 хариулсан')).to_be_visible()
+ page.wait_for_timeout(1200);page.reload();expect(page.get_by_text('29/29 хариулсан')).to_be_visible()
+ page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit],[data-submit-early]').first.click()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('26/29');expect(page.get_by_text('Зөв хариулт:').first).to_be_visible()
+ page.screenshot(path=str(ART/'jlpt-test-reading-result.png'),full_page=True)
+ page.goto(BASE+'/labs/reading/jlpt');expect(page.locator('[data-jlpt-test="jlpt-reading-n4-02"] em')).to_have_text('26/29')
+ LT=JT+'jlpt-listening-n4-03';assert basic.request.get(LT+'/audio?clip=q01').status==403,'recordings open at the start'
+ page.goto(BASE+'/labs/listening/jlpt/n4-03');assert 'transcript' not in page.content()
+ page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('audio[controls]')).to_be_visible()
+ clip=basic.request.get(LT+'/audio?clip=q01',headers={'Range':'bytes=0-9'});assert clip.status==206 and clip.headers['content-type']=='audio/mpeg'
+ assert basic.request.get(LT+'/audio?clip=q99').status==404 and basic.request.get(LT+'/audio').status==404
+ expect(page.get_by_role('navigation',name='Хуудсууд').get_by_role('button')).to_have_count(28)
+ page.locator('.jlpt-item label').first.click();page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit-early]').click()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('/28');expect(page.locator('audio[controls]').first).to_be_visible()
+ expect(page.locator('[data-set] [lang="ja"] p').first).to_be_visible()
+ page.set_viewport_size({'width':390,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),'JLPT test result: no horizontal page scroll'
+ page.screenshot(path=str(ART/'jlpt-test-listening-phone.png'),full_page=True)
+ # HSK Workshop tests (2026-12-02): ten 阅读 and ten 听力 papers behind the HSK plan. Cards on the two workshop pages, a reading
+ # paper taken to its marked result, a listening paper whose recordings open at the start, the pinyin switch and the API's guards.
+ page.set_viewport_size({'width':1280,'height':900});HT=BASE+'/api/labs/hsk-tests/'
+ paper=json.loads((ROOT/'src'/'modules'/'hsk-tests'/'tests'/'reading-2-03.json').read_text(encoding='utf-8'))
+ key={q['id']:q['answer'] for g in paper['groups'] for s in g['sets'] for q in s['questions']};assert len(key)==25
+ outsider=browser.new_context();signup(outsider,'No HSK');subscribe(outsider,'jlpt_basic')
+ assert outsider.request.patch(HT+'hsk-reading-2-03',headers=ORIGIN,data={'action':'start','timed':True,'attempts':0}).status==403
+ assert outsider.request.get(HT+'hsk-listening-1-02/audio?clip=q01').status==403
+ op=outsider.new_page();op.goto(BASE+'/labs/reading/hsk/hsk2-03');expect(op.get_by_text('HSK багцад багтана').first).to_be_visible();assert op.locator('[data-start]').count()==0;outsider.close()
+ page.goto(BASE+'/labs/listening/hsk');expect(page.locator('[data-hsk-test^="hsk-listening-"]')).to_have_count(10)
+ page.goto(BASE+'/labs/reading/hsk');expect(page.locator('[data-hsk-test^="hsk-reading-"]')).to_have_count(10)
+ page.locator('[data-hsk-test="hsk-reading-2-03"]').click();expect(page).to_have_url(BASE+'/labs/reading/hsk/hsk2-03')
+ assert '"explanation"' not in page.content() and '"answer"' not in page.content()
+ assert basic.request.patch(HT+'hsk-reading-2-03',data={'action':'start','timed':True,'attempts':0}).status==403,'origin'
+ assert basic.request.patch(HT+'hsk-reading-2-03',headers=ORIGIN,data={'action':'save','answers':{},'attempts':0}).status==409,'not started'
+ assert basic.request.patch(HT+'hsk-reading-3-01',headers=ORIGIN,data={'action':'retry','attempts':0}).status==404
+ page.locator('[data-start]').click();expect(page.get_by_role('timer')).to_be_visible()
+ assert basic.request.patch(HT+'hsk-reading-2-03',headers=ORIGIN,data={'action':'save','answers':{'q01':6},'attempts':0}).status==400
+ assert basic.request.patch(HT+'hsk-reading-2-03',headers=ORIGIN,data={'action':'save','answers':{},'attempts':0,'result':{}}).status==400
+ expect(page.locator('.hsk-picture-grid img')).to_have_count(6);assert page.locator('.hsk-picture-grid img').first.evaluate('i=>i.complete&&i.naturalWidth>0')
+ pages=page.get_by_role('navigation',name='Хуудсууд').get_by_role('button').count();count=0;assert pages==5
+ for at in range(pages):
+  for item in page.locator('.hsk-item').all():
+   qid=item.get_attribute('id')[3:];count+=1;labels=item.locator('label');labels.nth(key[qid] if count>3 else (key[qid]+1)%labels.count()).click()
+  if at<pages-1: page.locator('[data-next]').click()
+ assert count==25;expect(page.get_by_text('25/25 хариулсан')).to_be_visible()
+ page.wait_for_timeout(1200);page.reload();expect(page.get_by_text('25/25 хариулсан')).to_be_visible()
+ page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit],[data-submit-early]').first.click()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('22/25');expect(page.get_by_text('Зөв хариулт:').first).to_be_visible()
+ page.screenshot(path=str(ART/'hsk-test-reading-result.png'),full_page=True)
+ page.goto(BASE+'/labs/reading/hsk');expect(page.locator('[data-hsk-test="hsk-reading-2-03"] em')).to_have_text('22/25')
+ LT=HT+'hsk-listening-1-02';assert basic.request.get(LT+'/audio?clip=q01').status==403,'recordings open at the start'
+ page.goto(BASE+'/labs/listening/hsk/hsk1-02');assert 'transcript' not in page.content()
+ page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('audio[controls]')).to_be_visible()
+ clip=basic.request.get(LT+'/audio?clip=q01',headers={'Range':'bytes=0-9'});assert clip.status==206 and clip.headers['content-type']=='audio/mpeg'
+ assert basic.request.get(LT+'/audio?clip=p3',headers={'Range':'bytes=0-9'}).status==206
+ assert basic.request.get(LT+'/audio?clip=q99').status==404 and basic.request.get(LT+'/audio').status==404
+ expect(page.get_by_role('navigation',name='Хуудсууд').get_by_role('button')).to_have_count(16)
+ expect(page.locator('.hsk-options-pictures img')).to_have_count(3)
+ page.locator('.hsk-item label').first.click();page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit-early]').click()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('/20');expect(page.locator('audio[controls]').first).to_be_visible()
+ expect(page.locator('[data-set] .hsk-pinyin').first).to_be_visible()
+ page.locator('[data-pinyin]').click();expect(page.locator('[data-set] .hsk-pinyin')).to_have_count(0);expect(page.locator('[data-set] .hsk-han').first).to_be_visible()
+ page.set_viewport_size({'width':390,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),'HSK test result: no horizontal page scroll'
+ page.screenshot(path=str(ART/'hsk-test-listening-phone.png'),full_page=True)
+ # TOPIK Workshop tests (2026-12-02): ten 읽기 and ten 듣기 papers behind the TOPIK plan. Cards on the two workshop pages, a reading
+ # paper taken to its marked result, a listening paper whose recordings open at the start, its pictures and the API's guards.
+ page.set_viewport_size({'width':1280,'height':900});TT=BASE+'/api/labs/topik-tests/'
+ paper=json.loads((ROOT/'src'/'modules'/'topik-tests'/'tests'/'reading-2-02.json').read_text(encoding='utf-8'))
+ key={q['id']:q['answer'] for g in paper['groups'] for s in g['sets'] for q in s['questions']};assert len(key)==25
+ outsider=browser.new_context();signup(outsider,'No TOPIK');subscribe(outsider,'hsk_basic')
+ assert outsider.request.patch(TT+'topik-reading-2-02',headers=ORIGIN,data={'action':'start','timed':True,'attempts':0}).status==403
+ assert outsider.request.get(TT+'topik-listening-1-03/audio?clip=q01').status==403
+ op=outsider.new_page();op.goto(BASE+'/labs/reading/topik/topik2-02');expect(op.get_by_text('TOPIK багцад багтана').first).to_be_visible();assert op.locator('[data-start]').count()==0;outsider.close()
+ subscribe(basic,'topik_basic')
+ page.goto(BASE+'/labs/listening/topik');expect(page.locator('[data-topik-test^="topik-listening-"]')).to_have_count(10)
+ page.goto(BASE+'/labs/reading/topik');expect(page.locator('[data-topik-test^="topik-reading-"]')).to_have_count(10)
+ page.locator('[data-topik-test="topik-reading-2-02"]').click();expect(page).to_have_url(BASE+'/labs/reading/topik/topik2-02')
+ assert '"explanation"' not in page.content() and '"answer"' not in page.content()
+ assert basic.request.patch(TT+'topik-reading-2-02',data={'action':'start','timed':True,'attempts':0}).status==403,'origin'
+ assert basic.request.patch(TT+'topik-reading-2-02',headers=ORIGIN,data={'action':'save','answers':{},'attempts':0}).status==409,'not started'
+ assert basic.request.patch(TT+'topik-reading-3-01',headers=ORIGIN,data={'action':'retry','attempts':0}).status==404
+ page.locator('[data-start]').click();expect(page.get_by_role('timer')).to_be_visible()
+ assert basic.request.patch(TT+'topik-reading-2-02',headers=ORIGIN,data={'action':'save','answers':{'q01':4},'attempts':0}).status==400
+ assert basic.request.patch(TT+'topik-reading-2-02',headers=ORIGIN,data={'action':'save','answers':{},'attempts':0,'result':{}}).status==400
+ pages=page.get_by_role('navigation',name='Хуудсууд').get_by_role('button').count();count=0;assert pages==12
+ for at in range(pages):
+  for item in page.locator('.topik-item').all():
+   qid=item.get_attribute('id')[3:];count+=1;labels=item.locator('.topik-options label');assert labels.count()==4
+   labels.nth(key[qid] if count>3 else (key[qid]+1)%4).click()
+  if at==3: expect(page.locator('.topik-chart svg').first).to_be_visible();expect(page.locator('.topik-doc').first).to_be_visible()
+  if at<pages-1: page.locator('[data-next]').click()
+ assert count==25;expect(page.get_by_text('25/25 хариулсан')).to_be_visible()
+ page.wait_for_timeout(1200);page.reload();expect(page.get_by_text('25/25 хариулсан')).to_be_visible()
+ page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit],[data-submit-early]').first.click()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('22/25');expect(page.get_by_text('Зөв хариулт:').first).to_be_visible()
+ page.screenshot(path=str(ART/'topik-test-reading-result.png'),full_page=True)
+ page.goto(BASE+'/labs/reading/topik');expect(page.locator('[data-topik-test="topik-reading-2-02"] em')).to_have_text('22/25')
+ LT=TT+'topik-listening-1-03';assert basic.request.get(LT+'/audio?clip=q01').status==403,'recordings open at the start'
+ page.goto(BASE+'/labs/listening/topik/topik1-03');assert 'transcript' not in page.content()
+ page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('audio[controls]')).to_be_visible()
+ clip=basic.request.get(LT+'/audio?clip=q01',headers={'Range':'bytes=0-9'});assert clip.status==206 and clip.headers['content-type']=='audio/mpeg'
+ assert basic.request.get(LT+'/audio?clip=q17',headers={'Range':'bytes=0-9'}).status==206,'a paired set is one recording'
+ assert basic.request.get(LT+'/audio?clip=q18').status==404 and basic.request.get(LT+'/audio?clip=q99').status==404 and basic.request.get(LT+'/audio').status==404
+ steps=page.get_by_role('navigation',name='Хуудсууд').get_by_role('button');expect(steps).to_have_count(18)
+ steps.nth(10).click();expect(page.locator('.topik-options-pictures img')).to_have_count(4);page.wait_for_function("[...document.querySelectorAll('.topik-options-pictures img')].every(i=>i.complete&&i.naturalWidth>0)")
+ steps.nth(16).click();expect(page.locator('.topik-item')).to_have_count(2)
+ page.locator('.topik-item .topik-options label').first.click();page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit-early]').click()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('/20');expect(page.locator('audio[controls]').first).to_be_visible()
+ expect(page.locator('b[lang="ko"]').first).to_be_visible()
+ page.set_viewport_size({'width':390,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),'TOPIK test result: no horizontal page scroll'
+ page.screenshot(path=str(ART/'topik-test-listening-phone.png'),full_page=True)
  basic.close()
  assert not errors,errors
  browser.close()
@@ -326,4 +459,4 @@ print('PASS: Workshop exam tabs (remembered, one exam at a time), JLPT/HSK decks
  'the deck route and kept after reload, shared quiz with lessons, origin/deck/word/grade/shape/size guards, pinyin, romaji toggle, '
  'N5/N4 kanji decks (paid, on/kun readings, example words, no voice, lesson quiz saved), '
  'HSK characters as a «Ханз» tab in the word deck (pinyin, meaning, deck words, no voice; no character decks), '
- 'Kana chart (romaji, katakana, sections, a test set up in a modal: 66 letters of both scripts with a miss and its retry, saved to both charts, paid), Pinyin (tones, chart, tone quiz saved, paid), deck quiz maker (kinds, count, remembered) and a 5-question quiz answered 100% and saved, phone layout')
+ 'Kana chart (romaji, katakana, sections, a test set up in a modal: 66 letters of both scripts with a miss and its retry, saved to both charts, paid), Pinyin (tones, chart, tone quiz saved, paid), deck quiz maker (kinds, count, remembered) and a 5-question quiz answered 100% and saved, phone layout, JLPT Workshop tests (20 cards, plan/origin/stage/shape guards, a reading paper marked 26/29, listening recordings open at the start, scripts after the end)')

@@ -1,0 +1,39 @@
+# HSK Workshop tests
+
+Owner request 2026-12-02 ("now make example real tests for HSK", "voices different from mock exams"): twenty full
+papers for the HSK Workshop, like the JLPT Workshop tests (`MockExmps/JLPT-Tests`). Per level (HSK 1, HSK 2) five
+听力 and five 阅读 papers in the HSK 3.0 parts, new items, harder than the mocks, the listening in its own voices.
+Original practice material, not official papers.
+
+| Paper | Parts | Questions | Clock |
+| --- | --- | --- | --- |
+| HSK 1 听力 | word → picture, sentence → word, dialogue → picture bank, dialogue → question | 20 | recordings + answer pauses |
+| HSK 2 听力 | sentence → picture, two dialogue → picture banks, dialogue → question (10) | 25 | recordings + answer pauses |
+| HSK 1 阅读 | sentence → picture bank, question → answer, word into a gap, text + ★ question | 20 | 25 min |
+| HSK 2 阅读 | sentence → picture bank, word into a gap, two sentence-match banks, text + ★ question | 25 | 30 min |
+
+No worked examples and no Writing part (the mocks have both). Scores are raw.
+
+## Pipeline
+
+All from the repository root; `PYTHONIOENCODING=utf-8` on Windows.
+
+1. Source: `_source/[rl]_[12]_NN.py`, format and rules in `_source/AUTHORING.md`. The right answer is first in every
+   source row; `build.py` shuffles choices and banks with a seed from the test id and gives the key each of A, B, C
+   in turn.
+2. `python -B MockExmps/HSK-Tests/_source/build.py [--near] [--strict-audio] [--only l_1_01,…] [--sheets DIR]` checks
+   every printed or heard word against the HSK 3.0 lists of the word decks (`scripts/language-decks/lists.mjs`), the
+   pinyin against the characters, repeats against the mocks and the other papers, and writes
+   `src/modules/hsk-tests/tests/*.json` (keys, explanations, scripts: server only), `public/hsk-tests/<hash>.svg`
+   (pictures of the mocks' scene library, `MockExmps/HSK3/_source/scenes3.py`) and the keyed papers `hsk-*.md` here.
+   `--sheets` writes key-free papers and `keys.json` for a blind solve.
+3. Recordings: `_source/generate_audio.py` (VoxCPM2 through VoiceStudio; five designed voices in `audio/voices/`,
+   line cache in `artifacts/voicestudio/hsk-tests-cache`, a garbled take gets a seed in `audio/lines.json`) writes
+   `assets/hsk-tests/*.mp3` and `audio/<test id>.json`. One recording per question; a picture-bank part is one
+   recording of its five dialogues. Everything is read twice, as on the real recording.
+4. `_source/validate_audio.py` hears every take with faster-whisper large-v3 and compares pinyin (pypinyin on
+   `PYTHONPATH`); result in `audio/validation.json`.
+5. `build.py --strict-audio` again: it reads the recordings' lengths into the tests and fails on a recording older
+   than its script.
+
+Commands for steps 3 and 4 are in the two scripts' docstrings. The recordings have not been listened to by a person.

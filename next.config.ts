@@ -48,6 +48,13 @@ const nextConfig: NextConfig = {
   // `/api/labs/toefl-listening/tests/[id]/audio` reads assets/toefl-listening (the TOEFL Listening Lab's ten tests)
   // through toefl-listening/audio-response.ts; a sitting opens its recordings module by module, so they are not in public/:
   "/api/labs/toefl-listening/tests/*/audio":["./assets/toefl-listening/*.mp3"],
+  // `/api/labs/jlpt-tests/[id]/audio` reads assets/jlpt-tests (the JLPT Workshop listening tests, one MP3 per question)
+  // through jlpt-tests/audio-response.ts; a test opens its recordings when it starts, so they are not in public/:
+  "/api/labs/jlpt-tests/*/audio":["./assets/jlpt-tests/*.mp3"],
+  // The same for the HSK Workshop listening tests (assets/hsk-tests, hsk-tests/audio-response.ts):
+  "/api/labs/hsk-tests/*/audio":["./assets/hsk-tests/*.mp3"],
+  // And for the TOPIK Workshop listening tests (assets/topik-tests, topik-tests/audio-response.ts):
+  "/api/labs/topik-tests/*/audio":["./assets/topik-tests/*.mp3"],
  },
 };
 export default nextConfig;

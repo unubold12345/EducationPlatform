@@ -1,0 +1,1255 @@
+{
+ "id": "jlpt-listening-n5-01",
+ "source": "Original synthetic Japanese practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
+ "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "voices": {
+  "N": "N-ef073e446be1.wav",
+  "F1": "F1-1dfc41371deb.wav",
+  "F2": "F2-6771fccbc14b.wav",
+  "M1": "M1-0c525b9038c2.wav",
+  "M2": "M2-f0157a75bc3b.wav"
+ },
+ "voiceDesign": {
+  "N": "A Japanese woman in her forties, a professional announcer for a language examination, with a calm, mature, low-pitched alto voice, standard Tokyo Japanese, measured even pace, neutral and precise.",
+  "F1": "A cheerful Japanese woman in her twenties with a bright natural voice, speaking standard Japanese in a relaxed everyday conversation with a friend.",
+  "F2": "A Japanese woman in her fifties with a soft, slightly low, kind voice, speaking polite natural standard Japanese, like a friendly shop clerk or a teacher.",
+  "M1": "A Japanese man in his late twenties with a clearly masculine, low-pitched, friendly baritone voice, speaking natural casual standard Japanese in an everyday conversation.",
+  "M2": "A Japanese man in his fifties with a deep calm voice, speaking polite natural standard Japanese, like an office manager or a doctor."
+ },
+ "pace": 0.9,
+ "steps": 10,
+ "humanListeningReview": false,
+ "clips": {
+  "q01": {
+   "file": "listening-n5-01-q01.mp3",
+   "seconds": 43.67,
+   "sha256": "187ec91b5eb0c4f67b9ce5bf85bc12e7846f69945016c15f6e80a82bbee89294",
+   "scriptSha256": "8f9d4f718d91142289295f0d0065d4a876880d63f12d0e73655919693595bc43",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q02": {
+   "file": "listening-n5-01-q02.mp3",
+   "seconds": 39.35,
+   "sha256": "44b7bd37024b792d66342057532dbac850efc6926121334b0bbf2d400b237f39",
+   "scriptSha256": "7cbe766bcb64dc3ba593e0fbab8ac56f93ef4b82f5b309d2a0e076ff3f0c1588",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q03": {
+   "file": "listening-n5-01-q03.mp3",
+   "seconds": 32.77,
+   "sha256": "afd4a4ce3ca63d9c78194a1a3c2f0be301be268042b82295ce4c675b9d4b0109",
+   "scriptSha256": "425b201fb76c0c0c58da6fdd5f97385cd0fbf9cfc49150f04c285afd7822fc2b",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q04": {
+   "file": "listening-n5-01-q04.mp3",
+   "seconds": 33.93,
+   "sha256": "4e62892705b151b676424ad41787a0c14783f7400114814c61436d1509e4bb8e",
+   "scriptSha256": "94cb94ba9cbfebcfb05f60982544d1019f3dd155aa9cf335fe7abf17836c4bf1",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q05": {
+   "file": "listening-n5-01-q05.mp3",
+   "seconds": 30.61,
+   "sha256": "4dabada8beea361eb103a837f7b16848bd836a97bceb86dfed1c8f95d72fc60b",
+   "scriptSha256": "9c7fa213e4ab5418a80808fdac8758812af757bee3e61f3543136e0dbe0d5213",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q06": {
+   "file": "listening-n5-01-q06.mp3",
+   "seconds": 37.76,
+   "sha256": "aaed1cb136519a1de06a206ed43bfa8d2bc5386cf3b78d969d4812b4c89d112c",
+   "scriptSha256": "6900f87b91e56844b88965f50d0f48d8dae1ffc874bce2d91888862d143ca789",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q07": {
+   "file": "listening-n5-01-q07.mp3",
+   "seconds": 32.38,
+   "sha256": "5a6e0d8da8ab6a5bb54deaecbb4aeb7cf7d0400086286135313a81d6e97dc7de",
+   "scriptSha256": "54e7388cc2f79c14a9959eaf14a8275f5de93690718956592ad72f33e8d35e20",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q08": {
+   "file": "listening-n5-01-q08.mp3",
+   "seconds": 43.85,
+   "sha256": "f860d20dcdac1e8097e63eeed332c702ead1ca8162ba3005f4ee75547363c836",
+   "scriptSha256": "62f0614145bd0bc3fc58b72aad38c279ebd07709fec38d7441d593f63598a215",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q09": {
+   "file": "listening-n5-01-q09.mp3",
+   "seconds": 29.99,
+   "sha256": "70e47801081c33f8e690d807b9ea0415fd30b1b8acec055b100189296cdde86e",
+   "scriptSha256": "27b48b513c00954454d74a61c603cb18f49ae934b82e0c89b1df0dfbac662a46",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q10": {
+   "file": "listening-n5-01-q10.mp3",
+   "seconds": 34.17,
+   "sha256": "75f51293be83609cce91801b35c44c3b0272c038ef7bea927ad2f03758382971",
+   "scriptSha256": "67e4bd52e7e9640231f69a150ebf6ac3f435248c7a18da67e7efe21c1bf241d8",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q11": {
+   "file": "listening-n5-01-q11.mp3",
+   "seconds": 34.86,
+   "sha256": "48e0fa893a9895d723f61e0ad52090807a991919cf18307b1a8f8e331edfcf42",
+   "scriptSha256": "30bf92a695ff8f4351c83671f190133c0d864878b32064b6b86cb6566dcfeb99",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q12": {
+   "file": "listening-n5-01-q12.mp3",
+   "seconds": 34.82,
+   "sha256": "1c57c220c3768a8b28320f614fd4b1da6f11412059c870864eea09744eeb5ecc",
+   "scriptSha256": "303528ca36fe625aca9dd7d2577a2da3d1a12be8d02604ccba27cc565bf6d313",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q13": {
+   "file": "listening-n5-01-q13.mp3",
+   "seconds": 29.04,
+   "sha256": "9ac4ede2a23cb80a9813060b398b93e88e5a27b876a6539c83e27700c85db5f9",
+   "scriptSha256": "f7b369c4c1e67988528eda530e5fadbbc1770a4485c81328f8996f34f105d732",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q14": {
+   "file": "listening-n5-01-q14.mp3",
+   "seconds": 26.19,
+   "sha256": "ac64cb5d471b5cf26534810a6587ea0593e6dd0bd84252be1ac14da493e9aaf7",
+   "scriptSha256": "43f3b2e199f1aaaab906e3df63e334d5354d23f5357faccaed874314c57eb55c",
+   "voices": [
+    "F2",
+    "N"
+   ]
+  },
+  "q15": {
+   "file": "listening-n5-01-q15.mp3",
+   "seconds": 16.41,
+   "sha256": "2ec5d4fa2595501e1e1281fd1bf18a87892f5f9adec3c21f496a9aafb9546cf6",
+   "scriptSha256": "8037a0286118f2215f5497d983352622d23786d293b804c9494a38f6058cb999",
+   "voices": [
+    "M2",
+    "N"
+   ]
+  },
+  "q16": {
+   "file": "listening-n5-01-q16.mp3",
+   "seconds": 17.91,
+   "sha256": "2fb559649b7910ffd1964ac577c9d3c6a586965f5ca6ed2e4c8347d1a75d5430",
+   "scriptSha256": "cfd9e55dc8f1cca6c942e8eb6c65da446920a189e10f837f09d9438d4437bc8c",
+   "voices": [
+    "F2",
+    "N"
+   ]
+  },
+  "q17": {
+   "file": "listening-n5-01-q17.mp3",
+   "seconds": 18.3,
+   "sha256": "b9aca99be4a404c4436f7a22a9b583faa660cba830216b6814be81c0ca511114",
+   "scriptSha256": "17ea0fe42b7746100305e5909f7243a84e22735db027ac595b7f7a3a8b9050a3",
+   "voices": [
+    "M2",
+    "N"
+   ]
+  },
+  "q18": {
+   "file": "listening-n5-01-q18.mp3",
+   "seconds": 22.19,
+   "sha256": "3fe0acd17f7b3836f6d32bd8d8e15097406644ed97676cc153f4d99f85bb6c52",
+   "scriptSha256": "8d15d0fa923eba49c8896cf382a93dd15ff43b26d0693808dc6bc0dca9dd29aa",
+   "voices": [
+    "F1",
+    "N"
+   ]
+  },
+  "q19": {
+   "file": "listening-n5-01-q19.mp3",
+   "seconds": 29.54,
+   "sha256": "6b9f6c40bd19c27eade1481138af02f74876a67b567cb77792db78608e5684ad",
+   "scriptSha256": "e77f0b45e18de9e35475e851ee783327655b155b1b0ea7d55244bdd4e9ccbcda",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q20": {
+   "file": "listening-n5-01-q20.mp3",
+   "seconds": 12.01,
+   "sha256": "52577c3b5588cb69be02f729d7260ad90838d428fe958d0ffbd8495b32244064",
+   "scriptSha256": "e9f9313131f6e1dda161cd4a136b013655ddea06cbb0511d651088948926bdf3",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q21": {
+   "file": "listening-n5-01-q21.mp3",
+   "seconds": 13.88,
+   "sha256": "077007cf72f3e3df0463fa7297db795063ba62e635b7e6ed2904cc9114c052a7",
+   "scriptSha256": "9c99aabfff3798d6619ba46614aefe1ebfad4a03697be8d45070b046cd873182",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q22": {
+   "file": "listening-n5-01-q22.mp3",
+   "seconds": 19.71,
+   "sha256": "d7888a5198e5bdd006c31e16f95ec8fa470dd9dc6f7f5115505e6b52aa457714",
+   "scriptSha256": "00cf5bc831bced930b00b3bd1844d68918ace9726a484c383fc22dafcdd9888f",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q23": {
+   "file": "listening-n5-01-q23.mp3",
+   "seconds": 14.92,
+   "sha256": "976da0669fabe2cba9fc6297d0a64d7813d193705e384c2214ff1c3116a6549b",
+   "scriptSha256": "df9d7c6b83216dd6311d1935204a7c8364c5f388a88d23a95511cf0f7dedc5fc",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q24": {
+   "file": "listening-n5-01-q24.mp3",
+   "seconds": 22.32,
+   "sha256": "642dd79c4cf33e0256db6879e98d48ef1bbb3406c6197f2346512ecc4c50f1a2",
+   "scriptSha256": "28e378e6758245d45ed9a3a4857d667852106f28283499702e56a93bac5fa3b0",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "もんだいいちでは、はじめにしつもんを聞いてください。それからはなしを聞いて、いちからよんのなかから、いちばんいいものをひとつえらんでください。"
+  },
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "いちばん。"
+  },
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "駅のみせでおとこのひととみせの人が話しています。おとこのひとはなにを買いますか。"
+  },
+  {
+   "clip": "q01",
+   "voice": "M2",
+   "text": "すみません、おちゃをいっぽんください。"
+  },
+  {
+   "clip": "q01",
+   "voice": "F2",
+   "text": "はい。あたたかいのとつめたいのがありますが。"
+  },
+  {
+   "clip": "q01",
+   "voice": "M2",
+   "text": "ええと、きょうはさむいですから、あたたかいのを。あ、それからこのパンも。"
+  },
+  {
+   "clip": "q01",
+   "voice": "F2",
+   "text": "パンはあまいのとあまくないのがあります。"
+  },
+  {
+   "clip": "q01",
+   "voice": "M2",
+   "text": "あまいのはちょっと。あまくないのをひとつおねがいします。"
+  },
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "おとこのひとはなにを買いますか。"
+  },
+  {
+   "clip": "q02",
+   "voice": "N",
+   "text": "にばん。"
+  },
+  {
+   "clip": "q02",
+   "voice": "N",
+   "text": "としょかんでおんなのがくせいととしょかんの人が話しています。おんなのがくせいはこのあとまずなにをしますか。"
+  },
+  {
+   "clip": "q02",
+   "voice": "F1",
+   "text": "すみません、この本をかりたいです。"
+  },
+  {
+   "clip": "q02",
+   "voice": "M2",
+   "text": "としょかんのカードはありますか。"
+  },
+  {
+   "clip": "q02",
+   "voice": "F1",
+   "text": "いいえ、はじめてです。"
+  },
+  {
+   "clip": "q02",
+   "voice": "M2",
+   "text": "では、さきにこのかみに名前とじゅうしょを書いてください。カードをつくります。"
+  },
+  {
+   "clip": "q02",
+   "voice": "F1",
+   "text": "はい。あのう、学生しょうもいりますか。"
+  },
+  {
+   "clip": "q02",
+   "voice": "M2",
+   "text": "ええ、あとで見せてください。"
+  },
+  {
+   "clip": "q02",
+   "voice": "N",
+   "text": "おんなのがくせいはこのあとまずなにをしますか。"
+  },
+  {
+   "clip": "q03",
+   "voice": "N",
+   "text": "さんばん。"
+  },
+  {
+   "clip": "q03",
+   "voice": "N",
+   "text": "きょうしつで先生と学生が話しています。テストのとき、つくえのうえにおいてもいいものはどれですか。"
+  },
+  {
+   "clip": "q03",
+   "voice": "M1",
+   "text": "みなさん、今からテストをします。本とノートはかばんにいれてください。つくえのうえはえんぴつとけしゴムだけです。"
+  },
+  {
+   "clip": "q03",
+   "voice": "F1",
+   "text": "先生、じしょをつかってもいいですか。"
+  },
+  {
+   "clip": "q03",
+   "voice": "M1",
+   "text": "じしょはだめです。かばんにいれてください。あ、とけいはおいてもいいですよ。"
+  },
+  {
+   "clip": "q03",
+   "voice": "N",
+   "text": "テストのとき、つくえのうえにおいてもいいものはどれですか。"
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "よんばん。"
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "花のみせでおんなのひととみせの人が話しています。おんなのひとはどの花を買いますか。"
+  },
+  {
+   "clip": "q04",
+   "voice": "F2",
+   "text": "ははのたんじょうびに花をあげたいです。"
+  },
+  {
+   "clip": "q04",
+   "voice": "M2",
+   "text": "このあかい花はどうですか。じゅっぽんでにせんえんです。"
+  },
+  {
+   "clip": "q04",
+   "voice": "F2",
+   "text": "きれいですね。でも、ははは白い花がすきです。"
+  },
+  {
+   "clip": "q04",
+   "voice": "M2",
+   "text": "白いのは大きいのと小さいのがあります。"
+  },
+  {
+   "clip": "q04",
+   "voice": "F2",
+   "text": "小さいのはかわいいですね。うーん、でもたんじょうびですから、大きいのをください。"
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "おんなのひとはどの花を買いますか。"
+  },
+  {
+   "clip": "q05",
+   "voice": "N",
+   "text": "ごばん。"
+  },
+  {
+   "clip": "q05",
+   "voice": "N",
+   "text": "おとこのひととおんなのひとが日曜日のピクニックのはなしをしています。ふたりはどこであいますか。"
+  },
+  {
+   "clip": "q05",
+   "voice": "M2",
+   "text": "日曜日のピクニック、駅のなかであいますか。"
+  },
+  {
+   "clip": "q05",
+   "voice": "F2",
+   "text": "駅のなかは人が多いですよ。こうえんのいりぐちはどうですか。"
+  },
+  {
+   "clip": "q05",
+   "voice": "M2",
+   "text": "あのこうえんはいりぐちがみっつありますよ。"
+  },
+  {
+   "clip": "q05",
+   "voice": "F2",
+   "text": "ああ、そうですね。じゃあ、駅のまえにはなやがありますね。そのまえはどうですか。"
+  },
+  {
+   "clip": "q05",
+   "voice": "M2",
+   "text": "いいですね。そうしましょう。"
+  },
+  {
+   "clip": "q05",
+   "voice": "N",
+   "text": "ふたりはどこであいますか。"
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "ろくばん。"
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "おんなのひととおとこのひとがピクニックのはなしをしています。おとこのひとはピクニックになにをもって行きますか。"
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "わたしはサンドイッチをつくって行きます。"
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "じゃあ、ぼくは飲みものを買って行きます。"
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "飲みものはリーさんがもってきますよ。"
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "そうですか。じゃあ、くだものはどうですか。"
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "ああ、いいですね。おねがいします。それから、カメラも。"
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "すみません。カメラは今こわれています。"
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "おとこのひとはピクニックになにをもって行きますか。"
+  },
+  {
+   "clip": "q07",
+   "voice": "N",
+   "text": "ななばん。"
+  },
+  {
+   "clip": "q07",
+   "voice": "N",
+   "text": "駅でおんなのひとと駅の人が話しています。おんなのひとはなんじの電車にのりますか。"
+  },
+  {
+   "clip": "q07",
+   "voice": "F2",
+   "text": "すみません、みどり駅へ行きたいです。"
+  },
+  {
+   "clip": "q07",
+   "voice": "M1",
+   "text": "つぎはくじじゅっぷんの電車です。でも、これはみどり駅にとまりません。"
+  },
+  {
+   "clip": "q07",
+   "voice": "F2",
+   "text": "そうですか。"
+  },
+  {
+   "clip": "q07",
+   "voice": "M1",
+   "text": "くじにじゅうごふんのはとまりますよ。"
+  },
+  {
+   "clip": "q07",
+   "voice": "F2",
+   "text": "それはくじはんごろみどり駅につきますか。"
+  },
+  {
+   "clip": "q07",
+   "voice": "M1",
+   "text": "いいえ、くじごじゅっぷんにつきます。"
+  },
+  {
+   "clip": "q07",
+   "voice": "F2",
+   "text": "わかりました。じゃあ、それにのります。"
+  },
+  {
+   "clip": "q07",
+   "voice": "N",
+   "text": "おんなのひとはなんじの電車にのりますか。"
+  },
+  {
+   "clip": "q08",
+   "voice": "N",
+   "text": "もんだいにでは、はじめにしつもんを聞いてください。それからはなしを聞いて、いちからよんのなかから、いちばんいいものをひとつえらんでください。"
+  },
+  {
+   "clip": "q08",
+   "voice": "N",
+   "text": "はちばん。"
+  },
+  {
+   "clip": "q08",
+   "voice": "N",
+   "text": "おんなのひととおとこのひとが話しています。おとこのひとはきのうどうしてとしょかんへ行きませんでしたか。"
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "きのう、としょかんでいちじかんまっていましたよ。"
+  },
+  {
+   "clip": "q08",
+   "voice": "M2",
+   "text": "すみません。行きたかったですが。"
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "アルバイトでしたか。"
+  },
+  {
+   "clip": "q08",
+   "voice": "M2",
+   "text": "いいえ、アルバイトは休みでした。うちを出るとき、かぎがなくて、ずっとさがしていました。"
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "そうですか。たいへんでしたね。"
+  },
+  {
+   "clip": "q08",
+   "voice": "N",
+   "text": "おとこのひとはきのうどうしてとしょかんへ行きませんでしたか。"
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "きゅうばん。"
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "学校で先生と学生が話しています。テストはなんようびになりましたか。"
+  },
+  {
+   "clip": "q09",
+   "voice": "F2",
+   "text": "みなさん、らいしゅうの火曜日のテストですが、火曜日は学校が休みになりました。"
+  },
+  {
+   "clip": "q09",
+   "voice": "M2",
+   "text": "先生、じゃあテストは水曜日ですか。"
+  },
+  {
+   "clip": "q09",
+   "voice": "F2",
+   "text": "水曜日はたいいくの時間が長いですから、木曜日にします。金曜日ではありませんよ。まちがえないでください。"
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "テストはなんようびになりましたか。"
+  },
+  {
+   "clip": "q10",
+   "voice": "N",
+   "text": "じゅうばん。"
+  },
+  {
+   "clip": "q10",
+   "voice": "N",
+   "text": "おとこのひととおんなのひとが話しています。おんなのひとは花をだれにあげますか。"
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "きれいな花ですね。おかあさんにあげますか。"
+  },
+  {
+   "clip": "q10",
+   "voice": "F1",
+   "text": "いいえ、ははには先週あげました。これはにほん語の先生にです。"
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "先生のたんじょうびですか。"
+  },
+  {
+   "clip": "q10",
+   "voice": "F1",
+   "text": "いいえ、先生はらいしゅう国へかえります。それで。"
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "そうですか。"
+  },
+  {
+   "clip": "q10",
+   "voice": "N",
+   "text": "おんなのひとは花をだれにあげますか。"
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "じゅういちばん。"
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "おんなのひととおとこのひとがピクニックのはなしをしています。ピクニックはいつになりましたか。"
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "あしたのピクニックですが、天気がわるいですね。"
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "ええ。じゃあ、あさってにしますか。"
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "あさってはわたしがしごとです。らいしゅうの土曜日はどうですか。"
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "土曜日はちょっと。日曜日はだいじょうぶです。"
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "じゃあ、そうしましょう。"
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "ピクニックはいつになりましたか。"
+  },
+  {
+   "clip": "q12",
+   "voice": "N",
+   "text": "じゅうにばん。"
+  },
+  {
+   "clip": "q12",
+   "voice": "N",
+   "text": "としょかんでおとこのひとととしょかんの人が話しています。おとこのひとはざっしをどのぐらいかりますか。"
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "このざっしをかりたいです。"
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "ああ、これは今月のですから、かりることができません。先月のはいっしゅうかんだいじょうぶです。"
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "じゃあ、先月のをおねがいします。本もいっしゅうかんですか。"
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "いいえ、本はにしゅうかんです。"
+  },
+  {
+   "clip": "q12",
+   "voice": "N",
+   "text": "おとこのひとはざっしをどのぐらいかりますか。"
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "じゅうさんばん。"
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "駅のみせでおんなのひととみせの人が話しています。おんなのひとはぜんぶでいくらはらいますか。"
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "このざっしとガムをください。"
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "ざっしはよんひゃくはちじゅうえん、ガムはひゃくにじゅうえんです。ぜんぶでろっぴゃくえんです。"
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "あ、すみません。ガムはふたつおねがいします。"
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "はい、わかりました。"
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "おんなのひとはぜんぶでいくらはらいますか。"
+  },
+  {
+   "clip": "q14",
+   "voice": "N",
+   "text": "もんだいさんでは、ぶんを読みながらしつもんを聞いてください。それから、いちからさんのなかから、いちばんいいものをひとつえらんでください。"
+  },
+  {
+   "clip": "q14",
+   "voice": "N",
+   "text": "じゅうよんばん。"
+  },
+  {
+   "clip": "q14",
+   "voice": "N",
+   "text": "みせでかさを見ています。ちがういろのかさが見たいです。なんといいますか。"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "いち。"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "ほかのいろを見せましょうか。"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "に。"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "このいろはどうですか。"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "さん。"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "ほかのいろはありますか。"
+  },
+  {
+   "clip": "q15",
+   "voice": "N",
+   "text": "じゅうごばん。"
+  },
+  {
+   "clip": "q15",
+   "voice": "N",
+   "text": "友だちがおもいにもつをもっています。てつだいたいです。なんといいますか。"
+  },
+  {
+   "clip": "q15",
+   "voice": "M2",
+   "text": "いち。"
+  },
+  {
+   "clip": "q15",
+   "voice": "M2",
+   "text": "もちましょうか。"
+  },
+  {
+   "clip": "q15",
+   "voice": "M2",
+   "text": "に。"
+  },
+  {
+   "clip": "q15",
+   "voice": "M2",
+   "text": "もちませんか。"
+  },
+  {
+   "clip": "q15",
+   "voice": "M2",
+   "text": "さん。"
+  },
+  {
+   "clip": "q15",
+   "voice": "M2",
+   "text": "もってください。"
+  },
+  {
+   "clip": "q16",
+   "voice": "N",
+   "text": "じゅうろくばん。"
+  },
+  {
+   "clip": "q16",
+   "voice": "N",
+   "text": "としょかんでとなりの人たちのこえが大きいです。なんといいますか。"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "いち。"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "すみません、しずかですね。"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "に。"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "すみません、しずかにしてください。"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "さん。"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "すみません、しずかにしましょうか。"
+  },
+  {
+   "clip": "q17",
+   "voice": "N",
+   "text": "じゅうななばん。"
+  },
+  {
+   "clip": "q17",
+   "voice": "N",
+   "text": "先生のはなしがよくわかりませんでした。もういちど聞きたいです。なんといいますか。"
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "いち。"
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "もういちど聞いてください。"
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "に。"
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "もういちど言ってください。"
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "さん。"
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "もういちど言いましょうか。"
+  },
+  {
+   "clip": "q18",
+   "voice": "N",
+   "text": "じゅうはちばん。"
+  },
+  {
+   "clip": "q18",
+   "voice": "N",
+   "text": "ペンがありません。友だちのペンをつかいたいです。なんといいますか。"
+  },
+  {
+   "clip": "q18",
+   "voice": "F1",
+   "text": "いち。"
+  },
+  {
+   "clip": "q18",
+   "voice": "F1",
+   "text": "ペンをかりてください。"
+  },
+  {
+   "clip": "q18",
+   "voice": "F1",
+   "text": "に。"
+  },
+  {
+   "clip": "q18",
+   "voice": "F1",
+   "text": "ペンをかしましょうか。"
+  },
+  {
+   "clip": "q18",
+   "voice": "F1",
+   "text": "さん。"
+  },
+  {
+   "clip": "q18",
+   "voice": "F1",
+   "text": "ペンをかしてください。"
+  },
+  {
+   "clip": "q19",
+   "voice": "N",
+   "text": "もんだいよんでは、なにも書いてありません。まずぶんを聞いてください。それから、そのへんじを聞いて、いちからさんのなかから、いちばんいいものをひとつえらんでください。"
+  },
+  {
+   "clip": "q19",
+   "voice": "N",
+   "text": "じゅうきゅうばん。"
+  },
+  {
+   "clip": "q19",
+   "voice": "F1",
+   "text": "そのかばん、どこで買いましたか。"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "いち。"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "デパートで買いたいです。"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "に。"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "駅のまえのデパートです。"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "さん。"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "先週デパートへ行きました。"
+  },
+  {
+   "clip": "q20",
+   "voice": "N",
+   "text": "にじゅうばん。"
+  },
+  {
+   "clip": "q20",
+   "voice": "M1",
+   "text": "しゅくだいはもうおわりましたか。"
+  },
+  {
+   "clip": "q20",
+   "voice": "F2",
+   "text": "いち。"
+  },
+  {
+   "clip": "q20",
+   "voice": "F2",
+   "text": "いいえ、まだです。"
+  },
+  {
+   "clip": "q20",
+   "voice": "F2",
+   "text": "に。"
+  },
+  {
+   "clip": "q20",
+   "voice": "F2",
+   "text": "いいえ、もうおわりました。"
+  },
+  {
+   "clip": "q20",
+   "voice": "F2",
+   "text": "さん。"
+  },
+  {
+   "clip": "q20",
+   "voice": "F2",
+   "text": "はい、まだです。"
+  },
+  {
+   "clip": "q21",
+   "voice": "N",
+   "text": "にじゅういちばん。"
+  },
+  {
+   "clip": "q21",
+   "voice": "F2",
+   "text": "いっしょにおひるごはんを食べませんか。"
+  },
+  {
+   "clip": "q21",
+   "voice": "M1",
+   "text": "いち。"
+  },
+  {
+   "clip": "q21",
+   "voice": "M1",
+   "text": "いいえ、食べませんでした。"
+  },
+  {
+   "clip": "q21",
+   "voice": "M1",
+   "text": "に。"
+  },
+  {
+   "clip": "q21",
+   "voice": "M1",
+   "text": "ええ、食べていますよ。"
+  },
+  {
+   "clip": "q21",
+   "voice": "M1",
+   "text": "さん。"
+  },
+  {
+   "clip": "q21",
+   "voice": "M1",
+   "text": "ええ、そうしましょう。"
+  },
+  {
+   "clip": "q22",
+   "voice": "N",
+   "text": "にじゅうにばん。"
+  },
+  {
+   "clip": "q22",
+   "voice": "M1",
+   "text": "コーヒー、もういっぱいいかがですか。"
+  },
+  {
+   "clip": "q22",
+   "voice": "F1",
+   "text": "いち。"
+  },
+  {
+   "clip": "q22",
+   "voice": "F1",
+   "text": "いいえ、コーヒーですよ。"
+  },
+  {
+   "clip": "q22",
+   "voice": "F1",
+   "text": "に。"
+  },
+  {
+   "clip": "q22",
+   "voice": "F1",
+   "text": "はい、いっぱいです。"
+  },
+  {
+   "clip": "q22",
+   "voice": "F1",
+   "text": "さん。"
+  },
+  {
+   "clip": "q22",
+   "voice": "F1",
+   "text": "いいえ、もうけっこうです。"
+  },
+  {
+   "clip": "q23",
+   "voice": "N",
+   "text": "にじゅうさんばん。"
+  },
+  {
+   "clip": "q23",
+   "voice": "F1",
+   "text": "このかさ、だれのですか。"
+  },
+  {
+   "clip": "q23",
+   "voice": "M1",
+   "text": "いち。"
+  },
+  {
+   "clip": "q23",
+   "voice": "M1",
+   "text": "あ、わたしです。"
+  },
+  {
+   "clip": "q23",
+   "voice": "M1",
+   "text": "に。"
+  },
+  {
+   "clip": "q23",
+   "voice": "M1",
+   "text": "あ、わたしのです。"
+  },
+  {
+   "clip": "q23",
+   "voice": "M1",
+   "text": "さん。"
+  },
+  {
+   "clip": "q23",
+   "voice": "M1",
+   "text": "ええ、いいかさですね。"
+  },
+  {
+   "clip": "q24",
+   "voice": "N",
+   "text": "にじゅうよんばん。"
+  },
+  {
+   "clip": "q24",
+   "voice": "M1",
+   "text": "どうしましたか。かおのいろがわるいですよ。"
+  },
+  {
+   "clip": "q24",
+   "voice": "F1",
+   "text": "いち。"
+  },
+  {
+   "clip": "q24",
+   "voice": "F1",
+   "text": "ちょっとあたまがいたいです。"
+  },
+  {
+   "clip": "q24",
+   "voice": "F1",
+   "text": "に。"
+  },
+  {
+   "clip": "q24",
+   "voice": "F1",
+   "text": "はい、わるいです。すみません。"
+  },
+  {
+   "clip": "q24",
+   "voice": "F1",
+   "text": "さん。"
+  },
+  {
+   "clip": "q24",
+   "voice": "F1",
+   "text": "いいえ、どういたしまして。"
+  }
+ ]
+}

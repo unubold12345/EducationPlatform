@@ -1,0 +1,1299 @@
+{
+ "id": "hsk-listening-2-03",
+ "skill": "listening",
+ "level": 2,
+ "number": 3,
+ "summary": "Цаг агаар, тээвэр, аялал, зочид буудал",
+ "seconds": 720,
+ "groups": [
+  {
+   "number": 1,
+   "part": 1,
+   "type": "sentence-picture",
+   "title": "第一部分",
+   "task": {
+    "text": "听录音，选择对应的图片。",
+    "pinyin": "Tīng lùyīn, xuǎnzé duìyìng de túpiàn."
+   },
+   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Гурван зургаас тохирохыг сонгоно.",
+   "sets": [
+    {
+     "id": "s01",
+     "questions": [
+      {
+       "id": "q01",
+       "number": 1,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/c1a9fe266287f04b.svg",
+         "alt": "A sunny day with a person fanning himself"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/dfbf18cf2c9241e1.svg",
+         "alt": "A person with an umbrella in the rain"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/83b580ac0f054887.svg",
+         "alt": "A snowman on a snowy day"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Өчигдөр халуун байсан ч өнөөдөр цас орсон."
+      }
+     ],
+     "clip": "q01",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "昨天还很热，今天就下雪了，真冷啊。",
+       "pinyin": "Zuótiān hái hěn rè, jīntiān jiù xià xuě le, zhēn lěng a."
+      }
+     ],
+     "seconds": 15.7
+    },
+    {
+     "id": "s02",
+     "questions": [
+      {
+       "id": "q02",
+       "number": 2,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/dbdfeb71ad72bedb.svg",
+         "alt": "A train on a track"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/8016aab6efb13641.svg",
+         "alt": "A passenger plane in the sky"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/a772d3cccde5ccac.svg",
+         "alt": "A bus"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Очиход онгоц аль хэдийн ниссэн байсан."
+      }
+     ],
+     "clip": "q02",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "我们出门太晚了，到机场的时候飞机已经飞了。",
+       "pinyin": "Wǒmen chūmén tài wǎn le, dào jīchǎng de shíhou fēijī yǐjīng fēi le."
+      }
+     ],
+     "seconds": 10.5
+    },
+    {
+     "id": "s03",
+     "questions": [
+      {
+       "id": "q03",
+       "number": 3,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/4d11caa483c89f5b.svg",
+         "alt": "An underground train at a platform"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/a65095d49c525903.svg",
+         "alt": "A man walking along a path"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/0ba2ba2b3cc88658.svg",
+         "alt": "A man driving a car"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Өнөөдөр машинаа бариагүй, метрогоор ирсэн."
+      }
+     ],
+     "clip": "q03",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "路上车太多了，他今天没开车，是坐地铁来的。",
+       "pinyin": "Lùshang chē tài duō le, tā jīntiān méi kāichē, shì zuò dìtiě lái de."
+      }
+     ],
+     "seconds": 12.0
+    },
+    {
+     "id": "s04",
+     "questions": [
+      {
+       "id": "q04",
+       "number": 4,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/2be860878f046fcc.svg",
+         "alt": "A shop counter with fruit"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/0d61d4afd2f3ef17.svg",
+         "alt": "A person buying tickets at a ticket window"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/13593fdc9071b5e5.svg",
+         "alt": "A taxi"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Буудал дээр тасалбар авч байна."
+      }
+     ],
+     "clip": "q04",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "她正在车站买明天去上海的火车票。",
+       "pinyin": "Tā zhèngzài chēzhàn mǎi míngtiān qù Shànghǎi de huǒchē piào."
+      }
+     ],
+     "seconds": 10.7
+    },
+    {
+     "id": "s05",
+     "questions": [
+      {
+       "id": "q05",
+       "number": 5,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/7fda8df7e1d36fa3.svg",
+         "alt": "A traveller with a large suitcase"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/97c1ec2ded8c8774.svg",
+         "alt": "A woman carrying shopping bags"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/1ad8703060f8e282.svg",
+         "alt": "A school backpack"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Аялалд том цүнхтэй явж байна."
+      }
+     ],
+     "clip": "q05",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "这次旅游我拿的东西太多了，包很大，走得很慢。",
+       "pinyin": "Zhè cì lǚyóu wǒ ná de dōngxi tài duō le, bāo hěn dà, zǒu de hěn màn."
+      }
+     ],
+     "seconds": 12.3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "part": 2,
+   "type": "dialogue-picture",
+   "title": "第二部分",
+   "task": {
+    "text": "听对话，选择相应的图片。",
+    "pinyin": "Tīng duìhuà, xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Яриа бүрийг хоёр удаа сонсоно. Тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s06",
+     "questions": [
+      {
+       "id": "q06",
+       "number": 6,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Гадаа маш хүйтэн тул зузаан хувцасласан.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你怎么穿这么多？",
+         "pinyin": "Nǐ zěnme chuān zhème duō?"
+        },
+        {
+         "speaker": "男",
+         "text": "外面太冷了，我的手都不能动了。",
+         "pinyin": "Wàimiàn tài lěng le, wǒ de shǒu dōu bù néng dòng le."
+        }
+       ]
+      },
+      {
+       "id": "q07",
+       "number": 7,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Автобусны буудал дээр автобус хүлээж байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "我们等了二十分钟了，车怎么还不来？",
+         "pinyin": "Wǒmen děng le èrshí fēnzhōng le, chē zěnme hái bù lái?"
+        },
+        {
+         "speaker": "男",
+         "text": "你看，来了，就是前面那个十路车。",
+         "pinyin": "Nǐ kàn, lái le, jiù shì qiánmiàn nàge shí lù chē."
+        }
+       ]
+      },
+      {
+       "id": "q08",
+       "number": 8,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Зочид буудлын ажилтанд өрөөнийхөө тухай хэлж байна.",
+       "script": [
+        {
+         "speaker": "男",
+         "text": "你好，我们的房间里没有热水。",
+         "pinyin": "Nǐ hǎo, wǒmen de fángjiān li méiyǒu rè shuǐ."
+        },
+        {
+         "speaker": "女",
+         "text": "对不起，先生，我现在就让人上去看看。",
+         "pinyin": "Duìbuqǐ, xiānsheng, wǒ xiànzài jiù ràng rén shàngqu kànkan."
+        }
+       ]
+      },
+      {
+       "id": "q09",
+       "number": 9,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Халуун тул усанд сэлэхээр болсон.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "天这么热，我们下午去游泳吧。",
+         "pinyin": "Tiān zhème rè, wǒmen xiàwǔ qù yóuyǒng ba."
+        },
+        {
+         "speaker": "男",
+         "text": "好啊，我已经很长时间没游了。",
+         "pinyin": "Hǎo a, wǒ yǐjīng hěn cháng shíjiān méi yóu le."
+        }
+       ]
+      },
+      {
+       "id": "q10",
+       "number": 10,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Өнөөдөр бүрхэг, бороо орохгүй.",
+       "script": [
+        {
+         "speaker": "男",
+         "text": "今天是阴天，会不会下雨？",
+         "pinyin": "Jīntiān shì yīntiān, huì bu huì xià yǔ?"
+        },
+        {
+         "speaker": "女",
+         "text": "不会，手机上说今天没有雨，下午就晴了。",
+         "pinyin": "Bú huì, shǒujī shang shuō jīntiān méiyǒu yǔ, xiàwǔ jiù qíng le."
+        }
+       ]
+      }
+     ],
+     "clip": "p2",
+     "transcript": [
+      {
+       "speaker": null,
+       "text": "6.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你怎么穿这么多？",
+       "pinyin": "Nǐ zěnme chuān zhème duō?"
+      },
+      {
+       "speaker": "男",
+       "text": "外面太冷了，我的手都不能动了。",
+       "pinyin": "Wàimiàn tài lěng le, wǒ de shǒu dōu bù néng dòng le."
+      },
+      {
+       "speaker": null,
+       "text": "7.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "我们等了二十分钟了，车怎么还不来？",
+       "pinyin": "Wǒmen děng le èrshí fēnzhōng le, chē zěnme hái bù lái?"
+      },
+      {
+       "speaker": "男",
+       "text": "你看，来了，就是前面那个十路车。",
+       "pinyin": "Nǐ kàn, lái le, jiù shì qiánmiàn nàge shí lù chē."
+      },
+      {
+       "speaker": null,
+       "text": "8.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "男",
+       "text": "你好，我们的房间里没有热水。",
+       "pinyin": "Nǐ hǎo, wǒmen de fángjiān li méiyǒu rè shuǐ."
+      },
+      {
+       "speaker": "女",
+       "text": "对不起，先生，我现在就让人上去看看。",
+       "pinyin": "Duìbuqǐ, xiānsheng, wǒ xiànzài jiù ràng rén shàngqu kànkan."
+      },
+      {
+       "speaker": null,
+       "text": "9.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "天这么热，我们下午去游泳吧。",
+       "pinyin": "Tiān zhème rè, wǒmen xiàwǔ qù yóuyǒng ba."
+      },
+      {
+       "speaker": "男",
+       "text": "好啊，我已经很长时间没游了。",
+       "pinyin": "Hǎo a, wǒ yǐjīng hěn cháng shíjiān méi yóu le."
+      },
+      {
+       "speaker": null,
+       "text": "10.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "男",
+       "text": "今天是阴天，会不会下雨？",
+       "pinyin": "Jīntiān shì yīntiān, huì bu huì xià yǔ?"
+      },
+      {
+       "speaker": "女",
+       "text": "不会，手机上说今天没有雨，下午就晴了。",
+       "pinyin": "Bú huì, shǒujī shang shuō jīntiān méiyǒu yǔ, xiàwǔ jiù qíng le."
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/2af920ffe804de6e.svg",
+       "alt": "A guest at a hotel reception desk"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/9f31596a58235e71.svg",
+       "alt": "A cooked fish on a plate"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/bd13e99851ded753.svg",
+       "alt": "Dark clouds over houses"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/afb1bf93fef88e81.svg",
+       "alt": "A person in a coat and scarf with snowflakes"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/c82e1d07798c0cc9.svg",
+       "alt": "Three people waiting at a bus stop"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/43fe3ba82c53dc72.svg",
+       "alt": "A person swimming in a pool"
+      }
+     ],
+     "seconds": 96.9
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "part": 2,
+   "type": "dialogue-picture",
+   "title": "第二部分",
+   "task": {
+    "text": "听对话，选择相应的图片。",
+    "pinyin": "Tīng duìhuà, xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Яриа бүрийг хоёр удаа сонсоно. Тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s07",
+     "questions": [
+      {
+       "id": "q11",
+       "number": 11,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Онгоцноос буугаад гарч явна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你到机场了吗？",
+         "pinyin": "Nǐ dào jīchǎng le ma?"
+        },
+        {
+         "speaker": "男",
+         "text": "到了，我已经下飞机了，正往外走呢。",
+         "pinyin": "Dào le, wǒ yǐjīng xià fēijī le, zhèng wǎng wài zǒu ne."
+        }
+       ]
+      },
+      {
+       "id": "q12",
+       "number": 12,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Машинаа хурдан жолоодож байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你开得太快了，慢一点儿吧。",
+         "pinyin": "Nǐ kāi de tài kuài le, màn yìdiǎnr ba."
+        },
+        {
+         "speaker": "男",
+         "text": "没事，这条路上的车很少。",
+         "pinyin": "Méi shì, zhè tiáo lù shang de chē hěn shǎo."
+        }
+       ]
+      },
+      {
+       "id": "q13",
+       "number": 13,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Галт тэрэгний буудал дээр ирсэн.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "火车站到了，你快进去吧。",
+         "pinyin": "Huǒchēzhàn dào le, nǐ kuài jìnqu ba."
+        },
+        {
+         "speaker": "男",
+         "text": "好，谢谢你送我，到了北京我给你打电话。",
+         "pinyin": "Hǎo, xièxie nǐ sòng wǒ, dào le Běijīng wǒ gěi nǐ dǎ diànhuà."
+        }
+       ]
+      },
+      {
+       "id": "q14",
+       "number": 14,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Аялалд эмээ авч яваа.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你出门旅游还拿着药？",
+         "pinyin": "Nǐ chūmén lǚyóu hái ná zhe yào?"
+        },
+        {
+         "speaker": "男",
+         "text": "我在外面经常睡不好，这是医生让我吃的。",
+         "pinyin": "Wǒ zài wàimiàn jīngcháng shuì bu hǎo, zhè shì yīshēng ràng wǒ chī de."
+        }
+       ]
+      },
+      {
+       "id": "q15",
+       "number": 15,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Тавин хүний суудалтай том автобусны тухай.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "这个大车能坐多少人？",
+         "pinyin": "Zhège dà chē néng zuò duōshao rén?"
+        },
+        {
+         "speaker": "男",
+         "text": "五十个，我们公司的人明天都坐它去旅游。",
+         "pinyin": "Wǔshí ge, wǒmen gōngsī de rén míngtiān dōu zuò tā qù lǚyóu."
+        }
+       ]
+      }
+     ],
+     "clip": "p3",
+     "transcript": [
+      {
+       "speaker": null,
+       "text": "11.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你到机场了吗？",
+       "pinyin": "Nǐ dào jīchǎng le ma?"
+      },
+      {
+       "speaker": "男",
+       "text": "到了，我已经下飞机了，正往外走呢。",
+       "pinyin": "Dào le, wǒ yǐjīng xià fēijī le, zhèng wǎng wài zǒu ne."
+      },
+      {
+       "speaker": null,
+       "text": "12.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你开得太快了，慢一点儿吧。",
+       "pinyin": "Nǐ kāi de tài kuài le, màn yìdiǎnr ba."
+      },
+      {
+       "speaker": "男",
+       "text": "没事，这条路上的车很少。",
+       "pinyin": "Méi shì, zhè tiáo lù shang de chē hěn shǎo."
+      },
+      {
+       "speaker": null,
+       "text": "13.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "火车站到了，你快进去吧。",
+       "pinyin": "Huǒchēzhàn dào le, nǐ kuài jìnqu ba."
+      },
+      {
+       "speaker": "男",
+       "text": "好，谢谢你送我，到了北京我给你打电话。",
+       "pinyin": "Hǎo, xièxie nǐ sòng wǒ, dào le Běijīng wǒ gěi nǐ dǎ diànhuà."
+      },
+      {
+       "speaker": null,
+       "text": "14.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你出门旅游还拿着药？",
+       "pinyin": "Nǐ chūmén lǚyóu hái ná zhe yào?"
+      },
+      {
+       "speaker": "男",
+       "text": "我在外面经常睡不好，这是医生让我吃的。",
+       "pinyin": "Wǒ zài wàimiàn jīngcháng shuì bu hǎo, zhè shì yīshēng ràng wǒ chī de."
+      },
+      {
+       "speaker": null,
+       "text": "15.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "这个大车能坐多少人？",
+       "pinyin": "Zhège dà chē néng zuò duōshao rén?"
+      },
+      {
+       "speaker": "男",
+       "text": "五十个，我们公司的人明天都坐它去旅游。",
+       "pinyin": "Wǔshí ge, wǒmen gōngsī de rén míngtiān dōu zuò tā qù lǚyóu."
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/59c8e0e9beaafb79.svg",
+       "alt": "A train station with a clock"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/8ebd77b75c80622f.svg",
+       "alt": "A medicine bottle and pills"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/0ba2ba2b3cc88658.svg",
+       "alt": "A man driving a car"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/f079fd6b43c72f65.svg",
+       "alt": "Flowers in a vase"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/c4678ad15d62d16b.svg",
+       "alt": "A traveller beside a plane at an airport"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/a772d3cccde5ccac.svg",
+       "alt": "A bus"
+      }
+     ],
+     "seconds": 93.3
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "part": 3,
+   "type": "dialogue-question",
+   "title": "第三部分",
+   "task": {
+    "text": "听录音，选择答案。",
+    "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
+   },
+   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "sets": [
+    {
+     "id": "s08",
+     "questions": [
+      {
+       "id": "q16",
+       "number": 16,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "晚上",
+         "pinyin": "wǎnshang"
+        },
+        {
+         "label": "B",
+         "text": "早上",
+         "pinyin": "zǎoshang"
+        },
+        {
+         "label": "C",
+         "text": "白天",
+         "pinyin": "báitiān"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Өдөр нь хүйтэн биш, өглөө оройдоо хүйтэн."
+      }
+     ],
+     "clip": "q16",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "北京现在冷吗？我要拿什么衣服？",
+       "pinyin": "Běijīng xiànzài lěng ma? Wǒ yào ná shénme yīfu?"
+      },
+      {
+       "speaker": "女",
+       "text": "白天不冷，但是早上和晚上很冷，你多拿一件吧。",
+       "pinyin": "Báitiān bù lěng, dànshì zǎoshang hé wǎnshang hěn lěng, nǐ duō ná yí jiàn ba."
+      },
+      {
+       "speaker": null,
+       "text": "问：北京什么时候不冷？",
+       "pinyin": "Wèn: Běijīng shénme shíhou bù lěng?"
+      }
+     ],
+     "seconds": 30.5
+    },
+    {
+     "id": "s09",
+     "questions": [
+      {
+       "id": "q17",
+       "number": 17,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "十点",
+         "pinyin": "shí diǎn"
+        },
+        {
+         "label": "B",
+         "text": "十点半",
+         "pinyin": "shí diǎn bàn"
+        },
+        {
+         "label": "C",
+         "text": "九点半",
+         "pinyin": "jiǔ diǎn bàn"
+        }
+       ],
+       "answer": 2,
+       "explanation": "10 цагаас хагас цагийн өмнө: 9:30."
+      }
+     ],
+     "clip": "q17",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "去上海的火车是十一点的，我们几点出门？",
+       "pinyin": "Qù Shànghǎi de huǒchē shì shíyī diǎn de, wǒmen jǐ diǎn chūmén?"
+      },
+      {
+       "speaker": "男",
+       "text": "从家到火车站要四十分钟，我们十点走吧。",
+       "pinyin": "Cóng jiā dào huǒchēzhàn yào sìshí fēnzhōng, wǒmen shí diǎn zǒu ba."
+      },
+      {
+       "speaker": "女",
+       "text": "十点太晚了，早半个小时吧。",
+       "pinyin": "Shí diǎn tài wǎn le, zǎo bàn ge xiǎoshí ba."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的想几点出门？",
+       "pinyin": "Wèn: Nǚ de xiǎng jǐ diǎn chūmén?"
+      }
+     ],
+     "seconds": 32.1
+    },
+    {
+     "id": "s10",
+     "questions": [
+      {
+       "id": "q18",
+       "number": 18,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "五天",
+         "pinyin": "wǔ tiān"
+        },
+        {
+         "label": "B",
+         "text": "两天",
+         "pinyin": "liǎng tiān"
+        },
+        {
+         "label": "C",
+         "text": "三天",
+         "pinyin": "sān tiān"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Ажил нь хоёр өдөрт дуусна; гурав хоног нь амралт."
+      }
+     ],
+     "clip": "q18",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "你这次去上海是工作还是旅游？",
+       "pinyin": "Nǐ zhè cì qù Shànghǎi shì gōngzuò háishi lǚyóu?"
+      },
+      {
+       "speaker": "女",
+       "text": "是公司让我去的，但是事情两天就能做完，我想多住三天，在那儿玩玩。",
+       "pinyin": "Shì gōngsī ràng wǒ qù de, dànshì shìqing liǎng tiān jiù néng zuò wán, wǒ xiǎng duō zhù sān tiān, zài nàr wánwan."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的要在上海工作几天？",
+       "pinyin": "Wèn: Nǚ de yào zài Shànghǎi gōngzuò jǐ tiān?"
+      }
+     ],
+     "seconds": 32.6
+    },
+    {
+     "id": "s11",
+     "questions": [
+      {
+       "id": "q19",
+       "number": 19,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "地铁",
+         "pinyin": "dìtiě"
+        },
+        {
+         "label": "B",
+         "text": "飞机",
+         "pinyin": "fēijī"
+        },
+        {
+         "label": "C",
+         "text": "公交车",
+         "pinyin": "gōngjiāochē"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Энэ автобус очихгүй; дараагийн буудлаас метронд суух хэрэгтэй."
+      }
+     ],
+     "clip": "q19",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "请问，这路公交车到机场吗？",
+       "pinyin": "Qǐngwèn, zhè lù gōngjiāochē dào jīchǎng ma?"
+      },
+      {
+       "speaker": "男",
+       "text": "不到，你在下一站下车，那儿有去机场的地铁。",
+       "pinyin": "Bú dào, nǐ zài xià yí zhàn xià chē, nàr yǒu qù jīchǎng de dìtiě."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的下车后要坐什么？",
+       "pinyin": "Wèn: Nǚ de xià chē hòu yào zuò shénme?"
+      }
+     ],
+     "seconds": 24.2
+    },
+    {
+     "id": "s12",
+     "questions": [
+      {
+       "id": "q20",
+       "number": 20,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "星期一",
+         "pinyin": "xīngqīyī"
+        },
+        {
+         "label": "B",
+         "text": "星期二",
+         "pinyin": "xīngqī'èr"
+        },
+        {
+         "label": "C",
+         "text": "星期三",
+         "pinyin": "xīngqīsān"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Лхагва гарагт явах гэсэн ч мягмар гарагийнхыг буруу авсан."
+      }
+     ],
+     "clip": "q20",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "你的机票买好了吗？",
+       "pinyin": "Nǐ de jīpiào mǎi hǎo le ma?"
+      },
+      {
+       "speaker": "女",
+       "text": "买了，但是我买错了，买的是星期二的，我想星期三走。",
+       "pinyin": "Mǎi le, dànshì wǒ mǎi cuò le, mǎi de shì xīngqī'èr de, wǒ xiǎng xīngqīsān zǒu."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的买了哪天的机票？",
+       "pinyin": "Wèn: Nǚ de mǎi le nǎ tiān de jīpiào?"
+      }
+     ],
+     "seconds": 27.4
+    },
+    {
+     "id": "s13",
+     "questions": [
+      {
+       "id": "q21",
+       "number": 21,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "十天",
+         "pinyin": "shí tiān"
+        },
+        {
+         "label": "B",
+         "text": "一个星期",
+         "pinyin": "yí ge xīngqī"
+        },
+        {
+         "label": "C",
+         "text": "四天",
+         "pinyin": "sì tiān"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Долоо хоног гэж төлөвлөсөн ч дөрөв хоноод буцсан."
+      }
+     ],
+     "clip": "q21",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "这次去北京玩了几天？",
+       "pinyin": "Zhè cì qù Běijīng wán le jǐ tiān?"
+      },
+      {
+       "speaker": "男",
+       "text": "准备玩一个星期，但是公司有事，玩了四天就回来了。",
+       "pinyin": "Zhǔnbèi wán yí ge xīngqī, dànshì gōngsī yǒu shì, wán le sì tiān jiù huílai le."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的在北京玩了几天？",
+       "pinyin": "Wèn: Nán de zài Běijīng wán le jǐ tiān?"
+      }
+     ],
+     "seconds": 23.8
+    },
+    {
+     "id": "s14",
+     "questions": [
+      {
+       "id": "q22",
+       "number": 22,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "火车站",
+         "pinyin": "huǒchēzhàn"
+        },
+        {
+         "label": "B",
+         "text": "机场",
+         "pinyin": "jīchǎng"
+        },
+        {
+         "label": "C",
+         "text": "地铁站",
+         "pinyin": "dìtiězhàn"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Тэр галт тэрэгний буудал руу явах гэж байна; энэ талын унаа онгоцны буудал руу явдаг."
+      }
+     ],
+     "clip": "q22",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "请问，去火车站是在这儿坐车吗？",
+       "pinyin": "Qǐngwèn, qù huǒchēzhàn shì zài zhèr zuò chē ma?"
+      },
+      {
+       "speaker": "女",
+       "text": "不是，这边的车是去机场的，你要到路的那边去坐。",
+       "pinyin": "Bú shì, zhèbiān de chē shì qù jīchǎng de, nǐ yào dào lù de nàbiān qù zuò."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的要去哪儿？",
+       "pinyin": "Wèn: Nán de yào qù nǎr?"
+      }
+     ],
+     "seconds": 22.7
+    },
+    {
+     "id": "s15",
+     "questions": [
+      {
+       "id": "q23",
+       "number": 23,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "十点",
+         "pinyin": "shí diǎn"
+        },
+        {
+         "label": "B",
+         "text": "八点",
+         "pinyin": "bā diǎn"
+        },
+        {
+         "label": "C",
+         "text": "九点",
+         "pinyin": "jiǔ diǎn"
+        }
+       ],
+       "answer": 0,
+       "explanation": "8 цагт нисэх байсан, цаснаас болж хоёр цаг хойшилсон: 10 цаг."
+      }
+     ],
+     "clip": "q23",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "飞机不是八点飞吗？怎么还不让我们上去？",
+       "pinyin": "Fēijī bú shì bā diǎn fēi ma? Zěnme hái bú ràng wǒmen shàngqu?"
+      },
+      {
+       "speaker": "男",
+       "text": "机场说雪太大了，要晚两个小时。",
+       "pinyin": "Jīchǎng shuō xuě tài dà le, yào wǎn liǎng ge xiǎoshí."
+      },
+      {
+       "speaker": null,
+       "text": "问：飞机可能几点飞？",
+       "pinyin": "Wèn: Fēijī kěnéng jǐ diǎn fēi?"
+      }
+     ],
+     "seconds": 22.6
+    },
+    {
+     "id": "s16",
+     "questions": [
+      {
+       "id": "q24",
+       "number": 24,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "坐公交车",
+         "pinyin": "zuò gōngjiāochē"
+        },
+        {
+         "label": "B",
+         "text": "开车去",
+         "pinyin": "kāichē qù"
+        },
+        {
+         "label": "C",
+         "text": "跑步去",
+         "pinyin": "pǎobù qù"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Өнөөдөр цэлмэг тул гүйж явна."
+      }
+     ],
+     "clip": "q24",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "你每天都跑步去公司吗？",
+       "pinyin": "Nǐ měi tiān dōu pǎobù qù gōngsī ma?"
+      },
+      {
+       "speaker": "女",
+       "text": "天气好的时候我跑步去，下雨下雪就坐公交车。",
+       "pinyin": "Tiānqì hǎo de shíhou wǒ pǎobù qù, xià yǔ xià xuě jiù zuò gōngjiāochē."
+      },
+      {
+       "speaker": "男",
+       "text": "那今天呢？",
+       "pinyin": "Nà jīntiān ne?"
+      },
+      {
+       "speaker": "女",
+       "text": "你看外面，天多晴啊。",
+       "pinyin": "Nǐ kàn wàimiàn, tiān duō qíng a."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的今天怎么上班？",
+       "pinyin": "Wèn: Nǚ de jīntiān zěnme shàngbān?"
+      }
+     ],
+     "seconds": 32.1
+    },
+    {
+     "id": "s17",
+     "questions": [
+      {
+       "id": "q25",
+       "number": 25,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "房间太小",
+         "pinyin": "fángjiān tài xiǎo"
+        },
+        {
+         "label": "B",
+         "text": "离地铁站远",
+         "pinyin": "lí dìtiězhàn yuǎn"
+        },
+        {
+         "label": "C",
+         "text": "太贵了",
+         "pinyin": "tài guì le"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Өрөө том, хямд боловч метроноос хол."
+      }
+     ],
+     "clip": "q25",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "你住的酒店怎么样？",
+       "pinyin": "Nǐ zhù de jiǔdiàn zěnmeyàng?"
+      },
+      {
+       "speaker": "男",
+       "text": "房间很大，也不贵，但是离地铁站太远了，走路要半个小时。",
+       "pinyin": "Fángjiān hěn dà, yě bú guì, dànshì lí dìtiězhàn tài yuǎn le, zǒulù yào bàn ge xiǎoshí."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的觉得酒店哪儿不好？",
+       "pinyin": "Wèn: Nán de juéde jiǔdiàn nǎr bù hǎo?"
+      }
+     ],
+     "seconds": 25.1
+    }
+   ]
+  }
+ ]
+}

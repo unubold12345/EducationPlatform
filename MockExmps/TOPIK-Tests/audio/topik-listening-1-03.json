@@ -1,0 +1,1083 @@
+{
+ "id": "topik-listening-1-03",
+ "source": "Original synthetic Korean practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
+ "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "voices": {
+  "N": "N-1ac52648873e.wav",
+  "F1": "F1-98fec8084759.wav",
+  "F2": "F2-f2a7b355b5f4.wav",
+  "M1": "M1-699f153bd937.wav",
+  "M2": "M2-82a8a81cb7d2.wav"
+ },
+ "voiceDesign": {
+  "N": "A Korean man in his forties, a professional broadcast announcer for a national examination, with a calm, clear, mature voice, standard Seoul Korean, measured even pace, neutral and precise.",
+  "F1": "A cheerful Korean woman in her early twenties, a university student with a bright, lively, natural voice, speaking standard Seoul Korean in a relaxed everyday conversation with a friend.",
+  "F2": "A Korean woman in her late forties with a warm, composed, slightly low voice, speaking clear standard Seoul Korean, like an experienced teacher or a radio programme host.",
+  "M1": "A Korean man, about thirty years old, with a low-pitched male baritone voice, relaxed and friendly, speaking natural standard Seoul Korean in an everyday conversation with a colleague.",
+  "M2": "A Korean man in his fifties with a deep, calm, thoughtful voice, speaking clear standard Seoul Korean, like a professor giving a lecture or a company director."
+ },
+ "pace": 0.92,
+ "steps": 10,
+ "humanListeningReview": false,
+ "clips": {
+  "q01": {
+   "file": "listening-1-03-q01.mp3",
+   "seconds": 11.54,
+   "sha256": "4c456dfe3cb7fdd9d8e3c9a5d081ce6ad0c67f4ee8d69e6ea7af192327f49a5b",
+   "scriptSha256": "53bf72040bb04ea2fa7dd63f5d03bad6b36c866c7a90bd2c7432022300a6506b",
+   "voices": [
+    "F2",
+    "N"
+   ]
+  },
+  "q02": {
+   "file": "listening-1-03-q02.mp3",
+   "seconds": 6.42,
+   "sha256": "a5de4e72aa2e174bccf5296741976d111c3bf6040fb1841ba15025a02bb93f91",
+   "scriptSha256": "22fd0de2d5769d5eee42072d9e972d5594d721ce9025c61d69ad9a0b89489490",
+   "voices": [
+    "M2",
+    "N"
+   ]
+  },
+  "q03": {
+   "file": "listening-1-03-q03.mp3",
+   "seconds": 8.26,
+   "sha256": "0916659e642c41af134e879fa05efb7aa3cc1fc433d9e036db82977d5284e14d",
+   "scriptSha256": "d2432aa09c726711575cf69236f91c00957c6fee4a5068763f192f3919c494ab",
+   "voices": [
+    "F1",
+    "N"
+   ]
+  },
+  "q04": {
+   "file": "listening-1-03-q04.mp3",
+   "seconds": 10.45,
+   "sha256": "52eee6f1e2a294628b06913de397792a3037a0814aa96116d42a2f35b1121ab9",
+   "scriptSha256": "ad9186ffa634a35c874ead2c8fb2ed8257b5afa487d556346cf2c31735d6cd71",
+   "voices": [
+    "M1",
+    "N"
+   ]
+  },
+  "q05": {
+   "file": "listening-1-03-q05.mp3",
+   "seconds": 8.78,
+   "sha256": "4aedc382fbc8b2d549ab7bd27331443e1271d69c08bef05b7fe25d66523d6ba9",
+   "scriptSha256": "63257f170ffd476719dd4b5f152f1791c1269c59df3224341090b0b4ae80b237",
+   "voices": [
+    "F2",
+    "N"
+   ]
+  },
+  "q06": {
+   "file": "listening-1-03-q06.mp3",
+   "seconds": 24.34,
+   "sha256": "fa3d1d0535aab088d33e0b232f54fe1738190375fb8f6bbe71aea57c47c03cf4",
+   "scriptSha256": "a00b1c45f166e850e0deace57f6e3f11c0a94a915dfbfd551d154a42de904705",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q07": {
+   "file": "listening-1-03-q07.mp3",
+   "seconds": 20.08,
+   "sha256": "14093eb38d2716640f6b5dace99bdcf8e9efb9c3e7aac0f5a37f1981a8dd3b8f",
+   "scriptSha256": "90e6b618bdcca6189ca2489b96712d208483fa2455e4ddc4d70ed3f106ada198",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q08": {
+   "file": "listening-1-03-q08.mp3",
+   "seconds": 18.34,
+   "sha256": "ad8aea4de883f8142e88262b016cd2d35c89c58e984d045a370381c80c068c24",
+   "scriptSha256": "a23a82a1d4743d355a80c239e7be98bad8d51572bb56283871103640313e1cb2",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q09": {
+   "file": "listening-1-03-q09.mp3",
+   "seconds": 18.29,
+   "sha256": "eba3643e45f3072dfa8bec9c4796e0458fdc1e49f86999497c5aec3974fbcd26",
+   "scriptSha256": "f06484950ff4f1fc67d21646d4ab79eff61a96e08596c0ba72485845c0b23ae2",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q10": {
+   "file": "listening-1-03-q10.mp3",
+   "seconds": 16.04,
+   "sha256": "f1eb639c459285ba15cf19e0401e358f38d7a159063340f7387eea5427267668",
+   "scriptSha256": "3f9f35940690c74fb8c8472a1193b6082ace91dd39f8a77ff1922dc2811b5461",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q11": {
+   "file": "listening-1-03-q11.mp3",
+   "seconds": 33.0,
+   "sha256": "6384126b68e00f276e3b286a7c09c6d0ca2aeabcb92dd4ee084bd58928d3f327",
+   "scriptSha256": "fc9121c8dbbbcd423f3b787c6e7589b12c7738ba17dc892355e50d8b27123e4f",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q12": {
+   "file": "listening-1-03-q12.mp3",
+   "seconds": 22.82,
+   "sha256": "620fe8c72c8dd63ed6ab22b0c568629b0ec673c6108af1fabea55e5d9df0ed6e",
+   "scriptSha256": "ddb4d975c0ae918f816c2c3fbfea07e8741c7a5145653c4dd0c76c287888f231",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q13": {
+   "file": "listening-1-03-q13.mp3",
+   "seconds": 37.25,
+   "sha256": "4b7788827c56aec98ae88212e8030ec614b91085fa0eb98e3af5473b697f4495",
+   "scriptSha256": "8fa014329bfb60112524cfdcad3ac71fd59b3ee7c30ce18577ab38624f9771dd",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q14": {
+   "file": "listening-1-03-q14.mp3",
+   "seconds": 38.36,
+   "sha256": "21a395e270249d0836d8e2d78a0ba8d936b0f8efd9fa9f6a4487a5bbd911ebe7",
+   "scriptSha256": "3719023c1fda09fa7ed7c7ccba25e06b2e8fae72f8be5447dbb5201ad6fbd25f",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q15": {
+   "file": "listening-1-03-q15.mp3",
+   "seconds": 34.69,
+   "sha256": "3bc1a615d97536ddaa14ad7b4ccc4543bd616030bf4695ec3d8eab4d749b1f7f",
+   "scriptSha256": "b39d71db576cb5e3b180e6a173f8384330dbab6b1c7919ad068ca75c58e5c954",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q16": {
+   "file": "listening-1-03-q16.mp3",
+   "seconds": 43.73,
+   "sha256": "161d1582d276703dce05c482df5f7dd108936ab1db4d6c233881123b4af082ea",
+   "scriptSha256": "0c67bff2f52db199eda930197742c4e8ba0d1e8e5f3c9458afa72a4498278a28",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q17": {
+   "file": "listening-1-03-q17.mp3",
+   "seconds": 66.12,
+   "sha256": "06e3823e1666ef6289d42ac99d5e8a9e34051620f3ec57208c338535c46236bf",
+   "scriptSha256": "154f2d20f3c6e849f7eaa01016381c05d72d7e1e300aad6a20c6627404557d47",
+   "voices": [
+    "F1",
+    "N"
+   ]
+  },
+  "q19": {
+   "file": "listening-1-03-q19.mp3",
+   "seconds": 86.81,
+   "sha256": "5331ce3f47d1d068ff539e3c156817e151eaf45bd00fc46bdbf78a219ba55934",
+   "scriptSha256": "c5d5bf81e16e82bb6ebbbedc0a4663df847b535527fe693c68dbac0fe102aed2",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "다음을 듣고 물음에 맞는 대답을 고르십시오."
+  },
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "일 번."
+  },
+  {
+   "clip": "q01",
+   "voice": "F2",
+   "text": "부산까지 기차로 가요?"
+  },
+  {
+   "clip": "q01",
+   "voice": "F2",
+   "text": "부산까지 기차로 가요?"
+  },
+  {
+   "clip": "q02",
+   "voice": "N",
+   "text": "이 번."
+  },
+  {
+   "clip": "q02",
+   "voice": "M2",
+   "text": "공항에 어떻게 가요?"
+  },
+  {
+   "clip": "q02",
+   "voice": "M2",
+   "text": "공항에 어떻게 가요?"
+  },
+  {
+   "clip": "q03",
+   "voice": "N",
+   "text": "삼 번."
+  },
+  {
+   "clip": "q03",
+   "voice": "F1",
+   "text": "제주도에 며칠 동안 있을 거예요?"
+  },
+  {
+   "clip": "q03",
+   "voice": "F1",
+   "text": "제주도에 며칠 동안 있을 거예요?"
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "다음을 듣고 이어지는 말을 고르십시오."
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "사 번."
+  },
+  {
+   "clip": "q04",
+   "voice": "M1",
+   "text": "여행 잘 다녀오세요."
+  },
+  {
+   "clip": "q04",
+   "voice": "M1",
+   "text": "여행 잘 다녀오세요."
+  },
+  {
+   "clip": "q05",
+   "voice": "N",
+   "text": "오 번."
+  },
+  {
+   "clip": "q05",
+   "voice": "F2",
+   "text": "길을 가르쳐 주셔서 감사합니다."
+  },
+  {
+   "clip": "q05",
+   "voice": "F2",
+   "text": "길을 가르쳐 주셔서 감사합니다."
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "여기는 어디입니까? 알맞은 것을 고르십시오."
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "육 번."
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "서울역까지 가 주세요."
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "얼마나 걸려요?"
+  },
+  {
+   "clip": "q06",
+   "voice": "F1",
+   "text": "길이 안 막히면 이십 분쯤 걸려요."
+  },
+  {
+   "clip": "q06",
+   "voice": "F1",
+   "text": "안전벨트를 매 주세요."
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "서울역까지 가 주세요."
+  },
+  {
+   "clip": "q06",
+   "voice": "M2",
+   "text": "얼마나 걸려요?"
+  },
+  {
+   "clip": "q06",
+   "voice": "F1",
+   "text": "길이 안 막히면 이십 분쯤 걸려요."
+  },
+  {
+   "clip": "q06",
+   "voice": "F1",
+   "text": "안전벨트를 매 주세요."
+  },
+  {
+   "clip": "q07",
+   "voice": "N",
+   "text": "칠 번."
+  },
+  {
+   "clip": "q07",
+   "voice": "F2",
+   "text": "방에서 바다가 보여요?"
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "네, 보입니다."
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "열쇠는 여기 있고 아침 식사는 일곱 시부터 일 층에서 하실 수 있습니다."
+  },
+  {
+   "clip": "q07",
+   "voice": "F2",
+   "text": "방에서 바다가 보여요?"
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "네, 보입니다."
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "열쇠는 여기 있고 아침 식사는 일곱 시부터 일 층에서 하실 수 있습니다."
+  },
+  {
+   "clip": "q08",
+   "voice": "N",
+   "text": "팔 번."
+  },
+  {
+   "clip": "q08",
+   "voice": "M2",
+   "text": "가방은 이것 하나만 부치실 거예요?"
+  },
+  {
+   "clip": "q08",
+   "voice": "F1",
+   "text": "네, 작은 가방은 들고 탈 거예요."
+  },
+  {
+   "clip": "q08",
+   "voice": "F1",
+   "text": "창문 쪽 자리로 주세요."
+  },
+  {
+   "clip": "q08",
+   "voice": "M2",
+   "text": "가방은 이것 하나만 부치실 거예요?"
+  },
+  {
+   "clip": "q08",
+   "voice": "F1",
+   "text": "네, 작은 가방은 들고 탈 거예요."
+  },
+  {
+   "clip": "q08",
+   "voice": "F1",
+   "text": "창문 쪽 자리로 주세요."
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오."
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "구 번."
+  },
+  {
+   "clip": "q09",
+   "voice": "M1",
+   "text": "내일도 비가 와요?"
+  },
+  {
+   "clip": "q09",
+   "voice": "F1",
+   "text": "아니요, 내일은 맑고 따뜻할 거예요."
+  },
+  {
+   "clip": "q09",
+   "voice": "M1",
+   "text": "내일도 비가 와요?"
+  },
+  {
+   "clip": "q09",
+   "voice": "F1",
+   "text": "아니요, 내일은 맑고 따뜻할 거예요."
+  },
+  {
+   "clip": "q10",
+   "voice": "N",
+   "text": "십 번."
+  },
+  {
+   "clip": "q10",
+   "voice": "F2",
+   "text": "집에서 회사까지 뭘 타고 다녀요?"
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "지하철을 타요."
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "버스는 길이 막혀서 안 타요."
+  },
+  {
+   "clip": "q10",
+   "voice": "F2",
+   "text": "집에서 회사까지 뭘 타고 다녀요?"
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "지하철을 타요."
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "버스는 길이 막혀서 안 타요."
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "다음 대화를 듣고 알맞은 그림을 고르십시오."
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "십일 번."
+  },
+  {
+   "clip": "q11",
+   "voice": "F2",
+   "text": "민수 씨, 오늘도 버스 타고 왔어요?"
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "아니요, 버스를 놓쳤어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "택시를 타려고 했는데 택시도 없었어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "그래서 지하철을 타고 왔어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F2",
+   "text": "아침부터 힘들었겠네요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F2",
+   "text": "민수 씨, 오늘도 버스 타고 왔어요?"
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "아니요, 버스를 놓쳤어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "택시를 타려고 했는데 택시도 없었어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M1",
+   "text": "그래서 지하철을 타고 왔어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F2",
+   "text": "아침부터 힘들었겠네요."
+  },
+  {
+   "clip": "q12",
+   "voice": "N",
+   "text": "십이 번."
+  },
+  {
+   "clip": "q12",
+   "voice": "M1",
+   "text": "밖에 아직 비가 와요?"
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "비는 아까 그쳤어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "그런데 지금은 눈이 오고 있어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M1",
+   "text": "그래요? 그럼 따뜻한 옷을 입고 나가야겠어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M1",
+   "text": "밖에 아직 비가 와요?"
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "비는 아까 그쳤어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "그런데 지금은 눈이 오고 있어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M1",
+   "text": "그래요? 그럼 따뜻한 옷을 입고 나가야겠어요."
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "다음을 듣고 대화 내용과 같은 것을 고르십시오."
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "십삼 번."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "실례합니다."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "시청에 가려면 어떻게 가야 돼요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "저 은행 앞에서 길을 건너서 왼쪽으로 가세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "오 분쯤 걸려요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "버스를 안 타도 돼요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "네, 버스를 기다리는 것보다 걸어가는 게 더 빨라요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "실례합니다."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "시청에 가려면 어떻게 가야 돼요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "저 은행 앞에서 길을 건너서 왼쪽으로 가세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "오 분쯤 걸려요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "버스를 안 타도 돼요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "F2",
+   "text": "네, 버스를 기다리는 것보다 걸어가는 게 더 빨라요."
+  },
+  {
+   "clip": "q14",
+   "voice": "N",
+   "text": "십사 번."
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "지훈 씨, 이번 휴가에 어디로 가요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "처음에는 바다에 가려고 했어요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "그런데 호텔에 빈방이 없어서 못 가요."
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "그럼 집에서 쉴 거예요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "아니요, 대신 친구하고 산에 가기로 했어요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "산 아래에 친구 할머니 댁이 있어서 거기에서 잘 거예요."
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "지훈 씨, 이번 휴가에 어디로 가요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "처음에는 바다에 가려고 했어요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "그런데 호텔에 빈방이 없어서 못 가요."
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "그럼 집에서 쉴 거예요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "아니요, 대신 친구하고 산에 가기로 했어요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M1",
+   "text": "산 아래에 친구 할머니 댁이 있어서 거기에서 잘 거예요."
+  },
+  {
+   "clip": "q15",
+   "voice": "N",
+   "text": "십오 번."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "부산 가는 기차표 한 장 주세요."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "열 시 기차는 자리가 없고 열 시 사십 분 기차는 있습니다."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "그럼 그걸로 주세요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "부산에 몇 시에 도착해요?"
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "한 시 십 분에 도착합니다."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "삼 번 타는 곳에서 타세요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "부산 가는 기차표 한 장 주세요."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "열 시 기차는 자리가 없고 열 시 사십 분 기차는 있습니다."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "그럼 그걸로 주세요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "부산에 몇 시에 도착해요?"
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "한 시 십 분에 도착합니다."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "삼 번 타는 곳에서 타세요."
+  },
+  {
+   "clip": "q16",
+   "voice": "N",
+   "text": "다음을 듣고 여자의 중심 생각을 고르십시오."
+  },
+  {
+   "clip": "q16",
+   "voice": "N",
+   "text": "십육 번."
+  },
+  {
+   "clip": "q16",
+   "voice": "M2",
+   "text": "주말에 여행을 가는데 호텔을 아직 안 정했어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M2",
+   "text": "가서 찾으려고요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "요즘은 여행 가는 사람이 많아서 방이 없을 수 있어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M2",
+   "text": "그래도 가서 직접 보고 정하는 게 좋지 않아요?"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "방이 없으면 고생하잖아요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "미리 예약하면 마음도 편하고 값도 더 싸요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M2",
+   "text": "주말에 여행을 가는데 호텔을 아직 안 정했어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M2",
+   "text": "가서 찾으려고요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "요즘은 여행 가는 사람이 많아서 방이 없을 수 있어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M2",
+   "text": "그래도 가서 직접 보고 정하는 게 좋지 않아요?"
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "방이 없으면 고생하잖아요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F2",
+   "text": "미리 예약하면 마음도 편하고 값도 더 싸요."
+  },
+  {
+   "clip": "q17",
+   "voice": "N",
+   "text": "다음을 듣고 물음에 답하십시오."
+  },
+  {
+   "clip": "q17",
+   "voice": "N",
+   "text": "십칠 번부터 십팔 번까지."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "승객 여러분께 알려 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "오전 열한 시에 제주로 출발하는 비행기가 눈 때문에 늦게 출발합니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "지금 제주 공항에 눈이 많이 와서 비행기가 내릴 수 없습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "새 출발 시간은 오후 한 시 삼십 분입니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "기다리시는 동안 이 층 식당에서 점심을 드실 수 있습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "표를 보여 주시면 음료수를 무료로 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "출발 삼십 분 전까지 오 번 문 앞으로 와 주시기 바랍니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "승객 여러분께 알려 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "오전 열한 시에 제주로 출발하는 비행기가 눈 때문에 늦게 출발합니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "지금 제주 공항에 눈이 많이 와서 비행기가 내릴 수 없습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "새 출발 시간은 오후 한 시 삼십 분입니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "기다리시는 동안 이 층 식당에서 점심을 드실 수 있습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "표를 보여 주시면 음료수를 무료로 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "F1",
+   "text": "출발 삼십 분 전까지 오 번 문 앞으로 와 주시기 바랍니다."
+  },
+  {
+   "clip": "q19",
+   "voice": "N",
+   "text": "다음을 듣고 물음에 답하십시오."
+  },
+  {
+   "clip": "q19",
+   "voice": "N",
+   "text": "십구 번부터 이십 번까지."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "마이클 씨, 지난 주말에 경주에 갔다 왔지요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "어땠어요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "정말 좋았어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그런데 토요일에 하루 종일 비가 와서 구경을 많이 못 했어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "아이고, 그럼 뭐 했어요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "박물관에만 있었어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "일요일에는 날씨가 맑았는데 기차 시간 때문에 오전에만 구경했어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "아쉬웠겠네요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "경주는 자전거를 타고 구경하면 좋은데요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "맞아요. 이번에는 못 본 데가 너무 많아서 다음 달에 한 번 더 가려고 해요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그때는 자전거도 빌려서 탈 거예요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "다음 달에는 꽃이 많이 피어서 더 예쁠 거예요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "네, 그때는 이틀이 아니라 사흘 동안 있을 거예요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "마이클 씨, 지난 주말에 경주에 갔다 왔지요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "어땠어요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "정말 좋았어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그런데 토요일에 하루 종일 비가 와서 구경을 많이 못 했어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "아이고, 그럼 뭐 했어요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "박물관에만 있었어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "일요일에는 날씨가 맑았는데 기차 시간 때문에 오전에만 구경했어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "아쉬웠겠네요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "경주는 자전거를 타고 구경하면 좋은데요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "맞아요. 이번에는 못 본 데가 너무 많아서 다음 달에 한 번 더 가려고 해요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그때는 자전거도 빌려서 탈 거예요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "다음 달에는 꽃이 많이 피어서 더 예쁠 거예요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "네, 그때는 이틀이 아니라 사흘 동안 있을 거예요."
+  }
+ ]
+}

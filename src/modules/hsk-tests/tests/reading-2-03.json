@@ -1,0 +1,788 @@
+{
+ "id": "hsk-reading-2-03",
+ "skill": "reading",
+ "level": 2,
+ "number": 3,
+ "summary": "Шалгалт, худалдан авалт, хоолны газар, сонирхол",
+ "seconds": 1800,
+ "groups": [
+  {
+   "number": 1,
+   "part": 1,
+   "type": "sentence-picture-bank",
+   "title": "第一部分",
+   "task": {
+    "text": "选择相应的图片。",
+    "pinyin": "Xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Өгүүлбэр бүрт тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s01",
+     "questions": [
+      {
+       "id": "q01",
+       "number": 1,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Шалгалт өгч байна.",
+       "line": {
+        "text": "他正在考试，还有十分钟时间就到了。",
+        "pinyin": "Tā zhèngzài kǎoshì, hái yǒu shí fēnzhōng shíjiān jiù dào le."
+       }
+      },
+      {
+       "id": "q02",
+       "number": 2,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Их юм худалдаж авсан.",
+       "line": {
+        "text": "她在商场买了很多东西，两只手都拿不下了。",
+        "pinyin": "Tā zài shāngchǎng mǎi le hěn duō dōngxi, liǎng zhī shǒu dōu ná bu xià le."
+       }
+      },
+      {
+       "id": "q03",
+       "number": 3,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Загас авах гэж байна.",
+       "line": {
+        "text": "我想买这条鱼，晚上做给孩子吃。",
+        "pinyin": "Wǒ xiǎng mǎi zhè tiáo yú, wǎnshang zuò gěi háizi chī."
+       }
+      },
+      {
+       "id": "q04",
+       "number": 4,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Зураг сайн зурдаг.",
+       "line": {
+        "text": "他很会画画，是跟爷爷学的。",
+        "pinyin": "Tā hěn huì huà huà, shì gēn yéye xué de."
+       }
+      },
+      {
+       "id": "q05",
+       "number": 5,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Багаасаа сагсан бөмбөг тоглох дуртай.",
+       "line": {
+        "text": "他个子很高，从小就爱打篮球。",
+        "pinyin": "Tā gèzi hěn gāo, cóngxiǎo jiù ài dǎ lánqiú."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/4fb2b00a7372fbf1.svg",
+       "alt": "A fish"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/8a0cba937a2e0f32.svg",
+       "alt": "A student writing a test at a desk under a clock"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/79c53e0d782e362f.svg",
+       "alt": "A schoolbag"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/073331441bd262e5.svg",
+       "alt": "A boy playing basketball"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/42b703b4144230c6.svg",
+       "alt": "A person painting a picture"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/71a7793725ff501f.svg",
+       "alt": "A person carrying shopping bags"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "part": 2,
+   "type": "gap",
+   "title": "第二部分",
+   "task": {
+    "text": "选词填空。",
+    "pinyin": "Xuǎn cí tiánkòng."
+   },
+   "note": "Хоосон зайд тохирох үгийг A–F-ээс сонгоно; нэг үг илүү.",
+   "sets": [
+    {
+     "id": "s02",
+     "questions": [
+      {
+       "id": "q06",
+       "number": 6,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "没听懂 «сонсоод ойлгосонгүй».",
+       "line": {
+        "text": "老师说得太快了，我没听（　）。",
+        "pinyin": "Lǎoshī shuō de tài kuài le, wǒ méi tīng (  )."
+       }
+      },
+      {
+       "id": "q07",
+       "number": 7,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Өмдний тооллын үг: 条.",
+       "line": {
+        "text": "这（　）裤子有点儿长，有小一点儿的吗？",
+        "pinyin": "Zhè (  ) kùzi yǒudiǎnr cháng, yǒu xiǎo yìdiǎnr de ma?"
+       }
+      },
+      {
+       "id": "q08",
+       "number": 8,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Ангидаа хамгийн гоё: 最好看.",
+       "line": {
+        "text": "我们班小红的汉字写得（　）好看。",
+        "pinyin": "Wǒmen bān Xiǎo Hóng de Hànzì xiě de (  ) hǎokàn."
+       }
+      },
+      {
+       "id": "q09",
+       "number": 9,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Нэрийг дахин асууж байгаа тул мартсан: 忘了.",
+       "line": {
+        "text": "对不起，我（　）了你的名字，你姓什么？",
+        "pinyin": "Duìbuqǐ, wǒ (  ) le nǐ de míngzi, nǐ xìng shénme?"
+       }
+      },
+      {
+       "id": "q10",
+       "number": 10,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "跟…一起 «…-тай хамт».",
+       "line": {
+        "text": "周六你想跟我们（　）去游泳吗？",
+        "pinyin": "Zhōuliù nǐ xiǎng gēn wǒmen (  ) qù yóuyǒng ma?"
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "条",
+       "pinyin": "tiáo"
+      },
+      {
+       "label": "B",
+       "text": "懂",
+       "pinyin": "dǒng"
+      },
+      {
+       "label": "C",
+       "text": "机场",
+       "pinyin": "jīchǎng"
+      },
+      {
+       "label": "D",
+       "text": "忘",
+       "pinyin": "wàng"
+      },
+      {
+       "label": "E",
+       "text": "最",
+       "pinyin": "zuì"
+      },
+      {
+       "label": "F",
+       "text": "一起",
+       "pinyin": "yìqǐ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "part": 3,
+   "type": "sentence-match",
+   "title": "第三部分",
+   "task": {
+    "text": "选择相应的句子。",
+    "pinyin": "Xuǎnzé xiāngyìng de jùzi."
+   },
+   "note": "Өгүүлбэр бүрт тохирох өгүүлбэрийг A–F-ээс сонгоно; нэг нь илүү.",
+   "sets": [
+    {
+     "id": "s03",
+     "questions": [
+      {
+       "id": "q11",
+       "number": 11,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Шалгалт ямар болсныг асуусан.",
+       "line": {
+        "text": "这次考试你考得怎么样？",
+        "pinyin": "Zhè cì kǎoshì nǐ kǎo de zěnmeyàng?"
+       }
+      },
+      {
+       "id": "q12",
+       "number": 12,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Хоолны захиалга асуусан.",
+       "line": {
+        "text": "两位想吃什么？",
+        "pinyin": "Liǎng wèi xiǎng chī shénme?"
+       }
+      },
+      {
+       "id": "q13",
+       "number": 13,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Үнийг асуусан.",
+       "line": {
+        "text": "这个包多少钱？",
+        "pinyin": "Zhège bāo duōshao qián?"
+       }
+      },
+      {
+       "id": "q14",
+       "number": 14,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Сонирхлыг асуусан: хөл бөмбөг.",
+       "line": {
+        "text": "你有什么爱好？",
+        "pinyin": "Nǐ yǒu shénme àihào?"
+       }
+      },
+      {
+       "id": "q15",
+       "number": 15,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Интернэтээс юу харж байгааг асуусан.",
+       "line": {
+        "text": "你在网上看什么呢？",
+        "pinyin": "Nǐ zài wǎngshàng kàn shénme ne?"
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "三百二，今天买可以便宜二十。",
+       "pinyin": "Sānbǎi èr, jīntiān mǎi kěyǐ piányi èrshí."
+      },
+      {
+       "label": "B",
+       "text": "看看有没有便宜的机票。",
+       "pinyin": "Kànkan yǒu méiyǒu piányi de jīpiào."
+      },
+      {
+       "label": "C",
+       "text": "我每天七点半到教室。",
+       "pinyin": "Wǒ měi tiān qī diǎn bàn dào jiàoshì."
+      },
+      {
+       "label": "D",
+       "text": "不太好，有两个题不会做。",
+       "pinyin": "Bú tài hǎo, yǒu liǎng ge tí bú huì zuò."
+      },
+      {
+       "label": "E",
+       "text": "一条鱼，一个菜，再要两杯绿茶。",
+       "pinyin": "Yì tiáo yú, yí ge cài, zài yào liǎng bēi lǜchá."
+      },
+      {
+       "label": "F",
+       "text": "我喜欢踢足球，每个周日都去踢。",
+       "pinyin": "Wǒ xǐhuan tī zúqiú, měi ge zhōurì dōu qù tī."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "part": 3,
+   "type": "sentence-match",
+   "title": "第三部分",
+   "task": {
+    "text": "选择相应的句子。",
+    "pinyin": "Xuǎnzé xiāngyìng de jùzi."
+   },
+   "note": "Өгүүлбэр бүрт тохирох өгүүлбэрийг A–F-ээс сонгоно; нэг нь илүү.",
+   "sets": [
+    {
+     "id": "s04",
+     "questions": [
+      {
+       "id": "q16",
+       "number": 16,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Амттай, хямд тул хүн ихтэй.",
+       "line": {
+        "text": "这家饭馆的菜好吃，也不贵。",
+        "pinyin": "Zhè jiā fànguǎn de cài hǎochī, yě bú guì."
+       }
+      },
+      {
+       "id": "q17",
+       "number": 17,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Үзэг эвдэрсэн тул илүү үзэг асуусан.",
+       "line": {
+        "text": "我的笔坏了。",
+        "pinyin": "Wǒ de bǐ huài le."
+       }
+      },
+      {
+       "id": "q18",
+       "number": 18,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Зурган дээр юу байгааг үргэлжлүүлсэн.",
+       "line": {
+        "text": "妹妹的房间里都是她自己画的画。",
+        "pinyin": "Mèimei de fángjiān li dōu shì tā zìjǐ huà de huà."
+       }
+      },
+      {
+       "id": "q19",
+       "number": 19,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Бүгдийг хийсэн ч зөв эсэхийг мэдэхгүй.",
+       "line": {
+        "text": "这些题我都做完了。",
+        "pinyin": "Zhèxiē tí wǒ dōu zuòwán le."
+       }
+      },
+      {
+       "id": "q20",
+       "number": 20,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Цаг авах гэсэн боловч үнэтэй.",
+       "line": {
+        "text": "我想给爸爸买一个手表。",
+        "pinyin": "Wǒ xiǎng gěi bàba mǎi yí ge shǒubiǎo."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "你那儿有没有多的？",
+       "pinyin": "Nǐ nàr yǒu méiyǒu duō de?"
+      },
+      {
+       "label": "B",
+       "text": "所以每天来吃饭的人都很多。",
+       "pinyin": "Suǒyǐ měi tiān lái chīfàn de rén dōu hěn duō."
+      },
+      {
+       "label": "C",
+       "text": "但是不知道做得对不对。",
+       "pinyin": "Dànshì bù zhīdào zuò de duì bu duì."
+      },
+      {
+       "label": "D",
+       "text": "有花，有鸟，还有我们一家人。",
+       "pinyin": "Yǒu huā, yǒu niǎo, hái yǒu wǒmen yì jiā rén."
+      },
+      {
+       "label": "E",
+       "text": "但是商场里的都太贵了。",
+       "pinyin": "Dànshì shāngchǎng li de dōu tài guì le."
+      },
+      {
+       "label": "F",
+       "text": "他已经在门口等了半天了。",
+       "pinyin": "Tā yǐjīng zài ménkǒu děng le bàntiān le."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "part": 4,
+   "type": "text-question",
+   "title": "第四部分",
+   "task": {
+    "text": "阅读短文，选择正确的答案。",
+    "pinyin": "Yuèdú duǎnwén, xuǎnzé zhèngquè de dá'àn."
+   },
+   "note": "Богино текстийг уншаад ★ асуултын зөв хариултыг гурван сонголтоос сонгоно.",
+   "sets": [
+    {
+     "id": "s05",
+     "questions": [
+      {
+       "id": "q21",
+       "number": 21,
+       "line": {
+        "text": "我们班有四十个学生。这次汉语考试，一半的人考了九十多分，有两个人没考到六十分。老师说，下次考试前大家要多准备。",
+        "pinyin": "Wǒmen bān yǒu sìshí ge xuésheng. Zhè cì Hànyǔ kǎoshì, yíbàn de rén kǎo le jiǔshí duō fēn, yǒu liǎng ge rén méi kǎodào liùshí fēn. Lǎoshī shuō, xià cì kǎoshì qián dàjiā yào duō zhǔnbèi."
+       },
+       "statement": {
+        "text": "多少人考了九十多分？",
+        "pinyin": "Duōshao rén kǎo le jiǔshí duō fēn?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "四十个",
+         "pinyin": "sìshí ge"
+        },
+        {
+         "label": "B",
+         "text": "二十个",
+         "pinyin": "èrshí ge"
+        },
+        {
+         "label": "C",
+         "text": "两个",
+         "pinyin": "liǎng ge"
+        }
+       ],
+       "answer": 1,
+       "explanation": "40 сурагчийн тал нь: 20."
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "questions": [
+      {
+       "id": "q22",
+       "number": 22,
+       "line": {
+        "text": "这件红色的衣服三百块，那件白色的比它便宜五十块。我觉得红色的好看，但是我包里就有二百六十块钱。所以我买了白色的。",
+        "pinyin": "Zhè jiàn hóngsè de yīfu sānbǎi kuài, nà jiàn báisè de bǐ tā piányi wǔshí kuài. Wǒ juéde hóngsè de hǎokàn, dànshì wǒ bāo li jiù yǒu èrbǎi liùshí kuài qián. Suǒyǐ wǒ mǎi le báisè de."
+       },
+       "statement": {
+        "text": "他为什么没买红色的？",
+        "pinyin": "Tā wèi shénme méi mǎi hóngsè de?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "他的钱太少",
+         "pinyin": "tā de qián tài shǎo"
+        },
+        {
+         "label": "B",
+         "text": "他不喜欢红色",
+         "pinyin": "tā bù xǐhuan hóngsè"
+        },
+        {
+         "label": "C",
+         "text": "白色的好看",
+         "pinyin": "báisè de hǎokàn"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Улаан нь 300, түүнд 260 юань л байсан."
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "questions": [
+      {
+       "id": "q23",
+       "number": 23,
+       "line": {
+        "text": "我们三个人去饭馆吃饭，点了一条鱼和两个菜。鱼太好吃了，很快就吃完了，我们就再要了一条。那天我们吃得很高兴。",
+        "pinyin": "Wǒmen sān ge rén qù fànguǎn chīfàn, diǎn le yì tiáo yú hé liǎng ge cài. Yú tài hǎochī le, hěn kuài jiù chīwán le, wǒmen jiù zài yào le yì tiáo. Nà tiān wǒmen chī de hěn gāoxìng."
+       },
+       "statement": {
+        "text": "他们要了几条鱼？",
+        "pinyin": "Tāmen yào le jǐ tiáo yú?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "三条",
+         "pinyin": "sān tiáo"
+        },
+        {
+         "label": "B",
+         "text": "一条",
+         "pinyin": "yì tiáo"
+        },
+        {
+         "label": "C",
+         "text": "两条",
+         "pinyin": "liǎng tiáo"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Эхлээд нэг, дараа нь дахин нэг: хоёр загас."
+      }
+     ]
+    },
+    {
+     "id": "s08",
+     "questions": [
+      {
+       "id": "q24",
+       "number": 24,
+       "line": {
+        "text": "小红的爱好很多。星期一、三、五下课后她去学跳舞，星期二和星期四学画画，周六上午去游泳。星期天她什么课都没有，可以睡到中午。",
+        "pinyin": "Xiǎo Hóng de àihào hěn duō. Xīngqīyī, sān, wǔ xiàkè hòu tā qù xué tiàowǔ, xīngqī'èr hé xīngqīsì xué huà huà, zhōuliù shàngwǔ qù yóuyǒng. Xīngqītiān tā shénme kè dōu méiyǒu, kěyǐ shuì dào zhōngwǔ."
+       },
+       "statement": {
+        "text": "小红哪天可以很晚起床？",
+        "pinyin": "Xiǎo Hóng nǎ tiān kěyǐ hěn wǎn qǐchuáng?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "星期天",
+         "pinyin": "xīngqītiān"
+        },
+        {
+         "label": "B",
+         "text": "星期五",
+         "pinyin": "xīngqīwǔ"
+        },
+        {
+         "label": "C",
+         "text": "周六",
+         "pinyin": "zhōuliù"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Ням гарагт хичээлгүй, үд хүртэл унтаж болно."
+      }
+     ]
+    },
+    {
+     "id": "s09",
+     "questions": [
+      {
+       "id": "q25",
+       "number": 25,
+       "line": {
+        "text": "去年爷爷还不会上网，是我教他的。现在他每天在网上看电影，还在网上买东西。奶奶说，爷爷看手机的时间比睡觉的时间还长。",
+        "pinyin": "Qùnián yéye hái bú huì shàngwǎng, shì wǒ jiāo tā de. Xiànzài tā měi tiān zài wǎngshàng kàn diànyǐng, hái zài wǎngshàng mǎi dōngxi. Nǎinai shuō, yéye kàn shǒujī de shíjiān bǐ shuìjiào de shíjiān hái cháng."
+       },
+       "statement": {
+        "text": "奶奶觉得爷爷怎么样？",
+        "pinyin": "Nǎinai juéde yéye zěnmeyàng?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "还不会上网",
+         "pinyin": "hái bú huì shàngwǎng"
+        },
+        {
+         "label": "B",
+         "text": "上网时间太长",
+         "pinyin": "shàngwǎng shíjiān tài cháng"
+        },
+        {
+         "label": "C",
+         "text": "不喜欢看手机",
+         "pinyin": "bù xǐhuan kàn shǒujī"
+        }
+       ],
+       "answer": 1,
+       "explanation": "«Унтахаасаа ч удаан утас хардаг» гэдэг нь интернэтэд хэт удаан суудаг гэсэн үг."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

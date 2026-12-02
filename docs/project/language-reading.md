@@ -115,6 +115,84 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
   mode narrowed to listening, with each question's own slice of the part's recording, speed and 5 s back, and the transcript
   (HSK with pinyin) after a check. The mock's own access (`mayUseMock`) is checked again there.
 
+### JLPT full tests (owner request 2026-12-01)
+
+- Twenty original papers, harder than the mocks: per level (N5, N4) five 文法・読解 papers (N5 22 questions / 40 min,
+  N4 29 / 55 min: 文法形式, 文の組み立て ★, 文章の文法, 短文, 中文, 情報検索) and five 聴解 papers (N5 24, N4 28: 課題理解,
+  ポイント理解, 発話表現, 即時応答) with one recording per question in their own voices (VoxCPM2 voice design; not the mocks'
+  speakers). Source, build and recording pipeline: `MockExmps/JLPT-Tests/README.md`.
+- Cards sit on `/labs/reading/jlpt` (between the AI reader and «Mock-ийн уншлага», `#tests`) and at the top of
+  `/labs/listening/jlpt`; a card opens `/labs/reading/jlpt/n5-01` or `/labs/listening/jlpt/n4-03`
+  (`src/app/labs/{reading,listening}/[exam]/[test]/page.tsx`). All twenty need the JLPT plan (`studyGate`; no free
+  test, like the rest of the JLPT Workshop) and are closed during a timed mock.
+- Module `src/modules/jlpt-tests`: `tests.ts` (pure rules, unit tested: `publicJlptTest`, `applyTestRequest`,
+  `gradeTest`), `service.ts` (state in `ReadingSampleState` under the test id, optimistic retry; no migration),
+  `test-runner.tsx` (types only from `tests.ts`), `test-list.tsx`. API: `PATCH /api/labs/jlpt-tests/[id]`
+  (start, save, finish, retry; origin, plan, sitting, stage and attempt checked; marked on the server) and
+  `GET …/[id]/audio?clip=q07` (recordings from `assets/jlpt-tests`, open once the test has started; own tracing
+  entry in `next.config.ts`).
+- Exam mode (default): reading runs on its real clock with free movement; listening plays each recording once and only
+  moves forward, on a clock of the recordings plus answer pauses. Off the clock everything can be revisited and
+  replayed. After the clock plus 20 s saves are ignored and the submit is marked from what was saved in time.
+- The page never gets keys, explanations, scripts, the wording of heard-only questions or the spoken choices (shown
+  as 1/2/3) before the end; the result brings the score per 問題, a Mongolian explanation per question, the scripts
+  and the recordings. The score is raw, not converted to the 180-point scale. No AI, no credits.
+- Limits: the recordings were checked by machine (Whisper per line), not by a listener; content was checked by
+  key-free solves, not by a native reviewer.
+
+### HSK full tests (owner request 2026-12-02)
+
+- Twenty original papers, harder than the mocks, in the HSK 3.0 parts: per level (HSK 1, HSK 2) five 阅读 papers
+  (HSK 1 20 questions / 25 min: sentence → picture bank, question → answer, word into a gap, text + ★ question;
+  HSK 2 25 / 30 min: picture bank, gap, two sentence-match banks, text + ★) and five 听力 papers (HSK 1 20: word →
+  picture, sentence → word, dialogues → picture bank, dialogue → question; HSK 2 25: sentence → picture, two picture
+  banks, ten dialogue → question). No worked examples and no Writing part. Source, build and recording pipeline:
+  `MockExmps/HSK-Tests/README.md`.
+- Recordings in their own voices, as the owner asked ("voices different from mock exams"): VoxCPM2 voice design (a
+  woman narrator, two women, two men), not the mocks' Kokoro speakers; one recording per question, one per
+  picture-bank part, everything read twice as on the real recording (`assets/hsk-tests`, 165 files).
+- Cards sit on `/labs/reading/hsk` (between the AI reader and «Mock-ийн уншлага», `#tests`) and at the top of
+  `/labs/listening/hsk`; a card opens `/labs/reading/hsk/hsk1-01` or `/labs/listening/hsk/hsk2-03` (the same
+  `[exam]/[test]` pages as JLPT). All twenty need the HSK plan (`studyGate`; no free test) and are closed during a
+  timed mock.
+- Module `src/modules/hsk-tests`, a sibling of `jlpt-tests` with the same sitting rules over the HSK paper's shape
+  (banks A–F, picture choices, pinyin lines): `tests.ts`, `service.ts` (state in `ReadingSampleState`, no
+  migration), `test-runner.tsx` (HSK mock question styles, a Pinyin switch), `test-list.tsx`. API:
+  `PATCH /api/labs/hsk-tests/[id]` and `GET …/[id]/audio?clip=q07|p3` (own tracing entry in `next.config.ts`).
+  Pictures are the mocks' scene library under hashed names in `public/hsk-tests`.
+- Exam mode and what the page gets before the end are as for the JLPT tests above; the result brings the score per
+  part, a Mongolian explanation per question, the scripts with pinyin and the recordings. Raw score. No AI, no credits.
+- Limits: recordings checked by machine (Whisper per line, 755 lines, none flagged), not by a listener; content
+  checked by key-free solves (448 of 450, the two misses the solver's own slips), not by a native reviewer.
+
+### TOPIK full tests (owner request 2026-12-02)
+
+- Twenty original papers, harder than the mocks, with every task type of the paper-based TOPIK in the paper's order
+  at about half its length: per level (TOPIK Ⅰ, TOPIK Ⅱ) five 읽기 papers (Ⅰ 25 questions / 40 min, Ⅱ 25 / 35 min;
+  notices, a bar or line chart, ordering, sentence insertion, paired texts) and five 듣기 papers (Ⅰ 20 questions,
+  everything read twice; Ⅱ 25, questions 1–10 read once and 11–25 twice; picture and graph options, paired
+  interviews, debates and lectures). No worked examples and no 쓰기. Source, build and recording pipeline:
+  `MockExmps/TOPIK-Tests/README.md`.
+- Recordings in their own voices: VoxCPM2 voice design (a man narrator, two women, two men), not the mocks'
+  speakers; one recording per question or paired set (`assets/topik-tests`, 185 files, 46 MB).
+- Cards sit on `/labs/reading/topik` and `/labs/listening/topik`; a card opens `/labs/reading/topik/topik1-01` or
+  `/labs/listening/topik/topik2-03` (the same `[exam]/[test]` pages as JLPT and HSK). All twenty need the TOPIK plan
+  (`studyGate`; no free test) and are closed during a timed mock.
+- Module `src/modules/topik-tests`, a sibling of `hsk-tests` with the same sitting rules over the TOPIK paper's
+  shape (four choices, picture or chart options, docs, paired sets): `tests.ts`, `service.ts` (state in
+  `ReadingSampleState`, no migration), `test-runner.tsx` (TOPIK mock question styles), `test-list.tsx`. API:
+  `PATCH /api/labs/topik-tests/[id]` and `GET …/[id]/audio?clip=q07` (own tracing entry in `next.config.ts`).
+  Pictures are the HSK mocks' scene library under hashed names in `public/topik-tests`.
+- Exam mode and what the page gets before the end are as for the JLPT tests above; the result brings the score per
+  block, a Mongolian explanation per question, the scripts and the recordings. Raw score. No AI, no credits.
+- Limits: recordings checked by machine (Whisper per line, 1,332 lines, none flagged), not by a listener; keys
+  checked by key-free solves (reading 250 of 250, listening 225 of 225), not by a native reviewer. A guesser who
+  sees only the options still scores above chance (25%): reading Ⅰ 39%, Ⅱ 50%; listening Ⅰ 42%, Ⅱ 53% (first
+  drafts 58/64/61/81%; two distractor rounds, then new TOPIK Ⅱ passages and scripts with less predictable
+  positions, the owner's choice). The measure swings about ten points between runs. Still guessable in TOPIK Ⅱ:
+  reading theme, story and final-pair items; listening interview (16–17), 대담 (22–23) and items 3–10. Findings
+  quoted in TOPIK Ⅱ passages and lectures are invented or hedged ("한 조사에 따르면").
+
 ### Price
 
 The price follows the length: short 8, medium 10, long 13 (action `language-reading`, sold with a margin). How it is worked

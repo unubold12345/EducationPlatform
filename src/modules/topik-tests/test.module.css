@@ -1,0 +1,22 @@
+/* The TOPIK Workshop test runner: what the shared frame (reading-lab/toefl-test.module.css), the TOEFL listening
+   player and the TOPIK mocks' print (exams/topik/topik.css) do not already give. Workspace tokens (--wsp-*). */
+.work.work { padding: 0; max-width: 980px; }
+/* A page per block or recording: narrow page buttons in one scrolling row. */
+.manyTasks { grid-auto-columns: minmax(84px, 1fr); }
+.head { display: grid; gap: 4px; margin: 0 0 14px; }
+.head h2 { margin: 0; font-size: 19px; line-height: 1.5; text-transform: none; letter-spacing: 0; }
+.head h2:focus { outline: none; }
+.task { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; margin: 2px 0 0; color: var(--wsp-muted); font-size: 13.5px; line-height: 1.6; }
+.set { display: grid; gap: 12px; min-width: 0; margin: 14px 0 0; }
+.items { display: grid; gap: 12px; min-width: 0; }
+.item { background: var(--wsp-card); }
+/* Marked answers: the key is green (the mocks' own mark); a wrong choice in red; the radio no longer reacts. */
+.item[data-result] label[data-selected]:not([data-correct]) { border-color: var(--wsp-bad); background: var(--wsp-bad-soft); box-shadow: inset 0 0 0 1px var(--wsp-bad); }
+/* A set is one recording or one text: the cards already separate them, so no rule between sets. */
+.reviewSet.reviewSet { display: grid; gap: 10px; min-width: 0; padding: 0; border-top: 0; }
+.script { display: grid; gap: 10px; min-width: 0; }
+.lines p { display: flex; gap: 8px; align-items: baseline; }
+.lines b { flex: 0 0 auto; }
+
+/* Graph options are unreadable two to a row on a phone. */
+@media (max-width: 560px) { .set :global(.topik-options-charts) { grid-template-columns: minmax(0, 1fr); } }

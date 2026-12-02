@@ -1,0 +1,55 @@
+"""HSK 2 听力 Test 02 (Claude Code, Fable 5.2, 2026-12-02). Format: AUTHORING.md. The right answer is always first."""
+
+TEST = {
+    'skill': 'listening', 'level': 2, 'number': 2,
+    'summary': 'Худалдаа, үнэ, хоол, зам заах, өнгө',
+    'L1': [
+        ('这条裤子我穿着太长了，还是不买了。', 'Zhè tiáo kùzi wǒ chuān zhe tài cháng le, háishi bù mǎi le.', [('trousers', 'A pair of trousers on a hanger'), ('shirt', 'A shirt'), ('schoolbag', 'A school backpack')], 'Өмд хэтэрхий урт гэсэн: 裤子.'),
+        ('我不吃肉，给我来一条鱼吧。', 'Wǒ bù chī ròu, gěi wǒ lái yì tiáo yú ba.', [('fish', 'A cooked fish on a plate'), ('rice', 'A bowl of rice'), ('noodles', 'A bowl of noodles')], 'Мах идэхгүй, загас авъя гэсэн.'),
+        ('他早饭不爱吃包子，每天都吃面包。', 'Tā zǎofàn bú ài chī bāozi, měi tiān dōu chī miànbāo.', [('bread', 'A loaf of bread'), ('buns', 'Steamed buns in a bamboo steamer'), ('coffee', 'A cup of coffee')], 'Бууз идэх дургүй, өдөр бүр талх иддэг.'),
+        ('她从商场出来的时候，两只手都拿着东西。', 'Tā cóng shāngchǎng chūlai de shíhou, liǎng zhī shǒu dōu ná zhe dōngxi.', [('shopping_bags', 'A woman carrying shopping bags'), ('shop_scene', 'A shop counter with fruit'), ('gift', 'A woman giving a man a present')], 'Их дэлгүүрээс хоёр гар дүүрэн юмтай гарч ирсэн.'),
+        ('这些鸡蛋是奶奶从家里拿来的，比商店卖的好吃。', 'Zhèxiē jīdàn shì nǎinai cóng jiā li ná lái de, bǐ shāngdiàn mài de hǎochī.', [('eggs', 'Two eggs on a plate'), ('fruit', 'A bowl of fruit'), ('apple', 'An apple')], 'Эмээгийн авчирсан өндөгний тухай.'),
+    ],
+    'L2a': {
+        'items': [
+            ([('女', '这些菜是早上来的吗？', 'Zhèxiē cài shì zǎoshang lái de ma?'), ('男', '对，都是今天早上的，您看这颜色，多好！', 'Duì, dōu shì jīntiān zǎoshang de, nín kàn zhè yánsè, duō hǎo!')], ('vegetables', 'A basket of vegetables'), 'Шинэ ногооны тухай ярьж байна.'),
+            ([('男', '过年的时候你们家吃什么？', 'Guònián de shíhou nǐmen jiā chī shénme?'), ('女', '吃饺子，我们一家人一起做，一起吃。', 'Chī jiǎozi, wǒmen yì jiā rén yìqǐ zuò, yìqǐ chī.')], ('dumplings', 'A plate of dumplings'), 'Шинэ жилээр банш иддэг.'),
+            ([('女', '不好意思，我出门的时候忘了拿钱。', 'Bù hǎoyìsi, wǒ chūmén de shíhou wàng le ná qián.'), ('男', '没关系，我这儿有，这一百块给你。', 'Méi guānxi, wǒ zhèr yǒu, zhè yìbǎi kuài gěi nǐ.')], ('money', 'Banknotes and coins'), 'Мөнгөө мартсан тул зуун юань өгч байна.'),
+            ([('男', '桌子上的花是今天买的吗？', 'Zhuōzi shang de huā shì jīntiān mǎi de ma?'), ('女', '是上个星期买的，你看，还开着呢。', 'Shì shàng ge xīngqī mǎi de, nǐ kàn, hái kāi zhe ne.')], ('flowers', 'Flowers in a vase'), 'Ширээн дээрх цэцгийн тухай.'),
+            ([('男', '你们公司在哪个楼？', 'Nǐmen gōngsī zài nǎge lóu?'), ('女', '你看，就是那个白色的高楼，旁边的楼都没有它高。', 'Nǐ kàn, jiù shì nàge báisè de gāo lóu, pángbiān de lóu dōu méiyǒu tā gāo.')], ('building', 'A tall building among smaller ones'), 'Хажуугийнхаасаа өндөр байшингийн тухай.'),
+        ],
+        'spare': ('watermelon', 'A watermelon and a slice'),
+    },
+    'L2b': {
+        'items': [
+            ([('女', '我们点的菜都来了，快吃吧。', 'Wǒmen diǎn de cài dōu lái le, kuài chī ba.'), ('男', '这家饭馆的鱼真不错，下次还来。', 'Zhè jiā fànguǎn de yú zhēn búcuò, xià cì hái lái.')], ('restaurant_scene', 'People eating at a table in a restaurant'), 'Хоолны газарт хооллож байна.'),
+            ([('女', '这件白色的怎么样？', 'Zhè jiàn báisè de zěnmeyàng?'), ('男', '不错，比那件黑的好看，你穿上我看看。', 'Búcuò, bǐ nà jiàn hēi de hǎokàn, nǐ chuān shang wǒ kànkan.')], ('shirt', 'A shirt'), 'Цагаан цамц өмсөж үзэх тухай.'),
+            ([('男', '去商场要坐几站地铁？', 'Qù shāngchǎng yào zuò jǐ zhàn dìtiě?'), ('女', '三站，下了车从二号门出去就是。', 'Sān zhàn, xià le chē cóng èr hào mén chūqu jiù shì.')], ('subway', 'An underground train at a platform'), 'Метрогоор гурван буудал явна.'),
+            ([('女', '牛奶在哪儿？我找了两次都没找到。', 'Niúnǎi zài nǎr? Wǒ zhǎo le liǎng cì dōu méi zhǎo dào.'), ('男', '往里走，就在面包旁边。', 'Wǎng lǐ zǒu, jiù zài miànbāo pángbiān.')], ('milk', 'A glass of milk'), 'Сүү хаана байгааг асууж байна.'),
+            ([('男', '你怎么还不买？看什么呢？', 'Nǐ zěnme hái bù mǎi? Kàn shénme ne?'), ('女', '我在手机上看看这个书包网上卖多少钱，可能比商场便宜。', 'Wǒ zài shǒujī shang kànkan zhège shūbāo wǎngshàng mài duōshao qián, kěnéng bǐ shāngchǎng piányi.')], ('mobile', 'A mobile phone'), 'Гар утсаараа үнэ харж байна.'),
+        ],
+        'spare': ('dog', 'A dog'),
+    },
+    'L3': [
+        ([('男', '包子两块钱一个，买五个送一个。', 'Bāozi liǎng kuài qián yí ge, mǎi wǔ ge sòng yí ge.'), ('女', '那我给你十块。', 'Nà wǒ gěi nǐ shí kuài.')], ('女的能拿到几个包子？', 'Nǚ de néng ná dào jǐ ge bāozi?'),
+         [('六个', 'liù ge'), ('五个', 'wǔ ge'), ('十个', 'shí ge')], '10 юаниар тавыг авахад нэгийг нэмж өгнө: зургаа.'),
+        ([('男', '这件衣服三百，那件二百五。', 'Zhè jiàn yīfu sānbǎi, nà jiàn èrbǎi wǔ.'), ('女', '我喜欢三百的，能便宜一点儿吗？', 'Wǒ xǐhuan sānbǎi de, néng piányi yìdiǎnr ma?'), ('男', '那二百八给你吧。', 'Nà èrbǎi bā gěi nǐ ba.'), ('女', '好，我买了。', 'Hǎo, wǒ mǎi le.')], ('女的花了多少钱？', 'Nǚ de huā le duōshao qián?'),
+         [('二百八', 'èrbǎi bā'), ('三百', 'sānbǎi'), ('二百五', 'èrbǎi wǔ')], '300-ийн хувцсыг 280 болгож хямдруулсан.'),
+        ([('女', '请问，这儿有没有超市？', 'Qǐngwèn, zhèr yǒu méiyǒu chāoshì?'), ('男', '有，往前走，过了那个酒店就是，在酒店的右边。', 'Yǒu, wǎng qián zǒu, guò le nàge jiǔdiàn jiù shì, zài jiǔdiàn de yòubiān.')], ('超市在哪儿？', 'Chāoshì zài nǎr?'),
+         [('酒店右边', 'jiǔdiàn yòubiān'), ('酒店左边', 'jiǔdiàn zuǒbiān'), ('酒店后面', 'jiǔdiàn hòumiàn')], 'Зочид буудлын баруун талд гэж хэлсэн.'),
+        ([('男', '你想喝什么？咖啡还是奶茶？', 'Nǐ xiǎng hē shénme? Kāfēi háishi nǎichá?'), ('女', '我晚上不喝咖啡，也不太喜欢奶茶，给我一杯红茶吧。', 'Wǒ wǎnshang bù hē kāfēi, yě bú tài xǐhuan nǎichá, gěi wǒ yì bēi hóngchá ba.')], ('女的要喝什么？', 'Nǚ de yào hē shénme?'),
+         [('红茶', 'hóngchá'), ('咖啡', 'kāfēi'), ('奶茶', 'nǎichá')], 'Кофе ч, сүүтэй цай ч биш, хар цай авна.'),
+        ([('女', '你不是去买药了吗？药呢？', 'Nǐ bú shì qù mǎi yào le ma? Yào ne?'), ('男', '药店今天没开门，我就在旁边的商店买了一些水果。', 'Yàodiàn jīntiān méi kāi mén, wǒ jiù zài pángbiān de shāngdiàn mǎi le yìxiē shuǐguǒ.')], ('男的买了什么？', 'Nán de mǎi le shénme?'),
+         [('水果', 'shuǐguǒ'), ('药', 'yào'), ('鸡蛋', 'jīdàn')], 'Эмийн сан хаалттай байсан тул жимс авсан.'),
+        ([('男', '那家饭馆离这儿不远，我们走路去吧。', 'Nà jiā fànguǎn lí zhèr bù yuǎn, wǒmen zǒulù qù ba.'), ('女', '我今天太累了，走不动了，我们打车吧。', 'Wǒ jīntiān tài lèi le, zǒu bu dòng le, wǒmen dǎchē ba.'), ('男', '好，听你的。', 'Hǎo, tīng nǐ de.')], ('他们怎么去饭馆？', 'Tāmen zěnme qù fànguǎn?'),
+         [('打车', 'dǎchē'), ('走路', 'zǒulù'), ('坐地铁', 'zuò dìtiě')], 'Эмэгтэй ядарсан тул таксигаар явахаар болсон.'),
+        ([('女', '这个手表真漂亮，是你自己买的吗？', 'Zhège shǒubiǎo zhēn piàoliang, shì nǐ zìjǐ mǎi de ma?'), ('男', '不是，是我过生日的时候妻子送的。', 'Bú shì, shì wǒ guò shēngrì de shíhou qīzi sòng de.')], ('手表是谁买的？', 'Shǒubiǎo shì shéi mǎi de?'),
+         [('他妻子', 'tā qīzi'), ('他自己', 'tā zìjǐ'), ('他妈妈', 'tā māma')], 'Төрсөн өдрөөр нь эхнэр нь бэлэглэсэн.'),
+        ([('男', '你好，是两位吗？', 'Nǐ hǎo, shì liǎng wèi ma?'), ('女', '不，四个人，有两个朋友还在路上。', 'Bù, sì ge rén, yǒu liǎng ge péngyou hái zài lùshang.'), ('男', '好的，那请坐这边的大桌子。', 'Hǎo de, nà qǐng zuò zhèbiān de dà zhuōzi.')], ('一会儿有几个人一起吃饭？', 'Yíhuìr yǒu jǐ ge rén yìqǐ chīfàn?'),
+         [('四个', 'sì ge'), ('两个', 'liǎng ge'), ('六个', 'liù ge')], 'Нийт дөрвөн хүн, хоёр нь замдаа яваа.'),
+        ([('女', '你好，这个包有黑色的吗？', 'Nǐ hǎo, zhège bāo yǒu hēisè de ma?'), ('男', '黑色的卖完了，现在有红色和白色的。', 'Hēisè de mài wán le, xiànzài yǒu hóngsè hé báisè de.'), ('女', '那我要白色的吧，红色的我已经有一个了。', 'Nà wǒ yào báisè de ba, hóngsè de wǒ yǐjīng yǒu yí ge le.')], ('女的买了什么颜色的包？', 'Nǚ de mǎi le shénme yánsè de bāo?'),
+         [('白色', 'báisè'), ('黑色', 'hēisè'), ('红色', 'hóngsè')], 'Хар нь дууссан, улаан нь түүнд байгаа тул цагааныг авсан.'),
+        ([('男', '请问，这儿有洗手间吗？', 'Qǐngwèn, zhèr yǒu xǐshǒujiān ma?'), ('女', '一楼没有。二楼的在书店旁边，但是人很多，你去三楼吧。', 'Yī lóu méiyǒu. Èr lóu de zài shūdiàn pángbiān, dànshì rén hěn duō, nǐ qù sān lóu ba.')], ('女的让男的去几楼？', 'Nǚ de ràng nán de qù jǐ lóu?'),
+         [('三楼', 'sān lóu'), ('一楼', 'yī lóu'), ('二楼', 'èr lóu')], 'Хоёр давхарт хүн ихтэй тул гурван давхарт оч гэсэн.'),
+    ],
+}

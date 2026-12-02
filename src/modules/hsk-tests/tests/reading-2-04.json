@@ -1,0 +1,788 @@
+{
+ "id": "hsk-reading-2-04",
+ "skill": "reading",
+ "level": 2,
+ "number": 4,
+ "summary": "Тээвэр, огноо, тэжээвэр амьтан, зочид буудал",
+ "seconds": 1800,
+ "groups": [
+  {
+   "number": 1,
+   "part": 1,
+   "type": "sentence-picture-bank",
+   "title": "第一部分",
+   "task": {
+    "text": "选择相应的图片。",
+    "pinyin": "Xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Өгүүлбэр бүрт тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s01",
+     "questions": [
+      {
+       "id": "q01",
+       "number": 1,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Буудал дээр автобус хүлээж байна.",
+       "line": {
+        "text": "他在车站等公交车，已经等了十分钟了。",
+        "pinyin": "Tā zài chēzhàn děng gōngjiāochē, yǐjīng děng le shí fēnzhōng le."
+       }
+      },
+      {
+       "id": "q02",
+       "number": 2,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Бугуйн цагны тухай.",
+       "line": {
+        "text": "这个手表是爷爷给我的，已经二十多年了。",
+        "pinyin": "Zhège shǒubiǎo shì yéye gěi wǒ de, yǐjīng èrshí duō nián le."
+       }
+      },
+      {
+       "id": "q03",
+       "number": 3,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Тасалбар авсан.",
+       "line": {
+        "text": "票已经买好了，电影七点开始。",
+        "pinyin": "Piào yǐjīng mǎihǎo le, diànyǐng qī diǎn kāishǐ."
+       }
+      },
+      {
+       "id": "q04",
+       "number": 4,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "它 гэдэг нь амьтан: үүдэнд хүлээдэг нохой.",
+       "line": {
+        "text": "它每天都在门口等我回家。",
+        "pinyin": "Tā měi tiān dōu zài ménkǒu děng wǒ huí jiā."
+       }
+      },
+      {
+       "id": "q05",
+       "number": 5,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Оройн хоолны дараа гадаа алхдаг.",
+       "line": {
+        "text": "吃完晚饭，他喜欢一个人在外面走一走。",
+        "pinyin": "Chīwán wǎnfàn, tā xǐhuan yí ge rén zài wàimiàn zǒu yi zǒu."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/841c6926ef298fd5.svg",
+       "alt": "Bread"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/2ed0531efee1b4df.svg",
+       "alt": "A dog"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/085f3b105243aa1b.svg",
+       "alt": "A wristwatch"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/7ce633c463756c7a.svg",
+       "alt": "A person walking outside"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/0ebce327a6d4d2fb.svg",
+       "alt": "Three people waiting at a bus stop"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/a2e3263a719c71fc.svg",
+       "alt": "A person buying a ticket at a window"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "part": 2,
+   "type": "gap",
+   "title": "第二部分",
+   "task": {
+    "text": "选词填空。",
+    "pinyin": "Xuǎn cí tiánkòng."
+   },
+   "note": "Хоосон зайд тохирох үгийг A–F-ээс сонгоно; нэг үг илүү.",
+   "sets": [
+    {
+     "id": "s02",
+     "questions": [
+      {
+       "id": "q06",
+       "number": 6,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "往右走 «баруун тийш явах».",
+       "line": {
+        "text": "出了地铁站（　）右走，就能看见那个商场。",
+        "pinyin": "Chū le dìtiězhàn (  ) yòu zǒu, jiù néng kànjiàn nàge shāngchǎng."
+       }
+      },
+      {
+       "id": "q07",
+       "number": 7,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "七点就到了 «долоон цагт аль хэдийн ирсэн» — эрт гэдгийг 就 илтгэнэ.",
+       "line": {
+        "text": "我七点（　）到公司了，那时候一个人也没有。",
+        "pinyin": "Wǒ qī diǎn (  ) dào gōngsī le, nà shíhou yí ge rén yě méiyǒu."
+       }
+      },
+      {
+       "id": "q08",
+       "number": 8,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "送朋友 «найзаа үдэх».",
+       "line": {
+        "text": "明天我要去机场（　）朋友，不能和你们一起吃饭了。",
+        "pinyin": "Míngtiān wǒ yào qù jīchǎng (  ) péngyou, bù néng hé nǐmen yìqǐ chīfàn le."
+       }
+      },
+      {
+       "id": "q09",
+       "number": 9,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "看过 «үзэж байсан» — туршлагыг 过 илтгэнэ.",
+       "line": {
+        "text": "这个电影我看（　）两次了。",
+        "pinyin": "Zhège diànyǐng wǒ kàn (  ) liǎng cì le."
+       }
+      },
+      {
+       "id": "q10",
+       "number": 10,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Хүслээ хэлж байна: 希望 «найдаж байна».",
+       "line": {
+        "text": "我（　）明年能去中国学习汉语。",
+        "pinyin": "Wǒ (  ) míngnián néng qù Zhōngguó xuéxí Hànyǔ."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "过",
+       "pinyin": "guo"
+      },
+      {
+       "label": "B",
+       "text": "送",
+       "pinyin": "sòng"
+      },
+      {
+       "label": "C",
+       "text": "眼睛",
+       "pinyin": "yǎnjing"
+      },
+      {
+       "label": "D",
+       "text": "往",
+       "pinyin": "wǎng"
+      },
+      {
+       "label": "E",
+       "text": "希望",
+       "pinyin": "xīwàng"
+      },
+      {
+       "label": "F",
+       "text": "就",
+       "pinyin": "jiù"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "part": 3,
+   "type": "sentence-match",
+   "title": "第三部分",
+   "task": {
+    "text": "选择相应的句子。",
+    "pinyin": "Xuǎnzé xiāngyìng de jùzi."
+   },
+   "note": "Өгүүлбэр бүрт тохирох өгүүлбэрийг A–F-ээс сонгоно; нэг нь илүү.",
+   "sets": [
+    {
+     "id": "s03",
+     "questions": [
+      {
+       "id": "q11",
+       "number": 11,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Хэр удаан явахыг асуусан.",
+       "line": {
+        "text": "从酒店去机场，路上要多长时间？",
+        "pinyin": "Cóng jiǔdiàn qù jīchǎng, lùshang yào duō cháng shíjiān?"
+       }
+      },
+      {
+       "id": "q12",
+       "number": 12,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Өдрийг асуусан.",
+       "line": {
+        "text": "今天几号了？",
+        "pinyin": "Jīntiān jǐ hào le?"
+       }
+      },
+      {
+       "id": "q13",
+       "number": 13,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Нохойн нэрийг асуусан.",
+       "line": {
+        "text": "你家的狗叫什么名字？",
+        "pinyin": "Nǐ jiā de gǒu jiào shénme míngzi?"
+       }
+      },
+      {
+       "id": "q14",
+       "number": 14,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Өрөө байгаа эсэхийг асуусан.",
+       "line": {
+        "text": "请问，你们酒店还有房间吗？",
+        "pinyin": "Qǐngwèn, nǐmen jiǔdiàn hái yǒu fángjiān ma?"
+       }
+      },
+      {
+       "id": "q15",
+       "number": 15,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Яагаад хоцорсныг асуусан: замын түгжрэл.",
+       "line": {
+        "text": "你怎么来得这么晚？",
+        "pinyin": "Nǐ zěnme lái de zhème wǎn?"
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "我在门口等你，你快一点儿下来。",
+       "pinyin": "Wǒ zài ménkǒu děng nǐ, nǐ kuài yìdiǎnr xiàlai."
+      },
+      {
+       "label": "B",
+       "text": "有，您要住几天？",
+       "pinyin": "Yǒu, nín yào zhù jǐ tiān?"
+      },
+      {
+       "label": "C",
+       "text": "打车四十分钟，坐地铁要一个小时。",
+       "pinyin": "Dǎchē sìshí fēnzhōng, zuò dìtiě yào yí ge xiǎoshí."
+      },
+      {
+       "label": "D",
+       "text": "二十八号，快要过年了。",
+       "pinyin": "Èrshíbā hào, kuàiyào guònián le."
+      },
+      {
+       "label": "E",
+       "text": "叫小黑，因为它是黑色的。",
+       "pinyin": "Jiào Xiǎo Hēi, yīnwèi tā shì hēisè de."
+      },
+      {
+       "label": "F",
+       "text": "路上车太多了，公交车开得很慢。",
+       "pinyin": "Lùshang chē tài duō le, gōngjiāochē kāi de hěn màn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "part": 3,
+   "type": "sentence-match",
+   "title": "第三部分",
+   "task": {
+    "text": "选择相应的句子。",
+    "pinyin": "Xuǎnzé xiāngyìng de jùzi."
+   },
+   "note": "Өгүүлбэр бүрт тохирох өгүүлбэрийг A–F-ээс сонгоно; нэг нь илүү.",
+   "sets": [
+    {
+     "id": "s04",
+     "questions": [
+      {
+       "id": "q16",
+       "number": 16,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Цаг хоцорч явсан тул автобуснаас хоцорсон.",
+       "line": {
+        "text": "我的手表慢了五分钟。",
+        "pinyin": "Wǒ de shǒubiǎo màn le wǔ fēnzhōng."
+       }
+      },
+      {
+       "id": "q17",
+       "number": 17,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "它 нь муурыг заана: эмчид үзүүлнэ.",
+       "line": {
+        "text": "小猫病了，这两天什么都不吃。",
+        "pinyin": "Xiǎo māo bìng le, zhè liǎng tiān shénme dōu bù chī."
+       }
+      },
+      {
+       "id": "q18",
+       "number": 18,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Өнгөрсөн жил гадаад явсан тул жил гаруй уулзаагүй.",
+       "line": {
+        "text": "他去年就出国了。",
+        "pinyin": "Tā qùnián jiù chūguó le."
+       }
+      },
+      {
+       "id": "q19",
+       "number": 19,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Нисэх буудал ойрхон тул өглөө удаан унтаж болно.",
+       "line": {
+        "text": "这家酒店离机场很近。",
+        "pinyin": "Zhè jiā jiǔdiàn lí jīchǎng hěn jìn."
+       }
+      },
+      {
+       "id": "q20",
+       "number": 20,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Хүн их тул гурван галт тэргэнд сууж чадаагүй.",
+       "line": {
+        "text": "坐地铁的人太多了。",
+        "pinyin": "Zuò dìtiě de rén tài duō le."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "所以我到车站的时候，车已经开走了。",
+       "pinyin": "Suǒyǐ wǒ dào chēzhàn de shíhou, chē yǐjīng kāizǒu le."
+      },
+      {
+       "label": "B",
+       "text": "那你帮我问问他吧。",
+       "pinyin": "Nà nǐ bāng wǒ wènwen tā ba."
+      },
+      {
+       "label": "C",
+       "text": "来了三次车，我都没上去。",
+       "pinyin": "Lái le sān cì chē, wǒ dōu méi shàngqu."
+      },
+      {
+       "label": "D",
+       "text": "我准备下午送它去看医生。",
+       "pinyin": "Wǒ zhǔnbèi xiàwǔ sòng tā qù kàn yīshēng."
+      },
+      {
+       "label": "E",
+       "text": "明天早上我们可以多睡一会儿。",
+       "pinyin": "Míngtiān zǎoshang wǒmen kěyǐ duō shuì yíhuìr."
+      },
+      {
+       "label": "F",
+       "text": "我们已经一年多没见面了。",
+       "pinyin": "Wǒmen yǐjīng yì nián duō méi jiànmiàn le."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "part": 4,
+   "type": "text-question",
+   "title": "第四部分",
+   "task": {
+    "text": "阅读短文，选择正确的答案。",
+    "pinyin": "Yuèdú duǎnwén, xuǎnzé zhèngquè de dá'àn."
+   },
+   "note": "Богино текстийг уншаад ★ асуултын зөв хариултыг гурван сонголтоос сонгоно.",
+   "sets": [
+    {
+     "id": "s05",
+     "questions": [
+      {
+       "id": "q21",
+       "number": 21,
+       "line": {
+        "text": "从小张家到公司，坐公交车要五十分钟，坐地铁三十分钟，开车二十分钟就到了。但是早上路上车多，开车可能要一个多小时。小张不想太早起床。",
+        "pinyin": "Cóng Xiǎo Zhāng jiā dào gōngsī, zuò gōngjiāochē yào wǔshí fēnzhōng, zuò dìtiě sānshí fēnzhōng, kāichē èrshí fēnzhōng jiù dào le. Dànshì zǎoshang lùshang chē duō, kāichē kěnéng yào yí ge duō xiǎoshí. Xiǎo Zhāng bù xiǎng tài zǎo qǐchuáng."
+       },
+       "statement": {
+        "text": "早上小张怎么去公司最快？",
+        "pinyin": "Zǎoshang Xiǎo Zhāng zěnme qù gōngsī zuì kuài?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "开车",
+         "pinyin": "kāichē"
+        },
+        {
+         "label": "B",
+         "text": "坐地铁",
+         "pinyin": "zuò dìtiě"
+        },
+        {
+         "label": "C",
+         "text": "坐公交车",
+         "pinyin": "zuò gōngjiāochē"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Өглөө машинаар цаг гаруй, автобусаар 50, метрогоор 30 минут."
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "questions": [
+      {
+       "id": "q22",
+       "number": 22,
+       "line": {
+        "text": "今天是五月六号，星期三。这个星期六是我妻子的生日，我已经给她买好了手表。下个星期三我要出国，十天后回来。",
+        "pinyin": "Jīntiān shì wǔ yuè liù hào, xīngqīsān. Zhège xīngqīliù shì wǒ qīzi de shēngrì, wǒ yǐjīng gěi tā mǎihǎo le shǒubiǎo. Xià ge xīngqīsān wǒ yào chūguó, shí tiān hòu huílai."
+       },
+       "statement": {
+        "text": "他妻子的生日是几号？",
+        "pinyin": "Tā qīzi de shēngrì shì jǐ hào?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "五月九号",
+         "pinyin": "wǔ yuè jiǔ hào"
+        },
+        {
+         "label": "B",
+         "text": "五月十三号",
+         "pinyin": "wǔ yuè shísān hào"
+        },
+        {
+         "label": "C",
+         "text": "五月六号",
+         "pinyin": "wǔ yuè liù hào"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Лхагва 6-ны өдөр бол бямба нь 9-ний өдөр."
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "questions": [
+      {
+       "id": "q23",
+       "number": 23,
+       "line": {
+        "text": "我家有一只猫和一只狗。猫今年三岁了。狗是去年来我家的，那时候它还不到一岁。吃饭的时候，狗都要等猫吃完再吃。",
+        "pinyin": "Wǒ jiā yǒu yì zhī māo hé yì zhī gǒu. Māo jīnnián sān suì le. Gǒu shì qùnián lái wǒ jiā de, nà shíhou tā hái bú dào yí suì. Chīfàn de shíhou, gǒu dōu yào děng māo chīwán zài chī."
+       },
+       "statement": {
+        "text": "这只狗现在可能多大？",
+        "pinyin": "Zhè zhī gǒu xiànzài kěnéng duō dà?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "三岁",
+         "pinyin": "sān suì"
+        },
+        {
+         "label": "B",
+         "text": "四岁",
+         "pinyin": "sì suì"
+        },
+        {
+         "label": "C",
+         "text": "一岁多",
+         "pinyin": "yí suì duō"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Өнгөрсөн жил нэг нас хүрээгүй байсан тул одоо нэг гаруй настай."
+      }
+     ]
+    },
+    {
+     "id": "s08",
+     "questions": [
+      {
+       "id": "q24",
+       "number": 24,
+       "line": {
+        "text": "这家酒店的房间三百元一天。现在住三天，酒店就再送一天。我们要在这儿住四天。",
+        "pinyin": "Zhè jiā jiǔdiàn de fángjiān sānbǎi yuán yì tiān. Xiànzài zhù sān tiān, jiǔdiàn jiù zài sòng yì tiān. Wǒmen yào zài zhèr zhù sì tiān."
+       },
+       "statement": {
+        "text": "他们要给酒店多少钱？",
+        "pinyin": "Tāmen yào gěi jiǔdiàn duōshao qián?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "一千二百元",
+         "pinyin": "yìqiān èrbǎi yuán"
+        },
+        {
+         "label": "B",
+         "text": "三百元",
+         "pinyin": "sānbǎi yuán"
+        },
+        {
+         "label": "C",
+         "text": "九百元",
+         "pinyin": "jiǔbǎi yuán"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Гурван өдрийн төлбөр төлөхөд дөрөв дэх өдөр үнэгүй: 300 × 3 = 900."
+      }
+     ]
+    },
+    {
+     "id": "s09",
+     "questions": [
+      {
+       "id": "q25",
+       "number": 25,
+       "line": {
+        "text": "老李每天坐七点十分的公交车上班。今天他出门晚了，到车站的时候，那班车正好开走。十五分钟后，下一班车来了，他坐上了车。",
+        "pinyin": "Lǎo Lǐ měi tiān zuò qī diǎn shí fēn de gōngjiāochē shàngbān. Jīntiān tā chūmén wǎn le, dào chēzhàn de shíhou, nà bān chē zhènghǎo kāizǒu. Shíwǔ fēnzhōng hòu, xià yì bān chē lái le, tā zuòshàng le chē."
+       },
+       "statement": {
+        "text": "老李今天坐的车是几点的？",
+        "pinyin": "Lǎo Lǐ jīntiān zuò de chē shì jǐ diǎn de?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "七点二十五",
+         "pinyin": "qī diǎn èrshíwǔ"
+        },
+        {
+         "label": "B",
+         "text": "七点十五",
+         "pinyin": "qī diǎn shíwǔ"
+        },
+        {
+         "label": "C",
+         "text": "七点十分",
+         "pinyin": "qī diǎn shí fēn"
+        }
+       ],
+       "answer": 0,
+       "explanation": "7:10-ын автобус явснаас 15 минутын дараа дараагийнх нь ирсэн: 7:25."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

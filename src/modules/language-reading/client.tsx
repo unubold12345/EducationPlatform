@@ -196,7 +196,7 @@ function Reader({ text, aids, setAids, voiced, onNew }: {
   </article>;
 }
 
-/** `children`: shown under the reader in the same column, the mocks' reading with questions (2026-11-19). */
+/** `children`: shown under the reader in the same column, the JLPT full tests (2026-12-01) and the mocks' reading with questions (2026-11-19). */
 export function LanguageReading({ userId, exam, children }: { userId: string; exam: LanguageExam; children?: ReactNode }) {
   const levels = levelsFor(exam);
   const [texts, saveTexts] = useStored(`education-language-reading-v1:${userId}`, readStoredTexts, NO_TEXTS);
@@ -258,7 +258,7 @@ export function LanguageReading({ userId, exam, children }: { userId: string; ex
     <header className={styles.head}>
       <p className={styles.eyebrow}>{EXAM_TITLE[exam]} · Workshop</p>
       <h1>Унших дасгал</h1>
-      <p className={styles.lede}>AI-ийн бичсэн богино текстийг уншиж, үсэг, {exam === "jlpt" ? "ханзаа" : exam === "hsk" ? "ханз, pinyin-аа" : "үгээ"} таньж дасгална. Доор нь mock-уудын уншлага асуулттайгаа.</p>
+      <p className={styles.lede}>AI-ийн бичсэн богино текстийг уншиж, үсэг, {exam === "jlpt" ? "ханзаа" : exam === "hsk" ? "ханз, pinyin-аа" : "үгээ"} таньж дасгална. Доор нь жинхэнэ шалгалтын бүтэцтэй бүтэн тестүүд болон mock-уудын уншлага асуулттайгаа.</p>
     </header>
     <div className={styles.layout} data-empty={current ? undefined : ""}>
       <div className={styles.main}>

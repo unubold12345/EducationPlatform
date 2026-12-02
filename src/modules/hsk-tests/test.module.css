@@ -1,0 +1,36 @@
+/* The HSK Workshop test runner: what the shared frame (reading-lab/toefl-test.module.css), the TOEFL listening
+   player and the HSK mocks' question styles (exams/hsk/hsk.css) do not already give. Workspace tokens (--wsp-*). */
+.work.work { padding: 0; max-width: 1080px; }
+/* A listening test off the clock has a page per recording: narrower page buttons, still one scrolling row. */
+.manyTasks { grid-auto-columns: minmax(96px, 1fr); }
+.head { display: grid; gap: 4px; margin: 0 0 14px; }
+.head h2 { margin: 0; font-size: 20px; }
+.head h2:focus { outline: none; }
+.task { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; margin: 2px 0 0; color: var(--wsp-muted); font-size: 13.5px; line-height: 1.6; }
+.pinyin { min-height: 32px; padding: 0 10px; border: 1px solid var(--wsp-line); border-radius: 8px; background: transparent; color: inherit; font: inherit; font-size: 12.5px; font-weight: 650; cursor: pointer; white-space: nowrap; }
+.pinyin[aria-pressed="true"] { border-color: var(--wsp-accent); }
+.set { display: grid; gap: 4px; min-width: 0; margin: 14px 0 0; }
+/* The six pictures of a part stay in the flow here: the frame's own bar is the sticky one. */
+.pictures.pictures { position: static; grid-template-columns: repeat(6, minmax(0, 150px)); justify-content: start; padding: 0; box-shadow: none; background: none; }
+.items { display: grid; gap: 12px; min-width: 0; }
+.item { background: var(--wsp-card); }
+/* A bank question: its sentence beside its A–F letters on wide screens. */
+.items[data-type="sentence-picture-bank"] .item > div, .items[data-type="question-answer"] .item > div, .items[data-type="gap"] .item > div, .items[data-type="sentence-match"] .item > div {
+  grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+}
+.options[class*="hsk-options-pictures"] { grid-template-columns: repeat(3, minmax(0, 180px)); gap: 10px; }
+.heardOnly { margin: 0; color: var(--wsp-muted); font-size: 13.5px; line-height: 1.5; }
+/* Marked answers: the key in green, a wrong choice in red; the radio no longer reacts. */
+.options label[data-outcome="correct"] { border-color: var(--wsp-good); background: var(--wsp-good-soft); box-shadow: inset 0 0 0 1px var(--wsp-good); }
+.options label[data-outcome="wrong"] { border-color: var(--wsp-bad); background: var(--wsp-bad-soft); box-shadow: inset 0 0 0 1px var(--wsp-bad); }
+.options:disabled label { cursor: default; }
+/* A set is one recording or one part: the cards already separate them, so no rule between sets. */
+.reviewSet.reviewSet { display: grid; gap: 10px; min-width: 0; padding: 0; border-top: 0; }
+.script { display: grid; gap: 10px; min-width: 0; }
+.lines p { display: flex; gap: 8px; align-items: baseline; }
+.lines b { flex: 0 0 auto; }
+@media (max-width: 900px) {
+  .pictures.pictures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .items[data-type] .item > div { grid-template-columns: minmax(0, 1fr); }
+  .options[class*="hsk-options-pictures"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

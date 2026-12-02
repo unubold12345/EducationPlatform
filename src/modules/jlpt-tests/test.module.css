@@ -1,0 +1,16 @@
+/* The JLPT Workshop test runner: what the shared frame (reading-lab/toefl-test.module.css), the TOEFL listening
+   player and the JLPT mocks' question styles (exams/jlpt/jlpt.css) do not already give. */
+.work.work { padding: 0; }
+/* A listening test off the clock has a page per question: narrower page buttons, still one scrolling row. */
+.manyTasks { grid-auto-columns: minmax(84px, 1fr); }
+.item p { font-size: var(--qa-size-cjk, 17px); line-height: 1.9; }
+.heardOnly.heardOnly { color: var(--wsp-muted); font-size: 13.5px; line-height: 1.5; }
+.heardChoice { color: var(--wsp-muted); font-size: 13.5px; }
+/* Marked answers: the key in green, a wrong choice in red; the radio no longer reacts. */
+.options label[data-outcome="correct"] { border-color: var(--wsp-good); background: var(--wsp-good-soft); }
+.options label[data-outcome="wrong"] { border-color: var(--wsp-bad); background: var(--wsp-bad-soft); }
+.options:disabled label { cursor: default; }
+.options:disabled input { cursor: default; }
+/* A set is one question or one text: the cards already separate them, so no rule between sets. */
+.reviewSet.reviewSet { display: grid; gap: 4px; min-width: 0; padding: 0; border-top: 0; }
+.script { display: grid; gap: 10px; min-width: 0; }

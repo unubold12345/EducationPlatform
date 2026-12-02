@@ -1,0 +1,1183 @@
+{
+ "id": "topik-listening-1-02",
+ "source": "Original synthetic Korean practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
+ "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "voices": {
+  "N": "N-1ac52648873e.wav",
+  "F1": "F1-98fec8084759.wav",
+  "F2": "F2-f2a7b355b5f4.wav",
+  "M1": "M1-699f153bd937.wav",
+  "M2": "M2-82a8a81cb7d2.wav"
+ },
+ "voiceDesign": {
+  "N": "A Korean man in his forties, a professional broadcast announcer for a national examination, with a calm, clear, mature voice, standard Seoul Korean, measured even pace, neutral and precise.",
+  "F1": "A cheerful Korean woman in her early twenties, a university student with a bright, lively, natural voice, speaking standard Seoul Korean in a relaxed everyday conversation with a friend.",
+  "F2": "A Korean woman in her late forties with a warm, composed, slightly low voice, speaking clear standard Seoul Korean, like an experienced teacher or a radio programme host.",
+  "M1": "A Korean man, about thirty years old, with a low-pitched male baritone voice, relaxed and friendly, speaking natural standard Seoul Korean in an everyday conversation with a colleague.",
+  "M2": "A Korean man in his fifties with a deep, calm, thoughtful voice, speaking clear standard Seoul Korean, like a professor giving a lecture or a company director."
+ },
+ "pace": 0.92,
+ "steps": 10,
+ "humanListeningReview": false,
+ "clips": {
+  "q01": {
+   "file": "listening-1-02-q01.mp3",
+   "seconds": 13.06,
+   "sha256": "0b6941d156d69e81feb08a4159831144cd30c04b82cd3b42ceb03f2632a77070",
+   "scriptSha256": "515aa860028aca75f55c70c5dbbf091382028e223424a87b2c89d5cc267b73be",
+   "voices": [
+    "M1",
+    "N"
+   ]
+  },
+  "q02": {
+   "file": "listening-1-02-q02.mp3",
+   "seconds": 7.95,
+   "sha256": "36a77df125945156af16287641281f3a6103bca64f8338e6918dce2669b18ffe",
+   "scriptSha256": "52885edab2a0d0b4a412bb932b49bb89198be7ef2c342b6c0af99789f18adf12",
+   "voices": [
+    "F2",
+    "N"
+   ]
+  },
+  "q03": {
+   "file": "listening-1-02-q03.mp3",
+   "seconds": 7.12,
+   "sha256": "131271292ec768f2e6702aa3046d61fd5bc9a71dc0aea1b0f241a636df322003",
+   "scriptSha256": "524e48cfecfc6acfd00a893b49e78faa1ded77b482326735ea3ecaf84b45bc97",
+   "voices": [
+    "M1",
+    "N"
+   ]
+  },
+  "q04": {
+   "file": "listening-1-02-q04.mp3",
+   "seconds": 10.63,
+   "sha256": "6c823898ec1b4bccd8db61642f725739907cc3748686aa149c295690ad71f5db",
+   "scriptSha256": "37e4615676ac20fbd2ca6a344ea1596eccc819395e03bb0bd0e7f16216f125a1",
+   "voices": [
+    "F2",
+    "N"
+   ]
+  },
+  "q05": {
+   "file": "listening-1-02-q05.mp3",
+   "seconds": 8.8,
+   "sha256": "18002eeaeb50760d874f15f6b64d74e418c7f0512077b7ccf7cea967202603b9",
+   "scriptSha256": "0fec8a7e1f186063216a427e463ffa056a27b89a5575a145f08ba52c29c9186d",
+   "voices": [
+    "M1",
+    "N"
+   ]
+  },
+  "q06": {
+   "file": "listening-1-02-q06.mp3",
+   "seconds": 24.32,
+   "sha256": "f0535bc7aed6ae3f02bfb807c025fb7aa06d30b6a590b63f9eecb511daf0d48e",
+   "scriptSha256": "5715e6b9b1ab8f00ba98bfd748c58dcfecac8b80f62b585d250640dbe57cda59",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q07": {
+   "file": "listening-1-02-q07.mp3",
+   "seconds": 19.37,
+   "sha256": "83c31d69def1b0f1ed41e04ffbcb227263c2f2a2639c4ce46e283a53032b826c",
+   "scriptSha256": "5822b716145b12185829d6f3a1edb3092de927d03dfa2ab4065e498e21f72e89",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q08": {
+   "file": "listening-1-02-q08.mp3",
+   "seconds": 22.15,
+   "sha256": "ef53e9a880fdc372f7b83fc2c7c96949f25d2492c79f69a7a0e0947add8e38b1",
+   "scriptSha256": "e065dc8ec6a031a54bab8d4e9a37ae7e1841ae843a0e2f08026c0a8e6c3d849d",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q09": {
+   "file": "listening-1-02-q09.mp3",
+   "seconds": 21.23,
+   "sha256": "89f354d145f3cd59e3e4c2d43e9f337ccc6442a12bbccf69dcab4a8ec6e0031d",
+   "scriptSha256": "76a5969f36ade407fcecea3c862791f8c333dbbb9824fe131c34445705b5b2d7",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q10": {
+   "file": "listening-1-02-q10.mp3",
+   "seconds": 19.04,
+   "sha256": "f4f2e309aa4468ba38770bfe943159fe0564b0b6a1a1973be34e62fab56f9096",
+   "scriptSha256": "007487b159ba20d425524abb7e116c6f5b581ba735e2cef5c3cecccc3d06746d",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q11": {
+   "file": "listening-1-02-q11.mp3",
+   "seconds": 33.24,
+   "sha256": "c2ba633d973bbf30b8bc5453d63b5e105e94bc41686a9abc9db3ec637af08325",
+   "scriptSha256": "63a77d9e7db55b7b55327c3f938114839704e3cff5db96e1fd5eae6b07fb0658",
+   "voices": [
+    "F1",
+    "M2",
+    "N"
+   ]
+  },
+  "q12": {
+   "file": "listening-1-02-q12.mp3",
+   "seconds": 32.09,
+   "sha256": "b5cfe9cd6cfaca3fa2358bc2cddff0868159b13d6316e42e064998daaff3b5de",
+   "scriptSha256": "322772ed2bc6f1e86276f68a2bf05bc4385d5d9f115ee9b6805dc3fbcdc1fcbf",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q13": {
+   "file": "listening-1-02-q13.mp3",
+   "seconds": 45.17,
+   "sha256": "9291aa199c7731f37995a16d0c3e3b85407c1cf16fa4275b93f62d6c9860b581",
+   "scriptSha256": "8cfc63ae1de6b7f92d79895db583073fedaf158573825cc73ddc8111c2755002",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q14": {
+   "file": "listening-1-02-q14.mp3",
+   "seconds": 43.5,
+   "sha256": "2a0f1e06e4943604284dc555989fabc7d651a385ecb0bc8294775c889ef979f4",
+   "scriptSha256": "9ef0eaad993a7ff076ced65880164657f362993032c09d74f9f88d6387bf965f",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  },
+  "q15": {
+   "file": "listening-1-02-q15.mp3",
+   "seconds": 40.84,
+   "sha256": "6dffc7efdb8c827d10ad9ee5e94b5aeb3570cca8b7fdd1fc580798322743c0f9",
+   "scriptSha256": "858a409067f77a711a347bfc747a5e5056f1269b360bae9450a9751f2d1c84d5",
+   "voices": [
+    "F2",
+    "M1",
+    "N"
+   ]
+  },
+  "q16": {
+   "file": "listening-1-02-q16.mp3",
+   "seconds": 39.65,
+   "sha256": "21cb644b5445ebcdef266ee53aa645c0dd1ce1f57a00dc107afcd483c0763916",
+   "scriptSha256": "80f4227fce81306e1e31a478230e5f3feae8a27273b859235d132e6b1afac166",
+   "voices": [
+    "F1",
+    "M1",
+    "N"
+   ]
+  },
+  "q17": {
+   "file": "listening-1-02-q17.mp3",
+   "seconds": 57.74,
+   "sha256": "27f6943865909df529231a3e4efaf8c35b08fc02c06e7cee214d2e175acfcd5c",
+   "scriptSha256": "8675c380a9b62ea94e264a8aa89288029f9f2dc000dc1384b55e7f603d700ff2",
+   "voices": [
+    "M2",
+    "N"
+   ]
+  },
+  "q19": {
+   "file": "listening-1-02-q19.mp3",
+   "seconds": 83.12,
+   "sha256": "25f0bf7543a2a8bb7e97b368247163e9df88cad46bbd702247091f74b90781bd",
+   "scriptSha256": "7c976071a51e66dce26b96f269cf1fba25aaaa3d2177531a8a3bd0f96b753435",
+   "voices": [
+    "F2",
+    "M2",
+    "N"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "다음을 듣고 물음에 맞는 대답을 고르십시오."
+  },
+  {
+   "clip": "q01",
+   "voice": "N",
+   "text": "일 번."
+  },
+  {
+   "clip": "q01",
+   "voice": "M1",
+   "text": "이 식당은 김치찌개가 맵지 않아요?"
+  },
+  {
+   "clip": "q01",
+   "voice": "M1",
+   "text": "이 식당은 김치찌개가 맵지 않아요?"
+  },
+  {
+   "clip": "q02",
+   "voice": "N",
+   "text": "이 번."
+  },
+  {
+   "clip": "q02",
+   "voice": "F2",
+   "text": "이 귤은 한 상자에 얼마예요?"
+  },
+  {
+   "clip": "q02",
+   "voice": "F2",
+   "text": "이 귤은 한 상자에 얼마예요?"
+  },
+  {
+   "clip": "q03",
+   "voice": "N",
+   "text": "삼 번."
+  },
+  {
+   "clip": "q03",
+   "voice": "M1",
+   "text": "이 반찬은 누가 만들었어요?"
+  },
+  {
+   "clip": "q03",
+   "voice": "M1",
+   "text": "이 반찬은 누가 만들었어요?"
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "다음을 듣고 이어지는 말을 고르십시오."
+  },
+  {
+   "clip": "q04",
+   "voice": "N",
+   "text": "사 번."
+  },
+  {
+   "clip": "q04",
+   "voice": "F2",
+   "text": "손님, 주문하시겠어요?"
+  },
+  {
+   "clip": "q04",
+   "voice": "F2",
+   "text": "손님, 주문하시겠어요?"
+  },
+  {
+   "clip": "q05",
+   "voice": "N",
+   "text": "오 번."
+  },
+  {
+   "clip": "q05",
+   "voice": "M1",
+   "text": "음식 나왔습니다."
+  },
+  {
+   "clip": "q05",
+   "voice": "M1",
+   "text": "맛있게 드세요."
+  },
+  {
+   "clip": "q05",
+   "voice": "M1",
+   "text": "음식 나왔습니다."
+  },
+  {
+   "clip": "q05",
+   "voice": "M1",
+   "text": "맛있게 드세요."
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "여기는 어디입니까? 알맞은 것을 고르십시오."
+  },
+  {
+   "clip": "q06",
+   "voice": "N",
+   "text": "육 번."
+  },
+  {
+   "clip": "q06",
+   "voice": "M1",
+   "text": "이거 좀 큰데 한 치수 작은 걸로 입어 볼 수 있어요?"
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "네, 같은 색으로 가져다 드릴게요."
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "거울은 저쪽에 있어요."
+  },
+  {
+   "clip": "q06",
+   "voice": "M1",
+   "text": "이거 좀 큰데 한 치수 작은 걸로 입어 볼 수 있어요?"
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "네, 같은 색으로 가져다 드릴게요."
+  },
+  {
+   "clip": "q06",
+   "voice": "F2",
+   "text": "거울은 저쪽에 있어요."
+  },
+  {
+   "clip": "q07",
+   "voice": "N",
+   "text": "칠 번."
+  },
+  {
+   "clip": "q07",
+   "voice": "F1",
+   "text": "생선은 어디에서 팔아요?"
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "저 과일 가게를 지나서 끝까지 가세요."
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "아침 일찍 오면 더 싸게 살 수 있어요."
+  },
+  {
+   "clip": "q07",
+   "voice": "F1",
+   "text": "생선은 어디에서 팔아요?"
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "저 과일 가게를 지나서 끝까지 가세요."
+  },
+  {
+   "clip": "q07",
+   "voice": "M2",
+   "text": "아침 일찍 오면 더 싸게 살 수 있어요."
+  },
+  {
+   "clip": "q08",
+   "voice": "N",
+   "text": "팔 번."
+  },
+  {
+   "clip": "q08",
+   "voice": "M1",
+   "text": "몇 분이세요?"
+  },
+  {
+   "clip": "q08",
+   "voice": "M1",
+   "text": "지금은 자리가 없어서 이십 분쯤 기다리셔야 해요."
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "그럼 기다릴게요."
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "기다리는 동안 메뉴판 좀 볼 수 있어요?"
+  },
+  {
+   "clip": "q08",
+   "voice": "M1",
+   "text": "몇 분이세요?"
+  },
+  {
+   "clip": "q08",
+   "voice": "M1",
+   "text": "지금은 자리가 없어서 이십 분쯤 기다리셔야 해요."
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "그럼 기다릴게요."
+  },
+  {
+   "clip": "q08",
+   "voice": "F2",
+   "text": "기다리는 동안 메뉴판 좀 볼 수 있어요?"
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오."
+  },
+  {
+   "clip": "q09",
+   "voice": "N",
+   "text": "구 번."
+  },
+  {
+   "clip": "q09",
+   "voice": "F2",
+   "text": "채소는 시장이 마트보다 싸요?"
+  },
+  {
+   "clip": "q09",
+   "voice": "M1",
+   "text": "네, 시장에서 사면 천 원쯤 덜 내요."
+  },
+  {
+   "clip": "q09",
+   "voice": "F2",
+   "text": "채소는 시장이 마트보다 싸요?"
+  },
+  {
+   "clip": "q09",
+   "voice": "M1",
+   "text": "네, 시장에서 사면 천 원쯤 덜 내요."
+  },
+  {
+   "clip": "q10",
+   "voice": "N",
+   "text": "십 번."
+  },
+  {
+   "clip": "q10",
+   "voice": "F1",
+   "text": "치킨을 시켰는데 한 시간이 지나도 안 와요."
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "죄송합니다."
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "방금 출발했으니까 십 분 후에 도착할 거예요."
+  },
+  {
+   "clip": "q10",
+   "voice": "F1",
+   "text": "치킨을 시켰는데 한 시간이 지나도 안 와요."
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "죄송합니다."
+  },
+  {
+   "clip": "q10",
+   "voice": "M2",
+   "text": "방금 출발했으니까 십 분 후에 도착할 거예요."
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "다음 대화를 듣고 알맞은 그림을 고르십시오."
+  },
+  {
+   "clip": "q11",
+   "voice": "N",
+   "text": "십일 번."
+  },
+  {
+   "clip": "q11",
+   "voice": "M2",
+   "text": "뭐 먹을래요?"
+  },
+  {
+   "clip": "q11",
+   "voice": "M2",
+   "text": "이 집은 만두가 유명해요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "만두는 어제도 먹었어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "오늘은 추우니까 따뜻한 국수를 먹고 싶어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M2",
+   "text": "좋아요. 그럼 저도 같은 걸로 할게요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M2",
+   "text": "뭐 먹을래요?"
+  },
+  {
+   "clip": "q11",
+   "voice": "M2",
+   "text": "이 집은 만두가 유명해요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "만두는 어제도 먹었어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "F1",
+   "text": "오늘은 추우니까 따뜻한 국수를 먹고 싶어요."
+  },
+  {
+   "clip": "q11",
+   "voice": "M2",
+   "text": "좋아요. 그럼 저도 같은 걸로 할게요."
+  },
+  {
+   "clip": "q12",
+   "voice": "N",
+   "text": "십이 번."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "어서 오세요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "오늘은 수박이 싸요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "수박은 혼자 먹기에 너무 커요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "우유하고 달걀을 사러 왔는데요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "죄송해요. 달걀은 조금 전에 다 팔렸어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "그래요? 그럼 우유만 하나 주세요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "어서 오세요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "오늘은 수박이 싸요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "수박은 혼자 먹기에 너무 커요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "우유하고 달걀을 사러 왔는데요."
+  },
+  {
+   "clip": "q12",
+   "voice": "F2",
+   "text": "죄송해요. 달걀은 조금 전에 다 팔렸어요."
+  },
+  {
+   "clip": "q12",
+   "voice": "M2",
+   "text": "그래요? 그럼 우유만 하나 주세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "다음을 듣고 대화 내용과 같은 것을 고르십시오."
+  },
+  {
+   "clip": "q13",
+   "voice": "N",
+   "text": "십삼 번."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "어서 오세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "뭘 찾으세요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "어머니께 드릴 장갑을 사고 싶은데요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "이 빨간색 장갑이 요즘 인기가 많아요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "이만 원이에요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "예쁘네요. 그런데 어머니는 밝은 색을 안 좋아하세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "같은 걸로 검은색 있어요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "네, 있어요. 검은색은 이천 원 더 비싸요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "어서 오세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "뭘 찾으세요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "어머니께 드릴 장갑을 사고 싶은데요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "이 빨간색 장갑이 요즘 인기가 많아요."
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "이만 원이에요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "예쁘네요. 그런데 어머니는 밝은 색을 안 좋아하세요."
+  },
+  {
+   "clip": "q13",
+   "voice": "M1",
+   "text": "같은 걸로 검은색 있어요?"
+  },
+  {
+   "clip": "q13",
+   "voice": "F1",
+   "text": "네, 있어요. 검은색은 이천 원 더 비싸요."
+  },
+  {
+   "clip": "q14",
+   "voice": "N",
+   "text": "십사 번."
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "여보세요, 거기 중국집이지요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "짜장면 두 그릇 배달돼요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "네, 주소가 어떻게 되세요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "한국아파트 백이 동 오백삼 호예요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "얼마나 걸려요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "지금 주문이 많아서 사십 분쯤 걸려요."
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "괜찮으세요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "네, 기다릴게요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "그럼 탕수육도 하나 더 주세요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "여보세요, 거기 중국집이지요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "짜장면 두 그릇 배달돼요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "네, 주소가 어떻게 되세요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "한국아파트 백이 동 오백삼 호예요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "얼마나 걸려요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "지금 주문이 많아서 사십 분쯤 걸려요."
+  },
+  {
+   "clip": "q14",
+   "voice": "F2",
+   "text": "괜찮으세요?"
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "네, 기다릴게요."
+  },
+  {
+   "clip": "q14",
+   "voice": "M2",
+   "text": "그럼 탕수육도 하나 더 주세요."
+  },
+  {
+   "clip": "q15",
+   "voice": "N",
+   "text": "십오 번."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "민수 씨는 이 식당에 자주 와요?"
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "네, 일주일에 두 번쯤 와요."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "회사에서 가깝고 값도 싸서요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "저는 처음인데 뭐가 맛있어요?"
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "저는 올 때마다 된장찌개를 먹어요."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "그런데 오늘은 비빔밥을 먹어 볼래요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "그럼 저는 민수 씨가 늘 먹는 걸로 할게요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "민수 씨는 이 식당에 자주 와요?"
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "네, 일주일에 두 번쯤 와요."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "회사에서 가깝고 값도 싸서요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "저는 처음인데 뭐가 맛있어요?"
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "저는 올 때마다 된장찌개를 먹어요."
+  },
+  {
+   "clip": "q15",
+   "voice": "M1",
+   "text": "그런데 오늘은 비빔밥을 먹어 볼래요."
+  },
+  {
+   "clip": "q15",
+   "voice": "F2",
+   "text": "그럼 저는 민수 씨가 늘 먹는 걸로 할게요."
+  },
+  {
+   "clip": "q16",
+   "voice": "N",
+   "text": "다음을 듣고 여자의 중심 생각을 고르십시오."
+  },
+  {
+   "clip": "q16",
+   "voice": "N",
+   "text": "십육 번."
+  },
+  {
+   "clip": "q16",
+   "voice": "M1",
+   "text": "오늘 저녁도 배달 음식을 시킬까요?"
+  },
+  {
+   "clip": "q16",
+   "voice": "F1",
+   "text": "이번 주에 벌써 세 번이나 시켰어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F1",
+   "text": "오늘은 장을 봐서 만들어 먹어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M1",
+   "text": "요리하면 시간이 많이 걸리잖아요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F1",
+   "text": "시간은 좀 걸려도 직접 만들면 돈도 덜 들고 몸에도 좋아요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M1",
+   "text": "오늘 저녁도 배달 음식을 시킬까요?"
+  },
+  {
+   "clip": "q16",
+   "voice": "F1",
+   "text": "이번 주에 벌써 세 번이나 시켰어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F1",
+   "text": "오늘은 장을 봐서 만들어 먹어요."
+  },
+  {
+   "clip": "q16",
+   "voice": "M1",
+   "text": "요리하면 시간이 많이 걸리잖아요."
+  },
+  {
+   "clip": "q16",
+   "voice": "F1",
+   "text": "시간은 좀 걸려도 직접 만들면 돈도 덜 들고 몸에도 좋아요."
+  },
+  {
+   "clip": "q17",
+   "voice": "N",
+   "text": "다음을 듣고 물음에 답하십시오."
+  },
+  {
+   "clip": "q17",
+   "voice": "N",
+   "text": "십칠 번부터 십팔 번까지."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "손님 여러분께 안내 말씀 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "오늘 저녁 여섯 시부터 일곱 시까지 한 시간 동안 과일을 싸게 팝니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "사과와 배는 반값입니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "딸기는 한 상자를 사시면 한 상자를 더 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "과일 매장은 지하 일 층에 있습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "그리고 오늘은 평소보다 한 시간 일찍 저녁 아홉 시에 문을 닫습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "계산은 여덟 시 오십 분까지 끝내 주시기 바랍니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "감사합니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "손님 여러분께 안내 말씀 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "오늘 저녁 여섯 시부터 일곱 시까지 한 시간 동안 과일을 싸게 팝니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "사과와 배는 반값입니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "딸기는 한 상자를 사시면 한 상자를 더 드립니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "과일 매장은 지하 일 층에 있습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "그리고 오늘은 평소보다 한 시간 일찍 저녁 아홉 시에 문을 닫습니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "계산은 여덟 시 오십 분까지 끝내 주시기 바랍니다."
+  },
+  {
+   "clip": "q17",
+   "voice": "M2",
+   "text": "감사합니다."
+  },
+  {
+   "clip": "q19",
+   "voice": "N",
+   "text": "다음을 듣고 물음에 답하십시오."
+  },
+  {
+   "clip": "q19",
+   "voice": "N",
+   "text": "십구 번부터 이십 번까지."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "안녕하세요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "지난 토요일에 여기에서 이 운동화를 샀는데 바꾸고 싶어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "네, 손님. 신발에 무슨 문제가 있어요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "아니요, 문제는 없어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "집에서 신어 보니까 조금 작아서 발이 아파요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그러세요? 그럼 한 치수 큰 걸로 드릴게요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그런데 회색은 지금 없고 하얀색만 있어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "하얀색은 금방 더러워질 것 같아요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "회색은 언제 들어와요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "이번 주 금요일에 들어와요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "들어오면 전화 드릴까요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "네, 그렇게 해 주세요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "영수증은 여기 있어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "네, 그럼 금요일에 연락드리겠습니다."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "안녕하세요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "지난 토요일에 여기에서 이 운동화를 샀는데 바꾸고 싶어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "네, 손님. 신발에 무슨 문제가 있어요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "아니요, 문제는 없어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "집에서 신어 보니까 조금 작아서 발이 아파요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그러세요? 그럼 한 치수 큰 걸로 드릴게요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "그런데 회색은 지금 없고 하얀색만 있어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "하얀색은 금방 더러워질 것 같아요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "회색은 언제 들어와요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "이번 주 금요일에 들어와요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "들어오면 전화 드릴까요?"
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "네, 그렇게 해 주세요."
+  },
+  {
+   "clip": "q19",
+   "voice": "F2",
+   "text": "영수증은 여기 있어요."
+  },
+  {
+   "clip": "q19",
+   "voice": "M2",
+   "text": "네, 그럼 금요일에 연락드리겠습니다."
+  }
+ ]
+}

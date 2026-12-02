@@ -1,0 +1,788 @@
+{
+ "id": "hsk-reading-2-05",
+ "skill": "reading",
+ "level": 2,
+ "number": 5,
+ "summary": "Орон сууц, хэл сурах, хувцас ба өнгө, шинэ жил, утас",
+ "seconds": 1800,
+ "groups": [
+  {
+   "number": 1,
+   "part": 1,
+   "type": "sentence-picture-bank",
+   "title": "第一部分",
+   "task": {
+    "text": "选择相应的图片。",
+    "pinyin": "Xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Өгүүлбэр бүрт тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s01",
+     "questions": [
+      {
+       "id": "q01",
+       "number": 1,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Урт өмдний тухай.",
+       "line": {
+        "text": "这条裤子太长了，我穿不了。",
+        "pinyin": "Zhè tiáo kùzi tài cháng le, wǒ chuān bu liǎo."
+       }
+      },
+      {
+       "id": "q02",
+       "number": 2,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Нөхрийн өгсөн цэцэг.",
+       "line": {
+        "text": "这些花是丈夫送给她的。",
+        "pinyin": "Zhèxiē huā shì zhàngfu sòng gěi tā de."
+       }
+      },
+      {
+       "id": "q03",
+       "number": 3,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Интернэтээр суралцахад компьютер хэрэглэнэ.",
+       "line": {
+        "text": "他每天晚上都在网上学习汉语。",
+        "pinyin": "Tā měi tiān wǎnshang dōu zài wǎngshàng xuéxí Hànyǔ."
+       }
+      },
+      {
+       "id": "q04",
+       "number": 4,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Баярлаж инээсэн.",
+       "line": {
+        "text": "听了这件事，她高兴地笑了。",
+        "pinyin": "Tīng le zhè jiàn shì, tā gāoxìng de xiào le."
+       }
+      },
+      {
+       "id": "q05",
+       "number": 5,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Гэр рүүгээ утсаар ярьж байна.",
+       "line": {
+        "text": "他正在给家里打电话，说过年不回去了。",
+        "pinyin": "Tā zhèngzài gěi jiā li dǎ diànhuà, shuō guònián bù huíqu le."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/a447998a27728e00.svg",
+       "alt": "Flowers"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/7b9c58bbf737a543.svg",
+       "alt": "A computer"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/38a0797d578f5178.svg",
+       "alt": "A pair of trousers"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/60906deaacc15614.svg",
+       "alt": "A person talking on the phone"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/2ace4c6cd26bc65d.svg",
+       "alt": "A person cooking"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/3595c0506d688187.svg",
+       "alt": "Two people laughing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "part": 2,
+   "type": "gap",
+   "title": "第二部分",
+   "task": {
+    "text": "选词填空。",
+    "pinyin": "Xuǎn cí tiánkòng."
+   },
+   "note": "Хоосон зайд тохирох үгийг A–F-ээс сонгоно; нэг үг илүү.",
+   "sets": [
+    {
+     "id": "s02",
+     "questions": [
+      {
+       "id": "q06",
+       "number": 6,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "开着 «онгорхой байна» — төлөвийг 着 илтгэнэ.",
+       "line": {
+        "text": "房间的门开（　）呢，但是里面没有人。",
+        "pinyin": "Fángjiān de mén kāi (  ) ne, dànshì lǐmiàn méiyǒu rén."
+       }
+      },
+      {
+       "id": "q07",
+       "number": 7,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Харьцуулах бүтэц: 今天比昨天冷.",
+       "line": {
+        "text": "今天（　）昨天冷多了，你多穿一点儿衣服。",
+        "pinyin": "Jīntiān (  ) zuótiān lěng duō le, nǐ duō chuān yìdiǎnr yīfu."
+       }
+      },
+      {
+       "id": "q08",
+       "number": 8,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Үйлийн үнэлгээг 得 холбоно: 说得不错.",
+       "line": {
+        "text": "她的汉语说（　）真不错。",
+        "pinyin": "Tā de Hànyǔ shuō (  ) zhēn búcuò."
+       }
+      },
+      {
+       "id": "q09",
+       "number": 9,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "因为…所以… «… учраас».",
+       "line": {
+        "text": "（　）下雨，所以我们没去踢球。",
+        "pinyin": "(  ) xià yǔ, suǒyǐ wǒmen méi qù tī qiú."
+       }
+      },
+      {
+       "id": "q10",
+       "number": 10,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "别…了 «битгий … ».",
+       "line": {
+        "text": "你（　）说话了，孩子们正在睡觉。",
+        "pinyin": "Nǐ (  ) shuōhuà le, háizimen zhèngzài shuìjiào."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "别",
+       "pinyin": "bié"
+      },
+      {
+       "label": "B",
+       "text": "比",
+       "pinyin": "bǐ"
+      },
+      {
+       "label": "C",
+       "text": "着",
+       "pinyin": "zhe"
+      },
+      {
+       "label": "D",
+       "text": "得",
+       "pinyin": "de"
+      },
+      {
+       "label": "E",
+       "text": "从",
+       "pinyin": "cóng"
+      },
+      {
+       "label": "F",
+       "text": "因为",
+       "pinyin": "yīnwèi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "part": 3,
+   "type": "sentence-match",
+   "title": "第三部分",
+   "task": {
+    "text": "选择相应的句子。",
+    "pinyin": "Xuǎnzé xiāngyìng de jùzi."
+   },
+   "note": "Өгүүлбэр бүрт тохирох өгүүлбэрийг A–F-ээс сонгоно; нэг нь илүү.",
+   "sets": [
+    {
+     "id": "s03",
+     "questions": [
+      {
+       "id": "q11",
+       "number": 11,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Хэдэн давхарт амьдардгийг асуусан.",
+       "line": {
+        "text": "你住在几楼？",
+        "pinyin": "Nǐ zhù zài jǐ lóu?"
+       }
+      },
+      {
+       "id": "q12",
+       "number": 12,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Үгийн утгыг асуусан: би ч мэдэхгүй.",
+       "line": {
+        "text": "这个词是什么意思？",
+        "pinyin": "Zhège cí shì shénme yìsi?"
+       }
+      },
+      {
+       "id": "q13",
+       "number": 13,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Тийз авсан эсэхийг асуусан.",
+       "line": {
+        "text": "快要过年了，你买票了吗？",
+        "pinyin": "Kuàiyào guònián le, nǐ mǎi piào le ma?"
+       }
+      },
+      {
+       "id": "q14",
+       "number": 14,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Утас яагаад холбогдоогүйг асуусан: эвдэрсэн.",
+       "line": {
+        "text": "昨天晚上你的电话怎么打不进去？",
+        "pinyin": "Zuótiān wǎnshang nǐ de diànhuà zěnme dǎ bu jìnqù?"
+       }
+      },
+      {
+       "id": "q15",
+       "number": 15,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Аль хувцас зохихыг асуусан.",
+       "line": {
+        "text": "你觉得我穿哪件好看？",
+        "pinyin": "Nǐ juéde wǒ chuān nǎ jiàn hǎokàn?"
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "我也不懂，我们去问问老师吧。",
+       "pinyin": "Wǒ yě bù dǒng, wǒmen qù wènwen lǎoshī ba."
+      },
+      {
+       "label": "B",
+       "text": "买好了，是下星期二的火车票。",
+       "pinyin": "Mǎihǎo le, shì xià xīngqī'èr de huǒchēpiào."
+      },
+      {
+       "label": "C",
+       "text": "他教了二十多年书了。",
+       "pinyin": "Tā jiāo le èrshí duō nián shū le."
+      },
+      {
+       "label": "D",
+       "text": "我的手机坏了，今天下午去买新的。",
+       "pinyin": "Wǒ de shǒujī huài le, jīntiān xiàwǔ qù mǎi xīn de."
+      },
+      {
+       "label": "E",
+       "text": "六楼，左边那个门就是我家。",
+       "pinyin": "Liù lóu, zuǒbian nàge mén jiù shì wǒ jiā."
+      },
+      {
+       "label": "F",
+       "text": "黑色的吧，红色那件有点儿大。",
+       "pinyin": "Hēisè de ba, hóngsè nà jiàn yǒudiǎnr dà."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "part": 3,
+   "type": "sentence-match",
+   "title": "第三部分",
+   "task": {
+    "text": "选择相应的句子。",
+    "pinyin": "Xuǎnzé xiāngyìng de jùzi."
+   },
+   "note": "Өгүүлбэр бүрт тохирох өгүүлбэрийг A–F-ээс сонгоно; нэг нь илүү.",
+   "sets": [
+    {
+     "id": "s04",
+     "questions": [
+      {
+       "id": "q16",
+       "number": 16,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Эмийн сан нээгдсэн тул эм авахад ойрхон болсон.",
+       "line": {
+        "text": "我们楼下新开了一家药店。",
+        "pinyin": "Wǒmen lóu xià xīn kāi le yì jiā yàodiàn."
+       }
+      },
+      {
+       "id": "q17",
+       "number": 17,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Хагас жил сурсны үр дүнг үргэлжлүүлсэн.",
+       "line": {
+        "text": "我学了半年汉语了。",
+        "pinyin": "Wǒ xué le bàn nián Hànyǔ le."
+       }
+      },
+      {
+       "id": "q18",
+       "number": 18,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "«Энэ өнгө» нь ногоон өнгийг заана.",
+       "line": {
+        "text": "妹妹最喜欢绿色。",
+        "pinyin": "Mèimei zuì xǐhuan lǜsè."
+       }
+      },
+      {
+       "id": "q19",
+       "number": 19,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Шинэ жилээр бүгд шинэ хувцас авдаг тул хүн их.",
+       "line": {
+        "text": "过年那几天商场里人非常多。",
+        "pinyin": "Guònián nà jǐ tiān shāngchǎng li rén fēicháng duō."
+       }
+      },
+      {
+       "id": "q20",
+       "number": 20,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Хичээл сонирхолтой тул сурагч олширсон.",
+       "line": {
+        "text": "王老师的课很有意思。",
+        "pinyin": "Wáng lǎoshī de kè hěn yǒu yìsi."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "大家都忙着给家人买新衣服。",
+       "pinyin": "Dàjiā dōu máng zhe gěi jiārén mǎi xīn yīfu."
+      },
+      {
+       "label": "B",
+       "text": "现在走两分钟就能买到药了。",
+       "pinyin": "Xiànzài zǒu liǎng fēnzhōng jiù néng mǎidào yào le."
+      },
+      {
+       "label": "C",
+       "text": "所以来听课的学生一年比一年多。",
+       "pinyin": "Suǒyǐ lái tīng kè de xuésheng yì nián bǐ yì nián duō."
+      },
+      {
+       "label": "D",
+       "text": "能听懂一些，但是还不太会说。",
+       "pinyin": "Néng tīngdǒng yìxiē, dànshì hái bú tài huì shuō."
+      },
+      {
+       "label": "E",
+       "text": "她准备明天坐飞机回来。",
+       "pinyin": "Tā zhǔnbèi míngtiān zuò fēijī huílai."
+      },
+      {
+       "label": "F",
+       "text": "她的书包、笔和本子都是这个颜色的。",
+       "pinyin": "Tā de shūbāo, bǐ hé běnzi dōu shì zhège yánsè de."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "part": 4,
+   "type": "text-question",
+   "title": "第四部分",
+   "task": {
+    "text": "阅读短文，选择正确的答案。",
+    "pinyin": "Yuèdú duǎnwén, xuǎnzé zhèngquè de dá'àn."
+   },
+   "note": "Богино текстийг уншаад ★ асуултын зөв хариултыг гурван сонголтоос сонгоно.",
+   "sets": [
+    {
+     "id": "s05",
+     "questions": [
+      {
+       "id": "q21",
+       "number": 21,
+       "line": {
+        "text": "我住在五楼。小王住在我上面那一楼，老李家比小王家还高一楼。我们三个人经常一起下楼跑步。",
+        "pinyin": "Wǒ zhù zài wǔ lóu. Xiǎo Wáng zhù zài wǒ shàngmiàn nà yì lóu, Lǎo Lǐ jiā bǐ Xiǎo Wáng jiā hái gāo yì lóu. Wǒmen sān ge rén jīngcháng yìqǐ xià lóu pǎobù."
+       },
+       "statement": {
+        "text": "老李住在几楼？",
+        "pinyin": "Lǎo Lǐ zhù zài jǐ lóu?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "六楼",
+         "pinyin": "liù lóu"
+        },
+        {
+         "label": "B",
+         "text": "五楼",
+         "pinyin": "wǔ lóu"
+        },
+        {
+         "label": "C",
+         "text": "七楼",
+         "pinyin": "qī lóu"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Би 5, Сяо Ван 6, Лао Ли түүнээс нэг давхар дээр: 7."
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "questions": [
+      {
+       "id": "q22",
+       "number": 22,
+       "line": {
+        "text": "我们班有三个老师。张老师教读和写，一个星期四次课；李老师教听和说，一个星期三次；王老师教汉字，一个星期就一次。我最喜欢上汉字课，但是太少了。",
+        "pinyin": "Wǒmen bān yǒu sān ge lǎoshī. Zhāng lǎoshī jiāo dú hé xiě, yí ge xīngqī sì cì kè; Lǐ lǎoshī jiāo tīng hé shuō, yí ge xīngqī sān cì; Wáng lǎoshī jiāo Hànzì, yí ge xīngqī jiù yí cì. Wǒ zuì xǐhuan shàng Hànzì kè, dànshì tài shǎo le."
+       },
+       "statement": {
+        "text": "他最喜欢谁的课？",
+        "pinyin": "Tā zuì xǐhuan shéi de kè?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "李老师的",
+         "pinyin": "Lǐ lǎoshī de"
+        },
+        {
+         "label": "B",
+         "text": "王老师的",
+         "pinyin": "Wáng lǎoshī de"
+        },
+        {
+         "label": "C",
+         "text": "张老师的",
+         "pinyin": "Zhāng lǎoshī de"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Ханзны хичээлд хамгийн дуртай, ханзыг Ван багш заадаг."
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "questions": [
+      {
+       "id": "q23",
+       "number": 23,
+       "line": {
+        "text": "姐姐给我买了一条黑色的裤子，我穿有点儿长。她说那家商场还有白色的和绿色的，都比黑色的小一点儿。我不喜欢白色，所以让姐姐明天再去一次。",
+        "pinyin": "Jiějie gěi wǒ mǎi le yì tiáo hēisè de kùzi, wǒ chuān yǒudiǎnr cháng. Tā shuō nà jiā shāngchǎng hái yǒu báisè de hé lǜsè de, dōu bǐ hēisè de xiǎo yìdiǎnr. Wǒ bù xǐhuan báisè, suǒyǐ ràng jiějie míngtiān zài qù yí cì."
+       },
+       "statement": {
+        "text": "姐姐明天可能买什么颜色的裤子？",
+        "pinyin": "Jiějie míngtiān kěnéng mǎi shénme yánsè de kùzi?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "绿色",
+         "pinyin": "lǜsè"
+        },
+        {
+         "label": "B",
+         "text": "黑色",
+         "pinyin": "hēisè"
+        },
+        {
+         "label": "C",
+         "text": "白色",
+         "pinyin": "báisè"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Хар нь урт, цагаанд дургүй тул ногооныг авна."
+      }
+     ]
+    },
+    {
+     "id": "s08",
+     "questions": [
+      {
+       "id": "q24",
+       "number": 24,
+       "line": {
+        "text": "今年过年，哥哥一家从上海回来了，姐姐因为工作忙没能回来。那天晚上，爸爸、妈妈、哥哥、哥哥的妻子、他们的儿子和我一起吃饺子。饺子是妈妈做的，非常好吃。",
+        "pinyin": "Jīnnián guònián, gēge yì jiā cóng Shànghǎi huílai le, jiějie yīnwèi gōngzuò máng méi néng huílai. Nà tiān wǎnshang, bàba, māma, gēge, gēge de qīzi, tāmen de érzi hé wǒ yìqǐ chī jiǎozi. Jiǎozi shì māma zuò de, fēicháng hǎochī."
+       },
+       "statement": {
+        "text": "那天晚上几个人一起吃饺子？",
+        "pinyin": "Nà tiān wǎnshang jǐ ge rén yìqǐ chī jiǎozi?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "五个",
+         "pinyin": "wǔ ge"
+        },
+        {
+         "label": "B",
+         "text": "六个",
+         "pinyin": "liù ge"
+        },
+        {
+         "label": "C",
+         "text": "七个",
+         "pinyin": "qī ge"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Аав, ээж, ах, бэр, тэдний хүү, би: зургаа; эгч ирээгүй."
+      }
+     ]
+    },
+    {
+     "id": "s09",
+     "questions": [
+      {
+       "id": "q25",
+       "number": 25,
+       "line": {
+        "text": "我的手机是三年前买的，现在很慢，有时还打不开。我想买个新的，但是妻子说太贵了，让我再等等。昨天儿子玩我的手机，玩坏了。妻子笑着说，这次可以买了。",
+        "pinyin": "Wǒ de shǒujī shì sān nián qián mǎi de, xiànzài hěn màn, yǒushí hái dǎ bu kāi. Wǒ xiǎng mǎi ge xīn de, dànshì qīzi shuō tài guì le, ràng wǒ zài děngdeng. Zuótiān érzi wán wǒ de shǒujī, wánhuài le. Qīzi xiào zhe shuō, zhè cì kěyǐ mǎi le."
+       },
+       "statement": {
+        "text": "妻子现在觉得怎么样？",
+        "pinyin": "Qīzi xiànzài juéde zěnmeyàng?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "可以买新手机了",
+         "pinyin": "kěyǐ mǎi xīn shǒujī le"
+        },
+        {
+         "label": "B",
+         "text": "新手机太贵了",
+         "pinyin": "xīn shǒujī tài guì le"
+        },
+        {
+         "label": "C",
+         "text": "儿子不能玩手机",
+         "pinyin": "érzi bù néng wán shǒujī"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Утас эвдэрсэн тул эхнэр нь одоо шинийг авч болно гэсэн."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -37,6 +37,12 @@ MockExmps/Free/
 MockExmps/TOEFL/
 # Offline source of the TOEFL Listening Lab tests (scripts, keys, recording manifests). The site uses the built copies in src/modules/toefl-listening/tests and assets/toefl-listening. Never deployed.
 MockExmps/TOEFL-Listening/
+# Offline source of the JLPT Workshop tests (keys, scripts, recording manifests, reference voices). The site uses the built copies in src/modules/jlpt-tests/tests and assets/jlpt-tests. Never deployed.
+MockExmps/JLPT-Tests/
+# The same for the HSK Workshop tests (built copies: src/modules/hsk-tests/tests, public/hsk-tests, assets/hsk-tests). Never deployed.
+MockExmps/HSK-Tests/
+# The same for the TOPIK Workshop tests (built copies: src/modules/topik-tests/tests, public/topik-tests, assets/topik-tests). Never deployed.
+MockExmps/TOPIK-Tests/
 
 # Reference voice clips for scripts/generate-jlpt-audio-v2.py. Not served.
 assets/jlpt-audio/voices/

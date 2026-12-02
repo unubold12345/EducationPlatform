@@ -1,0 +1,55 @@
+"""HSK 2 听力 Test 03 (Claude Code, Fable 5.2, 2026-12-02). Format: AUTHORING.md. The right answer is always first."""
+
+TEST = {
+    'skill': 'listening', 'level': 2, 'number': 3,
+    'summary': 'Цаг агаар, тээвэр, аялал, зочид буудал',
+    'L1': [
+        ('昨天还很热，今天就下雪了，真冷啊。', 'Zuótiān hái hěn rè, jīntiān jiù xià xuě le, zhēn lěng a.', [('snow', 'A snowman on a snowy day'), ('sun_hot', 'A sunny day with a person fanning himself'), ('rain', 'A person with an umbrella in the rain')], 'Өчигдөр халуун байсан ч өнөөдөр цас орсон.'),
+        ('我们出门太晚了，到机场的时候飞机已经飞了。', 'Wǒmen chūmén tài wǎn le, dào jīchǎng de shíhou fēijī yǐjīng fēi le.', [('plane', 'A passenger plane in the sky'), ('train', 'A train on a track'), ('bus', 'A bus')], 'Очиход онгоц аль хэдийн ниссэн байсан.'),
+        ('路上车太多了，他今天没开车，是坐地铁来的。', 'Lùshang chē tài duō le, tā jīntiān méi kāichē, shì zuò dìtiě lái de.', [('subway', 'An underground train at a platform'), ('driving', 'A man driving a car'), ('walking', 'A man walking along a path')], 'Өнөөдөр машинаа бариагүй, метрогоор ирсэн.'),
+        ('她正在车站买明天去上海的火车票。', 'Tā zhèngzài chēzhàn mǎi míngtiān qù Shànghǎi de huǒchē piào.', [('tickets', 'A person buying tickets at a ticket window'), ('taxi', 'A taxi'), ('shop_scene', 'A shop counter with fruit')], 'Буудал дээр тасалбар авч байна.'),
+        ('这次旅游我拿的东西太多了，包很大，走得很慢。', 'Zhè cì lǚyóu wǒ ná de dōngxi tài duō le, bāo hěn dà, zǒu de hěn màn.', [('travel', 'A traveller with a large suitcase'), ('schoolbag', 'A school backpack'), ('shopping_bags', 'A woman carrying shopping bags')], 'Аялалд том цүнхтэй явж байна.'),
+    ],
+    'L2a': {
+        'items': [
+            ([('女', '你怎么穿这么多？', 'Nǐ zěnme chuān zhème duō?'), ('男', '外面太冷了，我的手都不能动了。', 'Wàimiàn tài lěng le, wǒ de shǒu dōu bù néng dòng le.')], ('cold', 'A person in a coat and scarf with snowflakes'), 'Гадаа маш хүйтэн тул зузаан хувцасласан.'),
+            ([('女', '我们等了二十分钟了，车怎么还不来？', 'Wǒmen děng le èrshí fēnzhōng le, chē zěnme hái bù lái?'), ('男', '你看，来了，就是前面那个十路车。', 'Nǐ kàn, lái le, jiù shì qiánmiàn nàge shí lù chē.')], ('bus_stop', 'Three people waiting at a bus stop'), 'Автобусны буудал дээр автобус хүлээж байна.'),
+            ([('男', '你好，我们的房间里没有热水。', 'Nǐ hǎo, wǒmen de fángjiān li méiyǒu rè shuǐ.'), ('女', '对不起，先生，我现在就让人上去看看。', 'Duìbuqǐ, xiānsheng, wǒ xiànzài jiù ràng rén shàngqu kànkan.')], ('hotel', 'A guest at a hotel reception desk'), 'Зочид буудлын ажилтанд өрөөнийхөө тухай хэлж байна.'),
+            ([('女', '天这么热，我们下午去游泳吧。', 'Tiān zhème rè, wǒmen xiàwǔ qù yóuyǒng ba.'), ('男', '好啊，我已经很长时间没游了。', 'Hǎo a, wǒ yǐjīng hěn cháng shíjiān méi yóu le.')], ('swimming', 'A person swimming in a pool'), 'Халуун тул усанд сэлэхээр болсон.'),
+            ([('男', '今天是阴天，会不会下雨？', 'Jīntiān shì yīntiān, huì bu huì xià yǔ?'), ('女', '不会，手机上说今天没有雨，下午就晴了。', 'Bú huì, shǒujī shang shuō jīntiān méiyǒu yǔ, xiàwǔ jiù qíng le.')], ('cloudy', 'Dark clouds over houses'), 'Өнөөдөр бүрхэг, бороо орохгүй.'),
+        ],
+        'spare': ('fish', 'A cooked fish on a plate'),
+    },
+    'L2b': {
+        'items': [
+            ([('女', '你到机场了吗？', 'Nǐ dào jīchǎng le ma?'), ('男', '到了，我已经下飞机了，正往外走呢。', 'Dào le, wǒ yǐjīng xià fēijī le, zhèng wǎng wài zǒu ne.')], ('plane_scene', 'A traveller beside a plane at an airport'), 'Онгоцноос буугаад гарч явна.'),
+            ([('女', '你开得太快了，慢一点儿吧。', 'Nǐ kāi de tài kuài le, màn yìdiǎnr ba.'), ('男', '没事，这条路上的车很少。', 'Méi shì, zhè tiáo lù shang de chē hěn shǎo.')], ('driving', 'A man driving a car'), 'Машинаа хурдан жолоодож байна.'),
+            ([('女', '火车站到了，你快进去吧。', 'Huǒchēzhàn dào le, nǐ kuài jìnqu ba.'), ('男', '好，谢谢你送我，到了北京我给你打电话。', 'Hǎo, xièxie nǐ sòng wǒ, dào le Běijīng wǒ gěi nǐ dǎ diànhuà.')], ('train_station', 'A train station with a clock'), 'Галт тэрэгний буудал дээр ирсэн.'),
+            ([('女', '你出门旅游还拿着药？', 'Nǐ chūmén lǚyóu hái ná zhe yào?'), ('男', '我在外面经常睡不好，这是医生让我吃的。', 'Wǒ zài wàimiàn jīngcháng shuì bu hǎo, zhè shì yīshēng ràng wǒ chī de.')], ('medicine', 'A medicine bottle and pills'), 'Аялалд эмээ авч яваа.'),
+            ([('女', '这个大车能坐多少人？', 'Zhège dà chē néng zuò duōshao rén?'), ('男', '五十个，我们公司的人明天都坐它去旅游。', 'Wǔshí ge, wǒmen gōngsī de rén míngtiān dōu zuò tā qù lǚyóu.')], ('bus', 'A bus'), 'Тавин хүний суудалтай том автобусны тухай.'),
+        ],
+        'spare': ('flowers', 'Flowers in a vase'),
+    },
+    'L3': [
+        ([('男', '北京现在冷吗？我要拿什么衣服？', 'Běijīng xiànzài lěng ma? Wǒ yào ná shénme yīfu?'), ('女', '白天不冷，但是早上和晚上很冷，你多拿一件吧。', 'Báitiān bù lěng, dànshì zǎoshang hé wǎnshang hěn lěng, nǐ duō ná yí jiàn ba.')], ('北京什么时候不冷？', 'Běijīng shénme shíhou bù lěng?'),
+         [('白天', 'báitiān'), ('早上', 'zǎoshang'), ('晚上', 'wǎnshang')], 'Өдөр нь хүйтэн биш, өглөө оройдоо хүйтэн.'),
+        ([('女', '去上海的火车是十一点的，我们几点出门？', 'Qù Shànghǎi de huǒchē shì shíyī diǎn de, wǒmen jǐ diǎn chūmén?'), ('男', '从家到火车站要四十分钟，我们十点走吧。', 'Cóng jiā dào huǒchēzhàn yào sìshí fēnzhōng, wǒmen shí diǎn zǒu ba.'), ('女', '十点太晚了，早半个小时吧。', 'Shí diǎn tài wǎn le, zǎo bàn ge xiǎoshí ba.')], ('女的想几点出门？', 'Nǚ de xiǎng jǐ diǎn chūmén?'),
+         [('九点半', 'jiǔ diǎn bàn'), ('十点', 'shí diǎn'), ('十点半', 'shí diǎn bàn')], '10 цагаас хагас цагийн өмнө: 9:30.'),
+        ([('男', '你这次去上海是工作还是旅游？', 'Nǐ zhè cì qù Shànghǎi shì gōngzuò háishi lǚyóu?'), ('女', '是公司让我去的，但是事情两天就能做完，我想多住三天，在那儿玩玩。', 'Shì gōngsī ràng wǒ qù de, dànshì shìqing liǎng tiān jiù néng zuò wán, wǒ xiǎng duō zhù sān tiān, zài nàr wánwan.')], ('女的要在上海工作几天？', 'Nǚ de yào zài Shànghǎi gōngzuò jǐ tiān?'),
+         [('两天', 'liǎng tiān'), ('三天', 'sān tiān'), ('五天', 'wǔ tiān')], 'Ажил нь хоёр өдөрт дуусна; гурав хоног нь амралт.'),
+        ([('女', '请问，这路公交车到机场吗？', 'Qǐngwèn, zhè lù gōngjiāochē dào jīchǎng ma?'), ('男', '不到，你在下一站下车，那儿有去机场的地铁。', 'Bú dào, nǐ zài xià yí zhàn xià chē, nàr yǒu qù jīchǎng de dìtiě.')], ('女的下车后要坐什么？', 'Nǚ de xià chē hòu yào zuò shénme?'),
+         [('地铁', 'dìtiě'), ('公交车', 'gōngjiāochē'), ('飞机', 'fēijī')], 'Энэ автобус очихгүй; дараагийн буудлаас метронд суух хэрэгтэй.'),
+        ([('男', '你的机票买好了吗？', 'Nǐ de jīpiào mǎi hǎo le ma?'), ('女', '买了，但是我买错了，买的是星期二的，我想星期三走。', "Mǎi le, dànshì wǒ mǎi cuò le, mǎi de shì xīngqī'èr de, wǒ xiǎng xīngqīsān zǒu.")], ('女的买了哪天的机票？', 'Nǚ de mǎi le nǎ tiān de jīpiào?'),
+         [('星期二', "xīngqī'èr"), ('星期三', 'xīngqīsān'), ('星期一', 'xīngqīyī')], 'Лхагва гарагт явах гэсэн ч мягмар гарагийнхыг буруу авсан.'),
+        ([('女', '这次去北京玩了几天？', 'Zhè cì qù Běijīng wán le jǐ tiān?'), ('男', '准备玩一个星期，但是公司有事，玩了四天就回来了。', 'Zhǔnbèi wán yí ge xīngqī, dànshì gōngsī yǒu shì, wán le sì tiān jiù huílai le.')], ('男的在北京玩了几天？', 'Nán de zài Běijīng wán le jǐ tiān?'),
+         [('四天', 'sì tiān'), ('一个星期', 'yí ge xīngqī'), ('十天', 'shí tiān')], 'Долоо хоног гэж төлөвлөсөн ч дөрөв хоноод буцсан.'),
+        ([('男', '请问，去火车站是在这儿坐车吗？', 'Qǐngwèn, qù huǒchēzhàn shì zài zhèr zuò chē ma?'), ('女', '不是，这边的车是去机场的，你要到路的那边去坐。', 'Bú shì, zhèbiān de chē shì qù jīchǎng de, nǐ yào dào lù de nàbiān qù zuò.')], ('男的要去哪儿？', 'Nán de yào qù nǎr?'),
+         [('火车站', 'huǒchēzhàn'), ('机场', 'jīchǎng'), ('地铁站', 'dìtiězhàn')], 'Тэр галт тэрэгний буудал руу явах гэж байна; энэ талын унаа онгоцны буудал руу явдаг.'),
+        ([('女', '飞机不是八点飞吗？怎么还不让我们上去？', 'Fēijī bú shì bā diǎn fēi ma? Zěnme hái bú ràng wǒmen shàngqu?'), ('男', '机场说雪太大了，要晚两个小时。', 'Jīchǎng shuō xuě tài dà le, yào wǎn liǎng ge xiǎoshí.')], ('飞机可能几点飞？', 'Fēijī kěnéng jǐ diǎn fēi?'),
+         [('十点', 'shí diǎn'), ('八点', 'bā diǎn'), ('九点', 'jiǔ diǎn')], '8 цагт нисэх байсан, цаснаас болж хоёр цаг хойшилсон: 10 цаг.'),
+        ([('男', '你每天都跑步去公司吗？', 'Nǐ měi tiān dōu pǎobù qù gōngsī ma?'), ('女', '天气好的时候我跑步去，下雨下雪就坐公交车。', 'Tiānqì hǎo de shíhou wǒ pǎobù qù, xià yǔ xià xuě jiù zuò gōngjiāochē.'), ('男', '那今天呢？', 'Nà jīntiān ne?'), ('女', '你看外面，天多晴啊。', 'Nǐ kàn wàimiàn, tiān duō qíng a.')], ('女的今天怎么上班？', 'Nǚ de jīntiān zěnme shàngbān?'),
+         [('跑步去', 'pǎobù qù'), ('坐公交车', 'zuò gōngjiāochē'), ('开车去', 'kāichē qù')], 'Өнөөдөр цэлмэг тул гүйж явна.'),
+        ([('女', '你住的酒店怎么样？', 'Nǐ zhù de jiǔdiàn zěnmeyàng?'), ('男', '房间很大，也不贵，但是离地铁站太远了，走路要半个小时。', 'Fángjiān hěn dà, yě bú guì, dànshì lí dìtiězhàn tài yuǎn le, zǒulù yào bàn ge xiǎoshí.')], ('男的觉得酒店哪儿不好？', 'Nán de juéde jiǔdiàn nǎr bù hǎo?'),
+         [('离地铁站远', 'lí dìtiězhàn yuǎn'), ('房间太小', 'fángjiān tài xiǎo'), ('太贵了', 'tài guì le')], 'Өрөө том, хямд боловч метроноос хол.'),
+    ],
+}

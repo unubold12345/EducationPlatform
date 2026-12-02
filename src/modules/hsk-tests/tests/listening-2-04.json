@@ -1,0 +1,1289 @@
+{
+ "id": "hsk-listening-2-04",
+ "skill": "listening",
+ "level": 2,
+ "number": 4,
+ "summary": "Эрүүл мэнд, спорт, сонирхол",
+ "seconds": 690,
+ "groups": [
+  {
+   "number": 1,
+   "part": 1,
+   "type": "sentence-picture",
+   "title": "第一部分",
+   "task": {
+    "text": "听录音，选择对应的图片。",
+    "pinyin": "Tīng lùyīn, xuǎnzé duìyìng de túpiàn."
+   },
+   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Гурван зургаас тохирохыг сонгоно.",
+   "sets": [
+    {
+     "id": "s01",
+     "questions": [
+      {
+       "id": "q01",
+       "number": 1,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/8bb3bd6bf006adf5.svg",
+         "alt": "A medicine bottle and pills"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/49f9dfac370676a1.svg",
+         "alt": "A bowl of rice"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/68fde8ad06c3dd80.svg",
+         "alt": "A glass of water"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Хоол ч, эм ч биш, халуун ус л уумаар байдаг."
+      }
+     ],
+     "clip": "q01",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "我头疼的时候不想吃饭，也不想吃药，就想喝一点儿热水。",
+       "pinyin": "Wǒ tóu téng de shíhou bù xiǎng chīfàn, yě bù xiǎng chī yào, jiù xiǎng hē yìdiǎnr rè shuǐ."
+      }
+     ],
+     "seconds": 18.3
+    },
+    {
+     "id": "s02",
+     "questions": [
+      {
+       "id": "q02",
+       "number": 2,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/2b24bab978e46c48.svg",
+         "alt": "A man walking along a path"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/ad9cae5b174e7ccf.svg",
+         "alt": "A person kicking a football"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/133ce75234308e40.svg",
+         "alt": "A person shooting a basketball"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Сагс тоглож чаддаггүй, хөл бөмбөг сайн тоглодог."
+      }
+     ],
+     "clip": "q02",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "他不会打篮球，但是足球踢得非常好。",
+       "pinyin": "Tā bú huì dǎ lánqiú, dànshì zúqiú tī de fēicháng hǎo."
+      }
+     ],
+     "seconds": 9.7
+    },
+    {
+     "id": "s03",
+     "questions": [
+      {
+       "id": "q03",
+       "number": 3,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/6123a2d6bad15d10.svg",
+         "alt": "A woman painting at an easel"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/cc5bbef098bcbcd2.svg",
+         "alt": "A person running in a park"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/1afc34332d15c10f.svg",
+         "alt": "A person with an umbrella in the rain"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Бороотой тул гүйгээгүй, гэртээ зураг зурж байна."
+      }
+     ],
+     "clip": "q03",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "因为下雨，她今天没出去跑步，在家里画画呢。",
+       "pinyin": "Yīnwèi xià yǔ, tā jīntiān méi chūqu pǎobù, zài jiā li huà huà ne."
+      }
+     ],
+     "seconds": 11.2
+    },
+    {
+     "id": "s04",
+     "questions": [
+      {
+       "id": "q04",
+       "number": 4,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/a2008a5ef25f1a51.svg",
+         "alt": "A person listening to music with headphones"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/424d44ad1de8ff3b.svg",
+         "alt": "A woman singing into a microphone"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/57e0d40b9517f287.svg",
+         "alt": "Two people dancing"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Дүү нь дуу сонсох дуртай; дуулж байгаа биш."
+      }
+     ],
+     "clip": "q04",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "弟弟做题的时候喜欢听歌，妈妈说这样不好。",
+       "pinyin": "Dìdi zuò tí de shíhou xǐhuan tīng gē, māma shuō zhèyàng bù hǎo."
+      }
+     ],
+     "seconds": 12.3
+    },
+    {
+     "id": "s05",
+     "questions": [
+      {
+       "id": "q05",
+       "number": 5,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "src": "/hsk-tests/cc5bbef098bcbcd2.svg",
+         "alt": "A person running in a park"
+        },
+        {
+         "label": "B",
+         "src": "/hsk-tests/13ed172fce14976d.svg",
+         "alt": "A man driving a car"
+        },
+        {
+         "label": "C",
+         "src": "/hsk-tests/6893f884021a64f5.svg",
+         "alt": "A person swimming in a pool"
+        }
+       ],
+       "answer": 2,
+       "explanation": "游 нь «сэлэх»: тэр надаас хурдан сэлдэг."
+      }
+     ],
+     "clip": "q05",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "她游得比我快多了，我跟不上她。",
+       "pinyin": "Tā yóu de bǐ wǒ kuài duō le, wǒ gēn bu shàng tā."
+      }
+     ],
+     "seconds": 8.4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "part": 2,
+   "type": "dialogue-picture",
+   "title": "第二部分",
+   "task": {
+    "text": "听对话，选择相应的图片。",
+    "pinyin": "Tīng duìhuà, xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Яриа бүрийг хоёр удаа сонсоно. Тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s06",
+     "questions": [
+      {
+       "id": "q06",
+       "number": 6,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Эмч өвчтөнөөс юу өвдөж байгааг асууж байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你哪儿不舒服？",
+         "pinyin": "Nǐ nǎr bù shūfu?"
+        },
+        {
+         "speaker": "男",
+         "text": "我从昨天晚上开始头疼，药也吃了，还是不好。",
+         "pinyin": "Wǒ cóng zuótiān wǎnshang kāishǐ tóu téng, yào yě chī le, háishi bù hǎo."
+        }
+       ]
+      },
+      {
+       "id": "q07",
+       "number": 7,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Удаан уулзаагүй хоёр хүн мэндэлж байна.",
+       "script": [
+        {
+         "speaker": "男",
+         "text": "张老师，很长时间没见了，您身体还好吗？",
+         "pinyin": "Zhāng lǎoshī, hěn cháng shíjiān méi jiàn le, nín shēntǐ hái hǎo ma?"
+        },
+        {
+         "speaker": "女",
+         "text": "很好，小王，见到你真高兴。",
+         "pinyin": "Hěn hǎo, Xiǎo Wáng, jiàn dào nǐ zhēn gāoxìng."
+        }
+       ]
+      },
+      {
+       "id": "q08",
+       "number": 8,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Бүжиг зааж байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你能教我跳舞吗？",
+         "pinyin": "Nǐ néng jiāo wǒ tiàowǔ ma?"
+        },
+        {
+         "speaker": "男",
+         "text": "没问题，你跟着我，一二三，往左，一二三，往右。",
+         "pinyin": "Méi wèntí, nǐ gēn zhe wǒ, yī èr sān, wǎng zuǒ, yī èr sān, wǎng yòu."
+        }
+       ]
+      },
+      {
+       "id": "q09",
+       "number": 9,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Шувуу жиргэж байна.",
+       "script": [
+        {
+         "speaker": "男",
+         "text": "你听，是什么在唱歌？真好听。",
+         "pinyin": "Nǐ tīng, shì shénme zài chàng gē? Zhēn hǎotīng."
+        },
+        {
+         "speaker": "女",
+         "text": "是小鸟，每天早上它们都飞到这儿来。",
+         "pinyin": "Shì xiǎo niǎo, měi tiān zǎoshang tāmen dōu fēi dào zhèr lái."
+        }
+       ]
+      },
+      {
+       "id": "q10",
+       "number": 10,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Хөгжилтэй юм ярьж инээлдэж байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你们两个在笑谁呢？",
+         "pinyin": "Nǐmen liǎng ge zài xiào shéi ne?"
+        },
+        {
+         "speaker": "男",
+         "text": "笑我自己，我今天穿错了衣服，穿的是我弟弟的。",
+         "pinyin": "Xiào wǒ zìjǐ, wǒ jīntiān chuān cuò le yīfu, chuān de shì wǒ dìdi de."
+        }
+       ]
+      }
+     ],
+     "clip": "p2",
+     "transcript": [
+      {
+       "speaker": null,
+       "text": "6.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你哪儿不舒服？",
+       "pinyin": "Nǐ nǎr bù shūfu?"
+      },
+      {
+       "speaker": "男",
+       "text": "我从昨天晚上开始头疼，药也吃了，还是不好。",
+       "pinyin": "Wǒ cóng zuótiān wǎnshang kāishǐ tóu téng, yào yě chī le, háishi bù hǎo."
+      },
+      {
+       "speaker": null,
+       "text": "7.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "男",
+       "text": "张老师，很长时间没见了，您身体还好吗？",
+       "pinyin": "Zhāng lǎoshī, hěn cháng shíjiān méi jiàn le, nín shēntǐ hái hǎo ma?"
+      },
+      {
+       "speaker": "女",
+       "text": "很好，小王，见到你真高兴。",
+       "pinyin": "Hěn hǎo, Xiǎo Wáng, jiàn dào nǐ zhēn gāoxìng."
+      },
+      {
+       "speaker": null,
+       "text": "8.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你能教我跳舞吗？",
+       "pinyin": "Nǐ néng jiāo wǒ tiàowǔ ma?"
+      },
+      {
+       "speaker": "男",
+       "text": "没问题，你跟着我，一二三，往左，一二三，往右。",
+       "pinyin": "Méi wèntí, nǐ gēn zhe wǒ, yī èr sān, wǎng zuǒ, yī èr sān, wǎng yòu."
+      },
+      {
+       "speaker": null,
+       "text": "9.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "男",
+       "text": "你听，是什么在唱歌？真好听。",
+       "pinyin": "Nǐ tīng, shì shénme zài chàng gē? Zhēn hǎotīng."
+      },
+      {
+       "speaker": "女",
+       "text": "是小鸟，每天早上它们都飞到这儿来。",
+       "pinyin": "Shì xiǎo niǎo, měi tiān zǎoshang tāmen dōu fēi dào zhèr lái."
+      },
+      {
+       "speaker": null,
+       "text": "10.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你们两个在笑谁呢？",
+       "pinyin": "Nǐmen liǎng ge zài xiào shéi ne?"
+      },
+      {
+       "speaker": "男",
+       "text": "笑我自己，我今天穿错了衣服，穿的是我弟弟的。",
+       "pinyin": "Xiào wǒ zìjǐ, wǒ jīntiān chuān cuò le yīfu, chuān de shì wǒ dìdi de."
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/d67391489d2e5cb0.svg",
+       "alt": "A school backpack"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/57e0d40b9517f287.svg",
+       "alt": "Two people dancing"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/5c06acdfc6fecc84.svg",
+       "alt": "A bird on a branch"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/2e4824db1ac53ee9.svg",
+       "alt": "A doctor examining a patient"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/87de0ef8e68f7436.svg",
+       "alt": "Two people shaking hands"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/b7efadabfcd00b07.svg",
+       "alt": "Two friends laughing"
+      }
+     ],
+     "seconds": 97.0
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "part": 2,
+   "type": "dialogue-picture",
+   "title": "第二部分",
+   "task": {
+    "text": "听对话，选择相应的图片。",
+    "pinyin": "Tīng duìhuà, xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Яриа бүрийг хоёр удаа сонсоно. Тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s07",
+     "questions": [
+      {
+       "id": "q11",
+       "number": 11,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Өвчтэй тул орондоо хэвтэж амарч байна.",
+       "script": [
+        {
+         "speaker": "男",
+         "text": "我给你买了水果，你现在觉得怎么样？",
+         "pinyin": "Wǒ gěi nǐ mǎi le shuǐguǒ, nǐ xiànzài juéde zěnmeyàng?"
+        },
+        {
+         "speaker": "女",
+         "text": "还是不想吃东西，我想在床上再睡一会儿。",
+         "pinyin": "Háishi bù xiǎng chī dōngxi, wǒ xiǎng zài chuáng shang zài shuì yíhuìr."
+        }
+       ]
+      },
+      {
+       "id": "q12",
+       "number": 12,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Гүйж байгаа хүнтэй ярьж байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你跑了多长时间了？休息一下吧。",
+         "pinyin": "Nǐ pǎo le duō cháng shíjiān le? Xiūxi yíxià ba."
+        },
+        {
+         "speaker": "男",
+         "text": "我不累，再跑十分钟就回家。",
+         "pinyin": "Wǒ bú lèi, zài pǎo shí fēnzhōng jiù huí jiā."
+        }
+       ]
+      },
+      {
+       "id": "q13",
+       "number": 13,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Кино театрт кино үзэж байна.",
+       "script": [
+        {
+         "speaker": "男",
+         "text": "这个电影真没意思，我们出去吧。",
+         "pinyin": "Zhège diànyǐng zhēn méi yìsi, wǒmen chūqu ba."
+        },
+        {
+         "speaker": "女",
+         "text": "再看一会儿吧，票那么贵。",
+         "pinyin": "Zài kàn yíhuìr ba, piào nàme guì."
+        }
+       ]
+      },
+      {
+       "id": "q14",
+       "number": 14,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Орой бүр ханз бичдэг.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你在写什么呢？",
+         "pinyin": "Nǐ zài xiě shénme ne?"
+        },
+        {
+         "speaker": "男",
+         "text": "我每天晚上都写几十个汉字，这是我的新爱好。",
+         "pinyin": "Wǒ měi tiān wǎnshang dōu xiě jǐshí ge Hànzì, zhè shì wǒ de xīn àihào."
+        }
+       ]
+      },
+      {
+       "id": "q15",
+       "number": 15,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Унтахын өмнө халуун сүү ууж байна.",
+       "script": [
+        {
+         "speaker": "女",
+         "text": "你怎么睡觉前还喝东西？",
+         "pinyin": "Nǐ zěnme shuìjiào qián hái hē dōngxi?"
+        },
+        {
+         "speaker": "男",
+         "text": "这是热牛奶，喝了睡得好。",
+         "pinyin": "Zhè shì rè niúnǎi, hē le shuì de hǎo."
+        }
+       ]
+      }
+     ],
+     "clip": "p3",
+     "transcript": [
+      {
+       "speaker": null,
+       "text": "11.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "男",
+       "text": "我给你买了水果，你现在觉得怎么样？",
+       "pinyin": "Wǒ gěi nǐ mǎi le shuǐguǒ, nǐ xiànzài juéde zěnmeyàng?"
+      },
+      {
+       "speaker": "女",
+       "text": "还是不想吃东西，我想在床上再睡一会儿。",
+       "pinyin": "Háishi bù xiǎng chī dōngxi, wǒ xiǎng zài chuáng shang zài shuì yíhuìr."
+      },
+      {
+       "speaker": null,
+       "text": "12.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你跑了多长时间了？休息一下吧。",
+       "pinyin": "Nǐ pǎo le duō cháng shíjiān le? Xiūxi yíxià ba."
+      },
+      {
+       "speaker": "男",
+       "text": "我不累，再跑十分钟就回家。",
+       "pinyin": "Wǒ bú lèi, zài pǎo shí fēnzhōng jiù huí jiā."
+      },
+      {
+       "speaker": null,
+       "text": "13.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "男",
+       "text": "这个电影真没意思，我们出去吧。",
+       "pinyin": "Zhège diànyǐng zhēn méi yìsi, wǒmen chūqu ba."
+      },
+      {
+       "speaker": "女",
+       "text": "再看一会儿吧，票那么贵。",
+       "pinyin": "Zài kàn yíhuìr ba, piào nàme guì."
+      },
+      {
+       "speaker": null,
+       "text": "14.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你在写什么呢？",
+       "pinyin": "Nǐ zài xiě shénme ne?"
+      },
+      {
+       "speaker": "男",
+       "text": "我每天晚上都写几十个汉字，这是我的新爱好。",
+       "pinyin": "Wǒ měi tiān wǎnshang dōu xiě jǐshí ge Hànzì, zhè shì wǒ de xīn àihào."
+      },
+      {
+       "speaker": null,
+       "text": "15.",
+       "pinyin": ""
+      },
+      {
+       "speaker": "女",
+       "text": "你怎么睡觉前还喝东西？",
+       "pinyin": "Nǐ zěnme shuìjiào qián hái hē dōngxi?"
+      },
+      {
+       "speaker": "男",
+       "text": "这是热牛奶，喝了睡得好。",
+       "pinyin": "Zhè shì rè niúnǎi, hē le shuì de hǎo."
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/323ac84ce9774cfe.svg",
+       "alt": "A bus"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/cc5bbef098bcbcd2.svg",
+       "alt": "A person running in a park"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/167da0d36221a343.svg",
+       "alt": "A glass of milk"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/a5a8b689efc4789b.svg",
+       "alt": "A person writing at a desk"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/d36f72bde1b4b02b.svg",
+       "alt": "A sick person lying in bed"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/e03db41cdc69df8f.svg",
+       "alt": "Two people watching a film in a cinema"
+      }
+     ],
+     "seconds": 91.9
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "part": 3,
+   "type": "dialogue-question",
+   "title": "第三部分",
+   "task": {
+    "text": "听录音，选择答案。",
+    "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
+   },
+   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "sets": [
+    {
+     "id": "s08",
+     "questions": [
+      {
+       "id": "q16",
+       "number": 16,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "跑步",
+         "pinyin": "pǎobù"
+        },
+        {
+         "label": "B",
+         "text": "打篮球",
+         "pinyin": "dǎ lánqiú"
+        },
+        {
+         "label": "C",
+         "text": "踢足球",
+         "pinyin": "tī zúqiú"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Гүйгээгүй, гурван цаг сагс тоглосон."
+      }
+     ],
+     "clip": "q16",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "你今天怎么走得这么慢？是不是昨天跑步跑多了？",
+       "pinyin": "Nǐ jīntiān zěnme zǒu de zhème màn? Shì bu shì zuótiān pǎobù pǎo duō le?"
+      },
+      {
+       "speaker": "男",
+       "text": "不是，昨天跟同学打了三个小时篮球，今天哪儿都疼。",
+       "pinyin": "Bú shì, zuótiān gēn tóngxué dǎ le sān ge xiǎoshí lánqiú, jīntiān nǎr dōu téng."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的昨天做什么了？",
+       "pinyin": "Wèn: Nán de zuótiān zuò shénme le?"
+      }
+     ],
+     "seconds": 33.0
+    },
+    {
+     "id": "s09",
+     "questions": [
+      {
+       "id": "q17",
+       "number": 17,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "一个月后",
+         "pinyin": "yí ge yuè hòu"
+        },
+        {
+         "label": "B",
+         "text": "下个星期",
+         "pinyin": "xià ge xīngqī"
+        },
+        {
+         "label": "C",
+         "text": "这个星期",
+         "pinyin": "zhège xīngqī"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Ирэх долоо хоногт зөвхөн гүйж болно, бөмбөгийг сарын дараа."
+      }
+     ],
+     "clip": "q17",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "医生，我的手什么时候能好？",
+       "pinyin": "Yīshēng, wǒ de shǒu shénme shíhou néng hǎo?"
+      },
+      {
+       "speaker": "女",
+       "text": "这个星期不能打球，下个星期可以慢慢地跑步，一个月后再打球。",
+       "pinyin": "Zhège xīngqī bù néng dǎ qiú, xià ge xīngqī kěyǐ mànmàn de pǎobù, yí ge yuè hòu zài dǎ qiú."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的什么时候可以打球？",
+       "pinyin": "Wèn: Nán de shénme shíhou kěyǐ dǎ qiú?"
+      }
+     ],
+     "seconds": 25.5
+    },
+    {
+     "id": "s10",
+     "questions": [
+      {
+       "id": "q18",
+       "number": 18,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "画画",
+         "pinyin": "huà huà"
+        },
+        {
+         "label": "B",
+         "text": "上网看球",
+         "pinyin": "shàngwǎng kàn qiú"
+        },
+        {
+         "label": "C",
+         "text": "踢足球",
+         "pinyin": "tī zúqiú"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Одоо завгүй тул интернэтээр л бөмбөг үздэг."
+      }
+     ],
+     "clip": "q18",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "你现在还有什么爱好吗？",
+       "pinyin": "Nǐ xiànzài hái yǒu shénme àihào ma?"
+      },
+      {
+       "speaker": "男",
+       "text": "我小时候喜欢画画，上中学后爱上了踢足球，现在工作忙，就是在网上看看球。",
+       "pinyin": "Wǒ xiǎoshíhou xǐhuan huà huà, shàng zhōngxué hòu ài shang le tī zúqiú, xiànzài gōngzuò máng, jiù shì zài wǎngshàng kànkan qiú."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的现在经常做什么？",
+       "pinyin": "Wèn: Nán de xiànzài jīngcháng zuò shénme?"
+      }
+     ],
+     "seconds": 28.7
+    },
+    {
+     "id": "s11",
+     "questions": [
+      {
+       "id": "q19",
+       "number": 19,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "七年",
+         "pinyin": "qī nián"
+        },
+        {
+         "label": "B",
+         "text": "二十二年",
+         "pinyin": "èrshí'èr nián"
+        },
+        {
+         "label": "C",
+         "text": "十五年",
+         "pinyin": "shíwǔ nián"
+        }
+       ],
+       "answer": 2,
+       "explanation": "7 настайгаасаа сурсан, одоо 22: арван таван жил."
+      }
+     ],
+     "clip": "q19",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "你游泳游得真好，学了几年了？",
+       "pinyin": "Nǐ yóuyǒng yóu de zhēn hǎo, xué le jǐ nián le?"
+      },
+      {
+       "speaker": "女",
+       "text": "我七岁开始学，今年二十二。",
+       "pinyin": "Wǒ qī suì kāishǐ xué, jīnnián èrshí'èr."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的学了多少年游泳？",
+       "pinyin": "Wèn: Nǚ de xué le duōshao nián yóuyǒng?"
+      }
+     ],
+     "seconds": 20.9
+    },
+    {
+     "id": "s12",
+     "questions": [
+      {
+       "id": "q20",
+       "number": 20,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "菜和鱼",
+         "pinyin": "cài hé yú"
+        },
+        {
+         "label": "B",
+         "text": "菜和肉",
+         "pinyin": "cài hé ròu"
+        },
+        {
+         "label": "C",
+         "text": "肉和鱼",
+         "pinyin": "ròu hé yú"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Ногоо, загас их, мах бага ид гэж эмч хэлсэн."
+      }
+     ],
+     "clip": "q20",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "你怎么不吃肉？不喜欢吗？",
+       "pinyin": "Nǐ zěnme bù chī ròu? Bù xǐhuan ma?"
+      },
+      {
+       "speaker": "男",
+       "text": "喜欢，但是医生让我多吃菜和鱼，少吃肉。",
+       "pinyin": "Xǐhuan, dànshì yīshēng ràng wǒ duō chī cài hé yú, shǎo chī ròu."
+      },
+      {
+       "speaker": null,
+       "text": "问：医生让男的多吃什么？",
+       "pinyin": "Wèn: Yīshēng ràng nán de duō chī shénme?"
+      }
+     ],
+     "seconds": 22.6
+    },
+    {
+     "id": "s13",
+     "questions": [
+      {
+       "id": "q21",
+       "number": 21,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "电视坏了",
+         "pinyin": "diànshì huài le"
+        },
+        {
+         "label": "B",
+         "text": "她睡着了",
+         "pinyin": "tā shuì zháo le"
+        },
+        {
+         "label": "C",
+         "text": "她去上班了",
+         "pinyin": "tā qù shàngbān le"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Хагасыг нь үзээд унтчихсан."
+      }
+     ],
+     "clip": "q21",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "昨天晚上的足球你看了吗？",
+       "pinyin": "Zuótiān wǎnshang de zúqiú nǐ kàn le ma?"
+      },
+      {
+       "speaker": "女",
+       "text": "看到一半我就睡着了，今天上班的时候小李告诉我是三比二。",
+       "pinyin": "Kàn dào yíbàn wǒ jiù shuì zháo le, jīntiān shàngbān de shíhou Xiǎo Lǐ gàosu wǒ shì sān bǐ èr."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的为什么没看完？",
+       "pinyin": "Wèn: Nǚ de wèi shénme méi kàn wán?"
+      }
+     ],
+     "seconds": 25.6
+    },
+    {
+     "id": "s14",
+     "questions": [
+      {
+       "id": "q22",
+       "number": 22,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "半个小时",
+         "pinyin": "bàn ge xiǎoshí"
+        },
+        {
+         "label": "B",
+         "text": "五十分钟",
+         "pinyin": "wǔshí fēnzhōng"
+        },
+        {
+         "label": "C",
+         "text": "二十分钟",
+         "pinyin": "èrshí fēnzhōng"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Явганаар 50 минут, унаанаас хагас цагаар илүү: унаагаар 20 минут."
+      }
+     ],
+     "clip": "q22",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "听说你每天走路上班？",
+       "pinyin": "Tīngshuō nǐ měi tiān zǒulù shàngbān?"
+      },
+      {
+       "speaker": "男",
+       "text": "对，医生说我运动太少。走路要五十分钟，比坐车多半个小时。",
+       "pinyin": "Duì, yīshēng shuō wǒ yùndòng tài shǎo. Zǒulù yào wǔshí fēnzhōng, bǐ zuò chē duō bàn ge xiǎoshí."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的坐车上班要多长时间？",
+       "pinyin": "Wèn: Nán de zuò chē shàngbān yào duō cháng shíjiān?"
+      }
+     ],
+     "seconds": 26.1
+    },
+    {
+     "id": "s15",
+     "questions": [
+      {
+       "id": "q23",
+       "number": 23,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "电视看得太多",
+         "pinyin": "diànshì kàn de tài duō"
+        },
+        {
+         "label": "B",
+         "text": "手机看得太晚",
+         "pinyin": "shǒujī kàn de tài wǎn"
+        },
+        {
+         "label": "C",
+         "text": "药吃错了",
+         "pinyin": "yào chī cuò le"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Шөнийн хоёр цаг хүртэл утсаа харсан."
+      }
+     ],
+     "clip": "q23",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "你眼睛怎么这么红？",
+       "pinyin": "Nǐ yǎnjing zěnme zhème hóng?"
+      },
+      {
+       "speaker": "女",
+       "text": "昨天晚上看手机看到两点，现在眼睛很疼。",
+       "pinyin": "Zuótiān wǎnshang kàn shǒujī kàn dào liǎng diǎn, xiànzài yǎnjing hěn téng."
+      },
+      {
+       "speaker": "男",
+       "text": "那你今天别看手机了，早一点儿睡吧。",
+       "pinyin": "Nà nǐ jīntiān bié kàn shǒujī le, zǎo yìdiǎnr shuì ba."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的眼睛为什么疼？",
+       "pinyin": "Wèn: Nǚ de yǎnjing wèi shénme téng?"
+      }
+     ],
+     "seconds": 27.5
+    },
+    {
+     "id": "s16",
+     "questions": [
+      {
+       "id": "q24",
+       "number": 24,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "画画",
+         "pinyin": "huà huà"
+        },
+        {
+         "label": "B",
+         "text": "跳舞",
+         "pinyin": "tiàowǔ"
+        },
+        {
+         "label": "C",
+         "text": "唱歌",
+         "pinyin": "chàng gē"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Бүжгээ хоёр сараад орхиж, одоо дуу сурч байна."
+      }
+     ],
+     "clip": "q24",
+     "transcript": [
+      {
+       "speaker": "女",
+       "text": "你女儿学跳舞学得怎么样？",
+       "pinyin": "Nǐ nǚ'ér xué tiàowǔ xué de zěnmeyàng?"
+      },
+      {
+       "speaker": "男",
+       "text": "她学了两个月就不想学了，说太累，现在学唱歌呢。",
+       "pinyin": "Tā xué le liǎng ge yuè jiù bù xiǎng xué le, shuō tài lèi, xiànzài xué chàng gē ne."
+      },
+      {
+       "speaker": null,
+       "text": "问：男的女儿现在学什么？",
+       "pinyin": "Wèn: Nán de nǚ'ér xiànzài xué shénme?"
+      }
+     ],
+     "seconds": 24.1
+    },
+    {
+     "id": "s17",
+     "questions": [
+      {
+       "id": "q25",
+       "number": 25,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "打球",
+         "pinyin": "dǎ qiú"
+        },
+        {
+         "label": "B",
+         "text": "走路",
+         "pinyin": "zǒulù"
+        },
+        {
+         "label": "C",
+         "text": "游泳",
+         "pinyin": "yóuyǒng"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Өглөө алхаж, үдээс хойш найзуудтайгаа бөмбөг тоглодог."
+      }
+     ],
+     "clip": "q25",
+     "transcript": [
+      {
+       "speaker": "男",
+       "text": "你爷爷身体真好，他今年多大了？",
+       "pinyin": "Nǐ yéye shēntǐ zhēn hǎo, tā jīnnián duō dà le?"
+      },
+      {
+       "speaker": "女",
+       "text": "七十五了，他每天早上走路一个小时，下午还跟朋友们打球。",
+       "pinyin": "Qīshíwǔ le, tā měi tiān zǎoshang zǒulù yí ge xiǎoshí, xiàwǔ hái gēn péngyoumen dǎ qiú."
+      },
+      {
+       "speaker": null,
+       "text": "问：女的爷爷每天下午做什么？",
+       "pinyin": "Wèn: Nǚ de yéye měi tiān xiàwǔ zuò shénme?"
+      }
+     ],
+     "seconds": 28.2
+    }
+   ]
+  }
+ ]
+}

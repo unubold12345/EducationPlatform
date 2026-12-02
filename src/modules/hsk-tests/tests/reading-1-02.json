@@ -1,0 +1,648 @@
+{
+ "id": "hsk-reading-1-02",
+ "skill": "reading",
+ "level": 1,
+ "number": 2,
+ "summary": "Сургууль, цаг агаар, хоол, нас ба тоо",
+ "seconds": 1500,
+ "groups": [
+  {
+   "number": 1,
+   "part": 1,
+   "type": "sentence-picture-bank",
+   "title": "第一部分",
+   "task": {
+    "text": "选择相应的图片。",
+    "pinyin": "Xuǎnzé xiāngyìng de túpiàn."
+   },
+   "note": "Өгүүлбэр бүрт тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.",
+   "sets": [
+    {
+     "id": "s01",
+     "questions": [
+      {
+       "id": "q01",
+       "number": 1,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Гадаа бороо орж байгаа тухай өгүүлбэр.",
+       "line": {
+        "text": "外边下雨了，我们明天再去吧。",
+        "pinyin": "Wàibian xià yǔ le, wǒmen míngtiān zài qù ba."
+       }
+      },
+      {
+       "id": "q02",
+       "number": 2,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Орой 11 цагт унтсан.",
+       "line": {
+        "text": "现在是晚上十一点，他睡觉了。",
+        "pinyin": "Xiànzài shì wǎnshang shíyī diǎn, tā shuìjiào le."
+       }
+      },
+      {
+       "id": "q03",
+       "number": 3,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Том алимны тухай.",
+       "line": {
+        "text": "这个苹果真大，我想吃。",
+        "pinyin": "Zhège píngguǒ zhēn dà, wǒ xiǎng chī."
+       }
+      },
+      {
+       "id": "q04",
+       "number": 4,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Хятад хэлний багшийн тухай.",
+       "line": {
+        "text": "这是我们的汉语老师，学生都很喜欢上汉语课。",
+        "pinyin": "Zhè shì wǒmen de Hànyǔ lǎoshī, xuésheng dōu hěn xǐhuan shàng Hànyǔ kè."
+       }
+      },
+      {
+       "id": "q05",
+       "number": 5,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "Ах нь авч өгсөн шинэ гар утас.",
+       "line": {
+        "text": "我的新手机是哥哥给我买的。",
+        "pinyin": "Wǒ de xīn shǒujī shì gēge gěi wǒ mǎi de."
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "src": "/hsk-tests/35fa615ffe33aff3.svg",
+       "alt": "A mobile phone"
+      },
+      {
+       "label": "B",
+       "src": "/hsk-tests/58b54ebb5db82ac5.svg",
+       "alt": "An apple"
+      },
+      {
+       "label": "C",
+       "src": "/hsk-tests/e6a884d5d04fd2b0.svg",
+       "alt": "A teacher"
+      },
+      {
+       "label": "D",
+       "src": "/hsk-tests/fa4219daf4ed05db.svg",
+       "alt": "A train"
+      },
+      {
+       "label": "E",
+       "src": "/hsk-tests/24a1ea9f7dccb372.svg",
+       "alt": "A person sleeping in bed"
+      },
+      {
+       "label": "F",
+       "src": "/hsk-tests/9b126034372797be.svg",
+       "alt": "Rain falling outside"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "part": 2,
+   "type": "question-answer",
+   "title": "第二部分",
+   "task": {
+    "text": "选择相应的回答。",
+    "pinyin": "Xuǎnzé xiāngyìng de huídá."
+   },
+   "note": "Асуулт бүрт тохирох хариултыг A–F-ээс сонгоно; нэг хариулт илүү.",
+   "sets": [
+    {
+     "id": "s02",
+     "questions": [
+      {
+       "id": "q06",
+       "number": 6,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Хаана ажилладгийг асуусан: эмнэлэгт.",
+       "line": {
+        "text": "你姐姐现在在哪儿上班？",
+        "pinyin": "Nǐ jiějie xiànzài zài nǎr shàngbān?"
+       }
+      },
+      {
+       "id": "q07",
+       "number": 7,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Яагаад идэхгүй байгааг асуусан: одоо идмээргүй байна.",
+       "line": {
+        "text": "你怎么不吃饭？",
+        "pinyin": "Nǐ zěnme bù chīfàn?"
+       }
+      },
+      {
+       "id": "q08",
+       "number": 8,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Үнийг асуусан.",
+       "line": {
+        "text": "这些水果多少钱？",
+        "pinyin": "Zhèxiē shuǐguǒ duōshao qián?"
+       }
+      },
+      {
+       "id": "q09",
+       "number": 9,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 4,
+       "explanation": "Юу уух дуртайг асуусан: цай.",
+       "line": {
+        "text": "你喜欢喝什么？",
+        "pinyin": "Nǐ xǐhuan hē shénme?"
+       }
+      },
+      {
+       "id": "q10",
+       "number": 10,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "Хэн болохыг асуусан: ноён Ли.",
+       "line": {
+        "text": "前边那个人是谁？",
+        "pinyin": "Qiánbian nàge rén shì shéi?"
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "我不会开车。",
+       "pinyin": "Wǒ bú huì kāichē."
+      },
+      {
+       "label": "B",
+       "text": "我现在不想吃。",
+       "pinyin": "Wǒ xiànzài bù xiǎng chī."
+      },
+      {
+       "label": "C",
+       "text": "在医院，她是医生。",
+       "pinyin": "Zài yīyuàn, tā shì yīshēng."
+      },
+      {
+       "label": "D",
+       "text": "是李先生。",
+       "pinyin": "Shì Lǐ xiānsheng."
+      },
+      {
+       "label": "E",
+       "text": "我爱喝茶。",
+       "pinyin": "Wǒ ài hē chá."
+      },
+      {
+       "label": "F",
+       "text": "三十八块。",
+       "pinyin": "Sānshíbā kuài."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "part": 3,
+   "type": "gap",
+   "title": "第三部分",
+   "task": {
+    "text": "选词填空。",
+    "pinyin": "Xuǎn cí tiánkòng."
+   },
+   "note": "Хоосон зайд тохирох үгийг A–F-ээс сонгоно; нэг үг илүү.",
+   "sets": [
+    {
+     "id": "s03",
+     "questions": [
+      {
+       "id": "q11",
+       "number": 11,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 3,
+       "explanation": "«太…了»-ийн дунд тэмдэг нэр орно: 热 «халуун».",
+       "line": {
+        "text": "今天太（　）了，我不想去外边。",
+        "pinyin": "Jīntiān tài (  ) le, wǒ bù xiǎng qù wàibian."
+       }
+      },
+      {
+       "id": "q12",
+       "number": 12,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 0,
+       "explanation": "住在哪儿 «хаана амьдардаг вэ».",
+       "line": {
+        "text": "你（　）在哪儿？我想去你家玩。",
+        "pinyin": "Nǐ (  ) zài nǎr? Wǒ xiǎng qù nǐ jiā wán."
+       }
+      },
+      {
+       "id": "q13",
+       "number": 13,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 5,
+       "explanation": "Тоо асууж байна: 多少 «хэдэн».",
+       "line": {
+        "text": "你们学校有（　）学生？",
+        "pinyin": "Nǐmen xuéxiào yǒu (  ) xuésheng?"
+       }
+      },
+      {
+       "id": "q14",
+       "number": 14,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 2,
+       "explanation": "Эгчтэй, харин ахгүй: 没有.",
+       "line": {
+        "text": "我（　）哥哥，有一个姐姐。",
+        "pinyin": "Wǒ (  ) gēge, yǒu yí ge jiějie."
+       }
+      },
+      {
+       "id": "q15",
+       "number": 15,
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": 1,
+       "explanation": "Дууг сонсоно: 听.",
+       "line": {
+        "text": "请你（　）一下，这是什么歌？",
+        "pinyin": "Qǐng nǐ (  ) yíxià, zhè shì shénme gē?"
+       }
+      }
+     ],
+     "bank": [
+      {
+       "label": "A",
+       "text": "住",
+       "pinyin": "zhù"
+      },
+      {
+       "label": "B",
+       "text": "听",
+       "pinyin": "tīng"
+      },
+      {
+       "label": "C",
+       "text": "没有",
+       "pinyin": "méiyǒu"
+      },
+      {
+       "label": "D",
+       "text": "热",
+       "pinyin": "rè"
+      },
+      {
+       "label": "E",
+       "text": "椅子",
+       "pinyin": "yǐzi"
+      },
+      {
+       "label": "F",
+       "text": "多少",
+       "pinyin": "duōshao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "part": 4,
+   "type": "text-question",
+   "title": "第四部分",
+   "task": {
+    "text": "阅读短文，选择正确的答案。",
+    "pinyin": "Yuèdú duǎnwén, xuǎnzé zhèngquè de dá'àn."
+   },
+   "note": "Богино текстийг уншаад ★ асуултын зөв хариултыг гурван сонголтоос сонгоно.",
+   "sets": [
+    {
+     "id": "s04",
+     "questions": [
+      {
+       "id": "q16",
+       "number": 16,
+       "line": {
+        "text": "小王买了六个包子。他吃了两个，给了妹妹一个。",
+        "pinyin": "Xiǎo Wáng mǎi le liù ge bāozi. Tā chī le liǎng ge, gěi le mèimei yí ge."
+       },
+       "statement": {
+        "text": "小王现在有几个包子？",
+        "pinyin": "Xiǎo Wáng xiànzài yǒu jǐ ge bāozi?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "三个",
+         "pinyin": "sān ge"
+        },
+        {
+         "label": "B",
+         "text": "四个",
+         "pinyin": "sì ge"
+        },
+        {
+         "label": "C",
+         "text": "两个",
+         "pinyin": "liǎng ge"
+        }
+       ],
+       "answer": 0,
+       "explanation": "6 − 2 − 1 = 3 бууз үлдсэн."
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "questions": [
+      {
+       "id": "q17",
+       "number": 17,
+       "line": {
+        "text": "现在是上午十点。我的汉语课十点半上课，要上一个小时。",
+        "pinyin": "Xiànzài shì shàngwǔ shí diǎn. Wǒ de Hànyǔ kè shí diǎn bàn shàngkè, yào shàng yí ge xiǎoshí."
+       },
+       "statement": {
+        "text": "他几点下课？",
+        "pinyin": "Tā jǐ diǎn xiàkè?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "十一点",
+         "pinyin": "shíyī diǎn"
+        },
+        {
+         "label": "B",
+         "text": "十点半",
+         "pinyin": "shí diǎn bàn"
+        },
+        {
+         "label": "C",
+         "text": "十一点半",
+         "pinyin": "shíyī diǎn bàn"
+        }
+       ],
+       "answer": 2,
+       "explanation": "10:30-д эхэлж нэг цаг үргэлжилнэ: 11:30."
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "questions": [
+      {
+       "id": "q18",
+       "number": 18,
+       "line": {
+        "text": "老李的儿子在医院工作，女儿是中学老师。老李说，两个孩子的工作都很好。",
+        "pinyin": "Lǎo Lǐ de érzi zài yīyuàn gōngzuò, nǚ'ér shì zhōngxué lǎoshī. Lǎo Lǐ shuō, liǎng ge háizi de gōngzuò dōu hěn hǎo."
+       },
+       "statement": {
+        "text": "老李的女儿在哪儿工作？",
+        "pinyin": "Lǎo Lǐ de nǚ'ér zài nǎr gōngzuò?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "医院",
+         "pinyin": "yīyuàn"
+        },
+        {
+         "label": "B",
+         "text": "学校",
+         "pinyin": "xuéxiào"
+        },
+        {
+         "label": "C",
+         "text": "商店",
+         "pinyin": "shāngdiàn"
+        }
+       ],
+       "answer": 1,
+       "explanation": "Охин нь дунд сургуулийн багш тул сургуульд ажилладаг; эмнэлэгт хүү нь ажилладаг."
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "questions": [
+      {
+       "id": "q19",
+       "number": 19,
+       "line": {
+        "text": "我星期六和星期天不上班。昨天我休息，在家看了一天电视。明天我要去公司上班。",
+        "pinyin": "Wǒ xīngqīliù hé xīngqītiān bú shàngbān. Zuótiān wǒ xiūxi, zài jiā kàn le yì tiān diànshì. Míngtiān wǒ yào qù gōngsī shàngbān."
+       },
+       "statement": {
+        "text": "今天星期几？",
+        "pinyin": "Jīntiān xīngqī jǐ?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "星期六",
+         "pinyin": "xīngqīliù"
+        },
+        {
+         "label": "B",
+         "text": "星期一",
+         "pinyin": "xīngqīyī"
+        },
+        {
+         "label": "C",
+         "text": "星期天",
+         "pinyin": "xīngqītiān"
+        }
+       ],
+       "answer": 2,
+       "explanation": "Өчигдөр амарсан, маргааш ажилтай: өнөөдөр ням гараг."
+      }
+     ]
+    },
+    {
+     "id": "s08",
+     "questions": [
+      {
+       "id": "q20",
+       "number": 20,
+       "line": {
+        "text": "我今年十八岁，明年上大学。弟弟小我六岁，他是小学生。",
+        "pinyin": "Wǒ jīnnián shíbā suì, míngnián shàng dàxué. Dìdi xiǎo wǒ liù suì, tā shì xiǎoxuéshēng."
+       },
+       "statement": {
+        "text": "弟弟今年几岁？",
+        "pinyin": "Dìdi jīnnián jǐ suì?"
+       },
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "choices": [
+        {
+         "label": "A",
+         "text": "十二岁",
+         "pinyin": "shí'èr suì"
+        },
+        {
+         "label": "B",
+         "text": "六岁",
+         "pinyin": "liù suì"
+        },
+        {
+         "label": "C",
+         "text": "十八岁",
+         "pinyin": "shíbā suì"
+        }
+       ],
+       "answer": 0,
+       "explanation": "Дүү нь 6 насаар дүү: 18 − 6 = 12."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

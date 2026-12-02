@@ -92,14 +92,14 @@ test("the lab mock page is practice mode narrowed to a skill: the same access, s
   assert.match(listeningPage, /<ListeningLab drills=\{drills\} locked=\{locked\} mocks=\{mocks\}/);
   assert.doesNotMatch(text("src/modules/listening-lab/client.tsx"), /drill-data|listeningDrills/);
   assert.doesNotMatch(text("src/modules/listening-lab/progress.ts"), /drill-data|listeningDrills/);
-  // Inside the reading page's own column, under the AI texts.
-  assert.match(text("src/app/labs/reading/[exam]/page.tsx"), /<LanguageReading userId=\{user\.id\} exam=\{exam\}><LabMockSection title="Mock-ийн уншлага" mocks=\{await labMocks\(user\.id, exam, "reading"\)\} \/><\/LanguageReading>/);
+  // Inside the reading page's own column, under the AI texts (after the JLPT full tests, 2026-12-01).
+  assert.match(text("src/app/labs/reading/[exam]/page.tsx"), /<LanguageReading userId=\{user\.id\} exam=\{exam\}>\s*\{tests\}\s*<LabMockSection title="Mock-ийн уншлага" mocks=\{await labMocks\(user\.id, exam, "reading"\)\} \/>\s*<\/LanguageReading>/);
   assert.match(text("src/app/labs/toefl-listening/page.tsx"), /labMocks\(session\?\.user\.id, "toefl", "listening"\)/);
   // TOEFL Reading lists the same mocks beside the student's own TOEFL practices (2026-11-24).
   assert.match(text("src/app/labs/toefl-reading/page.tsx"), /labMocks\(userId \?\? undefined, "toefl", "reading"\)/);
   // The JLPT/HSK/TOPIK listening workshop: the plan and the sitting gate before the list, own keys only (no /toString page).
   const listening = text("src/app/labs/listening/[exam]/page.tsx");
-  assert.match(listening, /const gate = await studyGate\(user\.id, exam, page\.title\);\n\s*if \(gate\) return gate;\n\s*return <LabMockPage[^\n]*groups=\{byLevel\(await labMocks\(user\.id, exam, "listening"\)\)\}/);
+  assert.match(listening, /const gate = await studyGate\(user\.id, exam, page\.title\);\r?\n\s*if \(gate\) return gate;\r?\n[^]*?return <LabMockPage[^]*?groups=\{byLevel\(await labMocks\(user\.id, exam, "listening"\)\)\}/);
   assert.match(listening, /Object\.hasOwn\(LISTENING, value\)/);
   assert.match(listening, /if \(!isListeningExam\(exam\)\) notFound\(\);/);
   assert.ok(listening.indexOf("requireUser(") < listening.indexOf("studyGate("), "sign-in before the plan");

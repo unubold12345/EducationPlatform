@@ -1,0 +1,55 @@
+"""HSK 2 听力 Test 05 (Claude Code, Fable 5.2, 2026-12-02). Format: AUTHORING.md. The right answer is always first."""
+
+TEST = {
+    'skill': 'listening', 'level': 2, 'number': 5,
+    'summary': 'Ажил, огноо, бэлэг, өдөр тутмын амьдрал',
+    'L1': [
+        ('虽然已经是晚上十点了，她还在公司工作。', 'Suīrán yǐjīng shì wǎnshang shí diǎn le, tā hái zài gōngsī gōngzuò.', [('office', 'A person working at a computer at night'), ('sleeping', 'A person asleep in bed'), ('restaurant_scene', 'People eating at a table in a restaurant')], 'Оройн арван цаг болсон ч ажиллаж байна.'),
+        ('他们打过很多次电话，但是今天是第一次见面。', 'Tāmen dǎ guo hěn duō cì diànhuà, dànshì jīntiān shì dì-yī cì jiànmiàn.', [('handshake', 'Two people shaking hands'), ('phone_call', 'A person making a phone call'), ('classroom', 'A teacher and students in a classroom')], 'Өмнө нь утсаар ярьдаг байсан, өнөөдөр анх удаа уулзаж байна.'),
+        ('女儿说她过生日最想要一只小狗，不要别的。', "Nǚ'ér shuō tā guò shēngrì zuì xiǎng yào yì zhī xiǎo gǒu, bú yào biéde.", [('dog', 'A dog'), ('cat', 'A cat'), ('bird', 'A bird on a branch')], 'Охин нь гөлөг хүсэж байна: 狗.'),
+        ('这个电脑太慢了，我想买个新的，但是太贵了。', 'Zhège diànnǎo tài màn le, wǒ xiǎng mǎi ge xīn de, dànshì tài guì le.', [('computer', 'A desktop computer'), ('tv', 'A television'), ('watch', 'A wristwatch')], 'Удаан компьютерын тухай: 电脑.'),
+        ('地铁里人太多了，我上不去，所以打车来的公司。', 'Dìtiě li rén tài duō le, wǒ shàng bu qù, suǒyǐ dǎchē lái de gōngsī.', [('taxi', 'A taxi'), ('subway', 'An underground train at a platform'), ('driving', 'A man driving a car')], 'Метронд багтаагүй тул таксигаар ирсэн.'),
+    ],
+    'L2a': {
+        'items': [
+            ([('女', '我从上海回来了，这是给你买的。', 'Wǒ cóng Shànghǎi huílai le, zhè shì gěi nǐ mǎi de.'), ('男', '太谢谢你了，我能现在打开吗？', 'Tài xièxie nǐ le, wǒ néng xiànzài dǎkāi ma?')], ('gift', 'A woman giving a man a present'), 'Эмэгтэй эрэгтэйд бэлэг өгч байна.'),
+            ([('男', '这么多衣服，你洗了多长时间了？', 'Zhème duō yīfu, nǐ xǐ le duō cháng shíjiān le?'), ('女', '一个多小时了，还有两件就洗完了。', 'Yí ge duō xiǎoshí le, hái yǒu liǎng jiàn jiù xǐ wán le.')], ('washing', 'A woman washing clothes in a tub'), 'Хувцас угааж байна.'),
+            ([('男', '我来帮你做吧。', 'Wǒ lái bāng nǐ zuò ba.'), ('女', '没事，还有一个菜就做完了，你去叫孩子们吧。', 'Méi shì, hái yǒu yí ge cài jiù zuò wán le, nǐ qù jiào háizimen ba.')], ('cooking', 'A person cooking in a kitchen'), 'Хоол хийж дуусах гэж байна.'),
+            ([('女', '新家的桌子和椅子都买了吗？', 'Xīn jiā de zhuōzi hé yǐzi dōu mǎi le ma?'), ('男', '都买好了，商场说明天上午就能送到家。', 'Dōu mǎi hǎo le, shāngchǎng shuō míngtiān shàngwǔ jiù néng sòng dào jiā.')], ('table_chairs', 'A table and two chairs'), 'Шинэ гэрийн ширээ, сандлын тухай.'),
+            ([('女', '你每天坐几路车上班？', 'Nǐ měi tiān zuò jǐ lù chē shàngbān?'), ('男', '坐六路，车上人很多，但是比地铁便宜。', 'Zuò liù lù, chē shang rén hěn duō, dànshì bǐ dìtiě piányi.')], ('bus', 'A bus'), 'Зургаадугаар чиглэлийн автобусаар явдаг.'),
+        ],
+        'spare': ('snow', 'A snowman on a snowy day'),
+    },
+    'L2b': {
+        'items': [
+            ([('女', '这本书你看完了吗？', 'Zhè běn shū nǐ kàn wán le ma?'), ('男', '还没有，太长了，我看了一个月，还有一半。', 'Hái méiyǒu, tài cháng le, wǒ kàn le yí ge yuè, hái yǒu yíbàn.')], ('book', 'An open book'), 'Урт номын тухай ярьж байна.'),
+            ([('男', '你怎么还在看电视？明天不上班吗？', 'Nǐ zěnme hái zài kàn diànshì? Míngtiān bú shàngbān ma?'), ('女', '明天我休息，想看完这个电影再睡。', 'Míngtiān wǒ xiūxi, xiǎng kàn wán zhège diànyǐng zài shuì.')], ('home_tv', 'A person watching television at home'), 'Гэртээ зурагтаар кино үзэж байна.'),
+            ([('女', '你下班不坐车吗？', 'Nǐ xiàbān bú zuò chē ma?'), ('男', '不坐，我在公司坐了一天了，想走走。', 'Bú zuò, wǒ zài gōngsī zuò le yì tiān le, xiǎng zǒuzou.')], ('walking', 'A man walking along a path'), 'Унаанд суухгүй, алхмаар байна гэсэн.'),
+            ([('男', '今天早饭还是鸡蛋吗？', 'Jīntiān zǎofàn háishi jīdàn ma?'), ('女', '对，一人两个，吃完我们就去上班。', 'Duì, yì rén liǎng ge, chī wán wǒmen jiù qù shàngbān.')], ('eggs', 'Two eggs on a plate'), 'Өглөөний цайнд өндөг иднэ.'),
+            ([('男', '您好，这是您点的饺子和红茶。', 'Nín hǎo, zhè shì nín diǎn de jiǎozi hé hóngchá.'), ('女', '谢谢，请再给我们拿两个杯子。', 'Xièxie, qǐng zài gěi wǒmen ná liǎng ge bēizi.')], ('waiter', 'A waiter carrying dishes on a tray'), 'Зөөгч захиалсан хоолыг авчирч байна.'),
+        ],
+        'spare': ('pencil', 'Two pencils on a notebook'),
+    },
+    'L3': [
+        ([('男', '小张，王先生到了吗？他是不是忘了时间？', 'Xiǎo Zhāng, Wáng xiānsheng dào le ma? Tā shì bu shì wàng le shíjiān?'), ('女', '没忘，他打电话说路上车太多，要晚二十分钟。', 'Méi wàng, tā dǎ diànhuà shuō lùshang chē tài duō, yào wǎn èrshí fēnzhōng.')], ('王先生为什么晚到？', 'Wáng xiānsheng wèi shénme wǎn dào?'),
+         [('路上车多', 'lùshang chē duō'), ('忘了时间', 'wàng le shíjiān'), ('他生病了', 'tā shēngbìng le')], 'Цагаа мартаагүй, замд машин их байгаа.'),
+        ([('男', '你的生日是哪天？', 'Nǐ de shēngrì shì nǎ tiān?'), ('女', '六月三十号，比我丈夫的晚一天。', 'Liù yuè sānshí hào, bǐ wǒ zhàngfu de wǎn yì tiān.')], ('女的丈夫生日是哪天？', 'Nǚ de zhàngfu shēngrì shì nǎ tiān?'),
+         [('六月二十九号', 'liù yuè èrshíjiǔ hào'), ('六月三十号', 'liù yuè sānshí hào'), ('七月一号', 'qī yuè yī hào')], 'Түүнийх 6-р сарын 30, нөхрийнхөөс нэг өдрөөр хожуу: нөхрийнх 29-нд.'),
+        ([('男', '你怎么不在那家公司做了？', 'Nǐ zěnme bú zài nà jiā gōngsī zuò le?'), ('女', '那儿的人都很好，钱也不少，但是我想去外国学习两年。', 'Nàr de rén dōu hěn hǎo, qián yě bù shǎo, dànshì wǒ xiǎng qù wàiguó xuéxí liǎng nián.')], ('女的为什么不在那家公司工作了？', 'Nǚ de wèi shénme bú zài nà jiā gōngsī gōngzuò le?'),
+         [('想出国学习', 'xiǎng chūguó xuéxí'), ('公司钱太少', 'gōngsī qián tài shǎo'), ('那儿的人不好', 'nàr de rén bù hǎo')], 'Хүмүүс нь сайн, цалин ч зүгээр, гэхдээ гадаадад сурахыг хүссэн.'),
+        ([('女', '你昨天怎么没来上班？', 'Nǐ zuótiān zěnme méi lái shàngbān?'), ('男', '我儿子生病了，我妻子出国了，所以我送他去的医院。', 'Wǒ érzi shēngbìng le, wǒ qīzi chūguó le, suǒyǐ wǒ sòng tā qù de yīyuàn.')], ('男的昨天为什么没上班？', 'Nán de zuótiān wèi shénme méi shàngbān?'),
+         [('孩子生病了', 'háizi shēngbìng le'), ('妻子生病了', 'qīzi shēngbìng le'), ('他出国了', 'tā chūguó le')], 'Хүү нь өвдөж, эхнэр нь гадаадад байсан тул өөрөө эмнэлэгт хүргэсэн.'),
+        ([('男', '小李，我的电脑打不开了，你能帮我看看吗？', 'Xiǎo Lǐ, wǒ de diànnǎo dǎ bu kāi le, nǐ néng bāng wǒ kànkan ma?'), ('女', '我现在很忙，你去问问小王吧，他懂电脑。', 'Wǒ xiànzài hěn máng, nǐ qù wènwen Xiǎo Wáng ba, tā dǒng diànnǎo.')], ('女的让男的做什么？', 'Nǚ de ràng nán de zuò shénme?'),
+         [('去找小王', 'qù zhǎo Xiǎo Wáng'), ('买新电脑', 'mǎi xīn diànnǎo'), ('等她一会儿', 'děng tā yíhuìr')], 'Завгүй тул Сяо Вангаас асуу гэсэн.'),
+        ([('女', '你们公司有多少人？', 'Nǐmen gōngsī yǒu duōshao rén?'), ('男', '去年有五十个，今年来了十个新人，但是上个月走了两个。', 'Qùnián yǒu wǔshí ge, jīnnián lái le shí ge xīn rén, dànshì shàng ge yuè zǒu le liǎng ge.')], ('现在公司有多少人？', 'Xiànzài gōngsī yǒu duōshao rén?'),
+         [('五十八个', 'wǔshíbā ge'), ('六十二个', "liùshí'èr ge"), ('五十个', 'wǔshí ge')], '50 дээр 10 нэмэгдэж, 2 нь гарсан: 58.'),
+        ([('男', '小王，这些事情下班前能做完吗？', 'Xiǎo Wáng, zhèxiē shìqing xiàbān qián néng zuò wán ma?'), ('女', '可能做不完，还有一半呢。我今天晚一点儿走，做完再回家。', 'Kěnéng zuò bu wán, hái yǒu yíbàn ne. Wǒ jīntiān wǎn yìdiǎnr zǒu, zuò wán zài huí jiā.')], ('女的今天要怎么做？', 'Nǚ de jīntiān yào zěnme zuò?'),
+         [('晚一点儿下班', 'wǎn yìdiǎnr xiàbān'), ('早一点儿回家', 'zǎo yìdiǎnr huí jiā'), ('明天再来做', 'míngtiān zài lái zuò')], 'Ажил хагас нь үлдсэн тул дуусгаад оройхон харина.'),
+        ([('女', '你爸爸妈妈的身体好吗？', 'Nǐ bàba māma de shēntǐ hǎo ma?'), ('男', '我爸爸很好，每天还去上班，但是我妈妈眼睛不太好，现在不能读书看电视了。', 'Wǒ bàba hěn hǎo, měi tiān hái qù shàngbān, dànshì wǒ māma yǎnjing bú tài hǎo, xiànzài bù néng dú shū kàn diànshì le.')], ('谁的身体不太好？', 'Shéi de shēntǐ bú tài hǎo?'),
+         [('他妈妈', 'tā māma'), ('他爸爸', 'tā bàba'), ('他奶奶', 'tā nǎinai')], 'Аав нь сайн, ээжийнх нь нүд муу.'),
+        ([('男', '王老师下星期过生日，我们送他什么？', 'Wáng lǎoshī xià xīngqī guò shēngrì, wǒmen sòng tā shénme?'), ('女', '他爱喝茶，买茶吧。', 'Tā ài hē chá, mǎi chá ba.'), ('男', '茶他家里太多了。他现在每天跑步，送他一件运动穿的衣服吧。', 'Chá tā jiā li tài duō le. Tā xiànzài měi tiān pǎobù, sòng tā yí jiàn yùndòng chuān de yīfu ba.'), ('女', '好，听你的。', 'Hǎo, tīng nǐ de.')], ('他们要送王老师什么？', 'Tāmen yào sòng Wáng lǎoshī shénme?'),
+         [('一件衣服', 'yí jiàn yīfu'), ('一些绿茶', 'yìxiē lǜchá'), ('一本书', 'yì běn shū')], 'Цай гэрт нь их байгаа тул спортын хувцас бэлэглэнэ.'),
+        ([('女', '老李，你怎么这么早就来了？', 'Lǎo Lǐ, nǐ zěnme zhème zǎo jiù lái le?'), ('男', '我女儿的学校开学了，我每天七点送她上学，送完就来公司。', "Wǒ nǚ'ér de xuéxiào kāixué le, wǒ měi tiān qī diǎn sòng tā shàngxué, sòng wán jiù lái gōngsī.")], ('男的为什么来得早？', 'Nán de wèi shénme lái de zǎo?'),
+         [('要送女儿上学', "yào sòng nǚ'ér shàngxué"), ('公司事情多', 'gōngsī shìqing duō'), ('他家离得远', 'tā jiā lí de yuǎn')], 'Охиноо долоон цагт сургуульд хүргээд шууд ажилдаа ирдэг.'),
+    ],
+}

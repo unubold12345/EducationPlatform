@@ -1,0 +1,55 @@
+"""HSK 2 听力 Test 04 (Claude Code, Fable 5.2, 2026-12-02). Format: AUTHORING.md. The right answer is always first."""
+
+TEST = {
+    'skill': 'listening', 'level': 2, 'number': 4,
+    'summary': 'Эрүүл мэнд, спорт, сонирхол',
+    'L1': [
+        ('我头疼的时候不想吃饭，也不想吃药，就想喝一点儿热水。', 'Wǒ tóu téng de shíhou bù xiǎng chīfàn, yě bù xiǎng chī yào, jiù xiǎng hē yìdiǎnr rè shuǐ.', [('water', 'A glass of water'), ('rice', 'A bowl of rice'), ('medicine', 'A medicine bottle and pills')], 'Хоол ч, эм ч биш, халуун ус л уумаар байдаг.'),
+        ('他不会打篮球，但是足球踢得非常好。', 'Tā bú huì dǎ lánqiú, dànshì zúqiú tī de fēicháng hǎo.', [('football', 'A person kicking a football'), ('basketball', 'A person shooting a basketball'), ('walking', 'A man walking along a path')], 'Сагс тоглож чаддаггүй, хөл бөмбөг сайн тоглодог.'),
+        ('因为下雨，她今天没出去跑步，在家里画画呢。', 'Yīnwèi xià yǔ, tā jīntiān méi chūqu pǎobù, zài jiā li huà huà ne.', [('painting', 'A woman painting at an easel'), ('running', 'A person running in a park'), ('rain', 'A person with an umbrella in the rain')], 'Бороотой тул гүйгээгүй, гэртээ зураг зурж байна.'),
+        ('弟弟做题的时候喜欢听歌，妈妈说这样不好。', 'Dìdi zuò tí de shíhou xǐhuan tīng gē, māma shuō zhèyàng bù hǎo.', [('headphones', 'A person listening to music with headphones'), ('singing', 'A woman singing into a microphone'), ('dancing', 'Two people dancing')], 'Дүү нь дуу сонсох дуртай; дуулж байгаа биш.'),
+        ('她游得比我快多了，我跟不上她。', 'Tā yóu de bǐ wǒ kuài duō le, wǒ gēn bu shàng tā.', [('swimming', 'A person swimming in a pool'), ('running', 'A person running in a park'), ('driving', 'A man driving a car')], '游 нь «сэлэх»: тэр надаас хурдан сэлдэг.'),
+    ],
+    'L2a': {
+        'items': [
+            ([('女', '你哪儿不舒服？', 'Nǐ nǎr bù shūfu?'), ('男', '我从昨天晚上开始头疼，药也吃了，还是不好。', 'Wǒ cóng zuótiān wǎnshang kāishǐ tóu téng, yào yě chī le, háishi bù hǎo.')], ('doctor_scene', 'A doctor examining a patient'), 'Эмч өвчтөнөөс юу өвдөж байгааг асууж байна.'),
+            ([('男', '张老师，很长时间没见了，您身体还好吗？', 'Zhāng lǎoshī, hěn cháng shíjiān méi jiàn le, nín shēntǐ hái hǎo ma?'), ('女', '很好，小王，见到你真高兴。', 'Hěn hǎo, Xiǎo Wáng, jiàn dào nǐ zhēn gāoxìng.')], ('handshake', 'Two people shaking hands'), 'Удаан уулзаагүй хоёр хүн мэндэлж байна.'),
+            ([('女', '你能教我跳舞吗？', 'Nǐ néng jiāo wǒ tiàowǔ ma?'), ('男', '没问题，你跟着我，一二三，往左，一二三，往右。', 'Méi wèntí, nǐ gēn zhe wǒ, yī èr sān, wǎng zuǒ, yī èr sān, wǎng yòu.')], ('dancing', 'Two people dancing'), 'Бүжиг зааж байна.'),
+            ([('男', '你听，是什么在唱歌？真好听。', 'Nǐ tīng, shì shénme zài chàng gē? Zhēn hǎotīng.'), ('女', '是小鸟，每天早上它们都飞到这儿来。', 'Shì xiǎo niǎo, měi tiān zǎoshang tāmen dōu fēi dào zhèr lái.')], ('bird', 'A bird on a branch'), 'Шувуу жиргэж байна.'),
+            ([('女', '你们两个在笑谁呢？', 'Nǐmen liǎng ge zài xiào shéi ne?'), ('男', '笑我自己，我今天穿错了衣服，穿的是我弟弟的。', 'Xiào wǒ zìjǐ, wǒ jīntiān chuān cuò le yīfu, chuān de shì wǒ dìdi de.')], ('laughing', 'Two friends laughing'), 'Хөгжилтэй юм ярьж инээлдэж байна.'),
+        ],
+        'spare': ('schoolbag', 'A school backpack'),
+    },
+    'L2b': {
+        'items': [
+            ([('男', '我给你买了水果，你现在觉得怎么样？', 'Wǒ gěi nǐ mǎi le shuǐguǒ, nǐ xiànzài juéde zěnmeyàng?'), ('女', '还是不想吃东西，我想在床上再睡一会儿。', 'Háishi bù xiǎng chī dōngxi, wǒ xiǎng zài chuáng shang zài shuì yíhuìr.')], ('sick', 'A sick person lying in bed'), 'Өвчтэй тул орондоо хэвтэж амарч байна.'),
+            ([('女', '你跑了多长时间了？休息一下吧。', 'Nǐ pǎo le duō cháng shíjiān le? Xiūxi yíxià ba.'), ('男', '我不累，再跑十分钟就回家。', 'Wǒ bú lèi, zài pǎo shí fēnzhōng jiù huí jiā.')], ('running', 'A person running in a park'), 'Гүйж байгаа хүнтэй ярьж байна.'),
+            ([('男', '这个电影真没意思，我们出去吧。', 'Zhège diànyǐng zhēn méi yìsi, wǒmen chūqu ba.'), ('女', '再看一会儿吧，票那么贵。', 'Zài kàn yíhuìr ba, piào nàme guì.')], ('cinema', 'Two people watching a film in a cinema'), 'Кино театрт кино үзэж байна.'),
+            ([('女', '你在写什么呢？', 'Nǐ zài xiě shénme ne?'), ('男', '我每天晚上都写几十个汉字，这是我的新爱好。', 'Wǒ měi tiān wǎnshang dōu xiě jǐshí ge Hànzì, zhè shì wǒ de xīn àihào.')], ('writing', 'A person writing at a desk'), 'Орой бүр ханз бичдэг.'),
+            ([('女', '你怎么睡觉前还喝东西？', 'Nǐ zěnme shuìjiào qián hái hē dōngxi?'), ('男', '这是热牛奶，喝了睡得好。', 'Zhè shì rè niúnǎi, hē le shuì de hǎo.')], ('milk', 'A glass of milk'), 'Унтахын өмнө халуун сүү ууж байна.'),
+        ],
+        'spare': ('bus', 'A bus'),
+    },
+    'L3': [
+        ([('女', '你今天怎么走得这么慢？是不是昨天跑步跑多了？', 'Nǐ jīntiān zěnme zǒu de zhème màn? Shì bu shì zuótiān pǎobù pǎo duō le?'), ('男', '不是，昨天跟同学打了三个小时篮球，今天哪儿都疼。', 'Bú shì, zuótiān gēn tóngxué dǎ le sān ge xiǎoshí lánqiú, jīntiān nǎr dōu téng.')], ('男的昨天做什么了？', 'Nán de zuótiān zuò shénme le?'),
+         [('打篮球', 'dǎ lánqiú'), ('跑步', 'pǎobù'), ('踢足球', 'tī zúqiú')], 'Гүйгээгүй, гурван цаг сагс тоглосон.'),
+        ([('男', '医生，我的手什么时候能好？', 'Yīshēng, wǒ de shǒu shénme shíhou néng hǎo?'), ('女', '这个星期不能打球，下个星期可以慢慢地跑步，一个月后再打球。', 'Zhège xīngqī bù néng dǎ qiú, xià ge xīngqī kěyǐ mànmàn de pǎobù, yí ge yuè hòu zài dǎ qiú.')], ('男的什么时候可以打球？', 'Nán de shénme shíhou kěyǐ dǎ qiú?'),
+         [('一个月后', 'yí ge yuè hòu'), ('下个星期', 'xià ge xīngqī'), ('这个星期', 'zhège xīngqī')], 'Ирэх долоо хоногт зөвхөн гүйж болно, бөмбөгийг сарын дараа.'),
+        ([('女', '你现在还有什么爱好吗？', 'Nǐ xiànzài hái yǒu shénme àihào ma?'), ('男', '我小时候喜欢画画，上中学后爱上了踢足球，现在工作忙，就是在网上看看球。', 'Wǒ xiǎoshíhou xǐhuan huà huà, shàng zhōngxué hòu ài shang le tī zúqiú, xiànzài gōngzuò máng, jiù shì zài wǎngshàng kànkan qiú.')], ('男的现在经常做什么？', 'Nán de xiànzài jīngcháng zuò shénme?'),
+         [('上网看球', 'shàngwǎng kàn qiú'), ('踢足球', 'tī zúqiú'), ('画画', 'huà huà')], 'Одоо завгүй тул интернэтээр л бөмбөг үздэг.'),
+        ([('男', '你游泳游得真好，学了几年了？', 'Nǐ yóuyǒng yóu de zhēn hǎo, xué le jǐ nián le?'), ('女', '我七岁开始学，今年二十二。', "Wǒ qī suì kāishǐ xué, jīnnián èrshí'èr.")], ('女的学了多少年游泳？', 'Nǚ de xué le duōshao nián yóuyǒng?'),
+         [('十五年', 'shíwǔ nián'), ('七年', 'qī nián'), ('二十二年', "èrshí'èr nián")], '7 настайгаасаа сурсан, одоо 22: арван таван жил.'),
+        ([('女', '你怎么不吃肉？不喜欢吗？', 'Nǐ zěnme bù chī ròu? Bù xǐhuan ma?'), ('男', '喜欢，但是医生让我多吃菜和鱼，少吃肉。', 'Xǐhuan, dànshì yīshēng ràng wǒ duō chī cài hé yú, shǎo chī ròu.')], ('医生让男的多吃什么？', 'Yīshēng ràng nán de duō chī shénme?'),
+         [('菜和鱼', 'cài hé yú'), ('肉和鱼', 'ròu hé yú'), ('菜和肉', 'cài hé ròu')], 'Ногоо, загас их, мах бага ид гэж эмч хэлсэн.'),
+        ([('男', '昨天晚上的足球你看了吗？', 'Zuótiān wǎnshang de zúqiú nǐ kàn le ma?'), ('女', '看到一半我就睡着了，今天上班的时候小李告诉我是三比二。', 'Kàn dào yíbàn wǒ jiù shuì zháo le, jīntiān shàngbān de shíhou Xiǎo Lǐ gàosu wǒ shì sān bǐ èr.')], ('女的为什么没看完？', 'Nǚ de wèi shénme méi kàn wán?'),
+         [('她睡着了', 'tā shuì zháo le'), ('她去上班了', 'tā qù shàngbān le'), ('电视坏了', 'diànshì huài le')], 'Хагасыг нь үзээд унтчихсан.'),
+        ([('女', '听说你每天走路上班？', 'Tīngshuō nǐ měi tiān zǒulù shàngbān?'), ('男', '对，医生说我运动太少。走路要五十分钟，比坐车多半个小时。', 'Duì, yīshēng shuō wǒ yùndòng tài shǎo. Zǒulù yào wǔshí fēnzhōng, bǐ zuò chē duō bàn ge xiǎoshí.')], ('男的坐车上班要多长时间？', 'Nán de zuò chē shàngbān yào duō cháng shíjiān?'),
+         [('二十分钟', 'èrshí fēnzhōng'), ('五十分钟', 'wǔshí fēnzhōng'), ('半个小时', 'bàn ge xiǎoshí')], 'Явганаар 50 минут, унаанаас хагас цагаар илүү: унаагаар 20 минут.'),
+        ([('男', '你眼睛怎么这么红？', 'Nǐ yǎnjing zěnme zhème hóng?'), ('女', '昨天晚上看手机看到两点，现在眼睛很疼。', 'Zuótiān wǎnshang kàn shǒujī kàn dào liǎng diǎn, xiànzài yǎnjing hěn téng.'), ('男', '那你今天别看手机了，早一点儿睡吧。', 'Nà nǐ jīntiān bié kàn shǒujī le, zǎo yìdiǎnr shuì ba.')], ('女的眼睛为什么疼？', 'Nǚ de yǎnjing wèi shénme téng?'),
+         [('手机看得太晚', 'shǒujī kàn de tài wǎn'), ('电视看得太多', 'diànshì kàn de tài duō'), ('药吃错了', 'yào chī cuò le')], 'Шөнийн хоёр цаг хүртэл утсаа харсан.'),
+        ([('女', '你女儿学跳舞学得怎么样？', "Nǐ nǚ'ér xué tiàowǔ xué de zěnmeyàng?"), ('男', '她学了两个月就不想学了，说太累，现在学唱歌呢。', 'Tā xué le liǎng ge yuè jiù bù xiǎng xué le, shuō tài lèi, xiànzài xué chàng gē ne.')], ('男的女儿现在学什么？', "Nán de nǚ'ér xiànzài xué shénme?"),
+         [('唱歌', 'chàng gē'), ('跳舞', 'tiàowǔ'), ('画画', 'huà huà')], 'Бүжгээ хоёр сараад орхиж, одоо дуу сурч байна.'),
+        ([('男', '你爷爷身体真好，他今年多大了？', 'Nǐ yéye shēntǐ zhēn hǎo, tā jīnnián duō dà le?'), ('女', '七十五了，他每天早上走路一个小时，下午还跟朋友们打球。', 'Qīshíwǔ le, tā měi tiān zǎoshang zǒulù yí ge xiǎoshí, xiàwǔ hái gēn péngyoumen dǎ qiú.')], ('女的爷爷每天下午做什么？', 'Nǚ de yéye měi tiān xiàwǔ zuò shénme?'),
+         [('打球', 'dǎ qiú'), ('走路', 'zǒulù'), ('游泳', 'yóuyǒng')], 'Өглөө алхаж, үдээс хойш найзуудтайгаа бөмбөг тоглодог.'),
+    ],
+}

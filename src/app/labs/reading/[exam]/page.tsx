@@ -6,6 +6,12 @@ import { studyGate } from "@/modules/language-decks/gate";
 import { LanguageReading } from "@/modules/language-reading/client";
 import { labMocks } from "@/modules/exam-practice/lab-mocks";
 import { LabMockSection } from "@/modules/exam-practice/lab-mock-page";
+import { HskTestList } from "@/modules/hsk-tests/test-list";
+import { hskTestCardList } from "@/modules/hsk-tests/service";
+import { JlptTestList } from "@/modules/jlpt-tests/test-list";
+import { jlptTestCardList } from "@/modules/jlpt-tests/service";
+import { TopikTestList } from "@/modules/topik-tests/test-list";
+import { topikTestCardList } from "@/modules/topik-tests/service";
 
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ exam: string }> };
@@ -27,5 +33,12 @@ export default async function LanguageReadingPage({ params }: Props) {
   const user = await requireUser(`/workspace/workshop?exam=${exam}`);
   const gate = await studyGate(user.id, exam, `${TITLE[exam]} · Унших дасгал`);
   if (gate) return gate;
-  return <LanguageReading userId={user.id} exam={exam}><LabMockSection title="Mock-ийн уншлага" mocks={await labMocks(user.id, exam, "reading")} /></LanguageReading>;
+  // JLPT (owner request 2026-12-01), HSK and TOPIK (2026-12-02): the full 文法・読解 / 阅读 / 읽기 tests come between the reader and the mocks' reading.
+  const tests = exam === "jlpt" ? <JlptTestList skill="reading" tests={await jlptTestCardList(user.id, "reading")} />
+    : exam === "hsk" ? <HskTestList skill="reading" tests={await hskTestCardList(user.id, "reading")} />
+      : <TopikTestList skill="reading" tests={await topikTestCardList(user.id, "reading")} />;
+  return <LanguageReading userId={user.id} exam={exam}>
+    {tests}
+    <LabMockSection title="Mock-ийн уншлага" mocks={await labMocks(user.id, exam, "reading")} />
+  </LanguageReading>;
 }

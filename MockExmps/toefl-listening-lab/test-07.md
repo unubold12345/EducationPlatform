@@ -7,22 +7,22 @@
 > Where do I return these rented ice skates?
 
 1. (choose the best response)
-   A. They were twelve dollars for two hours.
+   A. At the booth by the exit. ✓
    B. Yes, I skate here nearly every winter.
-   C. At the booth by the exit. ✓
+   C. They were twelve dollars for two hours.
    D. Until the rink closes at nine tonight.
-   *response* · Түрээсийн тэшүүрийг хаана буцааж өгөхийг асууж байна. Зөвхөн C газрыг хэлсэн: «гарцын дэргэдэх мухлагт». A нь үнэ, D нь хугацаа буюу өөр асуултын хариу.
+   *response* · Түрээсийн тэшүүрийг хаана буцааж өгөхийг асууж байна. Зөвхөн A газрыг хэлсэн: «гарцын дэргэдэх мухлагт». C нь үнэ, D нь хугацаа буюу өөр асуултын хариу.
 
 ### 2. Choose a Response
 
 > Who's bringing the tent for the camping trip?
 
 2. (choose the best response)
-   A. Omar said he'd borrow his uncle's. ✓
+   A. It's about two hours north.
    B. For three nights, near the lake, I think.
-   C. It's about two hours north.
+   C. Omar said he'd borrow his uncle's. ✓
    D. I tripped on the way here.
-   *response* · Майхныг хэн авчрахыг асууж байна. A нь «Омар авга ахынхаа майхныг зээлнэ гэсэн» гэж хүнийг нь хэлсэн. B нь хэдэн хоног, C нь хэр хол гэдэгт хариулсан; D нь «trip» гэдэг үгийг «бүдрэх» утгаар давтсан урхи.
+   *response* · Майхныг хэн авчрахыг асууж байна. C нь «Омар авга ахынхаа майхныг зээлнэ гэсэн» гэж хүнийг нь хэлсэн. B нь хэдэн хоног, A нь хэр хол гэдэгт хариулсан; D нь «trip» гэдэг үгийг «бүдрэх» утгаар давтсан урхи.
 
 ### 3. Choose a Response
 
@@ -30,43 +30,43 @@
 
 3. (choose the best response)
    A. The bus leaves in ten minutes.
-   B. Twice this week already. The line moves quickly. ✓
-   C. I tried to call you from the depot.
+   B. I tried to call you from the depot.
+   C. Twice this week already. The line moves quickly. ✓
    D. It stalled halfway up the hill.
-   *response* · Автобусны паркийн ард байдаг банштай мухлагт очиж үзсэн эсэхийг асууж байна. B нь «энэ долоо хоногт хоёр удаа очсон» гэж хариулсан. C нь «tried», D нь «stall» гэдэг үгийг өөр утгаар давтсан урхи.
+   *response* · Автобусны паркийн ард байдаг банштай мухлагт очиж үзсэн эсэхийг асууж байна. C нь «энэ долоо хоногт хоёр удаа очсон» гэж хариулсан. B нь «tried», D нь «stall» гэдэг үгийг өөр утгаар давтсан урхи.
 
 ### 4. Choose a Response
 
 > You're not going to leave those paint cans in the hallway all week, are you?
 
 4. (choose the best response)
-   A. I'm leaving for the coast on Friday morning.
+   A. They'll be gone by tonight, I promise. ✓
    B. It can hold about four liters of paint.
    C. The hallway was painted pale green.
-   D. They'll be gone by tonight, I promise. ✓
-   *response* · Эмэгтэй будгийн савнуудыг коридорт долоо хоногийн турш орхих гэж байгаад дургүйцэж байна. D нь «өнөө орой гэхэд алга болно, амлаж байна» гэж тайвшруулсан. A нь «leave»-ийг «явах» утгаар, B, C нь «paint», «hallway»-г давтсан урхи.
+   D. I'm leaving for the coast on Friday morning.
+   *response* · Эмэгтэй будгийн савнуудыг коридорт долоо хоногийн турш орхих гэж байгаад дургүйцэж байна. A нь «өнөө орой гэхэд алга болно, амлаж байна» гэж тайвшруулсан. D нь «leave»-ийг «явах» утгаар, B, C нь «paint», «hallway»-г давтсан урхи.
 
 ### 5. Choose a Response
 
 > I could have sworn the bakery on Ferry Lane stayed open till eight.
 
 5. (choose the best response)
-   A. It did, until they cut their hours last month. ✓
+   A. They bake everything on the top floor of the mill.
    B. I swear I'll pay you back by eight o'clock tonight.
    C. No, I only ate two of the small ones.
-   D. They bake everything on the top floor of the mill.
-   *response* · «I could have sworn...» нь «лав тэгдэг байсан даа» гэсэн гайхсан үг: талх нарийн боовны газар хаалттай байжээ. A нь «тэгдэг байсан, өнгөрсөн сараас цагаа багасгасан» гэж тайлбарласан. B нь «swear», C нь «eight»-тэй ижил сонсогдох «ate» гэсэн урхи.
+   D. It did, until they cut their hours last month. ✓
+   *response* · «I could have sworn...» нь «лав тэгдэг байсан даа» гэсэн гайхсан үг: талх нарийн боовны газар хаалттай байжээ. D нь «тэгдэг байсан, өнгөрсөн сараас цагаа багасгасан» гэж тайлбарласан. B нь «swear», C нь «eight»-тэй ижил сонсогдох «ate» гэсэн урхи.
 
 ### 6. Choose a Response
 
 > Would you be up for swapping seats so I can sit by the aisle?
 
 6. (choose the best response)
-   A. I've been up since five this morning.
+   A. Be my guest. I'd rather have the window anyway. ✓
    B. It's in aisle four, next to the rice.
-   C. Be my guest. I'd rather have the window anyway. ✓
+   C. I've been up since five this morning.
    D. No, I sat my exam last week.
-   *response* · «Would you be up for...?» нь «... хийх үү» гэсэн хүсэлт: эмэгтэй суудлаа солихыг гуйж байна. C нь «Be my guest» буюу «тэгэлгүй яах вэ» гээд, «би угаасаа цонхны талд суух дуртай» гэж зөвшөөрсөн. A нь «up»-ийг «сэрүүн» гэж, B нь «aisle»-г дэлгүүрийн эгнээ гэж авсан урхи.
+   *response* · «Would you be up for...?» нь «... хийх үү» гэсэн хүсэлт: эмэгтэй суудлаа солихыг гуйж байна. A нь «Be my guest» буюу «тэгэлгүй яах вэ» гээд, «би угаасаа цонхны талд суух дуртай» гэж зөвшөөрсөн. C нь «up»-ийг «сэрүүн» гэж, B нь «aisle»-г дэлгүүрийн эгнээ гэж авсан урхи.
 
 ### 7. Choose a Response
 
@@ -74,10 +74,10 @@
 
 7. (choose the best response)
    A. They dragged it out of the lake in the end.
-   B. I must admit I nodded off twice. ✓
+   B. Yes, I documented it all.
    C. It ends at the next stop.
-   D. Yes, I documented it all.
-   *response* · «dragged on» нь «сунжирсан, уйтгартай болсон» гэсэн утгатай. B нь «үнэнийг хэлэхэд хоёр ч удаа зүүрмэглэчихсэн» гэж шууд бусаар санал нийлсэн. A нь «drag»-ийг «чирэх» гэж шууд ойлгосон урхи.
+   D. I must admit I nodded off twice. ✓
+   *response* · «dragged on» нь «сунжирсан, уйтгартай болсон» гэсэн утгатай. D нь «үнэнийг хэлэхэд хоёр ч удаа зүүрмэглэчихсэн» гэж шууд бусаар санал нийлсэн. A нь «drag»-ийг «чирэх» гэж шууд ойлгосон урхи.
 
 ### 8. Choose a Response
 
@@ -85,21 +85,21 @@
 
 8. (choose the best response)
    A. I squeezed the lemons for the dressing earlier.
-   B. The chairman will be here around ten, I reckon.
+   B. Only if someone sits on the corner. ✓
    C. It was the best table in the whole restaurant.
-   D. Only if someone sits on the corner. ✓
-   *response* · Энэ ширээнд дахиад нэг сандал багтаах уу гэж асууж байна. D нь «хэн нэг нь буланд суувал л» гэж болзолтой хариулсан. A нь «squeeze»-ийг «шүүс шахах» гэж, B нь «chair»-тай төстэй «chairman» гэсэн үгээр төөрөгдүүлсэн.
+   D. The chairman will be here around ten, I reckon.
+   *response* · Энэ ширээнд дахиад нэг сандал багтаах уу гэж асууж байна. B нь «хэн нэг нь буланд суувал л» гэж болзолтой хариулсан. A нь «squeeze»-ийг «шүүс шахах» гэж, D нь «chair»-тай төстэй «chairman» гэсэн үгээр төөрөгдүүлсэн.
 
 ### 9. Choose a Response
 
 > How come nobody told me the field trip had been pushed back a week?
 
 9. (choose the best response)
-   A. I pushed it back against the wall.
+   A. It was in the group chat on Monday night. ✓
    B. We came by coach, the same as last year, I believe.
    C. It was a week in the mountains.
-   D. It was in the group chat on Monday night. ✓
-   *response* · «How come...?» нь «яагаад» гэсэн асуулт: аялал хойшилсныг надад яагаад хэн ч хэлээгүй юм бэ гэж байна. D нь «даваа гарагийн орой бүлгийн чатад бичсэн байсан» гэж шууд бусаар хариулсан. B нь «come»-ийг «ирэх» гэж ойлгосон урхи.
+   D. I pushed it back against the wall.
+   *response* · «How come...?» нь «яагаад» гэсэн асуулт: аялал хойшилсныг надад яагаад хэн ч хэлээгүй юм бэ гэж байна. A нь «даваа гарагийн орой бүлгийн чатад бичсэн байсан» гэж шууд бусаар хариулсан. B нь «come»-ийг «ирэх» гэж ойлгосон урхи.
 
 ### 10. Choose a Response
 
@@ -107,21 +107,21 @@
 
 10. (choose the best response)
    A. I've never learned to steer a boat, I'm afraid.
-   B. Is the traffic that bad? ✓
-   C. The ring was a present from my grandmother.
+   B. The ring was a present from my grandmother.
+   C. Is the traffic that bad? ✓
    D. It takes about an hour to clear the snow.
-   *response* · «steer clear of» нь «холуур яв, зайлсхий» гэсэн хэлц: энэ цагт тойрог замаар бүү яв гэж зөвлөж байна. B нь «түгжрэл тийм их байна уу» гэж шалтгааныг нь тодруулсан. A нь «steer», C нь «ring», D нь «clear», «hour»-ыг шууд утгаар авсан урхи.
+   *response* · «steer clear of» нь «холуур яв, зайлсхий» гэсэн хэлц: энэ цагт тойрог замаар бүү яв гэж зөвлөж байна. C нь «түгжрэл тийм их байна уу» гэж шалтгааныг нь тодруулсан. A нь «steer», B нь «ring», D нь «clear», «hour»-ыг шууд утгаар авсан урхи.
 
 ### 11. Choose a Response
 
 > It wouldn't hurt to double-check the address before we print two hundred invitations.
 
 11. (choose the best response)
-   A. Fair point. I'll call the venue right now. ✓
+   A. The printer is two hundred dollars cheaper online.
    B. It only hurts when I press on it, to be honest.
-   C. The printer is two hundred dollars cheaper online.
+   C. Fair point. I'll call the venue right now. ✓
    D. She invited us both for Sunday.
-   *response* · «It wouldn't hurt to...» нь «... хийхэд илүүдэхгүй» гэсэн эелдэг зөвлөгөө: урилга хэвлэхээс өмнө хаягаа дахин шалгая гэж байна. A нь зөвшөөрч, «одоо газар руу нь залгая» гэсэн. B нь «hurt»-ийг «өвдөх» гэж шууд ойлгосон урхи.
+   *response* · «It wouldn't hurt to...» нь «... хийхэд илүүдэхгүй» гэсэн эелдэг зөвлөгөө: урилга хэвлэхээс өмнө хаягаа дахин шалгая гэж байна. C нь зөвшөөрч, «одоо газар руу нь залгая» гэсэн. B нь «hurt»-ийг «өвдөх» гэж шууд ойлгосон урхи.
 
 ### 12. Choose a Response
 
@@ -130,9 +130,9 @@
 12. (choose the best response)
    A. It's on the way to the post office.
    B. He's supposed to be very good.
-   C. They rang this morning and moved me to Thursday. ✓
-   D. By bus, usually, or on foot.
-   *response* · Эмэгтэй «чи одоо шүдний эмч рүү явж байх ёстой биш үү» гэж гайхаж байна. C нь «өглөө залгаад пүрэв гараг руу шилжүүлсэн» гэж яагаад яваагүйгээ тайлбарласан. A нь «on the way»-г, B нь «supposed»-ийг давтсан урхи.
+   C. By bus, usually, or on foot.
+   D. They rang this morning and moved me to Thursday. ✓
+   *response* · Эмэгтэй «чи одоо шүдний эмч рүү явж байх ёстой биш үү» гэж гайхаж байна. D нь «өглөө залгаад пүрэв гараг руу шилжүүлсэн» гэж яагаад яваагүйгээ тайлбарласан. A нь «on the way»-г, B нь «supposed»-ийг давтсан урхи.
 
 ### 13-14. Conversation - Listen to a conversation between a student and a testing center employee.
 
@@ -162,14 +162,14 @@
 
 13. Why is the student able to wait until next week to take the test?
    A. The session on Friday afternoon has been moved to the morning.
-   B. The chemistry lab that he has on Friday afternoon was canceled.
+   B. Language classes open for sign-up later than he thought. ✓
    C. General registration was delayed a week.
-   D. Language classes open for sign-up later than he thought. ✓
+   D. The chemistry lab that he has on Friday afternoon was canceled.
    *inference* · Оюутан бүртгэл ирэх даваа гарагт эхэлнэ гэж бодож байсан ч ажилтан «хэлний хичээлийн бүртгэл арван найм хүртэл нээгдэхгүй» гэж хэлсэн. Тиймээс ирэх мягмар гарагийн арван хоёрны өдрийн шалгалт амжина. Ерөнхий хичээлийн бүртгэл хойшлоогүй тул C буруу. · «But registration for language classes doesn't open until the eighteenth, so you could wait for next Tuesday, the twelfth.»
 
 14. What will the student probably bring to the test?
-   A. A new plastic student card
-   B. His paper card together with his driver's license ✓
+   A. His paper card together with his driver's license ✓
+   B. A new plastic student card
    C. His passport and a recent photograph
    D. A letter from the registration office
    *prediction* · Түр цаасан үнэмлэх нь зураггүй тул ажилтан зурагтай бичиг баримт нэмж авчрахыг хүссэн. Паспорт нь эцэг эхийнд нь байгаа тул оюутан жолооны үнэмлэх болох уу гэж асуухад «болно» гэсэн. Шинэ үнэмлэх нь хараахан гараагүй. · «My passport's at my parents' place. Would a driver's license do?»
@@ -195,16 +195,16 @@
 > **Woman:** I'll think of something worse.
 
 15. Why do the speakers decide against the cheaper plan?
-   A. A housemate depends on a fast connection for her job. ✓
+   A. Karin wants to keep the contract in her name.
    B. It would cost each person more than the current plan does now.
    C. The contract cannot be changed until June.
-   D. Karin wants to keep the contract in her name.
+   D. A housemate depends on a fast connection for her job. ✓
    *detail* · Энгийн багц хоёр дахин удаан бөгөөд эрэгтэй «Лусиа өдөржин ажлынхаа видео дуудлага хийдэг, тэр хэзээ ч зөвшөөрөхгүй» гэсэн. Хямд багцаар хүн бүр арван тав хэвээр төлөх байсан тул B буруу; зургадугаар сар бол эрэгтэйн нүүх хугацаа. · «Basic is half the speed, though. Lucia does video calls for work all day.»
 
 16. What does the woman imply when she says, "I'll think of something worse"?
-   A. She regrets agreeing to put the contract in her own name.
+   A. She will not put up with late payments. ✓
    B. She believes that Karin treated the man unfairly.
-   C. She will not put up with late payments. ✓
+   C. She regrets agreeing to put the contract in her own name.
    D. She plans to raise each person's share next month.
    *inference* · Эрэгтэй Каринд мөнгөө хоцорч өгөхөд «жигнэмэгийн татвар» төлж байснаа хошигноход эмэгтэй «би үүнээс ч дор юм бодож олно» гэсэн. Төлбөр гуравны өдөр дансаас нь гарах тул хувиа хугацаанд нь өгөхийг хошин маягаар сануулж байна. · «I'll think of something worse.»
 
@@ -228,9 +228,9 @@
 
 17. According to the professor, how should the student treat the interview?
    A. As the main evidence for when the events took place
-   B. As a record of how people experienced the events, not of exact facts ✓
+   B. As an appendix only, without quoting it in the paper
    C. As a replacement for newspaper reports that are missing
-   D. As an appendix only, without quoting it in the paper
+   D. As a record of how people experienced the events, not of exact facts ✓
    *detail* · Профессор огноо, тоо баримтыг сониноос авч, харин ярилцлагаас «сонин өгч чадахгүй зүйлийг: ямар санагдаж байсан, гэртээ хүмүүс юу ярьдаг байсныг» авахыг зөвлөсөн. Тэгэхээр ярилцлага бол яг баримтын биш, хүмүүсийн туулсан зүйлийн эх сурвалж. · «Go to her for what the papers can't give you. What it felt like, what people said at home.»
 
 18. What is the professor's attitude toward the disagreement between the great-aunt and the newspapers?
@@ -259,17 +259,17 @@
 > **Clerk:** No problem. It should reach your account in three to five days.
 
 19. How is the clerk able to confirm the purchase?
-   A. By checking the guarantee card inside the box
+   A. By searching for the card payment ✓
    B. By finding the customer's name on a store account
-   C. By searching for the card payment ✓
+   C. By checking the guarantee card inside the box
    D. By matching the number printed on the blender's motor
    *detail* · Баримт байхгүй ч худалдагч картаар төлсөн эсэхийг асууж, үйлчлүүлэгч дебит картаар төлсөн өдрөө хэлэхэд тэр өдрийн төлбөрөөс худалдан авалтыг олсон. Баталгааны хуудас, дэлгүүрийн данс, моторын дугаарын тухай яриагүй. · «Did you pay by card?»
 
 20. What can be inferred about the customer?
    A. She believes that the store sold her a blender that had been used.
-   B. She would have preferred store credit to a refund.
+   B. She may buy her next blender somewhere else. ✓
    C. She thinks the stronger model is worth the price.
-   D. She may buy her next blender somewhere else. ✓
+   D. She would have preferred store credit to a refund.
    *inference* · Үйлчлүүлэгч солиулахын оронд «мөнгийг минь буцааж өгөөд орхи, би өөр газруудаар үзье» гэсэн. «shop around» нь өөр дэлгүүрүүдийг харьцуулж үзнэ гэсэн үг тул дараагийн холигчоо өөр газраас авч магадгүй. · «Just give me my money back, please, and I'll shop around.»
 
 ### 21-22. Announcement - Listen to an announcement in a subway station.
@@ -277,16 +277,16 @@
 > Attention, passengers at Harbor Square. The elevator between the street and the northbound platform is out of service until further notice. The southbound elevator is working normally. If you need a step-free route to northbound trains, please do not take a wheelchair or a stroller on the escalators. Take any southbound train one stop to Dock Street, where you can cross to the northbound platform on the same level, and ride back. Your ticket remains valid for this extra journey. Passengers arriving on northbound trains who cannot manage the stairs should stay on board to Museum Station and ask staff there for the free accessible minibus. We apologize for the inconvenience.
 
 21. What is the main purpose of the announcement?
-   A. To give a route that avoids a broken elevator ✓
+   A. To warn passengers that the escalators are closed for checks
    B. To announce that northbound trains will not stop at Harbor Square
-   C. To warn passengers that the escalators are closed for checks
+   C. To give a route that avoids a broken elevator ✓
    D. To tell passengers that tickets to Dock Street are free this week
    *purpose* · Хойд чиглэлийн тавцангийн цахилгаан шат ажиллахгүй байгаа тул шатгүй явах тойрог замыг тайлбарлаж байна. Галт тэрэг хэвийн зогсож, урсдаг шат ажиллаж байгаа; зөвхөн нэмэлт аялалд тасалбар хүчинтэй гэсэн болохоос үнэгүй гээгүй. · «The elevator between the street and the northbound platform is out of service until further notice.»
 
 22. What should a passenger with a stroller do to reach the northbound platform?
    A. Use the escalator while a staff member holds the stroller
-   B. Travel one stop the other way and change platforms there ✓
-   C. Wait at street level for the minibus to Museum Station
+   B. Wait at street level for the minibus to Museum Station
+   C. Travel one stop the other way and change platforms there ✓
    D. Walk along the platform to the southbound elevator and cross the bridge
    *detail* · Зарлагч урд чиглэлийн галт тэргээр нэг буудал яваад, «Dock Street»-д нэг түвшинд байгаа хойд чиглэлийн тавцан руу шилжээд буцаж ирэхийг зөвлөсөн. Тэргэнцэртэй урсдаг шатаар явж болохгүй гэсэн тул A буруу; микроавтобус нь хойд чиглэлийн галт тэргээр ирж буй зорчигчдод зориулсан. · «Take any southbound train one stop to Dock Street, where you can cross to the northbound platform on the same level, and ride back.»
 
@@ -302,9 +302,9 @@
    *purpose* · Профессор мэтгэлцээний сэдэв, талыг хэрхэн оноох, цаг, юуг үнэлэхээ тайлбарлаж байна. Талыг тухайн өдөр зоос шидэж шийдэх тул одоо хэлээгүй, иймээс B буруу. · «On the day, I'll toss a coin for each pair, so you have to prepare both positions.»
 
 24. Why does the professor decide the sides by tossing a coin?
-   A. So that neither side of the room has more speakers than the other
+   A. So that students practice defending views they reject ✓
    B. So that no student can complain the grading was unfair
-   C. So that students practice defending views they reject ✓
+   C. So that neither side of the room has more speakers than the other
    D. So that pairs finish preparing sooner
    *detail* · Профессор «би үүнийг зориуд хийдэг. Өөрт таалагддаггүй үзэл бодлыг сайн хамгаалах нь л гол ур чадвар» гэсэн. Аль талд орохоо мэдэхгүй тул оюутнууд хоёр байр суурийг хоёуланг нь бэлтгэх болно. · «Arguing well for a view you dislike is the whole skill.»
 
@@ -314,16 +314,16 @@
 
 25. What is the talk mainly about?
    A. Why soil is being lost faster than it can be replaced on farms
-   B. How lichens manage to grow on bare rock
-   C. How broken rock and living things slowly produce soil ✓
+   B. How broken rock and living things slowly produce soil ✓
+   C. How lichens manage to grow on bare rock
    D. How soil in cold regions differs from soil in warm ones
    *main_idea* · Илтгэгч чулуу өгөршиж бутрах, дараа нь хаг, хөвд, ургамал, өт хорхой түүнийг хөрс болгодог удаан үйл явцыг тайлбарласан. Хөрс алдагдах, хаг ургах нь зөвхөн нэг хэсэг нь.
 
 26. According to the professor, what does humus do?
-   A. It keeps moisture in the soil and nourishes new plants. ✓
+   A. It lets lichens cling to bare rock.
    B. It splits stones apart when it freezes.
    C. It dissolves the minerals in rock.
-   D. It lets lichens cling to bare rock.
+   D. It keeps moisture in the soil and nourishes new plants. ✓
    *detail* · Ялзмаг бол «ус барьж, дараагийн ургамлыг тэжээдэг» харанхуй өнгийн ялзарсан материал гэж хэлсэн. Чулууг хагалдаг нь хөлдсөн ус, эрдсийг уусгадаг нь борооны ус. · «That dark, rotted material is called humus, and it's what holds water and feeds the next plants.»
 
 27. Why does the professor mention a heavy storm on a bare field?
@@ -334,10 +334,10 @@
    *function* · Эрхий хурууны зузаантай хөрс үүсэхэд хэдэн зуун жил шаардагддаг гэсний дараа илтгэгч ганц аадар бороо түүнийг «нэг үдээс хойш» урсгаж чадна гэсэн. Ингэж үүсэх удаан, алдагдах хурдан хоёрыг харьцуулсан. · «A single heavy storm on a bare field can wash that away in an afternoon.»
 
 28. What does the professor imply about the idea that soil is just powdered rock?
-   A. It is true only of soil in very dry places such as deserts.
+   A. It ignores the role of living things. ✓
    B. It was accepted by scientists until quite recently.
    C. It explains why soil forms so slowly in most places.
-   D. It ignores the role of living things. ✓
+   D. It is true only of soil in very dry places such as deserts.
    *inference* · Илтгэгч энэ хариултыг «түүхийн тал нь л» гээд, бутарсан чулуу дангаараа хөрс биш, «түүнийг хөрс болгодог зүйл бол амьдрал» гэсэн. Тэгэхээр уг ойлголт амьд организмын үүргийг орхигдуулсан. · «But crushed rock on its own is not soil.»
 
 ### 29-32. Academic Talk - Listen to part of a talk in a history class.
@@ -346,29 +346,29 @@
 
 29. What is the talk mainly about?
    A. Why the first postage stamp showed a portrait of the queen
-   B. How a reform made sending letters cheap and simple, and what resulted ✓
+   B. Why the British Post Office kept losing money
    C. How people in Britain avoided paying for their letters
-   D. Why the British Post Office kept losing money
+   D. How a reform made sending letters cheap and simple, and what resulted ✓
    *main_idea* · Илтгэгч хүлээн авагч төлдөг үнэтэй хуучин тогтолцоо, Роуланд Хиллийн нэг пеннийн урьдчилсан төлбөрийн шинэчлэл, түүний үр дүнг ярьсан. Нууц тэмдэг, ашгийн уналт нь зөвхөн дэлгэрэнгүй хэсэг.
 
 30. What did Rowland Hill notice in the Post Office's accounts?
    A. Most letters were never paid for by the people who received them.
    B. Workers could not afford to write to distant relatives.
-   C. Coded marks were costing the Post Office money.
-   D. Transport made up only a tiny part of a letter's cost. ✓
+   C. Transport made up only a tiny part of a letter's cost. ✓
+   D. Coded marks were costing the Post Office money.
    *detail* · Хилл захидлыг улс даяар зөөх нь «бараг юу ч үгүй» өртөгтэй, жинхэнэ зардал нь үнэ бодох, хаалган дээр мөнгө хураах зэрэг ажиллагаа гэдгийг анзаарсан. Иймээс зайнаас үл хамаарах нэг үнэ санал болгосон. · «Actually carrying a letter across the country cost almost nothing.»
 
 31. Why does the professor mention coded marks on the outside of letters?
-   A. To show how people got around the high prices ✓
+   A. To describe an early form of stamp used before eighteen forty
    B. To explain how the Post Office calculated the price of each letter
-   C. To describe an early form of stamp used before eighteen forty
+   C. To show how people got around the high prices ✓
    D. To suggest that most letters of the period held secret messages
    *function* · Захидал үнэтэй байсан тул хүмүүс «арга саам олсон»: гадна талын тэмдгийг хараад утгыг нь ойлгож, захидлыг төлбөргүй буцаадаг байв. Энэ нь өндөр үнээс хэрхэн зайлсхийж байсны жишээ. · «So people found tricks. Some put a small coded mark on the outside.»
 
 32. What does the professor imply about the popular story of the penny post?
    A. It wrongly gives Rowland Hill the credit for inventing the postage stamp itself.
-   B. It leaves out the role of Queen Victoria.
-   C. It overstates how soon the reform became profitable. ✓
+   B. It overstates how soon the reform became profitable. ✓
+   C. It leaves out the role of Queen Victoria.
    D. It was invented by stamp collectors.
    *inference* · Илтгэгч «түгээмэл яриаг засах хэрэгтэй» гээд шуудан нэг шөнийн дотор баяжаагүй, ашиг нь огцом буурч, олон жилийн дараа л сэргэсэн гэсэн. Тэгэхээр түгээмэл яриа шинэчлэл хэр хурдан ашигтай болсныг хэтрүүлдэг. · «The Post Office did not get rich overnight. Its profits fell sharply, and they took many years to recover.»
 
@@ -391,10 +391,10 @@
 
 34. (choose the best response)
    A. I need to buy a new spoon.
-   B. Here you go. Try the pepper, too. ✓
-   C. No, it's not for sale.
+   B. No, it's not for sale.
+   C. Here you go. Try the pepper, too. ✓
    D. She makes it every Sunday.
-   *response* · Шөлөнд давс дутуу байна гэсэн үгэнд B нь давсыг өгч, «май, перец ч бас хийгээд үз» гэсэн. C-д «sale» нь «salt»-тай төстэй сонсогддог урхи, A нь «need» гэдэг үгийг давтсан.
+   *response* · Шөлөнд давс дутуу байна гэсэн үгэнд C нь давсыг өгч, «май, перец ч бас хийгээд үз» гэсэн. B-д «sale» нь «salt»-тай төстэй сонсогддог урхи, A нь «need» гэдэг үгийг давтсан.
 
 ### 35. Choose a Response
 
@@ -412,11 +412,11 @@
 > What did you think of the school play?
 
 36. (choose the best response)
-   A. I think it starts at seven tonight.
+   A. The singing was great. ✓
    B. We play football after school on Mondays.
-   C. The singing was great. ✓
+   C. I think it starts at seven tonight.
    D. I'm thinking about my homework.
-   *response* · Сургуулийн жүжиг ямар санагдсаныг асууж байна. C нь «дуулалт нь гайхалтай байсан» гэж сэтгэгдлээ хэлсэн. B-д «play» нь «тоглох» гэсэн өөр утгатай, A нь хэдэн цагт гэдэгт хариулсан урхи.
+   *response* · Сургуулийн жүжиг ямар санагдсаныг асууж байна. A нь «дуулалт нь гайхалтай байсан» гэж сэтгэгдлээ хэлсэн. B-д «play» нь «тоглох» гэсэн өөр утгатай, C нь хэдэн цагт гэдэгт хариулсан урхи.
 
 ### 37. Choose a Response
 
@@ -424,10 +424,10 @@
 
 37. (choose the best response)
    A. I passed the test last week.
-   B. Sure. This one here? ✓
+   B. Fold it in half first.
    C. It's a very nice color.
-   D. Fold it in half first.
-   *response* · Цэнхэр хавтсыг дамжуулж өгөхийг гуйж байна. B нь зөвшөөрөөд «энэ үү» гэж тодруулсан. A-д «pass» нь «шалгалтад тэнцэх», D-д «fold» нь «нугалах» гэсэн төстэй үгийн урхи.
+   D. Sure. This one here? ✓
+   *response* · Цэнхэр хавтсыг дамжуулж өгөхийг гуйж байна. D нь зөвшөөрөөд «энэ үү» гэж тодруулсан. A-д «pass» нь «шалгалтад тэнцэх», B-д «fold» нь «нугалах» гэсэн төстэй үгийн урхи.
 
 ### 38. Choose a Response
 
@@ -436,9 +436,9 @@
 38. (choose the best response)
    A. I miss my old school, too.
    B. It costs two dollars each way.
-   C. Good morning to you.
-   D. Oh no. Were you late for class? ✓
-   *response* · Эрэгтэй өнөө өглөө дахиад автобуснаасаа хоцорсон гэж байна. D нь өрөвдөж, «хичээлээсээ хоцорсон уу» гэж асуусан. A-д «miss» нь «санах» гэсэн өөр утгатай урхи.
+   C. Oh no. Were you late for class? ✓
+   D. Good morning to you.
+   *response* · Эрэгтэй өнөө өглөө дахиад автобуснаасаа хоцорсон гэж байна. C нь өрөвдөж, «хичээлээсээ хоцорсон уу» гэж асуусан. A-д «miss» нь «санах» гэсэн өөр утгатай урхи.
 
 ### 39. Choose a Response
 
@@ -446,10 +446,10 @@
 
 39. (choose the best response)
    A. I studied French for three years.
-   B. The test was harder than last time.
-   C. OK. Is tonight good? ✓
+   B. OK. Is tonight good? ✓
+   C. The test was harder than last time.
    D. We got there together by train.
-   *response* · Математикийн шалгалтад хамт бэлдэх үү гэсэн санал. C нь зөвшөөрөөд «өнөө орой болох уу» гэж асуусан. A, B, D нь «study», «test», «together» гэдэг үгийг давтсан ч саналд хариулаагүй.
+   *response* · Математикийн шалгалтад хамт бэлдэх үү гэсэн санал. B нь зөвшөөрөөд «өнөө орой болох уу» гэж асуусан. A, C, D нь «study», «test», «together» гэдэг үгийг давтсан ч саналд хариулаагүй.
 
 ### 40-41. Conversation - Listen to a conversation between two students.
 
@@ -470,16 +470,16 @@
 > **Woman:** Perfect. And don't forget cups.
 
 40. Why will the woman take the juice to the picnic?
-   A. The man cannot carry it on his bike. ✓
-   B. Her mother works at a juice shop in town.
+   A. Her mother works at a juice shop in town.
+   B. The man cannot carry it on his bike. ✓
    C. The man does not have enough money for it.
    D. Hana asked her to bring it.
    *detail* · Эрэгтэй дугуйгаар ирдэг бөгөөд «зургаан шил миний дугуйд хэт хүнд» гэсэн тул эмэгтэй жүүсийг ээжийнхээ машинаар авч явахаар болсон. Жүүсний дэлгүүрт эрэгтэйн ах дүү ажилладаг, эмэгтэйн ээж биш. · «Six bottles are too heavy for my bike.»
 
 41. What will the man do on Saturday evening?
    A. Buy paper plates and cups at a shop near his home
-   B. Take the bottles to the woman's home ✓
-   C. Make sandwiches with Hana
+   B. Make sandwiches with Hana
+   C. Take the bottles to the woman's home ✓
    D. Ride his bike to the park
    *detail* · Эрэгтэй «бямба гарагийн орой шилнүүдийг танайд хүргэж өгье» гэсэн. Цаасан таваг авчрах нь ням гарагийн зугаалгад хамаарна, хаанаас авах тухай яриагүй. · «I'll drop the bottles at your place on Saturday evening.»
 
@@ -489,17 +489,17 @@
 
 42. Why will school finish early on Friday?
    A. The buses cannot run in the afternoon.
-   B. The library is closing for the day.
-   C. Teachers have training. ✓
+   B. Teachers have training. ✓
+   C. The library is closing for the day.
    D. There is a problem in the lunchroom.
-   *detail* · Зарлагч «багш нар үдээс хойш сургалттай» гэж шалтгааныг хэлсэн. Автобус арван хоёр дөчин тавд явна, номын сан гурав хүртэл нээлттэй тул A, B буруу. · «The teachers have a training afternoon.»
+   *detail* · Зарлагч «багш нар үдээс хойш сургалттай» гэж шалтгааныг хэлсэн. Автобус арван хоёр дөчин тавд явна, номын сан гурав хүртэл нээлттэй тул A, C буруу. · «The teachers have a training afternoon.»
 
 43. What must students do if they want to stay at school until three?
    A. Bring a snack for the afternoon
    B. Ask a teacher on Friday morning
-   C. Join one of the after-school clubs
-   D. Register with the office by Wednesday at the latest ✓
-   *detail* · Эцэг эх нь эрт авч чадахгүй сурагчид номын санд гурав хүртэл үлдэж болох ч «лхагва гараг гэхэд нэрээ албан өрөөнд өгөх ёстой». Тэр өдөр дугуйлан байхгүй тул C буруу. · «you must give your name to the office by Wednesday»
+   C. Register with the office by Wednesday at the latest ✓
+   D. Join one of the after-school clubs
+   *detail* · Эцэг эх нь эрт авч чадахгүй сурагчид номын санд гурав хүртэл үлдэж болох ч «лхагва гараг гэхэд нэрээ албан өрөөнд өгөх ёстой». Тэр өдөр дугуйлан байхгүй тул D буруу. · «you must give your name to the office by Wednesday»
 
 ### 44-45. Announcement - Listen to an announcement at a hostel.
 
@@ -507,15 +507,15 @@
 
 44. What is the announcement mainly about?
    A. Why the laundry room will be closed tomorrow morning
-   B. How guests can use the laundry room ✓
+   B. When guests must leave
    C. Where guests can buy soap
-   D. When guests must leave
+   D. How guests can use the laundry room ✓
    *main_idea* · Зарлагч угаалгын өрөөний цагийн хуваарь, үнэ, зоос, саван, хувцсаа үлдээхгүй байх зэрэг ашиглах журмыг хэлж байна. Өрөө хаагдахгүй, саван үнэгүй тул A, C буруу.
 
 45. What will happen to clothes that are left in a machine?
-   A. Workers will take them out. ✓
+   A. They will be taken to the front desk.
    B. Guests will have to pay three dollars more.
-   C. They will be taken to the front desk.
+   C. Workers will take them out. ✓
    D. They will be dried.
    *detail* · «Гучин минутын дараа ажилтнууд тэдгээрийг хаалганы дэргэдэх сагсанд хийнэ» гэсэн, өөрөөр хэлбэл машинаас гаргана. Урд ширээ бол зоос авдаг газар. · «After thirty minutes there, staff will put them in a basket by the door.»
 
@@ -524,16 +524,16 @@
 > Good evening, bowlers. Tonight is league night. From seven o'clock, lanes one to eight are for league teams only. If you are playing on one of those lanes now, please finish your game by ten to seven. Lanes nine to twelve stay open for everyone, but there may be a short wait. Shoe rental is half price after nine, when the league games end. The snack bar is open as usual. Thank you, and good luck to all our teams.
 
 46. What is the main message for players on lanes one to eight?
-   A. They can rent shoes at half price.
+   A. They need to end their games before seven o'clock. ✓
    B. They should join a league team.
    C. They have to wait for a lane.
-   D. They need to end their games before seven o'clock. ✓
+   D. They can rent shoes at half price.
    *main_idea* · Долоон цагаас нэгээс наймдугаар зам зөвхөн лигийн багуудад зориулагдах тул одоо тэнд тоглож байгаа хүмүүс «долоон цагт арван минут дутуу байхад» тоглолтоо дуусгах ёстой. Хүлээх нь есөөс арван хоёрдугаар замд хамаарна.
 
 47. When are shoes cheaper to rent?
-   A. Before the league games start at seven
+   A. After the league finishes ✓
    B. Only for players in the league teams
-   C. After the league finishes ✓
+   C. Before the league games start at seven
    D. While people wait for lanes nine to twelve
    *detail* · «Гутлын түрээс есөн цагаас хойш, лигийн тоглолт дуусахад хагас үнэтэй» гэж хэлсэн. Тэгэхээр лиг дууссаны дараа хямдарна. · «Shoe rental is half price after nine, when the league games end.»
 
@@ -557,20 +557,20 @@
 34. (choose the best response)
    A. There's just enough room between you and me for one more chair.
    B. I promised to save some time for her.
-   C. You mean you're still fixing its mistakes by hand? ✓
-   D. It was scheduled for two o'clock.
-   *response* · «Between you and me» нь «хоёулхнаа дундаа» гэсэн үг; эмэгтэй шинэ систем амласан шигээ цаг хэмнээгүй гэж зөөлөн шүүмжилж байна. C нь «алдааг нь гараар зассаар байгаа гэсэн үг үү» гэж утгыг нь барьж авсан. A нь хэлцийг шууд утгаар ойлгосон урхи.
+   C. It was scheduled for two o'clock.
+   D. You mean you're still fixing its mistakes by hand? ✓
+   *response* · «Between you and me» нь «хоёулхнаа дундаа» гэсэн үг; эмэгтэй шинэ систем амласан шигээ цаг хэмнээгүй гэж зөөлөн шүүмжилж байна. D нь «алдааг нь гараар зассаар байгаа гэсэн үг үү» гэж утгыг нь барьж авсан. A нь хэлцийг шууд утгаар ойлгосон урхи.
 
 ### 35. Choose a Response
 
 > I gather your article was sent back with rather a lot of comments. Not quite what you'd hoped for, I imagine.
 
 35. (choose the best response)
-   A. I gathered them all up and sent them back yesterday.
-   B. Let's say I have a busy month ahead. ✓
+   A. Let's say I have a busy month ahead. ✓
+   B. I gathered them all up and sent them back yesterday.
    C. I imagine it arrives in about a week or so.
    D. No, I commented on it quite a lot, I hope.
-   *response* · Эрэгтэй өгүүлэл олон засвартай буцаж ирснийг дам сонсоод, урам хугарсан байх гэж болгоомжтой асууж байна. B нь «завгүй сар хүлээж байна гэж бодъё» гэж их засвар хийхээ бууруулж хэлсэн. A нь «gather»-ийг «цуглуулах» гэж ойлгосон урхи.
+   *response* · Эрэгтэй өгүүлэл олон засвартай буцаж ирснийг дам сонсоод, урам хугарсан байх гэж болгоомжтой асууж байна. A нь «завгүй сар хүлээж байна гэж бодъё» гэж их засвар хийхээ бууруулж хэлсэн. B нь «gather»-ийг «цуглуулах» гэж ойлгосон урхи.
 
 ### 36-37. Conversation - Listen to a conversation between an orchestra member and the conductor.
 
@@ -601,8 +601,8 @@
 36. What does the conductor imply when he says, "I notice you arranged all that before asking me"?
    A. He is impressed that she managed to organize a replacement so quickly.
    B. He suspects that Jun is not good enough to take her place.
-   C. He doubts the interview is really on Thursday.
-   D. He feels she should have consulted him earlier. ✓
+   C. He feels she should have consulted him earlier. ✓
+   D. He doubts the interview is really on Thursday.
    *inference* · Удирдаач шууд зэмлээгүй ч дараа нь «дараагийн удаа асуудлыг эхлээд сонсмоор байна. Бэлтгэлийг өөрчлөх нь миний ажил» гэсэн. Тэгэхээр тэр орлох хүнээ өөрөө тохирчихоод сая хэлж байгаад нь дургүйцэж, эрт зөвлөлдөх ёстой байсан гэж үзэж байна. · «Next time, though, I'd like to hear about the problem first. It's my rehearsal to rearrange.»
 
 37. What does the conductor ask the woman to do?
@@ -619,8 +619,8 @@
 38. What is the announcement mainly about?
    A. A shortage of teaching assistants expected in the coming academic year
    B. A new workshop for students with two years of experience
-   C. New ways of allocating and preparing teaching assistants ✓
-   D. A change in the date for handing in a form
+   C. A change in the date for handing in a form
+   D. New ways of allocating and preparing teaching assistants ✓
    *main_idea* · Зарлалд хоёр өөрчлөлт байна: туслах багш нар ахлах дарааллаараа хичээлээ сонгохоо больж, тэнхим судалгааны чиглэлээр нь хуваарилах болсон, мөн нэг өдрийн сургалтыг зургаан долоо хоногийн хичээлээр сольсон. Хомсдолын тухай яриагүй.
 
 39. What can be inferred about a student who has taught for three years?
@@ -635,8 +635,8 @@
 > In nineteen fifty, the physicist Enrico Fermi was having lunch with colleagues, and the conversation turned to life on other worlds. Fermi is said to have asked a simple question. Where is everybody? Here's the reasoning behind it. Our galaxy contains hundreds of billions of stars, and it's more than ten billion years old. Even with slow spacecraft, a civilization that kept spreading from star to star could cross the whole galaxy in a few tens of millions of years. That sounds long, but compared with the age of the galaxy it's a moment. So if such civilizations arise at all, someone should have got here long ago. And yet we see no sign of them. That gap between expectation and observation is what we call the Fermi paradox. Now, how do people answer it? Broadly, in three ways. One, we really are alone, or nearly. Perhaps some step on the road to intelligent life is extremely unlikely. Two, civilizations appear but don't last, or simply never travel. Three, they exist, and we haven't noticed. I want to stay with that third one, because it's often brushed aside. One astronomer compared our searches so far to dipping a single glass into the ocean, finding no fish in it, and declaring the sea empty. In that light, some of my colleagues argue this isn't a paradox at all, just a lack of data. I have some sympathy with that, though not complete sympathy. The original argument doesn't depend on our searching. It says they should have come to us. So where does that leave us? Honestly, without an agreed answer. Each solution rests on a number nobody can yet measure, and you should be suspicious of anyone who sounds certain.
 
 40. What is the talk mainly about?
-   A. How recent searches for signals from other civilizations have been improved
-   B. Why seeing no alien civilizations is a puzzle, and how it is explained ✓
+   A. Why seeing no alien civilizations is a puzzle, and how it is explained ✓
+   B. How recent searches for signals from other civilizations have been improved
    C. How long it would take a spacecraft to cross from one side of the galaxy to the other
    D. Why Fermi doubted that life exists elsewhere
    *main_idea* · Илтгэгч галактик асар олон одтой, маш хөгшин атал харь гарагийн соёл иргэншлийн ямар ч шинж тэмдэг харагдахгүй байгаа зөрчлийг, түүнд өгдөг гурван төрлийн хариултыг тайлбарласан. Галактикийг туулах хугацаа нь зөвхөн үндэслэлийн нэг хэсэг.
@@ -669,14 +669,14 @@
 44. What is the talk mainly about?
    A. How Venetian merchants calculated the profit from each voyage
    B. Why an Italian friar is wrongly credited with a famous invention
-   C. How modern capitalism developed out of the Italian cloth trade
-   D. How double entry works and how much it mattered ✓
+   C. How double entry works and how much it mattered ✓
+   D. How modern capitalism developed out of the Italian cloth trade
    *main_idea* · Илтгэгч эхлээд хос бичилтийн зарчим, ашиг тусыг тайлбарлаж, дараа нь түүнийг капитализмын үндэс гэсэн үзэл, хожмын түүхчдийн даруухан дүгнэлтийг харьцуулсан. Лам хуврагийн тухай хэсэг нь зөвхөн нэг жижиг залруулга.
 
 45. According to the professor, what does it show if the two sides of the books do not match?
-   A. That a mistake has been made or something stolen ✓
+   A. That the merchant owes more than he owns at that moment
    B. That the merchant has lost money on a voyage during that month
-   C. That the merchant owes more than he owns at that moment
+   C. That a mistake has been made or something stolen ✓
    D. That a sale was written down twice
    *detail* · Сарын эцэст хоёр тал ижил дүнтэй байх ёстой; тэнцэхгүй бол «хаа нэгтээ алдаа эсвэл хулгай байна» гэж мэднэ. Аялал ашигтай эсэх, өр ба хөрөнгийг харах нь хоёр дахь ашиг тус бөгөөд тэнцэлтэй холбоогүй. · «If they don't, I know there's a mistake or a theft somewhere.»
 
@@ -689,7 +689,7 @@
 
 47. What is the professor's view of the place of double-entry bookkeeping in economic history?
    A. It was the main cause of the growth of trade in Europe after fourteen hundred.
-   B. It was of no practical value to merchants.
-   C. It helped business but was not what made commerce grow. ✓
+   B. It helped business but was not what made commerce grow. ✓
+   C. It was of no practical value to merchants.
    D. It delayed the rise of modern firms.
    *attitude* · Илтгэгч төгсгөлд нь үүнийг «худалдааг хөдөлгөсөн хөдөлгүүр гэхээсээ худалдаатай хамт тархсан хэрэгтэй багаж» гэж нэрлэсэн. Тэгэхээр ач тустай ч худалдааны өсөлтийн шалтгаан биш гэж үзэж байна. · «So I'd call it a useful tool that spread with trade, rather than the engine that drove it.»

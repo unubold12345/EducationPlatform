@@ -43,7 +43,7 @@
       "instructions": "Зурагт нэг моль, нэг атомт идеал хий явагдсан 1–2–3 процессыг p–V диаграммаар үзүүлэв. 1-р төлөвийн даралт p1 = 300 кПа, эзлэхүүн V1 = 16.62 л, R = 8.31 Ж/(моль·К).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/t2-2.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/t2-2.9c691fbb.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -71,7 +71,7 @@
       "instructions": "2 кг масстай бие x = 0.25 sin(4πt + π/2) хуулиар хэлбэлзэж байна (СИ).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/t2-4.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/t2-4.04348f9e.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -143,7 +143,7 @@
       "explanation": "Хурд-хугацааны графикийн налуу эерэг хэсэгт хурд жигд өсөж (жигд хурдсах), хэвтээ хэсэгт тогтмол (жигд хөдөлгөөн), налуу сөрөг хэсэгт жигд буурна (жигд саарах). Иймд: Эхлээд жигд хурдасч, дараа нь жигд саарна.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q2.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q2.1f5106eb.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -178,7 +178,7 @@
       "explanation": "Графикийн доорх талбайг хэсэг бүрээр олно: 0–2 с: 10 м, 2–5 с: 30 м, 5–8 с: 15 м, 8–11 с: −15 м (хурд сөрөг тул буцах хөдөлгөөн). Зам нь талбайн абсолют утгын нийлбэр: 70 м; шилжилт нь тэмдэгтэй нийлбэр: 40 м.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q3.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q3.bf99de56.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 300
@@ -318,7 +318,7 @@
       "explanation": "Графикт хүч 0–3 с хугацаанд 0-ээс 24 Н хүртэл жигд өсөж, 3–7 с хугацаанд 24 Н-д тогтмол, 7–10 с хугацаанд 24 Н-оос 0 хүртэл жигд буурна. t = 1.5 с үед F = 12 Н.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q7.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q7.bca5e9f5.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -353,7 +353,7 @@
       "explanation": "Импульс нь F–t графикийн доорх талбай: 0.5·4·24 + (9−4)·24 + 0.5·(13−9)·24 = 216 Н·с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q8.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q8.77138718.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -423,7 +423,7 @@
       "explanation": "mgh + ½mv0² = ½mv². v = √(v0² + 2gh) = √(6² + 2·10·8) = √196 = 14 м/с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q10.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q10.0736baf8.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 339
@@ -493,7 +493,7 @@
       "explanation": "ΔL = αLΔT = 12·10⁻⁶·60·40 м = 28.8 мм = 2.88 см.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q12.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q12.04d54cf6.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 187
@@ -661,7 +661,7 @@
       "explanation": "Q = Pt = mcΔT, иймд c = Pt/(mΔT). c = 1500·18/(1.5·20) = 900 Ж/(кг·°C).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q17.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q17.f2409ccc.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -696,7 +696,7 @@
       "explanation": "2–3 хэсэг муруй бөгөөд pV = 300·2 = 200·3 = 600 тогтмол тул температур тогтмол: изотерм процесс.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q18.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q18.02f3aa0a.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -766,7 +766,7 @@
       "explanation": "Изохор процесст A = 0, иймд Q = ΔU = (3/2)VΔp = 1.5·4·10⁻³·80·10³ Ж = 480 Ж.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q20.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q20.d6ec7a88.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -1025,7 +1025,7 @@
       "explanation": "Параллель холбосон конденсатор бүрийн хүчдэл U = 12 В. Q2 = C2·U = 6·12 = 72 мкКл.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q28.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q28.5b7695a3.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 454
@@ -1060,7 +1060,7 @@
       "explanation": "R1-ийн гүйдэл I = √(P1/R1) = √(3/3) = 1 А. Параллель хэсгийн эквивалент эсэргүүцэл R_p = 3·12/(3+12) Ом, түүний хүчдэл U_p = I·R_p. R3-аар гүйх гүйдэл I3 = U_p/R3 = 0.2 А.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q29.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q29.6de458f4.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 398
@@ -1095,7 +1095,7 @@
       "explanation": "R1-ийн гүйдэл I = √(P1/R1) = √(45/5) = 3 А. Параллель хэсгийн эквивалент эсэргүүцэл R_p = 6·24/(6+24) Ом, түүний хүчдэл U_p = I·R_p. R2-оор гүйх гүйдэл I2 = U_p/R2 = 2.4 А.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q30.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q30.aeb6458d.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 398
@@ -1228,7 +1228,7 @@
       "explanation": "v ≈ 331 + 0.6T тул T = (v − 331)/0.6 = (349 − 331)/0.6 = 30 °C.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q34.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q34.d4fc593e.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -1263,7 +1263,7 @@
       "explanation": "Графикийн хамгийн их шилжилт буюу далайц 3 см. Нэг бүтэн хэлбэлзэл 1 с үргэлжилнэ, иймд үе T = 1 с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q35.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q35.35106790.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -1417,7 +1417,7 @@
       "explanation": "Ойлтын хууль: ойлтын өнцөг = тусах өнцөг. Оптик нягт орчин руу нэвтрэхэд хугарсан туяа нормаль руу ойртоно.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q40.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q40.b5ebd605.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 366
@@ -1452,7 +1452,7 @@
       "explanation": "E = I/r² = 800/5² = 32 лк.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q41.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p5/q41.5b83b77e.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 355

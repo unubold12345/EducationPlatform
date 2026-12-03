@@ -3,8 +3,8 @@ import Link from "next/link";
 import { notFound,redirect } from "next/navigation";
 import { getSession } from "@/lib/session";
 import { isAdmin,contentCatalog } from "@/modules/admin/service";
-import { getExam,getWorkshop,sourceContent } from "@/modules/content/published";
-import { editableQuestions } from "@/modules/content/fix";
+import { getExam,getWorkshop,sourceContent,fitsSource } from "@/modules/content/published";
+import { editableQuestions,overrideDifferences } from "@/modules/content/fix";
 import { getDb } from "@/lib/db";
 import { ContentEditor } from "@/components/content-editor";
 import { AdminAction } from "@/components/admin-action";
@@ -23,8 +23,11 @@ export default async function ContentPreview({params,searchParams}:{params:Promi
   const db=getDb();
   const changes={target:key,action:{startsWith:"content-"}};
   const [draft,versions,review,fixes,fixTotal]=await Promise.all([db.contentDraft.findUnique({where:{key}}),db.publishedContent.findMany({where:{key},orderBy:{version:"desc"},take:5}),db.contentReview.findUnique({where:{key}}),db.adminAudit.findMany({where:changes,orderBy:{createdAt:"desc"},take:HISTORY}),db.adminAudit.count({where:changes})]);
-  const published=JSON.parse(JSON.stringify(versions[0]?.body??sourceContent(key)));
-  const initial=JSON.parse(JSON.stringify(draft?.body??published));
+  // A published revision that no longer fits the deployed paper is not served (published.ts): fixes start from the source.
+  const stale=!!versions[0]&&!fitsSource(key,versions[0].body);
+  const published=JSON.parse(JSON.stringify(versions[0]&&!stale?versions[0].body:sourceContent(key)));
+  const initial=JSON.parse(JSON.stringify(draft&&fitsSource(key,draft.body)?draft.body:published));
+  const differences=stale?overrideDifferences(sourceContent(key),versions[0]!.body):[];
   const questions=editableQuestions(published);
   const item=contentCatalog().find(entry=>entry.key===key);
   const views=[...(questions.length?[["questions","Асуулт",questions.length] as const]:[]),["editor","Бүтэн засварлагч"] as const,["review","Хяналт"] as const,["structure",exam?"Бүтэц":"Даалгавар"] as const,["history","Өөрчлөлт",fixTotal] as const];
@@ -32,12 +35,15 @@ export default async function ContentPreview({params,searchParams}:{params:Promi
   return <AdminShell tab="content" title={exam?.title??task?.title??key} name={session.user.name} actions={back}>
     <dl className="admin-facts admin-facts-strip">
       <div><dt>Төрөл</dt><dd>{item?`${item.program.toUpperCase()} · ${item.kind}`:"—"}</dd></div>
-      <div><dt>Нийтлэгдсэн</dt><dd>v{versions[0]?.version??1}</dd></div>
+      <div><dt>Нийтлэгдсэн</dt><dd>v{versions[0]?.version??1}{stale?" · хуучирсан":""}</dd></div>
       <div><dt>Ноорог</dt><dd>{draft?statusLabel(draft.status):"Байхгүй"}</dd></div>
       <div><dt>Хяналт</dt><dd>{statusLabel(review?.status??"PENDING")}</dd></div>
       <div><dt>Асуулт</dt><dd>{questions.length||"—"}</dd></div>
       <div><dt>Үзэх</dt><dd><Link href={item?.href??"/"} target="_blank">Суралцагчийн хуудас ↗</Link></dd></div>
     </dl>
+    {stale&&<section className="admin-warning" role="note"><strong>Нийтэлсэн v{versions[0]!.version} хуучирсан</strong> · шинэ хувилбарын бүтэц (ID, төрөл, хугацаа, зураг, бичлэг) өөрчлөгдсөн тул суралцагчид эх материалыг харж байна. Доорх засваруудыг «Асуулт» табаар дахин оруулна уу.
+      {differences.length?<ul>{differences.slice(0,40).map(item=><li key={item.id}><code>{item.id}</code> · {item.section}{item.removed?" · шинэ хувилбарт байхгүй":""}: {item.fields.map(field=>field.field).join(", ")}</li>)}{differences.length>40?<li>… бас {differences.length-40}</li>:null}</ul>:<p>Асуултын текст, хариунд ялгаа алга.</p>}
+    </section>}
     <SubTabs items={views} current={view} href={id=>"/admin/content/"+key+"?view="+id}/>
     {view==="questions"&&<AdminQuestionFixer contentKey={key} questions={questions} revision={draft?.revision??0} draftPending={!!draft&&draft.status!=="PUBLISHED"}/>}
     {view==="editor"&&<ContentEditor contentKey={key} initial={initial} provenance={draft?.provenance??versions[0]?.provenance??""} revision={draft?.revision??0} status={draft?.status??"DRAFT"} history={versions.map(record=>({...record,body:JSON.parse(JSON.stringify(record.body)),createdAt:record.createdAt.toISOString()}))}/>}

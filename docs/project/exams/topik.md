@@ -45,3 +45,9 @@ stopping): [assessments](../assessments.md).
   whose following particle rules options out (one fixed, TOPIK Ⅰ 04 reading 35). Flagged items were fixed. `validate.py`
   warns when the key is strictly the longest option in more than 30% of text-option items (all twelve forms: 4–26%).
   Awaiting a Korean teacher's review.
+
+### Writing self-scores (2026-12-03, Claude Code)
+
+- The Writing self-check sliders in the Review keep their values in this browser (`localStorage` `topik-self:<attempt id>`,
+  read with `useSyncExternalStore`) so a reload no longer resets the level estimate. They are still never sent or graded.
+- The briefing shows the Listening recording length and the minutes left for checking (about 20 of 40 in TOPIK Ⅰ, 12 of 60 in Ⅱ).

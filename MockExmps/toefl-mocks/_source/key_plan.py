@@ -2,12 +2,12 @@
 
 KEY_PLAN = {
     1: {
-        "reading": {"router": "ADCBCBDABCADDAC", "lower": "AABCC", "upper": "CBBCD"},
+        "reading": {"router": "CBCADCAADBBDDAB", "lower": "AABCC", "upper": "CBBCD"},
         "listening": {"router": "BCCDCDCDACACDBCDABCBBCDBDADACBAB", "lower": "BBACADCADDBCBAA", "upper": "ABCDBCABABDDCDC"},
     },
     2: {
         "reading": {"router": "ABCAABBDCADBCBD", "lower": "CDDBC", "upper": "CDDCA"},
-        "listening": {"router": "ABCCBCAADCDCABABADDCBBCBBDBACCAC", "lower": "ACBCDACBDCABACD", "upper": "CBAABDDCDDBDACC"},
+        "listening": {"router": "ABCCBCAADCDCABABADDCBBCBBDBACCAC", "lower": "BAABDCCAACDCDCB", "upper": "CBAABDDCDDBDACC"},
     },
     3: {
         "reading": {"router": "DBCBACBABCDABDC", "lower": "CDDAC", "upper": "ACBCA"},
@@ -34,7 +34,7 @@ KEY_PLAN = {
         "listening": {"router": "CDBBABDCBCDBDADABACDCADCAABBDCBD", "lower": "BBDCCDBADBADADC", "upper": "CDABBADBCBACDCA"},
     },
     9: {
-        "reading": {"router": "BCADADCAACBDBBC", "lower": "DDCAC", "upper": "ADBBD"},
+        "reading": {"router": "DCDABDABCACDBAC", "lower": "DDCAC", "upper": "ADBBD"},
         "listening": {"router": "AACACADCBCBADCBDBCBCBDBDBCADCBAB", "lower": "ACBACDCBBCDCDAB", "upper": "DACADCCBDBCACBA"},
     },
 }

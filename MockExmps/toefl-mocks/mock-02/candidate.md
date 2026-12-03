@@ -632,30 +632,30 @@ Listen to the speaker. Choose the best response.
 
 **33.** *(recording)*
 
-   - **A** Four dollars fifty.
-   - **B** Yes, with cheese.
+   - **A** Yes, with cheese.
+   - **B** Four dollars fifty.
    - **C** They make them every morning.
    - **D** I had one for lunch today.
 
 **34.** *(recording)*
 
-   - **A** Thanks, that's very kind of you.
+   - **A** Sure. Where do you want it?
    - **B** It's a black bag with two handles.
-   - **C** Sure. Where do you want it?
+   - **C** Thanks, that's very kind of you.
    - **D** No, I didn't bring one.
 
 **35.** *(recording)*
 
-   - **A** I'm twenty-three this year.
-   - **B** It's on May second.
+   - **A** It's on May second.
+   - **B** I'm twenty-three this year.
    - **C** At a restaurant near my office.
    - **D** We had cake and coffee.
 
 **36.** *(recording)*
 
    - **A** Yes, he's my older brother.
-   - **B** My brother does, yes.
-   - **C** Just one sister.
+   - **B** Just one sister.
+   - **C** My brother does, yes.
    - **D** No, she doesn't have any.
 
 **37.** *(recording)*
@@ -667,9 +667,9 @@ Listen to the speaker. Choose the best response.
 
 **38.** *(recording)*
 
-   - **A** The number nine does.
+   - **A** Two tickets to the center, please.
    - **B** It takes about twenty minutes.
-   - **C** Two tickets to the center, please.
+   - **C** The number nine does.
    - **D** Every half hour.
 
 **39.** *(recording)*
@@ -685,17 +685,17 @@ Listen to the speaker. Choose the best response.
 
 **40.** Why can't the woman meet at two o'clock?
 
-   - **A** The café is closed until three.
-   - **B** She is having lunch with a relative.
+   - **A** She is having lunch with a relative.
+   - **B** The café is closed until three.
    - **C** The library opens late on Sunday.
    - **D** She has a history test at that time.
 
 **41.** What will the man bring on Sunday?
 
-   - **A** The history textbook
+   - **A** His notes from class
    - **B** A book from the library
    - **C** Lunch for the two of them
-   - **D** His notes from class
+   - **D** The history textbook
 
 ### Listen to an Announcement (Questions 42-43)
 
@@ -710,10 +710,10 @@ Listen to the speaker. Choose the best response.
 
 **43.** When is the extra class for beginners?
 
-   - **A** Next Monday at five
+   - **A** Tomorrow morning at six
    - **B** On Thursday at six
    - **C** On Wednesday at five
-   - **D** Tomorrow morning at six
+   - **D** Next Monday at five
 
 ### Listen to an Announcement (Questions 44-45)
 
@@ -722,16 +722,16 @@ Listen to the speaker. Choose the best response.
 **44.** What is the announcement mainly about?
 
    - **A** A language class with a new teacher
-   - **B** A club where students practice languages
-   - **C** A room that students can reserve
+   - **B** A room that students can reserve
+   - **C** A club where students practice languages
    - **D** A course that students must sign up for
 
 **45.** What should students bring to the meeting?
 
-   - **A** A notebook and a pen
+   - **A** Money for the fee
    - **B** A sign-up form
    - **C** A language textbook
-   - **D** Money for the fee
+   - **D** A notebook and a pen
 
 ### Listen to an Announcement (Questions 46-47)
 
@@ -747,9 +747,9 @@ Listen to the speaker. Choose the best response.
 **47.** What happens if a student brings a book back after Friday?
 
    - **A** The student has to buy the book.
-   - **B** The desk will not accept the book.
+   - **B** The student pays ten dollars a day.
    - **C** The student's card stops working.
-   - **D** The student pays ten dollars a day.
+   - **D** The desk will not accept the book.
 
 ## Listening Module 2 - Upper
 

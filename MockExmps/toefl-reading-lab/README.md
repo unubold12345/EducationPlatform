@@ -60,3 +60,7 @@ has a Mongolian explanation and, in most, the sentence of the text that proves t
   asks about; Mongolian explanations in tests 01, 02, 03, 06, 07, 08, 09 and 10 (a keyboard called "гарын үсгийн
   самбар", garbled or weak reasons for ruling a distractor out); the passive is now "үйлдэгдэх хэв" in every gloss.
   The edited items were solved and reviewed again (48 of 48) and the last two wording notes fixed.
+- Answer letters redrawn (2026-12-03, Claude Code, Opus 5.5): the keys had run in fours (each letter once in 46 of 50 runs of four), so
+  `scripts/maintenance/toefl-workshop-rekey.py` swapped 192 keys with the option at their new letter and those two letters
+  in the Mongolian explanation; nothing else changed. `build.py` (the mocks' `check_keys`) now refuses more than one such
+  run in a module of up to 15 questions, two in a longer one. `src/modules/reading-lab/toefl-rekey.json` carries saved progress over.

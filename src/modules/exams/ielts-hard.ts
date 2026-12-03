@@ -28,7 +28,7 @@ type Form = { listening?: Record<string, Override>; reading?: Record<string, Ove
 const forms: Record<string, Form> = { "01": f01 as unknown as Form, "02": f02 as unknown as Form, "03": f03 as unknown as Form, "04": f04 as unknown as Form, "05": f05 as unknown as Form, "06": f06 as unknown as Form, "07": f07 as unknown as Form, "08": f08 as unknown as Form, "09": f09 as unknown as Form, "10": f10 as unknown as Form, "11": f11 as unknown as Form, "12": f12 as unknown as Form };
 
 // Nouns a candidate would not write with "a" or "an" ("an evidence"); plurals and -ing forms are caught by their ending.
-const UNCOUNTABLE = new Set(["advice", "equipment", "erosion", "evidence", "furniture", "information", "insulation", "knowledge", "luggage", "research", "software", "storage", "traffic"]);
+const UNCOUNTABLE = new Set(["advice", "air", "concrete", "equipment", "erosion", "evidence", "furniture", "glass", "information", "insulation", "knowledge", "luggage", "money", "music", "plastic", "research", "sand", "soil", "software", "steel", "storage", "traffic", "water", "wood"]);
 const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
 const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
 /** 0–99 in words, as a candidate would type it ("sixty-five"). */
@@ -44,14 +44,38 @@ function smallNumber(answer: string) {
   return value;
 }
 
+const PREPOSITIONS = new Set(["about", "across", "after", "against", "among", "around", "at", "before", "behind", "between", "by", "during", "for", "from", "in", "into", "like", "near", "of", "on", "over", "per", "through", "towards", "under", "via", "with", "without"]);
+// Verbs before a gap that take a noun object or complement ("hire horses", "became a teacher").
+const NOUN_VERBS = new Set(["became", "become", "becomes", "bring", "buy", "buys", "choose", "chose", "find", "had", "has", "have", "hire", "include", "includes", "install", "introduce", "need", "needs", "offer", "offers", "overlooking", "plant", "prevent", "produce", "produces", "provide", "provides", "sell", "sells", "use", "uses", "visit"]);
+// Words that may follow a noun phrase; any other lower-case word after the gap means the gap modifies it ("____ levels").
+const AFTER_NOUN = new Set(["about", "after", "and", "are", "as", "at", "because", "before", "but", "by", "can", "could", "did", "do", "does", "during", "for", "from", "had", "has", "have", "if", "in", "into", "is", "may", "might", "must", "of", "on", "or", "should", "since", "so", "than", "that", "then", "to", "until", "was", "were", "when", "where", "which", "while", "who", "will", "with", "would"]);
+/**
+ * Whether the gap starts a noun phrase that can take its own article (2026-12-03: "the profits" after a printed "the",
+ * "a grow faster", "used to a flavour" were accepted). Yes for a gap that stands alone (after a question, a colon, a
+ * dash, a bullet or a list number) or follows a preposition or a noun-taking verb; no after a determiner, an adjective,
+ * "to" or a noun, or before a noun the gap modifies. Prompts without a marked gap are answered on their own.
+ */
+function articleSlot(prompt: string): "any" | "the" | false {
+  const line = prompt.split("\n").find(text => text.includes("____"));
+  if (!line) return "any";
+  const [left, right = ""] = line.split("____");
+  const before = left.trim().split(/\s+/).pop() ?? "";
+  const after = right.trim().split(/\s+/)[0]?.replace(/[^\p{L}'-]/gu, "") ?? "";
+  if (after && /^\p{Ll}/u.test(after) && !AFTER_NOUN.has(after)) return false;
+  const word = before.toLowerCase().replace(/[^a-z']/g, "");
+  if (!before || /[:?]$|^[—–•-]$|^\(?\d+\)$/.test(before) || NOUN_VERBS.has(word)) return "any";
+  // "two layers of glass": after "of" a mass or plural reading is the rule, so only "the" is added.
+  return PREPOSITIONS.has(word) ? word === "of" ? "the" : "any" : false;
+}
+
 /**
  * Forms a marker accepts beside the keyed one, each only where the word limit leaves room: an article before a noun
- * ("the library"; "a"/"an" only before a singular countable one, so never "a shadows" or "an utilities"), a small number as digits or words ("6" / "six"), and an amount with its pound sign when the
+ * where the gap starts a noun phrase (articleSlot: "the library"; "a"/"an" only before a singular countable one, so never "a shadows" or "an utilities"), a small number as digits or words ("6" / "six"), and an amount with its pound sign when the
  * printed note shows one ("£54"). The Listening revision in ielts-real.ts applies the same rule to its questions.
  */
 export function withVariants(question: ExamQuestion) {
   if (question.kind !== "short" || !question.maxWords) return;
-  const limit = question.maxWords, extra: string[] = [], money = question.prompt.includes("£");
+  const limit = question.maxWords, extra: string[] = [], money = question.prompt.includes("£"), article = articleSlot(question.prompt);
   for (const answer of question.answers.map(item => item.trim())) {
     const digits = smallNumber(answer);
     if (digits !== undefined) {
@@ -61,11 +85,14 @@ export function withVariants(question: ExamQuestion) {
     }
     if (money && /^\d+$/.test(answer)) { extra.push(`£${answer}`, `${answer} pounds`); continue; }
     const words = answer.split(/\s+/);
-    // Names, days and months (capitalised keys) take no article.
-    if (/^[\d£A-Z]/.test(answer) || /^(the|a|an)$/i.test(words[0])) continue;
+    // Names, days and months (capitalised keys) take no article, nor does a verb phrase ("was clear").
+    // A key with its own article inside ("answering the phone"), a preposition first ("over 50") or a lone -ing word
+    // ("running") is not a noun that takes one either.
+    if (!article || /^[\d£A-Z]/.test(answer) || /^(the|a|an|was|were|is|are|be|been|has|have|had|will|would|can|could|should|did|does|do)$/i.test(words[0])
+      || PREPOSITIONS.has(words[0].toLowerCase()) || words.slice(1).some(word => /^(the|a|an)$/i.test(word)) || (words.length === 1 && /ing$/i.test(answer))) continue;
     extra.push(`the ${answer}`);
     const last = words[words.length - 1].toLowerCase();
-    if (/[^su]s$/.test(last) || /ing$/.test(last) || UNCOUNTABLE.has(last)) continue;
+    if (article === "the" || /[^su]s$/.test(last) || /ing$/.test(last) || UNCOUNTABLE.has(last)) continue;
     // "an" by sound: an umbrella, an hour; a unit, a user, a utility.
     extra.push(`${/^(?:[aeio]|u(?!ni|s[eu]|ti)|hour|honest|honour|heir)/i.test(answer) ? "an" : "a"} ${answer}`);
   }

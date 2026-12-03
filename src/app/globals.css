@@ -721,3 +721,6 @@ h1,h2,h3{letter-spacing:-.02em;font-weight:600}
  .speaking-art>span{font-size:14px}
  .speaking-invitation .button{font-size:12px}
 }
+/* ЭЕШ: a link to the full-size wide diagram, on phones only (figure.tsx). */
+.figure-zoom{display:none;margin-top:8px;font-size:13px}.figure-zoom a{color:var(--blue,#1d4ed8)}
+@media (max-width:700px){.figure-zoom{display:block}}

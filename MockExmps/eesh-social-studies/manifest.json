@@ -1,0 +1,377 @@
+{
+  "subject": "Нийгэм судлал",
+  "reviewDate": "2026-11-29",
+  "officialPublisher": "Боловсролын үнэлгээний төв (БҮТ)",
+  "years": [
+    {
+      "year": 2020,
+      "status": "verified_reference_variant",
+      "officialVariant": "A",
+      "referenceType": "eec_page_images",
+      "publicationUrl": "https://help.eec.mn/",
+      "retrievalUrl": "https://help.eec.mn/modelItems/2020/soc/A/1.jpg",
+      "referenceFiles": [
+        {
+          "path": "2020/reference/page-01.jpg",
+          "bytes": 195070,
+          "sha256": "72231721426c84dd1d12524d75d53f26103a5eae33f51063ad9f3102b58a15ac"
+        },
+        {
+          "path": "2020/reference/page-02.jpg",
+          "bytes": 188275,
+          "sha256": "6805599ab89b81a95d5d5b9c9fdf5dc98ddfff237a2f7c2202827e8d8f99ac76"
+        },
+        {
+          "path": "2020/reference/page-03.jpg",
+          "bytes": 198521,
+          "sha256": "f89c4604444f6da74e385c75c1384fb5a89154ea938532199ef77d9f33551c74"
+        },
+        {
+          "path": "2020/reference/page-04.jpg",
+          "bytes": 232609,
+          "sha256": "a951fb05730e68295c6be3a18395af0a269aa458f3356e15780e4d48a8185c31"
+        },
+        {
+          "path": "2020/reference/page-05.jpg",
+          "bytes": 206076,
+          "sha256": "d4777e1b2e4e8768d77101f767beb44371a1e73f916268a0c9e2645556f23792"
+        },
+        {
+          "path": "2020/reference/page-06.jpg",
+          "bytes": 220978,
+          "sha256": "e3be79998060c349a7ab29261b99068c42fa46f42d843da88fb2ded710cb1e7b"
+        },
+        {
+          "path": "2020/reference/page-07.jpg",
+          "bytes": 163007,
+          "sha256": "34e6eb1663156462596ccc2a6827f82bc3d4afdfacfe9da8a8f181872cc9ca10"
+        },
+        {
+          "path": "2020/reference/page-08.jpg",
+          "bytes": 247772,
+          "sha256": "598436bace03aa665e010b8e0fc2b1d9cbab7eb45c791757987db6e4957fad0e"
+        },
+        {
+          "path": "2020/reference/page-09.jpg",
+          "bytes": 196758,
+          "sha256": "0e5c864826c70c883a793b116ca686b1935fc986d668a85d3f896dee5ac61c0c"
+        },
+        {
+          "path": "2020/reference/page-10.jpg",
+          "bytes": 85684,
+          "sha256": "ed5587ae1e06a0a0dc0b0856c1e24828eb4b2142234848fb6c37e197b0fc0149"
+        },
+        {
+          "path": "2020/reference/page-11.jpg",
+          "bytes": 206258,
+          "sha256": "9a9a9b5bea67af2037a17f9337a4c5cac382ae7d2580768de85fb08b740d3f01"
+        },
+        {
+          "path": "2020/reference/page-12.jpg",
+          "bytes": 100631,
+          "sha256": "ce916f7d3fa96023d72e9433928d4b8bd9a4a25a224421fdfd2a81e16b715cd1"
+        }
+      ],
+      "mockFiles": [
+        "2020/mock-01.json",
+        "2020/mock-02.json",
+        "2020/mock-03.json"
+      ],
+      "notes": "The legacy public reader lists numbered JPEG pages for the selected variant."
+    },
+    {
+      "year": 2021,
+      "status": "reference_variant_unverified",
+      "mockFiles": [],
+      "searchEvidence": [
+        {
+          "source": "БҮТ legacy public year and subject selector",
+          "url": "https://help.eec.mn/",
+          "result": "2021 Social Studies returned no material"
+        },
+        {
+          "source": "БҮТ content scope and blueprint",
+          "url": "https://www.eec.mn/wp-content/uploads/2021/04/%D0%9D%D0%B8%D0%B9%D0%B3%D1%8D%D0%BC-%D1%81%D1%83%D0%B4%D0%BB%D0%B0%D0%BB.pdf",
+          "result": "Published blueprint, no sitting booklet"
+        },
+        {
+          "source": "Testly exam catalogue",
+          "url": "https://testly.mn/eysh",
+          "result": "No public 2021 Social Studies listing found"
+        },
+        {
+          "source": "Third-party table of contents",
+          "url": "https://www.scribd.com/document/839474750/",
+          "result": "Names 2021 A–D without the exam pages"
+        },
+        {
+          "source": "Printed collection listing",
+          "url": "https://nomin.mn/p/1143579",
+          "result": "2018–2021 collection listed without a public booklet download"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "status": "verified_reference_variant",
+      "officialVariant": "C",
+      "referenceType": "archived_eec_pdf",
+      "publicationUrl": "https://eec.mn/wp-content/uploads/2022/08/2022-niigem-C-%D1%8D%D1%85-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB.pdf",
+      "retrievalUrl": "https://web.archive.org/web/20230513051418id_/https://eec.mn/wp-content/uploads/2022/08/2022-niigem-C-%D1%8D%D1%85-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB.pdf",
+      "referenceFiles": [
+        {
+          "path": "2022/reference/official-C.pdf",
+          "bytes": 642446,
+          "sha256": "40e6d8d56a5f8a4424c818dd65234093d455409059042a9877dc4d58a2306bfd"
+        }
+      ],
+      "mockFiles": [
+        "2022/mock-01.json",
+        "2022/mock-02.json",
+        "2022/mock-03.json"
+      ]
+    },
+    {
+      "year": 2023,
+      "status": "verified_reference_variant",
+      "officialVariant": "C",
+      "referenceType": "third_party_booklet_render",
+      "publicationUrl": "https://eec.mn/wp-content/uploads/2023/10/%D0%9D%D0%B8%D0%B9%D0%B3%D1%8D%D0%BC-%D1%81%D1%83%D0%B4%D0%BB%D0%B0%D0%BB-C-%D1%85%D1%83%D0%B2%D0%B8%D0%BB%D0%B1%D0%B0%D1%80.pdf",
+      "retrievalUrl": "https://www.scribd.com/document/770045783/",
+      "referenceFiles": [
+        {
+          "path": "2023/reference/page-01.png",
+          "bytes": 282725,
+          "sha256": "4fbbaab330298255cf63661ca2cf71b67f550aec9def9319eb7a8a13fefbadae"
+        },
+        {
+          "path": "2023/reference/page-02.png",
+          "bytes": 61065,
+          "sha256": "ed681e9aa56c2d147e8df232090ffbe656198ff41b364ee105d21d0318b3e951"
+        },
+        {
+          "path": "2023/reference/page-03.png",
+          "bytes": 325738,
+          "sha256": "22842c6389eb465f9cdd77227012384f490b852230fc69522ba2ea91e8bf3230"
+        },
+        {
+          "path": "2023/reference/page-04.png",
+          "bytes": 112734,
+          "sha256": "7f511684615143db5e048f047401cb8e9e343c080c08612114a364964e4f6832"
+        },
+        {
+          "path": "2023/reference/page-05.png",
+          "bytes": 281602,
+          "sha256": "57ac9fdd1c700cc7251af58e20a2bbdab291246f53d436e8dae9a91959419cda"
+        },
+        {
+          "path": "2023/reference/page-06.png",
+          "bytes": 280662,
+          "sha256": "70e9434c3b109f23c0ecaa4ca40baa3d59ebdedc604feee65595713f6e8ac95c"
+        },
+        {
+          "path": "2023/reference/page-07.png",
+          "bytes": 61608,
+          "sha256": "f25f40f44030212b6e67acbd9a384fe6947cbfea876993ca568fdb345d39d594"
+        },
+        {
+          "path": "2023/reference/page-08.png",
+          "bytes": 298044,
+          "sha256": "56dc067b676ae0f2e71065cc5fd0247d26e9771abb0945182a7afb301c750e81"
+        },
+        {
+          "path": "2023/reference/page-09.png",
+          "bytes": 107494,
+          "sha256": "45f0ad7ba142cac02c757f70a2c0c5986b3113d73c49910940dbed04349bf953"
+        },
+        {
+          "path": "2023/reference/page-10.png",
+          "bytes": 282128,
+          "sha256": "355f44b8510a0875148c98c16d0e8c0e2ecc9c36effbb9132f3b5f19446a9122"
+        },
+        {
+          "path": "2023/reference/page-11.png",
+          "bytes": 67148,
+          "sha256": "6fd61b3b2dc131250eb51cecb19b2a833641125eb96aca1afb3328e68cad234d"
+        },
+        {
+          "path": "2023/reference/page-12.png",
+          "bytes": 307877,
+          "sha256": "cea2594569ed887e1cddf5fcc97ccf50c43d9ad6099a43ffe300fa024cdd92a6"
+        },
+        {
+          "path": "2023/reference/page-13.png",
+          "bytes": 57108,
+          "sha256": "cdd152afeb1ca30a1d9f09cb96d8890e5ec5df5ae4c06f5fc67d38c6c9be52ce"
+        },
+        {
+          "path": "2023/reference/page-14.png",
+          "bytes": 314947,
+          "sha256": "c8130a623ecf35ae9d848d74e93587ddba8e7469b25395677ddc976962bf2c95"
+        },
+        {
+          "path": "2023/reference/page-15.png",
+          "bytes": 58846,
+          "sha256": "a2ad86af88651b9f8deaabbd296d8bfababcb3228b36def439bda05923b461ba"
+        },
+        {
+          "path": "2023/reference/page-16.png",
+          "bytes": 273253,
+          "sha256": "e2796ad71b8b36bb9f077e5a95982a377f2f51e2dc5c939ea0f34e0083b20b0e"
+        },
+        {
+          "path": "2023/reference/page-17.png",
+          "bytes": 46128,
+          "sha256": "f9468857a417b8886516774ab49e005b06c7db222cceac1274291c62bc8089fd"
+        },
+        {
+          "path": "2023/reference/page-18.png",
+          "bytes": 264791,
+          "sha256": "19a05294841b5a03374d966ea00d11fe0680b78f9735aeea7d3ff8e30c38e796"
+        },
+        {
+          "path": "2023/reference/page-19.png",
+          "bytes": 49298,
+          "sha256": "fe3b728ecd219e6971b6d7ef754f72435a3e80f43d76f787a34115cc5123b834"
+        },
+        {
+          "path": "2023/reference/page-20.png",
+          "bytes": 209612,
+          "sha256": "59716d6cf390b32d68417581766a0a3c01c6736abf873b88e013fb3a88fa13b2"
+        },
+        {
+          "path": "2023/reference/page-21.png",
+          "bytes": 47637,
+          "sha256": "b2d86af76e9c7c77494d89e1f9e4c8919764a2870915f07a724d8bf15ccb25c0"
+        },
+        {
+          "path": "2023/reference/page-22.png",
+          "bytes": 276513,
+          "sha256": "64511cb862ad95aaa82afba83bba254349aa65d3cc79fa78cef3cab0ecf925f9"
+        }
+      ],
+      "mockFiles": [
+        "2023/mock-01.json",
+        "2023/mock-02.json",
+        "2023/mock-03.json"
+      ],
+      "notes": "Viewer reflow and some margin clipping differ from the original PDF. The indexed official text was used to check the item order."
+    },
+    {
+      "year": 2024,
+      "status": "verified_reference_variant",
+      "officialVariant": "B",
+      "referenceType": "third_party_booklet_render",
+      "publicationUrl": "https://web.archive.org/web/20260513031951id_/https://www.eec.mn/post/5364",
+      "retrievalUrl": "https://www.scribd.com/document/814779050/",
+      "referenceFiles": [
+        {
+          "path": "2024/reference/page-01.png",
+          "bytes": 353088,
+          "sha256": "651a57f6b8c797768a9708d0ccaa3b264a4d763982735f0294e9be5dc5de79a6"
+        },
+        {
+          "path": "2024/reference/page-02.png",
+          "bytes": 365808,
+          "sha256": "62a976d41c0fb4cef71152e1b530ceae316701b05a982531f2aaaee7725f6072"
+        },
+        {
+          "path": "2024/reference/page-03.png",
+          "bytes": 316130,
+          "sha256": "a018bd358467ef6e1ff032fe12c325f71153ec1d491d6643cc5a81c7fdfc0af1"
+        },
+        {
+          "path": "2024/reference/page-04.png",
+          "bytes": 290129,
+          "sha256": "f402c59e57981d2e27254c2f86fddd7a3855a372b47a65fb365c80afe2f595d7"
+        },
+        {
+          "path": "2024/reference/page-05.png",
+          "bytes": 317980,
+          "sha256": "43796330c5f894633a912378f95e425081c6d08c4a9506feddf20cd337956b3d"
+        },
+        {
+          "path": "2024/reference/page-06.png",
+          "bytes": 343485,
+          "sha256": "bb5c2df4d397d8f46e30e3966b84c89bd13bb97ddb9bad3a9a99fcfc2a186de4"
+        },
+        {
+          "path": "2024/reference/page-07.png",
+          "bytes": 354781,
+          "sha256": "9beddfd4f786873d4062307d8242c2f82c4af1d63dbbc661b860a0130ecebd45"
+        },
+        {
+          "path": "2024/reference/page-08.png",
+          "bytes": 347353,
+          "sha256": "5bc02be0a8151819afadb602f2518255d9d04e8030217cfe4a879d3d7658fa61"
+        },
+        {
+          "path": "2024/reference/page-09.png",
+          "bytes": 323981,
+          "sha256": "1872a955315fa45bee2c343b421ade651f35297bac9d1c712216cbfbf0ee99b4"
+        },
+        {
+          "path": "2024/reference/page-10.png",
+          "bytes": 287327,
+          "sha256": "03ef5b323cd93ad7fcdad08e81de0a5a01fc55d891c8b8f05ba6e552e57746aa"
+        },
+        {
+          "path": "2024/reference/page-11.png",
+          "bytes": 254530,
+          "sha256": "2eb7ecc23c41738da8aeead6bb5588b36b22cdbd4c72187087913788766cb0d0"
+        },
+        {
+          "path": "2024/reference/page-12.png",
+          "bytes": 350834,
+          "sha256": "85bc6b7cac8a5f0a76220969bee1a6b0ee6861feec268ff6c38408885ca6431d"
+        }
+      ],
+      "mockFiles": [
+        "2024/mock-01.json",
+        "2024/mock-02.json",
+        "2024/mock-03.json"
+      ],
+      "crossCheckUrl": "https://www.eec.mn/tasks"
+    },
+    {
+      "year": 2025,
+      "status": "verified_reference_variant",
+      "officialVariant": "B",
+      "referenceType": "archived_eec_pdf",
+      "publicationUrl": "https://web.archive.org/web/20260417032827id_/https://www.eec.mn/post/6284",
+      "retrievalUrl": "https://web.archive.org/web/20251127042242id_/https://eec.mn/wp-content/uploads/2025/06/%D0%AD%D0%A8-2025-%D0%9D%D0%B8%D0%B9%D0%B3%D1%8D%D0%BC-%D1%81%D1%83%D0%B4%D0%BB%D0%B0%D0%BB-B-%D1%85%D1%83%D0%B2%D0%B8%D0%BB%D0%B1%D0%B0%D1%80.pdf",
+      "referenceFiles": [
+        {
+          "path": "2025/reference/official-B.pdf",
+          "bytes": 476935,
+          "sha256": "48f46f135ab3ad7bfa9bbe9675fa0cc0a7bf859f82bf5e85ce9b83f87c480b50"
+        }
+      ],
+      "mockFiles": [
+        "2025/mock-01.json",
+        "2025/mock-02.json",
+        "2025/mock-03.json"
+      ]
+    },
+    {
+      "year": 2026,
+      "status": "verified_reference_variant",
+      "officialVariant": "A",
+      "referenceType": "eec_pdf",
+      "publicationUrl": "https://www.eec.mn/materials",
+      "retrievalUrl": "https://www.eec.mn/api/files/cmuax88mh004v62956rkleo2r/download",
+      "referenceFiles": [
+        {
+          "path": "2026/reference/official-A.pdf",
+          "bytes": 491696,
+          "sha256": "d1305c19993a4ba12ddde783b24add5819c9184e13be2848b4ee833e0f5624d1"
+        }
+      ],
+      "mockFiles": [
+        "2026/mock-01.json",
+        "2026/mock-02.json",
+        "2026/mock-03.json"
+      ]
+    }
+  ]
+}

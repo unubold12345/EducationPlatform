@@ -92,6 +92,11 @@ export type ExamQuestion = {
   topik?: TopikItem;
   /** Seconds from the stage start during which a changed answer is accepted (TOEFL Listening plays each item once). */
   window?: { start: number; end: number };
+  /** IELTS "Choose TWO/THREE letters": every question of the set (`ids`, this one at `at`) accepts any keyed letter, in
+   * any order; a letter already given earlier in the set does not score again. */
+  letters?: { ids: string[]; at: number };
+  /** A typed answer's box (Digital SAT student-produced responses: 5 characters, 6 when it starts with a minus sign). */
+  maxChars?: number;
 };
 export type ExamStage = {
   id: string; title: string; seconds: number; kind: "questions" | "break" | "listening" | "writing" | "speaking" | "preparation";
@@ -121,6 +126,9 @@ export type ExamState = {
   completed: string[]; finishedAt: string | null;
   /** Stages an admin closed early (testing only; `skipStages`), with when. Absent on every student sitting. */
   skipped?: { stageId: string; at: string }[];
+  /** Each reviewed question's verdict, fixed when the sitting finished (`freezeVerdicts`), so a later change to the
+   * grading code never changes a finished result. Sittings finished before 2026-12-03 get it on their next read. */
+  verdicts?: Record<string, boolean | null>;
 };
 export type PublicQuestion = Omit<ExamQuestion, "answers" | "explanation" | "pretest" | "listening" | "answerDisplay">;
 export type PublicStage = Omit<ExamStage, "questions" | "variants"> & { questions: PublicQuestion[] };
@@ -133,7 +141,9 @@ export type ExamReport = {
     /** HSK pictures, pinyin and choices for the review. */
     hsk?: HskItem; hskGroup?: HskGroup;
     /** TOPIK print for the review. */
-    topik?: TopikItem; topikGroup?: TopikGroup }[];
+    topik?: TopikItem; topikGroup?: TopikGroup;
+    /** TOEFL print for the review: the gap or Build a Sentence task, and its page (paragraph, text, writing task). */
+    toefl?: ToeflItem; toeflGroup?: ToeflGroup }[];
   points: { total: number; earned: number };
 };
 export type PublicExamAttempt = {

@@ -177,6 +177,7 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
       const seconds = Math.max(0, Math.ceil((Date.parse(state.deadline) - now) / 1000));
       setRemaining(seconds);
       if (seconds === 0) void worker.current(generation.current !== savedGeneration.current ? "save" : "sync");
+      else if (seconds <= 2 && generation.current !== savedGeneration.current) void worker.current("save");
     }, 250);
     const poll = setInterval(() => { if (!latest.current.finishedAt) void worker.current(generation.current !== savedGeneration.current ? "save" : "sync"); }, 10000);
     function beforeUnload(event: BeforeUnloadEvent) { if (leaving.current) return; if (generation.current !== savedGeneration.current) event.preventDefault(); }
@@ -185,17 +186,20 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   }, []);
   useEffect(() => { heading.current?.focus(); }, [attempt.stage?.id]);
 
+  // After the paper's time is up the server takes no change, so the page takes none; in the last 5 s a change saves at once.
   const changeFor = useCallback((id: string, value: string) => {
     if (paused.current || latest.current.finishedAt || !latest.current.stage?.questions.some(question => question.id === id)) return;
+    const left = Date.parse(latest.current.deadline) - (anchor.current.server + performance.now() - anchor.current.performance); if (left <= 0) return;
     draft.current = { ...draft.current, [id]: value };
     generation.current++; setAnswers(draft.current); setStatus("Хадгалж байна…");
-    clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), 500);
+    clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), left < 5000 ? 0 : 500);
   }, []);
   const flagFor = useCallback((id: string) => {
     if (paused.current || latest.current.finishedAt || !latest.current.stage?.questions.some(question => question.id === id)) return;
+    const left = Date.parse(latest.current.deadline) - (anchor.current.server + performance.now() - anchor.current.performance); if (left <= 0) return;
     flagDraft.current = flagDraft.current.includes(id) ? flagDraft.current.filter(item => item !== id) : [...flagDraft.current, id];
     generation.current++; setFlags(flagDraft.current); setStatus("Хадгалж байна…");
-    clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), 500);
+    clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), left < 5000 ? 0 : 500);
   }, []);
   const goTo = useCallback((at: number) => {
     setIndex(at);

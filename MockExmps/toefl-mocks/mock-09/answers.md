@@ -16,41 +16,41 @@
 | 6 | made | 7 | bases | 8 | as | 9 | code | 10 | cells |
 | 11 | condition | 12 | the | 13 | in | 14 | place | 15 | is |
 | 16 | average | 17 | of | 18 | region | 19 | over | 20 | years |
-| 21 | B | 22 | C | 23 | A | 24 | D | 25 | A |
-| 26 | D | 27 | C | 28 | A | 29 | A | 30 | C |
-| 31 | B | 32 | D | 33 | B | 34 | B | 35 | C |
+| 21 | D | 22 | C | 23 | D | 24 | A | 25 | B |
+| 26 | D | 27 | A | 28 | B | 29 | C | 30 | A |
+| 31 | C | 32 | D | 33 | B | 34 | A | 35 | C |
 
 **1-10 (Biology).** DNA is the molecule that stores the genetic instructions of living things. The molecule looks like a twisted ladder, and each step is made of two chemical bases. The sequence of bases acts as a code, which cells read in order to build proteins. Before a cell divides, it copies its DNA so that each new cell receives a full set of instructions. Because this sequence differs slightly between people, DNA can be used to identify individuals.
 
 **11-20 (Earth science).** Weather and climate are related, but they are not the same thing. Weather is the condition of the atmosphere in one place over a short time. Climate is the average weather of a region, measured over thirty years or more. A desert can have a rainy day, and one cold winter does not prove that a region's climate has changed. Scientists therefore study records covering many decades before drawing conclusions about climate.
 
-**21. B** (inference) Refunds are paid at the front desk of Tennant Hall, which is open 'on weekdays from 9 a.m. to 4 p.m.' By 5 p.m. on Friday it has closed, so the next chance is Monday morning. Tuesday is when the technician is expected.
+**21. D** (inference) Refunds are paid at the front desk of Tennant Hall, which is open 'on weekdays from 9 a.m. to 4 p.m.' By 5 p.m. on Friday it has closed, so the next chance is Monday morning. Tuesday is when the technician is expected.
 
 **22. C** (detail) 'Write the amount and the time you used the machine.' The slip goes to the front desk, not to the technician, and refunds are 'paid in cash on the spot'.
 
-**23. A** (inference) The shift starts at 9:00 a.m., and he is asked to 'arrive ten minutes early', which is 8:50.
+**23. D** (inference) The shift starts at 9:00 a.m., and he is asked to 'arrive ten minutes early', which is 8:50.
 
-**24. D** (inference) Ms. Kowalczyk thanks him 'for signing up' and wants him early 'so that I can show you around before your first shift'. He will work 'with two other volunteers', the food bank gives him 'gloves and an apron', and she is the one who will 'find a replacement'.
+**24. A** (inference) Ms. Kowalczyk thanks him 'for signing up' and wants him early 'so that I can show you around before your first shift'. He will work 'with two other volunteers', the food bank gives him 'gloves and an apron', and she is the one who will 'find a replacement'.
 
-**25. A** (negative) 'We will give you gloves and an apron.' The side entrance on Tanner Street, closed shoes and a call by Friday noon are all requested.
+**25. B** (negative) 'We will give you gloves and an apron.' The side entrance on Tanner Street, closed shoes and a call by Friday noon are all requested.
 
 **26. D** (inference) The visit is a surprise ('don't tell Mom'), so Idris needs a reason to go out when he drives to the station: 'Tell her you're going out to buy bread or something.'
 
-**27. C** (inference) Salma arrives on Saturday at 4:40, and their mother is 'planning to visit Aunt Celia on Saturday afternoon', so she would be out when the surprise visitor comes. Idris himself meets the train.
+**27. A** (inference) Salma arrives on Saturday at 4:40, and their mother is 'planning to visit Aunt Celia on Saturday afternoon', so she would be out when the surprise visitor comes. Idris himself meets the train.
 
-**28. A** (inference) The 7:45 is an express, and bicycles are not carried on the express services; the 10:30 arrives at 11:20. Only the 6:15 takes bicycles and arrives before 9:00.
+**28. B** (inference) The 7:45 is an express, and bicycles are not carried on the express services; the 10:30 arrives at 11:20. Only the 6:15 takes bicycles and arrives before 9:00.
 
-**29. A** (inference) On weekdays the 5:40 is an express, and 'express trains do not stop at Wren Lake or Dunmore'. On Saturdays and Sundays both trains 'stop at every station'. Seats can never be reserved, and the 10:30 a.m. train also runs.
+**29. C** (inference) On weekdays the 5:40 is an express, and 'express trains do not stop at Wren Lake or Dunmore'. On Saturdays and Sundays both trains 'stop at every station'. Seats can never be reserved, and the 10:30 a.m. train also runs.
 
-**30. C** (detail) 'Tickets bought on the train cost $2 more than tickets bought from a station machine.' The notes give no extra charge for bicycles, express trains or weekends.
+**30. A** (detail) 'Tickets bought on the train cost $2 more than tickets bought from a station machine.' The notes give no extra charge for bicycles, express trains or weekends.
 
-**31. B** (factual) Paragraph 2: owners 'could never predict how many workers would appear', so they proposed that 'if employees came reliably on Monday, they could leave early on Saturday afternoon'.
+**31. C** (factual) Paragraph 2: owners 'could never predict how many workers would appear', so they proposed that 'if employees came reliably on Monday, they could leave early on Saturday afternoon'.
 
 **32. D** (inference) They 'were paid for each item they made', so a missed day meant fewer items, not a broken contract. The holiday was 'unofficial', Sunday was 'the only day off', and the free Saturday afternoon came later, in exchange for giving the custom up.
 
 **33. B** (purpose) The two examples directly follow the statement that 'other businesses soon profited from it'.
 
-**34. B** (vocabulary) Scarce means hard to get because there is little of it: in the crisis there was too little work, so it was shared out.
+**34. A** (vocabulary) Scarce means hard to get because there is little of it: in the crisis there was too little work, so it was shared out.
 
 **35. C** (paragraph relationship) Paragraph 2 describes the Saturday half-day; paragraph 3 opens 'The full two-day weekend arrived later' and follows it to the forty-hour week.
 

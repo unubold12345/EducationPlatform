@@ -8,7 +8,7 @@ import type { ExamStage } from "@/modules/exams/types";
 import { ExamStart } from "@/modules/exams/start-client";
 import { getSession } from "@/lib/session";
 import { briefingAccess } from "@/modules/subscriptions/briefing-access";
-import { mockBriefingSummary } from "@/modules/exams/briefing-summary";
+import { mockBriefingSummary, listeningNote } from "@/modules/exams/briefing-summary";
 import { PracticeEntry } from "@/modules/exam-practice/entry";
 import { JlptBriefing } from "@/modules/exams/jlpt/briefing";
 import { HskBriefing } from "@/modules/exams/hsk/briefing";
@@ -72,7 +72,7 @@ export default async function ExamPage({params}:{params:Promise<{slug:string}>})
         <div className="briefing-section-head"><span aria-hidden="true">01</span><div><p className="eyebrow">ДАРААЛАЛ БА ХУГАЦАА</p><h2 id="exam-stages-heading">Хэсэг ба хугацаа</h2></div></div>
         <ol className="exam-stage-plan briefing-timeline">{exam.stages.map((stage, index) => <li key={stage.id} data-kind={stage.kind}>
           <span className="timeline-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-          <div><strong>{stage.title}</strong><p>{stageDetail(stage)}</p></div>
+          <div><strong>{stage.title}</strong><p>{stageDetail(stage)}{listeningNote(exam,stage)?` · ${listeningNote(exam,stage)}`:""}</p></div>
           <span className="timeline-duration">{stage.seconds / 60} мин</span>
         </li>)}</ol>
       </section>

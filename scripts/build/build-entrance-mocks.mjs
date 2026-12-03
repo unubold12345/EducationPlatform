@@ -9,8 +9,10 @@
 //                                                                  the catalog is always rebuilt from every pack)
 // The committed Math/Physics output was adjusted after generation (diagram sizes), so a full rebuild
 // rewrites it. Name the subjects you changed rather than rebuilding everything.
+// Figure files are never overwritten or removed: a changed drawing is written as <key>.<hash>.svg (figureFrom).
 import { createHash } from "node:crypto";import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
+import { execFileSync } from "node:child_process";
 
 const ROOT = resolve(process.cwd());
 const SOURCE = join(ROOT, "MockExmps");
@@ -79,8 +81,15 @@ function figureFrom(source, subject, slug, key, alt) {
     if (parts.length === 4) { w = parts[2]; h = parts[3]; }
   }
   const file = key.replace(/[^a-z0-9-]/gi, "-");
-  const src = `/exam-assets/eesh/${subject}/${slug}/${file}.svg`;
-  writeText(join(PUBLIC, subject, slug, file + ".svg"), svg.endsWith("\n") ? svg : svg + "\n");
+  // A published figure file never changes: finished and open sittings keep their snapshot's path and must show the
+  // drawing they were set. A changed drawing gets a content-named file beside it (2026-12-03: the ЭЕШ audit had
+  // overwritten 1,203 figures in place and removed one). Only those content-named files are rebuilt.
+  const text = svg.endsWith("\n") ? svg : svg + "\n";
+  const plain = join(PUBLIC, subject, slug, file + ".svg");
+  const kept = existsSync(plain) && readFileSync(plain, "utf8").replace(/\r\n/g, "\n") === text.replace(/\r\n/g, "\n");
+  const name = !existsSync(plain) || kept ? file + ".svg" : `${file}.${createHash("sha256").update(text).digest("hex").slice(0, 8)}.svg`;
+  const src = `/exam-assets/eesh/${subject}/${slug}/${name}`;
+  if (!kept) writeText(join(PUBLIC, subject, slug, name), text);
   summary.figures += 1;
   const title = clean(source.title || alt || ({ math: "Математикийн зураг", physics: "Физикийн зураг", biology: "Биологийн зураг", chemistry: "Химийн зураг" }[subject] ?? "Зураг"));
   return { kind: "image", src, alt: title, width: Math.round(w) || undefined, height: Math.round(h) || undefined };
@@ -495,7 +504,9 @@ function buildScience(subject, rawMock, year, number, yearDir) {
     title: `ЭЕШ · ${spec.label} · ${year} · ${form}`,
     description: `${year} оны ЭЕШ-ийн ${spec.genitive} бүтэцтэй, энэ сайтад зориулж зохиосон дадлагын шалгалт. ${choiceCount} сонгох, ${taskCount} бүтээх даалгавар; ${spec.minutes} минут.`,
     durationMinutes: spec.minutes, points: total, calculator: false, instructions, groups, questions,
-    sourceNote: "Даалгавар, хариу, тайлбарыг энэ сайтад зориулж зохиосон; албан ЭЕШ-ийн асуулт, зураг, түлхүүр ашиглаагүй.",
+    // A provisional Part II (no official paper of that year found) is named before purchase too (2026-12-03).
+    sourceNote: "Даалгавар, хариу, тайлбарыг энэ сайтад зориулж зохиосон; албан ЭЕШ-ийн асуулт, зураг, түлхүүр ашиглаагүй."
+      + ((partTwo?.tasks ?? []).some(task => task.provisional || /provisional/i.test(String(task.referenceMatchStatus ?? ""))) ? " Энэ оны албан II хэсгийн эх олдоогүй тул II хэсгийг сэдэв, бүтцийг нь баримтлан урьдчилсан байдлаар зохиосон." : ""),
   });
 }
 
@@ -669,7 +680,8 @@ function buildEnglish(mock, year) {
   return baseMock({
     slug, subject: "english", year, form: `E${number}`,
     title: `ЭЕШ · Англи хэл · ${year} · Хувилбар ${number}`,
-    description: `${year} оны ЭЕШ-ийн англи хэлний бүтэцтэй, энэ сайтад зориулж зохиосон дадлагын шалгалт. ${partOne} сонгох, ${partTwo} холбох, нөхөх даалгавар.`,
+    // A pack with a listening script but no recording (2018, 2019) says so before purchase (2026-12-03).
+    description: `${year} оны ЭЕШ-ийн англи хэлний бүтэцтэй, энэ сайтад зориулж зохиосон дадлагын шалгалт. ${partOne} сонгох, ${partTwo} холбох, нөхөх даалгавар.${groups.some(group => group.kind === "listening") ? " Сонсох даалгаврын бичлэг байхгүй: скриптийг текстээр уншиж хариулна." : ""}`,
     durationMinutes: 80, points: total, calculator: false,
     instructions: [
       "Part I: A–E сонголтоос нэг зөв хариултыг сонго.",
@@ -683,9 +695,14 @@ function buildEnglish(mock, year) {
 
 // -------------------------------------------------------------------- driver
 const rebuilt = only.size ? [...only] : Object.keys(SUBJECTS);
-for (const target of only.size ? rebuilt.flatMap(subject => [join(CONTENT, subject), join(PUBLIC, subject)]) : [CONTENT, PUBLIC]) {
+for (const target of only.size ? rebuilt.map(subject => join(CONTENT, subject)) : [CONTENT]) {
   if (existsSync(target)) rmSync(target, { recursive: true, force: true });
 }
+// Figures are never removed once committed (a sitting's snapshot may use any of them). Content-named files nobody has
+// committed yet are this build's own output and are written again; trim-figure-svgs.py runs after this build.
+const tracked = new Set(execFileSync("git", ["ls-files", "public/exam-assets/eesh"], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 }).split("\n").filter(Boolean).map(file => join(ROOT, file)));
+const contentNamed = dir => existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).flatMap(entry => entry.isDirectory() ? contentNamed(join(dir, entry.name)) : /\.[0-9a-f]{8}\.svg$/.test(entry.name) ? [join(dir, entry.name)] : []) : [];
+for (const target of only.size ? rebuilt.map(subject => join(PUBLIC, subject)) : [PUBLIC]) for (const file of contentNamed(target)) if (!tracked.has(file)) rmSync(file);
 
 const catalog = { generatedAt: "2026-11-10", subjects: {}, mocks: [] };
 for (const [subject, spec] of Object.entries(SUBJECTS)) {

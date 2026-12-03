@@ -43,17 +43,17 @@ Read a notice.
 
 **21.** What is the main purpose of the notice?
 
-   - **A** To ask residents to clear a room before work starts there
+   - **A** To explain how to get a space on the new racks
    - **B** To announce that the racks behind the building are being replaced
-   - **C** To explain how to get a space on the new racks
+   - **C** To ask residents to clear a room before work starts there
    - **D** To warn residents that bikes left outdoors will be removed
 
 **22.** A resident does nothing after reading the notice. Where will that resident's bicycle most likely be on Tuesday, March 10?
 
    - **A** Locked inside the closed storage room
-   - **B** On one of the new racks in the bike room
+   - **B** Behind Harlow Hall, with no cover
    - **C** In the Housing Office, waiting for its owner
-   - **D** Behind Harlow Hall, with no cover
+   - **D** On one of the new racks in the bike room
 
 ### Read in Daily Life (Questions 23-25)
 
@@ -81,8 +81,8 @@ Read an email.
 
 **24.** If Mr. Okafor never answers the email, what will most likely happen?
 
-   - **A** The price of one book will be returned to him on May 12.
-   - **B** The Night Garden will reach him some time after May 20.
+   - **A** The Night Garden will reach him some time after May 20.
+   - **B** The price of one book will be returned to him on May 12.
    - **C** Another title will be mailed to him in place of the missing one.
    - **D** All three books will arrive together within four business days.
 
@@ -90,8 +90,8 @@ Read an email.
 
    - **A** Getting the missing book later without paying more for delivery
    - **B** Swapping the missing book for a different one
-   - **C** Having all three books sent to him in a single package
-   - **D** Being paid back in full for the missing book
+   - **C** Being paid back in full for the missing book
+   - **D** Having all three books sent to him in a single package
 
 ### Read in Daily Life (Questions 26-27)
 
@@ -105,16 +105,16 @@ Read a chain of text messages.
 **26.** Why does Maya send a message to Leo?
 
    - **A** To check what time he will be back for dinner
-   - **B** To get him to pick up something she needs
-   - **C** To ask him to help her cut the vegetables
+   - **B** To ask him to help her cut the vegetables
+   - **C** To get him to pick up something she needs
    - **D** To find out what else they have run out of
 
 **27.** What can be inferred about Leo?
 
-   - **A** He will need twenty minutes to find the rice.
+   - **A** He had finished his shopping when Maya wrote.
    - **B** He expects Maya to wait for him before she starts cooking.
    - **C** He thinks they need more than rice for dinner.
-   - **D** He had finished his shopping when Maya wrote.
+   - **D** He will need twenty minutes to find the rice.
 
 ### Read in Daily Life (Questions 28-30)
 
@@ -148,15 +148,15 @@ Read a schedule.
 **29.** For which visitor would the monthly pass cost less than paying for each visit?
 
    - **A** An adult who swims laps on four weekday mornings a month
-   - **B** An adult who uses the pool ten times a month
+   - **B** A two-year-old who comes with a parent every weekend
    - **C** A ten-year-old who comes twelve times a month
-   - **D** A two-year-old who comes with a parent every weekend
+   - **D** An adult who uses the pool ten times a month
 
 **30.** Lightning is reported near the pool at 5:45 p.m. on a Sunday. What will most likely happen?
 
    - **A** Swimmers will be let back into the water at 6:15 p.m.
-   - **B** The pool will stay open half an hour later than usual.
-   - **C** No one will swim there again until the next morning.
+   - **B** No one will swim there again until the next morning.
+   - **C** The pool will stay open half an hour later than usual.
    - **D** Only people swimming laps will be allowed to stay.
 
 ### Read an Academic Passage (Questions 31-35)
@@ -173,8 +173,8 @@ Read an academic passage.
 
 **31.** According to the passage, why is the noise of a city a particular problem for birds?
 
-   - **A** It covers the sounds they use to find mates and hold territory.
-   - **B** It keeps them awake at the hours when they would normally rest.
+   - **A** It keeps them awake at the hours when they would normally rest.
+   - **B** It covers the sounds they use to find mates and hold territory.
    - **C** It is pitched higher than the songs that most species can produce.
    - **D** It drives the females of many species out of urban areas.
 
@@ -202,8 +202,8 @@ Read an academic passage.
 **35.** How does the third paragraph relate to the second paragraph?
 
    - **A** It reports later studies that disprove the findings in the second.
-   - **B** It explains how the birds in the second acquire their new songs.
-   - **C** It sets out the costs and limits of the changes in the second.
+   - **B** It sets out the costs and limits of the changes in the second.
+   - **C** It explains how the birds in the second acquire their new songs.
    - **D** It adds further species to the examples given in the second.
 
 ## Reading Module 2 - Lower

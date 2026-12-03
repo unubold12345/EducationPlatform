@@ -77,7 +77,7 @@ export function writingItems(state:Pick<ExamState,"definition"|"responses">):Wri
 }
 
 export type IeltsSpeakingPart={stageId:string;part:1|2|3;questions:{id:string;prompt:string;transcript:string}[];
- /** Whisper's transcript of the whole stage recording, when the AI examiner wrote nothing down. */
+ /** Whisper's transcript of the whole stage recording, when the AI examiner did not write every answer down. */
  recording?:string};
 export type ToeflSpeakingItem={stageId:string;id:string;number:string;kind:"repeat"|"interview";target:string;transcript:string};
 

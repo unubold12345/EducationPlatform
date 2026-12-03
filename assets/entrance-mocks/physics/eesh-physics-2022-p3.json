@@ -43,7 +43,7 @@
       "instructions": "Зурагт нэг моль, нэг атомт идеал хий явагдсан 1–2–3 процессыг p–V диаграммаар үзүүлэв. 1-р төлөвийн даралт p1 = 250 кПа, эзлэхүүн V1 = 24.93 л, R = 8.31 Ж/(моль·К).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/t2-2.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/t2-2.f373cba5.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -71,7 +71,7 @@
       "instructions": "0.5 кг масстай бие x = 0.3 sin(πt + π/4) хуулиар хэлбэлзэж байна (СИ).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/t2-4.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/t2-4.44da04f3.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -136,7 +136,7 @@
       "explanation": "Хурд-хугацааны графикийн налуу эерэг хэсэгт хурд жигд өсөж (жигд хурдсах), хэвтээ хэсэгт тогтмол (жигд хөдөлгөөн), налуу сөрөг хэсэгт жигд буурна (жигд саарах). Иймд: Бүх хугацаанд жигд хурдасна.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q2.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q2.e3ca6f5b.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -318,7 +318,7 @@
       "explanation": "mgh + ½mv0² = ½mv². v = √(v0² + 2gh) = √(1² + 2·10·4.95) = √100 = 10 м/с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q8.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q8.6cf80ea5.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 339
@@ -472,7 +472,7 @@
       "explanation": "ΔL = αLΔT = 17·10⁻⁶·10·15 м = 2.55 мм.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q13.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q13.8efbbc5d.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 187
@@ -696,7 +696,7 @@
       "explanation": "3–4 хэсэгт эзлэхүүн 4 л-т тогтмол, даралт 100 кПа-аас 150 кПа болсон тул изохор процесс.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q20.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q20.cca1f173.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -1032,7 +1032,7 @@
       "explanation": "R1-ийн гүйдэл I = √(P1/R1) = √(25/1) = 5 А. Параллель хэсгийн эквивалент эсэргүүцэл R_p = 6·18/(6+18) Ом, түүний хүчдэл U_p = I·R_p. R3-аар гүйх гүйдэл I3 = U_p/R3 = 1.25 А.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q31.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q31.0b2e875a.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 398
@@ -1067,7 +1067,7 @@
       "explanation": "R1-ийн гүйдэл I = √(P1/R1) = √(90/10) = 3 А. Параллель хэсгийн эквивалент эсэргүүцэл R_p = 2·4/(2+4) Ом, түүний хүчдэл U_p = I·R_p. R2-оор гүйх гүйдэл I2 = U_p/R2 = 2 А.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q32.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q32.5941b669.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 398
@@ -1102,7 +1102,7 @@
       "explanation": "R23 = R2R3/(R2 + R3) = 12·20/(12+20) = 7.5 Ом; R = R1 + R23 = 9 + 7.5 = 16.5 Ом.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q33.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q33.2f2db972.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 398
@@ -1480,7 +1480,7 @@
       "explanation": "Графикийн хамгийн их шилжилт буюу далайц 2 мм. Нэг бүтэн хэлбэлзэл 0.1 с үргэлжилнэ, иймд давтамж f = 1/T = 10 Гц.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q45.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2022-p3/q45.0150baee.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360

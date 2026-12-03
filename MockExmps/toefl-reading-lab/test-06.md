@@ -56,17 +56,17 @@ Ostrander Art Museum
 
 21. What is the main purpose of the notice?
    A. To announce that the museum will close for almost three weeks
-   B. To let visitors know that one gallery will be closed for some weeks ✓
+   B. To ask museum members to help prepare a new exhibition
    C. To invite visitors to book guided tours of a new exhibition
-   D. To ask museum members to help prepare a new exhibition
+   D. To let visitors know that one gallery will be closed for some weeks ✓
    *purpose* · Мэдэгдлийн эхэнд зөвхөн нэг галерей 3-р сарын 2-оос 19 хүртэл хаалттай гэжээ. «All other galleries remain open» гэсэн тул музей бүхэлдээ хаагдана гэсэн A буруу, аялал цуцлагдсан тул C ч буруу. · «will be closed to visitors from Monday, March 2, through Thursday, March 19»
 
 22. What can be inferred about the preview evening?
    A. Anyone who buys a ticket may attend it.
    B. It will be held after the exhibition opens to everyone.
-   C. It will last for most of the day on March 19.
-   D. It will happen while the gallery is still closed. ✓
-   *inference* · Урьдчилсан үзлэг 3-р сарын 19-ний орой болно, харин үзэсгэлэн олон нийтэд 3-р сарын 20-нд нээгдэнэ. Тэгэхээр үзлэг галерей хаалттай хэвээр байх үед болно. Зөвхөн гишүүд уригдсан тул A, оройн 6-8 цагт болох тул C буруу. · «Museum members are invited to a preview evening on March 19 from 6:00 to 8:00 p.m.»
+   C. It will happen while the gallery is still closed. ✓
+   D. It will last for most of the day on March 19.
+   *inference* · Урьдчилсан үзлэг 3-р сарын 19-ний орой болно, харин үзэсгэлэн олон нийтэд 3-р сарын 20-нд нээгдэнэ. Тэгэхээр үзлэг галерей хаалттай хэвээр байх үед болно. Зөвхөн гишүүд уригдсан тул A, оройн 6-8 цагт болох тул D буруу. · «Museum members are invited to a preview evening on March 19 from 6:00 to 8:00 p.m.»
 
 ### Read in Daily Life
 
@@ -99,16 +99,16 @@ Study Abroad Office
 
 24. Which of the following is NOT something Amara is asked to bring?
    A. Her passport
-   B. Two photographs of herself
-   C. A copy of her enrollment form ✓
+   B. A copy of her enrollment form ✓
+   C. Two photographs of herself
    D. Proof that she can pay her living costs
    *negative* · Хоёр дахь догол мөрөнд паспорт, хоёр зураг, хүлээн авсан захидал, амьжиргааны зардлаа төлж чадахыг нотлох баримт авчрахыг хүссэн. Элсэлтийн маягтыг оффис консулд аль хэдийн илгээсэн тул хуулбар авчрах шаардлагагүй гэжээ.
 
 25. Why is Amara asked to arrive 20 minutes early?
    A. So that she can have her photos taken there
-   B. Because everyone must pass a security check ✓
+   B. Because she must pick up her enrollment form
    C. So that she can leave her laptop with a guard
-   D. Because she must pick up her enrollment form
+   D. Because everyone must pass a security check ✓
    *detail* · Эхний догол мөрөнд хүн бүр аюулгүй байдлын шалгалтаар орох тул 20 минутын өмнө ирэхийг хүссэн. Зургаа өөрөө авчрах тул A, утас, зөөврийн компьютераа гэртээ үлдээхийг зөвлөсөн тул C буруу. · «Please arrive 20 minutes early, because everyone must pass through a security check.»
 
 ### Read in Daily Life
@@ -124,15 +124,15 @@ Good news: one of our 24 plots is free for the rest of the season! It measures 1
 
 26. What does the $30 fee pay for?
    A. Seeds for tomatoes and peppers
-   B. A larger plot next season
+   B. Water and the use of shared tools ✓
    C. Help on the monthly cleanup days
-   D. Water and the use of shared tools ✓
+   D. A larger plot next season
    *detail* · Нийтлэлд 30 долларын төлбөр ус болон нийтийн багаж хэрэгслийг хэрэглэх эрхийг багтаана гэжээ. Сар бүрийн цэвэрлэгээнд оролцох нь төлбөрт багтдаг зүйл биш, талбай эзэмшигчийн үүрэг тул C буруу. · «The $30 fee covers water and the use of our shared tools.»
 
 27. What will happen if several people want the plot?
-   A. The new gardener will be chosen by chance. ✓
+   A. The plot will be divided between them.
    B. The first person to send a message will get it.
-   C. The plot will be divided between them.
+   C. The new gardener will be chosen by chance. ✓
    D. The person who pays the most will get it.
    *inference* · Сүүлийн өгүүлбэрт нэгээс олон хүн хүсвэл «we'll draw a name» буюу сугалаагаар нэр сонгоно гэжээ. Тиймээс шинэ эзэмшигч санамсаргүйгээр сонгогдоно; түрүүлж бичсэн хүнд өгнө гэсэн B буруу. · «If more than one person asks, we'll draw a name.»
 
@@ -160,22 +160,22 @@ Notes:
 28. How long does each short talk last, including the time for questions?
    A. 5 minutes
    B. 10 minutes
-   C. 15 minutes ✓
-   D. 30 minutes
+   C. 30 minutes
+   D. 15 minutes ✓
    *detail* · Тэмдэглэлд богино илтгэл бүр 10 минут үргэлжилж, дараа нь 5 минут асуулт хариулт болно гэжээ. Нийлээд 15 минут болно; 10 минут гэсэн B нь асуултын хугацааг тооцоогүй. · «Each short talk lasts 10 minutes and is followed by 5 minutes of questions.»
 
 29. What can be inferred about students who present posters?
    A. They will eat lunch in the Ballroom.
-   B. They may miss the last part of the short talks. ✓
+   B. They will receive their prizes in Room 120.
    C. They will set up their posters after lunch.
-   D. They will receive their prizes in Room 120.
+   D. They may miss the last part of the short talks. ✓
    *inference* · Постер илтгэгчид 10:30-11:00 цагийн хооронд «Ballroom»-д постероо байрлуулах ёстой, харин богино илтгэлүүд 11:00 цаг хүртэл үргэлжилнэ. Тиймээс тэд илтгэлийн сүүлийн хэсгийг алгасаж магадгүй. Үдийн хоол 210-р өрөөнд болох тул A буруу. · «Poster presenters should set up their posters in the Ballroom between 10:30 and 11:00 a.m.»
 
 30. What is true about the keynote talk?
    A. It begins right after the prizes are given.
-   B. It will be held in the Ballroom.
+   B. It lasts for one hour. ✓
    C. It is followed by lunch for presenters.
-   D. It lasts for one hour. ✓
+   D. It will be held in the Ballroom.
    *detail* · Хуваарьт гол илтгэл 1:30-аас 2:30 цагийн хооронд 120-р өрөөнд болно гэжээ, өөрөөр хэлбэл нэг цаг үргэлжилнэ. Шагнал гардуулах нь 2:45-д, үдийн хоол гол илтгэлийн өмнө болох тул A, C буруу. · «1:30 to 2:30 p.m. Keynote talk»
 
 ### Read an Academic Passage · Ecology
@@ -187,38 +187,38 @@ Notes:
 (3) These forests are valuable to wildlife and to people. Their tangled roots provide shelter for young fish, crabs, and shrimp, many of which later move out to the open sea. The roots also slow down waves, which reduces storm damage and protects the shore from erosion. In addition, mangrove mud stores large amounts of carbon. Even so, mangroves in many regions have been cleared to make room for farms and coastal buildings.
 
 31. According to the passage, why are few trees able to grow where mangroves are found?
-   A. The ground is salty and poor in oxygen. ✓
+   A. The trees are covered by water at all times.
    B. The water there is fresh rather than salty.
-   C. The trees are covered by water at all times.
+   C. The ground is salty and poor in oxygen. ✓
    D. The ground is too hard for roots to enter.
-   *factual* · 1-р догол мөрөнд давс ихэнх ургамлаас усыг сорж гаргадаг, нойтон шаварт үндэст хэрэгтэй хүчилтөрөгч маш бага гэжээ. Ой «part of every day» буюу өдөр бүр зөвхөн хэсэг хугацаанд усанд байдаг тул C буруу. · «because salt draws water out of most plants and the wet mud contains very little oxygen for roots to use»
+   *factual* · 1-р догол мөрөнд давс ихэнх ургамлаас усыг сорж гаргадаг, нойтон шаварт үндэст хэрэгтэй хүчилтөрөгч маш бага гэжээ. Ой «part of every day» буюу өдөр бүр зөвхөн хэсэг хугацаанд усанд байдаг тул A буруу. · «because salt draws water out of most plants and the wet mud contains very little oxygen for roots to use»
 
 32. The word "cope" in the passage is closest in meaning to
    A. agree
-   B. escape
-   C. deal ✓
+   B. deal ✓
+   C. escape
    D. grow
    *vocabulary* · «cope with» гэдэг нь хүнд нөхцөлийг даван туулах, түүнтэй «deal with» хийх гэсэн утгатай. Догол мөр мангр модод давс, хүчилтөрөгчийн дутагдалд хэрхэн дасан зохицдогийг тайлбарлажээ. · «Mangroves have developed several ways to cope with these conditions.»
 
 33. What can be inferred about the mangrove roots that stick up out of the mud?
-   A. They keep the tree from falling over in the mud.
+   A. They are most useful when the water level drops. ✓
    B. They release the salt that the tree has taken in.
    C. They stay underwater even when the tide is low.
-   D. They are most useful when the water level drops. ✓
-   *inference* · 2-р догол мөрөнд шавраас дээш босоо ургадаг үндэс «when the tide is low» буюу түрлэг буурах үед модонд агаар авах боломж олгодог гэжээ. Модыг тогтвортой барьдаг нь нуман үндэс тул A, давсыг навчаараа ялгаруулдаг тул B буруу. · «Others stick straight up out of the mud like pencils, allowing the tree to take in air when the tide is low.»
+   D. They keep the tree from falling over in the mud.
+   *inference* · 2-р догол мөрөнд шавраас дээш босоо ургадаг үндэс «when the tide is low» буюу түрлэг буурах үед модонд агаар авах боломж олгодог гэжээ. Модыг тогтвортой барьдаг нь нуман үндэс тул D, давсыг навчаараа ялгаруулдаг тул B буруу. · «Others stick straight up out of the mud like pencils, allowing the tree to take in air when the tide is low.»
 
 34. Why does the author mention young fish, crabs, and shrimp?
-   A. To name animals that damage mangrove roots
-   B. To show how mangroves are useful to wildlife ✓
+   A. To show how mangroves are useful to wildlife ✓
+   B. To name animals that damage mangrove roots
    C. To identify the animals that clear mangrove forests
    D. To give examples of animals that never leave the forests
    *purpose* · 3-р догол мөр «valuable to wildlife» гэж эхлээд, жишээ болгон орооцолдсон үндэс залуу загас, хавч, сам хорхойд хоргодох газар болдгийг дурджээ. Эдгээр амьтад хожим задгай далай руу гардаг тул D буруу. · «Their tangled roots provide shelter for young fish, crabs, and shrimp»
 
 35. According to the passage, all of the following are benefits of mangrove forests EXCEPT
-   A. They supply wood for building homes. ✓
+   A. They store large amounts of carbon.
    B. They give shelter to young sea animals.
    C. They reduce the damage done by storms.
-   D. They store large amounts of carbon.
+   D. They supply wood for building homes. ✓
    *negative_factual* · 3-р догол мөрөнд амьтдад хоргодох газар өгдөг, шуурганы хохирлыг бууруулдаг, их хэмжээний нүүрстөрөгч хадгалдаг гэж бичсэн. Барилгын мод нийлүүлдэг тухай огт дурдаагүй; «buildings» гэдэг үг зөвхөн ойг огтолж буй шалтгааныг заана.
 
 ## Module 2 · Lower
@@ -258,17 +258,17 @@ Call or text Dmitri at 555-0148 after 5:00 p.m.
 
 46. What does the buyer get with the piano?
    A. Free delivery to the buyer's home
-   B. A free tuning after the sale
-   C. A seat that matches the piano ✓
+   B. A seat that matches the piano ✓
+   C. A free tuning after the sale
    D. A small digital piano
-   *detail* · Зар дээр «The matching bench is included» буюу тохирох сандал хамт өгнө гэжээ. Худалдан авагч төгөлдөр хуураа өөрөө зөөх ёстой тул A, хуурыг өнгөрсөн сард тааруулсан тул B буруу. · «The matching bench is included.»
+   *detail* · Зар дээр «The matching bench is included» буюу тохирох сандал хамт өгнө гэжээ. Худалдан авагч төгөлдөр хуураа өөрөө зөөх ёстой тул A, хуурыг өнгөрсөн сард тааруулсан тул C буруу. · «The matching bench is included.»
 
 47. What can be inferred from the advertisement?
-   A. Dmitri may accept less than $650. ✓
+   A. The piano is on a high floor.
    B. Dmitri will help carry the piano.
-   C. The piano is on a high floor.
+   C. Dmitri may accept less than $650. ✓
    D. The piano was tuned 25 years ago.
-   *inference* · Үнийн мөрөнд «$650 or best offer» гэжээ; энэ нь худалдагч хамгийн сайн саналыг, магадгүй арай бага үнийг ч зөвшөөрч болно гэсэн үг. Худалдан авагч өөрөө зөөх тул B, нэгдүгээр давхарт байгаа тул C буруу. · «Price: $650 or best offer»
+   *inference* · Үнийн мөрөнд «$650 or best offer» гэжээ; энэ нь худалдагч хамгийн сайн саналыг, магадгүй арай бага үнийг ч зөвшөөрч болно гэсэн үг. Худалдан авагч өөрөө зөөх тул B, нэгдүгээр давхарт байгаа тул A буруу. · «Price: $650 or best offer»
 
 ### Read in Daily Life
 
@@ -289,23 +289,23 @@ Problems? If the door does not open, do not type the code again. Press the Help 
 48. How will people find out that their package is ready?
    A. A worker will call them.
    B. They will get an email.
-   C. A note will be left at their door.
-   D. They will receive a text message. ✓
+   C. They will receive a text message. ✓
+   D. A note will be left at their door.
    *detail* · 1-р алхамд илгээмж бэлэн болоход зургаан оронтой код бүхий мессеж ирнэ гэжээ. Утсаар залгах, имэйл илгээх, хаалган дээр тэмдэглэл үлдээх тухай дурдаагүй. · «you will get a text message with a six-digit code»
 
 49. What happens to a package that is not picked up within three days?
-   A. It is moved to a different locker.
-   B. It goes back to the post office. ✓
+   A. It goes back to the post office. ✓
+   B. It is moved to a different locker.
    C. It is delivered to the person's home.
    D. It is kept until the person calls.
    *detail* · 2-р алхамд гурван өдрийн дотор очиж авахгүй бол илгээмжийг шуудангийн газар руу буцааж илгээнэ гэжээ. · «After three days, the package will be sent back to the post office.»
 
 50. What should a person do if the locker door does not open?
-   A. Type the code in one more time
+   A. Ask for help on the screen or by phone ✓
    B. Go to the post office to get the package
-   C. Ask for help on the screen or by phone ✓
+   C. Type the code in one more time
    D. Call the help line after 8:00 p.m.
-   *detail* · «Problems?» хэсэгт хаалга нээгдэхгүй бол кодыг дахин бүү оруул, дэлгэц дээрх «Help» товчийг дар эсвэл утсаар залга гэжээ. Тиймээс A буруу; утасны үйлчилгээ орой 8 цаг хүртэл ажилладаг тул D ч буруу. · «Press the Help button on the screen or call 1-800-555-0193»
+   *detail* · «Problems?» хэсэгт хаалга нээгдэхгүй бол кодыг дахин бүү оруул, дэлгэц дээрх «Help» товчийг дар эсвэл утсаар залга гэжээ. Тиймээс C буруу; утасны үйлчилгээ орой 8 цаг хүртэл ажилладаг тул D ч буруу. · «Press the Help button on the screen or call 1-800-555-0193»
 
 ## Module 2 · Upper
 
@@ -336,35 +336,35 @@ Gentrification is the process by which wealthier residents move into a lower-inc
 
 46. What is the passage mainly about?
    A. Why the high-wheeler was popular for so long
-   B. How Karl Drais invented the first bicycle with pedals
+   B. How the bicycle gradually took its modern form ✓
    C. Why early bicycles were more dangerous than cars
-   D. How the bicycle gradually took its modern form ✓
-   *main_idea* · Өгүүлэл 1817 оны дөрөөгүй машинаас эхлээд урд дугуйдаа дөрөөтэй загвар, аюултай өндөр дугуй, эцэст нь гинжтэй «safety bicycle» хүртэлх хөгжлийг өгүүлдэг. Drais-ийн машин дөрөөгүй байсан тул B буруу. · «its basic form took most of a century to settle»
+   D. How Karl Drais invented the first bicycle with pedals
+   *main_idea* · Өгүүлэл 1817 оны дөрөөгүй машинаас эхлээд урд дугуйдаа дөрөөтэй загвар, аюултай өндөр дугуй, эцэст нь гинжтэй «safety bicycle» хүртэлх хөгжлийг өгүүлдэг. Drais-ийн машин дөрөөгүй байсан тул D буруу. · «its basic form took most of a century to settle»
 
 47. What can be inferred about the high-wheeler's large front wheel?
    A. It made the machine easier to steer around stones.
-   B. It covered more ground with each pedal stroke. ✓
-   C. It was later connected to the pedals by a chain.
+   B. It was later connected to the pedals by a chain.
+   C. It covered more ground with each pedal stroke. ✓
    D. It was designed to keep riders close to the road.
-   *inference* · 2-р догол мөрөнд дөрөөний нэг эргэлт урд дугуйг яг нэг эргүүлдэг тул хурдлахын тулд дугуйг томруулахаас өөр арга байгаагүй гэжээ. Эндээс том дугуй дөрөөний эргэлт бүрт илүү хол зам туулдаг байсныг дүгнэнэ. Гинжийг арын дугуйд холбосон тул C буруу. · «Since one turn of the pedals produced exactly one turn of that wheel, the only way to gain speed was to enlarge it»
+   *inference* · 2-р догол мөрөнд дөрөөний нэг эргэлт урд дугуйг яг нэг эргүүлдэг тул хурдлахын тулд дугуйг томруулахаас өөр арга байгаагүй гэжээ. Эндээс том дугуй дөрөөний эргэлт бүрт илүү хол зам туулдаг байсныг дүгнэнэ. Гинжийг арын дугуйд холбосон тул B буруу. · «Since one turn of the pedals produced exactly one turn of that wheel, the only way to gain speed was to enlarge it»
 
 48. The word "precarious" in the passage is closest in meaning to
-   A. unsteady ✓
+   A. heavy
    B. expensive
-   C. heavy
+   C. unsteady ✓
    D. fashionable
    *vocabulary* · «precarious» гэдэг нь найдваргүй, унах аюултай, тогтворгүй гэсэн утгатай. Дараагийн өгүүлбэрт өндөрт суусан унаач чулуу мөргөвөл бариулын дээгүүр шидэгдэж болно гэсэн нь «unsteady»-тэй тохирно. · «Such machines were fast but precarious.»
 
 49. How does the third paragraph relate to the second paragraph?
    A. It describes an earlier machine that the high-wheeler replaced.
-   B. It argues that the high-wheeler was safer than people believed.
-   C. It describes how the danger in the second paragraph was removed. ✓
+   B. It describes how the danger in the second paragraph was removed. ✓
+   C. It argues that the high-wheeler was safer than people believed.
    D. It explains why French makers stopped building bicycles.
    *paragraph_relationship* · 2-р догол мөрөнд өндөр дугуйны аюулыг тайлбарласан бол 3-р догол мөр «The solution arrived» гэж эхэлж, ижил хэмжээтэй дугуйтай, гинжтэй шинэ загварыг танилцуулна. Энэ нь өмнөх асуудлын шийдэл юм; хожуу үеийн загвар тул A буруу. · «The solution arrived in the 1880s with the so-called safety bicycle»
 
 50. According to the passage, why could riders of the safety bicycle sit closer to the ground?
-   A. Its wheels were made of air-filled rubber.
+   A. Its speed depended on gearing, not wheel size. ✓
    B. It had no pedals to get in the way.
    C. Its front wheel was larger than the rear one.
-   D. Its speed depended on gearing, not wheel size. ✓
-   *factual* · 3-р догол мөрөнд хурдыг дугуйны хэмжээ бус араа тодорхойлдог болсон учир унаач хоёр хөлөө газарт хүргэхүйц нам суудаг болсон гэжээ. Хоёр дугуй ижил хэмжээтэй тул C, хийтэй дугуйг хожим нэмсэн тул A буруу. · «Because gearing, rather than wheel size, now determined speed, the rider could sit low enough to touch the ground with both feet.»
+   D. Its wheels were made of air-filled rubber.
+   *factual* · 3-р догол мөрөнд хурдыг дугуйны хэмжээ бус араа тодорхойлдог болсон учир унаач хоёр хөлөө газарт хүргэхүйц нам суудаг болсон гэжээ. Хоёр дугуй ижил хэмжээтэй тул C, хийтэй дугуйг хожим нэмсэн тул D буруу. · «Because gearing, rather than wheel size, now determined speed, the rider could sit low enough to touch the ground with both feet.»

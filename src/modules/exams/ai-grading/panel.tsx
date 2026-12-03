@@ -50,10 +50,13 @@ export function MockGrades({ attempt, onBands }: { attempt: PublicExamAttempt; o
 
   // Load, start every part nothing has been asked for yet, and keep reading while one is running or waiting.
   useEffect(() => {
-    let stop = false, timer: ReturnType<typeof setTimeout> | undefined;
+    let stop = false, timer: ReturnType<typeof setTimeout> | undefined, failures = 0;
     const tick = async () => {
       const current = await load();
-      if (stop || !current) return;
+      if (stop) return;
+      // A failed read (network, a restart) tries again, more slowly each time, instead of leaving a running grade unseen.
+      if (!current) { if (++failures <= 6) timer = setTimeout(tick, Math.min(60000, POLL_MS * 2 ** failures)); return; }
+      failures = 0;
       for (const part of current.parts) if (current.grades[part] === null && !asked.current.has(part)) void start(part);
       if (current.parts.some(part => busy(current.grades[part]))) timer = setTimeout(tick, POLL_MS);
     };

@@ -1960,7 +1960,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-4",
-          "prompt": "这儿有三本书，一本是我的，两本是我同学的。\n★ 他有几本书？",
+          "prompt": "这儿有三本书，一本是我的，两本是我同学的。\n★ 这儿有几本书是他的？",
           "options": [
             "A",
             "B",
@@ -1975,7 +1975,7 @@
             "A"
           ],
           "answerDisplay": "A · 一本 (yì běn)",
-          "explanation": "One of the three books is his: A.",
+          "explanation": "Three books are here; one of them is his: A.",
           "hsk": {
             "choices": [
               {
@@ -1999,8 +1999,8 @@
               "pinyin": "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ tóngxué de."
             },
             "statement": {
-              "text": "他有几本书？",
-              "pinyin": "Tā yǒu jǐ běn shū?"
+              "text": "这儿有几本书是他的？",
+              "pinyin": "Zhèr yǒu jǐ běn shū shì tā de?"
             }
           }
         },

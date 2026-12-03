@@ -67,13 +67,17 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
     onOption:option=>{const value=latest.current.stage?.questions[index]?.options?.[option];if(value&&!paused.current)change(value);},
   });
 
+  /** Milliseconds left in the current stage by the server clock. */
+  const timeLeft=()=>Date.parse(latest.current.deadline)-(anchor.current.server+performance.now()-anchor.current.performance);
   function accept(data:PublicExamAttempt,saved?:number,force=false){
     const old=latest.current;const moved=old.stage?.id!==data.stage?.id;
+    // The stage closed before the last changes reached the server: they are not kept, and the page says so.
+    const late=moved&&!force&&old.stage?old.stage.questions.filter(q=>(draft.current[q.id]??"")!==(data.responses[q.id]??"")).length:0;
     if(!moved&&!force&&saved===undefined&&data.revision!==old.revision){paused.current=true;setConflict(true);setError("Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаалж үргэлжлүүлнэ үү.");return;}
     latest.current=data;anchor.current={server:Date.parse(data.serverNow),performance:performance.now()};setAttempt(data);
     // A new stage brings its own clock at once, so nothing reads the finished stage's zero as this stage's time.
     if(moved)setRemaining(Math.max(0,Math.ceil((Date.parse(data.deadline)-Date.parse(data.serverNow))/1000)));
-    if(moved||force){draft.current={...data.responses};flagDraft.current=data.flags;generation.current++;savedGeneration.current=generation.current;setAnswers(data.responses);setFlags(data.flags);setIndex(0);setTools(false);setHiddenTimer(false);paused.current=false;setConflict(false);setError("");setStatus("Хадгалсан");}
+    if(moved||force){draft.current={...data.responses};flagDraft.current=data.flags;generation.current++;savedGeneration.current=generation.current;setAnswers(data.responses);setFlags(data.flags);setIndex(0);setTools(false);setHiddenTimer(false);paused.current=false;setConflict(false);setError(late?`Цаг дуусахаас өмнө хадгалагдаж амжаагүй ${late} хариу тооцогдсонгүй.`:"");setStatus("Хадгалсан");}
     else if(saved!==undefined){savedGeneration.current=saved;if(generation.current===saved){draft.current={...data.responses};setAnswers(data.responses);}setStatus(generation.current===saved?"Хадгалсан":"Хадгалж байна…");}
   }
   async function network(mode:"save"|"sync",force=false){
@@ -96,9 +100,10 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
       if(response.status===401){setError("Нэвтрэх хугацаа дууссан. Шинэ цонхонд нэвтэрч, дараа дахин хадгална уу.");return;}
       if(!response.ok)throw Error("network");
       const data=await response.json() as PublicExamAttempt;
-      accept(data.stageUnchanged?{...data,stage:current.stage}:data,mode==="save"?snapshot:undefined,force);if(!paused.current)setError("");
+      const moved=current.stage?.id!==(data.stageUnchanged?current.stage?.id:data.stage?.id);
+      accept(data.stageUnchanged?{...data,stage:current.stage}:data,mode==="save"?snapshot:undefined,force);if(!paused.current&&!moved)setError("");
     }catch(reason){setStatus("Хадгалагдаагүй");setError(reason instanceof Error&&reason.message==="conflict"?"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.":"Холболт тасарсан байна. Энэ хуудсыг нээлттэй байлгаж дахин хадгална уу. Шалгалтын цаг үргэлжилж байна.");}
-    finally{busy.current=false;if(generation.current!==savedGeneration.current&&!paused.current&&!latest.current.finishedAt){clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),1500);}}
+    finally{busy.current=false;if(generation.current!==savedGeneration.current&&!paused.current&&!latest.current.finishedAt){clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),timeLeft()<5000?100:1500);}}
   }
   // Stopping the sitting: autosave halts and leaving the page asks nothing (the answers are discarded anyway).
   function stopping(){leaving.current=true;paused.current=true;clearTimeout(debounce.current);}
@@ -124,6 +129,7 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
       const now=anchor.current.server+performance.now()-anchor.current.performance;
       const seconds=Math.max(0,Math.ceil((Date.parse(state.deadline)-now)/1000));setRemaining(seconds);
       if(seconds===0)void worker.current(generation.current!==savedGeneration.current?"save":"sync");
+      else if(seconds<=2&&generation.current!==savedGeneration.current)void worker.current("save");
     },250);
     const poll=setInterval(()=>{if(!latest.current.finishedAt)void worker.current(generation.current!==savedGeneration.current?"save":"sync");},10000);
     function beforeUnload(event:BeforeUnloadEvent){if(leaving.current)return;if(generation.current!==savedGeneration.current||latest.current.stage?.kind==="speaking")event.preventDefault();}
@@ -134,12 +140,14 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
 
   const changeFor=useCallback((id:string,value:string)=>{
     if(paused.current||latest.current.finishedAt||!latest.current.stage?.questions.some(question=>question.id===id))return;
-    draft.current={...draft.current,[id]:value};generation.current++;setAnswers(draft.current);setStatus("Хадгалж байна…");clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),500);
+    const left=Date.parse(latest.current.deadline)-(anchor.current.server+performance.now()-anchor.current.performance);if(left<=0)return;
+    draft.current={...draft.current,[id]:value};generation.current++;setAnswers(draft.current);setStatus("Хадгалж байна…");clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),left<5000?0:500);
   },[]);
   function change(value:string){const question=latest.current.stage?.questions[index];if(question)changeFor(question.id,value);}
   const flagFor=useCallback((id:string)=>{
     if(paused.current||latest.current.finishedAt||!latest.current.stage?.questions.some(question=>question.id===id))return;
-    flagDraft.current=flagDraft.current.includes(id)?flagDraft.current.filter(q=>q!==id):[...flagDraft.current,id];generation.current++;setFlags(flagDraft.current);setStatus("Хадгалж байна…");clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),500);
+    const left=Date.parse(latest.current.deadline)-(anchor.current.server+performance.now()-anchor.current.performance);if(left<=0)return;
+    flagDraft.current=flagDraft.current.includes(id)?flagDraft.current.filter(q=>q!==id):[...flagDraft.current,id];generation.current++;setFlags(flagDraft.current);setStatus("Хадгалж байна…");clearTimeout(debounce.current);debounce.current=setTimeout(()=>void worker.current("save"),left<5000?0:500);
   },[]);
   function flag(){const question=latest.current.stage?.questions[index];if(question)flagFor(question.id);}
   function navigate(next:number){setIndex(next);requestAnimationFrame(()=>questionHeading.current?.focus());}
@@ -201,7 +209,7 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
           {question.figure?<MathFigure figure={question.figure}/>:null}
           {question.kind==="choice"?<AnswerOptions name={question.id} selected={answers[question.id]} disabled={conflict} onSelect={change} lang={questionLang} struck={struck[question.id]} onStrike={option=>strike(question.id,option)} labels={question.optionLabels} options={question.options!.map(option=>({value:option,content:option}))}/>:
           question.kind==="essay"||question.kind==="speaking"?<div className="exam-written-response"><label htmlFor="exam-text">{stage.kind==="speaking"?"Туслах тэмдэглэл (үнэлгээ нь ярианы бичлэгээр хийгдэнэ)":stage.kind==="preparation"?"Нэг минутын төлөвлөгөө":"Your response"}</label><textarea id="exam-text" lang="en" rows={question.kind==="essay"?17:5} maxLength={question.kind==="essay"?16000:4000} value={answers[question.id]??""} onChange={e=>change(e.target.value)} disabled={conflict}/><p className="fine-print">{(answers[question.id]??"").trim().split(/\s+/).filter(Boolean).length} words{question.minWords?" · Minimum "+question.minWords:""}</p></div>:
-          <div className="exam-short-response"><label htmlFor="exam-short">{question.kind==="number"?(attempt.program==="entrance"?"Хариу: бүхэл тоо эсвэл энгийн бутархай (жишээ нь −3, 9/2)":"Numerical response — integer, decimal or fraction"):"Your answer — follow the word/number limit above"}</label><input id="exam-short" lang="en" autoComplete="off" maxLength={question.kind==="number"?32:120} value={answers[question.id]??""} onChange={e=>change(e.target.value)} disabled={conflict}/></div>}
+          <div className="exam-short-response"><label htmlFor="exam-short">{question.kind==="number"?(attempt.program==="entrance"?"Хариу: бүхэл тоо эсвэл энгийн бутархай (жишээ нь −3, 9/2)":"Numerical response — integer, decimal or fraction"):"Your answer — follow the word/number limit above"}</label><input id="exam-short" lang="en" autoComplete="off" maxLength={question.kind==="number"?(question.maxChars?question.maxChars+(/^\s*[-−]/.test(answers[question.id]??"")?1:0):32):120} value={answers[question.id]??""} onChange={e=>change(e.target.value)} disabled={conflict}/></div>}
           <div className="question-actions"><button className="button secondary" disabled={index===0} onClick={()=>navigate(index-1)}>← Өмнөх</button>{index<stage.questions.length-1?<button className="button" onClick={()=>navigate(index+1)}>Дараах →</button>:<span className="fine-print exam-last-note">Сүүлийн асуулт · хариугаа хуудаснаас шалгана уу</span>}</div>
         </section></div>:null}
     </div>

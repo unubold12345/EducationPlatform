@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { editableQuestions, applyQuestionFix, fixChanges } from "../src/modules/content/fix.ts";
+import { editableQuestions, applyQuestionFix, fixChanges, overrideDifferences } from "../src/modules/content/fix.ts";
 import { validateContentShape, validateAnswerKeys } from "../src/modules/content/validation.ts";
 import { pageInfo, pageWindow, parsePage } from "../src/modules/admin/paging.ts";
 import { validPlanPrice } from "../src/modules/subscriptions/plans.ts";
@@ -56,6 +56,32 @@ test("fixes cannot reach structure, add fields, change counts or retype values",
   assert.equal(applyQuestionFix(exam, ["__proto__", 0], { prompt: "x" }), null);
 });
 
+test("a fix may change how many answers a question accepts, but nothing else's length (2026-12-03)", () => {
+  const source = examDefinitions.find(item => item.program === "ielts");
+  const exam = clone(source);
+  const typed = editableQuestions(exam).find(q => q.kind === "short" && q.answers?.length >= 2);
+  const fewer = applyQuestionFix(exam, typed.path, { answers: [typed.answers[0]] });
+  assert.ok(fewer && validateContentShape(source, fewer) && validateAnswerKeys(fewer), "dropping a wrong variant publishes");
+  const more = applyQuestionFix(exam, typed.path, { answers: [...typed.answers, "another spelling"] });
+  assert.ok(more && validateContentShape(source, more), "adding a variant publishes");
+  assert.equal(validateContentShape(source, applyQuestionFix(exam, typed.path, { answers: [] })), false, "at least one answer");
+  const choice = editableQuestions(exam).find(q => q.kind === "choice" && q.options?.length);
+  const shorter = clone(exam); shorter.stages[choice.path[1]].questions[choice.path[3]].options.pop();
+  assert.equal(validateContentShape(source, shorter), false, "option lists keep their length");
+});
+
+test("a published body that no longer fits the deployed paper is stale, with its corrections listed (2026-12-03)", () => {
+  const source = examDefinitions.find(item => item.program === "sat");
+  const old = clone(source);
+  const numeric = editableQuestions(old).find(q => q.kind === "number");
+  const item = numeric.path.reduce((value, key) => value[key], old);
+  delete item.maxChars; // published before the deploy that added the SAT answer box
+  item.explanation = "Corrected by an admin.";
+  assert.equal(validateContentShape(source, old), false, "a structure change makes the override stale");
+  const differences = overrideDifferences(source, old);
+  assert.deepEqual(differences.map(entry => [entry.id, entry.fields.map(field => field.field)]), [[numeric.id, ["explanation"]]]);
+});
+
 test("admin pagination clamps pages and shows a short window with gaps", () => {
   assert.deepEqual(pageInfo(0, 5), { page: 1, pages: 1, size: 20, skip: 0, from: 0, to: 0, total: 0 });
   assert.deepEqual(pageInfo(45, 9), { page: 3, pages: 3, size: 20, skip: 40, from: 41, to: 45, total: 45 });
@@ -87,3 +113,17 @@ test("per-account sign-in attempts allow ten per minute, then reset after the wi
   assert.ok(later.allowed); assert.equal(later.count, 1);
 });
 
+test("a published body read back from jsonb, with object keys in another order, still fits its source (2026-12-03)", async () => {
+  const { findExam } = await import("../src/modules/exams/definitions.ts");
+  const base = findExam("sat-full-01");
+  // jsonb sorts object keys by length, then bytes; a figure or Choose-TWO letters come back reordered.
+  const jsonb = value => Array.isArray(value) ? value.map(jsonb) : value && typeof value === "object"
+    ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a.length - b.length || (a < b ? -1 : a > b ? 1 : 0)).map(([k, v]) => [k, jsonb(v)])) : value;
+  const stored = jsonb(JSON.parse(JSON.stringify(base)));
+  assert.ok(JSON.stringify(stored) !== JSON.stringify(JSON.parse(JSON.stringify(base))), "the reorder changes the text");
+  assert.equal(validateContentShape(base, stored), true);
+  assert.deepEqual(overrideDifferences(base, stored), []);
+  const figure = stored.stages.flatMap(stage => stage.questions ?? []).find(question => question.figure);
+  figure.figure = { ...figure.figure, src: figure.figure.src + "?x" };
+  assert.equal(validateContentShape(base, stored), false, "a changed figure is still refused");
+});

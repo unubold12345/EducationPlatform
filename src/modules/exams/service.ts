@@ -1,9 +1,10 @@
 import "server-only";
+import { snapshotAudioRevision } from "@/modules/exams/audio-files";
 import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
 import { Prisma } from "@/generated/prisma/client";
 import { getExam } from "@/modules/content/published";
-import { createExamState, editExam, expireStages, makeReport, skipStages, stageFor, stageSeconds, validateExamEdit } from "./engine";
+import { createExamState, editExam, expireStages, freezeVerdicts, makeReport, skipStages, stageFor, stageSeconds, validateExamEdit } from "./engine";
 import { isAdmin } from "@/modules/admin/service";
 import type { ExamState, PublicExamAttempt } from "./types";
 import { MockAccessRequired } from "./payments";
@@ -28,7 +29,7 @@ function publicMock(row:Row,state:ExamState,now:number,knownStage?:string):Publi
     groups:current.variants?current.groups?.filter(group=>current.questions.some(question=>question.groupId===group.id)):current.groups,
     questions:current.questions.map(({id,number,domain,prompt,passage,options,kind,maxWords,minWords,figure,points,groupId,optionLabels,compactOptions,matcher,context,hsk,toefl,topik,window})=>({id,number,domain,prompt,passage,options,kind,maxWords,minWords,points,groupId,optionLabels,compactOptions,matcher,context,...(figure?{figure}:{}),...(hsk?{hsk}:{}),...(toefl?{toefl}:{}),...(topik?{topik}:{}),...(window?{window}:{})})),
   } : null;
-  return {id:row.id,slug:row.slug,title:state.definition.title,program:state.definition.program,subject:state.definition.subject,audioRevision:state.definition.audioRevision??1,revision:row.revision,stageIndex:state.stageIndex,
+  return {id:row.id,slug:row.slug,title:state.definition.title,program:state.definition.program,subject:state.definition.subject,audioRevision:snapshotAudioRevision(state.definition)??1,revision:row.revision,stageIndex:state.stageIndex,
     stage,serverNow:new Date(now).toISOString(),deadline:state.deadline,stageStartedAt:state.stageStartedAt,responses:state.responses,flags:state.flags,
     completed:state.completed,finishedAt:state.finishedAt,timeline:state.definition.stages.map(({title,kind},index)=>({title,seconds:stageSeconds(state,index),kind})),
     report:state.finishedAt ? makeReport(state) : null,recordings:row.recordings,
@@ -69,10 +70,16 @@ export async function accessMock(id:string,userId:string,input?:unknown,knownSta
       if(input.revision!==row.revision)throw new ApiError(409,"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.");
       editExam(state,input);
     }
+    const frozen=freezeVerdicts(state);
     if(expired||input!==undefined) {
       const changed=await tx.mockAttempt.updateMany({where:{id,userId,revision:row.revision},data:{state:json(state),revision:{increment:1},...(state.finishedAt?{status:"SUBMITTED",activeKey:null}:{})}});
       if(changed.count!==1)throw new ApiError(409,"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.");
       row={...row,revision:row.revision+1};
+    } else if(frozen) {
+      // A plain read of a sitting finished before verdicts were kept: store them once. A read that lost the race to
+      // another read keeps its own copy (the same verdicts) and does not fail.
+      const changed=await tx.mockAttempt.updateMany({where:{id,userId,revision:row.revision},data:{state:json(state),revision:{increment:1}}});
+      if(changed.count===1)row={...row,revision:row.revision+1};
     }
     return publicMock(row,state,now,knownStage);
   });
@@ -103,6 +110,7 @@ export async function skipMock(id:string,userId:string,input:unknown) {
       skipStages(state,now,mode);
       await tx.adminAudit.create({data:{actorId:userId,action:"skip-mock-stage",target:id,reason:mode==="finish"?"Цагтай mock-ийг эрт дуусгаж дүнг нээсэн":"Цагтай mock-ийн хэсгийг алгассан",details:{slug:row.slug,mode,fromStage:from,toStage:state.stageIndex,finished:Boolean(state.finishedAt)}}});
     }
+    freezeVerdicts(state);
     const changed=await tx.mockAttempt.updateMany({where:{id,userId,revision:row.revision},data:{state:json(state),revision:{increment:1},...(state.finishedAt?{status:"SUBMITTED",activeKey:null}:{})}});
     if(changed.count!==1)throw new ApiError(409,"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.");
     return publicMock({...row,revision:row.revision+1},state,now);
@@ -117,8 +125,9 @@ export async function ownMock(id:string,userId:string) {
 }
 
 /**
- * Stops the student's own open sitting and discards it. A sitting whose time has already run out is not discarded:
- * it is saved as finished, like any read would, and the page opens its results. Ending needs no plan or purchase.
+ * Stops the student's own open sitting and discards it: its answers, recordings and grades are deleted, as the page says.
+ * A sitting whose time has already run out is not discarded: it is saved as finished, like any read would, and the page
+ * opens its results. Ending needs no plan or purchase.
  */
 export async function endMock(id:string,userId:string):Promise<{status:"ended"|"finished";slug:string}> {
   const db=getDb();
@@ -129,9 +138,10 @@ export async function endMock(id:string,userId:string):Promise<{status:"ended"|"
     const state=row.state as unknown as ExamState;
     if(row.status!=="IN_PROGRESS"||state.finishedAt)return {status:"finished",slug:row.slug};
     const finished=expireStages(state,Date.now())&&Boolean(state.finishedAt);
+    if(finished)freezeVerdicts(state);
     // Revision CAS: an autosave from the open page between the read and this write retries the read.
     const changed=await db.mockAttempt.updateMany({where:{id,userId,status:"IN_PROGRESS",revision:row.revision},
-      data:finished?{state:json(state),revision:{increment:1},status:"SUBMITTED",activeKey:null}:{status:ENDED_STATUS,activeKey:null,revision:{increment:1}}});
+      data:finished?{state:json(state),revision:{increment:1},status:"SUBMITTED",activeKey:null}:{state:json({...state,responses:{},flags:[]}),status:ENDED_STATUS,activeKey:null,revision:{increment:1}}});
     if(changed.count!==1)continue;
     if(finished)return {status:"finished",slug:row.slug};
     await Promise.all([db.mockRecording.deleteMany({where:{attemptId:id}}),db.mockGrade.deleteMany({where:{attemptId:id}})]);

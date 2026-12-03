@@ -33,7 +33,8 @@ export function JlptSection({stage,slug,attemptId,elapsed,answers,flags,disabled
  }
  const position=listening?listeningPosition(slug,elapsed,version):null;
  const livePart=position&&!position.ended?position.part:null;
- const [selected,setSelected]=useState(0),[followed,setFollowed]=useState(livePart),[readings,setReadings]=useState(true),[sheetOpen,setSheetOpen]=useState(false);
+ // A page reloaded during the recording opens on the part that is playing, not on 問題1.
+ const [selected,setSelected]=useState(livePart?livePart-1:0),[followed,setFollowed]=useState(livePart),[readings,setReadings]=useState(true),[sheetOpen,setSheetOpen]=useState(false);
  if(livePart!==followed){setFollowed(livePart);if(livePart)setSelected(livePart-1);}
  const page=pages[Math.min(selected,pages.length-1)];
  const groupIndex=Math.max(0,stage.groups?.findIndex(g=>g.id===page?.groupId)??0);

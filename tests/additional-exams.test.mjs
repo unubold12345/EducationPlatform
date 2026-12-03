@@ -57,15 +57,21 @@ test("new SAT banks have 147 distinct IDs per form, valid options, numeric keys 
   assert.equal(ids.size,1176);assert.equal(openings.size,satPapers.length);
 });
 
-test("every SAT Math module keys A–D about equally, never three in a row (balanceKeys, 2026-11-30)",()=>{
+test("every SAT module keys A–D about equally, never three in a row, each in its own order (balanceKeys, 2026-12-03)",()=>{
+  const sequences=new Map();
   for(let n=1;n<=9;n++){
     const exam=findExam(slug('sat',n));
-    for(const bank of [exam.stages[3].questions,...Object.values(exam.stages[4].variants)]){
+    for(const bank of [exam.stages[0].questions,...Object.values(exam.stages[1].variants),exam.stages[3].questions,...Object.values(exam.stages[4].variants)]){
       const keys=bank.filter(q=>q.options).map(q=>q.options.indexOf(q.answers[0])),counts=[0,1,2,3].map(k=>keys.filter(key=>key===k).length);
       assert.ok(Math.max(...counts)-Math.min(...counts)<=1,`${bank[0].id}: ${counts}`);
       assert.ok(keys.every((key,i)=>i<2||key!==keys[i-1]||key!==keys[i-2]),bank[0].id);
+      // Before 2026-12-03 every module repeated one of a few letter sequences, so one form's keys predicted another's.
+      const sequence=keys.join('');
+      assert.ok(!sequences.has(sequence),`${bank[0].id} repeats the key order of ${sequences.get(sequence)}`);
+      sequences.set(sequence,bank[0].id);
     }
   }
+  assert.equal(sequences.size,9*6);
 });
 
 test("SAT Reading and Writing option lengths do not give the key away, in Mocks 01–09 and the free mock (2026-11-30)",()=>{
@@ -113,18 +119,21 @@ test("SAT typed fractions also accept the rounded or truncated decimals that fil
       checked++;
     }
   }
-  assert.equal(checked,25);
+  assert.equal(checked,11);
 });
 
 test("new SAT numeric answers agree with independent arithmetic and reject extraneous radical roots",()=>{
+  // Q18 of forms 03–09 asks each form's probability in its own setting (2026-12-03); form 02 keeps a/(a + b).
+  const q18={first:{3:24/40,4:4/6,5:7/30,6:3/12,7:(32-9)/32,8:3/8*40,9:3/10},lower:{3:2/6,4:(6+5)/20,5:18/30,6:4/20,7:1-0.35,8:7/(1/4)-7,9:3/8},
+    higher:{3:45/(45+30),4:(60-(28+22-9))/60,5:5/8*4/7,6:0.25*0.6,7:1-(1/2)**3,8:4*4/(10*8),9:18/(54+18)}};
   for(const p of satPapers)for(const [route,r] of [['lower',0],['first',1],['higher',2]]){
     const qs=additionalMath(p,route),a=p*3+r+2,b=a+3;
     // Module 2 has its own items since 2026-11-13: the lower route is a separate bank (phone plan, 2(x − p), √(x − p),
     // spinner, isosceles base angle, garden perimeter), the higher route ends with a conditional probability and a 30°
     // side. Since 2026-11-30 the first route ends with a parallel-line angle, 180 − (30 + 5p), typed like the others.
-    const expected=route==='higher'?{3:b,7:a+b,12:2*a-1,17:a/(a+b),20:4*p,21:8*a}
-      :route==='lower'?{3:p+2,7:b,12:(p+1)**2+p,17:a/(a+b),20:(180-(20+4*p))/2,21:2*(a+b)}
-      :{3:p+r+2,7:b+2*p,12:((2*p+1)**2-1)/2,17:a/(a+b),20:4*p,21:180-(30+5*p)};
+    const expected=route==='higher'?{3:b,7:a+b,12:2*a-1,17:q18[route][p]??a/(a+b),20:4*p,21:8*a}
+      :route==='lower'?{3:p+2,7:b,12:(p+1)**2+p,17:q18[route][p]??a/(a+b),20:(180-(20+4*p))/2,21:2*(a+b)}
+      :{3:p+r+2,7:b+2*p,12:((2*p+1)**2-1)/2,17:q18[route][p]??a/(a+b),20:4*p,21:180-(30+5*p)};
     for(const [i,value] of Object.entries(expected))assert.equal(isCorrect(qs[i],String(value)),true,`${p}/${route}/${i}`);
     if(route==='higher'){
       const root=Number(qs[12].answers[0]);assert.equal(Math.sqrt(root+(a-1)**2),root-(a-1));assert.equal(isCorrect(qs[12],'0'),false);
@@ -170,7 +179,7 @@ test("new IELTS forms have distinct full-length readings, evidence-based complet
     for(const q of write.questions){assert.ok(!writing.has(q.prompt));writing.add(q.prompt);}
     assert.equal(prep.questions[0].prompt,long.questions[0].prompt);assert.ok(!cues.has(long.questions[0].prompt));cues.add(long.questions[0].prompt);
     const state=createExamState(e,0);
-    while(!state.finishedAt){for(const q of stageFor(state).questions)if(q.answers.length)state.responses[q.id]=q.answers[0];expireStages(state,Date.parse(state.deadline));}
+    while(!state.finishedAt){for(const q of stageFor(state).questions)if(q.answers.length)state.responses[q.id]=q.letters?q.answers[q.letters.at]:q.answers[0];expireStages(state,Date.parse(state.deadline));}
     const report=makeReport(state);assert.deepEqual(report.sections.map(s=>[s.correct,s.total,s.pending]),[[40,40,0],[40,40,0],[0,0,2],[0,0,12]]);
   }
   assert.equal(texts.size,15);assert.equal(writing.size,10);assert.equal(cues.size,5);

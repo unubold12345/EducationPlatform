@@ -302,12 +302,12 @@
       "kind": "detail",
       "prompt": "What should employees do with their receipts under the new system?",
       "options": [
-       "Upload photos of them to an app",
        "Mail them to the Finance Department",
+       "Upload photos of them to an app",
        "Attach them to a paper expense form",
        "Give them to their team leader"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Шинэ системд баримт бүрийн зургийг утсаараа авч, аппликейшнд оруулна гэжээ. Багийн ахлагчаар зөвхөн сургалтад бүртгүүлдэг тул D, цаасан маягтыг хүлээн авахаа больсон тул C буруу.",
       "evidence": "take a photo of each receipt with your phone and upload it to the app"
      }
@@ -326,11 +326,11 @@
       "prompt": "What is the main purpose of the email?",
       "options": [
        "To tell Mr. Mendes that his car will be ready a day late",
-       "To ask Mr. Mendes to choose a different pickup office",
+       "To confirm a booking and explain the rules about fuel",
        "To explain why Mr. Mendes was charged $6 for fuel",
-       "To confirm a booking and explain the rules about fuel"
+       "To ask Mr. Mendes to choose a different pickup office"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Имэйлд захиалгыг (6-р сарын 14, 10:00 цаг) баталгаажуулаад, дараа нь шатахууны дүрмийг тайлбарласан. 6 доллар бол машиныг дүүргэлгүй буцаасан үед нэг галлон тутамд авах төлбөр тул C буруу.",
       "evidence": "Your compact car will be ready for pickup at our Airport Road office on Saturday, June 14, at 10:00 a.m."
      },
@@ -341,11 +341,11 @@
       "prompt": "What can be inferred about the prepaid fuel option?",
       "options": [
        "It costs $6 for each gallon in the tank.",
-       "It saves the renter from refilling the tank.",
+       "It is included in the price of every compact car.",
        "It must be chosen when the reservation is made.",
-       "It is included in the price of every compact car."
+       "It saves the renter from refilling the tank."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Урьдчилан төлөх сонголтоор бүтэн савны үнийг урьдчилж төлөөд, машиныг хэдий хэмжээний шатахуунтай ч буцааж болно. Тэгэхээр буцаахын өмнө сав дүүргэх шаардлагагүй. Энэ сонголтыг «at pickup» буюу машин авахдаа сонгодог тул C буруу.",
       "evidence": "you pay for a full tank in advance and can return the car with any amount of fuel left"
      },
@@ -355,12 +355,12 @@
       "kind": "detail",
       "prompt": "What does Mr. Mendes need to bring when he picks up the car?",
       "options": [
-       "The card he booked with",
+       "A letter showing his home address",
        "A copy of his airline ticket",
        "A receipt from a gas station",
-       "A letter showing his home address"
+       "The card he booked with"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Эхний догол мөрөнд жолооны үнэмлэх болон захиалга хийсэн кредит картаа авчрахыг хүссэн. Онгоцны тийз, шатахуун түгээх станцын баримт, гэрийн хаягийн тухай дурдаагүй.",
       "evidence": "Please bring your driver's license and the credit card you used to book."
      }
@@ -379,12 +379,12 @@
       "prompt": "What is wrong with the heater?",
       "options": [
        "It makes a loud noise at night.",
-       "Its light will not turn on.",
        "It does not blow out warm air.",
+       "Its light will not turn on.",
        "It turns itself off every hour."
       ],
-      "answer": 2,
-      "explanation": "Жона халаагчийн гэрэл асдаг ч «no warm air comes out» буюу дулаан агаар гарахгүй байна гэжээ. Гэрэл асдаг тул B буруу.",
+      "answer": 1,
+      "explanation": "Жона халаагчийн гэрэл асдаг ч «no warm air comes out» буюу дулаан агаар гарахгүй байна гэжээ. Гэрэл асдаг тул C буруу.",
       "evidence": "The light comes on, but no warm air comes out."
      },
      {
@@ -394,11 +394,11 @@
       "prompt": "What will Jonah most likely do this afternoon?",
       "options": [
        "Send an email to the landlord",
-       "Stay at his lab until the evening",
+       "Wait at home after his lab has ended",
        "Buy a new blanket at a store",
-       "Wait at home after his lab has ended"
+       "Stay at his lab until the evening"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Жона 2 цаг хүртэл лабораторид байгаад шууд гэртээ ирнэ гэжээ; Айко түүнийг засварчин ирж магадгүй тул үдээс хойш гэртээ байгаарай гэж гуйсан. Байрны эзэнд Айко өөрөө имэйл бичнэ тул A буруу.",
       "evidence": "I have a lab until 2:00, but I'll come straight back after that."
      }
@@ -416,12 +416,12 @@
       "kind": "detail",
       "prompt": "How many people can visit a museum with one pass?",
       "options": [
-       "One adult and as many as four children",
        "Two adults and up to three children",
+       "One adult and as many as four children",
        "Three adults and no children",
        "Two adults but no children"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Нэг тасалбар хоёр насанд хүрэгч, гурав хүртэлх хүүхдийг оруулна гэжээ. Хүүхэд оруулах боломжтой тул D, насанд хүрэгч хоёроос илүүгүй тул C буруу.",
       "evidence": "Each pass admits two adults and up to three children."
      },
@@ -448,10 +448,10 @@
       "options": [
        "Reserving a pass three weeks before a visit",
        "Picking up a pass on the morning of a visit",
-       "Letting a friend use a pass you borrowed",
-       "Borrowing a pass to visit a garden"
+       "Borrowing a pass to visit a garden",
+       "Letting a friend use a pass you borrowed"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Дүрэмд тасалбарыг сунгах, бусдад өгөх боломжгүй гэжээ. 30 хоногийн өмнө захиалах, очих өдрийн өглөө авах, цэцэрлэгт хүрээлэнгийн тасалбар авах нь бүгд зөвшөөрөгдсөн."
      }
     ]
@@ -472,13 +472,13 @@
       "kind": "factual",
       "prompt": "According to the passage, why have biologists found play puzzling?",
       "options": [
-       "It is seen in very few kinds of animals.",
+       "It has real costs for the animals that do it.",
        "Young animals play for only a few minutes a day.",
        "It makes young animals more alert to danger.",
-       "It has real costs for the animals that do it."
+       "It is seen in very few kinds of animals."
       ],
-      "answer": 3,
-      "explanation": "1-р догол мөрөнд тоглох нь эрч хүч зарцуулж, гэмтэл учруулж болох, тоглож буй амьтад аюулд бага анхаардаг гэжээ. «pay less attention to danger» гэсэн нь C-гийн эсрэг, «many species» гэсэн тул A буруу.",
+      "answer": 0,
+      "explanation": "1-р догол мөрөнд тоглох нь эрч хүч зарцуулж, гэмтэл учруулж болох, тоглож буй амьтад аюулд бага анхаардаг гэжээ. «pay less attention to danger» гэсэн нь C-гийн эсрэг, «many species» гэсэн тул D буруу.",
       "evidence": "Because play uses energy and can lead to injuries, and because playing animals pay less attention to danger"
      },
      {
@@ -488,11 +488,11 @@
       "prompt": "The word \"rehearsing\" in the passage is closest in meaning to",
       "options": [
        "forgetting",
-       "practicing",
        "watching",
+       "practicing",
        "inventing"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "«rehearse» гэдэг нь ямар нэг зүйлийг жинхэнэ хийхээс өмнө давтан бэлтгэх, дасгал хийх гэсэн утгатай. Зулзага утсан бөмбөг мөшгөхдөө хожим ан хийхэд хэрэгтэй чадвараа дадлагажуулж байна.",
       "evidence": "seems to be rehearsing the skills it will later need to hunt"
      },
@@ -517,12 +517,12 @@
       "kind": "purpose",
       "prompt": "Why does the author mention landing awkwardly or being knocked over?",
       "options": [
-       "To give examples of unexpected events in play",
+       "To explain why larger animals let smaller ones win",
        "To describe the injuries that make play dangerous",
        "To show how kittens catch the animals they hunt",
-       "To explain why larger animals let smaller ones win"
+       "To give examples of unexpected events in play"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Зохиогч эвгүй газардах, түлхэгдэж унах зэргийг «unpredictable situations» буюу гэнэтийн нөхцөлийн жишээ болгон дурджээ. Эдгээр нь тоглоомын аюулыг бус, амьтад хэрхэн тайван байж сурдгийг харуулах тул B буруу.",
       "evidence": "By putting themselves in unpredictable situations, such as landing awkwardly or being knocked over"
      },
@@ -534,10 +534,10 @@
       "options": [
        "Use signals to show that their bites are not serious",
        "Allow smaller partners to win",
-       "Hold back their strength",
-       "Share food after the game ends"
+       "Share food after the game ends",
+       "Hold back their strength"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "3-р догол мөрөнд нохойнууд хазалт нь ноцтой биш гэдгийг дохиогоор илэрхийлдэг, том амьтад хүчээ барьж, заримдаа жижиг амьтдад хожиж өгдөг гэжээ. Тоглосны дараа хоол хуваалцах тухай дурдаагүй."
      }
     ]
@@ -685,12 +685,12 @@
       "kind": "detail",
       "prompt": "What must people do to get back a lost item?",
       "options": [
-       "Fill out a form on the center's website",
        "Describe the item and show an ID card",
+       "Fill out a form on the center's website",
        "Pay a small fee at the front desk",
        "Call the center before they come"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Мэдэгдэлд эд зүйлээ авахын тулд ажилтанд түүнийгээ тайлбарлаж, зурагтай үнэмлэх үзүүлнэ гэжээ.",
       "evidence": "To collect an item, describe it to a staff member and show a photo ID."
      },
@@ -723,12 +723,12 @@
       "kind": "detail",
       "prompt": "What does Lena say about the hostel's location?",
       "options": [
-       "It is near both the station and the beach.",
-       "It is far from the center of the city.",
        "It is next to a busy airport.",
+       "It is far from the center of the city.",
+       "It is near both the station and the beach.",
        "It is a long walk from the nearest train station."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Сэтгэгдэлд буудал галт тэрэгний буудлаас таван минутын зайтай, далайн эрэгт ойрхон гэжээ. Тиймээс D буруу.",
       "evidence": "the hostel is a five-minute walk from the train station and close to the beach"
      },
@@ -740,10 +740,10 @@
       "options": [
        "A noisy room at night",
        "No hot water in the evening",
-       "Dirty showers",
-       "No Wi-Fi in the bedrooms"
+       "No Wi-Fi in the bedrooms",
+       "Dirty showers"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Шүршүүр «clean» буюу цэвэрхэн байсан гэж бичжээ. Шуугиантай өрөө, оройн цагаар халуун усгүй, унтлагын өрөөнд Wi-Fi ажиллахгүй байсан нь бүгд дурдагдсан асуудлууд."
      },
      {
@@ -752,13 +752,13 @@
       "kind": "inference",
       "prompt": "Who would Lena most likely recommend the hostel to?",
       "options": [
-       "Someone who needs to work online in the bedroom",
        "A traveler who wants a cheap place near the beach",
+       "Someone who needs to work online in the bedroom",
        "A guest who wants a private and quiet room",
        "Someone who likes to take hot showers at night"
       ],
-      "answer": 1,
-      "explanation": "Сүүлийн өгүүлбэрт далайн эрэгт ойрхон хямд газар хайж байгаа бол сайн сонголт гэжээ. Унтлагын өрөөнд Wi-Fi ажиллахгүй тул A, өрөө найман ортой, шуугиантай тул C буруу.",
+      "answer": 0,
+      "explanation": "Сүүлийн өгүүлбэрт далайн эрэгт ойрхон хямд газар хайж байгаа бол сайн сонголт гэжээ. Унтлагын өрөөнд Wi-Fi ажиллахгүй тул B, өрөө найман ортой, шуугиантай тул C буруу.",
       "evidence": "It is a good choice if you want a cheap place near the beach"
      }
     ]
@@ -910,12 +910,12 @@
       "kind": "factual",
       "prompt": "According to the passage, why does reverse osmosis usually use less energy than the older method?",
       "options": [
-       "It avoids boiling large amounts of water.",
+       "It allows salt to pass through its membranes.",
        "It removes the salt without using any pressure.",
        "It produces no brine as a waste product.",
-       "It allows salt to pass through its membranes."
+       "It avoids boiling large amounts of water."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "2-р догол мөрөнд урвуу осмос их хэмжээний усыг буцалгах зардлаас зайлсхийдэг тул хамаагүй бага эрчим хүч зарцуулдаг гэжээ. Энэ арга өндөр даралт ашигладаг тул B, бүх үйлдвэр давсны өтгөн уусмал гаргадаг тул C буруу.",
       "evidence": "Because it avoids the expense of boiling large volumes of water, reverse osmosis generally consumes far less energy."
      },
@@ -926,11 +926,11 @@
       "prompt": "The word \"imitates\" in the passage is closest in meaning to",
       "options": [
        "replaces",
-       "speeds up",
        "copies",
+       "speeds up",
        "depends on"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "«imitate» гэдэг нь дууриах, хуулбарлах гэсэн утгатай. Хамгийн эртний арга ус ууршиж, хөрөөд дахин ус болдог байгалийн эргэлтийг давтдаг тул «copies» тохирно.",
       "evidence": "The oldest method imitates the natural water cycle"
      },
@@ -942,10 +942,10 @@
       "options": [
        "It is lighter than ordinary seawater.",
        "It is produced only by the older heating method.",
-       "It can be released safely anywhere along a coast.",
-       "Its effects depend partly on the way it is released."
+       "Its effects depend partly on the way it is released.",
+       "It can be released safely anywhere along a coast."
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "3-р догол мөрөнд давсны уусмалыг зохих ёсоор тараахгүй бол далайн ёроолд живж, тэнд амьдардаг организмд хор хүргэж болно гэжээ. Тэгэхээр нөлөө нь хэрхэн гаргаж буйгаас хамаарна. «dense» буюу нягт, живдэг тул A буруу.",
       "evidence": "Where it is not spread out properly, this dense brine can sink to the seabed and harm the organisms living there."
      },
@@ -956,11 +956,11 @@
       "prompt": "How does the third paragraph relate to the second paragraph?",
       "options": [
        "It describes a third method that is cheaper than both methods in the second paragraph.",
-       "It discusses problems that remain despite the methods described in the second paragraph.",
+       "It shows that reverse osmosis harms sea life more than the older method does.",
        "It explains why most new plants still use the method that heats seawater.",
-       "It shows that reverse osmosis harms sea life more than the older method does."
+       "It discusses problems that remain despite the methods described in the second paragraph."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "2-р догол мөрөнд давсыг ялгах хоёр аргыг тайлбарласан бол 3-р догол мөр «Even so» гэж эхэлж, эдгээр аргын үед ч хэвээр үлддэг өртөг, байгаль орчны сөрөг талыг авч үзнэ. Шинэ үйлдвэрүүд урвуу осмос ашигладаг тул C буруу.",
       "evidence": "Even so, desalination remains costly, and it has environmental drawbacks."
      },

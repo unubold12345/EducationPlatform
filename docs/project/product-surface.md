@@ -124,5 +124,13 @@ pass and Claude Code finished it. Not yet converted: `src/modules/dashboard/**` 
 - Tests: `tests/toefl-listening-tests.test.mjs` (blueprint and clocks of all ten, every recording against its manifest
   and script, length rule and key spread, nothing secret in the public test, clip and id allowlists, recordings and
   scripts opening with the sitting, a whole sitting, the clock rules, request shapes, defensive state reading).
+- Answer letters redrawn (2026-12-03): the keys ran in fours (122 of 140 runs of four questions used each letter once;
+  tests 01/06, 02/07, 03/08 and 04/09 had nearly the same letters). `scripts/maintenance/toefl-workshop-rekey.py` redrew
+  every module above chance level, swapping each key with the option at its new letter and those two letters in its
+  Mongolian explanation (463 keys; now 17 such runs of 140, no two tests alike). Saved progress stores option indices:
+  `rekey.json` (server only) maps each moved question, `readTestState` moves progress saved before the re-key (answers,
+  result letters, explanations; `src/modules/workshops/rekey-state.ts`) and every save is stamped `keys: 2`. The runner
+  sends the revision in an `x-test-keys` header; a page opened before the re-key gets 409 and its reload note. The
+  builder refuses more than one such run in a module of up to 15 questions, two in a longer one.
 - Not done: no teacher has reviewed the tests or the Mongolian explanations; nobody has listened to the recordings; the
   mobile API does not list these tests.

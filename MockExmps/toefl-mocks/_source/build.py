@@ -316,7 +316,7 @@ def check_lengths(questions: list[dict], where: str, rep: Report) -> None:
                            f"({share:.0%}; 10-38 % allowed): rewrite options so that length is no clue")
 
 
-def check_keys(keys: list[str], where: str, rep: Report, low: float = 0.15, high: float = 0.36) -> None:
+def check_keys(keys: list[str], where: str, rep: Report, low: float = 0.15, high: float = 0.36, module: bool = True) -> None:
     if not keys:
         return
     counts = Counter(keys)
@@ -329,6 +329,10 @@ def check_keys(keys: list[str], where: str, rep: Report, low: float = 0.15, high
         run = run + 1 if a == b else 1
         if run == 4:
             rep.err(where, f"four identical keys in a row ({a})")
+    # Runs 1-4, 5-8, ... that use each letter once (2026-12-03): by chance about 1 in 11; see make_key_plan.py.
+    quartets = sum(len(set(keys[i:i + 4])) == 4 for i in range(0, len(keys) - 3, 4))
+    if module and quartets > (1 if len(keys) <= 15 else 2):
+        rep.err(where, f"{quartets} runs of four questions use all four letters once; redraw the module's plan")
 
 
 def choice_items(tasks: list[dict]) -> list[dict]:
@@ -500,7 +504,7 @@ def validate(form: dict, rep: Report) -> None:
         check_plan(module_keys, planned.get("reading", {}).get(module), f"{tag} reading {module}", rep)
         reading_keys += module_keys
     check_lengths(reading_questions, f"{tag} reading (all modules)", rep)
-    check_keys(reading_keys, f"{tag} reading (all modules)", rep, 0.18, 0.33)
+    check_keys(reading_keys, f"{tag} reading (all modules)", rep, 0.18, 0.33, module=False)
     formats = [t.get("format") for m in READING_PLAN for t in form["reading"].get(m, []) if t.get("type") == "daily_life"]
     if len(set(formats)) < 5:
         rep.err(f"{tag} reading", "the six daily-life texts must use at least five different formats")
@@ -537,7 +541,7 @@ def validate(form: dict, rep: Report) -> None:
         check_plan(module_keys, planned.get("listening", {}).get(module), f"{tag} listening {module}", rep)
         check_lengths(module_questions, f"{tag} listening {module}", rep)
         listening_keys += module_keys
-    check_keys(listening_keys, f"{tag} listening (all modules)", rep, 0.19, 0.31)
+    check_keys(listening_keys, f"{tag} listening (all modules)", rep, 0.19, 0.31, module=False)
     accents = Counter(v.split("-")[1] for v in voices if v in VOICES)
     for accent in ("US", "UK", "AU"):
         if accents[accent] < 6:

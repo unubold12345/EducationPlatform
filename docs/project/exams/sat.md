@@ -83,3 +83,18 @@ stopping): [assessments](../assessments.md).
 - SAT texts show a block of "a | b | c" lines as a table (`PassagePane` `tables`, set for SAT in the runner, practice
   and pace). Other programmes use " | " in ordinary lines, so they keep plain paragraphs.
 - Results are raw scores. There is no 200–800 scaled score.
+
+### Review fixes (2026-12-03, Claude Code)
+
+- Answer box: every grid-in carries `maxChars: 5` (`satGridAnswers`, also the free SAT paper through `free/content.ts`).
+  The server (`validateExamEdit` with `boxLimit`) and Practice (`validResponse`) refuse a longer typed answer, with one more
+  character for a leading minus; the runner, pace trainer and Practice inputs use the same `maxLength`. Before this,
+  0.470588 scored although the real box takes five characters.
+- Typed expressions: `sameMathValue` also evaluates both sides at every positive literal of either side, so an answer that
+  is undefined where the key is defined is a different answer ((x² − 64)/(2(x − 8)) is not x/2 + 4; 2ln x and ln x² still
+  agree). A function power such as sin(x)^2 reads as (sin x)², and sin(x²) stays different.
+- Q18 of forms 03–09: each form and route asks its probability in its own setting (`probabilityItems`: survey counts, a
+  number cube, multiples, a ratio, "at least one", a reverse count, letters of a word; the higher route uses two-way
+  tables, a Venn count, drawing without replacement, percentages, coin flips, area and a café table). Form 02 keeps its
+  item and ID; the others got a new ID version. `tests/additional-exams.test.mjs` checks each key against its own arithmetic.
+- Admin overrides of SAT items published before `maxChars` are stale and fall back to the source (see admin-content).

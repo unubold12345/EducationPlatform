@@ -62,8 +62,8 @@ Starting October 1, all expense reports must be submitted through ClaimPath, our
    *purpose* · Санамж бичгийн эхэнд 10-р сарын 1-ээс зардлын тайланг шинэ онлайн «ClaimPath» системээр илгээнэ гэж мэдэгджээ. 9-р сарын 30 бол цаасан маягт хүлээн авах сүүлийн өдөр болохоос тайлан өгөх хугацаа биш тул D буруу. · «Starting October 1, all expense reports must be submitted through ClaimPath, our new online system.»
 
 22. What should employees do with their receipts under the new system?
-   A. Upload photos of them to an app ✓
-   B. Mail them to the Finance Department
+   A. Mail them to the Finance Department
+   B. Upload photos of them to an app ✓
    C. Attach them to a paper expense form
    D. Give them to their team leader
    *detail* · Шинэ системд баримт бүрийн зургийг утсаараа авч, аппликейшнд оруулна гэжээ. Багийн ахлагчаар зөвхөн сургалтад бүртгүүлдэг тул D, цаасан маягтыг хүлээн авахаа больсон тул C буруу. · «take a photo of each receipt with your phone and upload it to the app»
@@ -90,23 +90,23 @@ Northgate Car Rental
 
 23. What is the main purpose of the email?
    A. To tell Mr. Mendes that his car will be ready a day late
-   B. To ask Mr. Mendes to choose a different pickup office
+   B. To confirm a booking and explain the rules about fuel ✓
    C. To explain why Mr. Mendes was charged $6 for fuel
-   D. To confirm a booking and explain the rules about fuel ✓
+   D. To ask Mr. Mendes to choose a different pickup office
    *purpose* · Имэйлд захиалгыг (6-р сарын 14, 10:00 цаг) баталгаажуулаад, дараа нь шатахууны дүрмийг тайлбарласан. 6 доллар бол машиныг дүүргэлгүй буцаасан үед нэг галлон тутамд авах төлбөр тул C буруу. · «Your compact car will be ready for pickup at our Airport Road office on Saturday, June 14, at 10:00 a.m.»
 
 24. What can be inferred about the prepaid fuel option?
    A. It costs $6 for each gallon in the tank.
-   B. It saves the renter from refilling the tank. ✓
+   B. It is included in the price of every compact car.
    C. It must be chosen when the reservation is made.
-   D. It is included in the price of every compact car.
+   D. It saves the renter from refilling the tank. ✓
    *inference* · Урьдчилан төлөх сонголтоор бүтэн савны үнийг урьдчилж төлөөд, машиныг хэдий хэмжээний шатахуунтай ч буцааж болно. Тэгэхээр буцаахын өмнө сав дүүргэх шаардлагагүй. Энэ сонголтыг «at pickup» буюу машин авахдаа сонгодог тул C буруу. · «you pay for a full tank in advance and can return the car with any amount of fuel left»
 
 25. What does Mr. Mendes need to bring when he picks up the car?
-   A. The card he booked with ✓
+   A. A letter showing his home address
    B. A copy of his airline ticket
    C. A receipt from a gas station
-   D. A letter showing his home address
+   D. The card he booked with ✓
    *detail* · Эхний догол мөрөнд жолооны үнэмлэх болон захиалга хийсэн кредит картаа авчрахыг хүссэн. Онгоцны тийз, шатахуун түгээх станцын баримт, гэрийн хаягийн тухай дурдаагүй. · «Please bring your driver's license and the credit card you used to book.»
 
 ### Read in Daily Life
@@ -124,16 +124,16 @@ Aiko (7:57 a.m.): Thanks! There's an extra blanket in my closet.
 
 26. What is wrong with the heater?
    A. It makes a loud noise at night.
-   B. Its light will not turn on.
-   C. It does not blow out warm air. ✓
+   B. It does not blow out warm air. ✓
+   C. Its light will not turn on.
    D. It turns itself off every hour.
-   *detail* · Жона халаагчийн гэрэл асдаг ч «no warm air comes out» буюу дулаан агаар гарахгүй байна гэжээ. Гэрэл асдаг тул B буруу. · «The light comes on, but no warm air comes out.»
+   *detail* · Жона халаагчийн гэрэл асдаг ч «no warm air comes out» буюу дулаан агаар гарахгүй байна гэжээ. Гэрэл асдаг тул C буруу. · «The light comes on, but no warm air comes out.»
 
 27. What will Jonah most likely do this afternoon?
    A. Send an email to the landlord
-   B. Stay at his lab until the evening
+   B. Wait at home after his lab has ended ✓
    C. Buy a new blanket at a store
-   D. Wait at home after his lab has ended ✓
+   D. Stay at his lab until the evening
    *inference* · Жона 2 цаг хүртэл лабораторид байгаад шууд гэртээ ирнэ гэжээ; Айко түүнийг засварчин ирж магадгүй тул үдээс хойш гэртээ байгаарай гэж гуйсан. Байрны эзэнд Айко өөрөө имэйл бичнэ тул A буруу. · «I have a lab until 2:00, but I'll come straight back after that.»
 
 ### Read in Daily Life
@@ -158,8 +158,8 @@ Rules:
 ```
 
 28. How many people can visit a museum with one pass?
-   A. One adult and as many as four children
-   B. Two adults and up to three children ✓
+   A. Two adults and up to three children ✓
+   B. One adult and as many as four children
    C. Three adults and no children
    D. Two adults but no children
    *detail* · Нэг тасалбар хоёр насанд хүрэгч, гурав хүртэлх хүүхдийг оруулна гэжээ. Хүүхэд оруулах боломжтой тул D, насанд хүрэгч хоёроос илүүгүй тул C буруу. · «Each pass admits two adults and up to three children.»
@@ -174,8 +174,8 @@ Rules:
 30. Which of the following is NOT allowed by the library's rules?
    A. Reserving a pass three weeks before a visit
    B. Picking up a pass on the morning of a visit
-   C. Letting a friend use a pass you borrowed ✓
-   D. Borrowing a pass to visit a garden
+   C. Borrowing a pass to visit a garden
+   D. Letting a friend use a pass you borrowed ✓
    *negative* · Дүрэмд тасалбарыг сунгах, бусдад өгөх боломжгүй гэжээ. 30 хоногийн өмнө захиалах, очих өдрийн өглөө авах, цэцэрлэгт хүрээлэнгийн тасалбар авах нь бүгд зөвшөөрөгдсөн.
 
 ### Read an Academic Passage · Animal behavior
@@ -187,16 +187,16 @@ Rules:
 (3) Play also seems to build social skills. When dogs play-fight, they use special signals, such as lowering the front of the body while keeping the rear up, to show that their bites are not serious. Larger animals often hold back when playing with smaller ones and sometimes let them win. In this way, young animals learn how to cooperate and how to judge the strength of others.
 
 31. According to the passage, why have biologists found play puzzling?
-   A. It is seen in very few kinds of animals.
+   A. It has real costs for the animals that do it. ✓
    B. Young animals play for only a few minutes a day.
    C. It makes young animals more alert to danger.
-   D. It has real costs for the animals that do it. ✓
-   *factual* · 1-р догол мөрөнд тоглох нь эрч хүч зарцуулж, гэмтэл учруулж болох, тоглож буй амьтад аюулд бага анхаардаг гэжээ. «pay less attention to danger» гэсэн нь C-гийн эсрэг, «many species» гэсэн тул A буруу. · «Because play uses energy and can lead to injuries, and because playing animals pay less attention to danger»
+   D. It is seen in very few kinds of animals.
+   *factual* · 1-р догол мөрөнд тоглох нь эрч хүч зарцуулж, гэмтэл учруулж болох, тоглож буй амьтад аюулд бага анхаардаг гэжээ. «pay less attention to danger» гэсэн нь C-гийн эсрэг, «many species» гэсэн тул D буруу. · «Because play uses energy and can lead to injuries, and because playing animals pay less attention to danger»
 
 32. The word "rehearsing" in the passage is closest in meaning to
    A. forgetting
-   B. practicing ✓
-   C. watching
+   B. watching
+   C. practicing ✓
    D. inventing
    *vocabulary* · «rehearse» гэдэг нь ямар нэг зүйлийг жинхэнэ хийхээс өмнө давтан бэлтгэх, дасгал хийх гэсэн утгатай. Зулзага утсан бөмбөг мөшгөхдөө хожим ан хийхэд хэрэгтэй чадвараа дадлагажуулж байна. · «seems to be rehearsing the skills it will later need to hunt»
 
@@ -208,17 +208,17 @@ Rules:
    *inference* · 2-р догол мөрөнд бага тоглож өссөн муурнууд ч чадварлаг анчин болсон гэжээ. Тиймээс ан хийж сурах гол арга нь тоглоом биш байж болно гэж дүгнэнэ. Тоглоом зайлшгүй байсан бол тэд анчин болохгүй байх байсан тул A буруу. · «in some studies, cats that had few chances to play as kittens still became capable hunters»
 
 34. Why does the author mention landing awkwardly or being knocked over?
-   A. To give examples of unexpected events in play ✓
+   A. To explain why larger animals let smaller ones win
    B. To describe the injuries that make play dangerous
    C. To show how kittens catch the animals they hunt
-   D. To explain why larger animals let smaller ones win
+   D. To give examples of unexpected events in play ✓
    *purpose* · Зохиогч эвгүй газардах, түлхэгдэж унах зэргийг «unpredictable situations» буюу гэнэтийн нөхцөлийн жишээ болгон дурджээ. Эдгээр нь тоглоомын аюулыг бус, амьтад хэрхэн тайван байж сурдгийг харуулах тул B буруу. · «By putting themselves in unpredictable situations, such as landing awkwardly or being knocked over»
 
 35. Which of the following is NOT mentioned as something animals do during social play?
    A. Use signals to show that their bites are not serious
    B. Allow smaller partners to win
-   C. Hold back their strength
-   D. Share food after the game ends ✓
+   C. Share food after the game ends ✓
+   D. Hold back their strength
    *negative_factual* · 3-р догол мөрөнд нохойнууд хазалт нь ноцтой биш гэдгийг дохиогоор илэрхийлдэг, том амьтад хүчээ барьж, заримдаа жижиг амьтдад хожиж өгдөг гэжээ. Тоглосны дараа хоол хуваалцах тухай дурдаагүй.
 
 ## Module 2 · Lower
@@ -253,8 +253,8 @@ Front desk hours: Monday to Saturday, 8:00 a.m. to 9:00 p.m.
 ```
 
 46. What must people do to get back a lost item?
-   A. Fill out a form on the center's website
-   B. Describe the item and show an ID card ✓
+   A. Describe the item and show an ID card ✓
+   B. Fill out a form on the center's website
    C. Pay a small fee at the front desk
    D. Call the center before they come
    *detail* · Мэдэгдэлд эд зүйлээ авахын тулд ажилтанд түүнийгээ тайлбарлаж, зурагтай үнэмлэх үзүүлнэ гэжээ. · «To collect an item, describe it to a staff member and show a photo ID.»
@@ -282,25 +282,25 @@ It is a good choice if you want a cheap place near the beach, but bring earplugs
 ```
 
 48. What does Lena say about the hostel's location?
-   A. It is near both the station and the beach. ✓
+   A. It is next to a busy airport.
    B. It is far from the center of the city.
-   C. It is next to a busy airport.
+   C. It is near both the station and the beach. ✓
    D. It is a long walk from the nearest train station.
    *detail* · Сэтгэгдэлд буудал галт тэрэгний буудлаас таван минутын зайтай, далайн эрэгт ойрхон гэжээ. Тиймээс D буруу. · «the hostel is a five-minute walk from the train station and close to the beach»
 
 49. Which of the following is NOT a problem that Lena mentions?
    A. A noisy room at night
    B. No hot water in the evening
-   C. Dirty showers ✓
-   D. No Wi-Fi in the bedrooms
+   C. No Wi-Fi in the bedrooms
+   D. Dirty showers ✓
    *negative* · Шүршүүр «clean» буюу цэвэрхэн байсан гэж бичжээ. Шуугиантай өрөө, оройн цагаар халуун усгүй, унтлагын өрөөнд Wi-Fi ажиллахгүй байсан нь бүгд дурдагдсан асуудлууд.
 
 50. Who would Lena most likely recommend the hostel to?
-   A. Someone who needs to work online in the bedroom
-   B. A traveler who wants a cheap place near the beach ✓
+   A. A traveler who wants a cheap place near the beach ✓
+   B. Someone who needs to work online in the bedroom
    C. A guest who wants a private and quiet room
    D. Someone who likes to take hot showers at night
-   *inference* · Сүүлийн өгүүлбэрт далайн эрэгт ойрхон хямд газар хайж байгаа бол сайн сонголт гэжээ. Унтлагын өрөөнд Wi-Fi ажиллахгүй тул A, өрөө найман ортой, шуугиантай тул C буруу. · «It is a good choice if you want a cheap place near the beach»
+   *inference* · Сүүлийн өгүүлбэрт далайн эрэгт ойрхон хямд газар хайж байгаа бол сайн сонголт гэжээ. Унтлагын өрөөнд Wi-Fi ажиллахгүй тул B, өрөө найман ортой, шуугиантай тул C буруу. · «It is a good choice if you want a cheap place near the beach»
 
 ## Module 2 · Upper
 
@@ -330,31 +330,31 @@ The Doppler effect is the change in a wave's frequency that occurs when its sour
 (3) Even so, desalination remains costly, and it has environmental drawbacks. Besides fresh water, every plant produces a concentrated salty liquid called brine, which is usually pumped back into the sea. Where it is not spread out properly, this dense brine can sink to the seabed and harm the organisms living there. Engineers are therefore designing outlets that mix brine rapidly with the surrounding water.
 
 46. According to the passage, why does reverse osmosis usually use less energy than the older method?
-   A. It avoids boiling large amounts of water. ✓
+   A. It allows salt to pass through its membranes.
    B. It removes the salt without using any pressure.
    C. It produces no brine as a waste product.
-   D. It allows salt to pass through its membranes.
+   D. It avoids boiling large amounts of water. ✓
    *factual* · 2-р догол мөрөнд урвуу осмос их хэмжээний усыг буцалгах зардлаас зайлсхийдэг тул хамаагүй бага эрчим хүч зарцуулдаг гэжээ. Энэ арга өндөр даралт ашигладаг тул B, бүх үйлдвэр давсны өтгөн уусмал гаргадаг тул C буруу. · «Because it avoids the expense of boiling large volumes of water, reverse osmosis generally consumes far less energy.»
 
 47. The word "imitates" in the passage is closest in meaning to
    A. replaces
-   B. speeds up
-   C. copies ✓
+   B. copies ✓
+   C. speeds up
    D. depends on
    *vocabulary* · «imitate» гэдэг нь дууриах, хуулбарлах гэсэн утгатай. Хамгийн эртний арга ус ууршиж, хөрөөд дахин ус болдог байгалийн эргэлтийг давтдаг тул «copies» тохирно. · «The oldest method imitates the natural water cycle»
 
 48. What can be inferred about brine?
    A. It is lighter than ordinary seawater.
    B. It is produced only by the older heating method.
-   C. It can be released safely anywhere along a coast.
-   D. Its effects depend partly on the way it is released. ✓
+   C. Its effects depend partly on the way it is released. ✓
+   D. It can be released safely anywhere along a coast.
    *inference* · 3-р догол мөрөнд давсны уусмалыг зохих ёсоор тараахгүй бол далайн ёроолд живж, тэнд амьдардаг организмд хор хүргэж болно гэжээ. Тэгэхээр нөлөө нь хэрхэн гаргаж буйгаас хамаарна. «dense» буюу нягт, живдэг тул A буруу. · «Where it is not spread out properly, this dense brine can sink to the seabed and harm the organisms living there.»
 
 49. How does the third paragraph relate to the second paragraph?
    A. It describes a third method that is cheaper than both methods in the second paragraph.
-   B. It discusses problems that remain despite the methods described in the second paragraph. ✓
+   B. It shows that reverse osmosis harms sea life more than the older method does.
    C. It explains why most new plants still use the method that heats seawater.
-   D. It shows that reverse osmosis harms sea life more than the older method does.
+   D. It discusses problems that remain despite the methods described in the second paragraph. ✓
    *paragraph_relationship* · 2-р догол мөрөнд давсыг ялгах хоёр аргыг тайлбарласан бол 3-р догол мөр «Even so» гэж эхэлж, эдгээр аргын үед ч хэвээр үлддэг өртөг, байгаль орчны сөрөг талыг авч үзнэ. Шинэ үйлдвэрүүд урвуу осмос ашигладаг тул C буруу. · «Even so, desalination remains costly, and it has environmental drawbacks.»
 
 50. Why does the author mention dry nations in the Middle East?

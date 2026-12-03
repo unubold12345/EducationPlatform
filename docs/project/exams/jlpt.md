@@ -39,3 +39,8 @@ stopping): [assessments](../assessments.md).
 - Timed listening follows the server clock, with no pause/replay; practice can replay one item and reveals its transcript only after checking. Written questions keep shared passages together, use numbered options and support optional authored furigana. Result skill links open focused practice.
 - Per-mock access uses the existing simulated ₮10,000 purchase, or a Гадаад хэл pick (2026-11-13). Raw scores only; no 180-point conversion or pass/fail claim.
 - All questions are original drafts awaiting Japanese-teacher review. Situational text replaces illustrations. Synthetic tracks are shorter than the official listening window; remaining time is answer checking. Native-speaker listening review and learner calibration remain pending.
+
+### Briefing timing (2026-12-03, Claude Code)
+
+- The briefing shows the Listening recording length and the minutes left for checking (about 12 of 30 in N5, 16 of 35 in
+  N4); the official section windows are kept.

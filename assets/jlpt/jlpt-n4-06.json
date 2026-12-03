@@ -1088,12 +1088,12 @@
           "kind": "choice",
           "points": 1,
           "groupId": "jlpt-g-1",
-          "prompt": "旅行に 行く とき、カメラを 持って（　）ください。",
+          "prompt": "あした わたしの うちに 来る とき、カメラを 持って（　）ください。",
           "options": [
-            "きて",
+            "いって",
             "みて",
             "あって",
-            "いって"
+            "きて"
           ],
           "optionLabels": [
             "1",
@@ -1102,10 +1102,10 @@
             "4"
           ],
           "answers": [
-            "いって"
+            "きて"
           ],
-          "answerDisplay": "4. いって",
-          "explanation": "持っていく: take it along when you go."
+          "answerDisplay": "4. きて",
+          "explanation": "持ってくる: bring it to where the speaker is (the speaker's home)."
         },
         {
           "id": "N4-06-G11",

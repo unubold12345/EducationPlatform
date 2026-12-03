@@ -19,10 +19,10 @@
 
 2. (choose the best response)
    A. It's in the studio behind the art museum.
-   B. From ten until noon.
+   B. Messy, but I'd happily go again. ✓
    C. I'd like the blue one, please.
-   D. Messy, but I'd happily go again. ✓
-   *response* · «What was ... like?» гэдэг нь ваар урлах хичээл ямар байсныг асууж байна. Зөвхөн D сэтгэгдлээ хэлсэн: бохир заваан ч дахин очмоор. A хаана, B хэдээс хэд хүртэл гэдгийг хэлсэн, C-д «like» нь авмаар байна гэсэн өөр утгатай.
+   D. From ten until noon.
+   *response* · «What was ... like?» гэдэг нь ваар урлах хичээл ямар байсныг асууж байна. Зөвхөн B сэтгэгдлээ хэлсэн: бохир заваан ч дахин очмоор. A хаана, D хэдээс хэд хүртэл гэдгийг хэлсэн, C-д «like» нь авмаар байна гэсэн өөр утгатай.
 
 ### 3. Choose a Response
 
@@ -40,11 +40,11 @@
 > I'm snowed under with assignments this week, so the movie's out.
 
 4. (choose the best response)
-   A. I heard it might snow on Friday.
+   A. That's fine. It's showing next week too. ✓
    B. The assignment is out on the desk.
-   C. That's fine. It's showing next week too. ✓
+   C. I heard it might snow on Friday.
    D. Let's meet outside the theater at seven, then.
-   *response* · «Snowed under» гэдэг нь ажилд дарагдсан гэсэн хэлц, «the movie's out» нь кино үзэж чадахгүй гэсэн үг. C үүнийг ойлгоод дараа долоо хоногт үзье гэж байна. A хэлцийг шууд утгаар нь авсан, D бол эсрэгээр нь ойлгосон хариу.
+   *response* · «Snowed under» гэдэг нь ажилд дарагдсан гэсэн хэлц, «the movie's out» нь кино үзэж чадахгүй гэсэн үг. A үүнийг ойлгоод дараа долоо хоногт үзье гэж байна. C хэлцийг шууд утгаар нь авсан, D бол эсрэгээр нь ойлгосон хариу.
 
 ### 5. Choose a Response
 
@@ -52,32 +52,32 @@
 
 5. (choose the best response)
    A. I'm lying down because I'm so tired.
-   B. I've seen that film three times already.
+   B. Isn't that it under your notebook? ✓
    C. I calculate it'll take about an hour.
-   D. Isn't that it under your notebook? ✓
-   *response* · Эмэгтэй тооны машинаа хайж байгаа бөгөөд харсан эсэхийг асууж байна. D асуултаар хариулж, хаана байгааг нь зааж байна. A, C нь «lying», «calculate» гэсэн төстэй үгээр төөрөгдүүлнэ.
+   D. I've seen that film three times already.
+   *response* · Эмэгтэй тооны машинаа хайж байгаа бөгөөд харсан эсэхийг асууж байна. B асуултаар хариулж, хаана байгааг нь зааж байна. A, C нь «lying», «calculate» гэсэн төстэй үгээр төөрөгдүүлнэ.
 
 ### 6. Choose a Response
 
 > I don't suppose you've got a stapler I could borrow for a second.
 
 6. (choose the best response)
-   A. I borrowed it from the library for a week.
-   B. Mine's out of staples, I'm afraid. ✓
+   A. Mine's out of staples, I'm afraid. ✓
+   B. I borrowed it from the library for a week.
    C. I suppose it's quite old.
    D. There's a second one in June, I think.
-   *response* · «I don't suppose you've got ...» гэдэг нь үдэгч түр зээлүүлээч гэсэн эелдэг, шууд бус хүсэлт. B «үгүй» гэж хэлэлгүй, минийх үдээсгүй болсон гэж татгалзаж байна. D-д «second» нь хоёр дахь гэсэн өөр утгатай.
+   *response* · «I don't suppose you've got ...» гэдэг нь үдэгч түр зээлүүлээч гэсэн эелдэг, шууд бус хүсэлт. A «үгүй» гэж хэлэлгүй, минийх үдээсгүй болсон гэж татгалзаж байна. D-д «second» нь хоёр дахь гэсэн өөр утгатай.
 
 ### 7. Choose a Response
 
 > Apparently the essay's due this Friday now, not next.
 
 7. (choose the best response)
-   A. Then I'd better start writing tonight. ✓
+   A. It's due to the heavy traffic.
    B. He moved to a new office on Friday, actually.
-   C. It's due to the heavy traffic.
+   C. Then I'd better start writing tonight. ✓
    D. I'd rather go next Friday instead.
-   *response* · Эссэг ирэх баасан гарагт биш, энэ баасан гарагт хураахаар болсон гэсэн мэдээ. Зөв хариу нь үүнд хариу үйлдэл үзүүлсэн A: өнөө оройноос бичиж эхэлье. C-д «due to» нь «-аас болж» гэсэн өөр утгатай.
+   *response* · Эссэг ирэх баасан гарагт биш, энэ баасан гарагт хураахаар болсон гэсэн мэдээ. Зөв хариу нь үүнд хариу үйлдэл үзүүлсэн C: өнөө оройноос бичиж эхэлье. A-д «due to» нь «-аас болж» гэсэн өөр утгатай.
 
 ### 8. Choose a Response
 
@@ -86,20 +86,20 @@
 8. (choose the best response)
    A. It's a quote from a famous poem.
    B. I thought the garage was closed today.
-   C. I did, and the other place wanted even more. ✓
-   D. Second floor, next to the elevators.
-   *response* · Энд «quote» нь засварын үнийн санал, «a second opinion» нь өөр газраас дахин асуух гэсэн үг; эрэгтэй тэгж үзэхийг зөвлөж байна. C асуусан ч нөгөө газар нь бүр үнэтэй байсан гэж хариулж байна. A «quote»-ыг ишлэл гэж, D «second»-ыг давхар гэж ойлгосон.
+   C. Second floor, next to the elevators.
+   D. I did, and the other place wanted even more. ✓
+   *response* · Энд «quote» нь засварын үнийн санал, «a second opinion» нь өөр газраас дахин асуух гэсэн үг; эрэгтэй тэгж үзэхийг зөвлөж байна. D асуусан ч нөгөө газар нь бүр үнэтэй байсан гэж хариулж байна. A «quote»-ыг ишлэл гэж, C «second»-ыг давхар гэж ойлгосон.
 
 ### 9. Choose a Response
 
 > Wasn't the study group supposed to meet in the library today?
 
 9. (choose the best response)
-   A. Check your messages. They moved it to the lounge. ✓
+   A. I met them at a concert last year.
    B. I borrowed three books from there only last week.
    C. I suppose it's quite a large group this semester.
-   D. I met them at a concert last year.
-   *response* · Эмэгтэй бүлэг номын санд уулзах ёстой байсан биз дээ гэж гайхаж байна. A «тийм/үгүй» гэлгүй, газар нь өөрчлөгдсөнийг хэлж байна. Бусад нь «library», «group», «meet» гэсэн үгийг давтсан ч асуултад хариулаагүй.
+   D. Check your messages. They moved it to the lounge. ✓
+   *response* · Эмэгтэй бүлэг номын санд уулзах ёстой байсан биз дээ гэж гайхаж байна. D «тийм/үгүй» гэлгүй, газар нь өөрчлөгдсөнийг хэлж байна. Бусад нь «library», «group», «meet» гэсэн үгийг давтсан ч асуултад хариулаагүй.
 
 ### 10. Choose a Response
 
@@ -108,20 +108,20 @@
 10. (choose the best response)
    A. I looked everywhere for them this morning, even under the desk.
    B. There's a good chance of rain later.
-   C. They slide open if you push the handle.
-   D. I'm in a seminar until then, but Luis might be free. ✓
-   *response* · «Look over» гэдэг нь хянаж үзэх гэсэн үг; эрэгтэй слайдаа үзээд өгөөч гэж гуйж байна. D шууд «үгүй» гэхгүй ч семинартай гэж татгалзаад, өөр хүнийг санал болгож байна. A-д «look for» нь хайх, B-д «chance» нь магадлал гэсэн өөр утгатай.
+   C. I'm in a seminar until then, but Luis might be free. ✓
+   D. They slide open if you push the handle.
+   *response* · «Look over» гэдэг нь хянаж үзэх гэсэн үг; эрэгтэй слайдаа үзээд өгөөч гэж гуйж байна. C шууд «үгүй» гэхгүй ч семинартай гэж татгалзаад, өөр хүнийг санал болгож байна. A-д «look for» нь хайх, B-д «chance» нь магадлал гэсэн өөр утгатай.
 
 ### 11. Choose a Response
 
 > This new registration website is driving me up the wall.
 
 11. (choose the best response)
-   A. I'd rather drive than take the bus there.
+   A. Which part are you stuck on? ✓
    B. The wall was painted only last week.
-   C. Which part are you stuck on? ✓
+   C. I'd rather drive than take the bus there.
    D. I registered my car back in June.
-   *response* · «Driving me up the wall» гэдэг нь уур хүргэж, залхааж байна гэсэн хэлц. C туслахын тулд яг хаана нь гацсаныг асууж байна. A, B нь «drive», «wall» гэсэн үгийг шууд утгаар нь авсан хариу.
+   *response* · «Driving me up the wall» гэдэг нь уур хүргэж, залхааж байна гэсэн хэлц. A туслахын тулд яг хаана нь гацсаныг асууж байна. C, B нь «drive», «wall» гэсэн үгийг шууд утгаар нь авсан хариу.
 
 ### 12. Choose a Response
 
@@ -155,17 +155,17 @@
 > **Student:** That's no problem. I'll book a study room in the library.
 
 13. Why does the exam program fail on the student's laptop?
-   A. The secure browser was set up for a different exam.
+   A. Its system software has not been kept current. ✓
    B. The laptop cannot connect to the campus network.
-   C. Its system software has not been kept current. ✓
+   C. The secure browser was set up for a different exam.
    D. The laptop is too slow after three years.
    *detail* · Оюутан гурван жилийн өмнөх системээ огт шинэчлээгүй гэхэд техникч «асуудал чинь энэ байна», программд шинэ систем хэрэгтэй гэсэн. Кампусын сүлжээний тухай яриа зөвхөн зээлийн зөөврийн компьютерт хамаатай. · «The exam program needs a newer system.»
 
 14. What will the student probably do tomorrow morning?
-   A. Take the test on a borrowed computer in a campus building ✓
+   A. Return the loan laptop before the test begins at nine
    B. Wait at the help desk while her own laptop is updated
    C. Take the test at home on one of the desk's laptops
-   D. Return the loan laptop before the test begins at nine
+   D. Take the test on a borrowed computer in a campus building ✓
    *prediction* · Шинэчлэхэд дөрвөн цаг орох тул техникч зээлийн компьютер санал болгосон; тэр нь зөвхөн кампусын сүлжээнд ажилладаг учраас оюутан номын сангийн өрөө захиална гэсэн. Гэртээ өгөх боломжгүй, харин буцааж өгөх хугацаа нь баасан гараг. · «so you'd have to take the test somewhere on campus, not at home»
 
 ### 15-16. Conversation - Listen to a conversation between two students.
@@ -192,9 +192,9 @@
 
 15. How do the speakers finally decide to divide the presentation?
    A. Each of them will present half of the survey results.
-   B. The man will hand over the background and present the results.
+   B. The woman will cover the results, and the man takes over the ending. ✓
    C. The woman will keep the conclusion and add the results to it.
-   D. The woman will cover the results, and the man takes over the ending. ✓
+   D. The man will hand over the background and present the results.
    *detail* · Эхлээд слайдыг хоёр хуваах, дараа нь эмэгтэй бүх үр дүнг авах санал гарсан ч хоёулаа тохироогүй. Эцэст нь эмэгтэй үр дүнг авч, дүгнэлтээ эрэгтэйд шилжүүлэхээр болсон. · «I take the results, and you take the conclusion off my hands.»
 
 16. What does the woman imply when she says, "I'll hardly say a word"?
@@ -223,9 +223,9 @@
 > **Professor:** That's it exactly. Rewrite just that one paragraph and bring it on Wednesday. If it's on the right track, you can revise the rest for a new grade.
 
 17. What is the professor's main criticism of the essay?
-   A. It presents information without saying what the information means. ✓
+   A. It spends too many pages on children's wages.
    B. It gets several facts about the mills wrong.
-   C. It spends too many pages on children's wages.
+   C. It presents information without saying what the information means. ✓
    D. It shows that he skipped part of the reading.
    *detail* · Профессор эссэг үнэн зөв, уншсан нь илт гэж магтсан ч «юу болсныг хэлдэг, яагаад чухал байсныг бараг хэлдэггүй» гэсэн. Тэгэхээр алдаа нь баримтад биш, тайлбар дутсанд байна; дэлгэрэнгүйг хасах ч шаардлагагүй гэсэн. · «You tell me what happened. You rarely tell me why it mattered.»
 
@@ -260,15 +260,15 @@
 
 19. Why is the customer able to take a framed poster home today?
    A. The shop keeps cut glass ready for urgent orders.
-   B. Her poster is the same size as a frame the shop already has. ✓
-   C. The assistant agreed to finish a custom frame in twenty minutes.
+   B. The assistant agreed to finish a custom frame in twenty minutes.
+   C. Her poster is the same size as a frame the shop already has. ✓
    D. She chose the metal frame, which needs no glass.
    *detail* · Захиалгат жааз арав хоног болдог ч зурагт хуудас нь стандарт хэмжээтэй байсан тул бэлэн жаазанд таарна. Хорин минут бол бэлэн жаазанд хийж өгөх хугацаа, захиалгат жаазных биш. · «That's a standard size, so one of our ready-made frames would fit.»
 
 20. What can be inferred about the customer?
    A. She agrees that the cheaper frame suits the poster better.
-   B. She will come back to collect the poster in ten days.
-   C. She will spend more than she first meant to. ✓
+   B. She will spend more than she first meant to. ✓
+   C. She will come back to collect the poster in ten days.
    D. She would have liked to order the ninety-dollar frame.
    *inference* · Тэр дөчин тав нь төлөвлөснөөс арай их гэж хэлсэн ч захиалгат жааз ерэн орчим доллар гэдгийг сонсоод модон жаазыг авахаар болсон. Тэгэхээр анх бодсоноосоо илүү мөнгө төлнө. · «Forty-five is a bit more than I planned.»
 
@@ -284,8 +284,8 @@
    *purpose* · Зарлагч нислэг есдүгээр биш, хорин гуравдугаар хаалганаас хөөрнө гээд, суух дарааллыг бүлгээр нь тайлбарласан. Есдүгээр хаалга бол хуучин нь; суулт зургаа арван таваас эхлэх тул B ч буруу. · «This flight will now depart from gate twenty-three, not gate nine as shown on your boarding pass.»
 
 22. What should passengers do if no group number is printed on their boarding pass?
-   A. Speak to a member of staff ahead of boarding ✓
-   B. Board at the same time as groups three to five
+   A. Board at the same time as groups three to five
+   B. Speak to a member of staff ahead of boarding ✓
    C. Wait until every numbered group has gone on board
    D. Board at whatever point they like
    *detail* · Бүлгийн дугааргүй зорчигчид суулт эхлэхээс өмнө ширээн дээрх ажилтантай уулзах ёстой. Хүссэн үедээ сууж болно гэдэг нь зөвхөн илүү хугацаа хэрэгтэй зорчигчдод хамаатай. · «please see the agent at the desk before boarding starts, not during it»
@@ -303,8 +303,8 @@
 
 24. What can be inferred about a student who brings a two-page draft on Thursday?
    A. The student will not be placed in a group.
-   B. The student may take part but will miss out on some credit. ✓
-   C. The student must hand in a longer draft by the end of class.
+   B. The student must hand in a longer draft by the end of class.
+   C. The student may take part but will miss out on some credit. ✓
    D. The student's draft will get ten minutes of review.
    *inference* · Ноорог дор хаяж гурван хуудас байх ёстой. Түүнээс бага авчирсан оюутан бусдын ажлыг үзэж болох ч оролцооны оноо авахгүй гэж профессор хэлсэн. · «If you come with less, you can still review others, but you won't receive the participation credit.»
 
@@ -313,8 +313,8 @@
 > Suppose you've just found a wonderful restaurant across town, and you want to tell your friends where it is. Easy. You'd give them an address. Now imagine doing that in complete darkness, without words. That's the problem a honeybee solves every day. When a forager finds a rich patch of flowers, she flies home and performs what we call the waggle dance. She runs in a straight line across the comb, shaking her body from side to side, then circles back and does it again. So what's the message? Two things. First, direction. The comb hangs vertically, and the bee treats straight up as the direction of the sun. If she runs straight up, the food lies toward the sun. If she runs, say, forty degrees to the right of vertical, the food is forty degrees to the right of the sun. Second, distance. The longer each waggle run lasts, the farther away the flowers are. Now, people often assume the other bees watch the dance. They can't. Remember, it's dark in there. They crowd around the dancer and follow her with their antennae, feeling the movements. And here's the part I find remarkable. The sun moves across the sky during the day, and a dancer who stays inside adjusts her angle to match, without going out to check. For years, some scientists doubted all this. They argued that the new foragers simply followed the smell of the flowers. But when researchers later tracked those bees with radar, the bees flew off in the direction the dance had indicated. Smell does help, but only at the end, to pin down the exact flowers.
 
 25. What is the talk mainly about?
-   A. How honeybees decide which flowers are worth visiting
-   B. How honeybees tell one another where food is ✓
+   A. How honeybees tell one another where food is ✓
+   B. How honeybees decide which flowers are worth visiting
    C. Why honeybees build combs that hang vertically
    D. How scientists learned to follow bees by radar
    *main_idea* · Илтгэгч зөгий бүжгээрээ цэцгийн чиглэл, зайг бусад зөгийд хэрхэн дамжуулдгийг тайлбарласан. Радарын судалгаа бол үүнийг баталсан ганц жишээ, сэдэв нь биш.
@@ -336,8 +336,8 @@
 28. What does the professor imply about the smell of flowers?
    A. It tells new foragers how far they need to fly.
    B. It plays no part in the search for food.
-   C. It guides bees only in the last stage of the search. ✓
-   D. It is more reliable than the dance on dark, cloudy days.
+   C. It is more reliable than the dance on dark, cloudy days.
+   D. It guides bees only in the last stage of the search. ✓
    *inference* · Радарын ажиглалтаар зөгий бүжгийн заасан чиглэлд нисдэг нь батлагдсан. Үнэр зөвхөн эцэст нь, яг аль цэцэг болохыг олоход тусалдаг гэсэн тул огт үүрэггүй гэсэн B бас буруу. · «Smell does help, but only at the end, to pin down the exact flowers.»
 
 ### 29-32. Academic Talk - Listen to part of a talk in a history of technology class.
@@ -353,21 +353,21 @@
 
 30. According to the explanation the professor gives, why did Sholes arrange the letters as he did?
    A. To force fast typists to work at a slower, more careful pace
-   B. To place the most common letters under the strongest fingers
-   C. To stop parts of the machine from catching on each other ✓
+   B. To stop parts of the machine from catching on each other ✓
+   C. To place the most common letters under the strongest fingers
    D. To let people type without looking down
    *detail* · Зэрэгцээ хөшүүргүүд дараалан өргөгдөхөд мөргөлдөж гацдаг байсан тул Шолс ойр ойрхон хамт ордог үсгүүдийг холдуулсан. Бичихийг удаашруулах гэсэн нь түгээмэл боловч буруу яриа гэж илтгэгч хэлсэн. · «The aim wasn't slower typing. It was fewer jams.»
 
 31. Why does the professor mention typing schools?
    A. To show where Sholes tried out his first machines
    B. To argue that typing by touch works only on one layout
-   C. To explain why early typewriters cost so much
-   D. To show how training and buying habits tied offices to one layout ✓
+   C. To show how training and buying habits tied offices to one layout ✓
+   D. To explain why early typewriters cost so much
    *function* · Сургуулиуд энэ байрлал дээр сургасан тул албан газрууд бичээчдийн мэддэг машиныг авч, шинэ бичээчид албан газарт байгаа байрлалыг сурсан. Энэ харилцан бие биеэ бататгасан тойргийг харуулах гэж сургуулиудыг дурдсан. · «So offices bought the machines that typists already knew, and new typists learned the layout that offices already had.»
 
 32. What is the professor's opinion of the rival layout from the 1930s?
-   A. It was clearly better but was marketed badly by its inventor.
-   B. Its advantage was probably smaller than its inventor said. ✓
+   A. Its advantage was probably smaller than its inventor said. ✓
+   B. It was clearly better but was marketed badly by its inventor.
    C. It proved slower than the older layout.
    D. It failed because its keys jammed more often than the old ones.
    *attitude* · Зохион бүтээгч нь хамаагүй хурдан гэж мэдэгдсэн ч илтгэгч «хожмын туршилтууд тийм ч итгэл төрүүлээгүй» гэсэн. Гэхдээ удаан байсан гэж хэлээгүй, давуу тал нь эргэлзээтэй гэсэн санаа. · «He claimed it was much faster. Later tests were less convincing, frankly.»
@@ -401,11 +401,11 @@
 > Do you feel like soup tonight?
 
 35. (choose the best response)
-   A. I feel much better now, thanks for asking.
+   A. I had it for lunch. How about noodles? ✓
    B. It was delicious last night.
    C. I felt it too, a minute ago.
-   D. I had it for lunch. How about noodles? ✓
-   *response* · «Feel like» гэдэг нь идмээр байна уу гэсэн үг. D өдөр идсэн гээд өөр хоол санал болгож байна. A, C нь «feel»-ийг биеийн байдал, мэдрэх гэсэн утгаар авсан.
+   D. I feel much better now, thanks for asking.
+   *response* · «Feel like» гэдэг нь идмээр байна уу гэсэн үг. A өдөр идсэн гээд өөр хоол санал болгож байна. D, C нь «feel»-ийг биеийн байдал, мэдрэх гэсэн утгаар авсан.
 
 ### 36. Choose a Response
 
@@ -413,21 +413,21 @@
 
 36. (choose the best response)
    A. The police are on their way now.
-   B. Let's sit down for a minute. ✓
-   C. They're showing a crime film tonight.
+   B. They're showing a crime film tonight.
+   C. Let's sit down for a minute. ✓
    D. They're about two years old.
-   *response* · «Are killing me» гэдэг нь гутал хөл маш их өвтгөж байна гэсэн үг. B түр сууя гэж тусархуу хариулж байна. A, C нь «killing»-ийг шууд утгаар нь ойлгосон, D бол шинэ гутлын тухай ярианд таарахгүй.
+   *response* · «Are killing me» гэдэг нь гутал хөл маш их өвтгөж байна гэсэн үг. C түр сууя гэж тусархуу хариулж байна. A, B нь «killing»-ийг шууд утгаар нь ойлгосон, D бол шинэ гутлын тухай ярианд таарахгүй.
 
 ### 37. Choose a Response
 
 > Who's picking up the cake for the party?
 
 37. (choose the best response)
-   A. Sara said she'd get it on her way. ✓
+   A. Around four o'clock, I think.
    B. At the bakery on Mill Road.
    C. Chocolate, with strawberries on top.
-   D. Around four o'clock, I think.
-   *response* · «Who» гэж хэн бялуу авахыг асууж байна. Зөвхөн A хүний нэр хэлсэн. B хаанаас, C ямар бялуу, D хэдэн цагт гэдэг асуултын хариу.
+   D. Sara said she'd get it on her way. ✓
+   *response* · «Who» гэж хэн бялуу авахыг асууж байна. Зөвхөн D хүний нэр хэлсэн. B хаанаас, C ямар бялуу, A хэдэн цагт гэдэг асуултын хариу.
 
 ### 38. Choose a Response
 
@@ -436,9 +436,9 @@
 38. (choose the best response)
    A. Yes, I'd love to.
    B. It was about fifteen dollars the last time I came.
-   C. I paid him back on Friday.
-   D. Card, please. We have no change today. ✓
-   *response* · Хоёр сонголтын аль нэгийг сонгох асуулт тул «тийм» гэж хариулж болохгүй. D картаар гэж сонгоод, хариулт мөнгө байхгүй гэж шалтгаанаа хэлсэн. B үнэ, C өр буцааж төлсөн тухай өөр яриа.
+   C. Card, please. We have no change today. ✓
+   D. I paid him back on Friday.
+   *response* · Хоёр сонголтын аль нэгийг сонгох асуулт тул «тийм» гэж хариулж болохгүй. C картаар гэж сонгоод, хариулт мөнгө байхгүй гэж шалтгаанаа хэлсэн. B үнэ, D өр буцааж төлсөн тухай өөр яриа.
 
 ### 39. Choose a Response
 
@@ -446,10 +446,10 @@
 
 39. (choose the best response)
    A. I left the money at home today.
-   B. I noted it in my calendar already.
-   C. Any time. I hope you could read them. ✓
+   B. Any time. I hope you could read them. ✓
+   C. I noted it in my calendar already.
    D. Two copies, please, in color.
-   *response* · Эрэгтэй тэмдэглэл зээлүүлсэнд талархаж байна. C «зүгээр ээ» гээд гар бичмэлээ ойлгосон байх гэж найдаж байна. A мөнгө зээлэх тухай, B-д «note» нь тэмдэглэж авах гэсэн үйл үг.
+   *response* · Эрэгтэй тэмдэглэл зээлүүлсэнд талархаж байна. B «зүгээр ээ» гээд гар бичмэлээ ойлгосон байх гэж найдаж байна. A мөнгө зээлэх тухай, C-д «note» нь тэмдэглэж авах гэсэн үйл үг.
 
 ### 40-41. Conversation - Listen to a conversation between two classmates.
 
@@ -479,10 +479,10 @@
    *detail* · Ням гарагт цаг агаар зүгээр ч эрэгтэй эгчийнхээ нүүхэд тусална гэж амласан. Бороо, хальтиргаатай зам бол бямба гарагийн шалтгаан. · «Sunday looks dry, but I promised to help my sister move.»
 
 41. What will the classmates do this Saturday?
-   A. Hike to the lake after the fog clears
+   A. Try an indoor sport in the morning ✓
    B. Help the man's sister move to a new home
    C. Shop for food for the hike
-   D. Try an indoor sport in the morning ✓
+   D. Hike to the lake after the fog clears
    *detail* · Эрэгтэй энэ бямба гарагт дотор авиралтын заал руу явъя гэхэд эмэгтэй зөвшөөрч, аравт уулзахаар тохирсон. Нуур руу явах аялал дараагийн бямба гараг руу хойшилсон. · «We could go to the climbing gym.»
 
 ### 42-43. Announcement - Listen to an announcement in a bakery.
@@ -490,16 +490,16 @@
 > Good morning, shoppers, and welcome to Hartley's Bakery. Today is our free-sample day. Until one o'clock, you can try our new cheese bread and our new apple cake at the table by the door. Please take one piece of each, so there is enough for everyone. If you like what you taste, you're in luck. Both are half price today, but only today. Tomorrow they go back to the normal price. And don't forget to tell us which one you prefer. The winner will stay on our menu all year.
 
 42. What is the announcement mainly about?
-   A. A chance to try two new foods ✓
+   A. A table that customers can reserve
    B. A bakery that opens at one o'clock
-   C. A table that customers can reserve
+   C. A chance to try two new foods ✓
    D. A price rise that starts tomorrow
    *main_idea* · Зарлагч өнөөдөр үнэгүй амталгааны өдөр бөгөөд шинэ бяслагтай талх, алимны бялууг амталж болно гэж хэлсэн. Маргааш үнэ өсөх биш, ердийн үнэдээ буцна; нэг цаг бол амталгаа дуусах цаг.
 
 43. What will happen to the product that customers like more?
-   A. It will be given away free again tomorrow.
+   A. The bakery will keep selling it all year. ✓
    B. It will be sold only at the table by the door.
-   C. The bakery will keep selling it all year. ✓
+   C. It will be given away free again tomorrow.
    D. It will stay at half price all year.
    *detail* · Үйлчлүүлэгчдэд илүү таалагдсан бүтээгдэхүүн бүтэн жил цэсэнд үлдэнэ. Хагас үнэ зөвхөн өнөөдөр үйлчилнэ. · «The winner will stay on our menu all year.»
 
@@ -509,16 +509,16 @@
 
 44. Why is the teacher speaking to the class?
    A. To hand back last week's vocabulary quiz
-   B. To explain the work that students must do by Monday ✓
+   B. To say that there is no homework this weekend
    C. To correct spelling mistakes in a paragraph
-   D. To say that there is no homework this weekend
+   D. To explain the work that students must do by Monday ✓
    *purpose* · Багш амралтын өдрийн гэрийн даалгавар хоёр хэсэгтэй гээд, хоёуланг нь даваа гарагт авчрахыг хэлсэн. Үсгийн алдааг дараа нь шалгана, одоо засаж байгаа юм биш. · «Your homework for the weekend is in two parts.»
 
 45. What does the teacher say about the vocabulary quiz?
-   A. It will take place later than planned. ✓
+   A. It will be held on Monday.
    B. It will cover the questions on page thirty.
    C. It has to be written by hand.
-   D. It will be held on Monday.
+   D. It will take place later than planned. ✓
    *detail* · Шалгалт даваа гарагт биш, лхагва гарагт болно, тэгэхээр хойшилсон. Гараар бичих нь шалгалт биш, догол мөрийн даалгаварт хамаатай. · «The vocabulary quiz is not on Monday anymore. It's on Wednesday»
 
 ### 46-47. Announcement - Listen to an announcement on a city bus.
@@ -528,8 +528,8 @@
 46. Why is the driver making the announcement?
    A. To say that the bus is running late
    B. To invite passengers to visit a market
-   C. To explain that the bus ends at Bridge Square
-   D. To tell passengers that the bus is taking a different road ✓
+   C. To tell passengers that the bus is taking a different road ✓
+   D. To explain that the bus ends at Bridge Square
    *purpose* · Гудамжны захаас болж Кинг гудамж хаалттай тул автобус Ривер замаар тойрч явна гэж жолооч мэдэгдсэн. Автобус Бриж талбайд зогсоод цааш ердийн чиглэлээрээ явна, тэнд дуусахгүй. · «This bus will turn left here and go along River Road.»
 
 47. What should a passenger who is going to the Old Theater do?
@@ -547,21 +547,21 @@
 
 33. (choose the best response)
    A. They went out of their way to visit us in May.
-   B. Chapter two is about twenty pages, I'd say.
+   B. That bad? What did they pick on? ✓
    C. It was kind of them to say so, wasn't it?
-   D. That bad? What did they pick on? ✓
-   *response* · «Didn't go out of their way to be kind» гэдэг нь шүүмжлэгчид хоёрдугаар бүлгийг нэлээд хатуу шүүмжилсэн гэсэн зөөлрүүлсэн хэллэг. D үүнийг ойлгоод «тийм муу юу, юуг нь шүүмжилсэн бэ» гэж асууж байна. C бол магтсан гэж эсрэгээр ойлгосон, B зөвхөн хуудасны тоо хэлсэн.
+   D. Chapter two is about twenty pages, I'd say.
+   *response* · «Didn't go out of their way to be kind» гэдэг нь шүүмжлэгчид хоёрдугаар бүлгийг нэлээд хатуу шүүмжилсэн гэсэн зөөлрүүлсэн хэллэг. B үүнийг ойлгоод «тийм муу юу, юуг нь шүүмжилсэн бэ» гэж асууж байна. C бол магтсан гэж эсрэгээр ойлгосон, D зөвхөн хуудасны тоо хэлсэн.
 
 ### 34. Choose a Response
 
 > If I were you, I'd think twice before citing a blog post in a thesis chapter.
 
 34. (choose the best response)
-   A. Twice, once in March and again in May.
-   B. Point taken. I'll look for a journal article instead. ✓
+   A. Point taken. I'll look for a journal article instead. ✓
+   B. Twice, once in March and again in May.
    C. The post usually arrives before noon on most weekdays.
    D. If I were you, I'd apply for both of them at the same time.
-   *response* · «I'd think twice before ...» гэдэг нь блог иш татах нь тохиромжгүй гэсэн далд шүүмжлэл, зөвлөгөө. B үүнийг хүлээн авч, сэтгүүлийн өгүүлэл хайна гэж байна. A «twice»-ийг шууд тоо гэж, C «post»-ыг шуудан гэж ойлгосон.
+   *response* · «I'd think twice before ...» гэдэг нь блог иш татах нь тохиромжгүй гэсэн далд шүүмжлэл, зөвлөгөө. A үүнийг хүлээн авч, сэтгүүлийн өгүүлэл хайна гэж байна. B «twice»-ийг шууд тоо гэж, C «post»-ыг шуудан гэж ойлгосон.
 
 ### 35. Choose a Response
 
@@ -597,15 +597,15 @@
 36. What does the professor imply when she says, "I do wonder, though, what the ones who finished on Thursday would make of it"?
    A. The assistant ought to ask those students what they think.
    B. Those students may have had upload problems as well.
-   C. Excusing the late reports would be unjust to students who planned ahead. ✓
-   D. Students who finished early have earned additional points.
+   C. Students who finished early have earned additional points.
+   D. Excusing the late reports would be unjust to students who planned ahead. ✓
    *inference* · Профессор туслахыг магтсаныхаа дараа пүрэв гарагт дуусгасан оюутнууд юу гэж бодох бол гэж зөөлөн эсэргүүцсэн. Туслах ч «тэдэнд шударга бус гэж бодож байна уу» гэж ойлгосон; тэр оюутнуудаас асуухыг санал болгоогүй. · «I do wonder, though, what the ones who finished on Thursday would make of it.»
 
 37. How will it be decided which late reports lose points?
-   A. By checking who tried to submit during the outage ✓
+   A. By applying the syllabus rule to all six
    B. By counting how many hours late each report came in
    C. By asking each student to send a written explanation
-   D. By applying the syllabus rule to all six
+   D. By checking who tried to submit during the outage ✓
    *detail* · Профессор системийн бүртгэлийг шалгаж, сайт ажиллахгүй байх үед оруулах гэж оролдсон хүн бүрд бүтэн оноо өгөхийг хэлсэн. Хэдэн цаг хоцорсон нь биш, оролдлого бүртгэгдсэн эсэх шийднэ. · «Anyone who tried to upload while the site was down gets full credit.»
 
 ### 38-39. Announcement - Listen to an announcement in a university classroom.
@@ -614,16 +614,16 @@
 
 38. What is the main purpose of the announcement?
    A. To urge students to visit the center early in the term
-   B. To present a booking system and its penalty for missed sessions ✓
-   C. To announce that the center no longer accepts any walk-in visits
+   B. To announce that the center no longer accepts any walk-in visits
+   C. To present a booking system and its penalty for missed sessions ✓
    D. To apologize for the long waits students had last term
-   *purpose* · Зарлагч ирэх даваа гарагаас урьдчилан цаг захиалдаг болно гээд, хоёр удаа цуцлалгүй ирээгүй бол гуч хоног захиалах эрхгүй болно гэж тайлбарласан. Улирлын сүүлийн хоёр долоо хоногт захиалгагүй очиж болох тул C буруу. · «Starting next Monday, we're replacing drop-in hours with booked appointments.»
+   *purpose* · Зарлагч ирэх даваа гарагаас урьдчилан цаг захиалдаг болно гээд, хоёр удаа цуцлалгүй ирээгүй бол гуч хоног захиалах эрхгүй болно гэж тайлбарласан. Улирлын сүүлийн хоёр долоо хоногт захиалгагүй очиж болох тул B буруу. · «Starting next Monday, we're replacing drop-in hours with booked appointments.»
 
 39. What can be inferred about a student who wants a whole draft reviewed in the last week of term?
    A. The student can see the walk-in tutor for forty minutes.
-   B. The student needs to book twelve hours in advance.
+   B. The student will have to book a session. ✓
    C. The student cannot get any help that late in the term.
-   D. The student will have to book a session. ✓
+   D. The student needs to book twelve hours in advance.
    *inference* · Улирлын төгсгөлд захиалгагүй үйлчлэх багш зөвхөн арван минутаас хэтрэхгүй асуултад хариулна. Бүтэн ноорог үзүүлэхэд дөчин минутын захиалгат уулзалт хэрэгтэй; арван хоёр цаг бол цуцлах хугацаа. · «though only for questions that take ten minutes or less»
 
 ### 40-43. Academic Talk - Listen to part of a talk in an ecology class.
@@ -633,23 +633,23 @@
 40. What is the main purpose of the talk?
    A. To describe how wolves were returned to a national park
    B. To argue that bringing wolves back harmed the elk herds
-   C. To weigh a well-known account against the evidence ✓
-   D. To explain why streams need beavers
+   C. To explain why streams need beavers
+   D. To weigh a well-known account against the evidence ✓
    *purpose* · Илтгэгч чоно бүх экосистемийг сэргээсэн гэсэн алдартай түүхийг ярьчхаад «үүний хэд нь үнэн бэ» гэж асууж, судалгааны баримттай харьцуулсан. Чоныг буцаан нутагшуулсан явц, минж бол зөвхөн нэг хэсэг нь. · «It's a beautiful story. The question is how much of it is true.»
 
 41. Why does the professor mention hunters, bears and a drought?
-   A. To show why the wolves' influence is hard to isolate ✓
+   A. To explain why wolves vanished from the park in the first place
    B. To list further changes that the wolves set off
-   C. To explain why wolves vanished from the park in the first place
+   C. To show why the wolves' influence is hard to isolate ✓
    D. To prove that wolves had no effect on elk numbers
    *function* · Тэр жилүүдэд анчид, баавгай, пума, ган зэрэг нь бас бугын тоонд нөлөөлж байсан тул чонын нөлөөг бусдаас нь ялгахад хэцүү гэдгийг харуулах гэж дурдсан. Чоно огт нөлөөгүй гэж хэлээгүй. · «So separating the wolves' effect from everything else is hard.»
 
 42. What did the long-term study plots show about willows?
-   A. They recovered wherever elk were fenced out.
+   A. They often stayed small unless they were given better access to water. ✓
    B. They grew tall only where wolves hunted most often.
    C. They were eaten mainly by returning beavers.
-   D. They often stayed small unless they were given better access to water. ✓
-   *detail* · Бугыг оруулахгүйгээр хашсан талбайд ч олон бургас намхан хэвээр байсан бөгөөд зөвхөн хиймэл далангаар хөрсний усны түвшинг дээшлүүлсэн газарт ургасан. Тэгэхээр хашаа дангаараа хангалтгүй байсан тул A буруу. · «many remained short even where elk were fenced out, unless the water level in the ground was raised with artificial dams»
+   D. They recovered wherever elk were fenced out.
+   *detail* · Бугыг оруулахгүйгээр хашсан талбайд ч олон бургас намхан хэвээр байсан бөгөөд зөвхөн хиймэл далангаар хөрсний усны түвшинг дээшлүүлсэн газарт ургасан. Тэгэхээр хашаа дангаараа хангалтгүй байсан тул D буруу. · «many remained short even where elk were fenced out, unless the water level in the ground was raised with artificial dams»
 
 43. What is the professor's attitude toward the popular story about the wolves?
    A. It is a myth with no factual basis at all.
@@ -670,16 +670,16 @@
    *main_idea* · Илтгэгч нэгдсэн цаг засгийн газраас биш, галт тэрэгний цагийн хуваарь гэсэн арилжааны асуудлаас үүссэн, хууль зөвхөн хожим баталгаажуулсан гэж дүгнэсэн. Тиймээс засгийн газар албадсан гэсэн C эсрэг санаа.
 
 45. Why does the professor mention public clocks with two minute hands?
-   A. To explain how station staff checked the timetables
+   A. To illustrate that towns were slow to give up their own time ✓
    B. To show how inaccurate town clocks used to be
-   C. To illustrate that towns were slow to give up their own time ✓
+   C. To explain how station staff checked the timetables
    D. To describe a device that ended the confusion
    *function* · Бүгд төмөр замын цагийг баяртай хүлээж авсан гэж бодож болох ч тийм биш байсныг харуулах жишээ: зарим хот олон жил орон нутгийн цагаа хадгалж, зарим нийтийн цагт минутын хоёр зүү тавьж хоёр цагийг зэрэг үзүүлж байсан. · «Some towns went on keeping local time for years, and a few public clocks were even fitted with two minute hands, one for each.»
 
 46. What does the professor imply about the law passed in 1880?
    A. It was passed against the wishes of the railway companies.
-   B. It made official a practice that was already common. ✓
-   C. It was the first step toward introducing railway time.
+   B. It was the first step toward introducing railway time.
+   C. It made official a practice that was already common. ✓
    D. It applied only to towns with a station.
    *inference* · Илтгэгч «хууль зөвхөн 1880 онд гүйцэж ирсэн» гээд, төмөр замын аль хэдийн хэрэглэж байсан цаг хуулийн цаг болсон гэсэн. Тэгэхээр хууль шинэ юм эхлүүлээгүй, байсан практикийг баталгаажуулсан. · «The law caught up only in eighteen eighty, when the time already kept by the railways became legal time across Great Britain.»
 

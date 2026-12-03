@@ -32,3 +32,10 @@ stopping): [assessments](../assessments.md).
   14; Reading 11, 13, 24, 25); keys, explanations and the scripts are unchanged, so no audio was regenerated. The briefing
   said "no band score" beside "Оноо + AI band"; it now says Listening and Reading give raw scores and Writing and Speaking an
   AI practice band. The pack and `assets/free-mocks/ielts-academic-free.json` were rebuilt; no other free mock changed.
+
+### JLPT N4 free paper re-keyed (2026-12-03, Claude Code)
+
+- Its vocabulary and grammar keys rotated through 1–4 (7 of 10 four-item blocks were permutations, about 1 by chance).
+  `artifacts/qa/jlpt-n4-free-rekey.py` (seeded, scratch) moved each key to a balanced, unpatterned position in
+  `MockExmps/free/jlpt/jlpt-n4-free.json`; options, keys, IDs and distractor order are otherwise unchanged. Listening stays
+  as recorded, so its two blocks remain. Rebuilt with `build-free-mocks.mjs`.

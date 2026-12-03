@@ -160,8 +160,9 @@ class Parser {
     throw new Unreadable();
   }
   // sin(2x), sin2x and ln3 take the product that follows; a further function starts a new factor (sinx·cosx).
+  // A bracketed argument is only the bracket: sin(x)^2 is (sin x)², as written, not sin(x²) (2026-12-03).
   private argument(): Node {
-    if (this.isOp("(")) return this.power();
+    if (this.isOp("(")) return this.postfix();
     let node = this.power();
     while (this.startsFactor(false)) node = { t: "op", o: "*", a: node, b: this.power() };
     return node;
@@ -242,6 +243,13 @@ function read(text: string): Reading | null {
 const SAMPLES = [0.731, 1.618, 2.414, -0.577, 3.302, -1.414, 0.259, 4.123, 1.205, -2.236, 5.871, 7.389, 9.142, 12.566, 17.321, 25.133];
 const near = (a: number, b: number) => Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
 
+function literals(node: Node, into = new Set<number>()): Set<number> {
+  if (node.t === "num") { if (node.v > 0 && node.v <= 1e6) into.add(node.v); }
+  else if (node.t === "op") { literals(node.a, into); literals(node.b, into); }
+  else if (node.t !== "var") literals(node.a, into);
+  return into;
+}
+
 /** True when both answers name the same value, expression or equation; null when either cannot be read. */
 export function sameMathValue(expected: string, given: string): boolean | null {
   const left = read(expected), right = read(given);
@@ -249,6 +257,13 @@ export function sameMathValue(expected: string, given: string): boolean | null {
   if (left.equation !== right.equation) return false;
   if (left.vars.size !== right.vars.size || [...left.vars].some(name => !right.vars.has(name))) return false;
   const names = [...left.vars].sort();
+  // Domain probes (2026-12-03): the sample points miss a hole such as (x²−64)/(2(x−8)) at the x=8 the task names, so
+  // each variable also takes the positive numbers written in either answer; one side defined and the other not there
+  // means they differ. Positive only, so ln(x²) is not set against 2ln(x) at a negative point.
+  for (const value of [...literals(left.node), ...literals(right.node)].slice(0, 12)) for (const name of names) {
+    const scope = Object.fromEntries(names.map((other, j) => [other, other === name ? value : SAMPLES[3 * j % SAMPLES.length] + 0.0137 * j]));
+    if (Number.isFinite(evaluate(left.node, scope)) !== Number.isFinite(evaluate(right.node, scope))) return false;
+  }
   const points = names.length
     ? SAMPLES.map((_, point) => Object.fromEntries(names.map((name, j) => [name, SAMPLES[(point + 3 * j) % SAMPLES.length] + 0.0137 * j])))
     : [{}];

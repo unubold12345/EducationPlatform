@@ -137,3 +137,19 @@ stopping): [assessments](../assessments.md).
   check the bundle sizes in `.next/server/app/api/**/route.js.nft.json` after a build. Mocks 07–12 had one recording set until the
   recorded-Listening revision (audio revision 4 above); an attempt without `audioRevision` keeps the synthetic set. Scripts stay out of the definition (and so out of attempt snapshots); practice
   mode reads them by part after a check. Teacher review and learner calibration remain pending.
+
+### Review fixes (2026-12-03, Claude Code)
+
+- Choose TWO/THREE sets carry `letters: { ids, at }`; `answers` is the whole set in order and `answers[letters.at]` is the
+  item's own key. Practice reveals every letter of the set (`answerValues`); an admin edit may not change `letters`.
+- Article variants (`withVariants`, `articleSlot` in `ielts-hard.ts`): "a/an/the + key" is accepted only where the gap
+  stands alone, follows a verb that takes a noun, or follows a preposition ("of" takes only "the"). No variants for keys
+  that start with a capital, a digit or £, a preposition or an article, that hold an article, or are one -ing word; more
+  uncountable nouns (water, money, glass …) take no a/an.
+- Recorded Listening: two slips in the recordings are marked in the transcript, not changed: Mock 04 Part 1 "31st of
+  September [sic …]" and Mock 07 Part 3, whose introduction says social psychology while the students say political
+  science. Both are corrections in `scripts/build/ielts-real-listening-fixes/NN.json`.
+- The briefing gives each recorded Listening stage its recording length and the minutes left for checking
+  (`listeningNote` in `briefing-summary.ts`); the official section time is kept. The same note shows for JLPT, HSK, TOPIK.
+- AI grading: a Speaking stage without per-question transcripts is transcribed from its whole recording; one with no
+  recording and nothing written is graded as empty. The grade panel retries a failed load up to six times with back-off.

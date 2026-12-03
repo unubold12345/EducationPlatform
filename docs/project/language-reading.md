@@ -222,3 +222,9 @@ out: [ai-credits](./ai-credits.md).
   - The production build.
   - A refused text in the app: none was refused there. The unit tests and the credit ledger tests cover it.
   - Medium and long texts in the app (probes only).
+
+### Once-only recordings resume after a reload (2026-12-03, Claude Code)
+
+- In the JLPT, HSK, TOPIK and TOEFL Listening test runners the play-once player saves its position every 2 seconds
+  (`playing: { clip, at }` beside the page and the heard clips) and carries on from there after a reload, so a reload no
+  longer plays a recording again from the start.

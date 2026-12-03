@@ -117,3 +117,14 @@ stopping): [assessments](../assessments.md).
   started on 2.0 and still open would ask for a part 4 that is gone). The 3.0 layout follows public descriptions; no official
   sample paper was available. All items await a Chinese teacher's review. The free HSK 1 half mock is still 2.0.
 - Tests: `tests/hsk.test.mjs` (rewritten for 3.0) and `tests/hsk_smoke.py` (3.0 practice incl. Writing, full sittings).
+
+### Old HSK 2.0 sittings and the free paper (2026-12-03, Claude Code)
+
+- Results of the HSK 2.0 papers (definition version 1 of Mocks 01–03 at both levels) play their own recordings again:
+  `assets/hsk-audio-legacy/` (24 files from `82c9ce9^`, about 35 MB), timings in `hsk/audio-catalog-legacy.json`, route
+  `/api/mock-attempts/[id]/audio/hsk-legacy` (traced in `next.config.ts`). `snapshotAudioRevision` gives such a snapshot
+  revision 0; current definitions never use it. The 29 pictures those papers showed are back in the public HSK folder.
+- `build-hsk-mocks.mjs` no longer deletes pictures: an unchanged picture keeps its name and a changed one is written under
+  `<name>.<sha8>.svg`, so a picture an old result names never changes. `tests/hsk.test.mjs` allows exactly those 29 unused files.
+- The free HSK 1 paper still uses the HSK 2.0 format: its hub tile says "HSK 2.0 хэлбэр" and its briefing explains that the
+  paid forms use HSK 3.0 (worldwide from 2026-12-13).

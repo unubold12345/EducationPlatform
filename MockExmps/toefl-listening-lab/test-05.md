@@ -18,22 +18,22 @@
 > Which of these two jackets do you think suits me better?
 
 2. (choose the best response)
-   A. The gray one, definitely. ✓
-   B. I bought mine in the sale last winter.
+   A. I bought mine in the sale last winter.
+   B. The gray one, definitely. ✓
    C. It's suitable for cold weather only.
    D. Size medium.
-   *response* · Эрэгтэй хоёр хүрэмний аль нь илүү зохиж байгааг асууж байна. Зөвхөн A сонголт хийсэн: саарал нь. B өөрийнхөө хүрмийг хэзээ авснаа, D хэмжээг хэлсэн, C-д «suit»-тэй төстэй «suitable» гэсэн үг орсон.
+   *response* · Эрэгтэй хоёр хүрэмний аль нь илүү зохиж байгааг асууж байна. Зөвхөн B сонголт хийсэн: саарал нь. A өөрийнхөө хүрмийг хэзээ авснаа, D хэмжээг хэлсэн, C-д «suit»-тэй төстэй «suitable» гэсэн үг орсон.
 
 ### 3. Choose a Response
 
 > What's that noise coming from upstairs?
 
 3. (choose the best response)
-   A. It comes in three colors, as far as I know, and two sizes.
+   A. The neighbors are putting in a new floor. ✓
    B. On the fourth floor.
    C. Turn it up a little.
-   D. The neighbors are putting in a new floor. ✓
-   *response* · Эмэгтэй дээд давхраас гарч байгаа чимээ юу болохыг асууж байна. Зөвхөн D тайлбарласан: хөршүүд шинэ шал тавьж байна. A «comes» гэсэн үгийг өөр утгаар давтсан, B зөвхөн давхар хэлсэн.
+   D. It comes in three colors, as far as I know, and two sizes.
+   *response* · Эмэгтэй дээд давхраас гарч байгаа чимээ юу болохыг асууж байна. Зөвхөн A тайлбарласан: хөршүүд шинэ шал тавьж байна. D «comes» гэсэн үгийг өөр утгаар давтсан, B зөвхөн давхар хэлсэн.
 
 ### 4. Choose a Response
 
@@ -41,32 +41,32 @@
 
 4. (choose the best response)
    A. Take two tablets with a glass of water.
-   B. What's gone wrong now? ✓
-   C. Turn right at the end of the corridor.
+   B. Turn right at the end of the corridor.
+   C. What's gone wrong now? ✓
    D. The project is due on the ninth.
-   *response* · «Turning into a real headache» гэдэг нь төсөл их төвөг удаж байна гэсэн хэлц. B санаа тавьж, одоо юу болоо вэ гэж асууж байна. A «headache»-ийг жинхэнэ толгойн өвчин гэж шууд утгаар нь авсан, C «turn» гэсэн үгийг зам заах утгаар хэрэглэсэн.
+   *response* · «Turning into a real headache» гэдэг нь төсөл их төвөг удаж байна гэсэн хэлц. C санаа тавьж, одоо юу болоо вэ гэж асууж байна. A «headache»-ийг жинхэнэ толгойн өвчин гэж шууд утгаар нь авсан, B «turn» гэсэн үгийг зам заах утгаар хэрэглэсэн.
 
 ### 5. Choose a Response
 
 > You didn't happen to record yesterday's lecture, did you?
 
 5. (choose the best response)
-   A. Only the first half, I'm afraid. ✓
+   A. It happened right outside the lecture hall.
    B. The record for that race was broken in June.
-   C. It happened right outside the lecture hall.
+   C. Only the first half, I'm afraid. ✓
    D. He did, twice.
-   *response* · «You didn't happen to ..., did you?» гэдэг нь өчигдрийн лекцийг бичиж авсан бол өгөөч гэсэн эелдэг хүсэлт. A харамсалтай нь зөвхөн эхний хагасыг гэж хариулсан. B «record»-ыг дээд амжилт гэж, C «happen»-ыг болсон явдал гэж өөр утгаар авсан.
+   *response* · «You didn't happen to ..., did you?» гэдэг нь өчигдрийн лекцийг бичиж авсан бол өгөөч гэсэн эелдэг хүсэлт. C харамсалтай нь зөвхөн эхний хагасыг гэж хариулсан. B «record»-ыг дээд амжилт гэж, A «happen»-ыг болсон явдал гэж өөр утгаар авсан.
 
 ### 6. Choose a Response
 
 > If you're going past the print shop anyway, my poster should be ready by now.
 
 6. (choose the best response)
-   A. I went past it on the bus this morning.
+   A. Happy to. Is it under your name or the club's? ✓
    B. The shop prints T-shirts as well.
-   C. Happy to. Is it under your name or the club's? ✓
+   C. I went past it on the bus this morning.
    D. It was ready on time.
-   *response* · Эрэгтэй шууд гуйхгүй ч хэвлэлийн газраар дайрах юм бол зурагт хуудсыг минь аваад ирээч гэсэн санааг илэрхийлж байна. C дуртайяа зөвшөөрч, хэний нэр дээр байгааг асууж байна. A зөвхөн «went past» гэсэн үгийг давтсан, хүсэлтэд хариулаагүй.
+   *response* · Эрэгтэй шууд гуйхгүй ч хэвлэлийн газраар дайрах юм бол зурагт хуудсыг минь аваад ирээч гэсэн санааг илэрхийлж байна. A дуртайяа зөвшөөрч, хэний нэр дээр байгааг асууж байна. C зөвхөн «went past» гэсэн үгийг давтсан, хүсэлтэд хариулаагүй.
 
 ### 7. Choose a Response
 
@@ -75,9 +75,9 @@
 7. (choose the best response)
    A. I put it up on the wall beside the mirror.
    B. Eighty is a good score for a first attempt.
-   C. It's time to rent a bigger car.
-   D. Again? That's outrageous. ✓
-   *response* · «Put the rent up» гэдэг нь түрээсийн төлбөрийг нэмсэн гэсэн үг; эмэгтэй муу мэдээ дуулгаж байна. D «дахиад уу, энэ чинь арай хэтэрч байна» гэж хариу үйлдэл үзүүлж байна. A «put up»-ыг хананд өлгөх гэж, B «eighty»-г оноо гэж ойлгосон.
+   C. Again? That's outrageous. ✓
+   D. It's time to rent a bigger car.
+   *response* · «Put the rent up» гэдэг нь түрээсийн төлбөрийг нэмсэн гэсэн үг; эмэгтэй муу мэдээ дуулгаж байна. C «дахиад уу, энэ чинь арай хэтэрч байна» гэж хариу үйлдэл үзүүлж байна. A «put up»-ыг хананд өлгөх гэж, B «eighty»-г оноо гэж ойлгосон.
 
 ### 8. Choose a Response
 
@@ -85,10 +85,10 @@
 
 8. (choose the best response)
    A. Hold it out in front of you with both hands, like this.
-   B. Back everything up, just in case it doesn't. ✓
-   C. The term ends in June.
+   B. The term ends in June.
+   C. Back everything up, just in case it doesn't. ✓
    D. It holds about two liters.
-   *response* · «Hold out» гэдэг нь тэсэх, эвдрэлгүй ажиллах гэсэн үг; эрэгтэй хуучин компьютер нь улирал дуустал тэсэх эсэхэд эргэлзэж байна. B тэсэхгүй бол гээд бүх юмаа нөөцөлж хадгалахыг зөвлөж байна. A «hold out»-ыг гараа сунгаж барих гэж шууд утгаар нь авсан.
+   *response* · «Hold out» гэдэг нь тэсэх, эвдрэлгүй ажиллах гэсэн үг; эрэгтэй хуучин компьютер нь улирал дуустал тэсэх эсэхэд эргэлзэж байна. C тэсэхгүй бол гээд бүх юмаа нөөцөлж хадгалахыг зөвлөж байна. A «hold out»-ыг гараа сунгаж барих гэж шууд утгаар нь авсан.
 
 ### 9. Choose a Response
 
@@ -106,33 +106,33 @@
 > I was wondering whether you might have room for one more in your car on Saturday.
 
 10. (choose the best response)
-   A. We're already five, but Hana is driving too. ✓
+   A. One more, please.
    B. The room on the second floor is free every Saturday morning.
    C. I wonder what it costs.
-   D. One more, please.
-   *response* · «Have room for one more» гэдэг нь машинд нэг хүний суудал байна уу гэсэн үг; эрэгтэй эелдгээр хамт явах хүсэлт гаргаж байна. A шууд «үгүй» гэхгүй ч бид аль хэдийн тавуулаа гэж татгалзаад, Хана бас машинтай явна гэж өөр гарц зааж байна. B «room»-ыг өрөө гэж ойлгосон.
+   D. We're already five, but Hana is driving too. ✓
+   *response* · «Have room for one more» гэдэг нь машинд нэг хүний суудал байна уу гэсэн үг; эрэгтэй эелдгээр хамт явах хүсэлт гаргаж байна. D шууд «үгүй» гэхгүй ч бид аль хэдийн тавуулаа гэж татгалзаад, Хана бас машинтай явна гэж өөр гарц зааж байна. B «room»-ыг өрөө гэж ойлгосон.
 
 ### 11. Choose a Response
 
 > Honestly, that documentary went completely over my head.
 
 11. (choose the best response)
-   A. It flew right over the roof of the house.
-   B. I got lost halfway through, too. ✓
+   A. I got lost halfway through, too. ✓
+   B. It flew right over the roof of the house.
    C. I'd keep your head down if I were you.
    D. It's on again at eight tomorrow night.
-   *response* · «Went over my head» гэдэг нь миний ойлгох хэмжээнээс давсан, ойлгосонгүй гэсэн хэлц. B би ч бас дундаас нь ойлгохоо больсон гэж санал нийлж байна. A хэлцийг дээгүүр нисэх гэж шууд утгаар нь авсан, C «head» гэсэн үгтэй өөр хэлц.
+   *response* · «Went over my head» гэдэг нь миний ойлгох хэмжээнээс давсан, ойлгосонгүй гэсэн хэлц. A би ч бас дундаас нь ойлгохоо больсон гэж санал нийлж байна. B хэлцийг дээгүүр нисэх гэж шууд утгаар нь авсан, C «head» гэсэн үгтэй өөр хэлц.
 
 ### 12. Choose a Response
 
 > You wouldn't believe how long the line at the visa office was this morning.
 
 12. (choose the best response)
-   A. I believe the office moved to Station Road last year.
+   A. Let me guess. Around the block? ✓
    B. The morning line runs every twelve minutes.
-   C. Let me guess. Around the block? ✓
+   C. I believe the office moved to Station Road last year.
    D. The visa office closes at four on Fridays.
-   *response* · Эрэгтэй өнөө өглөө визийн албаны дараалал итгэмээргүй урт байсан гэж гайхшралаа хуваалцаж байна. C «таая, байшинг тойрсон уу» гэж тохирох хариу үйлдэл үзүүлж байна. B «line»-ыг автобус, галт тэрэгний шугам гэж ойлгосон.
+   *response* · Эрэгтэй өнөө өглөө визийн албаны дараалал итгэмээргүй урт байсан гэж гайхшралаа хуваалцаж байна. A «таая, байшинг тойрсон уу» гэж тохирох хариу үйлдэл үзүүлж байна. B «line»-ыг автобус, галт тэрэгний шугам гэж ойлгосон.
 
 ### 13-14. Conversation - Listen to a conversation at a university cashier's office.
 
@@ -226,15 +226,15 @@
 
 17. Why is the professor hesitant about letting students audit the course?
    A. Auditors usually have no background in music and slow down the lessons.
-   B. The department office discourages it.
+   B. Earlier auditors came unprepared and added nothing to class. ✓
    C. She would have to grade more papers.
-   D. Earlier auditors came unprepared and added nothing to class. ✓
+   D. The department office discourages it.
    *detail* · Хичээлийн тал нь хэлэлцүүлэг бөгөөд бүгд киног урьдчилан үзсэн байхаас хамаарна. Өмнө нь сонсогч оюутнууд бэлтгэлгүй ирж, ард чимээгүй суудаг байсан гэж профессор эргэлзэж буй шалтгаанаа хэлсэн. · «In the past, auditors have come unprepared and sat silently at the back.»
 
 18. What can be inferred about the student's place in the course?
-   A. It is not yet certain. ✓
+   A. It was confirmed during the meeting.
    B. It depends on his written work.
-   C. It was confirmed during the meeting.
+   C. It is not yet certain. ✓
    D. It requires him to enroll for credit.
    *inference* · Өрөө гучин хүний багтаамжтай, бүртгүүлсэн оюутнууд түрүүлж суудал авна. Профессор даваа гарагийн эхний хичээлд ирээд суудал байвал маягтад гарын үсэг зурна гэсэн тул оюутны орох эсэх хараахан тодорхойгүй. · «Come to the first class on Monday, and if there's a seat, I'll sign it there.»
 
@@ -261,13 +261,13 @@
 19. Why does the caller choose the five thirty booking?
    A. The large room is free only until a quarter to eight.
    B. The set menu is cheaper early in the evening.
-   C. Some guests face a long trip afterward. ✓
-   D. Seven was fully booked.
+   C. Seven was fully booked.
+   D. Some guests face a long trip afterward. ✓
    *detail* · Долоон цагт эхэлбэл наймаас өмнө амжихгүй тул найм арван тав эсвэл тав хагас гэсэн хоёр сонголт байсан. Захиалагч зарим нь гэртээ хол явах тул оройтож эхлэхийг хүсээгүй учраас эрт цагийг сонгосон. · «Some of the group have a long drive home, so I'd rather not start late.»
 
 20. What can be inferred about a guest who cancels on Friday?
-   A. The whole booking will be canceled by the restaurant.
-   B. The ten dollars paid for that guest will not be returned. ✓
+   A. The ten dollars paid for that guest will not be returned. ✓
+   B. The whole booking will be canceled by the restaurant.
    C. The guest must still pay thirty-eight dollars.
    D. The guest's deposit comes back.
    *inference* · Пүрэв гараг гэхэд мэдэгдвэл тухайн хүний барьцааг буцаана, түүнээс хойш бол ресторан авч үлдэнэ. Баасан гараг пүрэв гарагийн дараа тул тэр хүний арван долларын барьцаа буцаж ирэхгүй. · «Tell us by Thursday, and we refund that person's deposit. After that, I'm afraid we keep it.»
@@ -277,17 +277,17 @@
 > Welcome to Harbor Stadium. For everyone's safety, please listen to the following. Bags larger than a sheet of paper are not permitted inside. If your bag is too big, you may leave it at the storage tent beside gate four for five dollars. Small clear bags are fine, and so are medical bags of any size, once they have been checked. Empty water bottles may be brought in and filled at the fountains. Please also note that there is no re-entry. Once your ticket has been scanned, leaving the stadium means you cannot come back in, even with the same ticket. The only exception is a medical reason, and in that case, speak to a steward before you leave, so that your ticket can be marked.
 
 21. What is the main purpose of the announcement?
-   A. To explain what may be brought in and the rule on leaving ✓
+   A. To tell fans where the fountains are
    B. To announce that the storage tent beside gate four is now full
    C. To advertise drinks sold at the stadium
-   D. To tell fans where the fountains are
+   D. To explain what may be brought in and the rule on leaving ✓
    *purpose* · Зарлагч ямар цүнх, сав оруулж болох, болохгүйг хэлээд, тасалбар уншуулсны дараа гарвал дахин орох боломжгүй гэсэн дүрмийг тайлбарласан. Хадгалах майхан дүүрсэн гэж хэлээгүй, тэнд том цүнхээ үлдээж болно. · «Please also note that there is no re-entry.»
 
 22. What should a spectator who feels ill and may need to go outside do?
    A. Go out, and then scan the same ticket again at any of the gates
-   B. Leave the bag at the storage tent
+   B. Tell a member of staff before going out, so that returning is possible ✓
    C. Buy a second ticket
-   D. Tell a member of staff before going out, so that returning is possible ✓
+   D. Leave the bag at the storage tent
    *inference* · Дахин орохыг зөвхөн эрүүл мэндийн шалтгаантай үед зөвшөөрдөг бөгөөд гарахаасаа өмнө ажилтанд хэлж тасалбараа тэмдэглүүлэх ёстой. Тэмдэглүүлээгүй бол тэр тасалбараар дахин орж чадахгүй. · «speak to a steward before you leave, so that your ticket can be marked»
 
 ### 23-24. Announcement - Listen to an announcement in a literature class.
@@ -295,16 +295,16 @@
 > Starting next week, we'll spend the first twenty minutes of each Thursday class in reading groups. I've put you into groups of five, and the lists are on the course page. Each week, one member leads the discussion, and the role rotates, so everyone leads twice before the semester ends. The leader's job isn't to summarize the reading. Everyone should have done that. The leader brings three questions that can't be answered with a yes or a no, and makes sure the quiet people get a turn. Leaders, email me your questions by Wednesday noon. I don't grade the questions themselves. But if they don't arrive, the group has nothing to work with, and that does affect the leader's participation mark.
 
 23. What is the main purpose of the announcement?
-   A. To announce that Thursday classes will now be twenty minutes shorter
-   B. To explain how weekly discussion groups will operate ✓
+   A. To explain how weekly discussion groups will operate ✓
+   B. To announce that Thursday classes will now be twenty minutes shorter
    C. To assign a summary of the reading to every student in the class
    D. To cancel a quiz
    *purpose* · Профессор ирэх долоо хоногоос пүрэв гарагийн хичээлийн эхний хорин минутад уншлагын бүлгээр ажиллана гээд, бүлгийн бүрэлдэхүүн, ээлжлэн солигдох удирдагчийн үүргийг тайлбарласан. Хичээл богиносохгүй. · «we'll spend the first twenty minutes of each Thursday class in reading groups»
 
 24. What happens if a leader does not send the questions on time?
-   A. The group is given the professor's own questions.
+   A. The leader's mark may suffer. ✓
    B. Another member takes over as leader.
-   C. The leader's mark may suffer. ✓
+   C. The group is given the professor's own questions.
    D. The questions receive a low grade.
    *inference* · Профессор асуултуудыг өөрсдийг нь үнэлдэггүй. Гэвч асуулт ирээгүй бол бүлэг ажиллах юмгүй болох тул энэ нь удирдагчийн оролцооны оноонд нөлөөлнө гэж хэлсэн. · «But if they don't arrive, the group has nothing to work with, and that does affect the leader's participation mark.»
 
@@ -314,30 +314,30 @@
 
 25. What is the talk mainly about?
    A. How a graduate student in Chicago first recorded sleepers' brain waves
-   B. Why newborn babies need more hours of sleep than adults usually do
-   C. What happens during one stage of sleep and what it may be for ✓
+   B. What happens during one stage of sleep and what it may be for ✓
+   C. Why newborn babies need more hours of sleep than adults usually do
    D. How to remember your dreams
    *main_idea* · Илтгэгч нүд хурдан хөдөлдөг нойрны үе шатны гурван онцлогийг (мөчлөг, тод зүүд, булчин саажих) тайлбарлаад, дараа нь энэ үе шат юунд хэрэгтэй байж болох талаарх сэжүүрүүдийг ярьсан.
 
 26. According to the professor, why does a short night cost a person a large share of REM sleep?
-   A. The periods of it lengthen as the night goes on, so most comes late. ✓
+   A. The body's muscles need time to relax first.
    B. It occurs only once, in the final minutes before a person wakes.
-   C. The body's muscles need time to relax first.
+   C. The periods of it lengthen as the night goes on, so most comes late. ✓
    D. Dreams delay its start.
    *detail* · Энэ үе шат ерэн минут тутам давтагддаг бөгөөд өглөө рүү дөхөх тусам үргэлжлэх хугацаа нь уртасдаг. Тиймээс шөнийн нойроо богиносговол хамгийн урт хэсгүүдийг нь алдана. Ганц удаа тохиолддог гэсэн B буруу. · «Roughly every ninety minutes you pass through a period of it, and the periods grow longer toward morning.»
 
 27. Why does the professor mention acting out dreams?
    A. To describe a common sleep problem in young children
-   B. To show that dreams are more vivid than people think
+   B. To account for the body's stillness ✓
    C. To explain why the eyes move during this stage
-   D. To account for the body's stillness ✓
+   D. To show that dreams are more vivid than people think
    *function* · Тархи том булчингуудыг унтраах дохио илгээдэг нь хачирхалтай санагдана. Илтгэгч яагаад гэдгийг тайлбарлахын тулд тэгээгүй бол хүн зүүдээ бодитоор хөдөлж үзүүлэх байсан гэж хэлсэн. · «The brain sends a signal that switches off the large muscles.»
 
 28. What is the professor's attitude toward the idea that REM sleep strengthens memories?
    A. It has been firmly established by experiments on newborns.
-   B. It is promising but should not be treated as proven. ✓
+   B. It contradicts the evidence.
    C. It is outdated.
-   D. It contradicts the evidence.
+   D. It is promising but should not be treated as proven. ✓
    *attitude* · Илтгэгч «бидэнд сайн сэжүүр бий, эцсийн хариулт алга» гээд, дурсамжийг ангилж бэхжүүлдэг гэдгийг «тэргүүлэх санаа» гэж нэрлэж, энэ үгээ төгсгөлд дахин онцолсон. Өөрөөр хэлбэл итгэл төрүүлэх ч батлагдаагүй. · «So a leading idea is that the sleeping brain is sorting and strengthening the day's memories.»
 
 ### 29-32. Academic Talk - Listen to part of a talk in a history class.
@@ -346,23 +346,23 @@
 
 29. What is the talk mainly about?
    A. Why cities in the east gave up raising cattle of their own for meat
-   B. How railroads profited from cattle cars
+   B. How a technical solution to shipping meat ended up changing the national diet ✓
    C. How ice was harvested for trains
-   D. How a technical solution to shipping meat ended up changing the national diet ✓
+   D. How railroads profited from cattle cars
    *main_idea* · Илтгэгч амьд мал зөөх үрэлгэн байдлаас эхэлж, мөсөөр хөргөдөг вагоны зохион бүтээлт, түүнд тулгарсан эсэргүүцлийг ярьж, эцэст нь хүмүүсийн хоол улирал, нутаг орноос бага хамаардаг болсон гэж дүгнэсэн.
 
 30. What made Swift's railcar succeed where earlier ones had failed?
    A. The cars traveled by a faster and much more direct northern route.
-   B. The meat was chilled by air and kept away from the ice. ✓
-   C. The cars used no ice at all.
+   B. The cars used no ice at all.
+   C. The meat was chilled by air and kept away from the ice. ✓
    D. The meat was salted first.
    *detail* · Өмнөх оролдлогуудад мах мөсөнд шахагдаж өнгө нь хувирч, муудаж байсан. Свифтийн вагонд мөсийг дээд тасалгаанд хийсэн бөгөөд хүйтэн агаар доош урсаж махыг хөргөсөн, мах мөсөнд огт хүрээгүй. · «Cold air sinks, so it flowed down over the meat, which never touched the ice.»
 
 31. What can be inferred about the railroads' attitude to shipping meat in the new cars?
-   A. It threatened equipment they had already paid for. ✓
+   A. They had no ice.
    B. They doubted that cold air would sink inside a moving car.
    C. They feared that eastern customers would refuse to buy it.
-   D. They had no ice.
+   D. It threatened equipment they had already paid for. ✓
    *inference* · Төмөр замын компаниуд мал тээвэрлэх вагон, малыг хооллох талбайд их хөрөнгө оруулсан байсан тул шинэ вагон барихаас татгалзсан. Мах тээвэрлэх нь тэдний аль хэдийн мөнгө төлсөн хөрөнгийг хэрэггүй болгох байв. · «They'd invested heavily in cattle cars and feeding yards, and they refused to build the new ones.»
 
 32. Why does the professor begin by asking what people in New York ate in winter?
@@ -390,22 +390,22 @@
 > Where did you put my keys?
 
 34. (choose the best response)
-   A. I locked the door before we went out this morning.
+   A. On the hook by the front door. ✓
    B. About an hour ago.
    C. They're very heavy.
-   D. On the hook by the front door. ✓
-   *response* · «Where» гэж түлхүүрийг хаана тавьсныг асууж байна. Зөвхөн D газрыг хэлсэн: үүдний хаалганы дэргэдэх өлгүүрт. B хэзээ гэдгийг хэлсэн, A хаалга түгжсэн тухай өөр яриа.
+   D. I locked the door before we went out this morning.
+   *response* · «Where» гэж түлхүүрийг хаана тавьсныг асууж байна. Зөвхөн A газрыг хэлсэн: үүдний хаалганы дэргэдэх өлгүүрт. B хэзээ гэдгийг хэлсэн, D хаалга түгжсэн тухай өөр яриа.
 
 ### 35. Choose a Response
 
 > Would you like to come fishing on Sunday?
 
 35. (choose the best response)
-   A. I'd love to, but I have to study. ✓
+   A. Sunday the tenth.
    B. We caught three, and they were quite big ones.
    C. It's about two hours from here by car.
-   D. Sunday the tenth.
-   *response* · Эрэгтэй ням гарагт загасчлахаар явах уу гэж урьж байна. A явмаар байгаа ч хичээлээ давтах ёстой гэж эелдгээр татгалзсан. B аль хэдийн загасчилсан тухай, C хэр хол гэдгийг хэлсэн.
+   D. I'd love to, but I have to study. ✓
+   *response* · Эрэгтэй ням гарагт загасчлахаар явах уу гэж урьж байна. D явмаар байгаа ч хичээлээ давтах ёстой гэж эелдгээр татгалзсан. B аль хэдийн загасчилсан тухай, C хэр хол гэдгийг хэлсэн.
 
 ### 36. Choose a Response
 
@@ -414,9 +414,9 @@
 36. (choose the best response)
    A. Yes, at ten o'clock.
    B. About two meters.
-   C. It was. I thought it would never end. ✓
-   D. In room six, on the second floor.
-   *response* · Эмэгтэй хурал удаан үргэлжилсэн гэж сэтгэгдлээ хэлж байна. C санал нийлж, хэзээ ч дуусахгүй юм шиг санагдсан гэж байна. B «long»-ыг уртын хэмжээ гэж авсан, A цаг, D өрөө хэлсэн.
+   C. In room six, on the second floor.
+   D. It was. I thought it would never end. ✓
+   *response* · Эмэгтэй хурал удаан үргэлжилсэн гэж сэтгэгдлээ хэлж байна. D санал нийлж, хэзээ ч дуусахгүй юм шиг санагдсан гэж байна. B «long»-ыг уртын хэмжээ гэж авсан, A цаг, C өрөө хэлсэн.
 
 ### 37. Choose a Response
 
@@ -424,32 +424,32 @@
 
 37. (choose the best response)
    A. I got it from the shop on the corner.
-   B. No, it's mine.
+   B. Just water, thanks. ✓
    C. At six.
-   D. Just water, thanks. ✓
-   *response* · Эрэгтэй уух юм авчрах уу гэж санал болгож байна. D зүгээр л ус гэж хүссэнээ хэлсэн. A-д «get» нь худалдаж авах тухай, B хэнийх болохыг хэлсэн нь асуултад таарахгүй.
+   D. No, it's mine.
+   *response* · Эрэгтэй уух юм авчрах уу гэж санал болгож байна. B зүгээр л ус гэж хүссэнээ хэлсэн. A-д «get» нь худалдаж авах тухай, D хэнийх болохыг хэлсэн нь асуултад таарахгүй.
 
 ### 38. Choose a Response
 
 > Who left the lights on in the kitchen?
 
 38. (choose the best response)
-   A. It was me, sorry. ✓
+   A. At about eleven last night.
    B. The light switch is by the door.
-   C. At about eleven last night.
+   C. It was me, sorry. ✓
    D. I left my lunch in the kitchen.
-   *response* · «Who» гэж гал тогооны гэрлийг хэн асаалттай орхисныг асууж байна. A би байсан, уучлаарай гэж хариулсан. B унтраалга хаана байгааг, C хэзээ гэдгийг хэлсэн, D-д «left» нь юм мартсан тухай.
+   *response* · «Who» гэж гал тогооны гэрлийг хэн асаалттай орхисныг асууж байна. C би байсан, уучлаарай гэж хариулсан. B унтраалга хаана байгааг, A хэзээ гэдгийг хэлсэн, D-д «left» нь юм мартсан тухай.
 
 ### 39. Choose a Response
 
 > My bike has a flat tire.
 
 39. (choose the best response)
-   A. I feel tired after cycling up that hill.
-   B. There's a pump in the hall. ✓
+   A. There's a pump in the hall. ✓
+   B. I feel tired after cycling up that hill.
    C. The flat is on the third floor.
    D. It's red.
-   *response* · Эрэгтэй дугуйны хий гарчихсан гэж асуудлаа хэлж байна. B коридорт шахуурга байгаа гэж тус болох мэдээлэл өгч байна. A «tire»-тай төстэй «tired» гэсэн үгтэй, C-д «flat» нь орон сууц гэсэн өөр утгатай.
+   *response* · Эрэгтэй дугуйны хий гарчихсан гэж асуудлаа хэлж байна. A коридорт шахуурга байгаа гэж тус болох мэдээлэл өгч байна. B «tire»-тай төстэй «tired» гэсэн үгтэй, C-д «flat» нь орон сууц гэсэн өөр утгатай.
 
 ### 40-41. Conversation - Listen to a conversation between two students.
 
@@ -470,16 +470,16 @@
 > **Woman:** Perfect. You write the email, and I'll take the wallet to her now.
 
 40. Why don't the students take the wallet to the office?
-   A. The office is too far away.
+   A. The office has already closed for the day. ✓
    B. The wallet has no name in it.
-   C. The office has already closed for the day. ✓
+   C. The office is too far away.
    D. The office does not keep money.
    *detail* · Алдсан эд зүйлийг нэг давхрын албанд хадгалдаг ч тэр нь дөрвөн цагт хаадаг, одоо дөрөв арав болж байна. Түрийвчинд оюутны үнэмлэх байсан тул нэргүй гэсэн B буруу. · «But the office closes at four, and it's ten past four now.»
 
 41. How will the owner learn where his wallet is?
-   A. The man will send him a message. ✓
+   A. The woman will call him.
    B. The professor will announce it in class tomorrow.
-   C. The woman will call him.
+   C. The man will send him a message. ✓
    D. The office will email him.
    *detail* · Эрэгтэй эзэн нь өнөөдөр мэдээсэй гэж хүссэн тул үнэмлэх дээрх имэйл хаягаар түрийвч профессорт байгаа гэж бичнэ гэсэн. Эмэгтэй харин түрийвчийг профессорт аваачиж өгнө. · «I'll write to him and say the professor has it.»
 
@@ -496,8 +496,8 @@
 
 43. What should a team do if its project needs electricity?
    A. Bring a long cable tomorrow morning
-   B. Tell the teacher today ✓
-   C. Put the model at the back of the table
+   B. Put the model at the back of the table
+   C. Tell the teacher today ✓
    D. Choose any table in the gym
    *detail* · Зөвхөн хана дагуух ширээнүүд залгуурт ойр тул цахилгаан хэрэгтэй баг одоо багшид хэлэх ёстой. Тэгэхээр дуртай ширээгээ сонгож болохгүй. · «If your project needs electricity, tell me now»
 
@@ -507,16 +507,16 @@
 
 44. What is the main purpose of the announcement?
    A. To introduce a new book by Clara Voss
-   B. To announce a sale on the second floor
-   C. To explain how a book signing will be organized ✓
+   B. To explain how a book signing will be organized ✓
+   C. To announce a sale on the second floor
    D. To tell customers the shop is closing
    *purpose* · Зарлагч зохиолч хоёр давхарт хоёр цагаас номд гарын үсэг зурна гээд, дараалал хаанаас эхлэх, хэдэн ном авчирч болох, хэзээ дуусахыг тайлбарласан. Шинэ ном, хямдралын тухай яриагүй. · «The line starts at the stairs.»
 
 45. What must people do if they want two books signed?
    A. Bring both of them from home in a bag
    B. Stand in the line twice, once for each book
-   C. Come back at four
-   D. Buy at least one of them in the shop ✓
+   C. Buy at least one of them in the shop ✓
+   D. Come back at four
    *detail* · Гэрээсээ зөвхөн нэг ном авчирч болно, илүү ном дээр гарын үсэг зуруулах бол тэдгээрийг өнөөдөр эндээс худалдаж авах ёстой. Тэгэхээр хоёр номын дор хаяж нэгийг нь дэлгүүрээс авна. · «You can bring one book from home, but if you want more books signed, you must buy them here today.»
 
 ### 46-47. Announcement - Listen to an announcement at the start of a campus tour.
@@ -524,10 +524,10 @@
 > Hi, everyone, and welcome. My name is Leo, and I'm your guide today. The tour takes about one hour. We start here at the main gate and walk to the library first. After that, we visit the science building and a student room in North Hall. We finish at the dining hall, where you can have lunch with your free ticket. Please stay together, because the campus is big. And ask me anything. I'm a second-year student, so I remember being new. One thing. We can't go inside the sports center today, because there is a game.
 
 46. Why is the guide speaking to the group?
-   A. To describe the plan for a visit ✓
+   A. To welcome new teachers
    B. To invite visitors to watch a game at the sports center
    C. To sell lunch tickets
-   D. To welcome new teachers
+   D. To describe the plan for a visit ✓
    *purpose* · Хөтөч аялал нэг цаг орчим үргэлжилнэ гээд, хаанаас эхэлж, юу юу үзэж, хаана дуусахыг дарааллаар нь хэлсэн. Спортын төвд тоглолттой тул харин ч орж чадахгүй гэсэн. · «We start here at the main gate and walk to the library first.»
 
 47. Where will the tour end?
@@ -555,11 +555,11 @@
 > I don't want to sound ungrateful, but I'm not sure a third round of comments will make this chapter any better.
 
 34. (choose the best response)
-   A. The third round usually starts just after the interval ends.
+   A. Understood. Shall we call it finished and move on to the next? ✓
    B. I'm very grateful for the lift.
-   C. Understood. Shall we call it finished and move on to the next? ✓
+   C. The third round usually starts just after the interval ends.
    D. It sounds better on the radio.
-   *response* · «I don't want to sound ungrateful, but ...» гэж эрэгтэй талархалгүй сонсогдохыг хүсэхгүй ч гурав дахь удаагийн засвар хэрэггүй гэж эелдгээр татгалзаж байна. C ойлголоо гээд бүлгийг дууссанд тооцож дараагийнх руу оръё гэж байна. A «round»-ыг тэмцээний үе гэж ойлгосон.
+   *response* · «I don't want to sound ungrateful, but ...» гэж эрэгтэй талархалгүй сонсогдохыг хүсэхгүй ч гурав дахь удаагийн засвар хэрэггүй гэж эелдгээр татгалзаж байна. A ойлголоо гээд бүлгийг дууссанд тооцож дараагийнх руу оръё гэж байна. C «round»-ыг тэмцээний үе гэж ойлгосон.
 
 ### 35. Choose a Response
 
@@ -567,10 +567,10 @@
 
 35. (choose the best response)
    A. The conference came out in the spring, and ours came a little later.
-   B. I corrected it twice.
+   B. They were. I'll take it up with finance this afternoon. ✓
    C. Travel is cheaper by coach.
-   D. They were. I'll take it up with finance this afternoon. ✓
-   *response* · «Correct me if I'm wrong, but ...» гэж эмэгтэй аяллын зардлыг манай биш, хурлын төсвөөс гаргах ёстой байсан гэж эелдгээр гомдол гаргаж байна. D тийм байсан гэж хүлээн зөвшөөрч, санхүүгийн албатай ярина гэж байна. A «come out»-ыг хэвлэгдэн гарах гэж ойлгосон.
+   D. I corrected it twice.
+   *response* · «Correct me if I'm wrong, but ...» гэж эмэгтэй аяллын зардлыг манай биш, хурлын төсвөөс гаргах ёстой байсан гэж эелдгээр гомдол гаргаж байна. B тийм байсан гэж хүлээн зөвшөөрч, санхүүгийн албатай ярина гэж байна. A «come out»-ыг хэвлэгдэн гарах гэж ойлгосон.
 
 ### 36-37. Conversation - Listen to a conversation between a student worker and his supervisor at a library.
 
@@ -593,17 +593,17 @@
 > **Student:** I think I know someone. I'll ask her tonight and bring you the note tomorrow.
 
 36. Why does the supervisor mention two students from last year?
-   A. To suggest that he would be happier leaving the job, as they were
-   B. To explain why she is cautious about granting his request ✓
+   A. To explain why she is cautious about granting his request ✓
+   B. To suggest that he would be happier leaving the job, as they were
    C. To show that reduced hours are routine
    D. To blame him for their behavior
    *function* · Өнгөрсөн жил хоёр оюутан арван хоёрдугаар сард цагаа багасгаад нэгдүгээр сард эргэж ирээгүй, удирдагч тэдний байрыг дэмий хадгалсан. Үүгээр тэр яагаад шууд зөвшөөрөхгүй, бичгээр амлалт шаардаж байгаагаа тайлбарласан. · «Last year two students cut their hours in December and then simply didn't come back in January.»
 
 37. What is one condition of the supervisor's offer?
    A. The student must work every Sunday evening until the end of January.
-   B. The student must give up his place at the desk to a classmate next term.
+   B. The student must promise in writing to resume full hours. ✓
    C. The student must take all four exams before the two weeks begin.
-   D. The student must promise in writing to resume full hours. ✓
+   D. The student must give up his place at the desk to a classmate next term.
    *detail* · Удирдагч хоёр долоо хоногт зургаан цаг ажиллахыг зөвшөөрөхдөө нэгдүгээр сарын эхний долоо хоногоос бүтэн арван таван цагаа авна гэдгээ бичгээр амлахыг шаардсан. Ангийн найз нь зөвхөн энэ хооронд зарим цагийг нь орлоно, байрыг нь авахгүй. · «you put in writing that you'll take your full fifteen from the first week of January»
 
 ### 38-39. Announcement - Listen to an announcement at a meeting for second-year students.
@@ -611,16 +611,16 @@
 > Good morning. I'm from the Registrar's Office, with news that concerns everyone in this room. From this semester, you may choose to take one course per term on a pass or fail basis, up to four courses over your whole degree. A pass earns the credits but does not count in your grade average. The idea is to let you explore a subject outside your field without fear. Now, the limits. Courses required for your major are excluded, and so are courses you are repeating. You must make the choice by the end of the sixth week, and once made, it cannot be reversed. Think about that carefully. If you later earn an excellent grade, your transcript will still show only a pass. And some graduate schools and scholarship boards look less kindly on a transcript with several of them.
 
 38. What is the main purpose of the announcement?
-   A. To warn students that their grade averages have been falling lately
+   A. To introduce a grading option and the restrictions that come with it ✓
    B. To explain how to apply to graduate school
-   C. To introduce a grading option and the restrictions that come with it ✓
+   C. To warn students that their grade averages have been falling lately
    D. To announce a registration deadline
    *purpose* · Зарлагч энэ улирлаас нэг хичээлийг «тэнцсэн эсвэл тэнцээгүй» гэсэн үнэлгээгээр судалж болно гээд, хязгаарлалт, сонгох эцсийн хугацаа, анхаарах зүйлийг тайлбарласан. Хугацаа бол зөвхөн нэг нөхцөл нь. · «you may choose to take one course per term on a pass or fail basis»
 
 39. What does the speaker imply that students should consider before choosing the option?
-   A. Whether the choice might count against them later ✓
+   A. Whether the course is required for another student's major
    B. Whether their professor will agree to mark their work
-   C. Whether the course is required for another student's major
+   C. Whether the choice might count against them later ✓
    D. Whether they can pay for it
    *inference* · Сонголтыг буцааж болохгүй, сайн дүн авсан ч дүнгийн хуудсанд зөвхөн «тэнцсэн» гэж бичигдэнэ, мөн зарим магистрын сургууль, тэтгэлгийн хороо ийм олон тэмдэглэгээг таатай хүлээж авдаггүй. Тиймээс хожим сөрөг нөлөөлж болохыг бодолцох ёстой. · «And some graduate schools and scholarship boards look less kindly on a transcript with several of them.»
 
@@ -630,16 +630,16 @@
 
 40. What is the talk mainly about?
    A. How printers in London chose which regional accent they would follow
-   B. How a change in pronunciation helps explain English spelling ✓
+   B. How silent letters came to be dropped
    C. Why northern English differs from Scots
-   D. How silent letters came to be dropped
+   D. How a change in pronunciation helps explain English spelling ✓
    *main_idea* · Илтгэгч англи хэлний зөв бичих дүрэм яагаад замбараагүй вэ гэсэн асуултаар эхэлж, урт эгшгүүдийн дуудлага өөрчлөгдсөн атал бичлэг нь хуучнаараа үлдсэнийг хариултын нэг хэсэг гэж тайлбарласан.
 
 41. According to the professor, why does English spelling often reflect older pronunciations?
    A. Printers deliberately chose spellings that looked more learned.
    B. Scholars restored the spellings of the fourteenth century.
-   C. Writers copied Scottish usage.
-   D. Spellings were fixed while speech went on changing. ✓
+   C. Spellings were fixed while speech went on changing. ✓
+   D. Writers copied Scottish usage.
    *detail* · Хэвлэл Англид эгшгийн шилжилтийн яг дундуур нэвтэрсэн. Хэвлэгчид өөрсдийн мэддэг, хуучин дуудлагыг тусгасан бичлэгийг тогтоосон бөгөөд яриа өөрчлөгдсөөр байхад бичлэг бараг хөдлөөгүй. · «Speech kept moving. Spelling largely stood still.»
 
 42. Why does the professor mention the letter K in the word "knee"?
@@ -652,8 +652,8 @@
 43. What is the professor's attitude toward explanations of why the shift occurred?
    A. She is fully confident that migration to London was the single cause.
    B. She thinks the question is not worth asking.
-   C. She finds several of them plausible but regards the question as unresolved. ✓
-   D. She believes that printing caused it.
+   C. She believes that printing caused it.
+   D. She finds several of them plausible but regards the question as unresolved. ✓
    *attitude* · Илтгэгч Лондонд өөр өөр нутгийн хүмүүс холилдсон, нийгмийн бүлгийн аялгыг дуурайсан эсвэл зайлсхийсэн гэх мэт хэд хэдэн тайлбарыг дурдаад, «хэн ч үүнийг эцэслэн шийдээгүй» гэж шулуухан хэлсэн. · «Nobody has settled it.»
 
 ### 44-47. Academic Talk - Listen to part of a talk in an economics class.
@@ -661,29 +661,29 @@
 > Suppose I rent you a car and tell you that whatever happens to it, scratches, dents, anything, you won't pay a cent. Will you drive it exactly as carefully as your own? Be honest. Economists have a name for the difference. Moral hazard. It's the tendency to take more risk when someone else will bear the cost. The term comes from the insurance business, and the classic cases are there. Insure a bicycle against theft, and the owner may get a little lazier about locking it. Notice what makes this possible. The insurer can't watch you. If the company could see every time you left the bike unlocked, it could simply charge you for it. Because it can't, it looks for ways to keep you a little bit exposed. That's what a deductible is. You pay the first few hundred dollars of any loss, so you still have a reason to be careful. The idea goes well beyond insurance. If a government is expected to rescue large banks, bankers may gamble more freely. Now, two warnings. First, the word moral misleads people. Economists aren't accusing anyone of wickedness. The behavior is an ordinary response to incentives. Second, and I think this matters more, the effect is often smaller than the theory suggests. People with car insurance still don't want to crash, because an accident costs you time, pain and worry that no policy repays. And take health coverage. In a large American experiment in the nineteen seventies, people who had to pay part of each bill did seek less care. But they cut back on treatment that doctors judged valuable about as much as on treatment that wasn't. So was the extra care, under full coverage, really waste? Not all of it, clearly. I'd treat moral hazard as a real force, but one to be measured case by case, not assumed.
 
 44. What is the talk mainly about?
-   A. What moral hazard is, and its limits ✓
+   A. Why deductibles have risen in recent decades
    B. Why insurance companies refuse to cover bicycles
    C. How governments decide which banks to rescue
-   D. Why deductibles have risen in recent decades
+   D. What moral hazard is, and its limits ✓
    *main_idea* · Илтгэгч эхлээд ёс суртахууны эрсдэл гэж юу болохыг даатгал, банкны жишээгээр тайлбарлаад, дараа нь энэ нөлөө онолын таамагласнаас ихэвчлэн бага байдаг гэсэн хоёр анхааруулга хэлсэн.
 
 45. Why does the professor point out that an insurer cannot watch its customers?
    A. To argue that insurance companies ought to monitor customers
-   B. To explain why insurers must leave customers with some of the risk ✓
-   C. To show that most customers are dishonest
+   B. To show that most customers are dishonest
+   C. To explain why insurers must leave customers with some of the risk ✓
    D. To explain why bicycles get stolen
    *function* · Даатгагч үйлчлүүлэгч бүрийн болгоомжгүй үйлдлийг харж чадвал түүнд нь төлбөр ногдуулах байсан. Харж чадахгүй тул үйлчлүүлэгчийг бага зэрэг эрсдэлтэй үлдээх арга хайдаг; хохирлын эхний хэсгийг өөрөө төлөх нөхцөл нь үүний жишээ. · «Because it can't, it looks for ways to keep you a little bit exposed.»
 
 46. What does the professor imply about the health insurance experiment?
    A. It proved that full coverage has no effect on how much care is used.
-   B. It showed that patients can tell which treatments are valuable.
-   C. It casts doubt on the view that extra care is simply waste. ✓
+   B. It casts doubt on the view that extra care is simply waste. ✓
+   C. It showed that patients can tell which treatments are valuable.
    D. It was badly designed.
-   *inference* · Төлбөрийн нэг хэсгийг өөрөө төлдөг хүмүүс эмчилгээг бага авсан ч хэрэгтэй, хэрэггүй эмчилгээг бараг адилхан танасан. Тэгэхээр бүрэн даатгалтай үеийн нэмэлт эмчилгээ бүгд үрэлгэн байгаагүй гэж илтгэгч дүгнэсэн. Өвчтөн ялгаж чаддаг гэсэн B эсрэг санаа. · «But they cut back on treatment that doctors judged valuable about as much as on treatment that wasn't.»
+   *inference* · Төлбөрийн нэг хэсгийг өөрөө төлдөг хүмүүс эмчилгээг бага авсан ч хэрэгтэй, хэрэггүй эмчилгээг бараг адилхан танасан. Тэгэхээр бүрэн даатгалтай үеийн нэмэлт эмчилгээ бүгд үрэлгэн байгаагүй гэж илтгэгч дүгнэсэн. Өвчтөн ялгаж чаддаг гэсэн C эсрэг санаа. · «But they cut back on treatment that doctors judged valuable about as much as on treatment that wasn't.»
 
 47. What is the professor's overall view of moral hazard?
    A. It is the most powerful idea in economics and applies everywhere equally.
-   B. It is a myth invented by insurers.
+   B. It exists, but its size has to be established in each situation. ✓
    C. It mainly reflects dishonesty.
-   D. It exists, but its size has to be established in each situation. ✓
+   D. It is a myth invented by insurers.
    *attitude* · Илтгэгч ёс суртахууны эрсдэлийг бодит хүч гэж үздэг ч түүнийг урьдчилан таамаглах биш, тохиолдол бүрд хэмжих ёстой гэж төгсгөлд хэлсэн. Мөн энэ нь шударга бус зан биш, урамшууллын энгийн хариу үйлдэл гэсэн. · «I'd treat moral hazard as a real force, but one to be measured case by case, not assumed.»

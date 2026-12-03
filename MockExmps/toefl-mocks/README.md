@@ -17,6 +17,9 @@ answers too predictable):
   inference, function and attitude instead of look-ups. Texts and recordings are unchanged except as listed below.
 - Answer letters follow `_source/key_plan.py` (drawn by `make_key_plan.py`): no two forms agree on more than 40 % of
   a module's letters or share its first four. Before, seven forms opened each Listening module with the same letters.
+  Since 2026-12-03 a module may also have at most one run of four questions (1-4, 5-8, ...) that uses each letter once,
+  two in a module over 15 questions (by chance about one run in eleven): `make_key_plan.py` keeps the modules that pass
+  and redraws the others, and `_source/swap_to_plan.py` moves each key to its planned letter by swapping options.
 - Option length no longer points to the key (the builder allows the key to be the single longest, or shortest,
   option in 10 to 38 % of a module). Before, the longest option was right in up to 24 of 32 router questions.
 - Listening Lower items set in a children's school were replaced by adult settings: 25 recordings were made again
@@ -147,9 +150,16 @@ records the audio hashes too.
   Whisper round trip ([AUDIO.md](AUDIO.md), [audio-validation.json](audio-validation.json)). Words the speech
   front end misread in context ("excuse me", "live", teens) were corrected in the phonemes, never in the scripts.
   No person has listened to them yet.
+- Third check (2026-12-03, owner: "all toefl work is rewrited and already commited, so make full check"; Claude Code,
+  Opus 5.5): three modules had their keys in fours (01 Reading Module 1, 02 Listening Lower, 09 Reading Module 1); their
+  plans were redrawn and 31 keys moved by swapping options (no wording, explanation or recording changed). The 38
+  recordings the Whisper round trip flagged were transcribed again with large-v3 and force-scored: the audio favours the
+  script in 26 of 34 flagged phrases, the other 8 are name spellings and one plural, and none changes a key.
 - **Not done:** no review by a TOEFL teacher or a native-speaker editor, no trial with learners, no difficulty
   calibration, no human listening of the recordings. If a script is corrected, run the audio generator again for
-  that form: it remakes only the changed recordings and raises their revision.
+  that form: it remakes only the changed recordings and raises their revision. Before that change goes to the site,
+  add the release it replaces to `RELEASES` in `scripts/maintenance/toefl-legacy-audio.py` and run it, so sittings
+  started earlier keep their recordings.
 - Scores are raw. The routing rule, the 35/15 and 32/15 module split and the 6-minute Build a Sentence clock are
   this pack's decisions; [SOURCES.md](SOURCES.md) explains each.
 

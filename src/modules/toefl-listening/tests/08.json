@@ -36,13 +36,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "It opens at nine on weekdays.",
+       "The fourth, right next to the reading room.",
        "Yes, I collected them last week.",
        "They're mostly maps of the coast.",
-       "The fourth, right next to the reading room."
+       "It opens at nine on weekdays."
       ],
-      "answer": 3,
-      "explanation": "Газрын зургийн цуглуулга хэддүгээр давхарт байдгийг асууж байна. Зөвхөн D давхрыг хэлсэн: «дөрөвдүгээр давхарт, уншлагын танхимын хажууд». A нь цаг, C нь ямар зураг гэдэгт хариулсан урхи."
+      "answer": 0,
+      "explanation": "Газрын зургийн цуглуулга хэддүгээр давхарт байдгийг асууж байна. Зөвхөн A давхрыг хэлсэн: «дөрөвдүгээр давхарт, уншлагын танхимын хажууд». D нь цаг, C нь ямар зураг гэдэгт хариулсан урхи."
      }
     ]
    },
@@ -64,12 +64,12 @@
       "prompt": "",
       "options": [
        "It leaves from the pier behind the fish market.",
-       "A little under an hour, usually.",
+       "I took it twice last year.",
        "Eight dollars each way, or twelve return.",
-       "I took it twice last year."
+       "A little under an hour, usually."
       ],
-      "answer": 1,
-      "explanation": "«How long...?» гэж арал руу гатлага онгоцоор хэр удаан явдгийг асууж байна. B нь «ихэвчлэн цаг хүрэхгүй» гэж хугацааг хэлсэн. A нь хаанаас хөдөлдөг, C нь үнэ гэсэн өөр асуултын хариу."
+      "answer": 3,
+      "explanation": "«How long...?» гэж арал руу гатлага онгоцоор хэр удаан явдгийг асууж байна. D нь «ихэвчлэн цаг хүрэхгүй» гэж хугацааг хэлсэн. A нь хаанаас хөдөлдөг, C нь үнэ гэсэн өөр асуултын хариу."
      }
     ]
    },
@@ -91,12 +91,12 @@
       "prompt": "",
       "options": [
        "Yes, there's a good chance of snow later this week.",
-       "The desk by the window is free.",
        "I did. There's not a crumb of it left.",
+       "The desk by the window is free.",
        "It's my turn to try now."
       ],
-      "answer": 2,
-      "explanation": "Ширээн дээр орхисон талхыг амсаж үзсэн эсэхийг асууж байна. C нь «үзсэн, үйрмэг ч үлдээгүй» гэж их таалагдсанаа илэрхийлсэн. A нь «chance»-ийг «магадлал», D нь «try»-г өөр утгаар давтсан урхи."
+      "answer": 1,
+      "explanation": "Ширээн дээр орхисон талхыг амсаж үзсэн эсэхийг асууж байна. B нь «үзсэн, үйрмэг ч үлдээгүй» гэж их таалагдсанаа илэрхийлсэн. A нь «chance»-ийг «магадлал», D нь «try»-г өөр утгаар давтсан урхи."
      }
     ]
    },
@@ -117,13 +117,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "Is that the one by the sink?",
+       "There's a slim chance it'll turn green.",
        "I came across the bridge on my way to the lab.",
        "The water in the lab is safe to drink.",
-       "There's a slim chance it'll turn green."
+       "Is that the one by the sink?"
       ],
-      "answer": 0,
-      "explanation": "«come across» нь «санамсаргүй олж харах» гэсэн утгатай: эрэгтэй ногоон усны саваа хайж байна. A нь «угаалтуурын дэргэд байгаа тэр үү» гэж харснаа шууд бусаар хэлсэн. B нь «come across»-ыг «гатлах» гэж шууд ойлгосон урхи."
+      "answer": 3,
+      "explanation": "«come across» нь «санамсаргүй олж харах» гэсэн утгатай: эрэгтэй ногоон усны саваа хайж байна. D нь «угаалтуурын дэргэд байгаа тэр үү» гэж харснаа шууд бусаар хэлсэн. B нь «come across»-ыг «гатлах» гэж шууд ойлгосон урхи."
      }
     ]
    },
@@ -145,12 +145,12 @@
       "prompt": "",
       "options": [
        "I look forward to hearing from you again soon.",
-       "At least we got window seats.",
+       "I can't say it in under three hours.",
        "It leaves from stop three at about eight.",
-       "I can't say it in under three hours."
+       "At least we got window seats."
       ],
-      "answer": 1,
-      "explanation": "«I can't say I'm looking forward to...» нь «... огт хүсэхгүй байна» гэсэн зөөлөн гомдол. B нь «ядаж цонхны талын суудал таарсан шүү дээ» гэж тайтгаруулсан. A нь «look forward»-ыг, D нь «can't say»-г давтсан урхи."
+      "answer": 3,
+      "explanation": "«I can't say I'm looking forward to...» нь «... огт хүсэхгүй байна» гэсэн зөөлөн гомдол. D нь «ядаж цонхны талын суудал таарсан шүү дээ» гэж тайтгаруулсан. A нь «look forward»-ыг, B нь «can't say»-г давтсан урхи."
      }
     ]
    },
@@ -173,11 +173,11 @@
       "options": [
        "No, I haven't eaten there since the twelfth of May.",
        "The cat was let out twelve minutes ago.",
-       "I'll meet you both at twelve.",
-       "Rosa rang them yesterday to sort it out."
+       "Rosa rang them yesterday to sort it out.",
+       "I'll meet you both at twelve."
       ],
-      "answer": 3,
-      "explanation": "Эрэгтэй арван хоёр хүн мах иддэггүйг хоол бэлтгэгчдэд хэлэх хэрэгтэй биш үү гэж сануулж байна. D нь «Роза өчигдөр залгаад зохицуулчихсан» гэж аль хэдийн хийгдсэнийг хэлсэн. C-д «meet» нь «meat»-тэй адил сонсогддог урхи."
+      "answer": 2,
+      "explanation": "Эрэгтэй арван хоёр хүн мах иддэггүйг хоол бэлтгэгчдэд хэлэх хэрэгтэй биш үү гэж сануулж байна. C нь «Роза өчигдөр залгаад зохицуулчихсан» гэж аль хэдийн хийгдсэнийг хэлсэн. D-д «meet» нь «meat»-тэй адил сонсогддог урхи."
      }
     ]
    },
@@ -199,12 +199,12 @@
       "prompt": "",
       "options": [
        "I've been missing the third lecture all week, I'm afraid.",
-       "Thanks, but mine goes faster with thin tires.",
        "Maybe we should chain it to the wall.",
+       "Thanks, but mine goes faster with thin tires.",
        "It shed its leaves in May."
       ],
-      "answer": 2,
-      "explanation": "Дугуйн шахуурга энэ долоо хоногт гурав дахь удаагаа алга болсон гэж гомдоллож байна. C нь «хананд гинжээр бэхэлбэл яасан юм бэ» гэсэн шийдэл санал болгосон. A нь «missing», D нь «shed» гэдэг үгийг өөр утгаар давтсан урхи."
+      "answer": 1,
+      "explanation": "Дугуйн шахуурга энэ долоо хоногт гурав дахь удаагаа алга болсон гэж гомдоллож байна. B нь «хананд гинжээр бэхэлбэл яасан юм бэ» гэсэн шийдэл санал болгосон. A нь «missing», D нь «shed» гэдэг үгийг өөр утгаар давтсан урхи."
      }
     ]
    },
@@ -225,13 +225,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "The film doesn't start until half past seven, though.",
-       "I asked for mine to be cut very fine.",
        "I'd ask for the fine to be cut in half.",
+       "I asked for mine to be cut very fine.",
+       "The film doesn't start until half past seven, though.",
        "It was a fine evening for a walk."
       ],
-      "answer": 0,
-      "explanation": "«cutting it fine» нь «цаг тулгаж байна» гэсэн хэлц: зургаад гарвал амжихгүй байх гэж санаа зовж байна. A нь «кино долоо хагасаас л эхэлнэ шүү дээ» гэж шууд бусаар санал зөрсөн. B, D нь «cut», «fine»-ыг шууд утгаар авсан урхи."
+      "answer": 2,
+      "explanation": "«cutting it fine» нь «цаг тулгаж байна» гэсэн хэлц: зургаад гарвал амжихгүй байх гэж санаа зовж байна. C нь «кино долоо хагасаас л эхэлнэ шүү дээ» гэж шууд бусаар санал зөрсөн. B, D нь «cut», «fine»-ыг шууд утгаар авсан урхи."
      }
     ]
    },
@@ -252,13 +252,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "I'd better get down there, then.",
        "I gave my word that I would be there by ten.",
+       "I'd better get down there, then.",
        "The calendar says it's a holiday next Monday.",
        "It was a year ago today."
       ],
-      "answer": 0,
-      "explanation": "«Word is...» нь «... гэсэн яриа байна» гэсэн үг: номын дэлгүүр өнгөрсөн жилийн календарийг үнэгүй тарааж байгаа гэнэ. A нь «тэгвэл би очсон нь дээр» гэсэн зохимжтой хариу. B нь «word»-ыг «амлалт» гэж авсан урхи."
+      "answer": 1,
+      "explanation": "«Word is...» нь «... гэсэн яриа байна» гэсэн үг: номын дэлгүүр өнгөрсөн жилийн календарийг үнэгүй тарааж байгаа гэнэ. B нь «тэгвэл би очсон нь дээр» гэсэн зохимжтой хариу. A нь «word»-ыг «амлалт» гэж авсан урхи."
      }
     ]
    },
@@ -279,13 +279,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "It only takes ten minutes to get there on foot.",
-       "He reminded me twice.",
        "Me, I'm afraid. I've been regretting it ever since.",
+       "He reminded me twice.",
+       "It only takes ten minutes to get there on foot.",
        "Yes, he took it off the shelf."
       ],
-      "answer": 2,
-      "explanation": "«take the minutes» нь хурлын тэмдэглэл хөтлөх гэсэн үг; хэн хөтлөхөөр болсныг асууж байна. C нь «харамсалтай нь би, тэр цагаас хойш харамсаж л явна» гэж хариулсан. A нь «minutes»-ийг «минут» гэж ойлгосон урхи; хоёр хүний аль нь гэсэн асуултад «Yes» тохирохгүй."
+      "answer": 0,
+      "explanation": "«take the minutes» нь хурлын тэмдэглэл хөтлөх гэсэн үг; хэн хөтлөхөөр болсныг асууж байна. A нь «харамсалтай нь би, тэр цагаас хойш харамсаж л явна» гэж хариулсан. C нь «minutes»-ийг «минут» гэж ойлгосон урхи; хоёр хүний аль нь гэсэн асуултад «Yes» тохирохгүй."
      }
     ]
    },
@@ -397,12 +397,12 @@
       "kind": "detail",
       "prompt": "What had the student misunderstood?",
       "options": [
-       "How soon she may begin working",
+       "Whether a job on campus needs any approval",
        "How many hours a week she may work during the term",
        "Which office has to approve a job at the language lab",
-       "Whether a job on campus needs any approval"
+       "How soon she may begin working"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Оюутан ажиллахын өмнө бүтэн жил хүлээх ёстой гэж сонссон байсан ч зөвлөх «тэр дүрэм кампусаас гадуурх ажилд хамаарна, кампус дотор маягтад гарын үсэг зурмагц эхэлж болно» гэсэн. Цагийн хязгаарыг тэр буруу ойлгоогүй, зөвхөн асуусан.",
       "evidence": "No, that rule is for jobs off campus. On campus, you can start as soon as we've signed your form."
      },
@@ -413,11 +413,11 @@
       "prompt": "What will the student probably do this afternoon?",
       "options": [
        "Forward the lab manager's email to the adviser's office",
-       "Tell the lab she can work fifteen hours",
        "Request a signed letter from the lab manager",
+       "Tell the lab she can work fifteen hours",
        "Come back to collect her approval"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Имэйл хангалтгүй, гарын үсэгтэй захидал хэрэгтэй гэсэн тул оюутан «өнөөдөр үдээс хойш түүнээс захидал гуйя» гэсэн. Зөвшөөрөл гарахад ажлын хоёр өдөр шаардагдах тул өнөөдөр авах боломжгүй.",
       "evidence": "I'll ask her for the letter this afternoon."
      }
@@ -481,13 +481,13 @@
       "kind": "detail",
       "prompt": "Why will the woman's dish go into the oven first?",
       "options": [
-       "It has to be cooked at a higher temperature than the rice.",
        "It is still good when it is no longer hot.",
+       "It has to be cooked at a higher temperature than the rice.",
        "It takes less time to bake than the man's dish does.",
        "Yuki needs the oven after her."
       ],
-      "answer": 1,
-      "explanation": "Эрэгтэй «бялуу бүлээн байсан ч зүгээр биз дээ, будаа бол тийм биш» гэхэд эмэгтэй зөвшөөрсөн. Бялуу бага температурт, тавин минут буюу будаанаас удаан болдог тул A, C буруу; Юки зуухан дээр жигнэх болсон.",
+      "answer": 0,
+      "explanation": "Эрэгтэй «бялуу бүлээн байсан ч зүгээр биз дээ, будаа бол тийм биш» гэхэд эмэгтэй зөвшөөрсөн. Бялуу бага температурт, тавин минут буюу будаанаас удаан болдог тул B, C буруу; Юки зуухан дээр жигнэх болсон.",
       "evidence": "Could yours go first? Pie is fine lukewarm, isn't it? Rice isn't."
      },
      {
@@ -497,11 +497,11 @@
       "prompt": "What does the woman mean when she says, \"That was mine, thank you very much\"?",
       "options": [
        "She is thanking the man for remembering her dish.",
-       "She wants the man to return foil that he borrowed.",
+       "She is telling him, half joking, that the dried-out dish was her own.",
        "She is reminding him that the oven was her idea.",
-       "She is telling him, half joking, that the dried-out dish was her own."
+       "She wants the man to return foil that he borrowed."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Эрэгтэй «өнгөрсөн жил хэн нэгний хоол бүр хатчихсан» гэхэд эмэгтэй ингэж хариулсан. «thank you very much» энд талархал биш, тэр хоол өөрийнх нь байсныг хагас тоглоомоор, бага зэрэг гомдсон аятай хэлж байгаа хэрэг.",
       "evidence": "Last year someone's dish dried out completely."
      }
@@ -553,13 +553,13 @@
       "kind": "detail",
       "prompt": "What is the reason for the student's low grade?",
       "options": [
-       "He has missed several classes.",
-       "He has not been doing the assigned reading before class.",
        "He has rarely contributed to class discussions.",
+       "He has not been doing the assigned reading before class.",
+       "He has missed several classes.",
        "His comments were off the topic."
       ],
-      "answer": 2,
-      "explanation": "Профессор «ирц бол асуудал биш. Долоон долоо хоногт та хоёр л удаа ярьсан байх» гэсэн. Оюутан нэг ч хичээл таслаагүй, уншлагаа хийдэг тул A, B буруу.",
+      "answer": 0,
+      "explanation": "Профессор «ирц бол асуудал биш. Долоон долоо хоногт та хоёр л удаа ярьсан байх» гэсэн. Оюутан нэг ч хичээл таслаагүй, уншлагаа хийдэг тул C, B буруу.",
       "evidence": "In seven weeks, I think you've spoken twice."
      },
      {
@@ -569,11 +569,11 @@
       "prompt": "What does the professor imply by saying that \"a six needn't stay a six\"?",
       "options": [
        "She will regrade the early weeks if he posts enough comments online.",
-       "His overall mark can still rise.",
        "She gave him the wrong grade by mistake and will correct it.",
+       "His overall mark can still rise.",
        "A six is already a good grade for a quiet student."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Өмнөх долоо хоногуудын дүн хэвээр үлдэх ч «хоёрдугаар хагас илүү жинтэй» тул одооноос идэвхтэй оролцвол нийт оролцооны дүн өсөх боломжтой гэсэн үг. Дахин дүгнэхгүй гэж шууд хэлсэн тул A буруу.",
       "evidence": "But the second half counts for more, so a six needn't stay a six."
      }
@@ -627,10 +627,10 @@
       "options": [
        "It includes cheaper calls to his family abroad.",
        "It lasts two weeks longer than the larger plan.",
-       "It can be canceled at any time.",
-       "He has internet access elsewhere, so he needs little data."
+       "He has internet access elsewhere, so he needs little data.",
+       "It can be canceled at any time."
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Эрэгтэй «би ихэвчлэн их сургуулийн сүлжээгээр холбогддог, тав нь хүрэх байх» гэсэн, өөрөөр хэлбэл их дата хэрэггүй. Хоёр багц хоёулаа гучин хоног үйлчилдэг, нэмэлт нь алинд нь ч хоёр долоо хоног нэмдэг тул B буруу.",
       "evidence": "I mostly connect through the university network. Five would probably do."
      },
@@ -640,12 +640,12 @@
       "kind": "inference",
       "prompt": "Why does the man decide to pay for the top-up immediately?",
       "options": [
-       "He might otherwise lose his number.",
        "The top-up costs more if it is bought after thirty days.",
+       "He might otherwise lose his number.",
        "The clerk offers a lower price for buying both at once.",
        "He is leaving in two weeks."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Нэмэлтийг гучин хоног дуусахаас өмнө авах ёстой, «үүнээс хойш дугаар цуцлагдана» гэж худалдагч хэлсэн. Эрэгтэй мартахаас сэргийлж одоо төлсөн, эс бөгөөс дугаараа алдаж болзошгүй. Үнийн өсөлт, хөнгөлөлтийн тухай яриагүй.",
       "evidence": "Any time before the thirty days end. After that the number is canceled."
      }
@@ -670,11 +670,11 @@
       "prompt": "What is the main purpose of the announcement?",
       "options": [
        "To advertise a second show that has been added to tonight's program",
-       "To explain why nobody may enter or re-enter once the show has started",
+       "To ask people to hand in their phones",
        "To describe what the audience will see tonight",
-       "To ask people to hand in their phones"
+       "To explain why nobody may enter or re-enter once the show has started"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Зарлагч гэрэл унтармагц хаалга хаалттай байх, хоцорсон хүнийг оруулахгүй, гарсан хүн буцаж орохгүй гэдгийг, шалтгаан нь бөмбөгөр танхим тас харанхуй байх ёстойг тайлбарласан. Утсыг хураахгүй, зөвхөн унтраахыг хүссэн.",
       "evidence": "Please note that once the lights go down, the doors stay shut."
      },
@@ -713,12 +713,12 @@
       "kind": "purpose",
       "prompt": "What is the professor mainly doing?",
       "options": [
-       "Introducing a required short visit and explaining why",
-       "Changing the days and times of her office hours for the rest of the term",
        "Offering extra help to weak students",
+       "Changing the days and times of her office hours for the rest of the term",
+       "Introducing a required short visit and explaining why",
        "Explaining how grades are calculated"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Профессор эхний гурван долоо хоногт оюутан бүр нэг удаа өрөөнд нь ирэх ёстой гэсэн шаардлагыг танилцуулж, яагаад ингэдгээ тайлбарласан. Цагийн хуваариа өөрчлөөгүй, зөвхөн хэлж өгсөн.",
       "evidence": "In the first three weeks, each of you has to come to my office hours once."
      },
@@ -728,12 +728,12 @@
       "kind": "inference",
       "prompt": "What does the professor imply about students who are struggling?",
       "options": [
-       "They usually email her instead of coming to her office.",
+       "They often avoid seeking help.",
        "They tend to have classes during her office hours.",
        "They ask questions that take too long to answer.",
-       "They often avoid seeking help."
+       "They usually email her instead of coming to her office."
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "«Жил бүр тусламж хамгийн их хэрэгтэй оюутнууд нь хэзээ ч ирдэггүй хүмүүс байдаг» гэсэн нь хоцорч яваа оюутнууд тусламж хүсэхээс ихэвчлэн зайлсхийдэг гэсэн санаа. Иймээс тэр бүгдийг нэг удаа заавал ирүүлж байна.",
       "evidence": "the students who most need help are the ones who never come"
      }
@@ -761,10 +761,10 @@
       "options": [
        "How monarchs survive the cold in the mountain forests of central Mexico",
        "Why monarch numbers have fallen in recent years",
-       "How milkweed plants protect young monarchs from the animals that eat them",
-       "How butterflies complete a journey none of them has made before"
+       "How butterflies complete a journey none of them has made before",
+       "How milkweed plants protect young monarchs from the animals that eat them"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Илтгэгч хаан эрвээхэйн нүүдлийг хэд хэдэн үе дамжин гүйцэтгэдэг, Мексикт ирж буй эрвээхэйнүүд тэнд хэзээ ч очиж байгаагүй атлаа замаа олдгийг тайлбарласан. Тоо толгой цөөрсөн, сүүн өвс хамгаалдаг тухай яриагүй."
      },
      {
@@ -774,11 +774,11 @@
       "prompt": "How is the generation born at the end of summer different from earlier ones?",
       "options": [
        "It feeds on fir trees instead of on milkweed plants during the journey.",
-       "It delays breeding and survives far longer.",
+       "It flies only at night.",
        "It is born in Mexico.",
-       "It flies only at night."
+       "It delays breeding and survives far longer."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Зуны эхэнд төрсөн эрвээхэй хэдхэн долоо хоног амьдардаг бол зуны сүүлчийн үе «шууд үрждэггүй», найман сар орчим амьдарч чаддаг. Гацуур модонд тэд зөвхөн өвөлждөг, иддэг гэж хэлээгүй.",
       "evidence": "Those butterflies don't breed right away. They can survive for eight months or so"
      },
@@ -803,12 +803,12 @@
       "kind": "inference",
       "prompt": "What does the professor imply about the monarchs' possible magnetic sense?",
       "options": [
-       "Scientists have not yet settled whether it plays a part in navigation.",
+       "It is learned from the older generation.",
        "It has been shown to matter more to them than the position of the sun.",
        "It works only when the sky is cloudy.",
-       "It is learned from the older generation."
+       "Scientists have not yet settled whether it plays a part in navigation."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Нарыг баримжаалдаг нь тодорхой гэсэн бол дэлхийн соронзон орныг мэдэрдэг эсэх нь «одоо ч судлагдаж байгаа» гэж хэлсэн. Тэгэхээр энэ асуулт хараахан шийдэгдээгүй.",
       "evidence": "Whether they also sense the earth's magnetic field is still being studied."
      }
@@ -835,11 +835,11 @@
       "prompt": "What is the talk mainly about?",
       "options": [
        "Why a bridge in Washington collapsed in nineteen forty",
-       "How steel cables are made from thousands of thin wires bundled together",
        "How a suspension bridge passes its load to the ground",
+       "How steel cables are made from thousands of thin wires bundled together",
        "Why towers are built of concrete"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Илтгэгч ачааны машины жин тавцангаас босоо татлага, гол кабель, цамхаг, бэхэлгээний блок руу хэрхэн дамждагийг дарааллаар нь тайлбарласан. Вашингтоны гүүр, утасны багц нь зөвхөн нэмэлт жишээ."
      },
      {
@@ -848,12 +848,12 @@
       "kind": "detail",
       "prompt": "According to the professor, what do the anchorages do?",
       "options": [
-       "They hold the cable ends in place.",
-       "They support the middle of the deck from below.",
        "They squeeze the towers so that they stay upright.",
+       "They support the middle of the deck from below.",
+       "They hold the cable ends in place.",
        "They protect the cables from strong winds."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Гүүрний хоёр үзүүрт кабелиуд асар том бетон блок буюу бэхэлгээнд бэхлэгдсэн байдаг бөгөөд тэдгээр нь бүх бүтцийг дотогш гулсахаас хамгаалдаг. Дунд хэсэгт ямар ч тулгуур байхгүй гэсэн тул B буруу.",
       "evidence": "the cables are fixed into enormous blocks of concrete, the anchorages, which stop the whole thing from sliding inward"
      },
@@ -879,11 +879,11 @@
       "prompt": "Why does the professor mention the bridge in Washington?",
       "options": [
        "To give an example of a bridge whose main cables were too thin",
-       "To show that concrete anchorages can slide inward over time",
+       "To illustrate the risk of a light, flexible deck",
        "To criticize the tests done in wind tunnels",
-       "To illustrate the risk of a light, flexible deck"
+       "To show that concrete anchorages can slide inward over time"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Илтгэгч «энэ загвар сул талтай»: дүүжин тавцан хөнгөн, уян тул салхинд мэдрэмтгий гээд, үүний жишээ болгож нээгдээд хэдхэн сарын дараа салхинд мушгиран нурсан гүүрийг дурдсан. Кабель нарийн байсан гэж хэлээгүй.",
       "evidence": "A hanging deck is light and flexible, and that makes it sensitive to wind."
      }
@@ -908,13 +908,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "Only in winter.",
+       "Monday is my busiest day.",
        "I usually eat with my class.",
        "It was too hot to drink.",
-       "Monday is my busiest day."
+       "Only in winter."
       ],
-      "answer": 0,
-      "explanation": "Гуанз даваа гарагт халуун шөл зардаг эсэхийг асууж байна. A нь «зөвхөн өвөл» гэж хариулсан. C нь «hot», D нь «Monday» гэдэг үгийг давтсан ч асуултад хариулаагүй."
+      "answer": 3,
+      "explanation": "Гуанз даваа гарагт халуун шөл зардаг эсэхийг асууж байна. D нь «зөвхөн өвөл» гэж хариулсан. C нь «hot», A нь «Monday» гэдэг үгийг давтсан ч асуултад хариулаагүй."
      }
     ]
    },
@@ -963,12 +963,12 @@
       "prompt": "",
       "options": [
        "I got it for my birthday last year.",
-       "Take one of mine.",
+       "It is red.",
        "I bring my lunch every day.",
-       "It is red."
+       "Take one of mine."
       ],
-      "answer": 1,
-      "explanation": "Харандаа авчрахаа мартсан хүнд B нь «минийхээс нэгийг ав» гэж тусалсан. A-д «got» нь «forgot»-той төстэй сонсогддог, C нь «bring» гэдэг үгийг давтсан урхи."
+      "answer": 3,
+      "explanation": "Харандаа авчрахаа мартсан хүнд D нь «минийхээс нэгийг ав» гэж тусалсан. A-д «got» нь «forgot»-той төстэй сонсогддог, C нь «bring» гэдэг үгийг давтсан урхи."
      }
     ]
    },
@@ -990,12 +990,12 @@
       "prompt": "",
       "options": [
        "It's next to the pool.",
-       "I go there on Fridays.",
+       "They're cleaning the floor.",
        "Because I like sports.",
-       "They're cleaning the floor."
+       "I go there on Fridays."
       ],
-      "answer": 3,
-      "explanation": "«Why...?» гэж заалны хаалга яагаад түгжээтэй байгааг асууж байна. D нь «шалыг нь цэвэрлэж байгаа» гэж шалтгааныг хэлсэн. C нь «Because»-ээр эхэлсэн ч өөр зүйлийн шалтгаан."
+      "answer": 1,
+      "explanation": "«Why...?» гэж заалны хаалга яагаад түгжээтэй байгааг асууж байна. B нь «шалыг нь цэвэрлэж байгаа» гэж шалтгааныг хэлсэн. C нь «Because»-ээр эхэлсэн ч өөр зүйлийн шалтгаан."
      }
     ]
    },
@@ -1016,13 +1016,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "Yes, I took the bus here this morning.",
-       "It's a photo of my dog.",
        "Of course. Stand closer.",
+       "It's a photo of my dog.",
+       "Yes, I took the bus here this morning.",
        "We are four."
       ],
-      "answer": 2,
-      "explanation": "Бидний зургийг авч өгөөч гэсэн хүсэлт. C нь «тэгэлгүй яах вэ, ойртоод зогс» гэж зөвшөөрсөн. A-д «took», «bus» нь «take», «us»-тай төстэй сонсогддог урхи."
+      "answer": 0,
+      "explanation": "Бидний зургийг авч өгөөч гэсэн хүсэлт. A нь «тэгэлгүй яах вэ, ойртоод зогс» гэж зөвшөөрсөн. C-д «took», «bus» нь «take», «us»-тай төстэй сонсогддог урхи."
      }
     ]
    },
@@ -1043,13 +1043,13 @@
       "kind": "response",
       "prompt": "",
       "options": [
-       "Come and sit with us.",
-       "I know the answer to number one.",
        "Yes, the first day of the week.",
+       "I know the answer to number one.",
+       "Come and sit with us.",
        "Not today."
       ],
-      "answer": 0,
-      "explanation": "Эмэгтэй энд анхны өдрөө ирсэн, хэнийг ч танихгүй гэж байна. A нь «нааш ир, бидэнтэй суу» гэж урьсан. B нь «know», C нь «first day» гэдэг үгийг давтсан урхи."
+      "answer": 2,
+      "explanation": "Эмэгтэй энд анхны өдрөө ирсэн, хэнийг ч танихгүй гэж байна. C нь «нааш ир, бидэнтэй суу» гэж урьсан. B нь «know», A нь «first day» гэдэг үгийг давтсан урхи."
      }
     ]
    },
@@ -1071,12 +1071,12 @@
       "prompt": "",
       "options": [
        "She gave me a pen.",
-       "At home, after dinner.",
+       "Just two pages of math, I think.",
        "It was very expensive.",
-       "Just two pages of math, I think."
+       "At home, after dinner."
       ],
-      "answer": 3,
-      "explanation": "Багш хэр их гэрийн даалгавар өгснийг асууж байна. D нь «математикийн хоёр хуудас л байх» гэж хэмжээг хэлсэн. C нь «How much»-ийг үнэ гэж ойлгосон урхи."
+      "answer": 1,
+      "explanation": "Багш хэр их гэрийн даалгавар өгснийг асууж байна. B нь «математикийн хоёр хуудас л байх» гэж хэмжээг хэлсэн. C нь «How much»-ийг үнэ гэж ойлгосон урхи."
      }
     ]
    },
@@ -1130,12 +1130,12 @@
       "kind": "detail",
       "prompt": "Why do the students decide not to take the bus?",
       "options": [
-       "The bus stop is too far from their classroom.",
        "It would make them late.",
+       "The bus stop is too far from their classroom.",
        "The bus does not run when it rains hard.",
        "The woman forgot to bring her bus card."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Дараагийн автобус хорин минутын дараа ирэх бол хичээл арван таван минутын дараа эхэлнэ. Тиймээс автобус хүлээвэл хоцорно. Эмэгтэй автобусны карт биш, хүрмээ авчраагүй.",
       "evidence": "The sign says the next one comes in twenty minutes. Class starts in fifteen."
      },
@@ -1146,11 +1146,11 @@
       "prompt": "What does the man suggest to keep the woman's shoes dry?",
       "options": [
        "Taking her shoes off inside the science building",
-       "Waiting until the rain stops",
        "Using the higher part of the path",
+       "Waiting until the rain stops",
        "Standing under his umbrella at the bus stop"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Эмэгтэй гутал нь шинэ гэхэд эрэгтэй «зүүн талаар яв, тэнд зам өндөр, ус бага» гэсэн. Шүхэр бол норохгүйн тулд хуваалцах зүйл, гуталтай холбоогүй.",
       "evidence": "Then walk on the left side. The path is higher there, and there's less water."
      }
@@ -1174,12 +1174,12 @@
       "kind": "main_idea",
       "prompt": "What is the coach mainly talking about?",
       "options": [
-       "Where to buy white socks",
+       "How to get the new uniforms",
        "A game on Thursday",
        "A new team form",
-       "How to get the new uniforms"
+       "Where to buy white socks"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Дасгалжуулагч шинэ хувцсыг маргааш гурваас тавын хооронд өрөөнөөс нь авах, өмсөж үзэх, маягтаа авчрах зэргийг хэлж байна. Пүрэв гараг бол илүү гарсан хувцас дэлгүүрт буцах өдөр, тоглолт биш."
      },
      {
@@ -1188,12 +1188,12 @@
       "kind": "detail",
       "prompt": "Why should players try on their shirts in the office?",
       "options": [
-       "A wrong size can be changed only then.",
        "The coach wants to take a photo of the whole team.",
+       "A wrong size can be changed only then.",
        "The shorts are all one size.",
        "The shop is closed."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Размер таарахгүй бол «маргааш сольж өгч чадна, харин түүнээс хойш үгүй», учир нь илүү хувцас пүрэв гарагт дэлгүүрт буцна. Тиймээс тэр дор нь өмсөж үзэх хэрэгтэй.",
       "evidence": "If it is the wrong size, I can change it tomorrow, but not after that"
      }
@@ -1232,12 +1232,12 @@
       "kind": "detail",
       "prompt": "What does the speaker say about tea?",
       "options": [
-       "It is free for students before ten in the morning.",
        "It costs less with your own cup.",
+       "It is free for students before ten in the morning.",
        "It is sold only in paper cups this week.",
        "It is not served at the café anymore."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Цай, халуун шоколад үнэгүй саналд ороогүй ч «өөрийн аягатай бол хагас үнэтэй» гэсэн. Үнэгүй нь зөвхөн кофе.",
       "evidence": "they are half price with your own cup"
      }
@@ -1261,12 +1261,12 @@
       "kind": "detail",
       "prompt": "Why did the teacher make a new seating plan?",
       "options": [
-       "So students work with different classmates",
+       "So everyone can see",
        "So students with low grades sit near the front of the room",
        "So the room looks tidy",
-       "So everyone can see"
+       "So students work with different classmates"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Багш «суудлыг дүнгээр чинь сонгоогүй. Би зүгээр л та нарыг шинэ хүмүүстэй ажиллаасай гэж хүсэж байна» гэсэн. Тэгэхээр зорилго нь өөр хүүхдүүдтэй хамтарч ажиллуулах.",
       "evidence": "I simply want you to work with new people."
      },
@@ -1278,11 +1278,11 @@
       "options": [
        "Swap seats with a friend",
        "Wait four weeks",
-       "Move forward quietly",
-       "Talk to the teacher afterward"
+       "Talk to the teacher afterward",
+       "Move forward quietly"
       ],
-      "answer": 3,
-      "explanation": "Шинэ суудлаасаа самбар харагдахгүй бол «хичээлийн дараа надад хэл, би урагшлуулж суулгана» гэсэн. Өөрсдөө суудлаа солихыг хориглосон тул A, C буруу.",
+      "answer": 2,
+      "explanation": "Шинэ суудлаасаа самбар харагдахгүй бол «хичээлийн дараа надад хэл, би урагшлуулж суулгана» гэсэн. Өөрсдөө суудлаа солихыг хориглосон тул A, D буруу.",
       "evidence": "tell me after class, and I will move you forward"
      }
     ]
@@ -1307,12 +1307,12 @@
       "prompt": "",
       "options": [
        "I brought mine up from the basement this morning, as it happens.",
-       "Point taken. I'll clear out my shelf tonight.",
        "The experiment went rather well.",
+       "Point taken. I'll clear out my shelf tonight.",
        "No, it resembles my old one."
       ],
-      "answer": 1,
-      "explanation": "Эмэгтэй лабораторийн хөргөгч «өөрөө шинжлэх ухааны туршилт шиг болж эхэллээ» гэж хошигнон, доторх хуучирсан хоолыг цэвэрлэх хэрэгтэйг далдуур сануулж байна. B нь шүүмжийг хүлээн авч, «өнөө орой тавиураа цэвэрлэе» гэсэн. A нь «bring up»-ыг шууд утгаар авсан урхи."
+      "answer": 2,
+      "explanation": "Эмэгтэй лабораторийн хөргөгч «өөрөө шинжлэх ухааны туршилт шиг болж эхэллээ» гэж хошигнон, доторх хуучирсан хоолыг цэвэрлэх хэрэгтэйг далдуур сануулж байна. C нь шүүмжийг хүлээн авч, «өнөө орой тавиураа цэвэрлэе» гэсэн. A нь «bring up»-ыг шууд утгаар авсан урхи."
      }
     ]
    },
@@ -1361,12 +1361,12 @@
       "prompt": "",
       "options": [
        "I'd rather speak to someone in the public library.",
-       "The chairs up there are not comfortable.",
        "Believe me, my knees were shaking behind that desk.",
+       "The chairs up there are not comfortable.",
        "No, I dislike the way it looks."
       ],
-      "answer": 2,
-      "explanation": "Эмэгтэй «олны өмнө ярих дургүй гэдэг хүний хувьд чи тайзан дээр огт тавгүй харагдсангүй» гэж тойруу замаар магтаж байна. C нь «итгээрэй, ширээний ард өвдөг минь чичирч байсан» гэж даруухнаар хариулсан. B нь «uncomfortable»-ыг сандлын тухай гэж ойлгосон урхи."
+      "answer": 1,
+      "explanation": "Эмэгтэй «олны өмнө ярих дургүй гэдэг хүний хувьд чи тайзан дээр огт тавгүй харагдсангүй» гэж тойруу замаар магтаж байна. B нь «итгээрэй, ширээний ард өвдөг минь чичирч байсан» гэж даруухнаар хариулсан. C нь «uncomfortable»-ыг сандлын тухай гэж ойлгосон урхи."
      }
     ]
    },
@@ -1440,12 +1440,12 @@
       "kind": "inference",
       "prompt": "What does the librarian imply when he says, \"Charts are cheap\"?",
       "options": [
-       "A polished look proves nothing.",
-       "The report cost little to produce and is therefore of low quality.",
        "The student should add some charts to her own paper.",
+       "The report cost little to produce and is therefore of low quality.",
+       "A polished look proves nothing.",
        "The library can print the charts for a small fee."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Оюутан тайланг диаграмм, зүүлттэй, «их мэргэжлийн харагдаж байна» гэхэд номын санч ингэж хариулаад хэн санхүүжүүлдгийг асуусан. Диаграмм хийх амархан тул гоё харагдах нь найдвартайн баталгаа биш гэсэн үг.",
       "evidence": "Charts are cheap. Did you check who funds the institute?"
      },
@@ -1457,10 +1457,10 @@
       "options": [
        "Leave it out of her paper, because its sponsor profits from its conclusions",
        "Cite it as her main source but mention who funds it",
-       "Follow it back to independent studies and rely on those instead",
-       "Ask the institute for its raw data"
+       "Ask the institute for its raw data",
+       "Follow it back to independent studies and rely on those instead"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Номын санч тайланг хаяхыг ч, гол эх сурвалж болгохыг ч зөвлөөгүй: иш татсан хараат бус хоёр гурван судалгааг олж, тэдгээрийг шууд иш тат, харин тайланг зөвхөн салбарынхан асуудлыг хэрхэн харуулдгийн жишээ болгон дурд гэсэн. «Иш татаж болохгүй гэж би хэлээгүй» гэсэн тул A буруу.",
       "evidence": "Find the two or three studies it cites that are independent, and go to those."
      }
@@ -1485,11 +1485,11 @@
       "prompt": "What is the main purpose of the announcement?",
       "options": [
        "To warn students that tuition must now be paid before the fifteenth of August",
-       "To announce an increase in the fees charged for paying late",
+       "To describe a new option for spreading tuition payments",
        "To explain how scholarships are paid out",
-       "To describe a new option for spreading tuition payments"
+       "To announce an increase in the fees charged for paying late"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Энэ намраас сургалтын төлбөрийг нэг дор биш, сар бүрийн дөрвөн хэсэгт хувааж төлж болох шинэ боломжийг, түүний нөхцөлийг танилцуулж байна. Наймдугаар сарын арван тав бол төлбөрийн биш, бүртгүүлэх эцсийн хугацаа.",
       "evidence": "students may pay tuition in four monthly installments, not in one sum at the start of the term"
      },
@@ -1499,13 +1499,13 @@
       "kind": "inference",
       "prompt": "What can be inferred about a student who pays late twice?",
       "options": [
-       "She will be charged interest on what she still owes.",
        "She will lose the plan and have to settle the rest right away.",
+       "She will be charged interest on what she still owes.",
        "She will lose her scholarship for the term.",
        "She will pay a forty-dollar fee again."
       ],
-      "answer": 1,
-      "explanation": "«Хоёр дахь удаагаа хоцорвол төлөвлөгөө цуцлагдаж, үлдэгдэл бүхэлдээ тэр даруй төлөгдөх ёстой болно» гэсэн. Хүү тооцохгүй гэж тодорхой хэлсэн тул A буруу.",
+      "answer": 0,
+      "explanation": "«Хоёр дахь удаагаа хоцорвол төлөвлөгөө цуцлагдаж, үлдэгдэл бүхэлдээ тэр даруй төлөгдөх ёстой болно» гэсэн. Хүү тооцохгүй гэж тодорхой хэлсэн тул B буруу.",
       "evidence": "after a second late payment the plan is canceled and the full balance becomes due at once"
      }
     ]
@@ -1544,12 +1544,12 @@
       "kind": "detail",
       "prompt": "What does the professor say about the yearly changes to car models?",
       "options": [
-       "They made older cars seem dated without making them work worse.",
        "They were introduced because the engines of earlier cars failed quickly.",
+       "They made older cars seem dated without making them work worse.",
        "They were required by an agreement among the major car manufacturers.",
        "They made cars far cheaper."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "«Өнгөрсөн жилийн машин төгс сайн явдаг байсан. Зүгээр л хуучин харагддаг байв» гэсэн. Энэ бол эвдрэлтэй биш, хэв маягтай холбоотой хоёр дахь төрлийн хуучрал. Тохиролцоо нь чийдэн үйлдвэрлэгчдийнх.",
       "evidence": "Last year's car ran perfectly well. It simply looked old."
      },
@@ -1575,11 +1575,11 @@
       "prompt": "What is the professor's opinion about planned obsolescence?",
       "options": [
        "It is largely a myth invented by people who dislike large companies.",
-       "It does happen, but only where rivals collude or buyers cannot judge durability.",
        "It is found in nearly every modern product.",
+       "It does happen, but only where rivals collude or buyers cannot judge durability.",
        "It benefits buyers by lowering prices."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Илтгэгч «миний бодлоор энэ үзэгдэл бодитой, гэхдээ өрсөлдөгчид өрсөлдөхгүй байхаар тохирсон, эсвэл худалдан авагч эд хэр удаан эдлэгдэхийг дүгнэж чадахгүй газарт л оршин тогтноно» гэсэн. Хаа сайгүй хуйвалдаан харахыг ч, огт байхгүй гэхийг ч тэр дэмжээгүй.",
       "evidence": "the practice is real, but it can only survive where competitors agree not to compete"
      }
@@ -1605,12 +1605,12 @@
       "kind": "main_idea",
       "prompt": "What is the talk mainly about?",
       "options": [
-       "How a star's apparent shift reveals its distance, and what limits the method",
-       "Why ancient astronomers believed that the earth stood still in space",
        "How space telescopes photograph other galaxies",
+       "Why ancient astronomers believed that the earth stood still in space",
+       "How a star's apparent shift reveals its distance, and what limits the method",
        "Why human eyes are a few centimeters apart"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Илтгэгч эрхий хурууны жишээгээр параллаксыг тайлбарлаж, одны харагдах шилжилтээр зайг хэрхэн тооцдог, өнцөг хэт бага болоход арга хэрхэн хязгаарлагддагийг ярьсан. Грекчүүдийн түүх нь зөвхөн сургамжтай жишээ."
      },
      {
@@ -1619,13 +1619,13 @@
       "kind": "detail",
       "prompt": "Why are a star's positions compared six months apart?",
       "options": [
-       "So that the star has had time to move a measurable distance on its own",
        "So that the viewing points are far apart",
+       "So that the star has had time to move a measurable distance on its own",
        "So that the star can be photographed against the summer sky",
        "So that the sun does not block the view of the star"
       ],
-      "answer": 1,
-      "explanation": "Одны хувьд «илүү урт суурь шугам хэрэгтэй, тиймээс дэлхийн тойрог замыг ашигладаг»: нэгдүгээр, долдугаар сард дэлхий нарны эсрэг хоёр талд байдаг. Шилжилт нь од өөрөө хөдөлснөөс биш, ажиглах цэг өөрчлөгдсөнөөс үүсдэг тул A буруу.",
+      "answer": 0,
+      "explanation": "Одны хувьд «илүү урт суурь шугам хэрэгтэй, тиймээс дэлхийн тойрог замыг ашигладаг»: нэгдүгээр, долдугаар сард дэлхий нарны эсрэг хоёр талд байдаг. Шилжилт нь од өөрөө хөдөлснөөс биш, ажиглах цэг өөрчлөгдсөнөөс үүсдэг тул B буруу.",
       "evidence": "For a star, we need a much longer baseline, so we use the earth's orbit."
      },
      {
@@ -1634,13 +1634,13 @@
       "kind": "inference",
       "prompt": "What does the professor imply about the Greek astronomers who concluded that the earth stands still?",
       "options": [
-       "They lacked the mathematical skill to calculate the angle that they had observed.",
-       "They ignored the evidence in front of them.",
        "They reasoned correctly from a mistaken belief about distance.",
+       "They ignored the evidence in front of them.",
+       "They lacked the mathematical skill to calculate the angle that they had observed.",
        "They never tried to test their ideas."
       ],
-      "answer": 2,
-      "explanation": "Илтгэгч «тэдний логик төгс зөв байсан. Тэднийг төөрөгдүүлсэн зүйл бол одод нэлээд ойрхон гэсэн далд таамаглал» гэсэн. Тэд шилжилтийг хайж үзсэн ч олоогүй тул B, D буруу; өнцгийг огт ажиглаагүй тул A буруу.",
+      "answer": 0,
+      "explanation": "Илтгэгч «тэдний логик төгс зөв байсан. Тэднийг төөрөгдүүлсэн зүйл бол одод нэлээд ойрхон гэсэн далд таамаглал» гэсэн. Тэд шилжилтийг хайж үзсэн ч олоогүй тул B, D буруу; өнцгийг огт ажиглаагүй тул C буруу.",
       "evidence": "Their logic was perfectly sound. What misled them was a hidden assumption, that the stars were fairly near."
      },
      {
@@ -1650,11 +1650,11 @@
       "prompt": "Why does the professor mention that other methods were calibrated using parallax?",
       "options": [
        "To explain why parallax cannot be applied to stars inside our own galaxy",
-       "To suggest that those other methods are more accurate than parallax is",
+       "To show that farther measurements still depend on parallax",
        "To criticize the cost of space telescopes",
-       "To show that farther measurements still depend on parallax"
+       "To suggest that those other methods are more accurate than parallax is"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Параллакс тодорхой зайнаас цааш хэрэглэгдэхгүй ч бусад галактикийн зайг хэмжих аргуудыг параллаксаар тохируулсан гэж хэлсэн. Ингэснээр хязгаартай хэдий ч энэ арга холын хэмжилтийн суурь хэвээр байгааг харуулсан.",
       "evidence": "those methods were themselves calibrated using parallax"
      }

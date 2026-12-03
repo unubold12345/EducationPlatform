@@ -6,17 +6,17 @@ ROUTER = [
     lcr("M-AU", "How many pages is the history reading for Thursday?",
         "It's due on Thursday morning.",
         "I borrowed mine from the library.",
-        "Around forty, I think.",
         "Chapter six is about the Romans.",
-        "C", "«How many pages» гэж хэдэн хуудас уншихыг асууж байна. Зөвхөн C тоо хэлсэн: дөч орчим. A хэзээ, B номоо "
-             "хаанаас авсан, D ямар сэдэвтэй гэдгийг хэлсэн нь өөр асуултын хариу."),
+        "Around forty, I think.",
+        "D", "«How many pages» гэж хэдэн хуудас уншихыг асууж байна. Зөвхөн D тоо хэлсэн: дөч орчим. A хэзээ, B номоо "
+             "хаанаас авсан, C ямар сэдэвтэй гэдгийг хэлсэн нь өөр асуултын хариу."),
     lcr("F-US", "Where did you learn to juggle like that?",
-        "My uncle taught me one summer.",
+        "Three balls, sometimes four.",
         "For about three years now, on and off.",
         "I'd love to learn the guitar.",
-        "Three balls, sometimes four.",
-        "A", "Эмэгтэй жонглёрдож хаанаас сурсныг асууж байна. A газрын нэр хэлэхгүй ч авга ах маань нэг зун заасан "
-             "гэж яаж сурснаа хэлж байна. B хэр удаан, D хэдэн бөмбөгөөр гэдгийг хэлсэн."),
+        "My uncle taught me one summer.",
+        "D", "Эмэгтэй жонглёрдож хаанаас сурсныг асууж байна. D газрын нэр хэлэхгүй ч авга ах маань нэг зун заасан "
+             "гэж яаж сурснаа хэлж байна. B хэр удаан, A хэдэн бөмбөгөөр гэдгийг хэлсэн."),
     lcr("M-UK", "Did the landlord say when the plumber is coming?",
         "He lives on the ground floor, I think.",
         "Sometime Thursday morning.",
@@ -25,12 +25,12 @@ ROUTER = [
         "B", "Сантехникч хэзээ ирэхийг байрны эзэн хэлсэн үү гэж асууж байна. B цагийг нь хэлсэн: пүрэв гарагийн "
              "өглөө. A хаана амьдардаг, D үнэ, C цорго хэзээнээс дусалж байгааг хэлсэн нь асуултын хариу биш."),
     lcr("F-UK", "I'm having second thoughts about signing up for the marathon.",
-        "The second one starts at noon.",
+        "Why? You've been training for months, haven't you?",
         "I signed it this morning.",
         "It's about forty kilometers long, isn't it?",
-        "Why? You've been training for months, haven't you?",
-        "D", "«Having second thoughts» гэдэг нь бүртгүүлэх эсэхдээ эргэлзэж эхэлсэн гэсэн хэлц. D гайхаж, хэдэн сар "
-             "бэлдсэн биз дээ гэж шалтгааныг нь асууж байна. A «second»-ыг хоёр дахь гэж, B «sign»-ыг гарын үсэг "
+        "The second one starts at noon.",
+        "A", "«Having second thoughts» гэдэг нь бүртгүүлэх эсэхдээ эргэлзэж эхэлсэн гэсэн хэлц. A гайхаж, хэдэн сар "
+             "бэлдсэн биз дээ гэж шалтгааныг нь асууж байна. D «second»-ыг хоёр дахь гэж, B «sign»-ыг гарын үсэг "
              "зурах гэж ойлгосон."),
     lcr("M-US", "You don't happen to know a good dentist around here, do you?",
         "Mine's on Oak Street.",
@@ -43,31 +43,31 @@ ROUTER = [
     lcr("F-AU", "I was wondering if anyone's heading past the pharmacy later.",
         "It's past the bank, on the left-hand side.",
         "I wonder why it closed down.",
-        "I am. What do you need?",
         "She headed home early.",
-        "C", "Эмэгтэй шууд гуйхгүй ч эмийн сангаар дайрах хүн байвал юм авахуулах санаатай байна. C би явна, юу "
+        "I am. What do you need?",
+        "D", "Эмэгтэй шууд гуйхгүй ч эмийн сангаар дайрах хүн байвал юм авахуулах санаатай байна. D би явна, юу "
              "хэрэгтэй вэ гэж туслахаар хариулж байна. A эмийн сан хаана байгааг заасан нь өөр асуултын хариу."),
     lcr("M-AU", "They've just put up the cast list, and guess whose name is at the top.",
         "I guess it's about two meters from top to bottom.",
-        "Seriously? I thought my audition was a disaster.",
-        "My arm was in a cast last year.",
         "The list price is forty dollars.",
-        "B", "«Cast list» нь жүжигт тоглох хүмүүсийн жагсаалт; эрэгтэй чиний нэр хамгийн дээр байна гэж сэжүүр өгч "
-             "байна. B гайхаж, шалгаруулалтаа муу өгсөн гэж бодсон гэж хариулж байна. C-д «cast» нь гипс гэсэн "
+        "My arm was in a cast last year.",
+        "Seriously? I thought my audition was a disaster.",
+        "D", "«Cast list» нь жүжигт тоглох хүмүүсийн жагсаалт; эрэгтэй чиний нэр хамгийн дээр байна гэж сэжүүр өгч "
+             "байна. D гайхаж, шалгаруулалтаа муу өгсөн гэж бодсон гэж хариулж байна. C-д «cast» нь гипс гэсэн "
              "өөр утгатай."),
     lcr("F-US", "Should we call off the picnic, or wait and see what the sky does?",
-        "I called her twice, but she didn't pick up.",
+        "Let's give it until noon. The clouds may clear by then.",
         "It's off the main road, behind the lake.",
         "I saw it there on Sunday afternoon.",
-        "Let's give it until noon. The clouds may clear by then.",
-        "D", "«Call off» гэдэг нь цуцлах гэсэн үг; эмэгтэй зугаалгыг цуцлах уу, хүлээх үү гэж асууж байна. D үд "
-             "хүртэл хүлээе гэж хоёр дахь сонголтыг сонгож байна. A «call»-ыг утсаар залгах гэж ойлгосон."),
+        "I called her twice, but she didn't pick up.",
+        "A", "«Call off» гэдэг нь цуцлах гэсэн үг; эмэгтэй зугаалгыг цуцлах уу, хүлээх үү гэж асууж байна. A үд "
+             "хүртэл хүлээе гэж хоёр дахь сонголтыг сонгож байна. D «call»-ыг утсаар залгах гэж ойлгосон."),
     lcr("M-UK", "Isn't this the shelf where the dictionaries used to be?",
         "I used to shelve books there on weekends.",
-        "They moved them upstairs last month.",
-        "It's the heaviest dictionary I've ever seen.",
         "I can't define it either.",
-        "B", "Эрэгтэй толь бичгүүд энэ тавиур дээр байдаг байсан биз дээ гэж гайхаж байна. B «тийм» гэж хэлэлгүй, "
+        "It's the heaviest dictionary I've ever seen.",
+        "They moved them upstairs last month.",
+        "D", "Эрэгтэй толь бичгүүд энэ тавиур дээр байдаг байсан биз дээ гэж гайхаж байна. D «тийм» гэж хэлэлгүй, "
              "өнгөрсөн сард дээд давхарт шилжүүлсэн гэж тайлбарлаж байна. A, C нь «shelf», «dictionary» гэсэн үгийг "
              "давтсан төдий."),
     lcr("F-UK", "You wouldn't want to split a taxi to the airport on Friday, would you?",
@@ -80,19 +80,19 @@ ROUTER = [
              "утгаар нь авсан."),
     lcr("M-US", "That pop quiz in geography really caught me off guard.",
         "The guard checks every bag at the door.",
-        "I caught the earlier train this morning.",
-        "It's off this Friday, isn't it?",
         "Same here. Total surprise.",
-        "D", "«Caught me off guard» гэдэг нь гэнэтийн, бэлтгэлгүй байхад таарсан гэсэн хэлц. D би ч бас, огт "
-             "санаандгүй байлаа гэж санал нийлж байна. A «guard»-ыг харуул гэж, B «caught»-ыг галт тэргэнд амжих гэж "
+        "It's off this Friday, isn't it?",
+        "I caught the earlier train this morning.",
+        "B", "«Caught me off guard» гэдэг нь гэнэтийн, бэлтгэлгүй байхад таарсан гэсэн хэлц. B би ч бас, огт "
+             "санаандгүй байлаа гэж санал нийлж байна. A «guard»-ыг харуул гэж, D «caught»-ыг галт тэргэнд амжих гэж "
              "ойлгосон."),
     lcr("F-AU", "I'd offer to drive, but my car's been making a strange rattling sound.",
         "I learned to drive last summer.",
         "The baby loves that rattle.",
-        "Let's not risk it. We can all fit in mine.",
         "That sounds like my alarm clock.",
-        "C", "Эмэгтэй машинаараа хүргэмээр байгаа ч машин нь сонин дуу гаргаад байгаа гэж эргэлзэж байна. C эрсдэл "
-             "хийхээ больё, миний машинд бүгд багтана гэж өөр шийдэл санал болгож байна. B, D нь «rattle», «sound» "
+        "Let's not risk it. We can all fit in mine.",
+        "D", "Эмэгтэй машинаараа хүргэмээр байгаа ч машин нь сонин дуу гаргаад байгаа гэж эргэлзэж байна. D эрсдэл "
+             "хийхээ больё, миний машинд бүгд багтана гэж өөр шийдэл санал болгож байна. B, C нь «rattle», «sound» "
              "гэсэн үгээр төөрөгдүүлнэ."),
     conversation(
         "Listen to a conversation at a campus lost-and-found office.",
@@ -115,19 +115,19 @@ ROUTER = [
         [
             q("What convinces the clerk that the headphones belong to the student?",
               "The library where he remembers leaving them",
-              "The fact that the pair is black",
-              "The entry that the gym staff wrote in the log",
               "A repair he describes before seeing them",
-              "D", "detail",
+              "The entry that the gym staff wrote in the log",
+              "The fact that the pair is black",
+              "B", "detail",
               "Оюутан чихэвчээ харахаас өмнө зүүн талд нь ногоон тууз наасан гэж хэлсэн бөгөөд ажилтан «тууз таарч "
               "байна, тиймээс итгэлээ» гэсэн. Алдсан газар, өдөр нь бүртгэлтэй таараагүй, хар чихэвч бол олон ирдэг.",
               "Well, the tape matches, so I'm fairly convinced."),
             q("What will the student probably do next?",
               "Look for the headphones at the gym",
-              "Go to his room to fetch the identification he needs",
-              "Sign the log and take the headphones",
               "Wait at the office until six o'clock",
-              "B", "prediction",
+              "Sign the log and take the headphones",
+              "Go to his room to fetch the identification he needs",
+              "D", "prediction",
               "Чихэвчийг авахын тулд оюутны үнэмлэх үзүүлэх ёстой, гэтэл үнэмлэх нь дотуур байранд байгаа. Оюутан "
               "хүлээхийг хүсэхгүй, хагас цагийн дараа эргэж ирнэ гэсэн тул үнэмлэхээ авахаар явна.",
               "My card's in my other jacket, back at the dorm."),
@@ -152,20 +152,20 @@ ROUTER = [
         ],
         [
             q("What is the man's main concern about the visit?",
-              "He needs quiet in the apartment while he prepares for his exams.",
               "He did not get along with the cousin the last time she stayed with them.",
+              "He needs quiet in the apartment while he prepares for his exams.",
               "There is nowhere for her to sleep.",
               "The cousin plans to stay too long.",
-              "A", "detail",
+              "B", "detail",
               "Эрэгтэй Лейлаг дургүйцээгүй, өмнөх удаа сайхан байсан гэсэн. Гол асуудал нь шалгалтын долоо хоногт орой "
               "болтол хичээл давтах үед нь буйдан яг хаалганых нь гадаа байдаг, өөрөөр хэлбэл чимээ шуугиан юм.",
               "It's just that the sofa is right outside my door, and I'll be studying late."),
             q("What does the man mean when he says, \"she could bring a marching band\"?",
-              "He hopes the cousin will play music for them.",
-              "He expects the visit to be loud and tiring.",
               "Noise will no longer bother him.",
+              "He expects the visit to be loud and tiring.",
+              "He hopes the cousin will play music for them.",
               "He wants to celebrate with a big party.",
-              "C", "inference",
+              "A", "inference",
               "Пүрэв гарагийн үдээс хойш сүүлийн шалгалт нь дуусна. Тэрнээс хойш үлээвэр найрал хөгжим дагуулаад ирсэн ч "
               "яахав гэж хошигносон нь шуугиан түүнд огт хамаагүй болно гэсэн утгатай.",
               "By Thursday afternoon I'm done, and then, honestly, she could bring a marching band."),
@@ -240,10 +240,10 @@ ROUTER = [
               "More likely it's the fit."),
             q("What can be inferred about the lenses?",
               "They were never compared with the customer's prescription before pickup.",
-              "They will be replaced free of charge.",
-              "They are identical to the old ones.",
               "They will be re-examined only if the adjustment fails to help.",
-              "D", "inference",
+              "They are identical to the old ones.",
+              "They will be replaced free of charge.",
+              "B", "inference",
               "Оптикч эхлээд хүрээг тааруулна, толгой өвдөх нь зогсохгүй бол эргэж ирээрэй, тэгвэл шилийг дахин "
               "шалгана гэсэн. Тэгэхээр шилийг шалгах нь зөвхөн тохируулга тус болоогүй тохиолдолд хийх дараагийн алхам.",
               "Then come back, and we'll test the lenses again."),
@@ -261,21 +261,21 @@ ROUTER = [
         "office will refund you in full until noon. The café upstairs is open while you wait.",
         [
             q("What is the main purpose of the announcement?",
-              "To report a weather delay and explain what it means for ticket holders",
-              "To announce that all of today's sailings are canceled",
               "To advertise the café on the upper floor",
+              "To announce that all of today's sailings are canceled",
+              "To report a weather delay and explain what it means for ticket holders",
               "To tell passengers how to buy discount tickets",
-              "A", "purpose",
+              "C", "purpose",
               "Зарлагч манангаас болж усан онгоц одоохондоо хөдлөхгүй гээд, энгийн болон хөнгөлөлттэй тасалбар ямар "
               "аялалд хүчинтэй, мөнгөө хэрхэн буцааж авахыг тайлбарласан. Аялал бүрмөсөн цуцлагдаагүй, арав арван "
               "тавд хөдлөх төлөвтэй.",
               "Because of thick fog in the channel, the harbor master has stopped all sailings for the moment."),
             q("What is true of passengers who hold discount tickets bought online?",
               "They may travel on any sailing they like today or tomorrow.",
-              "They may board the next ferry, but not a later one.",
               "They must exchange their tickets at the office before noon.",
+              "They may board the next ferry, but not a later one.",
               "They cannot get their money back.",
-              "B", "detail",
+              "C", "detail",
               "Онлайнаар авсан хөнгөлөлттэй тасалбарыг өнөөдөр зөвхөн дараагийн аялалд хүлээн авна, түүнээс хойших "
               "аялалд авахгүй. Өнөөдөр, маргааш аль ч аялалд хүчинтэй нь энгийн тасалбар.",
               "Today, we'll accept them on the next departure, but not on later ones."),
@@ -294,20 +294,20 @@ ROUTER = [
         [
             q("What is the main purpose of the announcement?",
               "To complain that students have been wasting the lab's time",
-              "To teach students how to use a centrifuge",
-              "To announce new opening hours for the lab",
               "To explain a new way of reserving laboratory equipment",
-              "D", "purpose",
+              "To announce new opening hours for the lab",
+              "To teach students how to use a centrifuge",
+              "B", "purpose",
               "Профессор ирэх долоо хоногоос хаалган дээрх цаасан бүртгэлийн оронд тоног төхөөрөмжийг тэнхимийн "
               "цахим хуудсаар захиална гээд, дүрмийг нь тайлбарласан. Даваа гарагийн найман цаг бол лаборатори биш, "
               "захиалга нээгдэх цаг.",
               "You'll reserve the microscopes and the two centrifuges through the department website instead."),
             q("What can be inferred about a student who arrives twenty minutes after a booked slot begins?",
               "The student is banned from booking for the rest of the week.",
-              "The student may keep the last hour and forty minutes.",
               "The student may find the slot given away.",
+              "The student may keep the last hour and forty minutes.",
               "The student's slot is moved to the following Monday.",
-              "C", "inference",
+              "B", "inference",
               "Захиалсан цаг эхэлснээс хойш арван таван минутын дотор ирээгүй бол тэр цаг дараагийн хүнд шилжинэ. "
               "Хорин минут хоцорсон оюутан цагаа алдсан байж магадгүй; хориг, шилжүүлгийн тухай яриагүй.",
               "And if you aren't there fifteen minutes after your slot begins, it goes to whoever is next."),
@@ -340,29 +340,29 @@ ROUTER = [
               "Илтгэгч гейзерт дулаан, ус, даралт барих ан цавын систем гурав зэрэг хэрэгтэй гээд, оргилолт хэрхэн "
               "явагддагийг алхам алхмаар тайлбарласан. Газар хөдлөлт, Йеллоустоун бол зөвхөн жишээ."),
             q("According to the professor, why does the deep water not boil at first?",
-              "It is squeezed by the water lying above it.",
+              "Minerals in it raise its boiling point.",
               "It has not yet been heated to a hundred degrees Celsius.",
               "The cracks are too narrow for bubbles.",
-              "Minerals in it raise its boiling point.",
-              "A", "detail",
+              "It is squeezed by the water lying above it.",
+              "D", "detail",
               "Гүний ус зуун хэмээс хол давж халсан ч дээрх хүйтэн усны жин түүнийг даралтад барьдаг, даралттай үед ус "
               "илүү өндөр хэмд буцалдаг. Тэгэхээр хангалттай халаагүй гэсэн B буруу.",
               "because the weight of all the cooler water above keeps it under pressure"),
             q("Why does the professor mention Old Faithful at the end of the talk?",
               "To give an example of a geyser that has stopped",
-              "To illustrate that even a famous geyser's behavior can shift over time",
-              "To show that Yellowstone geysers are unusually regular",
               "To explain where most geysers are found",
-              "B", "function",
+              "To show that Yellowstone geysers are unusually regular",
+              "To illustrate that even a famous geyser's behavior can shift over time",
+              "D", "function",
               "Илтгэгч гейзер эмзэг, ан цав бөглөрөх юм уу шилжвэл хугацаа нь өөрчлөгддөг гэж хэлээд, Олд Фэйтфул "
               "хүртэл нэр шигээ цаг баримталдаггүй, завсар нь уртассан гэж жишээ болгосон. Тэр зогсоогүй тул A буруу.",
               "Even Old Faithful isn't quite as punctual as its name suggests."),
             q("What can be inferred about a region that has underground heat and plenty of water but no geysers?",
               "Its underground water is probably not hot enough to boil.",
-              "Its magma probably lies too close to the surface.",
-              "It probably receives too much rain.",
               "Its rock probably cannot hold pressure.",
-              "D", "inference",
+              "It probably receives too much rain.",
+              "Its magma probably lies too close to the surface.",
+              "B", "inference",
               "Гейзерт дулаан, ус, даралт барих ан цавын систем гурав хэрэгтэй бөгөөд гурав дахь нь ховор гэж илтгэгч "
               "хэлсэн. Дулаан, ус нь байгаа газарт гейзер байхгүй бол дутагдаж байгаа нь даралт барих чулуулгийн бүтэц.",
               "And it needs the right plumbing, a system of narrow cracks in the rock that can hold pressure. That "
@@ -389,18 +389,18 @@ ROUTER = [
         [
             q("What is the talk mainly about?",
               "How Morse code was adapted for use by supermarket and grocery chains",
-              "Why a simple invention took decades to come into everyday use",
               "How lasers changed the grocery business",
+              "Why a simple invention took decades to come into everyday use",
               "Why scanners made checkout lines shorter",
-              "B", "main_idea",
+              "C", "main_idea",
               "Илтгэгч зураасан кодын санаа 1940-өөд оны сүүлээр гарсан ч хорин таван жилийн дараа л хэрэглээнд орсон "
               "шалтгааныг, тухайлбал технологи болон дэлгүүр, үйлдвэрлэгч хоёр бие биеэ хүлээсэн явдлыг тайлбарласан."),
             q("According to the professor, why could the barcode not be used when it was first patented?",
               "Supermarkets had no interest in recording products.",
-              "The inventors could not agree on a single design.",
-              "Morse code was still protected by an earlier patent.",
               "The tools needed to read it did not exist.",
-              "D", "detail",
+              "Morse code was still protected by an earlier patent.",
+              "The inventors could not agree on a single design.",
+              "B", "detail",
               "Зураасыг уншихад тод, нарийн гэрлийн цацраг, дохиог боловсруулах компьютер хэрэгтэй. 1950 онд тохирох "
               "гэрлийн эх үүсвэр байгаагүй, компьютер бүхэл өрөө дүүрдэг байсан тул лазер, микрочипийг хүлээх болсон.",
               "In nineteen fifty, a suitable light source didn't exist, and computers filled whole rooms."),
@@ -416,9 +416,9 @@ ROUTER = [
             q("What does the professor imply was the most valuable result of the barcode?",
               "Shoppers spent less time in line.",
               "Packaging became cheaper to print.",
-              "Stores gained detailed knowledge of their own sales.",
               "Grocery companies began to cooperate.",
-              "C", "inference",
+              "Stores gained detailed knowledge of their own sales.",
+              "D", "inference",
               "Худалдан авагчид дараалал богиноссоныг анзаарсан бол дэлгүүрийн эзэд юу, хэзээ зарагдсаныг анх удаа яг "
               "таг мэддэг болсон. Илтгэгч жинхэнэ шагнал нь хурдан касс биш, энэ мэдээлэл байсан гэж хэлсэн.",
               "That information, not the faster checkout, turned out to be the real prize."),
@@ -429,24 +429,24 @@ ROUTER = [
 LOWER = [
     lcr("F-AU", "Are these your gloves?",
         "I love your new scarf.",
-        "It's a glove shop, on the corner of the next street.",
-        "Size seven, I think.",
         "Oh, thanks! I was looking for those.",
-        "D", "Эмэгтэй олсон бээлийгээ үзүүлж, чинийх үү гэж асууж байна. D баярлалаа, хайж байсан юм гэж минийх "
-             "гэдгээ хэлж байна. B бээлийний дэлгүүр хаана байгааг, C хэмжээг хэлсэн нь асуултын хариу биш."),
+        "Size seven, I think.",
+        "It's a glove shop, on the corner of the next street.",
+        "B", "Эмэгтэй олсон бээлийгээ үзүүлж, чинийх үү гэж асууж байна. B баярлалаа, хайж байсан юм гэж минийх "
+             "гэдгээ хэлж байна. D бээлийний дэлгүүр хаана байгааг, C хэмжээг хэлсэн нь асуултын хариу биш."),
     lcr("M-UK", "How do you take your coffee?",
         "Usually at the café near the station.",
-        "Black, no sugar.",
-        "I take the train to work.",
         "About three cups a day.",
-        "B", "«How do you take your coffee?» гэдэг нь кофегоо сүү, сахартай уудаг уу гэж асууж байгаа хэрэг. B хар, "
-             "сахаргүй гэж хариулсан. A хаана уудаг, D өдөрт хэдийг уудаг гэдэг өөр асуултын хариу."),
+        "I take the train to work.",
+        "Black, no sugar.",
+        "D", "«How do you take your coffee?» гэдэг нь кофегоо сүү, сахартай уудаг уу гэж асууж байгаа хэрэг. D хар, "
+             "сахаргүй гэж хариулсан. A хаана уудаг, B өдөрт хэдийг уудаг гэдэг өөр асуултын хариу."),
     lcr("F-US", "The pool's closed on Mondays, isn't it?",
-        "Only in the morning. It opens again at noon.",
-        "I closed it before I left.",
         "Monday is my favorite day.",
+        "I closed it before I left.",
+        "Only in the morning. It opens again at noon.",
         "The water is very cold today, isn't it?",
-        "A", "Эмэгтэй бассейн даваа гарагт хаалттай биз дээ гэж лавлаж байна. A зөвхөн өглөө хаалттай, үдээс "
+        "C", "Эмэгтэй бассейн даваа гарагт хаалттай биз дээ гэж лавлаж байна. C зөвхөн өглөө хаалттай, үдээс "
              "нээгддэг гэж засаж хэлсэн. Бусад нь «closed», «Monday» гэсэн үгийг давтсан төдий."),
     lcr("M-AU", "I can't get this jar open.",
         "The shop opens at nine tomorrow.",
@@ -456,12 +456,12 @@ LOWER = [
         "C", "Эрэгтэй лонхны тагийг онгойлгож чадахгүй байна гэж байгаа нь тусламж хүссэн үг. C би оролдоод үзье "
              "гэж тусалж байна. A-д «open» нь дэлгүүр нээгдэх тухай, B лонхыг хаанаас авсныг хэлсэн."),
     lcr("F-UK", "When's your sister's wedding?",
-        "In a garden by the lake, about an hour from here.",
         "The first weekend in June.",
+        "In a garden by the lake, about an hour from here.",
         "She's wearing white.",
         "About eighty guests.",
-        "B", "«When» гэж хурим хэзээ болохыг асууж байна. Зөвхөн B цаг хугацаа хэлсэн: зургаадугаар сарын эхний "
-             "амралтын өдөр. A хаана, D хэдэн хүн ирэхийг хэлсэн."),
+        "A", "«When» гэж хурим хэзээ болохыг асууж байна. Зөвхөн A цаг хугацаа хэлсэн: зургаадугаар сарын эхний "
+             "амралтын өдөр. B хаана, D хэдэн хүн ирэхийг хэлсэн."),
     lcr("M-US", "Could you pass me the salt?",
         "Here you go.",
         "I passed the test, I think.",
@@ -472,10 +472,10 @@ LOWER = [
     lcr("F-AU", "Why is the dog barking so much?",
         "He's three years old in June.",
         "A big brown one.",
-        "Twice a day, usually.",
         "I think he heard someone at the door.",
-        "D", "«Why» гэж нохой яагаад хуцаад байгааг асууж байна. Зөвхөн D шалтгаан хэлсэн: хаалганы дэргэд хүн "
-             "ирснийг сонссон байх. A нас, B зүс, C хэр ойр ойрхон гэдгийг хэлсэн."),
+        "Twice a day, usually.",
+        "C", "«Why» гэж нохой яагаад хуцаад байгааг асууж байна. Зөвхөн C шалтгаан хэлсэн: хаалганы дэргэд хүн "
+             "ирснийг сонссон байх. A нас, B зүс, D хэр ойр ойрхон гэдгийг хэлсэн."),
     conversation(
         "Listen to a conversation between two friends.",
         {"Woman": "F-UK", "Man": "M-US"},
@@ -503,11 +503,11 @@ LOWER = [
               "эмэгтэй наймд очно. Найм хагаст ажлаа тардаг нь эрэгтэй.",
               "But people arrive early to get a good spot."),
             q("What does the woman tell the man to bring?",
-              "Something warm to wear later in the evening",
               "A chair to sit on",
+              "Something warm to wear later in the evening",
               "A red blanket",
               "Some popcorn for both of them to share",
-              "A", "detail",
+              "B", "detail",
               "Эмэгтэй сандал авчрахыг хориглодог гээд, харин аравын дараа хүйтэрдэг тул хүрэм авчир гэж хэлсэн. Попкорн "
               "авах нь эрэгтэйн өөрийнх нь санаа, улаан хөнжил бол эмэгтэйнх.",
               "Bring a jacket, though. It gets cold after ten."),
@@ -523,11 +523,11 @@ LOWER = [
         "Finally, don't worry about mistakes. Everybody in this room is new.",
         [
             q("Why is the teacher speaking to the students?",
-              "To show the first dance steps to the new students",
               "To explain the rules of a dance class",
+              "To show the first dance steps to the new students",
               "To sell dance shoes",
               "To change the class time",
-              "B", "purpose",
+              "A", "purpose",
               "Багш хичээл эхлэхээс өмнө энэ студийн хэдэн дүрмийг хэлье гээд гутал, цаг баримтлах, хоол ундны тухай "
               "ярьсан. Бүжгийн алхам зааж эхлээгүй байна.",
               "Before we start, here are a few rules for this studio."),
@@ -554,9 +554,9 @@ LOWER = [
             q("What is the announcement mainly about?",
               "A new lunch menu that starts on Monday",
               "A cleaning day for the whole school",
-              "A contest between classes",
               "A box for lost things",
-              "C", "main_idea",
+              "A contest between classes",
+              "D", "main_idea",
               "Зарлагч ангиудын хооронд хоёр долоо хоног үргэлжлэх дахин боловсруулах уралдааны тухай мэдээлсэн. Пицца "
               "бол шинэ цэс биш, ялсан ангийн шагнал."),
             q("How can a class lose points?",
@@ -580,20 +580,20 @@ LOWER = [
         "will change your ticket to tomorrow night. Thank you for waiting.",
         [
             q("What is the main purpose of the announcement?",
-              "To explain a delay",
-              "To announce a new film for tomorrow night",
               "To ask people to move to another screen",
+              "To announce a new film for tomorrow night",
+              "To explain a delay",
               "To advertise the snack bar",
-              "A", "purpose",
+              "C", "purpose",
               "Дууны төхөөрөмжийн гэмтлээс болж долоон цагийн үзвэр хоцорч, долоо хорьд эхлэх төлөвтэй гэж мэдэгдсэн. "
               "Үнэгүй ундаа бол уучлал гуйсан бэлэг, зар сурталчилгаа биш.",
               "The seven o'clock showing of Mountain Summer in screen three will start late."),
             q("What can people do if they are unable to wait?",
               "Get their money back at the snack bar counter",
-              "Watch a different film in screen three tonight",
               "Come to see the film the next evening",
+              "Watch a different film in screen three tonight",
               "Ask for a seat nearer the screen",
-              "C", "detail",
+              "B", "detail",
               "Үлдэж чадахгүй хүмүүсийн тасалбарыг маргааш оройн үзвэрт сольж өгнө. Мөнгө буцаах, суудал солих тухай яриагүй.",
               "If you cannot stay, we will change your ticket to tomorrow night."),
         ],
@@ -603,31 +603,31 @@ LOWER = [
 UPPER = [
     lcr("M-UK", "I suppose the caterers did what they could, given that nobody told them about the extra forty "
                 "guests.",
-        "True, though running out of plates by eight was hard to forgive.",
-        "They told me the extra one costs forty dollars.",
         "I suppose I could give them a lift home.",
+        "They told me the extra one costs forty dollars.",
+        "True, though running out of plates by eight was hard to forgive.",
         "Forty is what I guessed, give or take.",
-        "A", "Эрэгтэй хоол үйлчилгээнийхнийг өмөөрч, дөчин нэмэлт зочны тухай тэдэнд хэн ч хэлээгүй гэж "
-             "байна. A зөвшөөрөх зуураа шүүмжээ нэмж байна: найман "
+        "C", "Эрэгтэй хоол үйлчилгээнийхнийг өмөөрч, дөчин нэмэлт зочны тухай тэдэнд хэн ч хэлээгүй гэж "
+             "байна. C зөвшөөрөх зуураа шүүмжээ нэмж байна: найман "
              "цагт таваг дууссаныг уучлахад хэцүү. B, D нь «forty», «told» гэсэн үгийг давтсан төдий."),
     lcr("F-US", "You might want to run those figures past accounting before the dean sees them, just to be on the "
                 "safe side.",
         "The safe is on that side of the dean's office.",
         "She ran past the accounting office this morning.",
-        "Good thinking. I'll send them over today.",
         "I'd count on four, to be safe.",
-        "C", "«You might want to ...» нь зөөлөн зөвлөгөө, «run something past someone» нь шалгуулах гэсэн үг: тоонуудыг "
-             "деканд үзүүлэхээс өмнө санхүүгийн албаар хянуулаарай. C зөвлөгөөг хүлээн авч байна. A «safe»-ийг "
+        "Good thinking. I'll send them over today.",
+        "D", "«You might want to ...» нь зөөлөн зөвлөгөө, «run something past someone» нь шалгуулах гэсэн үг: тоонуудыг "
+             "деканд үзүүлэхээс өмнө санхүүгийн албаар хянуулаарай. D зөвлөгөөг хүлээн авч байна. A «safe»-ийг "
              "сейф гэж, B «ran past»-ыг хажуугаар гүйх гэж ойлгосон."),
     lcr("M-AU", "Not to put too fine a point on it, but this is the third time the minutes have gone out with my name "
                 "misspelled.",
-        "It's a fine point, roughly three minutes into the second half.",
         "I'm so sorry. I'll correct them and resend them right away.",
+        "It's a fine point, roughly three minutes into the second half.",
         "I timed it at three minutes exactly.",
         "My name is on the door.",
-        "B", "«Not to put too fine a point on it» гэдэг нь шулуухан хэлэхэд гэсэн үг; эрэгтэй хурлын тэмдэглэлд "
-             "(«minutes») нэрийг нь гурав дахь удаагаа буруу бичсэнд гомдоллож байна. B уучлалт гуйж, засаж дахин "
-             "илгээнэ гэж байна. A «minutes»-ийг минут гэж ойлгосон."),
+        "A", "«Not to put too fine a point on it» гэдэг нь шулуухан хэлэхэд гэсэн үг; эрэгтэй хурлын тэмдэглэлд "
+             "(«minutes») нэрийг нь гурав дахь удаагаа буруу бичсэнд гомдоллож байна. A уучлалт гуйж, засаж дахин "
+             "илгээнэ гэж байна. B «minutes»-ийг минут гэж ойлгосон."),
     conversation(
         "Listen to a conversation between a student editor and the faculty adviser of a campus newspaper.",
         {"Editor": "F-AU", "Adviser": "M-UK"},
@@ -662,11 +662,11 @@ UPPER = [
               "Students do pay more here than at the two colleges down the road, and your reporter's price table "
               "shows it clearly."),
             q("What does the adviser imply when he says, \"One email, two days before printing\"?",
-              "The manager was wrong to ignore a message from student journalists.",
               "The newspaper made too little effort to get the manager's side.",
+              "The manager was wrong to ignore a message from student journalists.",
               "The reporter worked quickly.",
               "Email is an unreliable way to reach staff.",
-              "B", "inference",
+              "A", "inference",
               "Зөвлөх менежерийн оронд байсан бол надаас жинхэнэ утгаар асуугаагүй гэж бодох байсан гэсэн. Өөрөөр "
               "хэлбэл хэвлэхээс хоёр хоногийн өмнө ганц имэйл илгээх нь нөгөө талын тайлбарыг авах хангалттай оролдлого "
               "биш.",
@@ -695,11 +695,11 @@ UPPER = [
               "батлуулах, зургаан кредитийн хязгаар зэрэг шинэ, чанга шаардлагыг танилцуулсан.",
               "From next semester, the rules for independent study are changing."),
             q("What can be inferred about a student who has already completed four credits of independent study?",
-              "Only two more such credits will count toward the student's major.",
+              "The student can still earn six more credits.",
               "Those credits will be removed from the student's record.",
               "The student must now write a proposal for them.",
-              "The student can still earn six more credits.",
-              "A", "inference",
+              "Only two more such credits will count toward the student's major.",
+              "D", "inference",
               "Өмнө нь дууссан кредит хүчинтэй хэвээр боловч зургаан кредитийн хязгаарт тооцогдоно. Тэгэхээр дөрвөн "
               "кредиттэй оюутанд мэргэжлийн хөтөлбөртөө тооцуулах ердөө хоёр кредит үлдэнэ.",
               "Anything you've already completed is unaffected, though it does count toward the six."),
@@ -735,22 +735,22 @@ UPPER = [
               "Илтгэгч алдартай туршилтыг танилцуулаад, «энгийн дүгнэлтэд сэжигтэй ханд» гэж сануулж, түүврийн "
               "хязгаарлагдмал байдал, 2018 оны давтан судалгаа, итгэлцлийн туршилтаар анхны дүгнэлтийг эргэн харсан."),
             q("Why does the professor point out who the children in the original study were?",
-              "To show that the children were unusually intelligent",
               "To question how widely the results apply",
+              "To show that the children were unusually intelligent",
               "To explain how the team located them years later",
               "To praise the care with which they were selected",
-              "B", "function",
+              "A", "function",
               "Хүүхдүүд голдуу нэг их сургуулийн профессор, ахисан түвшний оюутнуудын хүүхдүүд, дагаж судалсан нь зуу хүрэхгүй "
               "байсан. Ийм явцуу түүврээс гарсан дүгнэлтийг бүх хүүхдэд хамааруулж болох эсэхэд эргэлзэх үндэс болгож "
               "дурдсан.",
               "Mostly the sons and daughters of professors and graduate students at one university, and the "
               "follow-up included fewer than a hundred of them."),
             q("What did the study published in 2018 find?",
-              "The connection with later achievement was weaker and largely explained by background.",
               "Children from wealthier families waited for a shorter time.",
+              "The connection with later achievement was weaker and largely explained by background.",
               "Waiting had no connection at all with later school results.",
               "The original experiments had never actually been carried out.",
-              "A", "detail",
+              "B", "detail",
               "Есөн зуу орчим хүүхэдтэй давтан шинжилгээнд хүлээх чадвар, хожмын амжилтын холбоо хэвээр байсан ч "
               "хоёр дахин сул гарсан бөгөөд гэр бүлийн орлого, хүүхдийн эрт үеийн чадварыг тооцоход ихэнх нь алга "
               "болсон. Огт холбоогүй гэсэн C хэтрүүлэг.",
@@ -758,10 +758,10 @@ UPPER = [
               "disappeared."),
             q("What does the professor imply about a child who eats the marshmallow immediately?",
               "The child is likely to struggle with stress as a teenager.",
-              "The child probably comes from a family of professors.",
               "The child may have good reason to doubt the promise.",
+              "The child probably comes from a family of professors.",
               "The child lacks willpower.",
-              "C", "inference",
+              "B", "inference",
               "Амласан зүйлээ авчраагүй насанд хүрэгчтэй таарсан хүүхдүүд ердөө гурван минут орчим хүлээсэн. Тиймээс "
               "шууд идэх нь сул хүсэл зоригийн шинж биш, насанд хүрэгчдэд итгэж болох эсэх талаарх ухаалаг дүгнэлт "
               "байж магадгүй гэж илтгэгч хэлсэн.",
@@ -789,29 +789,29 @@ UPPER = [
         "holds. Order here doesn't come from the top. It emerges from the bottom.",
         [
             q("What is the talk mainly about?",
-              "How order arises in a flock without a leader",
-              "How falcons choose their prey from a large flock of starlings",
               "Why computer models of bird flight proved to be misleading",
+              "How falcons choose their prey from a large flock of starlings",
+              "How order arises in a flock without a leader",
               "How physicists film fast-moving animals in three dimensions",
-              "A", "main_idea",
+              "C", "main_idea",
               "Илтгэгч «хэн удирддаг вэ» гэсэн асуултад хэн ч биш гэж хариулаад, шувуу бүр ойрын хэдэн хөршөө дагах "
               "энгийн дүрмээс сүргийн эмх цэгц доороос үүсдэгийг тайлбарласан. Шонхор, зураг авалт бол туслах жишээ."),
             q("Why does the professor mention the bird-watcher who thought that the birds were sharing thoughts?",
-              "To introduce the theory that the Rome study later confirmed",
+              "To show how hard the behavior once was to explain",
               "To credit the person who first counted a flock's members",
               "To make fun of amateur science",
-              "To show how hard the behavior once was to explain",
-              "D", "function",
+              "To introduce the theory that the Rome study later confirmed",
+              "A", "function",
               "Тэр ажиглагч сүргийн хөдөлгөөнд маш их гайхсандаа шувууд бодлоо дамжуулдаг гэж нухацтай санал болгосон. "
               "Энэ нь удирдагчгүй хөдөлгөөнийг тайлбарлах ямар хэцүү байсныг харуулах жишээ; Ромын судалгаа үүнийг "
               "батлаагүй.",
               "was so puzzled that he seriously proposed the birds were sharing thoughts"),
             q("What did the researchers in Rome discover?",
               "Each bird reacts to every other bird inside a fixed distance around it.",
-              "Each flock follows a few experienced birds.",
               "Each bird attends to a set number of neighbors, whatever the spacing.",
+              "Each flock follows a few experienced birds.",
               "Each bird obeys exactly three rules.",
-              "C", "detail",
+              "B", "detail",
               "Бүгд шувуу тодорхой зайн доторх бүх шувуунд хариу үйлдэл үзүүлдэг гэж таамаглаж байсан ч тийм биш "
               "байжээ. Шувуу бүр ойр хол байхаас үл хамааран зургаа, долоон хөршөө л ажигладаг. A бол няцаагдсан "
               "таамаглал.",

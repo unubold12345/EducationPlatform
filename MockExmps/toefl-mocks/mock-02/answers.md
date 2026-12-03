@@ -176,39 +176,39 @@
 
 | Q | Key | Q | Key | Q | Key | Q | Key | Q | Key |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 33 | A | 34 | C | 35 | B | 36 | C | 37 | D |
-| 38 | A | 39 | C | 40 | B | 41 | D | 42 | C |
-| 43 | A | 44 | B | 45 | A | 46 | C | 47 | D |
+| 33 | B | 34 | A | 35 | A | 36 | B | 37 | D |
+| 38 | C | 39 | C | 40 | A | 41 | A | 42 | C |
+| 43 | D | 44 | C | 45 | D | 46 | C | 47 | B |
 
-**33. A** "How much is a sandwich here?" 'How much' asks for a price. 'Yes, with cheese' answers a yes-or-no question, and the other replies say when the sandwiches are made and what the speaker ate.
+**33. B** "How much is a sandwich here?" 'How much' asks for a price. 'Yes, with cheese' answers a yes-or-no question, and the other replies say when the sandwiches are made and what the speaker ate.
 
-**34. C** "Can you help me carry this bag?" The speaker asks for help; 'Sure' agrees and asks where to put the bag. 'Thanks' is what the person asking would say afterwards.
+**34. A** "Can you help me carry this bag?" The speaker asks for help; 'Sure' agrees and asks where to put the bag. 'Thanks' is what the person asking would say afterwards.
 
-**35. B** "When is your birthday?" 'When' needs a date. 'Twenty-three' gives an age and 'at a restaurant' a place.
+**35. A** "When is your birthday?" 'When' needs a date. 'Twenty-three' gives an age and 'at a restaurant' a place.
 
-**36. C** "Do you have any brothers or sisters?" 'Just one sister' answers the question about the listener's own family. 'He's my older brother' says who somebody is, and the other two replies are about a different person.
+**36. B** "Do you have any brothers or sisters?" 'Just one sister' answers the question about the listener's own family. 'He's my older brother' says who somebody is, and the other two replies are about a different person.
 
 **37. D** "Let's have pizza tonight." A suggestion is accepted with 'Great'. 'It was delicious' and 'I didn't order any' are about the past, and 'He's having pizza' is about another person.
 
-**38. A** "Which bus goes to the city center?" 'Which bus' needs the name or number of a bus. 'Twenty minutes' answers 'how long' and 'every half hour' answers 'how often'.
+**38. C** "Which bus goes to the city center?" 'Which bus' needs the name or number of a bus. 'Twenty minutes' answers 'how long' and 'every half hour' answers 'how often'.
 
 **39. C** "How was your weekend?" 'How was...?' asks for an opinion about something in the past. 'I'm going to the lake' is about the future.
 
-**40. B** (detail) 'I have lunch with my aunt at one. Can we meet at three?'
+**40. A** (detail) 'I have lunch with my aunt at one. Can we meet at three?'
 
-**41. D** (detail) 'I'll bring my notes from class.' The woman will bring the textbook.
+**41. A** (detail) 'I'll bring my notes from class.' The woman will bring the textbook.
 
 **42. C** (detail) 'The swimming pool will be closed tomorrow, Wednesday, for cleaning.' The changing rooms 'are open as usual'.
 
-**43. A** (detail) 'The teacher will give an extra class next Monday at five.' Thursday at six is when the pool opens again.
+**43. D** (detail) 'The teacher will give an extra class next Monday at five.' Thursday at six is when the pool opens again.
 
-**44. B** (main idea) It invites students to 'the first meeting of the Language Exchange Club', where partners help each other. 'You don't need to sign up.'
+**44. C** (main idea) It invites students to 'the first meeting of the Language Exchange Club', where partners help each other. 'You don't need to sign up.'
 
-**45. A** (detail) 'Just bring a notebook and a pen.' There is no sign-up and no fee.
+**45. D** (detail) 'Just bring a notebook and a pen.' There is no sign-up and no fee.
 
 **46. C** (main idea) 'This is a reminder from the textbook rental desk. All rented books must come back by this Friday at five o'clock.'
 
-**47. D** (detail) 'If you return a book late, there is a fee of ten dollars a day.' Buying the book is a choice, not a penalty.
+**47. B** (detail) 'If you return a book late, there is a fee of ten dollars a day.' Buying the book is a choice, not a penalty.
 
 ## Listening Module 2 - Upper
 

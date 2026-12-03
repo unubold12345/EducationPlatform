@@ -36,7 +36,7 @@ stopping): [assessments](../assessments.md).
   answer letters drawn by `_source/make_key_plan.py` into `key_plan.py` so no two forms share a pattern, option length
   balanced, Listening Lower moved from school scenes to adult settings (25 clips recorded again). The builder enforces the
   plan and the length balance. Clip file names did not change: a sitting open across that deploy hears the new Lower clips
-  beside its snapshot's old questions. Details: `MockExmps/toefl-mocks/README.md`.
+  beside its snapshot's old questions (fixed on 2026-12-03, below). Details: `MockExmps/toefl-mocks/README.md`.
 - Switched in on 2026-12-01 (the revision had stayed uncommitted; until then the site files came from the pre-revision items,
   reviewed and re-lengthened on 2026-11-29 to 12-01 in `16265cf`). A blind comparison of 99 paired items preferred the
   revision in 73 (old 8, same 18). The old fixes to text the revision kept were carried over; `build.py` applies both length
@@ -57,3 +57,29 @@ stopping): [assessments](../assessments.md).
   trip (small.en, medium.en second opinion; files over 25 s are cut at sentence pauses first, because long-file
   transcription dropped sentence-initial words), listing recordings that differ from their script, ordinary words before
   name spellings; the pack's `AUDIO.md` is the index. Files hold speech only; pauses come from ADMINISTRATION.md.
+
+## Review fixes (2026-12-03)
+
+Owner: "all toefl work is rewrited and already commited, so make full check" (Claude Code, Opus 5.5).
+
+- Older sittings keep their recordings and schedule. A sitting freezes each listening question's `window`, but clips and
+  the timeline were looked up by form, so a sitting started before a re-recording heard the new clip in its old windows.
+  `scripts/maintenance/toefl-legacy-audio.py` compares each earlier release (its `RELEASES` list) with the pack and writes
+  `src/modules/exams/toefl/timeline-legacy.json` (12 older schedules in 9 forms) and `assets/toefl-audio-legacy/` (27
+  MP3s, 4.5 MB, named `<slug>-<clip>.<sha8>.mp3`, never overwritten). `catalog.ts` picks the schedule whose windows match
+  the sitting's own (speaking: the stage's seconds), the attempt audio route serves the old file and `next.config.ts`
+  traces both folders. Practice always uses the current set. Before any recording or timing change, add the release
+  being replaced to `RELEASES` and run the script; it fails if two schedules cannot be told apart.
+- The Listening clip player follows the server clock: when a recording's metadata loads and when it starts playing, it
+  seeks to the current position if it is more than 1.5 s off, so a slow load or the fallback Play button no longer plays
+  from the offset captured when the player mounted.
+- Answer letters: three modules had each letter once in most runs of four questions (01 Reading Module 1, 02 Listening
+  Lower, 09 Reading Module 1; by chance about one run in eleven). `build.py` and `make_key_plan.py` now allow at most one
+  such run in a module of up to 15 questions and two in a longer one. The plan kept the other modules, and
+  `swap_to_plan.py` moved 31 keys by swapping each with the option at its planned letter. Answers are stored as option
+  text and no moved explanation names a letter, so nothing else changed.
+- The 38 recordings the Whisper round trip flagged were transcribed again with large-v3 and force-scored against the
+  script: the audio favours the script in 26 of 34 flagged phrases; the other 8 are name spellings and one plural, and
+  none changes a key. The AU voice codes are British voices (Kokoro has no Australian one); the site promises no accents.
+- The Workshop's TOEFL Listening and Reading tests were re-keyed the same day: [product-surface](../product-surface.md),
+  [reading-lab](../reading-lab.md).

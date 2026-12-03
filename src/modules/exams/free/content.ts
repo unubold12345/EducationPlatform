@@ -6,6 +6,7 @@ import type { ExamDefinition } from "../types.ts";
 import { entranceSubjectLabels } from "../entrance/catalog.ts";
 import { storedEntranceDefinition, type StoredMock } from "../entrance/content.ts";
 import { findFreeMock } from "./catalog.ts";
+import { satGridAnswers } from "../builders.ts";
 
 const cache = new Map<string, ExamDefinition>();
 const read = (name: string) => JSON.parse(readFileSync(join(process.cwd(), "assets", "free-mocks", name), "utf8"));
@@ -20,6 +21,8 @@ export function freeDefinition(slug: string): ExamDefinition | undefined {
   const definition: ExamDefinition = meta.program === "entrance" && meta.subject
     ? storedEntranceDefinition(slug, raw as StoredMock, `${entranceSubjectLabels[meta.subject]} · Үнэгүй туршилт`)
     : raw as ExamDefinition;
+  // SAT typed answers get the Digital SAT answer box (5 characters, 6 with a minus sign), as in the full mocks.
+  if (definition.program === "sat") for (const stage of definition.stages) stage.questions = stage.questions.map(satGridAnswers);
   cache.set(slug, definition);
   return definition;
 }

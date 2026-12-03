@@ -55,18 +55,18 @@ Management Office
 ```
 
 21. Who will be affected by the work on May 6?
-   A. People living in some apartments on one floor ✓
+   A. People whose kitchen sinks have stopped working
    B. Every resident of Cedarview Apartments
    C. Residents who reported problems with their pipes
-   D. People whose kitchen sinks have stopped working
+   D. People living in some apartments on one floor ✓
    *detail* · Мэдэгдэлд зөвхөн 301-312 тоот айлын ус хаагдана гэж, «Residents on other floors will not be affected» гэж нэмсэн. Тиймээс бүх оршин суугч (B) биш, нэг давхрын хэдэн айл. · «Water to Apartments 301 to 312 will be off from 10:00 a.m. to 4:00 p.m.»
 
 22. What are residents asked to do?
    A. Fill some bottles with water the night before
-   B. Stay at home until the plumbers arrive
-   C. Clear out the space below their kitchen sink ✓
+   B. Clear out the space below their kitchen sink ✓
+   C. Stay at home until the plumbers arrive
    D. Collect bottled water from the management office
-   *detail* · Мэдэгдлийн 2-р хэсэгт угаалтуурын доорх шүүгээг хоослохыг хүссэн. Гэртээ хүлээ гэж хаана ч хэлээгүй, харин «Before you leave» гэж гарахаасаа өмнө бэлдэхийг хүссэн (B). Савласан ус оффист биш, лоббид байна (D). · «please empty the cabinet under your kitchen sink so that the workers can reach the pipes»
+   *detail* · Мэдэгдлийн 2-р хэсэгт угаалтуурын доорх шүүгээг хоослохыг хүссэн. Гэртээ хүлээ гэж хаана ч хэлээгүй, харин «Before you leave» гэж гарахаасаа өмнө бэлдэхийг хүссэн (C). Савласан ус оффист биш, лоббид байна (D). · «please empty the cabinet under your kitchen sink so that the workers can reach the pipes»
 
 ### Read in Daily Life
 
@@ -98,15 +98,15 @@ Student Services
    *purpose* · Имэйлийн эхэнд Амараг «Intermediate 2» түвшинд оруулснаа мэдэгдэж, дараа нь эхний өдөр хаана, хэзээ ирэхийг тайлбарласан. Тэр шалгалтаа аль хэдийн өгсөн тул (A) буруу. · «Based on your results, you have been placed in Intermediate 2.»
 
 24. Why should Amara arrive at 8:30 a.m. on September 8?
-   A. To take the writing part of the test again
-   B. To pick up some things she will need ✓
+   A. To pick up some things she will need ✓
+   B. To take the writing part of the test again
    C. To meet privately with a teacher
    D. To pay her fees at the front desk
    *detail* · 2-р догол мөрөнд 8:30-д 204 тоот өрөөнд ирж оюутны үнэмлэх, сурах бичгээ авахыг хүссэн. Сурах бичиг төлбөрт аль хэдийн багтсан тул (D) буруу. · «Please come to Room 204 at 8:30 a.m. to collect your student card and textbook.»
 
 25. What can be inferred about moving to a different level?
-   A. It will not be allowed after the first week. ✓
-   B. It requires taking a new placement test.
+   A. It requires taking a new placement test.
+   B. It will not be allowed after the first week. ✓
    C. It is possible only for students in Intermediate 2.
    D. It must be requested before classes begin.
    *inference* · Имэйлийн төгсгөлд анги солихыг «during the first week only» буюу зөвхөн эхний долоо хоногт хүсэж болно гэсэн, тэгэхээр дараа нь боломжгүй. Хичээл эхэлсний дараа ч хүсэж болох тул (D) буруу. · «you may ask to change classes during the first week only»
@@ -131,10 +131,10 @@ Julian (7:56 p.m.): Will do. I'll bring water for all of us.
    *purpose* · Жулианы машин засварт байгаа тул «Are you driving to the game on Saturday?» гэж асууж, Кваметай хамт явах гэж байна. Тоглолтын цагийг Кваме өөрөө хэлсэн тул (A) буруу. · «Are you driving to the game on Saturday? My car is in the repair shop until Monday.»
 
 27. What will Kwame most likely do at 8:45 on Saturday?
-   A. Start warming up with the team
+   A. Arrive at Julian's home ✓
    B. Wait outside Zeynep's home
    C. Drop his car off at the repair shop
-   D. Arrive at Julian's home ✓
+   D. Start warming up with the team
    *inference* · Кваме «I'll come to your place at 8:45 and then get her» гэсэн: эхлээд Жулианых руу очиж, дараа нь Зейнепийг авна. Засварт байгаа нь Жулианы машин (C биш). · «I'll come to your place at 8:45 and then get her.»
 
 ### Read in Daily Life
@@ -163,23 +163,23 @@ Unlock a bike with the Ferndale BikeShare app, or pay by credit card at any stat
 
 28. A rider with a Monthly Pass keeps a bike for one hour. How much extra will the ride cost?
    A. Nothing
-   B. $2 ✓
-   C. $4
+   B. $4
+   C. $2 ✓
    D. $25
    *inference* · Сарын эрхээр нэг удаад 45 минут унаж болно; нэг цаг унавал 15 минут илүү гарна. Илүү 15 минут бүрт $2 төлдөг тул нэмэлт төлбөр $2. · «Rides that go over the time limit cost $2 for every extra 15 minutes.»
 
 29. What does the web page say about helmets?
-   A. Riders should bring their own. ✓
+   A. They come with a Monthly Pass.
    B. Riders under 16 must wear one.
    C. They can be rented at stations.
-   D. They come with a Monthly Pass.
+   D. Riders should bring their own. ✓
    *detail* · Дүрэмд «Helmets are not provided» буюу дуулга өгдөггүй ч өмсөхийг зөвлөсөн, тэгэхээр өөрөө авчирна. 16-аас доош насны хүн огт унах эрхгүй тул (B) буруу. · «Helmets are not provided, but we strongly recommend wearing one.»
 
 30. Which of the following is NOT a rule for riders?
    A. Pushing the bike into a dock after a ride
-   B. Being at least 16 years old
+   B. Returning the bike to the station where the ride began ✓
    C. Keeping bikes off buses and trains
-   D. Returning the bike to the station where the ride began ✓
+   D. Being at least 16 years old
    *negative* · Дүрэмд дугуйг «any station» буюу дурын буудалд буцааж болно гэсэн, эхэлсэн буудалдаа буцаах шаардлагагүй. Бусад гурав нь дүрэмд шууд бичигдсэн.
 
 ### Read an Academic Passage · Biology
@@ -192,38 +192,38 @@ Unlock a bike with the Ferndale BikeShare app, or pay by credit card at any stat
 
 31. According to the passage, what does a camel's hump contain?
    A. Water that the camel saves for long trips
-   B. Fat that the camel can turn into energy ✓
+   B. Food that the camel has not yet digested
    C. Extra blood that helps the camel stay cool
-   D. Food that the camel has not yet digested
+   D. Fat that the camel can turn into energy ✓
    *factual* · 1-р догол мөрөнд бөхөнд ус байдаг гэдэг нь домог бөгөөд бөх нь өөх хадгалж, хоол хомс үед эрчим хүч болгодог гэжээ. (A) бол үгүйсгэгдсэн тэр домог. · «The hump actually stores fat, which the animal can break down for energy when food is scarce.»
 
 32. The word "scarce" in the passage is closest in meaning to
-   A. expensive
+   A. limited ✓
    B. spoiled
-   C. limited ✓
+   C. expensive
    D. hidden
    *vocabulary* · «scarce» нь ховор, хомс гэсэн утгатай: хоол хомс үед тэмээ өөхөө ашигладаг. Хамгийн ойр нь «limited» (цөөн, хязгаартай). · «which the animal can break down for energy when food is scarce»
 
 33. Why does the author mention that camel droppings can be burned as fuel?
-   A. To show how little water camels lose in their waste ✓
+   A. To suggest that camels eat mostly dry desert plants
    B. To explain how desert travelers keep warm at night
-   C. To suggest that camels eat mostly dry desert plants
+   C. To show how little water camels lose in their waste ✓
    D. To point out that camels are valuable to farmers
    *purpose* · 2-р догол мөр тэмээ усаа хэрхэн хэмнэдгийг тайлбарладаг. Шээс нь өтгөн, баас нь шатаахаар хуурай гэдэг нь ялгадсаараа маш бага ус алддагийг харуулах жишээ юм. · «its droppings are so dry that they can be burned as fuel»
 
 34. According to the passage, which of the following does NOT help a camel save water?
    A. Letting its body temperature rise during the day
-   B. Producing very concentrated urine
+   B. Storing water inside its hump ✓
    C. Sweating much less than most mammals
-   D. Storing water inside its hump ✓
+   D. Producing very concentrated urine
    *negative_factual* · 2-р догол мөрөнд биеийн хэмээ өсгөх, өтгөн шээс ялгаруулах, бага хөлрөх нь ус хэмнэдэг гэжээ. Бөхөндөө ус хадгалдаг гэдгийг 1-р догол мөрөнд «a myth» гэж үгүйсгэсэн.
 
 35. What can be inferred about most mammals from the passage?
    A. They store most of their fat in one part of the body.
    B. They can drink more water at once than camels can.
-   C. They cannot survive as much water loss as camels. ✓
-   D. They stay cool in hot weather without sweating.
-   *inference* · 2-р догол мөрөнд тэмээ жингийнхээ дөрөвний нэгтэй тэнцэх ус алдаж чаддаг нь «far more than most mammals could tolerate» гэжээ. Ихэнх хөхтөн хөлөрч сэрүүцдэг тул (D) буруу. · «far more than most mammals could tolerate»
+   C. They stay cool in hot weather without sweating.
+   D. They cannot survive as much water loss as camels. ✓
+   *inference* · 2-р догол мөрөнд тэмээ жингийнхээ дөрөвний нэгтэй тэнцэх ус алдаж чаддаг нь «far more than most mammals could tolerate» гэжээ. Ихэнх хөхтөн хөлөрч сэрүүцдэг тул (C) буруу. · «far more than most mammals could tolerate»
 
 ## Module 2 · Lower
 
@@ -268,18 +268,18 @@ We take cash and cards. On Saturdays we park in a different place, so check our 
 ```
 
 46. What comes with today's special?
-   A. A side of sweet potato fries
-   B. A drink at no extra cost ✓
+   A. A drink at no extra cost ✓
+   B. A side of sweet potato fries
    C. A second bowl to take home
    D. A small discount on tacos
    *detail* · Цэсний «TODAY'S SPECIAL» хэсэгт үхрийн махтай гоймонтой шөлийг «with a free drink» буюу үнэгүй ундаатай гэжээ. · «Beef noodle soup with a free drink: $11»
 
 47. What can be inferred about the food truck?
    A. It serves breakfast on Saturdays.
-   B. It accepts only cash payments.
+   B. It is not at Fountain Square on Saturdays. ✓
    C. It is open every day of the week.
-   D. It is not at Fountain Square on Saturdays. ✓
-   *inference* · Цэсэнд ажлын өдрүүдэд Fountain Square-д байдаг, Бямба гарагт өөр газар зогсдог гэжээ. Карт авдаг тул (B), Мягмараас Бямба хүртэл ажилладаг тул (C) буруу. · «On Saturdays we park in a different place»
+   D. It accepts only cash payments.
+   *inference* · Цэсэнд ажлын өдрүүдэд Fountain Square-д байдаг, Бямба гарагт өөр газар зогсдог гэжээ. Карт авдаг тул (D), Мягмараас Бямба хүртэл ажилладаг тул (C) буруу. · «On Saturdays we park in a different place»
 
 ### Read in Daily Life
 
@@ -306,22 +306,22 @@ Director of Public Works
 ```
 
 48. Why did the town office send the letter?
-   A. To explain changes to recycling pickup ✓
+   A. To invite residents to a meeting at Town Hall
    B. To announce a new day for trash pickup
    C. To ask residents to buy a larger recycling bin
-   D. To invite residents to a meeting at Town Hall
+   D. To explain changes to recycling pickup ✓
    *purpose* · Захидлын эхэнд 4-р сарын 1-ээс дахин боловсруулах хог хоёр долоо хоногт нэг удаа, Пүрэв гарагт ачигдана гэжээ. Энгийн хог Даваа гарагтаа хэвээр тул (B) буруу. · «Starting on April 1, recycling will be collected every other week instead of every week.»
 
 49. What should residents do with glass?
    A. Put it in the new blue bin
    B. Leave it out with the trash on Monday
-   C. Take it to a center behind Town Hall ✓
-   D. Keep it until a special bin arrives
+   C. Keep it until a special bin arrives
+   D. Take it to a center behind Town Hall ✓
    *detail* · Захидлын 2-р хэсэгт шилийг цэнхэр саванд хийхээ больж, Town Hall-ын ард байгаа хүлээн авах цэг рүү аваачихыг хүссэн. · «please take it to the drop-off center behind Town Hall»
 
 50. Which of the following is NOT mentioned in the letter?
-   A. A larger bin for each home
-   B. A charge for extra bins ✓
+   A. A charge for extra bins ✓
+   B. A larger bin for each home
    C. A calendar of collection weeks
    D. A new day for recycling
    *negative* · Захидалд айл бүрт том сав, цуглуулах долоо хоногийн хуанли, шинэ өдөр (Пүрэв) гурвыг дурдсан. Нэмэлт савны төлбөрийн тухай огт байхгүй.
@@ -356,22 +356,22 @@ Cognitive dissonance is the discomfort people feel when their beliefs and action
 46. What did Galton find when he examined the entries?
    A. Most visitors had guessed the weight almost exactly.
    B. The guesses were too varied to tell him anything.
-   C. Few visitors had been willing to pay to take part.
-   D. The middle guess beat most of the single guesses. ✓
+   C. The middle guess beat most of the single guesses. ✓
+   D. Few visitors had been willing to pay to take part.
    *factual* · 1-р догол мөрөнд таамгуудын дунд утга жинхэнэ жингээс нэг хувиар ч зөрөөгүй, ихэнх ганц таамгаас илүү ойр байсан гэжээ. Тиймээс ихэнх хүн яг таасан (A) биш. · «the middle value of the guesses was within one percent of the true weight, closer than the great majority of individual estimates»
 
 47. The word "diverse" in the passage is closest in meaning to
    A. large
-   B. varied ✓
-   C. educated
+   B. educated
+   C. varied ✓
    D. friendly
    *vocabulary* · «diverse» нь олон янз, төрөл бүрийн гэсэн утгатай; өгүүлбэрийн үргэлжлэлд «people with different backgrounds» буюу өөр өөр орчноос гаралтай хүмүүс гэж тайлбарласан. Хамгийн ойр нь «varied». · «The effect is strongest when a crowd is diverse, because people with different backgrounds»
 
 48. What can be inferred about people who hear others' views before they decide?
-   A. Their errors are more likely to lean the same way. ✓
+   A. They make fewer mistakes than people who decide alone.
    B. Their estimates become more independent over time.
    C. They usually ignore the most confident opinions.
-   D. They make fewer mistakes than people who decide alone.
+   D. Their errors are more likely to lean the same way. ✓
    *inference* · 3-р догол мөрөнд бусдын санааг сонссон хүмүүсийн дүгнэлт эхний эсвэл хамгийн итгэлтэй санаа руу хазайж, алдаа нь нэг тал руу хуримтлагддаг гэжээ. Тэд итгэлтэй санааг дагадаг тул (C) буруу. · «errors that would have canceled out begin to pile up on one side»
 
 49. Why does the author mention a committee that debates until everyone agrees?

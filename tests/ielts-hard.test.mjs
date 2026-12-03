@@ -27,7 +27,7 @@ test("every IELTS mock carries the harder revision with a new version and fresh 
     // Writing and Speaking keep their IDs: saved essays and recordings are not affected by this revision.
     for (const stage of exam.stages.slice(3)) for (const question of stage.questions) assert.doesNotMatch(question.id, /-[hr]\d$/, question.id);
     const state = createExamState(exam, 0);
-    while (!state.finishedAt) { for (const question of stageFor(state).questions) if (question.answers.length) state.responses[question.id] = question.answers[0]; expireStages(state, Date.parse(state.deadline)); }
+    while (!state.finishedAt) { for (const question of stageFor(state).questions) if (question.answers.length) state.responses[question.id] = question.letters ? question.answers[question.letters.at] : question.answers[0]; expireStages(state, Date.parse(state.deadline)); }
     assert.deepEqual(makeReport(state).sections.slice(0, 2).map(section => [section.correct, section.total]), [[40, 40], [40, 40]], slug);
     assert.doesNotMatch(JSON.stringify(mockPractice(exam).form), /"answers"|"transcript"|"explanation"/, slug);
   }

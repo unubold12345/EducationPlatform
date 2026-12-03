@@ -287,12 +287,12 @@
       "kind": "purpose",
       "prompt": "What is the main purpose of the notice?",
       "options": [
-       "To explain other ways to buy tickets",
-       "To announce that the station will close for a week",
        "To introduce a new kind of monthly train ticket",
+       "To announce that the station will close for a week",
+       "To explain other ways to buy tickets",
        "To warn travelers that ticket prices will go up"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Мэдэгдэлд 2-р сарын 9-15-ны хооронд тасалбарын машинуудыг солих тул тасалбараа өөр гурван аргаар авахыг тайлбарласан. Буудал хаагдахгүй, касс ажиллана (B буруу).",
       "evidence": "During this time, please buy your ticket in one of these ways:"
      },
@@ -303,11 +303,11 @@
       "prompt": "What is true about buying a ticket on the train this week?",
       "options": [
        "It costs more than usual.",
-       "It can be paid for by phone.",
+       "It must be paid for in cash.",
        "It is allowed only after 10:00 p.m.",
-       "It must be paid for in cash."
+       "It can be paid for by phone."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Мэдэгдэлд галт тэрэг дээр кондуктороос «cash only» буюу зөвхөн бэлнээр, энэ долоо хоногт нэмэлт төлбөргүй авна гэжээ. Тиймээс (A) буруу.",
       "evidence": "On the train, from the conductor (cash only, no extra charge this week)"
      }
@@ -326,12 +326,12 @@
       "prompt": "What is the main purpose of the email?",
       "options": [
        "To ask users to choose a new password",
-       "To announce that email addresses will change",
        "To prepare users for a new email system",
+       "To announce that email addresses will change",
        "To report a problem with the university's network"
       ],
-      "answer": 2,
-      "explanation": "Имэйлд бүх хаягийг 3-р сарын 21-22-нд CampusMail шинэ системд шилжүүлэх тул хэрэглэгчид юу хийхийг тайлбарласан. Хаяг, нууц үг өөрчлөгдөхгүй тул (A, B) буруу.",
+      "answer": 1,
+      "explanation": "Имэйлд бүх хаягийг 3-р сарын 21-22-нд CampusMail шинэ системд шилжүүлэх тул хэрэглэгчид юу хийхийг тайлбарласан. Хаяг, нууц үг өөрчлөгдөхгүй тул (A, C) буруу.",
       "evidence": "all university email accounts will be moved to our new system, CampusMail"
      },
      {
@@ -356,11 +356,11 @@
       "prompt": "What can be inferred about users' saved contacts?",
       "options": [
        "They will appear in the new app.",
-       "They will be lost unless users export them.",
        "They can still be copied after March 23.",
+       "They will be lost unless users export them.",
        "They are stored safely by IT Services."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Имэйлийн төгсгөлд хадгалсан харилцагчид хуулагдахгүй тул Баасан гарагаас өмнө экспортлохыг хүссэн. Тэгэхээр экспортлохгүй бол алга болно. Мессежүүд л автоматаар хуулагдана (A буруу).",
       "evidence": "Saved contacts will not be copied, so please export them before Friday."
      }
@@ -378,13 +378,13 @@
       "kind": "inference",
       "prompt": "Why does Claire give Bongani a number?",
       "options": [
-       "So that he can call the IT office",
+       "So that he can use a different printer",
        "So that he can join the meeting online",
        "So that he can unlock the meeting room",
-       "So that he can use a different printer"
+       "So that he can call the IT office"
       ],
-      "answer": 3,
-      "explanation": "Клэр дөрөвдүгээр давхрын принтер ажилладаг ч код хэрэгтэй гээд өөрийн кодыг өгсөн. Тэгэхээр тоо нь өөр принтер ашиглахад зориулагдсан. IT руу Клэр өөрөө залгана (A буруу).",
+      "answer": 0,
+      "explanation": "Клэр дөрөвдүгээр давхрын принтер ажилладаг ч код хэрэгтэй гээд өөрийн кодыг өгсөн. Тэгэхээр тоо нь өөр принтер ашиглахад зориулагдсан. IT руу Клэр өөрөө залгана (D буруу).",
       "evidence": "The one on the fourth floor works, but you need a code to use it. Mine is 4417."
      },
      {
@@ -393,12 +393,12 @@
       "kind": "detail",
       "prompt": "What will Claire do next?",
       "options": [
-       "Print the copies for Bongani",
-       "Email the report to the client",
        "Contact IT about the jammed printer",
+       "Email the report to the client",
+       "Print the copies for Bongani",
        "Move the meeting to a later time"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Клэр «I'll call IT about our printer» гэж бичсэн. Тайланг үйлчлүүлэгч рүү имэйлээр явуулах санааг Бонгани гаргасан (B буруу).",
       "evidence": "I'll call IT about our printer."
      }
@@ -431,13 +431,13 @@
       "kind": "detail",
       "prompt": "What must happen before a student can get a special meal?",
       "options": [
-       "A parent must complete a form a week ahead.",
+       "A parent must pay an extra fee at the school office.",
        "The student must call the cafeteria the day before.",
        "The student must bring a note from home that day.",
-       "A parent must pay an extra fee at the school office."
+       "A parent must complete a form a week ahead."
       ],
-      "answer": 0,
-      "explanation": "Цэсний төгсгөлд тусгай хоол авахын тулд эцэг эх нь сургуулийн оффист дор хаяж долоо хоногийн өмнө маягт бөглөх ёстой гэжээ. Нэмэлт төлбөрийн тухай байхгүй (D буруу).",
+      "answer": 3,
+      "explanation": "Цэсний төгсгөлд тусгай хоол авахын тулд эцэг эх нь сургуулийн оффист дор хаяж долоо хоногийн өмнө маягт бөглөх ёстой гэжээ. Нэмэлт төлбөрийн тухай байхгүй (A буруу).",
       "evidence": "A parent must fill out a form at the school office at least one week in advance."
      },
      {
@@ -448,10 +448,10 @@
       "options": [
        "Each lunch includes fruit.",
        "Water is free of charge.",
-       "The kitchen does not use nuts.",
-       "A lunch costs $3.50 a day."
+       "A lunch costs $3.50 a day.",
+       "The kitchen does not use nuts."
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Цэсэнд үдийн хоол бүр жимстэй, ус үнэгүй, гал тогоо самар хэрэглэдэггүй гэж бичсэн. Үдийн хоолны үнийн тухай огт дурдаагүй."
      }
     ]
@@ -488,11 +488,11 @@
       "prompt": "The word \"harsh\" in the passage is closest in meaning to",
       "options": [
        "dry",
-       "severe",
+       "mild",
        "changing",
-       "mild"
+       "severe"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "«harsh» нь хатуу ширүүн гэсэн утгатай: хүчтэй салхи, хүйтэн өвөлтэй уур амьсгал. Хамгийн ойр нь «severe»; «mild» эсрэг утгатай.",
       "evidence": "Every part of the design suits a harsh climate."
      },
@@ -502,12 +502,12 @@
       "kind": "purpose",
       "prompt": "Why does the author mention that the round shape \"encloses the most space with the least material\"?",
       "options": [
-       "To explain one advantage of the ger's form",
        "To show that gers are larger than other tents",
+       "To explain one advantage of the ger's form",
        "To suggest that felt is costly to produce",
        "To describe how the frame is put together"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "2-р догол мөр гэрийн загвар бүр хатуу уур амьсгалд тохирдгийг харуулдаг. Дугуй хэлбэр бага материалаар их зай хүрээлдэг гэдэг нь энэ хэлбэрийн нэг давуу тал.",
       "evidence": "Every part of the design suits a harsh climate. The round shape offers little resistance to strong winds, and it encloses the most space with the least material."
      },
@@ -532,11 +532,11 @@
       "prompt": "What can be inferred about the patch of sunlight that falls through the toono?",
       "options": [
        "It was the main source of heat in winter.",
-       "It helped people tell the time.",
        "It shone mostly on the door of the ger.",
+       "It helped people tell the time.",
        "It was used to dry the felt in summer."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "3-р догол мөрөнд тооноор тусах нарны гэрэл өдрийн турш гэрийн дотор эргэлдэж, «a kind of clock» болдог байсан гэжээ: байрлалаар нь цагийг тааварладаг байжээ. Гэрийг зуух халаадаг (A буруу).",
       "evidence": "moves around the inside during the day, once serving as a kind of clock"
      }
@@ -685,12 +685,12 @@
       "kind": "detail",
       "prompt": "Who is story hour for?",
       "options": [
-       "Children who can already read alone",
-       "Parents who want to buy new books",
        "Young children aged three to six",
+       "Parents who want to buy new books",
+       "Children who can already read alone",
        "Children aged six to ten"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Хуудсанд «Bring your little ones (ages 3 to 6)» гэжээ: 3-6 настай бяцхан хүүхдүүдэд зориулсан.",
       "evidence": "Bring your little ones (ages 3 to 6) to hear a story read aloud"
      },
@@ -700,13 +700,13 @@
       "kind": "inference",
       "prompt": "What can be inferred about story hour?",
       "options": [
-       "Parents may leave the store during it.",
        "Families can come without booking a place.",
+       "Parents may leave the store during it.",
        "Children must bring a book from home.",
        "It takes place twice every week."
       ],
-      "answer": 1,
-      "explanation": "Хуудсанд «No need to sign up» буюу бүртгүүлэх шаардлагагүй гэсэн тул гэр бүлүүд урьдчилан захиалахгүй ирж болно. Эцэг эх дэлгүүрт үлдэх ёстой тул (A) буруу.",
+      "answer": 0,
+      "explanation": "Хуудсанд «No need to sign up» буюу бүртгүүлэх шаардлагагүй гэсэн тул гэр бүлүүд урьдчилан захиалахгүй ирж болно. Эцэг эх дэлгүүрт үлдэх ёстой тул (B) буруу.",
       "evidence": "Free! No need to sign up."
      }
     ]
@@ -724,12 +724,12 @@
       "prompt": "Why did the clinic send the email?",
       "options": [
        "To ask the owner to choose a new doctor",
-       "To give the owner the results of a blood test",
+       "To remind the owner of his dog's appointment",
        "To invite the owner to a free training class",
-       "To remind the owner of his dog's appointment"
+       "To give the owner the results of a blood test"
       ],
-      "answer": 3,
-      "explanation": "Имэйл «This is a reminder» гэж эхэлж, Бискитийн жилийн үзлэг 5-р сарын 8-нд болохыг сануулсан. Цусны шинжилгээг үзлэгийн үеэр авна, хариу биш (B буруу).",
+      "answer": 1,
+      "explanation": "Имэйл «This is a reminder» гэж эхэлж, Бискитийн жилийн үзлэг 5-р сарын 8-нд болохыг сануулсан. Цусны шинжилгээг үзлэгийн үеэр авна, хариу биш (D буруу).",
       "evidence": "This is a reminder that your dog, Biscuit, is due for her yearly checkup."
      },
      {
@@ -738,13 +738,13 @@
       "kind": "detail",
       "prompt": "What should Mr. Okonkwo do before the visit?",
       "options": [
-       "Give Biscuit no food for six hours",
        "Not let Biscuit drink any water",
+       "Give Biscuit no food for six hours",
        "Bring a sample of Biscuit's food",
        "Arrive one hour before the visit"
       ],
-      "answer": 0,
-      "explanation": "Имэйлд цусны шинжилгээ авах тул үзлэгээс зургаан цагийн өмнөөс хоол өгөхгүй байхыг хүссэн. «Water is fine» гэсэн тул (B) буруу.",
+      "answer": 1,
+      "explanation": "Имэйлд цусны шинжилгээ авах тул үзлэгээс зургаан цагийн өмнөөс хоол өгөхгүй байхыг хүссэн. «Water is fine» гэсэн тул (A) буруу.",
       "evidence": "Please do not feed Biscuit for six hours before the visit"
      },
      {
@@ -911,12 +911,12 @@
       "prompt": "According to the passage, what did the chimpanzees in Gallup's study do?",
       "options": [
        "They tried to remove the marks from other chimpanzees.",
-       "They touched a mark that only the mirror showed them.",
+       "They behaved as if another animal were in the mirror.",
        "They ignored the mirror once the mark had been added.",
-       "They behaved as if another animal were in the mirror."
+       "They touched a mark that only the mirror showed them."
       ],
-      "answer": 1,
-      "explanation": "1-р догол мөрөнд шимпанзе толинд тусгалаа хараад нүүрэн дээрх тэмдэг рүүгээ дахин дахин гараа хүргэсэн гэжээ. Тэд тусгалыг өөр амьтан биш өөрсдөө гэж ойлгосон тул (D) буруу.",
+      "answer": 3,
+      "explanation": "1-р догол мөрөнд шимпанзе толинд тусгалаа хараад нүүрэн дээрх тэмдэг рүүгээ дахин дахин гараа хүргэсэн гэжээ. Тэд тусгалыг өөр амьтан биш өөрсдөө гэж ойлгосон тул (B) буруу.",
       "evidence": "they repeatedly touched the mark on their own faces"
      },
      {
@@ -940,13 +940,13 @@
       "kind": "inference",
       "prompt": "What can be inferred about the dogs in the scent study?",
       "options": [
-       "They passed the mirror test when it was repeated.",
-       "They preferred the scent of other dogs to any mirror.",
        "They could tell their own scent from others'.",
+       "They preferred the scent of other dogs to any mirror.",
+       "They passed the mirror test when it was repeated.",
        "They quickly lost interest in all of the samples."
       ],
-      "answer": 2,
-      "explanation": "3-р догол мөрөнд нохойнууд өөрийн болон бусад нохойн үнэрийг «treated the two differently» буюу өөрөөр хүлээж авсан гэжээ: өөрийн үнэрийг бусдынхаас ялгадаг. Нохой толины сорилыг давсан гэж бичээгүй (A буруу).",
+      "answer": 0,
+      "explanation": "3-р догол мөрөнд нохойнууд өөрийн болон бусад нохойн үнэрийг «treated the two differently» буюу өөрөөр хүлээж авсан гэжээ: өөрийн үнэрийг бусдынхаас ялгадаг. Нохой толины сорилыг давсан гэж бичээгүй (C буруу).",
       "evidence": "the animals treated the two differently, a hint of self-awareness that a mirror would never reveal"
      },
      {
@@ -955,12 +955,12 @@
       "kind": "paragraph_relationship",
       "prompt": "How does the third paragraph relate to the first two paragraphs?",
       "options": [
-       "It questions what the test described earlier can show.",
+       "It explains why chimpanzees did better than monkeys.",
        "It describes a newer form of Gallup's experiment.",
        "It gives more examples of species that pass the test.",
-       "It explains why chimpanzees did better than monkeys."
+       "It questions what the test described earlier can show."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "1, 2-р догол мөр толины сорил, түүнийг давсан амьтдыг тайлбарласан. 3-р нь «Critics caution» гэж эхэлж, сорил харааны мэдрэмжид тулгуурладаг тул бүх зүйлийг харуулж чадахгүйг тайлбарлана.",
       "evidence": "Failing the mark test, in other words, does not prove that an animal lacks a sense of self."
      },
@@ -972,10 +972,10 @@
       "options": [
        "To argue that young children are less clever than apes",
        "To explain how Gallup first developed the mark test",
-       "To suggest that monkeys learn faster than children",
-       "To show that even humans pass only after a certain age"
+       "To show that even humans pass only after a certain age",
+       "To suggest that monkeys learn faster than children"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "2-р догол мөрөнд хүүхдүүд ихэвчлэн 18 сараас хоёр нас хүртэлх үед л сорилыг давдаг гэжээ: хүн ч тодорхой наснаас хойш л өөрийгөө таньдгийг харуулсан жишээ.",
       "evidence": "human children typically pass only between about eighteen months and two years of age"
      }

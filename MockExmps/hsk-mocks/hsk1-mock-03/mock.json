@@ -1507,8 +1507,8 @@
         "pinyin": "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ tóngxué de."
        },
        "statement": {
-        "text": "他有几本书？",
-        "pinyin": "Tā yǒu jǐ běn shū?"
+        "text": "这儿有几本书是他的？",
+        "pinyin": "Zhèr yǒu jǐ běn shū shì tā de?"
        },
        "choices": [
         {
@@ -1527,7 +1527,7 @@
          "pinyin": "sān běn"
         }
        ],
-       "explanation": "One of the three books is his: A."
+       "explanation": "Three books are here; one of them is his: A."
       },
       {
        "n": 40,

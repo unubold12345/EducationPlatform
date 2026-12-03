@@ -88,14 +88,14 @@ const figures: Record<string, SatFigure> = {
 export function mathModule(route: "first" | "lower" | "higher") {
   const rows = route === "first" ? first : route === "lower" ? lower : higher;
   const numeric = route === "first" ? [3,7,12,17,20] : [3,7,12,17,20,21];
-  // Each letter keyed about equally (balanceKeys); the start differs by route.
+  // Each letter keyed about equally, in this route's own order (balanceKeys).
   return balanceKeys(rows.map(([domain, prompt, answer, wrong, explanation], i) => {
     const id = `sat-math-${route}-${i+1}-v1`, figure = figures[`${route}-${i+1}`];
     const q = choice(id,domain,"",prompt,answer,wrong,explanation);
     if (numeric.includes(i)) { q.kind = "number"; delete q.options; }
     if (figure) q.figure = satFigureRef(id, figure);
     return { ...satGridAnswers(q), pretest: i === 5 || i === 18 };
-  }), route === "first" ? 0 : route === "lower" ? 5 : 10);
+  }), `sat-math-1-${route}`);
 }
 /** Mock 01's SVG figures by question ID, for scripts/build/build-sat-figures.mjs and its test. */
 export function mathFigures(): { id: string; figure: SatFigure }[] {

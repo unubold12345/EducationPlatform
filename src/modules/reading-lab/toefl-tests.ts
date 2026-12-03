@@ -6,6 +6,8 @@
 // `MockExmps/toefl-reading-lab/_source/testNN.py` by its `build.py` into `toefl-tests/NN.json` (keys included): only server
 // code imports this file; the browser gets `publicToeflTest` and the stored state's public view. No "server-only" and no
 // "use client", so the rules can be unit tested.
+import rekeyData from "./toefl-rekey.json" with { type: "json" };
+import { rekeyedState, type KeyMoves } from "../workshops/rekey-state.ts";
 import t01 from "./toefl-tests/01.json" with { type: "json" };
 import t02 from "./toefl-tests/02.json" with { type: "json" };
 import t03 from "./toefl-tests/03.json" with { type: "json" };
@@ -198,9 +200,11 @@ function readResult(value: unknown): TestResult | null {
   };
 }
 /** The stored state, read defensively: anything out of shape starts the test afresh but keeps the best score. */
-export function readTestState(test: ToeflReadingTest, value: unknown): ToeflTestState {
+export function readTestState(test: ToeflReadingTest, stored: unknown): ToeflTestState {
   const blank = blankTestState();
-  if (!record(value)) return blank;
+  if (!record(stored)) return blank;
+  // Progress saved before the 2026-12-03 re-key is moved to the current option order (workshops/rekey-state.ts).
+  const value = rekeyedState(stored, (rekeyData as KeyMoves)[test.id], id => questionsOf(test).get(id)?.question.explanation);
   const best = int(value.best, 0, 200) ? value.best : null;
   const attempts = int(value.attempts, 0, 9999) ? value.attempts : 0;
   const stage = STAGES.includes(value.stage as TestStage) ? value.stage as TestStage : "ready";

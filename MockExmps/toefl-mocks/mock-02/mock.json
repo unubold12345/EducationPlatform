@@ -1183,12 +1183,12 @@
         "voice": "F-AU",
         "prompt": "How much is a sandwich here?",
         "options": [
-          "Four dollars fifty.",
           "Yes, with cheese.",
+          "Four dollars fifty.",
           "They make them every morning.",
           "I had one for lunch today."
         ],
-        "answer": "A",
+        "answer": "B",
         "why": "'How much' asks for a price. 'Yes, with cheese' answers a yes-or-no question, and the other replies say when the sandwiches are made and what the speaker ate.",
         "number": 33
       },
@@ -1197,12 +1197,12 @@
         "voice": "M-UK",
         "prompt": "Can you help me carry this bag?",
         "options": [
-          "Thanks, that's very kind of you.",
-          "It's a black bag with two handles.",
           "Sure. Where do you want it?",
+          "It's a black bag with two handles.",
+          "Thanks, that's very kind of you.",
           "No, I didn't bring one."
         ],
-        "answer": "C",
+        "answer": "A",
         "why": "The speaker asks for help; 'Sure' agrees and asks where to put the bag. 'Thanks' is what the person asking would say afterwards.",
         "number": 34
       },
@@ -1211,12 +1211,12 @@
         "voice": "F-US",
         "prompt": "When is your birthday?",
         "options": [
-          "I'm twenty-three this year.",
           "It's on May second.",
+          "I'm twenty-three this year.",
           "At a restaurant near my office.",
           "We had cake and coffee."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "'When' needs a date. 'Twenty-three' gives an age and 'at a restaurant' a place.",
         "number": 35
       },
@@ -1226,11 +1226,11 @@
         "prompt": "Do you have any brothers or sisters?",
         "options": [
           "Yes, he's my older brother.",
-          "My brother does, yes.",
           "Just one sister.",
+          "My brother does, yes.",
           "No, she doesn't have any."
         ],
-        "answer": "C",
+        "answer": "B",
         "why": "'Just one sister' answers the question about the listener's own family. 'He's my older brother' says who somebody is, and the other two replies are about a different person.",
         "number": 36
       },
@@ -1253,12 +1253,12 @@
         "voice": "M-US",
         "prompt": "Which bus goes to the city center?",
         "options": [
-          "The number nine does.",
-          "It takes about twenty minutes.",
           "Two tickets to the center, please.",
+          "It takes about twenty minutes.",
+          "The number nine does.",
           "Every half hour."
         ],
-        "answer": "A",
+        "answer": "C",
         "why": "'Which bus' needs the name or number of a bus. 'Twenty minutes' answers 'how long' and 'every half hour' answers 'how often'.",
         "number": 38
       },
@@ -1321,12 +1321,12 @@
           {
             "q": "Why can't the woman meet at two o'clock?",
             "options": [
-              "The café is closed until three.",
               "She is having lunch with a relative.",
+              "The café is closed until three.",
               "The library opens late on Sunday.",
               "She has a history test at that time."
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "detail",
             "why": "'I have lunch with my aunt at one. Can we meet at three?'",
             "number": 40
@@ -1334,12 +1334,12 @@
           {
             "q": "What will the man bring on Sunday?",
             "options": [
-              "The history textbook",
+              "His notes from class",
               "A book from the library",
               "Lunch for the two of them",
-              "His notes from class"
+              "The history textbook"
             ],
-            "answer": "D",
+            "answer": "A",
             "kind": "detail",
             "why": "'I'll bring my notes from class.' The woman will bring the textbook.",
             "number": 41
@@ -1368,12 +1368,12 @@
           {
             "q": "When is the extra class for beginners?",
             "options": [
-              "Next Monday at five",
+              "Tomorrow morning at six",
               "On Thursday at six",
               "On Wednesday at five",
-              "Tomorrow morning at six"
+              "Next Monday at five"
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "detail",
             "why": "'The teacher will give an extra class next Monday at five.' Thursday at six is when the pool opens again.",
             "number": 43
@@ -1390,11 +1390,11 @@
             "q": "What is the announcement mainly about?",
             "options": [
               "A language class with a new teacher",
-              "A club where students practice languages",
               "A room that students can reserve",
+              "A club where students practice languages",
               "A course that students must sign up for"
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "main_idea",
             "why": "It invites students to 'the first meeting of the Language Exchange Club', where partners help each other. 'You don't need to sign up.'",
             "number": 44
@@ -1402,12 +1402,12 @@
           {
             "q": "What should students bring to the meeting?",
             "options": [
-              "A notebook and a pen",
+              "Money for the fee",
               "A sign-up form",
               "A language textbook",
-              "Money for the fee"
+              "A notebook and a pen"
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "detail",
             "why": "'Just bring a notebook and a pen.' There is no sign-up and no fee.",
             "number": 45
@@ -1437,11 +1437,11 @@
             "q": "What happens if a student brings a book back after Friday?",
             "options": [
               "The student has to buy the book.",
-              "The desk will not accept the book.",
+              "The student pays ten dollars a day.",
               "The student's card stops working.",
-              "The student pays ten dollars a day."
+              "The desk will not accept the book."
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "detail",
             "why": "'If you return a book late, there is a fee of ten dollars a day.' Buying the book is a choice, not a penalty.",
             "number": 47

@@ -1,6 +1,9 @@
 // Pure single-question fixes shared by the admin question editor, the publishing service and tests.
 // A fix may only change the wording, options, answer key, explanation or passage of an existing
 // question; validation.ts still checks the whole body (IDs, counts, timers) before anything publishes.
+/** JSON with object keys sorted: PostgreSQL jsonb stores keys in its own order, so a published body read back has the same
+ * figure or letters in another key order (2026-12-03: every override with a figure read back as stale). */
+export const canonicalJson=(value:unknown):string=>JSON.stringify(value,(_,item)=>item&&typeof item==="object"&&!Array.isArray(item)?Object.fromEntries(Object.entries(item).sort(([a],[b])=>a<b?-1:a>b?1:0)):item);
 export type QuestionPath = (string | number)[];
 export type EditableQuestion = {
   path: QuestionPath; section: string; id: string; kind: string;
@@ -66,9 +69,20 @@ export function applyQuestionFix(body: unknown, path: unknown, patch: unknown): 
   return next;
 }
 
+/** A stale override against the deployed paper: each question (by ID) whose editable fields differ, with both values,
+ * so an admin can carry their corrections over with the question fixer. Questions the deploy removed are listed too. */
+export function overrideDifferences(source: unknown, override: unknown) {
+  const deployed = new Map(editableQuestions(source).map(item => [item.id, item]));
+  return editableQuestions(override).flatMap(item => {
+    const now = deployed.get(item.id);
+    const fields = FIX_FIELDS.filter(field => canonicalJson(item[field]) !== canonicalJson(now?.[field]));
+    return fields.length ? [{ id: item.id, section: item.section, removed: !now, fields: fields.map(field => ({ field, published: item[field], deployed: now?.[field] })) }] : [];
+  });
+}
+
 // Human-readable before/after of the changed fields, kept in the audit record.
 export function fixChanges(before: unknown, after: unknown, path: QuestionPath) {
   const pick = (body: unknown) => path.reduce<unknown>((value, segment) => (value as Record<string | number, unknown>)?.[segment], body) as Item | undefined;
   const a = pick(before) ?? {}, b = pick(after) ?? {};
-  return Object.fromEntries(FIX_FIELDS.filter(field => JSON.stringify(a[field]) !== JSON.stringify(b[field])).map(field => [field, { before: a[field], after: b[field] }]));
+  return Object.fromEntries(FIX_FIELDS.filter(field => canonicalJson(a[field]) !== canonicalJson(b[field])).map(field => [field, { before: a[field], after: b[field] }]));
 }

@@ -322,10 +322,70 @@ test("stored state is read defensively", () => {
   }
   let state = step(item, blankTestState(), { action: "start", timed: true });
   state = step(item, state, { action: "route", answers: answersFor(item, "router", 30) }, T0 + 1000);
-  assert.deepEqual(readTestState(item, JSON.parse(JSON.stringify(state))), state);
-  const stray = readTestState(item, { ...state, answers: { ...state.answers, "not-a-question": 2 } });
+  // Stored as the service stores it: stamped with the key revision (workshops/rekey-state.ts).
+  assert.deepEqual(readTestState(item, JSON.parse(JSON.stringify({ ...state, keys: 2 }))), state);
+  const stray = readTestState(item, { ...state, keys: 2, answers: { ...state.answers, "not-a-question": 2 } });
   assert.ok(!("not-a-question" in stray.answers));
   // A Reading test's row never reads as a Listening sitting's answers.
   assert.deepEqual(readTestState(item, { stage: "router", answers: { r1: "abc" } }).answers, {});
   assert.ok(testMinutes(item) >= 25 && testMinutes(item) <= 45, "Module 1 + Upper is about half an hour");
+});
+
+test("progress saved before the 2026-12-03 re-key reads in the current option order; saved progress is stamped", () => {
+  const moves = JSON.parse(readFileSync("src/modules/toefl-listening/rekey.json", "utf8"));
+  const LETTERS = "ABCD";
+  let checked = 0;
+  for (const item of toeflListeningTests) {
+    const map = moves[item.id] ?? {};
+    const questions = Object.values(item.modules).flat().flatMap(task => task.questions).filter(question => Object.hasOwn(map, question.id));
+    assert.ok(questions.length >= 5, item.id);
+    // Each move swaps the key with one other option: `was` is a swap, and the key text is the one the old order keyed.
+    for (const question of questions) {
+      const was = map[question.id];
+      assert.deepEqual([...was].sort(), [0, 1, 2, 3]);
+      assert.equal(was.filter((from, at) => from !== at).length, 2, question.id);
+      assert.notEqual(was[question.answer], question.answer, question.id + " moved its key");
+    }
+    // A finished test saved in the old order, every moved question answered right.
+    const old = Object.fromEntries(questions.map(question => [question.id, map[question.id][question.answer]]));
+    const items = questions.map(question => ({ id: question.id, correct: true, answer: LETTERS[map[question.id][question.answer]], explanation: "old" }));
+    const stored = { stage: "done", route: "lower", routerCorrect: 10, answers: old, best: 20, attempts: 1,
+      result: { route: "lower", router: 10, module2: 10, correct: 20, total: 47, seconds: { router: 600, module2: 300 }, items } };
+    const state = readTestState(item, stored);
+    for (const question of questions) {
+      assert.equal(state.answers[question.id], question.answer, question.id);
+      const result = state.result.items.find(entry => entry.id === question.id);
+      assert.equal(result.answer, LETTERS[question.answer]);
+      assert.equal(result.explanation, question.explanation);
+      checked++;
+    }
+    // Saved again (stamped `keys: 2`), it is read as stored: nothing moves twice.
+    const again = readTestState(item, { ...stored, answers: state.answers, result: state.result, keys: 2 });
+    assert.deepEqual(again.answers, state.answers);
+  }
+  assert.ok(checked > 100);
+  assert.match(readFileSync("src/modules/toefl-listening/tests-service.ts", "utf8"), /asJson\(\{ \.\.\.outcome\.state, keys: KEY_REVISION \}\)[\s\S]*asJson\(\{ \.\.\.outcome\.state, keys: KEY_REVISION \}\)/);
+});
+
+test("the re-keyed tests keep chance-level answer letters and differ from each other (2026-12-03)", () => {
+  const LETTERS = "ABCD";
+  const quartets = keys => Array.from({ length: Math.floor(keys.length / 4) }, (_, at) => new Set(keys.slice(at * 4, at * 4 + 4)).size === 4).filter(Boolean).length;
+  const sequences = {};
+  for (const item of toeflListeningTests) for (const [name, tasks] of Object.entries(item.modules)) {
+    const keys = tasks.flatMap(task => task.questions).filter(question => Number.isInteger(question.answer) && question.options?.length === 4).map(question => LETTERS[question.answer]).join("");
+    assert.ok(quartets(keys) <= (keys.length < 8 ? 0 : keys.length <= 15 ? 1 : 2), item.id + " " + name + " " + keys);
+    (sequences[name] ??= []).push(keys);
+  }
+  for (const list of Object.values(sequences)) for (let a = 0; a < list.length; a++) for (let b = a + 1; b < list.length; b++) {
+    if (list[a].length < 12) { assert.notEqual(list[a], list[b]); continue; }
+    assert.ok([...list[a]].filter((letter, at) => letter === list[b][at]).length / list[a].length <= 0.4 && list[a].slice(0, 4) !== list[b].slice(0, 4));
+  }
+});
+
+test("a page opened before the re-key is refused with the reload note instead of saving in the old option order", () => {
+  const runner = readFileSync("src/modules/toefl-listening/test-runner.tsx", "utf8"), route = readFileSync("src/app/api/labs/toefl-listening/tests/[id]/route.ts", "utf8");
+  assert.match(runner, /headers: \{ "Content-Type": "application\/json", \[KEY_HEADER\]: String\(KEY_REVISION\) \}/);
+  assert.match(runner, /response\.status === 409\) \{ setStale\(true\)/);
+  assert.match(route, /if \(request\.headers\.get\(KEY_HEADER\) !== String\(KEY_REVISION\)\) throw new ApiError\(409, KEY_RELOAD\);/);
+  assert.ok(route.indexOf("apiUser(request)") < route.indexOf("KEY_HEADER)"), "signed-in check first");
 });

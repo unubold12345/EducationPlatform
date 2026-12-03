@@ -183,8 +183,14 @@ async function gradeSpeaking(attemptId:string,state:ExamState,usage:Usage):Promi
  const recorded=new Set((await recordingsOf(attemptId)).map(r=>r.stageId));
  if(state.definition.program==="ielts"){
   const parts=ieltsSpeaking(state);
-  // The examiner's per-question transcripts when it ran; otherwise the whole stage recording.
-  await limited(parts,3,async part=>{if(!part.questions.some(q=>q.transcript))part.recording=recorded.has(part.stageId)?await transcribeRecording(attemptId,part.stageId):"";});
+  // The examiner's per-question transcripts when it wrote every answer down; otherwise the whole stage recording, which
+  // holds every answer (2026-12-03: a part the examiner stopped writing midway was graded as if the rest were unanswered).
+  await limited(parts,3,async part=>{
+   const written=part.questions.filter(q=>q.transcript).length;
+   if(written===part.questions.length)return;
+   if(recorded.has(part.stageId))part.recording=await transcribeRecording(attemptId,part.stageId);
+   else if(!written)part.recording="";
+  });
   if(spokenWords(parts)<MIN_SPOKEN)return blankIeltsSpeaking();
   return ask(ieltsSpeakingMessages(parts),json=>readIeltsSpeaking(json,parts),usage);
  }

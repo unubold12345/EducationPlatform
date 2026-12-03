@@ -27,6 +27,7 @@ Where every project document lives. Agents start with [AGENTS.md](../AGENTS.md),
 | [workspace](./project/workspace.md) | Workspace shell, AI chat, review coach |
 | [vocabulary](./project/vocabulary.md), [my-exams](./project/my-exams.md), [notifications](./project/notifications.md) | The feature of the same name |
 | [reading-lab](./project/reading-lab.md), [speaking-writing-labs](./project/speaking-writing-labs.md) | IELTS/TOEFL Reading Lab and book library; Speaking Lab, AI examiner, Essay Studio |
+| [eesh-social-studies](./project/eesh-social-studies.md) | Offline ЭЕШ Social Studies practice pack (not on the site) |
 | [sat-workshop](./project/sat-workshop.md), [eesh-workshop](./project/eesh-workshop.md), [pace-trainer](./project/pace-trainer.md), [english-grammar](./project/english-grammar.md), [pro-perks](./project/pro-perks.md) | Workshops and Pro coaching |
 | [language-decks](./project/language-decks.md), [language-reading](./project/language-reading.md) | JLPT/HSK/TOPIK decks, Kana/Pinyin/Hangul, reading, listening and writing practice |
 | [ui-homepage](./project/ui-homepage.md), [homepage-media](./project/homepage-media.md) | Homepage, theme, stylesheets; homepage images and loops |
@@ -52,6 +53,7 @@ my-exams, ai-credits, reading-lab, speaking-writing-labs and ui-homepage; 8 arch
 
 ## Elsewhere in the repository
 
+- [December 12 Codex review](../december12%20codex%20review.md) covers all 270 forms in the v0.8.2 mock catalogue.
 - `MockExmps/<exam>/` — offline authoring packs, one folder per exam, each with its own README; never deployed.
 - `scripts/` — `check.mjs`; `build/` content builders, `audio/` recording and Whisper scripts, `accounts/`, `maintenance/`, `media/`.
 - `artifacts/` (ignored, local only) — screenshots, logs, backups and design backups; see its own README.

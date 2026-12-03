@@ -56,14 +56,14 @@ We will hold a fire drill this Thursday, October 9, at 10:30 a.m. When the alarm
 
 21. What is the purpose of the memo?
    A. To announce that the elevators will be repaired
-   B. To ask staff to attend a safety training class
-   C. To tell employees about a practice evacuation ✓
+   B. To tell employees about a practice evacuation ✓
+   C. To ask staff to attend a safety training class
    D. To report on how well a recent drill went
    *purpose* · Санамж бичигт энэ Пүрэв гарагт галын сургуулилт болох тул дохио дуугармагц ажлаа зогсоож гарахыг заасан. Лифт хэрэглэхгүй гэсэн нь засварын тухай биш (A буруу). · «We will hold a fire drill this Thursday, October 9, at 10:30 a.m.»
 
 22. What should employees with a client meeting at 10:30 a.m. on Thursday do?
-   A. Move the meeting to later that day ✓
-   B. Hold the meeting in the parking lot
+   A. Hold the meeting in the parking lot
+   B. Move the meeting to later that day ✓
    C. Invite the client to join the drill
    D. Report the meeting to Victor Achebe
    *detail* · Санамжийн төгсгөлд тэр үед үйлчлүүлэгчтэй уулзалттай бол «please move it to the afternoon» буюу үдээс хойш шилжүүлэхийг хүссэн. · «If you have a client meeting at that time, please move it to the afternoon.»
@@ -89,10 +89,10 @@ Reservations Team
 ```
 
 23. Why did the hotel send the email?
-   A. To offer a guest a room with a better view
+   A. To confirm changes that a guest asked for ✓
    B. To tell a guest that her flight has been delayed
    C. To ask a guest to pay a fee for changing dates
-   D. To confirm changes that a guest asked for ✓
+   D. To offer a guest a room with a better view
    *purpose* · Имэйл «As you requested, we have changed your reservation» гэж эхэлдэг: зочны хүссэн өөрчлөлтийг баталгаажуулж байна. 48 цагаас өмнө өөрчилсөн тул төлбөргүй (C буруу). · «As you requested, we have changed your reservation.»
 
 24. How many nights will Ms. Moreau stay at the hotel?
@@ -104,10 +104,10 @@ Reservations Team
 
 25. What can be inferred about guests who arrive after midnight without calling?
    A. They must pay an extra charge for checking in late.
-   B. They have to wait until the front desk opens.
-   C. They may find that their room is no longer free. ✓
+   B. They may find that their room is no longer free. ✓
+   C. They have to wait until the front desk opens.
    D. They will be moved to a room without a view.
-   *inference* · 2-р догол мөрөнд шөнө дундаас хойш ирэх бол утсаар мэдэгдэх ёстой, эс тэгвэл өрөөг өөр зочинд өгч магадгүй гэжээ. Хүлээн авах хэсэг 24 цаг ажилладаг тул (B) буруу. · «Otherwise, the room may be given to another guest.»
+   *inference* · 2-р догол мөрөнд шөнө дундаас хойш ирэх бол утсаар мэдэгдэх ёстой, эс тэгвэл өрөөг өөр зочинд өгч магадгүй гэжээ. Хүлээн авах хэсэг 24 цаг ажилладаг тул (C) буруу. · «Otherwise, the room may be given to another guest.»
 
 ### Read in Daily Life
 
@@ -123,9 +123,9 @@ Ren (6:20 p.m.): Deal. I'll get one from the bakery near my office.
 ```
 
 26. Why does Ren write "Four?"
-   A. He did not know that their grandmother would come. ✓
+   A. He wants to invite one of his friends to the dinner.
    B. He thinks that the restaurant table is too small.
-   C. He wants to invite one of his friends to the dinner.
+   C. He did not know that their grandmother would come. ✓
    D. He believes that their father prefers a quiet meal.
    *inference* · Рен «Four? Is Grandma coming too?» гэж гайхаж асуусан, Айко «Yes» гэж хариулсан. Тэгэхээр эмээ нь ирэхийг тэр мэдээгүй байжээ. · «Four? Is Grandma coming too?»
 
@@ -159,17 +159,17 @@ If it rains, the concert will move to the Willow Park Community Hall. The hall h
 
 28. What kind of music will be played on July 16?
    A. Jazz
-   B. Folk ✓
-   C. Country
+   B. Country
+   C. Folk ✓
    D. Latin guitar
    *detail* · Хуудсанд 7-р сарын 16-нд «Northwind (folk)» буюу ардын хөгжим тоглоно гэжээ. · «July 16: Northwind (folk)»
 
 29. What can be inferred about the concerts?
-   A. Tickets must be bought before each concert.
+   A. Fewer people can attend when the weather is wet. ✓
    B. Dogs and other pets must be left at home.
-   C. Fewer people can attend when the weather is wet. ✓
+   C. Tickets must be bought before each concert.
    D. Each concert lasts for about three hours.
-   *inference* · Бороо орвол тоглолт ердөө 200 хүний багтаамжтай танхимд шилжинэ, тиймээс бороотой үед цөөн хүн үзэж чадна. Тоглолт үнэгүй тул (A), 1.5 цаг үргэлжлэх тул (D) буруу. · «The hall has room for only 200 people, so please arrive early.»
+   *inference* · Бороо орвол тоглолт ердөө 200 хүний багтаамжтай танхимд шилжинэ, тиймээс бороотой үед цөөн хүн үзэж чадна. Тоглолт үнэгүй тул (C), 1.5 цаг үргэлжлэх тул (D) буруу. · «The hall has room for only 200 people, so please arrive early.»
 
 30. Which of the following is NOT mentioned in the flyer?
    A. Where visitors can park their cars ✓
@@ -201,10 +201,10 @@ If it rains, the concert will move to the Willow Park Community Hall. The hall h
    *vocabulary* · «fragments» нь хэлтэрхий, жижиг хэсэг гэсэн утгатай: ажилчид авчирсан навчны хэсгүүдийг зажилдаг. Хамгийн ойр нь «pieces». · «smaller workers chew the leaf fragments into a soft pulp»
 
 33. Why does the author mention that a young queen carries a piece of fungus in her mouth?
-   A. To show that a new colony needs the fungus from the start ✓
+   A. To suggest that queens collect more leaves than workers
    B. To explain how a queen feeds the workers in the nest
    C. To describe how the fungus spreads to other insects
-   D. To suggest that queens collect more leaves than workers
+   D. To show that a new colony needs the fungus from the start ✓
    *purpose* · 2-р догол мөрөнд мөөг нь колонийн гол хүнс гэсэн. Шинэ колони үүсгэх хатан мөөгний хэсгийг авч явдаг нь шинэ колони эхнээсээ энэ мөөгөнд түшиглэдгийг харуулна. · «When a young queen leaves to start a new colony, she carries a small piece of the fungus in her mouth.»
 
 34. What can be inferred about the bacteria on the ants' bodies?
@@ -215,10 +215,10 @@ If it rains, the concert will move to the Willow Park Community Hall. The hall h
    *inference* · 3-р догол мөрөнд бактери хортой хөгцийг хяналтад байлгах бодис ялгаруулдаг гэжээ, тэгэхээр бактери байхгүй бол хөгц цэцэрлэгийг гэмтээж болно. Тусдаа камерт хадгалдаг нь бактери биш, хаягдал (D буруу). · «the ants carry bacteria on their bodies that produce chemicals which keep the mold under control»
 
 35. Which of the following is NOT mentioned as a task performed by leafcutter ants?
-   A. Chewing leaves into pulp
+   A. Storing seeds for the dry season ✓
    B. Moving waste to separate chambers
    C. Carrying leaf pieces to the nest
-   D. Storing seeds for the dry season ✓
+   D. Chewing leaves into pulp
    *negative_factual* · Эх бичвэрт навч зөөх (1-р догол мөр), навчийг зажилж зутан болгох (2-р), хаягдлыг тусдаа камерт зөөх (3-р) ажлыг дурдсан. Үр хадгалах тухай огт байхгүй.
 
 ## Module 2 · Lower
@@ -262,17 +262,17 @@ PRICE MATCH: We will match any lower price from another local store. Show us the
 ```
 
 46. Why was $4.00 taken off the price?
-   A. The paint was on sale that day.
-   B. Another store had a lower price. ✓
+   A. Another store had a lower price. ✓
+   B. The paint was on sale that day.
    C. The customer chose to pay in cash.
    D. The customer bought two rolls of tape.
    *detail* · Баримтад ханын будгийн үнэ «Price match» гэж $4 хасагдсан, доор нь өөр дэлгүүрийн хямд үнийг харуулбал тэр үнээр өгдөг гэжээ. · «We will match any lower price from another local store.»
 
 47. What can be inferred about the customer?
    A. The customer got a lower price on the roller set.
-   B. The customer used a price from an online store.
+   B. The customer asked for it before paying. ✓
    C. The customer did not need to show anything.
-   D. The customer asked for it before paying. ✓
+   D. The customer used a price from an online store.
    *inference* · Баримтад «Price matches cannot be made after you have paid» гэжээ; үнэ тааруулалт хийгдсэн тул худалдан авагч төлөхөөсөө өмнө хүссэн байна. Хямдрал будаг дээр хийгдсэн (A буруу). · «Price matches cannot be made after you have paid.»
 
 ### Read in Daily Life
@@ -289,24 +289,24 @@ The bike rides perfectly now, and Yuki even fixed my noisy brakes for free. The 
 ```
 
 48. Why did Marcus take his bike to the shop?
-   A. One of its wheels was damaged. ✓
+   A. Its chain kept coming off.
    B. Its brakes had stopped working.
    C. It needed a regular checkup.
-   D. Its chain kept coming off.
+   D. One of its wheels was damaged. ✓
    *detail* · Сэтгэгдлийн эхэнд замын нүхэнд орсны дараа арын дугуй нь «bent» буюу муруйсан тул засварт өгсөн гэжээ. Тоормос зүгээр л чимээ гаргадаг байсан (B буруу). · «My bike's back wheel was bent after I hit a hole in the road»
 
 49. How much did Marcus pay in total for the repair?
-   A. $20
+   A. $65 ✓
    B. $45
-   C. $65 ✓
+   C. $20
    D. $85
    *detail* · Шинэ дугуй $45, ажлын хөлс $20, нийт $65. Тоормосыг «for free» засаж өгсөн тул нэмэлт төлбөргүй. · «$45 for a new wheel and $20 for labor»
 
 50. Which of the following is NOT something Marcus says about the shop?
    A. The mechanic told him the price in advance.
-   B. Its prices were lower than at other shops. ✓
+   B. There was not much room inside the shop.
    C. The repair was finished on the promised day.
-   D. There was not much room inside the shop.
+   D. Its prices were lower than at other shops. ✓
    *negative* · Маркус үнийг урьдчилан хэлсэн, амласан өдөр (Пүрэв) бэлэн болсон, газар нь жижиг гэж бичсэн. Бусад засварын газраас хямд эсэхийг огт дурдаагүй.
 
 ## Module 2 · Upper
@@ -346,8 +346,8 @@ Linguistic relativity is the idea that the language a person speaks influences h
 47. The word "trigger" in the passage is closest in meaning to
    A. prevent
    B. hide
-   C. set off ✓
-   D. slow down
+   C. slow down
+   D. set off ✓
    *vocabulary* · «trigger» нь өдөөх, эхлүүлэх гэсэн утгатай: зөвхөн номхныг сонгох нь олон өөрчлөлтийг өдөөдөг. Хамгийн ойр нь «set off». · «choosing for tameness alone can trigger a whole package of changes»
 
 48. According to the second theory, what gave the boldest wolves an advantage?
@@ -359,14 +359,14 @@ Linguistic relativity is the idea that the language a person speaks influences h
 
 49. Why does the author describe the experiment with foxes?
    A. To show that foxes were domesticated before dogs
-   B. To offer evidence for the theory of self-domestication ✓
-   C. To explain how ancient hunters raised wolf pups
+   B. To explain how ancient hunters raised wolf pups
+   C. To offer evidence for the theory of self-domestication ✓
    D. To argue that foxes are easier to train than dogs
    *purpose* · 3-р догол мөр «Support for the second idea» гэж эхэлдэг: зөвхөн номхныг сонгоход л олон өөрчлөлт гарсан нь чоно өөрөө гаршсан гэх онолыг дэмжих нотолгоо болно. · «Support for the second idea comes partly from a long-running experiment in Russia»
 
 50. What can be inferred about the floppy ears and curled tails of the tame foxes?
-   A. They appeared as a side effect of breeding for tameness. ✓
+   A. They made the foxes less willing to approach humans.
    B. The researchers chose foxes with these traits on purpose.
-   C. They made the foxes less willing to approach humans.
+   C. They appeared as a side effect of breeding for tameness. ✓
    D. They were already common among foxes in the wild.
    *inference* · 3-р догол мөрөнд эдгээр шинжийг «no one had selected directly» гэжээ; судлаачид зөвхөн номхныг сонгосон тул эдгээр нь дагалдан гарсан үр дагавар. Санаатай сонгосон (B) нь эсрэгээрээ. · «traits that no one had selected directly»

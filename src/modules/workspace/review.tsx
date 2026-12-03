@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import type { PublicExamAttempt } from "@/modules/exams/types";
 import { MathFormula, MathText } from "@/modules/exams/math-text";
 import { RichText } from "@/modules/exams/rich-text";
@@ -30,6 +30,19 @@ const statusLabels: Record<Status, string> = { correct: "Зөв", wrong: "Алд
 const filterLabels: [Filter, string][] = [["all", "Бүгд"], ["wrong", "Алдсан"], ["blank", "Хоосон"], ["correct", "Зөв"], ["pending", "Хяналт"]];
 const LETTERS = "ABCDEFGHIJ";
 const round = (value: number) => Math.round(value * 100) / 100;
+const SELF_EVENT = "topik-self-change";
+function readSelf(key: string) { try { return window.localStorage.getItem(key) ?? ""; } catch { return ""; } }
+function subscribeSelf(callback: () => void) {
+  window.addEventListener("storage", callback); window.addEventListener(SELF_EVENT, callback);
+  return () => { window.removeEventListener("storage", callback); window.removeEventListener(SELF_EVENT, callback); };
+}
+function parseSelf(raw: string): SelfScores {
+  try {
+    const value = JSON.parse(raw || "{}") as unknown;
+    if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+    return Object.fromEntries(Object.entries(value).filter(([, score]) => Number.isInteger(score) && Number(score) >= 0 && Number(score) <= 50)) as SelfScores;
+  } catch { return {}; }
+}
 
 function Text({ text, kind }: { text: string; kind: TextKind }) {
   if (kind === "math") return <MathText text={text} />;
@@ -63,12 +76,25 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
     for (const review of reviews) value[statusOf(review)]++;
     return value;
   }, [reviews]);
+  // The score card counts scored questions only: SAT pretest items are listed and filtered but never scored.
+  const scored = useMemo(() => {
+    const value: Record<Filter, number> = { all: 0, correct: 0, wrong: 0, blank: 0, pending: 0 };
+    for (const review of reviews) if (!review.pretest) { value.all++; value[statusOf(review)]++; }
+    return value;
+  }, [reviews]);
+  const pretests = counts.all - scored.all;
   const [filter, setFilter] = useState<Filter>(counts.wrong ? "wrong" : "all");
   const [active, setActive] = useState<string | null>(null);
   const [panelOpen, setPanelOpen] = useState(false);
   const [conversations, setConversations] = useState<Record<string, CoachTurn[]>>({});
   // TOPIK Writing self-scores (this page only, never saved) and HSK pinyin, shared by the panel and the questions.
-  const [self, setSelf] = useState<SelfScores>({});
+  // TOPIK Writing self-scores stay on this device (2026-12-03: they were lost on reload); they are never sent or graded.
+  const selfKey = "topik-self:" + attempt.id;
+  const selfRaw = useSyncExternalStore(subscribeSelf, () => readSelf(selfKey), () => "");
+  const self = useMemo(() => parseSelf(selfRaw), [selfRaw]);
+  const setSelf = (change: (current: SelfScores) => SelfScores) => {
+    try { localStorage.setItem(selfKey, JSON.stringify(change(parseSelf(readSelf(selfKey))))); window.dispatchEvent(new Event(SELF_EVENT)); } catch { /* storage blocked */ }
+  };
   const [readings, setReadings] = useState(true);
   // IELTS/TOEFL AI bands by section title, from the grades panel, so a graded Writing or Speaking card shows its band.
   const [bands, setBands] = useState<GradeBands>({});
@@ -85,13 +111,16 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
   const groups = folds.filter(fold => fold.items.length);
   const percent = report.points.total ? Math.round((report.points.earned / report.points.total) * 100) : null;
   const weakest = useMemo(() => {
-    const domains = new Map<string, { correct: number; total: number; groupId?: string }>();
+    const domains = new Map<string, { correct: number; total: number; groupId?: string; misses: Map<string, number> }>();
     for (const review of reviews) {
       if (review.pretest || review.correct === null) continue;
-      const entry = domains.get(review.domain) ?? { correct: 0, total: 0, groupId: review.groupId };
+      const entry = domains.get(review.domain) ?? { correct: 0, total: 0, misses: new Map<string, number>() };
       entry.total++; if (review.correct) entry.correct++;
+      else if (review.groupId) entry.misses.set(review.groupId, (entry.misses.get(review.groupId) ?? 0) + 1);
       domains.set(review.domain, entry);
     }
+    // A skill can span several sections: its practice link opens the one where most of its questions were missed.
+    for (const entry of domains.values()) entry.groupId = [...entry.misses].sort((a, b) => b[1] - a[1])[0]?.[0];
     return [...domains].filter(([, value]) => value.total >= 2).sort((a, b) => a[1].correct / a[1].total - b[1].correct / b[1].total).slice(0, 6);
   }, [reviews]);
   const activeReview = reviews.find(review => review.id === active) ?? null;
@@ -113,7 +142,7 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
       </div>
       <div className="wsp-score-card">
         <ScoreRing percent={percent} size={92} />
-        <div><strong>{round(report.points.earned)}<span> / {report.points.total}</span></strong><p>{counts.correct} зөв · {counts.wrong} алдсан · {counts.blank} хоосон{counts.pending ? ` · ${counts.pending} ${pendingLabel.toLowerCase()}` : ""}</p></div>
+        <div><strong>{round(report.points.earned)}<span> / {report.points.total}</span></strong><p>{scored.correct} зөв · {scored.wrong} алдсан · {scored.blank} хоосон{scored.pending ? ` · ${scored.pending} ${pendingLabel.toLowerCase()}` : ""}{pretests ? ` · ${pretests} pretest оноонд ороогүй` : ""}</p></div>
       </div>
     </header>
 
@@ -192,7 +221,7 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
           </li>;
         })}</ol>
         </details>)}
-        <p className="wsp-fine">{attempt.program === "entrance" ? "Хэвлэсэн онооны нийлбэр. Албан ЭЕШ-ийн жинлэсэн оноо биш." : attempt.program === "jlpt" ? "Raw зөв хариултын тоо. JLPT-ийн албан оноо, тэнцсэн эсэхийг тооцохгүй." : attempt.program === "toefl" ? "Reading, Listening, Build a Sentence-ийн raw зөв хариултын тоо; Writing, Speaking-ийн AI оноо (0–5) дээрх AI үнэлгээнд. TOEFL-ийн албан оноо биш." : attempt.program === "hsk" ? "Зөв хариултын тоо. Дадлагын хөрвүүлэлт нь зөв × 5 (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш." : attempt.program === "topik" ? "Сонсох, унших хэсгийн асуултын оноо (албан хуудасны адил 2–4). Бичих хэсгийг жишиг хариутай харьцуулж өөрөө үнэлнэ. Албан TOPIK оноо, түвшин биш." : attempt.program === "sat" ? "Raw оноо. 400–1600 SAT оноонд хөрвүүлэхгүй; pretest асуулт оноонд орохгүй." : "Listening, Reading-ийн raw оноо. Writing, Speaking-ийн AI band дээрх AI үнэлгээнд гарна."}</p>
+        <p className="wsp-fine">{attempt.program === "entrance" ? "Хэвлэсэн онооны нийлбэр. Албан ЭЕШ-ийн жинлэсэн оноо биш." : attempt.program === "jlpt" ? "Raw зөв хариултын тоо. JLPT-ийн албан оноо, тэнцсэн эсэхийг тооцохгүй." : attempt.program === "toefl" ? "Reading, Listening, Build a Sentence-ийн raw зөв хариултын тоо; Writing, Speaking-ийн AI оноо (0–5) дээрх AI үнэлгээнд. TOEFL-ийн албан оноо биш." : attempt.program === "hsk" ? "Зөв хариултын тоо. Дадлагын оноо (хэсэг бүр 100) дээрх самбарт; HSK-ийн албан оноо, тэнцсэн эсэх биш." : attempt.program === "topik" ? "Сонсох, унших хэсгийн асуултын оноо (албан хуудасны адил 2–4). Бичих хэсгийг жишиг хариутай харьцуулж өөрөө үнэлнэ. Албан TOPIK оноо, түвшин биш." : attempt.program === "sat" ? "Raw оноо. 400–1600 SAT оноонд хөрвүүлэхгүй; pretest асуулт оноонд орохгүй." : "Listening, Reading-ийн raw оноо. Writing, Speaking-ийн AI band дээрх AI үнэлгээнд гарна."}</p>
       </div>
       <ReviewCoach key={active ?? "none"} attemptId={attempt.id} review={activeReview} number={activeReview ? activeReview.number ?? String(activeIndex + 1) : ""} kind={kind}
         open={panelOpen} onClose={() => setPanelOpen(false)} turns={active ? conversations[active] ?? [] : []}

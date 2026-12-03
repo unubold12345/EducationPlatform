@@ -12,7 +12,7 @@ import { chargeCredits } from "@/modules/credits/service";
 import { AI_ACTIONS } from "@/modules/credits/pricing";
 import { tutorDay } from "@/modules/tutor/contracts";
 import { PRACTICE_AI_DAILY_LIMIT, practiceMessages, validAssistantInput } from "./assistant-contract";
-import { applyPracticeCheck, applyPracticeEdit, mockPractice, practiceStats, validPracticeCheck, validPracticeEdit, type PracticeSource } from "./form";
+import { applyPracticeCheck, applyPracticeEdit, currentProgress, mockPractice, practiceStats, validPracticeCheck, validPracticeEdit, type PracticeSource } from "./form";
 import type { PracticeProgress, PracticeResult, PracticeView } from "./types";
 
 export class TimedSittingOpen extends ApiError {
@@ -47,18 +47,19 @@ const progressOf = (row: Row | null): PracticeProgress => ({
   flags: (row?.flags ?? []) as string[],
   results: (row?.results ?? {}) as Record<string, PracticeResult>,
 });
-function viewOf(source: PracticeSource, progress: PracticeProgress): PracticeView {
+function viewOf(source: PracticeSource, saved: PracticeProgress): PracticeView {
+  const progress = currentProgress(source, saved);
   const known = new Set(source.form.questions.map(question => question.id));
   const reveals = Object.fromEntries(Object.entries(progress.results).filter(([id]) => known.has(id)).map(([id, result]) => [id, source.reveal(id, result)]));
   return { form: source.form, responses: progress.responses, flags: progress.flags, reveals };
 }
 // Compare-and-set on the revision, so two tabs saving different questions cannot lose each other's work.
-async function changeProgress(userId: string, slug: string, change: (progress: PracticeProgress) => PracticeProgress) {
+async function changeProgress(userId: string, slug: string, source: PracticeSource, change: (progress: PracticeProgress) => PracticeProgress) {
   const db = getDb();
   for (let tries = 0; tries < 4; tries++) {
     try {
       const row = await db.practiceSession.upsert({ where: { userId_slug: { userId, slug } }, create: { id: randomUUID(), userId, slug }, update: {} });
-      const next = change(progressOf(row));
+      const next = change(currentProgress(source, progressOf(row)));
       const saved = await db.practiceSession.updateMany({ where: { id: row.id, revision: row.revision }, data: { responses: json(next.responses), flags: json(next.flags), results: json(next.results), revision: { increment: 1 } } });
       if (saved.count === 1) return next;
     } catch (error) {
@@ -76,13 +77,13 @@ export async function practiceView(userId: string, slug: string) {
 export async function savePractice(userId: string, slug: string, input: unknown) {
   const source = await requirePractice(userId, slug);
   if (!validPracticeEdit(source.form, input)) throw new ApiError(400, "Хариултын бүтэц буруу.");
-  await changeProgress(userId, slug, progress => applyPracticeEdit(source.form, progress, input));
+  await changeProgress(userId, slug, source, progress => applyPracticeEdit(source.form, progress, input));
   return { saved: true };
 }
 export async function checkPractice(userId: string, slug: string, input: unknown) {
   const source = await requirePractice(userId, slug);
   if (!validPracticeCheck(source.form, input)) throw new ApiError(400, "Хариултын бүтэц буруу.");
-  const next = await changeProgress(userId, slug, progress => applyPracticeCheck(source, progress, input.questionId, input.response));
+  const next = await changeProgress(userId, slug, source, progress => applyPracticeCheck(source, progress, input.questionId, input.response));
   return { reveal: source.reveal(input.questionId, next.results[input.questionId]) };
 }
 /** The saved responses of this student's practice on one exam (empty before the first save). */
@@ -99,10 +100,10 @@ export async function authorizePracticeAudio(userId: string, slug: string) {
   return (await requirePractice(userId, slug)).audioRevision??1;
 }
 export async function practiceSummaries(userId: string) {
-  const rows = await getDb().practiceSession.findMany({ where: { userId }, orderBy: { updatedAt: "desc" }, take: 20, select: { slug: true, results: true, updatedAt: true } });
+  const rows = await getDb().practiceSession.findMany({ where: { userId }, orderBy: { updatedAt: "desc" }, take: 20, select: { slug: true, responses: true, results: true, updatedAt: true } });
   const items = await Promise.all(rows.map(async row => {
     const source = await sourceFor(row.slug);
-    return source ? { slug: row.slug, title: source.form.title, updatedAt: row.updatedAt, ...practiceStats(source.form, progressOf({ responses: {}, flags: [], results: row.results }).results) } : null;
+    return source ? { slug: row.slug, title: source.form.title, updatedAt: row.updatedAt, ...practiceStats(source.form, currentProgress(source, progressOf({ responses: row.responses, flags: [], results: row.results })).results) } : null;
   }));
   return items.filter(item => item !== null);
 }
@@ -115,7 +116,7 @@ export async function practiceAssistantReply(userId: string, slug: string, body:
   if (!process.env.DEEPSEEK_API_KEY?.trim()) throw new ApiError(503, "AI туслах одоогоор холбогдоогүй байна.");
   const db = getDb(), now = Date.now();
   const row = await db.practiceSession.findUnique({ where: { userId_slug: { userId, slug } } });
-  const progress = progressOf(row);
+  const progress = currentProgress(source, progressOf(row));
   const result = progress.results[body.questionId];
   const reveal = result ? source.reveal(body.questionId, result) : null;
   const material = source.material(body.questionId);

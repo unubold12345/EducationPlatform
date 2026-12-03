@@ -120,3 +120,15 @@ stopping): [assessments](../assessments.md).
   - Review and Practice: the review marks the keyed option by value (`answerValues` on the report; older reports
     take it from the sitting snapshot), so a printed key with a bank label («4. regular») no longer leaves Part II
     unmarked; it prints the paper's own option labels (1–5) and the Practice tutor sees them too.
+
+### Review fixes (2026-12-03, Claude Code)
+
+- Figures are immutable once published. `build-entrance-mocks.mjs` keeps a figure's plain name when the drawing is
+  unchanged and otherwise writes `<name>.<sha8>.svg`; it never deletes a committed file. `trim-figure-svgs.py`, run after
+  every build, crops into `<stem>.<sha8>.svg` unless the crop equals the published plain file. Build plus trim reproduces
+  the tree byte for byte (checked 2026-12-03). The 1,203 drawings that changed in `6d98cb6` now live under hashed names,
+  and their plain files are the `a4364bc` drawings that older results show.
+- Before purchase: the 2018 and 2019 English descriptions say the listening tasks are read as a script; the source note of
+  Chemistry 2020–2023 and Biology 2020, 2021 and 2023 says Part II is provisional.
+- Wide, short diagrams (at least 700 px and three times as wide as tall: 372 in Biology, 51 in Chemistry) get a link to the
+  full-size file on screens up to 700 px (`figure.tsx`, `.figure-zoom` in `globals.css`).

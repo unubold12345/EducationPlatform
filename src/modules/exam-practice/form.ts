@@ -14,6 +14,20 @@ import { topikChoices, topikDescription } from "../exams/topik/describe.ts";
 import type { ExamDefinition, ExamGroup, ExamQuestion, ExamStage } from "../exams/types.ts";
 import type { PracticeEdit, PracticeForm, PracticeKind, PracticeProgress, PracticeQuestion, PracticeResult, PracticeReveal, PracticeSection, PracticeSubject } from "./types.ts";
 
+/**
+ * TOEFL's printed material for the assistant (answer-free): the paragraph with every gap's printed letters and this gap
+ * marked, the Build a Sentence exchange with its word boxes, or the email / discussion task.
+ */
+function toeflDescription(summary: PracticeQuestion) {
+  const group = summary.toeflGroup, build = summary.toefl?.build, parts: string[] = [];
+  if (group?.layout === "words") parts.push("Paragraph (each gap prints the word's first letters, then one box per missing letter):\n" + group.segments.map(part => typeof part === "string" ? part
+    : `[${part.q === summary.id ? "THIS GAP: " : ""}${part.prefix ?? ""}${"_".repeat(part.missing ?? 1)}]`).join(""));
+  if (build) parts.push(`Build a Sentence. Speaker A: "${build.context}"\nSpeaker B: ${[build.prefix, Array.from({ length: build.slots }, () => "___").join(" "), build.suffix].filter(Boolean).join(" ")}${build.end}\nWord boxes, in the order shown (one may be spare): ${build.chips.join(" | ")}`);
+  if (group?.layout === "email") parts.push(`${group.scenario}\nWrite an email to ${group.to}. Subject: ${group.subject}. In the email:\n${group.bullets.map(point => "- " + point).join("\n")}`);
+  if (group?.layout === "discussion") parts.push(`Class discussion: ${group.course}.\n${group.professor.name} (professor): ${group.professor.post}\n${group.students.map(student => `${student.name}: ${student.post}`).join("\n")}`);
+  return parts.join("\n\n");
+}
+
 /** Everything the assistant may read about one question. Answers stay out until the student has checked. */
 export type PracticeMaterial = { section: string; domain: string; prompt: string; options?: string[]; passage?: string; transcript?: string; context?: string };
 export type PracticeSource = {
@@ -97,7 +111,7 @@ export function mockPractice(definition: ExamDefinition): PracticeSource {
     fresh.forEach((question, index) => {
       authored.set(question.id, question);
       const { id: questionId, domain, prompt, passage, options, kind: questionKind, maxWords, minWords, figure } = question;
-      questions.push({ id: questionId, section: id, label: question.number || String(index + 1), domain, kind: questionKind, prompt, passage: passage || undefined, options, maxWords, minWords, figure, points: pointsOf(question), matcher: question.matcher, optionLabels: question.optionLabels, compactOptions: question.compactOptions, ...(kind === "listening" ? { audioPart: Math.floor(index / listeningPartSize) + 1 } : {}) });
+      questions.push({ id: questionId, section: id, label: question.number || String(index + 1), domain, kind: questionKind, prompt, passage: passage || undefined, options, maxWords, minWords, figure, ...(question.maxChars ? { maxChars: question.maxChars } : {}), points: pointsOf(question), matcher: question.matcher, optionLabels: question.optionLabels, compactOptions: question.compactOptions, ...(kind === "listening" ? { audioPart: Math.floor(index / listeningPartSize) + 1 } : {}) });
     });
   }
   const entrance = definition.program === "entrance";
@@ -201,14 +215,14 @@ export function mockPractice(definition: ExamDefinition): PracticeSource {
     reveal(id, result) {
       const question = questionFor(id);
       const transcript = transcriptFor(id);
-      return { ...result, answer: question.answerDisplay ?? question.answers.join(" / "), ...(definition.program==="jlpt"||definition.program==="hsk"||question.kind==="choice"?{answerValue:question.answers[0]}:{}), explanation: question.explanation, points: pointsOf(question), ...(transcript ? { transcript } : {}) };
+      return { ...result, answer: question.answerDisplay ?? question.answers.join(" / "), ...(question.letters?{answerValues:question.answers}:(definition.program==="jlpt"||definition.program==="hsk"||question.kind==="choice")?{answerValue:question.answers[0]}:{}), explanation: question.explanation, points: pointsOf(question), ...(transcript ? { transcript } : {}) };
     },
     material(id) {
       const question = questionFor(id);
       const summary = questions.find(item => item.id === id)!;
       const passage = question.passage ? passages.find(item => item.title === question.passage)?.text ?? question.passage : undefined;
       // HSK pictures reach the assistant as their descriptions, with the printed Chinese and pinyin.
-      const context = [summary.instructions, summary.context, hskDescription(summary), topikDescription(summary)].filter(Boolean).join("\n\n");
+      const context = [summary.instructions, summary.context, hskDescription(summary), topikDescription(summary), toeflDescription(summary)].filter(Boolean).join("\n\n");
       // Printed labels (ЭЕШ English banks number their words 1–5) go with each option, as the learner sees them.
       const labelled = summary.optionLabels && question.options?.map((option, i) => `${summary.optionLabels![i] ?? i + 1}. ${option}`);
       return { section: sections.find(section => section.id === summary.section)!.title, domain: question.domain, prompt: question.prompt, options: hskChoices(summary) ?? topikChoices(summary) ?? labelled ?? question.options, passage: passage || undefined, context: context || undefined };
@@ -220,6 +234,7 @@ const limits: Partial<Record<PracticeKind, number>> = { essay: 16000, speaking: 
 function validResponse(question: PracticeQuestion, value: unknown) {
   if (typeof value !== "string") return false;
   if (question.kind === "choice") return value === "" || Boolean(question.options?.includes(value));
+  if (question.maxChars !== undefined && value.trim().length > question.maxChars + (/^\s*[-−]/.test(value) ? 1 : 0)) return false;
   return value.length <= (limits[question.kind] ?? 160);
 }
 const isRecord = (value: unknown): value is Record<string, unknown> => Boolean(value) && typeof value === "object" && !Array.isArray(value);
@@ -267,6 +282,24 @@ export function applyPracticeCheck(source: PracticeSource, progress: PracticePro
   next.responses[id] = response;
   next.results[id] = source.grade(id, response);
   return next;
+}
+/**
+ * Practice runs on the live form, so saved checks are re-marked against it whenever they are read or changed: an item
+ * corrected since (a new key or new options) never shows an old verdict beside its new answer. A choice that is no longer
+ * offered goes back to unchecked. Writing and speaking results (no verdict) and responses stay as they are.
+ */
+export function currentProgress(source: PracticeSource, progress: PracticeProgress): PracticeProgress {
+  const byId = new Map(source.form.questions.map(question => [question.id, question]));
+  const responses = { ...progress.responses }, results: Record<string, PracticeResult> = {};
+  for (const [id, result] of Object.entries(progress.results)) {
+    const question = byId.get(id);
+    if (!question) continue;
+    if (result.correct === null) { results[id] = result; continue; }
+    const response = responses[id] ?? "";
+    if (question.kind === "choice" && response && !question.options?.includes(response)) { delete responses[id]; continue; }
+    results[id] = source.grade(id, response);
+  }
+  return { ...progress, responses, results };
 }
 export function practiceStats(form: PracticeForm, results: Record<string, PracticeResult>) {
   const known = form.questions.filter(question => results[question.id]);

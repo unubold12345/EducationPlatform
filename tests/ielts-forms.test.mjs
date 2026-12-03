@@ -67,7 +67,7 @@ test("a fully correct new form scores 40/40 twice and leaves Writing and Speakin
   for (const slug of slugs) {
     const exam = findExam(slug);
     const state = createExamState(exam, 0);
-    for (const stage of exam.stages) for (const question of stage.questions) state.responses[question.id] = question.answers[0] ?? "Practice response.";
+    for (const stage of exam.stages) for (const question of stage.questions) state.responses[question.id] = (question.letters ? question.answers[question.letters.at] : question.answers[0]) ?? "Practice response.";
     const report = makeReport(state);
     assert.deepEqual(report.sections.slice(0, 2).map(section => [section.correct, section.total]), [[40, 40], [40, 40]], slug);
     assert.ok(report.sections.slice(2).every(section => section.pending > 0), slug);

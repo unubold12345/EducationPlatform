@@ -16,35 +16,35 @@
 | 6 | between | 7 | visits | 8 | flower | 9 | collect | 10 | pollen |
 | 11 | time | 12 | money | 13 | limited | 14 | cannot | 15 | everything |
 | 16 | want | 17 | student | 18 | spends | 19 | evening | 20 | work |
-| 21 | A | 22 | D | 23 | C | 24 | B | 25 | C |
-| 26 | B | 27 | D | 28 | A | 29 | B | 30 | C |
-| 31 | A | 32 | D | 33 | D | 34 | A | 35 | C |
+| 21 | C | 22 | B | 23 | C | 24 | A | 25 | D |
+| 26 | C | 27 | A | 28 | A | 29 | D | 30 | B |
+| 31 | B | 32 | D | 33 | D | 34 | A | 35 | B |
 
 **1-10 (Biology).** Pollination is the transfer of pollen from the male part of a flower to the female part. Many plants depend on insects, birds, or wind to carry pollen between flowers. When a bee visits a flower to collect nectar, pollen sticks to its body. The bee then leaves some of this pollen on the next flower it visits. Without pollinators, many of the fruits and vegetables that people eat could not be produced.
 
 **11-20 (Economics).** In economics, opportunity cost is the value of the best alternative that is given up when a choice is made. Because time and money are limited, people cannot have everything they want. A student who spends an evening at work gives up several hours of study. Economists use this idea to explain why individuals, companies, and governments must compare the benefits of different options before acting.
 
-**21. A** (purpose) The room 'will be closed' while new racks are installed, and residents are told: 'Please remove your bicycle by Sunday evening.' The new racks go in the room, not behind the building.
+**21. C** (purpose) The room 'will be closed' while new racks are installed, and residents are told: 'Please remove your bicycle by Sunday evening.' The new racks go in the room, not behind the building.
 
-**22. D** (inference) 'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed and the new racks are not ready until Thursday.
+**22. B** (inference) 'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed and the new racks are not ready until Thursday.
 
 **23. C** (purpose) The Night Garden is 'temporarily out of stock', and the store asks him to 'let us know which option you prefer'. Nothing has been removed, and waiting is 'at no extra shipping cost'.
 
-**24. B** (inference) 'If we do not hear from you, we will send the book when it becomes available', and new copies are expected on May 20.
+**24. A** (inference) 'If we do not hear from you, we will send the book when it becomes available', and new copies are expected on May 20.
 
-**25. C** (negative) He may wait 'at no extra shipping cost', 'replace it with another title' or cancel 'for a full refund'. Two books 'were shipped this morning', so one package is not possible or offered.
+**25. D** (negative) He may wait 'at no extra shipping cost', 'replace it with another title' or cancel 'for a full refund'. Two books 'were shipped this morning', so one package is not possible or offered.
 
-**26. B** (purpose) 'We're out of rice, and I need it for dinner tonight.' It is Leo who asks whether anything else is needed.
+**26. C** (purpose) 'We're out of rice, and I need it for dinner tonight.' It is Leo who asks whether anything else is needed.
 
-**27. D** (inference) 'I just paid, but I can go back in' shows he was done. Twenty minutes is the time until he is home, and he answers 'OK' when Maya says she will start on the vegetables.
+**27. A** (inference) 'I just paid, but I can go back in' shows he was done. Twenty minutes is the time until he is home, and he answers 'OK' when Maya says she will start on the vegetables.
 
 **28. A** (inference) Adults pay $5, children under 12 pay $3 and children under 3 are free: $5 + $3 + $0 = $8.
 
-**29. B** (inference) The pass is $40. Ten adult visits at $5 cost $50. Four adult visits cost $20, twelve visits by a child under 12 cost $36, and children under 3 are free.
+**29. D** (inference) The pass is $40. Ten adult visits at $5 cost $50. Four adult visits cost $20, twelve visits by a child under 12 cost $36, and children under 3 are free.
 
-**30. C** (inference) 'The pool closes for 30 minutes whenever lightning is reported', and on Sundays it closes for the day at 6:00 p.m., before the 30 minutes are over.
+**30. B** (inference) 'The pool closes for 30 minutes whenever lightning is reported', and on Sundays it closes for the day at 6:00 p.m., before the 30 minutes are over.
 
-**31. A** (factual) Paragraph 1: birds 'rely on song to attract mates and defend their territory', and 'a song that cannot be heard is of little use'. The noise itself is 'low-pitched'.
+**31. B** (factual) Paragraph 1: birds 'rely on song to attract mates and defend their territory', and 'a song that cannot be heard is of little use'. The noise itself is 'low-pitched'.
 
 **32. D** (vocabulary) To modify something is to change it in some way: the birds change the pitch, volume or timing of their songs.
 
@@ -52,7 +52,7 @@
 
 **34. A** (purpose) Paragraph 2: 'some, such as European robins, sing at night, when the streets are quieter', one more of the adjustments the paragraph lists.
 
-**35. C** (paragraph relationship) Paragraph 2 lists the adjustments; paragraph 3 begins 'Such flexibility has limits, however' and names what they cost: energy, rest and attractiveness.
+**35. B** (paragraph relationship) Paragraph 2 lists the adjustments; paragraph 3 begins 'Such flexibility has limits, however' and names what they cost: energy, rest and attractiveness.
 
 ## Reading Module 2 - Lower
 

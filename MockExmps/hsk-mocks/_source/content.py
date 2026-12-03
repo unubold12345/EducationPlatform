@@ -139,7 +139,7 @@ HSK1_R4 = {
         ("明天是星期一。我七点半起床，八点上课。", "Míngtiān shì xīngqīyī. Wǒ qī diǎn bàn qǐchuáng, bā diǎn shàngkè.",
          "他明天几点上课？", "Tā míngtiān jǐ diǎn shàngkè?", opts(("七点", "qī diǎn"), ("七点半", "qī diǎn bàn"), ("八点", "bā diǎn")), "C", "Half past seven is getting up; class is at eight: C."),
         ("这儿有三本书，一本是我的，两本是我同学的。", "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ tóngxué de.",
-         "他有几本书？", "Tā yǒu jǐ běn shū?", opts(("一本", "yì běn"), ("两本", "liǎng běn"), ("三本", "sān běn")), "A", "One of the three books is his: A."),
+         "这儿有几本书是他的？", "Zhèr yǒu jǐ běn shū shì tā de?", opts(("一本", "yì běn"), ("两本", "liǎng běn"), ("三本", "sān běn")), "A", "Three books are here; one of them is his: A."),
         ("下午三点，我在书店看见了我的老师，他在买中文书。", "Xiàwǔ sān diǎn, wǒ zài shūdiàn kànjiàn le wǒ de lǎoshī, tā zài mǎi Zhōngwén shū.",
          "老师在书店做什么？", "Lǎoshī zài shūdiàn zuò shénme?", opts(("看电影", "kàn diànyǐng"), ("买书", "mǎi shū"), ("打电话", "dǎ diànhuà")), "B", "The teacher is buying Chinese books: B."),
     ],

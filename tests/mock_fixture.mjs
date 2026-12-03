@@ -18,7 +18,7 @@ try{
  const state=row.state;
  if(action==="answers"){
   const stage=stageFor(state);
-  console.log(JSON.stringify({stageId:stage?.id,responses:Object.fromEntries((stage?.questions??[]).map(q=>[q.id,q.answers[0]??"Practice response for human review."]))}));
+  console.log(JSON.stringify({stageId:stage?.id,responses:Object.fromEntries((stage?.questions??[]).map(q=>[q.id,(q.letters?q.answers[q.letters.at]:q.answers[0])??"Practice response for human review."]))}));
  }else if(action==="deadline"){
   if(state.finishedAt)throw Error("Attempt is complete");
   const milliseconds=Number(offset??"-1");if(!Number.isFinite(milliseconds)||milliseconds>10000||milliseconds< -10000)throw Error("Invalid fixture offset");

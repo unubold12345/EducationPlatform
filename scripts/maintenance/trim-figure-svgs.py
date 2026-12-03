@@ -5,12 +5,18 @@ on the page. This measures each drawing in a headless browser (transforms includ
 viewBox/width/height to the drawing plus a margin, and updates the figure width/height in
 assets/entrance-mocks so layout keeps the right ratio. Idempotent: rerun after build-entrance-mocks.mjs.
 
+A figure file is never changed in place (older sittings keep their snapshot's path): a cropped drawing is written
+as <key>.<hash>.svg and the mock is pointed at it, as build-entrance-mocks.mjs does for a changed drawing. Only the
+figures the mocks use are measured.
+
     python scripts/maintenance/trim-figure-svgs.py [--dry-run] [subject ...]
 
-Name subjects (math physics …) to limit the run to them; the Biology and Chemistry figures have never been trimmed.
+Name subjects (math physics …) to limit the run to them.
 """
+import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -55,7 +61,10 @@ def set_attr(tag, name, value):
 def main():
     dry = "--dry-run" in sys.argv
     subjects = {arg for arg in sys.argv[1:] if not arg.startswith("--")}
-    files = sorted(file for file in PUBLIC.glob("*/*/*.svg") if not subjects or file.parent.parent.name in subjects)
+    mocks = sorted(mock for mock in MOCKS.glob("*/*.json") if not subjects or mock.parent.name in subjects)
+    used = {src for mock in mocks for src in re.findall(r'"(/exam-assets/eesh/[^"]+?\.svg)"', mock.read_text(encoding="utf-8"))}
+    files = sorted(ROOT / "public" / src.lstrip("/") for src in used)
+    tracked = set(subprocess.run(["git", "ls-files", "public/exam-assets/eesh"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split("\n"))
     sizes = {}
     with sync_playwright() as p:
         browser = p.chromium.launch()
@@ -82,13 +91,25 @@ def main():
             tag = set_attr(tag, "width", fmt(w))
             tag = set_attr(tag, "height", fmt(h))
             src = "/" + file.relative_to(ROOT / "public").as_posix()
-            sizes[src] = (round(w), round(h))
+            cropped = text[:head.start()] + tag + text[head.end():]
+            stem = re.sub(r"\.[0-9a-f]{8}$", "", file.stem)
+            target = file.with_name(f"{stem}.{hashlib.sha256(cropped.encode('utf-8')).hexdigest()[:8]}.svg")
+            # A crop equal to the published plain file keeps the plain name (2026-12-03): the builder writes the
+            # uncropped drawing, which differs from the committed crop, so without this every rebuild renamed it.
+            plain = file.with_name(f"{stem}.svg")
+            if plain.exists() and plain.read_text(encoding="utf-8").replace("\r\n", "\n") == cropped.replace("\r\n", "\n"):
+                target = plain
+            sizes[src] = (round(w), round(h), "/" + target.relative_to(ROOT / "public").as_posix())
             if not dry:
-                file.write_text(text[:head.start()] + tag + text[head.end():], encoding="utf-8", newline="")
+                if target != plain:
+                    target.write_text(cropped, encoding="utf-8", newline="")
+                # An uncropped content-named file nobody has committed is only this build's intermediate.
+                if re.search(r"\.[0-9a-f]{8}$", file.stem) and file.relative_to(ROOT).as_posix() not in tracked:
+                    file.unlink()
         browser.close()
 
     changed_json = 0
-    for mock in sorted(mock for mock in MOCKS.glob("*/*.json") if not subjects or mock.parent.name in subjects):
+    for mock in mocks:
         raw = mock.read_text(encoding="utf-8")
         data = json.loads(raw)
         touched = False
@@ -97,7 +118,9 @@ def main():
             nonlocal touched
             if isinstance(node, dict):
                 if node.get("kind") == "image" and node.get("src") in sizes:
-                    w, h = sizes[node["src"]]
+                    w, h, cropped_src = sizes[node["src"]]
+                    node["src"] = cropped_src
+                    touched = True
                     if node.get("width") or node.get("height"):
                         # Keep the authored display width; derive the height from the cropped ratio.
                         width = node.get("width") or w

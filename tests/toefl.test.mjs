@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { findExam, allExamSlugs, examDefinitions } from '../src/modules/exams/definitions.ts';
-import { toeflMocks, toeflSlugs, toeflListening, toeflSpeaking, toeflClips, toeflPlayingClip } from '../src/modules/exams/toefl/catalog.ts';
+import { toeflMocks, toeflSlugs, toeflListening, toeflSpeaking, toeflClips, toeflPlayingClip, toeflPlayingEntry, toeflSnapshotFile } from '../src/modules/exams/toefl/catalog.ts';
 import { createExamState, expireStages, makeReport, stageFor, stageSeconds, validateExamEdit, editExam, isCorrect } from '../src/modules/exams/engine.ts';
 import { mockPractice } from '../src/modules/exam-practice/form.ts';
 import { validateContentShape, validateAnswerKeys } from '../src/modules/content/validation.ts';
@@ -203,4 +203,50 @@ test('TOEFL Basic and Pro open TOEFL; the workspace and review lists know the pr
  for(const plan of subscriptionPlans.filter(item=>!item.program.startsWith('toefl_')))assert.ok(!planCovers(plan,'toefl'),plan.program);
  assert.ok(!planCovers(subscriptionPlans.find(item=>item.program==='entrance'),'toefl'));
  assert.equal(programOf('toefl-03'),'toefl');
+});
+
+test('a sitting started before a re-recording keeps the clips and windows it was built with (review 04, 2026-12-03)',()=>{
+ const legacy=JSON.parse(readFileSync('src/modules/exams/toefl/timeline-legacy.json','utf8'));
+ const timeline=JSON.parse(readFileSync('src/modules/exams/toefl/timeline.json','utf8'));
+ const files=new Set(Object.values(legacy).flat().flatMap(item=>[...['l1','l2-lower','l2-higher'].flatMap(part=>(item.parts[part]??[]).map(entry=>entry.file)),...Object.values(item.parts.speaking??{}).map(entry=>entry.file)]).filter(Boolean));
+ assert.equal(files.size,27);
+ // Content-addressed and never shared with the current set: the folder holds exactly these files.
+ assert.deepEqual(readdirSync('assets/toefl-audio-legacy').sort(),[...files].sort());
+ for(const file of files){assert.match(file,/^toefl-\d\d-[a-z0-9-]+\.[0-9a-f]{8}\.mp3$/);assert.equal(hash('assets/toefl-audio-legacy/'+file).slice(0,8),file.split('.').at(-2),file);}
+ // Every current definition's own windows pick the current schedule and the current recordings.
+ for(const slug of toeflSlugs()){
+  const exam=findExam(slug);
+  for(const stage of exam.stages.filter(item=>item.kind==='listening'))for(const questions of [stage.questions,...Object.values(stage.variants??{})].filter(list=>list.length)){
+   const clips=toeflListening(slug,stage.id,questions);
+   assert.ok(clips.length&&clips.every(entry=>!entry.file),slug+' '+stage.id);
+   for(const entry of clips)assert.equal(toeflSnapshotFile(slug,exam.stages,entry.clip),`${slug}-${entry.clip}.mp3`);
+  }
+  for(const stage of exam.stages)assert.equal(toeflSpeaking(slug,stage.id,stage.seconds)?.file,undefined);
+ }
+ // An older schedule is chosen by the windows built from it, and serves its own recording at its own time.
+ for(const [slug,items] of Object.entries(legacy))for(const item of items)for(const part of ['l1','l2-lower','l2-higher']){
+  const clips=item.parts[part];if(!clips)continue;
+  const stageId=part==='l1'?'toefl-l1':'toefl-l2';
+  const questions=clips.flatMap(entry=>entry.questions.map(id=>({id,window:{start:entry.start,end:entry.windowEnd}})));
+  assert.deepEqual(toeflListening(slug,stageId,questions),clips,slug+' '+part);
+  assert.notDeepEqual(clips,timeline[slug][part]);
+  for(const entry of clips){
+   assert.equal(toeflPlayingEntry(slug,stageId,questions,entry.start+0.5)?.file,entry.file);
+   const stages=[{id:stageId,seconds:600,questions:[],variants:{route:questions}}];
+   assert.equal(toeflSnapshotFile(slug,stages,entry.clip),entry.file??`${slug}-${entry.clip}.mp3`);
+  }
+ }
+ // Codex's example: TOEFL 01 Lower ended at 476.9 s before b4271a8 and ends at 490.08 s now.
+ const lower=legacy['toefl-01'].find(item=>item.parts['l2-lower']).parts['l2-lower'];
+ const old=lower.flatMap(entry=>entry.questions.map(id=>({id,window:{start:entry.start,end:entry.windowEnd}})));
+ assert.equal(toeflListening('toefl-01','toefl-l2',old).at(-1).windowEnd,476.9);
+ assert.equal(toeflListening('toefl-01','toefl-l2',old.map(item=>item.id)).at(-1).windowEnd,490.08);
+ // Speaking: TOEFL 04's third Listen and Repeat sentence was 18 s before 16265cf and is 19 s now.
+ const repeat=toeflSpeaking('toefl-04','toefl-s-repeat-3',18);
+ assert.match(repeat.file,/^toefl-04-speaking-03-repeat\.[0-9a-f]{8}\.mp3$/);
+ assert.equal(toeflSpeaking('toefl-04','toefl-s-repeat-3',19).file,undefined);
+ assert.equal(toeflPlayingEntry('toefl-04','toefl-s-repeat-3',[],1,18).file,repeat.file);
+ // The attempt route bundles the older recordings; practice plays only the current set.
+ const config=readFileSync('next.config.ts','utf8');
+ assert.match(config,/"\/api\/mock-attempts\/\*\/audio\/toefl":\["\.\/assets\/toefl-audio\/\*\.mp3","\.\/assets\/toefl-audio-legacy\/\*\.mp3"\]/);
 });

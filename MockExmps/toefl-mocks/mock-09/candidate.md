@@ -46,9 +46,9 @@ Read a notice.
 **21.** A student loses coins in the machine at 5 p.m. on a Friday. When is the earliest that the student can get the money back?
 
    - **A** On Friday evening, in cash
-   - **B** On Monday, from 9 a.m.
+   - **B** On Saturday, at the front desk
    - **C** On Tuesday morning
-   - **D** On Saturday, at the front desk
+   - **D** On Monday, from 9 a.m.
 
 **22.** What must a person do to receive a refund?
 
@@ -78,22 +78,22 @@ Read an email.
 
 **23.** By what time should Bilal reach the food bank on Saturday?
 
-   - **A** 8:50 a.m.
+   - **A** 12:20 p.m.
    - **B** 9:00 a.m.
    - **C** 9:10 a.m.
-   - **D** 12:20 p.m.
+   - **D** 8:50 a.m.
 
 **24.** What can be inferred about Bilal?
 
-   - **A** He will sort the donated cans on his own.
+   - **A** He has not worked at this food bank before.
    - **B** He has to bring an apron from home.
    - **C** He must find his own replacement if he cancels.
-   - **D** He has not worked at this food bank before.
+   - **D** He will sort the donated cans on his own.
 
 **25.** Which of the following is Bilal NOT asked to do?
 
-   - **A** Bring gloves to wear while he works
-   - **B** Go in by the door on Tanner Street
+   - **A** Go in by the door on Tanner Street
+   - **B** Bring gloves to wear while he works
    - **C** Wear shoes that cover his feet
    - **D** Phone by Friday noon if he cannot come
 
@@ -116,9 +116,9 @@ Read a chain of text messages.
 
 **27.** Why will Idris ask their mother to visit Aunt Celia on Sunday?
 
-   - **A** Because Aunt Celia is busy on Saturday afternoon
+   - **A** So that their mother is at home when Salma arrives
    - **B** Because he needs her to meet the 4:40 train
-   - **C** So that their mother is at home when Salma arrives
+   - **C** Because Aunt Celia is busy on Saturday afternoon
    - **D** So that Salma's train can arrive a day later
 
 ### Read in Daily Life (Questions 28-30)
@@ -145,23 +145,23 @@ Read a train schedule.
 
 **28.** A passenger wants to take a bicycle to Gannet Point on a Tuesday and arrive before 9:00 a.m. Which train should the passenger take?
 
-   - **A** The 6:15 a.m. train
-   - **B** The 7:45 a.m. train
+   - **A** The 7:45 a.m. train
+   - **B** The 6:15 a.m. train
    - **C** The 10:30 a.m. train
    - **D** The 1:10 p.m. train
 
 **29.** How is the 5:40 p.m. train on a Saturday different from the 5:40 p.m. train on a Wednesday?
 
-   - **A** It stops at Wren Lake and Dunmore.
+   - **A** It is $2 cheaper at the machine.
    - **B** It lets passengers reserve a seat.
-   - **C** It is $2 cheaper at the machine.
+   - **C** It stops at Wren Lake and Dunmore.
    - **D** It is the only train of the day.
 
 **30.** Which passenger will pay an extra $2?
 
-   - **A** One who takes a bicycle on the 6:15 a.m. train
+   - **A** One who pays for a ticket after getting on
    - **B** One who rides either of the express services
-   - **C** One who pays for a ticket after getting on
+   - **C** One who takes a bicycle on the 6:15 a.m. train
    - **D** One who travels on a Saturday or a Sunday
 
 ### Read an Academic Passage (Questions 31-35)
@@ -179,8 +179,8 @@ Read an academic passage.
 **31.** According to the passage, what did factory owners hope to gain by offering a free Saturday afternoon?
 
    - **A** A share of the money spent on Saturday outings
-   - **B** Workers who would turn up every Monday
-   - **C** Craftsmen willing to be paid for each item made
+   - **B** Craftsmen willing to be paid for each item made
+   - **C** Workers who would turn up every Monday
    - **D** A longer working day from Tuesday to Friday
 
 **32.** What does the passage suggest about the skilled craftsmen who kept "Saint Monday"?
@@ -199,8 +199,8 @@ Read an academic passage.
 
 **34.** The word "scarce" in the passage is closest in meaning to
 
-   - **A** low-paid
-   - **B** in short supply
+   - **A** in short supply
+   - **B** low-paid
    - **C** skilled
    - **D** tiring
 

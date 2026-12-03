@@ -660,6 +660,14 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-question figure.hsk-picture { max-width: 320px; }
 .wsp-question .hsk-picture-grid { position: static; background: none; box-shadow: none; }
 .wsp-program-question .wsp-answers { margin-top: 10px; }
+/* TOEFL in the review: the paragraph with the reviewed gap marked, the Build a Sentence exchange, the essay as typed. */
+.toefl-review { --toefl-accent: var(--blue); }
+.toefl-review-gap { background: none; color: inherit; font-weight: 600; letter-spacing: .06em; white-space: nowrap; }
+.toefl-review-gap.is-current { background: color-mix(in srgb, var(--toefl-accent) 14%, transparent); border-radius: 4px; padding: 0 3px; }
+.toefl-review-blanks { letter-spacing: .1em; color: var(--muted); }
+.toefl-review-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+.toefl-review-chips .toefl-chip { cursor: default; }
+.toefl-review-essay { white-space: pre-wrap; }
 
 .wsp-review-questions { margin-top: 40px; }
 .wsp-review-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: start; gap: 24px; }

@@ -7,22 +7,22 @@
 > Which stairs do I take for the rooftop garden?
 
 1. (choose the best response)
-   A. The ones by the vending machines. ✓
+   A. Mostly herbs and tomatoes.
    B. It's open from eight until half past four.
-   C. Mostly herbs and tomatoes.
+   C. The ones by the vending machines. ✓
    D. I took her there last week.
-   *response* · Дээврийн цэцэрлэг рүү аль шатаар гарахыг асууж байна. A нь «автомат машинуудын дэргэдэх шатаар» гэж зааж өгсөн. B нь цагийн хуваарь, C нь юу ургадаг гэсэн өөр асуултын хариу.
+   *response* · Дээврийн цэцэрлэг рүү аль шатаар гарахыг асууж байна. C нь «автомат машинуудын дэргэдэх шатаар» гэж зааж өгсөн. B нь цагийн хуваарь, A нь юу ургадаг гэсэн өөр асуултын хариу.
 
 ### 2. Choose a Response
 
 > Do you happen to know if the pharmacy on Bell Street delivers?
 
 2. (choose the best response)
-   A. I delivered the parcel myself on Tuesday.
+   A. They do, for a small fee. ✓
    B. It happened on Bell Street, near the bank.
-   C. They do, for a small fee. ✓
+   C. I delivered the parcel myself on Tuesday.
    D. The bell rings at nine every morning.
-   *response* · Эмийн сан хүргэлт хийдэг эсэхийг асууж байна. C нь «хийдэг, бага зэрэг төлбөртэй» гэж хариулсан. A нь «deliver», B нь «happen», D нь «bell» гэдэг үгийг өөр утгаар давтсан урхи.
+   *response* · Эмийн сан хүргэлт хийдэг эсэхийг асууж байна. A нь «хийдэг, бага зэрэг төлбөртэй» гэж хариулсан. C нь «deliver», B нь «happen», D нь «bell» гэдэг үгийг өөр утгаар давтсан урхи.
 
 ### 3. Choose a Response
 
@@ -30,10 +30,10 @@
 
 3. (choose the best response)
    A. It's on the back seat of the car, I think.
-   B. I'd choose the blue one if I were you.
+   B. Probably Elif's. She left in a rush. ✓
    C. Leather, I believe.
-   D. Probably Elif's. She left in a rush. ✓
-   *response* · «Whose...?» гэж сандлын түшлэг дээрх хүрэм хэнийх болохыг асууж байна. D нь «Элифийнх байх, тэр яаран гарсан» гэж эзнийг нь таамагласан. A нь хаана, C нь юугаар хийсэн гэдэгт хариулсан урхи.
+   D. I'd choose the blue one if I were you.
+   *response* · «Whose...?» гэж сандлын түшлэг дээрх хүрэм хэнийх болохыг асууж байна. B нь «Элифийнх байх, тэр яаран гарсан» гэж эзнийг нь таамагласан. A нь хаана, C нь юугаар хийсэн гэдэгт хариулсан урхи.
 
 ### 4. Choose a Response
 
@@ -41,10 +41,10 @@
 
 4. (choose the best response)
    A. There's a room with two beds on the top floor.
-   B. If you don't mind them sitting on top of my wet towels. ✓
+   B. It suits you better than the old pair.
    C. I suppose the boots were quite expensive.
-   D. It suits you better than the old pair.
-   *response* · Эмэгтэй гутлаа чемоданд нь хийж болох эсэхийг болгоомжтой асууж байна; «room» энд «зай» гэсэн утгатай. B нь «нойтон алчуурын минь дээр байхад дургүйцэхгүй бол» гэж болзолтой зөвшөөрсөн. A нь «room»-ыг «өрөө» гэж ойлгосон урхи.
+   D. If you don't mind them sitting on top of my wet towels. ✓
+   *response* · Эмэгтэй гутлаа чемоданд нь хийж болох эсэхийг болгоомжтой асууж байна; «room» энд «зай» гэсэн утгатай. D нь «нойтон алчуурын минь дээр байхад дургүйцэхгүй бол» гэж болзолтой зөвшөөрсөн. A нь «room»-ыг «өрөө» гэж ойлгосон урхи.
 
 ### 5. Choose a Response
 
@@ -53,20 +53,20 @@
 5. (choose the best response)
    A. I corrected all of them by the end of May.
    B. No, I finished everything on my plate.
-   C. We were. Builders and calendars don't always agree. ✓
-   D. May I come in for a moment?
-   *response* · Эрэгтэй гал тогоог тавдугаар сарын эцэс гэхэд дуусгана гэж хэлээгүй бил үү гэж бухимдангуй лавлаж байна. C нь «тэгсэн, гэхдээ барилгачид календарьтай тэр бүр таардаггүй» гэж ёжтой баталсан. A нь «correct», D нь «May» гэдэг үгийг өөр утгаар давтсан урхи.
+   C. May I come in for a moment?
+   D. We were. Builders and calendars don't always agree. ✓
+   *response* · Эрэгтэй гал тогоог тавдугаар сарын эцэс гэхэд дуусгана гэж хэлээгүй бил үү гэж бухимдангуй лавлаж байна. D нь «тэгсэн, гэхдээ барилгачид календарьтай тэр бүр таардаггүй» гэж ёжтой баталсан. A нь «correct», C нь «May» гэдэг үгийг өөр утгаар давтсан урхи.
 
 ### 6. Choose a Response
 
 > You're awfully quiet today. Is something on your mind?
 
 6. (choose the best response)
-   A. Just my driving test tomorrow. ✓
-   B. I don't mind sitting at the back if you'd rather.
+   A. I don't mind sitting at the back if you'd rather.
+   B. Just my driving test tomorrow. ✓
    C. It's much quieter in the reading room upstairs.
    D. Yes, on the shelf.
-   *response* · «Is something on your mind?» нь «юунд санаа зовоод байна» гэсэн асуулт. A нь «маргаашийн жолооны шалгалт л» гэж шалтгаанаа хэлсэн. B нь «mind»-ыг «дургүйцэх» утгаар, C нь «quiet»-ыг давтсан урхи.
+   *response* · «Is something on your mind?» нь «юунд санаа зовоод байна» гэсэн асуулт. B нь «маргаашийн жолооны шалгалт л» гэж шалтгаанаа хэлсэн. A нь «mind»-ыг «дургүйцэх» утгаар, C нь «quiet»-ыг давтсан урхи.
 
 ### 7. Choose a Response
 
@@ -85,10 +85,10 @@
 
 8. (choose the best response)
    A. I promised to pay him back by the end of the weekend.
-   B. Good thing I never put the umbrella away. ✓
-   C. It costs far too much for me.
+   B. It costs far too much for me.
+   C. Good thing I never put the umbrella away. ✓
    D. Four of them, on Saturday.
-   *response* · «So much for the forecast» нь «цаг агаарын мэдээ ч худлаа гарлаа» гэсэн урам хугарсан үг: нартай гэсэн атал бороо орж байна. B нь «шүхрээ хураагаагүй минь болж» гэж санал нийлсэн. C нь «much», D нь «forecast»-тай төстэй «four» гэсэн үгийн урхи.
+   *response* · «So much for the forecast» нь «цаг агаарын мэдээ ч худлаа гарлаа» гэсэн урам хугарсан үг: нартай гэсэн атал бороо орж байна. C нь «шүхрээ хураагаагүй минь болж» гэж санал нийлсэн. B нь «much», D нь «forecast»-тай төстэй «four» гэсэн үгийн урхи.
 
 ### 9. Choose a Response
 
@@ -96,10 +96,10 @@
 
 9. (choose the best response)
    A. I'd say the job starts on the first of next month.
-   B. Plenty of people manage it. ✓
+   B. I applied for it part-time, as far as I recall.
    C. He said the statue was beside the main gate.
-   D. I applied for it part-time, as far as I recall.
-   *response* · Статистикийн хичээлийг цагийн ажилтай хамт дийлэх боломжтой юу гэж санаа бодлыг нь асууж байна. B нь «олон хүн болгоод л байгаа» гэж шууд бусаар «болно» гэсэн. A нь «say», «job»-ыг давтсан, C нь «stats»-тай төстэй «statue» гэсэн урхи.
+   D. Plenty of people manage it. ✓
+   *response* · Статистикийн хичээлийг цагийн ажилтай хамт дийлэх боломжтой юу гэж санаа бодлыг нь асууж байна. D нь «олон хүн болгоод л байгаа» гэж шууд бусаар «болно» гэсэн. A нь «say», «job»-ыг давтсан, C нь «stats»-тай төстэй «statue» гэсэн урхи.
 
 ### 10. Choose a Response
 
@@ -108,9 +108,9 @@
 10. (choose the best response)
    A. Shame on whoever used the last of the sticky tape on it.
    B. The ceremony starts at eleven.
-   C. I thought it was on Monday.
-   D. Actually, Ines filmed most of it on her phone. ✓
-   *response* · Эмэгтэй ёслолыг хэн ч бичиж авъя гэж бодоогүй нь харамсалтай гэж байна. D нь «үнэндээ Инес ихэнхийг нь утсаараа бичсэн» гэж таамаглалыг нь зассан. A нь «tape»-ийг «наалддаг тууз» гэж ойлгосон урхи.
+   C. Actually, Ines filmed most of it on her phone. ✓
+   D. I thought it was on Monday.
+   *response* · Эмэгтэй ёслолыг хэн ч бичиж авъя гэж бодоогүй нь харамсалтай гэж байна. C нь «үнэндээ Инес ихэнхийг нь утсаараа бичсэн» гэж таамаглалыг нь зассан. A нь «tape»-ийг «наалддаг тууз» гэж ойлгосон урхи.
 
 ### 11. Choose a Response
 
@@ -159,8 +159,8 @@
 > **Student:** I'll go and find out right now.
 
 13. What does the woman say about the special payment?
-   A. It carries a small fee that is taken out of the student's pay.
-   B. It is available to each student no more than one time in a year. ✓
+   A. It is available to each student no more than one time in a year. ✓
+   B. It carries a small fee that is taken out of the student's pay.
    C. It must be approved by Friday at five.
    D. It is paid on the fifteenth.
    *detail* · Ажилтан тусгай төлбөрт хураамж байхгүй ч «оюутан бүрд жилд нэг л удаа зөвшөөрдөг» гэсэн. Баасан гарагийн таван цаг бол цагийн хуудасны өнгөрсөн хугацаа, арван тав бол ердийн цалингийн өдөр. · «we only allow it once a year for each student»
@@ -197,11 +197,11 @@
 > **Man:** All right, all right. Train it is. I'll book tonight.
 
 15. What is the woman's main objection to the night bus?
-   A. It costs more than the department will pay back.
+   A. She would get no rest on it. ✓
    B. It arrives too late for the opening talk.
-   C. She would get no rest on it. ✓
+   C. It costs more than the department will pay back.
    D. It leaves before her class ends on Thursday.
-   *detail* · Эмэгтэй автобус таван дөчид ирээд гурван цаг буудалд суух болно, тэгээд ч «би автобусанд хэзээ ч унтаж чаддаггүй» гэсэн. Автобус хорин хоёр доллар буюу хямд, эрт ирдэг тул A, B буруу. · «I can never sleep on buses.»
+   *detail* · Эмэгтэй автобус таван дөчид ирээд гурван цаг буудалд суух болно, тэгээд ч «би автобусанд хэзээ ч унтаж чаддаггүй» гэсэн. Автобус хорин хоёр доллар буюу хямд, эрт ирдэг тул C, B буруу. · «I can never sleep on buses.»
 
 16. What can be inferred about why the man changes his mind?
    A. He realizes the extra cost to him will be small. ✓
@@ -243,8 +243,8 @@
 
 18. Why does the professor mention the question "Did you miss your village?"
    A. To suggest that the topic is too painful to raise
-   B. To show that the student has too many questions
-   C. To point out that her questions encourage very short answers ✓
+   B. To point out that her questions encourage very short answers ✓
+   C. To show that the student has too many questions
    D. To remind her to ask about the village
    *function* · Профессор энэ асуултыг уншаад «энэ нь тийм эсвэл үгүй гэсэн хариу л авчирна» гэсэн. Оюутан үүнийг ойлгож, «хотод өнгөрүүлсэн эхний долоо хоногоо яриач» гэсэн нээлттэй асуулт санал болгоход «хамаагүй дээр» гэсэн. · «That invites a yes or a no.»
 
@@ -271,15 +271,15 @@
 > **Clerk:** That I do have. Aisle three, bottom shelf.
 
 19. Why does the clerk recommend the large sheets?
-   A. The lighter paper may warp when it gets very wet. ✓
+   A. They fit her bag.
    B. The teacher asked for single sheets, not pads.
    C. The store will not have the heavier pads again until the following month.
-   D. They fit her bag.
+   D. The lighter paper may warp when it gets very wet. ✓
    *detail* · Хоёр зуун граммын хөнгөн цаас ноорог зурахад болох ч «их устай үед атирдаг» гэж худалдагч хэлсэн. Иймээс гурван зуун граммын том хуудас аваад хайчлахыг зөвлөсөн. Хүнд дэвтэр хэзээ ирэхийг хэлээгүй. · «But with a lot of water it buckles.»
 
 20. What does the clerk imply about the brush on the list?
-   A. The store's price for it is lower than anywhere else.
-   B. A beginner may not need it. ✓
+   A. A beginner may not need it. ✓
+   B. The store's price for it is lower than anywhere else.
    C. It is the only kind that works with masking fluid.
    D. It cannot be exchanged once it has been paid for.
    *inference* · Худалдагч «анхлан суралцагчид арван хоёр долларын нийлэг бийр бараг адилхан сайн» гээд, багш нар өөрсдийн хэрэглэдгээ бичдэг, дөчин тавыг зарахаасаа өмнө асуугаарай гэсэн. Ашиглаагүй бийрийг хоёр долоо хоногт сольж болох тул D буруу. · «Honestly, for a beginner, the synthetic one at twelve holds a point nearly as well.»
@@ -298,8 +298,8 @@
 22. What is true of a ticket that is not refunded?
    A. It can be exchanged for a meal at the summit café.
    B. It must be stamped at window two before five thirty.
-   C. It can be used only on the walking trail.
-   D. It can be used within a week. ✓
+   C. It can be used within a week. ✓
+   D. It can be used only on the walking trail.
    *detail* · Тасалбараа буцаахгүй хадгалбал «долоо хоногийн турш хүчинтэй» гэж хэлсэн. Хоёрдугаар цонх бол мөнгө буцааж авах газар, таван гуч бол оргилоос буух сүүлчийн бүхээгийн цаг. · «or keep the ticket, which stays valid for seven days»
 
 ### 23-24. Announcement - Listen to an announcement in a classroom.
@@ -314,8 +314,8 @@
    *main_idea* · Профессор лекцээ хорин минутын видео болгон урьдчилан байршуулж, ангийн цагийг гурвын бүлгээр бодлого бодоход зарцуулна гэж зарласан. Видеог оюутнууд биш, профессор өөрөө бэлтгэнэ.
 
 24. According to the professor, what difficulty is the change meant to address?
-   A. Students used to struggle with problems when no help was at hand. ✓
-   B. Students found the lectures too long and too fast to follow.
+   A. Students found the lectures too long and too fast to follow.
+   B. Students used to struggle with problems when no help was at hand. ✓
    C. Too few students attended on Mondays.
    D. Groups of three were hard to arrange.
    *detail* · Профессор хэцүү хэсэг нь аргыг сонсох биш, «шөнө дунд бодлогын дунд гацаад асуух хүнгүй байх» гэдгийг анзаарсан. Одоо оюутнууд түүний тусалж чадах ангид гацах болно. Лекц урт, хурдан гэж хэлээгүй. · «it's getting stuck halfway through a problem at midnight with nobody to ask»
@@ -341,8 +341,8 @@
 27. Why does the professor mention that unripe fruit is green and sour?
    A. To explain why some animals avoid eating fruit altogether
    B. To warn students against eating wild fruit
-   C. To show that fruit needs wind to ripen
-   D. To show that fruit attracts animals only once its seeds can grow ✓
+   C. To show that fruit attracts animals only once its seeds can grow ✓
+   D. To show that fruit needs wind to ripen
    *function* · Түүхий жимс ногоон, хатуу, исгэлэн байдаг нь «доторх үр хараахан бэлэн болоогүй» учраас; үр бэлэн болоход л жимс өнгөө өөрчилж, чихэрлэг болдог. Илтгэгч үүгээр ургамал амьтныг яг хэрэгтэй үедээ л татдагийг харуулсан. · «It's hidden and unpleasant because the seeds inside aren't ready yet.»
 
 28. What does the professor imply about the saying that fruit exists for people to eat?
@@ -364,16 +364,16 @@
    *main_idea* · Илтгэгч Францад нэгж хот бүрд өөр байсан асуудлаас эхэлж, байгалиас авсан метр, хэмжилтийн аян, шинэ системийг хүмүүс хэрхэн хүлээж авсныг ярьсан. Метрийн өчүүхэн алдаа, хуучин нэгж рүү буцсан нь зөвхөн төгсгөлийн хоёр тэмдэглэл.
 
 30. According to the professor, why was the basic unit taken from nature?
-   A. So that it could be measured without expensive instruments
-   B. So that the system would not be tied to any particular place or ruler ✓
+   A. So that the system would not be tied to any particular place or ruler ✓
+   B. So that it could be measured without expensive instruments
    C. So that cloth could be sold in longer pieces
    D. So that it matched the old units
    *detail* · Эрдэмтдээс «ямар ч хотод, ямар ч хаанд харьяалагдахгүй» систем зохиохыг хүссэн, уриа нь «бүх цаг үед, бүх хүнд» байв. Иймээс үндсэн нэгжийг дэлхийн хэмжээнээс буюу байгалиас авсан. · «scientists were asked to design a system that would belong to no town and no king»
 
 31. Why does the professor mention that the astronomers were arrested as spies?
    A. To explain why the survey contained an error that was never corrected
-   B. To show that the public disliked the new units
-   C. To illustrate how difficult the conditions of the survey were ✓
+   B. To illustrate how difficult the conditions of the survey were ✓
+   C. To show that the public disliked the new units
    D. To suggest that they worked for a king
    *function* · Хоёр одон орон судлаач долоо орчим жил, «дайны дундуур» хэмжилт хийж, нэг бус удаа тагнуул гэж баривчлагдсан. Энэ дэлгэрэнгүй нь хэмжилтийн ажил ямар хүнд нөхцөлд явагдсаныг харуулна; алдааны шалтгаан гэж хэлээгүй. · «in the middle of a war, and they were arrested more than once as spies»
 
@@ -391,11 +391,11 @@
 > Did you feed the cat this morning?
 
 33. (choose the best response)
-   A. It sleeps on my bed.
-   B. Not yet. I'll do it right now. ✓
+   A. Not yet. I'll do it right now. ✓
+   B. It sleeps on my bed.
    C. He is four years old.
    D. Good morning to you.
-   *response* · Өнөө өглөө муурыг хооллосон эсэхийг асууж байна. B нь «хараахан үгүй, одоо хийе» гэж хариулсан. A, C нь муурын тухай боловч асуултад хариулаагүй, D нь «morning» гэдэг үгийг давтсан урхи.
+   *response* · Өнөө өглөө муурыг хооллосон эсэхийг асууж байна. A нь «хараахан үгүй, одоо хийе» гэж хариулсан. B, C нь муурын тухай боловч асуултад хариулаагүй, D нь «morning» гэдэг үгийг давтсан урхи.
 
 ### 34. Choose a Response
 
@@ -403,10 +403,10 @@
 
 34. (choose the best response)
    A. It opens at ten every day, I think.
-   B. I saw the lions and the bears there.
+   B. Take the number six. ✓
    C. By tram.
-   D. Take the number six. ✓
-   *response* · Амьтны хүрээлэн рүү аль трамвай явдгийг асууж байна. D нь «зургаа дугаарынхаар яв» гэж дугаарыг нь хэлсэн. A нь хэдэн цагт нээгддэг, C нь юугаар явах гэсэн өөр асуултын хариу.
+   D. I saw the lions and the bears there.
+   *response* · Амьтны хүрээлэн рүү аль трамвай явдгийг асууж байна. B нь «зургаа дугаарынхаар яв» гэж дугаарыг нь хэлсэн. A нь хэдэн цагт нээгддэг, C нь юугаар явах гэсэн өөр асуултын хариу.
 
 ### 35. Choose a Response
 
@@ -424,11 +424,11 @@
 > Can I borrow your ruler for a second?
 
 36. (choose the best response)
-   A. Sure, it's in my pencil case. ✓
+   A. I borrowed a book.
    B. The second one is longer than the first.
    C. It's fifteen centimeters.
-   D. I borrowed a book.
-   *response* · Шугамыг чинь түр авч болох уу гэсэн хүсэлт. A нь «болно, харандааны саванд минь байгаа» гэж зөвшөөрсөн. B нь «second»-ыг «хоёр дахь» гэж ойлгосон, C нь шугамын урт хэлсэн урхи.
+   D. Sure, it's in my pencil case. ✓
+   *response* · Шугамыг чинь түр авч болох уу гэсэн хүсэлт. D нь «болно, харандааны саванд минь байгаа» гэж зөвшөөрсөн. B нь «second»-ыг «хоёр дахь» гэж ойлгосон, C нь шугамын урт хэлсэн урхи.
 
 ### 37. Choose a Response
 
@@ -436,32 +436,32 @@
 
 37. (choose the best response)
    A. I came by bus this morning with my sister.
-   B. It was a very long concert last year.
+   B. I can't. My aunt is visiting. ✓
    C. Yes, I am at school.
-   D. I can't. My aunt is visiting. ✓
-   *response* · Өнөө орой сургуулийн тоглолтод ирэх эсэхийг асууж байна. D нь «чадахгүй, нагац эгч маань ирж байгаа» гэж шалтгаантай татгалзсан. C нь «Yes» гэсэн ч ирэх тухай биш, одоо хаана байгаагаа хэлсэн урхи.
+   D. It was a very long concert last year.
+   *response* · Өнөө орой сургуулийн тоглолтод ирэх эсэхийг асууж байна. B нь «чадахгүй, нагац эгч маань ирж байгаа» гэж шалтгаантай татгалзсан. C нь «Yes» гэсэн ч ирэх тухай биш, одоо хаана байгаагаа хэлсэн урхи.
 
 ### 38. Choose a Response
 
 > That box looks heavy. Do you want some help?
 
 38. (choose the best response)
-   A. It looks like rain this afternoon.
-   B. Thanks. Grab that side. ✓
+   A. Thanks. Grab that side. ✓
+   B. It looks like rain this afternoon.
    C. I want a box of chocolates.
    D. He weighs about sixty kilos.
-   *response* · Хайрцаг хүнд харагдаж байна, туслах уу гэсэн санал. B нь талархаж, «тэр талаас нь бариарай» гэж хүлээн авсан. A нь «looks», C нь «want», «box» гэдэг үгийг давтсан урхи.
+   *response* · Хайрцаг хүнд харагдаж байна, туслах уу гэсэн санал. A нь талархаж, «тэр талаас нь бариарай» гэж хүлээн авсан. B нь «looks», C нь «want», «box» гэдэг үгийг давтсан урхи.
 
 ### 39. Choose a Response
 
 > Who taught you to draw so well?
 
 39. (choose the best response)
-   A. My grandfather did. ✓
-   B. I drew a horse and two small dogs.
+   A. I drew a horse and two small dogs.
+   B. My grandfather did. ✓
    C. Very well, thanks.
    D. In two weeks.
-   *response* · Ийм сайн зурахыг хэн заасан бэ гэж асууж байна. A нь «өвөө маань» гэж хүнийг нь хэлсэн. B нь юу зурсан, D нь хэзээ гэсэн өөр асуултын хариу; C нь «well» гэдэг үгийг давтсан.
+   *response* · Ийм сайн зурахыг хэн заасан бэ гэж асууж байна. B нь «өвөө маань» гэж хүнийг нь хэлсэн. A нь юу зурсан, D нь хэзээ гэсэн өөр асуултын хариу; C нь «well» гэдэг үгийг давтсан.
 
 ### 40-41. Conversation - Listen to a conversation between two students.
 
@@ -484,8 +484,8 @@
 40. Why can't the man wait until four o'clock?
    A. His battery is already empty.
    B. His class starts at three.
-   C. He must hand in some work before then. ✓
-   D. The woman's roommate is leaving.
+   C. The woman's roommate is leaving.
+   D. He must hand in some work before then. ✓
    *detail* · Эмэгтэй дөрөв хүртэл хичээлтэй ч эрэгтэй «тайлангаа гурван цагт өгөх ёстой» гэсэн. Зай нь хоосон биш, арван хувьтай байгаа; гурван цагт хичээл биш, тайлангийн хугацаа. · «The report is due at three.»
 
 41. What will the man do with the key afterward?
@@ -500,16 +500,16 @@
 > OK, everyone, a word about our class garden. The beans are growing well, but they need water every school day. So I have made a list. Two students water the garden each morning before the first lesson. Your names are on the door, next to the day. If it rained the night before, you do not need to water. Just check that the soil is wet. Take the green can, not the hose, because the hose is too strong for young plants. If you are sick, ask a friend to do your day.
 
 42. What is the teacher explaining?
-   A. How the class will share a daily job ✓
+   A. When to pick the beans
    B. Why the beans in the garden are not growing well
-   C. When to pick the beans
+   C. How the class will share a daily job ✓
    D. What to plant next
    *main_idea* · Багш ангийн цэцэрлэгийг өдөр бүр хоёр сурагч ээлжлэн услах жагсаалт гаргаснаа тайлбарлаж байна. Буурцаг сайн ургаж байгаа гэсэн тул B буруу.
 
 43. When can students skip the watering?
    A. When the hose is being used by another class
-   B. When the ground is wet from rain ✓
-   C. When they come to school before the first lesson
+   B. When they come to school before the first lesson
+   C. When the ground is wet from rain ✓
    D. When it is cold
    *detail* · «Өмнөх шөнө нь бороо орсон бол услах шаардлагагүй. Зүгээр л хөрс чийгтэй эсэхийг шалга» гэсэн. Хоолойг харин огт хэрэглэхгүй, ногоон услагуураар услана. · «If it rained the night before, you do not need to water.»
 
@@ -525,9 +525,9 @@
    *main_idea* · Бямба гарагт сайн дурынхан дугуйн тоормос, дугуй, гэрлийг үнэгүй шалгаж өгөх өдрийг зарлаж байна. Уралдаан, дэлгүүрийн тухай биш; спорт заал бол бороо орвол шилжих газар.
 
 45. What will volunteers do about a big problem with a bike?
-   A. Fix it while the owner waits
+   A. Write down what needs to be repaired ✓
    B. Send the bike to a shop
-   C. Write down what needs to be repaired ✓
+   C. Fix it while the owner waits
    D. Move it into the sports hall
    *detail* · Том асуудалд «юуг засах хэрэгтэйг бичсэн тэмдэглэл өгнө, гэхдээ засварыг энд хийж чадахгүй» гэсэн. Эзнийг хүлээж байх зуур хийдэг нь зөвхөн жижиг ажил. · «they will give you a note that says what to fix, but they cannot do the repair here»
 
@@ -537,16 +537,16 @@
 
 46. What is the problem in the canteen today?
    A. The canteen has run out of some lunch dishes.
-   B. Payment by card is not possible. ✓
-   C. The drink machine in the hallway is broken.
+   B. The drink machine in the hallway is broken.
+   C. Payment by card is not possible. ✓
    D. Lunch is late.
-   *main_idea* · Гуанзны картын машинууд ажиллахгүй байгаа тул өнөөдөр үдийн хоолонд зөвхөн бэлэн мөнгө авна. Коридорын ундааны автомат харин картаар ажиллаж байгаа тул C буруу.
+   *main_idea* · Гуанзны картын машинууд ажиллахгүй байгаа тул өнөөдөр үдийн хоолонд зөвхөн бэлэн мөнгө авна. Коридорын ундааны автомат харин картаар ажиллаж байгаа тул B буруу.
 
 47. What can students without cash do?
-   A. Eat now and pay the next day ✓
+   A. Wait until one
    B. Borrow money from the cashier at the front desk
    C. Buy lunch in the hall
-   D. Wait until one
+   D. Eat now and pay the next day ✓
    *detail* · Бэлэн мөнгөгүй бол «нэр, ангиа кассчинд хэлээд маргааш төлж болно» гэсэн. Кассчин мөнгө зээлдүүлэхгүй, зөвхөн нэрийг нь тэмдэглэнэ. · «Give your name and class to the cashier, and you can pay tomorrow.»
 
 ## Module 2 - Upper
@@ -556,11 +556,11 @@
 > I'd have thought a draft that's been through three rounds of edits would have fewer typos than this one does.
 
 33. (choose the best response)
-   A. I thought the draft from the window was three times worse.
+   A. Ouch. I'll go through it again line by line tonight. ✓
    B. There were three rounds, and we lost every single one of them.
-   C. Ouch. I'll go through it again line by line tonight. ✓
+   C. I thought the draft from the window was three times worse.
    D. He types faster than I do.
-   *response* · Эрэгтэй «гурван удаа хянасан ноорогт ийм олон алдаа байхгүй байх ёстой сон» гэж шууд бусаар шүүмжилж байна. C нь шүүмжийг хүлээн авч, «өнөө орой мөр мөрөөр дахин шалгая» гэсэн. A нь «draft»-ыг «сэнгэнэх салхи», B нь «rounds»-ыг тэмцээний үе гэж ойлгосон урхи.
+   *response* · Эрэгтэй «гурван удаа хянасан ноорогт ийм олон алдаа байхгүй байх ёстой сон» гэж шууд бусаар шүүмжилж байна. A нь шүүмжийг хүлээн авч, «өнөө орой мөр мөрөөр дахин шалгая» гэсэн. C нь «draft»-ыг «сэнгэнэх салхи», B нь «rounds»-ыг тэмцээний үе гэж ойлгосон урхи.
 
 ### 34. Choose a Response
 
@@ -615,9 +615,9 @@
 
 37. Under what condition will the chair approve the substitution?
    A. If the methods course is offered again before the student graduates in May
-   B. If the psychology department adds fieldwork to its statistics course
+   B. If she completes practical work on a survey and reports on it ✓
    C. If she retakes statistics
-   D. If she completes practical work on a survey and reports on it ✓
+   D. If the psychology department adds fieldwork to its statistics course
    *detail* · Статистикийн хичээлд хээрийн ажил байхгүй тул эрхлэгч гуравдугаар сарын судалгаанд хорь орчим цаг ажиллаж, богино тайлан бичвэл орлуулалтад гарын үсэг зурж болно гэсэн. Ингэж дутуу хэсгийг тусад нь нөхнө. · «If you worked on it for, say, twenty hours and wrote a short report, I could sign the substitution.»
 
 ### 38-39. Announcement - Listen to an announcement from a university sustainability office.
@@ -625,16 +625,16 @@
 > A message from the Sustainability Office to everyone moving out of the residence halls this month. Last year, more than twenty tons of usable goods went into the dumpsters during move-out week. This year, donation stations will be set up in every lobby from the tenth to the seventeenth. Please sort what you give. Clothing and bedding must be washed and bagged. Small appliances are welcome only if they work, and their cords should be taped to them. Unopened food goes in the blue bins. Opened food cannot be accepted. We cannot take mattresses or anything with broken glass. Furniture is collected separately, but only if you book a pickup online at least two days ahead. And please do not leave items beside a station that is full. Anything left on the floor is treated as trash, and your hall may be charged for its removal.
 
 38. What is the main purpose of the announcement?
-   A. To explain how to donate unwanted items ✓
+   A. To ask for volunteers to staff the donation stations
    B. To announce new fines for students who move out after the seventeenth
-   C. To ask for volunteers to staff the donation stations
+   C. To explain how to donate unwanted items ✓
    D. To report how much waste was recycled last year
    *purpose* · Байрнаас гарч буй оюутнуудад хандивын цэг хаана, хэзээ байх, юуг хэрхэн ангилж өгөхийг тайлбарлаж байна. Төлбөр нь зөвхөн дүүрсэн цэгийн хажууд шалан дээр эд зүйл орхисон тохиолдолд хамаарна. · «donation stations will be set up in every lobby from the tenth to the seventeenth»
 
 39. What can be inferred about a student who wants to donate a desk?
    A. She should leave it in the lobby beside the station by the seventeenth.
-   B. She will be charged a fee for having it removed.
-   C. She has to arrange for its collection ahead of time. ✓
+   B. She has to arrange for its collection ahead of time. ✓
+   C. She will be charged a fee for having it removed.
    D. She must tape its cords to it.
    *inference* · Ширээ бол тавилга бөгөөд «тавилгыг тусад нь цуглуулна, гэхдээ дор хаяж хоёр хоногийн өмнө цахимаар захиалсан тохиолдолд л» гэсэн. Цэгийн хажууд орхисон зүйлийг хог гэж үзэх тул A буруу. · «Furniture is collected separately, but only if you book a pickup online at least two days ahead.»
 
@@ -651,9 +651,9 @@
 
 41. According to the filter theory, on what basis does the brain choose which message to follow?
    A. The importance of the words to the listener
-   B. Basic features of the sound ✓
+   B. The capacity of working memory
    C. The language in which a message is spoken
-   D. The capacity of working memory
+   D. Basic features of the sound ✓
    *detail* · Шүүлтүүрийн онолоор тархи нэг сувгийг «өнгө, чиглэл зэрэг энгийн физик шинжээр» эрт сонгож, бусдыг нь утгыг боловсруулахаас өмнө хаадаг. Үгийн ач холбогдол нь хожим засварласан хувилбарт л орсон. · «selects one channel early, on the basis of simple physical features like pitch and direction»
 
 42. Why does the professor repeat the figure of a third?
@@ -684,20 +684,20 @@
 45. According to the usual explanation, why do small animals become larger on islands?
    A. More food is available on islands than on the nearby mainland.
    B. Larger bodies lose heat more slowly in sea winds.
-   C. Without hunters to hide from, the advantages of a bigger body win out. ✓
-   D. They no longer need to swim.
+   C. They no longer need to swim.
+   D. Without hunters to hide from, the advantages of a bigger body win out. ✓
    *detail* · Эх газарт жижиг бие махчнаас нуугдахад тустай; олон аралд тийм махчин байхгүй тул нуугдах шаардлагагүй болж, том бие илүү энерги нөөцөлж, өрсөлдөгчөө давдаг. Арал дээр хоол бага гэсэн тул A буруу. · «Many islands have no such predators, so there's nothing to hide from, and a bigger body can store more energy and outcompete rivals.»
 
 46. Why does the professor mention the Komodo dragon?
    A. To give the clearest example of a small animal growing large on an island
    B. To show that reptiles follow the rule more strictly than mammals do
-   C. To describe a living island predator
-   D. To show that not every island giant grew large on its island ✓
+   C. To show that not every island giant grew large on its island ✓
+   D. To describe a living island predator
    *function* · Комодо луу Австралид амьдарч байсан том гүрвэлүүдээс гаралтай бололтой, «арал дээрээ томроогүй, зүгээр л тэнд амьд үлдсэн» гэж хэлсэн. Энэ нь зарим алдартай аварга амьтан арлын дүрмийн үр дүн биш байж болохын жишээ. · «It didn't grow on its island. It simply survived there.»
 
 47. What is the professor's overall view of the island rule?
-   A. It is a loose trend with exceptions. ✓
+   A. It applies to elephants but not to any other group.
    B. It has been disproved by recent large studies.
-   C. It applies to elephants but not to any other group.
+   C. It is a loose trend with exceptions. ✓
    D. It is as reliable as any law in biology.
    *attitude* · Илтгэгч сүүлийн үеийн томоохон шинжилгээгээр энэ зүй тогтол дунджаар бодитой боловч сул гэж гарсныг хэлээд, «арлын дүрмийг хууль биш, хандлага гэж үз» гэж дүгнэсэн. Тэгэхээр үгүйсгэгдээгүй ч үл хамаарах тохиолдол олонтой. · «So treat the island rule as a tendency, not a law.»

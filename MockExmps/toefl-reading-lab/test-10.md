@@ -96,15 +96,15 @@ Imani Clarke, Community Manager
 23. Why was the email sent?
    A. To invite members to a party at the coworking space
    B. To announce that the coworking space is moving
-   C. To ask members to renew their contracts online
-   D. To explain changes to the membership options ✓
-   *purpose* · Имэйлд 3-р сарын 1-ээс гишүүнчлэлийн төлөвлөгөөг хялбарчилж буйгаа мэдэгдээд, төлөвлөгөө тус бүрийн өөрчлөлтийг тайлбарлажээ. Төлөвлөгөөгөө хадгалахад юу ч хийх шаардлагагүй тул C буруу. · «Starting March 1, we are simplifying our plans»
+   C. To explain changes to the membership options ✓
+   D. To ask members to renew their contracts online
+   *purpose* · Имэйлд 3-р сарын 1-ээс гишүүнчлэлийн төлөвлөгөөг хялбарчилж буйгаа мэдэгдээд, төлөвлөгөө тус бүрийн өөрчлөлтийг тайлбарлажээ. Төлөвлөгөөгөө хадгалахад юу ч хийх шаардлагагүй тул D буруу. · «Starting March 1, we are simplifying our plans»
 
 24. What can be inferred about current Evening members?
    A. They must leave the coworking space by March 1.
    B. They will pay $120 for Flex starting in March.
-   C. They may have to pay more after June 30. ✓
-   D. They will each be given a reserved desk.
+   C. They will each be given a reserved desk.
+   D. They may have to pay more after June 30. ✓
    *inference* · Оройн төлөвлөгөөний гишүүдийг «Flex» руу шилжүүлэх ч 6-р сарын 30 хүртэл одоогийн 90 долларын үнээр төлүүлнэ гэжээ; тэгэхээр түүнээс хойш үнэ нь нэмэгдэж магадгүй. 3-р сараас 120 доллар төлөхгүй тул B буруу. · «will keep paying their current price of $90 until June 30»
 
 25. According to the email, what is true about the Desk plan?
@@ -126,11 +126,11 @@ BOOK SWAP this Saturday, 10:00 a.m. to noon, in the courtyard behind Building C!
 ```
 
 26. How many books can each person take home?
-   A. Five, even if they bring none
+   A. As many as they bring, up to five ✓
    B. Any number they would like to have
    C. Only one book for each family
-   D. As many as they bring, up to five ✓
-   *detail* · Нийтлэлд таваас ихгүй ном авчирч, яг тэр тооны «шинэ» ном авч болно гэжээ. Ном авчраагүй хүн тав авах боломжгүй тул A буруу. · «Bring up to five books you have finished with and take home the same number»
+   D. Five, even if they bring none
+   *detail* · Нийтлэлд таваас ихгүй ном авчирч, яг тэр тооны «шинэ» ном авч болно гэжээ. Ном авчраагүй хүн тав авах боломжгүй тул D буруу. · «Bring up to five books you have finished with and take home the same number»
 
 27. What will happen to books that are left at the end of the swap?
    A. They will be returned to their owners.
@@ -163,21 +163,21 @@ Accessibility:
 28. Which show is led by a member of the planetarium's staff?
    A. Journey to the Outer Planets
    B. Little Stars
-   C. Night Sky Tonight ✓
-   D. The 11:00 a.m. show
-   *detail* · «Night Sky Tonight» бол одон орон судлаачийн «a live talk» буюу шууд яриа гэжээ. 11:00 цагийн шоу бол «Journey to the Outer Planets» тул D буруу. · «"Night Sky Tonight" (a live talk by one of our astronomers): 4:00 p.m.»
+   C. The 11:00 a.m. show
+   D. Night Sky Tonight ✓
+   *detail* · «Night Sky Tonight» бол одон орон судлаачийн «a live talk» буюу шууд яриа гэжээ. 11:00 цагийн шоу бол «Journey to the Outer Planets» тул C буруу. · «"Night Sky Tonight" (a live talk by one of our astronomers): 4:00 p.m.»
 
 29. A family arrives at 2:05 p.m. for the 2:00 p.m. show. What will most likely happen?
    A. They will receive a discount on their tickets.
-   B. They will not be allowed into the theater. ✓
-   C. They will be given seats in the front row.
+   B. They will be given seats in the front row.
+   C. They will not be allowed into the theater. ✓
    D. They will be offered free headphones instead.
    *inference* · Шоу эхлэхэд хаалга хаагдаж, хоцорсон хүнийг оруулахгүй гэжээ. Тиймээс 14:05-д ирсэн гэр бүл театрт орж чадахгүй. · «Doors close when a show begins, and latecomers cannot enter.»
 
 30. Which of the following is NOT mentioned as a service for visitors with special needs?
-   A. A sign language interpreter ✓
+   A. Headphones that describe the show
    B. Spaces for wheelchairs
-   C. Headphones that describe the show
+   C. A sign language interpreter ✓
    D. Seats close to a lit exit
    *negative* · Хүртээмжийн хэсэгт тэргэнцрийн байр, тайлбартай чихэвч, гэрэлтэй гарцын ойролцоох суудлыг дурдсан. Дохионы хэлний орчуулагчийн тухай бичээгүй.
 
@@ -190,32 +190,32 @@ Accessibility:
 (3) Chocolate as most people know it is the product of nineteenth-century inventions. In the 1820s, a Dutch chemist developed a press that removed most of the fat, called cocoa butter, from the ground seeds, leaving a powder that mixed easily with water. In the following decades, makers found that adding cocoa butter back to the powder produced a paste that could be shaped into solid bars. Toward the end of the century, Swiss makers added milk, creating the milder milk chocolate that is still popular today.
 
 31. According to the passage, how did the Maya and the Aztecs make their cacao drink foamy?
-   A. By sweetening it with sugar and vanilla
+   A. By pouring it from one cup to another ✓
    B. By heating it until it began to boil
    C. By mixing cocoa butter into the liquid
-   D. By pouring it from one cup to another ✓
-   *factual* · 1-р догол мөрөнд майя, ацтекууд шингэнийг аяганаас аяга руу асгаж хөөс үүсгэдэг байсан гэжээ. Элсэн чихэр, ванилийг хожим европчууд нэмсэн тул A буруу. · «poured the liquid from cup to cup to create foam»
+   D. By sweetening it with sugar and vanilla
+   *factual* · 1-р догол мөрөнд майя, ацтекууд шингэнийг аяганаас аяга руу асгаж хөөс үүсгэдэг байсан гэжээ. Элсэн чихэр, ванилийг хожим европчууд нэмсэн тул D буруу. · «poured the liquid from cup to cup to create foam»
 
 32. The word "fashionable" in the passage is closest in meaning to
-   A. popular ✓
+   A. expensive
    B. unusual
-   C. expensive
+   C. popular ✓
    D. healthy
    *vocabulary* · «fashionable» гэдэг нь моодонд орсон, олны дунд түгээмэл болсон гэсэн утгатай. Чихэрлэг болсны дараа уг ундаа баячуудын дунд түгээмэл болжээ. Үнэтэй байсан нь үнэн ч «expensive» гэдэг нь энэ үгийн утга биш. · «it became fashionable among the wealthy»
 
 33. What can be inferred about chocolate in Europe before the nineteenth century?
    A. It was normally drunk without any sugar.
-   B. It was usually eaten in the form of solid bars.
-   C. Most ordinary people could not afford it. ✓
+   B. Most ordinary people could not afford it. ✓
+   C. It was usually eaten in the form of solid bars.
    D. It was made from cacao grown on European farms.
-   *inference* · 2-р догол мөрөнд шоколадны ундаа баячуудын дунд түгээмэл болсон бөгөөд элсэн чихэр, какаог далай дамнан тээдэг байсан тул удаан хугацаанд тансаг зүйл хэвээр байсан гэжээ. Хатуу шоколад 19-р зуунд бий болсон тул B буруу. · «Because both sugar and cacao had to be shipped across the ocean, it remained a luxury for a long time.»
+   *inference* · 2-р догол мөрөнд шоколадны ундаа баячуудын дунд түгээмэл болсон бөгөөд элсэн чихэр, какаог далай дамнан тээдэг байсан тул удаан хугацаанд тансаг зүйл хэвээр байсан гэжээ. Хатуу шоколад 19-р зуунд бий болсон тул C буруу. · «Because both sugar and cacao had to be shipped across the ocean, it remained a luxury for a long time.»
 
 34. Why does the author mention that the Aztecs used cacao seeds as money?
    A. To explain how cacao was brought to Europe
-   B. To show how highly the seeds were valued ✓
-   C. To suggest that chocolate was cheap in the Americas
+   B. To suggest that chocolate was cheap in the Americas
+   C. To show how highly the seeds were valued ✓
    D. To describe the way the seeds were roasted
-   *purpose* · «The seeds were so valued that…» гэсэн бүтэц нь үрийг ямар их үнэлдэг байсныг онцолж, жишээ болгон мөнгө болгон хэрэглэдэг байсныг дурдсан. Энэ нь какао хямд байсан гэсэн C-гийн эсрэг. · «The seeds were so valued that the Aztecs used them as money.»
+   *purpose* · «The seeds were so valued that…» гэсэн бүтэц нь үрийг ямар их үнэлдэг байсныг онцолж, жишээ болгон мөнгө болгон хэрэглэдэг байсныг дурдсан. Энэ нь какао хямд байсан гэсэн B-гийн эсрэг. · «The seeds were so valued that the Aztecs used them as money.»
 
 35. All of the following are described as steps toward modern chocolate EXCEPT
    A. removing fat from the seeds to make a powder
@@ -271,11 +271,11 @@ Warranty: The keyboard has a one-year warranty from the date of purchase. Please
    *detail* · Баримтад гар (keyboard) худалдан авсан өдрөөс хойш нэг жилийн баталгаатай гэжээ. 4-р сарын 9-нд авсан тул дараа жилийн 4-р сарын 9 хүртэл. 30 хоног бол буцаалтын хугацаа тул B буруу. · «The keyboard has a one-year warranty from the date of purchase.»
 
 47. What can be inferred from the receipt?
-   A. The customer paid for the items in cash.
-   B. The cable can be returned if it is unopened. ✓
+   A. The cable can be returned if it is unopened. ✓
+   B. The customer paid for the items in cash.
    C. The keyboard cost more than $50.
    D. The store did not charge any tax.
-   *inference* · Нээгээгүй барааг 30 хоногийн дотор баримттай буцааж болно гэжээ; кабель ч бас бараа тул савлагааг нь нээгээгүй бол буцааж болно. Кредит картаар төлсөн тул A буруу. · «Unopened items may be returned within 30 days with this receipt.»
+   *inference* · Нээгээгүй барааг 30 хоногийн дотор баримттай буцааж болно гэжээ; кабель ч бас бараа тул савлагааг нь нээгээгүй бол буцааж болно. Кредит картаар төлсөн тул B буруу. · «Unopened items may be returned within 30 days with this receipt.»
 
 ### Read in Daily Life
 
@@ -300,22 +300,22 @@ Questions? Ask Ana in the front office.
 48. What should a person do first?
    A. Clean the coffee machine
    B. Take the milk out of the fridge
-   C. Make sure there is enough water ✓
-   D. Wait for the red light to come on
+   C. Wait for the red light to come on
+   D. Make sure there is enough water ✓
    *detail* · 1-р алхамд усны сав дор хаяж хагас дүүрэн эсэхийг шалгаж, дутуу бол хүйтэн усаар дүүргэ гэжээ. Машиныг баасан гарагт цэвэрлэдэг тул A буруу. · «Check that the water tank is at least half full.»
 
 49. When can a person take the cup away?
-   A. After the light stops flashing ✓
+   A. When the water tank is full
    B. When the red light comes on
    C. As soon as the button is pressed
-   D. When the water tank is full
+   D. After the light stops flashing ✓
    *detail* · 4-р алхамд гэрэл анивчихаа болих хүртэл хүлээгээд аягаа ав гэжээ. Улаан гэрэл бол ашигласан кофены савыг хоослох дохио тул B буруу. · «Wait until the light stops flashing before you remove your cup.»
 
 50. Where is the cleaning schedule?
    A. In the front office
-   B. Next to the sink
+   B. On the fridge door ✓
    C. Inside the small fridge
-   D. On the fridge door ✓
+   D. Next to the sink
    *detail* · Цэвэрлэгээний хуваарь хөргөгчийн хаалган дээр байгаа гэжээ. Хөргөгч дотор сүү байдаг тул C буруу. · «The cleaning schedule is on the fridge door.»
 
 ## Module 2 · Upper
@@ -346,24 +346,24 @@ A dialect is a variety of a language that is associated with a particular region
 (3) Any complete theory must also account for the odd fact that yawns are contagious. Seeing, hearing, or even reading about a yawn often triggers one. Such contagion is rare in very young children and is more common among friends and relatives than among strangers, which has led some researchers to link it to the ability to share others' feelings. Yawning, in other words, may serve more than one purpose.
 
 46. Why does the author mention research from the 1980s?
-   A. To show that yawning was first studied at that time
+   A. To explain why an older theory lost support ✓
    B. To support the idea that yawning adds oxygen to the blood
-   C. To explain why an older theory lost support ✓
+   C. To show that yawning was first studied at that time
    D. To describe how scans revealed yawning before birth
    *purpose* · 1-р догол мөрөнд хүчилтөрөгч авах гэсэн хуучин тайлбарыг 1980-аад оны туршилтаар шалгахад хүчилтөрөгч ихтэй агаар эвшээхийг багасгаагүй гэжээ. Тэгэхээр уг судалгаа хуучин онол яагаад дэмжлэгээ алдсныг харуулна; тайлбарыг дэмжээгүй тул B буруу. · «they found that breathing air rich in oxygen did not make people yawn less»
 
 47. The word "triggers" in the passage is closest in meaning to
-   A. causes ✓
+   A. follows
    B. prevents
-   C. follows
+   C. causes ✓
    D. copies
    *vocabulary* · «trigger» гэдэг нь ямар нэг зүйлийг өдөөх, үүсгэх гэсэн утгатай. Бусдын эвшээхийг харах, сонсох нь бидэнд эвшээх хүслийг үүсгэдэг тул «causes» тохирно. · «Seeing, hearing, or even reading about a yawn often triggers one.»
 
 48. According to the cooling hypothesis, why would people yawn less when the air is very hot?
    A. Hot air contains less oxygen than cool air does.
-   B. A yawn would bring in air that could not cool the brain. ✓
+   B. Blood stops flowing to the head when it is hot.
    C. The body produces more carbon dioxide in hot weather.
-   D. Blood stops flowing to the head when it is hot.
+   D. A yawn would bring in air that could not cool the brain. ✓
    *inference* · 2-р догол мөрөнд эвшээх нь агаараар дамжуулан тархийг хөргөдөг гэсэн таамаглалыг тайлбарлаад, агаар биеэс халуун үед «a yawn could no longer cool anything» гэжээ. Тэгэхээр ийм үед эвшээх нь тархийг хөргөхгүй тул бага эвшээнэ. · «when a yawn could no longer cool anything»
 
 49. How does the third paragraph relate to the first two paragraphs?
@@ -375,7 +375,7 @@ A dialect is a variety of a language that is associated with a particular region
 
 50. According to the passage, which of the following is true of contagious yawning?
    A. It is most common among strangers.
-   B. It happens only when people see a yawn.
-   C. It is uncommon in very young children. ✓
+   B. It is uncommon in very young children. ✓
+   C. It happens only when people see a yawn.
    D. It was first noticed in the 1980s.
-   *factual* · 3-р догол мөрөнд халдварт эвшээх нь бага насны хүүхдэд ховор гэжээ. Танихгүй хүмүүсээс илүү найз, хамаатнуудын дунд түгээмэл тул A, сонсох, уншихад ч үүсдэг тул B буруу. · «Such contagion is rare in very young children»
+   *factual* · 3-р догол мөрөнд халдварт эвшээх нь бага насны хүүхдэд ховор гэжээ. Танихгүй хүмүүсээс илүү найз, хамаатнуудын дунд түгээмэл тул A, сонсох, уншихад ч үүсдэг тул C буруу. · «Such contagion is rare in very young children»

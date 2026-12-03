@@ -16,7 +16,7 @@ export function FreeMockTile({ mock }: { mock: FreeMock }) {
   return <Link className={styles.tile} href={"/exams/" + mock.slug} data-free-mock={mock.slug}>
     <span className={styles.badge}>Үнэгүй хагас mock</span>
     <strong>{freeMockLabel(mock)}</strong>
-    <span className={styles.meta}>{mock.questions} асуулт · {mock.minutes} минут{mock.listening ? " · сонсох audio-той" : ""}</span>
+    <span className={styles.meta}>{mock.questions} асуулт · {mock.minutes} минут{mock.listening ? " · сонсох audio-той" : ""}{mock.program === "hsk" ? " · HSK 2.0 хэлбэр" : ""}</span>
     <span className={styles.go} aria-hidden="true">Эхлэх →</span>
   </Link>;
 }

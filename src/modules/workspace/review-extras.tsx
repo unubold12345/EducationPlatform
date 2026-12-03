@@ -9,6 +9,8 @@ import { hskLevel } from "@/modules/exams/hsk/catalog";
 import { KoreanText, topikChars } from "@/modules/exams/topik/text";
 import { CIRCLED, TopikGroupHead, TopikQuestion, TopikWriting, gapValues } from "@/modules/exams/topik/view";
 import { TOPIK_LEVELS, topikGrade, topikLevel, topikName } from "@/modules/exams/topik/catalog";
+import { ToeflWritingTask } from "@/modules/exams/toefl/view";
+import { RichText } from "@/modules/exams/rich-text";
 import "@/modules/exams/hsk/hsk.css";
 import "@/modules/exams/topik/topik.css";
 import "@/modules/exams/toefl/toefl.css";
@@ -19,7 +21,7 @@ const MockSpeakingReport = dynamic(() => import("@/modules/exams/speaking-examin
 /**
  * Each programme's own result details inside the Review page (2026-11-19, replacing the separate result pages):
  * HSK's practice score (100 per section), TOPIK's level with the Writing self-check, IELTS/TOEFL AI grades and recordings, and the
- * SAT/ЭЕШ notes. TOPIK Writing self-scores stay in this page only and are never saved or sent, as before.
+ * SAT/ЭЕШ notes. TOPIK Writing self-scores stay on this device (localStorage, review.tsx) and are never sent or graded.
  */
 type Review = NonNullable<PublicExamAttempt["report"]>["reviews"][number];
 export type SelfScores = Record<string, number>;
@@ -118,7 +120,8 @@ export function ReviewExtras({ attempt, examiner, self, readings, onReadings, on
 }
 
 /**
- * HSK and TOPIK questions keep their own printed layout (pictures, dialogue groups, ①–④, Writing grids) in the review.
+ * HSK and TOPIK questions keep their own printed layout (pictures, dialogue groups, ①–④, Writing grids) in the review,
+ * and TOEFL's Complete the Words, Build a Sentence and writing tasks show what the paper printed (2026-12-03).
  * Returns null for the shared layout. `hideExplanation`: the TOPIK Writing block already shows the rubric.
  */
 export function programQuestion(attempt: PublicExamAttempt, review: Review, state: { self: SelfScores; onSelf: (number: string, value: number) => void; readings: boolean }): { body: ReactNode; transcript?: ReactNode; hideExplanation?: boolean } | null {
@@ -144,6 +147,44 @@ export function programQuestion(attempt: PublicExamAttempt, review: Review, stat
       <Answers review={review} lang="ko" />
     </div>, transcript };
   }
+  if (attempt.program === "toefl") return toeflQuestion(review);
+  return null;
+}
+
+/** TOEFL: the paragraph with this word's gap, the Build a Sentence exchange, or the email / discussion task. */
+function toeflQuestion(review: Review): { body: ReactNode } | null {
+  const group = review.toeflGroup, item = review.toefl;
+  if (item?.gap && group?.layout === "words") {
+    const word = item.gap.prefix + review.selected.replace(/\s+$/, "");
+    return { body: <div className="toefl-review wsp-program-question">
+      {review.instructions ? <div className="wsp-question-note" lang="en"><RichText text={review.instructions} /></div> : null}
+      <div className="toefl-words"><p lang="en">{group.segments.map((part, at) => typeof part === "string" ? <span key={at}>{part}</span>
+        : <mark key={at} className={"toefl-review-gap" + (part.q === review.id ? " is-current" : "")} aria-current={part.q === review.id ? "true" : undefined}>
+          {part.prefix ?? ""}{part.q === review.id ? <u>{review.selected.trim() ? review.selected : "_".repeat(part.missing ?? 1)}</u> : "_".repeat(part.missing ?? 1)}</mark>)}</p></div>
+      <dl className="wsp-answers">
+        <div><dt>Таны хариу</dt><dd lang="en">{review.selected.trim() ? word : <span className="wsp-muted">Хариулаагүй</span>}</dd></div>
+        <div><dt>Зөв хариу</dt><dd lang="en">{review.answer}</dd></div>
+      </dl>
+    </div> };
+  }
+  if (item?.build) {
+    const build = item.build;
+    return { body: <div className="toefl-review wsp-program-question">
+      <div className="toefl-build">
+        <p className="toefl-build-line" lang="en"><span className="toefl-speaker" aria-hidden="true">A</span>{build.context}</p>
+        <p className="toefl-build-reply" lang="en"><span className="toefl-speaker" aria-hidden="true">B</span>{build.prefix ? <span className="toefl-build-fixed">{build.prefix}</span> : null}<span className="toefl-review-blanks">{Array.from({ length: build.slots }, () => "____").join(" ")}</span>{build.suffix ? <span className="toefl-build-fixed">{build.suffix}</span> : null}<span className="toefl-build-end">{build.end}</span></p>
+        <p className="toefl-review-chips" lang="en">{build.chips.map((chip, at) => <span key={chip + at} className="toefl-chip">{chip}</span>)}</p>
+      </div>
+      <dl className="wsp-answers">
+        <div><dt>Таны хариу</dt><dd lang="en">{review.selected.trim() ? [build.prefix, review.selected, build.suffix].filter(Boolean).join(" ") + build.end : <span className="wsp-muted">Хариулаагүй</span>}</dd></div>
+        <div><dt>Зөв хариу</dt><dd lang="en">{review.answer}</dd></div>
+      </dl>
+    </div> };
+  }
+  if (group?.layout === "email" || group?.layout === "discussion") return { body: <div className="toefl-review wsp-program-question">
+    <details className="wsp-material" open><summary>Даалгавар</summary><ToeflWritingTask group={group} /></details>
+    <dl className="wsp-answers"><div><dt>Таны хариу</dt><dd lang="en" className="toefl-review-essay">{review.selected.trim() || <span className="wsp-muted">Хариулаагүй</span>}</dd></div></dl>
+  </div> };
   return null;
 }
 

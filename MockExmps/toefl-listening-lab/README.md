@@ -69,5 +69,9 @@ python -B MockExmps/toefl-listening-lab/_source/build.py
   spellings and names ("loan"/"lone", "enroll"/"enrol", "Rowland"/"Roland"). Worth a human ear first: 06 `r-02`
   ("jazz band"), 04 `r-19` ("six more"), 07 `r-17` ("great aunt"), 06 `r-29` ("the Maya"), 09 `l-40` ("Hi, Noor").
   The full list is in `audio-validation.json`. Average pace about 172 words a minute.
+- Answer letters redrawn (2026-12-03, Claude Code, Opus 5.5): the keys had run in fours (each letter once in 122 of 140 runs of four, and tests 01/06, 02/07, 03/08 and 04/09 shared most letters), so
+  `scripts/maintenance/toefl-workshop-rekey.py` swapped 463 keys with the option at their new letter and those two letters
+  in the Mongolian explanation; nothing else changed. `build.py` (the mocks' `check_keys`) now refuses more than one such
+  run in a module of up to 15 questions, two in a longer one. `src/modules/toefl-listening/rekey.json` carries saved progress over.
 
 Not done: no teacher has reviewed the tests or the Mongolian explanations, and nobody has listened to the audio.

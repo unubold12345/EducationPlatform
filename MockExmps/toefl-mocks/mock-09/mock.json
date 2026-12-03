@@ -91,11 +91,11 @@
             "q": "A student loses coins in the machine at 5 p.m. on a Friday. When is the earliest that the student can get the money back?",
             "options": [
               "On Friday evening, in cash",
-              "On Monday, from 9 a.m.",
+              "On Saturday, at the front desk",
               "On Tuesday morning",
-              "On Saturday, at the front desk"
+              "On Monday, from 9 a.m."
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "inference",
             "why": "Refunds are paid at the front desk of Tennant Hall, which is open 'on weekdays from 9 a.m. to 4 p.m.' By 5 p.m. on Friday it has closed, so the next chance is Monday morning. Tuesday is when the technician is expected.",
             "number": 21
@@ -124,12 +124,12 @@
           {
             "q": "By what time should Bilal reach the food bank on Saturday?",
             "options": [
-              "8:50 a.m.",
+              "12:20 p.m.",
               "9:00 a.m.",
               "9:10 a.m.",
-              "12:20 p.m."
+              "8:50 a.m."
             ],
-            "answer": "A",
+            "answer": "D",
             "kind": "inference",
             "why": "The shift starts at 9:00 a.m., and he is asked to 'arrive ten minutes early', which is 8:50.",
             "number": 23
@@ -137,12 +137,12 @@
           {
             "q": "What can be inferred about Bilal?",
             "options": [
-              "He will sort the donated cans on his own.",
+              "He has not worked at this food bank before.",
               "He has to bring an apron from home.",
               "He must find his own replacement if he cancels.",
-              "He has not worked at this food bank before."
+              "He will sort the donated cans on his own."
             ],
-            "answer": "D",
+            "answer": "A",
             "kind": "inference",
             "why": "Ms. Kowalczyk thanks him 'for signing up' and wants him early 'so that I can show you around before your first shift'. He will work 'with two other volunteers', the food bank gives him 'gloves and an apron', and she is the one who will 'find a replacement'.",
             "number": 24
@@ -150,12 +150,12 @@
           {
             "q": "Which of the following is Bilal NOT asked to do?",
             "options": [
-              "Bring gloves to wear while he works",
               "Go in by the door on Tanner Street",
+              "Bring gloves to wear while he works",
               "Wear shoes that cover his feet",
               "Phone by Friday noon if he cannot come"
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "negative",
             "why": "'We will give you gloves and an apron.' The side entrance on Tanner Street, closed shoes and a call by Friday noon are all requested.",
             "number": 25
@@ -184,12 +184,12 @@
           {
             "q": "Why will Idris ask their mother to visit Aunt Celia on Sunday?",
             "options": [
-              "Because Aunt Celia is busy on Saturday afternoon",
-              "Because he needs her to meet the 4:40 train",
               "So that their mother is at home when Salma arrives",
+              "Because he needs her to meet the 4:40 train",
+              "Because Aunt Celia is busy on Saturday afternoon",
               "So that Salma's train can arrive a day later"
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "inference",
             "why": "Salma arrives on Saturday at 4:40, and their mother is 'planning to visit Aunt Celia on Saturday afternoon', so she would be out when the surprise visitor comes. Idris himself meets the train.",
             "number": 27
@@ -205,12 +205,12 @@
           {
             "q": "A passenger wants to take a bicycle to Gannet Point on a Tuesday and arrive before 9:00 a.m. Which train should the passenger take?",
             "options": [
-              "The 6:15 a.m. train",
               "The 7:45 a.m. train",
+              "The 6:15 a.m. train",
               "The 10:30 a.m. train",
               "The 1:10 p.m. train"
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "inference",
             "why": "The 7:45 is an express, and bicycles are not carried on the express services; the 10:30 arrives at 11:20. Only the 6:15 takes bicycles and arrives before 9:00.",
             "number": 28
@@ -218,12 +218,12 @@
           {
             "q": "How is the 5:40 p.m. train on a Saturday different from the 5:40 p.m. train on a Wednesday?",
             "options": [
-              "It stops at Wren Lake and Dunmore.",
-              "It lets passengers reserve a seat.",
               "It is $2 cheaper at the machine.",
+              "It lets passengers reserve a seat.",
+              "It stops at Wren Lake and Dunmore.",
               "It is the only train of the day."
             ],
-            "answer": "A",
+            "answer": "C",
             "kind": "inference",
             "why": "On weekdays the 5:40 is an express, and 'express trains do not stop at Wren Lake or Dunmore'. On Saturdays and Sundays both trains 'stop at every station'. Seats can never be reserved, and the 10:30 a.m. train also runs.",
             "number": 29
@@ -231,12 +231,12 @@
           {
             "q": "Which passenger will pay an extra $2?",
             "options": [
-              "One who takes a bicycle on the 6:15 a.m. train",
-              "One who rides either of the express services",
               "One who pays for a ticket after getting on",
+              "One who rides either of the express services",
+              "One who takes a bicycle on the 6:15 a.m. train",
               "One who travels on a Saturday or a Sunday"
             ],
-            "answer": "C",
+            "answer": "A",
             "kind": "detail",
             "why": "'Tickets bought on the train cost $2 more than tickets bought from a station machine.' The notes give no extra charge for bicycles, express trains or weekends.",
             "number": 30
@@ -257,11 +257,11 @@
             "q": "According to the passage, what did factory owners hope to gain by offering a free Saturday afternoon?",
             "options": [
               "A share of the money spent on Saturday outings",
-              "Workers who would turn up every Monday",
               "Craftsmen willing to be paid for each item made",
+              "Workers who would turn up every Monday",
               "A longer working day from Tuesday to Friday"
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "factual",
             "why": "Paragraph 2: owners 'could never predict how many workers would appear', so they proposed that 'if employees came reliably on Monday, they could leave early on Saturday afternoon'.",
             "number": 31
@@ -295,12 +295,12 @@
           {
             "q": "The word \"scarce\" in the passage is closest in meaning to",
             "options": [
-              "low-paid",
               "in short supply",
+              "low-paid",
               "skilled",
               "tiring"
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "vocabulary",
             "why": "Scarce means hard to get because there is little of it: in the crisis there was too little work, so it was shared out.",
             "number": 34

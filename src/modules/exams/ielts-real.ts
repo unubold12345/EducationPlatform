@@ -43,6 +43,7 @@ export function withRealListening(exam: ExamDefinition): ExamDefinition {
     question.id = `${question.id}-r${revised.version}`;
     return question as ExamQuestion;
   });
+  pairLetters(listening);
   revised.stages[0].questions = listening;
   // The answer-check stage shows the same Listening questions.
   revised.stages[1].questions = listening;
@@ -51,6 +52,28 @@ export function withRealListening(exam: ExamDefinition): ExamDefinition {
     (_, rev: string | undefined, number: string, full: string | undefined) => `${rev ? "Revised practice" : "Practice"} form ${number}: four recorded Listening sections, three original ${full ?? ""}Reading passages`,
   );
   return revised;
+}
+
+/**
+ * "Choose TWO / THREE letters" (answer 1 of N … N of N): the recorded sets asked for the letters in alphabetical order;
+ * IELTS accepts them in any order (2026-12-03). Every question of a set takes any keyed letter; the engine scores a
+ * letter given more than once in the set once (`letters`). Typed sets ("in the order you hear them") keep their order.
+ */
+function pairLetters(questions: ExamQuestion[]) {
+  for (let i = 0; i < questions.length; i++) {
+    const size = Number(/\(answer 1 of (\d)\)/.exec(questions[i].prompt)?.[1] ?? 0);
+    const set = questions.slice(i, i + size);
+    if (size < 2 || set.length !== size || !set.every((question, at) => question.kind === "choice" && question.prompt.includes(`(answer ${at + 1} of ${size})`))) continue;
+    const keys = set.flatMap(question => question.answers), ids = set.map(question => question.id);
+    const word = size === 2 ? "two" : "three";
+    set.forEach((question, at) => {
+      question.answers = keys;
+      question.letters = { ids, at };
+      question.prompt = question.prompt.replace(`Give the ${word} letters in alphabetical order, one per question.`, `Give the ${word} letters in any order, one per question.`);
+      question.explanation = `Answers: ${keys.join("; ")}, in any order. A letter given for more than one of these questions scores once.`;
+    });
+    i += size - 1;
+  }
 }
 
 /** The four Listening scripts of a mock on audio revision 4, for practice mode after a question is checked. */

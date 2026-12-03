@@ -1,6 +1,6 @@
 import { ApiError,apiFailure,apiUser,checkOrigin,privateJson } from "@/lib/api";
 import { getDb } from "@/lib/db";
-import { ownMock } from "@/modules/exams/service";
+import { ENDED_STATUS, ownMock } from "@/modules/exams/service";
 import type { ExamState } from "@/modules/exams/types";
 import { stageSeconds } from "@/modules/exams/engine";
 type Context={params:Promise<{id:string;stageId:string}>};
@@ -26,6 +26,11 @@ export async function PUT(request:Request,{params}:Context) {
       const old=await getDb().mockRecording.findUnique({where:{attemptId_stageId:{attemptId:id,stageId}},select:{data:true,mime:true}});
       if(!old)throw error;
       if(old.mime!==mime||!Buffer.from(old.data).equals(data))throw new ApiError(409,"Энэ хэсгийн өмнөх клип хадгалагдсан. Шинэ клипээ татаж хадгална уу.");
+    }
+    // The sitting may have been stopped while the body was read; a stopped sitting keeps no recordings.
+    if(await getDb().mockAttempt.findFirst({where:{id,status:ENDED_STATUS},select:{id:true}})){
+      await getDb().mockRecording.deleteMany({where:{attemptId:id}});
+      throw new ApiError(410,"Энэ шалгалтыг зогсоосон тул хариу, үр дүн хадгалагдаагүй.");
     }
     return privateJson({saved:true});
   }catch(error){return apiFailure(error);}

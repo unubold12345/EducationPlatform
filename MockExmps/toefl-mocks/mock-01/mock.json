@@ -90,12 +90,12 @@
           {
             "q": "What is the main purpose of the notice?",
             "options": [
-              "To ask residents to clear a room before work starts there",
-              "To announce that the racks behind the building are being replaced",
               "To explain how to get a space on the new racks",
+              "To announce that the racks behind the building are being replaced",
+              "To ask residents to clear a room before work starts there",
               "To warn residents that bikes left outdoors will be removed"
             ],
-            "answer": "A",
+            "answer": "C",
             "kind": "purpose",
             "why": "The room 'will be closed' while new racks are installed, and residents are told: 'Please remove your bicycle by Sunday evening.' The new racks go in the room, not behind the building.",
             "number": 21
@@ -104,11 +104,11 @@
             "q": "A resident does nothing after reading the notice. Where will that resident's bicycle most likely be on Tuesday, March 10?",
             "options": [
               "Locked inside the closed storage room",
-              "On one of the new racks in the bike room",
+              "Behind Harlow Hall, with no cover",
               "In the Housing Office, waiting for its owner",
-              "Behind Harlow Hall, with no cover"
+              "On one of the new racks in the bike room"
             ],
-            "answer": "D",
+            "answer": "B",
             "kind": "inference",
             "why": "'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed and the new racks are not ready until Thursday.",
             "number": 22
@@ -137,12 +137,12 @@
           {
             "q": "If Mr. Okafor never answers the email, what will most likely happen?",
             "options": [
-              "The price of one book will be returned to him on May 12.",
               "The Night Garden will reach him some time after May 20.",
+              "The price of one book will be returned to him on May 12.",
               "Another title will be mailed to him in place of the missing one.",
               "All three books will arrive together within four business days."
             ],
-            "answer": "B",
+            "answer": "A",
             "kind": "inference",
             "why": "'If we do not hear from you, we will send the book when it becomes available', and new copies are expected on May 20.",
             "number": 24
@@ -152,10 +152,10 @@
             "options": [
               "Getting the missing book later without paying more for delivery",
               "Swapping the missing book for a different one",
-              "Having all three books sent to him in a single package",
-              "Being paid back in full for the missing book"
+              "Being paid back in full for the missing book",
+              "Having all three books sent to him in a single package"
             ],
-            "answer": "C",
+            "answer": "D",
             "kind": "negative",
             "why": "He may wait 'at no extra shipping cost', 'replace it with another title' or cancel 'for a full refund'. Two books 'were shipped this morning', so one package is not possible or offered.",
             "number": 25
@@ -172,11 +172,11 @@
             "q": "Why does Maya send a message to Leo?",
             "options": [
               "To check what time he will be back for dinner",
-              "To get him to pick up something she needs",
               "To ask him to help her cut the vegetables",
+              "To get him to pick up something she needs",
               "To find out what else they have run out of"
             ],
-            "answer": "B",
+            "answer": "C",
             "kind": "purpose",
             "why": "'We're out of rice, and I need it for dinner tonight.' It is Leo who asks whether anything else is needed.",
             "number": 26
@@ -184,12 +184,12 @@
           {
             "q": "What can be inferred about Leo?",
             "options": [
-              "He will need twenty minutes to find the rice.",
+              "He had finished his shopping when Maya wrote.",
               "He expects Maya to wait for him before she starts cooking.",
               "He thinks they need more than rice for dinner.",
-              "He had finished his shopping when Maya wrote."
+              "He will need twenty minutes to find the rice."
             ],
-            "answer": "D",
+            "answer": "A",
             "kind": "inference",
             "why": "'I just paid, but I can go back in' shows he was done. Twenty minutes is the time until he is home, and he answers 'OK' when Maya says she will start on the vegetables.",
             "number": 27
@@ -219,11 +219,11 @@
             "q": "For which visitor would the monthly pass cost less than paying for each visit?",
             "options": [
               "An adult who swims laps on four weekday mornings a month",
-              "An adult who uses the pool ten times a month",
+              "A two-year-old who comes with a parent every weekend",
               "A ten-year-old who comes twelve times a month",
-              "A two-year-old who comes with a parent every weekend"
+              "An adult who uses the pool ten times a month"
             ],
-            "answer": "B",
+            "answer": "D",
             "kind": "inference",
             "why": "The pass is $40. Ten adult visits at $5 cost $50. Four adult visits cost $20, twelve visits by a child under 12 cost $36, and children under 3 are free.",
             "number": 29
@@ -232,11 +232,11 @@
             "q": "Lightning is reported near the pool at 5:45 p.m. on a Sunday. What will most likely happen?",
             "options": [
               "Swimmers will be let back into the water at 6:15 p.m.",
-              "The pool will stay open half an hour later than usual.",
               "No one will swim there again until the next morning.",
+              "The pool will stay open half an hour later than usual.",
               "Only people swimming laps will be allowed to stay."
             ],
-            "answer": "C",
+            "answer": "B",
             "kind": "inference",
             "why": "'The pool closes for 30 minutes whenever lightning is reported', and on Sundays it closes for the day at 6:00 p.m., before the 30 minutes are over.",
             "number": 30
@@ -256,12 +256,12 @@
           {
             "q": "According to the passage, why is the noise of a city a particular problem for birds?",
             "options": [
-              "It covers the sounds they use to find mates and hold territory.",
               "It keeps them awake at the hours when they would normally rest.",
+              "It covers the sounds they use to find mates and hold territory.",
               "It is pitched higher than the songs that most species can produce.",
               "It drives the females of many species out of urban areas."
             ],
-            "answer": "A",
+            "answer": "B",
             "kind": "factual",
             "why": "Paragraph 1: birds 'rely on song to attract mates and defend their territory', and 'a song that cannot be heard is of little use'. The noise itself is 'low-pitched'.",
             "number": 31
@@ -309,11 +309,11 @@
             "q": "How does the third paragraph relate to the second paragraph?",
             "options": [
               "It reports later studies that disprove the findings in the second.",
-              "It explains how the birds in the second acquire their new songs.",
               "It sets out the costs and limits of the changes in the second.",
+              "It explains how the birds in the second acquire their new songs.",
               "It adds further species to the examples given in the second."
             ],
-            "answer": "C",
+            "answer": "B",
             "kind": "paragraph_relationship",
             "why": "Paragraph 2 lists the adjustments; paragraph 3 begins 'Such flexibility has limits, however' and names what they cost: energy, rest and attractiveness.",
             "number": 35

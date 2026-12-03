@@ -6,7 +6,7 @@ import { findExam, allExamSlugs } from '../src/modules/exams/definitions.ts';
 import { hskMocks, hskLevel } from '../src/modules/exams/hsk/catalog.ts';
 import { createExamState, expireStages, makeReport, stageFor, validateExamEdit, editExam, isCorrect } from '../src/modules/exams/engine.ts';
 import { mockPractice } from '../src/modules/exam-practice/form.ts';
-import { audioPath, audioSetOf, listeningFile, listeningParts, listeningPosition, hskQuestionAudio, hskPlayingItem } from '../src/modules/exams/audio-files.ts';
+import { audioPath, audioSetOf, listeningFile, listeningParts, listeningPosition, hskQuestionAudio, hskPlayingItem, snapshotAudioRevision } from '../src/modules/exams/audio-files.ts';
 import { validateContentShape, validateAnswerKeys } from '../src/modules/content/validation.ts';
 import { hskChoices, hskDescription } from '../src/modules/exams/hsk/describe.ts';
 const json=path=>JSON.parse(readFileSync(path,'utf8'));
@@ -104,7 +104,10 @@ test('HSK pictures are served answer-free files, and printed Chinese carries pin
  // The free HSK 1 mock still shows the shared HSK 2.0 example pictures that this build copies.
  for(const name of readFileSync('assets/free-mocks/hsk1-free.json','utf8').matchAll(/\/exam-assets\/hsk\/examples\/[a-z0-9-]+\.svg/g))files.add('public'+name[0]);
  const served=readdirSync('public/exam-assets/hsk',{recursive:true}).filter(name=>String(name).endsWith('.svg'));
- assert.equal(served.length,files.size,'every served picture is used');
+ // Pictures older results name stay served (2026-12-03): the 29 the HSK 2.0 papers of Mocks 01–03 used. A build never
+ // removes or overwrites one (build-hsk-mocks.mjs), so this count only grows when a picture changes.
+ const kept=served.map(name=>'public/exam-assets/hsk/'+String(name).replaceAll('\\','/')).filter(file=>!files.has(file));
+ assert.equal(kept.length,29,'every served picture is used now or by an older result');
 });
 
 test('HSK snapshots grade every section, lock Listening after its deadline and keep transcripts for review',()=>{
@@ -215,4 +218,20 @@ test('HSK slugs, pictures and audio stay out of the offline packs, and the packs
  const config=readFileSync('next.config.ts','utf8');
  assert.ok(config.includes('"./assets/hsk/*.json"'));assert.ok(config.includes('"/api/mock-attempts/*/audio/hsk":["./assets/hsk-audio/*.mp3"]'));
  for(const meta of hskMocks)assert.ok(!JSON.stringify(meta).match(/answer|script/i));
+});
+
+test('a sitting of an HSK 2.0 paper plays its own recordings, not the HSK 3.0 files that took their names (2026-12-03)',()=>{
+ for(const slug of ['hsk1-mock-01','hsk1-mock-02','hsk1-mock-03','hsk2-mock-01','hsk2-mock-02','hsk2-mock-03']){
+  const current=findExam(slug);
+  assert.equal(snapshotAudioRevision(current),undefined,slug);
+  const revision=snapshotAudioRevision({...current,version:1});
+  assert.equal(revision,0,slug);
+  assert.equal(audioSetOf(slug,revision),'hsk-legacy');assert.equal(audioPath(slug,revision),'/audio/hsk-legacy');
+  assert.equal(listeningParts(slug,revision).length,4);
+  for(let part=1;part<=4;part++)assert.ok(existsSync('assets/hsk-audio-legacy/'+listeningFile(slug,part,revision)),slug+' part '+part);
+  assert.equal(listeningFile(slug,5,revision),undefined);
+  assert.equal(audioSetOf(slug,1),'hsk');
+ }
+ assert.equal(snapshotAudioRevision({...findExam('hsk1-mock-04'),version:1}),undefined,'forms 04–06 were never HSK 2.0');
+ assert.ok(readFileSync('next.config.ts','utf8').includes('"/api/mock-attempts/*/audio/hsk-legacy":["./assets/hsk-audio-legacy/*.mp3"]'));
 });

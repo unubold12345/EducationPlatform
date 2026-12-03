@@ -8,6 +8,8 @@ export type PracticeSubject = "sat" | "ielts" | "toefl" | "jlpt" | "hsk" | "topi
 export type PracticeQuestion = {
   id: string; section: string; label: string; domain: string; kind: PracticeKind;
   prompt?: string; passage?: string; options?: string[]; maxWords?: number; minWords?: number;
+  /** A typed answer's box: 5 characters, 6 with a minus sign (SAT). */
+  maxChars?: number;
   audioPart?: number;
   figure?: ExamFigure;
   points?: number;
@@ -35,7 +37,9 @@ export type PracticeForm = {
 };
 /** Stored per question at its first check. `correct` is null for work a person has to review. */
 export type PracticeResult = { correct: boolean | null };
-export type PracticeReveal = PracticeResult & { answer: string; answerValue?: string; explanation: string; transcript?: string; points?: number };
+export type PracticeReveal = PracticeResult & { answer: string; answerValue?: string;
+  /** Every keyed choice value of an IELTS "Choose TWO/THREE letters" question; any one of them scores. */
+  answerValues?: string[]; explanation: string; transcript?: string; points?: number };
 export type PracticeProgress = { responses: Record<string, string>; flags: string[]; results: Record<string, PracticeResult> };
 export type PracticeView = { form: PracticeForm; responses: Record<string, string>; flags: string[]; reveals: Record<string, PracticeReveal> };
 export type PracticeEdit = { responses?: Record<string, string>; flags?: string[]; retry?: string[] };

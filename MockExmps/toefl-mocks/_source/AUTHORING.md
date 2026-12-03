@@ -123,7 +123,9 @@ amount a strong speaker says in 45 seconds.
    answered without it.
 5. **Keys follow the plan.** `key_plan.py` gives the answer letter of every four-option question of every form
    (drawn by `make_key_plan.py` so that no two forms share a pattern); the builder refuses any other letter. Put
-   the key where the plan says before you write the distractors.
+   the key where the plan says before you write the distractors. A module may have at most one run of four questions
+   (1-4, 5-8, ...) that uses each letter once, two if it has more than 15 questions; `make_key_plan.py` redraws only a
+   module that breaks a rule, and `swap_to_plan.py` then moves the keys.
 6. **Length is no clue.** In each module the key is the single longest option in 10 to 38 % of the questions and
    the single shortest in 10 to 38 % (the builder counts characters). Since 2026-12-01 also, in each sitting (Module 1
    + Lower, Module 1 + Upper) of Reading and of Listening, "always pick the longest option", the 2nd longest, the 3rd

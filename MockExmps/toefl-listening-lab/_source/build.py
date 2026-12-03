@@ -244,7 +244,7 @@ def validate(test: dict, rep) -> None:
             rep.err(f"{tag} {module}", f"only {indirect_hint} Choose a Response keys are indirect (at least 8 of 12)")
         tb.check_keys(module_keys, f"{tag} {module}", rep)
         all_keys += module_keys
-    tb.check_keys(all_keys, f"{tag} (all modules)", rep, 0.19, 0.31)
+    tb.check_keys(all_keys, f"{tag} (all modules)", rep, 0.19, 0.31, module=False)
     accents = Counter(v.split("-")[1] for v in voices if v in tb.VOICES)
     for accent in ("US", "UK", "AU"):
         if accents[accent] < 6:

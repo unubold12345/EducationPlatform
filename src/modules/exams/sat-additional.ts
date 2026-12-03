@@ -32,6 +32,40 @@ const parabolas: Record<number, { k: number; roots: [number, number] }> = {
 };
 // (An upward parabola with both zeros negative would rise through the y-axis into its label at the top of the grid.)
 
+type Item = [prompt: string, answer: string, wrong: string[], explanation: string];
+const FD = "Give a fraction or decimal.";
+// Q18 of forms 03–09 (2026-12-03): each form asks for its probability in a different setting and representation; form 02
+// keeps the item it always had. Until then every form repeated one template per route with new numbers.
+const probabilityItems: Record<Route, Record<number, Item>> = {
+  first: {
+    3: [`A survey asked 40 students how they travel to school: 14 walk, 10 cycle, and 16 take the bus. If one of these students is chosen at random, what is the probability that the student does not take the bus? ${FD}`, "3/5", ["2/5", "3/2", "7/20"], "14 + 10 = 24 of the 40 students walk or cycle: 24/40 = 3/5."],
+    4: [`A fair six-sided number cube, with faces numbered 1 through 6, is rolled once. What is the probability that the number rolled is a factor of 6? ${FD}`, "2/3", ["1/2", "1/3", "4/3"], "The factors of 6 on the cube are 1, 2, 3 and 6: 4 of the 6 equally likely faces, and 4/6 = 2/3."],
+    5: [`An integer is chosen at random from the integers 1 through 30. What is the probability that it is a multiple of 4? ${FD}`, "7/30", ["1/4", "7/23", "4/15"], "The multiples of 4 are 4, 8, …, 28: 7 of the 30 integers, so the probability is 7/30."],
+    6: [`The marbles in a jar are red, green, and yellow in the ratio 2 : 3 : 7. If a marble is chosen at random, what is the probability that it is green? ${FD}`, "1/4", ["3/7", "1/3", "3/4"], "Green makes up 3 of every 2 + 3 + 7 = 12 marbles, so the probability is 3/12 = 1/4."],
+    7: [`In a class of 32 students, 9 have no siblings, 14 have exactly one sibling, and the rest have two or more. If a student is chosen at random, what is the probability that the student has at least one sibling? ${FD}`, "23/32", ["7/16", "9/32", "9/23"], "32 − 9 = 23 students have at least one sibling, so the probability is 23/32."],
+    8: ["A bag contains 40 tiles. The probability that a tile chosen at random from the bag is red is 3/8. How many of the tiles are red?", "15", ["25", "8", "5"], "Red tiles make up 3/8 of the bag: (3/8) × 40 = 15."],
+    9: [`Each letter of the word STATISTICS is written on its own card, and one card is chosen at random. What is the probability that the card shows the letter T? ${FD}`, "3/10", ["1/10", "1/5", "3/7"], "STATISTICS has 10 letters, and 3 of them are T, so the probability is 3/10."],
+  },
+  lower: {
+    3: [`A fair six-sided number cube, with faces numbered 1 through 6, is rolled once. What is the probability that the number rolled is greater than 4? ${FD}`, "1/3", ["2/3", "1/2", "1/6"], "Only 5 and 6 are greater than 4: 2 of the 6 faces, and 2/6 = 1/3."],
+    4: [`A box holds 6 lemon, 9 cherry, and 5 lime sweets. One sweet is taken at random. What is the probability that it is not cherry? ${FD}`, "11/20", ["9/20", "11/9", "3/10"], "6 + 5 = 11 of the 20 sweets are not cherry, so the probability is 11/20."],
+    5: [`A class has 12 boys and 18 girls. One student is chosen at random to lead a project. What is the probability that the student is a girl? ${FD}`, "3/5", ["2/5", "2/3", "3/2"], "18 of the 30 students are girls: 18/30 = 3/5."],
+    6: [`An integer is chosen at random from the integers 1 through 20. What is the probability that it is a multiple of 5? ${FD}`, "1/5", ["1/4", "4/5", "1/20"], "The multiples of 5 are 5, 10, 15 and 20: 4 of the 20 integers, and 4/20 = 1/5."],
+    7: [`The probability that it rains in a town on a given day is 0.35. What is the probability that it does not rain in the town on that day? ${FD}`, "0.65", ["0.35", "0.75", "1.35"], "The two events are complements, so the probability is 1 − 0.35 = 0.65."],
+    8: ["A bag contains 7 green balls and some yellow balls. A ball is chosen at random, and the probability that it is green is 1/4. How many yellow balls are in the bag?", "21", ["28", "3", "4"], "If 7 balls are 1/4 of the bag, the bag holds 28 balls, so 28 − 7 = 21 are yellow."],
+    9: [`A spinner is divided into 8 equal sections numbered 1 through 8. What is the probability that a spin lands on a number less than 4? ${FD}`, "3/8", ["1/2", "3/5", "5/8"], "The numbers 1, 2 and 3 are less than 4: 3 of the 8 sections."],
+  },
+  higher: {
+    3: [`In a survey of 200 adults, 120 own a car. Of the car owners, 45 also own a bicycle, and 30 of the adults without a car own a bicycle. If one of the bicycle owners is chosen at random, what is the probability that this person also owns a car? ${FD}`, "3/5", ["3/8", "9/40", "2/5"], "45 + 30 = 75 adults own a bicycle, and 45 of them own a car: 45/75 = 3/5."],
+    4: [`Of 60 students, 28 study French, 22 study Spanish, and 9 study both languages. If a student is chosen at random, what is the probability that the student studies neither language? ${FD}`, "19/60", ["1/6", "41/60", "3/20"], "28 + 22 − 9 = 41 students study at least one language, so 60 − 41 = 19 study neither: 19/60."],
+    5: [`A box contains 5 red and 3 blue tokens. Two tokens are drawn at random without replacement. What is the probability that both tokens are red? ${FD}`, "5/14", ["25/64", "15/56", "4/7"], "The first token is red with probability 5/8; then 4 of the remaining 7 are red: (5/8)(4/7) = 20/56 = 5/14."],
+    6: [`At a school, 60% of the students play a sport, and 25% of the students who play a sport play football. What is the probability that a randomly chosen student plays football? ${FD}`, "0.15", ["0.25", "0.35", "0.6"], "Football players are 25% of the 60% who play a sport: 0.25 × 0.6 = 0.15."],
+    7: [`A fair coin is flipped 3 times. What is the probability of getting at least one head? ${FD}`, "7/8", ["1/8", "3/8", "1/2"], "The only outcome with no head is TTT, with probability (1/2)³ = 1/8, so the probability is 1 − 1/8 = 7/8."],
+    8: [`A point is chosen at random inside a rectangle that is 10 units long and 8 units wide. A square with side length 4 units lies inside the rectangle. What is the probability that the point lies inside the square? ${FD}`, "1/5", ["2/5", "4/5", "1/2"], "The square's area is 16 and the rectangle's is 80, so the probability is 16/80 = 1/5."],
+    9: [`A café served 150 customers: 90 ordered coffee and 60 ordered tea. Of the coffee orders, 54 were large, and of the tea orders, 18 were large. If a customer who ordered a large drink is chosen at random, what is the probability that the drink was tea? ${FD}`, "1/4", ["3/10", "3/25", "3/4"], "54 + 18 = 72 drinks were large, and 18 of them were tea: 18/72 = 1/4."],
+  },
+};
+
 // Parallel authored forms: values, contexts and evidence change between papers. Each route of Module 2 has its own
 // items (2026-11-13): Module 2 no longer repeats Module 1, and the higher route is harder than the lower one.
 // These practice routes are not psychometrically calibrated College Board forms.
@@ -81,7 +115,8 @@ function mathItems(paper: number, route: Route): { question: ExamQuestion; figur
         `${two(1 + up / 100)} × ${two(1 - down / 100)} = ${two(end / 100)}, so the final price is ${end}% of the original${up === down ? "; the two changes do not cancel" : ""}.`);
     }
     add(2, `Group A has ${a} students with a mean score of ${b}. Group B has ${2*a} students with a mean score of ${b+6}. What is the mean score of all ${3*a} students?`, b+4, [b+3, b+6, b+2], `Weight each mean by its group size: (${a}·${b} + ${2*a}·${b+6})/${3*a} = ${b} + 4 = ${b+4}.`);
-    add(2, `Of ${2*(a+b)} students, ${a+b} take art, and ${a} of the art students also take music. If an art student is chosen at random, what is the probability that the student also takes music? Give a fraction or decimal.`, `${a}/${a+b}`, [`${a}/${2*(a+b)}`, `${b}/${a+b}`, `${a+b}/${2*(a+b)}`], `The condition limits the choice to the ${a+b} art students, of whom ${a} take music.`);
+    if (probabilityItems.higher[paper]) add(2, ...probabilityItems.higher[paper]);
+    else add(2, `Of ${2*(a+b)} students, ${a+b} take art, and ${a} of the art students also take music. If an art student is chosen at random, what is the probability that the student also takes music? Give a fraction or decimal.`, `${a}/${a+b}`, [`${a}/${2*(a+b)}`, `${b}/${a+b}`, `${a+b}/${2*(a+b)}`], `The condition limits the choice to the ${a+b} art students, of whom ${a} take music.`);
     add(2, `A model predicts y = ${paper}x + ${a}. At x = ${b}, the observed y is ${paper*b+a+3}. What is the residual (observed minus predicted)?`, 3, [-3, a, paper*b+a], `Predicted y = ${paper*b+a}; ${paper*b+a+3} − ${paper*b+a} = 3.`);
     add(3, `A circle in the xy-plane has equation x² + y² − ${2*a}x + ${2*b}y = ${signed(paper*paper-a*a-b*b)}. What is its radius?`, paper, [2*paper, paper*paper+1, a], `Completing the squares gives (x − ${a})² + (y + ${b})² = ${paper*paper}, so the radius is ${paper}.`);
     add(3, `In the right triangle shown, the hypotenuse has length ${8*paper} and one acute angle measures 30°. What is the length of the side opposite the 30° angle?`, 4*paper, [8*paper, 2*paper, 6*paper], `The side opposite 30° is half the hypotenuse: ${8*paper}/2 = ${4*paper}.`,
@@ -112,7 +147,8 @@ function mathItems(paper: number, route: Route): { question: ExamQuestion; figur
     add(1, `For c > 0, c^${paper} × c^${paper+1} equals which expression?`, `c^${2*paper+1}`, [`c^${paper*(paper+1)}`, "c", `2c^${2*paper+1}`], `Add the exponents: ${paper} + ${paper+1} = ${2*paper+1}.`);
     add(2, `A $${a*20} jacket is reduced by 25%. What is its sale price in dollars?`, a*15, [a*5, a*16, a*25], `The discount is ${a*20} × 0.25 = ${a*5}; subtract it to obtain ${a*15}.`);
     add(2, `${a} values have mean ${b}. Another ${a} values have mean ${b+6}. What is the combined mean?`, b+3, [b, b+6, 2*b+6], `The groups have equal size, so the combined mean is (${b} + ${b+6})/2 = ${b+3}.`);
-    add(2, `A bag contains ${a} blue and ${b} red counters. A counter is chosen at random. What is the probability it is blue? Give a fraction or decimal.`, frac(a, a+b), [`${b}/${a+b}`, `${a}/${b}`, `${a+1}/${a+b}`], `There are ${a} favourable outcomes out of ${a+b} equally likely counters: ${a}/${a+b} = ${frac(a, a+b)}.`);
+    if (probabilityItems.first[paper]) add(2, ...probabilityItems.first[paper]);
+    else add(2, `A bag contains ${a} blue and ${b} red counters. A counter is chosen at random. What is the probability it is blue? Give a fraction or decimal.`, frac(a, a+b), [`${b}/${a+b}`, `${a}/${b}`, `${a+1}/${a+b}`], `There are ${a} favourable outcomes out of ${a+b} equally likely counters: ${a}/${a+b} = ${frac(a, a+b)}.`);
     // 9–30 km/h over 12–33 hours fits a touring cyclist, not a "vehicle".
     add(2, `A touring cyclist covers ${a*b} kilometres in ${b} hours of riding at a constant speed. What is the cyclist's speed in kilometres per hour?`, a, [b, a*b, a+b], `Speed = distance/time = ${a*b}/${b} = ${a}.`);
     add(3, `A circle has equation (x − ${a})² + (y + ${b})² = ${paper*paper}. What is its radius?`, paper, [2*paper, paper*paper+1, paper*paper+paper], `Compare with (x − h)² + (y − k)² = r²; r² = ${paper*paper}, so r = ${paper}.`);
@@ -144,7 +180,8 @@ function mathItems(paper: number, route: Route): { question: ExamQuestion; figur
     add(1, `What is the sum of the solutions of x² − ${a+b}x + ${a*b} = 0?`, a+b, [a*b, b-a, `−${a+b}`], `The solutions are ${a} and ${b}, whose sum is ${a+b}.`);
     add(2, `The price of a ticket rises from $${20*a} to $${25*a}. What is the percent increase?`, "25%", ["20%", "5%", "125%"], `The increase is $${5*a}, and ${5*a}/${20*a} = 0.25, or 25%.`);
     add(2, `What is the median of the data set ${a}, ${a+4}, ${a+1}, ${a+9}, ${a+2}?`, a+2, [a+4, a+1, num(a+3.2)], `In order: ${a}, ${a+1}, ${a+2}, ${a+4}, ${a+9}. The middle value is ${a+2}; ${num(a+3.2)} is the mean.`);
-    add(2, `A spinner has ${a+b} equal sections, and ${b} of them are blue. What is the probability that a spin does not land on blue? Give a fraction or decimal.`, `${a}/${a+b}`, [`${b}/${a+b}`, `${a}/${b}`, `${b}/${a}`], `${a+b} − ${b} = ${a} sections are not blue, so the probability is ${a}/${a+b}.`);
+    if (probabilityItems.lower[paper]) add(2, ...probabilityItems.lower[paper]);
+    else add(2, `A spinner has ${a+b} equal sections, and ${b} of them are blue. What is the probability that a spin does not land on blue? Give a fraction or decimal.`, `${a}/${a+b}`, [`${b}/${a+b}`, `${a}/${b}`, `${b}/${a}`], `${a+b} − ${b} = ${a} sections are not blue, so the probability is ${a}/${a+b}.`);
     add(2, "The graph shows the total number of bottles a machine has filled t minutes after it starts. At this rate, how many bottles will the machine have filled after 10 minutes?", 30*a, [15*a, 33*a, 3*a+10],
       `The line rises ${3*a} bottles for each minute, starting from 0 at t = 0, so after 10 minutes the machine has filled 10 × ${3*a} = ${30*a} bottles.`,
       rateGraph({ rate: 3*a, span: 5, xTitle: "Time, t (minutes)", yTitle: "Bottles filled", alt: `A graph of bottles filled against time t in minutes: a straight line from (0, 0) through (1, ${3*a}) to (5, ${15*a}).` }));
@@ -163,10 +200,10 @@ function mathItems(paper: number, route: Route): { question: ExamQuestion; figur
   const numeric = [3,7,12,17,20,21];
   // A rewritten item gets a new ID so stored results never mix two items. v2: the whole lower route (2026-11-13), the
   // higher route's closing items, and the graph and parallel-line items (2026-11-30); v3: the lower route's rate graph
-  // and isosceles triangle. A figure added to an unchanged question keeps its ID.
-  const version = (i: number) => route === "lower" ? ([18, 20].includes(i) ? 3 : 2)
+  // and isosceles triangle; one more for Q18 of forms 03–09 (probabilityItems). A figure added to an unchanged question keeps its ID.
+  const version = (i: number) => (i === 17 && probabilityItems[route][paper] ? 1 : 0) + (route === "lower" ? ([18, 20].includes(i) ? 3 : 2)
     : route === "higher" ? ([13, 15, 16, 17, 19, 20].includes(i) ? 2 : 1)
-    : [1, 21].includes(i) ? 2 : 1;
+    : [1, 21].includes(i) ? 2 : 1);
   const items = rows.map(([d, prompt, answer, wrong, explanation, figure], i) => {
     const id = `sat-math-${paper}-${route}-${i+1}-v${version(i)}`;
     const q = choice(id, domains[d], "", prompt, answer, wrong, explanation);
@@ -174,8 +211,8 @@ function mathItems(paper: number, route: Route): { question: ExamQuestion; figur
     if (figure) q.figure = satFigureRef(id, figure);
     return { question: {...satGridAnswers(q), pretest: i === 5 || i === 18}, figure };
   });
-  // Each letter keyed about equally; the start differs by form and route.
-  balanceKeys(items.map(item => item.question), n * 5);
+  // Each letter keyed about equally, in this form's and route's own order.
+  balanceKeys(items.map(item => item.question), `sat-math-${paper}-${route}`);
   return items;
 }
 
@@ -348,5 +385,6 @@ export function additionalReading(paper: number, route: Route): ExamQuestion[] {
   if (route === "first") firstReading(c, paper, add);
   else if (route === "lower") lowerReading(c, paper, add);
   else higherReading(c, paper, add);
-  return questions.map((q,i)=>({...q,pretest:i===5||i===18}));
+  // Each letter keyed about equally, in this form's and route's own order (2026-12-03).
+  return balanceKeys(questions.map((q,i)=>({...q,pretest:i===5||i===18})), `sat-rw-${paper}-${route}`);
 }

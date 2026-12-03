@@ -92,8 +92,8 @@ Altamira Air
 
 23. Why did Altamira Air send the email?
    A. To tell Ms. Desai that her flight to Port Ellery is canceled
-   B. To explain how a time change affects her connection ✓
-   C. To ask Ms. Desai to pay for a seat on a later flight
+   B. To ask Ms. Desai to pay for a seat on a later flight
+   C. To explain how a time change affects her connection ✓
    D. To offer Ms. Desai a seat in a more comfortable class
    *purpose* · Имэйлд эхний нислэг хоцорч хөөрөх болсон тул Desai дамжин нисэх нислэгтээ амжихгүй болсныг тайлбарлаад, түүнийг дараагийн нислэгт шилжүүлснээ мэдэгджээ. Нислэг цуцлагдаагүй, цаг нь өөрчлөгдсөн тул A буруу. · «Because of this change, you would arrive too late for your connecting flight to Westmoor.»
 
@@ -105,8 +105,8 @@ Altamira Air
    *detail* · Шинэ төлөвлөгөө тохирвол «you do not need to do anything» гэжээ; тэгэхээр хариу өгөхгүй бол түүнийг шилжүүлсэн 17:30-ийн нислэгээр нисгэнэ. Эхний нислэг одоо 11:20-д хөөрөх тул C буруу. · «We have therefore moved you to the next connecting flight, which leaves Port Ellery at 5:30 p.m.»
 
 25. Which of the following is NOT an option offered to Ms. Desai?
-   A. Getting her money back in cash ✓
-   B. Keeping the new connecting flight
+   A. Keeping the new connecting flight
+   B. Getting her money back in cash ✓
    C. Traveling on a different day for free
    D. Receiving a credit for a future trip
    *negative* · Имэйлд шинэ нислэгийг хүлээн авах, аяллаа 8-р сарын 2 эсвэл 4-нд үнэгүй шилжүүлэх, эсвэл цуцалж аяллын кредит авах гэсэн сонголт байна. Мөнгөө бэлнээр буцааж авах тухай дурдаагүй.
@@ -123,18 +123,18 @@ Want to start running but don't like running alone? Join us! We meet every Tuesd
 ```
 
 26. What is the main purpose of the post?
-   A. To announce a race that will be held in Corley Park
-   B. To invite people to join a running group ✓
+   A. To invite people to join a running group ✓
+   B. To announce a race that will be held in Corley Park
    C. To remind members to pay their yearly fees
    D. To find a new leader for one of the pace groups
    *purpose* · Нийтлэл «Join us!» гэж уриалаад, гүйлтийн бүлгийн уулзах цаг, газар, гишүүнчлэлийн нөхцөлийг тайлбарлажээ. Гишүүнчлэл үнэгүй тул C буруу. · «Want to start running but don't like running alone? Join us!»
 
 27. What can be inferred about the Tuesday and Thursday runs?
    A. They are only for experienced runners.
-   B. They are longer than the Saturday run.
-   C. They start before the sun comes up. ✓
+   B. They start before the sun comes up. ✓
+   C. They are longer than the Saturday run.
    D. They begin outside the club's office.
-   *inference* · Ажлын өдрүүдэд гүйлт 6:30-д эхэлдэг бөгөөд «it's still dark at that hour» буюу тэр үед харанхуй хэвээр байдаг гэжээ. Тэгэхээр нар мандахаас өмнө эхэлнэ. Гурван хурдны бүлэгтэй, эхлэгчдийг урьдаг тул A, бямба гарагийн гүйлт урт тул B буруу. · «Please wear a reflective vest on weekdays, since it's still dark at that hour.»
+   *inference* · Ажлын өдрүүдэд гүйлт 6:30-д эхэлдэг бөгөөд «it's still dark at that hour» буюу тэр үед харанхуй хэвээр байдаг гэжээ. Тэгэхээр нар мандахаас өмнө эхэлнэ. Гурван хурдны бүлэгтэй, эхлэгчдийг урьдаг тул A, бямба гарагийн гүйлт урт тул C буруу. · «Please wear a reflective vest on weekdays, since it's still dark at that hour.»
 
 ### Read in Daily Life
 
@@ -160,22 +160,22 @@ Drop-off and pickup rules:
 ```
 
 28. When will a child in Group C most likely go swimming?
-   A. At 9:00 a.m.
+   A. At 11:00 a.m. ✓
    B. At 9:30 a.m.
    C. At 12:30 p.m.
-   D. At 11:00 a.m. ✓
-   *inference* · 9:30-д A, B бүлэг усанд сэлж, C, D бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол A, B бүлгийн цаг тул B буруу. · «11:00 a.m. Groups switch activities»
+   D. At 9:00 a.m.
+   *inference* · 9:30-д D, B бүлэг усанд сэлж, C, A бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол D, B бүлгийн цаг тул B буруу. · «11:00 a.m. Groups switch activities»
 
 29. What must a parent do when bringing a child to camp in the morning?
-   A. Sign the child in ✓
+   A. Show the child's photo ID
    B. Pay a daily camp fee
-   C. Show the child's photo ID
+   C. Sign the child in ✓
    D. Pack a snack with nuts
-   *detail* · Дүрэмд эцэг эх эсвэл асран хамгаалагч хүүхдээ өдөр бүр бүртгүүлж (sign in), бүртгэлээс гаргах ёстой гэжээ. Зурагтай үнэмлэхийг хүүхдийг авч буй насанд хүрэгч үзүүлдэг тул C, самар хориотой тул D буруу. · «A parent or guardian must sign the child in and out every day.»
+   *detail* · Дүрэмд эцэг эх эсвэл асран хамгаалагч хүүхдээ өдөр бүр бүртгүүлж (sign in), бүртгэлээс гаргах ёстой гэжээ. Зурагтай үнэмлэхийг хүүхдийг авч буй насанд хүрэгч үзүүлдэг тул A, самар хориотой тул D буруу. · «A parent or guardian must sign the child in and out every day.»
 
 30. What will happen if a parent arrives to pick up a child at 5:10 p.m.?
-   A. A counselor will drive the child home.
-   B. The parent will be charged $10. ✓
+   A. The parent will be charged $10. ✓
+   B. A counselor will drive the child home.
    C. The child will have to wait until 6:00 p.m.
    D. The parent will need a new photo ID.
    *inference* · 17:00 цагаас хойшх минут бүрд 1 доллар төлнө гэжээ. 17:10-д ирвэл 10 минут хоцорсон тул 10 доллар төлнө. · «A fee of $1 is charged for each minute after 5:00 p.m.»
@@ -191,22 +191,22 @@ Drop-off and pickup rules:
 31. According to the passage, why can elephant rumbles be detected so far away?
    A. They travel only through the ground.
    B. They are strongest in the middle of a hot day.
-   C. Low sounds lose little energy as they travel. ✓
-   D. Trees and hills make the sounds louder.
-   *factual* · 2-р догол мөрөнд нам дуу өндөр дуунаас бага энерги алдаж, мод, толгодыг амархан тойрон өнгөрдөг тул хэдэн километрийн цаанаас сонсогддог гэжээ. Хамгийн хол хүрэх нь орой тул B, мод толгод дууг чангатгадаггүй, зүгээр тойрон өнгөрдөг тул D буруу. · «they lose less energy as they travel than higher sounds do, and they pass easily around trees and over hills»
+   C. Trees and hills make the sounds louder.
+   D. Low sounds lose little energy as they travel. ✓
+   *factual* · 2-р догол мөрөнд нам дуу өндөр дуунаас бага энерги алдаж, мод, толгодыг амархан тойрон өнгөрдөг тул хэдэн километрийн цаанаас сонсогддог гэжээ. Хамгийн хол хүрэх нь орой тул B, мод толгод дууг чангатгадаггүй, зүгээр тойрон өнгөрдөг тул C буруу. · «they lose less energy as they travel than higher sounds do, and they pass easily around trees and over hills»
 
 32. The word "faint" in the passage is closest in meaning to
-   A. sudden
+   A. weak ✓
    B. loud
    C. regular
-   D. weak ✓
+   D. sudden
    *vocabulary* · «faint» гэдэг нь бүдэг, сул, арай ядан мэдрэгдэх гэсэн утгатай. Судлаач хүний чихэнд сонсогдохгүй нам дууны бүдэг доргилтыг мэдэрсэн тул «weak» тохирно; «loud» эсрэг утгатай. · «noticed a faint throbbing in the air near the elephants»
 
 33. What can be inferred about the researcher at the zoo?
-   A. The researcher sensed the sounds before they could be explained. ✓
+   A. The researcher was playing an organ near the elephants.
    B. The researcher heard the rumbles clearly without any equipment.
    C. The researcher first found the rumbles by studying recordings.
-   D. The researcher was playing an organ near the elephants.
+   D. The researcher sensed the sounds before they could be explained. ✓
    *inference* · 1-р догол мөрөнд судлаач агаарт бүдэг доргилт мэдэрсэн бөгөөд «Recordings later confirmed» буюу дараа нь бичлэгээр нотлогдсон гэжээ. Дуу хүний сонсох хүрээнээс доогуур тул B, бичлэг хожим хийгдсэн тул C буруу. · «Recordings later confirmed that the animals were producing deep rumbles below the range of human hearing.»
 
 34. Why does the author mention a mother calling a calf that has wandered off?
@@ -255,16 +255,16 @@ Sofia (3:21 p.m.): Thanks! I'll go there right now.
 ```
 
 46. Where is Sofia's calculator now?
-   A. On her desk in Room 108
+   A. In the science office ✓
    B. In Mateo's backpack
-   C. In the science office ✓
+   C. On her desk in Room 108
    D. In Professor Lin's car
    *detail* · Матео хэн нэгэн тооны машиныг олж профессор Линд өгсөн, тэр түүнийг шинжлэх ухааны оффис руу аваачсан гэжээ. Тиймээс одоо 108-р өрөөнд биш, оффист байна. · «She took it to the science office.»
 
 47. What will Sofia most likely do next?
-   A. Go to the second floor ✓
+   A. Send a message to Professor Lin
    B. Wait until tomorrow morning
-   C. Send a message to Professor Lin
+   C. Go to the second floor ✓
    D. Look in Room 108 again
    *inference* · Оффис хоёрдугаар давхарт, 16:30 хүртэл ажиллана гэхэд Софиа «I'll go there right now» буюу одоо шууд очно гэжээ. · «It's on the second floor.»
 
@@ -292,17 +292,17 @@ Building Manager
 ```
 
 48. Why did Ruth Abernathy write the letter?
-   A. To ask residents to pay for their new windows
+   A. To tell residents about work in their apartments ✓
    B. To announce that the rent will go up in winter
    C. To invite residents to a meeting in the lobby
-   D. To tell residents about work in their apartments ✓
+   D. To ask residents to pay for their new windows
    *purpose* · Захидлын эхэнд ирэх долоо хоногт бүх байрны хуучин цонхыг солино гэж мэдэгдээд, ажлын цаг, оршин суугчдын бэлтгэх зүйлийг тайлбарлажээ. · «Next week, workers will replace the old windows in all apartments.»
 
 49. How can residents find out which day the workers will come?
    A. By calling the building manager
-   B. By checking a schedule in the lobby ✓
+   B. By reading a notice on their front door
    C. By asking the workers on Monday
-   D. By reading a notice on their front door
+   D. By checking a schedule in the lobby ✓
    *detail* · Байр бүрийн өдрийг харуулсан хуваарийг үүдний танхимд (lobby) байршуулсан гэжээ. · «A schedule showing the day for your apartment is posted in the lobby.»
 
 50. What are residents asked to do before the work?
@@ -341,16 +341,16 @@ The anchoring effect is the tendency to rely too heavily on the first piece of i
 
 46. What is the passage mainly about?
    A. Why ancient speakers rarely used written notes
-   B. How an old memory technique works and why it is effective ✓
-   C. How competitors are chosen for memory championships
+   B. How competitors are chosen for memory championships
+   C. How an old memory technique works and why it is effective ✓
    D. Why human memory for places has grown weaker over time
    *main_idea* · Өгүүлэл эртний илтгэгчдийн хэрэглэж байсан «memory palace» аргыг тайлбарлаад (1-р догол мөр), яагаад үр дүнтэй байдгийг (2-р догол мөр), өнөөдрийн хэрэглээ ба хязгаарыг (3-р догол мөр) өгүүлдэг. A бол зөвхөн эхлэлийн дэлгэрэнгүй. · «A technique they relied on, now called the memory palace, is still taught today.»
 
 47. The word "exaggerated" in the passage is closest in meaning to
    A. familiar
-   B. simplified
+   B. overstated ✓
    C. realistic
-   D. overstated ✓
+   D. simplified
    *vocabulary* · «exaggerated» гэдэг нь хэтрүүлсэн, байгаагаас нь томруулсан гэсэн утгатай. Догол мөрөнд хачин, хэтрүүлсэн дүрс илүү тод санагддаг гэж тайлбарласан тул «overstated» тохирно. · «The images work best when they are strange or exaggerated»
 
 48. What does the author suggest about competitors in memory championships?
@@ -362,14 +362,14 @@ The anchoring effect is the tendency to rely too heavily on the first piece of i
 
 49. How does the second paragraph relate to the first paragraph?
    A. It describes an older method that the memory palace replaced.
-   B. It names famous speakers who used the method in the first paragraph.
-   C. It explains why the method described in the first paragraph works. ✓
+   B. It explains why the method described in the first paragraph works. ✓
+   C. It names famous speakers who used the method in the first paragraph.
    D. It argues that the method in the first paragraph is rarely effective.
    *paragraph_relationship* · 1-р догол мөрөнд аргыг хэрхэн хэрэглэдгийг тайлбарласан бол 2-р догол мөр «The method takes advantage of a strength of human memory» гэж эхэлж, яагаад үр дүнтэй байдгийн шалтгааныг өгнө. · «The method takes advantage of a strength of human memory.»
 
 50. According to the passage, what is one limitation of the memory palace?
-   A. It is of little help in understanding ideas. ✓
+   A. It takes many years of practice to learn.
    B. It works only for people with an unusual memory for places.
    C. It requires imagining a building the user has never seen.
-   D. It takes many years of practice to learn.
-   *factual* · Сүүлийн өгүүлбэрт энэ арга дараалсан мэдээлэлд тохиромжтой ч санааг ойлгоход бараг тус болдоггүй гэжээ. Энгийн сайн дурынхан хэдхэн долоо хоногт сайжирсан тул B, D, танил барилгыг ашигладаг тул C буруу. · «it suits ordered information, but it does little to help people understand ideas.»
+   D. It is of little help in understanding ideas. ✓
+   *factual* · Сүүлийн өгүүлбэрт энэ арга дараалсан мэдээлэлд тохиромжтой ч санааг ойлгоход бараг тус болдоггүй гэжээ. Энгийн сайн дурынхан хэдхэн долоо хоногт сайжирсан тул B, A, танил барилгыг ашигладаг тул C буруу. · «it suits ordered information, but it does little to help people understand ideas.»

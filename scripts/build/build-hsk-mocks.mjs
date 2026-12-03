@@ -3,14 +3,17 @@
 // MockExmps/hsk-mocks/_source/build.py`; if a listening text changed, first run `python scripts/audio/generate-hsk3-audio.py`,
 // whose timings feed the Listening stage. The HSK 2.0 packs (MockExmps/hsk1-legacy, MockExmps/hsk2-legacy) are the source of the
 // items HSK 3.0 kept; this script also copies the 2.0 example pictures the free HSK 1 mock still shows.
-import { existsSync, mkdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 
 const pack = join('MockExmps', 'hsk-mocks');
 const target = join('assets', 'hsk');
 const pictures = join('public', 'exam-assets', 'hsk');
 mkdirSync(target, { recursive: true });
-rmSync(pictures, { recursive: true, force: true });
+// Pictures are never removed or overwritten: finished sittings keep the paths their snapshot names (2026-12-03: clearing
+// this folder for the HSK 3.0 papers had removed 29 pictures older HSK 2.0 results still show). A changed picture is
+// written beside the old one as <name>.<hash>.svg.
 mkdirSync(join(pictures, 'examples'), { recursive: true });
 
 const audio = JSON.parse(readFileSync(join('src', 'modules', 'exams', 'hsk', 'audio-catalog.json'), 'utf8'));
@@ -33,15 +36,18 @@ function picture(entry, slug) {
   const shared = entry.image.startsWith('../examples/');
   const name = entry.image.split('/').at(-1);
   const folder = shared ? 'examples' : slug;
-  const out = join(pictures, folder, name);
+  const body = readFileSync(shared ? join(pack, 'examples', name) : join(pack, slug, 'images', name));
+  if (!/^<svg[^>]*viewBox="0 0 480 360"/.test(body.toString('utf8'))) throw Error(`${name}: expected a 480×360 SVG`);
+  const plain = join(pictures, folder, name);
+  const same = file => readFileSync(file, 'utf8').replace(/\r\n/g, '\n') === body.toString('utf8').replace(/\r\n/g, '\n');
+  const stored = !existsSync(plain) || same(plain) ? name : name.replace(/\.svg$/, `.${createHash('sha256').update(body).digest('hex').slice(0, 8)}.svg`);
+  const out = join(pictures, folder, stored);
   if (!copied.has(out)) {
-    const body = readFileSync(shared ? join(pack, 'examples', name) : join(pack, slug, 'images', name));
-    if (!/^<svg[^>]*viewBox="0 0 480 360"/.test(body.toString('utf8'))) throw Error(`${name}: expected a 480×360 SVG`);
     mkdirSync(join(pictures, folder), { recursive: true });
-    writeFileSync(out, body);
+    if (!existsSync(out)) writeFileSync(out, body);
     copied.add(out);
   }
-  return { ...(entry.label ? { label: entry.label } : {}), src: `/exam-assets/hsk/${folder}/${name}`, alt: entry.alt };
+  return { ...(entry.label ? { label: entry.label } : {}), src: `/exam-assets/hsk/${folder}/${stored}`, alt: entry.alt };
 }
 const line = entry => ({ ...(entry.label ? { label: entry.label } : {}), text: entry.text, pinyin: entry.pinyin });
 const spoken = turns => turns.map(turn => `${turn.speaker ? turn.speaker + '：' : ''}${turn.text}\n${turn.pinyin}`).join('\n');

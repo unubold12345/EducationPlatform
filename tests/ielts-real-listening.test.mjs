@@ -89,7 +89,8 @@ test("every question is well formed, its keys mark correct, and each part shows 
       if (question.kind === "choice") {
         assert.equal(new Set(question.options).size, question.options.length, question.id);
         assert.ok(question.options.includes(question.answers[0]), question.id);
-        assert.equal(question.answers.length, 1, question.id);
+        // A Choose TWO/THREE question accepts every letter of its set (letters).
+        assert.equal(question.answers.length, question.letters ? question.letters.ids.length : 1, question.id);
         assert.equal(question.optionLabels.length, question.options.length, question.id);
         assert.equal(question.maxWords, undefined, question.id);
       } else {
@@ -147,7 +148,7 @@ test("every typed key is heard in its part's script, and practice reveals that s
 test("a fully correct sitting scores 40/40 in Listening", () => {
   for (const paper of papers) {
     const exam = findExam(slugOf(paper)), state = createExamState(exam, 0);
-    for (const stage of exam.stages) for (const question of stage.questions) state.responses[question.id] = question.answers[0] ?? "Practice response.";
+    for (const stage of exam.stages) for (const question of stage.questions) state.responses[question.id] = (question.letters ? question.answers[question.letters.at] : question.answers[0]) ?? "Practice response.";
     assert.deepEqual(makeReport(state).sections[0], { ...makeReport(state).sections[0], correct: 40, total: 40 }, paper);
   }
 });

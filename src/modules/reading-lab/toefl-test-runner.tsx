@@ -15,6 +15,7 @@ import type {
   PublicChoiceQuestion, PublicTestState, PublicTestTask, PublicToeflTest, PublicWordsQuestion, TestAnswers, TestItemResult, TestModule, TestRoute,
 } from "./toefl-tests";
 import styles from "./toefl-test.module.css";
+import { KEY_HEADER, KEY_REVISION } from "@/modules/workshops/rekey-state";
 
 const LAB = "/labs/toefl-reading";
 const TASK_NAMES: Record<PublicTestTask["type"], string> = { words: "Complete the Words", daily: "Read in Daily Life", academic: "Read an Academic Passage" };
@@ -53,7 +54,7 @@ export function ToeflTestRunner({ test, initialState, serverNow }: { test: Publi
   const send = useCallback(async (body: Record<string, unknown>): Promise<PublicTestState> => {
     let response: Response;
     try {
-      response = await fetch(api, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000) });
+      response = await fetch(api, { method: "PATCH", headers: { "Content-Type": "application/json", [KEY_HEADER]: String(KEY_REVISION) }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000) });
     } catch {
       throw new RequestError("Холболт тасарлаа. Интернэтээ шалгаад дахин оролдоно уу.");
     }
@@ -157,7 +158,6 @@ function createSaver(post: (answers: TestAnswers) => Promise<unknown>, onStatus:
     /** Before a submit: nothing more is saved, and the save in flight lands first. */
     async close() { closed = true; next = null; window.clearTimeout(timer); await running; },
     reopen() { closed = false; },
-    stop() { window.clearTimeout(timer); },
   };
 }
 
@@ -198,7 +198,8 @@ function ModuleRunner({ test, part, section, state, offset, send, onState, onLea
   useEffect(() => {
     const leave = () => { void saver.flush(); };
     addEventListener("pagehide", leave);
-    return () => { removeEventListener("pagehide", leave); saver.stop(); };
+    // Leaving by the back link unmounts the paper before the 0.6 s save; the tab lives on, so the save goes now.
+    return () => { removeEventListener("pagehide", leave); void saver.flush(); };
   }, [saver]);
 
   const submit = useCallback(async (auto: boolean) => {

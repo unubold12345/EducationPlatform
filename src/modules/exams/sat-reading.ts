@@ -1,4 +1,4 @@
-import { choice } from "./builders.ts";
+import { balanceKeys, choice } from "./builders.ts";
 type Row = [domain: string, passage: string, question: string, answer: string, wrong: string[], explanation: string];
 const CS = "Craft and Structure", II = "Information and Ideas", SE = "Standard English Conventions", EC = "Expression of Ideas";
 const first: Row[] = [
@@ -90,5 +90,6 @@ const higher: Row[] = [
 ];
 export function readingModule(route: "first" | "lower" | "higher") {
   const rows = route === "first" ? first : route === "lower" ? lower : higher;
-  return rows.map(([domain, passage, prompt, answer, wrong, explanation], i) => ({ ...choice(`sat-rw-${route}-${i+1}-v1`, domain, passage, prompt, answer, wrong, explanation), pretest: i === 5 || i === 18 }));
+  // Each letter keyed about equally, in this route's own order (2026-12-03).
+  return balanceKeys(rows.map(([domain, passage, prompt, answer, wrong, explanation], i) => ({ ...choice(`sat-rw-${route}-${i+1}-v1`, domain, passage, prompt, answer, wrong, explanation), pretest: i === 5 || i === 18 })), `sat-rw-1-${route}`);
 }

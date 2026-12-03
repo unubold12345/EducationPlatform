@@ -42,6 +42,14 @@ test("typed mathematics is compared by value, in any written form", () => {
     ["y=x/2+4", "y=x/2+3"], ["3+√(x−3)", "√(x+3)+3"], ["3*r**2/92 + 13*r/92 - 5/92", "1/(2r²+r−1)"]];
   for (const [key, given] of different) assert.equal(sameMathValue(key, given), false, `${key} ≠ ${given}`);
   assert.equal(sameMathValue("(2; 5)", "(2;5)"), null, "intervals stay with string matching");
+  // A power after a bracketed argument applies to the function's value (2026-12-03): tg(x)^2 is (tg x)², not tg(x²).
+  for (const [key, given] of [["1/cos(x)^2", "1+tg(x)^2"], ["tg(2x)", "2tg(x)/(1-tg(x)^2)"], ["cos(2x)", "(1-tg(x)^2)/(1+tg(x)^2)"], ["ln(x)^2", "ln(x)*ln(x)"]])
+    assert.equal(sameMathValue(key, given), true, `${key} = ${given}`);
+  assert.equal(sameMathValue("sin(x^2)", "sin(x)^2"), false, "sin(x²) ≠ sin(x)²");
+  // Domain probes (2026-12-03): an answer undefined at a number the answers name is not the same line.
+  assert.equal(sameMathValue("y=x/2+4", "y=(x^2-64)/(2(x-8))"), false, "undefined at the point of tangency");
+  assert.equal(sameMathValue("y=x/2+4", "y=(x+8)/2"), true);
+  assert.equal(sameMathValue("2ln(x)", "ln(x^2)"), true, "negative points are not probed");
   assert.equal(isCorrect(typed(["6π/6"]), "π"), true);
   // Where the form is the task, the original expression has the same value but is not the answer.
   assert.equal(isCorrect(typed(["(r+1)(2r−1)"], { exactForm: true }), "2r²+r−1"), false);

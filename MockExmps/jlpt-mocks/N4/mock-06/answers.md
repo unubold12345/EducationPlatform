@@ -52,7 +52,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **G07: 4** — く — い-adjective + くする means to make it so.
 - **G08: 1** — に — 〜にする means to choose.
 - **G09: 2** — とおりに — 〜のとおりに means following.
-- **G10: 4** — いって — 持っていく: take it along when you go.
+- **G10: 4** — きて — 持ってくる: bring it to where the speaker is (the speaker's home).
 - **G11: 1** — いません — まだ 〜ていない means not yet.
 - **G12: 1** — ばかり — 〜ばかりする means to do nothing but.
 - **G13: 2** — と — と marks quoted speech.

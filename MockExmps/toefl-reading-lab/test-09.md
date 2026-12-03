@@ -58,16 +58,16 @@ We pay up to 50% of the original price for books that will be used again next se
 21. What is the notice mainly about?
    A. A sale on new textbooks for next semester
    B. A change in the bookstore's opening hours
-   C. A new location for the college bookstore
-   D. A chance for students to sell their books ✓
-   *purpose* · Мэдэгдэл оюутнуудад хэрэглэсэн сурах бичгээ номын дэлгүүрт буцааж зарахыг урьж, хэзээ, хаана, ямар нөхцөлтэй болохыг тайлбарлажээ. Номыг буцаан авах цэг дэлгүүр дотор биш, Student Union-ий лоббид байх ч дэлгүүр нүүж байгаа тухай биш тул C буруу. · «Sell your used textbooks back to the Westfield College Bookstore!»
+   C. A chance for students to sell their books ✓
+   D. A new location for the college bookstore
+   *purpose* · Мэдэгдэл оюутнуудад хэрэглэсэн сурах бичгээ номын дэлгүүрт буцааж зарахыг урьж, хэзээ, хаана, ямар нөхцөлтэй болохыг тайлбарлажээ. Номыг буцаан авах цэг дэлгүүр дотор биш, Student Union-ий лоббид байх ч дэлгүүр нүүж байгаа тухай биш тул D буруу. · «Sell your used textbooks back to the Westfield College Bookstore!»
 
 22. What can be inferred about store credit?
-   A. It is offered only for books in perfect condition.
-   B. It gives students more value than cash does. ✓
+   A. It gives students more value than cash does. ✓
+   B. It is offered only for books in perfect condition.
    C. It is paid instead of cash for every book.
    D. It is worth exactly half of a book's price.
-   *inference* · Мэдэгдлийн сүүлд дэлгүүрийн кредит нэмэлт 10%-ийн үнэ цэнэтэй гэжээ; тэгэхээр бэлэн мөнгөнөөс илүү ашигтай. Ном «good condition» буюу сайн байдалтай байхад хангалттай тул A, бэлэн мөнгө сонгож болох тул C буруу. · «store credit is worth an extra 10%»
+   *inference* · Мэдэгдлийн сүүлд дэлгүүрийн кредит нэмэлт 10%-ийн үнэ цэнэтэй гэжээ; тэгэхээр бэлэн мөнгөнөөс илүү ашигтай. Ном «good condition» буюу сайн байдалтай байхад хангалттай тул B, бэлэн мөнгө сонгож болох тул C буруу. · «store credit is worth an extra 10%»
 
 ### Read in Daily Life
 
@@ -100,18 +100,18 @@ Lantern Street Theater Box Office
    *purpose* · Имэйлийн эхэнд 3-р сарын 7-ны тоглолт тайзны гэрэлтүүлгийн асуудлаас болж цуцлагдсан гэж мэдэгдээд, тасалбар эзэмшигчид сонголт санал болгожээ. 4 долларын хураамжийг ч буцааж өгнө тул B буруу. · «has been canceled because of a problem with our stage lighting system»
 
 24. What will happen if Mr. Okonkwo does not reply by March 14?
-   A. His money will be returned to him. ✓
+   A. He will have to pay the booking fee.
    B. His tickets will be moved to another date.
    C. His tickets will no longer be valid.
-   D. He will have to pay the booking fee.
+   D. His money will be returned to him. ✓
    *detail* · Имэйлд 3-р сарын 14 гэхэд хариу өгөхгүй бол тасалбарын мөнгийг автоматаар буцаана гэжээ. Тасалбарыг өөр өдөр рүү автоматаар шилжүүлэхгүй тул B буруу. · «If we do not hear from you by then, we will refund your tickets automatically.»
 
 25. What can be inferred about the exchange option?
    A. It allows Mr. Okonkwo to see a different play.
-   B. It must be arranged at the box office in person.
+   B. Seats for the date he wants may be sold out. ✓
    C. It is available only on Saturday evenings.
-   D. Seats for the date he wants may be sold out. ✓
-   *inference* · Солих сонголтод «subject to availability» буюу суудал байгаа тохиолдолд гэсэн нөхцөл бий; тэгэхээр хүссэн өдрийнх нь суудал дууссан байж болно. Зөвхөн «The Glass Orchard»-ын өөр тоглолтоор солих тул A, имэйл эсвэл утсаар хариулж болох тул B буруу. · «Exchange your tickets for any other performance of The Glass Orchard before March 29, subject to availability.»
+   D. It must be arranged at the box office in person.
+   *inference* · Солих сонголтод «subject to availability» буюу суудал байгаа тохиолдолд гэсэн нөхцөл бий; тэгэхээр хүссэн өдрийнх нь суудал дууссан байж болно. Зөвхөн «The Glass Orchard»-ын өөр тоглолтоор солих тул A, имэйл эсвэл утсаар хариулж болох тул D буруу. · «Exchange your tickets for any other performance of The Glass Orchard before March 29, subject to availability.»
 
 ### Read in Daily Life
 
@@ -126,18 +126,18 @@ Kofi (1:50 p.m.): Done! I've sent you a photo.
 ```
 
 26. Why does Kofi send the first message?
-   A. Nobody came to the door when he arrived. ✓
+   A. He needed Elena to sign for the package.
    B. He could not find Birch Lane on his map.
    C. The package was damaged on the way.
-   D. He needed Elena to sign for the package.
+   D. Nobody came to the door when he arrived. ✓
    *purpose* · Кофи илгээмжтэй 18 Birch Lane-ийн гадаа ирсэн ч «no one is answering the door» буюу хаалга хэн ч онгойлгохгүй байна гэжээ. Тэр хаягаа олсон тул B буруу. · «I'm outside 18 Birch Lane with your package, but no one is answering the door.»
 
 27. Where did Kofi leave the package?
-   A. With the neighbor at number 20
+   A. In a box beside the garage ✓
    B. Inside Elena's garage
-   C. In a box beside the garage ✓
+   C. With the neighbor at number 20
    D. At Elena's workplace
-   *detail* · Элена гаражийн хажууд модон хайрцаг байгаа, тэнд хийгээд тагийг нь хаагаарай гэж гуйсан бөгөөд Кофи «Done!» гэж хариулжээ. Хөрш нь гэртээ байгаагүй тул A, илгээмж гараж дотор биш, хажуудах хайрцагт тул B буруу. · «There's a wooden box next to the garage. Please put it inside and close the lid.»
+   *detail* · Элена гаражийн хажууд модон хайрцаг байгаа, тэнд хийгээд тагийг нь хаагаарай гэж гуйсан бөгөөд Кофи «Done!» гэж хариулжээ. Хөрш нь гэртээ байгаагүй тул C, илгээмж гараж дотор биш, хажуудах хайрцагт тул B буруу. · «There's a wooden box next to the garage. Please put it inside and close the lid.»
 
 ### Read in Daily Life
 
@@ -169,8 +169,8 @@ Winners will be announced on October 20.
 29. Which of the following is NOT allowed?
    A. Entering three different photos
    B. Making a photo slightly brighter
-   C. Sending a winter street scene from the city
-   D. Removing a car from the background ✓
+   C. Removing a car from the background ✓
+   D. Sending a winter street scene from the city
    *negative* · Гурав хүртэл зураг илгээх, өнгө, гэрлийг бага зэрэг засах, хотод авсан зураг оруулахыг зөвшөөрнө. Харин «do not add or remove objects» гэсэн тул арын машиныг арилгаж болохгүй.
 
 30. What can be inferred about the exhibition in the library's main hall?
@@ -190,10 +190,10 @@ Winners will be announced on October 20.
 
 31. All of the following are mentioned as advantages of vertical farms EXCEPT
    A. using less water than crops grown in fields
-   B. needing fewer chemical sprays against pests
-   C. requiring only small amounts of electricity ✓
+   B. requiring only small amounts of electricity ✓
+   C. needing fewer chemical sprays against pests
    D. getting fresh vegetables to shoppers quickly
-   *negative_factual* · 2-р догол мөрөнд ус бага хэрэглэх, химийн бодис бага цацах, хотод ойр тул ногоо хурдан хүргэх давуу талыг дурджээ. Харин 3-р догол мөрөнд эрчим хүч нь гол бэрхшээл гэж бичсэн тул C давуу тал биш.
+   *negative_factual* · 2-р догол мөрөнд ус бага хэрэглэх, химийн бодис бага цацах, хотод ойр тул ногоо хурдан хүргэх давуу талыг дурджээ. Харин 3-р догол мөрөнд эрчим хүч нь гол бэрхшээл гэж бичсэн тул B давуу тал биш.
 
 32. The word "obstacle" in the passage is closest in meaning to
    A. goal
@@ -210,10 +210,10 @@ Winners will be announced on October 20.
    *inference* · 3-р догол мөрөнд улаан буудай их гэрэл шаарддаг бөгөөд хямд зарагддаг тул дотор тариалах нь «rarely worthwhile» буюу бараг ашиггүй гэжээ. Ихэнх ферм шанцайны ногоо, ногоон амтлагч тариалдаг тул A буруу. · «Staple crops like wheat need a great deal of light and sell for low prices, so growing them indoors is rarely worthwhile.»
 
 34. Why does the author mention that fresh vegetables reach shoppers within hours?
-   A. To show an advantage of farming close to cities ✓
+   A. To describe how vertical farms reuse their water
    B. To explain why vertical farms use LED lamps
    C. To argue that traditional farms waste food
-   D. To describe how vertical farms reuse their water
+   D. To show an advantage of farming close to cities ✓
    *purpose* · Энэ өгүүлбэр 2-р догол мөрийн давуу талуудын нэг бөгөөд босоо фермийг хотод барьж болох тул шинэ ногоо худалдан авагчдад хурдан хүрдэг гэдгийг харуулна. · «vertical farms can be built in cities, so fresh vegetables reach shoppers within hours»
 
 35. According to the passage, why do most vertical farms grow crops such as lettuce and herbs?
@@ -259,17 +259,17 @@ Fresh fruit and vegetables, eggs, honey, and homemade bread from more than 30 lo
 ```
 
 46. When is the market open?
-   A. On weekend mornings ✓
+   A. Only on Sundays
    B. Every afternoon
-   C. Only on Sundays
+   C. On weekend mornings ✓
    D. On weekday evenings
    *detail* · Зар дээр зах бямба, ням гарагт өглөөний 7-оос өдрийн 1 цаг хүртэл ажиллана гэжээ. Тиймээс амралтын өдрүүдийн өглөө нээлттэй. · «Every Saturday and Sunday, May to October 7:00 a.m. to 1:00 p.m.»
 
 47. What should shoppers bring to the market?
    A. Their own eggs
    B. Money for parking
-   C. Shopping bags ✓
-   D. A plastic container
+   C. A plastic container
+   D. Shopping bags ✓
    *detail* · Сүүлийн мөрөнд өөрийн цүнхээ авчраарай, хуванцар уут өгөхгүй гэжээ. Зогсоол үнэгүй тул B буруу. · «Please bring your own bags.»
 
 ### Read in Daily Life
@@ -298,24 +298,24 @@ Return this form to the front desk of the Calloway Recreation Center, or registe
 
 48. What do runners who register by May 31 receive?
    A. A lower price for children
-   B. A free T-shirt ✓
+   B. Free parking at the park
    C. A medal at the finish line
-   D. Free parking at the park
+   D. A free T-shirt ✓
    *detail* · Маягтад 5-р сарын 31 гэхэд бүртгүүлбэл үнэгүй футболк авна гэжээ. Хүүхдийн хямд үнэ бол ердийн төлбөр тул A буруу. · «Register by May 31 to get a free T-shirt.»
 
 49. How much will a 30-year-old runner pay if she registers on June 3?
    A. $10
-   B. $15
+   B. $30 ✓
    C. $25
-   D. $30 ✓
+   D. $15
    *inference* · Насанд хүрэгчийн төлбөр 25 доллар, 5-р сарын 31-ээс хойш 5 доллараар нэмэгдэнэ. 6-р сарын 3-нд бүртгүүлбэл 25 + 5 = 30 доллар төлнө. · «After May 31, each fee is $5 higher.»
 
 50. Who must have a parent sign the form?
    A. Every runner in the race
-   B. Runners younger than 16 ✓
-   C. Only children under 12
+   B. Only children under 12
+   C. Runners younger than 16 ✓
    D. Runners who register online
-   *detail* · Маягтад 16-аас доош насны гүйгчид эцэг эхээрээ гарын үсэг зуруулах ёстой гэжээ. 12 нас бол зөвхөн хүүхдийн хөнгөлөлттэй төлбөрийн хязгаар тул C буруу. · «Runners under 16 must have a parent sign below.»
+   *detail* · Маягтад 16-аас доош насны гүйгчид эцэг эхээрээ гарын үсэг зуруулах ёстой гэжээ. 12 нас бол зөвхөн хүүхдийн хөнгөлөлттэй төлбөрийн хязгаар тул B буруу. · «Runners under 16 must have a parent sign below.»
 
 ## Module 2 · Upper
 
@@ -345,36 +345,36 @@ The prisoner's dilemma is a situation in which two people acting in their own in
 (3) Further evidence comes from childhood and the brain. Deaf children exposed to sign from birth pass through the same stages as hearing children learning speech, even "babbling" with their hands. Moreover, damage to the left side of the brain, which disrupts speech, impairs signing in similar ways, suggesting that the brain treats signing as language rather than as ordinary movement.
 
 46. Why does the author mention British and American Sign Language?
-   A. To show that sign languages are easy to learn
+   A. To show that sign languages do not depend on spoken ones ✓
    B. To argue that all sign languages share one grammar
    C. To explain how signing spread from Britain to America
-   D. To show that sign languages do not depend on spoken ones ✓
+   D. To show that sign languages are easy to learn
    *purpose* · 1-р догол мөрөнд дохионы хэл эргэн тойрныхоо ярианы хэлний хувилбар биш гэж хэлээд, нотолгоо болгон хоёр орон хоёулаа англиар ярьдаг ч Британи, Америкийн дохионы хэлийг хэрэглэгчид бие биеэ сайн ойлгодоггүйг дурджээ. Тэд ойлголцдоггүй тул B буруу. · «they are not versions of the languages spoken around them»
 
 47. The word "dismissed" in the passage is closest in meaning to
-   A. treated as unimportant ✓
+   A. banned by governments
    B. studied with great care
-   C. banned by governments
+   C. treated as unimportant ✓
    D. admired by many people
    *vocabulary* · «dismiss» гэдэг нь ач холбогдолгүй гэж үзэж, тоохгүй орхих гэсэн утгатай. Дохионы хэлийг удаан хугацаанд бүдүүлэг дохио зангаа гэж дорд үзэж байсныг өгүүлбэр харуулна. · «the sign languages of deaf communities were dismissed as crude systems of gesture»
 
 48. What can be inferred about raised eyebrows in a sign language?
    A. They express surprise and nothing else.
    B. They take the place of the hands.
-   C. They can mark a sentence as a question. ✓
-   D. They are used to spell out spoken words.
+   C. They are used to spell out spoken words.
+   D. They can mark a sentence as a question. ✓
    *inference* · 2-р догол мөрөнд нүүрний хувирал дүрмийн үүрэг гүйцэтгэдэг, жишээ нь хөмсөг өргөх нь өгүүлэх өгүүлбэрийг «тийм/үгүй» асуулт болгож чадна гэжээ. Тиймээс энэ нь зөвхөн гайхшрал илэрхийлдэг гэсэн A буруу. · «raised eyebrows, for instance, can turn a statement into a yes-or-no question»
 
 49. How does the third paragraph relate to the second paragraph?
-   A. It contradicts the research findings in the second paragraph.
-   B. It adds other kinds of evidence for the same overall claim. ✓
+   A. It adds other kinds of evidence for the same overall claim. ✓
+   B. It contradicts the research findings in the second paragraph.
    C. It describes how the research in the second paragraph began.
    D. It explains how the units in the second paragraph are combined.
    *paragraph_relationship* · 2-р догол мөр дохионы бүтэц, дүрмээс нотолгоо өгсөн бол 3-р догол мөр «Further evidence» гэж эхэлж, хүүхдийн хөгжил ба тархинаас нэмэлт нотолгоо авчирна. Аль аль нь дохионы хэл бүрэн хэл гэдгийг дэмжинэ. · «Further evidence comes from childhood and the brain.»
 
 50. According to the passage, what happens when the left side of the brain is damaged?
-   A. Signing usually becomes easier than speaking.
+   A. Both speech and signing can be harmed. ✓
    B. Speech is affected, but signing is not.
-   C. Both speech and signing can be harmed. ✓
+   C. Signing usually becomes easier than speaking.
    D. Ordinary movements stop, but signing improves.
    *factual* · 3-р догол мөрөнд тархины зүүн талын гэмтэл яриаг алдагдуулдаг бөгөөд дохиог ч мөн адил байдлаар алдагдуулдаг гэжээ. Тиймээс B буруу. · «damage to the left side of the brain, which disrupts speech, impairs signing in similar ways»

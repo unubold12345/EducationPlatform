@@ -62,8 +62,8 @@ Rooms can be booked for up to two hours a day and up to one week in advance. If 
 
 22. What will happen to a visitor who arrives 20 minutes after the booking begins?
    A. The visitor will have to pay a late fee.
-   B. The room may be given to someone else. ✓
-   C. The booking will move to another day.
+   B. The booking will move to another day.
+   C. The room may be given to someone else. ✓
    D. The visitor will get only one hour.
    *detail* · Мэдэгдэлд 15 минутаас илүү хоцорвол захиалга цуцлагдаж, өрөөг бусад зочинд санал болгоно гэжээ. 20 минут хоцорсон тул өрөөг өөр хүнд өгч болно. · «your booking will be canceled and the room will be offered to other visitors»
 
@@ -89,24 +89,24 @@ Priyanka Rao
 ```
 
 23. Why did Priyanka write to Mateo?
-   A. To prepare a new employee for his first day ✓
+   A. To explain how the company pays salaries
    B. To offer Mateo a position at Orchard Logistics
    C. To ask Mateo which laptop he would like
-   D. To explain how the company pays salaries
+   D. To prepare a new employee for his first day ✓
    *purpose* · Имэйлд Матео анхны ажлын өдөр хэдэн цагт, хаашаа ирэх, юу авчрах, машинаа хаана тавихыг тайлбарласан. Тэр аль хэдийн ажилд орсон тул (B) буруу. · «Please arrive at 8:45 a.m. on Monday, June 2, and go to the reception desk on the third floor»
 
 24. What is Mateo asked to bring?
    A. His own laptop computer
    B. A pass for the staff parking lot
-   C. Identification and banking information ✓
-   D. A copy of his signed contract
+   C. A copy of his signed contract
+   D. Identification and banking information ✓
    *detail* · 2-р догол мөрөнд цалин тохируулахын тулд зурагтай үнэмлэх, банкны мэдээллээ авчрахыг хүссэн. Зөөврийн компьютер ширээн дээр нь бэлэн байх тул (A) буруу. · «Please bring a photo ID and your bank details»
 
 25. What can be inferred about parking during Mateo's first days?
    A. He can use the staff lot behind the building.
-   B. The public garage on Clay Street is free.
+   B. He will not need to pay for parking himself. ✓
    C. Staff passes cost a small fee each month.
-   D. He will not need to pay for parking himself. ✓
+   D. The public garage on Clay Street is free.
    *inference* · Лхагва хүртэл нийтийн зогсоол ашиглах ба «We will pay you back for the cost» гэсэн тул зардлыг компани буцааж өгнө. Нэвтрэх эрх Лхагвад л ирэх тул (A) буруу. · «We will pay you back for the cost.»
 
 ### Read in Daily Life
@@ -121,11 +121,11 @@ Need a ladder or a drill but don't want to buy one? We're starting a tool-lendin
 ```
 
 26. What is the main purpose of the post?
-   A. To sell some tools that a neighbor no longer needs
-   B. To introduce a new way for neighbors to share tools ✓
+   A. To introduce a new way for neighbors to share tools ✓
+   B. To sell some tools that a neighbor no longer needs
    C. To ask for volunteers to help build a new shed
    D. To announce new opening hours at the community center
-   *purpose* · Чиди «We're starting a tool-lending library!» гэж, хөршүүд багаж үнэгүй зээлж болох шинэ санаачилгыг танилцуулсан. Багажийг зарахгүй, зээлүүлнэ (A буруу). · «We're starting a tool-lending library!»
+   *purpose* · Чиди «We're starting a tool-lending library!» гэж, хөршүүд багаж үнэгүй зээлж болох шинэ санаачилгыг танилцуулсан. Багажийг зарахгүй, зээлүүлнэ (B буруу). · «We're starting a tool-lending library!»
 
 27. What is true about borrowing a tool?
    A. It does not cost anything. ✓
@@ -158,23 +158,23 @@ Cancellation Policy
 
 28. What is true about the Fresh Pasta by Hand class?
    A. It takes place on a Saturday evening.
-   B. It costs more than the curry class.
-   C. No places are available at the moment. ✓
+   B. No places are available at the moment. ✓
+   C. It costs more than the curry class.
    D. Students must bring their own aprons.
-   *detail* · Гоймонгийн хичээлийн хажууд «Full (join the waiting list)» гэжээ: одоогоор сул суудал алга. Энэ нь Ням гарагт, $55 тул (A, B) буруу. · «Full (join the waiting list)»
+   *detail* · Гоймонгийн хичээлийн хажууд «Full (join the waiting list)» гэжээ: одоогоор сул суудал алга. Энэ нь Ням гарагт, $55 тул (A, C) буруу. · «Full (join the waiting list)»
 
 29. A student who booked the curry class cancels on March 11. What can the student do?
    A. Get all of the money back
-   B. Get none of the money back
+   B. Move to another class at no cost ✓
    C. Pay a fee to join a later class
-   D. Move to another class at no cost ✓
+   D. Get none of the money back
    *inference* · Карригийн хичээл 3-р сарын 15-нд; 11-нд цуцлах нь 4 хоногийн өмнө, «2 to 6 days before» ангилалд орно. Тэгвэл 50% буцаалт эсвэл өөр хичээлд үнэгүй шилжих боломжтой. · «Cancel 2 to 6 days before: 50% refund, or move to another class for free.»
 
 30. Which of the following is NOT included in the price of a class?
    A. All the ingredients
-   B. Printed recipes ✓
+   B. A meal at the end
    C. An apron to wear
-   D. A meal at the end
+   D. Printed recipes ✓
    *negative* · Хуудсанд хичээл бүр хамтын хоолоор төгсөж, хормогч, бүх орц өгнө гэжээ. Хэвлэсэн жорын тухай огт дурдаагүй.
 
 ### Read an Academic Passage · Environmental science
@@ -207,16 +207,16 @@ Cancellation Policy
    *purpose* · 2-р догол мөр гэрлийн бохирдол амьтдад нөлөөлдгийг ярьж, «for example» гэж яст мэлхийн зулзагыг дурдсан: эргийн тод гэрэл тэднийг далай биш эх газар руу төөрүүлдэг. · «Bright lights along the shore can lead them inland instead.»
 
 34. Which of the following is NOT mentioned as an effect of light pollution?
-   A. Fewer stars can be seen at night.
+   A. Traffic accidents become more common. ✓
    B. Young sea turtles head the wrong way.
    C. People may sleep less well.
-   D. Traffic accidents become more common. ✓
+   D. Fewer stars can be seen at night.
    *negative_factual* · Одод харагдахгүй болох (1-р догол мөр), яст мэлхий төөрөх ба хүний нойр алдагдах (2-р догол мөр) дурдагдсан. Замын осол нэмэгдэх тухай эх бичвэрт огт байхгүй.
 
 35. What can be inferred about light pollution compared with other kinds of pollution?
-   A. Its harm can end as soon as its cause is removed. ✓
+   A. It affects only people who live in large cities.
    B. It costs much more money to bring under control.
-   C. It affects only people who live in large cities.
+   C. Its harm can end as soon as its cause is removed. ✓
    D. It has been studied by scientists for longer.
    *inference* · 3-р догол мөрөнд бусад бохирдлоос ялгаатай нь гэрэл унтармагц асуудал алга болж, нөлөө нь бараг даруй арилдаг гэжээ. Хотууд эрчим хүчний зардлаа бууруулсан тул (B) буруу. · «Because the problem disappears the moment the lights go off, its effects can be reversed almost immediately.»
 
@@ -252,17 +252,17 @@ Ebru (8:20 p.m.): Sure. I'll tell him now.
 ```
 
 46. What time should Oscar go to bed?
-   A. At 8:15
+   A. At 8:30 ✓
    B. At 8:20
-   C. At 8:30 ✓
+   C. At 8:15
    D. At 9:00
    *detail* · Карин «Bedtime is 8:30» гэж бичсэн. 9:00 бол Оскарын хүссэн цаг. · «Bedtime is 8:30.»
 
 47. What will Oscar probably do before he goes to sleep?
-   A. Read for a short time ✓
+   A. Do his homework for school
    B. Finish watching his movie
    C. Call his mother on the phone
-   D. Do his homework for school
+   D. Read for a short time ✓
    *inference* · Карин түүнийг унтахаасаа өмнө орондоо арван минут ном уншуулахыг хүссэн. Киногоо маргааш үзнэ (B буруу). · «Please let him read in bed for ten minutes first.»
 
 ### Read in Daily Life
@@ -292,17 +292,17 @@ Card holders can borrow up to 15 items at a time.
 
 48. Who needs a parent to sign the form?
    A. People who work in Brookhaven
-   B. Children under 14 ✓
-   C. People without a photo ID
+   B. People without a photo ID
+   C. Children under 14 ✓
    D. Students at local schools
    *detail* · Маягтад «Children under 14 need a parent to sign this form» гэжээ: 14 хүрээгүй хүүхдийн маягтад эцэг эх гарын үсэг зурна. · «Children under 14 need a parent to sign this form.»
 
 49. What should an applicant bring to show where he or she lives?
-   A. A photo ID card only
+   A. A bill with his or her address ✓
    B. A card from another library
    C. A form signed by a neighbor
-   D. A bill with his or her address ✓
-   *detail* · «What to bring» хэсэгт зурагтай үнэмлэхээс гадна одоогийн хаяг бүхий төлбөрийн баримт эсвэл захидал авчрахыг хүссэн. Зөвхөн үнэмлэх хангалтгүй (A буруу). · «Something with your current address on it, such as a bill or a letter.»
+   D. A photo ID card only
+   *detail* · «What to bring» хэсэгт зурагтай үнэмлэхээс гадна одоогийн хаяг бүхий төлбөрийн баримт эсвэл захидал авчрахыг хүссэн. Зөвхөн үнэмлэх хангалтгүй (D буруу). · «Something with your current address on it, such as a bill or a letter.»
 
 50. Which of the following is NOT stated on the form?
    A. The cost of replacing a lost card
@@ -339,8 +339,8 @@ Groupthink occurs when the desire for harmony or loyalty within a group leads it
 (3) In Britain, tea was at first a costly luxury, but by the nineteenth century it had become the national drink. Unwilling to depend on China for their supply, British merchants began growing tea in India, where a native variety had been found in Assam, and later in Ceylon, now Sri Lanka. These plantations made tea affordable to ordinary workers, helping it become one of the most widely consumed drinks on Earth.
 
 46. What is the passage mainly about?
-   A. Why tea was first used as a medicine in China
-   B. How a drink from one region came to be enjoyed worldwide ✓
+   A. How a drink from one region came to be enjoyed worldwide ✓
+   B. Why tea was first used as a medicine in China
    C. How Dutch merchants took control of the tea trade
    D. Why the British came to prefer Indian tea to Chinese tea
    *main_idea* · Эх бичвэр цайны гарал үүслийг, хуурай ба далайн замаар баруун тийш тархсаныг, Британи болон Энэтхэгийн тариалангаар дэлхий даяар түгснийг өгүүлдэг. Бусад нь зөвхөн нэг хэсгийн дэлгэрэнгүй.
@@ -361,14 +361,14 @@ Groupthink occurs when the desire for harmony or loyalty within a group leads it
 
 49. Why does the author mention English tea and French thé?
    A. To show that European languages borrowed from Russian
-   B. To explain why tea became the national drink of Britain
-   C. To give examples of words that arrived by the sea route ✓
+   B. To give examples of words that arrived by the sea route ✓
+   C. To explain why tea became the national drink of Britain
    D. To suggest that Dutch merchants preferred French buyers
    *purpose* · 2-р догол мөрийн төгсгөлд далайгаар Голландын худалдаачид Фүжяниас цай зөөсөн, тэндхийн «te» үгээс англи «tea», франц «thé» гарсан гэжээ: далайн замын үгсийн жишээ. · «where the local word was te, the source of English tea and French thé»
 
 50. According to the passage, why did British merchants begin growing tea in India?
    A. Tea plants could not grow in Britain's cold climate.
-   B. They did not want to rely on China for their tea. ✓
-   C. Indian tea was more popular as a medicine.
+   B. Indian tea was more popular as a medicine.
+   C. They did not want to rely on China for their tea. ✓
    D. Dutch merchants had stopped selling tea to Britain.
    *factual* · 3-р догол мөрөнд «Unwilling to depend on China for their supply» буюу Хятадаас хамааралтай байхыг хүсээгүй тул Энэтхэгт тариалж эхэлсэн гэжээ. · «Unwilling to depend on China for their supply, British merchants began growing tea in India»

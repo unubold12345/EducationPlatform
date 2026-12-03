@@ -184,7 +184,7 @@ def validate(test: dict, rep) -> None:
             module_keys += [q.get("answer", "?") for q in task.get("questions", [])]
         tb.check_keys(module_keys, f"{tag} {module}", rep)
         all_keys += module_keys
-    tb.check_keys(all_keys, f"{tag} (all modules)", rep, 0.18, 0.33)
+    tb.check_keys(all_keys, f"{tag} (all modules)", rep, 0.18, 0.33, module=False)
     formats = [t.get("format") for m in READING_PLAN for t in test[m] if t.get("type") == "daily_life"]
     if len(set(formats)) < 5:
         rep.err(f"{tag}", "the six daily-life texts must use at least five different formats")

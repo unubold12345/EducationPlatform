@@ -64,7 +64,8 @@ function ToeflReading({stage,answers,flags,disabled,onChange,onFlag,chrome}:Prop
 
 /** One recording at a time on the server clock: the printed introduction while it plays, then its questions until their time ends. */
 function ToeflListening({stage,slug,attemptId,elapsed,answers,flags,disabled,onChange,chrome}:Props){
- const clips=toeflListening(slug,stage.id,stage.questions.map(question=>question.id));
+ // The stage's own questions carry the windows its sitting was built with, so an older sitting keeps its schedule.
+ const clips=toeflListening(slug,stage.id,stage.questions);
  const current=clips.find(entry=>elapsed>=entry.start&&elapsed<entry.windowEnd);
  const done=!current&&clips.length>0&&elapsed>=clips[clips.length-1].windowEnd;
  const position=current?clips.indexOf(current):-1;
@@ -85,15 +86,23 @@ function ToeflListening({stage,slug,attemptId,elapsed,answers,flags,disabled,onC
  </SheetSitting>;
 }
 
-/** Plays one clip from `offset` seconds once; a blocked autoplay shows a button that starts it at the server position. */
+/**
+ * Plays one clip once, in step with the server clock: `offset` is how far into the clip the clock is. Loading late, a
+ * blocked autoplay's button and resuming after a stall all start from where the clock is now, not from where it was when
+ * the player mounted (review finding 14, 2026-12-03), so a clip never runs past its question window.
+ */
 function ClipPlayer({src,offset,active,onEnded}:{src:string;offset:number;active:boolean;onEnded?:()=>void}){
- const audio=useRef<HTMLAudioElement>(null),start=useRef(offset),ended=useRef(onEnded);
+ const audio=useRef<HTMLAudioElement>(null),ended=useRef(onEnded),given=useRef({offset,at:0});
  const [blocked,setBlocked]=useState(false);
  useEffect(()=>{ended.current=onEnded;},[onEnded]);
- async function play(){const element=audio.current;if(!element)return;try{if(start.current>0.5&&start.current<(element.duration||Infinity))element.currentTime=start.current;await element.play();setBlocked(false);}catch{setBlocked(true);}}
+ useEffect(()=>{given.current={offset,at:performance.now()};},[offset]);
+ const now=()=>given.current.offset+(given.current.at?(performance.now()-given.current.at)/1000:0);
+ // Past the clip's end (a very late load) the clip ends at once, so a speaking item still gets its beep on time.
+ function follow(element:HTMLAudioElement){const end=Number.isFinite(element.duration)?element.duration:Infinity,at=Math.max(0,Math.min(now(),end));if(Math.abs(element.currentTime-at)>1.5)element.currentTime=at;}
+ async function play(){const element=audio.current;if(!element)return;try{follow(element);await element.play();setBlocked(false);}catch{setBlocked(true);}}
  if(!active)return null;
  return <div className="toefl-player">
-  <audio ref={audio} src={src} preload="auto" onLoadedMetadata={()=>void play()} onEnded={()=>ended.current?.()} onError={()=>setBlocked(true)} aria-label="Recording"/>
+  <audio ref={audio} src={src} preload="auto" onLoadedMetadata={()=>void play()} onPlaying={event=>follow(event.currentTarget)} onEnded={()=>ended.current?.()} onError={()=>setBlocked(true)} aria-label="Recording"/>
   {blocked?<button className="button secondary small" type="button" onClick={()=>void play()}>Дууг тоглуулах →</button>:null}
  </div>;
 }
@@ -128,7 +137,7 @@ function ToeflWriting({stage,answers,disabled,onChange,chrome}:Props){
 
 /** A speaking introduction (scenario and narrator) or one item: the clip plays once, a beep, then the microphone records until the stage ends. */
 function ToeflSpeaking({stage,slug,attemptId,elapsed,remaining,onRecording,chrome}:Props){
- const timing=toeflSpeaking(slug,stage.id);
+ const timing=toeflSpeaking(slug,stage.id,stage.seconds);
  const intro=stage.kind==='preparation';
  const group=stage.groups?.[0];
  const [heard,setHeard]=useState(false);

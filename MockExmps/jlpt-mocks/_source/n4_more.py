@@ -292,7 +292,7 @@ choices('''
 部屋が 寒いので、エアコンで 部屋を あたたか（　） しました。|く|に|で|な|い-adjective + くする means to make it so.
 飲み物は 何（　） しますか。|に|を|が|で|〜にする means to choose.
 地図の （　） 行ったら、すぐ 着きました。|とおりに|ために|までに|ほどに|〜のとおりに means following.
-旅行に 行く とき、カメラを 持って（　）ください。|いって|きて|あって|みて|持っていく: take it along when you go.
+あした わたしの うちに 来る とき、カメラを 持って（　）ください。|きて|いって|あって|みて|持ってくる: bring it to where the speaker is (the speaker's home).
 注文した 本が まだ 届いて（　）。|いません|いました|あります|おきます|まだ 〜ていない means not yet.
 弟は 休みの 日、ゲーム（　） して います。|ばかり|しか|ずつ|ほど|〜ばかりする means to do nothing but.
 ホストファミリーの お父さんは、あしたは いそがしい（　） 言っていました。|と|を|に|が|と marks quoted speech.

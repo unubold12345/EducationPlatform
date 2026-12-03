@@ -1,5 +1,6 @@
 import "server-only";
 import { getDb } from "@/lib/db";
+import { KEY_REVISION } from "@/modules/workshops/rekey-state";
 import { ApiError } from "@/lib/api";
 import type { Prisma } from "@/generated/prisma/client";
 import { readingLabEnabled } from "@/lib/local-pilot";
@@ -63,8 +64,8 @@ export async function updateToeflTest(userId: string, id: string, body: unknown)
     if ("invalid" in outcome) throw new ApiError(400, "Хариулт энэ тестэд хамаарахгүй байна.");
     if (!outcome.changed) return { state: publicTestState(outcome.state), now };
     try {
-      if (row) await db.readingSampleState.update({ where: { ...where, updatedAt: row.updatedAt }, data: { state: asJson(outcome.state) }, select: { updatedAt: true } });
-      else await db.readingSampleState.create({ data: { userId, sampleId: test.id, state: asJson(outcome.state) }, select: { updatedAt: true } });
+      if (row) await db.readingSampleState.update({ where: { ...where, updatedAt: row.updatedAt }, data: { state: asJson({ ...outcome.state, keys: KEY_REVISION }) }, select: { updatedAt: true } });
+      else await db.readingSampleState.create({ data: { userId, sampleId: test.id, state: asJson({ ...outcome.state, keys: KEY_REVISION }) }, select: { updatedAt: true } });
       return { state: publicTestState(outcome.state), now };
     } catch (error) {
       // Another tab changed or created the row since it was read: read it again.

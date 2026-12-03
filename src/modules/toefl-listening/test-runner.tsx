@@ -15,6 +15,7 @@ import frame from "@/modules/reading-lab/toefl-test.module.css";
 import { Icon } from "@/modules/workspace/icons";
 import type { PublicListeningTest, PublicQuestion, PublicTask, PublicTestState, ScriptLine, TaskReview, TaskType, TestAnswers, TestItemResult, TestModule, TestRoute } from "./tests";
 import styles from "./test.module.css";
+import { KEY_HEADER, KEY_REVISION } from "@/modules/workshops/rekey-state";
 
 const LAB = "/labs/toefl-listening";
 const TASK_NAMES: Record<TaskType, string> = { response: "Listen and Choose a Response", conversation: "Listen to a Conversation", announcement: "Listen to an Announcement", talk: "Listen to an Academic Talk" };
@@ -53,7 +54,7 @@ export function ListeningTestRunner({ test, initial, serverNow }: { test: Public
   const send = useCallback<Send>(async body => {
     let response: Response;
     try {
-      response = await fetch(api, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000) });
+      response = await fetch(api, { method: "PATCH", headers: { "Content-Type": "application/json", [KEY_HEADER]: String(KEY_REVISION) }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000) });
     } catch {
       throw new RequestError("Холболт тасарлаа. Интернэтээ шалгаад дахин оролдоно уу.");
     }
@@ -156,20 +157,21 @@ function createSaver(post: (answers: TestAnswers) => Promise<unknown>, onStatus:
     /** Before a submit: nothing more is saved, and the save in flight lands first. */
     async close() { closed = true; next = null; window.clearTimeout(timer); await running; },
     reopen() { closed = false; },
-    stop() { window.clearTimeout(timer); },
   };
 }
 
 /** Where this browser was in a module: the page reached and the recordings already heard to the end (exam conditions play each once). */
-type Place = { page: number; heard: string[] };
+type Place = { page: number; heard: string[]; playing?: { clip: string; at: number } };
 function readPlace(key: string, pages: number, fallback: number): Place {
   try {
     const value: unknown = JSON.parse(window.localStorage.getItem(key) ?? "null");
     if (value && typeof value === "object") {
-      const { page, heard } = value as { page?: unknown; heard?: unknown };
+      const { page, heard, playing } = value as { page?: unknown; heard?: unknown; playing?: { clip?: unknown; at?: unknown } };
       return {
         page: typeof page === "number" && Number.isInteger(page) && page >= 0 && page < pages ? page : fallback,
         heard: Array.isArray(heard) ? heard.filter((clip): clip is string => typeof clip === "string").slice(0, 64) : [],
+        // A recording left part way (a reload) carries on from there instead of playing again from the start.
+        ...(playing && typeof playing.clip === "string" && typeof playing.at === "number" && playing.at > 0 ? { playing: { clip: playing.clip, at: playing.at } } : {}),
       };
     }
   } catch { /* storage is unavailable: start from the answers */ }
@@ -221,7 +223,8 @@ function ModuleRunner({ test, part, section, state, offset, send, onView, onLeav
   useEffect(() => {
     const leave = () => { void saver.flush(); };
     addEventListener("pagehide", leave);
-    return () => { removeEventListener("pagehide", leave); saver.stop(); };
+    // Leaving by the back link unmounts the paper before the 0.6 s save; the tab lives on, so the save goes now.
+    return () => { removeEventListener("pagehide", leave); void saver.flush(); };
   }, [saver]);
 
   const submit = useCallback(async (auto: boolean) => {
@@ -298,7 +301,8 @@ function ModuleRunner({ test, part, section, state, offset, send, onView, onLeav
       <h2 ref={heading} tabIndex={-1} lang="en">{TASK_NAMES[task.type]}</h2>
       <p className="toefl-instructions" lang="en">{task.type === "response" ? "Listen to the sentence. Then choose the best response." : task.setting}</p>
       {!place ? <p className={frame.muted} role="status">Ачаалж байна…</p> : <>
-        {strict ? <OncePlayer key={task.clip} src={clipUrl(test.id, task.clip)} seconds={task.seconds} heard={heard} onHeard={() => move({ page, heard: [...place.heard.filter(clip => clip !== task.clip), task.clip] })} />
+        {strict ? <OncePlayer key={task.clip} src={clipUrl(test.id, task.clip)} seconds={task.seconds} heard={heard} onHeard={() => move({ page, heard: [...place.heard.filter(clip => clip !== task.clip), task.clip] })}
+          startAt={place.playing?.clip === task.clip ? place.playing.at : 0} onProgress={time => writePlace(placeKey, { ...place, playing: { clip: task.clip, at: time } })} />
           : <audio key={task.clip} className={styles.audio} src={clipUrl(test.id, task.clip)} controls preload="metadata" aria-label="Recording" />}
         {task.type === "response" || !strict || heard
           ? <div className={styles.questions}>{task.questions.map(question => <QuestionItem key={question.id} question={question} value={answers[question.id]} disabled={busy} onAnswer={value => answer(question.id, value)} />)}</div>
@@ -323,12 +327,13 @@ const clipUrl = (id: string, clip: string) => `/api/labs/toefl-listening/tests/$
  * it has been heard to the end. A browser that blocks the automatic start (a reloaded page) shows a button; a
  * recording that cannot be loaded may be tried again, and after a second failure skipped, so nobody is left stuck.
  */
-function OncePlayer({ src, seconds, heard, onHeard }: { src: string; seconds: number; heard: boolean; onHeard: () => void }) {
+function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: { src: string; seconds: number; heard: boolean; onHeard: () => void; startAt?: number; onProgress?: (at: number) => void }) {
   const audio = useRef<HTMLAudioElement>(null);
   const done = useRef(onHeard);
   const [phase, setPhase] = useState<"loading" | "playing" | "blocked" | "failed">("loading");
   const [at, setAt] = useState(0);
   const [tries, setTries] = useState(0);
+  const saved = useRef(startAt);
   useEffect(() => { done.current = onHeard; }, [onHeard]);
   async function play() {
     const element = audio.current;
@@ -338,8 +343,14 @@ function OncePlayer({ src, seconds, heard, onHeard }: { src: string; seconds: nu
   if (heard) return <p className={styles.heard} role="status"><Icon name="check" size={16} />Бичлэг дууссан.</p>;
   const length = Math.max(1, seconds);
   return <div className={styles.player} data-phase={phase}>
-    <audio key={tries} ref={audio} src={tries ? `${src}&try=${tries}` : src} preload="auto" onCanPlay={() => { if (phase === "loading") void play(); }}
-      onTimeUpdate={event => setAt(event.currentTarget.currentTime)} onEnded={() => done.current()} onError={() => setPhase("failed")} aria-label="Recording" />
+    <audio key={tries} ref={audio} src={tries ? `${src}&try=${tries}` : src} preload="auto" onCanPlay={event => {
+      if (phase !== "loading") return;
+      // Carry on where a reload left the recording, so it is never heard twice.
+      const element = event.currentTarget;
+      if (startAt > 0 && element.currentTime < startAt && startAt < (element.duration || Infinity) - 0.5) element.currentTime = startAt;
+      void play();
+    }}
+      onTimeUpdate={event => { const time = event.currentTarget.currentTime; setAt(time); if (time - saved.current >= 2) { saved.current = time; onProgress?.(time); } }} onEnded={() => done.current()} onError={() => setPhase("failed")} aria-label="Recording" />
     {phase === "failed" ? <div className={styles.playerRow} role="alert"><span>Бичлэгийг ачаалж чадсангүй.</span>
       <button type="button" className={frame.secondary} onClick={() => { setPhase("loading"); setAt(0); setTries(tries + 1); }}>Дахин оролдох</button>
       {tries > 0 ? <button type="button" className={frame.linkButton} onClick={() => done.current()}>Бичлэггүйгээр үргэлжлүүлэх</button> : null}</div>

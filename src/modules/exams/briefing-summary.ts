@@ -3,6 +3,19 @@ import type { ExamDefinition, ExamStage } from "./types.ts";
 import { entranceSubjectLabels, subjectFromSlug } from "./entrance/subjects.ts";
 import { isFreeMock } from "./free/catalog.ts";
 import { salePlanFor } from "../subscriptions/plans.ts";
+import { listeningParts } from "./audio-files.ts";
+
+/** A recorded Listening stage's track length and what the rest of its official window is for (2026-12-03): the
+ * section keeps the official time, and the learner knows the remainder is for checking answers. */
+export function listeningNote(exam: Pick<ExamDefinition, "slug" | "program" | "audioRevision">, stage: ExamStage): string | undefined {
+  if (!["ielts", "jlpt", "hsk", "topik"].includes(exam.program) || !(stage.kind === "listening" || /-l$/.test(stage.id))) return undefined;
+  const parts = listeningParts(exam.slug, exam.audioRevision ?? 1);
+  // 4 × 450 s is listeningParts' stand-in for a paper without a timing catalogue: say nothing rather than guess.
+  if (!parts.length || parts.every(part => part === 450)) return undefined;
+  const seconds = parts.reduce((sum, part) => sum + part, 0);
+  const rest = Math.round((stage.seconds - seconds) / 60);
+  return rest >= 2 ? `бичлэг ≈ ${Math.round(seconds / 60)} мин, үлдсэн ≈ ${rest} мин хариугаа шалгах` : undefined;
+}
 
 export type BriefingFact = { label: string; value: string };
 

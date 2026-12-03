@@ -61,10 +61,10 @@ Our normal hours (8:00 a.m. to 6:00 p.m., Monday to Friday) return on Monday, De
    *purpose* · Мэдэгдэлд Хувилах төв 12-р сарын 8-19-нд амралтын өдрүүдийг оруулаад өдөр бүр өглөөний 7-оос шөнө дунд хүртэл ажиллана гэжээ: шалгалтын үеийн түр сунгасан цаг. Амралтын өдөр ч ажиллах тул (D) буруу. · «will be open from 7:00 a.m. to midnight every day, including weekends»
 
 22. Which service will be unavailable from December 8 to December 19?
-   A. Binding documents
+   A. Printing large posters ✓
    B. Making photocopies
    C. Regular printing
-   D. Printing large posters ✓
+   D. Binding documents
    *detail* · Мэдэгдэлд энэ хугацаанд «large poster printing will not be available» гэж, харин энгийн хэвлэл, хувилах, хавтаслах үйлчилгээ хэвээр гэжээ. · «large poster printing will not be available»
 
 ### Read in Daily Life
@@ -89,8 +89,8 @@ Teresa
 ```
 
 23. Why did Teresa write the email?
-   A. To ask counselors to choose the activities they want to lead
-   B. To give new counselors details about a required event ✓
+   A. To give new counselors details about a required event ✓
+   B. To ask counselors to choose the activities they want to lead
    C. To thank volunteers for their work during the summer
    D. To tell counselors that the campers will arrive early
    *purpose* · Имэйлд шинэ зөвлөхүүд 6-р сарын 14-15-ны танилцах сургалтад заавал оролцох ёстой гээд, автобус, авчрах зүйл зэрэг дэлгэрэнгүйг өгсөн. Хүүхдүүд 22-нд ирэх нь хэвээр тул (D) буруу. · «all new counselors must attend our orientation weekend on June 14 and 15»
@@ -104,10 +104,10 @@ Teresa
 
 25. What can be inferred about the orientation weekend?
    A. It will begin after the campers have arrived.
-   B. Counselors will spend the night at the camp. ✓
-   C. Counselors must bring their own food.
+   B. Counselors must bring their own food.
+   C. Counselors will spend the night at the camp. ✓
    D. Counselors will drive themselves to the camp.
-   *inference* · 2-р догол мөрөнд «You will sleep in the cabins» гэж, унтлагын уут авчрахыг хүссэн тул лагерьт хонох болно. Хоол бүгд олгогдох тул (C), автобус явах тул (D) буруу. · «You will sleep in the cabins, so please bring a sleeping bag»
+   *inference* · 2-р догол мөрөнд «You will sleep in the cabins» гэж, унтлагын уут авчрахыг хүссэн тул лагерьт хонох болно. Хоол бүгд олгогдох тул (B), автобус явах тул (D) буруу. · «You will sleep in the cabins, so please bring a sleeping bag»
 
 ### Read in Daily Life
 
@@ -122,16 +122,16 @@ FREE MOVING BOXES! We finished unpacking last weekend and have about 30 boxes in
 
 26. Why did Olu write the post?
    A. To ask neighbors to help him move house
-   B. To sell his moving boxes at a low price
+   B. To offer items to anyone who wants them ✓
    C. To find someone who can recycle his boxes
-   D. To offer items to anyone who wants them ✓
-   *purpose* · Олу «FREE MOVING BOXES!» гэж, хайрцгуудаа хэрэгтэй хүн бүр үнэгүй авч болно гэжээ. Тэд аль хэдийн нүүж дууссан тул (A), үнэгүй тул (B) буруу. · «Just take what you need.»
+   D. To sell his moving boxes at a low price
+   *purpose* · Олу «FREE MOVING BOXES!» гэж, хайрцгуудаа хэрэгтэй хүн бүр үнэгүй авч болно гэжээ. Тэд аль хэдийн нүүж дууссан тул (A), үнэгүй тул (D) буруу. · «Just take what you need.»
 
 27. What can be inferred from the post?
-   A. People can collect boxes without contacting Olu. ✓
+   A. Olu wants people to return the boxes later.
    B. Olu is getting ready to move to a new home.
    C. The boxes will be available for several weeks.
-   D. Olu wants people to return the boxes later.
+   D. People can collect boxes without contacting Olu. ✓
    *inference* · Нийтлэлд «There's no need to message me first» гэсэн тул Олутай холбогдохгүйгээр хайрцгаа авч болно. Ням гарагийн орой үлдсэнийг дахин боловсруулалтад өгөх тул (C) буруу. · «There's no need to message me first.»
 
 ### Read in Daily Life
@@ -158,9 +158,9 @@ Each course is limited to 15 students. Students who sign up for two courses rece
 ```
 
 28. Which course meets more than once a week?
-   A. Public Speaking
+   A. Introduction to Bookkeeping ✓
    B. Basic Car Maintenance
-   C. Introduction to Bookkeeping ✓
+   C. Public Speaking
    D. Digital Photography
    *detail* · Хуваарьт зөвхөн нягтлан бодох бүртгэлийн хичээл «Mondays and Wednesdays» буюу долоо хоногт хоёр удаа ордог. Бусад нь долоо хоногт нэг өдөр. · «Introduction to Bookkeeping
 Mondays and Wednesdays»
@@ -173,10 +173,10 @@ Mondays and Wednesdays»
    *inference* · Гэрэл зураг $85, илтгэх ур чадвар $70, нийт $155. Хоёр хичээлд бүртгүүлбэл «$20 off the total» буюу $20 хямдрах тул $135 төлнө. · «Students who sign up for two courses receive $20 off the total.»
 
 30. Which of the following is NOT mentioned in the schedule?
-   A. The date by which students must register
+   A. The names of the course teachers ✓
    B. Where students can park in the evening
    C. A discount for taking two courses
-   D. The names of the course teachers ✓
+   D. The date by which students must register
    *negative* · Хуваарьт бүртгэлийн эцсийн хугацаа (2-р сарын 24), оройн машины зогсоол (Lot 3), хоёр хичээлийн хөнгөлөлт бичигдсэн. Багш нарын нэр огт байхгүй.
 
 ### Read an Academic Passage · Botany
@@ -188,9 +188,9 @@ Mondays and Wednesdays»
 (3) Red and purple colors have a different origin. In trees such as some maples, the leaves produce new pigments called anthocyanins in autumn. Scientists think these pigments may act like sunscreen, protecting the leaf while the tree pulls useful nutrients back into its branches before the leaf falls. Sunny days and cool nights tend to produce the brightest reds, which is why autumn colors vary from year to year.
 
 31. According to the passage, why are yellow and orange colors usually not seen in summer?
-   A. Large amounts of green pigment cover them. ✓
+   A. Trees keep them in their branches until autumn.
    B. They are made only when the nights turn cold.
-   C. Trees keep them in their branches until autumn.
+   C. Large amounts of green pigment cover them. ✓
    D. Strong summer sunlight breaks them down quickly.
    *factual* · 1-р догол мөрөнд хлорофилл маш их байдаг тул «its green hides every other color» гэжээ. Шар, улбар шар өнгө зуны турш навчинд байсан тул (B) буруу. · «There is so much chlorophyll that its green hides every other color.»
 
@@ -209,17 +209,17 @@ Mondays and Wednesdays»
    *inference* · 2-р догол мөрөнд энэ давхарга усны урсгалыг хааж, үүний дараа хлорофилл нөхөгдөхөө больж задардаг гэжээ. Тэгэхээр навч ногоон өнгөө алдахад нөлөөлдөг. Улаан пигментийг навч өөрөө гаргадаг (A буруу). · «slowly cutting off the flow of water. Chlorophyll is no longer replaced»
 
 34. Why does the author compare anthocyanins to sunscreen?
-   A. To show that both are made from the same substances
-   B. To describe a possible role that the pigments play ✓
+   A. To describe a possible role that the pigments play ✓
+   B. To show that both are made from the same substances
    C. To suggest that people could use them on their skin
    D. To explain why leaves stay green during the summer
    *purpose* · 3-р догол мөрөнд эрдэмтэд эдгээр пигмент нарнаас хамгаалах тос шиг навчийг хамгаалдаг байж магадгүй гэжээ: «sunscreen» гэсэн харьцуулалт нь пигментийн боломжит үүргийг тайлбарлана. · «Scientists think these pigments may act like sunscreen, protecting the leaf»
 
 35. Which of the following is NOT mentioned as affecting the color of autumn leaves?
-   A. Heavy rain in early autumn ✓
+   A. Sunny weather during the day
    B. Days that grow shorter
    C. Cool temperatures at night
-   D. Sunny weather during the day
+   D. Heavy rain in early autumn ✓
    *negative_factual* · Өдөр богиносох, хүйтрэх (2-р догол мөр), нартай өдөр ба сэрүүн шөнө (3-р догол мөр) дурдагдсан. Намрын хүчтэй борооны тухай эхээс огт дурдаагүй.
 
 ## Module 2 · Lower
@@ -261,15 +261,15 @@ Call or text Teo at 555-0193.
 
 46. How much does a one-hour walk usually cost?
    A. $15
-   B. $20
-   C. $25 ✓
+   B. $25 ✓
+   C. $20
    D. $30
    *detail* · Зар дээр 60 минутын алхалт $25 гэжээ. $15 бол 30 минутын үнэ. · «60-minute walk: $25»
 
 47. What can be inferred about the dog-walking service?
-   A. It does not walk dogs on weekends. ✓
+   A. Its walkers are new to working with dogs.
    B. It walks large groups of dogs together.
-   C. Its walkers are new to working with dogs.
+   C. It does not walk dogs on weekends. ✓
    D. It charges for the first walk.
    *inference* · Зар дээр алхалт зөвхөн Даваагаас Баасан гараг хүртэл гэжээ, тэгэхээр амралтын өдөр ажилладаггүй. Нэг удаад гурваас олон нохой авдаггүй тул (B) буруу. · «Walks Monday to Friday, 7:00 a.m. to 6:00 p.m.»
 
@@ -292,13 +292,13 @@ Did not get the email? Check your spam folder first. If it is not there, visit t
 48. What should students type in step 2?
    A. Their name and email address
    B. The password they forgot
-   C. The number on their phone
-   D. Their student number ✓
+   C. Their student number ✓
+   D. The number on their phone
    *detail* · 2-р алхамд «Enter your student number» гэж, нэр, имэйл хаягаа оруулахгүй байхыг анхааруулсан. · «Enter your student number. Do not enter your name or email address.»
 
 49. What will happen if a student clicks the reset link an hour after getting it?
-   A. The school will send a new password.
-   B. The link will no longer work. ✓
+   A. The link will no longer work. ✓
+   B. The school will send a new password.
    C. The student will be asked to call the office.
    D. The password will be reset automatically.
    *inference* · 3-р алхамд холбоос «works for 30 minutes only» буюу зөвхөн 30 минут ажиллана гэжээ; нэг цагийн дараа ажиллахгүй. Утсаар нууц үг сэргээдэггүй тул (C) буруу. · «The link works for 30 minutes only.»
@@ -306,8 +306,8 @@ Did not get the email? Check your spam folder first. If it is not there, visit t
 50. Which of the following is NOT required for a new password?
    A. At least ten characters
    B. A capital letter
-   C. A symbol such as @ or # ✓
-   D. A number
+   C. A number
+   D. A symbol such as @ or # ✓
    *negative* · 4-р алхамд шинэ нууц үг дор хаяж 10 тэмдэгт, нэг том үсэг, нэг тоотой байх ёстой гэжээ. Тусгай тэмдэгтийн шаардлага байхгүй.
 
 ## Module 2 · Upper
@@ -340,27 +340,27 @@ Social mobility refers to the movement of individuals or families between positi
 46. What is the passage mainly about?
    A. Why dockworkers resisted new technology in ports
    B. How Malcolm McLean built a large trucking business
-   C. Why theft was so common in ports in the past
-   D. How a simple way of shipping goods reshaped trade ✓
+   C. How a simple way of shipping goods reshaped trade ✓
+   D. Why theft was so common in ports in the past
    *main_idea* · Эх бичвэр чингэлэгээс өмнөх удаан ачилт, чингэлэг хэрхэн бий болсон, дэлхийн худалдаанд үзүүлсэн нөлөөг өгүүлдэг. Хулгай, ажилчид бол зөвхөн нэг хэсгийн дэлгэрэнгүй.
 
 47. The word "consequences" in the passage is closest in meaning to
    A. dangers
-   B. results ✓
-   C. reasons
+   B. reasons
+   C. results ✓
    D. costs
    *vocabulary* · «consequences» нь үр дагавар гэсэн утгатай: 3-р догол мөр чингэлэгийн үр дүнг (нийлүүлэлтийн сүлжээ, шинэ боомт) тоочдог. Хамгийн ойр нь «results». · «The consequences reached far beyond the docks.»
 
 48. What can be inferred about the harbors in old city centers?
    A. They handled more cargo after containers appeared.
-   B. They were the first to use containers of standard sizes.
-   C. They lacked the room that container shipping required. ✓
+   B. They lacked the room that container shipping required. ✓
+   C. They were the first to use containers of standard sizes.
    D. They employed fewer dockworkers before the 1950s.
    *inference* · 3-р догол мөрөнд хотын төвийн хуучин боомтууд «new ports with space for cranes»-д ачаа эргэлтээ алдсан гэжээ: тэдэнд чингэлэгт шаардлагатай зай байгаагүй. Тэд ачаагаа алдсан тул (A) буруу. · «crowded harbors in old city centers lost business to new ports with space for cranes»
 
 49. Why does the author mention that a ship could spend as long in port as at sea?
-   A. To stress how inefficient loading was before containers ✓
-   B. To show that early cargo ships made only short trips
+   A. To show that early cargo ships made only short trips
+   B. To stress how inefficient loading was before containers ✓
    C. To explain why theft became less common over time
    D. To compare the speed of tankers with other vessels
    *purpose* · 1-р догол мөр чингэлэгээс өмнөх ачилт хэр удаан, үнэтэй байсныг харуулдаг. Хөлөг далайд байхтай адил хугацаа боомтод зарцуулдаг байсан гэдэг нь тэр үр ашиггүй байдлыг онцолсон жишээ. · «A ship could spend as long in port as at sea»

@@ -289,11 +289,11 @@
       "options": [
        "A sale on new textbooks for next semester",
        "A change in the bookstore's opening hours",
-       "A new location for the college bookstore",
-       "A chance for students to sell their books"
+       "A chance for students to sell their books",
+       "A new location for the college bookstore"
       ],
-      "answer": 3,
-      "explanation": "Мэдэгдэл оюутнуудад хэрэглэсэн сурах бичгээ номын дэлгүүрт буцааж зарахыг урьж, хэзээ, хаана, ямар нөхцөлтэй болохыг тайлбарлажээ. Номыг буцаан авах цэг дэлгүүр дотор биш, Student Union-ий лоббид байх ч дэлгүүр нүүж байгаа тухай биш тул C буруу.",
+      "answer": 2,
+      "explanation": "Мэдэгдэл оюутнуудад хэрэглэсэн сурах бичгээ номын дэлгүүрт буцааж зарахыг урьж, хэзээ, хаана, ямар нөхцөлтэй болохыг тайлбарлажээ. Номыг буцаан авах цэг дэлгүүр дотор биш, Student Union-ий лоббид байх ч дэлгүүр нүүж байгаа тухай биш тул D буруу.",
       "evidence": "Sell your used textbooks back to the Westfield College Bookstore!"
      },
      {
@@ -302,13 +302,13 @@
       "kind": "inference",
       "prompt": "What can be inferred about store credit?",
       "options": [
-       "It is offered only for books in perfect condition.",
        "It gives students more value than cash does.",
+       "It is offered only for books in perfect condition.",
        "It is paid instead of cash for every book.",
        "It is worth exactly half of a book's price."
       ],
-      "answer": 1,
-      "explanation": "Мэдэгдлийн сүүлд дэлгүүрийн кредит нэмэлт 10%-ийн үнэ цэнэтэй гэжээ; тэгэхээр бэлэн мөнгөнөөс илүү ашигтай. Ном «good condition» буюу сайн байдалтай байхад хангалттай тул A, бэлэн мөнгө сонгож болох тул C буруу.",
+      "answer": 0,
+      "explanation": "Мэдэгдлийн сүүлд дэлгүүрийн кредит нэмэлт 10%-ийн үнэ цэнэтэй гэжээ; тэгэхээр бэлэн мөнгөнөөс илүү ашигтай. Ном «good condition» буюу сайн байдалтай байхад хангалттай тул B, бэлэн мөнгө сонгож болох тул C буруу.",
       "evidence": "store credit is worth an extra 10%"
      }
     ]
@@ -340,12 +340,12 @@
       "kind": "detail",
       "prompt": "What will happen if Mr. Okonkwo does not reply by March 14?",
       "options": [
-       "His money will be returned to him.",
+       "He will have to pay the booking fee.",
        "His tickets will be moved to another date.",
        "His tickets will no longer be valid.",
-       "He will have to pay the booking fee."
+       "His money will be returned to him."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Имэйлд 3-р сарын 14 гэхэд хариу өгөхгүй бол тасалбарын мөнгийг автоматаар буцаана гэжээ. Тасалбарыг өөр өдөр рүү автоматаар шилжүүлэхгүй тул B буруу.",
       "evidence": "If we do not hear from you by then, we will refund your tickets automatically."
      },
@@ -356,12 +356,12 @@
       "prompt": "What can be inferred about the exchange option?",
       "options": [
        "It allows Mr. Okonkwo to see a different play.",
-       "It must be arranged at the box office in person.",
+       "Seats for the date he wants may be sold out.",
        "It is available only on Saturday evenings.",
-       "Seats for the date he wants may be sold out."
+       "It must be arranged at the box office in person."
       ],
-      "answer": 3,
-      "explanation": "Солих сонголтод «subject to availability» буюу суудал байгаа тохиолдолд гэсэн нөхцөл бий; тэгэхээр хүссэн өдрийнх нь суудал дууссан байж болно. Зөвхөн «The Glass Orchard»-ын өөр тоглолтоор солих тул A, имэйл эсвэл утсаар хариулж болох тул B буруу.",
+      "answer": 1,
+      "explanation": "Солих сонголтод «subject to availability» буюу суудал байгаа тохиолдолд гэсэн нөхцөл бий; тэгэхээр хүссэн өдрийнх нь суудал дууссан байж болно. Зөвхөн «The Glass Orchard»-ын өөр тоглолтоор солих тул A, имэйл эсвэл утсаар хариулж болох тул D буруу.",
       "evidence": "Exchange your tickets for any other performance of The Glass Orchard before March 29, subject to availability."
      }
     ]
@@ -378,12 +378,12 @@
       "kind": "purpose",
       "prompt": "Why does Kofi send the first message?",
       "options": [
-       "Nobody came to the door when he arrived.",
+       "He needed Elena to sign for the package.",
        "He could not find Birch Lane on his map.",
        "The package was damaged on the way.",
-       "He needed Elena to sign for the package."
+       "Nobody came to the door when he arrived."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Кофи илгээмжтэй 18 Birch Lane-ийн гадаа ирсэн ч «no one is answering the door» буюу хаалга хэн ч онгойлгохгүй байна гэжээ. Тэр хаягаа олсон тул B буруу.",
       "evidence": "I'm outside 18 Birch Lane with your package, but no one is answering the door."
      },
@@ -393,13 +393,13 @@
       "kind": "detail",
       "prompt": "Where did Kofi leave the package?",
       "options": [
-       "With the neighbor at number 20",
-       "Inside Elena's garage",
        "In a box beside the garage",
+       "Inside Elena's garage",
+       "With the neighbor at number 20",
        "At Elena's workplace"
       ],
-      "answer": 2,
-      "explanation": "Элена гаражийн хажууд модон хайрцаг байгаа, тэнд хийгээд тагийг нь хаагаарай гэж гуйсан бөгөөд Кофи «Done!» гэж хариулжээ. Хөрш нь гэртээ байгаагүй тул A, илгээмж гараж дотор биш, хажуудах хайрцагт тул B буруу.",
+      "answer": 0,
+      "explanation": "Элена гаражийн хажууд модон хайрцаг байгаа, тэнд хийгээд тагийг нь хаагаарай гэж гуйсан бөгөөд Кофи «Done!» гэж хариулжээ. Хөрш нь гэртээ байгаагүй тул C, илгээмж гараж дотор биш, хажуудах хайрцагт тул B буруу.",
       "evidence": "There's a wooden box next to the garage. Please put it inside and close the lid."
      }
     ]
@@ -433,10 +433,10 @@
       "options": [
        "Entering three different photos",
        "Making a photo slightly brighter",
-       "Sending a winter street scene from the city",
-       "Removing a car from the background"
+       "Removing a car from the background",
+       "Sending a winter street scene from the city"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Гурав хүртэл зураг илгээх, өнгө, гэрлийг бага зэрэг засах, хотод авсан зураг оруулахыг зөвшөөрнө. Харин «do not add or remove objects» гэсэн тул арын машиныг арилгаж болохгүй."
      },
      {
@@ -473,12 +473,12 @@
       "prompt": "All of the following are mentioned as advantages of vertical farms EXCEPT",
       "options": [
        "using less water than crops grown in fields",
-       "needing fewer chemical sprays against pests",
        "requiring only small amounts of electricity",
+       "needing fewer chemical sprays against pests",
        "getting fresh vegetables to shoppers quickly"
       ],
-      "answer": 2,
-      "explanation": "2-р догол мөрөнд ус бага хэрэглэх, химийн бодис бага цацах, хотод ойр тул ногоо хурдан хүргэх давуу талыг дурджээ. Харин 3-р догол мөрөнд эрчим хүч нь гол бэрхшээл гэж бичсэн тул C давуу тал биш."
+      "answer": 1,
+      "explanation": "2-р догол мөрөнд ус бага хэрэглэх, химийн бодис бага цацах, хотод ойр тул ногоо хурдан хүргэх давуу талыг дурджээ. Харин 3-р догол мөрөнд эрчим хүч нь гол бэрхшээл гэж бичсэн тул B давуу тал биш."
      },
      {
       "id": "r32",
@@ -516,12 +516,12 @@
       "kind": "purpose",
       "prompt": "Why does the author mention that fresh vegetables reach shoppers within hours?",
       "options": [
-       "To show an advantage of farming close to cities",
+       "To describe how vertical farms reuse their water",
        "To explain why vertical farms use LED lamps",
        "To argue that traditional farms waste food",
-       "To describe how vertical farms reuse their water"
+       "To show an advantage of farming close to cities"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Энэ өгүүлбэр 2-р догол мөрийн давуу талуудын нэг бөгөөд босоо фермийг хотод барьж болох тул шинэ ногоо худалдан авагчдад хурдан хүрдэг гэдгийг харуулна.",
       "evidence": "vertical farms can be built in cities, so fresh vegetables reach shoppers within hours"
      },
@@ -685,12 +685,12 @@
       "kind": "detail",
       "prompt": "When is the market open?",
       "options": [
-       "On weekend mornings",
-       "Every afternoon",
        "Only on Sundays",
+       "Every afternoon",
+       "On weekend mornings",
        "On weekday evenings"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Зар дээр зах бямба, ням гарагт өглөөний 7-оос өдрийн 1 цаг хүртэл ажиллана гэжээ. Тиймээс амралтын өдрүүдийн өглөө нээлттэй.",
       "evidence": "Every Saturday and Sunday, May to October 7:00 a.m. to 1:00 p.m."
      },
@@ -702,10 +702,10 @@
       "options": [
        "Their own eggs",
        "Money for parking",
-       "Shopping bags",
-       "A plastic container"
+       "A plastic container",
+       "Shopping bags"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Сүүлийн мөрөнд өөрийн цүнхээ авчраарай, хуванцар уут өгөхгүй гэжээ. Зогсоол үнэгүй тул B буруу.",
       "evidence": "Please bring your own bags."
      }
@@ -724,11 +724,11 @@
       "prompt": "What do runners who register by May 31 receive?",
       "options": [
        "A lower price for children",
-       "A free T-shirt",
+       "Free parking at the park",
        "A medal at the finish line",
-       "Free parking at the park"
+       "A free T-shirt"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Маягтад 5-р сарын 31 гэхэд бүртгүүлбэл үнэгүй футболк авна гэжээ. Хүүхдийн хямд үнэ бол ердийн төлбөр тул A буруу.",
       "evidence": "Register by May 31 to get a free T-shirt."
      },
@@ -739,11 +739,11 @@
       "prompt": "How much will a 30-year-old runner pay if she registers on June 3?",
       "options": [
        "$10",
-       "$15",
+       "$30",
        "$25",
-       "$30"
+       "$15"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Насанд хүрэгчийн төлбөр 25 доллар, 5-р сарын 31-ээс хойш 5 доллараар нэмэгдэнэ. 6-р сарын 3-нд бүртгүүлбэл 25 + 5 = 30 доллар төлнө.",
       "evidence": "After May 31, each fee is $5 higher."
      },
@@ -754,12 +754,12 @@
       "prompt": "Who must have a parent sign the form?",
       "options": [
        "Every runner in the race",
-       "Runners younger than 16",
        "Only children under 12",
+       "Runners younger than 16",
        "Runners who register online"
       ],
-      "answer": 1,
-      "explanation": "Маягтад 16-аас доош насны гүйгчид эцэг эхээрээ гарын үсэг зуруулах ёстой гэжээ. 12 нас бол зөвхөн хүүхдийн хөнгөлөлттэй төлбөрийн хязгаар тул C буруу.",
+      "answer": 2,
+      "explanation": "Маягтад 16-аас доош насны гүйгчид эцэг эхээрээ гарын үсэг зуруулах ёстой гэжээ. 12 нас бол зөвхөн хүүхдийн хөнгөлөлттэй төлбөрийн хязгаар тул B буруу.",
       "evidence": "Runners under 16 must have a parent sign below."
      }
     ]
@@ -911,12 +911,12 @@
       "kind": "purpose",
       "prompt": "Why does the author mention British and American Sign Language?",
       "options": [
-       "To show that sign languages are easy to learn",
+       "To show that sign languages do not depend on spoken ones",
        "To argue that all sign languages share one grammar",
        "To explain how signing spread from Britain to America",
-       "To show that sign languages do not depend on spoken ones"
+       "To show that sign languages are easy to learn"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "1-р догол мөрөнд дохионы хэл эргэн тойрныхоо ярианы хэлний хувилбар биш гэж хэлээд, нотолгоо болгон хоёр орон хоёулаа англиар ярьдаг ч Британи, Америкийн дохионы хэлийг хэрэглэгчид бие биеэ сайн ойлгодоггүйг дурджээ. Тэд ойлголцдоггүй тул B буруу.",
       "evidence": "they are not versions of the languages spoken around them"
      },
@@ -926,12 +926,12 @@
       "kind": "vocabulary",
       "prompt": "The word \"dismissed\" in the passage is closest in meaning to",
       "options": [
-       "treated as unimportant",
-       "studied with great care",
        "banned by governments",
+       "studied with great care",
+       "treated as unimportant",
        "admired by many people"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "«dismiss» гэдэг нь ач холбогдолгүй гэж үзэж, тоохгүй орхих гэсэн утгатай. Дохионы хэлийг удаан хугацаанд бүдүүлэг дохио зангаа гэж дорд үзэж байсныг өгүүлбэр харуулна.",
       "evidence": "the sign languages of deaf communities were dismissed as crude systems of gesture"
      },
@@ -943,10 +943,10 @@
       "options": [
        "They express surprise and nothing else.",
        "They take the place of the hands.",
-       "They can mark a sentence as a question.",
-       "They are used to spell out spoken words."
+       "They are used to spell out spoken words.",
+       "They can mark a sentence as a question."
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "2-р догол мөрөнд нүүрний хувирал дүрмийн үүрэг гүйцэтгэдэг, жишээ нь хөмсөг өргөх нь өгүүлэх өгүүлбэрийг «тийм/үгүй» асуулт болгож чадна гэжээ. Тиймээс энэ нь зөвхөн гайхшрал илэрхийлдэг гэсэн A буруу.",
       "evidence": "raised eyebrows, for instance, can turn a statement into a yes-or-no question"
      },
@@ -956,12 +956,12 @@
       "kind": "paragraph_relationship",
       "prompt": "How does the third paragraph relate to the second paragraph?",
       "options": [
-       "It contradicts the research findings in the second paragraph.",
        "It adds other kinds of evidence for the same overall claim.",
+       "It contradicts the research findings in the second paragraph.",
        "It describes how the research in the second paragraph began.",
        "It explains how the units in the second paragraph are combined."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "2-р догол мөр дохионы бүтэц, дүрмээс нотолгоо өгсөн бол 3-р догол мөр «Further evidence» гэж эхэлж, хүүхдийн хөгжил ба тархинаас нэмэлт нотолгоо авчирна. Аль аль нь дохионы хэл бүрэн хэл гэдгийг дэмжинэ.",
       "evidence": "Further evidence comes from childhood and the brain."
      },
@@ -971,12 +971,12 @@
       "kind": "factual",
       "prompt": "According to the passage, what happens when the left side of the brain is damaged?",
       "options": [
-       "Signing usually becomes easier than speaking.",
-       "Speech is affected, but signing is not.",
        "Both speech and signing can be harmed.",
+       "Speech is affected, but signing is not.",
+       "Signing usually becomes easier than speaking.",
        "Ordinary movements stop, but signing improves."
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "3-р догол мөрөнд тархины зүүн талын гэмтэл яриаг алдагдуулдаг бөгөөд дохиог ч мөн адил байдлаар алдагдуулдаг гэжээ. Тиймээс B буруу.",
       "evidence": "damage to the left side of the brain, which disrupts speech, impairs signing in similar ways"
      }

@@ -224,6 +224,10 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   overlapping distractor (09 item 28), a missing "a.m." (08), one quote (05) and Mongolian explanations in eight
   tests (keyboard mistranslated in 10, garbled reasons, passive now "үйлдэгдэх хэв"). Details:
   `MockExmps/toefl-reading-lab/README.md`.
+- Answer letters redrawn (2026-12-03): 46 of 50 runs of four questions used each letter once. The Listening tests'
+  re-key tool ([product-surface](./product-surface.md)) swapped 192 keys with the option at their new letter and those
+  two letters in the explanation (now 4 such runs of 50). `toefl-rekey.json`, `readTestState`, the `keys: 2` stamp and the
+  `x-test-keys` header carry saved progress over the same way.
 
 ### Номын сан (first «Өөрийн ном»): a Pro student's own books (2026-11-23)
 
@@ -397,3 +401,9 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   shows ₮44,600) after another agent's price change. The groups after it passed when run separately. Not checked: the
   question and word buttons with real DeepSeek, real commercial EPUBs, CJK books, hosted. The runner still asks with the
   browser's `window.confirm` when answers are missing (Reading Lab code, not changed here).
+
+### Ten Academic Reading tests: blind solve (2026-12-03, Claude Code)
+
+- Key-free sheets (`artifacts/qa/ielts-reading-sheets.py`) solved by two Sonnet subagents: 399/400. The miss (07 Q30) was
+  the solver's slip; the flagged items (06 Q12, Q23; 07 Q5, Q9; 09 Q5; 10 Q12) were read against their passages and keep
+  their keys, which already accept "counter" beside "vehicle counter".

@@ -26,14 +26,17 @@ const nextConfig: NextConfig = {
   // `/audio/hsk` reads assets/hsk-audio (HSK 1–2, about 35 MB) through audio-response-hsk.ts:
   "/api/mock-attempts/*/audio/hsk":["./assets/hsk-audio/*.mp3"],
   "/api/exam-practice/*/audio/hsk":["./assets/hsk-audio/*.mp3"],
+  // `/audio/hsk-legacy` reads assets/hsk-audio-legacy (the HSK 2.0 papers' recordings, about 35 MB):
+  "/api/mock-attempts/*/audio/hsk-legacy":["./assets/hsk-audio-legacy/*.mp3"],
   // `/audio/free` reads assets/free-audio (the free half-length mocks) through audio-response-free.ts:
   "/api/mock-attempts/*/audio/free":["./assets/free-audio/*.mp3"],
   "/api/exam-practice/*/audio/free":["./assets/free-audio/*.mp3"],
   // `/audio/jlpt` reads assets/jlpt-audio (JLPT audio revision 2) through audio-response-jlpt.ts:
   "/api/mock-attempts/*/audio/jlpt":["./assets/jlpt-audio/*.mp3"],
   "/api/exam-practice/*/audio/jlpt":["./assets/jlpt-audio/*.mp3"],
-  // `/audio/toefl` reads assets/toefl-audio (TOEFL iBT 01–09, about 65 MB) through audio-response-toefl.ts:
-  "/api/mock-attempts/*/audio/toefl":["./assets/toefl-audio/*.mp3"],
+  // `/audio/toefl` reads assets/toefl-audio (TOEFL iBT 01–09, about 65 MB) through audio-response-toefl.ts; the attempt route
+  // also reads assets/toefl-audio-legacy (27 recordings, 4.5 MB, that sittings started before a re-recording keep):
+  "/api/mock-attempts/*/audio/toefl":["./assets/toefl-audio/*.mp3","./assets/toefl-audio-legacy/*.mp3"],
   "/api/exam-practice/*/audio/toefl":["./assets/toefl-audio/*.mp3"],
   // `/audio/topik` reads assets/topik-audio (TOPIK I and II 01–03, about 70 MB) through audio-response-topik.ts:
   "/api/mock-attempts/*/audio/topik":["./assets/topik-audio/*.mp3"],

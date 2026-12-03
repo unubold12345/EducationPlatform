@@ -56,7 +56,7 @@ export function PaceQuestion({ subject, slug, question, passages, value, reading
         <p className="fine-print">{words(value)} words{question.minWords ? " · Minimum " + question.minWords : ""}</p></div> : null}
       {(question.kind === "short" || question.kind === "number") && !question.toefl && !hsk ? <div className="exam-short-response">
         <label htmlFor="pace-short">{entrance ? "Хариу" : question.kind === "number" ? "Numerical response — integer, decimal or fraction" : "Your answer — follow the word/number limit above"}</label>
-        <input id="pace-short" lang={answerLang} autoComplete="off" spellCheck={false} maxLength={160} value={value} onChange={event => onChange(event.target.value)} /></div> : null}
+        <input id="pace-short" lang={answerLang} autoComplete="off" spellCheck={false} maxLength={question.maxChars ? question.maxChars + (/^\s*[-−]/.test(value) ? 1 : 0) : 160} value={value} onChange={event => onChange(event.target.value)} /></div> : null}
     </section>
   </div>;
 }

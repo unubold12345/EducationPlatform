@@ -326,11 +326,11 @@
       "prompt": "Why did Altamira Air send the email?",
       "options": [
        "To tell Ms. Desai that her flight to Port Ellery is canceled",
-       "To explain how a time change affects her connection",
        "To ask Ms. Desai to pay for a seat on a later flight",
+       "To explain how a time change affects her connection",
        "To offer Ms. Desai a seat in a more comfortable class"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Имэйлд эхний нислэг хоцорч хөөрөх болсон тул Desai дамжин нисэх нислэгтээ амжихгүй болсныг тайлбарлаад, түүнийг дараагийн нислэгт шилжүүлснээ мэдэгджээ. Нислэг цуцлагдаагүй, цаг нь өөрчлөгдсөн тул A буруу.",
       "evidence": "Because of this change, you would arrive too late for your connecting flight to Westmoor."
      },
@@ -355,12 +355,12 @@
       "kind": "negative",
       "prompt": "Which of the following is NOT an option offered to Ms. Desai?",
       "options": [
-       "Getting her money back in cash",
        "Keeping the new connecting flight",
+       "Getting her money back in cash",
        "Traveling on a different day for free",
        "Receiving a credit for a future trip"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Имэйлд шинэ нислэгийг хүлээн авах, аяллаа 8-р сарын 2 эсвэл 4-нд үнэгүй шилжүүлэх, эсвэл цуцалж аяллын кредит авах гэсэн сонголт байна. Мөнгөө бэлнээр буцааж авах тухай дурдаагүй."
      }
     ]
@@ -377,12 +377,12 @@
       "kind": "purpose",
       "prompt": "What is the main purpose of the post?",
       "options": [
-       "To announce a race that will be held in Corley Park",
        "To invite people to join a running group",
+       "To announce a race that will be held in Corley Park",
        "To remind members to pay their yearly fees",
        "To find a new leader for one of the pace groups"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Нийтлэл «Join us!» гэж уриалаад, гүйлтийн бүлгийн уулзах цаг, газар, гишүүнчлэлийн нөхцөлийг тайлбарлажээ. Гишүүнчлэл үнэгүй тул C буруу.",
       "evidence": "Want to start running but don't like running alone? Join us!"
      },
@@ -393,12 +393,12 @@
       "prompt": "What can be inferred about the Tuesday and Thursday runs?",
       "options": [
        "They are only for experienced runners.",
-       "They are longer than the Saturday run.",
        "They start before the sun comes up.",
+       "They are longer than the Saturday run.",
        "They begin outside the club's office."
       ],
-      "answer": 2,
-      "explanation": "Ажлын өдрүүдэд гүйлт 6:30-д эхэлдэг бөгөөд «it's still dark at that hour» буюу тэр үед харанхуй хэвээр байдаг гэжээ. Тэгэхээр нар мандахаас өмнө эхэлнэ. Гурван хурдны бүлэгтэй, эхлэгчдийг урьдаг тул A, бямба гарагийн гүйлт урт тул B буруу.",
+      "answer": 1,
+      "explanation": "Ажлын өдрүүдэд гүйлт 6:30-д эхэлдэг бөгөөд «it's still dark at that hour» буюу тэр үед харанхуй хэвээр байдаг гэжээ. Тэгэхээр нар мандахаас өмнө эхэлнэ. Гурван хурдны бүлэгтэй, эхлэгчдийг урьдаг тул A, бямба гарагийн гүйлт урт тул C буруу.",
       "evidence": "Please wear a reflective vest on weekdays, since it's still dark at that hour."
      }
     ]
@@ -415,13 +415,13 @@
       "kind": "inference",
       "prompt": "When will a child in Group C most likely go swimming?",
       "options": [
-       "At 9:00 a.m.",
+       "At 11:00 a.m.",
        "At 9:30 a.m.",
        "At 12:30 p.m.",
-       "At 11:00 a.m."
+       "At 9:00 a.m."
       ],
-      "answer": 3,
-      "explanation": "9:30-д A, B бүлэг усанд сэлж, C, D бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол A, B бүлгийн цаг тул B буруу.",
+      "answer": 0,
+      "explanation": "9:30-д D, B бүлэг усанд сэлж, C, A бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол D, B бүлгийн цаг тул B буруу.",
       "evidence": "11:00 a.m. Groups switch activities"
      },
      {
@@ -430,13 +430,13 @@
       "kind": "detail",
       "prompt": "What must a parent do when bringing a child to camp in the morning?",
       "options": [
-       "Sign the child in",
-       "Pay a daily camp fee",
        "Show the child's photo ID",
+       "Pay a daily camp fee",
+       "Sign the child in",
        "Pack a snack with nuts"
       ],
-      "answer": 0,
-      "explanation": "Дүрэмд эцэг эх эсвэл асран хамгаалагч хүүхдээ өдөр бүр бүртгүүлж (sign in), бүртгэлээс гаргах ёстой гэжээ. Зурагтай үнэмлэхийг хүүхдийг авч буй насанд хүрэгч үзүүлдэг тул C, самар хориотой тул D буруу.",
+      "answer": 2,
+      "explanation": "Дүрэмд эцэг эх эсвэл асран хамгаалагч хүүхдээ өдөр бүр бүртгүүлж (sign in), бүртгэлээс гаргах ёстой гэжээ. Зурагтай үнэмлэхийг хүүхдийг авч буй насанд хүрэгч үзүүлдэг тул A, самар хориотой тул D буруу.",
       "evidence": "A parent or guardian must sign the child in and out every day."
      },
      {
@@ -445,12 +445,12 @@
       "kind": "inference",
       "prompt": "What will happen if a parent arrives to pick up a child at 5:10 p.m.?",
       "options": [
-       "A counselor will drive the child home.",
        "The parent will be charged $10.",
+       "A counselor will drive the child home.",
        "The child will have to wait until 6:00 p.m.",
        "The parent will need a new photo ID."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "17:00 цагаас хойшх минут бүрд 1 доллар төлнө гэжээ. 17:10-д ирвэл 10 минут хоцорсон тул 10 доллар төлнө.",
       "evidence": "A fee of $1 is charged for each minute after 5:00 p.m."
      }
@@ -474,11 +474,11 @@
       "options": [
        "They travel only through the ground.",
        "They are strongest in the middle of a hot day.",
-       "Low sounds lose little energy as they travel.",
-       "Trees and hills make the sounds louder."
+       "Trees and hills make the sounds louder.",
+       "Low sounds lose little energy as they travel."
       ],
-      "answer": 2,
-      "explanation": "2-р догол мөрөнд нам дуу өндөр дуунаас бага энерги алдаж, мод, толгодыг амархан тойрон өнгөрдөг тул хэдэн километрийн цаанаас сонсогддог гэжээ. Хамгийн хол хүрэх нь орой тул B, мод толгод дууг чангатгадаггүй, зүгээр тойрон өнгөрдөг тул D буруу.",
+      "answer": 3,
+      "explanation": "2-р догол мөрөнд нам дуу өндөр дуунаас бага энерги алдаж, мод, толгодыг амархан тойрон өнгөрдөг тул хэдэн километрийн цаанаас сонсогддог гэжээ. Хамгийн хол хүрэх нь орой тул B, мод толгод дууг чангатгадаггүй, зүгээр тойрон өнгөрдөг тул C буруу.",
       "evidence": "they lose less energy as they travel than higher sounds do, and they pass easily around trees and over hills"
      },
      {
@@ -487,12 +487,12 @@
       "kind": "vocabulary",
       "prompt": "The word \"faint\" in the passage is closest in meaning to",
       "options": [
-       "sudden",
+       "weak",
        "loud",
        "regular",
-       "weak"
+       "sudden"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "«faint» гэдэг нь бүдэг, сул, арай ядан мэдрэгдэх гэсэн утгатай. Судлаач хүний чихэнд сонсогдохгүй нам дууны бүдэг доргилтыг мэдэрсэн тул «weak» тохирно; «loud» эсрэг утгатай.",
       "evidence": "noticed a faint throbbing in the air near the elephants"
      },
@@ -502,12 +502,12 @@
       "kind": "inference",
       "prompt": "What can be inferred about the researcher at the zoo?",
       "options": [
-       "The researcher sensed the sounds before they could be explained.",
+       "The researcher was playing an organ near the elephants.",
        "The researcher heard the rumbles clearly without any equipment.",
        "The researcher first found the rumbles by studying recordings.",
-       "The researcher was playing an organ near the elephants."
+       "The researcher sensed the sounds before they could be explained."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "1-р догол мөрөнд судлаач агаарт бүдэг доргилт мэдэрсэн бөгөөд «Recordings later confirmed» буюу дараа нь бичлэгээр нотлогдсон гэжээ. Дуу хүний сонсох хүрээнээс доогуур тул B, бичлэг хожим хийгдсэн тул C буруу.",
       "evidence": "Recordings later confirmed that the animals were producing deep rumbles below the range of human hearing."
      },
@@ -685,12 +685,12 @@
       "kind": "detail",
       "prompt": "Where is Sofia's calculator now?",
       "options": [
-       "On her desk in Room 108",
-       "In Mateo's backpack",
        "In the science office",
+       "In Mateo's backpack",
+       "On her desk in Room 108",
        "In Professor Lin's car"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Матео хэн нэгэн тооны машиныг олж профессор Линд өгсөн, тэр түүнийг шинжлэх ухааны оффис руу аваачсан гэжээ. Тиймээс одоо 108-р өрөөнд биш, оффист байна.",
       "evidence": "She took it to the science office."
      },
@@ -700,12 +700,12 @@
       "kind": "inference",
       "prompt": "What will Sofia most likely do next?",
       "options": [
-       "Go to the second floor",
-       "Wait until tomorrow morning",
        "Send a message to Professor Lin",
+       "Wait until tomorrow morning",
+       "Go to the second floor",
        "Look in Room 108 again"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Оффис хоёрдугаар давхарт, 16:30 хүртэл ажиллана гэхэд Софиа «I'll go there right now» буюу одоо шууд очно гэжээ.",
       "evidence": "It's on the second floor."
      }
@@ -723,12 +723,12 @@
       "kind": "purpose",
       "prompt": "Why did Ruth Abernathy write the letter?",
       "options": [
-       "To ask residents to pay for their new windows",
+       "To tell residents about work in their apartments",
        "To announce that the rent will go up in winter",
        "To invite residents to a meeting in the lobby",
-       "To tell residents about work in their apartments"
+       "To ask residents to pay for their new windows"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Захидлын эхэнд ирэх долоо хоногт бүх байрны хуучин цонхыг солино гэж мэдэгдээд, ажлын цаг, оршин суугчдын бэлтгэх зүйлийг тайлбарлажээ.",
       "evidence": "Next week, workers will replace the old windows in all apartments."
      },
@@ -739,11 +739,11 @@
       "prompt": "How can residents find out which day the workers will come?",
       "options": [
        "By calling the building manager",
-       "By checking a schedule in the lobby",
+       "By reading a notice on their front door",
        "By asking the workers on Monday",
-       "By reading a notice on their front door"
+       "By checking a schedule in the lobby"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Байр бүрийн өдрийг харуулсан хуваарийг үүдний танхимд (lobby) байршуулсан гэжээ.",
       "evidence": "A schedule showing the day for your apartment is posted in the lobby."
      },
@@ -912,11 +912,11 @@
       "prompt": "What is the passage mainly about?",
       "options": [
        "Why ancient speakers rarely used written notes",
-       "How an old memory technique works and why it is effective",
        "How competitors are chosen for memory championships",
+       "How an old memory technique works and why it is effective",
        "Why human memory for places has grown weaker over time"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Өгүүлэл эртний илтгэгчдийн хэрэглэж байсан «memory palace» аргыг тайлбарлаад (1-р догол мөр), яагаад үр дүнтэй байдгийг (2-р догол мөр), өнөөдрийн хэрэглээ ба хязгаарыг (3-р догол мөр) өгүүлдэг. A бол зөвхөн эхлэлийн дэлгэрэнгүй.",
       "evidence": "A technique they relied on, now called the memory palace, is still taught today."
      },
@@ -927,11 +927,11 @@
       "prompt": "The word \"exaggerated\" in the passage is closest in meaning to",
       "options": [
        "familiar",
-       "simplified",
+       "overstated",
        "realistic",
-       "overstated"
+       "simplified"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "«exaggerated» гэдэг нь хэтрүүлсэн, байгаагаас нь томруулсан гэсэн утгатай. Догол мөрөнд хачин, хэтрүүлсэн дүрс илүү тод санагддаг гэж тайлбарласан тул «overstated» тохирно.",
       "evidence": "The images work best when they are strange or exaggerated"
      },
@@ -957,11 +957,11 @@
       "prompt": "How does the second paragraph relate to the first paragraph?",
       "options": [
        "It describes an older method that the memory palace replaced.",
-       "It names famous speakers who used the method in the first paragraph.",
        "It explains why the method described in the first paragraph works.",
+       "It names famous speakers who used the method in the first paragraph.",
        "It argues that the method in the first paragraph is rarely effective."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "1-р догол мөрөнд аргыг хэрхэн хэрэглэдгийг тайлбарласан бол 2-р догол мөр «The method takes advantage of a strength of human memory» гэж эхэлж, яагаад үр дүнтэй байдгийн шалтгааныг өгнө.",
       "evidence": "The method takes advantage of a strength of human memory."
      },
@@ -971,13 +971,13 @@
       "kind": "factual",
       "prompt": "According to the passage, what is one limitation of the memory palace?",
       "options": [
-       "It is of little help in understanding ideas.",
+       "It takes many years of practice to learn.",
        "It works only for people with an unusual memory for places.",
        "It requires imagining a building the user has never seen.",
-       "It takes many years of practice to learn."
+       "It is of little help in understanding ideas."
       ],
-      "answer": 0,
-      "explanation": "Сүүлийн өгүүлбэрт энэ арга дараалсан мэдээлэлд тохиромжтой ч санааг ойлгоход бараг тус болдоггүй гэжээ. Энгийн сайн дурынхан хэдхэн долоо хоногт сайжирсан тул B, D, танил барилгыг ашигладаг тул C буруу.",
+      "answer": 3,
+      "explanation": "Сүүлийн өгүүлбэрт энэ арга дараалсан мэдээлэлд тохиромжтой ч санааг ойлгоход бараг тус болдоггүй гэжээ. Энгийн сайн дурынхан хэдхэн долоо хоногт сайжирсан тул B, A, танил барилгыг ашигладаг тул C буруу.",
       "evidence": "it suits ordered information, but it does little to help people understand ideas."
      }
     ]

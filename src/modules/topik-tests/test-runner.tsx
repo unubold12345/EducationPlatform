@@ -165,20 +165,21 @@ function createSaver(post: (answers: TestAnswers) => Promise<unknown>, onStatus:
     /** Before the submit: nothing more is saved, and the save in flight lands first. */
     async close() { closed = true; next = null; window.clearTimeout(timer); await running; },
     reopen() { closed = false; },
-    stop() { window.clearTimeout(timer); },
   };
 }
 
 /** Where this browser was in the test: the page reached and the recordings already heard to the end (exam conditions play each once). */
-type Place = { page: number; heard: string[] };
+type Place = { page: number; heard: string[]; playing?: { clip: string; at: number } };
 function readPlace(key: string, pages: number, fallback: number): Place {
   try {
     const value: unknown = JSON.parse(window.localStorage.getItem(key) ?? "null");
     if (value && typeof value === "object") {
-      const { page, heard } = value as { page?: unknown; heard?: unknown };
+      const { page, heard, playing } = value as { page?: unknown; heard?: unknown; playing?: { clip?: unknown; at?: unknown } };
       return {
         page: typeof page === "number" && Number.isInteger(page) && page >= 0 && page < pages ? page : fallback,
         heard: Array.isArray(heard) ? heard.filter((clip): clip is string => typeof clip === "string").slice(0, 64) : [],
+        // A recording left part way (a reload) carries on from there instead of playing again from the start.
+        ...(playing && typeof playing.clip === "string" && typeof playing.at === "number" && playing.at > 0 ? { playing: { clip: playing.clip, at: playing.at } } : {}),
       };
     }
   } catch { /* storage is unavailable: start from the answers */ }
@@ -228,7 +229,8 @@ function Paper({ test, state, offset, send, onView, note }: { test: PublicTopikT
   useEffect(() => {
     const leave = () => { void saver.flush(); };
     addEventListener("pagehide", leave);
-    return () => { removeEventListener("pagehide", leave); saver.stop(); };
+    // Leaving by the back link unmounts the paper before the 0.6 s save; the tab lives on, so the save goes now.
+    return () => { removeEventListener("pagehide", leave); void saver.flush(); };
   }, [saver]);
 
   const submit = useCallback(async (auto: boolean) => {
@@ -298,7 +300,8 @@ function Paper({ test, state, offset, send, onView, note }: { test: PublicTopikT
     <section className={`topik-work ${styles.work}`} aria-label={titleOf(test)}>
       <GroupHead group={page.group} plays={page.sets[0].plays} heading={heading} />
       {!place ? <p className={frame.muted} role="status">Ачаалж байна…</p> : <>
-        {clip ? strict ? <OncePlayer key={clip} src={clipUrl(test.id, clip)} seconds={page.sets[0].seconds ?? 0} heard={heard} onHeard={() => move({ page: at, heard: [...place.heard.filter(item => item !== clip), clip] })} />
+        {clip ? strict ? <OncePlayer key={clip} src={clipUrl(test.id, clip)} seconds={page.sets[0].seconds ?? 0} heard={heard} onHeard={() => move({ page: at, heard: [...place.heard.filter(item => item !== clip), clip] })}
+          startAt={place.playing?.clip === clip ? place.playing.at : 0} onProgress={time => writePlace(placeKey, { ...place, playing: { clip, at: time } })} />
           : <audio key={clip} className={player.audio} src={clipUrl(test.id, clip)} controls preload="metadata" aria-label="Бичлэг" /> : null}
         {page.sets.map(set => <SetView key={set.id} set={set} answers={answers} disabled={busy} onAnswer={answer} />)}
         <div className={frame.next}>
@@ -329,12 +332,13 @@ const clipUrl = (id: string, clip: string) => `/api/labs/topik-tests/${id}/audio
  * it has been heard to the end. A browser that blocks the automatic start (a reloaded page) shows a button; a
  * recording that cannot be loaded may be tried again, and after a second failure skipped, so nobody is left stuck.
  */
-function OncePlayer({ src, seconds, heard, onHeard }: { src: string; seconds: number; heard: boolean; onHeard: () => void }) {
+function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: { src: string; seconds: number; heard: boolean; onHeard: () => void; startAt?: number; onProgress?: (at: number) => void }) {
   const audio = useRef<HTMLAudioElement>(null);
   const done = useRef(onHeard);
   const [phase, setPhase] = useState<"loading" | "playing" | "blocked" | "failed">("loading");
   const [at, setAt] = useState(0);
   const [tries, setTries] = useState(0);
+  const saved = useRef(startAt);
   useEffect(() => { done.current = onHeard; }, [onHeard]);
   async function play() {
     const element = audio.current;
@@ -344,8 +348,14 @@ function OncePlayer({ src, seconds, heard, onHeard }: { src: string; seconds: nu
   if (heard) return <p className={player.heard} role="status"><Icon name="check" size={16} />Бичлэг дууссан. Хариултаа сонгоод үргэлжлүүлнэ үү.</p>;
   const length = Math.max(1, seconds);
   return <div className={player.player} data-phase={phase}>
-    <audio key={tries} ref={audio} src={tries ? `${src}&try=${tries}` : src} preload="auto" onCanPlay={() => { if (phase === "loading") void play(); }}
-      onTimeUpdate={event => setAt(event.currentTarget.currentTime)} onEnded={() => done.current()} onError={() => setPhase("failed")} aria-label="Бичлэг" />
+    <audio key={tries} ref={audio} src={tries ? `${src}&try=${tries}` : src} preload="auto" onCanPlay={event => {
+      if (phase !== "loading") return;
+      // Carry on where a reload left the recording, so it is never heard twice.
+      const element = event.currentTarget;
+      if (startAt > 0 && element.currentTime < startAt && startAt < (element.duration || Infinity) - 0.5) element.currentTime = startAt;
+      void play();
+    }}
+      onTimeUpdate={event => { const time = event.currentTarget.currentTime; setAt(time); if (time - saved.current >= 2) { saved.current = time; onProgress?.(time); } }} onEnded={() => done.current()} onError={() => setPhase("failed")} aria-label="Бичлэг" />
     {phase === "failed" ? <div className={player.playerRow} role="alert"><span>Бичлэгийг ачаалж чадсангүй.</span>
       <button type="button" className={frame.secondary} onClick={() => { setPhase("loading"); setAt(0); setTries(tries + 1); }}>Дахин оролдох</button>
       {tries > 0 ? <button type="button" className={frame.linkButton} onClick={() => done.current()}>Бичлэггүйгээр үргэлжлүүлэх</button> : null}</div>

@@ -51,3 +51,12 @@ Part of the [project guide](../PROJECT.md).
 - Default reports and exports exclude known reserved test domains and MOCK/LEGACY revenue. The
   explicit test view preserves test workflows. CSV exports return at most the latest 1,000 rows.
 - Audit history contains actual actions across operational and test scopes.
+
+### Stale published overrides (2026-12-03, Claude Code)
+
+- A published override is served only while it still fits the deployed source (`fitsSource` in `published.ts`, which is
+  `validateContentShape`). A stale one falls back to the source; the editor shows its differences (`overrideDifferences`,
+  up to 40 items) and marks it «хуучирсан», and a question fix starts from the source.
+- The `answers` list of an item with string keys may be rewritten: 1 to max(30, n + 10) non-empty strings; an empty list
+  and a changed option list are refused. `letters` and `maxChars` cannot change.
+- Effect today: SAT overrides published before the answer box (`maxChars`) are stale until republished.

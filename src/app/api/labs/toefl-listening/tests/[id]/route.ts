@@ -1,4 +1,5 @@
-import { apiFailure, apiUser, checkOrigin, privateJson, readJson } from "@/lib/api";
+import { ApiError, apiFailure, apiUser, checkOrigin, privateJson, readJson } from "@/lib/api";
+import { KEY_HEADER, KEY_RELOAD, KEY_REVISION } from "@/modules/workshops/rekey-state";
 import { updateListeningTest } from "@/modules/toefl-listening/tests-service";
 
 type Context = { params: Promise<{ id: string }> };
@@ -10,6 +11,8 @@ export async function PATCH(request: Request, context: Context) {
     checkOrigin(request);
     const user = await apiUser(request);
     const { id } = await context.params;
+    // A page opened before the answer letters were redrawn shows the old option order (workshops/rekey-state.ts).
+    if (request.headers.get(KEY_HEADER) !== String(KEY_REVISION)) throw new ApiError(409, KEY_RELOAD);
     return privateJson(await updateListeningTest(user.id, id, await readJson(request, 16_384)));
   } catch (error) {
     return apiFailure(error);

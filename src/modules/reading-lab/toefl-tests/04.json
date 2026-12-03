@@ -303,11 +303,11 @@
       "prompt": "What will happen to a visitor who arrives 20 minutes after the booking begins?",
       "options": [
        "The visitor will have to pay a late fee.",
-       "The room may be given to someone else.",
        "The booking will move to another day.",
+       "The room may be given to someone else.",
        "The visitor will get only one hour."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Мэдэгдэлд 15 минутаас илүү хоцорвол захиалга цуцлагдаж, өрөөг бусад зочинд санал болгоно гэжээ. 20 минут хоцорсон тул өрөөг өөр хүнд өгч болно.",
       "evidence": "your booking will be canceled and the room will be offered to other visitors"
      }
@@ -325,12 +325,12 @@
       "kind": "purpose",
       "prompt": "Why did Priyanka write to Mateo?",
       "options": [
-       "To prepare a new employee for his first day",
+       "To explain how the company pays salaries",
        "To offer Mateo a position at Orchard Logistics",
        "To ask Mateo which laptop he would like",
-       "To explain how the company pays salaries"
+       "To prepare a new employee for his first day"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Имэйлд Матео анхны ажлын өдөр хэдэн цагт, хаашаа ирэх, юу авчрах, машинаа хаана тавихыг тайлбарласан. Тэр аль хэдийн ажилд орсон тул (B) буруу.",
       "evidence": "Please arrive at 8:45 a.m. on Monday, June 2, and go to the reception desk on the third floor"
      },
@@ -342,10 +342,10 @@
       "options": [
        "His own laptop computer",
        "A pass for the staff parking lot",
-       "Identification and banking information",
-       "A copy of his signed contract"
+       "A copy of his signed contract",
+       "Identification and banking information"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "2-р догол мөрөнд цалин тохируулахын тулд зурагтай үнэмлэх, банкны мэдээллээ авчрахыг хүссэн. Зөөврийн компьютер ширээн дээр нь бэлэн байх тул (A) буруу.",
       "evidence": "Please bring a photo ID and your bank details"
      },
@@ -356,11 +356,11 @@
       "prompt": "What can be inferred about parking during Mateo's first days?",
       "options": [
        "He can use the staff lot behind the building.",
-       "The public garage on Clay Street is free.",
+       "He will not need to pay for parking himself.",
        "Staff passes cost a small fee each month.",
-       "He will not need to pay for parking himself."
+       "The public garage on Clay Street is free."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Лхагва хүртэл нийтийн зогсоол ашиглах ба «We will pay you back for the cost» гэсэн тул зардлыг компани буцааж өгнө. Нэвтрэх эрх Лхагвад л ирэх тул (A) буруу.",
       "evidence": "We will pay you back for the cost."
      }
@@ -378,13 +378,13 @@
       "kind": "purpose",
       "prompt": "What is the main purpose of the post?",
       "options": [
-       "To sell some tools that a neighbor no longer needs",
        "To introduce a new way for neighbors to share tools",
+       "To sell some tools that a neighbor no longer needs",
        "To ask for volunteers to help build a new shed",
        "To announce new opening hours at the community center"
       ],
-      "answer": 1,
-      "explanation": "Чиди «We're starting a tool-lending library!» гэж, хөршүүд багаж үнэгүй зээлж болох шинэ санаачилгыг танилцуулсан. Багажийг зарахгүй, зээлүүлнэ (A буруу).",
+      "answer": 0,
+      "explanation": "Чиди «We're starting a tool-lending library!» гэж, хөршүүд багаж үнэгүй зээлж болох шинэ санаачилгыг танилцуулсан. Багажийг зарахгүй, зээлүүлнэ (B буруу).",
       "evidence": "We're starting a tool-lending library!"
      },
      {
@@ -417,12 +417,12 @@
       "prompt": "What is true about the Fresh Pasta by Hand class?",
       "options": [
        "It takes place on a Saturday evening.",
-       "It costs more than the curry class.",
        "No places are available at the moment.",
+       "It costs more than the curry class.",
        "Students must bring their own aprons."
       ],
-      "answer": 2,
-      "explanation": "Гоймонгийн хичээлийн хажууд «Full (join the waiting list)» гэжээ: одоогоор сул суудал алга. Энэ нь Ням гарагт, $55 тул (A, B) буруу.",
+      "answer": 1,
+      "explanation": "Гоймонгийн хичээлийн хажууд «Full (join the waiting list)» гэжээ: одоогоор сул суудал алга. Энэ нь Ням гарагт, $55 тул (A, C) буруу.",
       "evidence": "Full (join the waiting list)"
      },
      {
@@ -432,11 +432,11 @@
       "prompt": "A student who booked the curry class cancels on March 11. What can the student do?",
       "options": [
        "Get all of the money back",
-       "Get none of the money back",
+       "Move to another class at no cost",
        "Pay a fee to join a later class",
-       "Move to another class at no cost"
+       "Get none of the money back"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Карригийн хичээл 3-р сарын 15-нд; 11-нд цуцлах нь 4 хоногийн өмнө, «2 to 6 days before» ангилалд орно. Тэгвэл 50% буцаалт эсвэл өөр хичээлд үнэгүй шилжих боломжтой.",
       "evidence": "Cancel 2 to 6 days before: 50% refund, or move to another class for free."
      },
@@ -447,11 +447,11 @@
       "prompt": "Which of the following is NOT included in the price of a class?",
       "options": [
        "All the ingredients",
-       "Printed recipes",
+       "A meal at the end",
        "An apron to wear",
-       "A meal at the end"
+       "Printed recipes"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Хуудсанд хичээл бүр хамтын хоолоор төгсөж, хормогч, бүх орц өгнө гэжээ. Хэвлэсэн жорын тухай огт дурдаагүй."
      }
     ]
@@ -517,12 +517,12 @@
       "kind": "negative_factual",
       "prompt": "Which of the following is NOT mentioned as an effect of light pollution?",
       "options": [
-       "Fewer stars can be seen at night.",
+       "Traffic accidents become more common.",
        "Young sea turtles head the wrong way.",
        "People may sleep less well.",
-       "Traffic accidents become more common."
+       "Fewer stars can be seen at night."
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Одод харагдахгүй болох (1-р догол мөр), яст мэлхий төөрөх ба хүний нойр алдагдах (2-р догол мөр) дурдагдсан. Замын осол нэмэгдэх тухай эх бичвэрт огт байхгүй."
      },
      {
@@ -531,12 +531,12 @@
       "kind": "inference",
       "prompt": "What can be inferred about light pollution compared with other kinds of pollution?",
       "options": [
-       "Its harm can end as soon as its cause is removed.",
-       "It costs much more money to bring under control.",
        "It affects only people who live in large cities.",
+       "It costs much more money to bring under control.",
+       "Its harm can end as soon as its cause is removed.",
        "It has been studied by scientists for longer."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "3-р догол мөрөнд бусад бохирдлоос ялгаатай нь гэрэл унтармагц асуудал алга болж, нөлөө нь бараг даруй арилдаг гэжээ. Хотууд эрчим хүчний зардлаа бууруулсан тул (B) буруу.",
       "evidence": "Because the problem disappears the moment the lights go off, its effects can be reversed almost immediately."
      }
@@ -685,12 +685,12 @@
       "kind": "detail",
       "prompt": "What time should Oscar go to bed?",
       "options": [
-       "At 8:15",
-       "At 8:20",
        "At 8:30",
+       "At 8:20",
+       "At 8:15",
        "At 9:00"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Карин «Bedtime is 8:30» гэж бичсэн. 9:00 бол Оскарын хүссэн цаг.",
       "evidence": "Bedtime is 8:30."
      },
@@ -700,12 +700,12 @@
       "kind": "inference",
       "prompt": "What will Oscar probably do before he goes to sleep?",
       "options": [
-       "Read for a short time",
+       "Do his homework for school",
        "Finish watching his movie",
        "Call his mother on the phone",
-       "Do his homework for school"
+       "Read for a short time"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Карин түүнийг унтахаасаа өмнө орондоо арван минут ном уншуулахыг хүссэн. Киногоо маргааш үзнэ (B буруу).",
       "evidence": "Please let him read in bed for ten minutes first."
      }
@@ -724,11 +724,11 @@
       "prompt": "Who needs a parent to sign the form?",
       "options": [
        "People who work in Brookhaven",
-       "Children under 14",
        "People without a photo ID",
+       "Children under 14",
        "Students at local schools"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Маягтад «Children under 14 need a parent to sign this form» гэжээ: 14 хүрээгүй хүүхдийн маягтад эцэг эх гарын үсэг зурна.",
       "evidence": "Children under 14 need a parent to sign this form."
      },
@@ -738,13 +738,13 @@
       "kind": "detail",
       "prompt": "What should an applicant bring to show where he or she lives?",
       "options": [
-       "A photo ID card only",
+       "A bill with his or her address",
        "A card from another library",
        "A form signed by a neighbor",
-       "A bill with his or her address"
+       "A photo ID card only"
       ],
-      "answer": 3,
-      "explanation": "«What to bring» хэсэгт зурагтай үнэмлэхээс гадна одоогийн хаяг бүхий төлбөрийн баримт эсвэл захидал авчрахыг хүссэн. Зөвхөн үнэмлэх хангалтгүй (A буруу).",
+      "answer": 0,
+      "explanation": "«What to bring» хэсэгт зурагтай үнэмлэхээс гадна одоогийн хаяг бүхий төлбөрийн баримт эсвэл захидал авчрахыг хүссэн. Зөвхөн үнэмлэх хангалтгүй (D буруу).",
       "evidence": "Something with your current address on it, such as a bill or a letter."
      },
      {
@@ -910,12 +910,12 @@
       "kind": "main_idea",
       "prompt": "What is the passage mainly about?",
       "options": [
-       "Why tea was first used as a medicine in China",
        "How a drink from one region came to be enjoyed worldwide",
+       "Why tea was first used as a medicine in China",
        "How Dutch merchants took control of the tea trade",
        "Why the British came to prefer Indian tea to Chinese tea"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Эх бичвэр цайны гарал үүслийг, хуурай ба далайн замаар баруун тийш тархсаныг, Британи болон Энэтхэгийн тариалангаар дэлхий даяар түгснийг өгүүлдэг. Бусад нь зөвхөн нэг хэсгийн дэлгэрэнгүй."
      },
      {
@@ -955,11 +955,11 @@
       "prompt": "Why does the author mention English tea and French thé?",
       "options": [
        "To show that European languages borrowed from Russian",
-       "To explain why tea became the national drink of Britain",
        "To give examples of words that arrived by the sea route",
+       "To explain why tea became the national drink of Britain",
        "To suggest that Dutch merchants preferred French buyers"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "2-р догол мөрийн төгсгөлд далайгаар Голландын худалдаачид Фүжяниас цай зөөсөн, тэндхийн «te» үгээс англи «tea», франц «thé» гарсан гэжээ: далайн замын үгсийн жишээ.",
       "evidence": "where the local word was te, the source of English tea and French thé"
      },
@@ -970,11 +970,11 @@
       "prompt": "According to the passage, why did British merchants begin growing tea in India?",
       "options": [
        "Tea plants could not grow in Britain's cold climate.",
-       "They did not want to rely on China for their tea.",
        "Indian tea was more popular as a medicine.",
+       "They did not want to rely on China for their tea.",
        "Dutch merchants had stopped selling tea to Britain."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "3-р догол мөрөнд «Unwilling to depend on China for their supply» буюу Хятадаас хамааралтай байхыг хүсээгүй тул Энэтхэгт тариалж эхэлсэн гэжээ.",
       "evidence": "Unwilling to depend on China for their supply, British merchants began growing tea in India"
      }

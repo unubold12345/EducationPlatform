@@ -8,10 +8,10 @@
 
 1. (choose the best response)
    A. It's in the basement, under the gym.
-   B. About ten dollars for a new chain, I think.
-   C. Till four, usually. ✓
+   B. Till four, usually. ✓
+   C. About ten dollars for a new chain, I think.
    D. Yes, I fixed mine there in spring.
-   *response* · «How late...?» гэж дугуйн засварын газар бямба гарагт хэдэн цаг хүртэл ажилладгийг асууж байна. Зөвхөн C цаг хэлсэн: «ихэвчлэн дөрөв хүртэл». A нь байршил, B нь үнэ гэсэн өөр асуултын хариу.
+   *response* · «How late...?» гэж дугуйн засварын газар бямба гарагт хэдэн цаг хүртэл ажилладгийг асууж байна. Зөвхөн B цаг хэлсэн: «ихэвчлэн дөрөв хүртэл». A нь байршил, C нь үнэ гэсэн өөр асуултын хариу.
 
 ### 2. Choose a Response
 
@@ -29,33 +29,33 @@
 > Have you heard whether the hiking club trip is still on?
 
 3. (choose the best response)
-   A. I heard a strange noise on the trail last night.
+   A. As far as I know. Why, is rain expected? ✓
    B. It's on the top shelf, behind the tent.
    C. Yes, I'm still here.
-   D. As far as I know. Why, is rain expected? ✓
-   *response* · «still on» нь «цуцлагдаагүй, болох хэвээр» гэсэн утгатай: явган аялал болох эсэхийг асууж байна. D нь «миний мэдэхээр тийм. Яасан, бороо орох гэж байна уу» гэж хариулсан. A нь «heard», B нь «on»-ыг шууд утгаар авсан урхи.
+   D. I heard a strange noise on the trail last night.
+   *response* · «still on» нь «цуцлагдаагүй, болох хэвээр» гэсэн утгатай: явган аялал болох эсэхийг асууж байна. A нь «миний мэдэхээр тийм. Яасан, бороо орох гэж байна уу» гэж хариулсан. D нь «heard», B нь «on»-ыг шууд утгаар авсан урхи.
 
 ### 4. Choose a Response
 
 > You don't happen to remember which bin the glass jars go in, do you?
 
 4. (choose the best response)
-   A. The green one, I think. Check the label. ✓
+   A. It's been a long day.
    B. It happened last week, when the jar slipped out of my hand.
    C. I can't remember her name either.
-   D. It's been a long day.
-   *response* · Шилэн савыг аль хогийн саванд хийдгийг санаж байна уу гэж тойруулан асууж байна. A нь «ногоон нь байх, шошгыг нь хараарай» гэж хариулсан. B нь «happen», C нь «remember» гэдэг үгийг давтсан ч өөр зүйл ярьсан урхи.
+   D. The green one, I think. Check the label. ✓
+   *response* · Шилэн савыг аль хогийн саванд хийдгийг санаж байна уу гэж тойруулан асууж байна. D нь «ногоон нь байх, шошгыг нь хараарай» гэж хариулсан. B нь «happen», C нь «remember» гэдэг үгийг давтсан ч өөр зүйл ярьсан урхи.
 
 ### 5. Choose a Response
 
 > I was rather hoping you'd have a word with the neighbors about the drums.
 
 5. (choose the best response)
-   A. I'll knock on their door this evening. ✓
+   A. I hope they enjoy the drum lessons as much as I did.
    B. It's a five-letter word that begins with the letter D.
-   C. I hope they enjoy the drum lessons as much as I did.
+   C. I'll knock on their door this evening. ✓
    D. No, he plays the flute.
-   *response* · «have a word with» нь «... -тай ярилцах» гэсэн хэлц: эмэгтэй хөршүүдэд бөмбөрийн чимээний талаар хэлээсэй гэж шууд бусаар гуйж байна. A нь «өнөө орой хаалгыг нь тогшъё» гэж зөвшөөрсөн. B нь «word»-ыг шууд утгаар авсан урхи.
+   *response* · «have a word with» нь «... -тай ярилцах» гэсэн хэлц: эмэгтэй хөршүүдэд бөмбөрийн чимээний талаар хэлээсэй гэж шууд бусаар гуйж байна. C нь «өнөө орой хаалгыг нь тогшъё» гэж зөвшөөрсөн. B нь «word»-ыг шууд утгаар авсан урхи.
 
 ### 6. Choose a Response
 
@@ -63,10 +63,10 @@
 
 6. (choose the best response)
    A. It's just me and Hannah at the cafeteria on Tuesdays, I'm afraid.
-   B. He's much weaker since the flu.
+   B. I gave up and started bringing my own a month ago. ✓
    C. They supply all the cups.
-   D. I gave up and started bringing my own a month ago. ✓
-   *response* · «Is it just me, or...?» гэж эрэгтэй кофе шингэн болсон гэж бодож буйдаа санал нийлэхийг хүлээж байна. D нь «би бүр шантраад сарын өмнөөс өөрийнхөө кофег авчирдаг болсон» гэж шууд бусаар зөвшөөрсөн. A нь «just me»-г шууд утгаар авсан урхи.
+   D. He's much weaker since the flu.
+   *response* · «Is it just me, or...?» гэж эрэгтэй кофе шингэн болсон гэж бодож буйдаа санал нийлэхийг хүлээж байна. B нь «би бүр шантраад сарын өмнөөс өөрийнхөө кофег авчирдаг болсон» гэж шууд бусаар зөвшөөрсөн. A нь «just me»-г шууд утгаар авсан урхи.
 
 ### 7. Choose a Response
 
@@ -74,10 +74,10 @@
 
 7. (choose the best response)
    A. The photos were taken a very long time ago.
-   B. Ages, by the look of it. ✓
-   C. It takes four photos for ten dollars.
+   B. It takes four photos for ten dollars.
+   C. Ages, by the look of it. ✓
    D. I had no idea you needed a passport.
-   *response* · Паспортын зургийн дараалал хэр удахыг асууж байна. B нь «харваас маш удаан» гэж хариулсан; «ages» нь «маш удаан хугацаа» гэсэн үг. A нь «long», «taken»-ийг, D нь «idea»-г давтсан ч асуултад хариулаагүй.
+   *response* · Паспортын зургийн дараалал хэр удахыг асууж байна. C нь «харваас маш удаан» гэж хариулсан; «ages» нь «маш удаан хугацаа» гэсэн үг. A нь «long», «taken»-ийг, D нь «idea»-г давтсан ч асуултад хариулаагүй.
 
 ### 8. Choose a Response
 
@@ -86,9 +86,9 @@
 8. (choose the best response)
    A. The sooner the cake is ready, the better.
    B. The car broke down on the way to her house.
-   C. Then let's fix it with cream before she notices. ✓
-   D. One for me, please.
-   *response* · «I'd sooner not...» нь «... хийхгүй байсан нь дээр» гэсэн үг: бялуу нь машинд нурсныг Ингридэд хэлэхийг хүсэхгүй байна. C нь «тэгвэл түүнийг анзаарахаас өмнө цөцгийгөөр засчихъя» гэсэн шийдэл. A нь «sooner»-ийг өөр утгаар давтсан урхи.
+   C. One for me, please.
+   D. Then let's fix it with cream before she notices. ✓
+   *response* · «I'd sooner not...» нь «... хийхгүй байсан нь дээр» гэсэн үг: бялуу нь машинд нурсныг Ингридэд хэлэхийг хүсэхгүй байна. D нь «тэгвэл түүнийг анзаарахаас өмнө цөцгийгөөр засчихъя» гэсэн шийдэл. A нь «sooner»-ийг өөр утгаар давтсан урхи.
 
 ### 9. Choose a Response
 
@@ -96,43 +96,43 @@
 
 9. (choose the best response)
    A. I meant to eat lunch before the quiz, but I ran out of time.
-   B. It went up by ten percent.
+   B. The site's been down all morning, apparently. ✓
    C. Lunch is at noon.
-   D. The site's been down all morning, apparently. ✓
-   *response* · Эмэгтэй шалгалтын дүн үдээс өмнө гарах ёстой байгаагүй бил үү гэж гайхаж байна. D нь «сайт өглөөжин ажиллаагүй бололтой» гэж яагаад гараагүйг тайлбарласан. A нь «meant», B нь «up»-ыг өөр утгаар давтсан урхи.
+   D. It went up by ten percent.
+   *response* · Эмэгтэй шалгалтын дүн үдээс өмнө гарах ёстой байгаагүй бил үү гэж гайхаж байна. B нь «сайт өглөөжин ажиллаагүй бололтой» гэж яагаад гараагүйг тайлбарласан. A нь «meant», D нь «up»-ыг өөр утгаар давтсан урхи.
 
 ### 10. Choose a Response
 
 > I could do with a second opinion on these two cover designs.
 
 10. (choose the best response)
-   A. The left one is cleaner. ✓
-   B. I could do it in a second, with my eyes shut.
+   A. I could do it in a second, with my eyes shut.
+   B. The left one is cleaner. ✓
    C. The doctor gave me a second opinion on it.
    D. He covered both of them with a sheet.
-   *response* · «I could do with...» нь «надад ... хэрэгтэй байна» гэсэн үг: хоёр хавтасны загварын талаар санал асууж байна. A нь «зүүн талынх нь цэвэрхэн» гэж саналаа шууд хэлсэн. B нь «second»-ыг «секунд» гэж ойлгосон урхи.
+   *response* · «I could do with...» нь «надад ... хэрэгтэй байна» гэсэн үг: хоёр хавтасны загварын талаар санал асууж байна. B нь «зүүн талынх нь цэвэрхэн» гэж саналаа шууд хэлсэн. A нь «second»-ыг «секунд» гэж ойлгосон урхи.
 
 ### 11. Choose a Response
 
 > It's not like Viktor to miss a deadline without so much as a message.
 
 11. (choose the best response)
-   A. I don't like missing deadlines either.
+   A. I know. I hope nothing's happened to him. ✓
    B. He sent the message to the wrong line.
-   C. I know. I hope nothing's happened to him. ✓
+   C. I don't like missing deadlines either.
    D. Yes, he looks a lot like Viktor.
-   *response* · «It's not like Viktor to...» нь «Виктор ингэдэг хүн биш» гэсэн үг: тэр мэдэгдэлгүйгээр хугацаа хэтрүүлсэнд эмэгтэй гайхаж, санаа зовж байна. C нь «тийм ээ, түүнд юм тохиолдоогүй байгаасай» гэж санаа зовнилыг нь хуваалцсан. A, D нь «like»-ийг «дуртай», «адилхан» гэж ойлгосон урхи.
+   *response* · «It's not like Viktor to...» нь «Виктор ингэдэг хүн биш» гэсэн үг: тэр мэдэгдэлгүйгээр хугацаа хэтрүүлсэнд эмэгтэй гайхаж, санаа зовж байна. A нь «тийм ээ, түүнд юм тохиолдоогүй байгаасай» гэж санаа зовнилыг нь хуваалцсан. C, D нь «like»-ийг «дуртай», «адилхан» гэж ойлгосон урхи.
 
 ### 12. Choose a Response
 
 > By all means borrow the projector, provided it's back in the cupboard before Thursday's meeting.
 
 12. (choose the best response)
-   A. I'd like to borrow a cup of sugar by Thursday, if I may.
-   B. You'll have it by Wednesday night. ✓
+   A. You'll have it by Wednesday night. ✓
+   B. I'd like to borrow a cup of sugar by Thursday, if I may.
    C. The meeting was moved into the hallway cupboard.
    D. By bus, I mean.
-   *response* · Эрэгтэй проекторыг авч болно, гэхдээ пүрэв гарагийн хурлаас өмнө шүүгээнд буцааж тавих болзолтой гэж байна. B нь «лхагва гарагийн орой гэхэд буцаана» гэж болзлыг хүлээн авсан. A нь «borrow», «cupboard»-той төстэй «cup», D нь «by» гэдэг үгийн урхи.
+   *response* · Эрэгтэй проекторыг авч болно, гэхдээ пүрэв гарагийн хурлаас өмнө шүүгээнд буцааж тавих болзолтой гэж байна. A нь «лхагва гарагийн орой гэхэд буцаана» гэж болзлыг хүлээн авсан. B нь «borrow», «cupboard»-той төстэй «cup», D нь «by» гэдэг үгийн урхи.
 
 ### 13-14. Conversation - Listen to a conversation between a member and an employee at a recreation center.
 
@@ -158,9 +158,9 @@
 
 13. Why was the man charged for this month?
    A. His online cancellation was never recorded on his account.
-   B. He canceled too near the billing date. ✓
+   B. His card was charged twice.
    C. He chose a yearly membership.
-   D. His card was charged twice.
+   D. He canceled too near the billing date. ✓
    *detail* · Цуцлалт хорин наймны өдөр бүртгэгдсэн ч журмаар дараагийн төлбөрийн өдрөөс арав хоногийн өмнө мэдэгдэх ёстой. Тэр хоёр гурван өдрийн өмнө л цуцалсан тул энэ сарын төлбөр «зөв авагдсан». Цуцлалт бүртгэлд байгаа тул A буруу. · «our terms ask for ten days' notice before the next billing date»
 
 14. What can be inferred about the man's request for a refund?
@@ -195,16 +195,16 @@
 > **Woman:** Two coffees.
 
 15. What does the man agree to do?
-   A. Check the essay's language briefly, on condition that it reaches him in time ✓
-   B. Read the essay closely and suggest how its ending could be improved
+   A. Read the essay closely and suggest how its ending could be improved
+   B. Check the essay's language briefly, on condition that it reaches him in time ✓
    C. Proofread it after his lab report is handed in
    D. Rewrite the last paragraph for her
-   *detail* · Эрэгтэй «найман цаг гэхэд авбал зөвхөн дүрмийг нь л харна, өөр юу ч үгүй. Хорин минут» гэсэн болзол тавьсан. Бүтэц, саналын талаар юу ч бичихгүй гэсэн тул B буруу; төгсгөл муу бол ганц од л тавина. · «If I get it by eight, I'll do the grammar and nothing else.»
+   *detail* · Эрэгтэй «найман цаг гэхэд авбал зөвхөн дүрмийг нь л харна, өөр юу ч үгүй. Хорин минут» гэсэн болзол тавьсан. Бүтэц, саналын талаар юу ч бичихгүй гэсэн тул A буруу; төгсгөл муу бол ганц од л тавина. · «If I get it by eight, I'll do the grammar and nothing else.»
 
 16. What does the man imply when he says, "It's due tomorrow, remember?"
-   A. He is afraid that he will not finish his report on time.
+   A. Her offer comes too late to help. ✓
    B. He wants the woman to send her essay earlier than eight.
-   C. Her offer comes too late to help. ✓
+   C. He is afraid that he will not finish his report on time.
    D. He has already had his references checked.
    *inference* · Эмэгтэй хариуд нь дараа долоо хоногт лабораторийн тайлангийн эх сурвалжийг шалгаж өгье гэсэн ч тайлан маргааш есөн цагт өгөгдөнө. Эрэгтэй үүнийг сануулж, санал нь оройтсон, тус болохгүйг ойлгуулаад оронд нь кофе авч өгөхийг хүссэн. · «It's due tomorrow, remember? But you can buy me a coffee.»
 
@@ -232,14 +232,14 @@
 
 17. Why can't the student apply for the department travel award?
    A. It pays for registration fees but not for the cost of flights.
-   B. It is reserved for students who give talks, not posters.
+   B. Applications closed before she knew she was going. ✓
    C. Her professor has not approved it.
-   D. Applications closed before she knew she was going. ✓
+   D. It is reserved for students who give talks, not posters.
    *detail* · Оюутан «эцсийн хугацаа өнгөрсөн баасан гараг, миний хүлээн авсан мэдэгдэл ирэхийн өмнөх өдөр байсан» гэсэн. Тэгэхээр илтгэл нь тэнцсэнийг мэдэхээс өмнө өргөдөл авах хугацаа дууссан. · «The deadline was last Friday, the day before my acceptance arrived.»
 
 18. What will the student probably do soon?
-   A. Send the graduate school her documents along with the professor's letter ✓
-   B. Ask the organizers of the meeting whether they can reduce her fee
+   A. Ask the organizers of the meeting whether they can reduce her fee
+   B. Send the graduate school her documents along with the professor's letter ✓
    C. Book a cheaper flight for April
    D. Apply again to the department
    *prediction* · Төгсөлтийн дараах сургуулийн сан жилийн турш өргөдөл авдаг бөгөөд хүлээн авсан имэйл, төсөв, профессорын захидал шаарддаг. Профессор «бүгдийг өөрөө илгээх хэрэгтэй, гурван долоо хоног орчим болдог тул бүү хүлээ» гэсэн. Бүртгэлийн хураамжийг профессор грантаасаа төлнө. · «you'll have to submit everything yourself, and they take about three weeks, so don't wait»
@@ -272,8 +272,8 @@
    *detail* · Өглөөний арав арван тавын галт тэрэг хорин хоёр доллараар үнэтэй бол үдээс хойших хоёр дөчийнх ням гарагийн тасалбартай ижил үнэтэй, оройн хоолондоо ч амжина. Иймээс тэр зөвхөн арван долларын хураамж төлнө. Чимээгүй вагон баасан гарагт дүүрсэн тул B буруу. · «The two forty in the afternoon is the same price as your Sunday ticket.»
 
 20. What does the woman imply about losing her seat in the quiet carriage?
-   A. She would rather pay more for the morning train than give up the seat.
-   B. She is not bothered, since she can shut out noise herself. ✓
+   A. She is not bothered, since she can shut out noise herself. ✓
+   B. She would rather pay more for the morning train than give up the seat.
    C. She expects part of her fare back.
    D. She prefers aisle seats.
    *inference* · Чимээгүй вагон дүүрсэн, дөрөвдүгээр вагонд цонхны суудал өгнө гэхэд эмэгтэй «зүгээр ээ, би чихэвчтэй байна» гэсэн. Өөрөөр хэлбэл чимээг чихэвчээр хааж чадах тул энэ нь түүнд асуудал биш. · «That's fine. I'll have headphones.»
@@ -283,11 +283,11 @@
 > Good afternoon, and thank you for visiting the Hillcrest Botanical Garden. Please note that the tropical greenhouse will close at three thirty today, an hour and a half earlier than usual, so that the heating system can be serviced before the cold weather arrives. The outdoor gardens and the gift shop remain open until five. If the orchids are what you came for, we suggest going there now. Tickets bought today will also admit you to the greenhouse tomorrow, at no charge, if you show them at the entrance. A reminder for visitors without cars. The last garden tram to the main gate leaves the lake stop at four forty-five, and it is a twenty-five-minute walk if you miss it.
 
 21. What is the main purpose of the announcement?
-   A. To tell visitors that one part of the garden is shutting early today ✓
-   B. To announce that the entire garden will be closed for repairs tomorrow
+   A. To announce that the entire garden will be closed for repairs tomorrow
+   B. To tell visitors that one part of the garden is shutting early today ✓
    C. To advertise an orchid show
    D. To change the tram's route
-   *purpose* · Халаалтын системд засвар үйлчилгээ хийх тул халуун орны хүлэмж өнөөдөр гурав гучид, ердийнхөөс цаг хагасын өмнө хаагдана гэдгийг мэдэгдэж байна. Гадна талын цэцэрлэг, бэлэг дурсгалын дэлгүүр тав хүртэл нээлттэй тул B буруу. · «the tropical greenhouse will close at three thirty today, an hour and a half earlier than usual»
+   *purpose* · Халаалтын системд засвар үйлчилгээ хийх тул халуун орны хүлэмж өнөөдөр гурав гучид, ердийнхөөс цаг хагасын өмнө хаагдана гэдгийг мэдэгдэж байна. Гадна талын цэцэрлэг, бэлэг дурсгалын дэлгүүр тав хүртэл нээлттэй тул A буруу. · «the tropical greenhouse will close at three thirty today, an hour and a half earlier than usual»
 
 22. What are visitors who miss the greenhouse today offered?
    A. A refund of the ticket price at the gift shop before five o'clock
@@ -302,16 +302,16 @@
 
 23. What is the professor mainly explaining?
    A. Why the midterm grades are lower than the grades last year
-   B. When grades appear and how to query one ✓
-   C. Which topics caused students the most trouble
+   B. Which topics caused students the most trouble
+   C. When grades appear and how to query one ✓
    D. How the final exam will differ from the midterm
    *main_idea* · Профессор дүн пүрэв гарагийн орой гарах, шалгалтын материалыг баасан гарагт буцааж өгөх, оноо буруу нэмсэн болон үнэлгээтэй санал нийлэхгүй тохиолдолд хэрхэн хандахыг тайлбарласан.
 
 24. What does the professor imply about asking for an answer to be regraded?
-   A. It should be done by email on the evening that grades are posted.
+   A. It carries a risk and should not be done lightly. ✓
    B. It is pointless, because he never changes a grade once it is given.
    C. It takes about a week.
-   D. It carries a risk and should not be done lightly. ✓
+   D. It should be done by email on the evening that grades are posted.
    *inference* · Профессор тэр асуултыг бүхэлд нь дахин үнэлдэг тул «оноо өсөхөөс гадна буурч ч болно» гэж анхааруулсан. Тэгэхээр дахин үнэлүүлэх нь эрсдэлтэй, сайн бодож байж хүсэх хэрэгтэй. Нэг долоо хоног бол хүсэлт гаргах хугацаа. · «Be aware that I then regrade the whole question, so the score can go down as well as up.»
 
 ### 25-28. Academic Talk - Listen to part of a talk in a meteorology class.
@@ -321,27 +321,27 @@
 25. What is the talk mainly about?
    A. Why the temperature of a lightning flash is higher than that of the sun's surface
    B. How to stay safe outdoors in a storm
-   C. Why tall towers attract lightning
-   D. How charge builds up in a storm cloud and is released as lightning ✓
+   C. How charge builds up in a storm cloud and is released as lightning ✓
+   D. Why tall towers attract lightning
    *main_idea* · Илтгэгч аянгын үүлэн дотор мөсний хэсгүүд мөргөлдөж цэнэг хэрхэн хуваагддаг, дараа нь агаар нэвтрэгдэж гүйдэл хэрхэн гүйдгийг дарааллаар нь тайлбарласан. Температур, цамхагийн тухай нь зөвхөн төгсгөлийн дэлгэрэнгүй.
 
 26. According to the professor, what happens to the heavier pellets of ice?
-   A. They turn negative and stay low. ✓
+   A. They melt and fall to the ground as heavy rain.
    B. They are carried by rising air to the top of the cloud.
-   C. They melt and fall to the ground as heavy rain.
+   C. They turn negative and stay low. ✓
    D. They become positively charged as they collide.
    *detail* · «Хүнд мөндөр сөрөг цэнэгтэй болж, доор хэсэгт хуримтлагддаг» гэж хэлсэн. Эерэг цэнэгтэй болж, өгсөх агаараар үүлний орой руу гардаг нь хөнгөн талстууд. · «The heavier pellets become negative and collect lower down.»
 
 27. Why does the professor compare the cloud to a battery?
    A. To explain why lightning is so much hotter than an ordinary electric spark
    B. To suggest that energy from storms could one day be stored and used
-   C. To help students picture charge separated into two regions ✓
-   D. To show that clouds are poor conductors
+   C. To show that clouds are poor conductors
+   D. To help students picture charge separated into two regions ✓
    *function* · Эерэг цэнэг дээр, сөрөг цэнэг доор хуримтлагдсаныг тайлбарласны дараа илтгэгч үүлийг «аварга зай шиг» гэсэн. Зай хоёр эсрэг туйлтай байдаг тул энэ зүйрлэл цэнэг хоёр хэсэгт хуваагдсаныг төсөөлөхөд тусална. · «So the cloud turns into something like a giant battery, with the bottom negatively charged.»
 
 28. What does the professor imply about the way charge passes between ice particles?
-   A. It was explained fully in the early days of weather science.
-   B. Scientists can describe its outcome better than they can explain it. ✓
+   A. Scientists can describe its outcome better than they can explain it. ✓
+   B. It was explained fully in the early days of weather science.
    C. It happens only at the very top of the cloud.
    D. It has nothing to do with lightning.
    *inference* · Илтгэгч «тэр солилцооны нарийн ширийн бүрийг бид одоо ч ойлгоогүй гэдгийг хүлээх ёстой. Гэхдээ үр дүн нь тодорхой» гэсэн. Өөрөөр хэлбэл юу болдгийг мэддэг ч яг яаж болдгийг бүрэн тайлбарлаж чадаагүй. · «We still don't understand every detail of that exchange, I should admit. But the result is clear.»
@@ -351,8 +351,8 @@
 > In the early nineteen fifties, most geologists pictured the deep ocean floor as a flat, muddy plain. We know it isn't, and a good part of the credit belongs to a woman who, for years, wasn't allowed on the ships that collected the data. Her name was Marie Tharp. Tharp worked at a research institute in New York. Ships crossed the Atlantic sending sound pulses down to the bottom and timing the echoes, and the numbers came back to her desk. Her job was to turn thousands of those depth readings into drawings. As she lined up six profiles across the Atlantic, she noticed something. Running down the middle of the underwater mountain range was a deep notch, in the same position on every one. To her, it looked like a valley where the sea floor was being pulled apart. Now, at that time the idea that continents move was not respectable science. Her research partner dismissed her interpretation and asked her to redo the work. She did, and the valley was still there. What changed his mind was a second map. A colleague was plotting the locations of undersea earthquakes, and when the two maps were laid on top of each other, the earthquakes ran straight along her valley. Their first map of the North Atlantic floor came out in nineteen fifty-seven, and a map of all the oceans followed twenty years later. Those maps helped persuade geologists that the plates of the earth's crust really do move. Recognition for Tharp herself came much later.
 
 29. What is the talk mainly about?
-   A. How sound is used to measure the depth of the ocean
-   B. How one scientist's maps changed the accepted picture of the sea floor ✓
+   A. How one scientist's maps changed the accepted picture of the sea floor ✓
+   B. How sound is used to measure the depth of the ocean
    C. Why women were kept off research ships in the nineteen fifties
    D. Where undersea earthquakes occur
    *main_idea* · Илтгэгч Мари Тарп гүний хэмжилтүүдээс далайн ёроолын зураг зохиож, нурууны дундах хөндийг олсон нь далайн ёроол тэгш тал гэсэн ойлголтыг өөрчилж, царцдасын хавтан хөдөлдөгт итгүүлэхэд тусалсныг ярьсан.
@@ -360,22 +360,22 @@
 30. What did Tharp notice when she compared the profiles?
    A. The ocean floor was flatter than geologists had assumed.
    B. The depth readings from different ships did not agree.
-   C. A valley ran along the center of the ridge. ✓
-   D. The echoes were too weak.
+   C. The echoes were too weak.
+   D. A valley ran along the center of the ridge. ✓
    *detail* · Зургаан зүсэлтийг зэрэгцүүлэхэд усан доорх нурууны дундуур, бүгдэд нь ижил байрлалд «гүн ховил» байсныг тэр анзаарсан; энэ нь түүнд далайн ёроол салж буй хөндий мэт санагдсан. Ёроол тэгш биш гэдгийг энэ нь харуулсан тул A буруу. · «Running down the middle of the underwater mountain range was a deep notch, in the same position on every one.»
 
 31. Why does the professor mention the map of undersea earthquakes?
-   A. To explain what convinced Tharp's partner that she was right ✓
-   B. To show that her partner had made the discovery before she did
+   A. To show that her partner had made the discovery before she did
+   B. To explain what convinced Tharp's partner that she was right ✓
    C. To describe a danger to research ships
    D. To correct the date of her map
    *function* · Судалгааны хамтрагч нь эхлээд тайлбарыг нь хүлээн аваагүй. «Түүний бодлыг өөрчилсөн зүйл бол хоёр дахь зураг»: газар хөдлөлтийн цэгүүд яг түүний хөндийг дагаж байрласан. Иймээс илтгэгч үүнийг хамтрагчийг нь юу итгүүлснийг тайлбарлахын тулд дурдсан. · «What changed his mind was a second map.»
 
 32. What can be inferred about the first reaction of Tharp's partner to her idea?
-   A. It was based on depth readings that he had collected himself at sea.
+   A. It reflected the scientific views of the day. ✓
    B. It was shared by Tharp until she redrew the profiles.
    C. It led him to publish the map without her name.
-   D. It reflected the scientific views of the day. ✓
+   D. It was based on depth readings that he had collected himself at sea.
    *inference* · Тухайн үед тивүүд хөдөлдөг гэсэн санааг «хүндтэй шинжлэх ухаан гэж үздэггүй байсан» гэж илтгэгч хэлээд, дараа нь хамтрагч нь тайлбарыг нь няцаасныг ярьсан. Тэгэхээр түүний хариу үйлдэл тухайн үеийн шинжлэх ухааны нийтлэг үзлийг тусгасан. · «Now, at that time the idea that continents move was not respectable science.»
 
 ## Module 2 - Lower
@@ -396,11 +396,11 @@
 > These grapes are really sweet. Try one.
 
 34. (choose the best response)
-   A. Mm, you're right. ✓
+   A. She is a very sweet girl.
    B. I tried to call you last night.
-   C. She is a very sweet girl.
+   C. Mm, you're right. ✓
    D. The shop closes at six.
-   *response* · Эмэгтэй усан үзэм их чихэрлэг байна, нэгийг амсаад үз гэж байна. A нь амсаад «мм, зөв байна» гэж санал нийлсэн. B нь «try», C нь «sweet» гэдэг үгийг өөр утгаар давтсан урхи.
+   *response* · Эмэгтэй усан үзэм их чихэрлэг байна, нэгийг амсаад үз гэж байна. C нь амсаад «мм, зөв байна» гэж санал нийлсэн. B нь «try», A нь «sweet» гэдэг үгийг өөр утгаар давтсан урхи.
 
 ### 35. Choose a Response
 
@@ -408,32 +408,32 @@
 
 35. (choose the best response)
    A. It ends at five.
-   B. I practice every day.
+   B. My bike had a flat tire on the way. ✓
    C. Yes, it was very late at night.
-   D. My bike had a flat tire on the way. ✓
-   *response* · «Why...?» гэж бэлтгэлээс яагаад хоцорсныг асууж байна. D нь «замд дугуйн хий гарчихсан» гэж шалтгааныг хэлсэн. B нь «practice», C нь «late» гэдэг үгийг давтсан ч шалтгаан хэлээгүй.
+   D. I practice every day.
+   *response* · «Why...?» гэж бэлтгэлээс яагаад хоцорсныг асууж байна. B нь «замд дугуйн хий гарчихсан» гэж шалтгааныг хэлсэн. D нь «practice», C нь «late» гэдэг үгийг давтсан ч шалтгаан хэлээгүй.
 
 ### 36. Choose a Response
 
 > How many cousins do you have?
 
 36. (choose the best response)
-   A. They live on a farm near the river.
+   A. Six. Four are girls. ✓
    B. My cousin is taller than my brother.
-   C. Six. Four are girls. ✓
+   C. They live on a farm near the river.
    D. I am ten.
-   *response* · «How many...?» гэж хэдэн үеэлтэйг асууж байна. C нь «зургаа, дөрөв нь охин» гэж тоог хэлсэн. A нь хаана амьдардаг, D нь хэдэн настай гэсэн өөр асуултын хариу.
+   *response* · «How many...?» гэж хэдэн үеэлтэйг асууж байна. A нь «зургаа, дөрөв нь охин» гэж тоог хэлсэн. C нь хаана амьдардаг, D нь хэдэн настай гэсэн өөр асуултын хариу.
 
 ### 37. Choose a Response
 
 > It's so noisy in here. I can't hear you.
 
 37. (choose the best response)
-   A. Let's go outside and talk there. ✓
-   B. I hear the bell every day.
+   A. I hear the bell every day.
+   B. Let's go outside and talk there. ✓
    C. Here is your pen.
    D. No, it's my nose.
-   *response* · Эрэгтэй энд их чимээтэй, чамайг сонсохгүй байна гэж байна. A нь «гадаа гараад ярья» гэсэн шийдэл. B нь «hear», C нь «here», D нь «noisy»-той төстэй «nose» гэсэн үгийн урхи.
+   *response* · Эрэгтэй энд их чимээтэй, чамайг сонсохгүй байна гэж байна. B нь «гадаа гараад ярья» гэсэн шийдэл. A нь «hear», C нь «here», D нь «noisy»-той төстэй «nose» гэсэн үгийн урхи.
 
 ### 38. Choose a Response
 
@@ -441,10 +441,10 @@
 
 38. (choose the best response)
    A. The table is in the kitchen, by the door.
-   B. No, mine have a red ring. ✓
+   B. Yes, please.
    C. I keep my books in a box under it.
-   D. Yes, please.
-   *response* · Ширээн дээрх түлхүүр чинийх үү гэж асууж байна. B нь «үгүй, минийх улаан цагирагтай» гэж хариулсан. A нь «table», C нь «keys»-тэй төстэй «keep» гэдэг үгийн урхи; D нь санал болгосон зүйлд өгөх хариу.
+   D. No, mine have a red ring. ✓
+   *response* · Ширээн дээрх түлхүүр чинийх үү гэж асууж байна. D нь «үгүй, минийх улаан цагирагтай» гэж хариулсан. A нь «table», C нь «keys»-тэй төстэй «keep» гэдэг үгийн урхи; B нь санал болгосон зүйлд өгөх хариу.
 
 ### 39. Choose a Response
 
@@ -453,9 +453,9 @@
 39. (choose the best response)
    A. I did my homework before dinner.
    B. It was sunny all afternoon.
-   C. On Saturday, I think.
-   D. Nothing much. Why? ✓
-   *response* · Бямба гарагийн үдээс хойш юу хийхийг асууж байна. D нь «онц юмгүй. Яасан?» гэсэн зохимжтой хариу. A, B нь өнгөрсөн цагт ярьсан, C нь хэзээ гэдэгт хариулсан урхи.
+   C. Nothing much. Why? ✓
+   D. On Saturday, I think.
+   *response* · Бямба гарагийн үдээс хойш юу хийхийг асууж байна. C нь «онц юмгүй. Яасан?» гэсэн зохимжтой хариу. A, B нь өнгөрсөн цагт ярьсан, D нь хэзээ гэдэгт хариулсан урхи.
 
 ### 40-41. Conversation - Listen to a conversation between two students in a classroom.
 
@@ -478,17 +478,17 @@
 > **Woman:** Thanks. I'll be back in five minutes.
 
 40. What is the problem in the classroom?
-   A. The teacher is late for the lesson again today.
+   A. The room's heating does not work. ✓
    B. The door will not stay shut.
-   C. The room's heating does not work. ✓
+   C. The teacher is late for the lesson again today.
    D. The lockers are all full.
    *detail* · Анги маш хүйтэн, эрэгтэй «хаалганы дэргэдэх халаагуур унтарсан, товчийг нь дарсан ч юу ч болоогүй» гэсэн. Багш хоцроогүй, хичээл арван минутын дараа эхэлнэ. · «The heater by the door is off. I pressed the button, but nothing happened.»
 
 41. What will the woman do on her way to the office?
-   A. Pick up something warm to wear ✓
+   A. Buy a hot drink
    B. Look for the teacher in another classroom
    C. Put her bag in the man's locker
-   D. Buy a hot drink
+   D. Pick up something warm to wear ✓
    *detail* · Эрэгтэй шүүгээндээ илүү ноосон цамц байгааг хэлж, «арван хоёр дугаартай, түгжээгүй, албан өрөө рүү явах замд чинь бий» гэсэн. Эмэгтэй нимгэн цамцтай тул замдаа түүнийг авна. · «And I have a spare sweater in my locker if you want it.»
 
 ### 42-43. Announcement - Listen to an announcement in a classroom.
@@ -504,8 +504,8 @@
 
 43. What should students do with their worksheets?
    A. Keep them until Thursday
-   B. Hand them to Mrs. Dalton after class ✓
-   C. Finish them at home tonight
+   B. Finish them at home tonight
+   C. Hand them to Mrs. Dalton after class ✓
    D. Put them on the desk
    *detail* · Ажлын хуудсыг чимээгүй хийгээд «хичээлийн төгсгөлд түүнд өг» гэсэн. Пүрэв гараг хүртэл хадгалах нь ажлын хуудас биш, шинжлэх ухааны төсөл. · «Work on them quietly, and give them to her at the end of the lesson.»
 
@@ -516,14 +516,14 @@
 44. When can shoppers get the discount on a weekday?
    A. At any time while the shop is open
    B. In the morning, before the sale items run out
-   C. From three in the afternoon ✓
-   D. At nine
+   C. At nine
+   D. From three in the afternoon ✓
    *detail* · Ажлын өдрүүдэд хөнгөлөлт «үдээс хойш гурваас зургаа хүртэл» л үйлчилнэ, өглөө ирсэн хүн ердийн үнээр авна. Өдөржин хямдардаг нь зөвхөн бямба гараг. · «The discount is only in the afternoon, so morning shoppers pay the normal price.»
 
 45. What do people get when they buy a school bag?
-   A. A pencil case at no cost ✓
+   A. A free notebook
    B. Twenty percent off the price of the bag
-   C. A free notebook
+   C. A pencil case at no cost ✓
    D. Two pens
    *detail* · Сургуулийн цүнх хямдралд ороогүй ч «цүнх авбал үнэгүй харандааны сав авна» гэсэн. Хорин хувийн хөнгөлөлт нь зөвхөн дэвтэр, үзэгт хамаарна. · «if you buy a bag, you get a free pencil case»
 
@@ -532,16 +532,16 @@
 > Good afternoon, passengers. We will arrive at the island in about forty minutes. Please note that the café on deck two will close in ten minutes, half an hour before we arrive, so that the staff can clean up. If you would like a hot drink or a sandwich, please buy it now. After the café closes, you can still get cold drinks and snacks from the machines near the stairs. Please take your cups and paper to the bins before you go down to your cars.
 
 46. What is the main reason for the announcement?
-   A. The ferry will arrive later than planned.
-   B. The café will stop serving food and drink soon. ✓
+   A. The café will stop serving food and drink soon. ✓
+   B. The ferry will arrive later than planned.
    C. The machines near the stairs are empty.
    D. Cars must leave the ferry first.
    *purpose* · Хоёрдугаар тавцангийн кафе арван минутын дараа, очихоос хагас цагийн өмнө хаагдах тул халуун ундаа, хачиртай талх авах хүн одоо аваарай гэж зарлаж байна. Гатлага онгоц хоцроогүй. · «the café on deck two will close in ten minutes, half an hour before we arrive»
 
 47. What can passengers buy after the café closes?
    A. Hot drinks from the staff on deck two
-   B. Sandwiches at the bottom of the stairs
-   C. Snacks from a machine ✓
+   B. Snacks from a machine ✓
+   C. Sandwiches at the bottom of the stairs
    D. Tickets for the next ferry
    *detail* · Кафе хаагдсаны дараа «шатны дэргэдэх автоматаас хүйтэн ундаа, хөнгөн зууш авч болно» гэсэн. Халуун ундаа, хачиртай талхыг зөвхөн одоо, кафе хаагдахаас өмнө авна. · «you can still get cold drinks and snacks from the machines near the stairs»
 
@@ -552,22 +552,22 @@
 > I wouldn't dream of telling you how to run your seminar, but an hour and a half without a break does test people's attention.
 
 33. (choose the best response)
-   A. You think I should pause halfway through? ✓
+   A. The test lasts an hour and a half.
    B. I had the strangest dream about running in the seminar room last night.
-   C. The test lasts an hour and a half.
+   C. You think I should pause halfway through? ✓
    D. No, it broke last week.
-   *response* · «I wouldn't dream of telling you..., but» гэж эелдгээр эхлээд эмэгтэй завсарлагагүй цаг хагас хэт урт гэж далдуур шүүмжилж байна. A нь санааг нь ойлгож, «дундуур нь завсарлах хэрэгтэй гэж үү» гэж тодруулсан. B нь «dream», C нь «test»-ийг шууд утгаар авсан урхи.
+   *response* · «I wouldn't dream of telling you..., but» гэж эелдгээр эхлээд эмэгтэй завсарлагагүй цаг хагас хэт урт гэж далдуур шүүмжилж байна. C нь санааг нь ойлгож, «дундуур нь завсарлах хэрэгтэй гэж үү» гэж тодруулсан. B нь «dream», A нь «test»-ийг шууд утгаар авсан урхи.
 
 ### 34. Choose a Response
 
 > Short of rewriting the whole introduction, I can't see how we'd get this under the word limit.
 
 34. (choose the best response)
-   A. It's far too short to count as an introduction.
+   A. What if we moved the background section into an appendix? ✓
    B. I can't see the whole screen from here.
-   C. What if we moved the background section into an appendix? ✓
+   C. It's far too short to count as an introduction.
    D. Under the desk, I think.
-   *response* · «Short of...» нь «... хийхээс өөр аргагүйгээр» гэсэн утгатай: эрэгтэй оршлыг бүхэлд нь дахин бичихгүйгээр үгийн хязгаарт багтаах арга харахгүй байна. C нь «суурь хэсгийг хавсралт руу шилжүүлбэл яасан юм бэ» гэж өөр гарц санал болгосон. A нь «short»-ыг «богино» гэж ойлгосон урхи.
+   *response* · «Short of...» нь «... хийхээс өөр аргагүйгээр» гэсэн утгатай: эрэгтэй оршлыг бүхэлд нь дахин бичихгүйгээр үгийн хязгаарт багтаах арга харахгүй байна. A нь «суурь хэсгийг хавсралт руу шилжүүлбэл яасан юм бэ» гэж өөр гарц санал болгосон. C нь «short»-ыг «богино» гэж ойлгосон урхи.
 
 ### 35. Choose a Response
 
@@ -625,8 +625,8 @@
 38. What is the main purpose of the announcement?
    A. To announce that the Study Center will open for longer hours next semester
    B. To thank this semester's tutors
-   C. To set out who may become a tutor and on what terms ✓
-   D. To report a rise in tutors' pay
+   C. To report a rise in tutors' pay
+   D. To set out who may become a tutor and on what terms ✓
    *purpose* · Зарлагч дараагийн улиралд туслагч багшаар ажиллах оюутан авах гэж байгааг хэлээд, хэн өргөдөл гаргаж болох шинэ шаардлага, цалин, сургалтын нөхцөлийг тайлбарласан. Цалин нэмэгдсэн гэж хэлээгүй, зөвхөн дөчин цагийн дараа өсдөг гэсэн. · «I'd like to explain who can apply, because the rules have changed»
 
 39. What can be inferred about a new tutor who quits after five hours of tutoring?
@@ -641,30 +641,30 @@
 > Suppose engineers double the fuel efficiency of every car overnight. Fuel consumption falls by half, yes? That's the intuitive answer, and it's the one I want to unsettle today. In eighteen sixty-five, the English economist William Stanley Jevons was worried about coal. Steam engines had become far more efficient since the early models. Each engine needed much less coal for the same work. And yet Britain was burning more coal than ever. His explanation was that efficiency had made steam power cheap, and cheap power found a thousand new jobs to do, in mills, in mines, on railways. Saving coal per engine had multiplied the engines. We now call this the Jevons paradox, and the general mechanism is the rebound effect. When running something becomes cheaper, people do more of it. Give me a car that costs half as much to run, and I may move farther from work. Lighting is the textbook case. Over two centuries, light has become thousands of times cheaper, and we haven't pocketed the savings. We light streets, shop windows and empty offices all night. Now, here is where I'd urge caution, because the paradox is often overstated. For the efficiency gain to be wiped out completely, the rebound has to exceed a hundred percent, and that's unusual. Studies of home heating and driving in rich countries tend to find that a modest share of the saving is taken back, not all of it. So efficiency does save energy, usually. It just saves less than the engineering predicts. The cases nearest to what Jevons described are those where demand was nowhere near satisfied to begin with, as with coal in his day. The practical lesson, I think, is that efficiency works best when it's combined with something that keeps the price from falling.
 
 40. What is the talk mainly about?
-   A. How the price of lighting has fallen over the past two hundred years
-   B. Why efficiency gains may save less of a resource than expected ✓
+   A. Why efficiency gains may save less of a resource than expected ✓
+   B. How the price of lighting has fallen over the past two hundred years
    C. Why Britain was running out of coal in the middle of the nineteenth century
    D. How steam engines were improved
    *main_idea* · Илтгэгч үр ашиг сайжрахад хэрэглээ хямдарч, хүмүүс илүү их хэрэглэдэг эргэх нөлөөг Жевонсын нүүрсний жишээгээр тайлбарлаж, энэ нь хэмнэлтийг ихэвчлэн бүрэн биш, хэсэгчлэн багасгадгийг ярьсан.
 
 41. According to the professor, how did Jevons explain rising coal use?
    A. Miners were extracting coal more quickly than before.
-   B. The newer engines burned more coal than the earliest models had.
+   B. Cheaper steam power was put to so many new purposes that total use grew. ✓
    C. Coal was being exported in growing amounts.
-   D. Cheaper steam power was put to so many new purposes that total use grew. ✓
-   *detail* · Жевонсын тайлбараар үр ашиг уурын хүчийг хямд болгож, хямд хүч үйлдвэр, уурхай, төмөр замд «мянган шинэ ажил» олсон; хөдөлгүүр бүрийн нүүрсийг хэмнэсэн нь хөдөлгүүрийн тоог үржүүлсэн. Шинэ хөдөлгүүр бага нүүрс зарцуулдаг байсан тул B буруу. · «efficiency had made steam power cheap, and cheap power found a thousand new jobs to do, in mills, in mines, on railways»
+   D. The newer engines burned more coal than the earliest models had.
+   *detail* · Жевонсын тайлбараар үр ашиг уурын хүчийг хямд болгож, хямд хүч үйлдвэр, уурхай, төмөр замд «мянган шинэ ажил» олсон; хөдөлгүүр бүрийн нүүрсийг хэмнэсэн нь хөдөлгүүрийн тоог үржүүлсэн. Шинэ хөдөлгүүр бага нүүрс зарцуулдаг байсан тул D буруу. · «efficiency had made steam power cheap, and cheap power found a thousand new jobs to do, in mills, in mines, on railways»
 
 42. Why does the professor mention lighting streets and empty offices all night?
-   A. To show cheaper use leading to more use ✓
+   A. To explain why electricity has become more expensive
    B. To criticize city governments for wasting public money
-   C. To explain why electricity has become more expensive
+   C. To show cheaper use leading to more use ✓
    D. To argue that modern lamps are inefficient
    *function* · Гэрэл хоёр зуун жилд хэдэн мянга дахин хямдарсан ч «бид хэмнэлтийг халаасалж аваагүй», харин гудамж, хоосон оффисыг шөнөжин гэрэлтүүлдэг болсон. Энэ бол хямдрахын хэрээр хэрэглээ өсдөг эргэх нөлөөний сонгодог жишээ. · «Over two centuries, light has become thousands of times cheaper, and we haven't pocketed the savings.»
 
 43. What is the professor's view of the claim that efficiency improvements backfire?
-   A. It is correct in nearly every case that economists have studied carefully.
+   A. It is true in special cases but exaggerated as a general rule. ✓
    B. It has no support in the evidence.
-   C. It is true in special cases but exaggerated as a general rule. ✓
+   C. It is correct in nearly every case that economists have studied carefully.
    D. It applies to cars but not to heating.
    *attitude* · Илтгэгч «энэ парадоксыг ихэвчлэн хэтрүүлдэг» гээд, хэмнэлт бүрэн арилахын тулд эргэх нөлөө зуун хувиас хэтрэх ёстой, энэ нь ховор гэсэн. Жевонсын тодорхойлсонтой хамгийн ойр тохиолдол нь эрэлт огт хангагдаагүй байсан үе. Тэгэхээр онцгой нөхцөлд үнэн ч ерөнхий дүрэм биш. · «For the efficiency gain to be wiped out completely, the rebound has to exceed a hundred percent, and that's unusual.»
 
@@ -674,14 +674,14 @@
 
 44. What is the main purpose of the talk?
    A. To prove that zebra stripes developed chiefly as protection from lions
-   B. To explain how the eyesight of lions differs from that of flies
+   B. To weigh rival explanations of zebra stripes ✓
    C. To describe how horses were once bred to have stripes
-   D. To weigh rival explanations of zebra stripes ✓
+   D. To explain how the eyesight of lions differs from that of flies
    *purpose* · Илтгэгч зебрийн судлын гурван тайлбарыг: өнгөлөн далдлалт, хөргөлт, хатгадаг ялааг холдуулах гэснийг нотолгоотой нь харьцуулж, аль нь шалгалтыг давж гарсныг ярьсан. Арслангаас хамгаалах тайлбарыг тэр харин сулруулсан. · «the way the argument has gone is a nice lesson in testing ideas»
 
 45. What weakens the camouflage explanation, according to the professor?
-   A. Zebras spend most of their time in short grass, where stripes stand out clearly.
-   B. Lions cannot make out the stripes except from nearby. ✓
+   A. Lions cannot make out the stripes except from nearby. ✓
+   B. Zebras spend most of their time in short grass, where stripes stand out clearly.
    C. Lions hunt mainly by smell.
    D. Stripes fade with age.
    *detail* · Арслангийн хараа юуг ялгаж чаддагийг тооцоход «нэлээд богино зайнаас цааш судал нь нийлж энгийн саарал болдог» нь тогтоогдсон, тэгээд ч арслан зебрийг сайн барьдаг. Тэгэхээр судал арслангаас далдлах, төөрөгдүүлэх үүрэгтэй байх магадлал бага. · «beyond a fairly short distance the stripes blur into plain gray»
@@ -694,8 +694,8 @@
    *inference* · Ялаа судалтай, энгийн хоёр нөмрөг рүү «адилхан олон удаа» ойртсон ч судалтай дээр хурдаа сааруулж чадалгүй мөргөх эсвэл хажуугаар өнгөрч, цөөхөн нь л буусан. Тэгэхээр судал ялааг татахад нь биш, буухад нь саад болдог. · «Flies approached both equally often. But at the striped coats they failed to slow down»
 
 47. What is the professor's attitude toward the biting-fly explanation?
-   A. He finds it the best supported but not fully proven. ✓
+   A. He regards it as untestable.
    B. He considers the question settled now that the experiment has been done.
    C. He thinks it is less convincing than the idea that stripes cool the animal.
-   D. He regards it as untestable.
+   D. He finds it the best supported but not fully proven. ✓
    *attitude* · Илтгэгч энэ санааг «хамгийн сайн нотлогдсон» гэсэн ч «хэрэг хаагдсан уу? Би тэгж хэлэхгүй» гээд, судал ялааны хараанд яг юу хийдгийг хэн ч харуулаагүй, нэг шинж олон үүрэгтэй байж болно гэсэн. Тэгэхээр хамгийн үндэслэлтэй ч бүрэн батлагдаагүй гэж үзэж байна. · «So is the case closed? I wouldn't say so.»

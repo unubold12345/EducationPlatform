@@ -1,4 +1,4 @@
-import type { ExamDefinition, ExamState, ExamQuestion, ExamReport } from "./types.ts";
+import type { ExamDefinition, ExamState, ExamQuestion, ExamReport, ToeflGroup } from "./types.ts";
 import { sameMathValue } from "./math-value.ts";
 
 export function createExamState(definition:ExamDefinition, now:number):ExamState {
@@ -131,6 +131,8 @@ export function skipStages(state:ExamState,now:number,mode:"stage"|"finish") {
     expireStages(state,now);
   } while(mode==="finish"&&!state.finishedAt);
 }
+/** A typed answer box's length for this value: one more when it starts with a minus sign (Digital SAT). */
+export const boxLimit=(chars:number,value:string)=>chars+(/^\s*[-−]/.test(value)?1:0);
 /** Late saves get this many seconds after a question's window closes (TOEFL Listening). */
 export const WINDOW_GRACE_SECONDS=5;
 /** `now`: a question with a `window` accepts a changed answer only inside it (plus the grace); an unchanged value always passes. */
@@ -145,7 +147,7 @@ export function validateExamEdit(state:ExamState,input:unknown,now?:number):inpu
     const q=stage.questions.find(q=>q.id===id);
     if (!q || typeof value!=="string") return false;
     const limit=q.kind==="essay" ? 16000 : q.kind==="speaking" ? 4000 : q.kind==="choice" ? Math.max(120,...(q.options??[]).map(option=>option.length)) : 160;
-    if(value.length>limit)return false;
+    if(value.length>limit||(q.maxChars!==undefined&&value.trim().length>boxLimit(q.maxChars,value)))return false;
     if(q.window&&now!==undefined&&value!==(state.responses[id]??"")){
       const elapsed=(now-Date.parse(state.stageStartedAt))/1000;
       if(elapsed<q.window.start||elapsed>q.window.end+WINDOW_GRACE_SECONDS)return false;
@@ -159,19 +161,51 @@ export function editExam(state:ExamState,input:{responses:Record<string,string>;
   state.flags=[...state.flags.filter(id=>!currentIds.has(id)),...new Set(input.flags)];
 }
 const pointsOf=(question:ExamQuestion)=>question.points??1;
-export function makeReport(state:ExamState):ExamReport {
-  const seen=new Set<string>(); const reviews:ExamReport["reviews"]=[];
+/** A TOEFL page as the review prints it: a Complete the Words paragraph carries each gap's printed prefix and length. */
+function toeflPage(group:ToeflGroup,questions:ExamQuestion[]):ToeflGroup {
+  if (group.layout!=="words") return group;
+  return {...group,segments:group.segments.map(part=>{
+    if (typeof part==="string") return part;
+    const gap=questions.find(q=>q.id===part.q)?.toefl?.gap;
+    return {q:part.q,prefix:part.prefix??gap?.prefix,missing:part.missing??gap?.missing};
+  })};
+}
+/** A question's mark in a sitting: as `isCorrect`, except that a letter given more than once in an IELTS "Choose
+ * TWO/THREE letters" set scores once. */
+export function verdict(state:ExamState,q:ExamQuestion) {
+  const response=state.responses[q.id]??"";
+  if(q.letters&&response.trim()&&q.letters.ids.slice(0,q.letters.at).some(id=>choiceText(state.responses[id]??"")===choiceText(response)))return false;
+  return isCorrect(q,response);
+}
+/** The questions a finished sitting is graded on: every stage's own route, each question once. */
+function reviewedQuestions(state:ExamState) {
+  const seen=new Set<string>(); const list:{stage:ExamState["definition"]["stages"][number];questions:ExamQuestion[];q:ExamQuestion}[]=[];
   for (const stage of state.definition.stages) {
     if (stage.kind==="preparation") continue;
     const questions=stage.variants ? stage.variants[state.routes[stage.id]??"lower"] : stage.questions;
-    for (const q of questions) {
-      if (seen.has(q.id)) continue;seen.add(q.id);
-      const correct=isCorrect(q,state.responses[q.id]??"");
+    for (const q of questions) { if (seen.has(q.id)) continue; seen.add(q.id); list.push({stage,questions,q}); }
+  }
+  return list;
+}
+/**
+ * Fixes a finished sitting's verdicts (exact-version grading): the result keeps the marks the grading code gave when it
+ * was read first after finishing, and later grading changes apply to new sittings only. Returns whether it changed.
+ */
+export function freezeVerdicts(state:ExamState) {
+  if (!state.finishedAt || state.verdicts) return false;
+  state.verdicts=Object.fromEntries(reviewedQuestions(state).map(({q})=>[q.id,verdict(state,q)]));
+  return true;
+}
+export function makeReport(state:ExamState):ExamReport {
+  const reviews:ExamReport["reviews"]=[];
+  {
+    for (const {stage,questions,q} of reviewedQuestions(state)) {
+      const correct=state.verdicts&&q.id in state.verdicts ? state.verdicts[q.id] : verdict(state,q);
       const points=pointsOf(q);
       const group=stage.groups?.find(item=>item.id===q.groupId);
       const shared=group&&(group.pageMode==="group"||group.kind==="listening")?group:undefined;
       const figure=q.figure??shared?.figure;
-      reviews.push({...(q.listening?{transcript:q.listening.script}:{}),...(q.hsk?{hsk:q.hsk}:{}),...(group?.hsk?{hskGroup:group.hsk}:{}),...(q.topik?{topik:q.topik}:{}),...(group?.topik?{topikGroup:group.topik}:{}),id:q.id,groupId:q.groupId,domain:q.domain,prompt:q.prompt,passage:state.definition.stages.flatMap(s=>s.passages??[]).find(p=>p.title===q.passage)?.text ?? q.passage,selected:state.responses[q.id]??"",answer:q.answerDisplay??q.answers.join(" / "),...(q.kind==="choice"?{answerValues:q.answers}:{}),explanation:q.explanation,correct,pretest:!!q.pretest,...(figure?{figure}:{}),points,earned:correct===null?null:correct?points:0,number:q.number,...(shared?.instructions?{instructions:shared.instructions}:{}),...(shared?.context?{context:shared.context}:{}),...(shared?.contextTitle?{contextTitle:shared.contextTitle}:{})});
+      reviews.push({...(q.listening?{transcript:q.listening.script}:{}),...(q.hsk?{hsk:q.hsk}:{}),...(group?.hsk?{hskGroup:group.hsk}:{}),...(q.topik?{topik:q.topik}:{}),...(group?.topik?{topikGroup:group.topik}:{}),...(q.toefl?{toefl:q.toefl}:{}),...(group?.toefl?{toeflGroup:toeflPage(group.toefl,questions)}:{}),id:q.id,groupId:q.groupId,domain:q.domain,prompt:q.prompt,passage:state.definition.stages.flatMap(s=>s.passages??[]).find(p=>p.title===q.passage)?.text ?? q.passage,selected:state.responses[q.id]??"",answer:q.answerDisplay??q.answers.join(" / "),...(q.kind==="choice"?{answerValues:q.answers}:{}),explanation:q.explanation,correct,pretest:!!q.pretest,...(figure?{figure}:{}),points,earned:correct===null?null:correct?points:0,number:q.number,...(shared?.instructions?{instructions:shared.instructions}:{}),...(shared?.context?{context:shared.context}:{}),...(shared?.contextTitle?{contextTitle:shared.contextTitle}:{})});
     }
   }
   // ЭЕШ papers report marks by subject skill; SAT and IELTS keep their existing section names.

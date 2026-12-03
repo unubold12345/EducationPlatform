@@ -302,12 +302,12 @@
       "kind": "detail",
       "prompt": "Which service will be unavailable from December 8 to December 19?",
       "options": [
-       "Binding documents",
+       "Printing large posters",
        "Making photocopies",
        "Regular printing",
-       "Printing large posters"
+       "Binding documents"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Мэдэгдэлд энэ хугацаанд «large poster printing will not be available» гэж, харин энгийн хэвлэл, хувилах, хавтаслах үйлчилгээ хэвээр гэжээ.",
       "evidence": "large poster printing will not be available"
      }
@@ -325,12 +325,12 @@
       "kind": "purpose",
       "prompt": "Why did Teresa write the email?",
       "options": [
-       "To ask counselors to choose the activities they want to lead",
        "To give new counselors details about a required event",
+       "To ask counselors to choose the activities they want to lead",
        "To thank volunteers for their work during the summer",
        "To tell counselors that the campers will arrive early"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Имэйлд шинэ зөвлөхүүд 6-р сарын 14-15-ны танилцах сургалтад заавал оролцох ёстой гээд, автобус, авчрах зүйл зэрэг дэлгэрэнгүйг өгсөн. Хүүхдүүд 22-нд ирэх нь хэвээр тул (D) буруу.",
       "evidence": "all new counselors must attend our orientation weekend on June 14 and 15"
      },
@@ -356,12 +356,12 @@
       "prompt": "What can be inferred about the orientation weekend?",
       "options": [
        "It will begin after the campers have arrived.",
-       "Counselors will spend the night at the camp.",
        "Counselors must bring their own food.",
+       "Counselors will spend the night at the camp.",
        "Counselors will drive themselves to the camp."
       ],
-      "answer": 1,
-      "explanation": "2-р догол мөрөнд «You will sleep in the cabins» гэж, унтлагын уут авчрахыг хүссэн тул лагерьт хонох болно. Хоол бүгд олгогдох тул (C), автобус явах тул (D) буруу.",
+      "answer": 2,
+      "explanation": "2-р догол мөрөнд «You will sleep in the cabins» гэж, унтлагын уут авчрахыг хүссэн тул лагерьт хонох болно. Хоол бүгд олгогдох тул (B), автобус явах тул (D) буруу.",
       "evidence": "You will sleep in the cabins, so please bring a sleeping bag"
      }
     ]
@@ -379,12 +379,12 @@
       "prompt": "Why did Olu write the post?",
       "options": [
        "To ask neighbors to help him move house",
-       "To sell his moving boxes at a low price",
+       "To offer items to anyone who wants them",
        "To find someone who can recycle his boxes",
-       "To offer items to anyone who wants them"
+       "To sell his moving boxes at a low price"
       ],
-      "answer": 3,
-      "explanation": "Олу «FREE MOVING BOXES!» гэж, хайрцгуудаа хэрэгтэй хүн бүр үнэгүй авч болно гэжээ. Тэд аль хэдийн нүүж дууссан тул (A), үнэгүй тул (B) буруу.",
+      "answer": 1,
+      "explanation": "Олу «FREE MOVING BOXES!» гэж, хайрцгуудаа хэрэгтэй хүн бүр үнэгүй авч болно гэжээ. Тэд аль хэдийн нүүж дууссан тул (A), үнэгүй тул (D) буруу.",
       "evidence": "Just take what you need."
      },
      {
@@ -393,12 +393,12 @@
       "kind": "inference",
       "prompt": "What can be inferred from the post?",
       "options": [
-       "People can collect boxes without contacting Olu.",
+       "Olu wants people to return the boxes later.",
        "Olu is getting ready to move to a new home.",
        "The boxes will be available for several weeks.",
-       "Olu wants people to return the boxes later."
+       "People can collect boxes without contacting Olu."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Нийтлэлд «There's no need to message me first» гэсэн тул Олутай холбогдохгүйгээр хайрцгаа авч болно. Ням гарагийн орой үлдсэнийг дахин боловсруулалтад өгөх тул (C) буруу.",
       "evidence": "There's no need to message me first."
      }
@@ -416,12 +416,12 @@
       "kind": "detail",
       "prompt": "Which course meets more than once a week?",
       "options": [
-       "Public Speaking",
-       "Basic Car Maintenance",
        "Introduction to Bookkeeping",
+       "Basic Car Maintenance",
+       "Public Speaking",
        "Digital Photography"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Хуваарьт зөвхөн нягтлан бодох бүртгэлийн хичээл «Mondays and Wednesdays» буюу долоо хоногт хоёр удаа ордог. Бусад нь долоо хоногт нэг өдөр.",
       "evidence": "Introduction to Bookkeeping\nMondays and Wednesdays"
      },
@@ -446,12 +446,12 @@
       "kind": "negative",
       "prompt": "Which of the following is NOT mentioned in the schedule?",
       "options": [
-       "The date by which students must register",
+       "The names of the course teachers",
        "Where students can park in the evening",
        "A discount for taking two courses",
-       "The names of the course teachers"
+       "The date by which students must register"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Хуваарьт бүртгэлийн эцсийн хугацаа (2-р сарын 24), оройн машины зогсоол (Lot 3), хоёр хичээлийн хөнгөлөлт бичигдсэн. Багш нарын нэр огт байхгүй."
      }
     ]
@@ -472,12 +472,12 @@
       "kind": "factual",
       "prompt": "According to the passage, why are yellow and orange colors usually not seen in summer?",
       "options": [
-       "Large amounts of green pigment cover them.",
-       "They are made only when the nights turn cold.",
        "Trees keep them in their branches until autumn.",
+       "They are made only when the nights turn cold.",
+       "Large amounts of green pigment cover them.",
        "Strong summer sunlight breaks them down quickly."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "1-р догол мөрөнд хлорофилл маш их байдаг тул «its green hides every other color» гэжээ. Шар, улбар шар өнгө зуны турш навчинд байсан тул (B) буруу.",
       "evidence": "There is so much chlorophyll that its green hides every other color."
      },
@@ -517,12 +517,12 @@
       "kind": "purpose",
       "prompt": "Why does the author compare anthocyanins to sunscreen?",
       "options": [
-       "To show that both are made from the same substances",
        "To describe a possible role that the pigments play",
+       "To show that both are made from the same substances",
        "To suggest that people could use them on their skin",
        "To explain why leaves stay green during the summer"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "3-р догол мөрөнд эрдэмтэд эдгээр пигмент нарнаас хамгаалах тос шиг навчийг хамгаалдаг байж магадгүй гэжээ: «sunscreen» гэсэн харьцуулалт нь пигментийн боломжит үүргийг тайлбарлана.",
       "evidence": "Scientists think these pigments may act like sunscreen, protecting the leaf"
      },
@@ -532,12 +532,12 @@
       "kind": "negative_factual",
       "prompt": "Which of the following is NOT mentioned as affecting the color of autumn leaves?",
       "options": [
-       "Heavy rain in early autumn",
+       "Sunny weather during the day",
        "Days that grow shorter",
        "Cool temperatures at night",
-       "Sunny weather during the day"
+       "Heavy rain in early autumn"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Өдөр богиносох, хүйтрэх (2-р догол мөр), нартай өдөр ба сэрүүн шөнө (3-р догол мөр) дурдагдсан. Намрын хүчтэй борооны тухай эхээс огт дурдаагүй."
      }
     ]
@@ -686,11 +686,11 @@
       "prompt": "How much does a one-hour walk usually cost?",
       "options": [
        "$15",
-       "$20",
        "$25",
+       "$20",
        "$30"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Зар дээр 60 минутын алхалт $25 гэжээ. $15 бол 30 минутын үнэ.",
       "evidence": "60-minute walk: $25"
      },
@@ -700,12 +700,12 @@
       "kind": "inference",
       "prompt": "What can be inferred about the dog-walking service?",
       "options": [
-       "It does not walk dogs on weekends.",
-       "It walks large groups of dogs together.",
        "Its walkers are new to working with dogs.",
+       "It walks large groups of dogs together.",
+       "It does not walk dogs on weekends.",
        "It charges for the first walk."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Зар дээр алхалт зөвхөн Даваагаас Баасан гараг хүртэл гэжээ, тэгэхээр амралтын өдөр ажилладаггүй. Нэг удаад гурваас олон нохой авдаггүй тул (B) буруу.",
       "evidence": "Walks Monday to Friday, 7:00 a.m. to 6:00 p.m."
      }
@@ -725,10 +725,10 @@
       "options": [
        "Their name and email address",
        "The password they forgot",
-       "The number on their phone",
-       "Their student number"
+       "Their student number",
+       "The number on their phone"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "2-р алхамд «Enter your student number» гэж, нэр, имэйл хаягаа оруулахгүй байхыг анхааруулсан.",
       "evidence": "Enter your student number. Do not enter your name or email address."
      },
@@ -738,12 +738,12 @@
       "kind": "inference",
       "prompt": "What will happen if a student clicks the reset link an hour after getting it?",
       "options": [
-       "The school will send a new password.",
        "The link will no longer work.",
+       "The school will send a new password.",
        "The student will be asked to call the office.",
        "The password will be reset automatically."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "3-р алхамд холбоос «works for 30 minutes only» буюу зөвхөн 30 минут ажиллана гэжээ; нэг цагийн дараа ажиллахгүй. Утсаар нууц үг сэргээдэггүй тул (C) буруу.",
       "evidence": "The link works for 30 minutes only."
      },
@@ -755,10 +755,10 @@
       "options": [
        "At least ten characters",
        "A capital letter",
-       "A symbol such as @ or #",
-       "A number"
+       "A number",
+       "A symbol such as @ or #"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "4-р алхамд шинэ нууц үг дор хаяж 10 тэмдэгт, нэг том үсэг, нэг тоотой байх ёстой гэжээ. Тусгай тэмдэгтийн шаардлага байхгүй."
      }
     ]
@@ -912,10 +912,10 @@
       "options": [
        "Why dockworkers resisted new technology in ports",
        "How Malcolm McLean built a large trucking business",
-       "Why theft was so common in ports in the past",
-       "How a simple way of shipping goods reshaped trade"
+       "How a simple way of shipping goods reshaped trade",
+       "Why theft was so common in ports in the past"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Эх бичвэр чингэлэгээс өмнөх удаан ачилт, чингэлэг хэрхэн бий болсон, дэлхийн худалдаанд үзүүлсэн нөлөөг өгүүлдэг. Хулгай, ажилчид бол зөвхөн нэг хэсгийн дэлгэрэнгүй."
      },
      {
@@ -925,11 +925,11 @@
       "prompt": "The word \"consequences\" in the passage is closest in meaning to",
       "options": [
        "dangers",
-       "results",
        "reasons",
+       "results",
        "costs"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "«consequences» нь үр дагавар гэсэн утгатай: 3-р догол мөр чингэлэгийн үр дүнг (нийлүүлэлтийн сүлжээ, шинэ боомт) тоочдог. Хамгийн ойр нь «results».",
       "evidence": "The consequences reached far beyond the docks."
      },
@@ -940,11 +940,11 @@
       "prompt": "What can be inferred about the harbors in old city centers?",
       "options": [
        "They handled more cargo after containers appeared.",
-       "They were the first to use containers of standard sizes.",
        "They lacked the room that container shipping required.",
+       "They were the first to use containers of standard sizes.",
        "They employed fewer dockworkers before the 1950s."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "3-р догол мөрөнд хотын төвийн хуучин боомтууд «new ports with space for cranes»-д ачаа эргэлтээ алдсан гэжээ: тэдэнд чингэлэгт шаардлагатай зай байгаагүй. Тэд ачаагаа алдсан тул (A) буруу.",
       "evidence": "crowded harbors in old city centers lost business to new ports with space for cranes"
      },
@@ -954,12 +954,12 @@
       "kind": "purpose",
       "prompt": "Why does the author mention that a ship could spend as long in port as at sea?",
       "options": [
-       "To stress how inefficient loading was before containers",
        "To show that early cargo ships made only short trips",
+       "To stress how inefficient loading was before containers",
        "To explain why theft became less common over time",
        "To compare the speed of tankers with other vessels"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "1-р догол мөр чингэлэгээс өмнөх ачилт хэр удаан, үнэтэй байсныг харуулдаг. Хөлөг далайд байхтай адил хугацаа боомтод зарцуулдаг байсан гэдэг нь тэр үр ашиггүй байдлыг онцолсон жишээ.",
       "evidence": "A ship could spend as long in port as at sea"
      },

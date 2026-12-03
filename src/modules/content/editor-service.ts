@@ -60,7 +60,8 @@ async function fixQuestion(actorId:string,key:string,base:unknown,input:Record<s
     if((draft?.revision??0)!==revision)throw new ApiError(409,"Өөр хянагч шинэчилсэн байна. Хуудсаа шинэчилнэ үү.");
     if(draft&&draft.status!=="PUBLISHED")throw new ApiError(409,"Нийтлээгүй ноорог байна. Эхлээд түүнийг нийтэлнэ үү.");
     const latest=await tx.publishedContent.findFirst({where:{key},orderBy:{version:"desc"},select:{body:true}});
-    const current=latest?.body??JSON.parse(JSON.stringify(base));
+    // A published body that no longer fits the deployed paper is stale (published.ts): the fix starts from the source.
+    const current=latest&&validateContentShape(base,latest.body)?latest.body:JSON.parse(JSON.stringify(base));
     const next=applyQuestionFix(current,path,patch);
     if(!next||!validateContentShape(base,next)||!validateAnswerKeys(next))throw new ApiError(400,"Засвар буруу байна. Сонголтын тоо, ID өөрчлөгдөхгүй; зөв хариу сонголтуудын нэг байх ёстой.");
     const changes=fixChanges(current,next,path as (string|number)[]);

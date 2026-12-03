@@ -232,11 +232,11 @@
      "key": "L2",
      "id": "hsk-l-2",
      "layout": "L4",
-     "title": "第二部分 · Үг сонгох",
-     "domain": "听力二 · Өгүүлбэр, үг",
+     "title": "第二部分 · Асуултад хариулах",
+     "domain": "听力二 · Асуулт, хариулт",
      "task": "听录音，选择正确的答案。",
-     "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
-     "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+     "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
+     "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
      "audio": [
       "听录音，选择正确的答案。",
       "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
@@ -245,25 +245,25 @@
       "choices": [
        {
         "label": "A",
-        "text": "水",
-        "pinyin": "shuǐ"
+        "text": "对，我是",
+        "pinyin": "duì, wǒ shì"
        },
        {
         "label": "B",
-        "text": "茶",
-        "pinyin": "chá"
+        "text": "不客气",
+        "pinyin": "bú kèqi"
        },
        {
         "label": "C",
-        "text": "牛奶",
-        "pinyin": "niúnǎi"
+        "text": "在学校",
+        "pinyin": "zài xuéxiào"
        }
       ],
       "answer": "A",
       "turns": [
        {
-        "text": "我想喝水。",
-        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "text": "请问，你是王老师吗？",
+        "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
         "role": "woman"
        }
       ]
@@ -276,33 +276,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 早饭 (zǎofàn)",
+       "answer": "C",
+       "answerDisplay": "C · 他是医生 (tā shì yīshēng)",
        "choices": [
         {
          "label": "A",
-         "text": "早饭",
-         "pinyin": "zǎofàn"
+         "text": "八点上班",
+         "pinyin": "bā diǎn shàngbān"
         },
         {
          "label": "B",
-         "text": "午饭",
-         "pinyin": "wǔfàn"
+         "text": "开车去",
+         "pinyin": "kāichē qù"
         },
         {
          "label": "C",
-         "text": "晚饭",
-         "pinyin": "wǎnfàn"
+         "text": "他是医生",
+         "pinyin": "tā shì yīshēng"
         }
        ],
        "turns": [
         {
-         "text": "今天的早饭是妈妈做的。",
-         "pinyin": "Jīntiān de zǎofàn shì māma zuò de.",
+         "text": "你爸爸做什么工作？",
+         "pinyin": "Nǐ bàba zuò shénme gōngzuò?",
          "role": "woman"
         }
        ],
-       "explanation": "The mother made today's breakfast: A 早饭."
+       "explanation": "“What work does your father do?”: C 他是医生."
       },
       {
        "n": 7,
@@ -311,53 +311,18 @@
         "B",
         "C"
        ],
-       "answer": "C",
-       "answerDisplay": "C · 公司 (gōngsī)",
+       "answer": "B",
+       "answerDisplay": "B · 六点半 (liù diǎn bàn)",
        "choices": [
         {
          "label": "A",
-         "text": "学校",
-         "pinyin": "xuéxiào"
+         "text": "在房间",
+         "pinyin": "zài fángjiān"
         },
         {
          "label": "B",
-         "text": "医院",
-         "pinyin": "yīyuàn"
-        },
-        {
-         "label": "C",
-         "text": "公司",
-         "pinyin": "gōngsī"
-        }
-       ],
-       "turns": [
-        {
-         "text": "爸爸开车去公司。",
-         "pinyin": "Bàba kāichē qù gōngsī.",
-         "role": "man"
-        }
-       ],
-       "explanation": "The father drives to the company: C 公司."
-      },
-      {
-       "n": 8,
-       "options": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "C",
-       "answerDisplay": "C · 半个小时 (bàn ge xiǎoshí)",
-       "choices": [
-        {
-         "label": "A",
-         "text": "一个小时",
-         "pinyin": "yí ge xiǎoshí"
-        },
-        {
-         "label": "B",
-         "text": "两个小时",
-         "pinyin": "liǎng ge xiǎoshí"
+         "text": "六点半",
+         "pinyin": "liù diǎn bàn"
         },
         {
          "label": "C",
@@ -367,12 +332,47 @@
        ],
        "turns": [
         {
-         "text": "我中午休息半个小时。",
-         "pinyin": "Wǒ zhōngwǔ xiūxi bàn ge xiǎoshí.",
+         "text": "你早上几点起床？",
+         "pinyin": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+         "role": "man"
+        }
+       ],
+       "explanation": "“What time do you get up?”: B 六点半 is a clock time; C is a length of time."
+      },
+      {
+       "n": 8,
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "A",
+       "answerDisplay": "A · 非常忙 (fēicháng máng)",
+       "choices": [
+        {
+         "label": "A",
+         "text": "非常忙",
+         "pinyin": "fēicháng máng"
+        },
+        {
+         "label": "B",
+         "text": "没下雨",
+         "pinyin": "méi xià yǔ"
+        },
+        {
+         "label": "C",
+         "text": "不好吃",
+         "pinyin": "bù hǎochī"
+        }
+       ],
+       "turns": [
+        {
+         "text": "你今天忙不忙？",
+         "pinyin": "Nǐ jīntiān máng bu máng?",
          "role": "woman"
         }
        ],
-       "explanation": "She rests for half an hour: C 半个小时."
+       "explanation": "“Are you busy today?”: A 非常忙."
       },
       {
        "n": 9,
@@ -382,32 +382,32 @@
         "C"
        ],
        "answer": "B",
-       "answerDisplay": "B · 上班 (shàngbān)",
+       "answerDisplay": "B · 我妈妈 (wǒ māma)",
        "choices": [
         {
          "label": "A",
-         "text": "上课",
-         "pinyin": "shàngkè"
+         "text": "晚上八点",
+         "pinyin": "wǎnshang bā diǎn"
         },
         {
          "label": "B",
-         "text": "上班",
-         "pinyin": "shàngbān"
+         "text": "我妈妈",
+         "pinyin": "wǒ māma"
         },
         {
          "label": "C",
-         "text": "上学",
-         "pinyin": "shàngxué"
+         "text": "一个小时",
+         "pinyin": "yí ge xiǎoshí"
         }
        ],
        "turns": [
         {
-         "text": "她生病了，今天没去上班。",
-         "pinyin": "Tā shēngbìng le, jīntiān méi qù shàngbān.",
+         "text": "你给谁打电话？",
+         "pinyin": "Nǐ gěi shéi dǎ diànhuà?",
          "role": "man"
         }
        ],
-       "explanation": "She did not go to work: B 上班."
+       "explanation": "“Who are you phoning?”: B 我妈妈 names a person."
       },
       {
        "n": 10,
@@ -417,32 +417,32 @@
         "C"
        ],
        "answer": "A",
-       "answerDisplay": "A · 妈妈 (māma)",
+       "answerDisplay": "A · 下午六点 (xiàwǔ liù diǎn)",
        "choices": [
         {
          "label": "A",
-         "text": "妈妈",
-         "pinyin": "māma"
+         "text": "下午六点",
+         "pinyin": "xiàwǔ liù diǎn"
         },
         {
          "label": "B",
-         "text": "姐姐",
-         "pinyin": "jiějie"
+         "text": "坐出租车",
+         "pinyin": "zuò chūzūchē"
         },
         {
          "label": "C",
-         "text": "爸爸",
-         "pinyin": "bàba"
+         "text": "在公司",
+         "pinyin": "zài gōngsī"
         }
        ],
        "turns": [
         {
-         "text": "晚上我给妈妈打电话。",
-         "pinyin": "Wǎnshang wǒ gěi māma dǎ diànhuà.",
+         "text": "你什么时候下班？",
+         "pinyin": "Nǐ shénme shíhou xiàbān?",
          "role": "woman"
         }
        ],
-       "explanation": "He phones his mother: A 妈妈."
+       "explanation": "“When do you finish work?”: A 下午六点 is a time."
       }
      ]
     },
@@ -1178,10 +1178,10 @@
        "answer": "E",
        "answerDisplay": "E · 我有点儿冷。",
        "line": {
-        "text": "你怎么了？",
-        "pinyin": "Nǐ zěnme le?"
+        "text": "你冷不冷？",
+        "pinyin": "Nǐ lěng bu lěng?"
        },
-       "explanation": "“What's wrong?” — E: I feel a bit cold."
+       "explanation": "“Are you cold?” — E: I feel a bit cold."
       },
       {
        "n": 30,

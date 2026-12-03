@@ -11,11 +11,11 @@ TEST = {
         ('桌子', 'zhuōzi', [('table', 'A table'), ('chair', 'A chair'), ('door', 'An open door')], '桌子 нь ширээ; сандал бол 椅子.'),
     ],
     'L2': [
-        ('我们公司有四十个人。', 'Wǒmen gōngsī yǒu sìshí ge rén.', [('四十', 'sìshí'), ('十四', 'shísì'), ('四十四', 'sìshísì')], 'Компанид дөчин хүн бий: 四十 (sìshí), 十四 биш.'),
-        ('我哥哥是开出租车的，工作很忙。', 'Wǒ gēge shì kāi chūzūchē de, gōngzuò hěn máng.', [('出租车', 'chūzūchē'), ('火车', 'huǒchē'), ('飞机', 'fēijī')], 'Ах нь такси барьдаг: 出租车.'),
-        ('她早上七点半起床，八点去上班。', 'Tā zǎoshang qī diǎn bàn qǐchuáng, bā diǎn qù shàngbān.', [('七点半', 'qī diǎn bàn'), ('六点半', 'liù diǎn bàn'), ('八点半', 'bā diǎn bàn')], '7:30-д босдог гэсэн: 七点半.'),
-        ('下班后我想回家睡觉，不想看电影。', 'Xiàbān hòu wǒ xiǎng huí jiā shuìjiào, bù xiǎng kàn diànyǐng.', [('睡觉', 'shuìjiào'), ('休息', 'xiūxi'), ('吃饭', 'chīfàn')], 'Гэртээ харьж унтмаар байна гэсэн: 睡觉.'),
-        ('请问，王先生住在哪个房间？', 'Qǐngwèn, Wáng xiānsheng zhù zài nǎge fángjiān?', [('房间', 'fángjiān'), ('公司', 'gōngsī'), ('医院', 'yīyuàn')], '«Аль өрөөнд» гэж асуусан: 房间.'),
+        ('你们医院有多少个医生？', 'Nǐmen yīyuàn yǒu duōshao ge yīshēng?', [('四十个', 'sìshí ge'), ('四十块', 'sìshí kuài'), ('四十岁', 'sìshí suì')], 'Эмчийн тоо асуусан тул 个; 块 нь мөнгө, 岁 нь нас.'),
+        ('你怎么去上班？', 'Nǐ zěnme qù shàngbān?', [('坐朋友的车', 'zuò péngyou de chē'), ('八点去上班', 'bā diǎn qù shàngbān'), ('在医院', 'zài yīyuàn')], '怎么去 нь «яаж явдаг вэ»: найзынхаа машинд сууж.'),
+        ('喂，请问王先生在吗？', 'Wèi, qǐngwèn Wáng xiānsheng zài ma?', [('他去公司了', 'tā qù gōngsī le'), ('他是医生', 'tā shì yīshēng'), ('他很高兴', 'tā hěn gāoxìng')], 'Ван гуай байна уу гэж асуусан: байхгүй, компани руугаа явсан.'),
+        ('下班后你想做什么？', 'Xiàbān hòu nǐ xiǎng zuò shénme?', [('回家睡觉', 'huí jiā shuìjiào'), ('六点下班', 'liù diǎn xiàbān'), ('在公司', 'zài gōngsī')], 'Ажил тараад юу хийх вэ гэж асуусан: гэртээ харьж унтана.'),
+        ('王先生住哪个房间？', 'Wáng xiānsheng zhù nǎge fángjiān?', [('三零五号', 'sān líng wǔ hào'), ('三月五号', 'sān yuè wǔ hào'), ('三点五分', 'sān diǎn wǔ fēn')], 'Өрөөний дугаар асуусан: 305. 三月五号 нь огноо, 三点五分 нь цаг.'),
     ],
     'L3': {
         'items': [
@@ -28,15 +28,15 @@ TEST = {
         'spare': ('train', 'A train on a track'),
     },
     'L4': [
-        ([('男', '你也是这个医院的医生吗？', 'Nǐ yě shì zhège yīyuàn de yīshēng ma?'), ('女', '不是，我在这儿开车，我哥哥是这儿的医生。', 'Bú shì, wǒ zài zhèr kāichē, wǒ gēge shì zhèr de yīshēng.')], ('女的在医院做什么？', 'Nǚ de zài yīyuàn zuò shénme?'),
-         [('开车', 'kāichē'), ('看病', 'kànbìng'), ('找哥哥', 'zhǎo gēge')], 'Эмч нь ах нь; тэр өөрөө эмнэлэгт машин барьдаг.'),
+        ([('女', '我不是这个医院的医生，我是来看病的，我哥哥是这儿的医生。', 'Wǒ bú shì zhège yīyuàn de yīshēng, wǒ shì lái kànbìng de, wǒ gēge shì zhèr de yīshēng.')], ('她来医院做什么？', 'Tā lái yīyuàn zuò shénme?'),
+         [('看病', 'kànbìng'), ('上班', 'shàngbān'), ('上课', 'shàngkè')], 'Эмч нь ах нь; тэр өөрөө эмчид үзүүлэхээр ирсэн.'),
         ([('女', '我星期一到星期五上班，星期六学汉语，星期天休息。', 'Wǒ xīngqīyī dào xīngqīwǔ shàngbān, xīngqīliù xué Hànyǔ, xīngqītiān xiūxi.')], ('她一个星期工作几天？', 'Tā yí ge xīngqī gōngzuò jǐ tiān?'),
          [('五天', 'wǔ tiān'), ('六天', 'liù tiān'), ('七天', 'qī tiān')], 'Даваагаас баасан хүртэл ажилладаг: таван өдөр.'),
-        ([('男', '喂，李老师在吗？', 'Wèi, Lǐ lǎoshī zài ma?'), ('女', '他不在，他去上课了，你十一点后再打电话吧。', 'Tā bú zài, tā qù shàngkè le, nǐ shíyī diǎn hòu zài dǎ diànhuà ba.')], ('李老师现在在做什么？', 'Lǐ lǎoshī xiànzài zài zuò shénme?'),
+        ([('女', '李老师现在不在，他去上课了，你十一点后再打电话吧。', 'Lǐ lǎoshī xiànzài bú zài, tā qù shàngkè le, nǐ shíyī diǎn hòu zài dǎ diànhuà ba.')], ('李老师现在在做什么？', 'Lǐ lǎoshī xiànzài zài zuò shénme?'),
          [('上课', 'shàngkè'), ('打电话', 'dǎ diànhuà'), ('休息', 'xiūxi')], 'Ли багш хичээл заахаар явсан.'),
-        ([('女', '你是坐出租车来的吗？', 'Nǐ shì zuò chūzūchē lái de ma?'), ('男', '不是，我朋友开车去公司，我坐他的车来的。', 'Bú shì, wǒ péngyou kāichē qù gōngsī, wǒ zuò tā de chē lái de.')], ('男的是怎么来的？', 'Nán de shì zěnme lái de?'),
+        ([('男', '我不是坐出租车来的，我朋友开车去公司，我坐他的车来的。', 'Wǒ bú shì zuò chūzūchē lái de, wǒ péngyou kāichē qù gōngsī, wǒ zuò tā de chē lái de.')], ('他是怎么来的？', 'Tā shì zěnme lái de?'),
          [('坐朋友的车', 'zuò péngyou de chē'), ('坐出租车', 'zuò chūzūchē'), ('坐火车', 'zuò huǒchē')], 'Таксигаар биш, найзынхаа машинд сууж ирсэн.'),
-        ([('女', '我们的火车几点开？', 'Wǒmen de huǒchē jǐ diǎn kāi?'), ('男', '九点二十开，现在还有二十分钟。', 'Jiǔ diǎn èrshí kāi, xiànzài hái yǒu èrshí fēnzhōng.')], ('现在几点？', 'Xiànzài jǐ diǎn?'),
+        ([('男', '我们的火车九点二十开，现在还有二十分钟。', 'Wǒmen de huǒchē jiǔ diǎn èrshí kāi, xiànzài hái yǒu èrshí fēnzhōng.')], ('现在几点？', 'Xiànzài jǐ diǎn?'),
          [('九点', 'jiǔ diǎn'), ('九点二十', 'jiǔ diǎn èrshí'), ('八点四十', 'bā diǎn sìshí')], 'Галт тэрэг 9:20-д хөдөлнө, 20 минут үлдсэн: одоо 9 цаг.'),
     ],
 }

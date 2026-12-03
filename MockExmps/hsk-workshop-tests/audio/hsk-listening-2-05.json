@@ -1,7 +1,7 @@
 {
  "id": "hsk-listening-2-05",
- "source": "Original synthetic Mandarin practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
- "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "source": "Original synthetic Mandarin practice audio. Every voice: Fun-CosyVoice3-0.5B (FunAudioLLM/CosyVoice, Apache-2.0) run locally through VoiceStudio, cloning designed (synthetic) reference voices.",
+ "modelUrl": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
  "voices": {
   "N": "N-bea4725fb30a.wav",
   "F1": "F1-7daef079d38e.wav",
@@ -16,14 +16,16 @@
   "M1": "A Chinese man in his late twenties with a clearly masculine, friendly baritone voice, speaking natural clear standard Mandarin Putonghua in an everyday conversation.",
   "M2": "A Chinese man in his fifties with a deep calm voice, speaking clear standard Mandarin Putonghua, like a doctor or an office manager."
  },
- "pace": 0.94,
- "steps": 10,
+ "secondsPerSyllable": [
+  0.27,
+  0.36
+ ],
  "humanListeningReview": false,
  "clips": {
   "q01": {
    "file": "listening-2-05-q01.mp3",
-   "seconds": 15.42,
-   "sha256": "87dd92af61ac43200dd561fde322d54670ebe6b55ca95e5e73c2b168e697c81f",
+   "seconds": 16.71,
+   "sha256": "dd815860e872091c273dbd92772aede1f6274176f92cf7d678cab492088c2ac4",
    "scriptSha256": "3cb7f44363032d06f4ba6a08d4180697e2181931f639975b01cfa7fa798a7705",
    "voices": [
     "M1",
@@ -32,8 +34,8 @@
   },
   "q02": {
    "file": "listening-2-05-q02.mp3",
-   "seconds": 11.76,
-   "sha256": "e85d8995ec293f1f6e323a24af5457c0daf4f1744f29382be5df972815ca62c3",
+   "seconds": 13.65,
+   "sha256": "5704f67100964773260f182ffa4de15e63dd4b2b8563a1da67a3feece914ae03",
    "scriptSha256": "7895f3fed90158a4449378d0f04328ab6640422683cc8989c38943d030a8cdd9",
    "voices": [
     "F2",
@@ -42,8 +44,8 @@
   },
   "q03": {
    "file": "listening-2-05-q03.mp3",
-   "seconds": 11.35,
-   "sha256": "fba36c0db3ce390a09741be0816dd76d55bd10d767834a61cc88e6ded3903e12",
+   "seconds": 12.77,
+   "sha256": "7f3158fd3fefd0dd6ab449055e791dc6f5529b358128a407997de4e880795253",
    "scriptSha256": "05a082a1aaf906a579f3a13743f8c9af8603cdeddeaf53abf16a5accb6e558e8",
    "voices": [
     "M2",
@@ -52,8 +54,8 @@
   },
   "q04": {
    "file": "listening-2-05-q04.mp3",
-   "seconds": 12.38,
-   "sha256": "2975cfe2447405d20cf9488776a25e05791977ce0170da2a458af2c83e4e921e",
+   "seconds": 15.34,
+   "sha256": "936b32ff69cb3f0400e5554c3ea9a42e9ec4f4c8bb6694ecc550009a4c70b50d",
    "scriptSha256": "cc47dc91f34ccb2e4bc11fc60af0e141a02321fd36884e0b4ace8cbd3683b06c",
    "voices": [
     "F2",
@@ -62,8 +64,8 @@
   },
   "q05": {
    "file": "listening-2-05-q05.mp3",
-   "seconds": 11.55,
-   "sha256": "e700f33d1e40dfb98d26fbf0d580387a22059378c40d78ba22c9d786897b195f",
+   "seconds": 12.72,
+   "sha256": "6c614eb6f7e104be653f0c5264ce5f3cfd0fcfa5389a6465024a156c8ff50d5a",
    "scriptSha256": "61ea5e61f41cac7e31d7305674931c9f99b09f7138fd36a32629a96349d056eb",
    "voices": [
     "M1",
@@ -72,8 +74,8 @@
   },
   "p2": {
    "file": "listening-2-05-p2.mp3",
-   "seconds": 92.49,
-   "sha256": "c1678de853a2acc279c597c65d88c9a851e40af3bfd54cdadbbf592a849c9e59",
+   "seconds": 104.5,
+   "sha256": "e0d03df09894b5358bec5b24a2427980e58977fc204ae79e0cecb4a6cb0d176c",
    "scriptSha256": "5478966c1040983fd3519db958c62dbc8b38f36cf2e58758352adf17e80daa4b",
    "voices": [
     "F1",
@@ -83,8 +85,8 @@
   },
   "p3": {
    "file": "listening-2-05-p3.mp3",
-   "seconds": 91.48,
-   "sha256": "771c42daa3e9c45fd8ad6dd5b6f63b3d03b72117f68c292cc40489bb84d0e5c6",
+   "seconds": 105.22,
+   "sha256": "4fcc477cb470ae283d8647909ead8044d9699946f2bf03ce9e6e83026fff2670",
    "scriptSha256": "db514bd25c44c816e35af817c3d78e07a3cd3de1c5578f330c0f826d2c1fcbf7",
    "voices": [
     "F1",
@@ -94,8 +96,8 @@
   },
   "q16": {
    "file": "listening-2-05-q16.mp3",
-   "seconds": 33.44,
-   "sha256": "fdefeb2084bd93df7606f2c33df3806a5c9365c3c638388a6857d76644ea5091",
+   "seconds": 35.05,
+   "sha256": "0079d333fe988173a25390a799b3aa21307d5e736c295a039a88305d72eb3dd2",
    "scriptSha256": "f79374d4499341bcd93dec4cff1a0bb29842bd7237fc1716341747394e2fdbdd",
    "voices": [
     "F2",
@@ -105,8 +107,8 @@
   },
   "q17": {
    "file": "listening-2-05-q17.mp3",
-   "seconds": 20.41,
-   "sha256": "4b8f395614428dba142f4488d7cb1c46bf42bdb185ac42427212ba152a64d069",
+   "seconds": 21.63,
+   "sha256": "0678098bc39e6785cd2c1a5a31310b387b78d156d03b68557706077d69077a49",
    "scriptSha256": "4eafa298872f37dddb50e36ac3bc0e7ca342fc0a4c8ea78b99dbd54834d011d5",
    "voices": [
     "F1",
@@ -116,8 +118,8 @@
   },
   "q18": {
    "file": "listening-2-05-q18.mp3",
-   "seconds": 24.71,
-   "sha256": "0f3af6c244fd882afda4ec0e86e189ad49bdba6b4780717b61b79c453c840a13",
+   "seconds": 29.05,
+   "sha256": "b377e68648ea705dad3846276eb18326a3f8d1db0ecb448a790aaeef0ab30053",
    "scriptSha256": "7df3ff49a9951e1a7c393e6c8115eaec63b8029652e50823027a867ce784545c",
    "voices": [
     "F1",
@@ -127,8 +129,8 @@
   },
   "q19": {
    "file": "listening-2-05-q19.mp3",
-   "seconds": 22.34,
-   "sha256": "be1cefd00bdc913b6ffa45fdf6d0d1255103310e0f4aba8b12540aef0d9a6b5b",
+   "seconds": 30.01,
+   "sha256": "1c0af8926651fb77a1495e5a56c3b48712989aaf517efb51660d94fb8e594c23",
    "scriptSha256": "20e21d50bbcb55da8ee8b3f560ae8c77e7a828869d61b94a05515b2357903954",
    "voices": [
     "F2",
@@ -138,8 +140,8 @@
   },
   "q20": {
    "file": "listening-2-05-q20.mp3",
-   "seconds": 24.97,
-   "sha256": "f6163066a83564771ffd76894f68c637ddfbb792ac3121aeb0111a9989f2adb3",
+   "seconds": 27.12,
+   "sha256": "953b4712c9c3cc016b48b152ae87e26fb8d4bf60272deab66a49d3d6d2eb1d14",
    "scriptSha256": "3dd4febe43462f152ebe49adac2bb97246dc641c19486c1e7698b9ffed17f0de",
    "voices": [
     "F1",
@@ -149,8 +151,8 @@
   },
   "q21": {
    "file": "listening-2-05-q21.mp3",
-   "seconds": 23.45,
-   "sha256": "6b9523f32a91e15929cf4926d96b812ae170e2d209fd4789ed5e1c704c3aef2f",
+   "seconds": 27.9,
+   "sha256": "b5918d69ca23c3234fb1c5276476426c6f56584ca672172e7f582fc58f8c1637",
    "scriptSha256": "1d37dd214a9eae3a89a0793465ecd822d270fabf901221c6eafda1c457fcd04d",
    "voices": [
     "F2",
@@ -160,8 +162,8 @@
   },
   "q22": {
    "file": "listening-2-05-q22.mp3",
-   "seconds": 27.69,
-   "sha256": "03eed447aac5e0e9b2f02497b1f59723a377e46a5e469d9bdd6ca269ef62a6f5",
+   "seconds": 30.76,
+   "sha256": "7408c33a78ad18456a41e34b1a346467109a91aac330d6204e1ee1ecd8b9fb1d",
    "scriptSha256": "bba0a3d5d847c326b726b3ff4fb2405a5a8b566679baf863fb8b421a90baa9f6",
    "voices": [
     "F2",
@@ -171,8 +173,8 @@
   },
   "q23": {
    "file": "listening-2-05-q23.mp3",
-   "seconds": 26.22,
-   "sha256": "f943186d957f9c4e4d96b7326b8653038ded7c31a6e572f9ff5ac886074ee688",
+   "seconds": 29.96,
+   "sha256": "379b681bec86d6603a29f7b1ea5035e08bd2dc1b58adbe96e163f81cba4bb85a",
    "scriptSha256": "b2bc4b2b44d5af68c20ae154892e1cd9d45c94a4ad482f2ce5850974be49fc7f",
    "voices": [
     "F1",
@@ -182,8 +184,8 @@
   },
   "q24": {
    "file": "listening-2-05-q24.mp3",
-   "seconds": 33.26,
-   "sha256": "c8f6b9d3309e008e43f3b78f4cc4dc1b5ee35885ace9744e4c22a77841bd4131",
+   "seconds": 40.41,
+   "sha256": "1ce8b302d24d9486d49d5ee71e1b225842d0b6c1a113ee4f84a08854a4cc302c",
    "scriptSha256": "93eef4be611384151f8ec232bd613b83475c2ceb4935191ab6ac7e1e242bacc4",
    "voices": [
     "F1",
@@ -193,8 +195,8 @@
   },
   "q25": {
    "file": "listening-2-05-q25.mp3",
-   "seconds": 25.0,
-   "sha256": "cdea21738ef5e0b61002382da6a6df1cd2fc2396783deffab545df57f62e2753",
+   "seconds": 28.57,
+   "sha256": "22f87e74c7096fa860e7fc8a4259b189bbd78a0ba3e25c33f0465cea55b35899",
    "scriptSha256": "f57789b26a0ce5a1f3b7a6b0668e41824cfa260ee066f71f68c52400271bf873",
    "voices": [
     "F1",
@@ -202,742 +204,5 @@
     "N"
    ]
   }
- },
- "lines": [
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一部分。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "听录音，选择对应的图片。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一题。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M1",
-   "text": "虽然已经是晚上十点了，她还在公司工作。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M1",
-   "text": "虽然已经是晚上十点了，她还在公司工作。"
-  },
-  {
-   "clip": "q02",
-   "voice": "N",
-   "text": "第二题。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F2",
-   "text": "他们打过很多次电话，但是今天是第一次见面。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F2",
-   "text": "他们打过很多次电话，但是今天是第一次见面。"
-  },
-  {
-   "clip": "q03",
-   "voice": "N",
-   "text": "第三题。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "女儿说她过生日最想要一只小狗，不要别的。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "女儿说她过生日最想要一只小狗，不要别的。"
-  },
-  {
-   "clip": "q04",
-   "voice": "N",
-   "text": "第四题。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F2",
-   "text": "这个电脑太慢了，我想买个新的，但是太贵了。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F2",
-   "text": "这个电脑太慢了，我想买个新的，但是太贵了。"
-  },
-  {
-   "clip": "q05",
-   "voice": "N",
-   "text": "第五题。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M1",
-   "text": "地铁里人太多了，我上不去，所以打车来的公司。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M1",
-   "text": "地铁里人太多了，我上不去，所以打车来的公司。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第六题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "我从上海回来了，这是给你买的。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "太谢谢你了，我能现在打开吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "我从上海回来了，这是给你买的。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "太谢谢你了，我能现在打开吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第七题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "这么多衣服，你洗了多长时间了？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "一个多小时了，还有两件就洗完了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "这么多衣服，你洗了多长时间了？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "一个多小时了，还有两件就洗完了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第八题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "我来帮你做吧。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "没事，还有一个菜就做完了，你去叫孩子们吧。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "我来帮你做吧。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "没事，还有一个菜就做完了，你去叫孩子们吧。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第九题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "新家的桌子和椅子都买了吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "都买好了，商场说明天上午就能送到家。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "新家的桌子和椅子都买了吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "都买好了，商场说明天上午就能送到家。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第十题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你每天坐几路车上班？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "坐六路，车上人很多，但是比地铁便宜。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你每天坐几路车上班？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "坐六路，车上人很多，但是比地铁便宜。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十一题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "这本书你看完了吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "还没有，太长了，我看了一个月，还有一半。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "这本书你看完了吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "还没有，太长了，我看了一个月，还有一半。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十二题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "你怎么还在看电视？明天不上班吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "明天我休息，想看完这个电影再睡。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "你怎么还在看电视？明天不上班吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "明天我休息，想看完这个电影再睡。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十三题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "你下班不坐车吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "不坐，我在公司坐了一天了，想走走。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "你下班不坐车吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "不坐，我在公司坐了一天了，想走走。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十四题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "今天早饭还是鸡蛋吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "对，一人两个，吃完我们就去上班。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "今天早饭还是鸡蛋吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "对，一人两个，吃完我们就去上班。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十五题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "您好，这是您点的饺子和红茶。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "谢谢，请再给我们拿两个杯子。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "您好，这是您点的饺子和红茶。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "谢谢，请再给我们拿两个杯子。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第三部分。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "听录音，选择答案。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第十六题。"
-  },
-  {
-   "clip": "q16",
-   "voice": "M2",
-   "text": "小张，王先生到了吗？他是不是忘了时间？"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "没忘，他打电话说路上车太多，要晚二十分钟。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "王先生为什么晚到？"
-  },
-  {
-   "clip": "q16",
-   "voice": "M2",
-   "text": "小张，王先生到了吗？他是不是忘了时间？"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "没忘，他打电话说路上车太多，要晚二十分钟。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "王先生为什么晚到？"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "第十七题。"
-  },
-  {
-   "clip": "q17",
-   "voice": "M2",
-   "text": "你的生日是哪天？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F1",
-   "text": "六月三十号，比我丈夫的晚一天。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "女的丈夫生日是哪天？"
-  },
-  {
-   "clip": "q17",
-   "voice": "M2",
-   "text": "你的生日是哪天？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F1",
-   "text": "六月三十号，比我丈夫的晚一天。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "女的丈夫生日是哪天？"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "第十八题。"
-  },
-  {
-   "clip": "q18",
-   "voice": "M1",
-   "text": "你怎么不在那家公司做了？"
-  },
-  {
-   "clip": "q18",
-   "voice": "F1",
-   "text": "那儿的人都很好，钱也不少，但是我想去外国学习两年。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "女的为什么不在那家公司工作了？"
-  },
-  {
-   "clip": "q18",
-   "voice": "M1",
-   "text": "你怎么不在那家公司做了？"
-  },
-  {
-   "clip": "q18",
-   "voice": "F1",
-   "text": "那儿的人都很好，钱也不少，但是我想去外国学习两年。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "女的为什么不在那家公司工作了？"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "第十九题。"
-  },
-  {
-   "clip": "q19",
-   "voice": "F2",
-   "text": "你昨天怎么没来上班？"
-  },
-  {
-   "clip": "q19",
-   "voice": "M1",
-   "text": "我儿子生病了，我妻子出国了，所以我送他去的医院。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "男的昨天为什么没上班？"
-  },
-  {
-   "clip": "q19",
-   "voice": "F2",
-   "text": "你昨天怎么没来上班？"
-  },
-  {
-   "clip": "q19",
-   "voice": "M1",
-   "text": "我儿子生病了，我妻子出国了，所以我送他去的医院。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "男的昨天为什么没上班？"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "第二十题。"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "小李，我的电脑打不开了，你能帮我看看吗？"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "我现在很忙，你去问问小王吧，他懂电脑。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "女的让男的做什么？"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "小李，我的电脑打不开了，你能帮我看看吗？"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "我现在很忙，你去问问小王吧，他懂电脑。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "女的让男的做什么？"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "第二十一题。"
-  },
-  {
-   "clip": "q21",
-   "voice": "F2",
-   "text": "你们公司有多少人？"
-  },
-  {
-   "clip": "q21",
-   "voice": "M2",
-   "text": "去年有五十个，今年来了十个新人，但是上个月走了两个。"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "现在公司有多少人？"
-  },
-  {
-   "clip": "q21",
-   "voice": "F2",
-   "text": "你们公司有多少人？"
-  },
-  {
-   "clip": "q21",
-   "voice": "M2",
-   "text": "去年有五十个，今年来了十个新人，但是上个月走了两个。"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "现在公司有多少人？"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "第二十二题。"
-  },
-  {
-   "clip": "q22",
-   "voice": "M2",
-   "text": "小王，这些事情下班前能做完吗？"
-  },
-  {
-   "clip": "q22",
-   "voice": "F2",
-   "text": "可能做不完，还有一半呢。我今天晚一点儿走，做完再回家。"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "女的今天要怎么做？"
-  },
-  {
-   "clip": "q22",
-   "voice": "M2",
-   "text": "小王，这些事情下班前能做完吗？"
-  },
-  {
-   "clip": "q22",
-   "voice": "F2",
-   "text": "可能做不完，还有一半呢。我今天晚一点儿走，做完再回家。"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "女的今天要怎么做？"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "第二十三题。"
-  },
-  {
-   "clip": "q23",
-   "voice": "F1",
-   "text": "你爸爸妈妈的身体好吗？"
-  },
-  {
-   "clip": "q23",
-   "voice": "M2",
-   "text": "我爸爸很好，每天还去上班，但是我妈妈眼睛不太好，现在不能读书看电视了。"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "谁的身体不太好？"
-  },
-  {
-   "clip": "q23",
-   "voice": "F1",
-   "text": "你爸爸妈妈的身体好吗？"
-  },
-  {
-   "clip": "q23",
-   "voice": "M2",
-   "text": "我爸爸很好，每天还去上班，但是我妈妈眼睛不太好，现在不能读书看电视了。"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "谁的身体不太好？"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "第二十四题。"
-  },
-  {
-   "clip": "q24",
-   "voice": "M2",
-   "text": "王老师下星期过生日，我们送他什么？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F1",
-   "text": "他爱喝茶，买茶吧。"
-  },
-  {
-   "clip": "q24",
-   "voice": "M2",
-   "text": "茶他家里太多了。他现在每天跑步，送他一件运动穿的衣服吧。"
-  },
-  {
-   "clip": "q24",
-   "voice": "F1",
-   "text": "好，听你的。"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "他们要送王老师什么？"
-  },
-  {
-   "clip": "q24",
-   "voice": "M2",
-   "text": "王老师下星期过生日，我们送他什么？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F1",
-   "text": "他爱喝茶，买茶吧。"
-  },
-  {
-   "clip": "q24",
-   "voice": "M2",
-   "text": "茶他家里太多了。他现在每天跑步，送他一件运动穿的衣服吧。"
-  },
-  {
-   "clip": "q24",
-   "voice": "F1",
-   "text": "好，听你的。"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "他们要送王老师什么？"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "第二十五题。"
-  },
-  {
-   "clip": "q25",
-   "voice": "F1",
-   "text": "老李，你怎么这么早就来了？"
-  },
-  {
-   "clip": "q25",
-   "voice": "M2",
-   "text": "我女儿的学校开学了，我每天七点送她上学，送完就来公司。"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "男的为什么来得早？"
-  },
-  {
-   "clip": "q25",
-   "voice": "F1",
-   "text": "老李，你怎么这么早就来了？"
-  },
-  {
-   "clip": "q25",
-   "voice": "M2",
-   "text": "我女儿的学校开学了，我每天七点送她上学，送完就来公司。"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "男的为什么来得早？"
-  }
- ]
+ }
 }

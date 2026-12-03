@@ -398,8 +398,8 @@
        "turns": [
         {
          "speaker": "女",
-         "text": "你女儿今天几岁了？",
-         "pinyin": "Nǐ nǚ'ér jīntiān jǐ suì le?",
+         "text": "你女儿今年几岁了？",
+         "pinyin": "Nǐ nǚ'ér jīnnián jǐ suì le?",
          "role": "woman"
         },
         {
@@ -600,8 +600,8 @@
        "turns": [
         {
          "speaker": "女",
-         "text": "我们家人多，这个桌子太小了。",
-         "pinyin": "Wǒmen jiā rén duō, zhège zhuōzi tài xiǎo le.",
+         "text": "我们家人多，桌子太小了。",
+         "pinyin": "Wǒmen jiā rén duō, zhuōzi tài xiǎo le.",
          "role": "woman"
         },
         {
@@ -2032,15 +2032,15 @@
         "F"
        ],
        "answer": "D",
-       "answerDisplay": "D · 宀 → 字",
+       "answerDisplay": "D · 宀 → 家",
        "compose": {
-        "word": "汉字",
-        "pinyin": "Hànzì",
+        "word": "回家",
+        "pinyin": "huí jiā",
         "at": 1,
-        "given": "子",
+        "given": "豕",
         "gap": "top"
        },
-       "explanation": "宀 + 子 = 字, as in 汉字 (Hànzì)."
+       "explanation": "宀 + 豕 = 家, as in 回家 (huí jiā)."
       },
       {
        "n": 54,

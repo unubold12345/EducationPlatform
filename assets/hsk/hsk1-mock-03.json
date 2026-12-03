@@ -1,13 +1,14 @@
 {
   "slug": "hsk1-mock-03",
-  "version": 2,
+  "version": 3,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 1 · Mock 03",
   "description": "朋友和家 · Гэр, найз нөхөд, өдөр тутмын хэвшил, богино аялал",
   "points": 40,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -60,9 +61,9 @@
         },
         {
           "id": "hsk-l-2",
-          "title": "第二部分 · Үг сонгох",
+          "title": "第二部分 · Асуултад хариулах",
           "section": "听力 · Сонсох",
-          "instructions": "听录音，选择正确的答案。\nӨгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+          "instructions": "听录音，选择正确的答案。\nАсуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
           "pageMode": "group",
           "hsk": {
             "layout": "L4",
@@ -70,18 +71,18 @@
               "choices": [
                 {
                   "label": "A",
-                  "text": "水",
-                  "pinyin": "shuǐ"
+                  "text": "对，我是",
+                  "pinyin": "duì, wǒ shì"
                 },
                 {
                   "label": "B",
-                  "text": "茶",
-                  "pinyin": "chá"
+                  "text": "不客气",
+                  "pinyin": "bú kèqi"
                 },
                 {
                   "label": "C",
-                  "text": "牛奶",
-                  "pinyin": "niúnǎi"
+                  "text": "在学校",
+                  "pinyin": "zài xuéxiào"
                 }
               ],
               "answer": "A"
@@ -410,11 +411,11 @@
         {
           "id": "hsk1-03-06",
           "number": "6",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -428,40 +429,40 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 小猫 (xiǎo māo)",
-          "explanation": "The friend has a kitten: B 小猫.",
+          "answerDisplay": "B · 中国人 (Zhōngguó rén)",
+          "explanation": "“Which country are you from?”: B 中国人.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "小狗",
-                "pinyin": "xiǎo gǒu"
+                "text": "是老师",
+                "pinyin": "shì lǎoshī"
               },
               {
                 "label": "B",
-                "text": "小猫",
-                "pinyin": "xiǎo māo"
+                "text": "中国人",
+                "pinyin": "Zhōngguó rén"
               },
               {
                 "label": "C",
-                "text": "苹果",
-                "pinyin": "píngguǒ"
+                "text": "在北京",
+                "pinyin": "zài Běijīng"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我朋友家里有一只小猫。\nWǒ péngyou jiā li yǒu yì zhī xiǎo māo."
+            "script": "你是哪国人？\nNǐ shì nǎ guó rén?"
           }
         },
         {
           "id": "hsk1-03-07",
           "number": "7",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -475,40 +476,40 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 起床 (qǐchuáng)",
-          "explanation": "He gets up at seven: A 起床.",
+          "answerDisplay": "A · 星期五 (xīngqīwǔ)",
+          "explanation": "“What day of the week is it?”: A 星期五; B is a date and C a time.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "起床",
-                "pinyin": "qǐchuáng"
+                "text": "星期五",
+                "pinyin": "xīngqīwǔ"
               },
               {
                 "label": "B",
-                "text": "睡觉",
-                "pinyin": "shuìjiào"
+                "text": "五号",
+                "pinyin": "wǔ hào"
               },
               {
                 "label": "C",
-                "text": "上学",
-                "pinyin": "shàngxué"
+                "text": "五点",
+                "pinyin": "wǔ diǎn"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我早上七点起床。\nWǒ zǎoshang qī diǎn qǐchuáng."
+            "script": "今天星期几？\nJīntiān xīngqī jǐ?"
           }
         },
         {
           "id": "hsk1-03-08",
           "number": "8",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -522,87 +523,40 @@
           "answers": [
             "C"
           ],
-          "answerDisplay": "C · 桌子上 (zhuōzi shang)",
-          "explanation": "The phone is on the table: C 桌子上.",
+          "answerDisplay": "C · 在椅子上 (zài yǐzi shang)",
+          "explanation": "“Where is your phone?”: C 在椅子上 says where.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "椅子上",
-                "pinyin": "yǐzi shang"
+                "text": "很贵",
+                "pinyin": "hěn guì"
               },
               {
                 "label": "B",
-                "text": "电脑上",
-                "pinyin": "diànnǎo shang"
+                "text": "新买的",
+                "pinyin": "xīn mǎi de"
               },
               {
                 "label": "C",
-                "text": "桌子上",
-                "pinyin": "zhuōzi shang"
+                "text": "在椅子上",
+                "pinyin": "zài yǐzi shang"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "你的手机在桌子上。\nNǐ de shǒujī zài zhuōzi shang."
+            "script": "你的手机在哪儿？\nNǐ de shǒujī zài nǎr?"
           }
         },
         {
           "id": "hsk1-03-09",
           "number": "9",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
-          "options": [
-            "A",
-            "B",
-            "C"
-          ],
-          "optionLabels": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answers": [
-            "B"
-          ],
-          "answerDisplay": "B · 饺子 (jiǎozi)",
-          "explanation": "They will eat dumplings: B 饺子.",
-          "hsk": {
-            "choices": [
-              {
-                "label": "A",
-                "text": "包子",
-                "pinyin": "bāozi"
-              },
-              {
-                "label": "B",
-                "text": "饺子",
-                "pinyin": "jiǎozi"
-              },
-              {
-                "label": "C",
-                "text": "面条儿",
-                "pinyin": "miàntiáor"
-              }
-            ]
-          },
-          "listening": {
-            "part": 2,
-            "script": "中午我们吃饺子吧。\nZhōngwǔ wǒmen chī jiǎozi ba."
-          }
-        },
-        {
-          "id": "hsk1-03-10",
-          "number": "10",
-          "domain": "听力二 · Өгүүлбэр, үг",
-          "kind": "choice",
-          "points": 1,
-          "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -616,30 +570,77 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 大学生 (dàxuéshēng)",
-          "explanation": "The brother is a university student: A 大学生.",
+          "answerDisplay": "A · 会一点儿 (huì yìdiǎnr)",
+          "explanation": "“Can you speak Chinese?”: A 会一点儿 (a little).",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "大学生",
-                "pinyin": "dàxuéshēng"
+                "text": "会一点儿",
+                "pinyin": "huì yìdiǎnr"
               },
               {
                 "label": "B",
-                "text": "中学生",
-                "pinyin": "zhōngxuéshēng"
+                "text": "不客气",
+                "pinyin": "bú kèqi"
               },
               {
                 "label": "C",
-                "text": "小学生",
-                "pinyin": "xiǎoxuéshēng"
+                "text": "没关系",
+                "pinyin": "méi guānxi"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我哥哥是大学生。\nWǒ gēge shì dàxuéshēng."
+            "script": "你会说汉语吗？\nNǐ huì shuō Hànyǔ ma?"
+          }
+        },
+        {
+          "id": "hsk1-03-10",
+          "number": "10",
+          "domain": "听力二 · Асуулт, хариулт",
+          "kind": "choice",
+          "points": 1,
+          "groupId": "hsk-l-2",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "optionLabels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "answerDisplay": "C · 明天晚上 (míngtiān wǎnshang)",
+          "explanation": "“When are we going to the film?”: C 明天晚上 is a time.",
+          "hsk": {
+            "choices": [
+              {
+                "label": "A",
+                "text": "电影院",
+                "pinyin": "diànyǐngyuàn"
+              },
+              {
+                "label": "B",
+                "text": "很好看",
+                "pinyin": "hěn hǎokàn"
+              },
+              {
+                "label": "C",
+                "text": "明天晚上",
+                "pinyin": "míngtiān wǎnshang"
+              }
+            ]
+          },
+          "listening": {
+            "part": 2,
+            "script": "我们什么时候去看电影？\nWǒmen shénme shíhou qù kàn diànyǐng?"
           }
         },
         {
@@ -707,7 +708,7 @@
           "explanation": "They decide to take a taxi; A shows a taxi.",
           "listening": {
             "part": 3,
-            "script": "女：我们怎么去医院？\nWǒmen zěnme qù yīyuàn?\n男：坐出租车去。\nZuò chūzūchē qù."
+            "script": "女：我们怎么去那儿？\nWǒmen zěnme qù nàr?\n男：坐出租车去吧。\nZuò chūzūchē qù ba."
           }
         },
         {
@@ -772,10 +773,10 @@
             "D"
           ],
           "answerDisplay": "D",
-          "explanation": "They are asking about the price of fruit in a shop; D shows a shop.",
+          "explanation": "He is buying apples; D shows a shop counter with fruit.",
           "listening": {
             "part": 3,
-            "script": "男：这个水果多少钱？\nZhège shuǐguǒ duōshao qián?\n女：五块钱。\nWǔ kuài qián."
+            "script": "男：你好，我买三个苹果。\nNǐ hǎo, wǒ mǎi sān ge píngguǒ.\n女：好的，十五块钱。\nHǎo de, shíwǔ kuài qián."
           }
         },
         {
@@ -1128,8 +1129,8 @@
               },
               {
                 "label": "B",
-                "text": "现在上午九点。",
-                "pinyin": "Xiànzài shàngwǔ jiǔ diǎn."
+                "text": "我们上午九点上课。",
+                "pinyin": "Wǒmen shàngwǔ jiǔ diǎn shàngkè."
               },
               {
                 "label": "C",
@@ -1519,7 +1520,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-2",
-          "prompt": "现在几点？",
+          "prompt": "你们几点上课？",
           "options": [
             "A",
             "B",
@@ -1539,12 +1540,12 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 现在上午九点。",
-          "explanation": "The question asks the time; B says nine in the morning.",
+          "answerDisplay": "B · 我们上午九点上课。",
+          "explanation": "The question asks when class starts; B says at nine in the morning.",
           "hsk": {
             "line": {
-              "text": "现在几点？",
-              "pinyin": "Xiànzài jǐ diǎn?"
+              "text": "你们几点上课？",
+              "pinyin": "Nǐmen jǐ diǎn shàngkè?"
             }
           }
         },
@@ -1735,7 +1736,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-3",
-          "prompt": "女：（　），我不能去学校。 男：没关系。",
+          "prompt": "女：（　），我今天不能和你去商店。 男：没关系。",
           "options": [
             "A",
             "B",
@@ -1759,8 +1760,8 @@
           "explanation": "The woman apologises, so 对不起 fits; F.",
           "hsk": {
             "line": {
-              "text": "女：（　），我不能去学校。 男：没关系。",
-              "pinyin": "Nǚ: (　), wǒ bù néng qù xuéxiào. Nán: Méi guānxi."
+              "text": "女：（　），我今天不能和你去商店。 男：没关系。",
+              "pinyin": "Nǚ: (　), wǒ jīntiān bù néng hé nǐ qù shāngdiàn. Nán: Méi guānxi."
             }
           }
         },
@@ -1960,7 +1961,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-4",
-          "prompt": "这儿有三本书，一本是我的，两本是我同学的。\n★ 这儿有几本书是他的？",
+          "prompt": "这儿有三本书，一本是我的，两本是我妈妈的。\n★ 这儿有几本书是他的？",
           "options": [
             "A",
             "B",
@@ -1995,8 +1996,8 @@
               }
             ],
             "line": {
-              "text": "这儿有三本书，一本是我的，两本是我同学的。",
-              "pinyin": "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ tóngxué de."
+              "text": "这儿有三本书，一本是我的，两本是我妈妈的。",
+              "pinyin": "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ māma de."
             },
             "statement": {
               "text": "这儿有几本书是他的？",

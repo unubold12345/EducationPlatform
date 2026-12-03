@@ -57,7 +57,7 @@
        "pinyin": "mǐfàn"
       }
      ],
-     "seconds": 10.5
+     "seconds": 10.6
     },
     {
      "id": "s02",
@@ -99,7 +99,7 @@
        "pinyin": "hěn lěng"
       }
      ],
-     "seconds": 4.6
+     "seconds": 5.2
     },
     {
      "id": "s03",
@@ -141,7 +141,7 @@
        "pinyin": "diànnǎo"
       }
      ],
-     "seconds": 4.8
+     "seconds": 4.9
     },
     {
      "id": "s04",
@@ -225,20 +225,20 @@
        "pinyin": "zhuōzi"
       }
      ],
-     "seconds": 4.7
+     "seconds": 4.8
     }
    ]
   },
   {
    "number": 2,
    "part": 2,
-   "type": "sentence-word",
+   "type": "question-reply",
    "title": "第二部分",
    "task": {
     "text": "听录音，选择正确的答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
    },
-   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+   "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
    "sets": [
     {
      "id": "s06",
@@ -254,33 +254,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "四十",
-         "pinyin": "sìshí"
+         "text": "四十个",
+         "pinyin": "sìshí ge"
         },
         {
          "label": "B",
-         "text": "四十四",
-         "pinyin": "sìshísì"
+         "text": "四十岁",
+         "pinyin": "sìshí suì"
         },
         {
          "label": "C",
-         "text": "十四",
-         "pinyin": "shísì"
+         "text": "四十块",
+         "pinyin": "sìshí kuài"
         }
        ],
        "answer": 0,
-       "explanation": "Компанид дөчин хүн бий: 四十 (sìshí), 十四 биш."
+       "explanation": "Эмчийн тоо асуусан тул 个; 块 нь мөнгө, 岁 нь нас."
       }
      ],
      "clip": "q06",
      "transcript": [
       {
        "speaker": "男",
-       "text": "我们公司有四十个人。",
-       "pinyin": "Wǒmen gōngsī yǒu sìshí ge rén."
+       "text": "你们医院有多少个医生？",
+       "pinyin": "Nǐmen yīyuàn yǒu duōshao ge yīshēng?"
       }
      ],
-     "seconds": 12.5
+     "seconds": 13.9
     },
     {
      "id": "s07",
@@ -296,33 +296,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "火车",
-         "pinyin": "huǒchē"
+         "text": "八点去上班",
+         "pinyin": "bā diǎn qù shàngbān"
         },
         {
          "label": "B",
-         "text": "飞机",
-         "pinyin": "fēijī"
+         "text": "在医院",
+         "pinyin": "zài yīyuàn"
         },
         {
          "label": "C",
-         "text": "出租车",
-         "pinyin": "chūzūchē"
+         "text": "坐朋友的车",
+         "pinyin": "zuò péngyou de chē"
         }
        ],
        "answer": 2,
-       "explanation": "Ах нь такси барьдаг: 出租车."
+       "explanation": "怎么去 нь «яаж явдаг вэ»: найзынхаа машинд сууж."
       }
      ],
      "clip": "q07",
      "transcript": [
       {
        "speaker": "女",
-       "text": "我哥哥是开出租车的，工作很忙。",
-       "pinyin": "Wǒ gēge shì kāi chūzūchē de, gōngzuò hěn máng."
+       "text": "你怎么去上班？",
+       "pinyin": "Nǐ zěnme qù shàngbān?"
       }
      ],
-     "seconds": 10.8
+     "seconds": 8.5
     },
     {
      "id": "s08",
@@ -338,33 +338,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "七点半",
-         "pinyin": "qī diǎn bàn"
+         "text": "他去公司了",
+         "pinyin": "tā qù gōngsī le"
         },
         {
          "label": "B",
-         "text": "六点半",
-         "pinyin": "liù diǎn bàn"
+         "text": "他是医生",
+         "pinyin": "tā shì yīshēng"
         },
         {
          "label": "C",
-         "text": "八点半",
-         "pinyin": "bā diǎn bàn"
+         "text": "他很高兴",
+         "pinyin": "tā hěn gāoxìng"
         }
        ],
        "answer": 0,
-       "explanation": "7:30-д босдог гэсэн: 七点半."
+       "explanation": "Ван гуай байна уу гэж асуусан: байхгүй, компани руугаа явсан."
       }
      ],
      "clip": "q08",
      "transcript": [
       {
        "speaker": "男",
-       "text": "她早上七点半起床，八点去上班。",
-       "pinyin": "Tā zǎoshang qī diǎn bàn qǐchuáng, bā diǎn qù shàngbān."
+       "text": "喂，请问王先生在吗？",
+       "pinyin": "Wèi, qǐngwèn Wáng xiānsheng zài ma?"
       }
      ],
-     "seconds": 10.0
+     "seconds": 8.7
     },
     {
      "id": "s09",
@@ -380,33 +380,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "吃饭",
-         "pinyin": "chīfàn"
+         "text": "在公司",
+         "pinyin": "zài gōngsī"
         },
         {
          "label": "B",
-         "text": "睡觉",
-         "pinyin": "shuìjiào"
+         "text": "回家睡觉",
+         "pinyin": "huí jiā shuìjiào"
         },
         {
          "label": "C",
-         "text": "休息",
-         "pinyin": "xiūxi"
+         "text": "六点下班",
+         "pinyin": "liù diǎn xiàbān"
         }
        ],
        "answer": 1,
-       "explanation": "Гэртээ харьж унтмаар байна гэсэн: 睡觉."
+       "explanation": "Ажил тараад юу хийх вэ гэж асуусан: гэртээ харьж унтана."
       }
      ],
      "clip": "q09",
      "transcript": [
       {
        "speaker": "女",
-       "text": "下班后我想回家睡觉，不想看电影。",
-       "pinyin": "Xiàbān hòu wǒ xiǎng huí jiā shuìjiào, bù xiǎng kàn diànyǐng."
+       "text": "下班后你想做什么？",
+       "pinyin": "Xiàbān hòu nǐ xiǎng zuò shénme?"
       }
      ],
-     "seconds": 11.3
+     "seconds": 8.6
     },
     {
      "id": "s10",
@@ -422,33 +422,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "房间",
-         "pinyin": "fángjiān"
+         "text": "三零五号",
+         "pinyin": "sān líng wǔ hào"
         },
         {
          "label": "B",
-         "text": "公司",
-         "pinyin": "gōngsī"
+         "text": "三月五号",
+         "pinyin": "sān yuè wǔ hào"
         },
         {
          "label": "C",
-         "text": "医院",
-         "pinyin": "yīyuàn"
+         "text": "三点五分",
+         "pinyin": "sān diǎn wǔ fēn"
         }
        ],
        "answer": 0,
-       "explanation": "«Аль өрөөнд» гэж асуусан: 房间."
+       "explanation": "Өрөөний дугаар асуусан: 305. 三月五号 нь огноо, 三点五分 нь цаг."
       }
      ],
      "clip": "q10",
      "transcript": [
       {
        "speaker": "男",
-       "text": "请问，王先生住在哪个房间？",
-       "pinyin": "Qǐngwèn, Wáng xiānsheng zhù zài nǎge fángjiān?"
+       "text": "王先生住哪个房间？",
+       "pinyin": "Wáng xiānsheng zhù nǎge fángjiān?"
       }
      ],
-     "seconds": 8.5
+     "seconds": 7.2
     }
    ]
   },
@@ -707,20 +707,20 @@
        "alt": "A train on a track"
       }
      ],
-     "seconds": 88.3
+     "seconds": 96.6
     }
    ]
   },
   {
    "number": 4,
    "part": 4,
-   "type": "dialogue-question",
+   "type": "statement-question",
    "title": "第四部分",
    "task": {
     "text": "听录音，选择答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
    },
-   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "note": "Нэг хүний хэлсэн үг ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
    "sets": [
     {
      "id": "s12",
@@ -736,43 +736,38 @@
        "choices": [
         {
          "label": "A",
-         "text": "看病",
-         "pinyin": "kànbìng"
+         "text": "上班",
+         "pinyin": "shàngbān"
         },
         {
          "label": "B",
-         "text": "找哥哥",
-         "pinyin": "zhǎo gēge"
+         "text": "上课",
+         "pinyin": "shàngkè"
         },
         {
          "label": "C",
-         "text": "开车",
-         "pinyin": "kāichē"
+         "text": "看病",
+         "pinyin": "kànbìng"
         }
        ],
        "answer": 2,
-       "explanation": "Эмч нь ах нь; тэр өөрөө эмнэлэгт машин барьдаг."
+       "explanation": "Эмч нь ах нь; тэр өөрөө эмчид үзүүлэхээр ирсэн."
       }
      ],
      "clip": "q16",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "你也是这个医院的医生吗？",
-       "pinyin": "Nǐ yě shì zhège yīyuàn de yīshēng ma?"
-      },
-      {
        "speaker": "女",
-       "text": "不是，我在这儿开车，我哥哥是这儿的医生。",
-       "pinyin": "Bú shì, wǒ zài zhèr kāichē, wǒ gēge shì zhèr de yīshēng."
+       "text": "我不是这个医院的医生，我是来看病的，我哥哥是这儿的医生。",
+       "pinyin": "Wǒ bú shì zhège yīyuàn de yīshēng, wǒ shì lái kànbìng de, wǒ gēge shì zhèr de yīshēng."
       },
       {
        "speaker": null,
-       "text": "问：女的在医院做什么？",
-       "pinyin": "Wèn: Nǚ de zài yīyuàn zuò shénme?"
+       "text": "问：她来医院做什么？",
+       "pinyin": "Wèn: Tā lái yīyuàn zuò shénme?"
       }
      ],
-     "seconds": 26.6
+     "seconds": 26.7
     },
     {
      "id": "s13",
@@ -819,7 +814,7 @@
        "pinyin": "Wèn: Tā yí ge xīngqī gōngzuò jǐ tiān?"
       }
      ],
-     "seconds": 18.6
+     "seconds": 22.7
     },
     {
      "id": "s14",
@@ -856,14 +851,9 @@
      "clip": "q18",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "喂，李老师在吗？",
-       "pinyin": "Wèi, Lǐ lǎoshī zài ma?"
-      },
-      {
        "speaker": "女",
-       "text": "他不在，他去上课了，你十一点后再打电话吧。",
-       "pinyin": "Tā bú zài, tā qù shàngkè le, nǐ shíyī diǎn hòu zài dǎ diànhuà ba."
+       "text": "李老师现在不在，他去上课了，你十一点后再打电话吧。",
+       "pinyin": "Lǐ lǎoshī xiànzài bú zài, tā qù shàngkè le, nǐ shíyī diǎn hòu zài dǎ diànhuà ba."
       },
       {
        "speaker": null,
@@ -871,7 +861,7 @@
        "pinyin": "Wèn: Lǐ lǎoshī xiànzài zài zuò shénme?"
       }
      ],
-     "seconds": 21.2
+     "seconds": 22.5
     },
     {
      "id": "s15",
@@ -908,22 +898,17 @@
      "clip": "q19",
      "transcript": [
       {
-       "speaker": "女",
-       "text": "你是坐出租车来的吗？",
-       "pinyin": "Nǐ shì zuò chūzūchē lái de ma?"
-      },
-      {
        "speaker": "男",
-       "text": "不是，我朋友开车去公司，我坐他的车来的。",
-       "pinyin": "Bú shì, wǒ péngyou kāichē qù gōngsī, wǒ zuò tā de chē lái de."
+       "text": "我不是坐出租车来的，我朋友开车去公司，我坐他的车来的。",
+       "pinyin": "Wǒ bú shì zuò chūzūchē lái de, wǒ péngyou kāichē qù gōngsī, wǒ zuò tā de chē lái de."
       },
       {
        "speaker": null,
-       "text": "问：男的是怎么来的？",
-       "pinyin": "Wèn: Nán de shì zěnme lái de?"
+       "text": "问：他是怎么来的？",
+       "pinyin": "Wèn: Tā shì zěnme lái de?"
       }
      ],
-     "seconds": 21.5
+     "seconds": 20.5
     },
     {
      "id": "s16",
@@ -960,14 +945,9 @@
      "clip": "q20",
      "transcript": [
       {
-       "speaker": "女",
-       "text": "我们的火车几点开？",
-       "pinyin": "Wǒmen de huǒchē jǐ diǎn kāi?"
-      },
-      {
        "speaker": "男",
-       "text": "九点二十开，现在还有二十分钟。",
-       "pinyin": "Jiǔ diǎn èrshí kāi, xiànzài hái yǒu èrshí fēnzhōng."
+       "text": "我们的火车九点二十开，现在还有二十分钟。",
+       "pinyin": "Wǒmen de huǒchē jiǔ diǎn èrshí kāi, xiànzài hái yǒu èrshí fēnzhōng."
       },
       {
        "speaker": null,
@@ -975,9 +955,10 @@
        "pinyin": "Wèn: Xiànzài jǐ diǎn?"
       }
      ],
-     "seconds": 17.4
+     "seconds": 18.3
     }
    ]
   }
- ]
+ ],
+ "revision": 2
 }

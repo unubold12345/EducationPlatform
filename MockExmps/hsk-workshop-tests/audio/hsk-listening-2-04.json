@@ -1,7 +1,7 @@
 {
  "id": "hsk-listening-2-04",
- "source": "Original synthetic Mandarin practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
- "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "source": "Original synthetic Mandarin practice audio. Every voice: Fun-CosyVoice3-0.5B (FunAudioLLM/CosyVoice, Apache-2.0) run locally through VoiceStudio, cloning designed (synthetic) reference voices.",
+ "modelUrl": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
  "voices": {
   "N": "N-bea4725fb30a.wav",
   "F1": "F1-7daef079d38e.wav",
@@ -16,14 +16,16 @@
   "M1": "A Chinese man in his late twenties with a clearly masculine, friendly baritone voice, speaking natural clear standard Mandarin Putonghua in an everyday conversation.",
   "M2": "A Chinese man in his fifties with a deep calm voice, speaking clear standard Mandarin Putonghua, like a doctor or an office manager."
  },
- "pace": 0.94,
- "steps": 10,
+ "secondsPerSyllable": [
+  0.27,
+  0.36
+ ],
  "humanListeningReview": false,
  "clips": {
   "q01": {
    "file": "listening-2-04-q01.mp3",
-   "seconds": 18.31,
-   "sha256": "56e663671b20bac77152ab1dbd1dd3c60ce2c6074f60234ede60d3671f9dee0c",
+   "seconds": 20.72,
+   "sha256": "ef0f5a65bb76680a32f7e62fc2ae79ef3165f5f4f1597f21553c96294a280f9e",
    "scriptSha256": "01c5cc1d50657753383e646260afa08bc5fb563578fea7fcf73b8215d743e98c",
    "voices": [
     "M2",
@@ -32,8 +34,8 @@
   },
   "q02": {
    "file": "listening-2-04-q02.mp3",
-   "seconds": 9.65,
-   "sha256": "25d83eafb1e702647601114e23b64ea340361c90167c9e8f7f4130a1e7cd2bb0",
+   "seconds": 11.35,
+   "sha256": "2f5488133cb522b880cd44d404995e77d524a0ae80dabd513ad10915714f456b",
    "scriptSha256": "c6da4440176823a66b48deeb0bee9c0208a9652b6aabd37dedaf0bce15272f5e",
    "voices": [
     "F1",
@@ -42,8 +44,8 @@
   },
   "q03": {
    "file": "listening-2-04-q03.mp3",
-   "seconds": 11.22,
-   "sha256": "9266f8278ff931c751a34287f2d896b90ca94843acf81562ed783df2d1505163",
+   "seconds": 12.72,
+   "sha256": "fcd0d85aadee6310ba6902f3c6e4ee61b4e95680e5dbf4d769abbc3b53342ad4",
    "scriptSha256": "2f1fb0189a0221d52ecb01379a9c5d6e9bf7ebfd12fad6a994895d5187cbb18b",
    "voices": [
     "M2",
@@ -52,8 +54,8 @@
   },
   "q04": {
    "file": "listening-2-04-q04.mp3",
-   "seconds": 12.3,
-   "sha256": "44fe33057055a6382e3fcaf9dae01025a9aa6348729ea871a996becc653e9dc8",
+   "seconds": 13.31,
+   "sha256": "a40a831bba4f7e5cc2c2f673592d667324fe6fb229e533821ec0822bfecfff1d",
    "scriptSha256": "7bc476a3b8f88f49dd8f3562018279134f67e63f8c63f4e88e4fd571923f386e",
    "voices": [
     "F2",
@@ -62,8 +64,8 @@
   },
   "q05": {
    "file": "listening-2-04-q05.mp3",
-   "seconds": 8.45,
-   "sha256": "45fd80d2521ecf4c4f6376494e45d7d5a50161a6eb62cb6f4dd35255fd8558bb",
+   "seconds": 9.6,
+   "sha256": "6b7def3cc824b11247bbec02015947ed227c1477620b6efef473d10e0d151b42",
    "scriptSha256": "e9efe683aa4e8a976ee686b1776bd765bddb5fe639aa72f30424044023a43d39",
    "voices": [
     "M1",
@@ -72,8 +74,8 @@
   },
   "p2": {
    "file": "listening-2-04-p2.mp3",
-   "seconds": 96.98,
-   "sha256": "376c8dbf8f6dcb8174adfb6a38bc827b5890fc5a0b241ed29d495a74ee826483",
+   "seconds": 106.63,
+   "sha256": "42c30a4650384391e5bf7d769f63c80e692bfae6b3a19f58760f5d7e09494387",
    "scriptSha256": "21e6069662db9dc5f5769ef33ae6126b6c7cb030fde6378317ba91fe2d977516",
    "voices": [
     "F1",
@@ -83,8 +85,8 @@
   },
   "p3": {
    "file": "listening-2-04-p3.mp3",
-   "seconds": 91.88,
-   "sha256": "299063972deb92b28330ff404e3d55efecfbaf3b0e79c605377b9c53334fcd02",
+   "seconds": 107.98,
+   "sha256": "54fff5342c7e60783083d43e2fcc0bf6452fd215d9137bcceb5b6429307be2e3",
    "scriptSha256": "21d9f1902751c5cdf3721426a56ba28f0316f34315bbf7d337ebbed92ba5ea28",
    "voices": [
     "F2",
@@ -94,8 +96,8 @@
   },
   "q16": {
    "file": "listening-2-04-q16.mp3",
-   "seconds": 32.96,
-   "sha256": "f9e824fb889c8fc05fd55b0f61d54d0f3e0b8227ae7e7a002990a2f0a00a6512",
+   "seconds": 34.63,
+   "sha256": "e6e6ccc5b0dfefdb967c1104b813f29a36a023f46d387afe84230678d1138e86",
    "scriptSha256": "718ac0b71d01aa6e7a60e26a993e0dd46854cca34dacbf0d3fa32ae02d9596c1",
    "voices": [
     "F2",
@@ -105,8 +107,8 @@
   },
   "q17": {
    "file": "listening-2-04-q17.mp3",
-   "seconds": 25.53,
-   "sha256": "ef661c6f550052a38447fc6c4e0c230eae99614a9d723be584e115479af1f5cb",
+   "seconds": 29.35,
+   "sha256": "9a8226486c971bfd8b7a58e05b4b8a88a6d72662056e24e75d07d001cf512e65",
    "scriptSha256": "ad92ab012100d4d6e7ab62363148e4c7181f82d05e2d9b6372cc88a568cc1cd9",
    "voices": [
     "F1",
@@ -116,8 +118,8 @@
   },
   "q18": {
    "file": "listening-2-04-q18.mp3",
-   "seconds": 28.74,
-   "sha256": "ced8661c38fe9c1ec351f4159c0b0ed9c7ffc45e247aaf85764a08633f3124c1",
+   "seconds": 33.42,
+   "sha256": "28ffffb3b84574ae9cfbdfc4e0a6ca42730c315b7a15d7046b5be62e1ed473c9",
    "scriptSha256": "2c927d8ec25c2c820c587bb3d34918772a21131047852982c624773d3dfd6ec4",
    "voices": [
     "F2",
@@ -127,8 +129,8 @@
   },
   "q19": {
    "file": "listening-2-04-q19.mp3",
-   "seconds": 20.88,
-   "sha256": "919541f3e55ff5b67ab1a76f1f90a49778e75fd9b2c65a2b767a2e8860192852",
+   "seconds": 23.38,
+   "sha256": "b60c1a6bf19f84828389c1bc42cb16cc11a0929e9b55a47afd2ea4f758fbce0f",
    "scriptSha256": "c7f29d438e4e9ff455db7c5e0db60b4a8b88a6013ad7e01b52b96cd6917192eb",
    "voices": [
     "F1",
@@ -138,8 +140,8 @@
   },
   "q20": {
    "file": "listening-2-04-q20.mp3",
-   "seconds": 22.62,
-   "sha256": "90cf2f4487af9c9e72d97275b9667741da96f1b52aa463753988601403c0c28c",
+   "seconds": 24.85,
+   "sha256": "d21221a8a7e8a8fe4b6df6031f748bc26d06a11278ff9e796e22167878fa771c",
    "scriptSha256": "800fa53be118f89f53fc22e47410f53963bebacf0ae0f17e1635bba88a803d23",
    "voices": [
     "F1",
@@ -149,8 +151,8 @@
   },
   "q21": {
    "file": "listening-2-04-q21.mp3",
-   "seconds": 25.57,
-   "sha256": "b7fe5af51bc9805a53df7d2e7d6afa4bfc52a7fa8dddc267e1e9df582f426ac4",
+   "seconds": 30.24,
+   "sha256": "d75d7109803b068e6610c58427f9e382a41b584cfbac2a937310a850eb91090e",
    "scriptSha256": "32ed9873a72b015df8f6707da8b7a2b09edd9d9ebe3118a4fdf3c877ce8bf752",
    "voices": [
     "F2",
@@ -160,8 +162,8 @@
   },
   "q22": {
    "file": "listening-2-04-q22.mp3",
-   "seconds": 26.05,
-   "sha256": "e70234623171e87c7d17883e99208f8a19530dfd5813326e6a16cfb57360f497",
+   "seconds": 28.55,
+   "sha256": "cafae8f2ada0c9a379775ba7b6404f094eba2dcce48bde0a6a46498de54ebd9e",
    "scriptSha256": "6d2d7e5595e13d7fd4c3d34dc6aaff39c5cd8cc55a0fbb7a4e1a7d7391428e5c",
    "voices": [
     "F1",
@@ -171,8 +173,8 @@
   },
   "q23": {
    "file": "listening-2-04-q23.mp3",
-   "seconds": 27.53,
-   "sha256": "3592fd83b0ca381da8c91e0157ff4b527b168e50d3d0e1213b1daf49e2747b8e",
+   "seconds": 31.81,
+   "sha256": "3e0bf2bc373ef1ca838fad05e7885bbdafa5032f384c2e12f1eeef7984a418b2",
    "scriptSha256": "5b520307bda6846df4ec6d504eb6c2882f4e9ad3b318472affb5dce4a3fbf7c4",
    "voices": [
     "F2",
@@ -182,8 +184,8 @@
   },
   "q24": {
    "file": "listening-2-04-q24.mp3",
-   "seconds": 24.09,
-   "sha256": "01ef445d09f5bf4afdd4155692a3bd29547e6dd4331c1dfbc2214495f4a6859a",
+   "seconds": 26.26,
+   "sha256": "0bb21ac35f75ca4659637c5b746a3ce27ce4b50c1f5cbf21c04b3a7d9e9b1d23",
    "scriptSha256": "164629b2b1656d6457d4910ce0c15c9b397c669d4fae92fc16a1ed41910d867d",
    "voices": [
     "F2",
@@ -193,8 +195,8 @@
   },
   "q25": {
    "file": "listening-2-04-q25.mp3",
-   "seconds": 28.19,
-   "sha256": "bf47320b97ff769acec0785f14ab96c83eaa4cce1850df8243b4dd9148cfbd5c",
+   "seconds": 30.36,
+   "sha256": "cab3f818bdbffb29d0403385923ef4d40e33a31705925e62a1882564ce82ca30",
    "scriptSha256": "30cd52dd03d20eb2d4661cd3b7f4b4461f849db65bd63be4927e912af6bf0ac9",
    "voices": [
     "F1",
@@ -202,732 +204,5 @@
     "N"
    ]
   }
- },
- "lines": [
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一部分。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "听录音，选择对应的图片。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一题。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M2",
-   "text": "我头疼的时候不想吃饭，也不想吃药，就想喝一点儿热水。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M2",
-   "text": "我头疼的时候不想吃饭，也不想吃药，就想喝一点儿热水。"
-  },
-  {
-   "clip": "q02",
-   "voice": "N",
-   "text": "第二题。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F1",
-   "text": "他不会打篮球，但是足球踢得非常好。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F1",
-   "text": "他不会打篮球，但是足球踢得非常好。"
-  },
-  {
-   "clip": "q03",
-   "voice": "N",
-   "text": "第三题。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "因为下雨，她今天没出去跑步，在家里画画呢。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "因为下雨，她今天没出去跑步，在家里画画呢。"
-  },
-  {
-   "clip": "q04",
-   "voice": "N",
-   "text": "第四题。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F2",
-   "text": "弟弟做题的时候喜欢听歌，妈妈说这样不好。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F2",
-   "text": "弟弟做题的时候喜欢听歌，妈妈说这样不好。"
-  },
-  {
-   "clip": "q05",
-   "voice": "N",
-   "text": "第五题。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M1",
-   "text": "她游得比我快多了，我跟不上她。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M1",
-   "text": "她游得比我快多了，我跟不上她。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第六题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你哪儿不舒服？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "我从昨天晚上开始头疼，药也吃了，还是不好。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你哪儿不舒服？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "我从昨天晚上开始头疼，药也吃了，还是不好。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第七题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "张老师，很长时间没见了，您身体还好吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "很好，小王，见到你真高兴。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "张老师，很长时间没见了，您身体还好吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "很好，小王，见到你真高兴。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第八题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你能教我跳舞吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "没问题，你跟着我，一二三，往左，一二三，往右。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你能教我跳舞吗？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "没问题，你跟着我，一二三，往左，一二三，往右。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第九题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "你听，是什么在唱歌？真好听。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "是小鸟，每天早上它们都飞到这儿来。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "你听，是什么在唱歌？真好听。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "是小鸟，每天早上它们都飞到这儿来。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第十题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你们两个在笑谁呢？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "笑我自己，我今天穿错了衣服，穿的是我弟弟的。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F1",
-   "text": "你们两个在笑谁呢？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M1",
-   "text": "笑我自己，我今天穿错了衣服，穿的是我弟弟的。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十一题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "我给你买了水果，你现在觉得怎么样？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "还是不想吃东西，我想在床上再睡一会儿。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "我给你买了水果，你现在觉得怎么样？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "还是不想吃东西，我想在床上再睡一会儿。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十二题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你跑了多长时间了？休息一下吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "我不累，再跑十分钟就回家。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你跑了多长时间了？休息一下吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "我不累，再跑十分钟就回家。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十三题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "这个电影真没意思，我们出去吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "再看一会儿吧，票那么贵。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "这个电影真没意思，我们出去吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "再看一会儿吧，票那么贵。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十四题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你在写什么呢？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "我每天晚上都写几十个汉字，这是我的新爱好。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你在写什么呢？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "我每天晚上都写几十个汉字，这是我的新爱好。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十五题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你怎么睡觉前还喝东西？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "这是热牛奶，喝了睡得好。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你怎么睡觉前还喝东西？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M1",
-   "text": "这是热牛奶，喝了睡得好。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第三部分。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "听录音，选择答案。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第十六题。"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "你今天怎么走得这么慢？是不是昨天跑步跑多了？"
-  },
-  {
-   "clip": "q16",
-   "voice": "M1",
-   "text": "不是，昨天跟同学打了三个小时篮球，今天哪儿都疼。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "男的昨天做什么了？"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "你今天怎么走得这么慢？是不是昨天跑步跑多了？"
-  },
-  {
-   "clip": "q16",
-   "voice": "M1",
-   "text": "不是，昨天跟同学打了三个小时篮球，今天哪儿都疼。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "男的昨天做什么了？"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "第十七题。"
-  },
-  {
-   "clip": "q17",
-   "voice": "M2",
-   "text": "医生，我的手什么时候能好？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F1",
-   "text": "这个星期不能打球，下个星期可以慢慢地跑步，一个月后再打球。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "男的什么时候可以打球？"
-  },
-  {
-   "clip": "q17",
-   "voice": "M2",
-   "text": "医生，我的手什么时候能好？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F1",
-   "text": "这个星期不能打球，下个星期可以慢慢地跑步，一个月后再打球。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "男的什么时候可以打球？"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "第十八题。"
-  },
-  {
-   "clip": "q18",
-   "voice": "F2",
-   "text": "你现在还有什么爱好吗？"
-  },
-  {
-   "clip": "q18",
-   "voice": "M2",
-   "text": "我小时候喜欢画画，上中学后爱上了踢足球，现在工作忙，就是在网上看看球。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "男的现在经常做什么？"
-  },
-  {
-   "clip": "q18",
-   "voice": "F2",
-   "text": "你现在还有什么爱好吗？"
-  },
-  {
-   "clip": "q18",
-   "voice": "M2",
-   "text": "我小时候喜欢画画，上中学后爱上了踢足球，现在工作忙，就是在网上看看球。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "男的现在经常做什么？"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "第十九题。"
-  },
-  {
-   "clip": "q19",
-   "voice": "M2",
-   "text": "你游泳游得真好，学了几年了？"
-  },
-  {
-   "clip": "q19",
-   "voice": "F1",
-   "text": "我七岁开始学，今年二十二。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "女的学了多少年游泳？"
-  },
-  {
-   "clip": "q19",
-   "voice": "M2",
-   "text": "你游泳游得真好，学了几年了？"
-  },
-  {
-   "clip": "q19",
-   "voice": "F1",
-   "text": "我七岁开始学，今年二十二。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "女的学了多少年游泳？"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "第二十题。"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "你怎么不吃肉？不喜欢吗？"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "喜欢，但是医生让我多吃菜和鱼，少吃肉。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "医生让男的多吃什么？"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "你怎么不吃肉？不喜欢吗？"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "喜欢，但是医生让我多吃菜和鱼，少吃肉。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "医生让男的多吃什么？"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "第二十一题。"
-  },
-  {
-   "clip": "q21",
-   "voice": "M2",
-   "text": "昨天晚上的足球你看了吗？"
-  },
-  {
-   "clip": "q21",
-   "voice": "F2",
-   "text": "看到一半我就睡着了，今天上班的时候小李告诉我是三比二。"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "女的为什么没看完？"
-  },
-  {
-   "clip": "q21",
-   "voice": "M2",
-   "text": "昨天晚上的足球你看了吗？"
-  },
-  {
-   "clip": "q21",
-   "voice": "F2",
-   "text": "看到一半我就睡着了，今天上班的时候小李告诉我是三比二。"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "女的为什么没看完？"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "第二十二题。"
-  },
-  {
-   "clip": "q22",
-   "voice": "F1",
-   "text": "听说你每天走路上班？"
-  },
-  {
-   "clip": "q22",
-   "voice": "M1",
-   "text": "对，医生说我运动太少。走路要五十分钟，比坐车多半个小时。"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "男的坐车上班要多长时间？"
-  },
-  {
-   "clip": "q22",
-   "voice": "F1",
-   "text": "听说你每天走路上班？"
-  },
-  {
-   "clip": "q22",
-   "voice": "M1",
-   "text": "对，医生说我运动太少。走路要五十分钟，比坐车多半个小时。"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "男的坐车上班要多长时间？"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "第二十三题。"
-  },
-  {
-   "clip": "q23",
-   "voice": "M1",
-   "text": "你眼睛怎么这么红？"
-  },
-  {
-   "clip": "q23",
-   "voice": "F2",
-   "text": "昨天晚上看手机看到两点，现在眼睛很疼。"
-  },
-  {
-   "clip": "q23",
-   "voice": "M1",
-   "text": "那你今天别看手机了，早一点儿睡吧。"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "女的眼睛为什么疼？"
-  },
-  {
-   "clip": "q23",
-   "voice": "M1",
-   "text": "你眼睛怎么这么红？"
-  },
-  {
-   "clip": "q23",
-   "voice": "F2",
-   "text": "昨天晚上看手机看到两点，现在眼睛很疼。"
-  },
-  {
-   "clip": "q23",
-   "voice": "M1",
-   "text": "那你今天别看手机了，早一点儿睡吧。"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "女的眼睛为什么疼？"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "第二十四题。"
-  },
-  {
-   "clip": "q24",
-   "voice": "F2",
-   "text": "你女儿学跳舞学得怎么样？"
-  },
-  {
-   "clip": "q24",
-   "voice": "M1",
-   "text": "她学了两个月就不想学了，说太累，现在学唱歌呢。"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "男的女儿现在学什么？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F2",
-   "text": "你女儿学跳舞学得怎么样？"
-  },
-  {
-   "clip": "q24",
-   "voice": "M1",
-   "text": "她学了两个月就不想学了，说太累，现在学唱歌呢。"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "男的女儿现在学什么？"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "第二十五题。"
-  },
-  {
-   "clip": "q25",
-   "voice": "M1",
-   "text": "你爷爷身体真好，他今年多大了？"
-  },
-  {
-   "clip": "q25",
-   "voice": "F1",
-   "text": "七十五了，他每天早上走路一个小时，下午还跟朋友们打球。"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "女的爷爷每天下午做什么？"
-  },
-  {
-   "clip": "q25",
-   "voice": "M1",
-   "text": "你爷爷身体真好，他今年多大了？"
-  },
-  {
-   "clip": "q25",
-   "voice": "F1",
-   "text": "七十五了，他每天早上走路一个小时，下午还跟朋友们打球。"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "女的爷爷每天下午做什么？"
-  }
- ]
+ }
 }

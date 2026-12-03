@@ -7,15 +7,19 @@ entirely new: their items are in `_source/forms456.py`, and their pictures are d
 form's own palette.
 
 Sources: the HSK 3.0 word lists for levels 1 and 2 (300 + 200 words, hsk.wordswing.com/vocabulary, the same lists the
-Workshop decks use) and the public descriptions of the 3.0 papers. No official 3.0 sample paper was available, so the
-part layout follows those descriptions and needs a teacher's review. Every sentence, key and picture is original. Items
+Workshop decks use; they equal the official lists) and the official sample paper: 汉考国际, 《新版HSK（1-6级）考试结构与样题示例》,
+2025-12 (<https://confucio.unimc.it/it/certificazioni/HSK16.pdf>, pages 2–7 HSK 1, 8–13 HSK 2), with the word and
+character tables of 《HSK考试大纲》 (中外语言交流合作中心, 2025-11). The pack was designed on 2026-11-19 from third-party
+descriptions and checked against the sample on 2026-12-03: parts, counts, numbering and pinyin matched, except HSK 1
+Listening Part 2, which was rewritten that day as the sample has it (a question is heard, 今天天气怎么样？, and the reply
+that fits is chosen from three printed ones, 非常热). Every sentence, key and picture is original. Items
 the 3.0 paper kept come from the HSK 2.0 forms (frozen in `_source/hsk20/`; the 2.0 packs are archived), reworded where a word left the
 syllabus (`OVERRIDES` and `TEXT_FIXES` in `_source/content.py`). Forms 04–06 copy only the shared worked examples of
 form 01. In every six-entry bank of these forms, one entry belongs to the worked example, as on the paper.
 
 | Level | Listening | Reading | Writing | Minutes |
 | --- | --- | --- | --- | --- |
-| HSK 1 | 20: word → 3 pictures, sentence → word, dialogue → picture bank, statement + question | 20: sentence → picture, question → answer, fill the blank, text + ★ question | none | 15 + 25 (40) |
+| HSK 1 | 20: word → 3 pictures, heard question → printed reply, dialogue → picture bank, statement + question | 20: sentence → picture, question → answer, fill the blank, text + ★ question | none | 15 + 25 (40) |
 | HSK 2 | 25: sentence → 3 pictures, dialogues → pictures (2 × 5), dialogue + question (10) | 25: sentence → picture, fill the blank, sentence matching (2 × 5), text + ★ question | 10: pick the missing component (5), type the character from its pinyin (5) | 20 + 30 + 10 (60) |
 
 Every word printed or heard is checked against the deck lists in `scripts/build/language-decks/lists.mjs` (plus the names
@@ -38,18 +42,29 @@ Rebuild from the repository root:
 
 ```powershell
 python -B -X utf8 MockExmps/hsk-mocks/_source/build.py   # pack (stops on any validation error)
-python scripts/audio/generate-hsk3-audio.py <slug ...>    # only the forms whose listening text changed (Kokoro env, see generate-hsk-audio.py)
+# recordings, audio revision 2 (CosyVoice 3 through VoiceStudio): only the forms whose listening text changed
+& "$env:APPDATA/OmniVoice/engines/cosyvoice/CosyVoice/.venv/Scripts/python.exe" -B scripts/audio/generate-hsk-audio-v2.py <slug ...>
+# hear every take (VoiceStudio's Python, pypinyin on PYTHONPATH; see the script); repeat both until it gives no new seed
+python -B scripts/audio/validate-hsk-cosy.py --reseed MockExmps/hsk-mocks/audio/<slug>.lines.json
 node scripts/build/build-hsk-mocks.mjs                     # site definitions, pictures and catalogue
 ```
 
+Recordings: `assets/hsk-audio-v2` (audio revision 2, owner 2026-12-03: "use cosy … more realistic"). Every line is a
+Fun-CosyVoice3-0.5B clone of one of three designed, synthetic reference voices in `audio/voices/` (a narrator, a woman,
+a man; `scripts/audio/design-hsk-mock-voices.py`), brought to a slow HSK 1 or HSK 2 pace. `audio/<slug>.lines.json`
+lists the takes and `<slug>.lines.validation.json` what Whisper still flags. Revision 1 (Kokoro,
+`scripts/audio/generate-hsk3-audio.py`, `assets/hsk-audio`) is frozen: sittings started on it keep playing it.
+
 Known limits:
 
-- Old attempts and practice results keep their snapshot, but they share slugs, question ids and audio file names with
-  the new forms. A 2.0 HSK 2 sitting still in progress would ask for a fourth track that no longer exists.
-- The Listening audio is synthetic (Kokoro) and has had no human listening review (`humanListeningReview: false`).
+- Old attempts and practice results keep their snapshot and their recordings: a sitting plays the audio revision in
+  its snapshot (0 = the HSK 2.0 paper, `assets/hsk-audio-legacy`; 1 = Kokoro; 2 = CosyVoice). HSK 1 definitions are
+  version 3 since Part 2 changed; HSK 2 stays 2.
+- The Listening audio is synthetic (CosyVoice) and has had no human listening review (`humanListeningReview: false`).
+- The rewritten HSK 1 Part 2 (30 items) had a blind solve by a second model but no teacher's review.
 - HSK 1 Reading 1, form 1: the 看书 sentence reuses a 2.0 picture of a man reading a newspaper.
 - Forms 04–06 were rechecked the same day (pinyin, pictures, a key-free re-read, a Whisper round trip, a blind solve by
   a second model; detail in `docs/project/exams/hsk.md`) but have had no teacher's review yet.
-- Kokoro cannot say some words on their own: 饺子 in any voice, 米饭 in the woman's (form 01 L1 now starts with the man).
-  Hear a new single-word L1 item through Whisper before keeping it.
-- The free HSK 1 half mock (`MockExmps/free`) is still in the HSK 2.0 format.
+- Whisper is weak on single words: a flagged L1 word in a `.lines.validation.json` means "listen", not "wrong".
+- The free HSK 1 half mock (`MockExmps/free`) is an HSK 3.0 paper since 2026-12-03 and is recorded by the same script
+  (`--free`).

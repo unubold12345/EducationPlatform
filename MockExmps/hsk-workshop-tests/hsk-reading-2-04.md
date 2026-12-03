@@ -120,7 +120,7 @@ Original practice material, not an official paper. One answer per question.
 - B: 那你帮我问问他吧。 (Nà nǐ bāng wǒ wènwen tā ba.)
 - C: 来了三次车，我都没上去。 (Lái le sān cì chē, wǒ dōu méi shàngqu.)
 - D: 我准备下午送它去看医生。 (Wǒ zhǔnbèi xiàwǔ sòng tā qù kàn yīshēng.)
-- E: 明天早上我们可以多睡一会儿。 (Míngtiān zǎoshang wǒmen kěyǐ duō shuì yíhuìr.)
+- E: 从这儿坐车去，十分钟就到了。 (Cóng zhèr zuò chē qù, shí fēnzhōng jiù dào le.)
 - F: 我们已经一年多没见面了。 (Wǒmen yǐjīng yì nián duō méi jiànmiàn le.)
 
 **16**　我的手表慢了五分钟。
@@ -141,7 +141,7 @@ Original practice material, not an official paper. One answer per question.
 **19**　这家酒店离机场很近。
 
 
-**Key: E** — Нисэх буудал ойрхон тул өглөө удаан унтаж болно.
+**Key: E** — Нисэх буудал ойрхон: машинаар арван минут.
 
 **20**　坐地铁的人太多了。
 

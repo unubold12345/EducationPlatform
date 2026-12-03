@@ -5,7 +5,7 @@ TEST = {
     'summary': 'Орон сууц, хэл сурах, хувцас ба өнгө, шинэ жил, утас',
     'R1': {
         'items': [
-            ('这条裤子太长了，我穿不了。', 'Zhè tiáo kùzi tài cháng le, wǒ chuān bu liǎo.', ('trousers', 'A pair of trousers'), 'Урт өмдний тухай.'),
+            ('这条裤子是妈妈上个星期给我买的。', 'Zhè tiáo kùzi shì māma shàng ge xīngqī gěi wǒ mǎi de.', ('trousers', 'A pair of trousers'), 'Ээжийн авч өгсөн өмдний тухай.'),
             ('这些花是丈夫送给她的。', 'Zhèxiē huā shì zhàngfu sòng gěi tā de.', ('flowers', 'Flowers'), 'Нөхрийн өгсөн цэцэг.'),
             ('他每天晚上都在网上学习汉语。', 'Tā měi tiān wǎnshang dōu zài wǎngshàng xuéxí Hànyǔ.', ('computer', 'A computer'), 'Интернэтээр суралцахад компьютер хэрэглэнэ.'),
             ('听了这件事，她高兴地笑了。', 'Tīng le zhè jiàn shì, tā gāoxìng de xiào le.', ('laughing', 'Two people laughing'), 'Баярлаж инээсэн.'),

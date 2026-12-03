@@ -6,8 +6,9 @@
 // The figures get their own public folder because build-entrance-mocks.mjs and build-hsk-mocks.mjs delete and
 // rebuild theirs; the pack's planned paths are rewritten here. The shared HSK worked examples stay where the HSK
 // build puts them (/exam-assets/hsk/examples). Rebuild the pack first (python -B MockExmps/free/_source/build.py),
-// then run `node scripts/build/build-free-mocks.mjs`, then `python scripts/audio/generate-free-audio.py` if a listening script changed.
-import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+// then run `node scripts/build/build-free-mocks.mjs`, then `python scripts/audio/generate-free-audio.py` if a listening script changed
+// (hsk1-free: scripts/audio/generate-hsk-audio-v2.py --free).
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PACK = join("MockExmps", "free");
@@ -34,6 +35,9 @@ const PLANNED = [
   { prefix: /^\/ielts-mocks\/(ielts-free)\/([\w.-]+\.svg)$/, source: (_slug, name) => join(PACK, "ielts", "images", "ielts-free", name) },
 ];
 const SHARED = /^\/exam-assets\/hsk\/examples\/[\w.-]+\.svg$/;
+// Pictures of a paper's earlier version, which finished sittings of it still show: hsk1-free was an HSK 2.0 paper
+// until 2026-12-03 (definition version 1), and its results name these files in the same public folder.
+const KEPT = { "hsk1-free": join(PACK, "hsk", "legacy-2.0", "images") };
 
 const problems = [];
 const fail = message => problems.push(message);
@@ -79,6 +83,12 @@ for (const mock of MOCKS) {
   mkdirSync(join(PUBLIC, mock.slug), { recursive: true });
   const copied = new Set();
   const content = relocate(raw, mock.slug, copied);
+  for (const name of KEPT[mock.slug] ? readdirSync(KEPT[mock.slug]).filter(file => file.endsWith(".svg")) : []) {
+    const target = join(PUBLIC, mock.slug, name);
+    if (copied.has(target)) fail(`${mock.slug}: ${name} is both a current and a kept picture`);
+    copyFileSync(join(KEPT[mock.slug], name), target);
+    copied.add(target);
+  }
   if (!copied.size) rmSync(join(PUBLIC, mock.slug), { recursive: true, force: true });
   writeFileSync(join(CONTENT, mock.slug + ".json"), JSON.stringify(content, null, 1) + "\n");
   let entry;

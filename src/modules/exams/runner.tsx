@@ -184,7 +184,7 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
   // Every timed programme but ЭЕШ now sits in the answer-sheet layout; JLPT, HSK, TOPIK and TOEFL draw their own pages in it.
   const chrome:SheetChrome={title:attempt.title,stageIndex:attempt.stageIndex,timeline:attempt.timeline,instructions:stage.instructions,clock,status,end:endButton,admin:skipButtons};
   const shared={stage,slug:attempt.slug,attemptId:attempt.id,elapsed:Math.max(0,elapsed),answers,flags,disabled:conflict,onChange:changeFor,onFlag:flagFor,chrome};
-  if(hsk)return <div className="exam-session sheet-session">{alerts}<HskSection key={stage.id} {...shared}/></div>;
+  if(hsk)return <div className="exam-session sheet-session">{alerts}<HskSection key={stage.id} {...shared} version={attempt.audioRevision??1}/></div>;
   if(topik)return <div className="exam-session sheet-session">{alerts}<TopikSection key={stage.id} {...shared}/></div>;
   if(toefl)return <div className="exam-session sheet-session">{alerts}<ToeflSection key={stage.id} {...shared} remaining={remaining} onRecording={blob=>void uploadRecording(blob,stage.id)}/></div>;
   // SAT and IELTS: one sheet row for the stage; Listening follows the recording, so its sheet only shows progress.

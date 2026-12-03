@@ -232,11 +232,11 @@
      "key": "L2",
      "id": "hsk-l-2",
      "layout": "L4",
-     "title": "第二部分 · Үг сонгох",
-     "domain": "听力二 · Өгүүлбэр, үг",
+     "title": "第二部分 · Асуултад хариулах",
+     "domain": "听力二 · Асуулт, хариулт",
      "task": "听录音，选择正确的答案。",
-     "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
-     "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+     "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
+     "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
      "audio": [
       "听录音，选择正确的答案。",
       "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
@@ -245,25 +245,25 @@
       "choices": [
        {
         "label": "A",
-        "text": "水",
-        "pinyin": "shuǐ"
+        "text": "对，我是",
+        "pinyin": "duì, wǒ shì"
        },
        {
         "label": "B",
-        "text": "茶",
-        "pinyin": "chá"
+        "text": "不客气",
+        "pinyin": "bú kèqi"
        },
        {
         "label": "C",
-        "text": "牛奶",
-        "pinyin": "niúnǎi"
+        "text": "在学校",
+        "pinyin": "zài xuéxiào"
        }
       ],
       "answer": "A",
       "turns": [
        {
-        "text": "我想喝水。",
-        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "text": "请问，你是王老师吗？",
+        "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
         "role": "woman"
        }
       ]
@@ -277,32 +277,32 @@
         "C"
        ],
        "answer": "B",
-       "answerDisplay": "B · 牛奶 (niúnǎi)",
+       "answerDisplay": "B · 我是中国人 (wǒ shì Zhōngguó rén)",
        "choices": [
         {
          "label": "A",
-         "text": "茶",
-         "pinyin": "chá"
+         "text": "在学校",
+         "pinyin": "zài xuéxiào"
         },
         {
          "label": "B",
-         "text": "牛奶",
-         "pinyin": "niúnǎi"
+         "text": "我是中国人",
+         "pinyin": "wǒ shì Zhōngguó rén"
         },
         {
          "label": "C",
-         "text": "水",
-         "pinyin": "shuǐ"
+         "text": "很高兴",
+         "pinyin": "hěn gāoxìng"
         }
        ],
        "turns": [
         {
-         "text": "我想喝一杯牛奶。",
-         "pinyin": "Wǒ xiǎng hē yì bēi niúnǎi.",
+         "text": "你是哪国人？",
+         "pinyin": "Nǐ shì nǎ guó rén?",
          "role": "woman"
         }
        ],
-       "explanation": "“I'd like a glass of milk”: B 牛奶."
+       "explanation": "“Which country are you from?”: B 我是中国人 names a country."
       },
       {
        "n": 7,
@@ -312,32 +312,32 @@
         "C"
        ],
        "answer": "C",
-       "answerDisplay": "C · 超市 (chāoshì)",
+       "answerDisplay": "C · 五口人 (wǔ kǒu rén)",
        "choices": [
         {
          "label": "A",
-         "text": "商店",
-         "pinyin": "shāngdiàn"
+         "text": "在北京",
+         "pinyin": "zài Běijīng"
         },
         {
          "label": "B",
-         "text": "书店",
-         "pinyin": "shūdiàn"
+         "text": "很漂亮",
+         "pinyin": "hěn piàoliang"
         },
         {
          "label": "C",
-         "text": "超市",
-         "pinyin": "chāoshì"
+         "text": "五口人",
+         "pinyin": "wǔ kǒu rén"
         }
        ],
        "turns": [
         {
-         "text": "明天我们去超市买东西。",
-         "pinyin": "Míngtiān wǒmen qù chāoshì mǎi dōngxi.",
+         "text": "你家有几口人？",
+         "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
          "role": "man"
         }
        ],
-       "explanation": "They will go to the supermarket: C 超市."
+       "explanation": "“How many people are in your family?”: C 五口人."
       },
       {
        "n": 8,
@@ -347,32 +347,32 @@
         "C"
        ],
        "answer": "A",
-       "answerDisplay": "A · 八岁 (bā suì)",
+       "answerDisplay": "A · 九点半 (jiǔ diǎn bàn)",
        "choices": [
         {
          "label": "A",
-         "text": "八岁",
-         "pinyin": "bā suì"
+         "text": "九点半",
+         "pinyin": "jiǔ diǎn bàn"
         },
         {
          "label": "B",
-         "text": "六岁",
-         "pinyin": "liù suì"
+         "text": "星期天",
+         "pinyin": "xīngqītiān"
         },
         {
          "label": "C",
-         "text": "十岁",
-         "pinyin": "shí suì"
+         "text": "三月八号",
+         "pinyin": "sān yuè bā hào"
         }
        ],
        "turns": [
         {
-         "text": "我的妹妹今年八岁。",
-         "pinyin": "Wǒ de mèimei jīnnián bā suì.",
+         "text": "现在几点了？",
+         "pinyin": "Xiànzài jǐ diǎn le?",
          "role": "woman"
         }
        ],
-       "explanation": "The sister is eight: A 八岁."
+       "explanation": "“What time is it now?”: A 九点半 is a clock time; B is a day and C a date."
       },
       {
        "n": 9,
@@ -382,32 +382,32 @@
         "C"
        ],
        "answer": "B",
-       "answerDisplay": "B · 出租车 (chūzūchē)",
+       "answerDisplay": "B · 在医院 (zài yīyuàn)",
        "choices": [
         {
          "label": "A",
-         "text": "火车",
-         "pinyin": "huǒchē"
+         "text": "六点下班",
+         "pinyin": "liù diǎn xiàbān"
         },
         {
          "label": "B",
-         "text": "出租车",
-         "pinyin": "chūzūchē"
+         "text": "在医院",
+         "pinyin": "zài yīyuàn"
         },
         {
          "label": "C",
-         "text": "飞机",
-         "pinyin": "fēijī"
+         "text": "坐出租车",
+         "pinyin": "zuò chūzūchē"
         }
        ],
        "turns": [
         {
-         "text": "他今天坐出租车上班。",
-         "pinyin": "Tā jīntiān zuò chūzūchē shàngbān.",
+         "text": "你爸爸在哪儿工作？",
+         "pinyin": "Nǐ bàba zài nǎr gōngzuò?",
          "role": "man"
         }
        ],
-       "explanation": "He goes to work by taxi today: B 出租车."
+       "explanation": "“Where does your father work?”: B 在医院 names the place."
       },
       {
        "n": 10,
@@ -417,32 +417,32 @@
         "C"
        ],
        "answer": "A",
-       "answerDisplay": "A · 做饭 (zuò fàn)",
+       "answerDisplay": "A · 去书店 (qù shūdiàn)",
        "choices": [
         {
          "label": "A",
-         "text": "做饭",
-         "pinyin": "zuò fàn"
+         "text": "去书店",
+         "pinyin": "qù shūdiàn"
         },
         {
          "label": "B",
-         "text": "睡觉",
-         "pinyin": "shuìjiào"
+         "text": "坐火车",
+         "pinyin": "zuò huǒchē"
         },
         {
          "label": "C",
-         "text": "看书",
-         "pinyin": "kàn shū"
+         "text": "和朋友",
+         "pinyin": "hé péngyou"
         }
        ],
        "turns": [
         {
-         "text": "下午我在家做饭。",
-         "pinyin": "Xiàwǔ wǒ zài jiā zuò fàn.",
+         "text": "明天你去哪儿？",
+         "pinyin": "Míngtiān nǐ qù nǎr?",
          "role": "woman"
         }
        ],
-       "explanation": "She cooks at home in the afternoon: A 做饭."
+       "explanation": "“Where are you going tomorrow?”: A 去书店 names the place."
       }
      ]
     },
@@ -559,18 +559,18 @@
        "turns": [
         {
          "speaker": "男",
-         "text": "这个杯子多少钱？",
-         "pinyin": "Zhège bēizi duōshao qián?",
+         "text": "这儿的水果好吃吗？",
+         "pinyin": "Zhèr de shuǐguǒ hǎochī ma?",
          "role": "man"
         },
         {
          "speaker": "女",
-         "text": "十块钱。",
-         "pinyin": "Shí kuài qián.",
+         "text": "很好吃，你买一点儿吧。",
+         "pinyin": "Hěn hǎochī, nǐ mǎi yìdiǎnr ba.",
          "role": "woman"
         }
        ],
-       "explanation": "They are asking about a cup's price in a shop; B shows a shop."
+       "explanation": "They are talking about the fruit on sale; B shows a shop counter with fruit."
       },
       {
        "n": 13,
@@ -593,12 +593,12 @@
         },
         {
          "speaker": "男",
-         "text": "我很冷。",
-         "pinyin": "Wǒ hěn lěng.",
+         "text": "医生，我生病了。",
+         "pinyin": "Yīshēng, wǒ shēngbìng le.",
          "role": "man"
         }
        ],
-       "explanation": "The woman asks how he feels and he says he is cold; C shows a doctor and patient."
+       "explanation": "He tells the doctor that he is ill; C shows a doctor and a patient."
       },
       {
        "n": 14,
@@ -1033,10 +1033,10 @@
        "answer": "A",
        "answerDisplay": "A",
        "line": {
-        "text": "我妈妈是医生，她在医院工作。",
-        "pinyin": "Wǒ māma shì yīshēng, tā zài yīyuàn gōngzuò."
+        "text": "王医生在北京的医院工作。",
+        "pinyin": "Wáng yīshēng zài Běijīng de yīyuàn gōngzuò."
        },
-       "explanation": "The sentence describes a doctor; A shows a doctor."
+       "explanation": "The sentence is about a doctor; A shows a doctor."
       },
       {
        "n": 25,
@@ -1266,13 +1266,13 @@
         "E",
         "F"
        ],
-       "answer": "D",
-       "answerDisplay": "D · 名字",
+       "answer": "E",
+       "answerDisplay": "E · 看见",
        "line": {
-        "text": "你写（　）吗？",
-        "pinyin": "Nǐ xiě (　) ma?"
+        "text": "昨天我在商店（　）你妈妈了。",
+        "pinyin": "Zuótiān wǒ zài shāngdiàn (　) nǐ māma le."
        },
-       "explanation": "“你写名字吗？” asks whether you write your name; D is 名字."
+       "explanation": "“昨天我在商店看见你妈妈了” says I saw your mother in the shop; E is 看见. (The worked example uses 名字.)"
       },
       {
        "n": 32,

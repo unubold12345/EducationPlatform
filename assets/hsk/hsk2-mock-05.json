@@ -1,13 +1,14 @@
 {
   "slug": "hsk2-mock-05",
   "version": 2,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 2 · Mock 05",
   "description": "爷爷奶奶家 · Өвөө эмээ, гэр бүл, хоол, гэр",
   "points": 60,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (300-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -547,7 +548,7 @@
           "explanation": "It is the girl's birthday; B shows a birthday cake.",
           "listening": {
             "part": 2,
-            "script": "女：你女儿今天几岁了？\nNǐ nǚ'ér jīntiān jǐ suì le?\n男：她五岁了，今天我们给她过生日。\nTā wǔ suì le, jīntiān wǒmen gěi tā guò shēngrì."
+            "script": "女：你女儿今年几岁了？\nNǐ nǚ'ér jīnnián jǐ suì le?\n男：她五岁了，今天我们给她过生日。\nTā wǔ suì le, jīntiān wǒmen gěi tā guò shēngrì."
           }
         },
         {
@@ -741,7 +742,7 @@
           "explanation": "The table is too small; C shows a table and chairs.",
           "listening": {
             "part": 2,
-            "script": "女：我们家人多，这个桌子太小了。\nWǒmen jiā rén duō, zhège zhuōzi tài xiǎo le.\n男：那我们去商场买一个大的吧。\nNà wǒmen qù shāngchǎng mǎi yí ge dà de ba."
+            "script": "女：我们家人多，桌子太小了。\nWǒmen jiā rén duō, zhuōzi tài xiǎo le.\n男：那我们去商场买一个大的吧。\nNà wǒmen qù shāngchǎng mǎi yí ge dà de ba."
           }
         },
         {
@@ -2596,7 +2597,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-w-1",
-          "prompt": "汉字 (Hànzì)",
+          "prompt": "回家 (huí jiā)",
           "options": [
             "A",
             "B",
@@ -2616,14 +2617,14 @@
           "answers": [
             "D"
           ],
-          "answerDisplay": "D · 宀 → 字",
-          "explanation": "宀 + 子 = 字, as in 汉字 (Hànzì).",
+          "answerDisplay": "D · 宀 → 家",
+          "explanation": "宀 + 豕 = 家, as in 回家 (huí jiā).",
           "hsk": {
             "compose": {
-              "word": "汉字",
-              "pinyin": "Hànzì",
+              "word": "回家",
+              "pinyin": "huí jiā",
               "at": 1,
-              "given": "子",
+              "given": "豕",
               "gap": "top"
             }
           }

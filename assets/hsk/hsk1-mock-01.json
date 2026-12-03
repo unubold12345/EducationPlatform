@@ -1,13 +1,14 @@
 {
   "slug": "hsk1-mock-01",
-  "version": 2,
+  "version": 3,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 1 · Mock 01",
   "description": "在学校和家里 · Сургуулийн өдөр, гэр бүл, хоол, дэлгүүр",
   "points": 40,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -60,9 +61,9 @@
         },
         {
           "id": "hsk-l-2",
-          "title": "第二部分 · Үг сонгох",
+          "title": "第二部分 · Асуултад хариулах",
           "section": "听力 · Сонсох",
-          "instructions": "听录音，选择正确的答案。\nӨгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+          "instructions": "听录音，选择正确的答案。\nАсуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
           "pageMode": "group",
           "hsk": {
             "layout": "L4",
@@ -70,18 +71,18 @@
               "choices": [
                 {
                   "label": "A",
-                  "text": "水",
-                  "pinyin": "shuǐ"
+                  "text": "对，我是",
+                  "pinyin": "duì, wǒ shì"
                 },
                 {
                   "label": "B",
-                  "text": "茶",
-                  "pinyin": "chá"
+                  "text": "不客气",
+                  "pinyin": "bú kèqi"
                 },
                 {
                   "label": "C",
-                  "text": "牛奶",
-                  "pinyin": "niúnǎi"
+                  "text": "在学校",
+                  "pinyin": "zài xuéxiào"
                 }
               ],
               "answer": "A"
@@ -410,11 +411,11 @@
         {
           "id": "hsk1-01-06",
           "number": "6",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -428,40 +429,40 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 牛奶 (niúnǎi)",
-          "explanation": "“I'd like a glass of milk”: B 牛奶.",
+          "answerDisplay": "B · 我是中国人 (wǒ shì Zhōngguó rén)",
+          "explanation": "“Which country are you from?”: B 我是中国人 names a country.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "茶",
-                "pinyin": "chá"
+                "text": "在学校",
+                "pinyin": "zài xuéxiào"
               },
               {
                 "label": "B",
-                "text": "牛奶",
-                "pinyin": "niúnǎi"
+                "text": "我是中国人",
+                "pinyin": "wǒ shì Zhōngguó rén"
               },
               {
                 "label": "C",
-                "text": "水",
-                "pinyin": "shuǐ"
+                "text": "很高兴",
+                "pinyin": "hěn gāoxìng"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我想喝一杯牛奶。\nWǒ xiǎng hē yì bēi niúnǎi."
+            "script": "你是哪国人？\nNǐ shì nǎ guó rén?"
           }
         },
         {
           "id": "hsk1-01-07",
           "number": "7",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -475,40 +476,40 @@
           "answers": [
             "C"
           ],
-          "answerDisplay": "C · 超市 (chāoshì)",
-          "explanation": "They will go to the supermarket: C 超市.",
+          "answerDisplay": "C · 五口人 (wǔ kǒu rén)",
+          "explanation": "“How many people are in your family?”: C 五口人.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "商店",
-                "pinyin": "shāngdiàn"
+                "text": "在北京",
+                "pinyin": "zài Běijīng"
               },
               {
                 "label": "B",
-                "text": "书店",
-                "pinyin": "shūdiàn"
+                "text": "很漂亮",
+                "pinyin": "hěn piàoliang"
               },
               {
                 "label": "C",
-                "text": "超市",
-                "pinyin": "chāoshì"
+                "text": "五口人",
+                "pinyin": "wǔ kǒu rén"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "明天我们去超市买东西。\nMíngtiān wǒmen qù chāoshì mǎi dōngxi."
+            "script": "你家有几口人？\nNǐ jiā yǒu jǐ kǒu rén?"
           }
         },
         {
           "id": "hsk1-01-08",
           "number": "8",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -522,40 +523,40 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 八岁 (bā suì)",
-          "explanation": "The sister is eight: A 八岁.",
+          "answerDisplay": "A · 九点半 (jiǔ diǎn bàn)",
+          "explanation": "“What time is it now?”: A 九点半 is a clock time; B is a day and C a date.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "八岁",
-                "pinyin": "bā suì"
+                "text": "九点半",
+                "pinyin": "jiǔ diǎn bàn"
               },
               {
                 "label": "B",
-                "text": "六岁",
-                "pinyin": "liù suì"
+                "text": "星期天",
+                "pinyin": "xīngqītiān"
               },
               {
                 "label": "C",
-                "text": "十岁",
-                "pinyin": "shí suì"
+                "text": "三月八号",
+                "pinyin": "sān yuè bā hào"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我的妹妹今年八岁。\nWǒ de mèimei jīnnián bā suì."
+            "script": "现在几点了？\nXiànzài jǐ diǎn le?"
           }
         },
         {
           "id": "hsk1-01-09",
           "number": "9",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -569,40 +570,40 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 出租车 (chūzūchē)",
-          "explanation": "He goes to work by taxi today: B 出租车.",
+          "answerDisplay": "B · 在医院 (zài yīyuàn)",
+          "explanation": "“Where does your father work?”: B 在医院 names the place.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "火车",
-                "pinyin": "huǒchē"
+                "text": "六点下班",
+                "pinyin": "liù diǎn xiàbān"
               },
               {
                 "label": "B",
-                "text": "出租车",
-                "pinyin": "chūzūchē"
+                "text": "在医院",
+                "pinyin": "zài yīyuàn"
               },
               {
                 "label": "C",
-                "text": "飞机",
-                "pinyin": "fēijī"
+                "text": "坐出租车",
+                "pinyin": "zuò chūzūchē"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "他今天坐出租车上班。\nTā jīntiān zuò chūzūchē shàngbān."
+            "script": "你爸爸在哪儿工作？\nNǐ bàba zài nǎr gōngzuò?"
           }
         },
         {
           "id": "hsk1-01-10",
           "number": "10",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -616,30 +617,30 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 做饭 (zuò fàn)",
-          "explanation": "She cooks at home in the afternoon: A 做饭.",
+          "answerDisplay": "A · 去书店 (qù shūdiàn)",
+          "explanation": "“Where are you going tomorrow?”: A 去书店 names the place.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "做饭",
-                "pinyin": "zuò fàn"
+                "text": "去书店",
+                "pinyin": "qù shūdiàn"
               },
               {
                 "label": "B",
-                "text": "睡觉",
-                "pinyin": "shuìjiào"
+                "text": "坐火车",
+                "pinyin": "zuò huǒchē"
               },
               {
                 "label": "C",
-                "text": "看书",
-                "pinyin": "kàn shū"
+                "text": "和朋友",
+                "pinyin": "hé péngyou"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "下午我在家做饭。\nXiàwǔ wǒ zài jiā zuò fàn."
+            "script": "明天你去哪儿？\nMíngtiān nǐ qù nǎr?"
           }
         },
         {
@@ -704,10 +705,10 @@
             "B"
           ],
           "answerDisplay": "B",
-          "explanation": "They are asking about a cup's price in a shop; B shows a shop.",
+          "explanation": "They are talking about the fruit on sale; B shows a shop counter with fruit.",
           "listening": {
             "part": 3,
-            "script": "男：这个杯子多少钱？\nZhège bēizi duōshao qián?\n女：十块钱。\nShí kuài qián."
+            "script": "男：这儿的水果好吃吗？\nZhèr de shuǐguǒ hǎochī ma?\n女：很好吃，你买一点儿吧。\nHěn hǎochī, nǐ mǎi yìdiǎnr ba."
           }
         },
         {
@@ -738,10 +739,10 @@
             "C"
           ],
           "answerDisplay": "C",
-          "explanation": "The woman asks how he feels and he says he is cold; C shows a doctor and patient.",
+          "explanation": "He tells the doctor that he is ill; C shows a doctor and a patient.",
           "listening": {
             "part": 3,
-            "script": "女：你怎么了？\nNǐ zěnme le?\n男：我很冷。\nWǒ hěn lěng."
+            "script": "女：你怎么了？\nNǐ zěnme le?\n男：医生，我生病了。\nYīshēng, wǒ shēngbìng le."
           }
         },
         {
@@ -1375,7 +1376,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-1",
-          "prompt": "我妈妈是医生，她在医院工作。",
+          "prompt": "王医生在北京的医院工作。",
           "options": [
             "A",
             "B",
@@ -1396,11 +1397,11 @@
             "A"
           ],
           "answerDisplay": "A",
-          "explanation": "The sentence describes a doctor; A shows a doctor.",
+          "explanation": "The sentence is about a doctor; A shows a doctor.",
           "hsk": {
             "line": {
-              "text": "我妈妈是医生，她在医院工作。",
-              "pinyin": "Wǒ māma shì yīshēng, tā zài yīyuàn gōngzuò."
+              "text": "王医生在北京的医院工作。",
+              "pinyin": "Wáng yīshēng zài Běijīng de yīyuàn gōngzuò."
             }
           }
         },
@@ -1627,7 +1628,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-3",
-          "prompt": "你写（　）吗？",
+          "prompt": "昨天我在商店（　）你妈妈了。",
           "options": [
             "A",
             "B",
@@ -1645,14 +1646,14 @@
             "F"
           ],
           "answers": [
-            "D"
+            "E"
           ],
-          "answerDisplay": "D · 名字",
-          "explanation": "“你写名字吗？” asks whether you write your name; D is 名字.",
+          "answerDisplay": "E · 看见",
+          "explanation": "“昨天我在商店看见你妈妈了” says I saw your mother in the shop; E is 看见. (The worked example uses 名字.)",
           "hsk": {
             "line": {
-              "text": "你写（　）吗？",
-              "pinyin": "Nǐ xiě (　) ma?"
+              "text": "昨天我在商店（　）你妈妈了。",
+              "pinyin": "Zuótiān wǒ zài shāngdiàn (　) nǐ māma le."
             }
           }
         },

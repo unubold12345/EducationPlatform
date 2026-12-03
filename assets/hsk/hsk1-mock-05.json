@@ -1,13 +1,14 @@
 {
   "slug": "hsk1-mock-05",
-  "version": 2,
+  "version": 3,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 1 · Mock 05",
   "description": "去商店买东西 · Дэлгүүр, үнэ, хувцас, цаг агаар",
   "points": 40,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -60,9 +61,9 @@
         },
         {
           "id": "hsk-l-2",
-          "title": "第二部分 · Үг сонгох",
+          "title": "第二部分 · Асуултад хариулах",
           "section": "听力 · Сонсох",
-          "instructions": "听录音，选择正确的答案。\nӨгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+          "instructions": "听录音，选择正确的答案。\nАсуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
           "pageMode": "group",
           "hsk": {
             "layout": "L4",
@@ -70,18 +71,18 @@
               "choices": [
                 {
                   "label": "A",
-                  "text": "水",
-                  "pinyin": "shuǐ"
+                  "text": "对，我是",
+                  "pinyin": "duì, wǒ shì"
                 },
                 {
                   "label": "B",
-                  "text": "茶",
-                  "pinyin": "chá"
+                  "text": "不客气",
+                  "pinyin": "bú kèqi"
                 },
                 {
                   "label": "C",
-                  "text": "牛奶",
-                  "pinyin": "niúnǎi"
+                  "text": "在学校",
+                  "pinyin": "zài xuéxiào"
                 }
               ],
               "answer": "A"
@@ -410,11 +411,11 @@
         {
           "id": "hsk1-05-06",
           "number": "6",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -429,13 +430,13 @@
             "B"
           ],
           "answerDisplay": "B · 二百块 (èrbǎi kuài)",
-          "explanation": "The clothes cost two hundred: B 二百块.",
+          "explanation": "“How much is this piece of clothing?”: B 二百块 is a price.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "一百块",
-                "pinyin": "yìbǎi kuài"
+                "text": "很好看",
+                "pinyin": "hěn hǎokàn"
               },
               {
                 "label": "B",
@@ -444,24 +445,24 @@
               },
               {
                 "label": "C",
-                "text": "两千块",
-                "pinyin": "liǎngqiān kuài"
+                "text": "三件",
+                "pinyin": "sān jiàn"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "这件衣服二百块。\nZhè jiàn yīfu èrbǎi kuài."
+            "script": "这件衣服多少钱？\nZhè jiàn yīfu duōshao qián?"
           }
         },
         {
           "id": "hsk1-05-07",
           "number": "7",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -473,89 +474,42 @@
             "C"
           ],
           "answers": [
-            "A"
+            "C"
           ],
-          "answerDisplay": "A · 很便宜 (hěn piányi)",
-          "explanation": "The apples are cheap: A 很便宜.",
+          "answerDisplay": "C · 一些水果 (yìxiē shuǐguǒ)",
+          "explanation": "“What do you want to buy?”: C 一些水果.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
+                "text": "去超市",
+                "pinyin": "qù chāoshì"
+              },
+              {
+                "label": "B",
                 "text": "很便宜",
                 "pinyin": "hěn piányi"
               },
               {
-                "label": "B",
-                "text": "很贵",
-                "pinyin": "hěn guì"
-              },
-              {
                 "label": "C",
-                "text": "不好吃",
-                "pinyin": "bù hǎochī"
+                "text": "一些水果",
+                "pinyin": "yìxiē shuǐguǒ"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "超市里的苹果很便宜。\nChāoshì li de píngguǒ hěn piányi."
+            "script": "你想买什么？\nNǐ xiǎng mǎi shénme?"
           }
         },
         {
           "id": "hsk1-05-08",
           "number": "8",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
-          "options": [
-            "A",
-            "B",
-            "C"
-          ],
-          "optionLabels": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answers": [
-            "B"
-          ],
-          "answerDisplay": "B · 杯子 (bēizi)",
-          "explanation": "He wants a new cup: B 杯子.",
-          "hsk": {
-            "choices": [
-              {
-                "label": "A",
-                "text": "手机",
-                "pinyin": "shǒujī"
-              },
-              {
-                "label": "B",
-                "text": "杯子",
-                "pinyin": "bēizi"
-              },
-              {
-                "label": "C",
-                "text": "桌子",
-                "pinyin": "zhuōzi"
-              }
-            ]
-          },
-          "listening": {
-            "part": 2,
-            "script": "我想买一个新杯子。\nWǒ xiǎng mǎi yí ge xīn bēizi."
-          }
-        },
-        {
-          "id": "hsk1-05-09",
-          "number": "9",
-          "domain": "听力二 · Өгүүлбэр, үг",
-          "kind": "choice",
-          "points": 1,
-          "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -569,40 +523,40 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 姐姐 (jiějie)",
-          "explanation": "The elder sister wears new clothes: A 姐姐.",
+          "answerDisplay": "A · 不太贵 (bú tài guì)",
+          "explanation": "“Are this shop's things expensive?”: A 不太贵.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "姐姐",
-                "pinyin": "jiějie"
+                "text": "不太贵",
+                "pinyin": "bú tài guì"
               },
               {
                 "label": "B",
-                "text": "妹妹",
-                "pinyin": "mèimei"
+                "text": "不太忙",
+                "pinyin": "bú tài máng"
               },
               {
                 "label": "C",
-                "text": "妈妈",
-                "pinyin": "māma"
+                "text": "不太冷",
+                "pinyin": "bú tài lěng"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "姐姐今天穿了一件新衣服。\nJiějie jīntiān chuān le yí jiàn xīn yīfu."
+            "script": "这个商店的东西贵吗？\nZhège shāngdiàn de dōngxi guì ma?"
           }
         },
         {
-          "id": "hsk1-05-10",
-          "number": "10",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "id": "hsk1-05-09",
+          "number": "9",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -616,30 +570,77 @@
           "answers": [
             "C"
           ],
-          "answerDisplay": "C · 上午 (shàngwǔ)",
-          "explanation": "They go shopping tomorrow morning: C 上午.",
+          "answerDisplay": "C · 超市 (chāoshì)",
+          "explanation": "“Where did you buy the bread?”: C 超市 is a place.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "下午",
-                "pinyin": "xiàwǔ"
+                "text": "昨天",
+                "pinyin": "zuótiān"
               },
               {
                 "label": "B",
-                "text": "中午",
-                "pinyin": "zhōngwǔ"
+                "text": "五块",
+                "pinyin": "wǔ kuài"
               },
               {
                 "label": "C",
-                "text": "上午",
-                "pinyin": "shàngwǔ"
+                "text": "超市",
+                "pinyin": "chāoshì"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "明天上午我和妈妈去买东西。\nMíngtiān shàngwǔ wǒ hé māma qù mǎi dōngxi."
+            "script": "你在哪儿买的面包？\nNǐ zài nǎr mǎi de miànbāo?"
+          }
+        },
+        {
+          "id": "hsk1-05-10",
+          "number": "10",
+          "domain": "听力二 · Асуулт, хариулт",
+          "kind": "choice",
+          "points": 1,
+          "groupId": "hsk-l-2",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "optionLabels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "answerDisplay": "A · 两个 (liǎng ge)",
+          "explanation": "“How many cups do you want?”: A 两个; B is a price and C a time.",
+          "hsk": {
+            "choices": [
+              {
+                "label": "A",
+                "text": "两个",
+                "pinyin": "liǎng ge"
+              },
+              {
+                "label": "B",
+                "text": "两块",
+                "pinyin": "liǎng kuài"
+              },
+              {
+                "label": "C",
+                "text": "两点",
+                "pinyin": "liǎng diǎn"
+              }
+            ]
+          },
+          "listening": {
+            "part": 2,
+            "script": "你要几个杯子？\nNǐ yào jǐ ge bēizi?"
           }
         },
         {

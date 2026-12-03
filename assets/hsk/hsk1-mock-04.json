@@ -1,13 +1,14 @@
 {
   "slug": "hsk1-mock-04",
-  "version": 2,
+  "version": 3,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 1 · Mock 04",
   "description": "新朋友 · Шинэ найз, хичээл, хоол, цаг",
   "points": 40,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -60,9 +61,9 @@
         },
         {
           "id": "hsk-l-2",
-          "title": "第二部分 · Үг сонгох",
+          "title": "第二部分 · Асуултад хариулах",
           "section": "听力 · Сонсох",
-          "instructions": "听录音，选择正确的答案。\nӨгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+          "instructions": "听录音，选择正确的答案。\nАсуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
           "pageMode": "group",
           "hsk": {
             "layout": "L4",
@@ -70,18 +71,18 @@
               "choices": [
                 {
                   "label": "A",
-                  "text": "水",
-                  "pinyin": "shuǐ"
+                  "text": "对，我是",
+                  "pinyin": "duì, wǒ shì"
                 },
                 {
                   "label": "B",
-                  "text": "茶",
-                  "pinyin": "chá"
+                  "text": "不客气",
+                  "pinyin": "bú kèqi"
                 },
                 {
                   "label": "C",
-                  "text": "牛奶",
-                  "pinyin": "niúnǎi"
+                  "text": "在学校",
+                  "pinyin": "zài xuéxiào"
                 }
               ],
               "answer": "A"
@@ -410,11 +411,11 @@
         {
           "id": "hsk1-04-06",
           "number": "6",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -426,89 +427,42 @@
             "C"
           ],
           "answers": [
-            "B"
+            "C"
           ],
-          "answerDisplay": "B · 朋友 (péngyou)",
-          "explanation": "“My new friend is Chinese”: B 朋友.",
+          "answerDisplay": "C · 王老师 (Wáng lǎoshī)",
+          "explanation": "“Who is your teacher?”: C 王老师 names a person.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "同学",
-                "pinyin": "tóngxué"
+                "text": "在学校",
+                "pinyin": "zài xuéxiào"
               },
               {
                 "label": "B",
-                "text": "朋友",
-                "pinyin": "péngyou"
+                "text": "很漂亮",
+                "pinyin": "hěn piàoliang"
               },
               {
                 "label": "C",
-                "text": "老师",
-                "pinyin": "lǎoshī"
+                "text": "王老师",
+                "pinyin": "Wáng lǎoshī"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我的新朋友是中国人。\nWǒ de xīn péngyou shì Zhōngguó rén."
+            "script": "你的老师是谁？\nNǐ de lǎoshī shì shéi?"
           }
         },
         {
           "id": "hsk1-04-07",
           "number": "7",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
-          "options": [
-            "A",
-            "B",
-            "C"
-          ],
-          "optionLabels": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answers": [
-            "C"
-          ],
-          "answerDisplay": "C · 三点 (sān diǎn)",
-          "explanation": "The Chinese class is at three: C 三点.",
-          "hsk": {
-            "choices": [
-              {
-                "label": "A",
-                "text": "两点",
-                "pinyin": "liǎng diǎn"
-              },
-              {
-                "label": "B",
-                "text": "四点",
-                "pinyin": "sì diǎn"
-              },
-              {
-                "label": "C",
-                "text": "三点",
-                "pinyin": "sān diǎn"
-              }
-            ]
-          },
-          "listening": {
-            "part": 2,
-            "script": "我们下午三点上汉语课。\nWǒmen xiàwǔ sān diǎn shàng Hànyǔ kè."
-          }
-        },
-        {
-          "id": "hsk1-04-08",
-          "number": "8",
-          "domain": "听力二 · Өгүүлбэр, үг",
-          "kind": "choice",
-          "points": 1,
-          "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -522,40 +476,40 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 饺子 (jiǎozi)",
-          "explanation": "He likes dumplings: A 饺子.",
+          "answerDisplay": "A · 上午八点 (shàngwǔ bā diǎn)",
+          "explanation": "“What time is your class?”: A 上午八点 is a clock time.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "饺子",
-                "pinyin": "jiǎozi"
+                "text": "上午八点",
+                "pinyin": "shàngwǔ bā diǎn"
               },
               {
                 "label": "B",
-                "text": "包子",
-                "pinyin": "bāozi"
+                "text": "汉语课",
+                "pinyin": "Hànyǔ kè"
               },
               {
                 "label": "C",
-                "text": "米饭",
-                "pinyin": "mǐfàn"
+                "text": "星期一",
+                "pinyin": "xīngqīyī"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我喜欢吃饺子。\nWǒ xǐhuan chī jiǎozi."
+            "script": "你几点上课？\nNǐ jǐ diǎn shàngkè?"
           }
         },
         {
-          "id": "hsk1-04-09",
-          "number": "9",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "id": "hsk1-04-08",
+          "number": "8",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -569,40 +523,40 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 小学 (xiǎoxué)",
-          "explanation": "The daughter goes to primary school: B 小学.",
+          "answerDisplay": "B · 七岁了 (qī suì le)",
+          "explanation": "“How old is your daughter?”: B 七岁了.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "大学",
-                "pinyin": "dàxué"
+                "text": "很漂亮",
+                "pinyin": "hěn piàoliang"
               },
               {
                 "label": "B",
-                "text": "小学",
-                "pinyin": "xiǎoxué"
+                "text": "七岁了",
+                "pinyin": "qī suì le"
               },
               {
                 "label": "C",
-                "text": "中学",
-                "pinyin": "zhōngxué"
+                "text": "在小学",
+                "pinyin": "zài xiǎoxué"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "她的女儿在上小学。\nTā de nǚ'ér zài shàng xiǎoxué."
+            "script": "你女儿多大了？\nNǐ nǚ'ér duō dà le?"
           }
         },
         {
-          "id": "hsk1-04-10",
-          "number": "10",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "id": "hsk1-04-09",
+          "number": "9",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -616,30 +570,77 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 书店 (shūdiàn)",
-          "explanation": "She wants to go to the bookshop: A 书店.",
+          "answerDisplay": "A · 很好看 (hěn hǎokàn)",
+          "explanation": "“How is this book?”: A 很好看 gives an opinion.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "书店",
-                "pinyin": "shūdiàn"
+                "text": "很好看",
+                "pinyin": "hěn hǎokàn"
               },
               {
                 "label": "B",
-                "text": "饭店",
-                "pinyin": "fàndiàn"
+                "text": "二十块",
+                "pinyin": "èrshí kuài"
               },
               {
                 "label": "C",
-                "text": "商店",
-                "pinyin": "shāngdiàn"
+                "text": "在书店",
+                "pinyin": "zài shūdiàn"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "明天我想去书店。\nMíngtiān wǒ xiǎng qù shūdiàn."
+            "script": "这本书怎么样？\nZhè běn shū zěnmeyàng?"
+          }
+        },
+        {
+          "id": "hsk1-04-10",
+          "number": "10",
+          "domain": "听力二 · Асуулт, хариулт",
+          "kind": "choice",
+          "points": 1,
+          "groupId": "hsk-l-2",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "optionLabels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "answerDisplay": "C · 中文 (Zhōngwén)",
+          "explanation": "“What do you want to study?”: C 中文.",
+          "hsk": {
+            "choices": [
+              {
+                "label": "A",
+                "text": "在大学",
+                "pinyin": "zài dàxué"
+              },
+              {
+                "label": "B",
+                "text": "明年",
+                "pinyin": "míngnián"
+              },
+              {
+                "label": "C",
+                "text": "中文",
+                "pinyin": "Zhōngwén"
+              }
+            ]
+          },
+          "listening": {
+            "part": 2,
+            "script": "你想学什么？\nNǐ xiǎng xué shénme?"
           }
         },
         {

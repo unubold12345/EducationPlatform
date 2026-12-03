@@ -1,7 +1,7 @@
 {
  "id": "hsk-listening-2-03",
- "source": "Original synthetic Mandarin practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
- "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "source": "Original synthetic Mandarin practice audio. Every voice: Fun-CosyVoice3-0.5B (FunAudioLLM/CosyVoice, Apache-2.0) run locally through VoiceStudio, cloning designed (synthetic) reference voices.",
+ "modelUrl": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
  "voices": {
   "N": "N-bea4725fb30a.wav",
   "F1": "F1-7daef079d38e.wav",
@@ -16,14 +16,16 @@
   "M1": "A Chinese man in his late twenties with a clearly masculine, friendly baritone voice, speaking natural clear standard Mandarin Putonghua in an everyday conversation.",
   "M2": "A Chinese man in his fifties with a deep calm voice, speaking clear standard Mandarin Putonghua, like a doctor or an office manager."
  },
- "pace": 0.94,
- "steps": 10,
+ "secondsPerSyllable": [
+  0.27,
+  0.36
+ ],
  "humanListeningReview": false,
  "clips": {
   "q01": {
    "file": "listening-2-03-q01.mp3",
-   "seconds": 15.68,
-   "sha256": "445351b2954dcf699cb694b47144b56bb4b81dd5bf0e62c4de69f35f534a9e70",
+   "seconds": 16.39,
+   "sha256": "8f358ec787449c652d3b02f96c0dc9865ca60e609de5de29d3d10c254aa38276",
    "scriptSha256": "86a3210901a90b8a03b3129eb9519eb09733dabf7b53a83837438dd455acde26",
    "voices": [
     "M2",
@@ -32,8 +34,8 @@
   },
   "q02": {
    "file": "listening-2-03-q02.mp3",
-   "seconds": 10.52,
-   "sha256": "8cd8909a8bfc2bc09da8122d83588181b70d971b8f2d793b299f1c20efbe338a",
+   "seconds": 13.18,
+   "sha256": "7d59264fa357ab0048dffd8fbb9460d0241a4cd4472e356405c17c730f5d2546",
    "scriptSha256": "f4699e29cfdaa7305974ab9a4876f3a49a19f31956e0af324cbacc88638ae9f3",
    "voices": [
     "F1",
@@ -42,8 +44,8 @@
   },
   "q03": {
    "file": "listening-2-03-q03.mp3",
-   "seconds": 11.97,
-   "sha256": "d02232e9411ab48e53052c9afbd74d8abe92f7919519d5aa1a69556e56637096",
+   "seconds": 13.3,
+   "sha256": "4d420a5a5ee0a77337e6143731206c982517032f9330ab1523af1dc226f69bc4",
    "scriptSha256": "6c580bc077c39bb30fbc3f84b24119049945e0df73c780cd68f7b1ac7debd486",
    "voices": [
     "M2",
@@ -52,8 +54,8 @@
   },
   "q04": {
    "file": "listening-2-03-q04.mp3",
-   "seconds": 10.66,
-   "sha256": "ce194571327699e6e1c1013d9253796d6439eea71d3b85f076c425174a11e075",
+   "seconds": 11.67,
+   "sha256": "095444579276cfce5f786bb1642963aff26e7a5146306ec7a7f3420104520ba5",
    "scriptSha256": "5e277761f5d9b805fa8643b39ac28ac118da4dd427f57e95de4080b7b412b1cf",
    "voices": [
     "F2",
@@ -62,9 +64,9 @@
   },
   "q05": {
    "file": "listening-2-03-q05.mp3",
-   "seconds": 12.34,
-   "sha256": "82cdd5300acb65cf5eb5031bbb4aea7f29729e0e94a2fcb89664fbf14063000f",
-   "scriptSha256": "f5c50496f1b0ff836b74e51f5dad7f294edcb4fd35bcb2461d9ddef8fad3b563",
+   "seconds": 11.81,
+   "sha256": "ec2e4cf2b42670c7086e67120425704e00292552a721dd8a14abb0c19eb12e87",
+   "scriptSha256": "9945cecea7d36a9888f69fb07bf710fe5dc33cc9e8e6204ca5d5c17208f8326f",
    "voices": [
     "M2",
     "N"
@@ -72,8 +74,8 @@
   },
   "p2": {
    "file": "listening-2-03-p2.mp3",
-   "seconds": 96.94,
-   "sha256": "5339eb6c67223758f86a5b46c0ca316b29d2a1af052def5864dd3dcb8fea3b25",
+   "seconds": 108.07,
+   "sha256": "25bc9ed439e80a6cba385ecf8f88fb7f4dc783eab6bf253522a0f0de90429ae1",
    "scriptSha256": "4fd829e7dc0d1c9bddeddaa8257d7912e336dedab94252089130b884e8ec1a06",
    "voices": [
     "F2",
@@ -83,8 +85,8 @@
   },
   "p3": {
    "file": "listening-2-03-p3.mp3",
-   "seconds": 93.31,
-   "sha256": "d05d29e5f9d940236ebb22cbc39b44c5139bf376afe732aa86ffdf146e49c10a",
+   "seconds": 108.61,
+   "sha256": "5c17708efb8c0768267713d387a2e93ba353d7e85e0939ef2ff8a8f14748c548",
    "scriptSha256": "2483a1d58004f1bc2b55c531abff9743b5e1f8b5d743c258571ab3689aafb4d5",
    "voices": [
     "F2",
@@ -94,8 +96,8 @@
   },
   "q16": {
    "file": "listening-2-03-q16.mp3",
-   "seconds": 30.51,
-   "sha256": "36a9982cf5e61e970e12198418064ea95943a9534611c39ea92c640bf03b650e",
+   "seconds": 31.81,
+   "sha256": "2e0f54463d997481c6b5d8d5f66c586d1e36ea6ab2b2fec01b024ecc09ed8fef",
    "scriptSha256": "a95484c2e90d8c19dbca3dd1735d87a4950bbf6d064bf8171f8ddd5c168597b3",
    "voices": [
     "F2",
@@ -105,8 +107,8 @@
   },
   "q17": {
    "file": "listening-2-03-q17.mp3",
-   "seconds": 32.12,
-   "sha256": "f22b758177a95db5805b9b3b3845b24067e872c338ade40a5dd5586330520e6e",
+   "seconds": 36.09,
+   "sha256": "670d737d2f54b2a02eb443c1accb92cfd6d032f213f507faac95855ba7ae7268",
    "scriptSha256": "58e56f8eae8dad07220fdc889631b6f346dfd6ade4e93ebc26c871159daf9b35",
    "voices": [
     "F2",
@@ -116,8 +118,8 @@
   },
   "q18": {
    "file": "listening-2-03-q18.mp3",
-   "seconds": 32.61,
-   "sha256": "d96f626652a316bfacfa81a63f4ea6ed1e150ce0357efe310b03feb62d176825",
+   "seconds": 36.25,
+   "sha256": "5f6bfce804813bff05043bac58533256aa60c6d1024bcebf7085e3af2768b706",
    "scriptSha256": "8eee7952f81e1ff8c9dd189f392ff11e9b993b572487a6b5df7a8bf0f08d1c64",
    "voices": [
     "F2",
@@ -127,8 +129,8 @@
   },
   "q19": {
    "file": "listening-2-03-q19.mp3",
-   "seconds": 24.25,
-   "sha256": "fdb35f0e5fa91eb80d57d05d74ead5d15f170c8b7e7f7fd08b651cd4686e5f7d",
+   "seconds": 26.12,
+   "sha256": "eeefe67e85888114ea7545e4ccd0b63379cec310f7a99c0fbfcccdb48aa11259",
    "scriptSha256": "e190013edab9e9f9bab532c72544487c1358937898120d47b68873de7058c6e9",
    "voices": [
     "F2",
@@ -138,8 +140,8 @@
   },
   "q20": {
    "file": "listening-2-03-q20.mp3",
-   "seconds": 27.36,
-   "sha256": "a477f738b0e7cfcfb4d01d90c5a42567c8ad613440204b91329078c7f47c777c",
+   "seconds": 26.94,
+   "sha256": "cf399bd756f92b82cc736437d1ce69a7e7bc4440a3d0d808e713f220a6f77bf4",
    "scriptSha256": "ee67ab7f3127e6390d812b5b73b554afef3a238ce44a4d3a111d6e3b7023fd02",
    "voices": [
     "F2",
@@ -149,8 +151,8 @@
   },
   "q21": {
    "file": "listening-2-03-q21.mp3",
-   "seconds": 23.79,
-   "sha256": "c0f26fdfe696bfdc78b652f0a45cd0070cb8c86103b5a7e147ed04cc83ecd986",
+   "seconds": 26.75,
+   "sha256": "3fa9cef9e90bd65146543fee0a77c3d0ab83963a1b101344e9ccdbf05b043bc6",
    "scriptSha256": "f47eaa967e9454ab90ce419e8836630ec8541a20b37ed82a57e540b63112de55",
    "voices": [
     "F2",
@@ -160,8 +162,8 @@
   },
   "q22": {
    "file": "listening-2-03-q22.mp3",
-   "seconds": 22.73,
-   "sha256": "a1e7a5108639e818243d1fc7334aa2b6a2e06d7d620e75881a8036db31953e53",
+   "seconds": 26.69,
+   "sha256": "3ece4368fda93f7e06acb4d09cf111409be712575a2b3373fb5cffd78f28d6b4",
    "scriptSha256": "88588e2eaf9d4d5cc9532069cbe215156d834404ec57c1b678e68a5b688cfcd7",
    "voices": [
     "F1",
@@ -171,8 +173,8 @@
   },
   "q23": {
    "file": "listening-2-03-q23.mp3",
-   "seconds": 22.59,
-   "sha256": "738378780660ee36f417156c18797b2b06f101d81abc5876c14bcc2c3ff1373e",
+   "seconds": 25.77,
+   "sha256": "e0aa19a6193914d4a997b8a389d21e776d4144c8711ba1a8525b8f89567784bd",
    "scriptSha256": "9f7642db7a94c88036bfc438976bd12d654b9366ca12ff0e293467e96f57bae8",
    "voices": [
     "F1",
@@ -182,8 +184,8 @@
   },
   "q24": {
    "file": "listening-2-03-q24.mp3",
-   "seconds": 32.1,
-   "sha256": "9df9ef966d4e742e37adf6614e0296486125ece94f05d3a157c162ae59ebee9a",
+   "seconds": 35.68,
+   "sha256": "e25be67c77c3c5395b5d4c5e655146c2e779ba093504993f150a95e16451ae16",
    "scriptSha256": "5013acc602acd68cf1a8397ff74ea80456fec0e45027422b399f40c85704a639",
    "voices": [
     "F2",
@@ -193,8 +195,8 @@
   },
   "q25": {
    "file": "listening-2-03-q25.mp3",
-   "seconds": 25.14,
-   "sha256": "362a28d8b3f1f0e58a3f0c2f5fae92b028514acbd11a394a34b4e1a0c5e7f462",
+   "seconds": 28.14,
+   "sha256": "9cb14cd5e7ad58e82324a155dbe9c25d7f8ccf150b101eeefd88bfb120efde87",
    "scriptSha256": "f1039b7c856c29151bd8b82aa959f7b6cac943633fc7ba88462f70206a244d60",
    "voices": [
     "F2",
@@ -202,752 +204,5 @@
     "N"
    ]
   }
- },
- "lines": [
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一部分。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "听录音，选择对应的图片。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一题。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M2",
-   "text": "昨天还很热，今天就下雪了，真冷啊。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M2",
-   "text": "昨天还很热，今天就下雪了，真冷啊。"
-  },
-  {
-   "clip": "q02",
-   "voice": "N",
-   "text": "第二题。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F1",
-   "text": "我们出门太晚了，到机场的时候飞机已经飞了。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F1",
-   "text": "我们出门太晚了，到机场的时候飞机已经飞了。"
-  },
-  {
-   "clip": "q03",
-   "voice": "N",
-   "text": "第三题。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "路上车太多了，他今天没开车，是坐地铁来的。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "路上车太多了，他今天没开车，是坐地铁来的。"
-  },
-  {
-   "clip": "q04",
-   "voice": "N",
-   "text": "第四题。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F2",
-   "text": "她正在车站买明天去上海的火车票。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F2",
-   "text": "她正在车站买明天去上海的火车票。"
-  },
-  {
-   "clip": "q05",
-   "voice": "N",
-   "text": "第五题。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M2",
-   "text": "这次旅游我拿的东西太多了，包很大，走得很慢。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M2",
-   "text": "这次旅游我拿的东西太多了，包很大，走得很慢。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第六题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "你怎么穿这么多？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "外面太冷了，我的手都不能动了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "你怎么穿这么多？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "外面太冷了，我的手都不能动了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第七题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "我们等了二十分钟了，车怎么还不来？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "你看，来了，就是前面那个十路车。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "我们等了二十分钟了，车怎么还不来？"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "你看，来了，就是前面那个十路车。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第八题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "你好，我们的房间里没有热水。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "对不起，先生，我现在就让人上去看看。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "你好，我们的房间里没有热水。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "对不起，先生，我现在就让人上去看看。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第九题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "天这么热，我们下午去游泳吧。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "好啊，我已经很长时间没游了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "天这么热，我们下午去游泳吧。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "好啊，我已经很长时间没游了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "N",
-   "text": "第十题。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "今天是阴天，会不会下雨？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "不会，手机上说今天没有雨，下午就晴了。"
-  },
-  {
-   "clip": "p2",
-   "voice": "M2",
-   "text": "今天是阴天，会不会下雨？"
-  },
-  {
-   "clip": "p2",
-   "voice": "F2",
-   "text": "不会，手机上说今天没有雨，下午就晴了。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十一题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你到机场了吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "到了，我已经下飞机了，正往外走呢。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你到机场了吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "到了，我已经下飞机了，正往外走呢。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十二题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你开得太快了，慢一点儿吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "没事，这条路上的车很少。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你开得太快了，慢一点儿吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "没事，这条路上的车很少。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十三题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "火车站到了，你快进去吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "好，谢谢你送我，到了北京我给你打电话。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "火车站到了，你快进去吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "好，谢谢你送我，到了北京我给你打电话。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十四题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你出门旅游还拿着药？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "我在外面经常睡不好，这是医生让我吃的。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "你出门旅游还拿着药？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "我在外面经常睡不好，这是医生让我吃的。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十五题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "这个大车能坐多少人？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "五十个，我们公司的人明天都坐它去旅游。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F2",
-   "text": "这个大车能坐多少人？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "五十个，我们公司的人明天都坐它去旅游。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第三部分。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "听录音，选择答案。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第十六题。"
-  },
-  {
-   "clip": "q16",
-   "voice": "M2",
-   "text": "北京现在冷吗？我要拿什么衣服？"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "白天不冷，但是早上和晚上很冷，你多拿一件吧。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "北京什么时候不冷？"
-  },
-  {
-   "clip": "q16",
-   "voice": "M2",
-   "text": "北京现在冷吗？我要拿什么衣服？"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "白天不冷，但是早上和晚上很冷，你多拿一件吧。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "北京什么时候不冷？"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "第十七题。"
-  },
-  {
-   "clip": "q17",
-   "voice": "F2",
-   "text": "去上海的火车是十一点的，我们几点出门？"
-  },
-  {
-   "clip": "q17",
-   "voice": "M1",
-   "text": "从家到火车站要四十分钟，我们十点走吧。"
-  },
-  {
-   "clip": "q17",
-   "voice": "F2",
-   "text": "十点太晚了，早半个小时吧。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "女的想几点出门？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F2",
-   "text": "去上海的火车是十一点的，我们几点出门？"
-  },
-  {
-   "clip": "q17",
-   "voice": "M1",
-   "text": "从家到火车站要四十分钟，我们十点走吧。"
-  },
-  {
-   "clip": "q17",
-   "voice": "F2",
-   "text": "十点太晚了，早半个小时吧。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "女的想几点出门？"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "第十八题。"
-  },
-  {
-   "clip": "q18",
-   "voice": "M2",
-   "text": "你这次去上海是工作还是旅游？"
-  },
-  {
-   "clip": "q18",
-   "voice": "F2",
-   "text": "是公司让我去的，但是事情两天就能做完，我想多住三天，在那儿玩玩。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "女的要在上海工作几天？"
-  },
-  {
-   "clip": "q18",
-   "voice": "M2",
-   "text": "你这次去上海是工作还是旅游？"
-  },
-  {
-   "clip": "q18",
-   "voice": "F2",
-   "text": "是公司让我去的，但是事情两天就能做完，我想多住三天，在那儿玩玩。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "女的要在上海工作几天？"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "第十九题。"
-  },
-  {
-   "clip": "q19",
-   "voice": "F2",
-   "text": "请问，这路公交车到机场吗？"
-  },
-  {
-   "clip": "q19",
-   "voice": "M2",
-   "text": "不到，你在下一站下车，那儿有去机场的地铁。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "女的下车后要坐什么？"
-  },
-  {
-   "clip": "q19",
-   "voice": "F2",
-   "text": "请问，这路公交车到机场吗？"
-  },
-  {
-   "clip": "q19",
-   "voice": "M2",
-   "text": "不到，你在下一站下车，那儿有去机场的地铁。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "女的下车后要坐什么？"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "第二十题。"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "你的机票买好了吗？"
-  },
-  {
-   "clip": "q20",
-   "voice": "F2",
-   "text": "买了，但是我买错了，买的是星期二的，我想星期三走。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "女的买了哪天的机票？"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "你的机票买好了吗？"
-  },
-  {
-   "clip": "q20",
-   "voice": "F2",
-   "text": "买了，但是我买错了，买的是星期二的，我想星期三走。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "女的买了哪天的机票？"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "第二十一题。"
-  },
-  {
-   "clip": "q21",
-   "voice": "F2",
-   "text": "这次去北京玩了几天？"
-  },
-  {
-   "clip": "q21",
-   "voice": "M1",
-   "text": "准备玩一个星期，但是公司有事，玩了四天就回来了。"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "男的在北京玩了几天？"
-  },
-  {
-   "clip": "q21",
-   "voice": "F2",
-   "text": "这次去北京玩了几天？"
-  },
-  {
-   "clip": "q21",
-   "voice": "M1",
-   "text": "准备玩一个星期，但是公司有事，玩了四天就回来了。"
-  },
-  {
-   "clip": "q21",
-   "voice": "N",
-   "text": "男的在北京玩了几天？"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "第二十二题。"
-  },
-  {
-   "clip": "q22",
-   "voice": "M1",
-   "text": "请问，去火车站是在这儿坐车吗？"
-  },
-  {
-   "clip": "q22",
-   "voice": "F1",
-   "text": "不是，这边的车是去机场的，你要到路的那边去坐。"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "男的要去哪儿？"
-  },
-  {
-   "clip": "q22",
-   "voice": "M1",
-   "text": "请问，去火车站是在这儿坐车吗？"
-  },
-  {
-   "clip": "q22",
-   "voice": "F1",
-   "text": "不是，这边的车是去机场的，你要到路的那边去坐。"
-  },
-  {
-   "clip": "q22",
-   "voice": "N",
-   "text": "男的要去哪儿？"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "第二十三题。"
-  },
-  {
-   "clip": "q23",
-   "voice": "F1",
-   "text": "飞机不是八点飞吗？怎么还不让我们上去？"
-  },
-  {
-   "clip": "q23",
-   "voice": "M2",
-   "text": "机场说雪太大了，要晚两个小时。"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "飞机可能几点飞？"
-  },
-  {
-   "clip": "q23",
-   "voice": "F1",
-   "text": "飞机不是八点飞吗？怎么还不让我们上去？"
-  },
-  {
-   "clip": "q23",
-   "voice": "M2",
-   "text": "机场说雪太大了，要晚两个小时。"
-  },
-  {
-   "clip": "q23",
-   "voice": "N",
-   "text": "飞机可能几点飞？"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "第二十四题。"
-  },
-  {
-   "clip": "q24",
-   "voice": "M1",
-   "text": "你每天都跑步去公司吗？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F2",
-   "text": "天气好的时候我跑步去，下雨下雪就坐公交车。"
-  },
-  {
-   "clip": "q24",
-   "voice": "M1",
-   "text": "那今天呢？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F2",
-   "text": "你看外面，天多晴啊。"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "女的今天怎么上班？"
-  },
-  {
-   "clip": "q24",
-   "voice": "M1",
-   "text": "你每天都跑步去公司吗？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F2",
-   "text": "天气好的时候我跑步去，下雨下雪就坐公交车。"
-  },
-  {
-   "clip": "q24",
-   "voice": "M1",
-   "text": "那今天呢？"
-  },
-  {
-   "clip": "q24",
-   "voice": "F2",
-   "text": "你看外面，天多晴啊。"
-  },
-  {
-   "clip": "q24",
-   "voice": "N",
-   "text": "女的今天怎么上班？"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "第二十五题。"
-  },
-  {
-   "clip": "q25",
-   "voice": "F2",
-   "text": "你住的酒店怎么样？"
-  },
-  {
-   "clip": "q25",
-   "voice": "M2",
-   "text": "房间很大，也不贵，但是离地铁站太远了，走路要半个小时。"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "男的觉得酒店哪儿不好？"
-  },
-  {
-   "clip": "q25",
-   "voice": "F2",
-   "text": "你住的酒店怎么样？"
-  },
-  {
-   "clip": "q25",
-   "voice": "M2",
-   "text": "房间很大，也不贵，但是离地铁站太远了，走路要半个小时。"
-  },
-  {
-   "clip": "q25",
-   "voice": "N",
-   "text": "男的觉得酒店哪儿不好？"
-  }
- ]
+ }
 }

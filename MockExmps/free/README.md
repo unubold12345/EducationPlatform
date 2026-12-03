@@ -22,7 +22,7 @@ no official paper or answer key is reproduced.
 | IELTS Academic | `ielts-academic-free` | `ielts/ielts-academic-free.json` | Listening Parts 1–2 (20), Reading Passages 1–2 (26), Writing Task 1 (bar chart), Speaking Parts 1–2 | 46 | 84 min | 80 · about 165 min |
 | JLPT N5 | `jlpt-n5-free` | `jlpt/jlpt-n5-free.json` | Vocabulary 12, grammar and reading 11, listening 11; every N5 group type | 34 | 45 min | 67 · 90 min |
 | JLPT N4 | `jlpt-n4-free` | `jlpt/jlpt-n4-free.json` | Vocabulary 14, grammar and reading 15, listening 14; every N4 group type | 43 | 58 min | 85 · 115 min |
-| HSK 1 | `hsk1-free` | `hsk/hsk1-free.json` | All eight parts with fewer items: Listening 10, Reading 10; 21 pictures | 20 | 17 min | 40 · 32 min |
+| HSK 1 | `hsk1-free` | `hsk/hsk1-free.json` | The eight HSK 3.0 parts with fewer items (3 + 2 + 3 + 2 in Listening and in Reading); 19 pictures | 20 | 17 min | 40 · 32 min |
 
 `validation-report.json` lists the counts, timings and the spread of A–E keys. `manifest.json` holds the
 SHA-256 of every generated file.
@@ -66,12 +66,21 @@ node MockExmps/free/_source/grade_with_engine.mjs      # grades every file with 
 the SAT Math keys are recalculated in Python (SymPy for Mathematics). It also checks: unique IDs, every key among
 its options, point totals, group and passage references, figure files, a script for every listening item, the
 half-length time limits, IELTS evidence quotes present in the scripts and passages, and every HSK line against
-the HSK pack's 150-word list. `grade_with_engine.mjs` imports the site's `engine.ts` read-only and confirms that
+the official HSK 1 list of the word decks (300 words, `scripts/build/language-decks/lists.mjs`; `hsk1.py` checks it). `grade_with_engine.mjs` imports the site's `engine.ts` read-only and confirms that
 entering every key scores full marks and an empty sitting scores zero. On 2026-11-12 all ten scored 100%, and again
 after the 2026-11-13 review fixes.
 
-HSK pictures are drawn by the HSK scene library `MockExmps/hsk-mocks/_source/scenes.py`, imported read-only; the HSK 1
-(2.0) word check is `_source/hsk1_words.py`, copied unchanged from the archived 2.0 pack's builder.
+HSK pictures are drawn by the HSK scene library `MockExmps/hsk-mocks/_source/scenes3.py`, imported read-only.
+
+**HSK 1 is an HSK 3.0 paper since 2026-12-03** (definition version 2): the official parts of the paid HSK 1 mocks at
+half length, with their shared worked examples. Version 1 was an HSK 2.0 paper; its JSON and 21 pictures are frozen in
+`hsk/legacy-2.0/` because finished sittings show them (the site build copies the pictures beside the new ones, and
+`generate-free-audio.py` reads that JSON for the old recording). Do not edit that folder.
+
+**Do not run the whole `build.py` without checking the diff.** On 2026-12-03 the committed `jlpt/jlpt-n4-free.json`
+had review fixes (option order of 38 lines) that its source `jlpt_n4.py` does not have, so a full rebuild would undo
+them. The HSK rebuild that day kept every other file as committed and replaced only the HSK entries of
+`manifest.json` and `validation-report.json`.
 
 ## On the site (2026-11-13)
 
@@ -82,7 +91,8 @@ Site details are in `docs/project/exams/free-mocks.md`.
   the figures to `public/exam-assets/free/<slug>/` and the client-safe `src/modules/exams/free/catalog.json`. The HSK
   worked examples stay shared at `/exam-assets/hsk/examples/`.
 - **Audio.** `scripts/audio/generate-free-audio.py` reads the scripts here and writes 14 Kokoro tracks to `assets/free-audio`,
-  served on `/audio/free`.
+  served on `/audio/free` (IELTS, JLPT, and the HSK 2.0 paper's four tracks for old sittings). The HSK 3.0 paper is
+  recorded with CosyVoice by `scripts/audio/generate-hsk-audio-v2.py --free` into `assets/hsk-audio-v2` (`/audio/hsk-v2`).
 - **Access.** Every signed-in, verified account, with retakes and practice. Free mocks are never sold or picked and are not
   counted in the paid totals (`src/modules/subscriptions/mock-access.ts`).
 - **Pages.** Each programme hub shows its free mock as the first tile, and the briefings say free and half-length. Copy

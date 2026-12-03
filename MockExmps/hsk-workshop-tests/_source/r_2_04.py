@@ -39,7 +39,7 @@ TEST = {
             ('我的手表慢了五分钟。', 'Wǒ de shǒubiǎo màn le wǔ fēnzhōng.', ('所以我到车站的时候，车已经开走了。', 'Suǒyǐ wǒ dào chēzhàn de shíhou, chē yǐjīng kāizǒu le.'), 'Цаг хоцорч явсан тул автобуснаас хоцорсон.'),
             ('小猫病了，这两天什么都不吃。', 'Xiǎo māo bìng le, zhè liǎng tiān shénme dōu bù chī.', ('我准备下午送它去看医生。', 'Wǒ zhǔnbèi xiàwǔ sòng tā qù kàn yīshēng.'), '它 нь муурыг заана: эмчид үзүүлнэ.'),
             ('他去年就出国了。', 'Tā qùnián jiù chūguó le.', ('我们已经一年多没见面了。', 'Wǒmen yǐjīng yì nián duō méi jiànmiàn le.'), 'Өнгөрсөн жил гадаад явсан тул жил гаруй уулзаагүй.'),
-            ('这家酒店离机场很近。', 'Zhè jiā jiǔdiàn lí jīchǎng hěn jìn.', ('明天早上我们可以多睡一会儿。', 'Míngtiān zǎoshang wǒmen kěyǐ duō shuì yíhuìr.'), 'Нисэх буудал ойрхон тул өглөө удаан унтаж болно.'),
+            ('这家酒店离机场很近。', 'Zhè jiā jiǔdiàn lí jīchǎng hěn jìn.', ('从这儿坐车去，十分钟就到了。', 'Cóng zhèr zuò chē qù, shí fēnzhōng jiù dào le.'), 'Нисэх буудал ойрхон: машинаар арван минут.'),
             ('坐地铁的人太多了。', 'Zuò dìtiě de rén tài duō le.', ('来了三次车，我都没上去。', 'Lái le sān cì chē, wǒ dōu méi shàngqu.'), 'Хүн их тул гурван галт тэргэнд сууж чадаагүй.'),
         ],
         'spare': ('那你帮我问问他吧。', 'Nà nǐ bāng wǒ wènwen tā ba.'),

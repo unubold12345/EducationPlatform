@@ -1,0 +1,44 @@
+{
+  "slug": "hsk1-mock-05",
+  "paper": "HSK 3.0",
+  "audioRevision": 2,
+  "source": "Original synthetic Mandarin practice audio. Every voice: Fun-CosyVoice3-0.5B (FunAudioLLM/CosyVoice, Apache-2.0) run locally through VoiceStudio, cloning designed (synthetic) reference voices.",
+  "modelUrl": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "voices": {
+    "narrator": "narrator-e0e71e543f52.wav",
+    "woman": "woman-5b2f7642337c.wav",
+    "man": "man-04782f5a6d4e.wav"
+  },
+  "readings": "Every item twice: 5 s after the first reading, then 8 s (Part 1), 10 s (Part 2), 10 s (Part 3), 10 s (Part 4).",
+  "parts": [
+    {
+      "part": 1,
+      "file": "hsk1-mock-05-part-1.mp3",
+      "seconds": 103.305,
+      "sha256": "28db39be6cd1646c0c174ed93049c78d7e4be5014c4da8ead6000dbbddd56a0d",
+      "scriptSha256": "a4186f1866c5c677f3e484556d8c9caca88d22b367dcd76416f58ac7a61ec83b"
+    },
+    {
+      "part": 2,
+      "file": "hsk1-mock-05-part-2.mp3",
+      "seconds": 119.097,
+      "sha256": "d6af4fa6925f759f91fb88e58e6f498b38c9b5c6b7a6e6fbfd3979f399ebdd8f",
+      "scriptSha256": "d16edfa9e62a9ac903ca0ed76afe80acb32c9a8abe51798733235147aeba29a5"
+    },
+    {
+      "part": 3,
+      "file": "hsk1-mock-05-part-3.mp3",
+      "seconds": 145.394,
+      "sha256": "bf792ad143bc606edd980f10cba648540c04d2bf90e3c28f45a73a6ea67a4ee9",
+      "scriptSha256": "304c4fb28624e3ca9080287e6e8f1a9235549af01a590362f5fd170c9b542bd9"
+    },
+    {
+      "part": 4,
+      "file": "hsk1-mock-05-part-4.mp3",
+      "seconds": 178.246,
+      "sha256": "ebf6504ff3feb506c2ad1c5f246f812c6332dab2d17aa8ab30334957034d033f",
+      "scriptSha256": "03dc34f6c28a31e607e9994cc8a5606b51ae64abc809bfa2b1f2debde14da700"
+    }
+  ],
+  "humanListeningReview": false
+}

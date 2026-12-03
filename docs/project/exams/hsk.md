@@ -64,7 +64,7 @@ are archived outside the repository since 2026-12-03 (last section).
 
 - The owner asked to move HSK 1–2 to HSK 3.0 (the 2026 paper and word list). The six mocks keep their slugs
   (`hsk1-mock-01` … `hsk2-mock-03`) and question-id pattern; the content is replaced (definition version 2). HSK 1: Listening
-  20 in 15 minutes (word → 3 pictures, sentence → the word it contains, dialogue → picture bank, statement + question), Reading
+  20 in 15 minutes (word → 3 pictures, heard question → the reply that fits (first built as sentence → the word it contains; rewritten 2026-12-03), dialogue → picture bank, statement + question), Reading
   20 in 25 (sentence → picture, question → answer, word into a gap, short text + ★ question with three answers; layout `RQ`).
   HSK 2: Listening 25 in 20 (sentence → 3 pictures, dialogues → pictures in two sets, dialogue + question), Reading 25 in 30
   (sentence → picture, word into a gap, sentence matching in two sets, `RQ`), and a new Writing stage `hsk-w`, 10 in 10:
@@ -119,7 +119,7 @@ are archived outside the repository since 2026-12-03 (last section).
   the briefing lists the structure from the paper's own groups. The AI description of a W1 item hides the gap character.
 - Caveats: old attempts and practice results share slugs, ids and audio file names with the new content (an HSK 2 sitting
   started on 2.0 and still open would ask for a part 4 that is gone). The 3.0 layout follows public descriptions; no official
-  sample paper was available. All items await a Chinese teacher's review. The free HSK 1 half mock is still 2.0.
+  sample paper was available (checked against the official sample on 2026-12-03, below). All items await a Chinese teacher's review. The free HSK 1 half mock was still 2.0 until 2026-12-03.
 - Tests: `tests/hsk.test.mjs` (rewritten for 3.0) and `tests/hsk_smoke.py` (3.0 practice incl. Writing, full sittings).
 
 ### Old HSK 2.0 sittings and the free paper (2026-12-03, Claude Code)
@@ -131,7 +131,7 @@ are archived outside the repository since 2026-12-03 (last section).
 - `build-hsk-mocks.mjs` no longer deletes pictures: an unchanged picture keeps its name and a changed one is written under
   `<name>.<sha8>.svg`, so a picture an old result names never changes. `tests/hsk.test.mjs` allows exactly those 29 unused files.
 - The free HSK 1 paper still uses the HSK 2.0 format: its hub tile says "HSK 2.0 хэлбэр" and its briefing explains that the
-  paid forms use HSK 3.0 (worldwide from 2026-12-13).
+  paid forms use HSK 3.0 (worldwide from 2026-12-13). (Moved to HSK 3.0 later the same day: see the fixes section below.)
 
 ### HSK 2.0 packs archived (2026-12-03, Claude Code)
 
@@ -140,6 +140,81 @@ are archived outside the repository since 2026-12-03 (last section).
 - The 3.0 build keeps what it reads: the 2.0 `mock.json`, pictures and examples of forms 01–03 in
   `MockExmps/hsk-mocks/_source/hsk20/` (build inputs only; its README says not to review them), and the drawing libraries
   `scenes.py` and `scenes2.py` beside `scenes3.py`. TOPIK, both Workshop builders and the free paper load them there.
-  The free paper's HSK 1 (2.0) word check is `MockExmps/free/_source/hsk1_words.py`, copied unchanged.
+  (The free paper's 2.0 word check `hsk1_words.py` was removed on 2026-12-03 with the paper's move to HSK 3.0.)
 - Every rebuild (HSK pack and site definitions, free HSK 1, TOPIK pictures, HSK and TOPIK Workshop tests) wrote
   byte-identical files before and after the move.
+
+### Format check against the official sample (2026-12-03, Claude Code)
+
+- Sources: 汉考国际, 《新版HSK（1-6级）考试结构与样题示例》 (2025-12, in force 2026-07), and 《HSK考试大纲》 (中外语言交流
+  合作中心, 2025-11). Both were published after the pack was designed from public descriptions (2026-11-19).
+- Matches: all 12 mocks have the official parts and item counts (HSK 1 Listening and Reading 4 × 5; HSK 2 Listening
+  5 + 10 + 10, Reading 5 + 5 + 10 + 5, Writing 5 + 5; `hsk-l-2a/2b` and `hsk-r-3a/3b` are the official ten-item parts
+  in two banks, numbered as on the paper), the same task types, pinyin on printed text, and Writing W1/W2 as in the
+  sample. The deck lists equal the official HSK 1 (300) and HSK 2 (200) word lists, and `HANDWRITING` equals the official
+  100 HSK 1–2 handwriting characters.
+- Differs: HSK 1 Listening Part 2. The sample plays a question (今天天气怎么样？) and keys the fitting reply among
+  three printed answers (非常热); the mocks (30 items) and the Workshop HSK 1 listening tests (25) key the word heard in
+  the sentence. Reading gets the paper's remaining time (HSK 1 25 min against about 20, HSK 2 30 against 25; owner
+  decision of 2026-11-19). Workshop HSK 1 Listening Part 4 uses dialogues in 19 of 25 items where the sample shows a
+  statement (one sample does not rule dialogues out). The free HSK 1 paper is HSK 2.0. Nothing was changed.
+
+### HSK fixes after the format check (2026-12-03, Claude Code, Fable 5.2)
+
+Owner: "take hsk mocks fix work", then "do not use the old voice generations, use cosy" and "make it more realistic".
+
+- **HSK 1 Listening Part 2 is the official task**: a question is heard twice and the learner picks the reply among
+  three printed answers with pinyin. 30 mock items (items 6–10 of `hsk1-mock-01`–`06`; `HSK1_L2` in `content.py`,
+  `"L2"` in `forms456.py`, title «Асуулт, хариулт» in `build.py`) and 25 Workshop items (`l_1_01.py`–`l_1_05.py`, group
+  type `question-reply`) were rewritten with new explanations, inside the 300-word HSK 1 list.
+- **Workshop HSK 1 Listening Part 4** is one speaker's statement and 问 in all 25 items (group type
+  `statement-question`), as in the sample and the mocks.
+- **Free HSK 1 paper** is a half-length HSK 3.0 paper: [free mocks](./free-mocks.md#free-hsk-1-paper-moved-to-hsk-30-2026-12-03-claude-code-fable-52).
+- **Every HSK recording is CosyVoice 3** (Fun-CosyVoice3-0.5B, Apache-2.0, run locally from VoiceStudio's engine;
+  `scripts/audio/hsk_cosy.py`). The model clones a reference clip, and the clips are designed synthetic voices, never a
+  person. Mocks and the free paper: a man narrator, a woman, a man (`MockExmps/hsk-mocks/audio/voices`), generator
+  `scripts/audio/generate-hsk-audio-v2.py`, 52 tracks in `assets/hsk-audio-v2` (45 MB): HSK 1 521–566 s of the
+  15-minute stage, HSK 2 696–723 s of 20 minutes, free 317 s of 7. Workshop: its own five voices (woman narrator, two
+  women, two men), `_source/generate_audio.py`, 165 clips in `assets/hsk-tests`. A take is cached per (voice, text,
+  seed), brought to the level's pace (HSK 1 0.31–0.40 s per syllable, HSK 2 0.27–0.36) and evened in loudness.
+- **Machine check of the takes**: `scripts/audio/validate-hsk-cosy.py --reseed` hears every line with Whisper large-v3
+  and compares pinyin; a flagged line gets its next seed and is recorded again, until nothing new is flagged. The
+  final pass flagged no line in the 12 mocks, the free paper or the ten Workshop listening tests (24 lines needed
+  another seed on the way). Nobody has listened yet.
+- **Old sittings keep what they sat.** HSK audio revisions: 0 = HSK 2.0 (`assets/hsk-audio-legacy`), 1 = Kokoro
+  (`assets/hsk-audio`, frozen, `hsk/audio-catalog.json`), 2 = CosyVoice (`assets/hsk-audio-v2`,
+  `hsk/audio-catalog-v2.json`, routes `…/audio/hsk-v2` for attempts and practice, traced in `next.config.ts`).
+  Definitions carry `audioRevision: 2`; HSK 1 is definition version 3, HSK 2 stays version 2 (its questions did not
+  change). A sitting started earlier has its questions in its snapshot and no revision 2, so it shows the old Part 2
+  and plays the Kokoro tracks. Workshop: `REVISION` in `build.py` stamps HSK 1 听力 tests with `revision: 2`;
+  `readTestState` starts progress stored on another revision afresh and keeps the best score and the attempt count
+  (a finished Workshop result of the old Part 2 is not kept: those tests have no snapshot).
+- **Unchanged files are byte-identical** to hashes taken before the work: the Kokoro, HSK 2.0 and old free
+  recordings, every picture, the HSK 2 mock papers and all ten Workshop 阅读 tests other than the three lines below.
+  The site definitions changed only in Part 2, `version`, `audioRevision` and the voice note.
+- **Recheck of everything (owner: "recheck all mocks again with the workshop", then "fix all the problems, recheck
+  until there is nothing to fix")**: three rounds of key-free solves (Claude Sonnet) of all 12 mocks, the free paper
+  and the 20 Workshop tests, 1,070 items each round, with every flag fixed between rounds. Keys matched 1,065, then
+  1,070, then 1,068; every miss but one was the solver's slip (Workshop 听力 HSK 1 02 item 16 twice: two sisters and the
+  speaker make three children; HSK 1 04 item 20, HSK 2 03 items 17 and 18, 阅读 HSK 2 04 item 21) and those keys stand.
+  The last round reported no defect.
+- **Fixed in the recheck.** One real ambiguity (`hsk1-mock-03` item 39: 他的 after "两本是我同学的", now 我妈妈的).
+  Forms 01–03 items that come from the frozen 2.0 inputs are corrected by `OLD_FIXES` in `content.py`, which
+  `apply_fixes` in `build.py` applies to the loaded form (the files in `_source/hsk20/` are untouched): dialogues that
+  fitted their picture only loosely (`hsk1-mock-01` items 12 and 13, `hsk1-mock-02` item 12, `hsk1-mock-03` items 12
+  and 14), lines repeated in another form or in the same paper (现在几点？ in three forms, a doctor sentence, a rain
+  sentence, the 对不起 gap), two stilted gap sentences, a gap item whose key was the worked example's word
+  (`hsk1-mock-01` item 31, now 看见), `hsk2-mock-01` item 16 (the option says 女的), its item 26 (看书 now has a
+  picture of a student with a book; the newspaper picture stays for old results as `r1-b.svg`, the new one is
+  `r1-b.<sha8>.svg`) and its key letters (B was 8 of 15, now 5 / 5 / 5). In the new forms: `hsk1-mock-01` item 6 (it
+  repeated item 26), `hsk1-mock-06` item 29, `hsk2-mock-01` item 49 (its text repeated item 18), `hsk2-mock-05` items
+  9, 15 and 53, `hsk2-mock-06` item 23 (太长了 … 小一点儿). Workshop: lines that repeated or nearly repeated a mock
+  question or another test (听力 HSK 1 01 items 6, 11 and 14, 02 item 9; 阅读 HSK 1 01 item 18, 03 item 8, 04 item 6,
+  05; HSK 2 03 and 05), stilted or loosely matched lines (阅读 HSK 1 03 item 17; HSK 2 02 item 24, 03, 04 item 19),
+  听力 HSK 2 03 item 5. Every changed listening part was recorded again and validated; both builds now finish with no
+  warning, and every recording's hash and script match its manifest.
+- **Still open**: nobody has listened to the recordings and no Chinese teacher has read the items. Reading times stay
+  as the owner set them. Simple sentence patterns recur across different forms (我坐…去…, 我有一个儿子，他…岁).
+- Tests: `tests/hsk.test.mjs` (versions, revision 2 files and routes, revision 1 still Kokoro), `tests/hsk-tests.test.mjs`
+  (new group types, progress on another revision), `tests/free-mocks.test.mjs` (the 3.0 free paper and its old
+  recording), `tests/pro-perks.test.mjs` (a study tip for «Асуулт, хариулт»); both smoke suites use `/audio/hsk-v2`.

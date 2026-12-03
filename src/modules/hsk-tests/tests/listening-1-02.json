@@ -57,7 +57,7 @@
        "pinyin": "kàn diànshì"
       }
      ],
-     "seconds": 10.9
+     "seconds": 11.2
     },
     {
      "id": "s02",
@@ -99,7 +99,7 @@
        "pinyin": "huǒchē"
       }
      ],
-     "seconds": 4.9
+     "seconds": 5.5
     },
     {
      "id": "s03",
@@ -183,7 +183,7 @@
        "pinyin": "xiě zì"
       }
      ],
-     "seconds": 5.0
+     "seconds": 4.9
     },
     {
      "id": "s05",
@@ -225,20 +225,20 @@
        "pinyin": "xià xuě"
       }
      ],
-     "seconds": 4.8
+     "seconds": 5.0
     }
    ]
   },
   {
    "number": 2,
    "part": 2,
-   "type": "sentence-word",
+   "type": "question-reply",
    "title": "第二部分",
    "task": {
     "text": "听录音，选择正确的答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
    },
-   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+   "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
    "sets": [
     {
      "id": "s06",
@@ -254,8 +254,8 @@
        "choices": [
         {
          "label": "A",
-         "text": "四十二岁",
-         "pinyin": "sìshí'èr suì"
+         "text": "两点四十",
+         "pinyin": "liǎng diǎn sìshí"
         },
         {
          "label": "B",
@@ -264,23 +264,23 @@
         },
         {
          "label": "C",
-         "text": "二十岁",
-         "pinyin": "èrshí suì"
+         "text": "二十四号",
+         "pinyin": "èrshísì hào"
         }
        ],
        "answer": 1,
-       "explanation": "Эгч нь хорин дөрвөн настай: 二十四岁."
+       "explanation": "Нас асуусан тул 岁 зөв; 号 нь өдөр, 两点四十 нь цаг."
       }
      ],
      "clip": "q06",
      "transcript": [
       {
        "speaker": "男",
-       "text": "我姐姐今年二十四岁，在上海上大学。",
-       "pinyin": "Wǒ jiějie jīnnián èrshísì suì, zài Shànghǎi shàng dàxué."
+       "text": "你姐姐今年多大？",
+       "pinyin": "Nǐ jiějie jīnnián duō dà?"
       }
      ],
-     "seconds": 15.4
+     "seconds": 12.6
     },
     {
      "id": "s07",
@@ -296,33 +296,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "中午",
-         "pinyin": "zhōngwǔ"
+         "text": "星期天中午",
+         "pinyin": "xīngqītiān zhōngwǔ"
         },
         {
          "label": "B",
-         "text": "下午",
-         "pinyin": "xiàwǔ"
+         "text": "吃饺子",
+         "pinyin": "chī jiǎozi"
         },
         {
          "label": "C",
-         "text": "上午",
-         "pinyin": "shàngwǔ"
+         "text": "学校前边",
+         "pinyin": "xuéxiào qiánbian"
         }
        ],
        "answer": 0,
-       "explanation": "Ням гарагийн үд дунд гэж хэлсэн: 中午."
+       "explanation": "什么时候 нь «хэзээ»: ням гарагийн үд."
       }
      ],
      "clip": "q07",
      "transcript": [
       {
        "speaker": "女",
-       "text": "星期天中午我们去饭店吃饺子。",
-       "pinyin": "Xīngqītiān zhōngwǔ wǒmen qù fàndiàn chī jiǎozi."
+       "text": "你们什么时候去饭店？",
+       "pinyin": "Nǐmen shénme shíhou qù fàndiàn?"
       }
      ],
-     "seconds": 9.2
+     "seconds": 7.3
     },
     {
      "id": "s08",
@@ -338,33 +338,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "商店",
-         "pinyin": "shāngdiàn"
+         "text": "昨天买的",
+         "pinyin": "zuótiān mǎi de"
         },
         {
          "label": "B",
-         "text": "书店",
-         "pinyin": "shūdiàn"
+         "text": "在书店买的",
+         "pinyin": "zài shūdiàn mǎi de"
         },
         {
          "label": "C",
-         "text": "饭店",
-         "pinyin": "fàndiàn"
+         "text": "同学买的",
+         "pinyin": "tóngxué mǎi de"
         }
        ],
        "answer": 1,
-       "explanation": "Номоо номын дэлгүүрээс авсан: 书店 (shūdiàn), 商店 (shāngdiàn) биш."
+       "explanation": "在哪儿 нь «хаанаас»: номын дэлгүүрээс. Бусад нь хэзээ, хэн гэдгийг хэлж байна."
       }
      ],
      "clip": "q08",
      "transcript": [
       {
        "speaker": "男",
-       "text": "这本书是我在学校前边的书店买的。",
-       "pinyin": "Zhè běn shū shì wǒ zài xuéxiào qiánbian de shūdiàn mǎi de."
+       "text": "这本书是在哪儿买的？",
+       "pinyin": "Zhè běn shū shì zài nǎr mǎi de?"
       }
      ],
-     "seconds": 9.0
+     "seconds": 8.7
     },
     {
      "id": "s09",
@@ -380,33 +380,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "女儿",
-         "pinyin": "nǚ'ér"
+         "text": "有，他是我爸爸",
+         "pinyin": "yǒu, tā shì wǒ bàba"
         },
         {
          "label": "B",
-         "text": "孩子",
-         "pinyin": "háizi"
+         "text": "没去，我在家",
+         "pinyin": "méi qù, wǒ zài jiā"
         },
         {
          "label": "C",
-         "text": "儿子",
-         "pinyin": "érzi"
+         "text": "有，是爸爸给我买的",
+         "pinyin": "yǒu, shì bàba gěi wǒ mǎi de"
         }
        ],
        "answer": 2,
-       "explanation": "«Миний хүү» гэж хэлсэн: 儿子."
+       "explanation": "Утас байгаа, аав нь авч өгсөн. «Байгаа, тэр миний аав» гэвэл утгагүй."
       }
      ],
      "clip": "q09",
      "transcript": [
       {
        "speaker": "女",
-       "text": "我儿子不喜欢喝牛奶，他爱喝水。",
-       "pinyin": "Wǒ érzi bù xǐhuan hē niúnǎi, tā ài hē shuǐ."
+       "text": "你有手机吗？",
+       "pinyin": "Nǐ yǒu shǒujī ma?"
       }
      ],
-     "seconds": 9.3
+     "seconds": 6.0
     },
     {
      "id": "s10",
@@ -422,33 +422,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "太大",
-         "pinyin": "tài dà"
+         "text": "太大了",
+         "pinyin": "tài dà le"
         },
         {
          "label": "B",
-         "text": "太小",
-         "pinyin": "tài xiǎo"
+         "text": "很好看",
+         "pinyin": "hěn hǎokàn"
         },
         {
          "label": "C",
-         "text": "太贵",
-         "pinyin": "tài guì"
+         "text": "二百块",
+         "pinyin": "èrbǎi kuài"
         }
        ],
        "answer": 0,
-       "explanation": "Хувцас хэтэрхий том гэсэн: 太大."
+       "explanation": "怎么不 нь «яагаад …гүй вэ»: хэтэрхий том учраас өмсөхгүй."
       }
      ],
      "clip": "q10",
      "transcript": [
       {
        "speaker": "男",
-       "text": "妹妹说这件衣服太大了，她不想要。",
-       "pinyin": "Mèimei shuō zhè jiàn yīfu tài dà le, tā bù xiǎng yào."
+       "text": "你怎么不穿这件衣服？",
+       "pinyin": "Nǐ zěnme bù chuān zhè jiàn yīfu?"
       }
      ],
-     "seconds": 10.3
+     "seconds": 7.8
     }
    ]
   },
@@ -707,20 +707,20 @@
        "alt": "A teacher and students in a classroom"
       }
      ],
-     "seconds": 86.9
+     "seconds": 94.8
     }
    ]
   },
   {
    "number": 4,
    "part": 4,
-   "type": "dialogue-question",
+   "type": "statement-question",
    "title": "第四部分",
    "task": {
     "text": "听录音，选择答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
    },
-   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "note": "Нэг хүний хэлсэн үг ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
    "sets": [
     {
      "id": "s12",
@@ -767,7 +767,7 @@
        "pinyin": "Wèn: Tā bàba māma yǒu jǐ ge háizi?"
       }
      ],
-     "seconds": 24.1
+     "seconds": 26.6
     },
     {
      "id": "s13",
@@ -804,22 +804,17 @@
      "clip": "q17",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "你哪天去上海？",
-       "pinyin": "Nǐ nǎ tiān qù Shànghǎi?"
-      },
-      {
        "speaker": "女",
-       "text": "今天十号，我后天去。",
-       "pinyin": "Jīntiān shí hào, wǒ hòutiān qù."
+       "text": "今天十号，我后天去上海。",
+       "pinyin": "Jīntiān shí hào, wǒ hòutiān qù Shànghǎi."
       },
       {
        "speaker": null,
-       "text": "问：女的几号去上海？",
-       "pinyin": "Wèn: Nǚ de jǐ hào qù Shànghǎi?"
+       "text": "问：她几号去上海？",
+       "pinyin": "Wèn: Tā jǐ hào qù Shànghǎi?"
       }
      ],
-     "seconds": 17.1
+     "seconds": 14.7
     },
     {
      "id": "s14",
@@ -856,22 +851,17 @@
      "clip": "q18",
      "transcript": [
       {
-       "speaker": "女",
-       "text": "小明，你爸爸在家吗？",
-       "pinyin": "Xiǎo Míng, nǐ bàba zài jiā ma?"
-      },
-      {
        "speaker": "男",
-       "text": "不在，他去公司了，我妈妈在。",
-       "pinyin": "Bú zài, tā qù gōngsī le, wǒ māma zài."
+       "text": "我爸爸不在家，他去公司了，我妈妈在家。",
+       "pinyin": "Wǒ bàba bú zài jiā, tā qù gōngsī le, wǒ māma zài jiā."
       },
       {
        "speaker": null,
-       "text": "问：小明的爸爸在哪儿？",
-       "pinyin": "Wèn: Xiǎo Míng de bàba zài nǎr?"
+       "text": "问：他爸爸在哪儿？",
+       "pinyin": "Wèn: Tā bàba zài nǎr?"
       }
      ],
-     "seconds": 19.1
+     "seconds": 18.4
     },
     {
      "id": "s15",
@@ -908,22 +898,17 @@
      "clip": "q19",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "你几点下课？",
-       "pinyin": "Nǐ jǐ diǎn xiàkè?"
-      },
-      {
        "speaker": "女",
-       "text": "四点下课，下课后我要去书店，五点半回家。",
-       "pinyin": "Sì diǎn xiàkè, xiàkè hòu wǒ yào qù shūdiàn, wǔ diǎn bàn huí jiā."
+       "text": "我四点下课，下课后要去书店，五点半回家。",
+       "pinyin": "Wǒ sì diǎn xiàkè, xiàkè hòu yào qù shūdiàn, wǔ diǎn bàn huí jiā."
       },
       {
        "speaker": null,
-       "text": "问：女的几点回家？",
-       "pinyin": "Wèn: Nǚ de jǐ diǎn huí jiā?"
+       "text": "问：她几点回家？",
+       "pinyin": "Wèn: Tā jǐ diǎn huí jiā?"
       }
      ],
-     "seconds": 22.5
+     "seconds": 19.4
     },
     {
      "id": "s16",
@@ -961,28 +946,19 @@
      "transcript": [
       {
        "speaker": "女",
-       "text": "这个手机很好看，多少钱？",
-       "pinyin": "Zhège shǒujī hěn hǎokàn, duōshao qián?"
-      },
-      {
-       "speaker": "男",
-       "text": "三千块。",
-       "pinyin": "Sānqiān kuài."
-      },
-      {
-       "speaker": "女",
-       "text": "有点儿贵，我看看那个小的吧。",
-       "pinyin": "Yǒudiǎnr guì, wǒ kànkan nàge xiǎo de ba."
+       "text": "这个手机很好看，三千块，有点儿贵，我想看看那个小的。",
+       "pinyin": "Zhège shǒujī hěn hǎokàn, sānqiān kuài, yǒudiǎnr guì, wǒ xiǎng kànkan nàge xiǎo de."
       },
       {
        "speaker": null,
-       "text": "问：女的觉得这个手机怎么样？",
-       "pinyin": "Wèn: Nǚ de juéde zhège shǒujī zěnmeyàng?"
+       "text": "问：她觉得这个手机怎么样？",
+       "pinyin": "Wèn: Tā juéde zhège shǒujī zěnmeyàng?"
       }
      ],
-     "seconds": 24.2
+     "seconds": 23.7
     }
    ]
   }
- ]
+ ],
+ "revision": 2
 }

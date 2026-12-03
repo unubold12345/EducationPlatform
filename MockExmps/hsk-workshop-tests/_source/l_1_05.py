@@ -11,11 +11,11 @@ TEST = {
         ('水果', 'shuǐguǒ', [('fruit', 'A bowl of fruit'), ('vegetables', 'A basket of vegetables'), ('eggs', 'Two eggs on a plate')], '水果 нь жимс; ногоо бол 菜.'),
     ],
     'L2': [
-        ('医生说我女儿生病了，要在家休息两天。', "Yīshēng shuō wǒ nǚ'ér shēngbìng le, yào zài jiā xiūxi liǎng tiān.", [('生病', 'shēngbìng'), ('看病', 'kànbìng'), ('上班', 'shàngbān')], '«Өвдсөн» гэж хэлсэн: 生病.'),
-        ('我喜欢听中文歌，也喜欢看中国电影。', 'Wǒ xǐhuan tīng Zhōngwén gē, yě xǐhuan kàn Zhōngguó diànyǐng.', [('电影', 'diànyǐng'), ('电视', 'diànshì'), ('电脑', 'diànnǎo')], 'Хятад кино үзэх дуртай гэсэн: 电影.'),
-        ('我朋友四月十号来北京。', 'Wǒ péngyou sì yuè shí hào lái Běijīng.', [('四月', 'sì yuè'), ('十月', 'shí yuè'), ('一月', 'yī yuè')], 'Дөрөвдүгээр сарын 10-нд ирнэ: 四月 (sì yuè).'),
-        ('我弟弟会说汉语，不会写汉字。', 'Wǒ dìdi huì shuō Hànyǔ, bú huì xiě Hànzì.', [('弟弟', 'dìdi'), ('哥哥', 'gēge'), ('姐姐', 'jiějie')], '«Миний дүү» гэж хэлсэн: 弟弟.'),
-        ('这本书很好看，我读了三天。', 'Zhè běn shū hěn hǎokàn, wǒ dú le sān tiān.', [('三天', 'sān tiān'), ('三年', 'sān nián'), ('十天', 'shí tiān')], 'Гурван өдөр уншсан: 三天.'),
+        ('医生，我女儿怎么样了？', "Yīshēng, wǒ nǚ'ér zěnmeyàng le?", [('没事，休息两天吧', 'méi shì, xiūxi liǎng tiān ba'), ('没关系，不客气', 'méi guānxi, bú kèqi'), ('没有，我不认识', 'méiyǒu, wǒ bú rènshi')], 'Охины биеийн байдлыг асуусан: зүгээр, хоёр хоног амраарай.'),
+        ('你喜欢听中文歌吗？', 'Nǐ xǐhuan tīng Zhōngwén gē ma?', [('喜欢，很好听', 'xǐhuan, hěn hǎotīng'), ('会，我学了两年', 'huì, wǒ xué le liǎng nián'), ('是，我是中国人', 'shì, wǒ shì Zhōngguó rén')], '喜欢…吗 гэсэн асуултад 喜欢-аар хариулна: дуртай, сонсоход сайхан.'),
+        ('你朋友哪天来北京？', 'Nǐ péngyou nǎ tiān lái Běijīng?', [('星期四', 'xīngqīsì'), ('坐飞机', 'zuò fēijī'), ('两个朋友', 'liǎng ge péngyou')], '哪天 нь «аль өдөр»: пүрэв гарагт.'),
+        ('你弟弟会写汉字吗？', 'Nǐ dìdi huì xiě Hànzì ma?', [('会写一些', 'huì xiě yìxiē'), ('写了一天', 'xiě le yì tiān'), ('是他写的', 'shì tā xiě de')], '会…吗 гэсэн асуултад 会-аар хариулна: хэдэн ханз бичиж чадна.'),
+        ('这本书你读了几天？', 'Zhè běn shū nǐ dú le jǐ tiān?', [('三天', 'sān tiān'), ('三本', 'sān běn'), ('三点', 'sān diǎn')], '几天 нь «хэдэн өдөр»: гурван өдөр.'),
     ],
     'L3': {
         'items': [
@@ -28,15 +28,15 @@ TEST = {
         'spare': ('rice', 'A bowl of rice'),
     },
     'L4': [
-        ([('男', '你星期天做什么？', 'Nǐ xīngqītiān zuò shénme?'), ('女', '上午在家学习，下午和朋友去买东西，晚上回家看电视。', 'Shàngwǔ zài jiā xuéxí, xiàwǔ hé péngyou qù mǎi dōngxi, wǎnshang huí jiā kàn diànshì.')], ('女的星期天下午做什么？', 'Nǚ de xīngqītiān xiàwǔ zuò shénme?'),
+        ([('女', '星期天上午我在家学习，下午和朋友去买东西，晚上回家看电视。', 'Xīngqītiān shàngwǔ wǒ zài jiā xuéxí, xiàwǔ hé péngyou qù mǎi dōngxi, wǎnshang huí jiā kàn diànshì.')], ('她星期天下午做什么？', 'Tā xīngqītiān xiàwǔ zuò shénme?'),
          [('买东西', 'mǎi dōngxi'), ('看电视', 'kàn diànshì'), ('学习', 'xuéxí')], 'Үдээс хойш найзтайгаа дэлгүүр хэснэ.'),
-        ([('女', '医生怎么说？', 'Yīshēng zěnme shuō?'), ('男', '医生说我没有病，是睡觉太少了，要早一点儿睡。', 'Yīshēng shuō wǒ méiyǒu bìng, shì shuìjiào tài shǎo le, yào zǎo yìdiǎnr shuì.')], ('医生要男的做什么？', 'Yīshēng yào nán de zuò shénme?'),
+        ([('男', '医生说我没有病，是睡觉太少了，要早一点儿睡。', 'Yīshēng shuō wǒ méiyǒu bìng, shì shuìjiào tài shǎo le, yào zǎo yìdiǎnr shuì.')], ('医生要他做什么？', 'Yīshēng yào tā zuò shénme?'),
          [('早睡觉', 'zǎo shuìjiào'), ('多吃饭', 'duō chīfàn'), ('不上班', 'bú shàngbān')], 'Нойр дутуу тул эрт унт гэж эмч хэлсэн.'),
-        ([('男', '你哥哥也是学生吗？', 'Nǐ gēge yě shì xuésheng ma?'), ('女', '不是，他去年还是大学生，今年是中学老师了。', 'Bú shì, tā qùnián hái shì dàxuéshēng, jīnnián shì zhōngxué lǎoshī le.')], ('女的哥哥现在做什么？', 'Nǚ de gēge xiànzài zuò shénme?'),
+        ([('女', '我哥哥去年还是大学生，今年是中学老师了。', 'Wǒ gēge qùnián hái shì dàxuéshēng, jīnnián shì zhōngxué lǎoshī le.')], ('她哥哥现在做什么？', 'Tā gēge xiànzài zuò shénme?'),
          [('老师', 'lǎoshī'), ('大学生', 'dàxuéshēng'), ('中学生', 'zhōngxuéshēng')], 'Өнгөрсөн жил оюутан байсан, энэ жил дунд сургуулийн багш болсон.'),
-        ([('女', '你儿子几岁了？', 'Nǐ érzi jǐ suì le?'), ('男', '他去年六岁，今年上小学了。', 'Tā qùnián liù suì, jīnnián shàng xiǎoxué le.')], ('男的儿子今年几岁？', 'Nán de érzi jīnnián jǐ suì?'),
+        ([('男', '我儿子去年六岁，今年上小学了。', 'Wǒ érzi qùnián liù suì, jīnnián shàng xiǎoxué le.')], ('他儿子今年几岁？', 'Tā érzi jīnnián jǐ suì?'),
          [('七岁', 'qī suì'), ('六岁', 'liù suì'), ('八岁', 'bā suì')], 'Өнгөрсөн жил зургаатай байсан тул энэ жил долоотой.'),
-        ([('男', '小李，这是你的书吗？', 'Xiǎo Lǐ, zhè shì nǐ de shū ma?'), ('女', '不是我的，是小王的，我的书在家里。', 'Bú shì wǒ de, shì Xiǎo Wáng de, wǒ de shū zài jiā li.')], ('这本书是谁的？', 'Zhè běn shū shì shéi de?'),
-         [('小王的', 'Xiǎo Wáng de'), ('小李的', 'Xiǎo Lǐ de'), ('老师的', 'lǎoshī de')], 'Ном нь Сяо Лигийнх биш, Сяо Вангийнх.'),
+        ([('女', '桌子上的书不是我的，也不是小李的，是小王的。', 'Zhuōzi shang de shū bú shì wǒ de, yě bú shì Xiǎo Lǐ de, shì Xiǎo Wáng de.')], ('桌子上的书是谁的？', 'Zhuōzi shang de shū shì shéi de?'),
+         [('小王的', 'Xiǎo Wáng de'), ('小李的', 'Xiǎo Lǐ de'), ('她的', 'tā de')], 'Миний ч биш, Сяо Лигийнх ч биш: Сяо Вангийнх.'),
     ],
 }

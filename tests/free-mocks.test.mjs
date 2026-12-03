@@ -2,12 +2,12 @@
 // scripts/build/build-free-mocks.mjs, open to every signed-in account and never sold.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { allExamSlugs, examDefinitions, findExam } from "../src/modules/exams/definitions.ts";
 import { freeMocks, isFreeMock } from "../src/modules/exams/free/catalog.ts";
 import { createExamState, isCorrect, makeReport } from "../src/modules/exams/engine.ts";
 import { mockPractice } from "../src/modules/exam-practice/form.ts";
-import { audioPath, audioSetOf, listeningFile, listeningParts } from "../src/modules/exams/audio-files.ts";
+import { audioPath, audioSetOf, hskPlayingItem, hskQuestionAudio, listeningFile, listeningParts } from "../src/modules/exams/audio-files.ts";
 import { validateAnswerKeys, validateContentShape } from "../src/modules/content/validation.ts";
 import { endsSpeaking, examinerScript, speakingPart } from "../src/modules/exams/speaking-examiner.ts";
 import { mockBriefingSummary } from "../src/modules/exams/briefing-summary.ts";
@@ -104,6 +104,33 @@ test("the free IELTS Speaking ends after Part 2, and briefings say the mock is f
   assert.match(mockBriefingSummary(findExam("ielts-academic-free")).eyebrow, /Үнэгүй хагас mock/);
 });
 
+test("the free HSK 1 paper is the HSK 3.0 paper at half length, with its own CosyVoice recording (2026-12-03)", () => {
+  const exam = findExam("hsk1-free"), [listening, reading] = exam.stages;
+  assert.equal(exam.version, 2);
+  assert.equal(exam.audioRevision, 2);
+  // The eight parts of the HSK 3.0 HSK 1 paper, with the paid mocks' layouts and fewer items in each.
+  assert.deepEqual(exam.stages.flatMap(stage => stage.groups.map(group => [group.id, group.hsk.layout, stage.questions.filter(question => question.groupId === group.id).length])),
+    [["hsk-l-1", "L2", 3], ["hsk-l-2", "L4", 2], ["hsk-l-3", "L3", 3], ["hsk-l-4", "L4", 2], ["hsk-r-1", "R2", 3], ["hsk-r-2", "R3", 2], ["hsk-r-3", "R4", 3], ["hsk-r-4", "RQ", 2]]);
+  const paid = findExam("hsk1-mock-01");
+  assert.deepEqual(exam.stages.flatMap(stage => stage.groups.map(group => group.title)), paid.stages.flatMap(stage => stage.groups.map(group => group.title)));
+  assert.doesNotMatch(text("src/modules/exams/free/tile.tsx") + text("src/modules/exams/hsk/briefing.tsx"), /HSK 2\.0/);
+  assert.equal(audioSetOf("hsk1-free"), "hsk-v2");
+  assert.equal(audioPath("hsk1-free"), "/audio/hsk-v2");
+  const parts = listeningParts("hsk1-free");
+  assert.equal(parts.length, 4);
+  assert.ok(parts.reduce((sum, seconds) => sum + seconds, 0) < listening.seconds - 60, `${parts.join("+")} s in a ${listening.seconds} s stage`);
+  parts.forEach((_, index) => assert.ok(existsSync(new URL(`../assets/hsk-audio-v2/${listeningFile("hsk1-free", index + 1)}`, import.meta.url)), `part ${index + 1}`));
+  assert.equal(listeningFile("hsk1-free", 5), undefined);
+  for (const question of listening.questions) {
+    const timing = hskQuestionAudio("hsk1-free", question.id);
+    assert.ok(timing && timing.part === question.listening.part && timing.start < timing.end && timing.end <= parts[timing.part - 1], question.id);
+    assert.equal(hskPlayingItem("hsk1-free", timing.part, timing.start + 1), question.id);
+  }
+  assert.equal(hskQuestionAudio("hsk1-free", reading.questions[0].id), undefined);
+  // Pictures that finished sittings of the HSK 2.0 paper name are still served beside the new ones.
+  for (const name of readdirSync(new URL("../MockExmps/free/hsk/legacy-2.0/images/", import.meta.url))) assert.ok(existsSync(new URL(`../public/exam-assets/free/hsk1-free/${name}`, import.meta.url)), name);
+});
+
 test("free listening is served from its own recording folder and route, with timings for every item", () => {
   const catalog = json("src/modules/exams/free/audio-catalog.json");
   const listening = freeMocks.filter(mock => mock.listening).map(mock => mock.slug);
@@ -111,21 +138,25 @@ test("free listening is served from its own recording folder and route, with tim
   assert.deepEqual(Object.keys(catalog).sort(), [...listening].sort(), "every listening mock has recordings");
   for (const slug of listening) {
     const exam = findExam(slug), stage = exam.stages.find(item => item.kind === "listening");
-    assert.equal(audioSetOf(slug), "free");
-    assert.equal(audioPath(slug), "/audio/free");
-    const parts = listeningParts(slug);
+    // hsk1-free is an HSK 3.0 paper since 2026-12-03, recorded as HSK audio revision 2 (the next test). Its HSK 2.0
+    // recording stays here for sittings of that paper: their snapshots carry no audio revision, which reads as 1.
+    const old = slug === "hsk1-free", revision = old ? 1 : undefined;
+    assert.equal(audioSetOf(slug, revision), "free");
+    assert.equal(audioPath(slug, revision), "/audio/free");
+    const parts = listeningParts(slug, revision);
     assert.deepEqual(parts, catalog[slug].seconds);
     assert.ok(parts.length >= 1 && parts.length <= 4, slug);
     // The recordings leave time to check answers inside the timed Listening stage.
-    assert.ok(parts.reduce((sum, seconds) => sum + seconds, 0) < stage.seconds, `${slug}: ${parts.join("+")} s in a ${stage.seconds} s stage`);
+    assert.ok(parts.reduce((sum, seconds) => sum + seconds, 0) < (old ? 480 : stage.seconds), `${slug}: ${parts.join("+")} s in a ${stage.seconds} s stage`);
     parts.forEach((_, index) => {
-      const file = listeningFile(slug, index + 1);
+      const file = listeningFile(slug, index + 1, revision);
       assert.equal(file, `${slug}-part-${index + 1}.mp3`);
       assert.ok(existsSync(new URL(`../assets/free-audio/${file}`, import.meta.url)), file);
     });
-    assert.equal(listeningFile(slug, parts.length + 1), undefined);
-    assert.equal(listeningFile(slug, 0), undefined);
-    if (exam.program !== "ielts") for (const question of stage.questions) {
+    assert.equal(listeningFile(slug, parts.length + 1, revision), undefined);
+    assert.equal(listeningFile(slug, 0, revision), undefined);
+    if (old) { assert.equal(Object.keys(catalog[slug].questions).length, 10); assert.ok(hskQuestionAudio(slug, "hsk1-free-10", 1)); }
+    else if (exam.program !== "ielts") for (const question of stage.questions) {
       const timing = catalog[slug].questions[question.id];
       assert.ok(timing, `${slug} ${question.id}`);
       assert.ok(timing.part >= 1 && timing.part <= parts.length && timing.start < timing.end && timing.end <= parts[timing.part - 1] + 0.5, `${slug} ${question.id}`);

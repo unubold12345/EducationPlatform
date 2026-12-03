@@ -17,7 +17,7 @@ TEST = {
         'items': [
             ('这件衣服怎么样？', 'Zhè jiàn yīfu zěnmeyàng?', ('很漂亮，也不贵。', 'Hěn piàoliang, yě bú guì.'), 'Хувцас ямар байгааг асуусан: гоё, үнэтэй биш.'),
             ('你妹妹会说汉语吗？', 'Nǐ mèimei huì shuō Hànyǔ ma?', ('会一点儿。', 'Huì yìdiǎnr.'), '会 гэж асуухад 会 гэж хариулна.'),
-            ('我们什么时候去看电影？', 'Wǒmen shénme shíhou qù kàn diànyǐng?', ('明天晚上吧。', 'Míngtiān wǎnshang ba.'), 'Хэзээг асуусан: маргааш орой.'),
+            ('我们哪天去看电影？', 'Wǒmen nǎ tiān qù kàn diànyǐng?', ('明天晚上吧。', 'Míngtiān wǎnshang ba.'), 'Аль өдрийг асуусан: маргааш орой.'),
             ('喂，请问王老师在吗？', 'Wèi, qǐngwèn Wáng lǎoshī zài ma?', ('他不在，去上课了。', 'Tā bú zài, qù shàngkè le.'), 'Утсаар багшийг асуусан: байхгүй, хичээлд явсан.'),
             ('你想吃什么？', 'Nǐ xiǎng chī shénme?', ('我想吃面条儿。', 'Wǒ xiǎng chī miàntiáor.'), 'Юу идэхийг асуусан: гоймон.'),
         ],
@@ -36,7 +36,7 @@ TEST = {
     'R4': [
         ('电影是晚上七点的。小李六点下班，坐车去电影院要四十分钟。', 'Diànyǐng shì wǎnshang qī diǎn de. Xiǎo Lǐ liù diǎn xiàbān, zuò chē qù diànyǐngyuàn yào sìshí fēnzhōng.',
          '小李几点能到电影院？', 'Xiǎo Lǐ jǐ diǎn néng dào diànyǐngyuàn?', [('六点四十', 'liù diǎn sìshí'), ('七点', 'qī diǎn'), ('六点', 'liù diǎn')], '6 цагт тараад 40 минут явна: 6:40.'),
-        ('我有两个姐姐、一个弟弟。姐姐一个是医生，一个是大学生。我也是大学生，弟弟还在上小学。', 'Wǒ yǒu liǎng ge jiějie, yí ge dìdi. Jiějie yí ge shì yīshēng, yí ge shì dàxuéshēng. Wǒ yě shì dàxuéshēng, dìdi hái zài shàng xiǎoxué.',
+        ('我有两个姐姐、一个弟弟。一个姐姐是医生，一个姐姐是大学生。我也是大学生，弟弟还在上小学。', 'Wǒ yǒu liǎng ge jiějie, yí ge dìdi. Yí ge jiějie shì yīshēng, yí ge jiějie shì dàxuéshēng. Wǒ yě shì dàxuéshēng, dìdi hái zài shàng xiǎoxué.',
          '他家有几个大学生？', 'Tā jiā yǒu jǐ ge dàxuéshēng?', [('两个', 'liǎng ge'), ('一个', 'yí ge'), ('三个', 'sān ge')], 'Нэг эгч болон өөрөө: хоёр оюутан.'),
         ('妈妈去超市买东西。牛奶太贵了，她没买。苹果和面包都很便宜，她买了苹果，没买面包，家里还有。', 'Māma qù chāoshì mǎi dōngxi. Niúnǎi tài guì le, tā méi mǎi. Píngguǒ hé miànbāo dōu hěn piányi, tā mǎi le píngguǒ, méi mǎi miànbāo, jiā li hái yǒu.',
          '妈妈买了什么？', 'Māma mǎi le shénme?', [('苹果', 'píngguǒ'), ('苹果和面包', 'píngguǒ hé miànbāo'), ('牛奶和苹果', 'niúnǎi hé píngguǒ')], 'Сүү үнэтэй, талх гэртээ байгаа тул зөвхөн алим авсан.'),

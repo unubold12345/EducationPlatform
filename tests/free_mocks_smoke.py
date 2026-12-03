@@ -77,15 +77,16 @@ with sync_playwright() as p:
     first=questions[0]
     checked=context.request.post(practice+"/check",headers=ORIGIN,data={"questionId":first["id"],"response":first["options"][0]})
     assert checked.status==200 and "answer" in checked.json()["reveal"],checked.text()
-    track=context.request.get(practice+"/audio/free?part=1",headers={"Range":"bytes=0-127"})
+    track=context.request.get(practice+"/audio/hsk-v2?part=1",headers={"Range":"bytes=0-127"})
     assert track.status==206 and len(track.body())==128,track.status
-    assert context.request.get(practice+"/audio/free?part=5").status==404
+    assert context.request.get(practice+"/audio/hsk-v2?part=5").status==404
+    assert context.request.get(practice+"/audio/free?part=1").status==404,"the HSK 2.0 recording is for sittings of that paper only"
     assert context.request.get(practice+"/audio/hsk?part=1").status==404,"each route serves only its own folder"
     ielts_practice=BASE+"/api/exam-practice/ielts-academic-free"
     assert context.request.get(ielts_practice+"/audio/free?part=2",headers={"Range":"bytes=0-63"}).status==206
     assert context.request.get(ielts_practice+"/audio/free?part=3").status==404
     page.goto(BASE+"/exams/hsk1-free/practice")
-    expect(page.locator(".hsk-practice-audio audio")).to_have_attribute("src","/api/exam-practice/hsk1-free/audio/free?part=1")
+    expect(page.locator(".hsk-practice-audio audio")).to_have_attribute("src","/api/exam-practice/hsk1-free/audio/hsk-v2?part=1")
     fits(page,"hsk-practice")
     page.goto(BASE+"/exams/eesh-math-free/practice")
     expect(page.locator("main")).to_contain_text("Математик")

@@ -57,7 +57,9 @@ PACKS = {
     'ielts': FREE / 'ielts' / 'ielts-academic-free.json',
     'jlpt-n5': FREE / 'jlpt' / 'jlpt-n5-free.json',
     'jlpt-n4': FREE / 'jlpt' / 'jlpt-n4-free.json',
-    'hsk': FREE / 'hsk' / 'hsk1-free.json',
+    # The HSK 2.0 half paper (definition version 1). hsk1-free is an HSK 3.0 paper since 2026-12-03, recorded by
+    # scripts/audio/generate-hsk-audio-v2.py --free; these tracks stay for finished sittings of the old paper.
+    'hsk': FREE / 'hsk' / 'legacy-2.0' / 'hsk1-free.json',
     'hsk-examples': ROOT / 'MockExmps' / 'hsk-mocks' / '_source' / 'hsk20' / 'hsk1' / 'mock-01' / 'mock.json',  # the worked examples every HSK mock shares
 }
 OUT = ROOT / 'assets' / 'free-audio'

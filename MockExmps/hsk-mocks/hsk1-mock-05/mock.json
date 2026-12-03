@@ -232,11 +232,11 @@
      "key": "L2",
      "id": "hsk-l-2",
      "layout": "L4",
-     "title": "第二部分 · Үг сонгох",
-     "domain": "听力二 · Өгүүлбэр, үг",
+     "title": "第二部分 · Асуултад хариулах",
+     "domain": "听力二 · Асуулт, хариулт",
      "task": "听录音，选择正确的答案。",
-     "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
-     "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+     "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
+     "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
      "audio": [
       "听录音，选择正确的答案。",
       "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
@@ -245,25 +245,25 @@
       "choices": [
        {
         "label": "A",
-        "text": "水",
-        "pinyin": "shuǐ"
+        "text": "对，我是",
+        "pinyin": "duì, wǒ shì"
        },
        {
         "label": "B",
-        "text": "茶",
-        "pinyin": "chá"
+        "text": "不客气",
+        "pinyin": "bú kèqi"
        },
        {
         "label": "C",
-        "text": "牛奶",
-        "pinyin": "niúnǎi"
+        "text": "在学校",
+        "pinyin": "zài xuéxiào"
        }
       ],
       "answer": "A",
       "turns": [
        {
-        "text": "我想喝水。",
-        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "text": "请问，你是王老师吗？",
+        "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
         "role": "woman"
        }
       ]
@@ -281,8 +281,8 @@
        "choices": [
         {
          "label": "A",
-         "text": "一百块",
-         "pinyin": "yìbǎi kuài"
+         "text": "很好看",
+         "pinyin": "hěn hǎokàn"
         },
         {
          "label": "B",
@@ -291,18 +291,18 @@
         },
         {
          "label": "C",
-         "text": "两千块",
-         "pinyin": "liǎngqiān kuài"
+         "text": "三件",
+         "pinyin": "sān jiàn"
         }
        ],
        "turns": [
         {
-         "text": "这件衣服二百块。",
-         "pinyin": "Zhè jiàn yīfu èrbǎi kuài.",
+         "text": "这件衣服多少钱？",
+         "pinyin": "Zhè jiàn yīfu duōshao qián?",
          "role": "woman"
         }
        ],
-       "explanation": "The clothes cost two hundred: B 二百块."
+       "explanation": "“How much is this piece of clothing?”: B 二百块 is a price."
       },
       {
        "n": 7,
@@ -311,33 +311,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 很便宜 (hěn piányi)",
+       "answer": "C",
+       "answerDisplay": "C · 一些水果 (yìxiē shuǐguǒ)",
        "choices": [
         {
          "label": "A",
+         "text": "去超市",
+         "pinyin": "qù chāoshì"
+        },
+        {
+         "label": "B",
          "text": "很便宜",
          "pinyin": "hěn piányi"
         },
         {
-         "label": "B",
-         "text": "很贵",
-         "pinyin": "hěn guì"
-        },
-        {
          "label": "C",
-         "text": "不好吃",
-         "pinyin": "bù hǎochī"
+         "text": "一些水果",
+         "pinyin": "yìxiē shuǐguǒ"
         }
        ],
        "turns": [
         {
-         "text": "超市里的苹果很便宜。",
-         "pinyin": "Chāoshì li de píngguǒ hěn piányi.",
+         "text": "你想买什么？",
+         "pinyin": "Nǐ xiǎng mǎi shénme?",
          "role": "man"
         }
        ],
-       "explanation": "The apples are cheap: A 很便宜."
+       "explanation": "“What do you want to buy?”: C 一些水果."
       },
       {
        "n": 8,
@@ -346,33 +346,33 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 杯子 (bēizi)",
+       "answer": "A",
+       "answerDisplay": "A · 不太贵 (bú tài guì)",
        "choices": [
         {
          "label": "A",
-         "text": "手机",
-         "pinyin": "shǒujī"
+         "text": "不太贵",
+         "pinyin": "bú tài guì"
         },
         {
          "label": "B",
-         "text": "杯子",
-         "pinyin": "bēizi"
+         "text": "不太忙",
+         "pinyin": "bú tài máng"
         },
         {
          "label": "C",
-         "text": "桌子",
-         "pinyin": "zhuōzi"
+         "text": "不太冷",
+         "pinyin": "bú tài lěng"
         }
        ],
        "turns": [
         {
-         "text": "我想买一个新杯子。",
-         "pinyin": "Wǒ xiǎng mǎi yí ge xīn bēizi.",
+         "text": "这个商店的东西贵吗？",
+         "pinyin": "Zhège shāngdiàn de dōngxi guì ma?",
          "role": "woman"
         }
        ],
-       "explanation": "He wants a new cup: B 杯子."
+       "explanation": "“Are this shop's things expensive?”: A 不太贵."
       },
       {
        "n": 9,
@@ -381,33 +381,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 姐姐 (jiějie)",
+       "answer": "C",
+       "answerDisplay": "C · 超市 (chāoshì)",
        "choices": [
         {
          "label": "A",
-         "text": "姐姐",
-         "pinyin": "jiějie"
+         "text": "昨天",
+         "pinyin": "zuótiān"
         },
         {
          "label": "B",
-         "text": "妹妹",
-         "pinyin": "mèimei"
+         "text": "五块",
+         "pinyin": "wǔ kuài"
         },
         {
          "label": "C",
-         "text": "妈妈",
-         "pinyin": "māma"
+         "text": "超市",
+         "pinyin": "chāoshì"
         }
        ],
        "turns": [
         {
-         "text": "姐姐今天穿了一件新衣服。",
-         "pinyin": "Jiějie jīntiān chuān le yí jiàn xīn yīfu.",
+         "text": "你在哪儿买的面包？",
+         "pinyin": "Nǐ zài nǎr mǎi de miànbāo?",
          "role": "man"
         }
        ],
-       "explanation": "The elder sister wears new clothes: A 姐姐."
+       "explanation": "“Where did you buy the bread?”: C 超市 is a place."
       },
       {
        "n": 10,
@@ -416,33 +416,33 @@
         "B",
         "C"
        ],
-       "answer": "C",
-       "answerDisplay": "C · 上午 (shàngwǔ)",
+       "answer": "A",
+       "answerDisplay": "A · 两个 (liǎng ge)",
        "choices": [
         {
          "label": "A",
-         "text": "下午",
-         "pinyin": "xiàwǔ"
+         "text": "两个",
+         "pinyin": "liǎng ge"
         },
         {
          "label": "B",
-         "text": "中午",
-         "pinyin": "zhōngwǔ"
+         "text": "两块",
+         "pinyin": "liǎng kuài"
         },
         {
          "label": "C",
-         "text": "上午",
-         "pinyin": "shàngwǔ"
+         "text": "两点",
+         "pinyin": "liǎng diǎn"
         }
        ],
        "turns": [
         {
-         "text": "明天上午我和妈妈去买东西。",
-         "pinyin": "Míngtiān shàngwǔ wǒ hé māma qù mǎi dōngxi.",
+         "text": "你要几个杯子？",
+         "pinyin": "Nǐ yào jǐ ge bēizi?",
          "role": "woman"
         }
        ],
-       "explanation": "They go shopping tomorrow morning: C 上午."
+       "explanation": "“How many cups do you want?”: A 两个; B is a price and C a time."
       }
      ]
     },

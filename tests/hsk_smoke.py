@@ -76,7 +76,7 @@ with sync_playwright() as p:
     # HSK recordings come only from their own route segment.
     assert context.request.get(practice+'/audio?part=1').status==404
     assert context.request.get(practice+'/audio/forms?part=1').status==404
-    ranged=context.request.get(practice+'/audio/hsk?part=1',headers={'Range':'bytes=0-127'})
+    ranged=context.request.get(practice+'/audio/hsk-v2?part=1',headers={'Range':'bytes=0-127'})
     assert ranged.status==206 and len(ranged.body())==128
     page.goto(BASE+'/exams/'+SLUG+'/practice?section=hsk-l-1')
     expect(page.locator('.hsk-practice-audio')).to_be_visible()
@@ -108,10 +108,10 @@ with sync_playwright() as p:
     endpoint=BASE+'/api/mock-attempts/'+attempt
     expect(page.locator('.hsk-item')).to_have_count(5)
     source=page.locator('[data-listening-player] audio').get_attribute('src')
-    assert source.endswith('/audio/hsk?part=1'),source
+    assert source.endswith('/audio/hsk-v2?part=1'),source
     track=context.request.get(BASE+source,headers={'Range':'bytes=0-127'})
     assert track.status==206 and len(track.body())==128
-    assert context.request.get(endpoint+'/audio/hsk?part=2').status==403
+    assert context.request.get(endpoint+'/audio/hsk-v2?part=2').status==403
     assert context.request.get(endpoint+'/audio?part=1').status==404
     if not PRACTICE_DURING_MOCK:assert context.request.get(practice).status==403
     page.locator('.hsk-options-pictures label').first.click()
@@ -160,10 +160,10 @@ with sync_playwright() as p:
     view=context.request.get(practice2).json()
     assert len(view['form']['questions'])==60 and len(view['form']['sections'])==11
     assert all(not any(field in q for field in ['answers','explanation','answerDisplay','listening','script']) for q in view['form']['questions'])
-    ranged=context.request.get(practice2+'/audio/hsk?part=3',headers={'Range':'bytes=0-127'})
+    ranged=context.request.get(practice2+'/audio/hsk-v2?part=3',headers={'Range':'bytes=0-127'})
     assert ranged.status==206 and len(ranged.body())==128
     # The HSK 3.0 HSK 2 paper has three Listening parts.
-    assert context.request.get(practice2+'/audio/hsk?part=4').status==404
+    assert context.request.get(practice2+'/audio/hsk-v2?part=4').status==404
     page.goto(BASE+'/exams/'+slug2+'/practice?section=hsk-l-2a')
     expect(page.locator('.hsk-practice-audio')).to_be_visible()
     expect(page.locator('.hsk-picture-grid figure')).to_have_count(6)
@@ -203,7 +203,7 @@ with sync_playwright() as p:
     endpoint2=BASE+'/api/mock-attempts/'+attempt2
     expect(page.locator('.exam-sheet-group')).to_have_count(4)
     expect(page.locator('.hsk-item')).to_have_count(5)
-    assert page.locator('[data-listening-player] audio').get_attribute('src').endswith('/audio/hsk?part=1')
+    assert page.locator('[data-listening-player] audio').get_attribute('src').endswith('/audio/hsk-v2?part=1')
     fits(page,'level2-timed-l1')
     page.locator('.exam-sheet-group').nth(1).locator('button').first.click()
     expect(page.locator('.hsk-picture-grid figure')).to_have_count(6)

@@ -8,7 +8,7 @@ TEST = {
         ('我们出门太晚了，到机场的时候飞机已经飞了。', 'Wǒmen chūmén tài wǎn le, dào jīchǎng de shíhou fēijī yǐjīng fēi le.', [('plane', 'A passenger plane in the sky'), ('train', 'A train on a track'), ('bus', 'A bus')], 'Очиход онгоц аль хэдийн ниссэн байсан.'),
         ('路上车太多了，他今天没开车，是坐地铁来的。', 'Lùshang chē tài duō le, tā jīntiān méi kāichē, shì zuò dìtiě lái de.', [('subway', 'An underground train at a platform'), ('driving', 'A man driving a car'), ('walking', 'A man walking along a path')], 'Өнөөдөр машинаа бариагүй, метрогоор ирсэн.'),
         ('她正在车站买明天去上海的火车票。', 'Tā zhèngzài chēzhàn mǎi míngtiān qù Shànghǎi de huǒchē piào.', [('tickets', 'A person buying tickets at a ticket window'), ('taxi', 'A taxi'), ('shop_scene', 'A shop counter with fruit')], 'Буудал дээр тасалбар авч байна.'),
-        ('这次旅游我拿的东西太多了，包很大，走得很慢。', 'Zhè cì lǚyóu wǒ ná de dōngxi tài duō le, bāo hěn dà, zǒu de hěn màn.', [('travel', 'A traveller with a large suitcase'), ('schoolbag', 'A school backpack'), ('shopping_bags', 'A woman carrying shopping bags')], 'Аялалд том цүнхтэй явж байна.'),
+        ('这次旅游我拿的东西太多了，走得很慢。', 'Zhè cì lǚyóu wǒ ná de dōngxi tài duō le, zǒu de hěn màn.', [('travel', 'A traveller with a large suitcase'), ('schoolbag', 'A school backpack'), ('shopping_bags', 'A woman carrying shopping bags')], 'Аялалд их юм авч явж байна.'),
     ],
     'L2a': {
         'items': [

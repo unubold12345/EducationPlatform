@@ -675,7 +675,7 @@
         "C"
        ],
        "answer": "B",
-       "answerDisplay": "B · 妹妹 (mèimei)",
+       "answerDisplay": "B · 女的 (nǚ de)",
        "choices": [
         {
          "label": "A",
@@ -684,8 +684,8 @@
         },
         {
          "label": "B",
-         "text": "妹妹",
-         "pinyin": "mèimei"
+         "text": "女的",
+         "pinyin": "nǚ de"
         },
         {
          "label": "C",
@@ -712,7 +712,7 @@
          "role": "narrator"
         }
        ],
-       "explanation": "The woman says she is a little taller than her elder brother, so the younger sister is taller."
+       "explanation": "The woman says she is a little taller than her elder brother."
       },
       {
        "n": 17,
@@ -956,8 +956,8 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 游泳 (yóuyǒng)",
+       "answer": "C",
+       "answerDisplay": "C · 游泳 (yóuyǒng)",
        "choices": [
         {
          "label": "A",
@@ -966,13 +966,13 @@
         },
         {
          "label": "B",
-         "text": "游泳",
-         "pinyin": "yóuyǒng"
+         "text": "打篮球",
+         "pinyin": "dǎ lánqiú"
         },
         {
          "label": "C",
-         "text": "打篮球",
-         "pinyin": "dǎ lánqiú"
+         "text": "游泳",
+         "pinyin": "yóuyǒng"
         }
        ],
        "turns": [
@@ -1097,8 +1097,8 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 考试 (kǎoshì)",
+       "answer": "C",
+       "answerDisplay": "C · 考试 (kǎoshì)",
        "choices": [
         {
          "label": "A",
@@ -1107,13 +1107,13 @@
         },
         {
          "label": "B",
-         "text": "考试",
-         "pinyin": "kǎoshì"
+         "text": "上班",
+         "pinyin": "shàngbān"
         },
         {
          "label": "C",
-         "text": "上班",
-         "pinyin": "shàngbān"
+         "text": "考试",
+         "pinyin": "kǎoshì"
         }
        ],
        "turns": [
@@ -1161,7 +1161,7 @@
       {
        "label": "B",
        "image": "images/r1-b.svg",
-       "alt": "A man reading a newspaper"
+       "alt": "A student reading a book at a desk"
       },
       {
        "label": "C",
@@ -1215,7 +1215,7 @@
         "text": "他正在看书，别和他说话。",
         "pinyin": "Tā zhèngzài kàn shū, bié hé tā shuōhuà."
        },
-       "explanation": "He is reading a newspaper; B shows that."
+       "explanation": "He is reading a book; B shows that."
       },
       {
        "n": 27,
@@ -1856,11 +1856,11 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 多休息 (duō xiūxi)",
+       "answer": "A",
+       "answerDisplay": "A · 多运动 (duō yùndòng)",
        "line": {
-        "text": "医生告诉我，我的眼睛没有问题，但是要少看手机，多休息。",
-        "pinyin": "Yīshēng gàosu wǒ, wǒ de yǎnjing méiyǒu wèntí, dànshì yào shǎo kàn shǒujī, duō xiūxi."
+        "text": "医生告诉我，我的身体没有问题，但是要少喝咖啡，多运动。",
+        "pinyin": "Yīshēng gàosu wǒ, wǒ de shēntǐ méiyǒu wèntí, dànshì yào shǎo hē kāfēi, duō yùndòng."
        },
        "statement": {
         "text": "医生让他做什么？",
@@ -1869,21 +1869,21 @@
        "choices": [
         {
          "label": "A",
-         "text": "多看手机",
-         "pinyin": "duō kàn shǒujī"
+         "text": "多运动",
+         "pinyin": "duō yùndòng"
         },
         {
          "label": "B",
-         "text": "多休息",
-         "pinyin": "duō xiūxi"
+         "text": "多喝咖啡",
+         "pinyin": "duō hē kāfēi"
         },
         {
          "label": "C",
-         "text": "去游泳",
-         "pinyin": "qù yóuyǒng"
+         "text": "多休息",
+         "pinyin": "duō xiūxi"
         }
        ],
-       "explanation": "The doctor says to look at the phone less and rest more: B."
+       "explanation": "The doctor says to drink less coffee and exercise more: A."
       },
       {
        "n": 50,

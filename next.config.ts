@@ -26,6 +26,9 @@ const nextConfig: NextConfig = {
   // `/audio/hsk` reads assets/hsk-audio (HSK 1–2, about 35 MB) through audio-response-hsk.ts:
   "/api/mock-attempts/*/audio/hsk":["./assets/hsk-audio/*.mp3"],
   "/api/exam-practice/*/audio/hsk":["./assets/hsk-audio/*.mp3"],
+  // `/audio/hsk-v2` reads assets/hsk-audio-v2 (HSK audio revision 2, CosyVoice) through audio-response-hsk-v2.ts:
+  "/api/mock-attempts/*/audio/hsk-v2":["./assets/hsk-audio-v2/*.mp3"],
+  "/api/exam-practice/*/audio/hsk-v2":["./assets/hsk-audio-v2/*.mp3"],
   // `/audio/hsk-legacy` reads assets/hsk-audio-legacy (the HSK 2.0 papers' recordings, about 35 MB):
   "/api/mock-attempts/*/audio/hsk-legacy":["./assets/hsk-audio-legacy/*.mp3"],
   // `/audio/free` reads assets/free-audio (the free half-length mocks) through audio-response-free.ts:

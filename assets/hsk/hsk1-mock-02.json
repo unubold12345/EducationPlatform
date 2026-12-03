@@ -1,13 +1,14 @@
 {
   "slug": "hsk1-mock-02",
-  "version": 2,
+  "version": 3,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 1 · Mock 02",
   "description": "星期六，去北京 · Амралтын өдөр, цаг агаар, гэр бүл, аялал",
   "points": 40,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -60,9 +61,9 @@
         },
         {
           "id": "hsk-l-2",
-          "title": "第二部分 · Үг сонгох",
+          "title": "第二部分 · Асуултад хариулах",
           "section": "听力 · Сонсох",
-          "instructions": "听录音，选择正确的答案。\nӨгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+          "instructions": "听录音，选择正确的答案。\nАсуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
           "pageMode": "group",
           "hsk": {
             "layout": "L4",
@@ -70,18 +71,18 @@
               "choices": [
                 {
                   "label": "A",
-                  "text": "水",
-                  "pinyin": "shuǐ"
+                  "text": "对，我是",
+                  "pinyin": "duì, wǒ shì"
                 },
                 {
                   "label": "B",
-                  "text": "茶",
-                  "pinyin": "chá"
+                  "text": "不客气",
+                  "pinyin": "bú kèqi"
                 },
                 {
                   "label": "C",
-                  "text": "牛奶",
-                  "pinyin": "niúnǎi"
+                  "text": "在学校",
+                  "pinyin": "zài xuéxiào"
                 }
               ],
               "answer": "A"
@@ -410,11 +411,11 @@
         {
           "id": "hsk1-02-06",
           "number": "6",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -426,42 +427,42 @@
             "C"
           ],
           "answers": [
-            "C"
+            "A"
           ],
-          "answerDisplay": "C · 看电影 (kàn diànyǐng)",
-          "explanation": "They will watch a film: C 看电影.",
+          "answerDisplay": "A · 二十岁 (èrshí suì)",
+          "explanation": "“How old are you this year?”: A 二十岁 is an age; B is a time and C a price.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "看电视",
-                "pinyin": "kàn diànshì"
+                "text": "二十岁",
+                "pinyin": "èrshí suì"
               },
               {
                 "label": "B",
-                "text": "看书",
-                "pinyin": "kàn shū"
+                "text": "两点",
+                "pinyin": "liǎng diǎn"
               },
               {
                 "label": "C",
-                "text": "看电影",
-                "pinyin": "kàn diànyǐng"
+                "text": "十块",
+                "pinyin": "shí kuài"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "星期天我和爸爸去看电影。\nXīngqītiān wǒ hé bàba qù kàn diànyǐng."
+            "script": "你今年多大？\nNǐ jīnnián duō dà?"
           }
         },
         {
           "id": "hsk1-02-07",
           "number": "7",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -473,89 +474,42 @@
             "C"
           ],
           "answers": [
-            "B"
+            "C"
           ],
-          "answerDisplay": "B · 下雪 (xià xuě)",
-          "explanation": "It is snowing: B 下雪.",
+          "answerDisplay": "C · 我哥哥的 (wǒ gēge de)",
+          "explanation": "“Whose book is this?”: C 我哥哥的 names the owner.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "下雨",
-                "pinyin": "xià yǔ"
+                "text": "很好看",
+                "pinyin": "hěn hǎokàn"
               },
               {
                 "label": "B",
-                "text": "下雪",
-                "pinyin": "xià xuě"
+                "text": "在桌子上",
+                "pinyin": "zài zhuōzi shang"
               },
               {
                 "label": "C",
-                "text": "很热",
-                "pinyin": "hěn rè"
+                "text": "我哥哥的",
+                "pinyin": "wǒ gēge de"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "今天很冷，下雪了。\nJīntiān hěn lěng, xià xuě le."
+            "script": "这是谁的书？\nZhè shì shéi de shū?"
           }
         },
         {
           "id": "hsk1-02-08",
           "number": "8",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
-          "options": [
-            "A",
-            "B",
-            "C"
-          ],
-          "optionLabels": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answers": [
-            "A"
-          ],
-          "answerDisplay": "A · 飞机 (fēijī)",
-          "explanation": "They go to China by plane: A 飞机.",
-          "hsk": {
-            "choices": [
-              {
-                "label": "A",
-                "text": "飞机",
-                "pinyin": "fēijī"
-              },
-              {
-                "label": "B",
-                "text": "火车",
-                "pinyin": "huǒchē"
-              },
-              {
-                "label": "C",
-                "text": "车",
-                "pinyin": "chē"
-              }
-            ]
-          },
-          "listening": {
-            "part": 2,
-            "script": "我们坐飞机去中国。\nWǒmen zuò fēijī qù Zhōngguó."
-          }
-        },
-        {
-          "id": "hsk1-02-09",
-          "number": "9",
-          "domain": "听力二 · Өгүүлбэр, үг",
-          "kind": "choice",
-          "points": 1,
-          "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -569,40 +523,40 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 医院 (yīyuàn)",
-          "explanation": "The sister works in a hospital: B 医院.",
+          "answerDisplay": "B · 坐车去 (zuò chē qù)",
+          "explanation": "“How do you get to school?”: B 坐车去 says how.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "学校",
-                "pinyin": "xuéxiào"
+                "text": "八点去",
+                "pinyin": "bā diǎn qù"
               },
               {
                 "label": "B",
-                "text": "医院",
-                "pinyin": "yīyuàn"
+                "text": "坐车去",
+                "pinyin": "zuò chē qù"
               },
               {
                 "label": "C",
-                "text": "商店",
-                "pinyin": "shāngdiàn"
+                "text": "去上课",
+                "pinyin": "qù shàngkè"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "我姐姐在医院工作。\nWǒ jiějie zài yīyuàn gōngzuò."
+            "script": "你怎么去学校？\nNǐ zěnme qù xuéxiào?"
           }
         },
         {
-          "id": "hsk1-02-10",
-          "number": "10",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "id": "hsk1-02-09",
+          "number": "9",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -614,32 +568,79 @@
             "C"
           ],
           "answers": [
-            "A"
+            "C"
           ],
-          "answerDisplay": "A · 九点 (jiǔ diǎn)",
-          "explanation": "He goes home at nine: A 九点.",
+          "answerDisplay": "C · 苹果 (píngguǒ)",
+          "explanation": "“Which fruit do you like?”: only C 苹果 is a fruit.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "九点",
-                "pinyin": "jiǔ diǎn"
+                "text": "米饭",
+                "pinyin": "mǐfàn"
               },
               {
                 "label": "B",
-                "text": "五点",
-                "pinyin": "wǔ diǎn"
+                "text": "牛奶",
+                "pinyin": "niúnǎi"
               },
               {
                 "label": "C",
-                "text": "十点",
-                "pinyin": "shí diǎn"
+                "text": "苹果",
+                "pinyin": "píngguǒ"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "晚上九点我回家。\nWǎnshang jiǔ diǎn wǒ huí jiā."
+            "script": "你喜欢吃什么水果？\nNǐ xǐhuan chī shénme shuǐguǒ?"
+          }
+        },
+        {
+          "id": "hsk1-02-10",
+          "number": "10",
+          "domain": "听力二 · Асуулт, хариулт",
+          "kind": "choice",
+          "points": 1,
+          "groupId": "hsk-l-2",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "optionLabels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "answerDisplay": "B · 看电影了 (kàn diànyǐng le)",
+          "explanation": "“What did you do yesterday?”: B 看电影了.",
+          "hsk": {
+            "choices": [
+              {
+                "label": "A",
+                "text": "明天去",
+                "pinyin": "míngtiān qù"
+              },
+              {
+                "label": "B",
+                "text": "看电影了",
+                "pinyin": "kàn diànyǐng le"
+              },
+              {
+                "label": "C",
+                "text": "三个人",
+                "pinyin": "sān ge rén"
+              }
+            ]
+          },
+          "listening": {
+            "part": 2,
+            "script": "昨天你做什么了？\nZuótiān nǐ zuò shénme le?"
           }
         },
         {
@@ -704,10 +705,10 @@
             "B"
           ],
           "answerDisplay": "B",
-          "explanation": "The woman asks how he feels and he says he is hot; B shows a doctor and patient.",
+          "explanation": "He asks the doctor whether he can work tomorrow; B shows a doctor and a patient.",
           "listening": {
             "part": 3,
-            "script": "女：你怎么了？\nNǐ zěnme le?\n男：我很热。\nWǒ hěn rè."
+            "script": "男：医生，我明天能上班吗？\nYīshēng, wǒ míngtiān néng shàngbān ma?\n女：不能，你要多休息。\nBù néng, nǐ yào duō xiūxi."
           }
         },
         {
@@ -1148,8 +1149,8 @@
               },
               {
                 "label": "F",
-                "text": "现在下午三点。",
-                "pinyin": "Xiànzài xiàwǔ sān diǎn."
+                "text": "他下午五点下班。",
+                "pinyin": "Tā xiàwǔ wǔ diǎn xiàbān."
               }
             ],
             "example": {
@@ -1375,7 +1376,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-1",
-          "prompt": "今天下雨了，天气很冷。",
+          "prompt": "下雨了，他没有回家。",
           "options": [
             "A",
             "B",
@@ -1399,8 +1400,8 @@
           "explanation": "The sentence says it is raining; D shows rain.",
           "hsk": {
             "line": {
-              "text": "今天下雨了，天气很冷。",
-              "pinyin": "Jīntiān xià yǔ le, tiānqì hěn lěng."
+              "text": "下雨了，他没有回家。",
+              "pinyin": "Xià yǔ le, tā méiyǒu huí jiā."
             }
           }
         },
@@ -1591,7 +1592,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-2",
-          "prompt": "现在几点？",
+          "prompt": "你爸爸几点下班？",
           "options": [
             "A",
             "B",
@@ -1611,12 +1612,12 @@
           "answers": [
             "F"
           ],
-          "answerDisplay": "F · 现在下午三点。",
-          "explanation": "The question asks the time; F says three in the afternoon.",
+          "answerDisplay": "F · 他下午五点下班。",
+          "explanation": "The question asks when the father finishes work; F says at five in the afternoon.",
           "hsk": {
             "line": {
-              "text": "现在几点？",
-              "pinyin": "Xiànzài jǐ diǎn?"
+              "text": "你爸爸几点下班？",
+              "pinyin": "Nǐ bàba jǐ diǎn xiàbān?"
             }
           }
         },
@@ -1735,7 +1736,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-3",
-          "prompt": "你有（　）钱？",
+          "prompt": "你要买（　）个苹果？",
           "options": [
             "A",
             "B",
@@ -1756,11 +1757,11 @@
             "D"
           ],
           "answerDisplay": "D · 多少",
-          "explanation": "“你有多少钱？” asks how much money you have; D is 多少.",
+          "explanation": "“你要买多少个苹果？” asks how many apples you want to buy; D is 多少.",
           "hsk": {
             "line": {
-              "text": "你有（　）钱？",
-              "pinyin": "Nǐ yǒu (　) qián?"
+              "text": "你要买（　）个苹果？",
+              "pinyin": "Nǐ yào mǎi (　) ge píngguǒ?"
             }
           }
         },

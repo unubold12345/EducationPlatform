@@ -1,8 +1,8 @@
 // Convert the offline HSK 3.0 pack (MockExmps/hsk-mocks: HSK 1 and HSK 2, six forms each) into private site definitions,
 // answer-free pictures and a client-safe catalogue. Never ship MockExmps itself. Run after `python -B
-// MockExmps/hsk-mocks/_source/build.py`; if a listening text changed, first run `python scripts/audio/generate-hsk3-audio.py`,
-// whose timings feed the Listening stage. The frozen HSK 2.0 forms (MockExmps/hsk-mocks/_source/hsk20) are the source of the
-// items HSK 3.0 kept; this script also copies the 2.0 example pictures the free HSK 1 mock still shows.
+// MockExmps/hsk-mocks/_source/build.py`; if a listening text changed, first run scripts/audio/generate-hsk-audio-v2.py (CosyVoice,
+// audio revision 2), whose timings feed the Listening stage. The frozen HSK 2.0 forms (MockExmps/hsk-mocks/_source/hsk20) are the source of the
+// items HSK 3.0 kept; this script also copies the 2.0 example pictures that sittings of the earlier free HSK 1 paper show.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
@@ -16,7 +16,12 @@ mkdirSync(target, { recursive: true });
 // written beside the old one as <name>.<hash>.svg.
 mkdirSync(join(pictures, 'examples'), { recursive: true });
 
-const audio = JSON.parse(readFileSync(join('src', 'modules', 'exams', 'hsk', 'audio-catalog.json'), 'utf8'));
+// Audio revision 2 (CosyVoice, 2026-12-03). Revision 1 (Kokoro: assets/hsk-audio, audio-catalog.json) stays for sittings started on it.
+const AUDIO_REVISION = 2;
+const audio = JSON.parse(readFileSync(join('src', 'modules', 'exams', 'hsk', 'audio-catalog-v2.json'), 'utf8'));
+// Definition version: 1 was the HSK 2.0 paper, 2 the HSK 3.0 paper; HSK 1 is 3 since its Listening Part 2 became question and
+// reply (the official sample's task, 2026-12-03). A finished or open sitting keeps the definition it snapshotted.
+const VERSION = { 1: 3, 2: 2 };
 // Stage minutes: the HSK 3.0 papers take about 40 (HSK 1) and 60 (HSK 2) minutes (owner, 2026-11-19). Listening follows the
 // recording (about 11 and 15 minutes, then checking time); Reading takes the rest: HSK 1 15 + 25, HSK 2 20 + 30 + 10.
 const STAGES = {
@@ -70,18 +75,18 @@ for (const level of [1, 2]) {
     const source = JSON.parse(readFileSync(join(pack, slug, 'mock.json'), 'utf8'));
     if (source.id !== slug || source.level !== level) throw Error(`${slug}: pack id ${source.id}`);
     const heard = source.stages.find(stage => stage.id === 'hsk-l').sets.reduce((sum, set) => sum + set.items.length, 0);
-    if (Object.keys(audio[slug]?.questions ?? {}).length !== heard) throw Error(`${slug}: run scripts/audio/generate-hsk3-audio.py first (no item timings)`);
+    if (Object.keys(audio[slug]?.questions ?? {}).length !== heard) throw Error(`${slug}: run scripts/audio/generate-hsk-audio-v2.py first (no item timings)`);
     const recorded = audio[slug].seconds.reduce((sum, seconds) => sum + seconds, 0);
     const listeningSeconds = STAGES[level][0][1] * 60;
     if (recorded > listeningSeconds - 60) throw Error(`${slug}: ${recorded}s of audio leaves under a minute to check`);
     const total = level === 1 ? 40 : 60;
     const definition = {
-      slug, version: 2, program: 'hsk', title: `HSK ${level} · Mock 0${number}`,
+      slug, version: VERSION[level], audioRevision: AUDIO_REVISION, program: 'hsk', title: `HSK ${level} · Mock 0${number}`,
       description: `${source.title} · ${themes[level][number]}`,
       points: total,
       notes: [
         'HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.',
-        'Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.',
+        'Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.',
         `Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (${STAGES[level].length * 100}-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш.`,
       ],
       sources: [
@@ -137,8 +142,9 @@ for (const level of [1, 2]) {
   }
 }
 
-// The free half-length HSK 1 mock (scripts/build/build-free-mocks.mjs) still shows the HSK 2.0 example pictures.
-const free = join('assets', 'free-mocks', 'hsk1-free.json');
+// The free half-length HSK 1 mock was an HSK 2.0 paper until 2026-12-03; finished sittings of it still show the HSK 2.0
+// example pictures (its current paper uses the shared HSK 3.0 examples above).
+const free = join('MockExmps', 'free', 'hsk', 'legacy-2.0', 'hsk1-free.json');
 if (existsSync(free)) {
   for (const name of new Set([...readFileSync(free, 'utf8').matchAll(/\/exam-assets\/hsk\/examples\/([a-z0-9-]+\.svg)/g)].map(match => match[1]))) {
     const out = join(pictures, 'examples', name);

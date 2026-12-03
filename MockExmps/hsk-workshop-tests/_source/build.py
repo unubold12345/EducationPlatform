@@ -36,7 +36,7 @@ LABELS = 'ABCDEF'
 
 # kind: what the candidate does. count: questions. Sets of bank kinds hold all their questions.
 BLUEPRINT = {
-    ('listening', 1): [('L1', 'word-picture', 5), ('L2', 'sentence-word', 5), ('L3', 'dialogue-picture', 5), ('L4', 'dialogue-question', 5)],
+    ('listening', 1): [('L1', 'word-picture', 5), ('L2', 'question-reply', 5), ('L3', 'dialogue-picture', 5), ('L4', 'statement-question', 5)],
     ('listening', 2): [('L1', 'sentence-picture', 5), ('L2a', 'dialogue-picture', 5), ('L2b', 'dialogue-picture', 5), ('L3', 'dialogue-question', 10)],
     ('reading', 1): [('R1', 'sentence-picture-bank', 5), ('R2', 'question-answer', 5), ('R3', 'gap', 5), ('R4', 'text-question', 5)],
     ('reading', 2): [('R1', 'sentence-picture-bank', 5), ('R2', 'gap', 5), ('R3a', 'sentence-match', 5), ('R3b', 'sentence-match', 5), ('R4', 'text-question', 5)],
@@ -47,7 +47,10 @@ BANKED = {'dialogue-picture', 'sentence-picture-bank', 'question-answer', 'gap',
 TASKS = {
     'word-picture': ('听录音，选择对应的图片。', 'Tīng lùyīn, xuǎnzé duìyìng de túpiàn.', 'Нэг үгийг хоёр удаа сонсоно. Гурван зургаас тохирохыг сонгоно.'),
     'sentence-picture': ('听录音，选择对应的图片。', 'Tīng lùyīn, xuǎnzé duìyìng de túpiàn.', 'Өгүүлбэрийг хоёр удаа сонсоно. Гурван зургаас тохирохыг сонгоно.'),
-    'sentence-word': ('听录音，选择正确的答案。', "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn.", 'Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.'),
+    # The official sample (汉考国际 2025-12): a question is heard, the reply that fits is one of three printed replies.
+    'question-reply': ('听录音，选择正确的答案。', "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn.", 'Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.'),
+    # HSK 1 part 4 in the official sample: one speaker's statement, then the narrator's question.
+    'statement-question': ('听录音，选择答案。', "Tīng lùyīn, xuǎnzé dá'àn.", 'Нэг хүний хэлсэн үг ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.'),
     'dialogue-picture': ('听对话，选择相应的图片。', 'Tīng duìhuà, xuǎnzé xiāngyìng de túpiàn.', 'Яриа бүрийг хоёр удаа сонсоно. Тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.'),
     'dialogue-question': ('听录音，选择答案。', "Tīng lùyīn, xuǎnzé dá'àn.", 'Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.'),
     'sentence-picture-bank': ('选择相应的图片。', 'Xuǎnzé xiāngyìng de túpiàn.', 'Өгүүлбэр бүрт тохирох зургийг A–F-ээс сонгоно; нэг зураг илүү.'),
@@ -58,7 +61,10 @@ TASKS = {
 }
 PART_NAMES = '一二三四'
 # Seconds to answer after a recording: a question of its own, or a bank set (its own pauses are inside the recording).
-ANSWER_WINDOW = {'word-picture': 8, 'sentence-picture': 9, 'sentence-word': 9, 'dialogue-question': 11, 'dialogue-picture': 10}
+# Raise when a test's questions change, so that progress stored on the site for the old questions starts afresh
+# (src/modules/hsk-tests/tests.ts). 2 (2026-12-03): HSK 1 Listening Part 2 became question -> reply, Part 4 one speaker.
+REVISION = {('listening', 1): 2}
+ANSWER_WINDOW = {'word-picture': 8, 'sentence-picture': 9, 'question-reply': 9, 'statement-question': 11, 'dialogue-question': 11, 'dialogue-picture': 10}
 
 errors = []
 warnings = []
@@ -170,6 +176,8 @@ def assemble(source, stem):
     extra = tuple(source.get('names', ()))
     variant = number + (3 if skill == 'reading' else 0)
     test = {'id': test_id, 'skill': skill, 'level': level, 'number': number, 'summary': source.get('summary', ''), 'seconds': 0, 'groups': []}
+    if (skill, level) in REVISION:
+        test['revision'] = REVISION[(skill, level)]
     if not re.search(r'[А-Яа-яӨөҮү]{3}', test['summary']):
         errors.append(f'{test_id}: summary must be a Mongolian line of topics')
     n = 0
@@ -241,13 +249,15 @@ def assemble(source, stem):
                 check_line(f'{where} {n}', text, pinyin, level, extra)
                 spoken = [{'speaker': voice_of(text, '男' if n % 2 else '女'), 'text': text, 'pinyin': pinyin}]
                 options = [picture(scene, alt, variant) for scene, alt in choices]
-            elif kind == 'sentence-word':
+            elif kind == 'question-reply':
                 text, pinyin, choices, why = item
                 check_line(f'{where} {n}', text, pinyin, level, extra)
                 spoken = [{'speaker': voice_of(text, '女' if n % 2 else '男'), 'text': text, 'pinyin': pinyin}]
                 options = [line(choice) for choice in choices]
-            elif kind == 'dialogue-question':
+            elif kind in ('dialogue-question', 'statement-question'):
                 turns, question, choices, why = item
+                if kind == 'statement-question' and len(turns) != 1:
+                    errors.append(f'{where} {n}: HSK 1 part 4 is a statement by one speaker and a question, not a dialogue')
                 spoken = turns_of(f'{where} {n}', turns, level, extra)
                 check_line(f'{where} {n} question', question[0], question[1], level, extra)
                 spoken.append({'speaker': None, 'text': '问：' + question[0], 'pinyin': 'Wèn: ' + question[1]})

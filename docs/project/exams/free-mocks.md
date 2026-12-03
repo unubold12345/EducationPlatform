@@ -39,3 +39,18 @@ stopping): [assessments](../assessments.md).
   `artifacts/qa/jlpt-n4-free-rekey.py` (seeded, scratch) moved each key to a balanced, unpatterned position in
   `MockExmps/free/jlpt/jlpt-n4-free.json`; options, keys, IDs and distractor order are otherwise unchanged. Listening stays
   as recorded, so its two blocks remain. Rebuilt with `build-free-mocks.mjs`.
+
+### Free HSK 1 paper moved to HSK 3.0 (2026-12-03, Claude Code, Fable 5.2)
+
+- `hsk1-free` was the last HSK 2.0 paper. `MockExmps/free/_source/hsk1.py` now builds a half-length HSK 3.0 HSK 1 paper:
+  the four official Listening parts (3 + 2 + 3 + 2 items, 7 minutes) and the four Reading parts (3 + 2 + 3 + 2, 10
+  minutes), new items, the paid mocks' worked examples, every word checked against the 300-word HSK 1 deck list
+  (`hsk1_words.py` is gone). Definition version 2, `audioRevision: 2`; slug and ids `hsk1-free-01`–`20` are kept.
+- Recording: `scripts/audio/generate-hsk-audio-v2.py --free` (CosyVoice, the paid mocks' voices), four tracks, 317 s,
+  in `assets/hsk-audio-v2` and `hsk/audio-catalog-v2.json`, served by `/audio/hsk-v2`. Whisper heard all 42 lines.
+- Old sittings keep what they sat: their snapshot holds the 2.0 questions, the frozen source is
+  `MockExmps/free/hsk/legacy-2.0/` (paper and 21 pictures; `build-free-mocks.mjs` copies the pictures beside the new
+  ones), and a snapshot without an audio revision still plays `assets/free-audio/hsk1-free-part-*.mp3`.
+- The tile and the briefing no longer say "HSK 2.0 хэлбэр". Only the HSK files of the pack changed: `manifest.json`
+  and `validation-report.json` were patched for HSK alone, because a full `build.py` run reorders `jlpt-n4-free.json`
+  (its re-key above lives only in the output, not in the generator).

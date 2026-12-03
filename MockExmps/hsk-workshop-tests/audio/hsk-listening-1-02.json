@@ -1,7 +1,7 @@
 {
  "id": "hsk-listening-1-02",
- "source": "Original synthetic Mandarin practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.",
- "modelUrl": "https://huggingface.co/openbmb/VoxCPM2",
+ "source": "Original synthetic Mandarin practice audio. Every voice: Fun-CosyVoice3-0.5B (FunAudioLLM/CosyVoice, Apache-2.0) run locally through VoiceStudio, cloning designed (synthetic) reference voices.",
+ "modelUrl": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
  "voices": {
   "N": "N-bea4725fb30a.wav",
   "F1": "F1-7daef079d38e.wav",
@@ -16,14 +16,16 @@
   "M1": "A Chinese man in his late twenties with a clearly masculine, friendly baritone voice, speaking natural clear standard Mandarin Putonghua in an everyday conversation.",
   "M2": "A Chinese man in his fifties with a deep calm voice, speaking clear standard Mandarin Putonghua, like a doctor or an office manager."
  },
- "pace": 0.88,
- "steps": 10,
+ "secondsPerSyllable": [
+  0.31,
+  0.4
+ ],
  "humanListeningReview": false,
  "clips": {
   "q01": {
    "file": "listening-1-02-q01.mp3",
-   "seconds": 10.95,
-   "sha256": "9e6c8a581480e6f09ab7315080aba638d012a680eaf15a8b52de9da1340b626a",
+   "seconds": 11.19,
+   "sha256": "edd9404d983897c987269c513208080548f1a032db85779fb5f027f3b81792aa",
    "scriptSha256": "9a89e57cebc8ebdbeeadabe52f808fd13ee8195df82394e33c82747fa955d510",
    "voices": [
     "M1",
@@ -32,8 +34,8 @@
   },
   "q02": {
    "file": "listening-1-02-q02.mp3",
-   "seconds": 4.91,
-   "sha256": "99819ce4401ac52277108724d2a7d6e085055d1acef4e9f2c44a724e158aa52e",
+   "seconds": 5.53,
+   "sha256": "81732f5ecd987cefbced8a79543abe596c4c276131c7e7e60e3312854147b490",
    "scriptSha256": "fa9713318660ae8a85140e1849ea561c8658793389846ecc6fd1e63d73e42207",
    "voices": [
     "F2",
@@ -42,8 +44,8 @@
   },
   "q03": {
    "file": "listening-1-02-q03.mp3",
-   "seconds": 4.93,
-   "sha256": "2975b9e635418299608885b65ce29ee2ee3ab3b864890ca903869ef33bc8f38e",
+   "seconds": 4.89,
+   "sha256": "866ba9dd940d6d7ec49f62fc54259d39fdd281b0330411b201f2046069d4d8ec",
    "scriptSha256": "136f0706e308e5d4d65e835de5b28e72c5ab096deb847199bdae18906122524c",
    "voices": [
     "M2",
@@ -52,8 +54,8 @@
   },
   "q04": {
    "file": "listening-1-02-q04.mp3",
-   "seconds": 4.96,
-   "sha256": "79e04891335aa8997c425073ff263a2a0513613c4863f337969170d2b1cc048d",
+   "seconds": 4.9,
+   "sha256": "e2943737b6f37c4dc48c3c98e4713fcf44717ef6724df141e7ae69d269e42be6",
    "scriptSha256": "e51fe12e9c82b91a9c1022942c8e0c32b777ad2f0af178a6e076dad58ce8d30a",
    "voices": [
     "F1",
@@ -62,8 +64,8 @@
   },
   "q05": {
    "file": "listening-1-02-q05.mp3",
-   "seconds": 4.85,
-   "sha256": "07fdcf9f5d9b596824e21d36a4d4aec50f747626bd5de17845c7dfc3209f5328",
+   "seconds": 4.97,
+   "sha256": "f04ba830c2c9da9d4932d8cff8b9a6b1d398abf6230a8d5d4b92c790198f8705",
    "scriptSha256": "3fe8b483eb1f7676c56cb795b1f339d29f40c27df1aee31136e74b4773720ded",
    "voices": [
     "M1",
@@ -72,9 +74,9 @@
   },
   "q06": {
    "file": "listening-1-02-q06.mp3",
-   "seconds": 15.38,
-   "sha256": "70bae65f08a89e96a73fc1aeba73e753490fd398cbe6390fcf22945c566562ee",
-   "scriptSha256": "3c4932d8315eda21528ced2b66d7533202e4dae7f9f26155c9d31b2ee992307f",
+   "seconds": 12.6,
+   "sha256": "584dfc7f1e9845e3acae53c6820b1ea79fe38eb9b994b528a145a359fa566d0d",
+   "scriptSha256": "29b3ffd8725effee468e6c4306e022cace9eb9c7cfee0853d967fc6557b4d1b1",
    "voices": [
     "M1",
     "N"
@@ -82,9 +84,9 @@
   },
   "q07": {
    "file": "listening-1-02-q07.mp3",
-   "seconds": 9.16,
-   "sha256": "a460d805075444d7cc404665e9354f8aaca7bc772db05aa07422f12608f71854",
-   "scriptSha256": "81c115cdd5cb191faa1eb92a7ffeeea99fd2ee77df8e7b2f153a51fde8431ba7",
+   "seconds": 7.31,
+   "sha256": "ba677d1226f047817ce64848e433792e47e88aca64f7d362c43b5219d926d68f",
+   "scriptSha256": "9e5d9eb0028fb2c743deb00372cbed37719c66baa02f4863221ab1bd1165259b",
    "voices": [
     "F1",
     "N"
@@ -92,9 +94,9 @@
   },
   "q08": {
    "file": "listening-1-02-q08.mp3",
-   "seconds": 9.01,
-   "sha256": "399e5a765d3a533c07d6af5e197ebdee656a3ff3e0d8511d347dbb8a1ab6bd93",
-   "scriptSha256": "837ea0a36a20e13b2ad6c00bd0f62bde3e9f013cbfab7b02e3cf550944ee2c94",
+   "seconds": 8.65,
+   "sha256": "3e45be67e0c054e5302a492ea12b90b22178cc8c83a0bf5f34bce0cdc7a5e227",
+   "scriptSha256": "38153e7c956d968097211223f74e74f35dbe7bde55219bab493946af83fbeabf",
    "voices": [
     "M1",
     "N"
@@ -102,9 +104,9 @@
   },
   "q09": {
    "file": "listening-1-02-q09.mp3",
-   "seconds": 9.3,
-   "sha256": "a405892d2dea51ab3e0d6e91a2960d5622007fe35fbe039756d610efe2683035",
-   "scriptSha256": "ae71d19d3b4d30f65d166b2399c11ba4511fdaccd5bde57c25de204dadd1a478",
+   "seconds": 6.01,
+   "sha256": "3058e20993863907355de98e7772dd53073cedffdf52e06202ec36eee38d9400",
+   "scriptSha256": "15132567a7106338c1103f2dd92ee8b38f12c101810a86243fad476b72775118",
    "voices": [
     "F1",
     "N"
@@ -112,9 +114,9 @@
   },
   "q10": {
    "file": "listening-1-02-q10.mp3",
-   "seconds": 10.34,
-   "sha256": "eecf999456bcbc5403a13b27a22b4205ccfcfb393b2877e7b2c4903ed4c689ad",
-   "scriptSha256": "3c8240a82556cf56d61e3089d5b8d05a708daecd544fae9a241f17ec5ee33ad5",
+   "seconds": 7.78,
+   "sha256": "d19485b9a39d84d9448db7c7512729ba2125bf5b783fc2f2f1f1a2250951602f",
+   "scriptSha256": "87cca80cbee0253fa7b8078709edea0a92e9c1020147ff052dd4921f8b016e35",
    "voices": [
     "M2",
     "N"
@@ -122,8 +124,8 @@
   },
   "p3": {
    "file": "listening-1-02-p3.mp3",
-   "seconds": 86.87,
-   "sha256": "075280b47036549432aa4cde0774af657384f6e8ac83a7444516675466068845",
+   "seconds": 94.77,
+   "sha256": "63db96bdfed824e609195ca6cf99b699e701c637e31d153cce3bd50827da515e",
    "scriptSha256": "e3b4e63a6803a19343b8ac9f358a6d537528309d191cb0b5dbd920a439cce7c5",
    "voices": [
     "F1",
@@ -133,8 +135,8 @@
   },
   "q16": {
    "file": "listening-1-02-q16.mp3",
-   "seconds": 24.08,
-   "sha256": "8d24180a7a6a9b0e7ff6a1c89d2a959e90c41e10825d3f68d664afc40e67dda7",
+   "seconds": 26.57,
+   "sha256": "291b6a92cb4a12af5c301f2b474cfd22a11e4065f402a22890773965a970c426",
    "scriptSha256": "27b435b4bac55f5e1e3e962065273e1ab64e8cda221d3e026bb22dca90f25299",
    "voices": [
     "F2",
@@ -143,539 +145,43 @@
   },
   "q17": {
    "file": "listening-1-02-q17.mp3",
-   "seconds": 17.1,
-   "sha256": "82b3f5d37405de06f46c91f04c15698c7459ec64bff75aa39c4c5206052ff0d7",
-   "scriptSha256": "caf12011be422ceffa6f05674e2a0dd0b158d688dd55ac0cc6b1efd62f10ff64",
+   "seconds": 14.73,
+   "sha256": "f0a94688d8b368a26deecf81c5bcfddec5e68d6755891e4b641bc821b0d58405",
+   "scriptSha256": "802265e2600c1eeac3c009909476c9054ff4df6a86766e7eacd8fe331408865e",
    "voices": [
     "F1",
-    "M2",
     "N"
    ]
   },
   "q18": {
    "file": "listening-1-02-q18.mp3",
-   "seconds": 19.14,
-   "sha256": "87e1394f4b2d725775ef0bc0ed491574033da3e58142d8bfb44ea3f047d42866",
-   "scriptSha256": "375436d62fe700175923ac3a9645a8e0acf763f174c24f78e3f8da6b31998192",
+   "seconds": 18.43,
+   "sha256": "7271a654f66efee3ff9e25e59e685bc4cf8d5d9f66ff572bf588c339e8b9f864",
+   "scriptSha256": "7ca39ff1a088da6b52bbd6bfe5e7745048f2436e25e103ebe46cb4f071f50c50",
    "voices": [
-    "F1",
     "M2",
     "N"
    ]
   },
   "q19": {
    "file": "listening-1-02-q19.mp3",
-   "seconds": 22.46,
-   "sha256": "ff2dc578c22160307f58f335edb7850415ff6987cda199b1e6d006a52f0fed19",
-   "scriptSha256": "25139ea6697cfab08a33a91c313711940a27f0e42d2683f6ea4f86a5faac64f0",
+   "seconds": 19.42,
+   "sha256": "0085d2d0f6b543d5b2321fefdabf6da9edee9702e4b66532383e567b6f596f45",
+   "scriptSha256": "4c91fcdef4712c6b459016a3978100da2f9af7924168a733aa94771284d22539",
    "voices": [
     "F2",
-    "M1",
     "N"
    ]
   },
   "q20": {
    "file": "listening-1-02-q20.mp3",
-   "seconds": 24.23,
-   "sha256": "9c8b3d0111e1257962ba9988896e842239d73b9809c5cd6a2aa685b3e60333f8",
-   "scriptSha256": "1552836742b853c9b03d6013f9fd016d3edec7dead44a0f7b43d492915080f42",
+   "seconds": 23.69,
+   "sha256": "c82d3fb7628d630f2480309cfef76168828f28a5eb09b2750ca2e972679fd685",
+   "scriptSha256": "cbbcd6c0bcef97df4424a85a25589ef6482e880c0d0950ca32ba315c39a43b9e",
    "voices": [
     "F1",
-    "M2",
     "N"
    ]
   }
- },
- "lines": [
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一部分。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "听录音，选择对应的图片。"
-  },
-  {
-   "clip": "q01",
-   "voice": "N",
-   "text": "第一题。"
-  },
-  {
-   "clip": "q01",
-   "voice": "M1",
-   "text": "看电视"
-  },
-  {
-   "clip": "q01",
-   "voice": "M1",
-   "text": "看电视"
-  },
-  {
-   "clip": "q02",
-   "voice": "N",
-   "text": "第二题。"
-  },
-  {
-   "clip": "q02",
-   "voice": "F2",
-   "text": "火车"
-  },
-  {
-   "clip": "q02",
-   "voice": "F2",
-   "text": "火车"
-  },
-  {
-   "clip": "q03",
-   "voice": "N",
-   "text": "第三题。"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "鸡蛋"
-  },
-  {
-   "clip": "q03",
-   "voice": "M2",
-   "text": "鸡蛋"
-  },
-  {
-   "clip": "q04",
-   "voice": "N",
-   "text": "第四题。"
-  },
-  {
-   "clip": "q04",
-   "voice": "F1",
-   "text": "写字"
-  },
-  {
-   "clip": "q04",
-   "voice": "F1",
-   "text": "写字"
-  },
-  {
-   "clip": "q05",
-   "voice": "N",
-   "text": "第五题。"
-  },
-  {
-   "clip": "q05",
-   "voice": "M1",
-   "text": "下雪"
-  },
-  {
-   "clip": "q05",
-   "voice": "M1",
-   "text": "下雪"
-  },
-  {
-   "clip": "q06",
-   "voice": "N",
-   "text": "第二部分。"
-  },
-  {
-   "clip": "q06",
-   "voice": "N",
-   "text": "听录音，选择正确的答案。"
-  },
-  {
-   "clip": "q06",
-   "voice": "N",
-   "text": "第六题。"
-  },
-  {
-   "clip": "q06",
-   "voice": "M1",
-   "text": "我姐姐今年二十四岁，在上海上大学。"
-  },
-  {
-   "clip": "q06",
-   "voice": "M1",
-   "text": "我姐姐今年二十四岁，在上海上大学。"
-  },
-  {
-   "clip": "q07",
-   "voice": "N",
-   "text": "第七题。"
-  },
-  {
-   "clip": "q07",
-   "voice": "F1",
-   "text": "星期天中午我们去饭店吃饺子。"
-  },
-  {
-   "clip": "q07",
-   "voice": "F1",
-   "text": "星期天中午我们去饭店吃饺子。"
-  },
-  {
-   "clip": "q08",
-   "voice": "N",
-   "text": "第八题。"
-  },
-  {
-   "clip": "q08",
-   "voice": "M1",
-   "text": "这本书是我在学校前边的书店买的。"
-  },
-  {
-   "clip": "q08",
-   "voice": "M1",
-   "text": "这本书是我在学校前边的书店买的。"
-  },
-  {
-   "clip": "q09",
-   "voice": "N",
-   "text": "第九题。"
-  },
-  {
-   "clip": "q09",
-   "voice": "F1",
-   "text": "我儿子不喜欢喝牛奶，他爱喝水。"
-  },
-  {
-   "clip": "q09",
-   "voice": "F1",
-   "text": "我儿子不喜欢喝牛奶，他爱喝水。"
-  },
-  {
-   "clip": "q10",
-   "voice": "N",
-   "text": "第十题。"
-  },
-  {
-   "clip": "q10",
-   "voice": "M2",
-   "text": "妹妹说这件衣服太大了，她不想要。"
-  },
-  {
-   "clip": "q10",
-   "voice": "M2",
-   "text": "妹妹说这件衣服太大了，她不想要。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第三部分。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "听对话，选择相应的图片。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十一题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "你家有狗吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "没有，我家有一只小猫，它很漂亮。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "你家有狗吗？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "没有，我家有一只小猫，它很漂亮。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十二题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "你妈妈呢？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "她在做饭呢，今天我们吃米饭和鸡蛋。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "你妈妈呢？"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "她在做饭呢，今天我们吃米饭和鸡蛋。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十三题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "桌子上的苹果是谁的？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "是我买的，你吃一个吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "桌子上的苹果是谁的？"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "是我买的，你吃一个吧。"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十四题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "同学们好，现在我们上课。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "老师好！"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "同学们好，现在我们上课。"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "老师好！"
-  },
-  {
-   "clip": "p3",
-   "voice": "N",
-   "text": "第十五题。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "这个电视是新买的吗？真大！"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "是，我爸爸昨天买的，他很喜欢看电影。"
-  },
-  {
-   "clip": "p3",
-   "voice": "F1",
-   "text": "这个电视是新买的吗？真大！"
-  },
-  {
-   "clip": "p3",
-   "voice": "M2",
-   "text": "是，我爸爸昨天买的，他很喜欢看电影。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第四部分。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "听录音，选择答案。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "第十六题。"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "我有两个姐姐，没有哥哥，也没有弟弟妹妹。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "她爸爸妈妈有几个孩子？"
-  },
-  {
-   "clip": "q16",
-   "voice": "F2",
-   "text": "我有两个姐姐，没有哥哥，也没有弟弟妹妹。"
-  },
-  {
-   "clip": "q16",
-   "voice": "N",
-   "text": "她爸爸妈妈有几个孩子？"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "第十七题。"
-  },
-  {
-   "clip": "q17",
-   "voice": "M2",
-   "text": "你哪天去上海？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F1",
-   "text": "今天十号，我后天去。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "女的几号去上海？"
-  },
-  {
-   "clip": "q17",
-   "voice": "M2",
-   "text": "你哪天去上海？"
-  },
-  {
-   "clip": "q17",
-   "voice": "F1",
-   "text": "今天十号，我后天去。"
-  },
-  {
-   "clip": "q17",
-   "voice": "N",
-   "text": "女的几号去上海？"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "第十八题。"
-  },
-  {
-   "clip": "q18",
-   "voice": "F1",
-   "text": "小明，你爸爸在家吗？"
-  },
-  {
-   "clip": "q18",
-   "voice": "M2",
-   "text": "不在，他去公司了，我妈妈在。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "小明的爸爸在哪儿？"
-  },
-  {
-   "clip": "q18",
-   "voice": "F1",
-   "text": "小明，你爸爸在家吗？"
-  },
-  {
-   "clip": "q18",
-   "voice": "M2",
-   "text": "不在，他去公司了，我妈妈在。"
-  },
-  {
-   "clip": "q18",
-   "voice": "N",
-   "text": "小明的爸爸在哪儿？"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "第十九题。"
-  },
-  {
-   "clip": "q19",
-   "voice": "M1",
-   "text": "你几点下课？"
-  },
-  {
-   "clip": "q19",
-   "voice": "F2",
-   "text": "四点下课，下课后我要去书店，五点半回家。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "女的几点回家？"
-  },
-  {
-   "clip": "q19",
-   "voice": "M1",
-   "text": "你几点下课？"
-  },
-  {
-   "clip": "q19",
-   "voice": "F2",
-   "text": "四点下课，下课后我要去书店，五点半回家。"
-  },
-  {
-   "clip": "q19",
-   "voice": "N",
-   "text": "女的几点回家？"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "第二十题。"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "这个手机很好看，多少钱？"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "三千块。"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "有点儿贵，我看看那个小的吧。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "女的觉得这个手机怎么样？"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "这个手机很好看，多少钱？"
-  },
-  {
-   "clip": "q20",
-   "voice": "M2",
-   "text": "三千块。"
-  },
-  {
-   "clip": "q20",
-   "voice": "F1",
-   "text": "有点儿贵，我看看那个小的吧。"
-  },
-  {
-   "clip": "q20",
-   "voice": "N",
-   "text": "女的觉得这个手机怎么样？"
-  }
- ]
+ }
 }

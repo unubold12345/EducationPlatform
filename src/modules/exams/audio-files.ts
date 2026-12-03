@@ -29,6 +29,15 @@ const jlptRevised = (slug:string,version:number)=>Object.hasOwn(jlptAudioV2,slug
 // HSK 1 and 2, HSK 3.0 paper (scripts/audio/generate-hsk3-audio.py): four (HSK 1) or three (HSK 2) part tracks per mock in
 // assets/hsk-audio, each item read twice.
 const hskAudio = hskData as ItemTimings;
+// HSK audio revision 2 (scripts/audio/generate-hsk-audio-v2.py, CosyVoice 3 via VoiceStudio, 2026-12-03) in
+// assets/hsk-audio-v2, served by `…/audio/hsk-v2`: the same parts, re-recorded, and HSK 1 Part 2 as question and reply.
+// Definitions carry `audioRevision: 2`; a sitting started before it has none and keeps the Kokoro tracks above.
+// The free half paper hsk1-free (HSK 3.0 since 2026-12-03) is recorded here too; a sitting of its HSK 2.0 paper has no
+// audio revision and keeps that paper's tracks and timings in assets/free-audio.
+import hskV2Data from './hsk/audio-catalog-v2.json' with { type: 'json' };
+const hskAudioV2 = hskV2Data as ItemTimings;
+const hskRevised = (slug:string,version:number)=>version>=2&&Object.hasOwn(hskAudioV2,slug);
+const hskCatalog = (slug:string,version:number)=>hskRevised(slug,version)?hskAudioV2:hskAudio;
 // The earlier HSK 2.0 papers of HSK 1 and 2 Mocks 01–03 (definition version 1, before 2026-11-20) were recorded under the
 // same file names that the HSK 3.0 papers now use. A sitting of that paper (audio revision 0, snapshotAudioRevision)
 // plays its own recordings from assets/hsk-audio-legacy through `…/audio/hsk-legacy`, with their own timings.
@@ -49,18 +58,19 @@ const isTopik = (slug:string)=>/^topik[12]-mock-0[1-9]$/.test(slug);
  * Which audio route serves a mock. Each route bundles one recording folder into its server function, which must
  * stay under Vercel's 250 MB: `…/audio` serves assets/exams (IELTS 01–06, JLPT), `…/audio/forms` serves
  * assets/ielts-forms (IELTS 07–12), `…/audio/hsk` serves assets/hsk-audio (HSK 1–2) and `…/audio/free` serves
- * assets/free-audio (the free mocks), `…/audio/jlpt` serves assets/jlpt-audio (JLPT audio revision 2) and `…/audio/real`
+ * assets/free-audio (the free mocks), `…/audio/jlpt` serves assets/jlpt-audio (JLPT audio revision 2), `…/audio/hsk-v2`
+ * serves assets/hsk-audio-v2 (HSK audio revision 2) and `…/audio/real`
  * serves assets/ielts-real-audio (IELTS 01–12 audio revision 4). A new recording set should get its own folder and
  * route segment. `version` is the attempt's or practice form's audio revision.
  */
 // TOEFL (assets/toefl-audio) plays one clip per item through `…/audio/toefl` and its own handlers in toefl/audio.ts, not this set.
-export type AudioSet="base"|"forms"|"hsk"|"hsk-legacy"|"free"|"jlpt"|"topik"|"real";
-export const audioSetOf=(slug:string,version=2):AudioSet=>hskLegacy(slug,version)?"hsk-legacy":realListening(slug,version)?"real":Object.hasOwn(formsData,slug)?"forms":Object.hasOwn(hskAudio,slug)?"hsk":isTopik(slug)?"topik":Object.hasOwn(freeAudio,slug)?"free":jlptRevised(slug,version)?"jlpt":"base";
-export const audioPath=(slug:string,version=2)=>({base:"/audio",forms:"/audio/forms",hsk:"/audio/hsk","hsk-legacy":"/audio/hsk-legacy",free:"/audio/free",jlpt:"/audio/jlpt",topik:"/audio/topik",real:"/audio/real"} as const)[audioSetOf(slug,version)];
+export type AudioSet="base"|"forms"|"hsk"|"hsk-v2"|"hsk-legacy"|"free"|"jlpt"|"topik"|"real";
+export const audioSetOf=(slug:string,version=2):AudioSet=>hskLegacy(slug,version)?"hsk-legacy":hskRevised(slug,version)?"hsk-v2":realListening(slug,version)?"real":Object.hasOwn(formsData,slug)?"forms":Object.hasOwn(hskAudio,slug)?"hsk":isTopik(slug)?"topik":Object.hasOwn(freeAudio,slug)?"free":jlptRevised(slug,version)?"jlpt":"base";
+export const audioPath=(slug:string,version=2)=>({base:"/audio",forms:"/audio/forms",hsk:"/audio/hsk","hsk-v2":"/audio/hsk-v2","hsk-legacy":"/audio/hsk-legacy",free:"/audio/free",jlpt:"/audio/jlpt",topik:"/audio/topik",real:"/audio/real"} as const)[audioSetOf(slug,version)];
 const timed=(catalog:ItemTimings,slug:string,id:string)=>Object.hasOwn(catalog,slug)&&Object.hasOwn(catalog[slug].questions,id)?catalog[slug].questions[id]:undefined;
 export function jlptQuestionAudio(slug:string,id:string,version=2) { return (jlptRevised(slug,version)?timed(jlptAudioV2,slug,id):timed(jlptAudio,slug,id))??timed(freeAudio,slug,id); }
 /** Where one HSK item (its number and both readings) sits in its part's track, for practice replay. */
-export function hskQuestionAudio(slug:string,id:string) { return timed(hskAudio,slug,id)??timed(freeAudio,slug,id); }
+export function hskQuestionAudio(slug:string,id:string,version=2) { return timed(hskCatalog(slug,version),slug,id)??timed(freeAudio,slug,id); }
 /** Where one TOPIK recording (its number and every reading) sits in its part's track, for practice replay. */
 export function topikQuestionAudio(slug:string,id:string) { return timed(topikAudio,slug,id); }
 /** The TOPIK item being read at `offset` seconds of a part's track (the part's first item before it starts), so the page can follow it. */
@@ -70,8 +80,8 @@ export function topikPlayingItem(slug:string,part:number,offset:number):string|u
   return (items.findLast(([,range])=>range.start<=offset)??items[0])?.[0];
 }
 /** The HSK item being read at `offset` seconds of a part's track (the part's first item during its introduction), so the page can follow it. */
-export function hskPlayingItem(slug:string,part:number,offset:number):string|undefined {
-  const catalog=Object.hasOwn(hskAudio,slug)?hskAudio:Object.hasOwn(freeAudio,slug)?freeAudio:undefined;
+export function hskPlayingItem(slug:string,part:number,offset:number,version=2):string|undefined {
+  const catalog=hskRevised(slug,version)?hskAudioV2:Object.hasOwn(hskAudio,slug)?hskAudio:Object.hasOwn(freeAudio,slug)?freeAudio:undefined;
   if(!catalog)return undefined;
   const items=Object.entries(catalog[slug].questions).filter(([,range])=>range.part===part).sort((a,b)=>a[1].start-b[1].start);
   return (items.findLast(([,range])=>range.start<=offset)??items[0])?.[0];
@@ -101,6 +111,7 @@ const prefixOf=(slug:string)=>Object.hasOwn(listeningFiles,slug)?listeningFiles[
 export function listeningFile(slug:string,part:number,version=2):string|undefined {
   if(hskLegacy(slug,version))return Number.isInteger(part)&&part>=1&&part<=hskLegacyAudio[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
   if(realListening(slug,version))return Number.isInteger(part)&&part>=1&&part<=4?`${realAudio[slug].prefix}-part-${part}.mp3`:undefined;
+  if(hskRevised(slug,version))return Number.isInteger(part)&&part>=1&&part<=hskAudioV2[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
   if(Object.hasOwn(freeAudio,slug))return Number.isInteger(part)&&part>=1&&part<=freeAudio[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
   // HSK 3.0: HSK 1 has four part tracks, HSK 2 three (the catalogue lists each one).
   if(Object.hasOwn(hskAudio,slug))return Number.isInteger(part)&&part>=1&&part<=hskAudio[slug].seconds.length?`${slug}-part-${part}.mp3`:undefined;
@@ -112,6 +123,7 @@ export function listeningFile(slug:string,part:number,version=2):string|undefine
 export function listeningParts(slug:string,version=2):readonly number[] {
   if(hskLegacy(slug,version))return hskLegacyAudio[slug].seconds;
   if(realListening(slug,version))return realAudio[slug].seconds;
+  if(hskRevised(slug,version))return hskAudioV2[slug].seconds;
   if(Object.hasOwn(freeAudio,slug))return freeAudio[slug].seconds;
   if(jlptRevised(slug,version))return jlptAudioV2[slug].seconds;
   if(Object.hasOwn(jlptAudio,slug))return jlptAudio[slug].seconds;

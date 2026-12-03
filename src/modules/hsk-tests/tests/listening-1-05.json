@@ -57,7 +57,7 @@
        "pinyin": "niúnǎi"
       }
      ],
-     "seconds": 10.9
+     "seconds": 10.6
     },
     {
      "id": "s02",
@@ -99,7 +99,7 @@
        "pinyin": "xuéxiào"
       }
      ],
-     "seconds": 5.5
+     "seconds": 5.0
     },
     {
      "id": "s03",
@@ -141,7 +141,7 @@
        "pinyin": "kànbìng"
       }
      ],
-     "seconds": 5.1
+     "seconds": 4.9
     },
     {
      "id": "s04",
@@ -183,7 +183,7 @@
        "pinyin": "xiǎo māo"
       }
      ],
-     "seconds": 5.7
+     "seconds": 5.3
     },
     {
      "id": "s05",
@@ -225,20 +225,20 @@
        "pinyin": "shuǐguǒ"
       }
      ],
-     "seconds": 4.9
+     "seconds": 5.1
     }
    ]
   },
   {
    "number": 2,
    "part": 2,
-   "type": "sentence-word",
+   "type": "question-reply",
    "title": "第二部分",
    "task": {
     "text": "听录音，选择正确的答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
    },
-   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+   "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
    "sets": [
     {
      "id": "s06",
@@ -254,33 +254,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "上班",
-         "pinyin": "shàngbān"
+         "text": "没有，我不认识",
+         "pinyin": "méiyǒu, wǒ bú rènshi"
         },
         {
          "label": "B",
-         "text": "生病",
-         "pinyin": "shēngbìng"
+         "text": "没事，休息两天吧",
+         "pinyin": "méi shì, xiūxi liǎng tiān ba"
         },
         {
          "label": "C",
-         "text": "看病",
-         "pinyin": "kànbìng"
+         "text": "没关系，不客气",
+         "pinyin": "méi guānxi, bú kèqi"
         }
        ],
        "answer": 1,
-       "explanation": "«Өвдсөн» гэж хэлсэн: 生病."
+       "explanation": "Охины биеийн байдлыг асуусан: зүгээр, хоёр хоног амраарай."
       }
      ],
      "clip": "q06",
      "transcript": [
       {
        "speaker": "男",
-       "text": "医生说我女儿生病了，要在家休息两天。",
-       "pinyin": "Yīshēng shuō wǒ nǚ'ér shēngbìng le, yào zài jiā xiūxi liǎng tiān."
+       "text": "医生，我女儿怎么样了？",
+       "pinyin": "Yīshēng, wǒ nǚ'ér zěnmeyàng le?"
       }
      ],
-     "seconds": 15.9
+     "seconds": 14.5
     },
     {
      "id": "s07",
@@ -296,33 +296,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "电脑",
-         "pinyin": "diànnǎo"
+         "text": "是，我是中国人",
+         "pinyin": "shì, wǒ shì Zhōngguó rén"
         },
         {
          "label": "B",
-         "text": "电影",
-         "pinyin": "diànyǐng"
+         "text": "喜欢，很好听",
+         "pinyin": "xǐhuan, hěn hǎotīng"
         },
         {
          "label": "C",
-         "text": "电视",
-         "pinyin": "diànshì"
+         "text": "会，我学了两年",
+         "pinyin": "huì, wǒ xué le liǎng nián"
         }
        ],
        "answer": 1,
-       "explanation": "Хятад кино үзэх дуртай гэсэн: 电影."
+       "explanation": "喜欢…吗 гэсэн асуултад 喜欢-аар хариулна: дуртай, сонсоход сайхан."
       }
      ],
      "clip": "q07",
      "transcript": [
       {
        "speaker": "女",
-       "text": "我喜欢听中文歌，也喜欢看中国电影。",
-       "pinyin": "Wǒ xǐhuan tīng Zhōngwén gē, yě xǐhuan kàn Zhōngguó diànyǐng."
+       "text": "你喜欢听中文歌吗？",
+       "pinyin": "Nǐ xǐhuan tīng Zhōngwén gē ma?"
       }
      ],
-     "seconds": 10.1
+     "seconds": 7.1
     },
     {
      "id": "s08",
@@ -338,33 +338,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "一月",
-         "pinyin": "yī yuè"
+         "text": "两个朋友",
+         "pinyin": "liǎng ge péngyou"
         },
         {
          "label": "B",
-         "text": "十月",
-         "pinyin": "shí yuè"
+         "text": "坐飞机",
+         "pinyin": "zuò fēijī"
         },
         {
          "label": "C",
-         "text": "四月",
-         "pinyin": "sì yuè"
+         "text": "星期四",
+         "pinyin": "xīngqīsì"
         }
        ],
        "answer": 2,
-       "explanation": "Дөрөвдүгээр сарын 10-нд ирнэ: 四月 (sì yuè)."
+       "explanation": "哪天 нь «аль өдөр»: пүрэв гарагт."
       }
      ],
      "clip": "q08",
      "transcript": [
       {
        "speaker": "男",
-       "text": "我朋友四月十号来北京。",
-       "pinyin": "Wǒ péngyou sì yuè shí hào lái Běijīng."
+       "text": "你朋友哪天来北京？",
+       "pinyin": "Nǐ péngyou nǎ tiān lái Běijīng?"
       }
      ],
-     "seconds": 7.4
+     "seconds": 8.2
     },
     {
      "id": "s09",
@@ -380,33 +380,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "弟弟",
-         "pinyin": "dìdi"
+         "text": "会写一些",
+         "pinyin": "huì xiě yìxiē"
         },
         {
          "label": "B",
-         "text": "姐姐",
-         "pinyin": "jiějie"
+         "text": "是他写的",
+         "pinyin": "shì tā xiě de"
         },
         {
          "label": "C",
-         "text": "哥哥",
-         "pinyin": "gēge"
+         "text": "写了一天",
+         "pinyin": "xiě le yì tiān"
         }
        ],
        "answer": 0,
-       "explanation": "«Миний дүү» гэж хэлсэн: 弟弟."
+       "explanation": "会…吗 гэсэн асуултад 会-аар хариулна: хэдэн ханз бичиж чадна."
       }
      ],
      "clip": "q09",
      "transcript": [
       {
        "speaker": "女",
-       "text": "我弟弟会说汉语，不会写汉字。",
-       "pinyin": "Wǒ dìdi huì shuō Hànyǔ, bú huì xiě Hànzì."
+       "text": "你弟弟会写汉字吗？",
+       "pinyin": "Nǐ dìdi huì xiě Hànzì ma?"
       }
      ],
-     "seconds": 8.7
+     "seconds": 7.5
     },
     {
      "id": "s10",
@@ -422,8 +422,8 @@
        "choices": [
         {
          "label": "A",
-         "text": "十天",
-         "pinyin": "shí tiān"
+         "text": "三点",
+         "pinyin": "sān diǎn"
         },
         {
          "label": "B",
@@ -432,23 +432,23 @@
         },
         {
          "label": "C",
-         "text": "三年",
-         "pinyin": "sān nián"
+         "text": "三本",
+         "pinyin": "sān běn"
         }
        ],
        "answer": 1,
-       "explanation": "Гурван өдөр уншсан: 三天."
+       "explanation": "几天 нь «хэдэн өдөр»: гурван өдөр."
       }
      ],
      "clip": "q10",
      "transcript": [
       {
        "speaker": "男",
-       "text": "这本书很好看，我读了三天。",
-       "pinyin": "Zhè běn shū hěn hǎokàn, wǒ dú le sān tiān."
+       "text": "这本书你读了几天？",
+       "pinyin": "Zhè běn shū nǐ dú le jǐ tiān?"
       }
      ],
-     "seconds": 8.9
+     "seconds": 7.7
     }
    ]
   },
@@ -707,20 +707,20 @@
        "alt": "A dog"
       }
      ],
-     "seconds": 91.5
+     "seconds": 103.9
     }
    ]
   },
   {
    "number": 4,
    "part": 4,
-   "type": "dialogue-question",
+   "type": "statement-question",
    "title": "第四部分",
    "task": {
     "text": "听录音，选择答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
    },
-   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "note": "Нэг хүний хэлсэн үг ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
    "sets": [
     {
      "id": "s12",
@@ -757,19 +757,14 @@
      "clip": "q16",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "你星期天做什么？",
-       "pinyin": "Nǐ xīngqītiān zuò shénme?"
-      },
-      {
        "speaker": "女",
-       "text": "上午在家学习，下午和朋友去买东西，晚上回家看电视。",
-       "pinyin": "Shàngwǔ zài jiā xuéxí, xiàwǔ hé péngyou qù mǎi dōngxi, wǎnshang huí jiā kàn diànshì."
+       "text": "星期天上午我在家学习，下午和朋友去买东西，晚上回家看电视。",
+       "pinyin": "Xīngqītiān shàngwǔ wǒ zài jiā xuéxí, xiàwǔ hé péngyou qù mǎi dōngxi, wǎnshang huí jiā kàn diànshì."
       },
       {
        "speaker": null,
-       "text": "问：女的星期天下午做什么？",
-       "pinyin": "Wèn: Nǚ de xīngqītiān xiàwǔ zuò shénme?"
+       "text": "问：她星期天下午做什么？",
+       "pinyin": "Wèn: Tā xīngqītiān xiàwǔ zuò shénme?"
       }
      ],
      "seconds": 30.5
@@ -809,22 +804,17 @@
      "clip": "q17",
      "transcript": [
       {
-       "speaker": "女",
-       "text": "医生怎么说？",
-       "pinyin": "Yīshēng zěnme shuō?"
-      },
-      {
        "speaker": "男",
        "text": "医生说我没有病，是睡觉太少了，要早一点儿睡。",
        "pinyin": "Yīshēng shuō wǒ méiyǒu bìng, shì shuìjiào tài shǎo le, yào zǎo yìdiǎnr shuì."
       },
       {
        "speaker": null,
-       "text": "问：医生要男的做什么？",
-       "pinyin": "Wèn: Yīshēng yào nán de zuò shénme?"
+       "text": "问：医生要他做什么？",
+       "pinyin": "Wèn: Yīshēng yào tā zuò shénme?"
       }
      ],
-     "seconds": 20.6
+     "seconds": 20.4
     },
     {
      "id": "s14",
@@ -861,22 +851,17 @@
      "clip": "q18",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "你哥哥也是学生吗？",
-       "pinyin": "Nǐ gēge yě shì xuésheng ma?"
-      },
-      {
        "speaker": "女",
-       "text": "不是，他去年还是大学生，今年是中学老师了。",
-       "pinyin": "Bú shì, tā qùnián hái shì dàxuéshēng, jīnnián shì zhōngxué lǎoshī le."
+       "text": "我哥哥去年还是大学生，今年是中学老师了。",
+       "pinyin": "Wǒ gēge qùnián hái shì dàxuéshēng, jīnnián shì zhōngxué lǎoshī le."
       },
       {
        "speaker": null,
-       "text": "问：女的哥哥现在做什么？",
-       "pinyin": "Wèn: Nǚ de gēge xiànzài zuò shénme?"
+       "text": "问：她哥哥现在做什么？",
+       "pinyin": "Wèn: Tā gēge xiànzài zuò shénme?"
       }
      ],
-     "seconds": 24.3
+     "seconds": 22.4
     },
     {
      "id": "s15",
@@ -913,22 +898,17 @@
      "clip": "q19",
      "transcript": [
       {
-       "speaker": "女",
-       "text": "你儿子几岁了？",
-       "pinyin": "Nǐ érzi jǐ suì le?"
-      },
-      {
        "speaker": "男",
-       "text": "他去年六岁，今年上小学了。",
-       "pinyin": "Tā qùnián liù suì, jīnnián shàng xiǎoxué le."
+       "text": "我儿子去年六岁，今年上小学了。",
+       "pinyin": "Wǒ érzi qùnián liù suì, jīnnián shàng xiǎoxué le."
       },
       {
        "speaker": null,
-       "text": "问：男的儿子今年几岁？",
-       "pinyin": "Wèn: Nán de érzi jīnnián jǐ suì?"
+       "text": "问：他儿子今年几岁？",
+       "pinyin": "Wèn: Tā érzi jīnnián jǐ suì?"
       }
      ],
-     "seconds": 19.7
+     "seconds": 17.2
     },
     {
      "id": "s16",
@@ -949,8 +929,8 @@
         },
         {
          "label": "B",
-         "text": "老师的",
-         "pinyin": "lǎoshī de"
+         "text": "她的",
+         "pinyin": "tā de"
         },
         {
          "label": "C",
@@ -959,30 +939,26 @@
         }
        ],
        "answer": 2,
-       "explanation": "Ном нь Сяо Лигийнх биш, Сяо Вангийнх."
+       "explanation": "Миний ч биш, Сяо Лигийнх ч биш: Сяо Вангийнх."
       }
      ],
      "clip": "q20",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "小李，这是你的书吗？",
-       "pinyin": "Xiǎo Lǐ, zhè shì nǐ de shū ma?"
-      },
-      {
        "speaker": "女",
-       "text": "不是我的，是小王的，我的书在家里。",
-       "pinyin": "Bú shì wǒ de, shì Xiǎo Wáng de, wǒ de shū zài jiā li."
+       "text": "桌子上的书不是我的，也不是小李的，是小王的。",
+       "pinyin": "Zhuōzi shang de shū bú shì wǒ de, yě bú shì Xiǎo Lǐ de, shì Xiǎo Wáng de."
       },
       {
        "speaker": null,
-       "text": "问：这本书是谁的？",
-       "pinyin": "Wèn: Zhè běn shū shì shéi de?"
+       "text": "问：桌子上的书是谁的？",
+       "pinyin": "Wèn: Zhuōzi shang de shū shì shéi de?"
       }
      ],
-     "seconds": 21.3
+     "seconds": 19.8
     }
    ]
   }
- ]
+ ],
+ "revision": 2
 }

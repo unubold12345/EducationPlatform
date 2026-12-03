@@ -2,7 +2,7 @@
 
 HSK 3.0 (new syllabus, first regular sitting 13 December 2026) changes the level 1-2 papers:
 
-- HSK 1, 40 items: Listening 20 (word -> one of three pictures; sentence -> the word it says; short dialogue -> a picture
+- HSK 1, 40 items: Listening 20 (word -> one of three pictures; question -> the reply that fits; short dialogue -> a picture
   of a bank; sentence and question -> one of three answers) and Reading 20 (sentence -> a picture of a bank; question
   -> its answer in a bank; gap -> a word of a bank; short text and question -> one of three answers).
 - HSK 2, 60 items: Listening 25 (sentence -> one of three pictures; dialogue -> a picture of a bank, two sets;
@@ -79,31 +79,32 @@ HSK1_L1 = {
 }
 HSK1_L1_EXAMPLE = ("书", "shū")  # the 2.0 Listening part 2 example (book / computer / cat), answer A
 
-# Listening part 2: a sentence is heard; the student picks the word it says. (sentence, pinyin, options, answer, why)
+# Listening part 2 (official sample, 汉考国际 2025-12): a question is heard; the student picks the reply that fits among
+# three printed replies. (question, pinyin, replies, answer, why)
 HSK1_L2 = {
     1: [
-        ("我想喝一杯牛奶。", "Wǒ xiǎng hē yì bēi niúnǎi.", opts(("茶", "chá"), ("牛奶", "niúnǎi"), ("水", "shuǐ")), "B", "“I'd like a glass of milk”: B 牛奶."),
-        ("明天我们去超市买东西。", "Míngtiān wǒmen qù chāoshì mǎi dōngxi.", opts(("商店", "shāngdiàn"), ("书店", "shūdiàn"), ("超市", "chāoshì")), "C", "They will go to the supermarket: C 超市."),
-        ("我的妹妹今年八岁。", "Wǒ de mèimei jīnnián bā suì.", opts(("八岁", "bā suì"), ("六岁", "liù suì"), ("十岁", "shí suì")), "A", "The sister is eight: A 八岁."),
-        ("他今天坐出租车上班。", "Tā jīntiān zuò chūzūchē shàngbān.", opts(("火车", "huǒchē"), ("出租车", "chūzūchē"), ("飞机", "fēijī")), "B", "He goes to work by taxi today: B 出租车."),
-        ("下午我在家做饭。", "Xiàwǔ wǒ zài jiā zuò fàn.", opts(("做饭", "zuò fàn"), ("睡觉", "shuìjiào"), ("看书", "kàn shū")), "A", "She cooks at home in the afternoon: A 做饭."),
+        ("你是哪国人？", "Nǐ shì nǎ guó rén?", opts(("在学校", "zài xuéxiào"), ("我是中国人", "wǒ shì Zhōngguó rén"), ("很高兴", "hěn gāoxìng")), "B", "“Which country are you from?”: B 我是中国人 names a country."),
+        ("你家有几口人？", "Nǐ jiā yǒu jǐ kǒu rén?", opts(("在北京", "zài Běijīng"), ("很漂亮", "hěn piàoliang"), ("五口人", "wǔ kǒu rén")), "C", "“How many people are in your family?”: C 五口人."),
+        ("现在几点了？", "Xiànzài jǐ diǎn le?", opts(("九点半", "jiǔ diǎn bàn"), ("星期天", "xīngqītiān"), ("三月八号", "sān yuè bā hào")), "A", "“What time is it now?”: A 九点半 is a clock time; B is a day and C a date."),
+        ("你爸爸在哪儿工作？", "Nǐ bàba zài nǎr gōngzuò?", opts(("六点下班", "liù diǎn xiàbān"), ("在医院", "zài yīyuàn"), ("坐出租车", "zuò chūzūchē")), "B", "“Where does your father work?”: B 在医院 names the place."),
+        ("明天你去哪儿？", "Míngtiān nǐ qù nǎr?", opts(("去书店", "qù shūdiàn"), ("坐火车", "zuò huǒchē"), ("和朋友", "hé péngyou")), "A", "“Where are you going tomorrow?”: A 去书店 names the place."),
     ],
     2: [
-        ("星期天我和爸爸去看电影。", "Xīngqītiān wǒ hé bàba qù kàn diànyǐng.", opts(("看电视", "kàn diànshì"), ("看书", "kàn shū"), ("看电影", "kàn diànyǐng")), "C", "They will watch a film: C 看电影."),
-        ("今天很冷，下雪了。", "Jīntiān hěn lěng, xià xuě le.", opts(("下雨", "xià yǔ"), ("下雪", "xià xuě"), ("很热", "hěn rè")), "B", "It is snowing: B 下雪."),
-        ("我们坐飞机去中国。", "Wǒmen zuò fēijī qù Zhōngguó.", opts(("飞机", "fēijī"), ("火车", "huǒchē"), ("车", "chē")), "A", "They go to China by plane: A 飞机."),
-        ("我姐姐在医院工作。", "Wǒ jiějie zài yīyuàn gōngzuò.", opts(("学校", "xuéxiào"), ("医院", "yīyuàn"), ("商店", "shāngdiàn")), "B", "The sister works in a hospital: B 医院."),
-        ("晚上九点我回家。", "Wǎnshang jiǔ diǎn wǒ huí jiā.", opts(("九点", "jiǔ diǎn"), ("五点", "wǔ diǎn"), ("十点", "shí diǎn")), "A", "He goes home at nine: A 九点."),
+        ("你今年多大？", "Nǐ jīnnián duō dà?", opts(("二十岁", "èrshí suì"), ("两点", "liǎng diǎn"), ("十块", "shí kuài")), "A", "“How old are you this year?”: A 二十岁 is an age; B is a time and C a price."),
+        ("这是谁的书？", "Zhè shì shéi de shū?", opts(("很好看", "hěn hǎokàn"), ("在桌子上", "zài zhuōzi shang"), ("我哥哥的", "wǒ gēge de")), "C", "“Whose book is this?”: C 我哥哥的 names the owner."),
+        ("你怎么去学校？", "Nǐ zěnme qù xuéxiào?", opts(("八点去", "bā diǎn qù"), ("坐车去", "zuò chē qù"), ("去上课", "qù shàngkè")), "B", "“How do you get to school?”: B 坐车去 says how."),
+        ("你喜欢吃什么水果？", "Nǐ xǐhuan chī shénme shuǐguǒ?", opts(("米饭", "mǐfàn"), ("牛奶", "niúnǎi"), ("苹果", "píngguǒ")), "C", "“Which fruit do you like?”: only C 苹果 is a fruit."),
+        ("昨天你做什么了？", "Zuótiān nǐ zuò shénme le?", opts(("明天去", "míngtiān qù"), ("看电影了", "kàn diànyǐng le"), ("三个人", "sān ge rén")), "B", "“What did you do yesterday?”: B 看电影了."),
     ],
     3: [
-        ("我朋友家里有一只小猫。", "Wǒ péngyou jiā li yǒu yì zhī xiǎo māo.", opts(("小狗", "xiǎo gǒu"), ("小猫", "xiǎo māo"), ("苹果", "píngguǒ")), "B", "The friend has a kitten: B 小猫."),
-        ("我早上七点起床。", "Wǒ zǎoshang qī diǎn qǐchuáng.", opts(("起床", "qǐchuáng"), ("睡觉", "shuìjiào"), ("上学", "shàngxué")), "A", "He gets up at seven: A 起床."),
-        ("你的手机在桌子上。", "Nǐ de shǒujī zài zhuōzi shang.", opts(("椅子上", "yǐzi shang"), ("电脑上", "diànnǎo shang"), ("桌子上", "zhuōzi shang")), "C", "The phone is on the table: C 桌子上."),
-        ("中午我们吃饺子吧。", "Zhōngwǔ wǒmen chī jiǎozi ba.", opts(("包子", "bāozi"), ("饺子", "jiǎozi"), ("面条儿", "miàntiáor")), "B", "They will eat dumplings: B 饺子."),
-        ("我哥哥是大学生。", "Wǒ gēge shì dàxuéshēng.", opts(("大学生", "dàxuéshēng"), ("中学生", "zhōngxuéshēng"), ("小学生", "xiǎoxuéshēng")), "A", "The brother is a university student: A 大学生."),
+        ("你是哪国人？", "Nǐ shì nǎ guó rén?", opts(("是老师", "shì lǎoshī"), ("中国人", "Zhōngguó rén"), ("在北京", "zài Běijīng")), "B", "“Which country are you from?”: B 中国人."),
+        ("今天星期几？", "Jīntiān xīngqī jǐ?", opts(("星期五", "xīngqīwǔ"), ("五号", "wǔ hào"), ("五点", "wǔ diǎn")), "A", "“What day of the week is it?”: A 星期五; B is a date and C a time."),
+        ("你的手机在哪儿？", "Nǐ de shǒujī zài nǎr?", opts(("很贵", "hěn guì"), ("新买的", "xīn mǎi de"), ("在椅子上", "zài yǐzi shang")), "C", "“Where is your phone?”: C 在椅子上 says where."),
+        ("你会说汉语吗？", "Nǐ huì shuō Hànyǔ ma?", opts(("会一点儿", "huì yìdiǎnr"), ("不客气", "bú kèqi"), ("没关系", "méi guānxi")), "A", "“Can you speak Chinese?”: A 会一点儿 (a little)."),
+        ("我们什么时候去看电影？", "Wǒmen shénme shíhou qù kàn diànyǐng?", opts(("电影院", "diànyǐngyuàn"), ("很好看", "hěn hǎokàn"), ("明天晚上", "míngtiān wǎnshang")), "C", "“When are we going to the film?”: C 明天晚上 is a time."),
     ],
 }
-HSK1_L2_EXAMPLE = ("我想喝水。", "Wǒ xiǎng hē shuǐ.", opts(("水", "shuǐ"), ("茶", "chá"), ("牛奶", "niúnǎi")), "A", "“I want to drink water”: A 水.")
+HSK1_L2_EXAMPLE = ("请问，你是王老师吗？", "Qǐngwèn, nǐ shì Wáng lǎoshī ma?", opts(("对，我是", "duì, wǒ shì"), ("不客气", "bú kèqi"), ("在学校", "zài xuéxiào")), "A", "“Excuse me, are you Mr Wang, the teacher?”: A 对，我是.")
 
 # Reading part 4: a short text, a starred question and three answers. (text, pinyin, question, pinyin, options, answer, why)
 HSK1_R4 = {
@@ -138,7 +139,7 @@ HSK1_R4 = {
          "他早上吃了什么？", "Tā zǎoshang chī le shénme?", opts(("包子", "bāozi"), ("米饭", "mǐfàn"), ("面包", "miànbāo")), "A", "He had two steamed buns in the morning; rice is lunch: A."),
         ("明天是星期一。我七点半起床，八点上课。", "Míngtiān shì xīngqīyī. Wǒ qī diǎn bàn qǐchuáng, bā diǎn shàngkè.",
          "他明天几点上课？", "Tā míngtiān jǐ diǎn shàngkè?", opts(("七点", "qī diǎn"), ("七点半", "qī diǎn bàn"), ("八点", "bā diǎn")), "C", "Half past seven is getting up; class is at eight: C."),
-        ("这儿有三本书，一本是我的，两本是我同学的。", "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ tóngxué de.",
+        ("这儿有三本书，一本是我的，两本是我妈妈的。", "Zhèr yǒu sān běn shū, yì běn shì wǒ de, liǎng běn shì wǒ māma de.",
          "这儿有几本书是他的？", "Zhèr yǒu jǐ běn shū shì tā de?", opts(("一本", "yì běn"), ("两本", "liǎng běn"), ("三本", "sān běn")), "A", "Three books are here; one of them is his: A."),
         ("下午三点，我在书店看见了我的老师，他在买中文书。", "Xiàwǔ sān diǎn, wǒ zài shūdiàn kànjiàn le wǒ de lǎoshī, tā zài mǎi Zhōngwén shū.",
          "老师在书店做什么？", "Lǎoshī zài shūdiàn zuò shénme?", opts(("看电影", "kàn diànyǐng"), ("买书", "mǎi shū"), ("打电话", "dǎ diànhuà")), "B", "The teacher is buying Chinese books: B."),
@@ -170,7 +171,9 @@ HSK2_R4 = {
         (46, "他跑步跑了多长时间了？", "Tā pǎobù pǎo le duō cháng shíjiān le?", opts(("一年", "yì nián"), ("两年", "liǎng nián"), ("三年", "sān nián")), "B", "He has been running for two years: B."),
         (47, "哥哥什么时候去踢足球？", "Gēge shénme shíhou qù tī zúqiú?", opts(("星期六上午", "xīngqīliù shàngwǔ"), ("星期六下午", "xīngqīliù xiàwǔ"), ("星期天下午", "xīngqītiān xiàwǔ")), "B", "Every Saturday afternoon: B."),
         (48, "今天天气怎么样？", "Jīntiān tiānqì zěnmeyàng?", opts(("很冷", "hěn lěng"), ("很热", "hěn rè"), ("是晴天", "shì qíngtiān")), "A", "It snowed and it is very cold: A."),
-        (49, "医生让他做什么？", "Yīshēng ràng tā zuò shénme?", opts(("多看手机", "duō kàn shǒujī"), ("多休息", "duō xiūxi"), ("去游泳", "qù yóuyǒng")), "B", "The doctor says to look at the phone less and rest more: B."),
+        # Its own text (the 2.0 one repeated Listening item 18 of this form: eyes, the phone, rest).
+        (49, "医生让他做什么？", "Yīshēng ràng tā zuò shénme?", opts(("多运动", "duō yùndòng"), ("多喝咖啡", "duō hē kāfēi"), ("多休息", "duō xiūxi")), "A", "The doctor says to drink less coffee and exercise more: A.",
+         "医生告诉我，我的身体没有问题，但是要少喝咖啡，多运动。", "Yīshēng gàosu wǒ, wǒ de shēntǐ méiyǒu wèntí, dànshì yào shǎo hē kāfēi, duō yùndòng."),
         (50, "弟弟今天上课的时候怎么样？", "Dìdi jīntiān shàngkè de shíhou zěnmeyàng?", opts(("很高兴", "hěn gāoxìng"), ("很累", "hěn lèi"), ("都听懂了", "dōu tīngdǒng le")), "B", "He went to bed late and was tired in class: B."),
     ],
     2: [
@@ -238,3 +241,60 @@ HSK2_W2_EXAMPLE = ("我爱我＿。", "jiā", "家", "Wǒ ài wǒ jiā.")
 # The 100 handwriting characters of HSK 1-2 (syllabus appendix); Writing answers come from this list only.
 HANDWRITING = set("爱八爸百半比边不茶打大地的点对多儿二分哥个工口国过还汉好和很后会几家间叫姐今男九可来了两六妈吗么没们名那你年"
                   "七去人日三少上什生十时是书说四岁他她天同为文我五午习下小现写学要也一以有语月在长这中子女字作")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Corrections to items forms 01-03 take from the frozen HSK 2.0 inputs (_source/hsk20, never edited), found by the
+# 2026-12-03 recheck: dialogues that fitted their picture only loosely, lines repeated in another form, two stilted
+# gap sentences and three answer positions (hsk2-mock-01 keyed B in 8 of 15). build.py applies them to the loaded
+# form in memory: (path into the 2.0 mock.json, the fields to replace there).
+# ---------------------------------------------------------------------------------------------------------------
+def _d(*turns):
+    return [{"speaker": speaker, "text": text, "pinyin": pinyin} for speaker, text, pinyin in turns]
+
+
+def _swap(first, second, answer):
+    """Two printed options trade places (their labels stay), so the key moves to `answer`."""
+    return {"_swap": (first, second), "answer": answer}
+
+
+OLD_FIXES = {
+    (1, 1): [
+        (("listening", "part3", "items", 1), {"dialogue": _d(("男", "这儿的水果好吃吗？", "Zhèr de shuǐguǒ hǎochī ma?"), ("女", "很好吃，你买一点儿吧。", "Hěn hǎochī, nǐ mǎi yìdiǎnr ba.")),
+                                              "explanation": "They are talking about the fruit on sale; B shows a shop counter with fruit."}),
+        (("listening", "part3", "items", 2), {"dialogue": _d(("女", "你怎么了？", "Nǐ zěnme le?"), ("男", "医生，我生病了。", "Yīshēng, wǒ shēngbìng le.")),
+                                              "explanation": "He tells the doctor that he is ill; C shows a doctor and a patient."}),
+        (("reading", "part2", "items", 3), {"sentence": "王医生在北京的医院工作。", "pinyin": "Wáng yīshēng zài Běijīng de yīyuàn gōngzuò.",
+                                            "explanation": "The sentence is about a doctor; A shows a doctor."}),
+        (("reading", "part4", "items", 0), {"sentence": "昨天我在商店（　）你妈妈了。", "pinyin": "Zuótiān wǒ zài shāngdiàn (　) nǐ māma le.", "answer": "E",
+                                            "explanation": "“昨天我在商店看见你妈妈了” says I saw your mother in the shop; E is 看见. (The worked example uses 名字.)"}),
+    ],
+    (1, 2): [
+        (("listening", "part3", "items", 1), {"dialogue": _d(("男", "医生，我明天能上班吗？", "Yīshēng, wǒ míngtiān néng shàngbān ma?"), ("女", "不能，你要多休息。", "Bù néng, nǐ yào duō xiūxi.")),
+                                              "explanation": "He asks the doctor whether he can work tomorrow; B shows a doctor and a patient."}),
+        (("reading", "part3", "items", 4), {"question": "你爸爸几点下班？", "pinyin": "Nǐ bàba jǐ diǎn xiàbān?",
+                                            "explanation": "The question asks when the father finishes work; F says at five in the afternoon."}),
+        (("reading", "part3", "options", 5), {"text": "他下午五点下班。", "pinyin": "Tā xiàwǔ wǔ diǎn xiàbān."}),
+        (("reading", "part2", "items", 3), {"sentence": "下雨了，他没有回家。", "pinyin": "Xià yǔ le, tā méiyǒu huí jiā."}),
+        (("reading", "part4", "items", 3), {"sentence": "你要买（　）个苹果？", "pinyin": "Nǐ yào mǎi (　) ge píngguǒ?",
+                                            "explanation": "“你要买多少个苹果？” asks how many apples you want to buy; D is 多少."}),
+    ],
+    (1, 3): [
+        (("listening", "part3", "items", 1), {"dialogue": _d(("女", "我们怎么去那儿？", "Wǒmen zěnme qù nàr?"), ("男", "坐出租车去吧。", "Zuò chūzūchē qù ba."))}),
+        (("listening", "part3", "items", 3), {"dialogue": _d(("男", "你好，我买三个苹果。", "Nǐ hǎo, wǒ mǎi sān ge píngguǒ."), ("女", "好的，十五块钱。", "Hǎo de, shíwǔ kuài qián.")),
+                                              "explanation": "He is buying apples; D shows a shop counter with fruit."}),
+        (("reading", "part3", "items", 2), {"question": "你们几点上课？", "pinyin": "Nǐmen jǐ diǎn shàngkè?",
+                                            "explanation": "The question asks when class starts; B says at nine in the morning."}),
+        (("reading", "part3", "options", 1), {"text": "我们上午九点上课。", "pinyin": "Wǒmen shàngwǔ jiǔ diǎn shàngkè."}),
+        (("reading", "part4", "items", 3), {"sentence": "女：（　），我今天不能和你去商店。 男：没关系。", "pinyin": "Nǚ: (　), wǒ jīntiān bù néng hé nǐ qù shāngdiàn. Nán: Méi guānxi."}),
+    ],
+    (2, 1): [
+        (("listening", "part3", 0, "options", 1), {"text": "女的", "pinyin": "nǚ de"}),
+        (("listening", "part3", 0), {"explanation": "The woman says she is a little taller than her elder brother."}),
+        (("listening", "part3", 6), _swap(1, 2, "C")),
+        (("listening", "part3", 9), _swap(1, 2, "C")),
+        # The 2.0 sentence said 报纸, which HSK 3.0 levels 1-2 do not list (TEXT_FIXES makes it 书): the picture follows.
+        (("reading", "part1", "pictures", 1), {"alt": "A student reading a book at a desk", "_draw": "student"}),
+        (("reading", "part1", "items", 0), {"explanation": "He is reading a book; B shows that."}),
+    ],
+}

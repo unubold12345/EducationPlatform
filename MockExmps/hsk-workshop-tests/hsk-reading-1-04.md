@@ -51,7 +51,7 @@ Original practice material, not an official paper. One answer per question.
 - E: 我在看书呢。 (Wǒ zài kàn shū ne.)
 - F: 五口，我有两个妹妹。 (Wǔ kǒu, wǒ yǒu liǎng ge mèimei.)
 
-**6**　你爸爸做什么工作？
+**6**　你哥哥现在做什么工作？
 
 
 **Key: C** — Ажлыг асуусан: таксины жолооч.

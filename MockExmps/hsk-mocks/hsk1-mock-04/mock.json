@@ -232,11 +232,11 @@
      "key": "L2",
      "id": "hsk-l-2",
      "layout": "L4",
-     "title": "第二部分 · Үг сонгох",
-     "domain": "听力二 · Өгүүлбэр, үг",
+     "title": "第二部分 · Асуултад хариулах",
+     "domain": "听力二 · Асуулт, хариулт",
      "task": "听录音，选择正确的答案。",
-     "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
-     "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+     "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
+     "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
      "audio": [
       "听录音，选择正确的答案。",
       "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
@@ -245,25 +245,25 @@
       "choices": [
        {
         "label": "A",
-        "text": "水",
-        "pinyin": "shuǐ"
+        "text": "对，我是",
+        "pinyin": "duì, wǒ shì"
        },
        {
         "label": "B",
-        "text": "茶",
-        "pinyin": "chá"
+        "text": "不客气",
+        "pinyin": "bú kèqi"
        },
        {
         "label": "C",
-        "text": "牛奶",
-        "pinyin": "niúnǎi"
+        "text": "在学校",
+        "pinyin": "zài xuéxiào"
        }
       ],
       "answer": "A",
       "turns": [
        {
-        "text": "我想喝水。",
-        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "text": "请问，你是王老师吗？",
+        "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
         "role": "woman"
        }
       ]
@@ -276,33 +276,33 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 朋友 (péngyou)",
+       "answer": "C",
+       "answerDisplay": "C · 王老师 (Wáng lǎoshī)",
        "choices": [
         {
          "label": "A",
-         "text": "同学",
-         "pinyin": "tóngxué"
+         "text": "在学校",
+         "pinyin": "zài xuéxiào"
         },
         {
          "label": "B",
-         "text": "朋友",
-         "pinyin": "péngyou"
+         "text": "很漂亮",
+         "pinyin": "hěn piàoliang"
         },
         {
          "label": "C",
-         "text": "老师",
-         "pinyin": "lǎoshī"
+         "text": "王老师",
+         "pinyin": "Wáng lǎoshī"
         }
        ],
        "turns": [
         {
-         "text": "我的新朋友是中国人。",
-         "pinyin": "Wǒ de xīn péngyou shì Zhōngguó rén.",
+         "text": "你的老师是谁？",
+         "pinyin": "Nǐ de lǎoshī shì shéi?",
          "role": "woman"
         }
        ],
-       "explanation": "“My new friend is Chinese”: B 朋友."
+       "explanation": "“Who is your teacher?”: C 王老师 names a person."
       },
       {
        "n": 7,
@@ -311,33 +311,33 @@
         "B",
         "C"
        ],
-       "answer": "C",
-       "answerDisplay": "C · 三点 (sān diǎn)",
+       "answer": "A",
+       "answerDisplay": "A · 上午八点 (shàngwǔ bā diǎn)",
        "choices": [
         {
          "label": "A",
-         "text": "两点",
-         "pinyin": "liǎng diǎn"
+         "text": "上午八点",
+         "pinyin": "shàngwǔ bā diǎn"
         },
         {
          "label": "B",
-         "text": "四点",
-         "pinyin": "sì diǎn"
+         "text": "汉语课",
+         "pinyin": "Hànyǔ kè"
         },
         {
          "label": "C",
-         "text": "三点",
-         "pinyin": "sān diǎn"
+         "text": "星期一",
+         "pinyin": "xīngqīyī"
         }
        ],
        "turns": [
         {
-         "text": "我们下午三点上汉语课。",
-         "pinyin": "Wǒmen xiàwǔ sān diǎn shàng Hànyǔ kè.",
+         "text": "你几点上课？",
+         "pinyin": "Nǐ jǐ diǎn shàngkè?",
          "role": "man"
         }
        ],
-       "explanation": "The Chinese class is at three: C 三点."
+       "explanation": "“What time is your class?”: A 上午八点 is a clock time."
       },
       {
        "n": 8,
@@ -346,33 +346,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 饺子 (jiǎozi)",
+       "answer": "B",
+       "answerDisplay": "B · 七岁了 (qī suì le)",
        "choices": [
         {
          "label": "A",
-         "text": "饺子",
-         "pinyin": "jiǎozi"
+         "text": "很漂亮",
+         "pinyin": "hěn piàoliang"
         },
         {
          "label": "B",
-         "text": "包子",
-         "pinyin": "bāozi"
+         "text": "七岁了",
+         "pinyin": "qī suì le"
         },
         {
          "label": "C",
-         "text": "米饭",
-         "pinyin": "mǐfàn"
+         "text": "在小学",
+         "pinyin": "zài xiǎoxué"
         }
        ],
        "turns": [
         {
-         "text": "我喜欢吃饺子。",
-         "pinyin": "Wǒ xǐhuan chī jiǎozi.",
+         "text": "你女儿多大了？",
+         "pinyin": "Nǐ nǚ'ér duō dà le?",
          "role": "woman"
         }
        ],
-       "explanation": "He likes dumplings: A 饺子."
+       "explanation": "“How old is your daughter?”: B 七岁了."
       },
       {
        "n": 9,
@@ -381,33 +381,33 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 小学 (xiǎoxué)",
+       "answer": "A",
+       "answerDisplay": "A · 很好看 (hěn hǎokàn)",
        "choices": [
         {
          "label": "A",
-         "text": "大学",
-         "pinyin": "dàxué"
+         "text": "很好看",
+         "pinyin": "hěn hǎokàn"
         },
         {
          "label": "B",
-         "text": "小学",
-         "pinyin": "xiǎoxué"
+         "text": "二十块",
+         "pinyin": "èrshí kuài"
         },
         {
          "label": "C",
-         "text": "中学",
-         "pinyin": "zhōngxué"
+         "text": "在书店",
+         "pinyin": "zài shūdiàn"
         }
        ],
        "turns": [
         {
-         "text": "她的女儿在上小学。",
-         "pinyin": "Tā de nǚ'ér zài shàng xiǎoxué.",
+         "text": "这本书怎么样？",
+         "pinyin": "Zhè běn shū zěnmeyàng?",
          "role": "man"
         }
        ],
-       "explanation": "The daughter goes to primary school: B 小学."
+       "explanation": "“How is this book?”: A 很好看 gives an opinion."
       },
       {
        "n": 10,
@@ -416,33 +416,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 书店 (shūdiàn)",
+       "answer": "C",
+       "answerDisplay": "C · 中文 (Zhōngwén)",
        "choices": [
         {
          "label": "A",
-         "text": "书店",
-         "pinyin": "shūdiàn"
+         "text": "在大学",
+         "pinyin": "zài dàxué"
         },
         {
          "label": "B",
-         "text": "饭店",
-         "pinyin": "fàndiàn"
+         "text": "明年",
+         "pinyin": "míngnián"
         },
         {
          "label": "C",
-         "text": "商店",
-         "pinyin": "shāngdiàn"
+         "text": "中文",
+         "pinyin": "Zhōngwén"
         }
        ],
        "turns": [
         {
-         "text": "明天我想去书店。",
-         "pinyin": "Míngtiān wǒ xiǎng qù shūdiàn.",
+         "text": "你想学什么？",
+         "pinyin": "Nǐ xiǎng xué shénme?",
          "role": "woman"
         }
        ],
-       "explanation": "She wants to go to the bookshop: A 书店."
+       "explanation": "“What do you want to study?”: C 中文."
       }
      ]
     },

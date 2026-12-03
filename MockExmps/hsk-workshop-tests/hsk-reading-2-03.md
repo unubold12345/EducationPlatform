@@ -20,7 +20,7 @@ Original practice material, not an official paper. One answer per question.
 
 **Key: B** — Шалгалт өгч байна.
 
-**2**　她在商场买了很多东西，两只手都拿不下了。
+**2**　她在商场买了很多东西，花了不少钱。
 
 
 **Key: F** — Их юм худалдаж авсан.
@@ -56,10 +56,10 @@ Original practice material, not an official paper. One answer per question.
 
 **Key: B** — 没听懂 «сонсоод ойлгосонгүй».
 
-**7**　这（　）裤子有点儿长，有小一点儿的吗？
+**7**　这（　）路很长，我们坐车去吧。
 
 
-**Key: A** — Өмдний тооллын үг: 条.
+**Key: A** — Замын тооллын үг: 条.
 
 **8**　我们班小红的汉字写得（　）好看。
 
@@ -143,7 +143,7 @@ Original practice material, not an official paper. One answer per question.
 
 **Key: C** — Бүгдийг хийсэн ч зөв эсэхийг мэдэхгүй.
 
-**20**　我想给爸爸买一个手表。
+**20**　我想给爸爸买一块手表。
 
 
 **Key: E** — Цаг авах гэсэн боловч үнэтэй.

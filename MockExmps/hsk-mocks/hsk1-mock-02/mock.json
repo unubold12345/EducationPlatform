@@ -232,11 +232,11 @@
      "key": "L2",
      "id": "hsk-l-2",
      "layout": "L4",
-     "title": "第二部分 · Үг сонгох",
-     "domain": "听力二 · Өгүүлбэр, үг",
+     "title": "第二部分 · Асуултад хариулах",
+     "domain": "听力二 · Асуулт, хариулт",
      "task": "听录音，选择正确的答案。",
-     "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
-     "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+     "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
+     "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
      "audio": [
       "听录音，选择正确的答案。",
       "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
@@ -245,25 +245,25 @@
       "choices": [
        {
         "label": "A",
-        "text": "水",
-        "pinyin": "shuǐ"
+        "text": "对，我是",
+        "pinyin": "duì, wǒ shì"
        },
        {
         "label": "B",
-        "text": "茶",
-        "pinyin": "chá"
+        "text": "不客气",
+        "pinyin": "bú kèqi"
        },
        {
         "label": "C",
-        "text": "牛奶",
-        "pinyin": "niúnǎi"
+        "text": "在学校",
+        "pinyin": "zài xuéxiào"
        }
       ],
       "answer": "A",
       "turns": [
        {
-        "text": "我想喝水。",
-        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "text": "请问，你是王老师吗？",
+        "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
         "role": "woman"
        }
       ]
@@ -276,33 +276,33 @@
         "B",
         "C"
        ],
-       "answer": "C",
-       "answerDisplay": "C · 看电影 (kàn diànyǐng)",
+       "answer": "A",
+       "answerDisplay": "A · 二十岁 (èrshí suì)",
        "choices": [
         {
          "label": "A",
-         "text": "看电视",
-         "pinyin": "kàn diànshì"
+         "text": "二十岁",
+         "pinyin": "èrshí suì"
         },
         {
          "label": "B",
-         "text": "看书",
-         "pinyin": "kàn shū"
+         "text": "两点",
+         "pinyin": "liǎng diǎn"
         },
         {
          "label": "C",
-         "text": "看电影",
-         "pinyin": "kàn diànyǐng"
+         "text": "十块",
+         "pinyin": "shí kuài"
         }
        ],
        "turns": [
         {
-         "text": "星期天我和爸爸去看电影。",
-         "pinyin": "Xīngqītiān wǒ hé bàba qù kàn diànyǐng.",
+         "text": "你今年多大？",
+         "pinyin": "Nǐ jīnnián duō dà?",
          "role": "woman"
         }
        ],
-       "explanation": "They will watch a film: C 看电影."
+       "explanation": "“How old are you this year?”: A 二十岁 is an age; B is a time and C a price."
       },
       {
        "n": 7,
@@ -311,33 +311,33 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 下雪 (xià xuě)",
+       "answer": "C",
+       "answerDisplay": "C · 我哥哥的 (wǒ gēge de)",
        "choices": [
         {
          "label": "A",
-         "text": "下雨",
-         "pinyin": "xià yǔ"
+         "text": "很好看",
+         "pinyin": "hěn hǎokàn"
         },
         {
          "label": "B",
-         "text": "下雪",
-         "pinyin": "xià xuě"
+         "text": "在桌子上",
+         "pinyin": "zài zhuōzi shang"
         },
         {
          "label": "C",
-         "text": "很热",
-         "pinyin": "hěn rè"
+         "text": "我哥哥的",
+         "pinyin": "wǒ gēge de"
         }
        ],
        "turns": [
         {
-         "text": "今天很冷，下雪了。",
-         "pinyin": "Jīntiān hěn lěng, xià xuě le.",
+         "text": "这是谁的书？",
+         "pinyin": "Zhè shì shéi de shū?",
          "role": "man"
         }
        ],
-       "explanation": "It is snowing: B 下雪."
+       "explanation": "“Whose book is this?”: C 我哥哥的 names the owner."
       },
       {
        "n": 8,
@@ -346,33 +346,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 飞机 (fēijī)",
+       "answer": "B",
+       "answerDisplay": "B · 坐车去 (zuò chē qù)",
        "choices": [
         {
          "label": "A",
-         "text": "飞机",
-         "pinyin": "fēijī"
+         "text": "八点去",
+         "pinyin": "bā diǎn qù"
         },
         {
          "label": "B",
-         "text": "火车",
-         "pinyin": "huǒchē"
+         "text": "坐车去",
+         "pinyin": "zuò chē qù"
         },
         {
          "label": "C",
-         "text": "车",
-         "pinyin": "chē"
+         "text": "去上课",
+         "pinyin": "qù shàngkè"
         }
        ],
        "turns": [
         {
-         "text": "我们坐飞机去中国。",
-         "pinyin": "Wǒmen zuò fēijī qù Zhōngguó.",
+         "text": "你怎么去学校？",
+         "pinyin": "Nǐ zěnme qù xuéxiào?",
          "role": "woman"
         }
        ],
-       "explanation": "They go to China by plane: A 飞机."
+       "explanation": "“How do you get to school?”: B 坐车去 says how."
       },
       {
        "n": 9,
@@ -381,33 +381,33 @@
         "B",
         "C"
        ],
-       "answer": "B",
-       "answerDisplay": "B · 医院 (yīyuàn)",
+       "answer": "C",
+       "answerDisplay": "C · 苹果 (píngguǒ)",
        "choices": [
         {
          "label": "A",
-         "text": "学校",
-         "pinyin": "xuéxiào"
+         "text": "米饭",
+         "pinyin": "mǐfàn"
         },
         {
          "label": "B",
-         "text": "医院",
-         "pinyin": "yīyuàn"
+         "text": "牛奶",
+         "pinyin": "niúnǎi"
         },
         {
          "label": "C",
-         "text": "商店",
-         "pinyin": "shāngdiàn"
+         "text": "苹果",
+         "pinyin": "píngguǒ"
         }
        ],
        "turns": [
         {
-         "text": "我姐姐在医院工作。",
-         "pinyin": "Wǒ jiějie zài yīyuàn gōngzuò.",
+         "text": "你喜欢吃什么水果？",
+         "pinyin": "Nǐ xǐhuan chī shénme shuǐguǒ?",
          "role": "man"
         }
        ],
-       "explanation": "The sister works in a hospital: B 医院."
+       "explanation": "“Which fruit do you like?”: only C 苹果 is a fruit."
       },
       {
        "n": 10,
@@ -416,33 +416,33 @@
         "B",
         "C"
        ],
-       "answer": "A",
-       "answerDisplay": "A · 九点 (jiǔ diǎn)",
+       "answer": "B",
+       "answerDisplay": "B · 看电影了 (kàn diànyǐng le)",
        "choices": [
         {
          "label": "A",
-         "text": "九点",
-         "pinyin": "jiǔ diǎn"
+         "text": "明天去",
+         "pinyin": "míngtiān qù"
         },
         {
          "label": "B",
-         "text": "五点",
-         "pinyin": "wǔ diǎn"
+         "text": "看电影了",
+         "pinyin": "kàn diànyǐng le"
         },
         {
          "label": "C",
-         "text": "十点",
-         "pinyin": "shí diǎn"
+         "text": "三个人",
+         "pinyin": "sān ge rén"
         }
        ],
        "turns": [
         {
-         "text": "晚上九点我回家。",
-         "pinyin": "Wǎnshang jiǔ diǎn wǒ huí jiā.",
+         "text": "昨天你做什么了？",
+         "pinyin": "Zuótiān nǐ zuò shénme le?",
          "role": "woman"
         }
        ],
-       "explanation": "He goes home at nine: A 九点."
+       "explanation": "“What did you do yesterday?”: B 看电影了."
       }
      ]
     },
@@ -558,19 +558,19 @@
        "answerDisplay": "B",
        "turns": [
         {
-         "speaker": "女",
-         "text": "你怎么了？",
-         "pinyin": "Nǐ zěnme le?",
-         "role": "woman"
+         "speaker": "男",
+         "text": "医生，我明天能上班吗？",
+         "pinyin": "Yīshēng, wǒ míngtiān néng shàngbān ma?",
+         "role": "man"
         },
         {
-         "speaker": "男",
-         "text": "我很热。",
-         "pinyin": "Wǒ hěn rè.",
-         "role": "man"
+         "speaker": "女",
+         "text": "不能，你要多休息。",
+         "pinyin": "Bù néng, nǐ yào duō xiūxi.",
+         "role": "woman"
         }
        ],
-       "explanation": "The woman asks how he feels and he says he is hot; B shows a doctor and patient."
+       "explanation": "He asks the doctor whether he can work tomorrow; B shows a doctor and a patient."
       },
       {
        "n": 13,
@@ -1033,8 +1033,8 @@
        "answer": "D",
        "answerDisplay": "D",
        "line": {
-        "text": "今天下雨了，天气很冷。",
-        "pinyin": "Jīntiān xià yǔ le, tiānqì hěn lěng."
+        "text": "下雨了，他没有回家。",
+        "pinyin": "Xià yǔ le, tā méiyǒu huí jiā."
        },
        "explanation": "The sentence says it is raining; D shows rain."
       },
@@ -1094,8 +1094,8 @@
       },
       {
        "label": "F",
-       "text": "现在下午三点。",
-       "pinyin": "Xiànzài xiàwǔ sān diǎn."
+       "text": "他下午五点下班。",
+       "pinyin": "Tā xiàwǔ wǔ diǎn xiàbān."
       }
      ],
      "example": {
@@ -1194,12 +1194,12 @@
         "F"
        ],
        "answer": "F",
-       "answerDisplay": "F · 现在下午三点。",
+       "answerDisplay": "F · 他下午五点下班。",
        "line": {
-        "text": "现在几点？",
-        "pinyin": "Xiànzài jǐ diǎn?"
+        "text": "你爸爸几点下班？",
+        "pinyin": "Nǐ bàba jǐ diǎn xiàbān?"
        },
-       "explanation": "The question asks the time; F says three in the afternoon."
+       "explanation": "The question asks when the father finishes work; F says at five in the afternoon."
       }
      ]
     },
@@ -1323,10 +1323,10 @@
        "answer": "D",
        "answerDisplay": "D · 多少",
        "line": {
-        "text": "你有（　）钱？",
-        "pinyin": "Nǐ yǒu (　) qián?"
+        "text": "你要买（　）个苹果？",
+        "pinyin": "Nǐ yào mǎi (　) ge píngguǒ?"
        },
-       "explanation": "“你有多少钱？” asks how much money you have; D is 多少."
+       "explanation": "“你要买多少个苹果？” asks how many apples you want to buy; D is 多少."
       },
       {
        "n": 35,

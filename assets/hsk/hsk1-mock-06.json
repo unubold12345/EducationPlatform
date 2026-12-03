@@ -1,13 +1,14 @@
 {
   "slug": "hsk1-mock-06",
-  "version": 2,
+  "version": 3,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 1 · Mock 06",
   "description": "我的一天 · Өдөр тутмын хэвшил, ажил, унаа, эрүүл мэнд",
   "points": 40,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (200-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -60,9 +61,9 @@
         },
         {
           "id": "hsk-l-2",
-          "title": "第二部分 · Үг сонгох",
+          "title": "第二部分 · Асуултад хариулах",
           "section": "听力 · Сонсох",
-          "instructions": "听录音，选择正确的答案。\nӨгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+          "instructions": "听录音，选择正确的答案。\nАсуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
           "pageMode": "group",
           "hsk": {
             "layout": "L4",
@@ -70,18 +71,18 @@
               "choices": [
                 {
                   "label": "A",
-                  "text": "水",
-                  "pinyin": "shuǐ"
+                  "text": "对，我是",
+                  "pinyin": "duì, wǒ shì"
                 },
                 {
                   "label": "B",
-                  "text": "茶",
-                  "pinyin": "chá"
+                  "text": "不客气",
+                  "pinyin": "bú kèqi"
                 },
                 {
                   "label": "C",
-                  "text": "牛奶",
-                  "pinyin": "niúnǎi"
+                  "text": "在学校",
+                  "pinyin": "zài xuéxiào"
                 }
               ],
               "answer": "A"
@@ -410,11 +411,11 @@
         {
           "id": "hsk1-06-06",
           "number": "6",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -426,136 +427,42 @@
             "C"
           ],
           "answers": [
-            "A"
+            "C"
           ],
-          "answerDisplay": "A · 早饭 (zǎofàn)",
-          "explanation": "The mother made today's breakfast: A 早饭.",
+          "answerDisplay": "C · 他是医生 (tā shì yīshēng)",
+          "explanation": "“What work does your father do?”: C 他是医生.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "早饭",
-                "pinyin": "zǎofàn"
+                "text": "八点上班",
+                "pinyin": "bā diǎn shàngbān"
               },
               {
                 "label": "B",
-                "text": "午饭",
-                "pinyin": "wǔfàn"
+                "text": "开车去",
+                "pinyin": "kāichē qù"
               },
               {
                 "label": "C",
-                "text": "晚饭",
-                "pinyin": "wǎnfàn"
+                "text": "他是医生",
+                "pinyin": "tā shì yīshēng"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "今天的早饭是妈妈做的。\nJīntiān de zǎofàn shì māma zuò de."
+            "script": "你爸爸做什么工作？\nNǐ bàba zuò shénme gōngzuò?"
           }
         },
         {
           "id": "hsk1-06-07",
           "number": "7",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
-          "options": [
-            "A",
-            "B",
-            "C"
-          ],
-          "optionLabels": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answers": [
-            "C"
-          ],
-          "answerDisplay": "C · 公司 (gōngsī)",
-          "explanation": "The father drives to the company: C 公司.",
-          "hsk": {
-            "choices": [
-              {
-                "label": "A",
-                "text": "学校",
-                "pinyin": "xuéxiào"
-              },
-              {
-                "label": "B",
-                "text": "医院",
-                "pinyin": "yīyuàn"
-              },
-              {
-                "label": "C",
-                "text": "公司",
-                "pinyin": "gōngsī"
-              }
-            ]
-          },
-          "listening": {
-            "part": 2,
-            "script": "爸爸开车去公司。\nBàba kāichē qù gōngsī."
-          }
-        },
-        {
-          "id": "hsk1-06-08",
-          "number": "8",
-          "domain": "听力二 · Өгүүлбэр, үг",
-          "kind": "choice",
-          "points": 1,
-          "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
-          "options": [
-            "A",
-            "B",
-            "C"
-          ],
-          "optionLabels": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answers": [
-            "C"
-          ],
-          "answerDisplay": "C · 半个小时 (bàn ge xiǎoshí)",
-          "explanation": "She rests for half an hour: C 半个小时.",
-          "hsk": {
-            "choices": [
-              {
-                "label": "A",
-                "text": "一个小时",
-                "pinyin": "yí ge xiǎoshí"
-              },
-              {
-                "label": "B",
-                "text": "两个小时",
-                "pinyin": "liǎng ge xiǎoshí"
-              },
-              {
-                "label": "C",
-                "text": "半个小时",
-                "pinyin": "bàn ge xiǎoshí"
-              }
-            ]
-          },
-          "listening": {
-            "part": 2,
-            "script": "我中午休息半个小时。\nWǒ zhōngwǔ xiūxi bàn ge xiǎoshí."
-          }
-        },
-        {
-          "id": "hsk1-06-09",
-          "number": "9",
-          "domain": "听力二 · Өгүүлбэр, үг",
-          "kind": "choice",
-          "points": 1,
-          "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -569,40 +476,40 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 上班 (shàngbān)",
-          "explanation": "She did not go to work: B 上班.",
+          "answerDisplay": "B · 六点半 (liù diǎn bàn)",
+          "explanation": "“What time do you get up?”: B 六点半 is a clock time; C is a length of time.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "上课",
-                "pinyin": "shàngkè"
+                "text": "在房间",
+                "pinyin": "zài fángjiān"
               },
               {
                 "label": "B",
-                "text": "上班",
-                "pinyin": "shàngbān"
+                "text": "六点半",
+                "pinyin": "liù diǎn bàn"
               },
               {
                 "label": "C",
-                "text": "上学",
-                "pinyin": "shàngxué"
+                "text": "半个小时",
+                "pinyin": "bàn ge xiǎoshí"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "她生病了，今天没去上班。\nTā shēngbìng le, jīntiān méi qù shàngbān."
+            "script": "你早上几点起床？\nNǐ zǎoshang jǐ diǎn qǐchuáng?"
           }
         },
         {
-          "id": "hsk1-06-10",
-          "number": "10",
-          "domain": "听力二 · Өгүүлбэр, үг",
+          "id": "hsk1-06-08",
+          "number": "8",
+          "domain": "听力二 · Асуулт, хариулт",
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-l-2",
-          "prompt": "Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
           "options": [
             "A",
             "B",
@@ -616,30 +523,124 @@
           "answers": [
             "A"
           ],
-          "answerDisplay": "A · 妈妈 (māma)",
-          "explanation": "He phones his mother: A 妈妈.",
+          "answerDisplay": "A · 非常忙 (fēicháng máng)",
+          "explanation": "“Are you busy today?”: A 非常忙.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "妈妈",
-                "pinyin": "māma"
+                "text": "非常忙",
+                "pinyin": "fēicháng máng"
               },
               {
                 "label": "B",
-                "text": "姐姐",
-                "pinyin": "jiějie"
+                "text": "没下雨",
+                "pinyin": "méi xià yǔ"
               },
               {
                 "label": "C",
-                "text": "爸爸",
-                "pinyin": "bàba"
+                "text": "不好吃",
+                "pinyin": "bù hǎochī"
               }
             ]
           },
           "listening": {
             "part": 2,
-            "script": "晚上我给妈妈打电话。\nWǎnshang wǒ gěi māma dǎ diànhuà."
+            "script": "你今天忙不忙？\nNǐ jīntiān máng bu máng?"
+          }
+        },
+        {
+          "id": "hsk1-06-09",
+          "number": "9",
+          "domain": "听力二 · Асуулт, хариулт",
+          "kind": "choice",
+          "points": 1,
+          "groupId": "hsk-l-2",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "optionLabels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "answerDisplay": "B · 我妈妈 (wǒ māma)",
+          "explanation": "“Who are you phoning?”: B 我妈妈 names a person.",
+          "hsk": {
+            "choices": [
+              {
+                "label": "A",
+                "text": "晚上八点",
+                "pinyin": "wǎnshang bā diǎn"
+              },
+              {
+                "label": "B",
+                "text": "我妈妈",
+                "pinyin": "wǒ māma"
+              },
+              {
+                "label": "C",
+                "text": "一个小时",
+                "pinyin": "yí ge xiǎoshí"
+              }
+            ]
+          },
+          "listening": {
+            "part": 2,
+            "script": "你给谁打电话？\nNǐ gěi shéi dǎ diànhuà?"
+          }
+        },
+        {
+          "id": "hsk1-06-10",
+          "number": "10",
+          "domain": "听力二 · Асуулт, хариулт",
+          "kind": "choice",
+          "points": 1,
+          "groupId": "hsk-l-2",
+          "prompt": "Сонссон асуултад тохирох хариултыг сонгоно уу.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "optionLabels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "answerDisplay": "A · 下午六点 (xiàwǔ liù diǎn)",
+          "explanation": "“When do you finish work?”: A 下午六点 is a time.",
+          "hsk": {
+            "choices": [
+              {
+                "label": "A",
+                "text": "下午六点",
+                "pinyin": "xiàwǔ liù diǎn"
+              },
+              {
+                "label": "B",
+                "text": "坐出租车",
+                "pinyin": "zuò chūzūchē"
+              },
+              {
+                "label": "C",
+                "text": "在公司",
+                "pinyin": "zài gōngsī"
+              }
+            ]
+          },
+          "listening": {
+            "part": 2,
+            "script": "你什么时候下班？\nNǐ shénme shíhou xiàbān?"
           }
         },
         {
@@ -1555,7 +1556,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-2",
-          "prompt": "你怎么了？",
+          "prompt": "你冷不冷？",
           "options": [
             "A",
             "B",
@@ -1576,11 +1577,11 @@
             "E"
           ],
           "answerDisplay": "E · 我有点儿冷。",
-          "explanation": "“What's wrong?” — E: I feel a bit cold.",
+          "explanation": "“Are you cold?” — E: I feel a bit cold.",
           "hsk": {
             "line": {
-              "text": "你怎么了？",
-              "pinyin": "Nǐ zěnme le?"
+              "text": "你冷不冷？",
+              "pinyin": "Nǐ lěng bu lěng?"
             }
           }
         },

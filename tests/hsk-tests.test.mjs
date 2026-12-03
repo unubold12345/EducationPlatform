@@ -16,7 +16,7 @@ const PICTURES = new URL("../public/hsk-tests/", import.meta.url);
 const BLUEPRINT = {
   "reading-1": { types: ["sentence-picture-bank", "question-answer", "gap", "text-question"], counts: [5, 5, 5, 5], seconds: 25 * 60 },
   "reading-2": { types: ["sentence-picture-bank", "gap", "sentence-match", "sentence-match", "text-question"], counts: [5, 5, 5, 5, 5], seconds: 30 * 60 },
-  "listening-1": { types: ["word-picture", "sentence-word", "dialogue-picture", "dialogue-question"], counts: [5, 5, 5, 5] },
+  "listening-1": { types: ["word-picture", "question-reply", "dialogue-picture", "statement-question"], counts: [5, 5, 5, 5] },
   "listening-2": { types: ["sentence-picture", "dialogue-picture", "dialogue-picture", "dialogue-question"], counts: [5, 5, 5, 10] },
 };
 const BANKED = ["dialogue-picture", "sentence-picture-bank", "question-answer", "gap", "sentence-match"];
@@ -199,7 +199,9 @@ test("marking: the key gives full marks and the per-part scores add up", () => {
 });
 
 test("a sitting: start, save, finish, retry; the best score and the attempt count are kept", () => {
-  let state = blankTestState();
+  // Read as the server reads it: a test past revision 1 (HSK 1 listening since 2026-12-03) stamps its revision on the state.
+  let state = readTestState(listening, null);
+  assert.equal(state.revision, listening.revision);
   assert.equal(recordingsOpen(state), false);
   assert.deepEqual(reviewOf(listening, state), {});
   state = step(listening, state, { action: "start", timed: true });
@@ -223,6 +225,17 @@ test("a sitting: start, save, finish, retry; the best score and the attempt coun
   assert.equal(state.startedAt, null);
   state = step(listening, state, { action: "finish", answers: {} }, T0 + 9_999_999);
   assert.deepEqual([state.result.correct, state.result.seconds, state.best, state.attempts], [0, null, 20, 2]);
+});
+
+test("progress stored on another revision of a test starts afresh and keeps the best score", () => {
+  // HSK 1 listening is revision 2 since 2026-12-03 (Part 2 became question and reply): answers stored before belong to other questions.
+  assert.equal(listening.revision, 2);
+  assert.equal(reading.revision, undefined);
+  const stored = { stage: "running", timed: false, startedAt: null, answers: { q06: 1 }, result: null, best: 17, attempts: 3 };
+  assert.deepEqual(readTestState(listening, stored), { ...blankTestState(), best: 17, attempts: 3, revision: 2 });
+  assert.deepEqual(readTestState(listening, { ...stored, revision: 2 }).answers, { q06: 1 });
+  assert.deepEqual(readTestState(reading, { ...stored, answers: { q01: 1 } }).answers, { q01: 1 });
+  assert.equal(readTestState(reading, { ...stored, revision: 2 }).stage, "ready");
 });
 
 test("a request that does not fit the stage or the attempt is stale; answers out of shape are invalid", () => {

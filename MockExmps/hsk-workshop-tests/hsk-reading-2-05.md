@@ -15,10 +15,10 @@ Original practice material, not an official paper. One answer per question.
 - E: [picture: A person cooking]
 - F: [picture: Two people laughing]
 
-**1**　这条裤子太长了，我穿不了。
+**1**　这条裤子是妈妈上个星期给我买的。
 
 
-**Key: C** — Урт өмдний тухай.
+**Key: C** — Ээжийн авч өгсөн өмдний тухай.
 
 **2**　这些花是丈夫送给她的。
 

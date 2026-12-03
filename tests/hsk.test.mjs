@@ -32,7 +32,9 @@ test('HSK 1 and HSK 2 follow the HSK 3.0 paper: stages, minutes, groups, layouts
   const paper=PAPER[meta.level];
   assert.ok(allExamSlugs().includes(meta.slug));assert.equal(hskLevel(meta.slug),meta.level);
   assert.equal(meta.questions,paper.points);assert.equal(meta.minutes,paper.minutes);
-  const exam=findExam(meta.slug);assert.equal(exam.program,'hsk');assert.equal(exam.points,paper.points);assert.equal(exam.version,2);
+  const exam=findExam(meta.slug);assert.equal(exam.program,'hsk');assert.equal(exam.points,paper.points);
+  // HSK 1 is version 3 since its Listening Part 2 became question → reply (2026-12-03); both levels play audio revision 2.
+  assert.equal(exam.version,meta.level===1?3:2);assert.equal(exam.audioRevision,2);
   assert.deepEqual(exam.stages.map(s=>s.id),paper.stages);assert.deepEqual(exam.stages.map(s=>s.seconds),paper.seconds);
   assert.deepEqual(exam.stages.map(s=>s.questions.length),paper.counts);
   const groups=exam.stages.flatMap(s=>s.groups);
@@ -92,7 +94,7 @@ test('HSK pictures are served answer-free files, and printed Chinese carries pin
    for(const q of stage.questions){if(q.figure)pictures.push(q.figure);pictures.push(...(q.hsk?.pictures??[]));lines.push(...(q.hsk?.choices??[]),...[q.hsk?.line,q.hsk?.statement].filter(Boolean));}
   }
   for(const picture of pictures){
-   assert.match(picture.src,/^\/exam-assets\/hsk\/(hsk[12]-mock-0[1-6]|examples)\/[a-z0-9-]+\.svg$/);
+   assert.match(picture.src,/^\/exam-assets\/hsk\/(hsk[12]-mock-0[1-6]|examples)\/[a-z0-9-]+(\.[0-9a-f]{8})?\.svg$/);
    const file='public'+picture.src;assert.ok(existsSync(file),file);files.add(file);
    const body=readFileSync(file,'utf8');assert.ok(!han.test(body),file+' prints Chinese');assert.ok(!/<script|href=|xlink/i.test(body),file);
    assert.ok(picture.alt.length>3);
@@ -101,13 +103,14 @@ test('HSK pictures are served answer-free files, and printed Chinese carries pin
   // Writing 1 banks are components (亻, 氵 …), printed without pinyin; each item's word carries its pinyin.
   for(const group of exam.stages.flatMap(s=>s.groups).filter(g=>g.hsk.layout==='W1'))for(const entry of group.hsk.choices)assert.ok(han.test(entry.text)&&[...entry.text].length===1,entry.text);
  }
- // The free HSK 1 mock still shows the shared HSK 2.0 example pictures that this build copies.
- for(const name of readFileSync('assets/free-mocks/hsk1-free.json','utf8').matchAll(/\/exam-assets\/hsk\/examples\/[a-z0-9-]+\.svg/g))files.add('public'+name[0]);
+ // Sittings of the free HSK 1 mock's HSK 2.0 paper (until 2026-12-03) still show the HSK 2.0 example pictures that this build copies.
+ for(const name of readFileSync('MockExmps/free/hsk/legacy-2.0/hsk1-free.json','utf8').matchAll(/\/exam-assets\/hsk\/examples\/[a-z0-9-]+\.svg/g))files.add('public'+name[0]);
  const served=readdirSync('public/exam-assets/hsk',{recursive:true}).filter(name=>String(name).endsWith('.svg'));
- // Pictures older results name stay served (2026-12-03): the 29 the HSK 2.0 papers of Mocks 01–03 used. A build never
- // removes or overwrites one (build-hsk-mocks.mjs), so this count only grows when a picture changes.
+ // Pictures older results name stay served (2026-12-03): the 29 the HSK 2.0 papers of Mocks 01–03 used, and hsk2-mock-01's
+ // r1-b.svg (a newspaper; the corrected picture is r1-b.<sha8>.svg). A build never removes or overwrites one
+ // (build-hsk-mocks.mjs), so this count only grows when a picture changes.
  const kept=served.map(name=>'public/exam-assets/hsk/'+String(name).replaceAll('\\','/')).filter(file=>!files.has(file));
- assert.equal(kept.length,29,'every served picture is used now or by an older result');
+ assert.equal(kept.length,30,'every served picture is used now or by an older result');
 });
 
 test('HSK snapshots grade every section, lock Listening after its deadline and keep transcripts for review',()=>{
@@ -182,19 +185,24 @@ test('HSK practice carries pictures and pinyin without keys or heard text, and r
 test('HSK 3.0 Mandarin tracks (four for HSK 1, three for HSK 2) match the pack, their hashes and item timings',()=>{
  for(const meta of hskMocks){
   const paper=PAPER[meta.level];
-  const manifest=json('assets/hsk-audio/'+meta.slug+'-audio.json');
+  const manifest=json('assets/hsk-audio-v2/'+meta.slug+'-audio.json');assert.equal(manifest.audioRevision,2);
   const sets=json(`MockExmps/hsk-mocks/${meta.slug}/mock.json`).stages.find(s=>s.id==='hsk-l').sets;
   assert.equal(manifest.paper,'HSK 3.0');assert.equal(manifest.humanListeningReview,false);
   assert.equal(manifest.parts.length,paper.tracks);assert.deepEqual(listeningParts(meta.slug),manifest.parts.map(p=>p.seconds));
   assert.ok(manifest.parts.reduce((sum,p)=>sum+p.seconds,0)<paper.seconds[0]-60);
-  assert.equal(audioSetOf(meta.slug),'hsk');assert.equal(audioPath(meta.slug),'/audio/hsk');
+  assert.equal(audioSetOf(meta.slug),'hsk-v2');assert.equal(audioPath(meta.slug),'/audio/hsk-v2');
+  // A sitting started on audio revision 1 (Kokoro, no revision in its snapshot) keeps those tracks and their lengths.
+  const first=json('assets/hsk-audio/'+meta.slug+'-audio.json');
+  assert.equal(audioSetOf(meta.slug,1),'hsk');assert.equal(audioPath(meta.slug,1),'/audio/hsk');assert.deepEqual(listeningParts(meta.slug,1),first.parts.map(p=>p.seconds));
+  for(const part of first.parts){assert.equal(listeningFile(meta.slug,part.part,1),part.file);assert.equal(hash(readFileSync('assets/hsk-audio/'+part.file)),part.sha256);}
+  assert.ok(hskQuestionAudio(meta.slug,findExam(meta.slug).stages[0].questions[0].id,1));
   for(const part of manifest.parts){
    assert.equal(hash(stable(sets.filter(set=>Number(set.key[1])===part.part))),part.scriptSha256,meta.slug+' part '+part.part);
    const filename=listeningFile(meta.slug,part.part);assert.equal(filename,part.file);
-   assert.ok(existsSync('assets/hsk-audio/'+filename));assert.equal(hash(readFileSync('assets/hsk-audio/'+filename)),part.sha256);
+   assert.ok(existsSync('assets/hsk-audio-v2/'+filename));assert.equal(hash(readFileSync('assets/hsk-audio-v2/'+filename)),part.sha256);
   }
   // No track past the paper's last part is served or kept.
-  assert.equal(listeningFile(meta.slug,paper.tracks+1),undefined);assert.equal(existsSync(`assets/hsk-audio/${meta.slug}-part-${paper.tracks+1}.mp3`),false);
+  assert.equal(listeningFile(meta.slug,paper.tracks+1),undefined);assert.equal(existsSync(`assets/hsk-audio-v2/${meta.slug}-part-${paper.tracks+1}.mp3`),false);
   const exam=findExam(meta.slug);let before=-1;
   for(const q of exam.stages[0].questions){
    const range=hskQuestionAudio(meta.slug,q.id);assert.ok(range,q.id);assert.equal(range.part,q.listening.part);
@@ -219,14 +227,16 @@ test('HSK slugs, pictures and audio stay out of the offline packs, and the packs
  for(const pack of ['hsk1-legacy','hsk2-legacy'])assert.equal(existsSync('MockExmps/'+pack),false,pack);
  const config=readFileSync('next.config.ts','utf8');
  assert.ok(config.includes('"./assets/hsk/*.json"'));assert.ok(config.includes('"/api/mock-attempts/*/audio/hsk":["./assets/hsk-audio/*.mp3"]'));
+ assert.ok(config.includes('"/api/mock-attempts/*/audio/hsk-v2":["./assets/hsk-audio-v2/*.mp3"]'));assert.ok(config.includes('"/api/exam-practice/*/audio/hsk-v2":["./assets/hsk-audio-v2/*.mp3"]'));
  for(const meta of hskMocks)assert.ok(!JSON.stringify(meta).match(/answer|script/i));
 });
 
 test('a sitting of an HSK 2.0 paper plays its own recordings, not the HSK 3.0 files that took their names (2026-12-03)',()=>{
  for(const slug of ['hsk1-mock-01','hsk1-mock-02','hsk1-mock-03','hsk2-mock-01','hsk2-mock-02','hsk2-mock-03']){
   const current=findExam(slug);
-  assert.equal(snapshotAudioRevision(current),undefined,slug);
-  const revision=snapshotAudioRevision({...current,version:1});
+  assert.equal(snapshotAudioRevision(current),2,slug);
+  // A snapshot of the HSK 2.0 paper: version 1 and no audio revision.
+  const revision=snapshotAudioRevision({...current,version:1,audioRevision:undefined});
   assert.equal(revision,0,slug);
   assert.equal(audioSetOf(slug,revision),'hsk-legacy');assert.equal(audioPath(slug,revision),'/audio/hsk-legacy');
   assert.equal(listeningParts(slug,revision).length,4);
@@ -234,6 +244,6 @@ test('a sitting of an HSK 2.0 paper plays its own recordings, not the HSK 3.0 fi
   assert.equal(listeningFile(slug,5,revision),undefined);
   assert.equal(audioSetOf(slug,1),'hsk');
  }
- assert.equal(snapshotAudioRevision({...findExam('hsk1-mock-04'),version:1}),undefined,'forms 04–06 were never HSK 2.0');
+ assert.equal(snapshotAudioRevision({...findExam('hsk1-mock-04'),version:1,audioRevision:undefined}),undefined,'forms 04–06 were never HSK 2.0');
  assert.ok(readFileSync('next.config.ts','utf8').includes('"/api/mock-attempts/*/audio/hsk-legacy":["./assets/hsk-audio-legacy/*.mp3"]'));
 });

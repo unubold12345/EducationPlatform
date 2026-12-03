@@ -29,7 +29,9 @@ import l205 from "./tests/listening-2-05.json" with { type: "json" };
 
 export type TestSkill = "reading" | "listening";
 export type TestLevel = 1 | 2;
-export type GroupType = "word-picture" | "sentence-picture" | "sentence-word" | "dialogue-picture" | "dialogue-question"
+// HSK 1 Listening Part 2 is `question-reply` (a question is heard, the reply that fits is chosen) and Part 4 is
+// `statement-question` (one speaker, then a question), as on the HSK 3.0 sample paper; HSK 2 Part 3 is `dialogue-question`.
+export type GroupType = "word-picture" | "sentence-picture" | "question-reply" | "dialogue-picture" | "dialogue-question" | "statement-question"
   | "sentence-picture-bank" | "question-answer" | "gap" | "sentence-match" | "text-question";
 
 /** Chinese with its pinyin line. */
@@ -60,7 +62,11 @@ type TestSet<Q> = {
 export type FullSet = TestSet<TestQuestion> & { transcript?: ScriptLine[] };
 export type PublicSet = TestSet<PublicQuestion>;
 type Group<S> = { number: number; /** 第一部分 = 1 (HSK 2 prints two groups under one part). */ part: number; type: GroupType; title: string; task: Line; note: string; sets: S[] };
-type TestBase = { id: string; skill: TestSkill; level: TestLevel; number: number; summary: string; /** The clock. */ seconds: number };
+type TestBase = {
+  id: string; skill: TestSkill; level: TestLevel; number: number; summary: string; /** The clock. */ seconds: number;
+  /** Raised by the pack's build when a test's questions change (absent = 1): progress stored on another revision starts afresh. */
+  revision?: number;
+};
 export type HskTest = TestBase & { groups: Group<FullSet>[] };
 export type PublicHskTest = TestBase & { groups: Group<PublicSet>[] };
 
@@ -163,6 +169,8 @@ export type HskTestState = {
   result: TestResult | null;
   best: number | null;
   attempts: number;
+  /** The test's revision these answers belong to, when it is not 1. */
+  revision?: number;
 };
 export const blankTestState = (): HskTestState => ({ stage: "ready", timed: true, startedAt: null, answers: {}, result: null, best: null, attempts: 0 });
 
@@ -203,18 +211,23 @@ function readResult(value: unknown): TestResult | null {
     ? [{ number: group.number, correct: group.correct, total: group.total }] : []) : [];
   return { correct: value.correct, total: value.total, seconds: int(value.seconds, 0, SECONDS_MAX) ? value.seconds : null, groups, items };
 }
-/** The stored state, read defensively: anything out of shape starts the test afresh but keeps the best score. */
+/**
+ * The stored state, read defensively: anything out of shape starts the test afresh but keeps the best score, and so
+ * does progress stored on another revision of the test (its answers and explanations belong to other questions).
+ */
 export function readTestState(test: HskTest, value: unknown): HskTestState {
-  const blank = blankTestState();
+  const revision = test.revision ?? 1;
+  const stamp = revision === 1 ? {} : { revision };
+  const blank = { ...blankTestState(), ...stamp };
   if (!record(value)) return blank;
   const best = int(value.best, 0, 200) ? value.best : null;
   const attempts = int(value.attempts, 0, 9999) ? value.attempts : 0;
   const stage = STAGES.includes(value.stage as TestStage) ? value.stage as TestStage : "ready";
   const result = readResult(value.result);
-  if (stage === "done" && !result) return { ...blank, best, attempts };
+  if (stage === "done" && !result || (int(value.revision, 2, 9999) ? value.revision : 1) !== revision) return { ...blank, best, attempts };
   return {
     stage, timed: value.timed === true, startedAt: moment(value.startedAt) ? value.startedAt : null,
-    answers: readTestAnswers(test, value.answers) ?? {}, result: stage === "done" ? result : null, best, attempts,
+    answers: readTestAnswers(test, value.answers) ?? {}, result: stage === "done" ? result : null, best, attempts, ...stamp,
   };
 }
 
@@ -281,7 +294,7 @@ export function applyTestRequest(test: HskTest, state: HskTestState, request: Te
       return { changed: true, state: { ...state, stage: "done", answers, startedAt: null, result, best: Math.max(state.best ?? 0, result.correct), attempts: state.attempts + 1 } };
     }
     case "retry":
-      return { changed: true, state: { ...blankTestState(), timed: state.timed, best: state.best, attempts: state.attempts } };
+      return { changed: true, state: { ...blankTestState(), timed: state.timed, best: state.best, attempts: state.attempts, ...(state.revision ? { revision: state.revision } : {}) } };
   }
 }
 

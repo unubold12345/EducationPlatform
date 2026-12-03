@@ -19,8 +19,8 @@ import type { Choice, GroupType, HskTestState, PublicHskTest, PublicQuestion, Pu
 import styles from "./test.module.css";
 
 const GROUP_NOTE: Record<GroupType, string> = {
-  "word-picture": "Үг ба зураг", "sentence-picture": "Өгүүлбэр ба зураг", "sentence-word": "Сонссон үгийг сонгох", "dialogue-picture": "Яриа ба зураг",
-  "dialogue-question": "Яриа ба асуулт", "sentence-picture-bank": "Өгүүлбэр ба зураг", "question-answer": "Асуулт ба хариулт", gap: "Хоосон зай нөхөх",
+  "word-picture": "Үг ба зураг", "sentence-picture": "Өгүүлбэр ба зураг", "question-reply": "Асуултад хариулах", "dialogue-picture": "Яриа ба зураг",
+  "dialogue-question": "Яриа ба асуулт", "statement-question": "Өгүүлбэр ба асуулт", "sentence-picture-bank": "Өгүүлбэр ба зураг", "question-answer": "Асуулт ба хариулт", gap: "Хоосон зай нөхөх",
   "sentence-match": "Өгүүлбэр холбох", "text-question": "Текст ба асуулт",
 };
 const PAPER = {
@@ -403,7 +403,7 @@ function QuestionItem({ question, type, listening, value, disabled, readings, on
     <div className="hsk-question" data-part={type === "text-question" ? "RQ" : undefined} data-variant={variant}>
       {question.line ? <p className="hsk-line"><ChineseText line={question.line} readings={readings} /></p> : null}
       {question.statement ? <p className="hsk-line hsk-statement"><span aria-hidden="true">★</span><ChineseText line={question.statement} readings={readings} /></p> : null}
-      {listening && type === "dialogue-question" && !result ? <p className={styles.heardOnly}>Асуултыг бичлэгээс сонсоно уу.</p> : null}
+      {listening && (type === "dialogue-question" || type === "statement-question" || type === "question-reply") && !result ? <p className={styles.heardOnly}>Асуултыг бичлэгээс сонсоно уу.</p> : null}
       <fieldset className={`hsk-options hsk-options-${variant} ${styles.options}`} disabled={disabled}><legend className="sr-only">{question.number} · хариулт сонгох</legend>
         {question.options.map((label, at) => {
           const choice = choices?.[at];

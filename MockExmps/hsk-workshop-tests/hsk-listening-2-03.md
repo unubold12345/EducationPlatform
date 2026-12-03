@@ -48,7 +48,7 @@ C. [picture: A taxi]
 
 **Key: B** — Буудал дээр тасалбар авч байна.
 
-> 男：这次旅游我拿的东西太多了，包很大，走得很慢。
+> 男：这次旅游我拿的东西太多了，走得很慢。
 
 **5**
 
@@ -56,7 +56,7 @@ A. [picture: A traveller with a large suitcase]
 B. [picture: A woman carrying shopping bags]
 C. [picture: A school backpack]
 
-**Key: A** — Аялалд том цүнхтэй явж байна.
+**Key: A** — Аялалд их юм авч явж байна.
 
 ## 第二部分 · dialogue-picture
 

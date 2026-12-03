@@ -1,13 +1,14 @@
 {
   "slug": "hsk2-mock-06",
   "version": 2,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 2 · Mock 06",
   "description": "一起去玩吧 · Амралтын өдөр, хотоор, зам, цаг агаар",
   "points": 60,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (300-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -1094,8 +1095,8 @@
           "answers": [
             "C"
           ],
-          "answerDisplay": "C · 太长了 (tài cháng le)",
-          "explanation": "He finds it too long: C.",
+          "answerDisplay": "C · 太大了 (tài dà le)",
+          "explanation": "He finds it too big: C.",
           "hsk": {
             "choices": [
               {
@@ -1110,14 +1111,14 @@
               },
               {
                 "label": "C",
-                "text": "太长了",
-                "pinyin": "tài cháng le"
+                "text": "太大了",
+                "pinyin": "tài dà le"
               }
             ]
           },
           "listening": {
             "part": 3,
-            "script": "男：这件衣服太长了，有小一点儿的吗？\nZhè jiàn yīfu tài cháng le, yǒu xiǎo yìdiǎnr de ma?\n女：有，这件怎么样？\nYǒu, zhè jiàn zěnmeyàng?\n问：男的觉得衣服怎么样？\nWèn: Nán de juéde yīfu zěnmeyàng?"
+            "script": "男：这件衣服太大了，有小一点儿的吗？\nZhè jiàn yīfu tài dà le, yǒu xiǎo yìdiǎnr de ma?\n女：有，这件怎么样？\nYǒu, zhè jiàn zěnmeyàng?\n问：男的觉得衣服怎么样？\nWèn: Nán de juéde yīfu zěnmeyàng?"
           }
         },
         {

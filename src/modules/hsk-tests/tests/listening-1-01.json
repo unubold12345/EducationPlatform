@@ -57,7 +57,7 @@
        "pinyin": "qǐchuáng"
       }
      ],
-     "seconds": 10.6
+     "seconds": 10.8
     },
     {
      "id": "s02",
@@ -99,7 +99,7 @@
        "pinyin": "chūzūchē"
       }
      ],
-     "seconds": 4.9
+     "seconds": 5.5
     },
     {
      "id": "s03",
@@ -183,7 +183,7 @@
        "pinyin": "dǎ diànhuà"
       }
      ],
-     "seconds": 5.1
+     "seconds": 5.5
     },
     {
      "id": "s05",
@@ -225,20 +225,20 @@
        "pinyin": "xià yǔ"
       }
      ],
-     "seconds": 4.8
+     "seconds": 4.9
     }
    ]
   },
   {
    "number": 2,
    "part": 2,
-   "type": "sentence-word",
+   "type": "question-reply",
    "title": "第二部分",
    "task": {
     "text": "听录音，选择正确的答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
    },
-   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+   "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
    "sets": [
     {
      "id": "s06",
@@ -254,33 +254,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "学校",
-         "pinyin": "xuéxiào"
+         "text": "早上八点",
+         "pinyin": "zǎoshang bā diǎn"
         },
         {
          "label": "B",
-         "text": "医院",
-         "pinyin": "yīyuàn"
+         "text": "在医院",
+         "pinyin": "zài yīyuàn"
         },
         {
          "label": "C",
-         "text": "公司",
-         "pinyin": "gōngsī"
+         "text": "工作很忙",
+         "pinyin": "gōngzuò hěn máng"
         }
        ],
        "answer": 1,
-       "explanation": "Ах нь эмнэлэгт ажилладаг: 医院."
+       "explanation": "«Хаана ажилладаг вэ?» гэж асуусан: эмнэлэгт. Бусад нь цаг, ажлын ачааллыг хэлж байна."
       }
      ],
      "clip": "q06",
      "transcript": [
       {
        "speaker": "男",
-       "text": "我哥哥在医院工作，他是医生。",
-       "pinyin": "Wǒ gēge zài yīyuàn gōngzuò, tā shì yīshēng."
+       "text": "你弟弟在哪儿上班？",
+       "pinyin": "Nǐ dìdi zài nǎr shàngbān?"
       }
      ],
-     "seconds": 14.6
+     "seconds": 13.4
     },
     {
      "id": "s07",
@@ -296,33 +296,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "三本",
-         "pinyin": "sān běn"
+         "text": "五个",
+         "pinyin": "wǔ ge"
         },
         {
          "label": "B",
-         "text": "两本",
-         "pinyin": "liǎng běn"
+         "text": "五块",
+         "pinyin": "wǔ kuài"
         },
         {
          "label": "C",
-         "text": "几本",
-         "pinyin": "jǐ běn"
+         "text": "五号",
+         "pinyin": "wǔ hào"
         }
        ],
        "answer": 1,
-       "explanation": "«Хоёр ном» гэж хэлсэн: 两本."
+       "explanation": "Үнэ асуусан тул 块 (юань) зөв; 个 нь тоо ширхэг, 号 нь өдөр, дугаар."
       }
      ],
      "clip": "q07",
      "transcript": [
       {
        "speaker": "女",
-       "text": "星期六上午我要去书店买两本书。",
-       "pinyin": "Xīngqīliù shàngwǔ wǒ yào qù shūdiàn mǎi liǎng běn shū."
+       "text": "这个面包多少钱？",
+       "pinyin": "Zhège miànbāo duōshao qián?"
       }
      ],
-     "seconds": 9.6
+     "seconds": 6.9
     },
     {
      "id": "s08",
@@ -338,33 +338,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "冷",
-         "pinyin": "lěng"
+         "text": "不冷，有点儿热",
+         "pinyin": "bù lěng, yǒudiǎnr rè"
         },
         {
          "label": "B",
-         "text": "忙",
-         "pinyin": "máng"
+         "text": "不忙，在休息",
+         "pinyin": "bù máng, zài xiūxi"
         },
         {
          "label": "C",
-         "text": "热",
-         "pinyin": "rè"
+         "text": "不贵，很便宜",
+         "pinyin": "bú guì, hěn piányi"
         }
        ],
        "answer": 0,
-       "explanation": "«Өнөөдөр хэтэрхий хүйтэн» гэсэн: 冷."
+       "explanation": "«Хүйтэн үү?» гэсэн асуултад 冷-оор хариулна: хүйтэн биш, жаахан халуун."
       }
      ],
      "clip": "q08",
      "transcript": [
       {
        "speaker": "男",
-       "text": "今天太冷了，你多穿一点儿衣服吧。",
-       "pinyin": "Jīntiān tài lěng le, nǐ duō chuān yìdiǎnr yīfu ba."
+       "text": "今天冷不冷？",
+       "pinyin": "Jīntiān lěng bu lěng?"
       }
      ],
-     "seconds": 8.8
+     "seconds": 5.8
     },
     {
      "id": "s09",
@@ -380,33 +380,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "包子",
-         "pinyin": "bāozi"
+         "text": "有，在桌子上",
+         "pinyin": "yǒu, zài zhuōzi shang"
         },
         {
          "label": "B",
-         "text": "饺子",
-         "pinyin": "jiǎozi"
+         "text": "会，我学了一年",
+         "pinyin": "huì, wǒ xué le yì nián"
         },
         {
          "label": "C",
-         "text": "面条儿",
-         "pinyin": "miàntiáor"
+         "text": "想，我很喜欢",
+         "pinyin": "xiǎng, wǒ hěn xǐhuan"
         }
        ],
        "answer": 2,
-       "explanation": "Ээжийн хийсэн гоймон: 面条儿."
+       "explanation": "想…吗 гэсэн асуултад 想-оор хариулна; 会, 有 нь өөр асуултын хариулт."
       }
      ],
      "clip": "q09",
      "transcript": [
       {
        "speaker": "女",
-       "text": "妈妈做的面条儿非常好吃。",
-       "pinyin": "Māma zuò de miàntiáor fēicháng hǎochī."
+       "text": "你想吃面条儿吗？",
+       "pinyin": "Nǐ xiǎng chī miàntiáor ma?"
       }
      ],
-     "seconds": 8.2
+     "seconds": 7.1
     },
     {
      "id": "s10",
@@ -422,33 +422,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "一岁",
-         "pinyin": "yī suì"
+         "text": "去了，她坐火车",
+         "pinyin": "qù le, tā zuò huǒchē"
         },
         {
          "label": "B",
-         "text": "七岁",
-         "pinyin": "qī suì"
+         "text": "上了，她是小学生",
+         "pinyin": "shàng le, tā shì xiǎoxuéshēng"
         },
         {
          "label": "C",
-         "text": "十岁",
-         "pinyin": "shí suì"
+         "text": "买了，她很喜欢",
+         "pinyin": "mǎi le, tā hěn xǐhuan"
         }
        ],
        "answer": 1,
-       "explanation": "Охин нь долоон настай: 七 (qī), 一 (yī) биш."
+       "explanation": "Сургуульд орсон уу гэж асуусан: орсон, бага ангийн сурагч."
       }
      ],
      "clip": "q10",
      "transcript": [
       {
        "speaker": "男",
-       "text": "我女儿今年七岁，是小学生。",
-       "pinyin": "Wǒ nǚ'ér jīnnián qī suì, shì xiǎoxuéshēng."
+       "text": "你女儿上学了吗？",
+       "pinyin": "Nǐ nǚ'ér shàngxué le ma?"
       }
      ],
-     "seconds": 9.0
+     "seconds": 6.7
     }
    ]
   },
@@ -478,7 +478,7 @@
         "F"
        ],
        "answer": 0,
-       "explanation": "Хүү нь өрөөндөө унтаж байна.",
+       "explanation": "Хүү нь унтаж байна.",
        "script": [
         {
          "speaker": "女",
@@ -487,8 +487,8 @@
         },
         {
          "speaker": "男",
-         "text": "他在房间里睡觉呢。",
-         "pinyin": "Tā zài fángjiān li shuìjiào ne."
+         "text": "他还在睡觉呢。",
+         "pinyin": "Tā hái zài shuìjiào ne."
         }
        ]
       },
@@ -556,17 +556,17 @@
         "F"
        ],
        "answer": 3,
-       "explanation": "Хувцасны үнийг асууж байна.",
+       "explanation": "Хувцас үнэтэй эсэхийг асууж байна.",
        "script": [
         {
          "speaker": "男",
-         "text": "这件衣服多少钱？",
-         "pinyin": "Zhè jiàn yīfu duōshao qián?"
+         "text": "这件衣服贵吗？",
+         "pinyin": "Zhè jiàn yīfu guì ma?"
         },
         {
          "speaker": "女",
-         "text": "一百八十块，不贵。",
-         "pinyin": "Yìbǎi bāshí kuài, bú guì."
+         "text": "不贵，一百八十块。",
+         "pinyin": "Bú guì, yìbǎi bāshí kuài."
         }
        ]
       },
@@ -611,8 +611,8 @@
       },
       {
        "speaker": "男",
-       "text": "他在房间里睡觉呢。",
-       "pinyin": "Tā zài fángjiān li shuìjiào ne."
+       "text": "他还在睡觉呢。",
+       "pinyin": "Tā hái zài shuìjiào ne."
       },
       {
        "speaker": null,
@@ -651,13 +651,13 @@
       },
       {
        "speaker": "男",
-       "text": "这件衣服多少钱？",
-       "pinyin": "Zhè jiàn yīfu duōshao qián?"
+       "text": "这件衣服贵吗？",
+       "pinyin": "Zhè jiàn yīfu guì ma?"
       },
       {
        "speaker": "女",
-       "text": "一百八十块，不贵。",
-       "pinyin": "Yìbǎi bāshí kuài, bú guì."
+       "text": "不贵，一百八十块。",
+       "pinyin": "Bú guì, yìbǎi bāshí kuài."
       },
       {
        "speaker": null,
@@ -707,20 +707,20 @@
        "alt": "A doctor examining a patient"
       }
      ],
-     "seconds": 82.8
+     "seconds": 89.4
     }
    ]
   },
   {
    "number": 4,
    "part": 4,
-   "type": "dialogue-question",
+   "type": "statement-question",
    "title": "第四部分",
    "task": {
     "text": "听录音，选择答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
    },
-   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "note": "Нэг хүний хэлсэн үг ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
    "sets": [
     {
      "id": "s12",
@@ -767,7 +767,7 @@
        "pinyin": "Wèn: Tā māma zuò shénme gōngzuò?"
       }
      ],
-     "seconds": 25.1
+     "seconds": 27.4
     },
     {
      "id": "s13",
@@ -805,21 +805,16 @@
      "transcript": [
       {
        "speaker": "男",
-       "text": "现在几点了？",
-       "pinyin": "Xiànzài jǐ diǎn le?"
-      },
-      {
-       "speaker": "女",
-       "text": "八点半了，我们九点上课。",
-       "pinyin": "Bā diǎn bàn le, wǒmen jiǔ diǎn shàngkè."
+       "text": "现在八点半，我们九点上课，我要去学校了。",
+       "pinyin": "Xiànzài bā diǎn bàn, wǒmen jiǔ diǎn shàngkè, wǒ yào qù xuéxiào le."
       },
       {
        "speaker": null,
-       "text": "问：他们几点上课？",
-       "pinyin": "Wèn: Tāmen jǐ diǎn shàngkè?"
+       "text": "问：他几点上课？",
+       "pinyin": "Wèn: Tā jǐ diǎn shàngkè?"
       }
      ],
-     "seconds": 16.4
+     "seconds": 17.5
     },
     {
      "id": "s14",
@@ -866,7 +861,7 @@
        "pinyin": "Wèn: Míngtiān xīngqī jǐ?"
       }
      ],
-     "seconds": 16.9
+     "seconds": 17.5
     },
     {
      "id": "s15",
@@ -904,26 +899,16 @@
      "transcript": [
       {
        "speaker": "女",
-       "text": "苹果多少钱一个？",
-       "pinyin": "Píngguǒ duōshao qián yí ge?"
-      },
-      {
-       "speaker": "男",
-       "text": "三块钱。",
-       "pinyin": "Sān kuài qián."
-      },
-      {
-       "speaker": "女",
-       "text": "我要四个。",
-       "pinyin": "Wǒ yào sì ge."
+       "text": "苹果三块钱一个，我要买四个。",
+       "pinyin": "Píngguǒ sān kuài qián yí ge, wǒ yào mǎi sì ge."
       },
       {
        "speaker": null,
-       "text": "问：女的要给多少钱？",
-       "pinyin": "Wèn: Nǚ de yào gěi duōshao qián?"
+       "text": "问：她要给多少钱？",
+       "pinyin": "Wèn: Tā yào gěi duōshao qián?"
       }
      ],
-     "seconds": 16.9
+     "seconds": 16.4
     },
     {
      "id": "s16",
@@ -960,24 +945,20 @@
      "clip": "q20",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "你会说汉语吗？",
-       "pinyin": "Nǐ huì shuō Hànyǔ ma?"
-      },
-      {
        "speaker": "女",
-       "text": "会一点儿，我在大学学了一年。",
-       "pinyin": "Huì yìdiǎnr, wǒ zài dàxué xué le yì nián."
+       "text": "我在大学学了一年汉语，现在会说一点儿。",
+       "pinyin": "Wǒ zài dàxué xué le yì nián Hànyǔ, xiànzài huì shuō yìdiǎnr."
       },
       {
        "speaker": null,
-       "text": "问：女的学了几年汉语？",
-       "pinyin": "Wèn: Nǚ de xué le jǐ nián Hànyǔ?"
+       "text": "问：她学了几年汉语？",
+       "pinyin": "Wèn: Tā xué le jǐ nián Hànyǔ?"
       }
      ],
-     "seconds": 19.5
+     "seconds": 19.8
     }
    ]
   }
- ]
+ ],
+ "revision": 2
 }

@@ -57,7 +57,7 @@
        "pinyin": "píngguǒ"
       }
      ],
-     "seconds": 10.8
+     "seconds": 10.7
     },
     {
      "id": "s02",
@@ -99,7 +99,7 @@
        "pinyin": "yīshēng"
       }
      ],
-     "seconds": 4.5
+     "seconds": 4.8
     },
     {
      "id": "s03",
@@ -141,7 +141,7 @@
        "pinyin": "chàng gē"
       }
      ],
-     "seconds": 5.1
+     "seconds": 4.9
     },
     {
      "id": "s04",
@@ -183,7 +183,7 @@
        "pinyin": "diànyǐngyuàn"
       }
      ],
-     "seconds": 6.8
+     "seconds": 5.7
     },
     {
      "id": "s05",
@@ -225,20 +225,20 @@
        "pinyin": "kāichē"
       }
      ],
-     "seconds": 4.8
+     "seconds": 4.9
     }
    ]
   },
   {
    "number": 2,
    "part": 2,
-   "type": "sentence-word",
+   "type": "question-reply",
    "title": "第二部分",
    "task": {
     "text": "听录音，选择正确的答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn."
    },
-   "note": "Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.",
+   "note": "Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.",
    "sets": [
     {
      "id": "s06",
@@ -254,33 +254,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "新",
-         "pinyin": "xīn"
+         "text": "有点儿忙",
+         "pinyin": "yǒudiǎnr máng"
         },
         {
          "label": "B",
-         "text": "多",
-         "pinyin": "duō"
+         "text": "有点儿冷",
+         "pinyin": "yǒudiǎnr lěng"
         },
         {
          "label": "C",
-         "text": "贵",
-         "pinyin": "guì"
+         "text": "有点儿贵",
+         "pinyin": "yǒudiǎnr guì"
         }
        ],
        "answer": 2,
-       "explanation": "Ногоо жаахан үнэтэй гэсэн: 贵."
+       "explanation": "Үнэтэй юу гэж асуусан: жаахан үнэтэй."
       }
      ],
      "clip": "q06",
      "transcript": [
       {
        "speaker": "男",
-       "text": "今天的菜有点儿贵，我们明天再买吧。",
-       "pinyin": "Jīntiān de cài yǒudiǎnr guì, wǒmen míngtiān zài mǎi ba."
+       "text": "今天的菜贵吗？",
+       "pinyin": "Jīntiān de cài guì ma?"
       }
      ],
-     "seconds": 15.4
+     "seconds": 12.5
     },
     {
      "id": "s07",
@@ -296,33 +296,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "热水",
-         "pinyin": "rè shuǐ"
+         "text": "一件衣服",
+         "pinyin": "yí jiàn yīfu"
         },
         {
          "label": "B",
-         "text": "热茶",
-         "pinyin": "rè chá"
+         "text": "一杯热茶",
+         "pinyin": "yì bēi rè chá"
         },
         {
          "label": "C",
-         "text": "牛奶",
-         "pinyin": "niúnǎi"
+         "text": "一个面包",
+         "pinyin": "yí ge miànbāo"
         }
        ],
        "answer": 1,
-       "explanation": "Халуун цай уумаар байна гэсэн: 热茶."
+       "explanation": "喝 нь «уух»: зөвхөн цайг ууна."
       }
      ],
      "clip": "q07",
      "transcript": [
       {
        "speaker": "女",
-       "text": "天气太冷了，我想喝一杯热茶。",
-       "pinyin": "Tiānqì tài lěng le, wǒ xiǎng hē yì bēi rè chá."
+       "text": "你想喝什么？",
+       "pinyin": "Nǐ xiǎng hē shénme?"
       }
      ],
-     "seconds": 10.4
+     "seconds": 6.9
     },
     {
      "id": "s08",
@@ -338,33 +338,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "一百零八",
-         "pinyin": "yìbǎi líng bā"
+         "text": "不去，我很忙",
+         "pinyin": "bú qù, wǒ hěn máng"
         },
         {
          "label": "B",
-         "text": "一百五十",
-         "pinyin": "yìbǎi wǔshí"
+         "text": "不贵，很好吃",
+         "pinyin": "bú guì, hěn hǎochī"
         },
         {
          "label": "C",
-         "text": "一百零五",
-         "pinyin": "yìbǎi líng wǔ"
+         "text": "不好，会下雪",
+         "pinyin": "bù hǎo, huì xià xuě"
         }
        ],
        "answer": 2,
-       "explanation": "Үнэ нь 105 юань: 一百零五, 150 биш."
+       "explanation": "Цаг агаар сайн уу гэж асуусан: сайн биш, цас орно."
       }
      ],
      "clip": "q08",
      "transcript": [
       {
        "speaker": "男",
-       "text": "这件衣服一百零五块，不便宜。",
-       "pinyin": "Zhè jiàn yīfu yìbǎi líng wǔ kuài, bù piányi."
+       "text": "星期天天气好吗？",
+       "pinyin": "Xīngqītiān tiānqì hǎo ma?"
       }
      ],
-     "seconds": 8.4
+     "seconds": 7.5
     },
     {
      "id": "s09",
@@ -380,33 +380,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "去年",
-         "pinyin": "qùnián"
+         "text": "不是，去年买的",
+         "pinyin": "bú shì, qùnián mǎi de"
         },
         {
          "label": "B",
-         "text": "明年",
-         "pinyin": "míngnián"
+         "text": "不买，太贵了",
+         "pinyin": "bù mǎi, tài guì le"
         },
         {
          "label": "C",
-         "text": "今年",
-         "pinyin": "jīnnián"
+         "text": "不贵，很便宜",
+         "pinyin": "bú guì, hěn piányi"
         }
        ],
        "answer": 0,
-       "explanation": "Утсаа өнгөрсөн жил авсан: 去年."
+       "explanation": "是…吗 гэсэн асуултад 不是-ээр хариулна: шинэ биш, өнгөрсөн жил авсан."
       }
      ],
      "clip": "q09",
      "transcript": [
       {
        "speaker": "女",
-       "text": "这个手机是我去年买的，不是新的。",
-       "pinyin": "Zhège shǒujī shì wǒ qùnián mǎi de, bú shì xīn de."
+       "text": "这个手机是新买的吗？",
+       "pinyin": "Zhège shǒujī shì xīn mǎi de ma?"
       }
      ],
-     "seconds": 9.5
+     "seconds": 7.7
     },
     {
      "id": "s10",
@@ -422,33 +422,33 @@
        "choices": [
         {
          "label": "A",
-         "text": "杯子",
-         "pinyin": "bēizi"
+         "text": "那个大的",
+         "pinyin": "nàge dà de"
         },
         {
          "label": "B",
-         "text": "包子",
-         "pinyin": "bāozi"
+         "text": "三个杯子",
+         "pinyin": "sān ge bēizi"
         },
         {
          "label": "C",
-         "text": "椅子",
-         "pinyin": "yǐzi"
+         "text": "在那边",
+         "pinyin": "zài nàbian"
         }
        ],
        "answer": 0,
-       "explanation": "Гурван аяга гэж хэлсэн: 杯子 (bēizi), 包子 (bāozi) биш."
+       "explanation": "哪个 нь «аль нь»: тэр томыг. 三个 нь тоо, 在那边 нь байршил."
       }
      ],
      "clip": "q10",
      "transcript": [
       {
        "speaker": "男",
-       "text": "那边有三个杯子，你要哪个？",
-       "pinyin": "Nàbian yǒu sān ge bēizi, nǐ yào nǎge?"
+       "text": "你要哪个杯子？",
+       "pinyin": "Nǐ yào nǎge bēizi?"
       }
      ],
-     "seconds": 7.9
+     "seconds": 6.1
     }
    ]
   },
@@ -707,20 +707,20 @@
        "alt": "A glass of water"
       }
      ],
-     "seconds": 78.8
+     "seconds": 87.5
     }
    ]
   },
   {
    "number": 4,
    "part": 4,
-   "type": "dialogue-question",
+   "type": "statement-question",
    "title": "第四部分",
    "task": {
     "text": "听录音，选择答案。",
     "pinyin": "Tīng lùyīn, xuǎnzé dá'àn."
    },
-   "note": "Яриа ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
+   "note": "Нэг хүний хэлсэн үг ба асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; гурван хариултаас зөвийг сонгоно.",
    "sets": [
     {
      "id": "s12",
@@ -758,26 +758,16 @@
      "transcript": [
       {
        "speaker": "女",
-       "text": "这个面包多少钱？",
-       "pinyin": "Zhège miànbāo duōshao qián?"
-      },
-      {
-       "speaker": "男",
-       "text": "八块钱一个。",
-       "pinyin": "Bā kuài qián yí ge."
-      },
-      {
-       "speaker": "女",
-       "text": "好，我买一个，给您十块钱。",
-       "pinyin": "Hǎo, wǒ mǎi yí ge, gěi nín shí kuài qián."
+       "text": "这个面包八块钱一个，我买了一个，给了十块钱。",
+       "pinyin": "Zhège miànbāo bā kuài qián yí ge, wǒ mǎi le yí ge, gěi le shí kuài qián."
       },
       {
        "speaker": null,
-       "text": "问：男的要找女的多少钱？",
-       "pinyin": "Wèn: Nán de yào zhǎo nǚ de duōshao qián?"
+       "text": "问：卖面包的人要找她多少钱？",
+       "pinyin": "Wèn: Mài miànbāo de rén yào zhǎo tā duōshao qián?"
       }
      ],
-     "seconds": 27.1
+     "seconds": 28.8
     },
     {
      "id": "s13",
@@ -824,7 +814,7 @@
        "pinyin": "Wèn: Nǎ tiān xià xuě?"
       }
      ],
-     "seconds": 19.0
+     "seconds": 21.1
     },
     {
      "id": "s14",
@@ -861,22 +851,17 @@
      "clip": "q18",
      "transcript": [
       {
-       "speaker": "女",
-       "text": "你喜欢吃中国菜吗？",
-       "pinyin": "Nǐ xǐhuan chī Zhōngguó cài ma?"
-      },
-      {
        "speaker": "男",
-       "text": "喜欢，我会做饺子，不会做包子。",
-       "pinyin": "Xǐhuan, wǒ huì zuò jiǎozi, bú huì zuò bāozi."
+       "text": "我喜欢吃中国菜，我会做饺子，不会做包子。",
+       "pinyin": "Wǒ xǐhuan chī Zhōngguó cài, wǒ huì zuò jiǎozi, bú huì zuò bāozi."
       },
       {
        "speaker": null,
-       "text": "问：男的会做什么？",
-       "pinyin": "Wèn: Nán de huì zuò shénme?"
+       "text": "问：他会做什么？",
+       "pinyin": "Wèn: Tā huì zuò shénme?"
       }
      ],
-     "seconds": 20.2
+     "seconds": 17.9
     },
     {
      "id": "s15",
@@ -897,8 +882,8 @@
         },
         {
          "label": "B",
-         "text": "男的家",
-         "pinyin": "nán de jiā"
+         "text": "家里",
+         "pinyin": "jiā li"
         },
         {
          "label": "C",
@@ -907,28 +892,23 @@
         }
        ],
        "answer": 1,
-       "explanation": "Ресторан үнэтэй тул эрэгтэйн гэрт очиж гоймон хийнэ гэсэн."
+       "explanation": "Ресторан үнэтэй тул гэртээ харьж гоймон хийж иднэ."
       }
      ],
      "clip": "q19",
      "transcript": [
       {
-       "speaker": "男",
-       "text": "我们去饭店吃午饭吧。",
-       "pinyin": "Wǒmen qù fàndiàn chī wǔfàn ba."
-      },
-      {
        "speaker": "女",
-       "text": "饭店太贵了，去你家吧，我给你做面条儿。",
-       "pinyin": "Fàndiàn tài guì le, qù nǐ jiā ba, wǒ gěi nǐ zuò miàntiáor."
+       "text": "饭店太贵了，今天中午我不去饭店，我回家做面条儿吃。",
+       "pinyin": "Fàndiàn tài guì le, jīntiān zhōngwǔ wǒ bú qù fàndiàn, wǒ huí jiā zuò miàntiáor chī."
       },
       {
        "speaker": null,
-       "text": "问：女的想在哪儿吃午饭？",
-       "pinyin": "Wèn: Nǚ de xiǎng zài nǎr chī wǔfàn?"
+       "text": "问：她中午在哪儿吃饭？",
+       "pinyin": "Wèn: Tā zhōngwǔ zài nǎr chīfàn?"
       }
      ],
-     "seconds": 23.5
+     "seconds": 23.1
     },
     {
      "id": "s16",
@@ -975,9 +955,10 @@
        "pinyin": "Wèn: Xiànzài hái yǒu jǐ ge píngguǒ?"
       }
      ],
-     "seconds": 19.8
+     "seconds": 22.4
     }
    ]
   }
- ]
+ ],
+ "revision": 2
 }

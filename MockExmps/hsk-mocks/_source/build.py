@@ -83,8 +83,8 @@ PARTS = {
         "L1": dict(id="hsk-l-1", layout="L2", title="第一部分 · Үг ба зураг", domain="听力一 · Үг, зураг", task="听录音，选择对应的图片。",
                    note="Нэг үгийг хоёр удаа сонсоно. Гурван зургаас тохирохыг сонгоно.", prompt="Сонссон үгэнд тохирох зургийг сонгоно уу.",
                    audio=("听录音，选择对应的图片。", "Tīng lùyīn, xuǎnzé duìyìng de túpiàn.")),
-        "L2": dict(id="hsk-l-2", layout="L4", title="第二部分 · Үг сонгох", domain="听力二 · Өгүүлбэр, үг", task="听录音，选择正确的答案。",
-                   note="Өгүүлбэрийг хоёр удаа сонсоно. Өгүүлбэрт хэлсэн үгийг гурван сонголтоос сонгоно.", prompt="Сонссон өгүүлбэрт хэлсэн үгийг сонгоно уу.",
+        "L2": dict(id="hsk-l-2", layout="L4", title="第二部分 · Асуултад хариулах", domain="听力二 · Асуулт, хариулт", task="听录音，选择正确的答案。",
+                   note="Асуултыг хоёр удаа сонсоно. Асуулт бичигдээгүй; түүнд тохирох хариултыг гурван сонголтоос сонгоно.", prompt="Сонссон асуултад тохирох хариултыг сонгоно уу.",
                    audio=("听录音，选择正确的答案。", "Tīng lùyīn, xuǎnzé zhèngquè de dá'àn.")),
         "L3": dict(id="hsk-l-3", layout="L3", title="第三部分 · Яриа ба зураг", domain="听力三 · Яриа, зураг", task="听对话，选择相应的图片。",
                    note="Хоёр хүний богино яриаг хоёр удаа сонсоно. Зургаан зургаас тохирохыг сонгоно; нэг зураг илүү.", prompt="Сонссон яриад тохирох зургийг сонгоно уу.",
@@ -133,6 +133,21 @@ PARTS = {
 # ---------------------------------------------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------------------------------------------
+
+
+def apply_fixes(old: dict, level: int, number: int):
+    """content.OLD_FIXES: corrections to a frozen 2.0 form, made on the loaded copy (the files in hsk20/ stay as they are)."""
+    for path, fields in C.OLD_FIXES.get((level, number), []):
+        target = old
+        for key in path:
+            target = target[key]
+        fields = dict(fields)
+        swap = fields.pop("_swap", None)
+        if swap:
+            a, b = (target["options"][i] for i in swap)
+            for key in ("text", "pinyin"):
+                a[key], b[key] = b[key], a[key]
+        target.update(fields)
 
 
 def fix_text(obj, problems: list[str], where: str, level: int):
@@ -189,7 +204,12 @@ class Pictures:
             source = source_form / image
             target = self.folder / name
             ref = f"images/{name}"
-        if not target.exists() or target.read_bytes() != source.read_bytes():
+        if entry.get("_draw"):
+            # A corrected picture (content.OLD_FIXES): drawn from the scene library in the form's palette.
+            drawn = scenes3.render(entry["_draw"], int(self.slug[-2:])).encode("utf-8")
+            if not target.exists() or target.read_bytes() != drawn:
+                target.write_bytes(drawn)
+        elif not target.exists() or target.read_bytes() != source.read_bytes():
             shutil.copyfile(source, target)
         return {**({"label": label} if label else {}), "image": ref, "alt": entry["alt"]}
 
@@ -252,6 +272,7 @@ def compose_hsk1(number: int, problems: list[str]) -> dict:
     form_dir = OLD[1] / f"mock-{number:02}"
     old = json.loads((form_dir / "mock.json").read_text(encoding="utf-8"))
     fix_text(old, problems, f"hsk1-{number}", 1)
+    apply_fixes(old, 1, number)
     slug = f"hsk1-mock-{number:02}"
     pic = Pictures(1, slug)
     L, R, ex = old["listening"], old["reading"], old["examples"]
@@ -270,7 +291,7 @@ def compose_hsk1(number: int, problems: list[str]) -> dict:
     word, pinyin = C.HSK1_L1_EXAMPLE
     l1_example = {"pictures": pics(sample["options"]), "answer": sample["answer"], "turns": [turn(word, pinyin, "woman")]}
 
-    # Listening 2: sentence -> the word it says (three printed words with pinyin).
+    # Listening 2: a heard question -> the reply that fits (three printed replies with pinyin).
     l2 = []
     for index, (sentence, pinyin, options, answer, why) in enumerate(C.HSK1_L2[number]):
         l2.append({"n": index + 6, "options": labels(options), "answer": answer, "answerDisplay": text_answer(options, answer), "choices": choice_lines(options),
@@ -343,6 +364,7 @@ def compose_hsk2(number: int, problems: list[str]) -> dict:
     form_dir = OLD[2] / f"mock-{number:02}"
     old = json.loads((form_dir / "mock.json").read_text(encoding="utf-8"))
     fix_text(old, problems, f"hsk2-{number}", 2)
+    apply_fixes(old, 2, number)
     slug = f"hsk2-mock-{number:02}"
     pic = Pictures(2, slug)
     L, R, ex = old["listening"], old["reading"], old["examples"]

@@ -145,12 +145,13 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
 - Twenty original papers, harder than the mocks, in the HSK 3.0 parts: per level (HSK 1, HSK 2) five 阅读 papers
   (HSK 1 20 questions / 25 min: sentence → picture bank, question → answer, word into a gap, text + ★ question;
   HSK 2 25 / 30 min: picture bank, gap, two sentence-match banks, text + ★) and five 听力 papers (HSK 1 20: word →
-  picture, sentence → word, dialogues → picture bank, dialogue → question; HSK 2 25: sentence → picture, two picture
+  picture, heard question → printed reply, dialogues → picture bank, statement → question (Parts 2 and 4 rewritten 2026-12-03); HSK 2 25: sentence → picture, two picture
   banks, ten dialogue → question). No worked examples and no Writing part. Source, build and recording pipeline:
   `MockExmps/hsk-workshop-tests/README.md`.
-- Recordings in their own voices, as the owner asked ("voices different from mock exams"): VoxCPM2 voice design (a
-  woman narrator, two women, two men), not the mocks' Kokoro speakers; one recording per question, one per
-  picture-bank part, everything read twice as on the real recording (`assets/hsk-tests`, 165 files).
+- Recordings in their own voices, as the owner asked ("voices different from mock exams"): a woman narrator, two
+  women, two men (designed synthetic voices, not the mocks' three); one recording per question, one per
+  picture-bank part, everything read twice as on the real recording (`assets/hsk-tests`, 165 files). Since
+  2026-12-03 every clip is CosyVoice 3 cloning those voices (first VoxCPM2): [HSK](./exams/hsk.md#hsk-fixes-after-the-format-check-2026-12-03-claude-code-fable-52).
 - Cards sit on `/labs/reading/hsk` (between the AI reader and «Mock-ийн уншлага», `#tests`) and at the top of
   `/labs/listening/hsk`; a card opens `/labs/reading/hsk/hsk1-01` or `/labs/listening/hsk/hsk2-03` (the same
   `[exam]/[test]` pages as JLPT). All twenty need the HSK plan (`studyGate`; no free test) and are closed during a

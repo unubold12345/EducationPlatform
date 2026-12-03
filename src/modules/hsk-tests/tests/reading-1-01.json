@@ -526,12 +526,12 @@
        "id": "q18",
        "number": 18,
        "line": {
-        "text": "这个商店的水果很便宜，苹果三块钱一个。我买了五个，给了二十块。",
-        "pinyin": "Zhège shāngdiàn de shuǐguǒ hěn piányi, píngguǒ sān kuài qián yí ge. Wǒ mǎi le wǔ ge, gěi le èrshí kuài."
+        "text": "这个商店的杯子很漂亮，八块钱一个。我买了两个，给了二十块。",
+        "pinyin": "Zhège shāngdiàn de bēizi hěn piàoliang, bā kuài qián yí ge. Wǒ mǎi le liǎng ge, gěi le èrshí kuài."
        },
        "statement": {
-        "text": "五个苹果多少钱？",
-        "pinyin": "Wǔ ge píngguǒ duōshao qián?"
+        "text": "两个杯子多少钱？",
+        "pinyin": "Liǎng ge bēizi duōshao qián?"
        },
        "options": [
         "A",
@@ -541,13 +541,13 @@
        "choices": [
         {
          "label": "A",
-         "text": "十五块",
-         "pinyin": "shíwǔ kuài"
+         "text": "十六块",
+         "pinyin": "shíliù kuài"
         },
         {
          "label": "B",
-         "text": "三块",
-         "pinyin": "sān kuài"
+         "text": "八块",
+         "pinyin": "bā kuài"
         },
         {
          "label": "C",
@@ -556,7 +556,7 @@
         }
        ],
        "answer": 0,
-       "explanation": "3 юань × 5 = 15 юань; 20 бол өгсөн мөнгө."
+       "explanation": "8 юань × 2 = 16 юань; 20 бол өгсөн мөнгө."
       }
      ]
     },

@@ -1004,7 +1004,7 @@
         "C"
        ],
        "answer": "C",
-       "answerDisplay": "C · 太长了 (tài cháng le)",
+       "answerDisplay": "C · 太大了 (tài dà le)",
        "choices": [
         {
          "label": "A",
@@ -1018,15 +1018,15 @@
         },
         {
          "label": "C",
-         "text": "太长了",
-         "pinyin": "tài cháng le"
+         "text": "太大了",
+         "pinyin": "tài dà le"
         }
        ],
        "turns": [
         {
          "speaker": "男",
-         "text": "这件衣服太长了，有小一点儿的吗？",
-         "pinyin": "Zhè jiàn yīfu tài cháng le, yǒu xiǎo yìdiǎnr de ma?",
+         "text": "这件衣服太大了，有小一点儿的吗？",
+         "pinyin": "Zhè jiàn yīfu tài dà le, yǒu xiǎo yìdiǎnr de ma?",
          "role": "man"
         },
         {
@@ -1041,7 +1041,7 @@
          "role": "narrator"
         }
        ],
-       "explanation": "He finds it too long: C."
+       "explanation": "He finds it too big: C."
       },
       {
        "n": 24,

@@ -1,48 +1,38 @@
-"""Record the HSK Workshop listening tests locally with VoxCPM2 (openbmb/VoxCPM2, Apache-2.0): one MP3 per recording.
+"""Record the HSK Workshop listening tests locally with CosyVoice 3: one MP3 per recording.
 
-Owner request 2026-12-02: voices different from the mocks' and more realistic. Every line, narrator and speakers, is
-VoxCPM2 cloning one of five designed reference voices (a woman narrator, two women, two men); the mocks use Kokoro
-speakers. Which woman and which man speak in a recording is drawn from its id. As on the real recording every word,
-sentence and dialogue is read twice.
+Owner, 2026-12-03: "do not use the old voice generations, use cosy ... make it more realistic". Every line, narrator
+and speakers, is a Fun-CosyVoice3-0.5B clone (scripts/audio/hsk_cosy.py) of one of five designed reference voices (a
+woman narrator, two women, two men; audio/voices, designed with VoxCPM2 on 2026-12-02 and kept). Which woman and which
+man speak in a recording is drawn from its id. As on the real recording every word, sentence and dialogue is read twice.
 
-Setup as MockExmps/jlpt-workshop-tests/_source/generate_audio.py (VoiceStudio with the VoxCPM2 engine installed, ffmpeg on
-PATH). From the repository root:
-  $env:HF_HUB_CACHE="$env:LOCALAPPDATA/OmniVoice/hf_cache"; $env:HF_HUB_OFFLINE="1"
-  & "$env:APPDATA/OmniVoice/engines/voxcpm2/voxcpm2/.venv/Scripts/python.exe" -B MockExmps/hsk-workshop-tests/_source/generate_audio.py [--voices] [--tests 1-01,2-03]
---voices only makes the reference clips (audio/voices/<role>-<key>.wav) and stops. Lines are cached in
-artifacts/voicestudio/hsk-tests-cache by reference, text and seed; a garbled take gets another seed in
-audio/lines.json ({"seeds": {"<role>|<text>": seed}}). Writes assets/hsk-tests/<skill-level-NN>-<clip>.mp3 and
-audio/<test id>.json (lengths, hashes, the script hash build.py compares). Run build.py afterwards.
+Setup: VoiceStudio with its CosyVoice engine installed, ffmpeg on PATH. From the repository root:
+  & "$env:APPDATA/OmniVoice/engines/cosyvoice/CosyVoice/.venv/Scripts/python.exe" -B MockExmps/hsk-workshop-tests/_source/generate_audio.py [--tests 1-01,2-03]
+Lines are cached in artifacts/voicestudio/hsk-cosy-cache by reference, text and seed; a garbled take gets another seed
+in scripts/audio/hsk-cosy-lines.json, which scripts/audio/validate-hsk-cosy.py --reseed audio/<test id>.lines.json
+writes (run this again afterwards, until no new seed is given). Writes assets/hsk-tests/<skill-level-NN>-<clip>.mp3,
+audio/<test id>.json (lengths, hashes, the script hash build.py compares) and audio/<test id>.lines.json (the takes the
+validator hears). Run build.py afterwards.
 """
 import hashlib
-import importlib.util
 import json
-import os
 from pathlib import Path
-import subprocess
 import sys
 
 import numpy as np
-import soundfile as sf
-import torch
 
 HERE = Path(__file__).resolve().parent
 PACK = HERE.parent
 ROOT = PACK.parents[1]
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(ROOT / 'scripts' / 'audio'))
 import build  # noqa: E402
+import hsk_cosy  # noqa: E402
 
 OUT = ROOT / 'assets' / 'hsk-tests'
 AUDIO = PACK / 'audio'
 VOICE_DIR = AUDIO / 'voices'
-CACHE = ROOT / 'artifacts' / 'voicestudio' / 'hsk-tests-cache'
-SIDECAR = Path(os.environ['APPDATA']) / 'VoiceStudio' / 'runtime' / 'project' / 'backend' / 'engines' / 'voxcpm2_subprocess' / 'main.py'
-RATE = 24000
-STEPS = 10
-PACE = {1: 0.88, 2: 0.94}  # ffmpeg atempo on every line: the real HSK 1 recording is slow and clear
-LEVEL_RMS = 0.075
+RATE = hsk_cosy.RATE
 GAIN = 1.55
-DEFAULT_SEED = 7
 # role -> (voice-design description, reference transcript, seed). Changing any makes a new voice.
 VOICES = {
     'N': ('A Chinese woman in her forties, a professional announcer for a language examination, with a calm, mature, clear voice, standard Mandarin Putonghua, measured even pace, neutral and precise.',
@@ -56,31 +46,6 @@ VOICES = {
     'M2': ('A Chinese man in his fifties with a deep calm voice, speaking clear standard Mandarin Putonghua, like a doctor or an office manager.',
            '没关系，你先回家好好休息几天，多喝水，这个药一天吃三次，下个星期再来医院看看。', 2),
 }
-EXTRA_FILE = AUDIO / 'lines.json'
-
-
-class Sink:
-    def write(self, _b): pass
-    def flush(self): pass
-
-
-def load(path, pace):
-    filters = ['-af', f'atempo={pace}'] if pace != 1.0 else []
-    cmd = ['ffmpeg', '-v', 'error', '-i', str(path), *filters, '-f', 'f32le', '-ac', '1', '-ar', str(RATE), '-']
-    return np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32)
-
-
-def trim(x, threshold=0.01, pad=0.06):
-    loud = np.where(np.abs(x) > threshold * max(float(np.abs(x).max()), 1e-4))[0]
-    if not len(loud):
-        return x
-    return x[max(loud[0] - int(pad * RATE), 0):min(loud[-1] + int(pad * RATE), len(x))]
-
-
-def even_out(x):
-    voiced = x[np.abs(x) > 0.02 * max(float(np.abs(x).max()), 1e-4)]
-    rms = float(np.sqrt(np.mean(voiced ** 2))) if voiced.size else 0.0
-    return x * (LEVEL_RMS / rms) if rms > 1e-5 else x
 
 
 def cast(test_id, clip):
@@ -89,88 +54,40 @@ def cast(test_id, clip):
     return {'N': 'N', '女': 'F1' if pick[0] % 2 else 'F2', '男': 'M1' if pick[1] % 2 else 'M2'}
 
 
-def voiced(text):
-    """The text the model gets: a bare word gets a full stop, which steadies a two-syllable take."""
-    return text if text[-1] in '。？！' else text + '。'
-
 
 def main():
     args = sys.argv[1:]
     wanted = args[args.index('--tests') + 1].split(',') if '--tests' in args else None
-    spec = importlib.util.spec_from_file_location('voicestudio_voxcpm2', SIDECAR)
-    side = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(side)
-    model = side._load_model(Sink())
-    model_rate = side._sample_rate(model)
-    VOICE_DIR.mkdir(parents=True, exist_ok=True)
-    CACHE.mkdir(parents=True, exist_ok=True)
-    OUT.mkdir(parents=True, exist_ok=True)
     refs = {}
     for role, (description, ref_text, seed) in VOICES.items():
         key = hashlib.sha256(json.dumps([description, ref_text, seed], ensure_ascii=False).encode()).hexdigest()[:12]
-        path = VOICE_DIR / f'{role}-{key}.wav'
-        if not path.exists():
-            torch.manual_seed(seed)
-            audio = np.asarray(model.generate(**side.generation_kwargs(ref_text, description=description, num_step=STEPS)), np.float32).reshape(-1)
-            sf.write(path, audio, model_rate)
-        seconds = sf.info(str(path)).duration
-        print(f'voice {path.name}: {seconds:.1f} s', flush=True)
-        # A designed voice that rambles past its sentence would be cloned into every line.
-        assert 2.5 < seconds < 0.3 * len(ref_text) + 3, f'{path.name}: {seconds:.1f} s reference; delete it and change the seed'
-        refs[role] = (path, ref_text)
-    if '--voices' in args:
-        return
-    seeds = json.loads(EXTRA_FILE.read_text(encoding='utf-8')).get('seeds', {}) if EXTRA_FILE.exists() else {}
-    made = 0
-
-    def say(text, voice, pace):
-        nonlocal made
-        ref, ref_text = refs[voice]
-        seed = seeds.get(f'{voice}|{text}', DEFAULT_SEED)
-        digest = hashlib.sha256(json.dumps([ref.name, text, STEPS, seed], ensure_ascii=False).encode()).hexdigest()[:24]
-        path = CACHE / f'{digest}.wav'
-        if not path.exists():
-            torch.manual_seed(seed)
-            audio = np.asarray(model.generate(**side.generation_kwargs(voiced(text), ref_audio=str(ref), ref_text=ref_text, num_step=STEPS)), np.float32).reshape(-1)
-            sf.write(path, audio, model_rate)
-            made += 1
-            if made % 25 == 0:
-                print(f'  {made} new lines', flush=True)
-        return even_out(trim(load(path, pace)))
-
+        refs[role] = (VOICE_DIR / f'{role}-{key}.wav', ref_text)
+    takes = hsk_cosy.Takes(refs)
+    OUT.mkdir(parents=True, exist_ok=True)
     tests = [test for test in build.load_tests(only=[f'l_{name.replace("-", "_")}' for name in wanted] if wanted else None) if test['skill'] == 'listening']
     assert not build.errors, build.errors
     for test in tests:
-        pace = PACE[test['level']]
         manifest = {}
-        lines = []
+        takes.lines = {}
         for group in test['groups']:
             for entry in group['sets']:
                 clip = entry['clip']
                 parts = build.segments(test, group, entry)
                 voices = cast(test['id'], clip)
-                chunks = []
-                for role, value in parts:
-                    if role is None:
-                        chunks.append(np.zeros(int(value * RATE), np.float32))
-                    else:
-                        chunks.append(say(value, voices[role], pace))
-                        lines.append({'clip': clip, 'voice': voices[role], 'text': value})
-                samples = np.clip(np.concatenate(chunks) * GAIN, -0.98, 0.98)
+                chunks = [hsk_cosy.silence(value) if role is None else takes.say(value, voices[role], test['level']) for role, value in parts]
                 filename = f'{test["id"][4:]}-{clip}.mp3'
-                pcm = (samples * 32767).astype('<i2').tobytes()
-                subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', str(RATE), '-ac', '1', '-i', '-', '-b:a', '48k', '-ac', '1', str(OUT / filename)], input=pcm, check=True)
-                manifest[clip] = {'file': filename, 'seconds': round(len(samples) / RATE, 2), 'sha256': hashlib.sha256((OUT / filename).read_bytes()).hexdigest(),
+                seconds = hsk_cosy.write_mp3(np.concatenate(chunks) * GAIN, OUT / filename)
+                manifest[clip] = {'file': filename, 'seconds': round(seconds, 2), 'sha256': hashlib.sha256((OUT / filename).read_bytes()).hexdigest(),
                                   'scriptSha256': build.script_hash(parts), 'voices': sorted({voices[role] for role, _ in parts if role})}
         (AUDIO / f'{test["id"]}.json').write_text(json.dumps({
-            'id': test['id'],
-            'source': 'Original synthetic Mandarin practice audio. Every voice: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) run locally through VoiceStudio, cloning designed reference voices.',
-            'modelUrl': 'https://huggingface.co/openbmb/VoxCPM2', 'voices': {role: refs[role][0].name for role in refs},
-            'voiceDesign': {role: VOICES[role][0] for role in VOICES}, 'pace': pace, 'steps': STEPS, 'humanListeningReview': False,
-            'clips': manifest, 'lines': lines,
+            'id': test['id'], 'source': hsk_cosy.SOURCE, 'modelUrl': hsk_cosy.MODEL_URL, 'voices': {role: refs[role][0].name for role in refs},
+            'voiceDesign': {role: VOICES[role][0] for role in VOICES}, 'secondsPerSyllable': list(hsk_cosy.PACE[test['level']]), 'humanListeningReview': False,
+            'clips': manifest,
         }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+        (AUDIO / f'{test["id"]}.lines.json').write_text(json.dumps({'id': test['id'], 'lines': takes.line_list()}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
         total = sum(clip['seconds'] for clip in manifest.values())
         print(f'FINISHED {test["id"]}: {len(manifest)} clips, {total / 60:.1f} min', flush=True)
+    print(f'{takes.made} new takes', flush=True)
 
 
 if __name__ == '__main__':

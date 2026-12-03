@@ -6,7 +6,7 @@ TEST = {
     'R1': {
         'items': [
             ('他正在考试，还有十分钟时间就到了。', 'Tā zhèngzài kǎoshì, hái yǒu shí fēnzhōng shíjiān jiù dào le.', ('exam', 'A student writing a test at a desk under a clock'), 'Шалгалт өгч байна.'),
-            ('她在商场买了很多东西，两只手都拿不下了。', 'Tā zài shāngchǎng mǎi le hěn duō dōngxi, liǎng zhī shǒu dōu ná bu xià le.', ('shopping_bags', 'A person carrying shopping bags'), 'Их юм худалдаж авсан.'),
+            ('她在商场买了很多东西，花了不少钱。', 'Tā zài shāngchǎng mǎi le hěn duō dōngxi, huā le bù shǎo qián.', ('shopping_bags', 'A person carrying shopping bags'), 'Их юм худалдаж авсан.'),
             ('我想买这条鱼，晚上做给孩子吃。', 'Wǒ xiǎng mǎi zhè tiáo yú, wǎnshang zuò gěi háizi chī.', ('fish', 'A fish'), 'Загас авах гэж байна.'),
             ('他很会画画，是跟爷爷学的。', 'Tā hěn huì huà huà, shì gēn yéye xué de.', ('painting', 'A person painting a picture'), 'Зураг сайн зурдаг.'),
             ('他个子很高，从小就爱打篮球。', 'Tā gèzi hěn gāo, cóngxiǎo jiù ài dǎ lánqiú.', ('basketball', 'A boy playing basketball'), 'Багаасаа сагсан бөмбөг тоглох дуртай.'),
@@ -16,7 +16,7 @@ TEST = {
     'R2': {
         'items': [
             ('老师说得太快了，我没听（　）。', 'Lǎoshī shuō de tài kuài le, wǒ méi tīng (  ).', ('懂', 'dǒng'), '没听懂 «сонсоод ойлгосонгүй».'),
-            ('这（　）裤子有点儿长，有小一点儿的吗？', 'Zhè (  ) kùzi yǒudiǎnr cháng, yǒu xiǎo yìdiǎnr de ma?', ('条', 'tiáo'), 'Өмдний тооллын үг: 条.'),
+            ('这（　）路很长，我们坐车去吧。', 'Zhè (  ) lù hěn cháng, wǒmen zuò chē qù ba.', ('条', 'tiáo'), 'Замын тооллын үг: 条.'),
             ('我们班小红的汉字写得（　）好看。', 'Wǒmen bān Xiǎo Hóng de Hànzì xiě de (  ) hǎokàn.', ('最', 'zuì'), 'Ангидаа хамгийн гоё: 最好看.'),
             ('对不起，我（　）了你的名字，你姓什么？', 'Duìbuqǐ, wǒ (  ) le nǐ de míngzi, nǐ xìng shénme?', ('忘', 'wàng'), 'Нэрийг дахин асууж байгаа тул мартсан: 忘了.'),
             ('周六你想跟我们（　）去游泳吗？', 'Zhōuliù nǐ xiǎng gēn wǒmen (  ) qù yóuyǒng ma?', ('一起', 'yìqǐ'), '跟…一起 «…-тай хамт».'),
@@ -39,7 +39,7 @@ TEST = {
             ('我的笔坏了。', 'Wǒ de bǐ huài le.', ('你那儿有没有多的？', 'Nǐ nàr yǒu méiyǒu duō de?'), 'Үзэг эвдэрсэн тул илүү үзэг асуусан.'),
             ('妹妹的房间里都是她自己画的画。', 'Mèimei de fángjiān li dōu shì tā zìjǐ huà de huà.', ('有花，有鸟，还有我们一家人。', 'Yǒu huā, yǒu niǎo, hái yǒu wǒmen yì jiā rén.'), 'Зурган дээр юу байгааг үргэлжлүүлсэн.'),
             ('这些题我都做完了。', 'Zhèxiē tí wǒ dōu zuòwán le.', ('但是不知道做得对不对。', 'Dànshì bù zhīdào zuò de duì bu duì.'), 'Бүгдийг хийсэн ч зөв эсэхийг мэдэхгүй.'),
-            ('我想给爸爸买一个手表。', 'Wǒ xiǎng gěi bàba mǎi yí ge shǒubiǎo.', ('但是商场里的都太贵了。', 'Dànshì shāngchǎng li de dōu tài guì le.'), 'Цаг авах гэсэн боловч үнэтэй.'),
+            ('我想给爸爸买一块手表。', 'Wǒ xiǎng gěi bàba mǎi yí kuài shǒubiǎo.', ('但是商场里的都太贵了。', 'Dànshì shāngchǎng li de dōu tài guì le.'), 'Цаг авах гэсэн боловч үнэтэй.'),
         ],
         'spare': ('他已经在门口等了半天了。', 'Tā yǐjīng zài ménkǒu děng le bàntiān le.'),
     },

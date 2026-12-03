@@ -66,10 +66,10 @@ Original practice material, not an official paper. One answer per question.
 
 **Key: C** — Яагаад хичээлд явахгүйг асуусан: өвдсөн.
 
-**9**　北京明天天气怎么样？
+**9**　北京明天冷不冷？
 
 
-**Key: F** — Цаг агаарыг асуусан.
+**Key: F** — Хүйтэн эсэхийг асуусан.
 
 **10**　这些汉字你都认识吗？
 

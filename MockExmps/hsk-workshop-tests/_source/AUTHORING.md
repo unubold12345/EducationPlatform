@@ -33,10 +33,13 @@ One file per paper: `l_<level>_<NN>.py` (听力) or `r_<level>_<NN>.py` (阅读)
 
 ## Parts
 
-HSK 1 听力 (20): `L1` five `(word, pinyin, [3 pictures], why)`; `L2` five `(sentence, pinyin, [3 (word, pinyin)],
-why)` where the key is a word of the sentence and the others are not in it; `L3` a bank
+HSK 1 听力 (20): `L1` five `(word, pinyin, [3 pictures], why)`; `L2` five `(question, pinyin, [3 (reply, pinyin)],
+why)`: a question is heard and the reply that fits it is chosen, as on the official sample (今天天气怎么样？ → 非常热);
+the two wrong replies answer another question (a time for a place, 块 for 个) and share words with the right one, so the
+choice needs the question; `L3` a bank
 `{'items': [5 × (turns, picture, why)], 'spare': picture}`; `L4` five `(turns, (question, pinyin), [3 (text, pinyin)],
-why)`. `turns` is a list of `('男' or '女', text, pinyin)`: one turn for a statement, two or three for a dialogue.
+why)`. `turns` is a list of `('男' or '女', text, pinyin)`. HSK 1 `L4` is ONE turn (one speaker's statement, then 问：…
+about 他 or 她 to match the speaker), as on the official sample; the build refuses a dialogue there.
 
 HSK 2 听力 (25): `L1` five `(sentence, pinyin, [3 pictures], why)`; `L2a` and `L2b` each a picture bank as L3 above
 (five dialogues and a spare; different scenes in the two banks); `L3` ten dialogue-and-question items as L4 above,

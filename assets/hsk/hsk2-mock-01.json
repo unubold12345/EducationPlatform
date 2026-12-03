@@ -1,13 +1,14 @@
 {
   "slug": "hsk2-mock-01",
   "version": 2,
+  "audioRevision": 2,
   "program": "hsk",
   "title": "HSK 2 · Mock 01",
   "description": "运动和身体 · Спорт, эрүүл мэнд, эмч, өдөр тутмын хэвшил",
   "points": 60,
   "notes": [
     "HSK 3.0 (2026 оны шинэ бүтэц, шинэ үгийн сан) дээр суурилсан албан бус, эх зохиомжтой дадлагын mock. Хятад хэлний багшийн хяналт хүлээгдэж байна.",
-    "Сонсох хэсэг нь хиймэл (Kokoro) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
+    "Сонсох хэсэг нь хиймэл (CosyVoice) хятад дуу хоолойтой; асуулт бүрийг хоёр удаа уншина.",
     "Raw зөв хариултын тоо ба хэсэг бүрийн 100 онооны дадлагын хөрвүүлэлт (300-аас); HSK-ийн албан оноо, тэнцсэн эсэх биш."
   ],
   "sources": [
@@ -765,8 +766,8 @@
           "answers": [
             "B"
           ],
-          "answerDisplay": "B · 妹妹 (mèimei)",
-          "explanation": "The woman says she is a little taller than her elder brother, so the younger sister is taller.",
+          "answerDisplay": "B · 女的 (nǚ de)",
+          "explanation": "The woman says she is a little taller than her elder brother.",
           "hsk": {
             "choices": [
               {
@@ -776,8 +777,8 @@
               },
               {
                 "label": "B",
-                "text": "妹妹",
-                "pinyin": "mèimei"
+                "text": "女的",
+                "pinyin": "nǚ de"
               },
               {
                 "label": "C",
@@ -1045,9 +1046,9 @@
             "C"
           ],
           "answers": [
-            "B"
+            "C"
           ],
-          "answerDisplay": "B · 游泳 (yóuyǒng)",
+          "answerDisplay": "C · 游泳 (yóuyǒng)",
           "explanation": "She thinks swimming is better and does not like running.",
           "hsk": {
             "choices": [
@@ -1058,13 +1059,13 @@
               },
               {
                 "label": "B",
-                "text": "游泳",
-                "pinyin": "yóuyǒng"
+                "text": "打篮球",
+                "pinyin": "dǎ lánqiú"
               },
               {
                 "label": "C",
-                "text": "打篮球",
-                "pinyin": "dǎ lánqiú"
+                "text": "游泳",
+                "pinyin": "yóuyǒng"
               }
             ]
           },
@@ -1186,9 +1187,9 @@
             "C"
           ],
           "answers": [
-            "B"
+            "C"
           ],
-          "answerDisplay": "B · 考试 (kǎoshì)",
+          "answerDisplay": "C · 考试 (kǎoshì)",
           "explanation": "He has an exam tomorrow and cannot go.",
           "hsk": {
             "choices": [
@@ -1199,13 +1200,13 @@
               },
               {
                 "label": "B",
-                "text": "考试",
-                "pinyin": "kǎoshì"
+                "text": "上班",
+                "pinyin": "shàngbān"
               },
               {
                 "label": "C",
-                "text": "上班",
-                "pinyin": "shàngbān"
+                "text": "考试",
+                "pinyin": "kǎoshì"
               }
             ]
           },
@@ -1239,8 +1240,8 @@
               },
               {
                 "label": "B",
-                "src": "/exam-assets/hsk/hsk2-mock-01/r1-b.svg",
-                "alt": "A man reading a newspaper"
+                "src": "/exam-assets/hsk/hsk2-mock-01/r1-b.1403a588.svg",
+                "alt": "A student reading a book at a desk"
               },
               {
                 "label": "C",
@@ -1492,7 +1493,7 @@
             "B"
           ],
           "answerDisplay": "B",
-          "explanation": "He is reading a newspaper; B shows that.",
+          "explanation": "He is reading a book; B shows that.",
           "hsk": {
             "line": {
               "text": "他正在看书，别和他说话。",
@@ -2334,7 +2335,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "hsk-r-4",
-          "prompt": "医生告诉我，我的眼睛没有问题，但是要少看手机，多休息。\n★ 医生让他做什么？",
+          "prompt": "医生告诉我，我的身体没有问题，但是要少喝咖啡，多运动。\n★ 医生让他做什么？",
           "options": [
             "A",
             "B",
@@ -2346,31 +2347,31 @@
             "C"
           ],
           "answers": [
-            "B"
+            "A"
           ],
-          "answerDisplay": "B · 多休息 (duō xiūxi)",
-          "explanation": "The doctor says to look at the phone less and rest more: B.",
+          "answerDisplay": "A · 多运动 (duō yùndòng)",
+          "explanation": "The doctor says to drink less coffee and exercise more: A.",
           "hsk": {
             "choices": [
               {
                 "label": "A",
-                "text": "多看手机",
-                "pinyin": "duō kàn shǒujī"
+                "text": "多运动",
+                "pinyin": "duō yùndòng"
               },
               {
                 "label": "B",
-                "text": "多休息",
-                "pinyin": "duō xiūxi"
+                "text": "多喝咖啡",
+                "pinyin": "duō hē kāfēi"
               },
               {
                 "label": "C",
-                "text": "去游泳",
-                "pinyin": "qù yóuyǒng"
+                "text": "多休息",
+                "pinyin": "duō xiūxi"
               }
             ],
             "line": {
-              "text": "医生告诉我，我的眼睛没有问题，但是要少看手机，多休息。",
-              "pinyin": "Yīshēng gàosu wǒ, wǒ de yǎnjing méiyǒu wèntí, dànshì yào shǎo kàn shǒujī, duō xiūxi."
+              "text": "医生告诉我，我的身体没有问题，但是要少喝咖啡，多运动。",
+              "pinyin": "Yīshēng gàosu wǒ, wǒ de shēntǐ méiyǒu wèntí, dànshì yào shǎo hē kāfēi, duō yùndòng."
             },
             "statement": {
               "text": "医生让他做什么？",

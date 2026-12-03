@@ -9,18 +9,18 @@ import { HskMaterial, HskQuestion, hskPart } from './view';
 import player from '@/modules/listening-lab/listening.module.css';
 import './hsk.css';
 
-type Props={stage:PublicStage;slug:string;attemptId:string;elapsed:number;answers:Record<string,string>;flags:string[];disabled:boolean;onChange:(id:string,value:string)=>void;onFlag:(id:string)=>void;chrome:SheetChrome};
+type Props={stage:PublicStage;slug:string;attemptId:string;/** The audio revision the sitting started on: it plays those recordings. */version:number;elapsed:number;answers:Record<string,string>;flags:string[];disabled:boolean;onChange:(id:string,value:string)=>void;onFlag:(id:string)=>void;chrome:SheetChrome};
 
 /**
  * One HSK section in a timed sitting: a page per part (or per set of a part), as on the paper, in the answer-sheet
  * layout (clock, parts and numbered answers on the right). Listening follows the item now playing.
  */
-export function HskSection({stage,slug,attemptId,elapsed,answers,flags,disabled,onChange,onFlag,chrome}:Props){
+export function HskSection({stage,slug,attemptId,version,elapsed,answers,flags,disabled,onChange,onFlag,chrome}:Props){
  const listening=stage.kind==='listening';
  const groups=stage.groups??[];
- const position=listening?listeningPosition(slug,elapsed):null;
+ const position=listening?listeningPosition(slug,elapsed,version):null;
  // The page that holds the item being read; a part with two picture sets (HSK 2) turns between them.
- const liveItem=position&&!position.ended?hskPlayingItem(slug,position.part,position.offset):undefined;
+ const liveItem=position&&!position.ended?hskPlayingItem(slug,position.part,position.offset,version):undefined;
  const liveGroup=liveItem?stage.questions.find(q=>q.id===liveItem)?.groupId:undefined;
  const found=liveGroup?groups.findIndex(g=>g.id===liveGroup):-1;
  const livePart=position&&!position.ended?(found>=0?found+1:position.part):null;
@@ -39,7 +39,7 @@ export function HskSection({stage,slug,attemptId,elapsed,answers,flags,disabled,
  const pinyin=<button type="button" aria-pressed={readings} onClick={()=>setReadings(!readings)}>Pinyin {readings?'✓':'—'}</button>;
  return <SheetSitting chrome={chrome} heading={stage.title} groups={sheet} current={active?.id} toggles={pinyin} onJump={id=>go(groups.findIndex(g=>g.id===stage.questions.find(q=>q.id===id)?.groupId),id)}>
   <section className="hsk-work" aria-label={listening?'HSK сонсох':'HSK унших'}>
-  {listening?<div className={`${player.root} ${player.mock}`}><LockedListeningPlayer attemptId={attemptId} slug={slug} elapsed={elapsed}/></div>:null}
+  {listening?<div className={`${player.root} ${player.mock}`}><LockedListeningPlayer attemptId={attemptId} slug={slug} elapsed={elapsed} version={version}/></div>:null}
   <p className="eyebrow hsk-page-count">{selected+1}/{groups.length} хэсэг{livePart===selected+1?' · Тоглож байна':''}</p>
   <h2 id="hsk-page-heading" tabIndex={-1}>{group?.title}</h2>
   {task?<p className="hsk-task"><span lang="zh-CN">{task}</span>{note.length?<span>{note.join(' ')}</span>:null}</p>:null}

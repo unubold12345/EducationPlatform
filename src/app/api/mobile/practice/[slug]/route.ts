@@ -30,14 +30,14 @@ export async function GET(request: Request, context: Context) {
     if (subject === "jlpt" || subject === "hsk") {
       for (const question of view.form.questions) {
         if (!question.audioPart) continue;
-        const range = subject === "jlpt" ? jlptQuestionAudio(slug, question.id) : hskQuestionAudio(slug, question.id);
+        const range = subject === "jlpt" ? jlptQuestionAudio(slug, question.id) : hskQuestionAudio(slug, question.id, view.form.audioRevision ?? 1);
         if (range) ranges[question.id] = { start: range.start, end: range.end };
       }
     }
     return privateJson({
       view,
       speakingLab: speakingLabEnabled(),
-      audio: { path: "/api/exam-practice/" + view.form.slug + audioPath(view.form.slug), ranges },
+      audio: { path: "/api/exam-practice/" + view.form.slug + audioPath(view.form.slug, view.form.audioRevision ?? 1), ranges },
     });
   } catch (error) { return apiFailure(error); }
 }

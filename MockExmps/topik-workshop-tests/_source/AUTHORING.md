@@ -87,7 +87,7 @@ sick singing sleeping snow station_scene student subway sun_hot swimming table t
 teacher tickets train train_station travel trousers tv vegetables waiter walking washing watch water watermelon
 writing
 
-To see one: `python -B -c "import sys; sys.path[:0]=['MockExmps/hsk-mocks/_source','MockExmps/hsk2-legacy/_source','MockExmps/hsk1-legacy/_source']; import scenes3; open('x.svg','w',encoding='utf-8').write(scenes3.render('waiter'))"`
+To see one: `python -B -c "import sys; sys.path[:0]=['MockExmps/hsk-mocks/_source']; import scenes3; open('x.svg','w',encoding='utf-8').write(scenes3.render('waiter'))"`
 (write it to your scratch folder, not the repository). Use a scene only for what it plainly shows; the alt text says
 only what the drawing shows. The four pictures of a question are four different scenes and only one fits. Because
 the drawings are fixed scenes, make the dialogue do the work: it mentions two or three of the pictured things (what

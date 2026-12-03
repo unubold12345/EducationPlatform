@@ -1,7 +1,7 @@
 """Original flat-vector drawing kit for the TOPIK picture items (TOPIK Ⅰ 15–16, TOPIK Ⅱ 1–2).
 
 Every picture is 480x360 with no words, numbers or clock faces, so nothing in the art gives the answer away. The
-primitives and colour palettes come from the HSK scene library (MockExmps/hsk1-legacy/_source/scenes.py); this module adds
+primitives and colour palettes come from the HSK scene library (MockExmps/hsk-mocks/_source/scenes.py); this module adds
 people with free arm poses, seated and bending figures, and the rooms and props the TOPIK forms ask for. A person is
 drawn in local coordinates: feet at y=0, hips at -50, shoulders at (±16, -103), head centre at -143. The person's
 right arm is the +x arm; ``flip`` mirrors the whole figure (and its props) so it faces the other way.
@@ -11,7 +11,7 @@ from __future__ import annotations
 import importlib.util
 from pathlib import Path
 
-_spec = importlib.util.spec_from_file_location('hsk_scenes', Path(__file__).resolve().parents[2] / 'hsk1-legacy' / '_source' / 'scenes.py')
+_spec = importlib.util.spec_from_file_location('hsk_scenes', Path(__file__).resolve().parents[2] / 'hsk-mocks' / '_source' / 'scenes.py')
 hsk = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(hsk)
 

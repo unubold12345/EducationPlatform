@@ -1,6 +1,6 @@
 """Original SVG scenes added for the HSK 2 mock pack.
 
-They use the primitives and palettes of the HSK 1 scene library (MockExmps/hsk1-legacy/_source/scenes.py), which is
+They use the primitives and palettes of the HSK 1 scene library (scenes.py beside this file), which is
 imported unchanged, so both levels share one drawing style.  No drawing contains a word or a numeral.
 """
 
@@ -10,7 +10,7 @@ import math
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "hsk1-legacy" / "_source"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # scenes.py sits beside this file
 import scenes as base  # noqa: E402
 from scenes import (  # noqa: E402
     HAIR, INK, MUTED, SKIN, WHITE, _circle, _cloud, _ellipse, _line, _p, _path, _poly, _rounded, chair, person,

@@ -3,6 +3,10 @@
 Part of the [project guide](../../PROJECT.md). Rules shared by every mock (sitting, grading, results, briefings,
 stopping): [assessments](../assessments.md).
 
+Every HSK mock on the site is HSK 3.0 except the free HSK 1 paper (2.0 format, see the 2026-12-03 section). The HSK 1 and
+HSK 2 sections below record how the 2.0 forms were made; their packs (`MockExmps/hsk1-legacy`, `MockExmps/hsk2-legacy`)
+are archived outside the repository since 2026-12-03 (last section).
+
 ## HSK 1 (2026-11-11)
 
 - The owner asked for the offline HSK pack on the site. `hsk1-mock-01`–`03` (program `hsk`) follow the current regular HSK 1 (2.0)
@@ -11,7 +15,7 @@ stopping): [assessments](../assessments.md).
   dialogue to one of six pictures, short question with three printed answers; word–picture √/×, sentence to one of six pictures,
   question to one of six answers, word into a gap. Every printed Chinese line carries the pack's pinyin (a Pinyin toggle hides it);
   each part opens with the paper's worked example. Hub `/exams/hsk`; `/exams` has an HSK card.
-- Build: `node scripts/build/build-hsk-mocks.mjs` converts `MockExmps/hsk1-legacy` (never deployed) into `assets/hsk/<slug>.json` (server-side,
+- Build (until 2026-11-19): `node scripts/build/build-hsk-mocks.mjs` converted `MockExmps/hsk1-legacy` (never deployed) into `assets/hsk/<slug>.json` (server-side,
   with keys and listening scripts), `public/exam-assets/hsk/` (118 answer-free, text-free SVG pictures) and the client-safe
   `src/modules/exams/hsk/catalog.json`. Display data sits in `question.hsk` / `group.hsk` (pictures, pinyin lines, choices,
   example) and the single pictures in `figure`; `pictures` is an immutable content field, so admin edits can fix text and pinyin
@@ -39,7 +43,7 @@ stopping): [assessments](../assessments.md).
   `hsk-l-3` (two-turn dialogue, question, three printed answers, 10), `hsk-l-4` (four-turn dialogue, 5); `hsk-r-1` (sentence to a
   picture), `hsk-r-2` (word into a gap), `hsk-r-3` (a text and a ★ statement, √/×), `hsk-r-4a`/`4b` (sentence to its matching
   sentence; six with one in the example, then five).
-- Authoring pack `MockExmps/hsk2-legacy` (never deployed; in `.vercelignore`): `_source/content.py` (items, keys, pinyin, explanations),
+- Authoring pack `MockExmps/hsk2-legacy` (never deployed; archived 2026-12-03): `_source/content.py` (items, keys, pinyin, explanations),
   `_source/scenes2.py` (35 new drawings on the HSK 1 primitives) and `_source/build.py`, which checks counts, keys, that every
   set entry is used once, and that every sentence stays inside the 300-word HSK 1–2 list plus a short documented list of extras
   (plural pronouns, split verbs such as 游, 天, 分, 杯), then writes `mock.json` and the pictures. No PDFs or printable booklets.
@@ -47,7 +51,7 @@ stopping): [assessments](../assessments.md).
   `hsk.layout`, the HSK 1 page type it is drawn as (`J` is the text-only √/× part), so `hskPart(groupId, group)` and the views
   need no level switch; `question.hsk.statement` holds the ★ statement. The catalogue has `level`; `hskLevel(slug)` reads it from
   the slug. 200 pictures are served (`hsk2-mock-0N/`, `hsk2-examples/`).
-- Audio: `scripts/audio/generate-hsk2-audio.py` loads the HSK 1 generator for synthesis (same model, voices, pinyin-driven speech) and
+- Audio (archived 2026-12-03 with the pack): `scripts/audio/generate-hsk2-audio.py` loads the HSK 1 generator for synthesis (same model, voices, pinyin-driven speech) and
   merges its timings into the shared `audio-catalog.json`; the HSK 1 script keeps other levels' entries. Every item is read twice
   (3 s, then 8 s in Parts 1–2 and 10 s in Parts 3–4); about 22 minutes per mock, four tracks, 23 MB more in `assets/hsk-audio`
   (35 MB in all, same `/audio/hsk` route). In a sitting the page follows the item being read (`hskPlayingItem`), so Part 2 turns
@@ -104,8 +108,8 @@ stopping): [assessments](../assessments.md).
   review.
 - Pack `MockExmps/hsk-mocks` (never deployed; README there): `_source/content.py` (new items, rewrites of kept 2.0 items, Writing
   banks) and `_source/build.py`, which reads the deck lists from `scripts/build/language-decks/lists.mjs` and stops if any printed or
-  heard word is outside them. `scripts/build/build-hsk-mocks.mjs` now converts this pack only (the 2.0 packs `MockExmps/hsk1-legacy` and
-  `MockExmps/hsk2-legacy` stay as sources; it still copies the 2.0 example pictures the free HSK 1 mock shows).
+  heard word is outside them. `scripts/build/build-hsk-mocks.mjs` now converts this pack only (the 2.0 forms it reuses are frozen in
+  `_source/hsk20/`; it still copies the 2.0 example pictures the free HSK 1 mock shows).
 - Audio: `scripts/audio/generate-hsk3-audio.py` (same Kokoro voices and pinyin-driven speech as the HSK 1 generator) wrote 21 tracks
   (HSK 1 four, HSK 2 three per mock; the HSK 2 part-4 files were removed) with `paper: 'HSK 3.0'` manifests and new timings.
   `listeningFile` serves only the parts a mock has. No Whisper round trip or human listening yet.
@@ -128,3 +132,14 @@ stopping): [assessments](../assessments.md).
   `<name>.<sha8>.svg`, so a picture an old result names never changes. `tests/hsk.test.mjs` allows exactly those 29 unused files.
 - The free HSK 1 paper still uses the HSK 2.0 format: its hub tile says "HSK 2.0 хэлбэр" and its briefing explains that the
   paid forms use HSK 3.0 (worldwide from 2026-12-13).
+
+### HSK 2.0 packs archived (2026-12-03, Claude Code)
+
+- Owner: every HSK mock is HSK 3.0, so the 2.0 packs left the repository for `../educationplatform-archive/hsk1-legacy`
+  and `hsk2-legacy` (builders, word lists, PDFs, answer sheets, examiner scripts), with `generate-hsk2-audio.py`.
+- The 3.0 build keeps what it reads: the 2.0 `mock.json`, pictures and examples of forms 01–03 in
+  `MockExmps/hsk-mocks/_source/hsk20/` (build inputs only; its README says not to review them), and the drawing libraries
+  `scenes.py` and `scenes2.py` beside `scenes3.py`. TOPIK, both Workshop builders and the free paper load them there.
+  The free paper's HSK 1 (2.0) word check is `MockExmps/free/_source/hsk1_words.py`, copied unchanged.
+- Every rebuild (HSK pack and site definitions, free HSK 1, TOPIK pictures, HSK and TOPIK Workshop tests) wrote
+  byte-identical files before and after the move.

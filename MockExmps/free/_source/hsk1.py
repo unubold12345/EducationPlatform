@@ -4,8 +4,8 @@ All eight parts of the regular HSK 1 (2.0) paper with fewer items: Listening 10 
 Reading 10 items / 9 minutes (the full mock is 40 items in 32 minutes on screen). Group IDs start with
 "hsk-l-" and "hsk-r-" because the site's report groups HSK sections by them.
 
-Pictures are drawn with the HSK pack's own scene library (MockExmps/hsk1-legacy/_source/scenes.py), and every
-printed or heard Chinese line is checked against that pack's HSK 1 word list. The shared worked examples
+Pictures are drawn with the HSK scene library (MockExmps/hsk-mocks/_source/scenes.py), and every printed or heard
+Chinese line is checked against the HSK 1 (2.0) word list in hsk1_words.py. The shared worked examples
 reuse the site's existing /exam-assets/hsk/examples pictures. Audio is not generated yet; each item's
 `listening.script` is the text to synthesise (read twice, as in the pack).
 """
@@ -19,16 +19,16 @@ from pathlib import Path
 from common import Figures
 
 SLUG = "hsk1-free"
-HSK_SOURCE = Path(__file__).resolve().parents[2] / "hsk1-legacy" / "_source"
+HSK_SCENES = Path(__file__).resolve().parents[2] / "hsk-mocks" / "_source" / "scenes.py"
 EX = "/exam-assets/hsk/examples"
 
 
 def _pack_modules():
-    sys.path.insert(0, str(HSK_SOURCE))
-    spec = importlib.util.spec_from_file_location("hsk_pack_build", HSK_SOURCE / "build.py")
-    pack = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(pack)
-    return pack, pack.scenes
+    import hsk1_words
+    spec = importlib.util.spec_from_file_location("hsk_scenes", HSK_SCENES)
+    scenes = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(scenes)
+    return hsk1_words, scenes
 
 
 def check_words(pack, lines: list[str]) -> None:

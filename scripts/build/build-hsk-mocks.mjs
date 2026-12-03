@@ -1,7 +1,7 @@
 // Convert the offline HSK 3.0 pack (MockExmps/hsk-mocks: HSK 1 and HSK 2, six forms each) into private site definitions,
 // answer-free pictures and a client-safe catalogue. Never ship MockExmps itself. Run after `python -B
 // MockExmps/hsk-mocks/_source/build.py`; if a listening text changed, first run `python scripts/audio/generate-hsk3-audio.py`,
-// whose timings feed the Listening stage. The HSK 2.0 packs (MockExmps/hsk1-legacy, MockExmps/hsk2-legacy) are the source of the
+// whose timings feed the Listening stage. The frozen HSK 2.0 forms (MockExmps/hsk-mocks/_source/hsk20) are the source of the
 // items HSK 3.0 kept; this script also copies the 2.0 example pictures the free HSK 1 mock still shows.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -142,7 +142,7 @@ const free = join('assets', 'free-mocks', 'hsk1-free.json');
 if (existsSync(free)) {
   for (const name of new Set([...readFileSync(free, 'utf8').matchAll(/\/exam-assets\/hsk\/examples\/([a-z0-9-]+\.svg)/g)].map(match => match[1]))) {
     const out = join(pictures, 'examples', name);
-    if (!copied.has(out)) { writeFileSync(out, readFileSync(join('MockExmps', 'hsk1-legacy', 'examples', name))); copied.add(out); }
+    if (!copied.has(out)) { writeFileSync(out, readFileSync(join('MockExmps', 'hsk-mocks', '_source', 'hsk20', 'hsk1', 'examples', name))); copied.add(out); }
   }
 }
 writeFileSync(join('src', 'modules', 'exams', 'hsk', 'catalog.json'), JSON.stringify(catalog, null, 2) + '\n');

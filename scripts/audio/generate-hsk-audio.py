@@ -27,7 +27,7 @@ from misaki.zh import ZHG2P
 from pypinyin import pinyin as han_pinyin, Style
 
 ROOT = Path(__file__).resolve().parents[2]
-PACK = ROOT / 'MockExmps' / 'hsk1-legacy'
+PACK = ROOT / 'MockExmps' / 'hsk-mocks' / '_source' / 'hsk20' / 'hsk1'  # the HSK 2.0 forms (frozen inputs since 2026-12-03)
 OUT = ROOT / 'assets' / 'hsk-audio'
 CATALOG = ROOT / 'src' / 'modules' / 'exams' / 'hsk' / 'audio-catalog.json'
 RATE = 24000
@@ -186,7 +186,7 @@ def main():
     model = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'artifacts' / 'speaking-voice-cache' / 'onnx-community' / 'Kokoro-82M-v1.0-ONNX'
     voice = Voice(model)
     OUT.mkdir(parents=True, exist_ok=True)
-    # Other levels' entries (scripts/audio/generate-hsk2-audio.py) are kept.
+    # Other levels' entries are kept (the HSK 2 generator, generate-hsk2-audio.py, is archived since 2026-12-03).
     catalog = {slug: entry for slug, entry in json.loads(CATALOG.read_text(encoding='utf-8')).items() if not slug.startswith('hsk1-')} if CATALOG.exists() else {}
     for number in (1, 2, 3):
         folder = PACK / f'mock-{number:02}'

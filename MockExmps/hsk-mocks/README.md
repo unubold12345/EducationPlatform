@@ -9,7 +9,7 @@ form's own palette.
 Sources: the HSK 3.0 word lists for levels 1 and 2 (300 + 200 words, hsk.wordswing.com/vocabulary, the same lists the
 Workshop decks use) and the public descriptions of the 3.0 papers. No official 3.0 sample paper was available, so the
 part layout follows those descriptions and needs a teacher's review. Every sentence, key and picture is original. Items
-the 3.0 paper kept come from the HSK 2.0 packs (`MockExmps/hsk1-legacy`, `MockExmps/hsk2-legacy`), reworded where a word left the
+the 3.0 paper kept come from the HSK 2.0 forms (frozen in `_source/hsk20/`; the 2.0 packs are archived), reworded where a word left the
 syllabus (`OVERRIDES` and `TEXT_FIXES` in `_source/content.py`). Forms 04–06 copy only the shared worked examples of
 form 01. In every six-entry bank of these forms, one entry belongs to the worked example, as on the paper.
 
@@ -25,7 +25,10 @@ and implied words in `build.py`). Writing answers come only from the 100 HSK 1�
 ```
 _source/content.py   new 3.0 items, rewrites of kept 2.0 items, Writing banks, handwriting characters
 _source/forms456.py  forms 04-06 of both levels: every item, key, pinyin, explanation and picture choice
+_source/scenes.py    the HSK 1 drawing library (from the 2.0 HSK 1 pack, unchanged; TOPIK and the free paper use it too)
+_source/scenes2.py   the HSK 2 drawings on the same primitives (from the 2.0 HSK 2 pack, unchanged)
 _source/scenes3.py   the HSK 1 and HSK 2 drawings plus 24 new scenes, and three more palettes (variants 4-6)
+_source/hsk20/      frozen HSK 2.0 forms 01-03 and examples that forms 01-03 are composed from (build inputs only)
 _source/build.py     compose the forms, validate, copy or draw pictures, write mock.json, manifest.json, validation-report.json
 examples/            the 3.0 parts' shared example pictures
 hsk1-mock-01 …/      mock.json (with answers) and images/

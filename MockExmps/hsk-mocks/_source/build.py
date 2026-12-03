@@ -4,7 +4,7 @@ Usage (from the repository root):
 
     python -B MockExmps/hsk-mocks/_source/build.py
 
-No third-party dependencies. Forms 01-03 read the HSK 2.0 packs (MockExmps/hsk1-legacy, MockExmps/hsk2-legacy) for the items HSK 3.0
+No third-party dependencies. Forms 01-03 read the frozen HSK 2.0 forms in hsk20/ (see its README) for the items HSK 3.0
 keeps and content.py for what it adds; forms 04-06 are wholly new (forms456.py), their pictures drawn by scenes3.py.
 scripts/build/language-decks/lists.mjs gives the HSK 3.0 word lists. Writes MockExmps/hsk-mocks/<slug>/mock.json and images/,
 MockExmps/hsk-mocks/examples/, validation-report.json and manifest.json. The site copies are made afterwards by
@@ -29,7 +29,7 @@ import scenes3  # noqa: E402
 
 PACK = HERE.parent
 ROOT = PACK.parents[1]
-OLD = {1: ROOT / "MockExmps" / "hsk1-legacy", 2: ROOT / "MockExmps" / "hsk2-legacy"}
+OLD = {1: HERE / "hsk20" / "hsk1", 2: HERE / "hsk20" / "hsk2"}  # frozen HSK 2.0 inputs (hsk20/README.md)
 DATE = "2026-11-19"
 CJK = re.compile(r"[㐀-鿿]")
 TONE = re.compile(r"[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]")

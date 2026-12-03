@@ -25,12 +25,7 @@ MockExmps/eesh-social-studies/
 # Offline IELTS authoring pack, scripts and keys. Never deployed.
 MockExmps/ielts/
 
-# Offline original HSK 1 mocks, answer keys, scripts and printable PDFs. Never deployed.
-MockExmps/hsk1-legacy/
-
-# Offline original HSK 2 mocks, answer keys and listening scripts. Never deployed.
-MockExmps/hsk2-legacy/
-# Offline HSK 3.0 pack (HSK 1 and HSK 2 forms composed from the two packs above). Never deployed.
+# Offline HSK 3.0 pack (HSK 1 and HSK 2 forms; _source/hsk20 holds the frozen HSK 2.0 forms it reuses). Never deployed.
 MockExmps/hsk-mocks/
 
 # Free half-length mocks for every exam, with answer keys and listening scripts. Not yet on the site. Never deployed.

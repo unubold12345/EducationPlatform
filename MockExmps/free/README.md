@@ -70,7 +70,8 @@ the HSK pack's 150-word list. `grade_with_engine.mjs` imports the site's `engine
 entering every key scores full marks and an empty sitting scores zero. On 2026-11-12 all ten scored 100%, and again
 after the 2026-11-13 review fixes.
 
-HSK pictures are drawn by the HSK pack's own `MockExmps/hsk1-legacy/_source/scenes.py`, imported read-only.
+HSK pictures are drawn by the HSK scene library `MockExmps/hsk-mocks/_source/scenes.py`, imported read-only; the HSK 1
+(2.0) word check is `_source/hsk1_words.py`, copied unchanged from the archived 2.0 pack's builder.
 
 ## On the site (2026-11-13)
 

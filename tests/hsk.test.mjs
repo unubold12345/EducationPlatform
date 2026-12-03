@@ -214,7 +214,9 @@ test('HSK 3.0 Mandarin tracks (four for HSK 1, three for HSK 2) match the pack, 
 
 test('HSK slugs, pictures and audio stay out of the offline packs, and the packs stay out of deployment',()=>{
  const ignore=readFileSync('.vercelignore','utf8');
- for(const pack of ['hsk1-legacy','hsk2-legacy','hsk-mocks'])assert.match(ignore,new RegExp('^MockExmps/'+pack+'/$','m'));
+ assert.match(ignore,/^MockExmps\/hsk-mocks\/$/m);
+ // The HSK 2.0 packs are archived outside the repository since 2026-12-03; the 3.0 pack keeps its inputs in _source/hsk20.
+ for(const pack of ['hsk1-legacy','hsk2-legacy'])assert.equal(existsSync('MockExmps/'+pack),false,pack);
  const config=readFileSync('next.config.ts','utf8');
  assert.ok(config.includes('"./assets/hsk/*.json"'));assert.ok(config.includes('"/api/mock-attempts/*/audio/hsk":["./assets/hsk-audio/*.mp3"]'));
  for(const meta of hskMocks)assert.ok(!JSON.stringify(meta).match(/answer|script/i));

@@ -24,8 +24,7 @@ HERE = Path(__file__).resolve().parent
 PACK = HERE.parent
 ROOT = PACK.parents[1]
 sys.path.insert(0, str(HERE))
-for old in ('hsk1-legacy', 'hsk2-legacy', 'hsk-mocks'):
-    sys.path.append(str(ROOT / 'MockExmps' / old / '_source'))
+sys.path.append(str(ROOT / 'MockExmps' / 'hsk-mocks' / '_source'))  # scenes.py, scenes2.py, scenes3.py
 import scenes3  # noqa: E402  (the shared drawing library of the HSK mocks: plain scenes without words)
 
 OUT = ROOT / 'src' / 'modules' / 'topik-tests' / 'tests'

@@ -1,7 +1,7 @@
 """Original SVG scenes added for the HSK 3.0 forms 04-06 (HSK 1 and HSK 2), 2026-11-19.
 
-They use the primitives and palettes of the HSK 1 scene library (MockExmps/hsk1-legacy/_source/scenes.py) and the HSK 2
-additions (MockExmps/hsk2-legacy/_source/scenes2.py), both imported unchanged, so every level shares one drawing style.
+They use the primitives and palettes of the HSK 1 scene library (scenes.py) and the HSK 2
+additions (scenes2.py), both beside this file and imported unchanged, so every level shares one drawing style.
 Three extra palettes (variants 4-6) give forms 04-06 their own colours. No drawing contains a word or a numeral.
 """
 
@@ -11,8 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "hsk1-legacy" / "_source"))
-sys.path.insert(0, str(ROOT / "hsk2-legacy" / "_source"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # scenes.py and scenes2.py sit beside this file
 import scenes as base  # noqa: E402
 import scenes2  # noqa: E402
 from scenes import (  # noqa: E402

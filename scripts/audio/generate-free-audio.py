@@ -12,7 +12,7 @@ are imported read-only for their voices, speeds, gaps and text rules:
   items), the talk, the closing question and a 12/12/8/6-s answer gap; synthesized by kokoro-onnx 0.6.1, which
   reproduces the paid run's cached utterances exactly.
 - HSK 1 as scripts/audio/generate-hsk-audio.py: Mandarin from the authored pinyin with 3-3 sandhi; zm_yunxia, zf_xiaoyi,
-  zm_yunxi at 0.9; per part the instruction and the worked example (the shared examples of MockExmps/hsk1-legacy, whose
+  zm_yunxi at 0.9; per part the instruction and the worked example (the shared HSK 2.0 examples, MockExmps/hsk-mocks/_source/hsk20/hsk1, whose
   pictures the free pack shows), then every item read twice, 5 s after the first reading and 10 s after the second.
 Speech-only renderings (the pack text is not changed): a name spelled with hyphens is read letter by letter, as the
 paid v2 scripts write it ("H, A, R, ..."); "in 1987" is read as a year; JA_READINGS gives kana for the kanji that
@@ -58,7 +58,7 @@ PACKS = {
     'jlpt-n5': FREE / 'jlpt' / 'jlpt-n5-free.json',
     'jlpt-n4': FREE / 'jlpt' / 'jlpt-n4-free.json',
     'hsk': FREE / 'hsk' / 'hsk1-free.json',
-    'hsk-examples': ROOT / 'MockExmps' / 'hsk1-legacy' / 'mock-01' / 'mock.json',  # the worked examples every HSK mock shares
+    'hsk-examples': ROOT / 'MockExmps' / 'hsk-mocks' / '_source' / 'hsk20' / 'hsk1' / 'mock-01' / 'mock.json',  # the worked examples every HSK mock shares
 }
 OUT = ROOT / 'assets' / 'free-audio'
 MANIFEST = OUT / 'manifest.json'

@@ -14,7 +14,7 @@ The part layout follows public descriptions of the new paper (no official 3.0 sa
 Words: HSK 3.0 level 1 (300) and level 2 (200 more), the lists the word decks use (scripts/build/language-decks/lists.mjs).
 Writing uses only the 100 handwriting characters of HSK 1-2 (syllabus appendix).
 
-Most items are reused, unchanged, from the HSK 2.0 packs (MockExmps/hsk1-legacy, MockExmps/hsk2-legacy): their original texts and
+Most items are reused, unchanged, from the HSK 2.0 forms (frozen in hsk20/; the packs are archived): their original texts and
 pictures. This file only holds what HSK 3.0 adds or changes; build.py composes the forms. All texts are original.
 """
 

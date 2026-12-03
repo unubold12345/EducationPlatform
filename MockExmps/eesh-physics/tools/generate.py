@@ -13,7 +13,7 @@ modules items_mechanics, items_fields and tasks_extra for the skills the 2026 pa
 2026 statement items that draw their statements from it. Answers are calculated from the same data used to
 write the question.
 
-H4 (docs/archive/reviews/2026-11-13-mock-review.md, 2026-11-13): a version appears in at most three papers. assign_versions gives every
+H4 (the 2026-11-13 mock review, archived in ../educationplatform-archive/docs/reviews/, 2026-11-13): a version appears in at most three papers. assign_versions gives every
 use of a template its own k so versions spread as thinly as the pool allows, and main stops if any version is in
 more than three papers. 2024 and 2026 keep the k they had before the blueprints, so those papers did not change.
 """

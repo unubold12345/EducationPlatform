@@ -23,8 +23,7 @@ Part of the [project guide](../PROJECT.md).
 | `src/modules/exams/hsk` | HSK 1–2 catalogue, loader, sitting, practice audio, results and picture/pinyin views |
 | `assets/hsk`, `assets/hsk-audio` | Private HSK definitions with keys; Mandarin tracks, hashes and provenance |
 | `scripts/build/build-hsk-mocks.mjs`, `scripts/audio/generate-hsk-audio.py`, `scripts/audio/generate-hsk2-audio.py` | HSK 1–2 pack converter (definitions, pictures, catalogue) and the local Mandarin audio generators |
-| `reference/official-papers` | Withdrawn official papers, kept as a format guide only; never served, built or deployed |
-| `reference/retired-site-mocks` | Retired site mocks (the first four Mathematics forms and the old English set); never built |
+| `../educationplatform-archive/` (outside the repository) | Old material nothing uses: withdrawn official papers, retired site mocks (the first four Mathematics forms and the old English set), finished reviews and plans, stale worktrees. `reference/` stays excluded in `tsconfig.json`, `eslint.config.mjs` and `.vercelignore` in case a copy is put back |
 | `src/modules/workspace` | Workspace shell, home, AI chat (contract, service, account-stored threads and their browser import), review and styles |
 | `src/modules/documents` | Shared bounded document extraction (PDF, DOCX, PPTX, TXT, MD, CSV), the upload reader for one document or page photos, and text helpers |
 | `src/modules/ai-images` | Image input for AI features: signature/size rules and prompt parts (pure), and the browser resize, attach button and previews |

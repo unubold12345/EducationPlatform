@@ -11,7 +11,7 @@ stopping): [assessments](../assessments.md).
   passage-specific paragraph matching, richer Writing data and a process diagram in Mock 05. Mocks 02–06 use authored
   connected scripts, with longer academic sections, rather than answer-announcing templates. Their three distinct Reading
   passages total about 2,200 words per form; each has a distinct essay, cue card and linked discussion.
-  Full review and limits: [the 2026-11-09 IELTS review](../../archive/reviews/2026-11-09-ielts-mock-review.md). Teacher review and learner calibration remain pending.
+  Full review and limits: the 2026-11-09 IELTS review (archived in `../educationplatform-archive/docs/reviews/`). Teacher review and learner calibration remain pending.
 - Harder-question revision (owner 2026-11-27, "make it harder like the real tests"): `src/modules/exams/ielts-hard.ts`
   applies `ielts-hard/NN.json` to all twelve forms last in `definitions.ts`. Each file replaces Listening and Reading
   question texts, options, keys and explanations by position (L1–L40, R1–R40); recordings, scripts and passages are

@@ -29,6 +29,9 @@ Non-negotiables:
   detail in the matching `docs/project/` file. Never re-attribute another agent's work or paste play-by-play there.
 - Every push carries a version number: bump PATCH and prefix the commit subject `v0.8.N · `
   ([docs/project/versioning.md](./docs/project/versioning.md)). The app is 0.8; 0.9 = content audit, 1.0 = real auth and payment.
+- Work on and review current material only. Old material nothing uses (finished reviews, withdrawn papers, retired
+  mocks, stale worktrees) is in `../educationplatform-archive/`: never review, fix or rebuild it. Start a worktree from
+  the current `codex/education-foundation` tip, not from an older one.
 - Keep LawTest/Lexlab completely separate; this project only links to <https://lexlab.site/plan>.
 - Payments are simulated and hosted accounts are a test pilot.
 

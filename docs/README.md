@@ -34,15 +34,17 @@ Where every project document lives. Agents start with [AGENTS.md](../AGENTS.md),
 | [architecture](./project/architecture.md), [local-dev](./project/local-dev.md), [troubleshooting](./project/troubleshooting.md) | Code map, data, scaling; local setup and checks; known problems and provider notes |
 | [limits](./project/limits.md), [removed](./project/removed.md), [versioning](./project/versioning.md) | Known limits; removed features and the code or tables they left; version rule and roadmap |
 
-## Archive (`archive/`)
+## Archive (outside the repository)
 
-Finished reviews, plans and specs, kept for their findings. Nothing here is current; the topic files win where they disagree.
+Old material that nothing uses lives in `../educationplatform-archive/` since 2026-12-03: these finished reviews, plans and
+specs, the withdrawn official papers, the retired site mocks and stale worktrees (its README lists them).
+Do not review, fix or rebuild anything there; the topic files above are current.
 
 | Folder | Files |
 | --- | --- |
-| `archive/reviews/` | [2026-11-06 ЭЕШ mock revision 2](./archive/reviews/2026-11-06-entrance-mock-revision-2.md), [2026-11-09 IELTS mock review](./archive/reviews/2026-11-09-ielts-mock-review.md), [2026-11-13 mock review](./archive/reviews/2026-11-13-mock-review.md) |
-| `archive/plans/` | [2026-11-18 TOEFL mocks on the site](./archive/plans/2026-11-18-toefl-mocks-on-site.md) |
-| `archive/specs/` | [2026-11-06 simple homepage design](./archive/specs/2026-11-06-home-simple-design.md) |
+| `docs/reviews/` | 2026-11-06 ЭЕШ mock revision 2, 2026-11-09 IELTS mock review, 2026-11-13 mock review |
+| `docs/plans/` | 2026-11-18 TOEFL mocks on the site |
+| `docs/specs/` | 2026-11-06 simple homepage design |
 
 ## Old "PROJECT section N" references
 

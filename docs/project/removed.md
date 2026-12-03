@@ -37,7 +37,8 @@ The owner withdrew the 2020 Mathematics A–D and the 37 English papers on 2026-
 notice prohibiting copying and distribution, and no permission is on record. Their routes (`/exams/eec-*`, `/papers/attempts`,
 `/api/paper-attempts`), the `src/modules/papers` module and the served images are gone, and
 `tests/official-papers-removal.test.mjs` guards against their return. Page images, PDFs, keys, layouts, provenance and the 2020
-Mathematics transcription are kept in `reference/official-papers/` only as a format guide (see its README). They are never
+Mathematics transcription are kept outside the repository, in `../educationplatform-archive/official-papers/` (until 2026-12-03
+`reference/official-papers/`), only as a format guide (see its README). They are never
 served, compiled or deployed (`.vercelignore`) and must never be copied into mocks. `PaperAttempt` rows and per-paper
 purchases stay in the database untouched; students no longer see them, and admin lists them as withdrawn.
 

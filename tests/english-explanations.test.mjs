@@ -1,4 +1,4 @@
-// ЭЕШ English mocks explain every key in Mongolian (docs/archive/reviews/2026-11-13-mock-review.md, Medium: all 2,665 items had an empty
+// ЭЕШ English mocks explain every key in Mongolian (the 2026-11-13 mock review, archived in ../educationplatform-archive/docs/reviews/, Medium: all 2,665 items had an empty
 // explanation). The text lives in MockExmps/eesh-english/_source/explanations and reaches the site through build.py and
 // scripts/build/build-entrance-mocks.mjs.
 import test from "node:test";

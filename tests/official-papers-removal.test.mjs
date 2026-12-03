@@ -26,12 +26,10 @@ test("application code never reads, links or serves the reference copies", () =>
   assert.deepEqual(offending, []);
 });
 
-test("reference copies are kept, documented and excluded from builds and deploys", () => {
-  for (const path of ["reference/official-papers/README.md", "reference/official-papers/english/keys.json", "reference/official-papers/english/structure.json", "reference/official-papers/english/archive.json", "reference/official-papers/math-2020/manifest.json", "reference/official-papers/key.ts"])
-    assert.ok(exists(path), path);
-  const images = files(new URL("reference/official-papers", root).pathname.replace(/^\/([A-Za-z]:)/, "$1")).filter(file => file.endsWith(".jpg"));
-  assert.equal(images.length, 250);
-  assert.match(read("reference/official-papers/README.md"), /Never copy, reword or translate/);
+test("the papers are archived outside the repository, and a copy put back would stay out of builds and deploys", () => {
+  // Since 2026-12-03 the copies live in ../educationplatform-archive/official-papers (owner: old material in one place
+  // that is not used); nothing in the repository may hold them.
+  assert.equal(exists("reference/official-papers"), false);
   assert.match(read(".vercelignore"), /^reference\/$/m);
   assert.ok(JSON.parse(read("tsconfig.json")).exclude.includes("reference"));
   assert.match(read("eslint.config.mjs"), /"reference\/\*\*"/);

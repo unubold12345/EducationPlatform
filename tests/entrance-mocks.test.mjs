@@ -209,10 +209,11 @@ test("imported root indexes and fractions typeset without a KaTeX error", () => 
   assert.match(mathHtml(optionTex("√3/2")), /sqrt/);
 });
 
-test("the old four site Mathematics mocks and their booklet route are retired, with the files kept as reference", () => {
+test("the old four site Mathematics mocks and their booklet route are retired; their files are archived outside the repository", () => {
   for (const slug of ["eesh-math-01", "eesh-math-02", "eesh-math-03", "eesh-math-04"]) assert.equal(findExam(slug), undefined, slug);
   for (const path of ["src/app/exams/eesh-math", "src/modules/exams/entrance/math-1.ts", "src/modules/exams/entrance/math-format.ts"]) assert.equal(existsSync(disk(path)), false, path);
-  for (const path of ["reference/retired-site-mocks/eesh-math/math-1.ts", "reference/retired-site-mocks/eesh-math/math-format.ts"]) assert.ok(existsSync(disk(path)), path);
+  // In ../educationplatform-archive/retired-site-mocks since 2026-12-03.
+  for (const path of ["reference/retired-site-mocks/eesh-math/math-1.ts", "reference/retired-site-mocks/eesh-math/math-format.ts"]) assert.equal(existsSync(disk(path)), false, path);
   assert.equal(findExam("eesh-english-2024-e1")?.program, "entrance");
   assert.equal(findExam("eesh-math-2024-m1")?.subject, "math");
   assert.equal(findEntranceMeta("eesh-english-2018-e1")?.year, 2018);

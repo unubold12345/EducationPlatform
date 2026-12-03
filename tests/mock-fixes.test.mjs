@@ -1,4 +1,4 @@
-// Regression tests for the 2026-11-13 mock review fixes (docs/archive/reviews/2026-11-13-mock-review.md): grading that marked right
+// Regression tests for the 2026-11-13 mock review fixes (the 2026-11-13 mock review, archived in ../educationplatform-archive/docs/reviews/): grading that marked right
 // answers wrong (or any answer right), and the content defects fixed in the generators.
 import test from "node:test";
 import assert from "node:assert/strict";

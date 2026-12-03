@@ -9,7 +9,7 @@ copies the mock JSON into `assets/entrance-mocks/english/`, which the site serve
 
 | Year | Official БҮТ source | In this folder |
 | --- | --- | --- |
-| 2018–2020 | Already in `reference/official-papers/english/` (A–D, with keys) | Variant A pages + key, 5 mocks each |
+| 2018–2020 | In the withdrawn papers, archived in `../educationplatform-archive/official-papers/english/` (A–D, with keys) | Variant A pages + key, 5 mocks each |
 | 2021 | No official English paper found on eec.mn or its archive; only an unofficial user upload | nothing |
 | 2022 | [eec.mn/post/2213, archived](https://web.archive.org/web/20230321152409/https://eec.mn/post/2213) (A–D, no key) | Variant A PDF + page images, 5 mocks |
 | 2023 | [eec.mn/post/4722, archived](https://web.archive.org/web/20231203225354/https://eec.mn/post/4722) (A–D, no key) | Variant D page screenshots (8) from a [Scribd upload](https://www.scribd.com/document/773959743/); the uploader highlighted answers 28 and 29 on page 3; 5 mocks |
@@ -37,7 +37,7 @@ MockExmps/eesh-english/
   _source/  build.py + data_<year>.py, which generate and validate every mock JSON
 ```
 
-`official-key.json` is Variant A's key, copied from `reference/official-papers/english/keys.json`. The key images
+`official-key.json` is Variant A's key, copied from the withdrawn papers' `english/keys.json` (then in `reference/official-papers/`). The key images
 cover all four variants of that year.
 
 ## How each mock matches its year

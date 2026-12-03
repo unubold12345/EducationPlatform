@@ -394,7 +394,7 @@ def item(skill, variant, year):
 
 
 # ---------------------------------------------------------------------------------------------------------------
-# Templates that fill four or more slots across the 21 forms (2026-11-13, finding H4 in docs/archive/reviews/2026-11-13-mock-review.md).
+# Templates that fill four or more slots across the 21 forms (2026-11-13, finding H4 in the 2026-11-13 mock review, archived in ../educationplatform-archive/docs/reviews/).
 # item() keys its versions on the variant alone, so a template used in seven slots repeated three items up to seven
 # times. These templates follow k = 3·(the template's slots so far) + variant index instead, and each has at least as
 # many versions as it has slots, so no item appears in more than three forms. Case endings are written onto the noun

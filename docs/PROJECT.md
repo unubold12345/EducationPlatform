@@ -51,7 +51,7 @@ Version **0.8** (`package.json`); next: 0.9 content audit, 1.0 real auth and pay
 - **Answers, keys, explanations and listening scripts stay on the server** until a check or a submitted result.
 - **Audio:** each recording set has its own folder, reader and route segment (Vercel's 250 MB function limit). Never overwrite a
   released recording set; add a revision.
-- **Generated content:** `MockExmps/` (offline packs, one folder per exam) and `reference/` are never served or deployed. Site
+- **Generated content:** `MockExmps/` (offline packs, one folder per exam) is never served or deployed. Site
   content is built by `scripts/build/build-*.mjs` into `assets/` (private, with keys) and `public/exam-assets/` (answer-free).
 - **Schema changes are additive.** Vercel runs `migrate deploy` on every push; a dropping migration deletes hosted data. Unused
   tables from removed features stay ([removed](./project/removed.md)).

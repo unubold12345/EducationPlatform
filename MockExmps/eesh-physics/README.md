@@ -94,7 +94,7 @@ MockExmps/eesh-physics/
 The five variants of a year share its skill sequence and Part II topics but change
 numbers, units, contexts, graphs and answer combinations: parallel forms, not five
 unrelated tests. A version (prompt and key) appears in at most three of the 60 papers
-(finding H4 in `docs/archive/reviews/2026-11-13-mock-review.md`); `generate.py` stops if that fails.
+(finding H4 in the 2026-11-13 mock review, archived in `../educationplatform-archive/docs/reviews/`); `generate.py` stops if that fails.
 
 ## JSON schema
 

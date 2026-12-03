@@ -65,7 +65,7 @@ note that the tasks are not official material and give no official score was rem
 `artifacts/design-backups/design-backup-2026-11-20-exams/restore.ps1`. `/exams/sat` and `/exams/ielts` collect
 their six mocks. `/exams/eesh` is the ЭЕШ hub: subject tabs (`?subject=math|physics|english`) and dense
 year rows with five variants per year. The retired `/exams/eesh-math` route and the first four Mathematics
-mocks (`eesh-math-01`–`04`) return 404; their files are kept unserved in `reference/retired-site-mocks/eesh-math/`.
+mocks (`eesh-math-01`–`04`) return 404; their files are archived outside the repository (`../educationplatform-archive/retired-site-mocks/`).
 Homepage and program links open the hub; individual mock briefings link back to their subject tab. Existing
 saved attempts and purchases remain readable.
 `/workspace/plans` (moved from `/plans`, which redirects) is a comparison-first pricing page inside the Workspace that guests

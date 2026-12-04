@@ -33,6 +33,9 @@ stopping): [assessments](../assessments.md).
   passed. Whisper's known false positives: native numbers heard as digits, loanwords written in Latin letters, the 예요/에요
   spelling, a dropped leading «네» and the shared «물이에요?» example. Run the generator with `-X utf8` when its output goes
   to a file (the console code page cannot print Hangul). No person has listened to the tracks.
+- 2026-12-04 (Claude Code, Fable 5.2): TOPIK Ⅱ form 02 items 43–44 said the route two ways («수천 킬로미터» in the
+  script, over 10,000 km in the facts); the line now says «만 킬로미터가 넘는 여정 전체가», `generate-topik-audio.py
+  --only=topik2-mock-02` re-recorded Part 4 (one new take, Whisper hears it), other parts byte-identical.
 - Practice mode, the practice assistant and the review coach (`topik` chat subject) get pictures and charts as text
   (`topik/describe.ts`). Tests: `tests/topik.test.mjs`, browser group `topik` (`tests/topik_smoke.py`).
 - Content: Claude Code (Opus 5.5) and Claude subagents. Forms 01–03 were solved blind twice by a separate checker from a

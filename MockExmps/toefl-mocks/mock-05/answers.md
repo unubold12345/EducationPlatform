@@ -168,7 +168,7 @@
 
 **30. B** (function) In the older picture the buildings 'look as if they might slide off the wall'; in the later one 'you feel you could walk into the room'. She then asks 'So what changed?' and answers that painters 'didn't simply get better at drawing. They learned a system.'
 
-**31. C** (inference) In the older painting 'the most important figure is huge, even though he's standing at the back', whereas under perspective 'the farther away an object is, the smaller you paint it'. The rules were written down only a century later.
+**31. C** (inference) In the older painting 'the most important figure is huge, even though he's standing at the back', whereas under perspective 'the farther away an object is, the smaller you paint it'. The rules of perspective were worked out and written down only in the following century.
 
 **32. A** (detail) Parallel lines 'seem to come together as they move away from you. In a painting, they meet at a single spot called the vanishing point.'
 

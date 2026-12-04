@@ -108,7 +108,7 @@
       },
       {
        "kind": "gap",
-       "prompt": "After days of strong ______, the bridge sometimes retained heat longer than the reference site.",
+       "prompt": "After a day of strong ______, the bridge sometimes retained heat longer than the reference site.",
        "answers": [
         "sunlight"
        ],
@@ -253,7 +253,7 @@
         "Its published caption was definitely written before the event took place.",
         "It shows that the gate was never normally used by workers or visitors.",
         "It belonged to an unrelated job on the same roll.",
-        "It shows an ordinary activity at a moment of interruption."
+        "It was taken at a moment when the ordinary use of the gate had stopped."
        ],
        "answer": 3,
        "explanation": "B догол мөрт хэвлэгдсэн зураг нь хаалгыг ердийн ашиглалт түр зогссон агшинд авсныг харуулдаг гэж Восс дүгнэсэн боловч зураг хуурамч гэж батлаагүй.",
@@ -357,9 +357,9 @@
       },
       {
        "kind": "tfng",
-       "prompt": "All the files of undisputed applications discussed by the author had been removed from the organisation’s archive.",
+       "prompt": "Organisations are legally required to keep the files of undisputed applications for a fixed period.",
        "answer": 2,
-       "explanation": "E догол мөрт маргаангүй өргөдлийн файлыг зарим тохиолдолд хаядаг гэж ярьсан боловч бүгдийг нь архиваас устгасан гэж хэлээгүй."
+       "explanation": "E догол мөрт маргаангүй өргөдлийн файлыг хаяж болдог гэж дурдсан боловч тэдгээрийг тодорхой хугацаанд хадгалахыг хуулиар шаарддаг эсэхийг огт хэлээгүй."
       }
      ]
     },

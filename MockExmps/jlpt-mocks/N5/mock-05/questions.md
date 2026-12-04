@@ -358,7 +358,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 
 お知らせを 見て、しつもんに こたえてください。
 
-> しゅうがくりょこう（２がつ１０か）
+> しゅうがくりょこう（２がつ とおか）
 > ７：３０　がっこうに あつまる
 > ８：００　バスで でる
 > １０：３０　ゆきまつりを みる
@@ -366,7 +366,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 > １５：００　バスで かえる
 > おべんとうは いりません。てぶくろを もってきて ください。
 
-**G22**　リンさんは なにを もって いきますか。
+**G22**　がくせいは なにを もって いきますか。
 
 1. なにも いりません
 2. おべんとう
@@ -490,7 +490,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 
 1　2　3 （音声で 聞きます）
 
-**L17**　ともだちが パーティーに さそいました。でも、いけません。なんと いいますか。
+**L17**　ともだちが パーティーに さそって くれました。でも、いけません。なんと いいますか。
 
 1　2　3 （音声で 聞きます）
 

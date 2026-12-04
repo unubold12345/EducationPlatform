@@ -29,7 +29,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **V17: 4** — はし — You cross (わたる) a bridge.
 - **V18: 3** — フォーク — Steak is eaten with a knife and fork.
 
-- **V19: 4** — わたしの りょうりは とても おいしいです。 — Someone good at cooking makes tasty food.
+- **V19: 4** — わたしは おいしい りょうりを つくります。 — Someone good at cooking makes tasty food.
 - **V20: 3** — よるは いつも ９じに ねます。 — まいばん means every night.
 - **V21: 2** — あには まいにち しごとが たくさん あります。 — Busy means having a lot of work.
 

@@ -1313,7 +1313,7 @@
             "まちがえる"
           ],
           "answerDisplay": "1. まちがえる",
-          "explanation": "Dictionary verb + ことがある expresses an occurrence; 最初は makes it habitual in the past.",
+          "explanation": "Dictionary verb + ことがある expresses an occurrence; 最初は … よく ありました shows it often happened at first.",
           "passage": "先月から 喫茶店で アルバイトを しています。最初（さいしょ）は 注文（ちゅうもん）を 【1】ことが よく ありました。でも、先輩（せんぱい）が やさしく 【2】ので、今は 一人でも できます。来週から 新しい 人が 入ります。今度は わたしが 教えて 【3】と 思います。教える 前に、自分でも 仕事の やり方を 【4】つもりです。"
         },
         {
@@ -1434,7 +1434,7 @@
           "prompt": "ホテルについて 正しいのは どれですか。",
           "options": [
             "海は 見えません。",
-            "朝ご飯は 自分たちで 用意します。",
+            "朝ご飯は ホテルで 食べません。",
             "駅の すぐ となりです。",
             "前日（ぜんじつ）でも 無料（むりょう）で キャンセルできます。"
           ],
@@ -1445,9 +1445,9 @@
             "4"
           ],
           "answers": [
-            "朝ご飯は 自分たちで 用意します。"
+            "朝ご飯は ホテルで 食べません。"
           ],
-          "answerDisplay": "2. 朝ご飯は 自分たちで 用意します。",
+          "answerDisplay": "2. 朝ご飯は ホテルで 食べません。",
           "explanation": "Breakfast is not included, so they plan to eat at a nearby shop.",
           "passage": "ミラさん、旅行の ホテルを 予約（よやく）しました。駅から 少し 遠いですが、海が 見えます。朝ご飯は ついていないので、近くの 店で 食べましょう。キャンセルは 三日前まで 無料（むりょう）です。ケン"
         },
@@ -1736,7 +1736,7 @@
             "読み終わった 二冊"
           ],
           "answerDisplay": "3. 読み終わった 二冊",
-          "explanation": "She permits him to keep the unfinished book and return the other two.",
+          "explanation": "She asks him to return the two finished books first; the unfinished one can come later.",
           "listening": {
             "part": 1,
             "script": "話を 聞いてください。\n女：借りていた 本、全部 返してください。男：一冊だけ、まだ 読み終わっていなくて。女：では、読み終わった 二冊を 先に お願いします。\n男の人は 何を 返しますか。"

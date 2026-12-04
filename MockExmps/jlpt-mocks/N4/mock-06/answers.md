@@ -85,7 +85,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 ## L · Listening · 35 minutes · 28 questions
 
 - **L01: 3** — 茶色（ちゃいろ） — Black is like his old bag and white gets dirty.
-- **L02: 2** — あさっての 夜７時ごろ — She is out tomorrow and chooses seven the next evening.
+- **L02: 2** — あさっての 夜７時ごろ — She is out tomorrow and chooses seven in the evening of the day after tomorrow.
 - **L03: 2** — くつを ぬぐ — At the entrance the shoes come off first.
 - **L04: 1** — ９時半 — Nine is too early and ten arrives too late.
 - **L05: 3** — はし — Sweets are heavy and a handkerchief was given before.
@@ -93,10 +93,10 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **L07: 4** — 銀行で お金を かえる — The bank is closed tomorrow, so she goes now.
 - **L08: 3** — バス — He follows her advice and takes the bus.
 
-- **L09: 4** — 日本の 家族の 生活を 知りたかったから — The dormitory was cheaper.
+- **L09: 4** — 日本の 家族の 生活を 知りたかったから — The dormitory is cheaper, but she wanted to get to know the life of a Japanese family.
 - **L10: 2** — 朝の 電車が 込（こ）んでいること — Food and people are fine; the trains are the problem.
 - **L11: 2** — 四泊五日（よんぱくいつか） — Leaving a day earlier adds a night.
-- **L12: 1** — 店員（てんいん）が いろいろ 教えて くれるから — Prices are the same elsewhere.
+- **L12: 1** — 店員（てんいん）が いろいろ 教えて くれるから — The prices are about the same as elsewhere; he goes there because the staff explain many things.
 - **L13: 1** — 四人 — Parents and two children; the grandmother lives elsewhere.
 - **L14: 3** — 姉に あげる — Returning it costs postage.
 - **L15: 2** — 着物（きもの）を 着て 町を 歩く こと — Walking the town in a kimono is what she most wants.

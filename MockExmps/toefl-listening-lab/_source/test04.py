@@ -244,7 +244,7 @@ ROUTER = [
               "It grows too large.",
               "A", "detail",
               "Кактус арчлахад амар ч олон цаг шууд нарны гэрэл шаарддаг. Цонх нь тоосгон хана руу харсан өрөөнд кактус "
-              "аажмаар «өлсөж» үхнэ гэж худалдагч хэлсэн. Ойр ойрхон услах шаардлагатай нь ойм.",
+              "аажмаар «өлсөж» үхнэ гэж худалдагч хэлсэн. Ойр ойрхон услах шаардлагатай нь ойм (fern).",
               "They're easy, but they need hours of direct sun."),
             q("What does the customer mean when he says, \"That's more my speed\"?",
               "The plant suits his habits.",

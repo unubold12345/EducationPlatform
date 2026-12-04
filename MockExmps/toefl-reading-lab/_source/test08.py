@@ -191,8 +191,8 @@ Drop-off and pickup rules:
                   "At 12:30 p.m.",
                   "At 9:00 a.m.",
                   "A", "inference",
-                  "9:30-д D, B бүлэг усанд сэлж, C, A бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа "
-                  "солих тул C бүлэг 11:00-д усанд орно. 9:30 бол D, B бүлгийн цаг тул B буруу.",
+                  "9:30-д A, B бүлэг усанд сэлж, C, D бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа "
+                  "солих тул C бүлэг 11:00-д усанд орно. 9:30 бол A, B бүлгийн цаг тул B буруу.",
                   "11:00 a.m. Groups switch activities"),
                 q("What must a parent do when bringing a child to camp in the morning?",
                   "Show the child's photo ID",

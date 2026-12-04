@@ -1201,11 +1201,11 @@
               "script": "男：会費は 千円で、お茶と お菓子が つきます。昼ご飯は 各自で 用意してください。道具は 無料で かします。",
               "choices": [
                 "お茶",
-                "道具（どうぐ）の 使用",
+                "飲み物",
                 "お菓子",
                 "昼ご飯"
               ],
-              "explanation": "Participants must provide their own lunch.",
+              "explanation": "Tea and sweets come with the fee and tools are lent free; participants must bring their own lunch.",
               "id": "N4-01-L14",
               "number": 14,
               "rawMarks": 1,
@@ -1329,16 +1329,16 @@
               "script": "女：窓を 閉めても かまいませんか。",
               "choices": [
                 "ええ、窓に なります。",
-                "ええ、お願いします。",
+                "ええ、どうぞ。",
                 "ええ、閉めましたか。"
               ],
-              "explanation": "Agree to her request to close the window.",
+              "explanation": "She asks whether she may close the window; «どうぞ» gives permission.",
               "id": "N4-01-L21",
               "number": 21,
               "rawMarks": 1,
               "answer": 2,
               "delivery": "spoken-options",
-              "examinerReadout": "女：窓を 閉めても かまいませんか。\n1。ええ、窓に なります。\n2。ええ、お願いします。\n3。ええ、閉めましたか。"
+              "examinerReadout": "女：窓を 閉めても かまいませんか。\n1。ええ、窓に なります。\n2。ええ、どうぞ。\n3。ええ、閉めましたか。"
             },
             {
               "prompt": "（返事を えらんでください。）",

@@ -139,7 +139,7 @@ Keep this file from candidates. Follow the timing protocol in ../../ADMINISTRATI
 
 女：窓を 閉めても かまいませんか。
 1。ええ、窓に なります。
-2。ええ、お願いします。
+2。ええ、どうぞ。
 3。ええ、閉めましたか。
 
 ### L22 · quick-response

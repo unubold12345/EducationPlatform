@@ -75,7 +75,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **L04: 2** — セーターと ぼうし — He wears the coat; the sweater and hat go in the bag.
 - **L05: 4** — ほんや — The bookshop closes soon, so she goes there first.
 - **L06: 2** — うどん — He wants something warm but not spicy.
-- **L07: 1** — らいしゅうの どようび — Sunday is sold out, so she takes next Saturday.
+- **L07: 1** — らいしゅうの どようび — This Saturday does not suit her and Sunday is sold out, so she takes next Saturday.
 
 - **L08: 3** — いもうとと びょういんへ いったから — He was not ill; he took his sister to hospital.
 - **L09: 4** — はれ — Snow in the morning, sunny in the afternoon.

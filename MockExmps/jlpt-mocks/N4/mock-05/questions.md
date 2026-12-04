@@ -402,7 +402,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 **G22**　あしたの 練習（れんしゅう）に ついて 正しいのは どれですか。
 
 1. 体育館（たいいくかん）で します。
-2. 雨で ありません。
+2. あしたは ありません。
 3. 時間が 変わります。
 4. ほかの クラブと します。
 
@@ -512,9 +512,9 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 
 **L05**
 
-1. ２千５百円
+1. 二千五百円
 2. 千五百円
-3. ２千円
+3. 二千円
 4. 千円
 
 **L06**

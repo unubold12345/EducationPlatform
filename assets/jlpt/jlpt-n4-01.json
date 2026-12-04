@@ -2052,7 +2052,7 @@
           "prompt": "音声の質問に答えてください。",
           "options": [
             "お茶",
-            "道具（どうぐ）の 使用",
+            "飲み物",
             "お菓子",
             "昼ご飯"
           ],
@@ -2066,7 +2066,7 @@
             "昼ご飯"
           ],
           "answerDisplay": "4. 昼ご飯",
-          "explanation": "Participants must provide their own lunch.",
+          "explanation": "Tea and sweets come with the fee and tools are lent free; participants must bring their own lunch.",
           "listening": {
             "part": 2,
             "script": "会費に 含まれ（ふくまれ）ていないものは 何ですか。\n男：会費は 千円で、お茶と お菓子が つきます。昼ご飯は 各自で 用意してください。道具は 無料で かします。\n会費に 含まれ（ふくまれ）ていないものは 何ですか。"
@@ -2263,11 +2263,11 @@
           "answers": [
             "2"
           ],
-          "answerDisplay": "2. ええ、お願いします。",
-          "explanation": "Agree to her request to close the window.",
+          "answerDisplay": "2. ええ、どうぞ。",
+          "explanation": "She asks whether she may close the window; «どうぞ» gives permission.",
           "listening": {
             "part": 4,
-            "script": "女：窓を 閉めても かまいませんか。\n1。ええ、窓に なります。\n2。ええ、お願いします。\n3。ええ、閉めましたか。"
+            "script": "女：窓を 閉めても かまいませんか。\n1。ええ、窓に なります。\n2。ええ、どうぞ。\n3。ええ、閉めましたか。"
           }
         },
         {

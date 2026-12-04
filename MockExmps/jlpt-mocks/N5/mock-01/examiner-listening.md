@@ -14,7 +14,7 @@ Keep this file from candidates. Follow the timing protocol in ../../ADMINISTRATI
 
 話を 聞いてください。
 ナレーター：みせで はなしています。女：パンを ２つと、ぎゅうにゅうを おねがいします。男：たまごは？ 女：まだ ありますから、いりません。
-おとこのひとは なにを かいますか。
+おんなのひとは なにを かいますか。
 
 ### L02 · task-comprehension
 
@@ -73,13 +73,13 @@ Keep this file from candidates. Follow the timing protocol in ../../ADMINISTRATI
 ### L11 · key-points
 
 バスは なんじに きますか。
-男：バスは 10じですか。女：いいえ、10じ15ふんです。あと ５ふんですね。
+男：バスは 10じですか。女：いいえ、10じ15ふんです。
 バスは なんじに きますか。
 
 ### L12 · key-points
 
 おんなのひとの たんじょうびは いつですか。
-男：たんじょうびは ５がつですか。女：あねは ５がつですが、わたしは ６がつ３かです。
+男：たんじょうびは ５がつですか。女：あねは ５がつですが、わたしは ６がつ みっかです。
 おんなのひとの たんじょうびは いつですか。
 
 ### L13 · key-points

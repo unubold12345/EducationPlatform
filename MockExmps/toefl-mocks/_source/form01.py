@@ -57,7 +57,7 @@ Housing Office
               "On one of the new racks in the bike room",
               "B", "inference",
               "'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no "
-              "roof.' The room is closed and the new racks are not ready until Thursday."),
+              "roof.' The room is closed through Wednesday, March 11, so on Tuesday the bike cannot be inside it."),
         ],
     },
     {
@@ -484,9 +484,9 @@ LISTENING_ROUTER = [
         "The one upstairs is more reliable.",
         "Thanks, I'll use it after you finish.",
         "I'd love some jam on my toast.",
-        "That's why I always use this one.",
-        "A", "The speaker complains about a machine, and the reply points to a better one. 'That's why I always "
-             "use this one' gives a problem as a reason to choose the printer."),
+        "That's why I use it for everything.",
+        "A", "The speaker complains about a machine, and the reply points to a better one. 'That's why I use it for "
+             "everything' gives a fault as a reason to choose the faulty printer."),
     lcr("M-AU", "Do you want to get lunch before the lecture or after?",
         "Yes, that sounds good to me.",
         "I had lunch after the lecture yesterday.",
@@ -1052,7 +1052,7 @@ LISTENING_UPPER = [
             q("What does the speaker imply about places at the lecture?",
               "Even in the bigger room, some who want one may not get one.",
               "Everyone who signed up must claim theirs again by Wednesday.",
-              "They will go first to the people on the waiting list.",
+              "They are now only for the people on the waiting list.",
               "There are now more of them than people who wish to come.",
               "A", "inference",
               "The event moves to 'the larger auditorium', yet a seat that is given up 'can be offered to "

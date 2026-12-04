@@ -98,7 +98,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **L11: 1** — ９時半 — The new opening time next month is 9:30.
 - **L12: 4** — 写真を 見て 絵を かくこと — His current enjoyment is painting from photographs.
 - **L13: 4** — 大きな 声で 話せるか — She worries about voice volume in public, not content.
-- **L14: 4** — 昼ご飯 — Participants must provide their own lunch.
+- **L14: 4** — 昼ご飯 — Tea and sweets come with the fee and tools are lent free; participants must bring their own lunch.
 - **L15: 2** — ３年半 — Two years plus one and a half years equals three and a half.
 
 - **L16: 1** — 半分 持ちましょうか。 — ましょうか offers help.
@@ -107,7 +107,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **L19: 3** — ここでの 電話は やめていただけますか。 — Politely ask the person to stop a prohibited call.
 - **L20: 1** — もう少し 大きいものに かえていただけますか。 — Request exchanging for a larger size.
 
-- **L21: 2** — ええ、お願いします。 — Agree to her request to close the window.
+- **L21: 2** — ええ、どうぞ。 — She asks whether she may close the window; «どうぞ» gives permission.
 - **L22: 2** — いいえ、今 来たところです。 — Reassure the late arrival that you have just arrived.
 - **L23: 3** — ええ、ちょっと 貸してください。 — Accept the request and ask for the document.
 - **L24: 3** — ええ、晴れると いいですね。 — A hope for fine weather responds naturally to anticipation.

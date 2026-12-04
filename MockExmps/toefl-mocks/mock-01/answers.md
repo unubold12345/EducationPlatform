@@ -26,7 +26,7 @@
 
 **21. C** (purpose) The room 'will be closed' while new racks are installed, and residents are told: 'Please remove your bicycle by Sunday evening.' The new racks go in the room, not behind the building.
 
-**22. B** (inference) 'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed and the new racks are not ready until Thursday.
+**22. B** (inference) 'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed through Wednesday, March 11, so on Tuesday the bike cannot be inside it.
 
 **23. C** (purpose) The Night Garden is 'temporarily out of stock', and the store asks him to 'let us know which option you prefer'. Nothing has been removed, and waiting is 'at no extra shipping cost'.
 
@@ -128,7 +128,7 @@
 
 **10. C** "Shouldn't we let Professor Lee know we'll be late?" The speaker suggests telling the professor; 'I emailed her' says it has been done. The first reply turns the message around (she told me), and the last is about another week.
 
-**11. A** "This printer jams every time I use it." The speaker complains about a machine, and the reply points to a better one. 'That's why I always use this one' gives a problem as a reason to choose the printer.
+**11. A** "This printer jams every time I use it." The speaker complains about a machine, and the reply points to a better one. 'That's why I use it for everything' gives a fault as a reason to choose the faulty printer.
 
 **12. C** "Do you want to get lunch before the lecture or after?" An either/or question needs a choice, not 'yes'. 'After' chooses and gives a reason; the reply about yesterday is in the wrong tense.
 

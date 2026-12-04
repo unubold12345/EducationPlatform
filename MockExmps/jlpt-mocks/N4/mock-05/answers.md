@@ -71,7 +71,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **G20: 1** — 帰って いきました — The visitor went off (away from the writer): ていく.
 - **G21: 1** — したい — 来年 calls for a wish: したいと思います.
 
-- **G22: 2** — 雨で ありません。 — Tomorrow's practice is cancelled because of rain.
+- **G22: 2** — あしたは ありません。 — Tomorrow's practice is cancelled because of rain.
 - **G23: 2** — 飲み物 — Gloves and bags are provided; bring your own drink.
 - **G24: 4** — 弟が 試合（しあい）に 出られるか チームに 聞く こと — Ken asks John to check with the team about his brother.
 
@@ -84,11 +84,11 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 
 ## L · Listening · 35 minutes · 28 questions
 
-- **L01: 3** — くつと 水 — The team provides uniforms.
+- **L01: 3** — くつと 水 — The team provides the uniform, so he brings his own shoes and water.
 - **L02: 4** — ９時15分 — She will go a little before the 9:30 briefing.
 - **L03: 3** — 公園の テニスコート — The ground is closed and the gym is in use.
 - **L04: 1** — 看板（かんばん）を かける — The sign goes up before the chairs.
-- **L05: 3** — ２千円 — 500 yen for members plus 1,500 for the T-shirt.
+- **L05: 3** — 二千円 — 500 yen for members plus 1,500 for the T-shirt.
 - **L06: 3** — ヨガ — Swimming has no evening class.
 - **L07: 3** — 木曜と 土曜の 午前 — She works on Tuesdays and can only do Saturday mornings.
 - **L08: 2** — 子どもたちの 案内 — Reception is covered, so he guides the children.

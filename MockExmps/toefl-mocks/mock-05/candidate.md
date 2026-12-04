@@ -616,7 +616,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** Lines that are parallel in reality come together.
    - **B** Objects far from the viewer are shown full size.
-   - **C** The most important figure is placed.
+   - **C** The most important figure is placed there.
    - **D** The painting begins to look like an open window.
 
 ## Listening Module 2 - Lower

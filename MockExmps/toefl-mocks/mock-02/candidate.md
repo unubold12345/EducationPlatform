@@ -345,7 +345,7 @@ Read an academic passage.
 
 **50.** What does the "gap in the record" suggest about Wrangham's proposal?
 
-   - **A** The date it gives for the first cooking lacks firm support.
+   - **A** The early start it proposes for cooking lacks firm support.
    - **B** It has been disproved, since Homo erectus ate food raw.
    - **C** It places the first hearths before the brain began to grow.
    - **D** Most researchers now deny that cooking shaped the body.
@@ -531,7 +531,7 @@ Listen to the speaker. Choose the best response.
    - **C** To announce that a stop is closing for good
    - **D** To warn riders that buses will come less often
 
-**22.** What should a passenger who is going to the Arts Center do next week?
+**22.** What should a passenger who is going to the Arts Center do while the road work lasts?
 
    - **A** Wait for the shuttle on Hillcrest Road
    - **B** Get off on Mill Street and walk

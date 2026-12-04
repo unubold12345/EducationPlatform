@@ -421,7 +421,7 @@ READING_UPPER = [
               "'Wild chimpanzees spend several hours a day simply chewing'; cooking 'freed early humans from "
               "this burden'. The chimpanzees show the price of eating everything raw."),
             q('What does the "gap in the record" suggest about Wrangham\'s proposal?',
-              "The date it gives for the first cooking lacks firm support.",
+              "The early start it proposes for cooking lacks firm support.",
               "It has been disproved, since Homo erectus ate food raw.",
               "It places the first hearths before the brain began to grow.",
               "Most researchers now deny that cooking shaped the body.",
@@ -689,7 +689,7 @@ LISTENING_ROUTER = [
               "B", "purpose",
               "'The Blue Line shuttle will follow a different route because Hillcrest Road is being repaired', "
               "and 'the road work should last about six weeks'. Buses 'will still come every fifteen minutes'."),
-            q("What should a passenger who is going to the Arts Center do next week?",
+            q("What should a passenger who is going to the Arts Center do while the road work lasts?",
               "Wait for the shuttle on Hillcrest Road",
               "Get off on Mill Street and walk",
               "Take a different shuttle line",

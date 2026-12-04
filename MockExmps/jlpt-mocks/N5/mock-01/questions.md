@@ -460,10 +460,10 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 
 **L12**
 
-1. ５がつ３か
-2. ６がつ８か
-3. ６がつ３か
-4. ５がつ８か
+1. ５がつ みっか
+2. ６がつ ようか
+3. ６がつ みっか
+4. ５がつ ようか
 
 **L13**
 

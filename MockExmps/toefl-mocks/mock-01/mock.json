@@ -110,7 +110,7 @@
             ],
             "answer": "B",
             "kind": "inference",
-            "why": "'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed and the new racks are not ready until Thursday.",
+            "why": "'Any bikes left in the room will be moved to the outdoor racks behind the building, which have no roof.' The room is closed through Wednesday, March 11, so on Tuesday the bike cannot be inside it.",
             "number": 22
           }
         ]
@@ -680,10 +680,10 @@
           "The one upstairs is more reliable.",
           "Thanks, I'll use it after you finish.",
           "I'd love some jam on my toast.",
-          "That's why I always use this one."
+          "That's why I use it for everything."
         ],
         "answer": "A",
-        "why": "The speaker complains about a machine, and the reply points to a better one. 'That's why I always use this one' gives a problem as a reason to choose the printer.",
+        "why": "The speaker complains about a machine, and the reply points to a better one. 'That's why I use it for everything' gives a fault as a reason to choose the faulty printer.",
         "number": 11
       },
       {
@@ -1574,7 +1574,7 @@
             "options": [
               "Even in the bigger room, some who want one may not get one.",
               "Everyone who signed up must claim theirs again by Wednesday.",
-              "They will go first to the people on the waiting list.",
+              "They are now only for the people on the waiting list.",
               "There are now more of them than people who wish to come."
             ],
             "answer": "A",

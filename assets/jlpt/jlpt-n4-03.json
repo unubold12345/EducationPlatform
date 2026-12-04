@@ -1166,7 +1166,7 @@
           "kind": "choice",
           "points": 1,
           "groupId": "jlpt-g-1",
-          "prompt": "この 料理は 少し から（　）ます。",
+          "prompt": "この くつは 少し 大き（　）ます。",
           "options": [
             "すぎ",
             "すぎて",
@@ -1183,7 +1183,7 @@
             "すぎ"
           ],
           "answerDisplay": "1. すぎ",
-          "explanation": "Adjective stem + すぎます means excessively spicy."
+          "explanation": "Adjective stem + すぎます means too big."
         },
         {
           "id": "N4-03-G14",

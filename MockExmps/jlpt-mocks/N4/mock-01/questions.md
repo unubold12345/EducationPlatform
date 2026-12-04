@@ -580,7 +580,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 **L14**
 
 1. お茶
-2. 道具（どうぐ）の 使用
+2. 飲み物
 3. お菓子
 4. 昼ご飯
 

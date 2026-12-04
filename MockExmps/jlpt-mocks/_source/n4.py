@@ -87,7 +87,7 @@ choices('''
 店の 新しい 開店時間は 何時ですか。|ナレーター：来月から 開店時間が ９時半に なります。今月は これまでどおり 10時です。閉店時間は ８時で 変わりません。|９時半|10時|８時|９時|The new opening time next month is 9:30.
 男の人は 何を するのが 好きですか。|女：写真を とるのが 趣味ですか。男：前は そうでした。今は とった 写真を 見ながら 絵を かくのが 楽しいです。|写真を 見て 絵を かくこと|新しい カメラを 買うこと|写真展を 開くこと|旅行の 本を 読むこと|His current enjoyment is painting from photographs.
 女の人は 何が 心配ですか。|男：発表の 内容は できましたか。女：はい。でも、人の 前だと 声が 小さく なってしまうんです。内容より それが 心配で。|大きな 声で 話せるか|内容が 正しいか|時間に 間に合うか|しりょうが 足りるか|She worries about voice volume in public, not content.
-会費に 含まれていないものは 何ですか。|男：会費は 千円で、お茶と お菓子が つきます。昼ご飯は 各自で 用意してください。道具は 無料で かします。|昼ご飯|お茶|お菓子|道具の 使用|Participants must provide their own lunch.
+会費に 含まれていないものは 何ですか。|男：会費は 千円で、お茶と お菓子が つきます。昼ご飯は 各自で 用意してください。道具は 無料で かします。|昼ご飯|お茶|お菓子|飲み物|Tea and sweets come with the fee and tools are lent free; participants must bring their own lunch.
 女の人は どのくらい 日本に 住んでいますか。|男：日本は もう ３年ですか。女：いえ、学生として ２年、卒業してから １年半です。|３年半|３年|２年半|１年半|Two years plus one and a half years equals three and a half.
 '''),utterance=listening('''
 友だちが 重い 箱を 運んでいます。手伝いたいです。何と 言いますか。|ナレーター：友だちが 重い 箱を 運んでいます。手伝いたいです。|半分 持ちましょうか。|もっと 重くしてください。|自分で 持ってください。|ましょうか offers help.
@@ -96,7 +96,7 @@ choices('''
 図書館で 電話している 人に 注意します。何と 言いますか。|ナレーター：図書館では 電話が 禁止されています。|ここでの 電話は やめていただけますか。|ここで 電話していただけますか。|電話を かけてあげましょうか。|Politely ask the person to stop a prohibited call.
 店で 買った 服の サイズを 変えたいです。何と 言いますか。|ナレーター：買った 服が 小さすぎました。店員に 話します。|もう少し 大きいものに かえていただけますか。|もう少し 小さいものを 着ていますか。|同じ 大きさを 着てください。|Request exchanging for a larger size.
 '''),quick=listening('''
-（返事を えらんでください。）|女：窓を 閉めても かまいませんか。|ええ、お願いします。|ええ、閉めましたか。|ええ、窓に なります。|Agree to her request to close the window.
+（返事を えらんでください。）|女：窓を 閉めても かまいませんか。|ええ、どうぞ。|ええ、閉めましたか。|ええ、窓に なります。|She asks whether she may close the window; «どうぞ» gives permission.
 （返事を えらんでください。）|男：お待たせして すみません。|いいえ、今 来たところです。|いいえ、まだ 来ません。|いいえ、待たせてください。|Reassure the late arrival that you have just arrived.
 （返事を えらんでください。）|女：この 書類、見ていただけますか。|ええ、ちょっと 貸してください。|ええ、見ていただきました。|ええ、見ないでください。|Accept the request and ask for the document.
 （返事を えらんでください。）|男：明日の 試合、楽しみですね。|ええ、晴れると いいですね。|ええ、楽しみでは いけません。|ええ、昨日 行きましょう。|A hope for fine weather responds naturally to anticipation.
@@ -159,14 +159,14 @@ choices('''
 この 機械は|ボタンを/押す/だけで/動く|ので 便利です。|ボタンを押すだけで means simply by pressing a button.
 駅で|友だちに/会う/約束を/した|のを 忘れていました。|友だちに会う modifies 約束; 約束をした is made a promise.
 '''),text=reading('''先月から 喫茶店で アルバイトを しています。最初は 注文を 【1】ことが よく ありました。でも、先輩が やさしく 【2】ので、今は 一人でも できます。来週から 新しい 人が 入ります。今度は わたしが 教えて 【3】と 思います。教える 前に、自分でも 仕事の やり方を 【4】つもりです。''','''
-【1】|まちがえる|まちがえて|まちがえ|まちがえたら|Dictionary verb + ことがある expresses an occurrence; 最初は makes it habitual in the past.
+【1】|まちがえる|まちがえて|まちがえ|まちがえたら|Dictionary verb + ことがある expresses an occurrence; 最初は … よく ありました shows it often happened at first.
 【2】|教えてくれた|教えてあげた|教えさせた|教えておいたか|The senior kindly taught the speaker: くれた.
 【3】|あげよう|もらおう|くれよう|いただこう|The speaker intends to give help to the newcomer.
 【4】|確認する|確認して|確認し|確認したら|Dictionary form precedes つもり.
 '''),short=[reading('''マンションの 皆さまへ。エレベーターの 点検を 火曜日の 10時から 12時まで 行います。その 間は 階段を ご利用ください。大きな 荷物を 運ぶ 予定の 方は、この 時間を 避けてください。''','''
 火曜日の 11時には どう しなければ なりませんか。|階段を 使います。|エレベーターを 使います。|必ず 家に います。|荷物を 運びます。|The lift is unavailable during the inspection; stairs must be used.
 '''),reading('''ミラさん、旅行の ホテルを 予約しました。駅から 少し 遠いですが、海が 見えます。朝ご飯は ついていないので、近くの 店で 食べましょう。キャンセルは 三日前まで 無料です。ケン''','''
-ホテルについて 正しいのは どれですか。|朝ご飯は 自分たちで 用意します。|駅の すぐ となりです。|海は 見えません。|前日でも 無料で キャンセルできます。|Breakfast is not included, so they plan to eat at a nearby shop.
+ホテルについて 正しいのは どれですか。|朝ご飯は ホテルで 食べません。|駅の すぐ となりです。|海は 見えません。|前日でも 無料で キャンセルできます。|Breakfast is not included, so they plan to eat at a nearby shop.
 '''),reading('''明日の 面接は ３時からです。受付には 15分前までに お越しください。履歴書は すでに 受け取っていますので、持参する 必要は ありません。身分証明書を お持ちください。''','''
 面接を 受ける 人は どうすれば いいですか。|２時45分までに 身分証明書を 持って 受付へ 行く|３時15分に 履歴書を 持って 行く|３時に 何も 持たずに 行く|２時45分に 履歴書だけを 持って 行く|Arrive by 2:45 with identification; the CV has already been received.
 ''')],medium=reading('''わたしは 去年まで、旅行の ときは 有名な 場所を たくさん 見ることが 大切だと 思っていました。朝から 夜まで 予定を 入れて、いつも 急いでいました。写真は たくさん とれましたが、帰ると とても 疲れていました。今年は 友だちと 小さな 町へ 二泊の 旅行を しました。見学する 場所は 一日に 一つだけに して、ほかの 時間は 自由に しました。二日目の 午後、雨が ふってきたので、近くの 喫茶店に 入りました。そこで 店の 人に 町の 昔の 話を 聞きました。予定には なかった 時間でしたが、今回の 旅行で いちばん 心に 残っています。もちろん 有名な 場所を 見るのも 楽しいです。でも、次の 旅行でも 予定を 入れすぎないように したいです。ゆっくりする 時間が あると、その 場所を もっと よく 知ることが できると 思うからです。''','''
@@ -179,7 +179,7 @@ choices('''
 '''),task=listening('''
 男の人は 最初に 何を しますか。|女：コピーを 20枚 お願いします。男：この しりょうですね。女：あ、その前に、最後の ページの 日付を 直してください。|日付を 直す|20枚 コピーする|しりょうを 配る|最後の ページを 捨てる|The correction must happen before copying.
 女の人は 何時に 店へ 行きますか。|女：２時に 行けば いいですか。男：その 時間は 配達で いません。３時には 戻りますが、３時半に 来てもらえますか。女：わかりました。|３時半|２時|３時|２時半|The agreed visit is 3:30, after the man's return.
-男の人は 何を 返しますか。|女：借りていた 本、全部 返してください。男：一冊だけ、まだ 読み終わっていなくて。女：では、読み終わった 二冊を 先に お願いします。|読み終わった 二冊|三冊 全部|読んでいない 一冊|何も 返さない|She permits him to keep the unfinished book and return the other two.
+男の人は 何を 返しますか。|女：借りていた 本、全部 返してください。男：一冊だけ、まだ 読み終わっていなくて。女：では、読み終わった 二冊を 先に お願いします。|読み終わった 二冊|三冊 全部|読んでいない 一冊|何も 返さない|She asks him to return the two finished books first; the unfinished one can come later.
 女の人は どうやって 空港へ 行きますか。|男：電車は 台風で とまっています。女：バスは？ 男：空港行きは 動いていますよ。女：じゃ、それに します。|バス|電車|タクシー|自分の 車|Airport buses still run despite the train suspension.
 男の人は どの 写真を 送りますか。|女：全員が 写っている 写真を 送って。男：海の 写真？ 女：あれは ミカさんが いないよ。山の 前の 写真なら 全員 いる。男：わかった。|山の 前の 写真|海の 写真|ミカさんだけの 写真|町の 写真|The mountain photo includes everyone.
 女の人は つぎに 何を しますか。|男：申込書は 書けましたか。女：はい。お金も 今 はらいますか。男：お金は 当日です。今日は この 箱に 申込書を 入れてください。|申込書を 箱に 入れる|お金を はらう|申込書を 書き始める|当日まで 持ち帰る|Today's required action is submitting the completed form.
@@ -256,7 +256,7 @@ choices('''
 この 部屋は 静か（　） 勉強できます。|なら|でもが|だったを|ようを|な-adjective + なら introduces a condition.
 机の 上に 置いた はず（　）、かぎが ありません。|なのに|なので|ならば|になって|はずなのに expresses an expectation contradicted by reality.
 毎朝 走る（　）に しました。|こと|もの|ため|ような|ことにする expresses a personal decision.
-この 料理は 少し から（　）ます。|すぎ|すぎる|すぎた|すぎて|Adjective stem + すぎます means excessively spicy.
+この くつは 少し 大き（　）ます。|すぎ|すぎる|すぎた|すぎて|Adjective stem + すぎます means too big.
 '''),order=order('''
 わたしは|母に/教えて/もらった/料理|を 作りました。|母に教えてもらった modifies 料理.
 明日の|会議で/使う/ことに/なっている|へやを 調べます。|使うことになっている describes the room scheduled for use.

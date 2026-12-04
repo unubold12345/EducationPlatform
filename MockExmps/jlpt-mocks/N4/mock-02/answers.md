@@ -66,13 +66,13 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **G17: 3** — 約束（やくそく）を — 友だちに会う modifies 約束; 約束をした is made a promise.
   Full sentence: 駅で友だちに 会う 約束（やくそく）を したのを 忘れていました。
 
-- **G18: 1** — まちがえる — Dictionary verb + ことがある expresses an occurrence; 最初は makes it habitual in the past.
+- **G18: 1** — まちがえる — Dictionary verb + ことがある expresses an occurrence; 最初は … よく ありました shows it often happened at first.
 - **G19: 1** — 教えてくれた — The senior kindly taught the speaker: くれた.
 - **G20: 3** — あげよう — The speaker intends to give help to the newcomer.
 - **G21: 3** — 確認（かくにん）する — Dictionary form precedes つもり.
 
 - **G22: 4** — 階段（かいだん）を 使います。 — The lift is unavailable during the inspection; stairs must be used.
-- **G23: 2** — 朝ご飯は 自分たちで 用意します。 — Breakfast is not included, so they plan to eat at a nearby shop.
+- **G23: 2** — 朝ご飯は ホテルで 食べません。 — Breakfast is not included, so they plan to eat at a nearby shop.
 - **G24: 4** — ２時45分までに 身分証明書（みぶんしょうめいしょ）を 持って 受付（うけつけ）へ 行く — Arrive by 2:45 with identification; the CV has already been received.
 
 - **G25: 4** — たくさんの 場所を 急いで 見ていました。 — The narrator packed the schedule with famous sites and rushed.
@@ -86,7 +86,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 
 - **L01: 1** — 日付を 直す — The correction must happen before copying.
 - **L02: 3** — ３時半 — The agreed visit is 3:30, after the man's return.
-- **L03: 3** — 読み終わった 二冊 — She permits him to keep the unfinished book and return the other two.
+- **L03: 3** — 読み終わった 二冊 — She asks him to return the two finished books first; the unfinished one can come later.
 - **L04: 4** — バス — Airport buses still run despite the train suspension.
 - **L05: 2** — 山の 前の 写真 — The mountain photo includes everyone.
 - **L06: 1** — 申込書（もうしこみしょ）を 箱に 入れる — Today's required action is submitting the completed form.

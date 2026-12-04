@@ -55,7 +55,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **G10: 2** — なら — な-adjective + なら introduces a condition.
 - **G11: 1** — なのに — はずなのに expresses an expectation contradicted by reality.
 - **G12: 4** — こと — ことにする expresses a personal decision.
-- **G13: 1** — すぎ — Adjective stem + すぎます means excessively spicy.
+- **G13: 1** — すぎ — Adjective stem + すぎます means too big.
 
 - **G14: 4** — もらった — 母に教えてもらった modifies 料理.
   Full sentence: わたしは母に 教えて もらった 料理を 作りました。

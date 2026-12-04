@@ -428,7 +428,7 @@ Listen to the speaker. Choose the best response.
    - **A** The one upstairs is more reliable.
    - **B** Thanks, I'll use it after you finish.
    - **C** I'd love some jam on my toast.
-   - **D** That's why I always use this one.
+   - **D** That's why I use it for everything.
 
 **12.** *(recording)*
 
@@ -804,7 +804,7 @@ Listen to the speaker. Choose the best response.
 
    - **A** Even in the bigger room, some who want one may not get one.
    - **B** Everyone who signed up must claim theirs again by Wednesday.
-   - **C** They will go first to the people on the waiting list.
+   - **C** They are now only for the people on the waiting list.
    - **D** There are now more of them than people who wish to come.
 
 ### Listen to an Academic Talk (Questions 40-43)

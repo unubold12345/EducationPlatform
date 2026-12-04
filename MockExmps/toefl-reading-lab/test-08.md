@@ -164,7 +164,7 @@ Drop-off and pickup rules:
    B. At 9:30 a.m.
    C. At 12:30 p.m.
    D. At 9:00 a.m.
-   *inference* · 9:30-д D, B бүлэг усанд сэлж, C, A бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол D, B бүлгийн цаг тул B буруу. · «11:00 a.m. Groups switch activities»
+   *inference* · 9:30-д A, B бүлэг усанд сэлж, C, D бүлэг гар урлал хийнэ. 11:00 цагт бүлгүүд үйл ажиллагаагаа солих тул C бүлэг 11:00-д усанд орно. 9:30 бол A, B бүлгийн цаг тул B буруу. · «11:00 a.m. Groups switch activities»
 
 29. What must a parent do when bringing a child to camp in the morning?
    A. Show the child's photo ID

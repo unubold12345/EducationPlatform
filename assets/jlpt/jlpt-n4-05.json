@@ -1407,7 +1407,7 @@
           "prompt": "あしたの 練習（れんしゅう）に ついて 正しいのは どれですか。",
           "options": [
             "体育館（たいいくかん）で します。",
-            "雨で ありません。",
+            "あしたは ありません。",
             "時間が 変わります。",
             "ほかの クラブと します。"
           ],
@@ -1418,9 +1418,9 @@
             "4"
           ],
           "answers": [
-            "雨で ありません。"
+            "あしたは ありません。"
           ],
-          "answerDisplay": "2. 雨で ありません。",
+          "answerDisplay": "2. あしたは ありません。",
           "explanation": "Tomorrow's practice is cancelled because of rain.",
           "passage": "テニス部の 皆さんへ　あしたの 練習（れんしゅう）は 雨の ため 中止（ちゅうし）です。体育館（たいいくかん）は ほかの クラブが 使うので、使えません。次の 練習（れんしゅう）は 金曜日です。ラケットを 忘れないで ください。キャプテン 山本"
         },
@@ -1676,7 +1676,7 @@
             "くつと 水"
           ],
           "answerDisplay": "3. くつと 水",
-          "explanation": "The team provides uniforms.",
+          "explanation": "The team provides the uniform, so he brings his own shoes and water.",
           "listening": {
             "part": 1,
             "script": "話を 聞いてください。\nナレーター：女の人と 男の人が 話しています。男の人は 試合の 日に 何を 持っていきますか。女：あしたの 試合、ユニフォームは チームが 用意するから、いらないよ。男：くつは？ 女：くつは 自分のを 持ってきて。あと、水は 会場でも 買えるけど、高いから 持ってきたほうが いいよ。男：わかった。\n男の人は 試合（しあい）の 日に 何を 持っていきますか。"
@@ -1781,9 +1781,9 @@
           "groupId": "jlpt-l-1",
           "prompt": "音声の質問に答えてください。",
           "options": [
-            "２千５百円",
+            "二千五百円",
             "千五百円",
-            "２千円",
+            "二千円",
             "千円"
           ],
           "optionLabels": [
@@ -1793,9 +1793,9 @@
             "4"
           ],
           "answers": [
-            "２千円"
+            "二千円"
           ],
-          "answerDisplay": "3. ２千円",
+          "answerDisplay": "3. 二千円",
           "explanation": "500 yen for members plus 1,500 for the T-shirt.",
           "listening": {
             "part": 1,

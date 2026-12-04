@@ -823,7 +823,7 @@
               "prompt": "あしたの 練習（れんしゅう）に ついて 正しいのは どれですか。",
               "choices": [
                 "体育館（たいいくかん）で します。",
-                "雨で ありません。",
+                "あしたは ありません。",
                 "時間が 変わります。",
                 "ほかの クラブと します。"
               ],
@@ -977,7 +977,7 @@
                 "くつと 水",
                 "ユニフォームと 水"
               ],
-              "explanation": "The team provides uniforms.",
+              "explanation": "The team provides the uniform, so he brings his own shoes and water.",
               "id": "N4-05-L01",
               "number": 1,
               "rawMarks": 1,
@@ -1040,9 +1040,9 @@
               "prompt": "男の人は いくら はらいますか。",
               "script": "ナレーター：受付で 男の人と 女の人が 話しています。男の人は いくら はらいますか。男：マラソン大会に 申し込みたいんですが。女：参加費は 千円です。でも、会員の 方は 半分です。男：会員です。あ、Tシャツも 買えますか。女：はい、千五百円です。男：じゃあ、それも お願いします。",
               "choices": [
-                "２千５百円",
+                "二千五百円",
                 "千五百円",
-                "２千円",
+                "二千円",
                 "千円"
               ],
               "explanation": "500 yen for members plus 1,500 for the T-shirt.",

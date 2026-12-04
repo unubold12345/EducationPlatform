@@ -99,7 +99,7 @@ def build(program_dir):
             "女：まえは でんしゃでしたが、いまは じてんしゃです。あめの ひは バスで いきます。\n男：きょうは はれですね。\n女：ええ。\n"
             "おんなのひとは きょう なにで かいしゃへ いきますか。",
             "She cycles now and takes the bus only on rainy days. Today is fine, so she cycles.")
-    m.heard(["５がつ１５にち", "５がつ２５にち", "４がつ２５にち", "５がつ５か"], 2,
+    m.heard(["５がつ１５にち", "５がつ２５にち", "４がつ２５にち", "５がつ いつか"], 2,
             "おとこのひとの たんじょうびは いつですか。\n女：たなかさんの たんじょうびは なんがつですか。\n男：５がつです。\n女：５がつの なんにちですか。\n"
             "男：１５にちです。あ、ちがいます。１５にちは あにの たんじょうびです。わたしは ２５にちです。\nおとこのひとの たんじょうびは いつですか。",
             "He corrects himself: the 15th is his brother's birthday; his is 25 May.")

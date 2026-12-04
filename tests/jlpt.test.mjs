@@ -75,7 +75,18 @@ test('Japanese tracks per audio revision match authored scripts, hashes, item ti
    assert.ok(manifest.parts.reduce((sum,p)=>sum+p.seconds,0)<(meta.level==='N5'?1800:2100));
    assert.equal(audioSetOf(meta.slug,revision),revision===1?'base':'jlpt');
    for(const part of manifest.parts){
-    assert.equal(hash(stable(offline.sections[2].groups[part.part-1])),part.scriptSha256);
+    // Revision 1 is frozen. Its N5 form 01 Part 1 still asks what the man buys; the script and revision 2 were corrected
+    // on 2026-12-04 to ask about the woman, who places the order.
+    // Revision 1 of N4 form 01 Part 4 also stays as recorded: item 21's reply was «ええ、お願いします。» until 2026-12-04.
+    const authored=stable(offline.sections[2].groups[part.part-1]);
+    const rev1Wording={'jlpt-n4-01:4':[['ええ、どうぞ。','ええ、お願いします。'],['She asks whether she may close the window; «どうぞ» gives permission.','Agree to her request to close the window.']],
+     // Printed option and explanations reworded 2026-12-04; nothing heard changed.
+     'jlpt-n4-01:2':[['飲み物','道具（どうぐ）の 使用'],['Tea and sweets come with the fee and tools are lent free; participants must bring their own lunch.','Participants must provide their own lunch.']],
+     'jlpt-n5-01:2':[['６がつ みっか','６がつ３か'],['５がつ みっか','５がつ３か'],['６がつ ようか','６がつ８か'],['５がつ ようか','５がつ８か'],['女：いいえ、10じ15ふんです。','女：いいえ、10じ15ふんです。あと ５ふんですね。']],
+     'jlpt-n5-02:3':[['ともだちの おもい かばんを もって あげたいです。なんと','ともだちの かばんを もちたいです。なんと']],
+     'jlpt-n4-02:1':[['She asks him to return the two finished books first; the unfinished one can come later.','She permits him to keep the unfinished book and return the other two.']]};
+    const script=revision===1?(rev1Wording[`${meta.slug}:${part.part}`]??[]).reduce((text,[now,then])=>text.replaceAll(now,then),authored):authored;
+    assert.equal(hash(revision===1&&meta.slug==='jlpt-n5-01'&&part.part===1?script.replaceAll('おんなのひとは なにを かいますか。','おとこのひとは なにを かいますか。'):script),part.scriptSha256);
     const filename=listeningFile(meta.slug,part.part,revision);assert.equal(filename,part.file);
     assert.ok(existsSync(folder+'/'+filename));assert.equal(hash(readFileSync(folder+'/'+filename)),part.sha256);
     for(const [id,range] of Object.entries(part.questions)){assert.ok(range.end>range.start);assert.ok(range.end<part.seconds);assert.deepEqual(jlptQuestionAudio(meta.slug,id,revision),{...range,part:part.part});}

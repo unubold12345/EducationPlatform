@@ -830,11 +830,11 @@ LISTENING_ROUTER = [
               "C", "inference",
               "In the older painting 'the most important figure is huge, even though he's standing at the "
               "back', whereas under perspective 'the farther away an object is, the smaller you paint it'. The "
-              "rules were written down only a century later."),
+              "rules of perspective were worked out and written down only in the following century."),
             q("According to the professor, what happens at the vanishing point of a painting?",
               "Lines that are parallel in reality come together.",
               "Objects far from the viewer are shown full size.",
-              "The most important figure is placed.",
+              "The most important figure is placed there.",
               "The painting begins to look like an open window.",
               "A", "detail",
               "Parallel lines 'seem to come together as they move away from you. In a painting, they meet at a "

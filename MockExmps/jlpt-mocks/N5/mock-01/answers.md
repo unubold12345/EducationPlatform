@@ -81,7 +81,7 @@ One point per correct response; zero for wrong or blank. Report raw totals only.
 - **L09: 1** — つくえの うえ — The man's correction places the cat on the desk.
 - **L10: 2** — ミルクだけ — He asks for milk only.
 - **L11: 2** — 10じ15ふん — The stated arrival is 10:15.
-- **L12: 3** — ６がつ３か — Her own birthday is June 3; May refers to her sister.
+- **L12: 3** — ６がつ みっか — Her own birthday is June 3; May refers to her sister.
 - **L13: 2** — てんきが いいから — He chooses to walk because the weather is good.
 
 - **L14: 1** — えんぴつを かして ください。 — かしてください asks to borrow; かえしてください asks for a return.

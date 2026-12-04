@@ -111,7 +111,7 @@ Keep this file from candidates. Follow the timing protocol in ../../ADMINISTRATI
 
 ### L17 · verbal-expressions
 
-ナレーター：ともだちが あしたの パーティーに さそいました。でも、いけません。
+ナレーター：ともだちが あしたの パーティーに さそって くれました。でも、いけません。
 1。いいですね。いきましょう。
 2。ごめんなさい。あしたは ちょっと…。
 3。どうぞ よろしく。

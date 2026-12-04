@@ -320,7 +320,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 3. ような
 4. こと
 
-**G13**　この 料理は 少し から（　）ます。
+**G13**　この くつは 少し 大き（　）ます。
 
 1. すぎ
 2. すぎて

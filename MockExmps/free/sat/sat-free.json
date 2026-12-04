@@ -202,7 +202,7 @@
           "kind": "choice",
           "prompt": "Which choice best describes data from the table that support the researcher's conclusion?",
           "options": [
-            "Group W studied the fewest hours each week and had the lowest average score.",
+            "Group W studied the fewest hours each week but had the highest average score.",
             "Group X studied six hours each week and had an average score of 74.",
             "Group Z studied the most hours each week but had a lower average score than Group Y.",
             "Every group studied at least four hours each week and averaged above 60."
@@ -210,7 +210,7 @@
           "answers": [
             "Group Z studied the most hours each week but had a lower average score than Group Y."
           ],
-          "explanation": "The second half of the conclusion needs the top-study group (Z, 10 hours) to score below another group: Y scored 81 and Z scored 79. The choice about Group W supports only the first half.",
+          "explanation": "The second half of the conclusion needs the top-study group (Z, 10 hours) to score below another group: Y scored 81 and Z scored 79. The choice about Group W misreads the table: Group W had the lowest average score.",
           "passage": "A researcher recorded the average weekly study time and the average score on a final test for four groups of students.\n\nGroup | Weekly study (hours) | Average score\nW | 4 | 68\nX | 6 | 74\nY | 8 | 81\nZ | 10 | 79\n\nThe researcher concluded that scores generally rose with study time but that the group that studied most did not have the highest average score."
         },
         {

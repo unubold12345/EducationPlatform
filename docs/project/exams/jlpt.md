@@ -29,6 +29,24 @@ stopping): [assessments](../assessments.md).
   exactly), with speech-only kana for what misaki misreads (digits before counters, 一日, 箱, 階, 重そう, 泊/匹); then
   `generate-jlpt-audio-v2.py --forms 4,5,6` adds the narrator and tracks and merges the timing catalogue.
   `audio-files.ts` serves revision 2 to every attempt on a form that has no revision 1.
+- 2026-12-04 (Claude Code, Fable 5.2): N5 form 01 L01 asked what the man buys although the woman orders. The pack and
+  revision 2 now ask about the woman: the new narrator line (same reference, seed and pace, cached like every other) was
+  spliced into `jlpt-n5-01-part-1.mp3` in place of the old one, the track encoded again and later timings moved 0.18 s,
+  because the Kokoro take cache in the system temp folder is gone, so the generator cannot rebuild forms 01–03 until
+  `generate-jlpt-audio.py` refills it. Whisper hears the new question. Revision 1 keeps its recording (`tests/jlpt.test.mjs`).
+  The same day N5 form 05 L17 was reworded («さそって くれました»; the invited person was missing) and its narrator line
+  spliced into `jlpt-n5-05-part-3.mp3` the same way (later timings moved 0.10 s; Whisper hears it). Workshop N5 listening
+  test 01 item 23 got a new wrong option («はい、かさですよ。», the old «あ、わたしです。» also worked as a reply), recorded
+  and validated by its own pipeline.
+  N4 form 01 L21: the keyed reply to «窓を 閉めても かまいませんか» is «ええ、どうぞ。» (was «ええ、お願いします。», flagged
+  three times); its narrator line was spliced into `jlpt-n4-01-part-4.mp3` (later timings moved −0.44 s, Whisper hears it).
+  Revision 1 keeps the old reply (`tests/jlpt.test.mjs`).
+  Ninth re-read: N5 form 01 L11 lost the woman's «あと ５ふんですね» (it made the man's «10じですか» odd): the sentence was cut
+  out of `jlpt-n5-01-part-2.mp3` (later timings moved −1.65 s, Whisper hears the item without it). Printed options,
+  prompts and explanations reworded with nothing heard changed (kana dates «みっか / ようか», N4 01 L14 option «飲み物»,
+  N5 02 «おもい かばんを もって あげたい») are mapped back for revision 1 by `rev1Wording` in `tests/jlpt.test.mjs`;
+  revision 2 manifests got new script hashes only. Workshop N5 listening 02 showed the raw `{１ぴき=いっぴき}` speech
+  markup (the built JSON keeps markup; `speech.py` already reads `１ぴき`), so the markup was removed.
 - Timed sitting layout (2026-11-19, owner-picked "answer-sheet sidebar"; `jlpt/section.tsx`, `jlpt.css`): the runner hands
   JLPT its clock, save status and stop button and drops the shared toolbar, meta row and footer. Left: section title,
   問題N heading with instructions, the question page (reading passages sticky beside their questions when the column is

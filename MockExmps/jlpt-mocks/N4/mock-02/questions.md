@@ -411,7 +411,7 @@ N5 uses mostly kana. Parenthetical readings support less basic kanji in N4 gramm
 **G23**　ホテルについて 正しいのは どれですか。
 
 1. 海は 見えません。
-2. 朝ご飯は 自分たちで 用意します。
+2. 朝ご飯は ホテルで 食べません。
 3. 駅の すぐ となりです。
 4. 前日（ぜんじつ）でも 無料（むりょう）で キャンセルできます。
 

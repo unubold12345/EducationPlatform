@@ -263,7 +263,7 @@
    B. It needs watering more often than a busy student can manage.
    C. It is the most expensive plant in the nursery.
    D. It grows too large.
-   *detail* · Кактус арчлахад амар ч олон цаг шууд нарны гэрэл шаарддаг. Цонх нь тоосгон хана руу харсан өрөөнд кактус аажмаар «өлсөж» үхнэ гэж худалдагч хэлсэн. Ойр ойрхон услах шаардлагатай нь ойм. · «They're easy, but they need hours of direct sun.»
+   *detail* · Кактус арчлахад амар ч олон цаг шууд нарны гэрэл шаарддаг. Цонх нь тоосгон хана руу харсан өрөөнд кактус аажмаар «өлсөж» үхнэ гэж худалдагч хэлсэн. Ойр ойрхон услах шаардлагатай нь ойм (fern). · «They're easy, but they need hours of direct sun.»
 
 20. What does the customer mean when he says, "That's more my speed"?
    A. The plant suits his habits. ✓

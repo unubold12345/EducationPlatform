@@ -90,11 +90,15 @@ with sync_playwright() as p:
  for index,href in enumerate(['/labs/toefl-speaking','/labs/toefl-writing','/labs/toefl-listening','/labs/toefl-reading','/labs/grammar?exam=toefl','/labs/english-words?exam=toefl','/labs/pace/toefl','/labs/library','/labs/progress?exam=toefl']):expect(fp.locator('.workshop-tile').nth(index)).to_have_attribute('href',href)
  assert fp.get_by_text('N5 үгсийн сан').count()==0 and fp.get_by_text('Speaking Lab').count()==0,'TOEFL tab shows only TOEFL'
  fp.screenshot(path=str(ART/'workshop-toefl-tab.png'),full_page=True)
- # TOEFL speaking and writing need the TOEFL plan (owner 2026-11-23): a free account gets the locked panel, and the
- # report and review routes refuse it before anything is held.
- for path,title in [('/labs/toefl-speaking','TOEFL ярих дадлага'),('/labs/toefl-writing','TOEFL бичих студи')]:
-  fp.goto(BASE+path);expect(fp.get_by_role('heading',name=title)).to_be_visible()
-  expect(fp.get_by_text('TOEFL Basic, TOEFL Pro багцад багтана')).to_be_visible();assert fp.get_by_text('Listen and Repeat').count()==0 and fp.get_by_text('Build a Sentence').count()==0,path
+ # TOEFL speaking needs the TOEFL plan (owner 2026-11-23): a free account gets the locked panel, and the report route
+ # refuses it before anything is held. The writing studio gives a free account Email and Discussion only (owner
+ # 2026-12-04): no Build a Sentence tab, and none of its sentences in the page.
+ fp.goto(BASE+'/labs/toefl-speaking');expect(fp.get_by_role('heading',name='TOEFL ярих дадлага')).to_be_visible()
+ expect(fp.get_by_text('TOEFL Basic, TOEFL Pro багцад багтана')).to_be_visible();assert fp.get_by_text('Listen and Repeat').count()==0
+ fp.goto(BASE+'/labs/toefl-writing');fp.wait_for_load_state('networkidle')
+ tabs=fp.get_by_role('tablist',name='Бичгийн төрөл').get_by_role('tab');expect(tabs).to_have_count(2)
+ expect(tabs.nth(0)).to_contain_text('Email');expect(tabs.nth(0)).to_have_attribute('aria-selected','true');expect(tabs.nth(1)).to_contain_text('Discussion')
+ assert fp.get_by_text('Build a Sentence').count()==0 and 'I still need to add the final graph' not in fp.content(),'no Build a Sentence for a free account'
  interview={'topic':'commuting','language':'mn','answers':[{'question':1,'transcript':'I usually study at the library because it is quiet and I can focus on my work there for many hours every day.','seconds':30}]}
  assert free.request.post(BASE+'/api/labs/toefl-speaking',headers=ORIGIN,data=interview).status==403
  # IELTS listening and reading (owner 2026-11-23): only Test 1 and the first sample are free; the rest are listed, locked.
@@ -109,7 +113,7 @@ with sync_playwright() as p:
  for drill in ['test-2-part-1','test-5-part-3','test-10-part-4']:assert free.request.get(BASE+'/listening-lab/'+drill+'.mp3').status==403,drill
  assert free.request.get(BASE+'/listening-lab/t1-breakfast.mp3').status==404,'the synthetic tests are gone'
  guest=browser.new_context();assert guest.request.get(BASE+'/listening-lab/test-2-part-1.mp3').status==401,'signed out';guest.close()
- fp.goto(BASE+'/labs/ielts-reading');expect(fp.locator('button[data-sample]')).to_have_count(1);expect(fp.locator('a[data-sample-locked]')).to_have_count(4)
+ fp.goto(BASE+'/labs/ielts-reading');expect(fp.locator('button[data-sample]')).to_have_count(1);expect(fp.locator('a[data-sample-locked]')).to_have_count(14)
  assert free.request.patch(BASE+'/api/labs/ielts-reading/samples/takhi',headers=ORIGIN,data={'action':'retry','attempts':0}).status==403
  # A free account sees the mocks with their briefing links, not the lab pages.
  fp.goto(BASE+'/labs/toefl-listening');expect(fp.locator('a[data-mock^="toefl-"]')).to_have_count(9)
@@ -127,7 +131,7 @@ with sync_playwright() as p:
  ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[data-mock^="toefl-"]')).to_have_count(9)
  assert ep.locator('a[href^="/labs/mock/"]').count()==0,'IELTS Basic does not open the TOEFL mocks'
  ep.goto(BASE+'/labs/ielts-reading');expect(ep.locator('a[href^="/labs/mock/reading/ielts-"]').first).to_be_visible()
- expect(ep.locator('button[data-sample]')).to_have_count(5);expect(ep.locator('a[data-sample-locked]')).to_have_count(0)
+ expect(ep.locator('button[data-sample]')).to_have_count(15);expect(ep.locator('a[data-sample-locked]')).to_have_count(0)
  ep.goto(BASE+'/labs/ielts-listening');expect(ep.locator('[data-locked] [data-test]')).to_have_count(0);ep.locator('[data-test="2"]').click();expect(ep.locator('[data-drill^="test-2-"]')).to_have_count(4)
  for drill in ['test-2-part-1','test-10-part-4']:
   audio=english.request.get(BASE+'/listening-lab/'+drill+'.mp3');assert audio.status==200 and audio.headers['content-type']=='audio/mpeg',drill

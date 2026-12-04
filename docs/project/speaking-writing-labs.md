@@ -181,7 +181,7 @@ section under the studio (`expert-client.tsx`, `expert.module.css`) sends the cu
 ### TOEFL Essay Studio and TOEFL Speaking (2026-11-19)
 
 Owner request: make the IELTS Workshop's writing and speaking suitable for TOEFL users too. The Workshop's TOEFL tab now has
-four tiles in the IELTS order: speaking, writing, listening, reading (`workspace/workshop/page.tsx`, `is-four`). Both pages
+four lab tiles first, in the IELTS order: speaking, writing, listening, reading (`workspace/workshop/page.tsx`, `is-four`). Both pages
 share the Speaking Lab pilot switch, sign-in, the open-sitting block and the credit prices. Practice content is original: no
 sentence or question repeats the nine TOEFL mocks.
 - Access (owner 2026-11-23, "speaking and writing are free, fix it"): both pages need a plan that opens the TOEFL Workshop

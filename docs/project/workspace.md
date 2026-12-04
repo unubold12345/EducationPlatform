@@ -35,7 +35,7 @@ Part of the [project guide](../PROJECT.md).
   and the note under the grid names the plans (`.workshop-note`); `tests/language_decks_smoke.py` checks there are no badges.
   Tile titles (`.wsp .workshop-tile-body h2`) and the Workspace home's exam card titles (`.wsp-card > strong`) are weight
   700 since 2026-11-27 (owner: "a little bit" heavier than 650).
-- Workshop tabs (2026-11-19; SAT added 2026-11-20): IELTS, TOEFL, SAT, JLPT, HSK, TOPIK, ЭЕШ (`WORKSHOP_EXAMS`). The TOEFL tab has four tiles: `/labs/toefl-speaking` and
+- Workshop tabs (2026-11-19; SAT added 2026-11-20): IELTS, TOEFL, SAT, JLPT, HSK, TOPIK, ЭЕШ (`WORKSHOP_EXAMS`). The TOEFL tab starts with four lab tiles (grammar, words, time management, library and progress follow): `/labs/toefl-speaking` and
   `/labs/toefl-writing` (TOEFL tasks on the Speaking Lab and Essay Studio, [labs](./speaking-writing-labs.md)), then
   `/labs/toefl-listening` and `/labs/toefl-reading`, lists of the nine TOEFL mocks' listening or reading; JLPT/HSK/TOPIK tabs add the reading tile (AI texts plus the
   mocks' reading) and, for HSK and TOPIK, a writing tile (`/labs/writing/<exam>`). A lab card opens `/labs/mock/<skill>/<slug>`, the
@@ -45,7 +45,7 @@ Part of the [project guide](../PROJECT.md).
 - ЭЕШ tab (2026-11-20): five subject tiles to `/labs/eesh/<subject>` (format and topic changes by year, recurring topics,
   weak topics, topic drill, 2027 forecast), under the Workshop tab; see [eesh-workshop](./eesh-workshop.md).
 - SAT tab (2026-11-20): seven tiles to `/labs/sat-*` (R&W and Math labs, grammar, transitions, Desmos, pacing, score
-  planner) and the SAT Pro drill tile; see [sat-workshop](./sat-workshop.md).
+  planner), then the words, library and progress tiles (the SAT Pro drill opens from progress); see [sat-workshop](./sat-workshop.md).
 - Book library (2026-11-23, owner request): the IELTS, TOEFL and SAT tabs end with a «Номын сан» tile («Pro · Өөрийн ном»), all
   to `/labs/library`: a Pro student's own books, with a page per book and per part. It renders under the Workshop tab; there is
   no rail tab. See [reading-lab](./reading-lab.md).

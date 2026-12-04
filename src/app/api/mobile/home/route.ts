@@ -43,7 +43,7 @@ export async function GET(request: Request) {
         ...(speakingLabEnabled() ? [{ href: "/labs/ielts-speaking", label: "Ярианы хамтрагч", detail: "AI-тай IELTS Speaking", icon: "mic" }] : []),
         ...(writingLabEnabled() ? [{ href: "/labs/ielts-writing", label: "Эссэ студи", detail: "AI засвар, band тооцоо", icon: "pen" }] : []),
         ...(listeningLabEnabled() ? [{ href: "/labs/ielts-listening", label: "Сонсгол лаб", detail: "Part 1–4, давтан сонсох", icon: "sound" }] : []),
-        ...(readingLabEnabled() ? [{ href: "/labs/ielts-reading", label: "Унших лаб", detail: "5 жишээ, өөрийн файлаас", icon: "book" }] : []),
+        ...(readingLabEnabled() ? [{ href: "/labs/ielts-reading", label: "Унших лаб", detail: "15 жишээ, өөрийн файлаас", icon: "book" }] : []),
       ],
       recent: {
         count: recent.count,

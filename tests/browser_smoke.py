@@ -20,6 +20,10 @@ with sync_playwright() as p:
     expect(page.locator(".home-hero-facts dt")).to_have_text(["Mock", "Дүн", "ЭЕШ", "Workspace"])
     assert page.locator("html").get_attribute("lang") == "mn"
     page.screenshot(path=str(artifacts / "homepage-desktop.png"), full_page=True)
+    # The Lexlab card left the homepage 2026-12-04 (owner); the programme list keeps it.
+    expect(page.locator('.lawtest')).to_have_count(0)
+    assert page.goto(BASE + "/programs").status == 200
+    page.wait_for_load_state("networkidle")
     expect(page.get_by_role("link", name="Lexlab-ийн эрх үзэх")).to_have_attribute("href", "https://lexlab.site/plan")
     expect(page.locator('#lawtest-title')).to_have_text('Lexlab')
     original_theme = page.locator('html').get_attribute('data-theme')
@@ -27,11 +31,13 @@ with sync_playwright() as p:
         page.evaluate('(theme)=>document.documentElement.dataset.theme=theme', theme)
         logo = page.locator('.lexlab-logo-'+theme)
         expect(logo).to_be_visible()
-        # The complete homepage puts this retained artwork farther down; trigger its lazy image load.
+        # The artwork may sit below the fold; trigger its lazy image load.
         logo.scroll_into_view_if_needed()
         page.wait_for_function('(theme)=>{const image=document.querySelector(".lexlab-logo-"+theme);return image.complete && image.naturalWidth>0}', arg=theme)
         page.locator('.lawtest').screenshot(path=str(artifacts/('lexlab-'+theme+'.png')))
     page.evaluate('(theme)=>document.documentElement.dataset.theme=theme', original_theme)
+    page.goto(BASE)
+    page.wait_for_load_state("networkidle")
     page.get_by_role("link", name="Хөтөлбөрүүд", exact=True).click()
     expect(page).to_have_url(BASE + "/#programs")
     expect(page.locator(".home-exam")).to_have_count(7)  # SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK

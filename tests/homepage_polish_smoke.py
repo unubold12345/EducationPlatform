@@ -19,8 +19,10 @@ with sync_playwright() as p:
         expect(page.locator('.home-exam')).to_have_count(7)
         expect(page.locator('.launch-panel a')).to_have_count(7)
         # One plan per exam (owner rule 2026-11-20): each goal lists its exams' own Basic plans.
-        expect(page.locator('.home-plan-name')).to_have_text(['ЭЕШ','SAT Basic','IELTS Basic','TOEFL Basic','JLPT','HSK','TOPIK','Үнэгүй','Нэг mock'])
-        expect(page.locator('.home-plan-price strong')).to_have_text(['₮29,900']*7+['₮0','₮10,000'])
+        expect(page.locator('.home-plan-name')).to_have_text(['ЭЕШ','SAT Basic','IELTS Basic','TOEFL Basic','JLPT','HSK','TOPIK'])
+        expect(page.locator('.home-plan-price strong')).to_have_text(['₮29,900']*7)
+        # Removed 2026-12-04 (owner): closing call to action, Lexlab card, Free / single-mock rows, payment note, Workspace photo.
+        expect(page.locator('.home-close, .lawtest, .home-plan-extra, .home-note, .home-workshop-photo')).to_have_count(0)
         expect(page.locator('.home-path-plans .home-plan-link')).to_have_count(7)
         expect(page.locator('.home-path-plans .home-plan-link').first).to_have_attribute('href','/subscribe/entrance')
         expect(page.locator('#program-jlpt')).to_contain_text('N5')
@@ -50,7 +52,7 @@ with sync_playwright() as p:
         expect(sample.locator('.home-try-verdict')).to_have_count(0)
         expect(page.locator('#program-jlpt a')).to_have_attribute('href','/exams/jlpt')
         section=page.locator('.home-lab-card[href="/labs/ielts-speaking"]')
-        page.locator('.home-workshop-photo').scroll_into_view_if_needed()
+        section.scroll_into_view_if_needed()
         # Sections no longer fade and slide in on scroll (2026-11-25).
         assert page.evaluate("window.motionLog.length") == 0
         expect(section).to_be_visible()
@@ -94,7 +96,7 @@ with sync_playwright() as p:
     expect(page.locator('.home-hero h1')).to_be_visible();expect(page.locator('.home-hero-facts')).to_be_visible();expect(page.locator('.home-lab-card[href="/labs/ielts-speaking"]')).to_be_visible()
     expect(page.locator('video, .home-compare')).to_have_count(0)
     expect(page.locator('.home-exam')).to_have_count(7)
-    expect(page.locator('.home-plan')).to_have_count(9)
+    expect(page.locator('.home-plan')).to_have_count(7)
     assert page.locator('[data-reveal]').count()>=8
     context.close();browser.close()
 print('PASS: homepage (sample question, exam structure, plans by goal; no films or limits table), reduced motion/no JS, themes/mobile, Speaking discovery/login return and Google linking UI recovery (mocked failure).')

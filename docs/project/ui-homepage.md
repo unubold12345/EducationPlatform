@@ -120,3 +120,7 @@ Part of the [project guide](../PROJECT.md).
   8,000 characters, 200 strokes / 12,000 points and 1,500 points per stroke. It never enters graded
   responses, server scoring or deadlines. SAT Math modules in one sitting share the pad; different
   attempts do not.
+
+- 2026-12-04 (Claude Code, Fable 5.2; owner screenshots): the closing call to action, the Lexlab card (kept on `/programs`), the Free and
+  single-mock rows with the pilot-payment note, and the Workspace photo left the homepage; the Workspace section is one
+  column. Restore: `artifacts/design-backups/design-backup-2026-12-04-home-trim/restore.ps1`.

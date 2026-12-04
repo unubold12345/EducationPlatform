@@ -3,10 +3,8 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { pricedPlans } from "@/modules/subscriptions/prices";
 import { FREE_MONTHLY_CREDITS } from "@/modules/credits/pricing";
-import { MOCK_PRICE_LABEL, MOCK_PURCHASE_DAYS } from "@/modules/exams/pricing";
 import { speakingLabEnabled, writingLabEnabled, listeningLabEnabled, readingLabEnabled } from "@/lib/local-pilot";
 import { HANDBOOK } from "@/modules/english-grammar/handbook";
-import { LawTestRecommendation } from "@/components/lawtest";
 import { HomeMotion } from "@/components/home-motion";
 import { HomeTry, type TryExam } from "@/components/home-try";
 import { HOME_ART_STYLE, homeArtwork } from "@/components/home-art";
@@ -17,6 +15,8 @@ import { entranceMocks } from "@/modules/exams/entrance/catalog";
 // The first screen is a sample question to answer; the rest is the exams' real structure, the Workspace, plans by goal
 // and questions. Restore the previous page: artifacts/design-backups/design-backup-2026-11-20-home/restore.ps1. The product films and
 // the plan-limits table were removed 2026-11-27 (owner); the films' media stays in public/home.
+// Removed 2026-12-04 (owner): the closing call to action, the Lexlab card (still on /programs), the Free and single-mock
+// rows with the pilot-payment note, and the Workspace photo. Restore: artifacts/design-backups/design-backup-2026-12-04-home-trim/restore.ps1.
 type Plans = Awaited<ReturnType<typeof pricedPlans>>;
 type Plan = Plans[number];
 const mnt = (value: number) => "₮" + value.toLocaleString("en-US");
@@ -80,12 +80,6 @@ export async function HomeSheet() {
       <HomeTools />
       <HomePlans plans={plans} />
       <HomeQuestions />
-
-      <section className="home-close" aria-labelledby="home-close-title" data-reveal>
-        <div><h2 id="home-close-title">Эхний mock-оо өнөөдөр өг.</h2><p>Бүртгэл үнэгүй. {freeMockTotal} хагас mock, сар бүр {FREE_MONTHLY_CREDITS} AI кредит шууд нээгдэнэ.</p></div>
-        <div className="home-close-actions"><Link className="button" href="/register">Үнэгүй бүртгүүлэх</Link><Link className="home-close-link" href="/workspace">Workspace нээх</Link></div>
-      </section>
-      <div data-reveal><LawTestRecommendation /></div>
     </HomeMotion>
   </>;
 }
@@ -109,7 +103,6 @@ function HomeTools() {
     { enabled: true, mark: "あ", title: "Ази хэлний Workshop", text: "JLPT, HSK, TOPIK: кана, pinyin, хангыль, үгс ба ханз, унших, сонсох, бичих", href: "/workspace/workshop?exam=jlpt" },
   ].filter(lab => lab.enabled);
   return <section className="home-tools" id="workspace" aria-labelledby="home-tools-heading">
-    <div className="home-workshop-photo" data-reveal><Image src={homeArtwork.workshopCover.src} alt={homeArtwork.workshopCover.alt} fill sizes="(max-width: 860px) 100vw, 40vw" /></div>
     <div className="home-tools-copy">
       <h2 id="home-tools-heading">Workspace: бэлтгэлийн бүх хэрэгсэл нэг дор</h2>
       <p className="home-tools-lead">Нэвтэрсний дараа mock, AI туслах, үгсийн сан, үр дүн чинь нэг цонхонд байна.</p>
@@ -138,7 +131,7 @@ function HomePlans({ plans }: { plans: Plans }) {
     { goal: "Ази хэл", art: homeArtwork.japaneseCover, exams: ["JLPT", "HSK", "TOPIK"], text: `JLPT, HSK, TOPIK тус бүр өөрийн багцтай: ${mocksOf("jlpt", "hsk", "topik")} mock, үгийн сан, кана, pinyin, хангыль, унших, сонсох, бичих Workshop.`, plans: pick("jlpt_basic", "hsk_basic", "topik_basic") },
   ];
   return <section className="home-paths" id="plans" aria-labelledby="home-plans-heading">
-    <header className="home-head"><h2 id="home-plans-heading">Зорилгоосоо эхэл</h2><p>Шалгалт бүр өөрийн багцтай: тухайн шалгалтын бүх mock хязгааргүй, 1 эсвэл 3 сараар. Эсвэл нэг mock-оор эхэл.</p></header>
+    <header className="home-head"><h2 id="home-plans-heading">Зорилгоосоо эхэл</h2><p>Шалгалт бүр өөрийн багцтай: тухайн шалгалтын бүх mock хязгааргүй, 1 эсвэл 3 сараар.</p></header>
     <div className="home-path-grid">{paths.map(path => <article className="home-path" key={path.goal} data-reveal>
       <div className="home-path-photo"><Image src={path.art.src} alt={path.art.alt} fill sizes="(max-width: 860px) 100vw, 33vw" /></div>
       <div className="home-path-body">
@@ -148,11 +141,6 @@ function HomePlans({ plans }: { plans: Plans }) {
         <div className="home-path-plans">{path.plans.map(plan => <PlanRow plan={plan} key={plan.program} />)}</div>
       </div>
     </article>)}</div>
-    <div className="home-plan-extra">
-      <div className="home-plan" data-program="free"><h4 className="home-plan-name">Үнэгүй</h4><p className="home-plan-price"><strong>₮0</strong><span>/ сар</span></p><p className="home-plan-what">{freeMockTotal} хагас mock, сар бүр {FREE_MONTHLY_CREDITS} AI кредит, үгсийн сан, файлаас шалгалт</p><Link className="home-plan-link" href="/register">Бүртгүүлэх</Link></div>
-      <div className="home-plan" data-program="single"><h4 className="home-plan-name">Нэг mock</h4><p className="home-plan-price"><strong>{MOCK_PRICE_LABEL}</strong><span>/ {MOCK_PURCHASE_DAYS} хоног</span></p><p className="home-plan-what">Дурын нэг mock: дахин өгөх, цаггүй дадлага багтана</p><Link className="home-plan-link" href="/exams">Шалгалт сонгох</Link></div>
-    </div>
-    <p className="home-note">Туршилтын төлбөр: бодит мөнгө суутгахгүй, автоматаар сунгахгүй.</p>
   </section>;
 }
 

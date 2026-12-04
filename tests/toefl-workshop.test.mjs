@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { examTasks, findWritingPrompt, promptBody, validWritingInput, writingExam, writingMessages, writingPrompts, writingTasks } from "../src/modules/writing-lab/contracts.ts";
 import { EXPERT_LIMITS, criterionLabel, expertMinWords, expertSystem, normalizeExpertReview, reviewExam, scoreScale, scoreText, toeflScore, validExpertInput } from "../src/modules/writing-lab/expert.ts";
-import { BUILD_SETS, buildCorrect, buildDisplay, buildTask, findBuildSet, placedBoxes, rebuiltAnswer } from "../src/modules/writing-lab/build-sentence.ts";
+import { buildCorrect, buildDisplay, buildTask, placedBoxes, rebuiltAnswer } from "../src/modules/writing-lab/build-sentence.ts";
+import { BUILD_SETS, findBuildSet } from "../src/modules/writing-lab/build-sets.ts";
 import {
   INTERVIEWS, INTERVIEW_MIN_WORDS, INTERVIEW_SECONDS, INTERVIEW_SHAPE, REPEAT_SETS, SPEAKING_WORDS_PER_SECOND, TRANSCRIPT_LIMIT, interviewMessages, normalizeInterviewReport, repeatDiff, scoreRepeat,
   parseInterviewJson, spokenSeconds, validInterviewInput,
@@ -264,14 +265,17 @@ test("the TOEFL pages reuse the labs' switches, access checks and prices", () =>
   assert.match(speakingPage, /if\(!speakingLabEnabled\(\)\)notFound\(\);/);
   assert.match(writingPage, /if\(!writingLabEnabled\(\)\)notFound\(\);/);
   assert.match(writingPage, /expertLibrary\(session\.user\.id,"toefl"\)/);
-  // Owner 2026-11-23 ("speaking and writing are free, fix it"): both pages need a plan that opens the TOEFL Workshop, and
-  // the routes behind them check it again before any credit is held.
-  for (const [page, title] of [[speakingPage, "TOEFL ярих дадлага"], [writingPage, "TOEFL бичих студи"]])
-    assert.ok(page.includes(`if(!session||!await hasExamWorkshop(session.user.id,"toefl"))return <WorkshopLocked exam="toefl" title="${title}"`), title);
-  assert.ok(writingPage.indexOf("hasExamWorkshop(session.user.id") < writingPage.indexOf("expertLibrary("), "no library read before the plan check");
+  // Owner 2026-11-23: the speaking page needs a plan that opens the TOEFL Workshop, and its route checks again before any
+  // credit is held. Owner 2026-12-04: the writing studio's Email and Discussion are open to every account (credits); Build a
+  // Sentence is sent by the server only with the plan, and its sets never sit in a browser module.
+  assert.ok(speakingPage.includes(`if(!session||!await hasExamWorkshop(session.user.id,"toefl"))return <WorkshopLocked exam="toefl" title="TOEFL ярих дадлага"`));
+  assert.match(writingPage, /<WritingStudio exam="toefl" signedIn expert=\{expert\} build=\{plan\?BUILD_SETS:null\}\/>/);
+  assert.match(writingPage, /hasExamWorkshop\(session\.user\.id,"toefl"\)/);
   const writing = text("src/modules/writing-lab/service.ts");
-  assert.match(writing, /if\(writingExam\(body\.task\)==="toefl"\)await requireExamWorkshop\(userId,"toefl","TOEFL бичих студи"\);\n await requireWritingLab\(userId\);/);
-  assert.match(writingPage, /<WritingStudio exam="toefl"/);
+  assert.doesNotMatch(writing, /requireExamWorkshop/);
+  for (const file of ["src/modules/writing-lab/client.tsx", "src/modules/writing-lab/build-client.tsx", "src/modules/writing-lab/build-sentence.ts"])
+    assert.doesNotMatch(text(file), /build-sets/, file + " must not import the sets");
+  assert.match(text("src/modules/writing-lab/client.tsx"), /\.\.\.\(toefl&&build\?\[\{key:"build" as const/);
   const route = text("src/app/api/labs/toefl-speaking/route.ts");
   assert.match(route, /checkOrigin\(request\);const user=await apiUser\(request\);/);
   const service = text("src/modules/toefl-speaking/service.ts");

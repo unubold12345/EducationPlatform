@@ -5,11 +5,11 @@ import { lockedTopic, publicTopic } from "@/modules/sat-workshop/lessons";
 import { Icon } from "@/modules/workspace/icons";
 import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards, SittingNotice, type BookStat } from "@/components/book-page";
 import { BookDone, BookPath, BookRing, BookTabs, TabButton, type PathFilter, type PathTopic } from "@/components/book-client";
-import { findHandbookTopic, freeHandbookTopic, HANDBOOK, HANDBOOK_ITEMS, type HandbookTopic } from "./handbook";
+import { findHandbookTopic, HANDBOOK, HANDBOOK_ITEMS, type HandbookTopic } from "./handbook";
 import { EXAM_NAMES, HANDBOOK_PROGRESS_STORE as STORE, usedIn, type HandbookExam, type TreeEntry } from "./handbook-shared";
 import { HandbookMock, HandbookPractice } from "./handbook-view";
 import { allMockCounts, mockCounts } from "./mock-index";
-import { grammarSitting, handbookPlans, hasEnglishPlan, topicMocks } from "./service";
+import { grammarSitting, handbookPlans, handbookScope, topicMocks, topicOpen } from "./service";
 import { grammarGroup, IELTS_USE_LABELS } from "./taxonomy";
 import styles from "@/components/book-page.module.css";
 
@@ -35,10 +35,10 @@ export type HandbookData = Awaited<ReturnType<typeof loadHandbook>>;
 export async function loadHandbook({ topic: asked, exam, path }: { topic: unknown; exam: HandbookExam | null; path: string }) {
   const session = await getSession(), userId = session?.user.id;
   const sitting = userId ? await grammarSitting(userId) : null;
-  const plan = userId ? await hasEnglishPlan(userId) : false;
+  const scope = userId ? await handbookScope(userId) : null;
   const counts = allMockCounts();
   const entries: TreeEntry[] = HANDBOOK.map(topic => ({
-    ...lockedTopic(topic), group: topic.meta.group, level: topic.meta.level, open: plan || freeHandbookTopic(topic.id),
+    ...lockedTopic(topic), group: topic.meta.group, level: topic.meta.level, open: topicOpen(scope, topic.id),
     mocks: counts[topic.id] ?? { eesh: 0, sat: 0, toefl: 0 }, ielts: topic.meta.ielts ?? [],
   }));
   // Without a topic, the first one this exam uses (the first topic overall otherwise).
@@ -49,7 +49,7 @@ export async function loadHandbook({ topic: asked, exam, path }: { topic: unknow
   const query = (id: string) => `${path}?topic=${id}${exam && path === "/labs/grammar" ? `&exam=${exam}` : ""}`;
   return {
     signedIn: Boolean(session), sitting, entries, topic: found.topic, entry, index: found.index, exam, path,
-    open: entry.open, mocks, plans: handbookPlans(), plansHref: PLANS_HREF[exam ?? "all"],
+    open: entry.open, mocks, plans: handbookPlans(found.topic.id), plansHref: PLANS_HREF[exam ?? "all"],
     loginHref: "/login?next=" + encodeURIComponent(query(found.topic.id)),
     prev: HANDBOOK[found.index - 1] ? { href: query(HANDBOOK[found.index - 1].id), title: HANDBOOK[found.index - 1].title } : null,
     next: HANDBOOK[found.index + 1] ? { href: query(HANDBOOK[found.index + 1].id), title: HANDBOOK[found.index + 1].title } : null,

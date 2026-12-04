@@ -186,7 +186,7 @@ const STRONG_LEASE_MS=230_000;
  */
 export async function createStrongReview(userId:string,body:unknown) {
  if(!validExpertInput(body,STRONG_LIMITS.minWords))throw new ApiError(400,`Бичвэрийн хүсэлт буруу байна. Бүрэн үнэлгээнд дор хаяж ${STRONG_LIMITS.minWords} үг, сэдэв хэрэгтэй.`);
- if(reviewExam(body.task)==="toefl")await requireExamWorkshop(userId,"toefl","TOEFL бичих студи");
+ // «Бүрэн үнэлгээ» of a TOEFL task is open to every account since 2026-12-04 (owner), paid with credits like the IELTS one.
  return strongReview(userId,subjectOf(body));
 }
 

@@ -191,6 +191,12 @@ sentence or question repeats the nine TOEFL mocks.
   ideas/grammar, full review and expert review. Mock essays reviewed from an attempt keep their own mock access. The IELTS
   Speaking Lab and Essay Studio are still not plan-gated, and Listen and Repeat's voice and transcription routes are the IELTS
   Lab's, so they stay open to any signed-in account.
+- Writing access since 2026-12-04 (owner: a free account gets "email and discussion" only): `/labs/toefl-writing` opens for
+  every signed-in account with the Email and Discussion tabs; ideas/grammar and «Бүрэн үнэлгээ» of those tasks are paid with
+  AI credits and no longer ask for the plan. Build a Sentence and the expert review stay with the TOEFL plan: the sets live
+  in `build-sets.ts`, which only the server page imports and passes to the studio (`build`) when `hasExamWorkshop` is true,
+  so a free account's page holds no item or key; `createExpertReview` still calls `requireExamWorkshop`. TOEFL Speaking and
+  the Pace review of a TOEFL essay are unchanged (plan only).
 
 - **`/labs/toefl-writing`** is the same `WritingStudio` with `exam="toefl"` and three tabs (`writing-lab/progress.ts` keeps
   `toefl: "build" | "email" | "discussion"`):

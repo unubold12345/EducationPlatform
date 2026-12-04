@@ -10,27 +10,31 @@ import { checkItem } from "@/modules/sat-workshop/lessons";
 import { hubAccess } from "@/modules/subscriptions/mock-access";
 import { examPlans, findAnyPlan, planCovers, planWorkshopFor, workshopPlansFor } from "@/modules/subscriptions/plans";
 import { findHandbookTopic, freeHandbookTopic, HANDBOOK_BOOK } from "./handbook";
-import { MOCK_EXAMS, mockItems, topicHasRef, type MockCounts, type MockExam } from "./mock-index";
+import { MOCK_EXAMS, mockCounts, mockItems, topicHasRef, type MockCounts, type MockExam } from "./mock-index";
 
 // The English grammar handbook on the server (owner request 2026-11-21). Every rule here is checked again on each request;
 // pages only show what these functions decide.
 
 const WORKSHOP_EXAMS = ["ielts", "toefl", "sat"] as const;
 /**
- * Whether an active plan opens the whole handbook: any English plan. IELTS, TOEFL or SAT (their Workshop rule: Basic or Pro,
- * or a retired English / Гадаад хэл / IELTS / SAT plan until it ends) or the ЭЕШ plan (no workshop flag; it covers `entrance`).
+ * What the account's active plans open in the handbook. "all": an IELTS, TOEFL or SAT plan (their Workshop rule: Basic or Pro,
+ * or a retired English / Гадаад хэл / IELTS / SAT plan until it ends). "eesh": only the ЭЕШ plan (no workshop flag; it covers
+ * `entrance`), which opens the topics the ЭЕШ papers use and not the rest (owner 2026-12-04: an ЭЕШ plan opened every tab).
  */
-export async function hasEnglishPlan(userId: string, now = new Date()) {
+export type HandbookScope = "all" | "eesh" | null;
+export async function handbookScope(userId: string, now = new Date()): Promise<HandbookScope> {
   const rows = await getDb().subscription.findMany({ where: { userId, startsAt: { lte: now }, endsAt: { gt: now } }, select: { program: true } });
-  return rows.some(row => {
-    const plan = findAnyPlan(row.program);
-    return Boolean(plan && (WORKSHOP_EXAMS.some(exam => planWorkshopFor(plan, exam)) || planCovers(plan, "entrance")));
-  });
+  const plans = rows.map(row => findAnyPlan(row.program)).filter(plan => plan !== undefined);
+  if (plans.some(plan => WORKSHOP_EXAMS.some(exam => planWorkshopFor(plan, exam)))) return "all";
+  return plans.some(plan => planCovers(plan, "entrance")) ? "eesh" : null;
 }
-/** The cheapest plan on sale per exam that opens the handbook, for the locked-topic note. */
-export function handbookPlans() {
+/** Whether this account may open the topic: each group's first topic, any topic with an English plan, ЭЕШ topics with the ЭЕШ plan. */
+export const topicOpen = (scope: HandbookScope, topic: string) =>
+  freeHandbookTopic(topic) || scope === "all" || (scope === "eesh" && mockCounts(topic).eesh > 0);
+/** The cheapest plan on sale per exam that opens this topic, for the locked-topic note: the ЭЕШ plan only for a topic its papers use. */
+export function handbookPlans(topic: string) {
   const cheapest = (plans: { title: string; amountMnt: number }[]) => [...plans].sort((a, b) => a.amountMnt - b.amountMnt)[0];
-  return [...WORKSHOP_EXAMS.map(exam => cheapest(workshopPlansFor(exam))), cheapest(examPlans("entrance"))].filter(Boolean).map(plan => plan.title);
+  return [...WORKSHOP_EXAMS.map(exam => cheapest(workshopPlansFor(exam))), ...(mockCounts(topic).eesh > 0 ? [cheapest(examPlans("entrance"))] : [])].filter(Boolean).map(plan => plan.title);
 }
 
 /** A timed sitting closes the rule sheets, like the SAT lessons and the word decks. Null when nothing blocks. */
@@ -43,7 +47,7 @@ export async function checkHandbookItem(userId: string, body: unknown) {
   const input = body && typeof body === "object" ? body as Record<string, unknown> : {};
   const found = input.book === HANDBOOK_BOOK ? findHandbookTopic(input.topic) : undefined;
   if (!found) throw new ApiError(400, "Сэдэв олдсонгүй.");
-  if (!freeHandbookTopic(found.topic.id) && !await hasEnglishPlan(userId)) throw new ApiError(403, `Энэ сэдэв англи хэлний багцад багтана: ${handbookPlans().join(", ")}.`);
+  if (!topicOpen(await handbookScope(userId), found.topic.id)) throw new ApiError(403, `Энэ сэдэв англи хэлний багцад багтана: ${handbookPlans(found.topic.id).join(", ")}.`);
   const sitting = await grammarSitting(userId);
   if (sitting) throw new TimedSittingOpen(sitting.href);
   const result = checkItem(found.topic, input.item, input.response);

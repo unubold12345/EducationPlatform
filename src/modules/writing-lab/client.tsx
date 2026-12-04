@@ -10,6 +10,7 @@ import {ExpertPanel,type ExpertInitial} from "./expert-client";
 import {ProcessingOverlay} from "@/modules/workspace/processing";
 import {STRONG_LIMITS,scoreScale,scoreText,type SavedExpertReview} from "./expert";
 import {BuildPractice} from "./build-client";
+import type {BuildSet} from "./build-sentence";
 import {ToeflWritingTask} from "@/modules/exams/toefl/view";
 import type {ToeflGroup} from "@/modules/exams/types";
 
@@ -47,13 +48,15 @@ function Timer({minutes}:{minutes:number}) {
  </div>;
 }
 
-export function WritingStudio({signedIn,expert=null,exam="ielts"}:{signedIn:boolean;expert?:ExpertInitial|null;exam?:WritingExam}) {
+// `build`: the TOEFL studio's Build a Sentence sets, sent by the page only for a plan that opens the TOEFL Workshop. Without
+// them (a free account, owner 2026-12-04) the studio is Write an Email and Academic Discussion, paid with AI credits.
+export function WritingStudio({signedIn,expert=null,exam="ielts",build=null}:{signedIn:boolean;expert?:ExpertInitial|null;exam?:WritingExam;build?:BuildSet[]|null}) {
  const studio=useSyncExternalStore(subscribeStudio,getStudio,getServerStudio);
  // The TOEFL studio (2026-11-19) keeps its own tab: Build a Sentence (no AI) or one of its two written tasks.
- const toefl=exam==="toefl",tab:WritingTask|"build"=toefl?studio.toefl:studio.task,building=tab==="build";
+ const toefl=exam==="toefl",tab:WritingTask|"build"=toefl?(studio.toefl==="build"&&!build?"email":studio.toefl):studio.task,building=tab==="build";
  const task:WritingTask=tab==="build"?"email":tab,info=writingTasks[task],draft=studio.drafts[task]??blankDraft(task);
  const home=toefl?"/labs/toefl-writing":"/labs/ielts-writing";
- const tabs:{key:WritingTask|"build";label:string;note:string}[]=[...(toefl?[{key:"build" as const,label:"Build a Sentence",note:"10 өгүүлбэр"}]:[]),...examTasks(exam).map(key=>({key,label:writingTasks[key].label,note:writingTasks[key].note}))];
+ const tabs:{key:WritingTask|"build";label:string;note:string}[]=[...(toefl&&build?[{key:"build" as const,label:"Build a Sentence",note:"10 өгүүлбэр"}]:[]),...examTasks(exam).map(key=>({key,label:writingTasks[key].label,note:writingTasks[key].note}))];
  const prompt=draft.promptId?findWritingPrompt(draft.promptId):undefined;
  const [busy,setBusy]=useState<WritingAction|null>(null);
  const {apply:applyCredits}=useCredits();
@@ -145,7 +148,7 @@ export function WritingStudio({signedIn,expert=null,exam="ielts"}:{signedIn:bool
    </div>
   </header>
 
-  {building?<BuildPractice/>:<>
+  {building&&build?<BuildPractice sets={build}/>:<>
 
   <section className={styles.prompt} aria-label="Даалгавар">
    <div className={styles.promptMeta}>

@@ -92,10 +92,12 @@ test("access is the server's: same origin, signed in, an English plan after each
   const service = text("src/modules/english-grammar/service.ts");
   const check = service.slice(service.indexOf("export async function checkHandbookItem"));
   assert.match(check, /input\.book === HANDBOOK_BOOK/);
-  assert.ok(check.indexOf("hasEnglishPlan(") < check.indexOf("checkItem("), "plan before grading");
+  assert.ok(check.indexOf("topicOpen(await handbookScope(userId)") < check.indexOf("checkItem("), "plan before grading");
   assert.ok(check.indexOf("grammarSitting(userId)") < check.indexOf("checkItem("), "sitting before grading");
   assert.match(service, /startsAt: \{ lte: now \}, endsAt: \{ gt: now \}/);
-  assert.match(service, /planCovers\(plan, "entrance"\)/);
+  // The ЭЕШ plan opens only the topics the ЭЕШ papers use (owner 2026-12-04); an IELTS, TOEFL or SAT plan opens them all.
+  assert.match(service, /return plans\.some\(plan => planCovers\(plan, "entrance"\)\) \? "eesh" : null;/);
+  assert.match(service, /freeHandbookTopic\(topic\) \|\| scope === "all" \|\| \(scope === "eesh" && mockCounts\(topic\)\.eesh > 0\)/);
   // A mock question opens only with that mock's own practice access, checked again for every question.
   const question = service.slice(service.indexOf("export async function topicMockQuestion"));
   assert.ok(question.indexOf("topicHasRef(") < question.indexOf("requirePractice("), "the question must be on the topic");

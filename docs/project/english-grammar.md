@@ -53,8 +53,11 @@ were dropped.
 
 ## Access
 
-Each group's first topic is open to every account (guests see it and sign in to check); the rest need an English plan:
-`hasEnglishPlan` = any plan with an IELTS, TOEFL or SAT workshop, or one that covers `entrance`. Locked topics send title, tag,
+Each group's first topic is open to every account (guests see it and sign in to check); the rest need a plan
+(`handbookScope`, `topicOpen`): any plan with an IELTS, TOEFL or SAT workshop opens every topic; the ЭЕШ plan (covers
+`entrance`) opens only the topics its papers use (`mockCounts(topic).eesh > 0`). Until 2026-12-04 the ЭЕШ plan opened the
+whole handbook (owner: an ЭЕШ-only account "has access to all grammar tabs"). The locked note names the ЭЕШ plan only on a
+topic it opens. Locked topics send title, tag,
 summary and counts only. `POST /api/labs/grammar-lessons` checks origin, session, body size, the book key `grammar`, the plan
 and an open timed sitting before grading one item; keys and explanations never reach a page. `GET /api/labs/grammar-mock`
 serves only questions the index lists for the topic, under the mock's own access (free, bought or in a plan) and the

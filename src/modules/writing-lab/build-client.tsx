@@ -3,17 +3,18 @@
 // The item view is the TOEFL mocks' own (`exams/toefl/view.tsx`), so practice looks like the test.
 import {useState,useSyncExternalStore} from "react";
 import {BuildTask} from "@/modules/exams/toefl/view";
-import {BUILD_FOCUS,BUILD_SETS,buildCorrect,buildTask,findBuildSet,placedBoxes} from "./build-sentence";
+import {BUILD_FOCUS,buildCorrect,buildTask,placedBoxes,type BuildSet} from "./build-sentence";
 import {getServerStudio,getStudio,subscribeStudio,updateStudio} from "./progress";
 import styles from "./writing.module.css";
 
 type Round={set:string;at:number;answers:Record<string,string>;checked:Record<string,boolean>};
 const fresh=(set:string):Round=>({set,at:0,answers:{},checked:{}});
 
-export function BuildPractice() {
+// `sets` come from the server page, only for a plan that opens the TOEFL Workshop.
+export function BuildPractice({sets:BUILD_SETS}:{sets:BuildSet[]}) {
  const studio=useSyncExternalStore(subscribeStudio,getStudio,getServerStudio);
  const [round,setRound]=useState<Round>(()=>fresh(BUILD_SETS[0].id));
- const set=findBuildSet(round.set)??BUILD_SETS[0],done=round.at>=set.items.length;
+ const set=BUILD_SETS.find(entry=>entry.id===round.set)??BUILD_SETS[0],done=round.at>=set.items.length;
  const item=done?null:set.items[round.at];
  const value=item?round.answers[item.id]??"":"";
  const checked=item?round.checked[item.id]:undefined;

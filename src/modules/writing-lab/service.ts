@@ -4,8 +4,7 @@ import {ApiError} from "@/lib/api";
 import {getDb} from "@/lib/db";
 import {writingLabEnabled} from "@/lib/local-pilot";
 import {tutorDay} from "@/modules/tutor/contracts";
-import {normalizeWritingReply,validWritingInput,writingExam,writingMessages} from "./contracts";
-import {requireExamWorkshop} from "@/modules/subscriptions/mock-access";
+import {normalizeWritingReply,validWritingInput,writingMessages} from "./contracts";
 import {chargeCredits} from "@/modules/credits/service";
 import {AI_ACTIONS,writingCreditAction} from "@/modules/credits/pricing";
 import {aiFetch} from "@/modules/ai-usage/server";
@@ -21,8 +20,7 @@ export async function requireWritingLab(userId:string) {
 
 export async function writingReply(userId:string,body:unknown) {
  if(!validWritingInput(body))throw new ApiError(400,"Бичвэрийн хүсэлт буруу байна. Үгийн тоо болон сэдвээ шалгана уу.");
- // TOEFL tasks are the TOEFL Workshop's studio: its plan only (owner 2026-11-23). IELTS tasks stay as they were.
- if(writingExam(body.task)==="toefl")await requireExamWorkshop(userId,"toefl","TOEFL бичих студи");
+ // TOEFL tasks were plan-only from 2026-11-23 to 2026-12-04 (owner): Email and Discussion are open again, paid with credits.
  await requireWritingLab(userId);
  const key=process.env.DEEPSEEK_API_KEY?.trim();if(!key)throw new ApiError(503,"AI туслах одоогоор холбогдоогүй байна.");
  const db=getDb(),now=Date.now(),limitKey=`education-writing:${userId}:${tutorDay(now)}`,lease=BigInt(now+120000);

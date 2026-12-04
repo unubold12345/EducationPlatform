@@ -51,11 +51,23 @@ were dropped.
 - Then the previous and next topic. A tab's content mounts on first open and stays mounted. No links to other workshops. The
   standalone page carries the filter into topic links (`?exam=`); the SAT and ЭЕШ pages keep theirs in the page.
 
+## One exam per page (owner 2026-12-04: "separate them, I don't want to see all of them in one place")
+
+A page with an exam (`/labs/grammar?exam=ielts|toefl`, `/labs/sat-grammar`, `/labs/eesh/english/grammar`) holds that exam's
+topics only (`usedIn`: ЭЕШ 67, IELTS 58, TOEFL 29, SAT 10 of 95): the path is renumbered and has no exam filter, the hero
+counts topics, exercises and right answers of those topics, previous/next stay inside the exam, the "used in" chips and the
+Mock tab show that exam only, and the IELTS page has no Mock tab (no IELTS mock questions are indexed). A `?topic=` the exam
+does not use opens the exam's first topic. Only `/labs/grammar` without `?exam=` (linked from nowhere in the Workshop) still
+lists all 95 with the filter. Earlier text below that describes the filter on exam pages is superseded by this.
+
 ## Access
 
 Each group's first topic is open to every account (guests see it and sign in to check); the rest need a plan
 (`handbookScope`, `topicOpen`): any plan with an IELTS, TOEFL or SAT workshop opens every topic; the ЭЕШ plan (covers
-`entrance`) opens only the topics its papers use (`mockCounts(topic).eesh > 0`). Until 2026-12-04 the ЭЕШ plan opened the
+`entrance`) opens only the topics its papers use (`mockCounts(topic).eesh > 0`, 67 of 95), and only on the ЭЕШ page
+(`/labs/eesh/english/grammar`; `topicOpen` takes the page's exam). On the IELTS, TOEFL, SAT and unfiltered pages it opens
+nothing beyond the free topics (owner's second report, 2026-12-04: the first rule still opened most IELTS and TOEFL
+topics). The check route does not know the page, so it accepts the topics the ЭЕШ page opens. Until 2026-12-04 the ЭЕШ plan opened the
 whole handbook (owner: an ЭЕШ-only account "has access to all grammar tabs"). The locked note names the ЭЕШ plan only on a
 topic it opens. Locked topics send title, tag,
 summary and counts only. `POST /api/labs/grammar-lessons` checks origin, session, body size, the book key `grammar`, the plan

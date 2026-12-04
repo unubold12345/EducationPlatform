@@ -48,17 +48,21 @@ export function BookTabs({ tabs, label = "Сэдвийн хэсэг" }: { tabs: 
   </>;
 }
 
+/** Right answers under `prefix`; with `topics`, only in those topics ("<prefix><topic>/<item>"). */
+const doneOf = (solved: Record<string, boolean>, prefix: string, topics?: string[]) => topics
+  ? topics.reduce((sum, topic) => sum + doneIn(solved, prefix + topic + "/"), 0) : doneIn(solved, prefix);
+
 /** The hero's ring: the share of the book's exercises this browser has answered right. */
-export function BookRing({ store, prefix, total }: { store: string; prefix: string; total: number }) {
-  const right = doneIn(useLessonStore(store), prefix), share = total ? right / total : 0, percent = Math.round(share * 100);
+export function BookRing({ store, prefix, total, topics }: { store: string; prefix: string; total: number; topics?: string[] }) {
+  const right = doneOf(useLessonStore(store), prefix, topics), share = total ? right / total : 0, percent = Math.round(share * 100);
   return <div className={styles.heroRing} style={ring(share)} role="img" aria-label={`${percent}% зөв хариулсан`}>
     <span><strong>{percent}%</strong><small>зөв хариулсан</small></span>
   </div>;
 }
 
 /** The hero's count of right answers in the book (this browser). */
-export function BookDone({ store, prefix }: { store: string; prefix: string }) {
-  return <>{doneIn(useLessonStore(store), prefix)}</>;
+export function BookDone({ store, prefix, topics }: { store: string; prefix: string; topics?: string[] }) {
+  return <>{doneOf(useLessonStore(store), prefix, topics)}</>;
 }
 
 function Lock() {

@@ -101,7 +101,8 @@ with sync_playwright() as p:
  gp.goto(BASE+'/labs/eesh/english/grammar');expect(gp.get_by_role('heading',level=1)).to_have_text('Англи хэлний дүрэм')
  expect(gp.get_by_role('link',name='Англи хэл · ЭЕШ',exact=True)).to_have_attribute('href','/labs/eesh/english')
  tree=gp.get_by_role('navigation',name='Дүрмийн сэдвүүд')
- expect(tree.get_by_role('group',name='Шалгалтаар шүүх').get_by_role('button',name='ЭЕШ',exact=True)).to_have_attribute('aria-pressed','true')
+ # Only the ЭЕШ topics, with no switch to another exam's grammar (owner 2026-12-04: "separate them").
+ expect(tree.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(tree.locator('a')).to_have_count(67)
  expect(tree.locator('a').first).to_have_attribute('href',re.compile(r'^/labs/eesh/english/grammar\?topic='))
  expect(gp.get_by_role('tab',name=re.compile('^Mock-ийн асуулт'))).to_be_visible()
  for path in ['/labs/eesh/math/tools','/labs/eesh/math/grammar','/labs/eesh/english/part2','/labs/eesh/english/figures','/labs/eesh/english/formulas','/labs/eesh/math/reading','/labs/eesh/history/part2']:assert gp.goto(BASE+path).status==404,path
@@ -161,6 +162,19 @@ with sync_playwright() as p:
 
  # ЭЕШ plan: ten questions of one topic from different years; checked ones do not come back; the topic is then a weak-topic card.
  plan=browser.new_context(viewport={'width':1440,'height':950});signup(plan,'ЭЕШ Workshop plan');subscribe(plan,'entrance')
+ # Grammar with the ЭЕШ plan (owner 2026-12-04): the ЭЕШ page lists the ЭЕШ topics only, all open. The IELTS, TOEFL, SAT and
+ # unfiltered pages stay as locked as for a free account; a topic the ЭЕШ papers never use is not on the ЭЕШ page.
+ gq=plan.new_page();LOCK='Дүрмийн тайлбар, жишээ, дасгал нь англи хэлний багцад багтана'
+ gq.goto(BASE+'/labs/eesh/english/grammar?topic=present-perfect');expect(gq.get_by_role('heading',level=2,name='Present perfect',exact=False).or_(gq.locator('h2').first)).to_be_visible()
+ assert gq.get_by_text(LOCK,exact=False).count()==0,'the ЭЕШ plan opens an ЭЕШ topic on the ЭЕШ page'
+ gtree=gq.get_by_role('navigation',name='Дүрмийн сэдвүүд');expect(gtree.locator('a')).to_have_count(67);expect(gtree.get_by_text('түгжээтэй')).to_have_count(0)
+ gq.goto(BASE+'/labs/eesh/english/grammar?topic=stative-verbs');expect(gtree.locator('a[href$="topic=stative-verbs"]')).to_have_count(0);assert gq.get_by_text(LOCK,exact=False).count()==0
+ gq.goto(BASE+'/labs/grammar?exam=ielts');expect(gq.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(gq.get_by_role('tab',name=re.compile('^Mock-ийн асуулт'))).to_have_count(0)
+ for other in ['/labs/grammar?exam=ielts&topic=present-perfect','/labs/grammar?exam=toefl&topic=present-perfect','/labs/grammar?topic=present-perfect','/labs/sat-grammar?topic=sentence-boundaries']:
+  gq.goto(BASE+other);expect(gq.get_by_text(LOCK,exact=False)).to_be_visible();assert 'ЭЕШ' not in gq.get_by_text(LOCK,exact=False).inner_text(),other
+ gcheck=lambda topic,item:plan.request.post(BASE+'/api/labs/grammar-lessons',headers=ORIGIN,data={'book':'grammar','topic':topic,'item':item,'response':0})
+ assert gcheck('present-perfect','t2').status in (200,400) and gcheck('stative-verbs','t5').status==403  # 400: the answer's shape, past the plan check
+ gq.close()
  body=plan.request.get(DRILL+'?subject=chemistry&topic=equilibrium').json();no_keys(body)
  assert len(body['items'])==10 and body['open']==body['total']==18 and not body['freeOnly'],body
  assert len({item['year'] for item in body['items']})>=5 and len({(item['year'],item['label']) for item in body['items']})==10

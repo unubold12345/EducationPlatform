@@ -28,13 +28,17 @@ export async function handbookScope(userId: string, now = new Date()): Promise<H
   if (plans.some(plan => WORKSHOP_EXAMS.some(exam => planWorkshopFor(plan, exam)))) return "all";
   return plans.some(plan => planCovers(plan, "entrance")) ? "eesh" : null;
 }
-/** Whether this account may open the topic: each group's first topic, any topic with an English plan, ЭЕШ topics with the ЭЕШ plan. */
-export const topicOpen = (scope: HandbookScope, topic: string) =>
-  freeHandbookTopic(topic) || scope === "all" || (scope === "eesh" && mockCounts(topic).eesh > 0);
-/** The cheapest plan on sale per exam that opens this topic, for the locked-topic note: the ЭЕШ plan only for a topic its papers use. */
-export function handbookPlans(topic: string) {
+/**
+ * Whether this account may open the topic on the page of `page`'s exam: each group's first topic, any topic with an English
+ * plan, and with the ЭЕШ plan the ЭЕШ topics on the ЭЕШ page only. On the IELTS, TOEFL, SAT and unfiltered pages the ЭЕШ plan
+ * opens nothing more than a free account gets (owner 2026-12-04, second report: it still opened the other exams' grammar).
+ */
+export const topicOpen = (scope: HandbookScope, topic: string, page: string | null) =>
+  freeHandbookTopic(topic) || scope === "all" || (scope === "eesh" && page === "eesh" && mockCounts(topic).eesh > 0);
+/** The cheapest plan on sale per exam that opens this topic on `page`, for the locked-topic note: the ЭЕШ plan only on the ЭЕШ page, for a topic its papers use. */
+export function handbookPlans(topic: string, page: string | null) {
   const cheapest = (plans: { title: string; amountMnt: number }[]) => [...plans].sort((a, b) => a.amountMnt - b.amountMnt)[0];
-  return [...WORKSHOP_EXAMS.map(exam => cheapest(workshopPlansFor(exam))), ...(mockCounts(topic).eesh > 0 ? [cheapest(examPlans("entrance"))] : [])].filter(Boolean).map(plan => plan.title);
+  return [...WORKSHOP_EXAMS.map(exam => cheapest(workshopPlansFor(exam))), ...(page === "eesh" && mockCounts(topic).eesh > 0 ? [cheapest(examPlans("entrance"))] : [])].filter(Boolean).map(plan => plan.title);
 }
 
 /** A timed sitting closes the rule sheets, like the SAT lessons and the word decks. Null when nothing blocks. */
@@ -47,7 +51,8 @@ export async function checkHandbookItem(userId: string, body: unknown) {
   const input = body && typeof body === "object" ? body as Record<string, unknown> : {};
   const found = input.book === HANDBOOK_BOOK ? findHandbookTopic(input.topic) : undefined;
   if (!found) throw new ApiError(400, "Сэдэв олдсонгүй.");
-  if (!topicOpen(await handbookScope(userId), found.topic.id)) throw new ApiError(403, `Энэ сэдэв англи хэлний багцад багтана: ${handbookPlans(found.topic.id).join(", ")}.`);
+  // The check route does not know the page: an ЭЕШ plan may check the topics its own page opens.
+  if (!topicOpen(await handbookScope(userId), found.topic.id, "eesh")) throw new ApiError(403, `Энэ сэдэв англи хэлний багцад багтана: ${handbookPlans(found.topic.id, "eesh").join(", ")}.`);
   const sitting = await grammarSitting(userId);
   if (sitting) throw new TimedSittingOpen(sitting.href);
   const result = checkItem(found.topic, input.item, input.response);

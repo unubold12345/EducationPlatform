@@ -6,11 +6,11 @@ Current state, delivery rules and next actions, read every session. **Budget: un
 
 ## 1. Current state
 
-- App version: **0.8.2** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
+- App version: **0.8.3** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
 - Branch and only remote: `codex/education-foundation` on `unubold12345/EducationPlatform` (public; see Open items). Never reuse LawTest's remote.
 - Hosted: <https://education-platform-seven-neon.vercel.app>, Vercel project `prj_MTzsdRQuLeMAjpUnvhScHcYnF37n`, region `sin1`.
-  A push to the branch deploys to production. Latest push: **v0.8.2** (second dead-code pass, 2026-12-02), on `4a27d04`
-  v0.8.1.
+  A push to the branch deploys to production. Latest push: **v0.8.3** (ЭЕШ audit to grammar and TOEFL Writing access, 2026-12-04), on `a4364bc`
+  v0.8.2.
 - Hosted database: Singapore Neon through its pooled address (migrations too). The old US Neon database is read-only for
   rollback; do not resume writes to it.
 - Hosted flags `true`: `AUTH_HOSTED_PILOT`, `AUTH_HOSTED_DEMO_ACCOUNTS`, `SPEAKING_LAB_ENABLED`, `AUTH_HOSTED_GMAIL`,
@@ -121,7 +121,7 @@ npm run admin:grant -- qa-demo-01@example.invalid
 ## 7. Recent
 
 Full entries, with attribution and verification limits, are at the top of [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md).
-- **2026-12-04 · Claude Code (Fable 5.2) · Grammar and TOEFL Writing access** ([grammar](./project/english-grammar.md), [labs](./project/speaking-writing-labs.md)): owner. The ЭЕШ plan opened the whole grammar handbook; it now opens only topics the ЭЕШ papers use. TOEFL Writing: a free account gets Email and Discussion (credits); Build a Sentence and the expert review stay with the plan, its sets sent by the server only then. `language_decks_smoke.py` still expects the old lock (not edited). Checks: lint, typecheck, unit 619/619, sat, entrance. Not committed; not on 3001.
+- **2026-12-04 · Claude Code (Fable 5.2) · Grammar and TOEFL Writing access** ([grammar](./project/english-grammar.md), [labs](./project/speaking-writing-labs.md)): owner. The ЭЕШ plan opened the whole grammar handbook; it now opens only topics the ЭЕШ papers use. TOEFL Writing: a free account gets Email and Discussion (credits); Build a Sentence and the expert review stay with the plan, its sets sent by the server only then. `language_decks_smoke.py` still expects the old lock (not edited). Checks: lint, typecheck, unit 619/619, sat, entrance. Pushed in v0.8.3.
 - **2026-12-04 · Claude Code (Fable 5.2) · Homepage trim**: owner screenshots. Removed from the homepage: the closing call to action, the Lexlab card (still on `/programs`), the Free and single-mock rows with the pilot-payment note, and the Workspace photo (the section is one column now). Restore: `artifacts/design-backups/design-backup-2026-12-04-home-trim/restore.ps1`. `browser_smoke` checks the Lexlab card on `/programs`. Checks: lint, typecheck, unit, ui, core. Not committed; not on 3001.
 - **2026-12-04 · Claude Code (Fable 5.2) · Keyed re-review until clean** ([JLPT](./project/exams/jlpt.md)): owner: "recheck until there are no more problems", then "one more time". Nine rounds; in the ninth, Sonnet reviewers wrote a note per item (9,235 items) and re-read changed papers: no wrong key. Fixed over all rounds: free JLPT N4 answer numbers, JLPT lines re-recorded or cut (N4-01 L21, N5-01 L11), TOPIK II 02 Part 4 re-recorded, SAT, TOEFL, IELTS, Reading Lab wording, about forty explanations. Checks: lint, typecheck, unit, jlpt, topik, toefl, mocks, free. Not committed; not on 3001.
 - **2026-12-04 · Claude Code (Fable 5.2) · Review fixes: mocks and Workshops** ([JLPT](./project/exams/jlpt.md)): owner: "fix everything". `jlpt-n5-01` L01 now asks what the woman buys (one VoxCPM2 narrator line spliced into Part 1; revision 1 frozen). Reworded: three JLPT N4 items, the SAT "As a result" item (forms 02–09), a TOPIK Workshop option, Reading Lab 07 item 32, IELTS 02 "Verral" and 03 "Navajo Tribal Park". Other notes re-read: no defect. Changed items re-solved key-free: all match. Checks: lint, typecheck, unit 619/619, jlpt, sat, topik, mocks. Not committed; not on 3001.

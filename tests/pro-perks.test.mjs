@@ -107,7 +107,8 @@ function answered(slug, share, route = "higher", blank = false) {
     for (const question of questions) {
       if (!question.answers.length) continue;
       const right = index++ % 10 < share * 10;
-      if (right) state.responses[question.id] = question.answers[0];
+      // A "Choose TWO letters" box takes its own letter of the set: the same letter twice scores once.
+      if (right) state.responses[question.id] = question.answers[question.letters?.at ?? 0];
       else if (!blank) state.responses[question.id] = question.options?.find(option => !question.answers.includes(option)) ?? "zzz-wrong";
     }
   }

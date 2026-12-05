@@ -169,6 +169,17 @@ with sync_playwright() as p:
     if reconnect.is_visible():reconnect.click()
     page.wait_for_function("document.querySelector('[data-listening-player] audio').currentTime > 0.2 && !document.querySelector('[data-listening-player] audio').paused")
     assert page.locator("[data-listening-player] audio").get_attribute("controls") is None
+    # The sitting opened in a new tab during Listening (a link back, a restored tab, a phone that reloaded the page):
+    # the recording carries on from the clock, or the page offers its reconnect button. Such a page arrives with the
+    # audio element already in it, and a tab's first load is slow enough for the recording's metadata to be there
+    # before the page is interactive; the player must not wait for an event that has already passed.
+    again=context.new_page()
+    again.goto(page.url)
+    again.locator("[data-listening-player] audio").wait_for(state="attached")
+    live="(()=>{const a=document.querySelector('[data-listening-player] audio');return !!a&&a.currentTime>0.2&&!a.paused;})()"
+    offered="Array.from(document.querySelectorAll('[data-listening-player] button')).some(b=>b.textContent.includes('холбох'))"
+    again.wait_for_function(live+"||"+offered,timeout=15000)
+    again.close()
     page.screenshot(path=str(ART/"ielts-listening-desktop.png"),full_page=True)
     for stage_id in ["ielts-listening","ielts-listening-check","ielts-reading","ielts-writing","ielts-speaking-1","ielts-speaking-prep","ielts-speaking-2","ielts-speaking-3"]:
         stage_response=context.request.get(endpoint)
@@ -265,6 +276,38 @@ with sync_playwright() as p:
             page.goto(BASE+path);page.wait_for_load_state("networkidle")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),(width,path)
             if width==390 and path=="/exams":page.screenshot(path=str(ART/"exams-grid-mobile.png"),full_page=True)
+    # AI grading on the result page and the AI labs, with another sitting open and with one left for days (2026-12-05).
+    def start_mock(slug):
+        started=other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":slug})
+        assert started.ok,(slug,started.status,started.text()[:200])
+        return started.json()["id"]
+    graded_id=start_mock("ielts-academic-free")
+    for _ in range(12):
+        if other.request.get(BASE+"/api/mock-attempts/"+graded_id).json().get("finishedAt"):break
+        fixture("deadline",graded_id)
+    assert other.request.get(BASE+"/api/mock-attempts/"+graded_id).json()["finishedAt"]
+    open_id=start_mock("sat-free")
+    refusal="Нээлттэй байгаа шалгалтаа дуусгасны дараа AI үнэлгээ гарна."
+    result=other.new_page()
+    result.goto(BASE+"/workspace/review/"+graded_id)
+    panel=result.locator("section[aria-labelledby='ai-grade-title']")
+    # Writing is refused; Speaking is still waiting for its recordings and has not been asked for.
+    expect(panel.get_by_text(refusal)).to_have_count(1,timeout=20000)
+    # The reason and its retry stay: the next read of the grades (every 5 s) used to bring "grading…" back for good.
+    result.wait_for_timeout(7000)
+    expect(panel.get_by_text(refusal)).to_have_count(1)
+    expect(panel.get_by_role("button",name="Дахин оролдох")).to_have_count(1)
+    # A sitting left three days ago and never read again is over: it blocks neither the grading nor the labs.
+    fixture("abandoned",open_id)
+    panel.get_by_role("button",name="Дахин оролдох").click()
+    expect(panel.get_by_text(refusal)).to_have_count(0,timeout=20000)
+    essay="Many schools now teach some lessons online, and students still need teachers who notice when they are confused. "*4
+    for path,body in [("/api/labs/ielts-writing",{"task":"essay","promptId":"e-online-school","topic":"","essay":essay,"action":"feedback","language":"mn"}),
+                      ("/api/labs/ielts-speaking",{"mode":"practice","voice":"af_heart","part":1,"topic":"everyday","target":6.5,"language":"en","action":"start","message":"","history":[],"stats":None,"timing":[]})]:
+        fixture("abandoned",start_mock("sat-free"))
+        lab=other.request.post(BASE+path,headers=ORIGIN,data=body)
+        assert lab.status!=400 and "Хугацаатай шалгалтаа" not in lab.text(),(path,lab.status,lab.text()[:200])
+    result.close()
     assert not errors,errors
     browser.close()
 print("PASS: exam grid; SAT 98 delivered questions and both response types; IELTS 40+40, both essays and three stored audio recordings; private ownership, server clocks, early-transition prevention, refresh/resume, standard deadlines via isolated QA fixtures, results/history and mobile layouts.")

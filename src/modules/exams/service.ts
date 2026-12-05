@@ -4,7 +4,7 @@ import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
 import { Prisma } from "@/generated/prisma/client";
 import { getExam } from "@/modules/content/published";
-import { createExamState, editExam, expireStages, freezeVerdicts, makeReport, skipStages, stageFor, stageSeconds, validateExamEdit } from "./engine";
+import { createExamState, dropLateWindowAnswers, editExam, expireStages, freezeVerdicts, makeReport, skipStages, stageFor, stageSeconds, validateExamEdit } from "./engine";
 import { isAdmin } from "@/modules/admin/service";
 import type { ExamState, PublicExamAttempt } from "./types";
 import { MockAccessRequired } from "./payments";
@@ -66,9 +66,11 @@ export async function accessMock(id:string,userId:string,input?:unknown,knownSta
     const expired=expireStages(state,now);
     if(input!==undefined&&!expired) {
       if(state.finishedAt)throw new ApiError(409,"Дууссан шалгалтын хариуг өөрчлөх боломжгүй.");
-      if(!validateExamEdit(state,input,now))throw new ApiError(400,"Одоогийн хэсгийн хариуг зөв хэлбэрээр илгээнэ үү.");
-      if(input.revision!==row.revision)throw new ApiError(409,"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.");
-      editExam(state,input);
+      // An answer that changed after its Listening window closed keeps its saved value; the rest of the body is saved.
+      const edit=dropLateWindowAnswers(state,input,now);
+      if(!validateExamEdit(state,edit,now))throw new ApiError(400,"Одоогийн хэсгийн хариуг зөв хэлбэрээр илгээнэ үү.");
+      if(edit.revision!==row.revision)throw new ApiError(409,"Өөр цонхонд өөрчлөлт байна. Хадгалсан хувилбарыг ачаална уу.");
+      editExam(state,edit);
     }
     const frozen=freezeVerdicts(state);
     if(expired||input!==undefined) {

@@ -68,7 +68,8 @@ Part of the [project guide](../PROJECT.md).
   The site header, footer and backdrop are hidden by CSS only while the shell is on the page (`body:has(.wsp)`), so 404s keep the
   site chrome. Embedded exam pages inherit the Workspace palette through the site tokens redefined on `.wsp`.
 - AI chat: `POST /api/workspace/chat` (same origin, verified session, text plus up to three images and their previews, `CHAT_BODY_BYTES`). Modes ask, solve, explain, quiz, writing
-  and vocab; subjects general, SAT, IELTS, ЭЕШ Math/Physics/English and JLPT; Mongolian or English. Six prior turns of at most
+  and vocab; subjects general, SAT, IELTS, ЭЕШ Math/Physics/English and JLPT (the assistant's own instructions name all seven
+  exams and the five ЭЕШ subjects, so it does not tell a TOEFL, HSK or TOPIK student the site leaves them out); Mongolian or English. Six prior turns of at most
   2,500 characters are sent. 50 requests per student per Ulaanbaatar day with one in flight (`education-workspace-ai:*`).
   Refused before and after the provider call while any timed sitting is open; the local practice override does not apply.
   Threads live on the account (2026-11-13; `ChatThread`/`ChatMessage`, migration `20261112200000_chat_threads`): 30 threads per

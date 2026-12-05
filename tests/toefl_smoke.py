@@ -20,8 +20,8 @@ PRIVATE=['"answers":','"answerDisplay":','"explanation":','"script"']
 # The local DEV_PRACTICE_DURING_MOCK switch opens practice during a sitting; scripts/check.mjs turns it off.
 PRACTICE_DURING_MOCK=os.environ.get('DEV_PRACTICE_DURING_MOCK')=='true'
 
-def fixture(action,attempt):
-    return json.loads(subprocess.check_output(['node','tests/mock_fixture.mjs',action,attempt],cwd=ROOT,text=True,encoding='utf-8'))
+def fixture(action,attempt,offset=None):
+    return json.loads(subprocess.check_output(['node','tests/mock_fixture.mjs',action,attempt]+([str(offset)] if offset is not None else []),cwd=ROOT,text=True,encoding='utf-8'))
 
 def fits(page,label,widths=(1440,390,320)):
     for width in widths:
@@ -166,6 +166,16 @@ with sync_playwright() as p:
     expect(page.locator('.toefl-window')).to_be_visible(timeout=20000)
     expect(page.locator('.toefl-question')).to_have_count(1)
     fits(page,'timed-l1')
+    # The sitting opened in a new tab during a long clip, on a slow device (a restored tab, a phone that reloaded the
+    # page): the clip plays from the clock, or the page offers its play button. Such a page arrives with the audio
+    # element already in it, so the clip's metadata can be there before the page is interactive.
+    conversation=next(clip for clip in json.loads((ROOT/'src/modules/exams/toefl/timeline.json').read_text(encoding='utf-8'))[SLUG]['l1'] if clip['seconds']>30)
+    fixture('elapsed',attempt,int((conversation['start']+2)*1000))
+    again=context.new_page()
+    context.new_cdp_session(again).send('Emulation.setCPUThrottlingRate',{'rate':6})
+    again.goto(BASE+'/exams/attempts/'+attempt)
+    again.wait_for_function("(()=>{const a=document.querySelector('.toefl-player audio');return !!a&&(!a.paused||!!document.querySelector('.toefl-player button'));})()",timeout=15000)
+    again.close()
     fixture('deadline',attempt)
     # 1 of 32 routes Listening Module 2 to the Lower set, with its own length.
     data=context.request.get(endpoint).json()

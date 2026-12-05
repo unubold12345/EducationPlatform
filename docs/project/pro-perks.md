@@ -32,7 +32,9 @@ each coach their own exam; JLPT, HSK and TOPIK have no Pro yet. Plan rules: [pri
 ## Progress page (`/labs/progress`, `?exam=<track>`)
 
 - Tracks (`TRACKS` in `pro-perks/scores.ts`): SAT, IELTS, TOEFL, JLPT N5, JLPT N4, HSK 1, HSK 2, TOPIK Ⅰ, TOPIK Ⅱ: full
-  mocks only (free half mocks and admin-skipped sittings are left out). Pure maths from each SUBMITTED snapshot; no AI call.
+  mocks only (free half mocks and admin-skipped sittings are left out). Pure maths from each SUBMITTED snapshot; no AI call. A question's mark is the sitting's frozen verdict
+  (before verdicts were kept: the sitting's own rule, where a letter given twice in an IELTS "Choose TWO letters" set
+  scores once), never a fresh grade, so «Ахиц» agrees with the result page.
 - Scores (one `MockScore` shape: headline, parts with right/asked and blanks, pass status):
   - SAT: unofficial 200–800 per section from the share right on a practice-test-shaped curve (`SAT_CURVE`); the easier
     second module scales the gain above 200 by 0.75. Shown "≈1190 / 1600 · ±60", badge «Албан бус тооцоо».

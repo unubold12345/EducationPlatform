@@ -15,7 +15,8 @@ stopping): [assessments](../assessments.md).
   Module 2 is routed Upper at 20 of 32 with its own length per route; Writing: Build a Sentence 6 min, email 7, discussion
   10; Speaking: two introductions, 7 Listen and Repeat items (8–12 s to answer) and 4 interview questions (45 s), each
   recorded and uploaded like IELTS Speaking. Engine additions are opt-in fields: `routeAt`, `variantSeconds` (read through
-  `stageSeconds`) and a question `window` (a changed answer outside it plus 5 s is refused); SAT routing is unchanged.
+  `stageSeconds`) and a question `window` (a changed answer that arrives after it plus 5 s keeps its saved value while the rest of the
+  save is stored, `dropLateWindowAnswers`; one before the window is refused); SAT routing is unchanged.
 - Audio has its own routes and function bundles (`/api/mock-attempts/[id]/audio/toefl`, `/api/exam-practice/[slug]/audio/toefl`):
   during a sitting only the clip playing now on the server clock is served; practice serves any clip after the access check.
 - Views live in `src/modules/exams/toefl/` (hub, briefing, section, practice item, results, `toefl.css`): letter boxes for

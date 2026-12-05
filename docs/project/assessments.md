@@ -52,6 +52,11 @@ no other open sitting) once per part; `GET` reads the saved grades. Included in 
 - Limits: 3 tries per part, a 6-minute lease, 16 parts per student per day (the free mock can be retaken); speaking waits up
   to 75 s for a recording still uploading. Checks: `tests/mock-grading.test.mjs`; `scripts/check.mjs` points DeepSeek at the
   suites' mock and sets `GRADING_TRANSCRIBE=off`, so suites never send recordings to DeepInfra.
+- Open-sitting check and refusals (2026-12-05): grading, the Writing Lab and the Speaking Lab use the shared
+  `activeTimedSitting` (it first settles a sitting left until its time ran out), not a raw `IN_PROGRESS` query: an
+  abandoned mock used to refuse them (409 / 403) until something read it. The panel keeps a refusal that saved no grade
+  (reason and «Дахин оролдох») instead of going back to the "grading…" spinner on its next read. Check: `exams_smoke.py`
+  (`mock_fixture.mjs abandoned` moves a sitting three days back).
 - First live run (2026-11-18, dev 3009, learner-style answers): IELTS Writing 6 (6.5 / 6), Speaking 6 in 38 s; TOEFL Writing
   4 / 4, Speaking 3.5 in 21 s. The credit-priced Speaking report after a mock (`speaking/report`) is unchanged.
 
@@ -119,6 +124,14 @@ SAT, IELTS, TOEFL, HSK and TOPIK sittings (as JLPT), study split for practice in
   sets shown as numbered chips. Measured on 3001 at 1767×1300, 1440, 1280, 1024 and 390 px (JLPT, IELTS
   Reading and Writing, SAT R&W and Math, TOPIK writing).
 - Backup and restore script: `artifacts/design-backups/design-backup-2026-11-19-sheet/`.
+- Recordings start from the element's own state (2026-12-05). A page that arrives with its audio element already in
+  it (a sitting or practice page opened in a new tab, a restored tab, a phone that reloaded the page) can have the
+  recording's metadata before React listens for `loadedmetadata`, so nothing started it: the Listening recording stayed
+  silent with no reconnect button while the clock ran (`LockedListeningPlayer`: IELTS, JLPT, HSK, TOPIK; `ClipPlayer`:
+  TOEFL), and practice showed 0:00 / 0:00 or played a question's slice from the track's start (`PracticePlayer`). Each
+  player now also starts from `readyState` in an effect; a refused autoplay still shows its button. A plain refresh in
+  the same tab usually won the race, which is why it had passed. Checks: `exams_smoke.py` and `jlpt_smoke.py` open a
+  new tab, `toefl_smoke.py` a new tab on a slowed CPU during a long clip (`mock_fixture.mjs elapsed` places the stage).
 - Sticky passages (2026-11-28): a TOEFL Reading text (`.toefl-split>.toefl-text`, from 901 px) and a SAT/IELTS passage
   (`.sheet-main … .exam-passage`, sheet column 821 px or wider) stay under the Workspace bar while a long question list
   scrolls, as JLPT's passage and ЭЕШ's already did. HSK and TOPIK print their text above the items, so nothing changed there.

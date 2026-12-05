@@ -1,6 +1,18 @@
 import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
  poweredByHeader: false,
+ // Sent with every response. No other site may put a page in a frame (checkout, a timed sitting, the admin page), files
+ // are served as the type they declare, and only the site's own pages may ask for the microphone (Speaking Lab, mocks).
+ // The policy has no script-src yet: the inline theme script in the root layout needs a nonce first.
+ async headers() {
+  return [{ source: "/:path*", headers: [
+   { key: "Content-Security-Policy", value: "frame-ancestors 'self'; base-uri 'self'; object-src 'none'" },
+   { key: "X-Frame-Options", value: "SAMEORIGIN" },
+   { key: "X-Content-Type-Options", value: "nosniff" },
+   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+   { key: "Permissions-Policy", value: "microphone=(self), camera=(), geolocation=()" },
+  ] }];
+ },
  serverExternalPackages: ["kokoro-js", "@huggingface/transformers", "onnxruntime-node", "phonemizer", "nodemailer"],
  outputFileTracingIncludes:{
   "/*":["./assets/entrance-mocks/**/*.json","./assets/jlpt/*.json","./assets/hsk/*.json","./assets/free-mocks/*.json","./assets/language-decks/*.json","./assets/toefl/*.json","./assets/topik/*.json"],

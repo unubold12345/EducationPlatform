@@ -3,7 +3,7 @@
 // runner imports this file directly, so keep it erasable TypeScript with relative `.ts` imports.
 import type { ExamDefinition, ExamQuestion, ExamStage, ExamState } from "../exams/types.ts";
 import type { CoachingFamily } from "../subscriptions/plans.ts";
-import { isCorrect } from "../exams/engine.ts";
+import { verdict } from "../exams/engine.ts";
 import { ieltsOverall, rawBand } from "../exams/ai-grading/contracts.ts";
 import { TOPIK_LEVELS, topikGrade } from "../exams/topik/catalog.ts";
 
@@ -151,7 +151,9 @@ export function sittingItems(state: ExamState): ItemResult[] {
       if (seen.has(question.id) || question.pretest) continue;
       seen.add(question.id);
       const response = state.responses[question.id] ?? "";
-      const correct = isCorrect(question, response);
+      // The mark the result page shows: the verdict frozen when the sitting finished, else the sitting's own rule
+      // (a letter given twice in a "Choose TWO letters" set scores once). Never a fresh grade of an old sitting.
+      const correct = state.verdicts?.[question.id] ?? verdict(state, question);
       if (correct === null) continue;
       items.push({ id: question.id, type: types.get(question.id) ?? null, stage: stage.id, correct, blank: !response.trim(), points: question.points ?? 1 });
     }

@@ -6,6 +6,7 @@ import type {Prisma} from "@/generated/prisma/client";
 import {tutorDay} from "@/modules/tutor/contracts";
 import {hostedSpeechKey,hostedTranscript} from "@/modules/speaking-lab/speech-provider";
 import {ownMock} from "../service";
+import {activeTimedSitting} from "../active-sitting";
 import type {ExamState} from "../types";
 import {
  GRADE_LIMITS,GRADE_PARTS,blankIeltsSpeaking,blankIeltsWriting,blankToeflWriting,gradableParts,ieltsSpeaking,ieltsSpeakingMessages,ieltsWritingMessages,
@@ -71,8 +72,9 @@ async function gradeMockNow(id:string,userId:string,body:unknown):Promise<GradeV
  const state=await finishedMock(id,userId);
  if(!gradableParts(state).includes(part))throw new ApiError(404,"Энэ шалгалтад AI-аар үнэлэх ийм хэсэг байхгүй.");
  const db=getDb(),now=Date.now();
- // Like every AI help: not while a timed sitting is open (another mock may be in progress in another tab).
- if(await db.mockAttempt.findFirst({where:{userId,status:"IN_PROGRESS"},select:{id:true}}))throw new ApiError(409,"Нээлттэй байгаа шалгалтаа дуусгасны дараа AI үнэлгээ гарна.");
+ // Like every AI help: not while a timed sitting is open (another mock may be in progress in another tab). A sitting
+ // left until its time ran out is settled by this check, so it does not hold the grade back (2026-12-05).
+ if(await activeTimedSitting(userId))throw new ApiError(409,"Нээлттэй байгаа шалгалтаа дуусгасны дараа AI үнэлгээ гарна.");
  const where={attemptId_part:{attemptId:id,part}};
  const existing=await db.mockGrade.findUnique({where});
  if(existing?.status==="done")return view(existing,now);

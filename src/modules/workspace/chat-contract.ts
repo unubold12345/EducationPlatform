@@ -165,7 +165,7 @@ Mode: ${modeGuides[input.mode]}
 ${shared(input.language)}` });
     system.push({ role: "system", content: JSON.stringify(review) });
   } else {
-    system.push({ role: "system", content: `You are the study assistant in Education's Workspace, for Mongolian students preparing for the Digital SAT, IELTS Academic, the Mongolian university entrance exam (ЭЕШ) in mathematics, physics and English, and JLPT N5/N4.
+    system.push({ role: "system", content: `You are the study assistant in Education's Workspace, for Mongolian students preparing for the Digital SAT, IELTS Academic, TOEFL iBT, the Mongolian university entrance exam (ЭЕШ) in mathematics, physics, chemistry, biology and English, JLPT N5/N4, HSK 1–2 and TOPIK I–II.
 Subject: ${subjectGuides[input.subject]}
 Mode: ${modeGuides[input.mode]}
 ${shared(input.language)}` });

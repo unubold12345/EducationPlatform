@@ -52,7 +52,8 @@ request, validated against the fixed list; only the greeting names the examiner,
   snapshot with standard framing ("Let's talk about …" per Part 1 topic in Mocks 07–12, the cue card on screen, the
   rounding-off questions, the Part 3 link), repeats a question on request (`isClarificationRequest` or the Repeat button),
   asks one fixed follow-up ("Why is that?") after a short answer and says "Thank you" as an answer ends. The rule that no AI
-  answers while a timed sitting is open is unchanged: the Lab's own routes still return 403 during a mock.
+  answers while a timed sitting is open is unchanged: the Lab's own routes still return 403 during a mock (through
+  `activeTimedSitting` since 2026-12-05, so a mock left until its time ran out no longer blocks either Lab).
 - **Server checks** (`exams/speaking-examiner-service.ts`, routes under `/api/mock-attempts/<id>/speaking/`): `voice` and
   `transcribe` need the Lab switch, same origin, a verified session, the student's own IELTS attempt with access, and the
   server clock inside a Speaking stage (deadlines are applied to a copy first, so an ended stage is refused). The page never

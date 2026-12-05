@@ -8,15 +8,15 @@ import {normalizeSpeakingReply,speakingMessages,tipQuotesAnswer,validSpeakingInp
 import {chargeCredits} from "@/modules/credits/service";
 import {AI_ACTIONS,speakingCreditAction,type AiAction} from "@/modules/credits/pricing";
 import {aiFetch} from "@/modules/ai-usage/server";
+import {activeTimedSitting} from "@/modules/exams/active-sitting";
 
 // Daily per-student limits. A full mock uses ~18 chat calls, one voice stream per reply and one transcription per answer.
 const DAILY_LIMIT={chat:80,voice:200,transcribe:150} as const;
 
 export async function requireSpeakingLab(userId:string) {
  if(!speakingLabEnabled())throw new ApiError(404,"Туршилтын хуудас идэвхгүй байна.");
- const db=getDb();
- const mock=await db.mockAttempt.findFirst({where:{userId,status:"IN_PROGRESS"},select:{id:true}});
- if(mock)throw new ApiError(403,"Хугацаатай шалгалтаа дуусгасны дараа Speaking Lab ашиглана уу.");
+ // The shared check: a sitting left until its time ran out is settled by it and blocks nothing (2026-12-05).
+ if(await activeTimedSitting(userId))throw new ApiError(403,"Хугацаатай шалгалтаа дуусгасны дараа Speaking Lab ашиглана уу.");
 }
 
 // Chat requests hold an exclusive lease (one in flight per student). Local voice/transcription

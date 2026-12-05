@@ -32,6 +32,8 @@ Non-negotiables:
 - Work on and review current material only. Old material nothing uses (finished reviews, withdrawn papers, retired
   mocks, stale worktrees) is in `../educationplatform-archive/`: never review, fix or rebuild it. Start a worktree from
   the current `codex/education-foundation` tip, not from an older one.
+- Do not mention the mobile app until the web app is fully published (owner 2026-12-05; the owner says when that is): not
+  in site copy, reviews, findings, reports or questions to the owner. Its existing routes and their checks stay as they are.
 - Keep LawTest/Lexlab completely separate; this project only links to <https://lexlab.site/plan>.
 - Payments are simulated and hosted accounts are a test pilot.
 

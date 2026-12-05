@@ -143,7 +143,9 @@ test("the grading route and service keep the server-side checks", () => {
   // Own attempt and its access rule, finished only, no open sitting, one claim per part, a daily cap.
   assert.match(service, /ownMock\(id,userId\)/);
   assert.match(service, /if\(!state\.finishedAt\)throw/);
-  assert.match(service, /status:"IN_PROGRESS"/);
+  // The shared check, which first settles a sitting left until its time ran out (2026-12-05), not a raw status query.
+  assert.match(service, /if\(await activeTimedSitting\(userId\)\)throw new ApiError\(409/);
+  assert.doesNotMatch(service, /status:"IN_PROGRESS"/);
   assert.match(service, /tries:\{lt:GRADE_LIMITS\.tries\}/);
   assert.match(service, /count:\{lt:GRADE_LIMITS\.daily\}/);
   // Checks never send recordings to the speech provider, and DeepSeek goes to the suites' mock there.

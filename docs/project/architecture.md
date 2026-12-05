@@ -45,6 +45,11 @@ blocks, quotas, same-origin mutation checks and bounded JSON bodies must remain 
 trust client-supplied scores, user IDs, content versions, prompts or prices. Immutable attempt
 snapshots preserve what the student actually saw.
 
+Every response carries the headers set in `next.config.ts` (`headers()`): `frame-ancestors 'self'` with
+`X-Frame-Options: SAMEORIGIN` (no other site may frame checkout, a sitting or the admin page), `nosniff`,
+`Referrer-Policy: strict-origin-when-cross-origin` and `Permissions-Policy: microphone=(self), camera=(), geolocation=()`.
+There is no `script-src` policy yet: the inline theme script in the root layout needs a nonce first.
+
 Before writing framework-specific code, read the installed Next.js guides in
 `node_modules/next/dist/docs/`. This project uses APIs that can differ from older Next.js versions.
 

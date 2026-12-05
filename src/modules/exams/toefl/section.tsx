@@ -100,6 +100,17 @@ function ClipPlayer({src,offset,active,onEnded}:{src:string;offset:number;active
  // Past the clip's end (a very late load) the clip ends at once, so a speaking item still gets its beep on time.
  function follow(element:HTMLAudioElement){const end=Number.isFinite(element.duration)?element.duration:Infinity,at=Math.max(0,Math.min(now(),end));if(Math.abs(element.currentTime-at)>1.5)element.currentTime=at;}
  async function play(){const element=audio.current;if(!element)return;try{follow(element);await element.play();setBlocked(false);}catch{setBlocked(true);}}
+ // A page that arrives with the clip's element already in it (the sitting opened in a new tab) can have the clip's
+ // metadata before React listens for it: `loadedmetadata` has passed and never plays the clip, so it starts from the
+ // element's state here. A refused autoplay shows the play button as usual.
+ useEffect(()=>{
+  const element=audio.current;
+  if(!active||!element||element.readyState<1||!element.paused||element.ended)return;
+  const end=Number.isFinite(element.duration)?element.duration:Infinity;
+  const at=Math.max(0,Math.min(given.current.offset+(given.current.at?(performance.now()-given.current.at)/1000:0),end));
+  if(Math.abs(element.currentTime-at)>1.5)element.currentTime=at;
+  element.play().then(()=>setBlocked(false),()=>setBlocked(true));
+ },[active,src]);
  if(!active)return null;
  return <div className="toefl-player">
   <audio ref={audio} src={src} preload="auto" onLoadedMetadata={()=>void play()} onPlaying={event=>follow(event.currentTarget)} onEnded={()=>ended.current?.()} onError={()=>setBlocked(true)} aria-label="Recording"/>

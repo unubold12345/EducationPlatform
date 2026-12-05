@@ -37,6 +37,13 @@ export function LockedListeningPlayer({ attemptId, slug, elapsed, version=1 }: {
   useEffect(() => {
     if (ended) return;
     const element = audio.current;
+    // A page that arrives with the audio element already in it (the sitting opened in a new tab, a restored tab) can
+    // have the recording's metadata before React listens for it. `loadedmetadata` has then passed and never starts the
+    // recording, so it starts from the element's state here; a refused autoplay shows the reconnect button as usual.
+    if (element && element.readyState >= 1 && element.paused) {
+      element.currentTime = position.current;
+      element.play().then(() => setBlocked(false), () => setBlocked(true));
+    }
     function sync() { if (element && element.readyState >= 1) { const target = position.current; if (Math.abs(element.currentTime - target) > 3) element.currentTime = target; } }
     const timer = setInterval(sync, 2000); document.addEventListener("visibilitychange", sync);
     return () => { clearInterval(timer); document.removeEventListener("visibilitychange", sync); element?.pause(); };

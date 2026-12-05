@@ -25,6 +25,20 @@ try{
   const end=Date.now()+milliseconds;
   state.deadline=new Date(end).toISOString();state.stageStartedAt=new Date(end-stageFor(state).seconds*1000).toISOString();
   await db.mockAttempt.update({where:{id},data:{state,revision:{increment:1}}});console.log(JSON.stringify({adjusted:true}));
+ }else if(action==="elapsed"){
+  // Puts the current stage `offset` milliseconds in (a Listening clip that starts minutes into the module).
+  if(state.finishedAt)throw Error("Attempt is complete");
+  const length=(Date.parse(state.deadline)-Date.parse(state.stageStartedAt)),milliseconds=Number(offset);
+  if(!Number.isFinite(milliseconds)||milliseconds<0||milliseconds>length-10000)throw Error("Invalid fixture offset");
+  const start=Date.now()-milliseconds;
+  state.stageStartedAt=new Date(start).toISOString();state.deadline=new Date(start+length).toISOString();
+  await db.mockAttempt.update({where:{id},data:{state,revision:{increment:1}}});console.log(JSON.stringify({adjusted:true}));
+ }else if(action==="abandoned"){
+  // The sitting was left three days ago and never opened again: every stage's time has run out and nothing has read it.
+  if(state.finishedAt)throw Error("Attempt is complete");
+  const days=3*86400000;
+  state.stageStartedAt=new Date(Date.parse(state.stageStartedAt)-days).toISOString();state.deadline=new Date(Date.parse(state.deadline)-days).toISOString();
+  await db.mockAttempt.update({where:{id},data:{state,revision:{increment:1}}});console.log(JSON.stringify({adjusted:true}));
  }else if(action==="audio-revision"){
   if(!state.finishedAt||state.definition.program!=="ielts")throw Error("Only completed disposable IELTS attempts");
   const revision=Number(offset);if(![0,1,2].includes(revision))throw Error("Invalid audio revision");

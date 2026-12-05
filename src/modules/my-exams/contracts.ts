@@ -456,12 +456,41 @@ function trueFalseAnswer(item: Record<string, unknown>): number | null {
   const word = text.trim().toLocaleLowerCase().replace(/[.!]+$/, "");
   return TRUE_WORDS.has(word) ? 0 : FALSE_WORDS.has(word) ? 1 : null;
 }
-/** The format the model gave a question, or the one its shape shows; a format whose prompt lacks its marks is a plain "choice". */
+const ROMAN_LABEL = /^(I|II|III|IV)$/;
+const STATEMENT_WORDS = new Set(["only", "and", "both", "alone", "зөвхөн", "ба", "болон", "л"]);
+/**
+ * The statement labels that "which statements are correct" options name ("I only", "I and II", «Зөвхөн I», «II ба III»),
+ * or null when the options are not such combinations: plain "I", "II", "III", "IV" and names such as "Henry III" are
+ * ordinary options.
+ */
+function statementLabels(options: unknown): Set<string> | null {
+  if (!Array.isArray(options)) return null;
+  const labels = new Set<string>();
+  let listed = 0, combined = false;
+  for (const option of options) {
+    if (typeof option !== "string") return null;
+    const words = option.match(/\p{L}+/gu) ?? [];
+    const romans = words.filter(word => ROMAN_LABEL.test(word));
+    if (!romans.length || !words.every(word => ROMAN_LABEL.test(word) || STATEMENT_WORDS.has(word.toLocaleLowerCase()))) continue;
+    listed++;
+    if (romans.length > 1 || words.length > romans.length) combined = true;
+    for (const label of romans) labels.add(label);
+  }
+  return listed >= 2 && combined ? labels : null;
+}
+/**
+ * The format the model gave a question, or the one its shape shows; a format whose prompt lacks its marks is a plain
+ * "choice". Null drops the question: one that cannot be answered as written.
+ */
 function questionKind(item: Record<string, unknown>, prompt: string): QuestionKind | null {
   let kind: QuestionKind | null = isQuestionKind(item.kind) ? item.kind
     : Array.isArray(item.options) && item.options.length === 4 ? "choice"
       : typeof item.answer === "boolean" ? "truefalse" : null;
   if (kind === "blank" && !prompt.includes("_____")) kind = "choice";
+  // Options that name statements ("I only", "I and II") need every one of those statements in the prompt, whatever
+  // format the model called it: without them the student is asked which statements are correct and shown none.
+  const labels = statementLabels(item.options);
+  if (labels && ![...labels].every(label => new RegExp(`(^|\\s)${label}[.)]\\s`).test(prompt))) return null;
   if (kind === "statements" && !(/(^|\s)I[.)]\s/.test(prompt) && /(^|\s)II[.)]\s/.test(prompt))) kind = "choice";
   // A matching or ordering question is unanswerable without its items (the options only name them), so one whose prompt
   // lacks the numbered (and lettered) lines is dropped instead of shown as a bare instruction.

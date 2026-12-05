@@ -23,17 +23,26 @@ export function MockGrades({ attempt, onBands }: { attempt: PublicExamAttempt; o
   const [data, setData] = useState<Grades | null>(null);
   const [error, setError] = useState("");
   const asked = useRef(new Set<GradePart>());
+  // A refusal that saved no grade (another sitting is open, AI is not connected, a network error). The server still
+  // answers "no grade yet" for that part, so the next read would put the "grading…" spinner back for good; the page
+  // keeps the reason and its retry until the student asks again.
+  const refused = useRef<Partial<Record<GradePart, GradeView>>>({});
+  const withRefusals = (body: Grades): Grades => ({ ...body, grades: Object.fromEntries(body.parts.map(part => [part, body.grades[part] ?? refused.current[part] ?? null])) });
 
   const start = useCallback(async (part: GradePart) => {
     asked.current.add(part);
+    delete refused.current[part];
     setData(current => current && { ...current, grades: { ...current.grades, [part]: { status: "running", retry: false } } });
     try {
       const response = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ part }) });
       const body = await response.json().catch(() => null);
       const view: GradeView = response.ok && body?.status ? body : { status: "failed", error: body?.error ?? "AI үнэлгээ амжилтгүй боллоо.", retry: response.status !== 404 };
+      if (!response.ok) refused.current[part] = view;
       setData(current => current && { ...current, grades: { ...current.grades, [part]: view } });
     } catch {
-      setData(current => current && { ...current, grades: { ...current.grades, [part]: { status: "failed", error: "Сүлжээний алдаа. Дахин оролдоно уу.", retry: true } } });
+      const view: GradeView = { status: "failed", error: "Сүлжээний алдаа. Дахин оролдоно уу.", retry: true };
+      refused.current[part] = view;
+      setData(current => current && { ...current, grades: { ...current.grades, [part]: view } });
     }
   }, [endpoint]);
 
@@ -43,8 +52,9 @@ export function MockGrades({ attempt, onBands }: { attempt: PublicExamAttempt; o
       const body = await response.json().catch(() => null);
       if (!response.ok) { setError(body?.error ?? "AI үнэлгээг ачаалж чадсангүй."); return null; }
       setError("");
-      setData(body);
-      return body as Grades;
+      const grades = withRefusals(body as Grades);
+      setData(grades);
+      return grades;
     } catch { setError("AI үнэлгээг ачаалж чадсангүй."); return null; }
   }, [endpoint]);
 

@@ -36,10 +36,14 @@ function numeric(value:string, powers=false) {
   const parts=v.split("/").map(Number); const number=parts[0]/parts[1];
   return Number.isFinite(number) ? number : null;
 }
+// ЭЕШ answers are typed on a Mongolian keyboard: Cyrillic х, у, а, с, е, о, р, к look exactly like the Latin letters of
+// a key such as (3x−10)/(x−4). Only the maths matcher reads them as Latin; text answers are Mongolian words.
+const lookalikes:Record<string,string>={"х":"x","у":"y","а":"a","с":"c","е":"e","о":"o","р":"p","к":"k","Х":"X","У":"Y","А":"A","С":"C","Е":"E","О":"O","Р":"P","К":"K"};
+const latinLetters=(value:string)=>value.replace(/[хуасеоркХУАСЕОРК]/g,char=>lookalikes[char]);
 /** Compare typed mathematics without demanding one exact spelling of the same expression. */
 export function normaliseMath(value:string) {
   let text=value.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,group=>"^"+[...group].map(char=>superscripts[char]??"").join(""));
-  text=text.normalize("NFKC").toLocaleLowerCase("en").trim();
+  text=latinLetters(text.normalize("NFKC")).toLocaleLowerCase("en").trim();
   return text
     .replace(/[−–—]/g,"-").replace(/[×·∗]/g,"*").replace(/÷/g,"/")
     .replace(/π/g,"pi").replace(/∞/g,"inf")
@@ -50,10 +54,39 @@ export function normaliseMath(value:string) {
     .replace(/,/g,";").replace(/\s+/g,"").replace(/\*(?=[a-z(])/g,"").replace(/\.$/,"");
 }
 export function normaliseText(value:string) {
-  return value.normalize("NFKC").trim().toLocaleLowerCase("en").replace(/ё/g,"е").replace(/[−–—]/g,"-").replace(/\s+/g," ").replace(/[.!?]+$/,"");
+  // Phones and Macs type ’ for an apostrophe (Grandad’s, o’clock).
+  return value.normalize("NFKC").trim().toLocaleLowerCase("en").replace(/ё/g,"е").replace(/[’‘ʼ`]/g,"'").replace(/[−–—]/g,"-").replace(/\s+/g," ").replace(/[.!?]+$/,"");
+}
+const smallNumbers=["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"];
+const tensNumbers=["twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"];
+const numberWord=(word:string)=>smallNumbers.includes(word)||tensNumbers.includes(word)||word==="hundred"||word==="thousand";
+/**
+ * A typed answer with its numbers in figures, for a key that is written in figures: IELTS accepts a number in words or
+ * in figures. "eighty five" and "eighty-five" become 85, "one hundred and twenty" 120, "fifteen hundred" 1500,
+ * "fifty per cent" 50%, and a time said as two numbers ("nine fifteen") reads like 9.15 or 9:15.
+ */
+function inFigures(value:string) {
+  const words=normaliseText(value).replace(/(\d),(?=\d{3}(?!\d))/g,"$1").replace(/\bper ?cent\b/g,"%")
+    .split(" ").flatMap(word=>word.includes("-")&&word.split("-").every(numberWord)?word.split("-"):[word]);
+  const out:string[]=[]; let total=0,current=0,last:""|"unit"|"teen"|"tens"|"hundred"|"thousand"="";
+  const flush=()=>{if(last){out.push(String(total+current));total=0;current=0;last="";}};
+  words.forEach((word,index)=>{
+    const small=smallNumbers.indexOf(word),tens=tensNumbers.indexOf(word);
+    if(small>=0&&small<10){if(last==="unit"||last==="teen")flush();current+=small;last="unit";}
+    else if(small>=10){if(last&&last!=="hundred"&&last!=="thousand")flush();current+=small;last="teen";}
+    else if(tens>=0){if(last&&last!=="hundred"&&last!=="thousand")flush();current+=(tens+2)*10;last="tens";}
+    else if(word==="hundred"){if(current>=100)flush();current=(current||1)*100;last="hundred";}
+    else if(word==="thousand"){total+=(current||1)*1000;current=0;last="thousand";}
+    else if(word==="and"&&(last==="hundred"||last==="thousand")&&numberWord(words[index+1]??"")&&words[index+1]!=="hundred"&&words[index+1]!=="thousand"){/* one hundred and twenty */}
+    else{flush();out.push(word);}
+  });
+  flush();
+  return out.join(" ").replace(/ %/g,"%").replace(/(\d)[.:](?=\d)/g,"$1 ");
 }
 /** Numbers, fractions and mathematics that evaluate to the same value are equal. */
 function close(a:number,b:number) {
+  // Two whole numbers are equal or they are not: a relative tolerance let 399599 pass for 399600.
+  if (Number.isSafeInteger(a)&&Number.isSafeInteger(b)) return a===b;
   // Four decimal places are accepted for ordinary numbers, while very small physics values
   // (10⁻¹⁴) keep a relative tolerance so zero cannot pass as the answer.
   const tolerance=Math.abs(b)>=0.000001?Math.max(0.000000001,Math.abs(b)*0.0001):Math.abs(b)*0.000001;
@@ -82,12 +115,13 @@ export function isCorrect(question:ExamQuestion,response:string) {
       if (target!==null&&typed!==null&&close(target,typed)) return true;
       // Equal values in any written form are right (π and 6π/6, x²−5x+4 and (x−1)(x−4)), unless the task
       // asks for one form, such as factorising or rationalising, where the original expression has the same value.
-      return !question.exactForm&&sameMathValue(answer,response)===true;
+      return !question.exactForm&&sameMathValue(latinLetters(answer),latinLetters(response))===true;
     });
   }
   if (matcher==="text") {
     const given=normaliseText(response);
-    return question.answers.some(answer=>normaliseText(answer)===given);
+    // A key in figures also accepts the same number written in words (85 and "eighty five", 9.15 and "nine fifteen").
+    return question.answers.some(answer=>normaliseText(answer)===given||(/\d/.test(answer)&&inFigures(answer)===inFigures(response)));
   }
   if (question.maxWords && response.trim().split(/\s+/).length>question.maxWords) return false;
   // Choices keep their case: genotype options such as CcGg and ccGg differ only by it. A key that matches no
@@ -154,6 +188,23 @@ export function validateExamEdit(state:ExamState,input:unknown,now?:number):inpu
     }
     return q.kind!=="choice" || value==="" || !!q.options?.includes(value);
   });
+}
+/**
+ * A save without the answers that changed after their question's window closed (TOEFL Listening): those keep their saved
+ * value and the rest of the body is saved. The page sends the whole stage draft on every save, so refusing the body for
+ * one late answer refused every later save of the module too. Anything malformed is returned as it came.
+ */
+export function dropLateWindowAnswers(state:ExamState,input:unknown,now:number):unknown {
+  const stage=stageFor(state);
+  if (!stage || !input || typeof input!=="object") return input;
+  const data=input as Record<string,unknown>;
+  if (!data.responses || typeof data.responses!=="object" || Array.isArray(data.responses)) return input;
+  const elapsed=(now-Date.parse(state.stageStartedAt))/1000;
+  const late=(id:string,value:unknown)=>{
+    const window=stage.questions.find(q=>q.id===id)?.window;
+    return !!window&&typeof value==="string"&&value!==(state.responses[id]??"")&&elapsed>window.end+WINDOW_GRACE_SECONDS;
+  };
+  return {...data,responses:Object.fromEntries(Object.entries(data.responses).filter(([id,value])=>!late(id,value)))};
 }
 export function editExam(state:ExamState,input:{responses:Record<string,string>;flags:string[]}) {
   Object.assign(state.responses,input.responses);

@@ -104,6 +104,10 @@ stopping): [assessments](../assessments.md).
     could produce come last; the Lorentz-force direction task also takes «зүүн тийш»; 2017 «Нэг косинусын хэлбэр»
     also takes the equal phase −5π/3. A typed `*` or `·` before a letter or bracket is the implicit product in
     `normaliseMath` (4*pi*x, (r+1)*(2r−1)), so exact-form tasks no longer refuse it; between numbers it stays.
+  - Typed answers (2026-12-05): the maths matcher reads the Cyrillic letters х, у, а, с, е, о, р, к as their Latin
+    look-alikes, so «(3х−10)/(х−4)» typed on a Mongolian keyboard matches the key; text answers are not changed. A
+    whole-number answer for a whole-number key must be that number (399599 no longer passes for 399600); decimals
+    and fractions keep the four-decimal tolerance.
   - Physics: the illuminance figure draws the source's height, not a distance along the ground; the gas-pressure
     explanations say v is the root-mean-square speed and give each factor (v² 1/9). `generate.py` no longer gives two
     forms of one year the same version (2017 P3/P5 shared task 2.2): such a use takes the least-used version not yet in

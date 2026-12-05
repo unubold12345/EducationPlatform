@@ -31,6 +31,15 @@ export function PracticePlayer({ src, start = 0, end, label = "Бичлэг" }: 
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false), [time, setTime] = useState(start), [duration, setDuration] = useState(0), [speed, setSpeed] = useState(1);
   useEffect(() => { if (audio.current) audio.current.playbackRate = speed; }, [speed, src]);
+  // A page that arrives with the audio element already in it (practice opened in a new tab) can have the recording's
+  // metadata before React listens for it: `loadedmetadata` has passed, so the length and the slice's start are read
+  // from the element here. Without it the clock showed 0:00 / 0:00 and a question's slice played from the track's start.
+  useEffect(() => {
+    const a = audio.current;
+    if (!a || a.readyState < 1) return;
+    setDuration(a.duration);
+    if (start) { a.currentTime = start; setTime(start); }
+  }, [src, start]);
   const stop = end ?? duration, length = Math.max(0, stop - start), at = Math.min(length, Math.max(0, time - start));
   const seek = (seconds: number) => { const a = audio.current; if (!a) return; a.currentTime = start + Math.max(0, Math.min(length || a.duration || 0, seconds)); setTime(a.currentTime); };
   const toggle = () => {

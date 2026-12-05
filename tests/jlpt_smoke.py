@@ -62,6 +62,13 @@ with sync_playwright() as p:
         expect(page.locator('.jlpt-practice-audio')).to_be_visible()
         expect(page.locator('.practice-transcript')).to_have_count(0)
         audio=page.locator('.jlpt-practice-audio audio')
+        # The practice page opened in a new tab: the player stands at this question's own part of the track. Such a
+        # page arrives with the audio element in it, so its metadata can load before the page is interactive.
+        again=context.new_page()
+        again.goto(page.url)
+        again.wait_for_function("(()=>{const a=document.querySelector('.jlpt-practice-audio audio');return !!a&&a.readyState>=1;})()",timeout=15000)
+        again.wait_for_function("document.querySelector('.jlpt-practice-audio audio').currentTime>0.5",timeout=5000)
+        again.close()
         audio.evaluate('(a)=>a.load()')
         expect(audio).to_have_js_property('readyState',4,timeout=15000)
         first=view['form']['questions'][0]

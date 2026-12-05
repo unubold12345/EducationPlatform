@@ -5,6 +5,7 @@ import { pricedPlans } from "@/modules/subscriptions/prices";
 import { FREE_MONTHLY_CREDITS } from "@/modules/credits/pricing";
 import { speakingLabEnabled, writingLabEnabled, listeningLabEnabled, readingLabEnabled } from "@/lib/local-pilot";
 import { HANDBOOK } from "@/modules/english-grammar/handbook";
+import { readingSamples } from "@/modules/reading-lab/samples";
 import { HomeMotion } from "@/components/home-motion";
 import { HomeTry, type TryExam } from "@/components/home-try";
 import { HOME_ART_STYLE, homeArtwork } from "@/components/home-art";
@@ -96,7 +97,7 @@ function HomeTools() {
     { enabled: speakingLabEnabled(), mark: "◌", title: "Speaking Lab", text: "AI хамтрагчтай дуугаар ярилц: IELTS-ийн 3 хэсэг, TOEFL-ийн Interview", href: "/labs/ielts-speaking" },
     { enabled: writingLabEnabled(), mark: "Aa", title: "Essay Studio", text: "IELTS, TOEFL-ийн эссэ, захидал; AI засвар, үнэлгээ", href: "/labs/ielts-writing" },
     { enabled: listeningLabEnabled(), mark: "≋", title: "Listening Lab", text: "IELTS-ийн 10 бүрэн тест, IELTS, TOEFL mock-уудын сонсгол, тексттэй харьцуул", href: "/labs/ielts-listening" },
-    { enabled: readingLabEnabled(), mark: "¶", title: "Reading Lab", text: "5 текст, 7 төрлийн асуулт, өөрийн материалаас дасгал", href: "/labs/ielts-reading" },
+    { enabled: readingLabEnabled(), mark: "¶", title: "Reading Lab", text: `${readingSamples.length} текст, 7 төрлийн асуулт, өөрийн материалаас дасгал`, href: "/labs/ielts-reading" },
     { enabled: true, mark: "x²", title: "SAT Workshop", text: "Reading & Writing, Math лаб, дүрэм, Desmos, цагийн менежмент, онооны төлөвлөгөө", href: "/workspace/workshop?exam=sat" },
     { enabled: true, mark: "Ab", title: "Англи хэлний дүрэм", text: `A1–C1 хүртэл ${HANDBOOK.length} сэдэв; SAT, IELTS, TOEFL, ЭЕШ-ийн mock-уудын асуултаар давт`, href: "/labs/grammar" },
     { enabled: true, mark: "∑", title: "ЭЕШ Workshop", text: "Таван хичээл: сэдвийн оноо, 2027 оны таамаг, II хэсгийн даалгавар, томьёоны хуудас", href: "/workspace/workshop?exam=eesh" },

@@ -19,7 +19,9 @@ stopping): [assessments](../assessments.md).
   actually says, completion gaps target words said or written once, give-away and "central argument" items are gone,
   and gaps with a second valid word were re-targeted. Typed answers also accept an article where the word limit leaves
   room ("the library" under a two-word limit, not under ONE WORD ONLY; none before a name), and a keyed number below 100
-  as digits or words, with a pound sign where the note prints one. Revised forms are version 3 (01–06) and 2
+  as digits or words, with a pound sign where the note prints one. The text matcher itself (2026-12-05) reads a curly
+  apostrophe as a straight one and, for a key written in figures, takes the same number in words ("eighty five" for 85,
+  "one hundred and twenty", "fifty per cent" for 50%, "nine fifteen" for 9.15); a key without figures is compared as before. Revised forms are version 3 (01–06) and 2
   (07–12) with scored IDs ending `-h3` / `-h2`; Writing and Speaking IDs are unchanged. A form with a published
   admin version in `PublishedContent` keeps serving that version until it is republished. `tests/ielts-hard.test.mjs`
   checks every key and quoted evidence against the scripts and passages. Each form was blind-solved key-free by a

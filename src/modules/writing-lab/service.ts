@@ -8,14 +8,14 @@ import {normalizeWritingReply,validWritingInput,writingMessages} from "./contrac
 import {chargeCredits} from "@/modules/credits/service";
 import {AI_ACTIONS,writingCreditAction} from "@/modules/credits/pricing";
 import {aiFetch} from "@/modules/ai-usage/server";
+import {activeTimedSitting} from "@/modules/exams/active-sitting";
 
 const DAILY_LIMIT=40;
 
 export async function requireWritingLab(userId:string) {
  if(!writingLabEnabled())throw new ApiError(404,"Туршилтын хуудас идэвхгүй байна.");
- const db=getDb();
- const mock=await db.mockAttempt.findFirst({where:{userId,status:"IN_PROGRESS"},select:{id:true}});
- if(mock)throw new ApiError(403,"Хугацаатай шалгалтаа дуусгасны дараа бичгийн AI туслахыг ашиглана уу.");
+ // The shared check: a sitting left until its time ran out is settled by it and blocks nothing (2026-12-05).
+ if(await activeTimedSitting(userId))throw new ApiError(403,"Хугацаатай шалгалтаа дуусгасны дараа бичгийн AI туслахыг ашиглана уу.");
 }
 
 export async function writingReply(userId:string,body:unknown) {

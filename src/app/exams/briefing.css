@@ -204,7 +204,7 @@
 .preflight-steps > li::before { content: counter(preflight); position: absolute; top: 12px; left: 14px; display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid var(--line); border-radius: 50%; font-size: 12px; font-weight: 700; color: var(--muted); }
 .preflight-steps > li[data-done]::before { content: "✓"; border-color: var(--ink); background: var(--ink); color: var(--paper); }
 .exam-preflight .preflight-steps h3 { margin: 3px 0 10px; font-size: 14px; }
-.exam-preflight .preflight-steps audio { display: block; width: 100%; height: 40px; margin: 0 0 10px; }
+.exam-preflight .preflight-steps .exam-sound-check { margin: 0 0 10px; }
 .exam-preflight .preflight-steps p { margin: 0 0 10px; font-size: 12.5px; line-height: 1.65; color: var(--muted); }
 .exam-preflight .preflight-steps label, .exam-preflight .preflight-steps .exam-agreement { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 0; border-radius: 0; background: none; font-size: 13px; line-height: 1.55; }
 .exam-preflight .preflight-steps input[type=checkbox] { margin-top: 2px; }

@@ -9,6 +9,7 @@ import { ExamFigureView } from "@/modules/exams/figure";
 import { AssistantButton, type AssistantConfig, type AssistantTurn } from "@/modules/tutor/panel";
 import type { PracticeQuestion, PracticeReveal, PracticeView } from "./types";
 import { ListeningPartNav, ListeningPracticeView } from "./listening-view";
+import { QuestionPlayer } from "@/components/audio-player";
 import { GroupedSectionNav } from "./section-groups";
 import { audioPath } from "@/modules/exams/audio-files";
 import { JapaneseText } from "@/modules/exams/jlpt/text";
@@ -289,7 +290,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
       {jlpt&&question.audioPart?<JlptPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart} revision={form.audioRevision}/>:null}
       {hsk&&question.audioPart?<HskPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart} revision={form.audioRevision}/>:null}
       {topik&&question.audioPart?<TopikPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart}/>:null}
-      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="listening-player practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><audio key={question.audioPart} controls preload="none" src={url+audioPath(form.slug,form.audioRevision??1)+"?part="+question.audioPart} aria-label={"Listening recording part "+question.audioPart}/></section>:null}
+      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><QuestionPlayer key={question.audioPart} preload="none" src={url+audioPath(form.slug,form.audioRevision??1)+"?part="+question.audioPart} label={"Listening recording part "+question.audioPart}/></section>:null}
       <div className={"exam-question-layout "+(passage?"with-passage":"")}>
         {passage&&jlpt?<aside className="jlpt-passage" aria-label="Унших эх"><JapaneseText text={passage} readings={readings}/></aside>:null}
         {passage&&!jlpt?<PassagePane title={passageTitle} text={passage} caption={question.kind==="essay"?"Academic Writing · Task 1 data":undefined} tables={form.subject==="sat"} controls={controls} scale={scale}/>:null}
@@ -369,7 +370,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
       {jlpt&&question.audioPart?<JlptPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart} revision={form.audioRevision}/>:null}
       {hsk&&question.audioPart?<HskPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart} revision={form.audioRevision}/>:null}
       {topik&&question.audioPart?<TopikPracticeAudio key={question.id} slug={form.slug} questionId={question.id} part={question.audioPart}/>:null}
-      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="listening-player practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><audio key={question.audioPart} controls preload="none" src={url+audioPath(form.slug,form.audioRevision??1)+"?part="+question.audioPart} aria-label={"Listening recording part "+question.audioPart}/></section>:null}
+      {!jlpt&&!hsk&&!topik&&question.audioPart?<section className="practice-audio"><div><strong>Listening · Part {question.audioPart} / {Math.max(...form.questions.map(item=>item.audioPart??0))}</strong></div><QuestionPlayer key={question.audioPart} preload="none" src={url+audioPath(form.slug,form.audioRevision??1)+"?part="+question.audioPart} label={"Listening recording part "+question.audioPart}/></section>:null}
       <div className={"exam-question-layout "+(passage?"with-passage":"")}>
           {passage&&jlpt?<aside className="jlpt-passage" aria-label="Унших эх"><JapaneseText text={passage} readings={readings}/></aside>:null}
         {passage&&!jlpt?<PassagePane title={passageTitle} text={passage} caption={question.kind==="essay"?"Academic Writing · Task 1 data":undefined} tables={form.subject==="sat"} controls={controls} scale={scale}/>:null}

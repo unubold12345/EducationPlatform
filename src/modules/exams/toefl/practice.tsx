@@ -1,5 +1,6 @@
 'use client';
 import type { PracticeQuestion } from '@/modules/exam-practice/types';
+import { QuestionPlayer } from '@/components/audio-player';
 import { BuildTask, GapInput, ToeflText, ToeflWritingTask } from './view';
 import './toefl.css';
 
@@ -8,7 +9,7 @@ export function ToeflPracticeItem({question,value,disabled,base,onChange}:{quest
  const group=question.toeflGroup;
  const clip=question.toefl?.clip??(group&&'clip' in group?group.clip:undefined);
  return <div className="toefl-practice">
-  {clip?<section className="listening-player practice-audio toefl-practice-audio"><p lang="en">{group?.layout==='set'?group.setting:group?.layout==='response'?'Listen to the speaker. Choose the best response.':group?.layout==='speaking-intro'?group.scenario:question.kind==='speaking'?(question.prompt??''):''}</p><audio key={clip} controls preload="none" src={`${base}/audio/toefl?clip=${encodeURIComponent(clip)}`} aria-label="Recording"/></section>:null}
+  {clip?<section className="practice-audio toefl-practice-audio"><p lang="en">{group?.layout==='set'?group.setting:group?.layout==='response'?'Listen to the speaker. Choose the best response.':group?.layout==='speaking-intro'?group.scenario:question.kind==='speaking'?(question.prompt??''):''}</p><QuestionPlayer key={clip} preload="none" src={`${base}/audio/toefl?clip=${encodeURIComponent(clip)}`} label="Recording"/></section>:null}
   {group?.layout==='words'?<div className="toefl-words" lang="en"><p>{group.segments.map((part,at)=>typeof part==='string'?<span key={at}>{part}</span>
    :part.q===question.id&&question.toefl?.gap?<GapInput key={at} id={'practice-gap'} gap={question.toefl.gap} value={value} disabled={disabled} label={'Асуулт '+question.label} onChange={onChange}/>
    :<span key={at} className="toefl-gap-other">{part.prefix}{'_'.repeat(part.missing??0)}</span>)}</p></div>:null}

@@ -1,5 +1,6 @@
 "use client";
 import dynamic from "next/dynamic";
+import { QuestionPlayer } from "@/components/audio-player";
 import type { ReactNode } from "react";
 import { Icon } from "./icons";
 import type { PublicExamAttempt } from "@/modules/exams/types";
@@ -48,7 +49,7 @@ function Recordings({ attempt, stages, label }: { attempt: PublicExamAttempt; st
     <div className="wsp-section-head"><h2 id="recordings-heading">Speaking бичлэгүүд</h2></div>
     {list.length ? <div className="wsp-recording-list">{list.map(recording => <div key={recording.stageId} className="wsp-recording">
       <h3>{label(recording.stageId)}</h3>
-      <audio controls preload="none" src={endpoint + recording.stageId} />
+      <QuestionPlayer preload="none" src={endpoint + recording.stageId} label={label(recording.stageId)} />
       <a className="text-link" download={recording.stageId + (recording.mime.includes("mp4") ? ".m4a" : ".webm")} href={endpoint + recording.stageId}>Татах ↓</a>
     </div>)}</div> : <div className="wsp-recordings-empty" role="img" aria-label="Бичлэг байхгүй"><Icon name="mic" size={44} /></div>}
   </section>;

@@ -3,15 +3,14 @@
 
 .work { max-width: 1080px; }
 .progress { margin: 0 0 8px; color: var(--wsp-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
-.audio { display: block; width: min(560px, 100%); height: 40px; margin: 6px 0 14px; }
+/* The shared player above a task or a transcript; in exam mode the once-only bar sits in the same place. */
+.audio { width: min(640px, 100%); }
 .questions { display: grid; gap: 14px; max-width: 760px; margin: 14px 0 0; }
 .wait { max-width: 760px; margin: 14px 0 0; padding: 18px; border: 1px dashed var(--wsp-line-strong); border-radius: 12px; color: var(--wsp-muted); font-size: 13.5px; }
 
+/* The once-only recording when it needs the student: a refused autoplay, a recording that did not load. */
 .player { max-width: 760px; padding: 16px 18px; border: 1px solid var(--wsp-line); border-radius: 14px; background: var(--wsp-card); }
 .playerRow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; min-height: 30px; font-size: 14px; font-weight: 650; }
-.time { margin-left: auto; color: var(--wsp-muted); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.track { height: 6px; margin: 12px 0 0; overflow: hidden; border-radius: 999px; background: var(--wsp-chip); }
-.track i { display: block; height: 100%; border-radius: inherit; background: var(--wsp-accent); transition: width .25s linear; }
 .player[data-phase="failed"] { border-color: var(--wsp-bad); }
 .heard { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--wsp-good-soft); color: var(--wsp-good); font-size: 13px; font-weight: 650; }
 
@@ -23,6 +22,5 @@
 .lines p { margin: 0; }
 .lines b { color: var(--wsp-muted); font-size: 12.5px; font-weight: 700; }
 
-@media (prefers-reduced-motion: reduce) { .track i { transition: none; } }
 /* Beside its questions a long script stays in view while the questions scroll. */
 @media (min-width: 901px) { .script { position: sticky; top: calc(var(--wsp-top, 0px) + 84px); align-self: start; max-height: calc(100vh - 110px); overflow-y: auto; } .reviewResponse .script { position: static; max-height: none; overflow: visible; } }

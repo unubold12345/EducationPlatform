@@ -94,7 +94,9 @@ with sync_playwright() as p:
     fits(page,'practice-build')
     page.goto(BASE+'/exams/'+SLUG+'/practice?section=toefl01-l1-g13')
     audio=page.locator('.toefl-practice-audio audio')
-    expect(audio).to_be_visible()
+    # The shared player (2026-12-07), not the browser's own control.
+    expect(page.locator('.toefl-practice-audio [data-practice-audio]')).to_be_visible()
+    assert audio.get_attribute('controls') is None
     audio.evaluate('(a)=>a.load()')
     expect(audio).to_have_js_property('readyState',4,timeout=15000)
     expect(page.locator('.practice-transcript')).to_have_count(0)

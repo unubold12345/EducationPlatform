@@ -651,7 +651,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-recording-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
 .wsp-recordings .wsp-recording { display: grid; gap: 8px; padding: 14px 16px; border: 1px solid var(--wsp-line); border-radius: 14px; background: var(--wsp-card); }
 .wsp-recordings .wsp-recording h3 { margin: 0; font-size: 14px; font-weight: 650; text-transform: capitalize; }
-.wsp-recordings .wsp-recording audio { width: 100%; margin: 0; }
+.wsp-recordings .wsp-recording > section { margin: 0; }
 /* No recordings yet: one large mic in the middle instead of a sentence (owner 2026-11-28). */
 .wsp-recordings.exam-recordings > .wsp-recordings-empty { display: grid; place-items: center; min-height: 184px; margin: 0; border: 1px dashed var(--wsp-line-strong); border-radius: 16px; background: var(--wsp-card); color: var(--wsp-soft); }
 .wsp-recordings-empty svg { box-sizing: content-box; width: 44px; height: 44px; padding: 22px; border-radius: 50%; background: var(--wsp-chip); }

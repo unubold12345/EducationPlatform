@@ -177,6 +177,13 @@ li[data-result="part"] .num { background: #c27a1a; color: #fff; }
 /* A JLPT/HSK practice question's player: not sticky, full width above the question. */
 .inline { max-width: none; margin: 0 0 16px; }
 .inline .player { position: static; }
+/* In a narrow column (a transcript beside its questions, the start panel) it wraps as on phones, whatever the screen. */
+.inline { container-type: inline-size; }
+@container (max-width: 460px) {
+  .inline .player { flex-wrap: wrap; gap: 10px; }
+  .inline .track { flex-basis: calc(100% - 60px); }
+  .inline .tools { width: 100%; justify-content: flex-end; }
+}
 
 /* Listening Lab picker (2026-11-16): one collapsible row per test, so the sidebar stays one screen tall. */
 .test { display: grid; }

@@ -17,7 +17,6 @@
 .practice-filter .practice-retry-all { margin-left: auto; border-color: #d9534f; color: var(--ink); }
 
 .practice-audio { margin-bottom: 18px; display: grid; gap: 10px; }
-.practice-audio audio { width: 100%; }
 /* Question diagrams (stored SVGs: ЭЕШ physics 640 px, biology up to 1800 px wide) keep their natural size but never run
    past the card. Until 2026-11-26 they had no rule here, so a physics diagram widened a 390 px phone page to 716 px. The
    frame matches the timed session's; there is no height cap, since some maths and physics diagrams are three times as

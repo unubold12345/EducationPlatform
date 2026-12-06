@@ -48,6 +48,17 @@ rule and send a locked mock to its briefing. A card's tag is «Үнэгүй», �
 (lock icon only; screen readers hear «түгжээтэй»). The mobile API's `hubLabel` still sends «Багцад» (the mobile agent's area). In a lab, «Дахин эхлэх» retries only the questions shown, never the whole practice session.
 TOPIK writing and HSK sentence writing get AI feedback from the practice assistant's «Бичсэнд минь санал өг» on essay tasks.
 
+**One audio player (owner request 2026-12-07: "implement this ielts listening player on everywhere").** Every recording a
+student may replay uses the Listening Lab's player: play/pause, seek bar, time, back 5 s, speed (0.75–1.15×). It is
+`PracticePlayer`/`QuestionPlayer` in `src/components/audio-player.tsx` (styles stay in `listening-lab/listening.module.css`;
+what the clock and bar show is `audio-player-view.ts`, unit-tested). It replaced the browser's own control in: mock practice
+with a recording (IELTS-style and TOEFL), untimed practice and the result pages of the JLPT, HSK, TOPIK and TOEFL Listening
+tests, the student's Speaking recordings on a result, and the start page's sound check (no back/speed there). Starting one
+player pauses the other; a browser recording with no stored length shows the time only; in a narrow column the tools wrap.
+Recordings that play once on the exam's clock stay locked: timed sittings (`LockedListeningPlayer`, already this bar) and
+exam mode of the Workshop tests (`LockedBar`: the same bar as a display, no pause, seek, back or speed). The TOEFL timed
+sitting shows no player, as before. `tests/audio-player.test.mjs` fails if a page uses `<audio controls>` again.
+
 The mathematics tutor is offered when reviewing a submitted SAT Math mock; it is sent the question's figure in words
 (its alt text) and the answer choices. Every mock also has
 practice mode at `/exams/<slug>/practice`, with its own assistant ([exam-tools](./exam-tools.md)).
@@ -117,7 +128,7 @@ pass and Claude Code finished it. Not yet converted: `src/modules/dashboard/**` 
 - Runner (`test-runner.tsx`, client, types only from `tests.ts`; frame styles from the Reading tests): the intro's switch
   chooses exam conditions (default: module clock on server time, each recording starts by itself and plays once with no
   controls, a set's questions open when its recording ends, no way back, auto-submit when the clock ends) or untimed
-  practice (audio controls, any order). The page reached and the recordings heard are kept in the browser
+  practice (the shared player, any order). The page reached and the recordings heard are kept in the browser
   (`localStorage`), so a reload does not replay a recording. Results: score out of 47, per module and time, every item
   with its Mongolian explanation, the scripts with evidence marked by question number, each recording to hear again, the
   other Module 2 as practice, retry (best score kept).

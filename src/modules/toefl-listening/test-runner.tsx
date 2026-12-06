@@ -8,6 +8,7 @@
 // types come from `tests.ts`: the test data, its key and its scripts never reach this bundle (scripts arrive in a
 // reply once their module is marked). The frame's styles are the Reading Lab tests' (`toefl-test.module.css`).
 import Link from "next/link";
+import { LockedBar, QuestionPlayer } from "@/components/audio-player";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { AnswerOptions } from "@/modules/exams/session-tools";
 import "@/modules/exams/toefl/toefl.css";
@@ -303,7 +304,7 @@ function ModuleRunner({ test, part, section, state, offset, send, onView, onLeav
       {!place ? <p className={frame.muted} role="status">Ачаалж байна…</p> : <>
         {strict ? <OncePlayer key={task.clip} src={clipUrl(test.id, task.clip)} seconds={task.seconds} heard={heard} onHeard={() => move({ page, heard: [...place.heard.filter(clip => clip !== task.clip), task.clip] })}
           startAt={place.playing?.clip === task.clip ? place.playing.at : 0} onProgress={time => writePlace(placeKey, { ...place, playing: { clip: task.clip, at: time } })} />
-          : <audio key={task.clip} className={styles.audio} src={clipUrl(test.id, task.clip)} controls preload="metadata" aria-label="Recording" />}
+          : <QuestionPlayer key={task.clip} className={styles.audio} src={clipUrl(test.id, task.clip)} seconds={task.seconds} label="Recording" />}
         {task.type === "response" || !strict || heard
           ? <div className={styles.questions}>{task.questions.map(question => <QuestionItem key={question.id} question={question} value={answers[question.id]} disabled={busy} onAnswer={value => answer(question.id, value)} />)}</div>
           : <p className={styles.wait}>Асуултууд бичлэг дууссаны дараа нээгдэнэ. Тэмдэглэл хөтөлж болно.</p>}
@@ -342,7 +343,7 @@ function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: {
   }
   if (heard) return <p className={styles.heard} role="status"><Icon name="check" size={16} />Бичлэг дууссан.</p>;
   const length = Math.max(1, seconds);
-  return <div className={styles.player} data-phase={phase}>
+  return <div className={phase === "failed" || phase === "blocked" ? styles.player : styles.audio} data-phase={phase}>
     <audio key={tries} ref={audio} src={tries ? `${src}&try=${tries}` : src} preload="auto" onCanPlay={event => {
       if (phase !== "loading") return;
       // Carry on where a reload left the recording, so it is never heard twice.
@@ -355,9 +356,7 @@ function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: {
       <button type="button" className={frame.secondary} onClick={() => { setPhase("loading"); setAt(0); setTries(tries + 1); }}>Дахин оролдох</button>
       {tries > 0 ? <button type="button" className={frame.linkButton} onClick={() => done.current()}>Бичлэггүйгээр үргэлжлүүлэх</button> : null}</div>
       : phase === "blocked" ? <div className={styles.playerRow}><span>Бичлэг нэг удаа тоглоно.</span><button type="button" className={frame.primary} onClick={() => void play()} data-play="">Бичлэгийг эхлүүлэх</button></div>
-        : <div className={styles.playerRow} role="status"><span className="toefl-wave" aria-hidden="true"><i /><i /><i /><i /><i /></span><span>{phase === "playing" ? "Сонсож байна…" : "Бичлэгийг ачаалж байна…"}</span>
-          <span className={styles.time}>{clock(at)} / {clock(length)}</span></div>}
-    <div className={styles.track} aria-hidden="true"><i style={{ width: `${Math.min(100, at / length * 100)}%` }} /></div>
+        : <LockedBar at={at} length={length} note={phase === "playing" ? "Сонсож байна…" : "Бичлэгийг ачаалж байна…"} live={phase === "playing"} />}
   </div>;
 }
 
@@ -459,7 +458,7 @@ function ReviewTask({ testId, task, review, answers, items }: { testId: string; 
     <div className={frame.reviewHead}><h3 lang="en">{SHORT_NAMES[task.type]}{review?.title ? `: ${review.title}` : ""}</h3><span>Асуулт {rangeOf(task)} · {right}/{task.questions.length} зөв</span></div>
     <div className={task.type === "response" ? styles.reviewResponse : "toefl-split"}>
       <div className={styles.script}>
-        <audio className={styles.audio} src={clipUrl(testId, task.clip)} controls preload="none" aria-label="Recording" />
+        <QuestionPlayer className={styles.audio} src={clipUrl(testId, task.clip)} preload="none" seconds={task.seconds} label="Recording" />
         {task.setting ? <p className={styles.setting} lang="en">{task.setting}</p> : null}
         <div className={styles.lines} lang="en">
           {lines.map((line, at) => <p key={at}>{line.speaker ? <b>{line.speaker}: </b> : null}{highlight(line.text, marks)}</p>)}

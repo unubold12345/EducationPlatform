@@ -354,15 +354,28 @@ with sync_playwright() as p:
  page.goto(BASE+'/labs/reading/jlpt');expect(page.locator('[data-jlpt-test="jlpt-reading-n4-02"] em')).to_have_text('26/29')
  LT=JT+'jlpt-listening-n4-03';assert basic.request.get(LT+'/audio?clip=q01').status==403,'recordings open at the start'
  page.goto(BASE+'/labs/listening/jlpt/n4-03');assert 'transcript' not in page.content()
- page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('audio[controls]')).to_be_visible()
+ page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('[data-practice-audio]')).to_be_visible();assert page.locator('audio[controls]').count()==0
  clip=basic.request.get(LT+'/audio?clip=q01',headers={'Range':'bytes=0-9'});assert clip.status==206 and clip.headers['content-type']=='audio/mpeg'
  assert basic.request.get(LT+'/audio?clip=q99').status==404 and basic.request.get(LT+'/audio').status==404
+ # The shared player (2026-12-07) plays, changes speed, steps back and pauses.
+ shared=page.locator('[data-practice-audio]').first;live="document.querySelector('[data-practice-audio] audio')"
+ shared.get_by_role('button',name='Тоглуулах').click();page.wait_for_function("(()=>{const a="+live+";return !!a&&!a.paused&&a.currentTime>0.3;})()",timeout=15000)
+ shared.get_by_label('Хурд').select_option('1.15');assert page.evaluate(live+".playbackRate")==1.15
+ shared.get_by_role('button',name='5 секунд буцах').click();assert page.evaluate(live+".currentTime")<0.6
+ shared.get_by_role('button',name='Түр зогсоох').click();assert page.evaluate(live+".paused")
  expect(page.get_by_role('navigation',name='Хуудсууд').get_by_role('button')).to_have_count(28)
  page.locator('.jlpt-item label').first.click();page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit-early]').click()
- expect(page.get_by_role('status',name='Дүн')).to_contain_text('/28');expect(page.locator('audio[controls]').first).to_be_visible()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('/28');expect(page.locator('[data-practice-audio]').first).to_be_visible();assert page.locator('audio[controls]').count()==0
  expect(page.locator('[data-set] [lang="ja"] p').first).to_be_visible()
  page.set_viewport_size({'width':390,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),'JLPT test result: no horizontal page scroll'
  page.screenshot(path=str(ART/'jlpt-test-listening-phone.png'),full_page=True)
+ # Exam mode (the clock on): the once-only recording shows the same bar and takes no input (2026-12-07).
+ page.set_viewport_size({'width':1280,'height':900});page.goto(BASE+'/labs/listening/jlpt/n4-04');page.locator('[data-start]').click()
+ bar=page.locator('[data-locked-audio]');begin=page.locator('[data-play]');expect(bar.or_(begin)).to_be_visible()
+ if begin.count(): begin.click()
+ expect(bar).to_be_visible();expect(bar.locator('input[type=range]')).to_be_disabled()
+ assert bar.locator('button,select').count()==0 and page.locator('[data-practice-audio]').count()==0 and page.locator('audio[controls]').count()==0
+ page.wait_for_function("(()=>{const a=document.querySelector('audio');return !!a&&!a.paused&&a.currentTime>0.3;})()",timeout=15000)
  # HSK Workshop tests (2026-12-02): ten 阅读 and ten 听力 papers behind the HSK plan. Cards on the two workshop pages, a reading
  # paper taken to its marked result, a listening paper whose recordings open at the start, the pinyin switch and the API's guards.
  page.set_viewport_size({'width':1280,'height':900});HT=BASE+'/api/labs/hsk-tests/'
@@ -396,14 +409,14 @@ with sync_playwright() as p:
  page.goto(BASE+'/labs/reading/hsk');expect(page.locator('[data-hsk-test="hsk-reading-2-03"] em')).to_have_text('22/25')
  LT=HT+'hsk-listening-1-02';assert basic.request.get(LT+'/audio?clip=q01').status==403,'recordings open at the start'
  page.goto(BASE+'/labs/listening/hsk/hsk1-02');assert 'transcript' not in page.content()
- page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('audio[controls]')).to_be_visible()
+ page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('[data-practice-audio]')).to_be_visible();assert page.locator('audio[controls]').count()==0
  clip=basic.request.get(LT+'/audio?clip=q01',headers={'Range':'bytes=0-9'});assert clip.status==206 and clip.headers['content-type']=='audio/mpeg'
  assert basic.request.get(LT+'/audio?clip=p3',headers={'Range':'bytes=0-9'}).status==206
  assert basic.request.get(LT+'/audio?clip=q99').status==404 and basic.request.get(LT+'/audio').status==404
  expect(page.get_by_role('navigation',name='Хуудсууд').get_by_role('button')).to_have_count(16)
  expect(page.locator('.hsk-options-pictures img')).to_have_count(3)
  page.locator('.hsk-item label').first.click();page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit-early]').click()
- expect(page.get_by_role('status',name='Дүн')).to_contain_text('/20');expect(page.locator('audio[controls]').first).to_be_visible()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('/20');expect(page.locator('[data-practice-audio]').first).to_be_visible();assert page.locator('audio[controls]').count()==0
  expect(page.locator('[data-set] .hsk-pinyin').first).to_be_visible()
  page.locator('[data-pinyin]').click();expect(page.locator('[data-set] .hsk-pinyin')).to_have_count(0);expect(page.locator('[data-set] .hsk-han').first).to_be_visible()
  page.set_viewport_size({'width':390,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),'HSK test result: no horizontal page scroll'
@@ -443,7 +456,7 @@ with sync_playwright() as p:
  page.goto(BASE+'/labs/reading/topik');expect(page.locator('[data-topik-test="topik-reading-2-02"] em')).to_have_text('22/25')
  LT=TT+'topik-listening-1-03';assert basic.request.get(LT+'/audio?clip=q01').status==403,'recordings open at the start'
  page.goto(BASE+'/labs/listening/topik/topik1-03');assert 'transcript' not in page.content()
- page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('audio[controls]')).to_be_visible()
+ page.get_by_role('checkbox').uncheck();page.locator('[data-start]').click();expect(page.locator('[data-practice-audio]')).to_be_visible();assert page.locator('audio[controls]').count()==0
  clip=basic.request.get(LT+'/audio?clip=q01',headers={'Range':'bytes=0-9'});assert clip.status==206 and clip.headers['content-type']=='audio/mpeg'
  assert basic.request.get(LT+'/audio?clip=q17',headers={'Range':'bytes=0-9'}).status==206,'a paired set is one recording'
  assert basic.request.get(LT+'/audio?clip=q18').status==404 and basic.request.get(LT+'/audio?clip=q99').status==404 and basic.request.get(LT+'/audio').status==404
@@ -451,7 +464,7 @@ with sync_playwright() as p:
  steps.nth(10).click();expect(page.locator('.topik-options-pictures img')).to_have_count(4);page.wait_for_function("[...document.querySelectorAll('.topik-options-pictures img')].every(i=>i.complete&&i.naturalWidth>0)")
  steps.nth(16).click();expect(page.locator('.topik-item')).to_have_count(2)
  page.locator('.topik-item .topik-options label').first.click();page.once('dialog',lambda dialog:dialog.accept());page.locator('[data-submit-early]').click()
- expect(page.get_by_role('status',name='Дүн')).to_contain_text('/20');expect(page.locator('audio[controls]').first).to_be_visible()
+ expect(page.get_by_role('status',name='Дүн')).to_contain_text('/20');expect(page.locator('[data-practice-audio]').first).to_be_visible();assert page.locator('audio[controls]').count()==0
  expect(page.locator('b[lang="ko"]').first).to_be_visible()
  page.set_viewport_size({'width':390,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'),'TOPIK test result: no horizontal page scroll'
  page.screenshot(path=str(ART/'topik-test-listening-phone.png'),full_page=True)

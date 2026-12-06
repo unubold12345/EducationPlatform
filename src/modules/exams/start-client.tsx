@@ -1,5 +1,6 @@
 "use client";
 import { useRef,useState } from "react";
+import { QuestionPlayer } from "@/components/audio-player";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { MOCK_PRICE_TERM, MOCK_PURCHASE_DAYS } from "./pricing";
@@ -42,7 +43,7 @@ export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=f
   return <section className="exam-preflight preflight-ready">
     <div className="preflight-head"><span className="status access-unlocked">{free?"✓ Үнэгүй mock":pickedUntil?"✓ Энэ сар сонгосон · "+ubMonthDay(pickedUntil)+" хүртэл":boughtUntil?"✓ Эрх нээлттэй · "+ubMonthDay(boughtUntil)+" хүртэл":"✓ Эрх нээлттэй"}</span><h2>Эхлэхээс өмнө</h2><p>Эхэлсний дараа цаг зогсохгүй; хуудсыг хаасан ч хугацаа үргэлжилнэ.</p></div>
     <ol className="preflight-steps equipment-check">
-      {listens?<li data-done={audioReady?"":undefined}><h3>Чихэвч</h3><audio controls preload="none" src="/api/exams/audio-check" aria-label="Headphone sound check"/><label><input type="checkbox" checked={audioReady} onChange={e=>setAudioReady(e.target.checked)}/>Дууг тод сонсож байна</label></li>:null}
+      {listens?<li data-done={audioReady?"":undefined}><h3>Чихэвч</h3><QuestionPlayer className="exam-sound-check" preload="none" tools={false} src="/api/exams/audio-check" label="Headphone sound check"/><label><input type="checkbox" checked={audioReady} onChange={e=>setAudioReady(e.target.checked)}/>Дууг тод сонсож байна</label></li>:null}
       {speaks?<li data-done={micReady?"":undefined}><h3>Микрофон</h3><p>Speaking-ийн бичлэг зөвхөн таны бүртгэлд хадгалагдана.</p><button type="button" className="button secondary" onClick={testMic} disabled={micBusy}>{micReady?"Микрофон бэлэн ✓":micBusy?"Шалгаж байна…":"Микрофон шалгах"}</button></li>:null}
       {speaks&&examiner?<li><h3>Speaking · AI шалгагч</h3><p>AI шалгагч асуултуудыг чанга уншиж, таны хариуг сонсоно. Хариуг бичвэр болгохын тулд дууг манай сервер рүү илгээх (тэндээс яриа таних үйлчилгээнд дамжиж болно) бөгөөд бичвэр нь хариулт болж хадгалагдана.</p><label><input type="checkbox" checked={withExaminer} onChange={e=>setWithExaminer(e.target.checked)}/>Speaking-ийг AI шалгагчтай өгөх</label>{withExaminer?<><p>Шалгагчаа сонгоно уу:</p><ExaminerPicker/></>:null}</li>:null}
       <li data-done={agreed?"":undefined}><h3>Дүрэм</h3><label className="exam-agreement"><input type="checkbox" checked={agreed} onChange={e=>setAgreed(e.target.checked)}/>Хэсгийн хугацаа дуусахад хариу түгжигдэж, дараагийн хэсэг автоматаар эхлэхийг ойлголоо.</label></li>

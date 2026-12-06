@@ -15,6 +15,7 @@ import "@/modules/exams/topik/topik.css";
 import frame from "@/modules/reading-lab/toefl-test.module.css";
 import player from "@/modules/toefl-listening/test.module.css";
 import { Icon } from "@/modules/workspace/icons";
+import { LockedBar, QuestionPlayer } from "@/components/audio-player";
 import type { PublicQuestion, PublicSet, PublicTopikTest, ScriptLine, TestAnswers, TestItemResult, TopikTestState } from "./tests";
 import styles from "./test.module.css";
 
@@ -302,7 +303,7 @@ function Paper({ test, state, offset, send, onView, note }: { test: PublicTopikT
       {!place ? <p className={frame.muted} role="status">Ачаалж байна…</p> : <>
         {clip ? strict ? <OncePlayer key={clip} src={clipUrl(test.id, clip)} seconds={page.sets[0].seconds ?? 0} heard={heard} onHeard={() => move({ page: at, heard: [...place.heard.filter(item => item !== clip), clip] })}
           startAt={place.playing?.clip === clip ? place.playing.at : 0} onProgress={time => writePlace(placeKey, { ...place, playing: { clip, at: time } })} />
-          : <audio key={clip} className={player.audio} src={clipUrl(test.id, clip)} controls preload="metadata" aria-label="Бичлэг" /> : null}
+          : <QuestionPlayer key={clip} className={player.audio} src={clipUrl(test.id, clip)} seconds={page.sets[0].seconds} /> : null}
         {page.sets.map(set => <SetView key={set.id} set={set} answers={answers} disabled={busy} onAnswer={answer} />)}
         <div className={frame.next}>
           {strict ? <span /> : <button type="button" className={frame.secondary} disabled={at === 0 || busy} onClick={() => go(at - 1)}>← Өмнөх</button>}
@@ -347,7 +348,7 @@ function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: {
   }
   if (heard) return <p className={player.heard} role="status"><Icon name="check" size={16} />Бичлэг дууссан. Хариултаа сонгоод үргэлжлүүлнэ үү.</p>;
   const length = Math.max(1, seconds);
-  return <div className={player.player} data-phase={phase}>
+  return <div className={phase === "failed" || phase === "blocked" ? player.player : player.audio} data-phase={phase}>
     <audio key={tries} ref={audio} src={tries ? `${src}&try=${tries}` : src} preload="auto" onCanPlay={event => {
       if (phase !== "loading") return;
       // Carry on where a reload left the recording, so it is never heard twice.
@@ -360,9 +361,7 @@ function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: {
       <button type="button" className={frame.secondary} onClick={() => { setPhase("loading"); setAt(0); setTries(tries + 1); }}>Дахин оролдох</button>
       {tries > 0 ? <button type="button" className={frame.linkButton} onClick={() => done.current()}>Бичлэггүйгээр үргэлжлүүлэх</button> : null}</div>
       : phase === "blocked" ? <div className={player.playerRow}><span>Бичлэг нэг удаа тоглоно.</span><button type="button" className={frame.primary} onClick={() => void play()} data-play="">Бичлэгийг эхлүүлэх</button></div>
-        : <div className={player.playerRow} role="status"><span>{phase === "playing" ? "Сонсож байна…" : "Бичлэгийг ачаалж байна…"}</span>
-          <span className={player.time}>{clock(at)} / {clock(length)}</span></div>}
-    <div className={player.track} aria-hidden="true"><i style={{ width: `${Math.min(100, at / length * 100)}%` }} /></div>
+        : <LockedBar at={at} length={length} note={phase === "playing" ? "Сонсож байна…" : "Бичлэгийг ачаалж байна…"} live={phase === "playing"} />}
   </div>;
 }
 
@@ -441,7 +440,7 @@ function Results({ test, view, send, onView, note }: { test: PublicTopikTest; vi
         const lines = set.clip ? review[set.clip] ?? [] : [];
         return <section key={set.id} className={`${frame.reviewTask} ${styles.reviewSet}`}>
           {set.clip ? <div className={styles.script}>
-            <audio className={player.audio} src={clipUrl(test.id, set.clip)} controls preload="none" aria-label="Бичлэг" />
+            <QuestionPlayer className={player.audio} src={clipUrl(test.id, set.clip)} preload="none" seconds={set.seconds} />
             {lines.length ? <Script lines={lines} /> : null}
           </div> : null}
           <SetView set={set} answers={state.answers} disabled results={items} />

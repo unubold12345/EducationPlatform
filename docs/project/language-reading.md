@@ -229,3 +229,5 @@ out: [ai-credits](./ai-credits.md).
 - In the JLPT, HSK, TOPIK and TOEFL Listening test runners the play-once player saves its position every 2 seconds
   (`playing: { clip, at }` beside the page and the heard clips) and carries on from there after a reload, so a reload no
   longer plays a recording again from the start.
+- 2026-12-07: while it loads or plays, that player shows the site's shared bar as a display (`LockedBar`,
+  [product-surface](./product-surface.md)); untimed practice and the result page use the shared player.

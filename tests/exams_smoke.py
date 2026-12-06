@@ -160,7 +160,9 @@ with sync_playwright() as p:
     page.get_by_role("button",name="Туршилтаар төлөх",exact=False).click()
     expect(page.locator(".checkout-success")).to_be_visible()
     page.get_by_role("link",name="Шалгалтаа нээх",exact=False).click()
-    page.locator(".equipment-check input").first.check()
+    # The sound check is the shared player now (its seek bar is an input too), so the tick box is named by its type.
+    expect(page.locator(".equipment-check [data-practice-audio]")).to_be_visible()
+    page.locator(".equipment-check input[type=checkbox]").first.check()
     # The Speaking stages below cover the recorded-prompt path; the AI examiner is offered here and switched off.
     page.get_by_label("Speaking-ийг AI шалгагчтай өгөх").uncheck()
     page.get_by_role("button",name="Микрофон шалгах",exact=True).click()
@@ -238,6 +240,7 @@ with sync_playwright() as p:
         assert changed.status==409
     page.reload()
     expect(page.locator(".exam-recordings audio")).to_have_count(3)
+    expect(page.locator(".exam-recordings [data-practice-audio]")).to_have_count(3)
     page.locator(".exam-recordings audio").first.evaluate("audio => audio.load()")
     page.wait_for_function("document.querySelector('.exam-recordings audio').readyState >= 2")
     page.screenshot(path=str(ART/"ielts-results-desktop.png"),full_page=True)

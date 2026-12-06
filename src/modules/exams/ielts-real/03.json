@@ -70,7 +70,9 @@
    "maxWords": 3,
    "answers": [
     "WS6 2YH",
-    "WS62YH"
+    "WS62YH",
+    "WS6-2YH",
+    "WS62 YH"
    ],
    "explanation": "Answer: WS62YH"
   },
@@ -84,7 +86,10 @@
    "maxWords": 3,
    "answers": [
     "01674 553242",
-    "01674553242"
+    "01674553242",
+    "01674-553242",
+    "01674 553 242",
+    "01674 55 3242"
    ],
    "explanation": "Answer: 01674553242"
   },
@@ -639,7 +644,9 @@
    "maxWords": 1,
    "answers": [
     "impact",
-    "effects"
+    "effects",
+    "impacts",
+    "effect"
    ],
    "explanation": "Answer: impact/ effects"
   },

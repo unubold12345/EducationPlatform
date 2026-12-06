@@ -152,7 +152,7 @@ export type HubState = "bought" | "plan" | "picked" | "pickable" | null;
  * active and picks are left) or nothing. Display only; every start and practice request is checked again.
  */
 export async function hubAccess(userId: string | undefined, slugs: string[], examProgram: string) {
-  const none = { state: (_slug: string): HubState => null, practice: (_slug: string) => false };
+  const none = { state: (): HubState => null, practice: () => false };
   if (!userId) return none;
   const now = new Date();
   const db = getDb();

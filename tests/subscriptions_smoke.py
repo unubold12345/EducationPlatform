@@ -202,8 +202,12 @@ with sync_playwright() as p:
     mock=context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-01"})
     assert mock.status==200
     mock_id=mock.json()["id"]
-    other_open=context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-03"})
-    assert other_open.status==200,"every other IELTS mock opens too"
+    # One timed sitting at a time (2026-12-07). Access is checked first (402), so a mock the plan opens is refused only
+    # because Academic 01 is open: 409 with the way back to it. That is how the lines below show a plan opens a mock.
+    def opens(slug):
+        answer=context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":slug})
+        return answer.status==409 and answer.json().get("open")=="/exams/attempts/"+mock_id
+    assert opens("ielts-academic-03"),"every other IELTS mock opens too"
     page.goto(BASE+"/checkout/ielts-academic-01")
     expect(page.get_by_role("heading",name="Сарын багцад багтсан.")).to_be_visible()
     # A signed-in student starts on the exam of their plan, its tab marked and its card active.
@@ -250,8 +254,8 @@ with sync_playwright() as p:
     assert order["amountMnt"]==29900
     paid=context.request.post(BASE+"/api/subscriptions/orders/"+order["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"})
     assert paid.status==200 and paid.json()["status"]=="PAID"
-    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"eesh-math-2024-m1"}).ok
-    # Practice access passes (no 402); only the open timed sittings keep practice closed for now (403).
+    assert opens("eesh-math-2024-m1")
+    # Practice access passes (no 402); only the open timed sitting keeps practice closed for now (403).
     open_sitting=context.request.get(BASE+"/api/exam-practice/eesh-physics-2024-p1")
     assert open_sitting.status==403 and "Хугацаатай шалгалт нээлттэй" in open_sitting.json()["error"],open_sitting.text()
     page.goto(BASE+"/workspace/profile")
@@ -267,7 +271,7 @@ with sync_playwright() as p:
     expect(page.locator(".program-gate")).to_be_visible()
     # A plan of a retired kind bought before 2026-11-13 keeps its rules until it ends: every IELTS mock, the workshops, no picks.
     fixture("legacy",user_id,"ielts")
-    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-05"}).ok
+    assert opens("ielts-academic-05")
     legacy_practice=context.request.get(BASE+"/api/exam-practice/ielts-academic-07")
     assert legacy_practice.status==403 and "Хугацаатай шалгалт нээлттэй" in legacy_practice.json()["error"],legacy_practice.text()
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-02"}).status==402
@@ -280,7 +284,7 @@ with sync_playwright() as p:
     # A retired Гадаад хэл plan keeps every non-ЭЕШ mock and workshop until it ends, JLPT included, and an exam's Basic is not
     # sold on top of it (owner rule 2026-11-19).
     fixture("legacy",user_id,"language")
-    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"jlpt-n5-02"}).ok,"a retired Гадаад хэл plan still opens JLPT"
+    assert opens("jlpt-n5-02"),"a retired Гадаад хэл plan still opens JLPT"
     page.goto(BASE+"/labs/reading/jlpt")
     # The plan passes; only the open timed sittings keep the workshop closed now.
     expect(page.get_by_text("Цагтай шалгалт явагдаж байхад",exact=False)).to_be_visible()
@@ -308,7 +312,7 @@ with sync_playwright() as p:
     expect(page.locator(".subscription-current")).to_contain_text("ХУГАЦАА ДУУССАН")
     page.get_by_role("button",name="Сарын эрх нээх",exact=False).click()
     expect(page.locator(".subscription-receipt")).to_be_visible()
-    assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-02"}).status==200,"the renewed plan opens every mock again"
+    assert opens("ielts-academic-02"),"the renewed plan opens every mock again"
     # Three months of IELTS Pro bought on the page: the length switch, its price, and three billing months on payment.
     page.goto(BASE+"/subscribe/ielts_pro")
     page.locator('.subscribe-terms a[data-term="3"]').click()

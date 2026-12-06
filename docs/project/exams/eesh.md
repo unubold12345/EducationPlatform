@@ -136,3 +136,15 @@ stopping): [assessments](../assessments.md).
   Chemistry 2020–2023 and Biology 2020, 2021 and 2023 says Part II is provisional.
 - Wide, short diagrams (at least 700 px and three times as wide as tall: 372 in Biology, 51 in Chemistry) get a link to the
   full-size file on screens up to 700 px (`figure.tsx`, `.figure-zoom` in `globals.css`).
+
+## Review notes fixed (2026-12-07)
+
+- Physics, Part II task 3 cell a (30 papers): the direction of the Lorentz force is typed, and typed text is matched exactly,
+  so «тойргийн төв рүү чиглэнэ» or «төв рүү чиглэсэн» scored 0. `scripts/build/direction-answers.mjs` lists each accepted
+  phrase with the endings students write (чиглэнэ, чиглэсэн, чиглэлд); the builder uses it and the 30 built papers carry
+  the 36 spellings. No other direction is accepted (`tests/review-fixes.test.mjs`).
+- A coefficient of 1 was printed before π: maths 2025 form 1 item 18 («x−1π»), form 2 item 17 (option «1π»), physics 2026
+  form 5 task 4 («1π² Ж»). Chemistry 2026 form 1 item 39 explained R by conduction in solution, which its table does not
+  give. All four are corrected in the pack, its generator and the built paper.
+- These were edited in place: `build-entrance-mocks.mjs` rewrites hand-adjusted figure sizes and file names in every
+  subject (a run with no subject named changed 154 papers and wrote 1,292 figure files on 2026-12-07; it was undone).

@@ -48,9 +48,8 @@ export function satGridAnswers(question: ExamQuestion): ExamQuestion {
   const value = Number(parts[1]) / Number(parts[2]);
   if (!(value > 0 && value < 1) || Number.isInteger(value * 10_000)) return boxed;
   const decimals = new Set<string>();
-  for (const places of [4, 3]) for (const round of [Math.floor, Math.round]) {
-    const decimal = (round(value * 10 ** places) / 10 ** places).toFixed(places);
-    if (decimal.replace(/0+$/, "").split(".")[1].length >= 3) decimals.add(decimal);
-  }
+  // A form that ends in zero (8/17 truncated is 0.470) is kept with its zero: the matcher then wants that many decimal
+  // places typed, so the filled box scores and the shorter 0.47 still does not.
+  for (const places of [4, 3]) for (const round of [Math.floor, Math.round]) decimals.add((round(value * 10 ** places) / 10 ** places).toFixed(places));
   return { ...boxed, answers: [key, ...decimals], answerDisplay: key };
 }

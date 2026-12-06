@@ -778,7 +778,9 @@ test("the app builds match and order questions from the model's pairs and steps,
 });
 
 test("a match or order question written out by the model still needs its items", () => {
-  const make = (kind, prompt) => ({ kind, prompt, options: ["1-b, 2-a, 3-c", "1-a, 2-b, 3-c", "1-c, 2-b, 3-a", "1-b, 2-c, 3-a"], answer: 0, explanation: "Because the material says so." });
+  // Each format with options that arrange its own items (an order question with pairing codes would be dropped for that).
+  const coded = { match: ["1-b, 2-a, 3-c", "1-a, 2-b, 3-c", "1-c, 2-b, 3-a", "1-b, 2-c, 3-a"], order: ["2 → 1 → 4 → 3", "1 → 2 → 3 → 4", "4 → 3 → 2 → 1", "3 → 1 → 2 → 4"] };
+  const make = (kind, prompt) => ({ kind, prompt, options: coded[kind], answer: 0, explanation: "Because the material says so." });
   const filler = Array.from({ length: 5 }, (_, i) => ({ prompt: "Filler question " + i, options: ["a", "b", "c", "d"], answer: 0, explanation: "Because of the text." }));
   const read = items => parseGeneratedExam(JSON.stringify({ title: "T", questions: [...filler, ...items] }), { count: 5 + items.length, fallbackTitle: "T" });
   const kept = read([make("match", "Pair the items.\n1. Alpha\n2. Beta\n3. Gamma\na) first\nb) second\nc) third"), make("order", "Put the steps in order.\n1. One\n2. Two\n3. Three\n4. Four")]);

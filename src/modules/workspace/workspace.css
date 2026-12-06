@@ -11,7 +11,8 @@
   --wsp-ink: #1d1c1a;
   --wsp-text: #2e2c29;
   --wsp-muted: #64615a;
-  --wsp-soft: #8c887f;
+  /* #8c887f until 2026-12-07: helper text measured 2.7:1 on the rail and 3.4:1 on cards; this is 4.6:1 and 5.8:1. */
+  --wsp-soft: #66625b;
   --wsp-line: #d9d6cf;
   --wsp-line-strong: #c4c0b7;
   --wsp-hover: #e2e0da;
@@ -23,7 +24,8 @@
   --wsp-primary: #1d1c1a;
   --wsp-primary-hover: #3b3935;
   --wsp-primary-ink: #fbfaf8;
-  --wsp-good: #1f7a55;
+  /* #1f7a55 until 2026-12-07: 4.4:1 on its own soft green (the «Зөв» mark); this is 4.8:1. */
+  --wsp-good: #1c7350;
   --wsp-good-soft: #e1ede5;
   --wsp-warn: #995a00;
   --wsp-warn-soft: #f5e9d2;
@@ -431,6 +433,7 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-ring .track { fill: none; stroke: var(--wsp-chip); stroke-width: 4; }
 .wsp-ring .value { fill: none; stroke: var(--wsp-accent); stroke-width: 4; stroke-linecap: round; }
 .wsp-ring > span { position: relative; color: var(--wsp-ink); font-size: 12.5px; font-weight: 700; }
+.wsp-ring > span small { margin-left: 1px; font-size: .68em; font-weight: 600; }
 
 /* Pick tiles inside the hero box (exams / workshop segments). */
 .wsp-pick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 14px; border: 1px solid var(--wsp-line); border-radius: 20px; background: var(--wsp-card); box-shadow: var(--wsp-shadow-card); }
@@ -654,6 +657,8 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-recordings .wsp-recording > section { margin: 0; }
 /* No recordings yet: one large mic in the middle instead of a sentence (owner 2026-11-28). */
 .wsp-recordings.exam-recordings > .wsp-recordings-empty { display: grid; place-items: center; min-height: 184px; margin: 0; border: 1px dashed var(--wsp-line-strong); border-radius: 16px; background: var(--wsp-card); color: var(--wsp-soft); }
+.wsp-recordings.exam-recordings > .wsp-recordings-empty { align-content: center; gap: 10px; }
+.wsp-recordings-empty p { margin: 0; color: var(--wsp-muted); font-size: 13.5px; }
 .wsp-recordings-empty svg { box-sizing: content-box; width: 44px; height: 44px; padding: 22px; border-radius: 50%; background: var(--wsp-chip); }
 .wsp-program-question { margin-bottom: 10px; }
 /* HSK pictures stay a readable size in the list, and the sitting's sticky picture row does not stick here. */

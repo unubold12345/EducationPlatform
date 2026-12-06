@@ -11,7 +11,7 @@ import { toeflMocks } from "@/modules/exams/toefl/catalog";
 import { guidedTasks } from "@/modules/workshops/guided";
 import { addCalendarMonth, defaultTermPrice, findAnyPlan, findSubscriptionPlan, parsePriceKey, PLAN_SALE_MIN, saleEndFromDate, validPlanPrice, validSalePrice } from "@/modules/subscriptions/plans";
 import { revalidatePath } from "next/cache";
-import { authFeatures, isDemoEmail } from "@/lib/auth-features";
+import { adminEmailAllowed } from "./demo-rule";
 import { CREDIT_ALLOWANCE_LIMITS, CREDIT_GRANT_LIMITS, CREDIT_PACK_COUNT, CREDIT_PACK_LIMITS, defaultAllowances, isAllowanceKey, validAllowance, validCreditPacks, validGrant } from "@/modules/credits/pricing";
 import { creditPackKey, creditPacks } from "@/modules/credits/purchase";
 import { freeMonthRow } from "@/modules/credits/service";
@@ -20,7 +20,7 @@ import { planGrantedNotice } from "@/modules/notifications/rules";
 
 export async function isAdmin(userId: string) {
   const membership = await getDb().adminMembership.findUnique({where:{userId},select:{userId:true,user:{select:{email:true}}}});
-  return Boolean(membership && !(authFeatures(process.env).hostedDemo && isDemoEmail(membership.user.email)));
+  return Boolean(membership && adminEmailAllowed(membership.user.email, process.env));
 }
 export async function assertAdmin(userId: string) {
   if (!await isAdmin(userId)) throw new ApiError(403,"Зөвхөн админд нээлттэй.");
@@ -61,7 +61,7 @@ export async function adminMutation(actorId:string, input:unknown) {
   const result=await getDb().$transaction(async tx=>{
     // Recheck membership inside the same transaction as every privileged write.
     const membership = await tx.adminMembership.findUnique({where:{userId:actorId},select:{userId:true,user:{select:{email:true}}}});
-    if(!membership || (authFeatures(process.env).hostedDemo && isDemoEmail(membership.user.email)))throw new ApiError(403,"Админ эрх шаардлагатай.");
+    if(!membership || !adminEmailAllowed(membership.user.email, process.env))throw new ApiError(403,"Админ эрх шаардлагатай.");
     let details:Record<string,unknown>={};
     // Prices are kept per plan length: the target is a price key (the program for a month, "<program>:3m" for three months).
     if(action==="set-price") {

@@ -120,7 +120,8 @@ Part of the [project guide](../PROJECT.md).
   Self-study notes only; nothing grades or rewards them.
 - Activity grid: 53 Monday-first weeks counted per Ulaanbaatar day from rows the site already keeps (sittings started, practice
   and Reading Lab saves, spent AI charges, word reviews in the bank and the exam decks, ticked tasks); fixed shades for 1–2, 3–5,
-  6–9 and 10+. It shows totals, not a streak (the streak stays removed); `StudyDay` is not read.
+  6–9 and 10+. A word and a practice session keep one timestamp each, so they count on the day they were last reviewed or
+  saved: reviewing the same words again moves them to today (a count per day would need its own table; not built). It shows totals, not a streak (the streak stays removed); `StudyDay` is not read.
 - Exam information (`exam-info.ts`): per level the structure, timing, scoring, pass marks, dates, published statistics with their
   source, tips and official links, checked in November 2026 (College Board 2025 report, ielts.org 2024–25 statistics, ETS 2026
   format, jlpt.jp December 2025, HSK 3.0 levels 1–2, NIIED, ЭЕШ 2025–26 figures from БҮТ via news sites). HSK 3–6 show the 2.0
@@ -130,3 +131,11 @@ Part of the [project guide](../PROJECT.md).
   marked; the last five paid credit packs.
 - Routes: `POST /api/workspace/dashboard/goals`, `PATCH`/`DELETE …/goals/[id]`, `POST …/tasks`, `PATCH`/`DELETE …/tasks/[id]`: same
   origin, verified session, exact JSON shapes, rows scoped to the student. Tests: `tests/dashboard.test.mjs`.
+
+- **Contrast (2026-12-07).** `--wsp-soft` is `#66625b` (was `#8c887f`: 2.9:1 on the page background `#ebeae6` and 3.4:1 on a card, now 5.0:1
+  and 5.8:1; WCAG AA asks 4.5:1) and `--wsp-good` `#1c7350` (was `#1f7a55`: 4.4:1 on the page background, now 4.8:1). To go back, restore the two old values in `workspace.css`. The score ring prints
+  its `%`, an empty Speaking result says «бичлэг хийгээгүй», and the home tile's reading segment is 80 % blue.
+- **Chat retry.** «Дахин илгээх» on a first message whose reply was lost first looks for the thread the server already
+  made (`recover`) and resends only if there is none, so one message makes one thread and one charge.
+- **PPTX upload budget.** `pptxText` reads the declared sizes first and refuses a file whose slides unpack to more than
+  24 MB or that has too many slides, before unpacking anything (a 0.4 MB file could take 377 MB).

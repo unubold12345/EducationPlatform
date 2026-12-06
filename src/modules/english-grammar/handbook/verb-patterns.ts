@@ -11,13 +11,13 @@ export const CONTENT: TopicContent[] = [
     forms: { head: ["Pattern", "Verbs"], rows: [
       ["verb + -ing", "enjoy, avoid, finish, mind, keep, suggest, consider, practise, give up"],
       ["verb + to-infinitive", "want, decide, hope, plan, agree, refuse, promise, afford, manage, tend, would like"],
-      ["modal + bare infinitive", "can go, should build, must leave, will see"],
+      ["modal + bare infinitive", "can go, should stay, must leave, will see"],
       ["both, different meaning", "remember, forget, stop, try, regret"],
     ] },
     points: [
       { rule: "enjoy, avoid, finish, mind, keep, suggest, consider-ийн араас -ing орно.", bad: "I enjoy to ride horses in the countryside.", good: "I enjoy riding horses in the countryside." },
       { rule: "want, decide, hope, plan, agree, refuse, afford, would like-ийн араас to-инфинитив орно.", bad: "We decided going to Khövsgöl.", good: "We decided to go to Khövsgöl." },
-      { rule: "can, should, must, will зэрэг модаль үйл үгийн араас to-гүй үндсэн хэлбэр орно.", bad: "Councils should to build more parks.", good: "Councils should build more parks." },
+      { rule: "can, should, must, will зэрэг модаль үйл үгийн араас to-гүй үндсэн хэлбэр орно.", bad: "Everyone must to wear a helmet.", good: "Everyone must wear a helmet." },
       { rule: "remember/forget + -ing — өмнө хийснээ санах, мартах; remember/forget + to — хийх ёстойгоо санах, мартах.", good: "I remember visiting the museum as a child. / Remember to lock the door." },
       { rule: "stop + -ing — болих; stop + to — өөр юм хийхээр зогсох. try + -ing — туршиж үзэх; try + to — хичээх.", good: "He stopped smoking last year. / On the way to Darkhan, we stopped to buy khuushuur." },
     ],
@@ -53,12 +53,12 @@ export const CONTENT: TopicContent[] = [
     id: "verb-object-infinitive",
     summary: "want, ask, tell, allow, encourage, remind + хүн + to-инфинитив; make, let + хүн + to-гүй үндсэн хэлбэр орно; help-ийн араас аль аль нь орж болно.",
     forms: { head: ["Pattern", "Verbs", "Example"], rows: [
-      ["verb + object + to-infinitive", "want, ask, tell, allow, encourage, remind, expect, advise, would like", "My parents want me to study medicine."],
+      ["verb + object + to-infinitive", "want, ask, tell, allow, encourage, remind, expect, advise, would like", "The doctor told him to rest for a week."],
       ["verb + object + bare infinitive", "make, let", "The teacher let us leave early."],
       ["help + object + (to) infinitive", "help", "She helped me (to) carry the boxes."],
     ] },
     points: [
-      { rule: "want + хүн + to-инфинитив; want that… гэж бичихгүй.", bad: "My parents want that I study medicine.", good: "My parents want me to study medicine." },
+      { rule: "want + хүн + to-инфинитив; want that… гэж бичихгүй.", bad: "My uncle wants that I learn the morin khuur.", good: "My uncle wants me to learn the morin khuur." },
       { rule: "make (албадах), let (зөвшөөрөх) + хүн + to-гүй үндсэн хэлбэр.", bad: "The teacher made us to stay after class.", good: "The teacher made us stay after class." },
       { rule: "Үйлдэгдэх хэвд make-ийн араас to орно (be made to); let-ийн оронд be allowed to хэрэглэнэ.", good: "We were made to wait for an hour. / We were allowed to leave early." },
       { rule: "Тусагдахуун төлөөний үг объектын хэлбэрээр орно: me, him, her, us, them.", bad: "She asked I to help her.", good: "She asked me to help her." },
@@ -125,7 +125,7 @@ export const CONTENT: TopicContent[] = [
     id: "phrasal-verbs",
     summary: "Phrasal verb нь үйл үг ба up, off, on, out, after зэрэг жижиг үгээс бүрдэж шинэ утга үүсгэнэ: give up — болих, look after — асрах. Зарим нь тусагдахуунаа дундаа авч болно, зарим нь заавал ард нь авна.",
     forms: { head: ["Phrasal verb", "Meaning", "Example"], rows: [
-      ["give up", "stop doing a habit", "He gave up smoking."],
+      ["give up", "stop doing a habit", "She gave up sweets last year."],
       ["look after", "take care of", "I look after my little sister."],
       ["find out", "discover information", "Let's find out the exam date."],
       ["put off", "postpone", "They put off the meeting."],
@@ -138,7 +138,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "Салгаж болох phrasal verb-ийн тусагдахуун нэр үг бол дунд нь эсвэл ард нь, төлөөний үг (it, them, him) бол заавал дунд нь орно.", bad: "I wrote down it.", good: "I wrote it down. / I wrote down the address." },
       { rule: "look after, come across, get over зэрэг салгаж болохгүй phrasal verb-ийн тусагдахуун ард нь орно.", bad: "Who looks your sister after?", good: "Who looks after your sister?" },
       { rule: "Гурван хэсэгтэй phrasal verb (run out of, get on with, put up with)-ийн тусагдахуун хамгийн ард орно.", good: "We've run out of milk." },
-      { rule: "Phrasal verb-ийн араас үйл үг ирвэл ихэвчлэн -ing хэлбэртэй: give up smoking, carry on working.", bad: "Don't give up to practise.", good: "Don't give up practising — your English is getting better." },
+      { rule: "Phrasal verb-ийн араас үйл үг ирвэл ихэвчлэн -ing хэлбэртэй: give up practising, carry on working.", bad: "Don't give up to practise.", good: "Don't give up practising — your English is getting better." },
       { rule: "IELTS Speaking-д phrasal verb яриаг байгалийн болгоно; Writing Task 2-т ихэвчлэн нэг үгтэй албан ёсны үйл үг (postpone, investigate) илүү тохиромжтой.", good: "Speaking: They put off the meeting. / Writing: The meeting was postponed." },
     ],
     tip: "IELTS Speaking-д phrasal verb-ийг зөв хэрэглэвэл ярианы оноонд эерэгээр нөлөөлнө; Writing Task 2-т албан ёсны ганц үгийг сонгоно уу. Шинэ phrasal verb-ийг утга ба жишээ өгүүлбэртэй нь хамт цээжилнэ үү.",
@@ -175,7 +175,7 @@ export const CONTENT: TopicContent[] = [
       ["noun + preposition", "reason for, increase in, demand for, effect on, access to, advantage of"],
     ] },
     points: [
-      { rule: "Үйл үг + угтвар үг: depend on, rely on, consist of, apply for, suffer from.", bad: "It depends of the weather.", good: "It depends on the weather." },
+      { rule: "Үйл үг + угтвар үг: depend on, rely on, consist of, apply for, suffer from.", bad: "Her success depends of hard work.", good: "Her success depends on hard work." },
       { rule: "Тэмдэг нэр + угтвар үг: interested in, responsible for, similar to, different from, aware of.", bad: "She is interested about history.", good: "She is interested in history." },
       { rule: "Нэр үг + угтвар үг: the reason for, an increase in, an effect on, access to.", bad: "There are many reasons of this problem.", good: "There are many reasons for this problem." },
       { rule: "discuss, enter, reach, marry, approach шууд тусагдахуун авна, угтвар үг хэрэггүй.", bad: "We discussed about the plan.", good: "We discussed the plan." },

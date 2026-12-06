@@ -106,12 +106,13 @@ test("SAT typed fractions also accept the rounded or truncated decimals that fil
       if(Number.isInteger(value*10000)){assert.equal(q.answers.length,1,q.id);continue;}
       assert.equal(q.answerDisplay,q.answers[0],q.id);
       // 3/7: .4285 and .4286, 0.428 and 0.429 are right; 0.43 is too short, and the next fraction is wrong. A form
-      // equal in value to a two-place decimal (8/17 as 0.470 = 0.47) is not listed.
+      // that ends in zero (8/17 as 0.470) fills the box and is right; the same value with fewer places (0.47) is not.
       for(const round of [Math.floor,Math.round]){
         const four=(round(value*10000)/10000).toFixed(4).slice(1),three=(round(value*1000)/1000).toFixed(3);
         for(const typed of [four,three]){
-          const long=typed.replace(/0+$/,'').split('.')[1].length>=3;
-          assert.equal(isCorrect(q,typed),long,`${q.id} ${typed}`);
+          assert.equal(isCorrect(q,typed),true,`${q.id} ${typed}`);
+          const short=typed.replace(/0+$/,'');
+          if(short.split('.')[1].length<3)assert.equal(isCorrect(q,short),false,`${q.id} ${typed} without its zeros`);
         }
       }
       assert.equal(isCorrect(q,value.toFixed(2)),false,`${q.id} two places`);

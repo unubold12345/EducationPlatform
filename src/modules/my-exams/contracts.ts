@@ -626,6 +626,9 @@ export function parseGeneratedExam(raw: string, options: { count: number; fallba
     // A true/false statement's options are the server's own two words; every other format has four written options.
     const optionTexts = build ? build.options : kind === "truefalse" ? [...TRUE_FALSE[options.language ?? "mn"]] : fourOptions(item.options);
     if (!optionTexts) continue;
+    // A reply in the old shape (items in the prompt, four coded options) must arrange exactly the listed items: options
+    // naming a fourth pair, or leaving a step out, would be shown as raw codes for items that are not there.
+    if (!build && (kind === "match" || kind === "order") && !boardOf({ kind, prompt, options: optionTexts })) continue;
     const answer = build ? build.answer : kind === "truefalse" ? trueFalseAnswer(item) : answerIndex(item.answer, optionTexts.length);
     if (answer === null) continue;
     const explanation = typeof item.explanation === "string" ? clean(item.explanation, MY_EXAM_LIMITS.explanation, true) : "";

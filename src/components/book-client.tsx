@@ -114,7 +114,7 @@ export function BookPath({ label, topics, current, path, book, store, filters, f
     {note ? <p className={styles.filterNote}>{note}: {shown.length} сэдэв</p> : null}
     <div ref={list} className={styles.pathList}>
       {shown.length ? <div className={styles.pathGroups}>{groups.map((group, index) => <section key={(group.title ?? "") + index} className={styles.pathGroup} aria-label={group.title}>
-        {group.title ? <h3 className={styles.pathGroupTitle}>{group.title}</h3> : null}
+        {group.title ? <h2 className={styles.pathGroupTitle}>{group.title}</h2> : null}
         <ol>{group.entries.map(({ topic, number }) => {
           const done = topic.open ? doneIn(solved, `${book}/${topic.id}/`) : 0;
           const complete = topic.open && topic.count > 0 && done >= topic.count;

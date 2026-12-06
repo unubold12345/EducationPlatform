@@ -15,7 +15,8 @@ type Options = { mode: ChatMode; subject: ChatSubject; language: "mn" | "en" };
  * The message on its way. The server saves it, with its answer, only once the answer has arrived, so until then
  * it lives on this page: shown in the thread, and kept with its full pictures for "Дахин илгээх" after a failure.
  */
-type Draft = { threadId: string | null; text: string; images: AttachedImage[]; options: Options; failed: boolean };
+/** `known`: the threads the account had when the message was first sent, so its own new thread can be told from them. */
+type Draft = { threadId: string | null; text: string; images: AttachedImage[]; options: Options; failed: boolean; known: Set<string> };
 /** A request the server answered with a refusal, as opposed to a lost connection after which it may have saved the turn. */
 class Refused extends Error {}
 
@@ -125,17 +126,18 @@ export function WorkspaceChat({ userKey, firstName, threads: listed, initial }: 
       id = threadsNow(userKey).find(item => !before.has(item.id) && item.title === threadTitle(text))?.id ?? null;
     }
     const read = id ? await fetchThread(id) : null;
-    if (read?.kind !== "ok") return;
+    if (read?.kind !== "ok") return false;
     const asked = turnAt(read.thread, after), answer = turnAt(read.thread, after + 1);
-    if (asked?.role !== "user" || asked.content !== text || answer?.role !== "assistant") return;
+    if (asked?.role !== "user" || asked.content !== text || answer?.role !== "assistant") return false;
     setOpened(all => ({ ...all, [read.thread.id]: newer(all[read.thread.id], read.thread) }));
     rememberThread(userKey, summaryOf(read.thread));
     setDraft(current => current && current.failed && current.threadId === target && current.text === text ? null : current);
     setError("");
     if (!target && view.current === null) open(read.thread.id);
+    return true;
   }
 
-  async function send(message: string, options: Options, images: AttachedImage[] = [], retry = false) {
+  async function send(message: string, options: Options, images: AttachedImage[] = [], retry = false, known?: Set<string>) {
     const typed = message.trim();
     if (busy.current || (!typed && !images.length)) return;
     const base = threadId ? opened[threadId] : undefined;
@@ -144,9 +146,9 @@ export function WorkspaceChat({ userKey, firstName, threads: listed, initial }: 
     const text = typed || imageOnlyPrompts[options.mode];
     // The server reads the earlier turns itself; the page names the thread and how far it has read it.
     const target = base?.id ?? null, after = base?.next ?? 0;
-    const before = new Set(threads.map(item => item.id));
+    const before = known ?? new Set(threads.map(item => item.id));
     busy.current = true; setError("");
-    setDraft({ threadId: target, text, images, options, failed: false });
+    setDraft({ threadId: target, text, images, options, failed: false, known: before });
     setComposer(current => ({ ...current, ...options, text: retry ? current.text : "", images: retry ? current.images : [] }));
     try {
       const body = { ...options, message: text, threadId: target, after, ...(images.length ? { images: images.map(image => image.url), previews: images.map(image => image.thumb) } : {}) };
@@ -170,8 +172,17 @@ export function WorkspaceChat({ userKey, firstName, threads: listed, initial }: 
     } finally { busy.current = false; }
   }
   const submit = () => void send(composer.text, { mode: composer.mode, subject: composer.subject, language: composer.language }, composer.images);
-  // Nothing of a failed message was saved, so sending it again cannot double it.
-  const retryDraft = () => { if (draft?.failed) void send(draft.text, draft.options, draft.images, true); };
+  // Inside a thread the server itself returns a saved answer for the same question, free. A new chat has no thread to
+  // ask about, and its reply may have been saved after the page gave up: look once more before sending (and paying) again.
+  const retrying = useRef(false);
+  const retryDraft = async () => {
+    if (!draft?.failed || retrying.current || busy.current) return;
+    retrying.current = true;
+    try {
+      if (draft.threadId === null && await recover(null, 0, draft.text, draft.known).catch(() => false)) return;
+      void send(draft.text, draft.options, draft.images, true, draft.known);
+    } finally { retrying.current = false; }
+  };
 
   // A first message typed on the Workspace home arrives here once.
   const sendRef = useRef(send);

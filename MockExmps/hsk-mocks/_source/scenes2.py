@@ -635,7 +635,7 @@ def siblings(v):
     return "\n".join(out)
 
 
-def cooking(v):
+def cooking(v, hair="bun"):
     p = _p(v)
     out = [svg_start(v, room=True)]
     out.append(_rounded(250, 214, 200, 104, 6, "#DCE3E8", INK, 4) + _rounded(250, 206, 200, 14, 4, "#6F7C89", INK, 3))
@@ -644,12 +644,17 @@ def cooking(v):
     out.append(steam(336, 160))
     out.append(_rounded(300, 60, 130, 40, 6, "#B9C1C8", INK, 3) + _poly([(320, 100), (410, 100), (392, 124), (338, 124)], "#9AA5AF", INK, 3))
     out.append(shadow(170, 322, 70, 8))
-    out.append(fig(170, 318, 1.02, p, shirt=p["shirt2"], hair_style="bun",
+    out.append(fig(170, 318, 1.02, p, shirt=p["shirt2"], hair_style=hair,
                    arms=((-26, -74, -23, -52), (44, -110, 78, -120))))
     out.append(_path("M 154 232 L 186 232 L 190 286 L 150 286 Z", WHITE, INK, 3) + _line(158, 232, 164, 210, WHITE, 4) + _line(182, 232, 176, 210, WHITE, 4))
     out.append(_line(250, 196, 300, 180, "#8A5A3A", 5))
     out.append(svg_end())
     return "\n".join(out)
+
+
+def cooking_man(v):
+    """The same kitchen with a short-haired cook, for a line that says a man is cooking (free HSK 1, item 6)."""
+    return cooking(v, "short")
 
 
 def tickets(v):
@@ -688,7 +693,7 @@ SCENES.update({
     "medicine": medicine, "snow": snow, "cloudy": cloudy, "running": running, "swimming": swimming,
     "football": football, "basketball": basketball, "singing": singing, "dancing": dancing, "getting_up": getting_up,
     "washing": washing, "sick": sick, "birthday": birthday, "gift": gift, "waiter": waiter, "travel": travel,
-    "office": office, "hotel": hotel, "bus_stop": bus_stop, "siblings": siblings, "cooking": cooking,
+    "office": office, "hotel": hotel, "bus_stop": bus_stop, "siblings": siblings, "cooking": cooking, "cooking_man": cooking_man,
     "tickets": tickets, "kids_playing": kids_playing,
 })
 

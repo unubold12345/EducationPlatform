@@ -51,7 +51,7 @@ function Recordings({ attempt, stages, label }: { attempt: PublicExamAttempt; st
       <h3>{label(recording.stageId)}</h3>
       <QuestionPlayer preload="none" src={endpoint + recording.stageId} label={label(recording.stageId)} />
       <a className="text-link" download={recording.stageId + (recording.mime.includes("mp4") ? ".m4a" : ".webm")} href={endpoint + recording.stageId}>Татах ↓</a>
-    </div>)}</div> : <div className="wsp-recordings-empty" role="img" aria-label="Бичлэг байхгүй"><Icon name="mic" size={44} /></div>}
+    </div>)}</div> : <div className="wsp-recordings-empty"><Icon name="mic" size={44} /><p>Бичлэг хийгээгүй.</p></div>}
   </section>;
 }
 
@@ -76,7 +76,7 @@ export function ReviewExtras({ attempt, examiner, self, readings, onReadings, on
       <div className="wsp-sections">{report.sections.map(section => <div key={section.title} className="wsp-section-score">
         <span>{section.title}</span><strong>{hskPracticeScore(section.correct, section.total)} <small>/ 100</small></strong><small>{section.correct} / {section.total} зөв</small>
       </div>)}</div>
-      <p className="wsp-extras-note hsk-note">Дадлагын оноо = зөв хариулт × {perItem} (хэсэг бүр 100). Хуучин HSK {level}-ийн тэнцэх босго 60% ({pass}/{max}) байсан; HSK 3.0-ийн босго хараахан нийтлэгдээгүй. Энэ нь албан, тэнцүүлсэн оноо биш; түвшин батлахгүй. {practice >= pass ? "Энэ mock-д " + pass + "-аас дээш авлаа." : pass + " хүртэл " + (pass - practice) + " оноо дутуу."}</p>
+      <p className="wsp-extras-note hsk-note">Дадлагын оноо = зөв хариулт × {perItem} (хэсэг бүр 100). Хуучин HSK-д тэнцэх босго 60% байсан тул энд {pass}/{max}-ийг жишиг болгов; HSK 3.0-ийн босго хараахан нийтлэгдээгүй. Энэ нь албан, тэнцүүлсэн оноо биш; түвшин батлахгүй. {practice >= pass ? "Энэ mock-д " + pass + "-аас дээш авлаа." : pass + " хүртэл " + (pass - practice) + " оноо дутуу."}</p>
     </Panel>;
   }
   if (attempt.program === "topik") {

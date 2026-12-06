@@ -13,9 +13,9 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata("/programs");
 
 const steps = [
-  { title: "Хөтөлбөрөө сонго", copy: "Зорилгодоо тохирох шалгалтаа сонго. Хөтөлбөр бүр өөр өөрийн замтай." },
+  { title: "Хөтөлбөрөө сонго", copy: "Зорилгодоо тохирох шалгалтаа сонгоно уу. Хөтөлбөр бүр өөр өөрийн замтай." },
   { title: "Бүтэн шалгалт өг", copy: "Бодит хугацаатай шалгалт. Хариулт тань хадгалагдаж, орхисон газраасаа үргэлжилнэ." },
-  { title: "Дүнгээ шинжил", copy: "Алдсан асуултаа хараад, дараагийн шалгалтаа илүү сайн өг." },
+  { title: "Дүнгээ шинжил", copy: "Алдсан асуултаа хараад, дараагийн шалгалтаа илүү сайн өгнө үү." },
 ];
 
 export default function ProgramsPage() {
@@ -24,6 +24,7 @@ export default function ProgramsPage() {
 
     <div className="programs-meta" aria-label="Хөтөлбөрийн товч"><div><strong>{totalMocks}</strong><span>Бүтэн mock шалгалт</span></div><div><strong>{entranceTotal}</strong><span>ЭЕШ mock</span></div><div><strong>04</strong><span>Writing & Speaking workshop</span></div></div>
 
+    <h2 className="sr-only">Шалгалтаа сонгоно уу</h2>
     <div className="program-grid program-picker">{programs.map((program, index) => <ProgramSpotlight key={program.slug} program={program} index={index} />)}</div>
 
     <p className="fine-print">Мөн нэг шалгалтын эрхээр: <Link className="text-link" href="/exams/jlpt">JLPT N5 / N4 · {jlptMocks.length} mock</Link> · <Link className="text-link" href="/exams/hsk">HSK 1–2 · {hskMocks.length} mock</Link> · <Link className="text-link" href="/exams/toefl">TOEFL iBT · {toeflMocks.length} mock</Link> · <Link className="text-link" href="/exams/topik">TOPIK I–II · {topikMocks.length} mock</Link></p>

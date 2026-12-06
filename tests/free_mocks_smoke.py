@@ -107,6 +107,11 @@ with sync_playwright() as p:
     expect(page.locator("[data-listening-player]")).to_contain_text("Part 1 / 2")
     fits(page,"ielts-sitting",(1440,390))
 
+    # One timed sitting at a time (2026-12-07): with the IELTS sitting open the HSK mock is refused with the way back,
+    # so the student stops the first («Зогсоох») and then starts the second.
+    refused=context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"hsk1-free"})
+    assert refused.status==409 and refused.json()["open"]=="/exams/attempts/"+ielts.json()["id"],refused.text()
+    assert context.request.post(endpoint+"/end",headers=ORIGIN).status==200
     # HSK: a whole sitting with one wrong answer, scored out of 100 per 10-item section (correct × 10).
     hsk=context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"hsk1-free"})
     assert hsk.status==200,hsk.text()
@@ -135,6 +140,8 @@ with sync_playwright() as p:
     page.wait_for_url("**/exams/attempts/*")
     expect(page.locator(".eesh-sit")).to_be_visible()
     fits(page,"eesh-sitting",(1440,390))
+    # The open ЭЕШ sitting is stopped before the JLPT one is started (one timed sitting at a time).
+    assert context.request.post(BASE+"/api/mock-attempts/"+page.url.rsplit("/",1)[1]+"/end",headers=ORIGIN).status==200
     page.goto(BASE+"/exams/jlpt-n5-free")
     expect(page.locator(".jlpt-hub-head")).to_contain_text("үнэгүй хагас mock")
     page.get_by_label("Дууг тод сонсож байна").check()

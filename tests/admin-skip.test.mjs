@@ -56,5 +56,7 @@ test("the server checks admin membership first, saves the page's answers under t
   assert.match(skipMock, /adminAudit\.create/);
   assert.match(skipMock, /where:\{id,userId,revision:row\.revision\}/);
   // isAdmin excludes hosted demo accounts.
-  assert.match(read("src/modules/admin/service.ts"), /hostedDemo && isDemoEmail/);
+  // The shared demo accounts never count as admins (the rule is in demo-rule.ts; review-fixes.test.mjs covers it).
+  assert.match(read("src/modules/admin/service.ts"), /adminEmailAllowed\(membership\.user\.email/);
+  assert.match(read("src/modules/admin/demo-rule.ts"), /hostedDemo\) && isDemoEmail/);
 });

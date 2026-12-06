@@ -218,3 +218,15 @@ Owner: "take hsk mocks fix work", then "do not use the old voice generations, us
 - Tests: `tests/hsk.test.mjs` (versions, revision 2 files and routes, revision 1 still Kokoro), `tests/hsk-tests.test.mjs`
   (new group types, progress on another revision), `tests/free-mocks.test.mjs` (the 3.0 free paper and its old
   recording), `tests/pro-perks.test.mjs` (a study tip for «Асуулт, хариулт»); both smoke suites use `/audio/hsk-v2`.
+
+## Review notes fixed (2026-12-07)
+
+- Explanations of items reused from the 2.0 forms still named the word their text had before the 3.0 rewrite ("watermelon" for
+  水果, "mutton" for 肉, "waiter", "pencil", 饭馆): corrected in eight items through `EXPLANATION_FIXES` in
+  `_source/content.py`; the build stops if a listed explanation no longer matches exactly one item.
+- The HSK 2 component bank said «нэг нь илүү» although its sixth entry is the worked example's: now «нэг нь жишээнд орсон».
+- A listening part's `scriptSha256` covers its explanations too. After an explanation-only change
+  `python -B -X utf8 scripts/audio/hsk-script-hashes.py` refreshes the hash, and refuses if anything else in the part
+  differs from the committed pack (then the part must be recorded again). No recording changed on 2026-12-07.
+- Free HSK 1, item 6 (你爸爸呢？他在做饭呢。): the picture showed the cook the other forms call "a woman cooking". The scene
+  library has `cooking_man` (the same kitchen, short hair) and the free mock uses it; the recording is unchanged.

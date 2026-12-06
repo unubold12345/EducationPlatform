@@ -191,3 +191,16 @@ offers «Зогсоох» beside each open sitting (beside the link, not in it).
 - Rule texts in the briefings and the exam detail page say a section cannot end early but the mock can be stopped unsaved.
 - Checks: `tests/end-mock.test.mjs`; live QA 2026-11-18 on dev 3011 (list, modal, exam screen, ЭЕШ, other-tab stop, stopped
   URLs, no-Origin 403, dark, 320 px).
+
+## Second round of the 2026-12-05 review (2026-12-07)
+
+- **One timed sitting at a time, on the server.** `startMock` refuses a second mock while another timed sitting is open
+  (`openSitting`, the rule of `activeTimedSitting`): 409 with `open`, the open sitting's address, and both start pages show
+  «Нээлттэй шалгалт руу очих». Starting the same mock again still returns its open sitting. Before, only the page hid the
+  button, so a second tab ran two clocks.
+- **A reload keeps the question.** The runner stores the stage and question index per sitting in `sessionStorage`
+  (`education-exam-place:<id>`) and returns there when the stage is the same. Nothing about answers or time is stored.
+- **Marking.** A bare-number maths key takes «х=4», «18 см» and «7 1/6» (`bareNumber`: a leading variable, a trailing unit,
+  a mixed number); a letter-bank answer used twice in one group is wrong the second time in practice too
+  (`repeatedLetter`, shared by the timed and practice graders).
+- **AI grading:** the message after the day's limit names tomorrow and the «Дахин оролдох» button.

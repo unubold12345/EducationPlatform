@@ -72,7 +72,8 @@
 .home-hero-card > .launch-panel small { color: var(--muted); font-size: 12px; line-height: 1.3; }
 
 /* ── Structure: every paper on one minute axis ── */
-.home-page [data-kind="reading"] { --seg: color-mix(in srgb, var(--blue) 72%, var(--surface)); --seg-ink: var(--on-accent); }
+/* 80% (72% until 2026-12-07): the 11 px white labels on it measured 4.1:1; now 5.0:1. */
+.home-page [data-kind="reading"] { --seg: color-mix(in srgb, var(--blue) 80%, var(--surface)); --seg-ink: var(--on-accent); }
 .home-page [data-kind="listening"] { --seg: var(--blue); --seg-ink: var(--on-accent); }
 .home-page [data-kind="math"] { --seg: color-mix(in srgb, var(--blue) 58%, #1d1c1a); --seg-ink: var(--on-accent); }
 .home-page [data-kind="paper"] { --seg: repeating-linear-gradient(135deg, var(--blue) 0 9px, color-mix(in srgb, var(--blue) 86%, var(--surface)) 9px 18px); --seg-ink: var(--on-accent); }

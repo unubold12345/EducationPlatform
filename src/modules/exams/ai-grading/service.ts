@@ -92,7 +92,7 @@ async function gradeMockNow(id:string,userId:string,body:unknown):Promise<GradeV
  await db.rateLimit.upsert({where:{key:limitKey},create:{id:randomUUID(),key:limitKey,count:0,lastRequest:BigInt(0)},update:{}});
  const allowed=await db.rateLimit.updateMany({where:{key:limitKey,count:{lt:GRADE_LIMITS.daily}},data:{count:{increment:1},lastRequest:BigInt(now)}});
  if(!allowed.count){
-  const error=`Өнөөдрийн ${GRADE_LIMITS.daily} AI үнэлгээний хязгаарт хүрсэн. Маргааш энэ хуудсыг нээхэд үргэлжилнэ.`;
+  const error=`Өнөөдрийн ${GRADE_LIMITS.daily} AI үнэлгээний хязгаарт хүрсэн. Маргааш «Дахин оролдох» товчийг дарна уу.`;
   await db.mockGrade.updateMany({where:{attemptId:id,part,status:"running"},data:{status:"queued",tries:{decrement:1},leaseUntil:null,error}});
   return {status:"queued",error,retry:true};
  }

@@ -85,6 +85,16 @@ function inFigures(value:string) {
   flush();
   return out.join(" ").replace(/ %/g,"%").replace(/(\d)[.:](?=\d)/g,"$1 ");
 }
+// What a student writes around a bare number on an ЭЕШ paper: the variable ("x=4"), a unit ("18 см", "2,5 кг", "40%")
+// or a mixed number ("7 1/6" for 43/6). Units are a fixed list, so a letter after a number ("4x") stays a variable.
+const unitTail=/(?<=\d)\s*(?:мм|см|дм|км|м|мг|кг|г|мл|л|сек|с|мин|цаг|төг|ш|mm|cm|dm|km|mg|kg|ml|sec|min|%|°|₮)(?:\^?[23])?\.?$/u;
+/** The value of such an answer, for a key that is a bare number; null when it is anything else. */
+function bareNumber(response:string) {
+  const text=latinLetters(response.normalize("NFKC").trim().toLocaleLowerCase("en").replace(unitTail,"")).replaceAll("−","-").replace(/^[a-z]\s*=\s*/,"");
+  const mixed=/^([+-]?)(\d+)\s+(\d+)\/(\d+)$/.exec(text);
+  if (mixed) { const value=Number(mixed[2])+Number(mixed[3])/Number(mixed[4]); return Number.isFinite(value) ? (mixed[1]==="-"?-value:value) : null; }
+  return numeric(text);
+}
 /** Numbers, fractions and mathematics that evaluate to the same value are equal. */
 function close(a:number,b:number) {
   // Two whole numbers are equal or they are not: a relative tolerance let 399599 pass for 399600.
@@ -104,7 +114,10 @@ export function isCorrect(question:ExamQuestion,response:string) {
   const matcher=question.matcher ?? (question.kind==="number"?"numeric":question.kind==="short"?"text":"choice");
   if (matcher==="numeric") {
     const value=numeric(response,true);
-    return value!==null && question.answers.some(answer=>{const target=numeric(answer,true);return target!==null && close(value,target);});
+    // In the SAT's five-character box a key that ends in zero (0.470 for 8/17) is right only with all its decimal places.
+    const places=(text:string)=>/\.(\d+)$/.exec(text.trim())?.[1].length??0;
+    const filled=(answer:string)=>question.maxChars===undefined||!/\.\d*0$/.test(answer)||places(response)>=places(answer);
+    return value!==null && question.answers.some(answer=>{const target=numeric(answer,true);return target!==null && close(value,target) && filled(answer);});
   }
   if (matcher==="math") {
     const given=normaliseMath(response);
@@ -115,6 +128,8 @@ export function isCorrect(question:ExamQuestion,response:string) {
       const target=numeric(answer);
       const typed=numeric(response);
       if (target!==null&&typed!==null&&close(target,typed)) return true;
+      const bare=target!==null&&typed===null ? bareNumber(response) : null;
+      if (target!==null&&bare!==null&&close(target,bare)) return true;
       // Equal values in any written form are right (π and 6π/6, x²−5x+4 and (x−1)(x−4)), unless the task
       // asks for one form, such as factorising or rationalising, where the original expression has the same value.
       return !question.exactForm&&sameMathValue(latinLetters(answer),latinLetters(response))===true;
@@ -225,8 +240,11 @@ function toeflPage(group:ToeflGroup,questions:ExamQuestion[]):ToeflGroup {
  * TWO/THREE letters" set scores once. */
 export function verdict(state:ExamState,q:ExamQuestion) {
   const response=state.responses[q.id]??"";
-  if(q.letters&&response.trim()&&q.letters.ids.slice(0,q.letters.at).some(id=>choiceText(state.responses[id]??"")===choiceText(response)))return false;
-  return isCorrect(q,response);
+  return repeatedLetter(q,response,state.responses) ? false : isCorrect(q,response);
+}
+/** True when this letter is already given in an earlier box of the question's "Choose TWO/THREE letters" set. */
+export function repeatedLetter(q:ExamQuestion,response:string,responses:Record<string,string>) {
+  return !!q.letters&&!!response.trim()&&q.letters.ids.slice(0,q.letters.at).some(id=>choiceText(responses[id]??"")===choiceText(response));
 }
 /** The questions a finished sitting is graded on: every stage's own route, each question once. */
 function reviewedQuestions(state:ExamState) {

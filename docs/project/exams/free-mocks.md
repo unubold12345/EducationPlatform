@@ -55,3 +55,11 @@ stopping): [assessments](../assessments.md).
 - The tile and the briefing no longer say "HSK 2.0 хэлбэр". Only the HSK files of the pack changed: `manifest.json`
   and `validation-report.json` were patched for HSK alone, because a full `build.py` run reorders `jlpt-n4-free.json`
   (its re-key above lives only in the output, not in the generator).
+
+## Review notes fixed (2026-12-07)
+
+- ЭЕШ biology 2.2d printed 5.25, the answer of 2.2b, and its own answer was 1. It now gives a blood volume of 6.3 L and asks
+  for the time to pump it (1.2 min).
+- HSK 1 item 6: the picture is a man cooking, as the recording says (see hsk.md). SAT: US spelling (see sat.md).
+- Checked and left: IELTS Listening item 8 takes ONE WORD, so «rain coat» is rightly wrong; «nine fifteen» and «eighty
+  five» have been accepted since v0.8.6.

@@ -200,6 +200,9 @@ with sync_playwright() as p:
         entitled=other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":slug})
         assert entitled.status==200,entitled.text()
         assert state(other,BASE+"/api/mock-attempts/"+entitled.json()["id"])["program"]==slug.split("-")[0]
+        # One timed sitting at a time (2026-12-07): the student stops this one («Зогсоох») before the next mock is opened.
+        ended=other.request.post(BASE+"/api/mock-attempts/"+entitled.json()["id"]+"/end",headers=ORIGIN)
+        assert ended.status==200,(slug,ended.status,ended.text()[:200])
     assert other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"eesh-math-2024-m1"}).status==402
     page.goto(BASE+"/exams")
     for theme in ["light","dark"]:

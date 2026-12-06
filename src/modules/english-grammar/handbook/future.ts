@@ -13,7 +13,7 @@ export const CONTENT: TopicContent[] = [
       ["be going to", "We're going to travel.", "We aren't going to travel.", "Are you going to travel?"],
     ] },
     points: [
-      { rule: "will + үндсэн хэлбэр: ярьж байх агшинд гаргасан шийдвэр, санал, амлалт. will-ийн араас to ч, -s ч ордоггүй.", bad: "She will goes to Darkhan tomorrow.", good: "The phone's ringing. I'll answer it. / She will go to Darkhan tomorrow." },
+      { rule: "will + үндсэн хэлбэр: ярьж байх агшинд гаргасан шийдвэр, санал, амлалт. will-ийн араас to ч, -s ч ордоггүй.", bad: "He will helps us tomorrow.", good: "The phone's ringing. I'll answer it. / He will help us tomorrow." },
       { rule: "be going to + үндсэн хэлбэр: өмнө нь шийдсэн төлөвлөгөө, зорилго. be-г орхиж болохгүй.", bad: "We going to visit Khövsgöl Lake in July.", good: "We're going to visit Khövsgöl Lake in July. We booked the tickets last week." },
       { rule: "Одоо харагдаж буй нотолгоонд үндэслэсэн таамаг going to; бодол, итгэлд үндэслэсэн таамаг will (I think, probably, I'm sure).", good: "Look at those clouds. It's going to snow. / I think our team will win." },
       { rule: "Амлалт ба татгалзлыг won't (= will not)-оор хэлнэ.", good: "Don't worry, I won't tell anyone." },
@@ -36,9 +36,9 @@ export const CONTENT: TopicContent[] = [
       { id: "h4", kind: "choice", prompt: CORRECT,
         options: ["She will goes to Darkhan tomorrow.", "She will to go to Darkhan tomorrow.", "She will go to Darkhan tomorrow.", "She wills go to Darkhan tomorrow."], answer: 2,
         why: "will-ийн араас үйл үг үндсэн хэлбэрээрээ, to-гүй, -s-гүй орно: “She will go to Darkhan tomorrow.” will өөрөө ч -s авдаггүй тул “wills” буруу." },
-      { id: "h5", kind: "choice", prompt: CHOOSE, passage: "According to the forecast, the number of international students at the university ___ to 5,000 by 2030.",
-        options: ["rose", "has risen", "had risen", "will rise"], answer: 3,
-        why: "“According to the forecast … by 2030” нь ирээдүйн таамаг тул “will rise”; “rose”, “has risen”, “had risen” өнгөрсөн буюу одоо хүртэлх өөрчлөлтийг заана." },
+      { id: "h5", kind: "choice", prompt: CHOOSE, passage: "Don't worry about the exam next week. I'm sure you ___ it. You have studied so hard.",
+        options: ["passed", "have passed", "are pass", "will pass"], answer: 3,
+        why: "“next week” ирээдүйг, “I'm sure” бодол, итгэлд үндэслэсэн таамгийг заах тул “will pass”; “passed”, “have passed” өнгөрсөн буюу одоо хүртэлх үйлийг заана, “are pass” бүтэц буруу." },
       { id: "h6", kind: "choice", prompt: CHOOSE, passage: "A: Please don't tell anyone about the surprise party.\nB: Don't worry. I ___ anyone.",
         options: ["won't tell", "don't tell", "am not telling to", "willn't tell"], answer: 0,
         why: "Амлалтыг will-ээр хэлдэг, үгүйсгэл нь “won't tell”; “don't tell” зуршил заана, “willn't” гэсэн хэлбэр байхгүй, tell-ийн араас to ордоггүй." },
@@ -50,10 +50,10 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "Тохиролцсон, цаг, газар нь тогтсон хувийн төлөвлөгөөг одоо үргэлжилсэн цагаар хэлнэ.", bad: "I visit my aunt this Saturday.", good: "I'm visiting my aunt this Saturday." },
       { rule: "Галт тэрэг, онгоц, хичээл, кино зэргийн албан ёсны хуваарийг одоо энгийн цагаар хэлнэ.", good: "The train to Zamyn-Üüd leaves at 5:20 p.m. tomorrow." },
-      { rule: "Ирээдүйн утгыг tomorrow, next week, on Friday зэрэг цагийн үгээр тодорхой болгоно; эс бөгөөс одоо болж буй үйл гэж ойлгогдоно.", good: "What are you doing this weekend?" },
+      { rule: "Ирээдүйн утгыг tomorrow, next week, on Friday зэрэг цагийн үгээр тодорхой болгоно; эс бөгөөс одоо болж буй үйл гэж ойлгогдоно.", good: "Bold is playing basketball tomorrow afternoon." },
       { rule: "Хуваарийн одоо энгийн цагт ч 3-р биеийн -s дүрэм хэвээр.", bad: "The concert start at eight tonight.", good: "The concert starts at eight tonight." },
     ],
-    tip: "IELTS Speaking Part 1-ийн “What are you doing this weekend?” асуултад “I'm meeting…”, “I'm going to…” гэж хариулна уу. ЭЕШ-ийн хуваарь, зарын текстэд leaves, starts, opens зэрэг одоо энгийн цаг ирээдүйг заадгийг санана уу.",
+    tip: "IELTS Speaking Part 1-ийн “Do you have any plans for the weekend?” асуултад “I'm meeting…”, “I'm going to…” гэж хариулна уу. ЭЕШ-ийн хуваарь, зарын текстэд leaves, starts, opens зэрэг одоо энгийн цаг ирээдүйг заадгийг санана уу.",
     items: [
       { id: "h1", kind: "choice", prompt: CHOOSE, passage: "A: Are you free tomorrow evening?\nB: Sorry, I ___ my cousin at the airport at seven.",
         options: ["am meeting", "meets", "met", "have met"], answer: 0,
@@ -84,8 +84,8 @@ export const CONTENT: TopicContent[] = [
       ["Future perfect continuous", "will have been + -ing", "By June, I'll have been studying here for two years."],
     ] },
     points: [
-      { rule: "this time tomorrow, at 8 p.m. on Friday зэрэг ирээдүйн агшинд үргэлжилж байх үйлд will be + -ing хэрэглэнэ.", good: "At ten tomorrow, I'll be taking my IELTS Speaking test." },
-      { rule: "by + ирээдүйн хугацаа (by 2030, by the end of the year, by the time…) өмнө дуусах үйлд will have + V3.", bad: "By next June, I will finished my course.", good: "By next June, I will have finished my course." },
+      { rule: "this time tomorrow, at 8 p.m. on Friday зэрэг ирээдүйн агшинд үргэлжилж байх үйлд will be + -ing хэрэглэнэ.", good: "At eight tonight, I'll be watching the final with my family." },
+      { rule: "by + ирээдүйн хугацаа (by 2030, by the end of the year, by the time…) өмнө дуусах үйлд will have + V3.", bad: "By the end of the week, they will repaired the road.", good: "By the end of the week, they will have repaired the road." },
       { rule: "Тэр агшин хүртэл хэр удаан үргэлжилсэн байхыг will have been + -ing-ээр хэлнэ.", good: "By December, my parents will have been living in Darkhan for twenty years." },
       { rule: "Бусдын төлөвлөгөөг эелдгээр асуухдаа will be + -ing хэрэглэнэ.", good: "Will you be using the car tonight?" },
       { rule: "IELTS Task 1-ийн таамагт will have + V3 бүтэц хүрээ өргөсгөнө.", good: "By 2050, the figure will have doubled." },
@@ -116,7 +116,7 @@ export const CONTENT: TopicContent[] = [
     id: "time-clauses",
     summary: "when, as soon as, before, after, until, once, by the time зэрэг цагийн холбоосын араас ирээдүйн утгатай ч will биш одоо энгийн (эсвэл одоо төгссөн) цаг орно; will гол өгүүлбэрт орно.",
     forms: { head: ["Time clause", "Main clause"], rows: [
-      ["When I finish school,", "I'll study abroad."],
+      ["When my brother comes home,", "we'll have dinner."],
       ["As soon as the rain stops,", "we're going to leave."],
       ["After I've read the book,", "I'll lend it to you."],
     ] },
@@ -157,7 +157,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "Одоо ч хүчинтэй ерөнхий үнэн өнгөрсөн өгүүлэмжийн дунд одоо цагаараа үлдэж болно.", good: "Our teacher explained that the Earth orbits the Sun." },
       { rule: "Өгүүлбэрт бүтэн үйл үг заавал байна: -ing эсвэл to + үйл үг дангаараа өгүүлбэрийн үйл үг болохгүй.", bad: "The researchers, working for months, finding a new species.", good: "The researchers, working for months, found a new species." },
       { rule: "since + өнгөрсөн цэг байвал гол өгүүлбэрт have/has + V3; by the time + өнгөрсөн цаг байвал had + V3.", good: "Since 2015, the museum has welcomed a million visitors." },
-      { rule: "Байнга давтагддаг үзэгдлийг (every spring, each year) одоо энгийн цагаар бичиж, өгүүлбэрийн бусад үйл үгийг түүнтэй тааруулна.", good: "Every spring, the cranes return to the lake, where they rest for several weeks." },
+      { rule: "Байнга давтагддаг үзэгдлийг (every spring, each year) одоо энгийн цагаар бичиж, өгүүлбэрийн бусад үйл үгийг түүнтэй тааруулна.", good: "Every winter, the herders move to the valley, where they stay until April." },
     ],
     tip: "SAT-ийн “conforms to the conventions of Standard English” асуултад хоосон зайны ойролцоох он, since, by the time, every spring гэсэн үгсийг олж цагаа тааруулна уу. IELTS Task 1-д нэг хугацааны өгөгдлийг нэг цагаар бичнэ.",
     items: [

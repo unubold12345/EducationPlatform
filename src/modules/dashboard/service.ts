@@ -116,12 +116,13 @@ export async function activity(userId: string, day = today()) {
   const db = getDb();
   const [mocks, practice, reading, charges, words, deckWords, tasks] = await Promise.all([
     db.mockAttempt.findMany({ where: { userId, createdAt: { gte: since } }, select: { createdAt: true }, orderBy: { createdAt: "desc" }, take: EVENT_CAP }),
-    db.practiceSession.findMany({ where: { userId, updatedAt: { gte: since } }, select: { updatedAt: true }, take: EVENT_CAP }),
-    db.readingPractice.findMany({ where: { userId, updatedAt: { gte: since } }, select: { updatedAt: true }, take: EVENT_CAP }),
+    db.practiceSession.findMany({ where: { userId, updatedAt: { gte: since } }, select: { updatedAt: true }, orderBy: { updatedAt: "desc" }, take: EVENT_CAP }),
+    db.readingPractice.findMany({ where: { userId, updatedAt: { gte: since } }, select: { updatedAt: true }, orderBy: { updatedAt: "desc" }, take: EVENT_CAP }),
     db.creditCharge.findMany({ where: { userId, status: "SPENT", createdAt: { gte: since } }, select: { createdAt: true }, orderBy: { createdAt: "desc" }, take: EVENT_CAP }),
-    db.vocabularyWord.findMany({ where: { userId, reviewedAt: { gte: since } }, select: { reviewedAt: true }, take: EVENT_CAP }),
-    db.languageDeckProgress.findMany({ where: { userId, reviewedAt: { gte: since } }, select: { reviewedAt: true }, take: EVENT_CAP }),
-    db.studyTask.findMany({ where: { userId, done: true, doneAt: { gte: since } }, select: { doneAt: true }, take: EVENT_CAP }),
+    // Newest first: past the cap the oldest days are the ones left out, not an arbitrary subset.
+    db.vocabularyWord.findMany({ where: { userId, reviewedAt: { gte: since } }, select: { reviewedAt: true }, orderBy: { reviewedAt: "desc" }, take: EVENT_CAP }),
+    db.languageDeckProgress.findMany({ where: { userId, reviewedAt: { gte: since } }, select: { reviewedAt: true }, orderBy: { reviewedAt: "desc" }, take: EVENT_CAP }),
+    db.studyTask.findMany({ where: { userId, done: true, doneAt: { gte: since } }, select: { doneAt: true }, orderBy: { doneAt: "desc" }, take: EVENT_CAP }),
   ]);
   const events: { kind: ActivityKind; at: Date }[] = [
     ...mocks.map(row => ({ kind: "mock" as const, at: row.createdAt })),

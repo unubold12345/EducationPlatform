@@ -1,6 +1,6 @@
 // ЭЕШ Workshop → score planner (owner request 2026-11-20). Client-safe pure rules: the planner's estimate of where the
 // student's points come from. (The pacing trainer's own rules went with it to the shared trainer, 2026-11-24.)
-import type { EeshFormat, EeshProgress } from "./contracts.ts";
+import type { EeshProgress } from "./contracts.ts";
 
 
 /** A topic the forecast expects on the next paper, with its expected points. */

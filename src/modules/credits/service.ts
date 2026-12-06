@@ -128,6 +128,21 @@ const asJson = (parts: ChargePart[]) => parts as unknown as Prisma.InputJsonValu
 
 type Hold = { id: string; userId: string; action: AiAction; credits: number; parts: ChargePart[]; before: { balance: number; allowance: number; yellow: number } };
 
+/**
+ * A hold older than this belongs to a request that no longer exists: the longest route runs 300 seconds, and a function
+ * stopped at its time limit never reaches its own refund.
+ */
+export const STALE_HOLD_MS = 10 * 60 * 1000;
+
+/** Gives such holds back to the buckets they came from. Runs under the student's wallet lock, before the balance is read. */
+async function releaseStaleHolds(tx: Writer & Pick<Db, "creditCharge">, userId: string, now: Date) {
+  const stale = await tx.creditCharge.findMany({ where: { userId, status: "HELD", createdAt: { lt: new Date(now.getTime() - STALE_HOLD_MS) } }, select: { id: true, parts: true } });
+  for (const charge of stale) {
+    const marked = await tx.creditCharge.updateMany({ where: { id: charge.id, status: "HELD" }, data: { status: "REFUNDED", settledAt: now } });
+    if (marked.count && Array.isArray(charge.parts)) for (const part of charge.parts as unknown as ChargePart[]) await moveCredits(tx, userId, part, -1);
+  }
+}
+
 async function holdCredits(userId: string, action: AiAction, credits: number, upTo: boolean): Promise<Hold> {
   // A hold is a whole number of credits and never more than the action's listed (maximum) price,
   // including the per-image surcharge of a conversation message that carries the most images.
@@ -142,6 +157,7 @@ async function holdCredits(userId: string, action: AiAction, credits: number, up
   return db.$transaction(async tx => {
     // One row lock per student: holds queue here, so the balance read below cannot be spent twice.
     await tx.$queryRaw`SELECT "userId" FROM "CreditWallet" WHERE "userId" = ${userId} FOR UPDATE`;
+    await releaseStaleHolds(tx, userId, now);
     const { buckets, planBuckets } = await readBuckets(tx, userId, now, plans, table, free);
     // Settle the carry-over cap before spending, under the lock: a month boundary that passed since the last hold is
     // counted against the `used` it had then, which is the `used` now (see `planTermCapacity`).

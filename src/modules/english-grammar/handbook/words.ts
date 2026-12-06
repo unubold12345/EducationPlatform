@@ -12,11 +12,11 @@ export const CONTENT: TopicContent[] = [
     summary: "Цагийг at (цаг, мөч), on (өдөр, огноо), in (сар, жил, улирал, өдрийн хэсэг) гэж ялгана; for хугацааны уртыг, since эхэлсэн цэгийг заана. next, last, this, every-ийн өмнө угтвар үг тавихгүй.",
     forms: { head: ["Угтвар үг", "Хэрэглээ", "Жишээ"], rows: [
       ["at", "цаг, мөч", "at 6 p.m., at noon, at night"],
-      ["on", "өдөр, огноо", "on Monday, on 11 July, on the morning of 11 July"],
+      ["on", "өдөр, огноо", "on Monday, on 1 June, on the evening of 1 June"],
       ["in", "сар, жил, улирал, өдрийн хэсэг", "in May, in 2025, in winter, in the evening"],
       ["for", "хугацааны урт", "for three years"],
       ["since", "эхэлсэн цэг", "since 2018, since Monday"],
-      ["from … to / until", "эхлэл ба төгсгөл", "from 9 a.m. to 5 p.m."],
+      ["from … to / until", "эхлэл ба төгсгөл", "from Monday to Friday"],
       ["by / until", "хамгийн оройтох хугацаа / хүртэл үргэлжлэх", "by Friday / until Friday"],
     ] },
     points: [
@@ -27,7 +27,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "next, last, this, every, tomorrow, yesterday-ийн өмнө угтвар үг тавихгүй.", bad: "We met on last Friday.", good: "We met last Friday." },
       { rule: "by — хамгийн оройтох хугацаа; until — тэр хүртэл үргэлжилнэ.", good: "Please finish it by Friday. The shop is closed until Friday." },
     ],
-    tip: "ЭЕШ-ийн угтвар үгийн даалгаварт “the morning of 11 July” шиг тодорхой өдөртэй хэллэг in биш on авдаг тул хоосон зайны араах хэллэгийг бүтнээр нь уншина уу. IELTS Task 1-д ч “in 2010”, “from 2010 to 2020”, “by 2030” зөв хэрэглэх нь чухал.",
+    tip: "ЭЕШ-ийн угтвар үгийн даалгаварт “the evening of 1 June” шиг тодорхой өдөртэй хэллэг in биш on авдаг тул хоосон зайны араах хэллэгийг бүтнээр нь уншина уу. IELTS Task 1-д ч “in 2010”, “from 2010 to 2020”, “by 2030” зөв хэрэглэх нь чухал.",
     // Reused unchanged from the old exam books: eesh/prepositions t1, eesh/prepositions t5.
     items: [
       { id: "pt1", kind: "choice", prompt: CHOOSE, passage: "My birthday is ___ March.",
@@ -58,8 +58,8 @@ export const CONTENT: TopicContent[] = [
     summary: "Байршилд in (дотор, хот, улс), at (тодорхой цэг), on (гадаргуу, давхар) хэрэглэж, хөдөлгөөнд to, into, across, along, through хэрэглэнэ. home-ийн өмнө to тавихгүй.",
     forms: { head: ["Угтвар үг", "Утга", "Жишээ"], rows: [
       ["in", "дотор, хот, улс", "in the ger, in Khovd, in Mongolia"],
-      ["at", "цэг, тодорхой газар", "at the bus stop, at school, at the entrance"],
-      ["on", "гадаргуу, давхар, зам", "on the wall, on the second floor, on the way"],
+      ["at", "цэг, тодорхой газар", "at the bus stop, at school, at the gate"],
+      ["on", "гадаргуу, давхар, зам", "on the wall, on the second floor, on the road"],
       ["to / into", "зүг рүү / дотогш", "go to school, run into the house"],
       ["across / along / through", "хөндлөн гарах / дагуу / дундуур", "across the road, along the river, through the forest"],
       ["opposite / between / next to", "эсрэг талд / хооронд / хажууд", "opposite the bank, between two shops, next to the school"],
@@ -67,12 +67,12 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "in — хот, улс, өрөө, хүрээлэгдсэн орон зай.", bad: "My aunt lives at Mongolia.", good: "My aunt lives in Mongolia." },
       { rule: "at — тодорхой цэг, уулзах газар, at home, at school, at work.", good: "Wait for me at the bus stop." },
-      { rule: "on — гадаргуу, байшингийн давхар, on the way.", bad: "Our classroom is in the third floor.", good: "Our classroom is on the third floor." },
+      { rule: "on — гадаргуу, байшингийн давхар, on the way.", bad: "Our classroom is in the fifth floor.", good: "Our classroom is on the fifth floor." },
       { rule: "Хөдөлгөөн: to (зүг), into (дотогш), across (нэг талаас нөгөө тал), along (дагуу), through (дундуур).", good: "She walked into the room. We walked along the river." },
-      { rule: "home, here, there-ийн өмнө to тавихгүй.", bad: "I went to home early.", good: "I went home early." },
+      { rule: "home, here, there-ийн өмнө to тавихгүй.", bad: "She came to home late.", good: "She came home late." },
       { rule: "between — хоёр зүйлийн хооронд; among — олны дунд; opposite — эсрэг талд.", good: "The bank is between the post office and the school." },
     ],
-    tip: "ЭЕШ-ийн угтвар үгийн даалгаварт on the third floor, on the way, at the entrance гэх мэт тогтсон хослолууд олонтоо гардаг. Угтвар үгийг ганцаар нь биш нэр үгтэй нь хамт цээжилнэ үү.",
+    tip: "ЭЕШ-ийн угтвар үгийн даалгаварт on the fifth floor, on the left, at the gate гэх мэт тогтсон хослолууд олонтоо гардаг. Угтвар үгийг ганцаар нь биш нэр үгтэй нь хамт цээжилнэ үү.",
     // Reused unchanged from the old exam books: eesh/prepositions t3, eesh/prepositions t4.
     items: [
       { id: "pp1", kind: "choice", prompt: CHOOSE, passage: "My uncle lives ___ Erdenet.",
@@ -111,11 +111,11 @@ export const CONTENT: TopicContent[] = [
     ] },
     points: [
       { rule: "during + нэр үг, while + өгүүлбэр.", bad: "My phone rang during we were eating.", good: "My phone rang during the meal. / … while we were eating." },
-      { rule: "by — тээвэр, арга (by bus, by email); with — багаж, хэрэгсэл.", bad: "She cut the bread by a knife.", good: "She cut the bread with a knife. We went by bus." },
+      { rule: "by — тээвэр, арга (by bus, by email); with — багаж, хэрэгсэл.", bad: "I dried my hands by a towel.", good: "I dried my hands with a towel. We went by bus." },
       { rule: "as — үүрэг, мэргэжил (тэр нь мөн); like — адил төстэй (тэр нь биш).", good: "She works as a teacher. He sings like a professional." },
       { rule: "Тоо хэмжээний өөрчлөлт: rise/fall by (зөрүү), to (эцсийн түвшин), from … to.", good: "Sales rose by 10% to 500 units." },
       { rule: "Тэмдэг нэр + угтвар үгийн тогтсон хослол: famous for, good at, interested in, afraid of, different from.", bad: "Khuvsgul is famous of its clear water.", good: "Khuvsgul is famous for its clear water." },
-      { rule: "until — үйл тэр мөч хүртэл үргэлжилнэ; холбоос болж өгүүлбэр ч авна.", good: "Please wait here until the bus arrives." },
+      { rule: "until — үйл тэр мөч хүртэл үргэлжилнэ; холбоос болж өгүүлбэр ч авна.", good: "Stay in the car until I come back." },
     ],
     tip: "TOEFL-ийн Complete the Words ба IELTS Task 1-д угтвар үгийн нэг үсэг алдахад л оноо алдана: “rose by 5% to 20%” гэдэгт by зөрүүг, to эцсийн түвшинг заадгийг санана уу.",
     // Reused unchanged from the old exam books: eesh/prepositions t2, toefl/function-words f4, ielts/trends r4, eesh/linking t3.
@@ -156,9 +156,9 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "Нэр үгийн дагавар: -tion, -ment, -ness, -ity, -ance/-ence, -er/-or.", good: "decide → decision, develop → development, kind → kindness" },
       { rule: "Тэмдэг нэрийн дагавар: -al, -ful, -ous, -ive, -able, -ic.", good: "nature → natural, danger → dangerous, history → historic" },
-      { rule: "Дайвар үг ихэвчлэн тэмдэг нэр + -ly бөгөөд үйл үгийг тодотгоно.", bad: "The river slow wore away the rock.", good: "The river slowly wore away the rock." },
+      { rule: "Дайвар үг ихэвчлэн тэмдэг нэр + -ly бөгөөд үйл үгийг тодотгоно.", bad: "The children played happy in the snow.", good: "The children played happily in the snow." },
       { rule: "Үйл үгийн дагавар: -ize/-ise, -en, -ify.", good: "modern → modernize, wide → widen, simple → simplify" },
-      { rule: "Хоосон зайн байрлалаар хэлбэрийг тодорхойлно: артикль, тэмдэг нэрийн араас нэр үг; нэр үгийн өмнө тэмдэг нэр; үйл үгийн хажууд дайвар үг; өгүүлэгдэхүүний араас үйл үг.", good: "an essential role, the domestication of plants, gradually wore away, the river floods" },
+      { rule: "Хоосон зайн байрлалаар хэлбэрийг тодорхойлно: артикль, тэмдэг нэрийн араас нэр үг; нэр үгийн өмнө тэмдэг нэр; үйл үгийн хажууд дайвар үг; өгүүлэгдэхүүний араас үйл үг.", good: "a successful plan, the production of milk, answered correctly, the road widens" },
     ],
     tip: "TOEFL-ийн Complete the Words даалгаварт үгийн эхлэл өгөгдсөн тул хоосон зайны өмнөх, араах үгийг хараад нэр, тэмдэг нэр, дайвар, үйл үгийн аль нь хэрэгтэйг эхлээд тодорхойлно уу; ЭЕШ-ийн үг бүтээх даалгаварт ч энэ арга тусална.",
     // Reused unchanged from the old exam books: toefl/word-forms w1, toefl/word-forms w2, toefl/word-forms w3, toefl/word-forms w4, toefl/word-forms w5.
@@ -190,17 +190,17 @@ export const CONTENT: TopicContent[] = [
       ["un- / in- / im- / il- / ir- / dis-", "үгүйсгэл", "unhappy, incorrect, impossible, illegal, irregular, dislike"],
       ["mis-", "буруу", "misunderstand, misspell"],
       ["re-", "дахин", "rewrite, rebuild"],
-      ["over- / under-", "хэт / дутуу", "overcooked, underpaid"],
+      ["over- / under-", "хэт / дутуу", "overweight, underpaid"],
       ["-ful / -less", "-тай / -гүй", "useful, useless"],
       ["-able / -ible", "боломжтой", "readable, visible"],
-      ["-er / -or / -ist / -ian", "хүн, мэргэжил", "driver, actor, pianist, musician"],
+      ["-er / -or / -ist / -ian", "хүн, мэргэжил", "driver, actor, artist, musician"],
     ] },
     points: [
-      { rule: "Сөрөг угтвар: un- (unhappy), in- (incorrect), im- p, m-ийн өмнө (impossible), il- l-ийн өмнө (illegal), ir- r-ийн өмнө (irregular), dis- (dislike).", bad: "It is unpossible.", good: "It is impossible." },
-      { rule: "mis- = буруу (misunderstand), re- = дахин (rewrite), over- = хэт (overcook), under- = дутуу (underpaid).", good: "Please rewrite the paragraph; I misspelled two words." },
+      { rule: "Сөрөг угтвар: un- (unhappy), in- (incorrect), im- p, m-ийн өмнө (impossible), il- l-ийн өмнө (illegal), ir- r-ийн өмнө (irregular), dis- (dislike).", bad: "It is unpolite to talk loudly on the bus.", good: "It is impolite to talk loudly on the bus." },
+      { rule: "mis- = буруу (misunderstand), re- = дахин (rewrite), over- = хэт (oversleep), under- = дутуу (underpaid).", good: "Please rewrite the paragraph; I misspelled two words." },
       { rule: "-ful = -тай (careful), -less = -гүй (careless): утга нь эсрэг.", good: "a careful driver / a careless mistake" },
       { rule: "-able, -ible = боломжтой гэсэн утга.", good: "The water from this spring is drinkable." },
-      { rule: "Хүн, мэргэжил заах дагавар: -er (teacher), -or (actor), -ist (pianist, scientist), -ian (musician, librarian).", bad: "She is a famous pianer.", good: "She is a famous pianist." },
+      { rule: "Хүн, мэргэжил заах дагавар: -er (teacher), -or (actor), -ist (violinist, scientist), -ian (musician, librarian).", bad: "She is a famous violiner.", good: "She is a famous violinist." },
     ],
     tip: "ЭЕШ ба TOEFL-д угтвар үгийн буруу хувилбарууд (unpossible, inlegal) жинхэнэ үг шиг харагддаг. im- нь p, m-ийн өмнө, il- нь l-ийн өмнө, ir- нь r-ийн өмнө ордгийг санаж, утгыг нь өгүүлбэртэй тулгана уу.",
     items: [

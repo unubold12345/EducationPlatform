@@ -98,3 +98,9 @@ stopping): [assessments](../assessments.md).
   tables, a Venn count, drawing without replacement, percentages, coin flips, area and a café table). Form 02 keeps its
   item and ID; the others got a new ID version. `tests/additional-exams.test.mjs` checks each key against its own arithmetic.
 - Admin overrides of SAT items published before `maxChars` are stale and fall back to the source (see admin-content).
+- US spelling (2026-12-07): the Reading and Writing bank, the additional forms, the maths bank and the free mock were written
+  in British spelling (metres, colour, organise, centre, catalogue, litres, programme: 113 words). They are respelt;
+  `tests/review-fixes.test.mjs` holds `sat-reading.ts` to it. Nine figure titles changed with their alt text
+  (`build-sat-figures.mjs`). `centre` as a property name in the figure code is unchanged.
+- A fraction key whose truncated decimal ends in zero (8/17 → 0.470) lists that form with its zero; the numeric matcher then
+  requires as many decimals as the key form has, so 0.47 stays wrong (`satGridAnswers`, `filled` in `engine.ts`).

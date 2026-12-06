@@ -59,3 +59,8 @@ cannot change shared profile data or passwords. Locally, `qa-demo-01` is the pro
 `qa-demo-02` through `qa-demo-05` remain learners. `npm run demo:accounts` provisions them through
 the guarded local auth API without resetting existing accounts. Hosted demo access is additionally
 gated by `AUTH_HOSTED_DEMO_ACCOUNTS=true`.
+
+- **Sign-in throttle is atomic (2026-12-07).** `account-throttle.ts` counted with a read and a later write, so 50 parallel
+  attempts all passed a limit of 10. One `UPDATE … WHERE count < limit` now takes the slot; it still fails open on a
+  database error. **Demo accounts are never admins** where demo sign-in is offered (`admin/demo-rule.ts`, checked in
+  `isAdmin` and again inside the role-change transaction).

@@ -45,6 +45,10 @@ export async function startMock(slug:string,userId:string) {
   const access=await mockAccess(userId,slug,definition.program);
   if (!opensMock(access)) throw new MockAccessRequired(slug);
   if (old) return {id:old.id};
+  // One timed sitting at a time: a second one would leave the first running out unanswered, and it would then count as
+  // a full sitting with a low score. A sitting whose time has run out is settled by this read and does not block.
+  const open=await openSitting(userId);
+  if (open) throw new SittingOpen("/exams/attempts/"+open);
   // A sitting started under a plan (or a plan month's pick, or a 7-day purchase) may be finished and reviewed after the
   // plan, month or purchase ends. A purchase from before the 7-day rule never ends, so it needs no such flag.
   const subscriptionAccess=access.kind==="plan"||access.kind==="picked"||(access.kind==="purchase"&&access.expiresAt!==null);
@@ -55,6 +59,24 @@ export async function startMock(slug:string,userId:string) {
     }
     throw error;
   }
+}
+/** Thrown when a student starts a mock while another timed sitting is running; `href` leads back to that sitting. */
+export class SittingOpen extends ApiError {
+  constructor(public href:string){super(409,"Өөр шалгалт нээлттэй байна. Түүнийгээ дуусгасны дараа шинэ шалгалт эхлүүлнэ үү.");}
+}
+/** The id of the student's sitting that is still running, if any (the rule of `activeTimedSitting`). */
+async function openSitting(userId:string) {
+  const rows=await getDb().mockAttempt.findMany({where:{userId,status:"IN_PROGRESS"},select:{id:true}});
+  for (const {id} of rows) {
+    try {if(!(await accessMock(id,userId)).finishedAt)return id;}
+    catch(error) {
+      if(error instanceof MockAccessRequired)continue;
+      // Another tab is saving that sitting, so it is certainly still open.
+      if(error instanceof ApiError&&error.status===409)return id;
+      throw error;
+    }
+  }
+  return null;
 }
 export async function accessMock(id:string,userId:string,input?:unknown,knownStage?:string) {
   return getDb().$transaction(async tx=>{

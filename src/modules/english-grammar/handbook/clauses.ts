@@ -22,7 +22,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "Харьцангуй төлөөний үг тусагдахуун бол орхиж болно; өгүүлэгдэхүүн бол орхихгүй.", bad: "The boy lives next door is my friend.", good: "The film (that) we watched was long. The boy who lives next door is my friend." },
       { rule: "Харьцангуй төлөөний үг аль хэдийн нэр үгийг орлосон тул it, him, them-ийг давхар нэмэхгүй.", bad: "The phone that I bought it last week is broken.", good: "The phone that I bought last week is broken." },
       { rule: "Угтвар үг өгүүлбэрийн төгсгөлд эсвэл which/whom-ийн өмнө орно; that-ийн өмнө угтвар үг тавихгүй.", bad: "the city in that I grew up", good: "the city (that) I grew up in / the city in which I grew up" },
-      { rule: "Гол өгүүлбэрийн үйл үг тодотгол хэсгийн нэр үгтэй биш, гол өгүүлэгдэхүүнтэйгээ нийлнэ.", good: "The students who live in the dorm get a discount." },
+      { rule: "Гол өгүүлбэрийн үйл үг тодотгол хэсгийн нэр үгтэй биш, гол өгүүлэгдэхүүнтэйгээ нийлнэ.", good: "The children who play in our yard go to the same school." },
     ],
     tip: "IELTS Task 1-д “the country which had the highest rate”, Task 2-т “people who work from home” гэх мэтээр харьцангуй өгүүлбэр хэрэглэвэл нийлмэл өгүүлбэрийн оноо өснө. TOEFL-ийн үг эвлүүлэх даалгаварт илүү “it” хайрцгийг ихэвчлэн хасна уу.",
     // Reused unchanged from the old exam books: ielts/relative l1, toefl/relative r1, eesh/relative t1, toefl/relative r3, sat/nonessential n3, toefl/relative r5, toefl/agreement a5.
@@ -186,7 +186,7 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "Noun clause дотор энгийн дараалал (өгүүлэгдэхүүн + үйл үг) хэрэглэж, do/does нэмэхгүй.", bad: "I don't know where does she live.", good: "I don't know where she lives." },
       { rule: "what = “юу, тэр зүйл” гэсэн утгатай бөгөөд өөрөө өгүүлбэрийн хэсэг болно; that нь утга нэмдэггүй холбоос.", bad: "That I need is more practice.", good: "What I need is more practice." },
-      { rule: "whether/if = эсэх; өгүүлбэрийн эхэнд ба угтвар үгийн араас зөвхөн whether хэрэглэнэ.", bad: "If the plan will work is unclear.", good: "Whether the plan will work is unclear." },
+      { rule: "whether/if = эсэх; өгүүлбэрийн эхэнд ба угтвар үгийн араас зөвхөн whether хэрэглэнэ.", bad: "If we go by train or by bus depends on the price.", good: "Whether we go by train or by bus depends on the price." },
       { rule: "Өгүүлэгдэхүүн болсон noun clause ганц тооны үйл үг авна.", good: "What the survey shows is surprising." },
       { rule: "think, say, know-ийн араас that-ийг орхиж болно; the fact that, it is clear that-д үлдээнэ.", good: "I think (that) she is right. It is clear that the plan failed." },
     ],

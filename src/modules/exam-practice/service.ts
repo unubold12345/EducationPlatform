@@ -2,6 +2,7 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
+import { aiRefusal } from "@/lib/ai-refusal";
 import { Prisma } from "@/generated/prisma/client";
 import { getExam } from "@/modules/content/published";
 import { activeTimedSitting } from "@/modules/exams/active-sitting";
@@ -132,7 +133,7 @@ export async function practiceAssistantReply(userId: string, slug: string, body:
     await db.rateLimit.upsert({ where: { key }, create: { id: randomUUID(), key, count: 0, lastRequest: BigInt(0) }, update: {} });
     // Database compare-and-set: a daily budget and one request in flight, across every server instance.
     const reserved = await db.rateLimit.updateMany({ where: { key, count: { lt: PRACTICE_AI_DAILY_LIMIT }, lastRequest: { lte: BigInt(now) } }, data: { count: { increment: 1 }, lastRequest: BigInt(now + ASSISTANT_LEASE_MS) } });
-    if (!reserved.count) throw new ApiError(429, `AI хүсэлт боловсруулж байна эсвэл өдрийн ${PRACTICE_AI_DAILY_LIMIT} хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.`);
+    if (!reserved.count) throw new ApiError(429, aiRefusal((await db.rateLimit.findUnique({ where: { key }, select: { count: true } }))?.count ?? 0, PRACTICE_AI_DAILY_LIMIT));
     try {
       const message = await deepseekChat(practiceMessages(body, context), AI_ACTIONS["practice-assistant"].outputTokens, meter);
       // Another tab may have started a timed exam while the provider was answering.

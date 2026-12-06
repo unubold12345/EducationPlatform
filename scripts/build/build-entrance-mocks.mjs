@@ -13,6 +13,7 @@
 import { createHash } from "node:crypto";import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
+import { directionAnswers } from "./direction-answers.mjs";
 
 const ROOT = resolve(process.cwd());
 const SOURCE = join(ROOT, "MockExmps");
@@ -153,8 +154,7 @@ function physicsAnswer(answer) {
   if (numericAnswer(text)) return { kind: "number", matcher: "numeric", answers: [text], answerDisplay: text };
   const scientific = scientificValue(text);
   if (scientific !== null) return { kind: "number", matcher: "numeric", answers: [String(scientific)], answerDisplay: text.includes("π") ? `${text} ≈ ${scientific.toExponential(3)}` : text };
-  const aliases = /төв.*рүү|рүү.*төв/i.test(text) ? [text, "төв рүү", "тойргийн төврүү", "төв рүү чиглэнэ"] : [text];
-  return { kind: "short", matcher: "text", answers: [...new Set(aliases)], answerDisplay: text };
+  return { kind: "short", matcher: "text", answers: [text], answerDisplay: text };
 }
 
 function baseMock({ slug, subject, year, form, title, description, durationMinutes, points, calculator, instructions, groups, questions, passages, sourceNote }) {
@@ -295,7 +295,9 @@ function buildPhysics(mock, year, number) {
       questionIds.add(id);
       const parsed = physicsAnswer(item.answer);
       // `accept` lists other accepted values, such as the exact work and its rounding (1.662, 1.66, 1.7 кЖ).
-      const answers = [...new Set([...parsed.answers, ...(item.accept ?? []).map(value => physicsAnswer(value).answers[0])])];
+      // A typed direction («тойргийн төв рүү») is listed with the endings students write it with (direction-answers.mjs).
+      const answers = parsed.matcher === "text" ? directionAnswers(parsed.answers[0], (item.accept ?? []).map(clean))
+        : [...new Set([...parsed.answers, ...(item.accept ?? []).map(value => physicsAnswer(value).answers[0])])];
       questions.push({
         id, number: `2.${taskNumber}${letter}`, groupId: taskId, kind: parsed.kind,
         matcher: parsed.matcher, points: Number(item.points) || 0,

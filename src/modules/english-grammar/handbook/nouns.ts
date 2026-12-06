@@ -164,7 +164,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "of-оор тодотгосон нэр үг ихэвчлэн тодорхой болж the авна.", good: "The price of meat rises every winter." },
     ],
     tip: "IELTS Writing-д артиклийн алдаа олон давтагдвал Grammatical Range and Accuracy оноо буурдаг. Бичсэнийхээ дараа ганц тооны тоологдох нэр үг бүрийн өмнө a/an, the эсвэл my, this байгаа эсэхийг шалгана уу.",
-    // Reused unchanged from the old exam books: ielts/articles a4, eesh/articles t2, eesh/articles t3, ielts/articles a2, toefl/function-words f5, eesh/articles t1, ielts/articles a5.
+    // Reused unchanged from the old exam books: ielts/articles a4, eesh/articles t2, eesh/articles t3, ielts/articles a2, toefl/function-words f5, ielts/articles a5.
     items: [
       { id: "a4", kind: "choice", prompt: CHOOSE, passage: "My brother wants to become ___ engineer.",
         options: ["a", "an", "the", "— (no article)"], answer: 1,
@@ -184,9 +184,9 @@ export const CONTENT: TopicContent[] = [
       { id: "f5", kind: "choice", prompt: WORD, passage: "Each student must submit a___ outline before writing the final paper.",
         options: ["as", "at", "an", "and"], answer: 2,
         why: "“outline” эгшиг авиагаар эхэлсэн ганц тооны нэр үг тул “an”. “submit”-ийн ард тусагдахуун шууд ирэх тул угтвар үг “at”, холбоос үг “and”, “as” таарахгүй." },
-      { id: "t1", kind: "choice", prompt: EESH, passage: "My cousin is studying to become ___ engineer.",
-        options: ["a", "an", "the", "–", "some"], answer: 1,
-        why: "“engineer” эгшиг авиагаар эхэлдэг тул “an” орно; мэргэжлийг “become an engineer” гэж a/an-тай хэлдэг тул артикльгүй орхихгүй." },
+      { id: "t1", kind: "choice", prompt: EESH, passage: "My aunt has worked as ___ nurse for twenty years.",
+        options: ["an", "a", "the", "–", "some"], answer: 1,
+        why: "“nurse” гийгүүлэгч авиагаар эхэлдэг тул “a” орно; мэргэжлийг “work as a nurse” гэж a/an-тай хэлдэг тул артикльгүй орхихгүй, “an” эгшиг авианы өмнө ордог." },
       { id: "a5", kind: "choice", prompt: CHOOSE, passage: "One of ___ most serious problems in large cities is air pollution.",
         options: ["a", "an", "— (no article)", "the"], answer: 3,
         why: "Хамгийн дээд зэргийн (“most serious”) өмнө “the” заавал ордог: “one of the most serious problems”." },
@@ -334,7 +334,7 @@ export const CONTENT: TopicContent[] = [
         why: "“minutes” тоологдох олон тооны нэр үг бөгөөд “only”-той хамт бага боловч байгаа тоо хэмжээг “a few” илэрхийлнэ; “a little”, “much”, “little” тоологдохгүй нэр үгтэй хэрэглэгдэнэ." },
       { id: "mm2", kind: "choice", prompt: CHOOSE, passage: "There were ___ people at the concert than last year, so the hall looked half empty.",
         options: ["less", "little", "fewer", "a few"], answer: 2,
-        why: "“than” харьцуулах зэрэг шаардах бөгөөд “people” тоологдох тул “fewer”; “less” ба “little” тоологдохгүй нэр үгтэй ордог, “a few” харьцуулах зэрэг биш." },
+        why: "“than” харьцуулах зэрэг шаардах бөгөөд “people” тоологдох тул “fewer”; “less” ба “little” тоологдохгүй нэр үгтэй ордог (ярианд “less people” сонсогддог ч шалгалт, албан бичигт “fewer”), “a few” харьцуулах зэрэг биш." },
       { id: "t2", kind: "choice", prompt: EESH, passage: "Very ___ students came to the meeting, so we had to cancel it.",
         options: ["a few", "a little", "little", "much", "few"], answer: 4,
         why: "“students” тоологдох нэр үг бөгөөд хурлыг цуцлах хэмжээнд бараг ирээгүй гэсэн сөрөг утгыг “very few” илэрхийлнэ; “a few” эерэг утгатай бөгөөд “very”-тэй хэрэглэгддэггүй, “little”, “much” тоологдохгүй нэр үгтэй ордог." },
@@ -368,7 +368,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "both … and, either … or, neither … nor хос холбоосоор хоёр зүйлийг холбоно; neither … nor-д not нэмэхгүй.", bad: "Neither the bus nor the train didn't come.", good: "Neither the bus nor the train came on time." },
       { rule: "Давтамжийг every-ээр хэлнэ: every day, every ten minutes, every two weeks.", bad: "The bus comes each ten minutes.", good: "The bus comes every ten minutes." },
     ],
-    tip: "IELTS Task 1-д хоёр графикийг харьцуулахдаа both, neither, while хэрэглэх нь тохиромжтой: “Both countries saw a rise, but neither reached 50%.” ЭЕШ-д every, each-ийн араас олон тооны нэр үг гарвал алдаа гэж танина уу.",
+    tip: "IELTS Task 1-д хоёр графикийг харьцуулахдаа both, neither, while хэрэглэх нь тохиромжтой: “Both countries saw a rise, but neither reached 50%.” ЭЕШ-д every, each-ийн шууд араас олон тооны нэр үг (every students) гарвал алдаа гэж танина уу; харин each of the rooms, every ten minutes зөв.",
     // Reused unchanged from the old exam books: eesh/quantifiers t4, toefl/agreement a4.
     items: [
       { id: "eb1", kind: "choice", prompt: CHOOSE, passage: "I have two cousins in Darkhan, and ___ of them are students.",
@@ -382,7 +382,7 @@ export const CONTENT: TopicContent[] = [
         why: "Хоёр өдрийн аль нэг нь болно гэсэн утга ба ганц тооны “day is” тул “Either”; “Neither” утгыг эсрэгээр нь болгоно, “Both” олон тоо шаардана, “All” хоёр зүйлд хэрэглэгдэхгүй." },
       { id: "eb3", kind: "choice", prompt: CORRECT,
         options: ["Each of the gers have a stove.", "Each of the gers has a stove.", "Each of the ger has a stove.", "Every of the gers has a stove."], answer: 1,
-        why: "“Each of” + олон тоо (“the gers”) + ганц тооны үйл үг: “Each of the gers has a stove.”; “Each of the ger”-д олон тоо дутуу, “Every of” гэсэн хэлбэр байхгүй." },
+        why: "“Each of” + олон тоо (“the gers”) + ганц тооны үйл үг: “Each of the gers has a stove.”; “have” ярианд сонсогддог ч шалгалт, албан бичигт ганц тооны “has” зөв, “Each of the ger”-д олон тоо дутуу, “Every of” гэсэн хэлбэр байхгүй." },
       { id: "a4", kind: "choice", prompt: CHOOSE, passage: "Every lab group ___ its own topic for the final presentation.",
         options: ["choose", "are choosing", "chooses", "have chosen"], answer: 2,
         why: "“Every” + ганц тооны нэр үг (“lab group”) ганц тоо тул үйл үг -s авна: “chooses”. “its” төлөөний үг ч ганц тоог баталж байна." },

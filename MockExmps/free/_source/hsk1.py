@@ -136,9 +136,9 @@ def build(program_dir):
     # Listening Part 3 (6-8): three dialogues, a bank of five pictures (B is the worked example's, D fits nothing).
     bank_l3 = [pic("l3-a", "snow", "A snowman on a snowy day", "A"), pic("l3-b", "handshake", "Two people shaking hands", "B"),
                pic("l3-c", "dog", "A dog", "C"), pic("l3-d", "home_tv", "A person watching television at home", "D"),
-               pic("l3-e", "cooking", "A person cooking in a kitchen", "E")]
+               pic("l3-e", "cooking_man", "A man cooking in a kitchen", "E")]
     for n, turns, answer, why in [
-        (6, (("女：你爸爸呢？", "Nǐ bàba ne?"), ("男：他在做饭呢。", "Tā zài zuò fàn ne.")), "E", "The father is cooking; E shows a person cooking."),
+        (6, (("女：你爸爸呢？", "Nǐ bàba ne?"), ("男：他在做饭呢。", "Tā zài zuò fàn ne.")), "E", "The father is cooking; E shows a man cooking."),
         (7, (("男：这是你的狗吗？", "Zhè shì nǐ de gǒu ma?"), ("女：不是，是我朋友的。", "Bú shì, shì wǒ péngyou de.")), "C", "They are talking about a dog; C shows a dog."),
         (8, (("女：外边冷吗？", "Wàibian lěng ma?"), ("男：很冷，下雪了。", "Hěn lěng, xià xuě le.")), "A", "It is cold and snowing; A shows a snowy day. D (television) is not used."),
     ]:

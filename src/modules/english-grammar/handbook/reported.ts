@@ -49,13 +49,13 @@ export const CONTENT: TopicContent[] = [
     id: "reported-questions",
     summary: "Шууд бус асуултад asked (me), wanted to know, wondered хэрэглэж, асуултыг өгүүлбэрийн дарааллаар (өгүүлэгдэхүүн + үйл үг) бичнэ; do, does, did ба асуултын тэмдэг ордоггүй. Тийм/үгүй асуултад if эсвэл whether орно.",
     forms: { head: ["Direct question", "Reported question"], rows: [
-      ["“Where do you live?”", "She asked me where I lived."],
+      ["“Why do you want this job?”", "She asked me why I wanted the job."],
       ["“What are you doing?”", "He asked what I was doing."],
       ["“Have you finished?”", "She asked if/whether I had finished."],
       ["“Can you help me?”", "He asked if I could help him."],
     ] },
     points: [
-      { rule: "Асуух үгтэй асуулт: asked + асуух үг + өгүүлэгдэхүүн + үйл үг; цаг нэг шат ухарна.", bad: "She asked me where did I live.", good: "She asked me where I lived." },
+      { rule: "Асуух үгтэй асуулт: asked + асуух үг + өгүүлэгдэхүүн + үйл үг; цаг нэг шат ухарна.", bad: "He asked me how did I know Bold.", good: "He asked me how I knew Bold." },
       { rule: "Тийм/үгүй асуулт: asked + if/whether + өгүүлэгдэхүүн + үйл үг.", bad: "He asked me do I like football.", good: "He asked me if I liked football." },
       { rule: "do, does, did хасагдаж, цаг нь гол үйл үг рүү шилжинэ.", good: "“Did you see the eclipse?” → She asked if I had seen the eclipse." },
       { rule: "Шууд бус асуулт мэдэгдэл тул төгсгөлд нь цэг тавина.", bad: "The teacher asked why we were late?", good: "The teacher asked why we were late." },

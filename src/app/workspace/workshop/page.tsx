@@ -14,7 +14,6 @@ import { eeshSubjects } from "@/modules/eesh-workshop/insights";
 import { EeshTileChart } from "@/modules/eesh-workshop/tile-chart";
 import { SAT_WORKSHOPS } from "@/modules/sat-workshop/catalog";
 import { SatTileArt } from "@/modules/sat-workshop/tile-art";
-import { HANDBOOK } from "@/modules/english-grammar/handbook";
 import { PACE_COPY, pacePath } from "@/modules/pace/catalog";
 import { englishWordsPath, type EnglishWordExam } from "@/modules/english-words/catalog";
 export const metadata: Metadata = { title: "Workshop" };

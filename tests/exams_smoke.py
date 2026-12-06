@@ -90,6 +90,14 @@ with sync_playwright() as p:
     page.reload()
     expect(page.get_by_role("radio").first).to_be_checked()
     assert context.request.get(endpoint).json()["deadline"]==deadline
+    # The question the student was on survives a reload as well (2026-12-07): the page used to go back to question 1.
+    place=page.locator(".exam-question-number strong")
+    for _ in range(2):page.get_by_role("button",name="Дараах →",exact=True).click()
+    expect(place).to_have_text("Question 3 of 27")
+    page.reload()
+    expect(place).to_have_text("Question 3 of 27")
+    for _ in range(2):page.get_by_role("button",name="← Өмнөх",exact=True).click()
+    expect(place).to_have_text("Question 1 of 27")
     # Answers stay on the device while saves cannot get through (2026-12-06): the save fails, the page is loaded again,
     # and the unsent answer is back on the page and reaches the server once saving works.
     saves="**/api/mock-attempts/"+sat_id+"*"
@@ -317,6 +325,27 @@ with sync_playwright() as p:
         fixture("deadline",graded_id)
     assert other.request.get(BASE+"/api/mock-attempts/"+graded_id).json()["finishedAt"]
     open_id=start_mock("sat-free")
+    # One timed sitting at a time (2026-12-07): while this one runs, another mock is refused with the way back to it;
+    # the same mock again is the same sitting. Before, the second one started and the first ran out unanswered.
+    second=other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-free"})
+    assert second.status==409 and second.json().get("open")=="/exams/attempts/"+open_id,(second.status,second.text()[:200])
+    assert start_mock("sat-free")==open_id
+    other.grant_permissions(["microphone"])
+    gate=other.new_page()
+    gate.goto(BASE+"/exams/ielts-academic-free")
+    gate.get_by_role("button",name="Микрофон шалгах",exact=True).click()
+    expect(gate.get_by_role("button",name="Микрофон бэлэн ✓",exact=True)).to_be_visible()
+    gate.locator(".exam-preflight li").filter(has_text="Чихэвч").locator("input[type=checkbox]").check()
+    gate.locator(".exam-agreement input").check()
+    gate.get_by_role("button",name="Шалгалт эхлэх / үргэлжлүүлэх",exact=False).click()
+    expect(gate.get_by_role("alert").filter(has_text="Өөр шалгалт нээлттэй байна")).to_be_visible()
+    expect(gate.get_by_role("link",name="Нээлттэй шалгалт руу очих")).to_have_attribute("href","/exams/attempts/"+open_id)
+    # The ЭЕШ start page has its own button and shows the same way back.
+    gate.goto(BASE+"/exams/eesh-math-free")
+    gate.locator(".eesh-start-button").click()
+    expect(gate.get_by_role("alert").filter(has_text="Өөр шалгалт нээлттэй байна")).to_be_visible()
+    expect(gate.get_by_role("link",name="Нээлттэй шалгалт руу очих")).to_have_attribute("href","/exams/attempts/"+open_id)
+    gate.close()
     refusal="Нээлттэй байгаа шалгалтаа дуусгасны дараа AI үнэлгээ гарна."
     result=other.new_page()
     result.goto(BASE+"/workspace/review/"+graded_id)
@@ -329,6 +358,11 @@ with sync_playwright() as p:
     expect(panel.get_by_role("button",name="Дахин оролдох")).to_have_count(1)
     # A sitting left three days ago and never read again is over: it blocks neither the grading nor the labs.
     fixture("abandoned",open_id)
+    # ...and no longer stands in the way of another mock.
+    freed=start_mock("ielts-academic-free")
+    for _ in range(12):
+        if other.request.get(BASE+"/api/mock-attempts/"+freed).json().get("finishedAt"):break
+        fixture("deadline",freed)
     panel.get_by_role("button",name="Дахин оролдох").click()
     expect(panel.get_by_text(refusal)).to_have_count(0,timeout=20000)
     essay="Many schools now teach some lessons online, and students still need teachers who notice when they are confused. "*4

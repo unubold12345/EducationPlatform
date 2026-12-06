@@ -10,6 +10,7 @@ export function SignOut() {
       const result = await authClient.signOut();
       if (result.error) throw new Error("signout");
       // A full page load, so no Workspace page the router fetched while signed in is shown again.
+      // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- the full load is the point
       window.location.assign("/login");
     } catch { setError("Гарч чадсангүй. Дахин оролдоно уу."); }
     finally { setPending(false); }

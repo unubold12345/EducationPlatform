@@ -86,20 +86,20 @@ export async function HomeSheet() {
 }
 
 const tools = [
-  { mark: "✳", title: "AI туслах", text: "Бодлого, эссэ, үгээ асуу; зургаар ч болно. Цагтай шалгалтын үеэр хаалттай." },
-  { mark: "Aa", title: "Үгсийн сан", text: "Файлаас үг ялгаж, Leitner давталт, quiz-ээр цээжил." },
+  { mark: "✳", title: "AI туслах", text: "Бодлого, эссэ, үгээ асууна; зургаар ч болно. Цагтай шалгалтын үеэр хаалттай." },
+  { mark: "Aa", title: "Үгсийн сан", text: "Файлаас үг ялгаж, Leitner давталт, quiz-ээр цээжилнэ." },
   { mark: "▤", title: "Файлаас шалгалт", text: "PDF, Word эсвэл хуудасны зургаас 5–40 асуулттай шалгалт." },
   { mark: "↗", title: "Миний үр дүн", text: "Өгсөн mock бүрийн оноо, сул чадвар, асуулт бүрийн тайлбар. Pro-д онооны таамаг, сарын ахицын тайлан." },
 ];
 
 function HomeTools() {
   const labs = [
-    { enabled: speakingLabEnabled(), mark: "◌", title: "Speaking Lab", text: "AI хамтрагчтай дуугаар ярилц: IELTS-ийн 3 хэсэг, TOEFL-ийн Interview", href: "/labs/ielts-speaking" },
+    { enabled: speakingLabEnabled(), mark: "◌", title: "Speaking Lab", text: "AI хамтрагчтай дуугаар ярилцана: IELTS-ийн 3 хэсэг, TOEFL-ийн Interview", href: "/labs/ielts-speaking" },
     { enabled: writingLabEnabled(), mark: "Aa", title: "Essay Studio", text: "IELTS, TOEFL-ийн эссэ, захидал; AI засвар, үнэлгээ", href: "/labs/ielts-writing" },
-    { enabled: listeningLabEnabled(), mark: "≋", title: "Listening Lab", text: "IELTS-ийн 10 бүрэн тест, IELTS, TOEFL mock-уудын сонсгол, тексттэй харьцуул", href: "/labs/ielts-listening" },
+    { enabled: listeningLabEnabled(), mark: "≋", title: "Listening Lab", text: "IELTS-ийн 10 бүрэн тест, IELTS, TOEFL mock-уудын сонсгол, тексттэй харьцуулна", href: "/labs/ielts-listening" },
     { enabled: readingLabEnabled(), mark: "¶", title: "Reading Lab", text: `${readingSamples.length} текст, 7 төрлийн асуулт, өөрийн материалаас дасгал`, href: "/labs/ielts-reading" },
     { enabled: true, mark: "x²", title: "SAT Workshop", text: "Reading & Writing, Math лаб, дүрэм, Desmos, цагийн менежмент, онооны төлөвлөгөө", href: "/workspace/workshop?exam=sat" },
-    { enabled: true, mark: "Ab", title: "Англи хэлний дүрэм", text: `A1–C1 хүртэл ${HANDBOOK.length} сэдэв; SAT, IELTS, TOEFL, ЭЕШ-ийн mock-уудын асуултаар давт`, href: "/labs/grammar" },
+    { enabled: true, mark: "Ab", title: "Англи хэлний дүрэм", text: `A1–C1 хүртэл ${HANDBOOK.length} сэдэв; SAT, IELTS, TOEFL, ЭЕШ-ийн mock-уудын асуултаар давтана`, href: "/labs/grammar" },
     { enabled: true, mark: "∑", title: "ЭЕШ Workshop", text: "Таван хичээл: сэдвийн оноо, 2027 оны таамаг, II хэсгийн даалгавар, томьёоны хуудас", href: "/workspace/workshop?exam=eesh" },
     { enabled: true, mark: "あ", title: "Ази хэлний Workshop", text: "JLPT, HSK, TOPIK: кана, pinyin, хангыль, үгс ба ханз, унших, сонсох, бичих", href: "/workspace/workshop?exam=jlpt" },
   ].filter(lab => lab.enabled);

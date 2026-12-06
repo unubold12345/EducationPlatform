@@ -21,6 +21,7 @@ import { ENGLISH_BANK_SOURCE } from "@/modules/english-words/catalog";
 import { englishDefinition } from "@/modules/english-words/content";
 
 const LEASE_MS = 240_000;
+const RETRY_BEFORE_MS = 50_000;
 const DAILY_LIMIT = VOCABULARY_LIMITS.dailyImports;
 const BODY_SLACK = 256 * 1024;
 const MAX_BODY = VOCABULARY_LIMITS.fileBytes + BODY_SLACK;
@@ -428,7 +429,9 @@ async function scanVocabulary(userId: string, upload: ScanSource, options: { lan
     }
     let generated: GeneratedWord[] | null = null;
     // One silent retry when the model returns a malformed object; the daily count is charged once.
-    for (let attempt = 0; attempt < 2 && !generated; attempt++) generated = parseGeneratedWords(await deepseekWords(messages, meter), wanted);
+    // The retry only starts while it can still finish inside the route's 180 seconds (one call may take 120).
+    const started = Date.now();
+    for (let attempt = 0; attempt < 2 && !generated && !(attempt && Date.now() - started > RETRY_BEFORE_MS); attempt++) generated = parseGeneratedWords(await deepseekWords(messages, meter), wanted);
     if (!generated) throw new ApiError(503, pictures ? "Зурагнаас үг уншиж чадсангүй. Илүү тод, ойроос авсан зураг оруулна уу." : "AI үг олж чадсангүй. Дахин оролдоно уу.");
     // Another tab may start a timed exam while the provider is answering.
     await ensureNoTimedExam(userId);

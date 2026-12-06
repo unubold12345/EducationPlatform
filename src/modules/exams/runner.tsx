@@ -154,6 +154,22 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
     return()=>{clearInterval(tick);clearInterval(poll);clearTimeout(debounce.current);window.removeEventListener("beforeunload",beforeUnload);};
   },[]);
   useEffect(()=>{questionHeading.current?.focus();},[attempt.stage?.id]);
+  // The question the student was on survives a reload, like the answers and flags: kept per sitting and stage in this
+  // tab only. Read after the first paint, so the server's markup (question 1) and the browser's agree.
+  const placeKey="education-exam-place:"+initial.id,stageId=attempt.stage?.id,stageSize=attempt.stage?.questions.length??0;
+  const placed=useRef(false);
+  useEffect(()=>{
+    if(!stageId||index>=stageSize)return;
+    try{
+      if(!placed.current){
+        // Once per page load, before anything is written: go back to where this tab was.
+        placed.current=true;
+        const saved=JSON.parse(sessionStorage.getItem(placeKey)??"null") as {stage?:unknown;index?:unknown}|null;
+        if(saved&&saved.stage===stageId&&typeof saved.index==="number"&&Number.isInteger(saved.index)&&saved.index>0&&saved.index<stageSize&&saved.index!==index){navigate(saved.index);return;}
+      }
+      sessionStorage.setItem(placeKey,JSON.stringify({stage:stageId,index}));
+    }catch{/* Storage refused, or not ours: the position is simply not kept. */}
+  },[placeKey,stageId,stageSize,index]);
   // Answers this device still holds from a save that never got through: back on the page and sent again while their
   // stage is open; from a stage that has closed they are not counted and are offered as a download.
   const resumed=useRef(false);

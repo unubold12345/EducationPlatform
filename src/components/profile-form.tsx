@@ -52,7 +52,14 @@ export function PasswordForm() {
     setPending(true);
     try {
       const result = await authClient.changePassword({ currentPassword: String(values.get("currentPassword")), newPassword, revokeOtherSessions: true });
-      if (result.error) { setError(result.error.status === 429 ? "Түр хүлээгээд дахин оролдоно уу." : "Одоогийн нууц үгээ шалгана уу. Шинэ нууц үг 12–128 тэмдэгттэй байна."); }
+      if (result.error) {
+        // Each cause has its own sentence: a wrong current password used to be told the length rule as well.
+        const code = result.error.code;
+        setError(result.error.status === 429 ? "Түр хүлээгээд дахин оролдоно уу."
+          : code === "INVALID_PASSWORD" ? "Одоогийн нууц үг буруу байна."
+          : code === "PASSWORD_TOO_SHORT" || code === "PASSWORD_TOO_LONG" ? "Шинэ нууц үг 12–128 тэмдэгттэй байна."
+          : "Одоогийн нууц үгээ шалгана уу. Шинэ нууц үг 12–128 тэмдэгттэй байна.");
+      }
       else { form.reset(); setMessage("Нууц үг шинэчлэгдлээ. Бусад төхөөрөмжөөс гаргалаа."); }
     } catch { setError("Холболтоо шалгаад дахин оролдоно уу."); }
     finally { setPending(false); }

@@ -2770,7 +2770,7 @@ def s24(rng: random.Random, year: int, k: int) -> dict:
             f"1) Анхны фаз π/{phase_denominator} тул [a] = {phase_denominator}. "
             f"2) T = 2π/ω = {exact(period)} с. "
             f"3) a_max = Aω² = {exact(acceleration_coefficient)}π² м/с². "
-            f"4) E = ½mω²A² = {exact(energy_coefficient)}π² Ж."
+            f"4) E = ½mω²A² = {'' if exact(energy_coefficient) == '1' else exact(energy_coefficient)}π² Ж."
         ),
         "figure": {
             "kind": "shm_displacement_time",

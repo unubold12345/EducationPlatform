@@ -4,6 +4,9 @@ import { unzipSync } from "fflate";
 
 const MAX_XML_BYTES = 8 * 1024 * 1024;
 const MAX_SLIDES = 60;
+// All the slide XML of one deck together. A real 60-slide deck is a few megabytes of XML; without this a small upload
+// could declare 60 slides of 8 MB each.
+const MAX_SLIDES_BYTES = 24 * 1024 * 1024;
 const MAX_ZIP_ENTRIES = 5_000;
 
 export type OfficeErrorCode = "corrupt" | "too-large" | "too-many-slides";
@@ -46,18 +49,23 @@ export function docxText(bytes: Uint8Array): string {
 }
 
 export function pptxText(bytes: Uint8Array): string {
-  let tooLarge = false;
+  const slide = (name: string) => /^ppt\/slides\/slide\d+\.xml$/.test(name);
+  // First pass, names and declared sizes only: the deck is refused before a single slide is unpacked. Unpacking first
+  // and counting afterwards let a 4 MB upload ask for gigabytes of memory (hundreds of slides of zeros).
+  let count = 0, total = 0, tooLarge = false;
+  try {
+    unzipSync(bytes, { filter: file => {
+      if (slide(file.name)) { count++; total += file.originalSize; if (file.originalSize > MAX_XML_BYTES) tooLarge = true; }
+      return false;
+    } });
+  } catch { throw new OfficeError("corrupt"); }
+  if (count > MAX_SLIDES) throw new OfficeError("too-many-slides");
+  if (tooLarge || total > MAX_SLIDES_BYTES) throw new OfficeError("too-large");
   let files: Record<string, Uint8Array>;
   try {
-    files = unzipSync(bytes, {
-      filter: file => {
-        if (!/^ppt\/slides\/slide\d+\.xml$/.test(file.name)) return false;
-        if (file.originalSize > MAX_XML_BYTES) { tooLarge = true; return false; }
-        return true;
-      },
-    });
+    // The sizes are declared by the file, so each accepted slide is also held to what was counted above.
+    files = unzipSync(bytes, { filter: file => slide(file.name) && file.originalSize <= MAX_XML_BYTES });
   } catch { throw new OfficeError("corrupt"); }
-  if (tooLarge) throw new OfficeError("too-large");
   const names = Object.keys(files).sort((a, b) => slideNumber(a) - slideNumber(b));
   if (!names.length) throw new OfficeError("corrupt");
   if (names.length > MAX_SLIDES) throw new OfficeError("too-many-slides");

@@ -10,11 +10,11 @@ export const CONTENT: TopicContent[] = [
     summary: "0-р нөхцөл (If + одоо энгийн, одоо энгийн) үргэлж үнэн байдаг ерөнхий үр дүнг; 1-р нөхцөл (If + одоо энгийн, will + үйл үг) ирээдүйд бодитоор биелж болох нөхцөл ба түүний үр дүнг заана.",
     forms: { head: ["Type", "If-clause", "Main clause", "Example"], rows: [
       ["Zero", "present simple", "present simple", "If you heat ice, it melts."],
-      ["First", "present simple", "will / can / may + verb", "If it snows tomorrow, we'll stay at home."],
-      ["First, instruction", "present simple", "imperative", "If you see Bat, tell him to call me."],
+      ["First", "present simple", "will / can / may + verb", "If Saraa calls tonight, I'll tell her the news."],
+      ["First, instruction", "present simple", "imperative", "If you need help, ask the teacher."],
     ] },
     points: [
-      { rule: "If-ийн араас ирээдүйн утгатай ч will ордоггүй: одоо энгийн цаг хэрэглэнэ.", bad: "If it will rain, we will stay in the ger.", good: "If it rains, we will stay in the ger." },
+      { rule: "If-ийн араас ирээдүйн утгатай ч will ордоггүй: одоо энгийн цаг хэрэглэнэ.", bad: "If she will come late, we will start without her.", good: "If she comes late, we will start without her." },
       { rule: "0-р нөхцөл шинжлэх ухааны баримт, байнгын үр дүнг заана; if-ийг when-ээр сольж болно.", good: "If water reaches 100°C, it boils." },
       { rule: "1-р нөхцөлийн гол хэсэгт will-ийн оронд can, may, might, should эсвэл тушаах хэлбэр орж болно.", good: "If you finish early, you can go home." },
       { rule: "If-хэсэг эхэнд байвал араас нь таслал тавина; гол хэсэг эхэнд байвал таслал хэрэггүй.", good: "If you hurry, you'll catch the bus. / You'll catch the bus if you hurry." },
@@ -55,7 +55,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "be нь бүх биед were болж болно (албан бичигт); If I were you — зөвлөгөө өгөх хэллэг.", good: "If I were you, I would apply for the scholarship." },
       { rule: "1-р нөхцөл бодит магадлалыг, 2-р нөхцөл төсөөллийг заана.", good: "If I pass the exam, I'll celebrate. / If I won a million dollars, I'd travel the world." },
       { rule: "Гол хэсэгт would-ийн оронд could (боломж), might (магадлал) орно.", good: "If we had a bigger flat, my grandmother could live with us." },
-      { rule: "IELTS Speaking Part 3-ийн “What would happen if…?” асуултад 2-р нөхцөлөөр хариулна.", good: "If cars were banned from the city centre, the air would be much cleaner." },
+      { rule: "IELTS Speaking Part 3-ийн “What would happen if…?” асуултад 2-р нөхцөлөөр хариулна.", good: "If public transport were free, more people would leave their cars at home." },
     ],
     tip: "IELTS Speaking Part 3-ийн “What would happen if…?” асуултад would-оор хариулна уу; Task 2-т бодит шийдэлд will, төсөөлөлд would хэрэглэнэ. ЭЕШ-ийн алдаа олох даалгаварт if-ийн араас would байвал ихэвчлэн алдаа.",
     items: [
@@ -89,9 +89,9 @@ export const CONTENT: TopicContent[] = [
     ] },
     points: [
       { rule: "If-хэсэгт had + V3, гол хэсэгт would have + V3; if-ийн араас would ордоггүй.", bad: "If I would have studied, I would have passed.", good: "If I had studied, I would have passed." },
-      { rule: "Утга нь бодит байдлын эсрэг: If I had known… = би мэдээгүй.", good: "If I had known about the party, I would have come. (Мэдээгүй учраас ирээгүй.)" },
+      { rule: "Утга нь бодит байдлын эсрэг: If she had seen… = тэр хараагүй.", good: "If she had seen the message, she would have replied. (Хараагүй учраас хариулаагүй.)" },
       { rule: "Гол хэсэгт could have (боломж), might have (магадлал) орж болно.", good: "If you had called me, I could have picked you up." },
-      { rule: "Ярианд 'd нь if-хэсэгт had, гол хэсэгт would-ийн товчлол байдаг.", good: "If I'd known (= had known), I'd have come (= would have come)." },
+      { rule: "Ярианд 'd нь if-хэсэгт had, гол хэсэгт would-ийн товчлол байдаг.", good: "If we'd booked (= had booked) earlier, we'd have got (= would have got) better seats." },
     ],
     tip: "IELTS Speaking Part 2-т өнгөрсөн туршлагаа ярихдаа “If I hadn't…, I would never have…” гэж хэлбэл ахисан бүтэц харагдана. ЭЕШ ба TOEFL-д өнгөрсөн нөхцөлд had + V3 ба would have + V3-ыг хослуулна уу.",
     items: [
@@ -156,7 +156,7 @@ export const CONTENT: TopicContent[] = [
     summary: "unless (= if … not), provided (that) ба as long as (зөвхөн … бол), in case (… болж магадгүй тул урьдчилан), even if (… байсан ч) нөхцөлийн утгыг нарийвчилна; араас нь ирээдүйн утгатай ч одоо цаг орно.",
     forms: { head: ["Conjunction", "Meaning", "Example"], rows: [
       ["unless", "if … not", "You can't enter unless you have a ticket."],
-      ["provided (that) / as long as", "only if", "You can borrow it as long as you return it by Friday."],
+      ["provided (that) / as long as", "only if", "You can go out as long as you are home by ten."],
       ["in case", "because it might happen", "Take a coat in case it gets cold."],
       ["even if", "it doesn't matter whether", "I'll go even if it rains."],
     ] },
@@ -203,7 +203,7 @@ export const CONTENT: TopicContent[] = [
     ] },
     points: [
       { rule: "Одоогийн байдалд харамсвал wish + өнгөрсөн энгийн цаг; be нь were, can нь could болно.", bad: "I wish I am taller.", good: "I wish I were taller. / I wish I could speak Chinese." },
-      { rule: "Өнгөрсөнд болсон явдалд харамсвал wish + had + V3.", bad: "I wish I didn't eat so much at the party yesterday.", good: "I wish I hadn't eaten so much at the party yesterday." },
+      { rule: "Өнгөрсөнд болсон явдалд харамсвал wish + had + V3.", bad: "I wish I didn't leave my umbrella at home this morning.", good: "I wish I hadn't left my umbrella at home this morning." },
       { rule: "Бусдын зан үйл өөрчлөгдөөсэй гэвэл wish + хүн + would; өөрийнхөө тухай “I wish I would” гэж хэлэхгүй.", good: "I wish the neighbours would turn their music down." },
       { rule: "if only нь wish-тэй ижил бүтэцтэй, илүү хүчтэй сэтгэл хөдлөлийг заана.", good: "If only I had listened to my parents!" },
       { rule: "would rather + үндсэн хэлбэр — илүүд үзэх; would rather + хүн + өнгөрсөн цаг — бусдыг өөрөөр хийгээсэй гэх.", good: "I'd rather stay at home tonight. / I'd rather you didn't tell anyone." },

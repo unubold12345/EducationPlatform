@@ -161,6 +161,8 @@ with sync_playwright() as p:
     page.screenshot(path=str(ART / "eesh-sit-physics-desktop.png"), full_page=True)
     fits(page, "sit-physics")
 
+    # One timed sitting at a time (2026-12-07): the open paper is stopped («Зогсоох») before the next one is started.
+    assert context.request.post(BASE + "/api/mock-attempts/" + physics.json()["id"] + "/end", headers=ORIGIN).status == 200
     english = context.request.post(BASE + "/api/mock-attempts", headers=ORIGIN, data={"slug": "eesh-english-2024-e1"})
     assert english.ok, (english.status, english.text())
     page.goto(BASE + "/exams/attempts/" + english.json()["id"])
@@ -180,6 +182,8 @@ with sync_playwright() as p:
     fits(page, "sit-english-part2")
 
     # Chemistry: Mongolian prompts, the scratchpad, and a Part II task of eight one-digit cells.
+    # One timed sitting at a time (2026-12-07): the open paper is stopped («Зогсоох») before the next one is started.
+    assert context.request.post(BASE + "/api/mock-attempts/" + english.json()["id"] + "/end", headers=ORIGIN).status == 200
     chemistry = context.request.post(BASE + "/api/mock-attempts", headers=ORIGIN, data={"slug": "eesh-chemistry-2026-c1"})
     assert chemistry.ok, (chemistry.status, chemistry.text())
     page.goto(BASE + "/exams/attempts/" + chemistry.json()["id"])
@@ -190,6 +194,8 @@ with sync_playwright() as p:
     expect(page.locator(".eesh-part")).to_have_count(8)
     page.screenshot(path=str(ART / "eesh-sit-chemistry-part2-desktop.png"), full_page=True)
     fits(page, "sit-chemistry-part2")
+    # One timed sitting at a time (2026-12-07): the open paper is stopped («Зогсоох») before the next one is started.
+    assert context.request.post(BASE + "/api/mock-attempts/" + chemistry.json()["id"] + "/end", headers=ORIGIN).status == 200
     biology = context.request.post(BASE + "/api/mock-attempts", headers=ORIGIN, data={"slug": "eesh-biology-2026-b1"})
     assert biology.ok, (biology.status, biology.text())
     page.goto(BASE + "/exams/attempts/" + biology.json()["id"])

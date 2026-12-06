@@ -49,6 +49,25 @@ OVERRIDES = {
         ("服务员，请给我一杯水。", "你好，请给我一杯水。", "Nǐ hǎo, qǐng gěi wǒ yì bēi shuǐ."),
     ],
 }
+# Explanations of reused items that still named the word their text had before OVERRIDES and TEXT_FIXES (2026-12-07,
+# site review of 2026-12-05): "watermelon" for 水果, "mutton" for 肉. Per form: (explanation as built, corrected).
+# build.py stops if one of them no longer matches exactly one item.
+EXPLANATION_FIXES = {
+    "hsk1-mock-01": [("饭馆 means “restaurant”; D shows a restaurant.", "饭店 means “restaurant”; D shows a restaurant.")],
+    "hsk1-mock-03": [("They are asking where the train station is; C shows a station.", "They are asking where the train is; C shows a station.")],
+    "hsk2-mock-01": [
+        ("They are talking about a watermelon; C shows one.", "They are talking about fruit (水果); C is the only picture of fruit."),
+        ("He bought fish and eggs, not mutton.", "He bought fish and eggs, not meat (肉)."),
+    ],
+    "hsk2-mock-02": [
+        ("A is the waiter's reply.", "A answers the request for a glass of water."),
+        ("C: I do not know either; let us ask the waiter.", "C: I do not know either; let us ask them."),
+    ],
+    "hsk2-mock-03": [
+        ("They are talking about a pencil; B shows pencils.", "They are talking about a 笔 (a pen or pencil); B shows pencils."),
+        ("The watermelon costs twenty kuai.", "The fruit costs twenty kuai."),
+    ],
+}
 TEXT_FIXES = {
     1: [
         ("饭馆", "饭店", ["fànguǎn"], "fàndiàn"),

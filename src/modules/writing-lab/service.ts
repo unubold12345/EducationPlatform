@@ -11,6 +11,7 @@ import {aiFetch} from "@/modules/ai-usage/server";
 import {activeTimedSitting} from "@/modules/exams/active-sitting";
 
 const DAILY_LIMIT=40;
+const RETRY_BEFORE_MS=75_000;
 
 export async function requireWritingLab(userId:string) {
  if(!writingLabEnabled())throw new ApiError(404,"Туршилтын хуудас идэвхгүй байна.");
@@ -33,7 +34,9 @@ export async function writingReply(userId:string,body:unknown) {
  if(!reserved.count)throw new ApiError(429,`Өмнөх шалгалт боловсруулж байна эсвэл өдрийн ${DAILY_LIMIT} хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.`);
  try {
   const maxTokens=AI_ACTIONS[action].outputTokens;
-  for(let attempt=0;attempt<2;attempt++){
+  // A second try only starts while it can still finish inside the route's 180 seconds (a feedback call may take 90).
+  const started=Date.now();
+  for(let attempt=0;attempt<2&&!(attempt&&Date.now()-started>RETRY_BEFORE_MS);attempt++){
    let response:Response;
    try{response=await aiFetch("deepseek","https://api.deepseek.com/chat/completions",{method:"POST",cache:"no-store",redirect:"error",headers:{"Content-Type":"application/json",Authorization:`Bearer ${key}`},body:JSON.stringify({model:process.env.DEEPSEEK_MODEL||"deepseek-flash",messages:writingMessages(body),thinking:{type:"disabled"},max_tokens:maxTokens,temperature:body.action==="ideas"?0.7:0.2,response_format:{type:"json_object"},stream:false}),signal:AbortSignal.timeout(body.action==="feedback"?90000:60000)});}
    catch{throw new ApiError(503,"AI туслахтай холбогдож чадсангүй. Бичвэр тань хадгалагдсан хэвээр байна.");}

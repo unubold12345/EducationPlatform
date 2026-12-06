@@ -156,3 +156,8 @@ stopping): [assessments](../assessments.md).
   (`listeningNote` in `briefing-summary.ts`); the official section time is kept. The same note shows for JLPT, HSK, TOPIK.
 - AI grading: a Speaking stage without per-question transcripts is transcribed from its whole recording; one with no
   recording and nothing written is graded as empty. The grade panel retries a failed load up to six times with back-off.
+
+- Academic 03 Listening (2026-12-07): the postcode and telephone number are spelt out character by character, so any
+  grouping is right. Items 4 and 5 also take `WS6-2YH`, `WS62 YH`, `01674-553242`, `01674 553 242`, `01674 55 3242`;
+  item 33 also takes `impacts` and `effect`. Edited in `ielts-real/03.json` and in the fixes file (the builder needs the
+  Whisper transcripts in `artifacts/ielts-real-whisper3`, which are not on this machine: without them it drops the scripts).

@@ -1405,7 +1405,7 @@
       "skill": "Trig solution count",
       "type": "multiple_choice",
       "points": 2,
-      "prompt": "3sin²(x−1π)+sin(x−1π)cos(x−1π)=2, 1π≤x≤1π+3π/2. Хэдэн шийдтэй вэ?",
+      "prompt": "3sin²(x−π)+sin(x−π)cos(x−π)=2, π≤x≤π+3π/2. Хэдэн шийдтэй вэ?",
       "options": {
         "A": "3",
         "B": "1",

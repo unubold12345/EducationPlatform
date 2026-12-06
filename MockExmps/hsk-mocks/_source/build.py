@@ -124,7 +124,7 @@ PARTS = {
         "R4": dict(id="hsk-r-4", layout="RQ", title="第四部分 · Текст ба асуулт", domain="阅读四 · Текст, асуулт", task="阅读短文，选择正确的答案。",
                    note="Текстийг уншаад ★ асуултын зөв хариултыг гурван сонголтоос сонгоно."),
         "W1": dict(id="hsk-w-1", layout="W1", title="第一部分 · Ханзны бүрдэл", domain="书写一 · Бүрдэл сонгох", task="选择正确的部件，组成汉字。",
-                   note="Үгийн нэг ханзны нэг хэсэг дутуу. Дутуу хэсгийг A–F-ээс сонгоно; нэг нь илүү."),
+                   note="Үгийн нэг ханзны нэг хэсэг дутуу. Дутуу хэсгийг A–F-ээс сонгоно; нэг нь жишээнд орсон."),
         "W2": dict(id="hsk-w-2", layout="W2", title="第二部分 · Ханз бичих", domain="书写二 · Ханз бичих", task="看拼音，写汉字。",
                    note="Хоосон зайд pinyin-д тохирох ханзыг бичнэ (хятад гарны оролт)."),
     },
@@ -148,6 +148,26 @@ def apply_fixes(old: dict, level: int, number: int):
             for key in ("text", "pinyin"):
                 a[key], b[key] = b[key], a[key]
         target.update(fields)
+
+
+def fix_explanations(form: dict, problems: list[str]):
+    """content.EXPLANATION_FIXES: each listed explanation must be on exactly one item of its form."""
+    def explained(obj):
+        if isinstance(obj, dict):
+            if isinstance(obj.get("explanation"), str):
+                yield obj
+            for value in obj.values():
+                yield from explained(value)
+        elif isinstance(obj, list):
+            for value in obj:
+                yield from explained(value)
+    items = list(explained(form))
+    for old, new in C.EXPLANATION_FIXES.get(form["id"], []):
+        found = [item for item in items if item["explanation"] == old]
+        if len(found) != 1:
+            problems.append(f"{form['id']}: explanation fix “{old}” matches {len(found)} items")
+        for item in found:
+            item["explanation"] = new
 
 
 def fix_text(obj, problems: list[str], where: str, level: int):
@@ -739,6 +759,7 @@ def main() -> None:
     forms = [compose_hsk1(n, problems) for n in (1, 2, 3)] + [compose_hsk2(n, problems) for n in (1, 2, 3)]
     forms += [compose_new_hsk1(n, forms[0]) for n in NEW_FORMS] + [compose_new_hsk2(n, forms[3]) for n in NEW_FORMS]
     for form in forms:
+        fix_explanations(form, problems)
         errors, keys = validate(form)
         problems.extend(errors)
         path = PACK / form["id"] / "mock.json"

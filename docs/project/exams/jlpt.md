@@ -55,7 +55,7 @@ stopping): [assessments](../assessments.md).
   a row jumps to its question), count, directions, stop. Under 1100 px it is a sticky top bar whose sheet opens on demand.
   Restore the earlier layout with `artifacts/design-backups/design-backup-2026-11-19-jlpt/restore.ps1`.
 - Timed listening follows the server clock, with no pause/replay; practice can replay one item and reveals its transcript only after checking. Written questions keep shared passages together, use numbered options and support optional authored furigana. Result skill links open focused practice.
-- Per-mock access uses the existing simulated ₮10,000 purchase, or a Гадаад хэл pick (2026-11-13). Raw scores only; no 180-point conversion or pass/fail claim.
+- Per-mock access uses the existing simulated ₮10,000 purchase, or a Гадаад хэл pick (2026-11-13). The result page shows raw scores only; Pro progress adds an unofficial 0–180 estimate with the sectional minimums and a pass mark, badged «Албан бус тооцоо» ([pro-perks](../pro-perks.md)).
 - All questions are original drafts awaiting Japanese-teacher review. Situational text replaces illustrations. Synthetic tracks are shorter than the official listening window; remaining time is answer checking. Native-speaker listening review and learner calibration remain pending.
 
 ### Briefing timing (2026-12-03, Claude Code)

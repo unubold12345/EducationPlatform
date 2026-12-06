@@ -1,7 +1,10 @@
+import { aiRefusal } from "../../lib/ai-refusal.ts";
 // Workspace AI chat: request shape, limits and prompts. Pure, so the rules can be tested without a provider.
 import { AI_IMAGE_LIMITS, imageRule, readImageUrls, withImages } from "../ai-images/contracts.ts";
 
 export const WORKSPACE_AI_DAILY_LIMIT = 50;
+/** Why a chat message was not taken (the day's limit, or only a request in flight or the 3-second pause after a reply). */
+export const chatRefusal = (count: number) => aiRefusal(count, WORKSPACE_AI_DAILY_LIMIT);
 export const CHAT_LIMITS = { message: 3000, turn: 2500, history: 6, title: 80 } as const;
 /**
  * What the account keeps of the Workspace chat (2026-11-12, the limits the browser store had): 30 threads (a new one

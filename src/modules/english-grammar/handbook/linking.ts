@@ -143,7 +143,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "Хүний зорилгыг to + үндсэн хэлбэрээр хэлнэ; for + -ing-ээр биш.", bad: "I came to Ulaanbaatar for studying.", good: "I came to Ulaanbaatar to study." },
       { rule: "for-ийн араас нэр үг ирнэ.", good: "We went to the market for some meat." },
       { rule: "so that-ийн араас бүрэн өгүүлбэр, ихэвчлэн can/could/would-тай ирнэ.", bad: "She spoke slowly so that everyone to understand.", good: "She spoke slowly so that everyone could understand." },
-      { rule: "Үгүйсгэлд in order not to / so as not to хэрэглэнэ.", bad: "We whispered for not waking the baby.", good: "We whispered so as not to wake the baby." },
+      { rule: "Үгүйсгэлд in order not to / so as not to хэрэглэнэ.", bad: "I wrote the address down for not forgetting it.", good: "I wrote the address down so as not to forget it." },
       { rule: "IELTS Task 2-т In order to …-г өгүүлбэрийн эхэнд тавьж шийдлийг танилцуулна.", good: "In order to reduce air pollution, cities should invest in public transport." },
     ],
     tip: "IELTS Task 2-т шийдэл санал болгохдоо “In order to …”, “… so that …” бүтцийг хэрэглэвэл санааны логик тод харагдана. ЭЕШ-д for + -ing-ээр хүний зорилгыг заасан хувилбар ихэвчлэн урхи байдаг.",

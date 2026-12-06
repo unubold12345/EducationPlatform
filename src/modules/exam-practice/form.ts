@@ -1,6 +1,6 @@
 // Turns a mock definition into a practice form, and holds the only code that
 // reads its answers. Server-side only: the client imports the types, never this file.
-import { isCorrect } from "../exams/engine.ts";
+import { isCorrect, repeatedLetter } from "../exams/engine.ts";
 import { listeningScripts } from "../exams/ielts-listening.ts";
 import { additionalListeningScripts } from "../exams/ielts-additional-listening.ts";
 import { ieltsFormScripts } from "../exams/ielts-forms.ts";
@@ -33,7 +33,8 @@ export type PracticeMaterial = { section: string; domain: string; prompt: string
 export type PracticeSource = {
   form: PracticeForm;
   audioRevision?:number;
-  grade(id: string, response: string): PracticeResult;
+  /** `checked`: the responses already checked, so a letter repeated in a Choose TWO/THREE set scores once, as in a sitting. */
+  grade(id: string, response: string, checked?: Record<string, string>): PracticeResult;
   reveal(id: string, result: PracticeResult): PracticeReveal;
   material(id: string): PracticeMaterial;
 };
@@ -211,7 +212,7 @@ export function mockPractice(definition: ExamDefinition): PracticeSource {
   return {
     audioRevision:definition.audioRevision??1,
     form: { slug: definition.slug, title: definition.title, subject: subjectOf(definition), sections, questions, passages, briefingHref: "/exams/" + definition.slug, ...(definition.points ? { points: definition.points } : {}), ...(definition.audioRevision ? { audioRevision: definition.audioRevision } : {}) },
-    grade: (id, response) => ({ correct: isCorrect(questionFor(id), response) }),
+    grade: (id, response, checked = {}) => { const question = questionFor(id); return { correct: repeatedLetter(question, response, checked) ? false : isCorrect(question, response) }; },
     reveal(id, result) {
       const question = questionFor(id);
       const transcript = transcriptFor(id);
@@ -280,8 +281,13 @@ export function applyPracticeCheck(source: PracticeSource, progress: PracticePro
     return next;
   }
   next.responses[id] = response;
-  next.results[id] = source.grade(id, response);
-  return next;
+  next.results[id] = source.grade(id, response, checkedResponses(next, id));
+  // A letter now checked in an earlier box takes the mark from the same letter in a later one.
+  return currentProgress(source, next);
+}
+/** The responses that have been checked, without `except`: what a Choose TWO/THREE box is compared with. */
+function checkedResponses(progress: PracticeProgress, except: string) {
+  return Object.fromEntries(Object.keys(progress.results).filter(id => id !== except && progress.responses[id] !== undefined).map(id => [id, progress.responses[id]]));
 }
 /**
  * Practice runs on the live form, so saved checks are re-marked against it whenever they are read or changed: an item
@@ -297,7 +303,7 @@ export function currentProgress(source: PracticeSource, progress: PracticeProgre
     if (result.correct === null) { results[id] = result; continue; }
     const response = responses[id] ?? "";
     if (question.kind === "choice" && response && !question.options?.includes(response)) { delete responses[id]; continue; }
-    results[id] = source.grade(id, response);
+    results[id] = source.grade(id, response, checkedResponses({ ...progress, responses }, id));
   }
   return { ...progress, responses, results };
 }

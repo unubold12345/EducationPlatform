@@ -30,8 +30,9 @@ def make(v):
  p.mc('Residue class cardinality',f'A={{1,…,{N}}}, B={{9-д хуваахад {res} үлдэх натурал тоонууд}}. |A∩B|-г ол.',count,f'{res}, {res+9}, {res+18}, …, ≤{N} прогрессийн гишүүдийн тоо {count}.')
  p.mc('Piecewise definite integral',f'u=x−{v}. −1≤u≤1 үед f(x)={k}u{constant(1-k)}, 1<u≤3 үед f(x)=u². ∫[{v-1}→{v+3}]f(x)dx-г ол.',F(32-6*k,3),f'Зааг u=1 дээр салга. Эхний интеграл {mval(2-2*k)}; хоёр дахь (27−1)/3=26/3.')
  big=F(4,5);small=F(v,10)
- p.mc('External secant angle',f'A цэгээс тойрогт татсан хоёр огтлогчийн холын нум {big}π, ойрын нум {small}π радиан. Огтлогчдын A өнцгийг радианаар ол.',f'{(big-small)/2}π','Тойргийн гаднах хоёр огтлогчийн өнцөг холын ба ойрын нумын ялгаврын хагас.',[f'{big-small}π',f'{(big+small)/2}π',f'{big+small}π',f'{big}π'])
- p.mc('Trig solution count',f'3sin²(x−{v}π)+sin(x−{v}π)cos(x−{v}π)=2, {v}π≤x≤{v}π+3π/2. Хэдэн шийдтэй вэ?',3,f'u=x−{"" if v==1 else v}π; cosu=0 шийд биш. t=tanu гэвэл t²+t−2=0; t=1 нь хоёр, t=−2 нь нэг шийдтэй.',[1,2,4,5])
+ p.mc('External secant angle',f'A цэгээс тойрогт татсан хоёр огтлогчийн холын нум {big}π, ойрын нум {small}π радиан. Огтлогчдын A өнцгийг радианаар ол.',f'{(big-small)/2}π','Тойргийн гаднах хоёр огтлогчийн өнцөг холын ба ойрын нумын ялгаврын хагас.',[f'{big-small}π',f'{(big+small)/2}π',('π' if big+small==1 else f'{big+small}π'),f'{big}π'])
+ vp='π' if v==1 else f'{v}π'  # form 1 printed 1π (site review 2026-12-05)
+ p.mc('Trig solution count',f'3sin²(x−{vp})+sin(x−{vp})cos(x−{vp})=2, {vp}≤x≤{vp}+3π/2. Хэдэн шийдтэй вэ?',3,f'u=x−{"" if v==1 else v}π; cosu=0 шийд биш. t=tanu гэвэл t²+t−2=0; t=1 нь хоёр, t=−2 нь нэг шийдтэй.',[1,2,4,5])
  p.mc('Normal to reciprocal curve',f'f(x)=1/(x−{k}). x={k+1} дээрх нормалыг ол.',f'y=x−{k}',f'Цэг ({k+1}; 1), f′=−1 тул нормалын налалт 1.',[f'y=−x+{k+2}',f'y=x−{k+1}',f'y=x+{k}',f'y=−x−{k}'])
  # Circle translated from source, preserving center-to-point slope 1/2.
  p.mc('Circle center parallel line',f'(x+{k})²+(y+{k})²=4 тойргийн төв ба A({mval(2-k)}; {mval(1-k)})-ийг дайрсан шулуунтай параллель, P({mval(1-k)}; {mval(3-k)})-г дайрсан шулууныг ол.',f'x−2y{constant(5-k)}=0',f'Төв ({mval(-k)}; {mval(-k)})-өөс A хүртэл вектор (2; 1), налалт 1/2. P-г цэг-налалтын томьёонд орлуул.',[f'x+2y{constant(5-k)}=0',f'2x−y{constant(5-k)}=0',f'x−2y{constant(6-k)}=0',f'x−2y{constant(k+5)}=0'])

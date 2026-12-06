@@ -88,6 +88,75 @@ Left as they were, on purpose:
 
 Sittings finished before the fix keep the marks they were given (verdicts are frozen with the sitting).
 
+## Second round (2026-12-07, owner: "fix them then commit and rebuild on 3001")
+
+The items still open after 2026-12-05. A code finding was changed only after it was reproduced (a unit test seen failing,
+or a script against the running site or the local database); a content note only after its text was read in the source.
+Done by Claude Code (Fable 5.2); the grammar handbook notes by a helper agent of the same session, spot-checked.
+
+| Finding | What changed | Proof |
+| --- | --- | --- |
+| B-06 | A letter-bank answer used twice in one group is wrong the second time in practice too | unit test, red first |
+| B-09 | The AI-grading day-limit message names tomorrow and «Дахин оролдох» | unit test, red first |
+| B-10 | A second timed mock is refused on the server while one is open (409 with a link to the open one) | `exams_smoke.py` on a build: the second mock gets 409 and both start pages show the link (the same lines on the old 3001 started a second sitting) |
+| B-12 | The HSK pass-mark note says what the 60 % refers to | unit test, red first |
+| B-13, W-05 | JLPT doc corrected; dashboard lists newest first; the doc says what the daily counts are | read only |
+| B-14 | A SAT fraction key takes its truncated decimal that ends in zero (0.470 for 8/17); 0.47 stays wrong | unit test, red first |
+| S-08 | A wrong current password and a too-short new one get their own Mongolian messages | `profile_smoke.py` on a build |
+| S-11 | ЭЕШ maths takes «х=4», «18 см» and «7 1/6» for a bare-number key | unit test, red first |
+| S-12 | A reload of a sitting returns to the same question | `exams_smoke.py` on a build: «Question 3 of 27» is still shown after a reload |
+| S-22 | A second AI request while one runs is told to wait; only a used-up day says the limit is reached | unit test, red first |
+| S-30 | Workspace grey and green text pass 4.5:1 on their backgrounds (measured: 2.9 → 5.0 and 4.4 → 4.8 on the page colour) | computed, not judged by eye |
+| S-33 | `/programs` and the book pages (grammar handbook, library, SAT Workshop) no longer jump from h1 to h3 | rendered heading order read before (h1 → h3 on both pages) and after on a build |
+| S-40, S-41 | Dead link removed from `docs/README.md`; eight lint warnings cleared | `eslint`, clean |
+| S-03, S-06, S-09, S-13 | Seven exams named in the description and on Register, «Lexlab-ийн бүртгэл» copy, polite step copy, score ring prints %, empty Speaking box says so, admin title wraps | read only |
+| W-01 | Credits held by a request that died are refunded on the user's next request (holds older than 10 minutes) | script on the local ledger: 90 before, 95 after; a fresh hold untouched |
+| W-03 | A match or order question written out without its items is dropped, not shown empty | unit test, red first |
+| W-04 | «Дахин илгээх» on a lost first reply looks for the thread first, so one message makes one thread | read only, not run against a provider |
+| A-01 | A PPTX is refused by its declared sizes before it is unpacked | unit test, red first; 0.41 MB file: +377 MB before, +0 after |
+| A-05 | The sign-in throttle takes its slot in one statement | 50 parallel wrong-password sign-ins for one address: 50 reached the password check on the old build, 10 on the new one (40 refused with 429) |
+| A-07 | A demo account can never be an admin where demo sign-in is offered | unit test, red first |
+
+Content, each read against its source first (`tests/review-fixes.test.mjs` unless said):
+
+- **HSK:** eight explanations that named a word the 3.0 text no longer has (watermelon, mutton, waiter, pencil); the «нэг нь
+  илүү» instruction; free HSK 1 item 6, whose picture showed a woman for «爸爸在做饭». No recording changed.
+- **ЭЕШ:** 30 physics papers take the usual spellings of the Lorentz-force direction («төв рүү чиглэнэ» scored 0); «1π»
+  in two maths papers and one physics explanation; chemistry 2026-1 item 39's explanation; free biology 2.2d, which printed
+  the answer of 2.2b.
+- **SAT:** US spelling in the three banks and the free mock (113 words, nine figure titles).
+- **IELTS Academic 03 Listening:** the spelt-out postcode and telephone number in any grouping; «impacts», «effect».
+- **Grammar handbook:** 46 notes in 14 chapters: typos and two wrong explanations, and rule, table or tip examples that
+  repeated a practice item's key word for word (the example was changed, the item kept; three practice-against-practice
+  repeats were rewritten). `tests/english-grammar.test.mjs` passes.
+
+Read and found sound, so not changed: S-10 «rain coat» (the item takes ONE WORD; «nine fifteen» and «eighty five» have
+been accepted since v0.8.6), IELTS Academic 03 item 10 («50 %» and «fifty per cent» were already accepted), S-31, the
+«a___ outline» stem (the TOEFL Complete the Words format, eleven items use it), B-07 and B-11 (fixed earlier).
+
+**Behaviour change to know about (B-10):** a student can have one timed sitting open. Starting another mock answers with
+a link to the open one, where «Зогсоох» ends it; a sitting whose time has run out does not block. Five browser suites that
+opened several sittings on one account were adapted: they stop the open sitting first, or expect the 409 with the link
+(the paywall check runs before it, so that answer also shows the plan opened the mock).
+
+Checks run: `npm run check` (lint, types, 688 unit tests) and the browser suites browser, accounts, exams, exam_practice,
+my_exams, profile, demo_accounts, additional_exams, free_mocks, entrance_mocks, eesh_workshop, hsk, admin, publishing,
+payments, subscriptions, jlpt, toefl, topik, vocabulary, writing_lab, writing_expert, theme, homepage_polish, sat_workshop.
+
+Left, with the reason:
+
+- **A-03** (session list endpoint): `src/lib/auth.ts` is in another agent's open claim on the work board.
+- **B-05** (a save that arrives just after a stage's deadline): any allowance touches the timer rule; the owner's decision.
+- **S-04** (contact address) and **S-05** (manifest, sharing tags): wait for the address and the brand work.
+- **S-07**, **S-14**, **S-32**, **B-15**: verified e-mail, the language of explanations, 304 style rules under 12 px and a
+  documented owner choice. None is a defect that a test can show.
+- **S-24** (question cap for a short own text) changes what a Reading Lab practice costs; **S-23**, **S-25** were seen once
+  from the real provider and cannot be reproduced without calling it.
+- **A-04**: cannot be raced on the one-connection local database.
+- **Wording and level notes** (JLPT N5/N4 stems, TOPIK I options that give themselves away, above-level words, thin
+  explanations of IELTS Listening and TOEFL Build a Sentence, the remaining grammar repeats the helper found): every key is
+  right and one answer is defensible; these are editorial work, not errors.
+
 ## Content verdict
 
 About 1,800 questions were answered with the key covered and then compared: all five free ЭЕШ papers, the free SAT, IELTS,

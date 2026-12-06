@@ -12,7 +12,7 @@ import { deepseekChat } from "@/modules/tutor/provider";
 import { chargeCredits } from "@/modules/credits/service";
 import { AI_ACTIONS } from "@/modules/credits/pricing";
 import { tutorDay } from "@/modules/tutor/contracts";
-import { chatMessages, validChatInput, WORKSPACE_AI_DAILY_LIMIT, type ChatInput, type ChatSubject, type ChatTarget, type ReviewContext } from "./chat-contract";
+import { chatMessages, chatRefusal, validChatInput, WORKSPACE_AI_DAILY_LIMIT, type ChatInput, type ChatSubject, type ChatTarget, type ReviewContext } from "./chat-contract";
 import { chatThreadContext, saveChatTurn } from "./chat-threads";
 
 const LEASE_MS = 90000;
@@ -75,7 +75,9 @@ export async function workspaceChatReply(userId: string, body: unknown) {
     await db.rateLimit.upsert({ where: { key }, create: { id: randomUUID(), key, count: 0, lastRequest: BigInt(0) }, update: {} });
     // Database compare-and-set: a daily budget and one request in flight, across every server instance.
     const reserved = await db.rateLimit.updateMany({ where: { key, count: { lt: WORKSPACE_AI_DAILY_LIMIT }, lastRequest: { lte: BigInt(now) } }, data: { count: { increment: 1 }, lastRequest: BigInt(now + LEASE_MS) } });
-    if (!reserved.count) throw new ApiError(429, `AI хүсэлт боловсруулж байна эсвэл өдрийн ${WORKSPACE_AI_DAILY_LIMIT} хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.`);
+    // One sentence used to cover a request in flight, the pause after a reply and the day's limit, so a second message
+    // sent a moment too early read as "the day is used up".
+    if (!reserved.count) throw new ApiError(429, chatRefusal((await db.rateLimit.findUnique({ where: { key }, select: { count: true } }))?.count ?? 0));
     try {
       const message = await deepseekChat(chatMessages(input, review), AI_ACTIONS[action].outputTokens, meter);
       // Another tab may have started a timed exam while the provider was answering.

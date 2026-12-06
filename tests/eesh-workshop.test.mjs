@@ -218,7 +218,7 @@ test("the 2027 forecast follows the latest paper, adds up, and names only known 
     assert.equal(forecast.target, insights.years.at(-1) + 1, subject);
     // Years whose mocks copy another year (physics 2024) are left out of the forecast.
     assert.equal(forecast.years, insights.years.length - forecast.skipped.length, subject);
-    const { year, forms, ...format } = latest;
+    const format = Object.fromEntries(Object.entries(latest).filter(([key]) => key !== "year" && key !== "forms"));
     assert.deepEqual(forecast.format, format, subject + " format");
     // Positions: every Part I question of the latest paper and each Part II task.
     const part1 = forecast.positions.filter(position => position.part === 1), part2 = forecast.positions.filter(position => position.part === 2);
@@ -269,7 +269,7 @@ const taskPapersOf = subject => mocksFor(subject).map(meta => {
   const form = mockPractice(findExam(meta.slug)).form;
   return { slug: meta.slug, year: meta.year, form: meta.form, questions: form.questions, passages: form.passages, topics: topicsOf(eeshTopicIndex, subject, meta.slug, meta.year), checked: new Set() };
 });
-const drillPapersOf = subject => taskPapersOf(subject).map(({ passages, ...paper }) => paper);
+const drillPapersOf = subject => taskPapersOf(subject).map(paper => Object.fromEntries(Object.entries(paper).filter(([key]) => key !== "passages")));
 
 test("the whole-task page serves Part II tasks and English texts whole, unworked ones first", () => {
   const math = taskPapersOf("math"), latest = math.at(-1);

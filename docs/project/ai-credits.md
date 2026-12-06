@@ -189,3 +189,10 @@ Part of the [project guide](../PROJECT.md).
   replace document text, so imports and exams keep their listed maximum (vocabulary settles with 1,024 tokens per photo).
 - One owner-approved live chat call (2026-11-09, synthetic worksheet photo) read the problem and the working, found the error and answered
   correctly in Mongolian; the whole request was 1,009 prompt tokens. Not verified: hosted behaviour and HEIC decoding outside Chromium.
+
+- **Stale holds (2026-12-07).** A request that died between the hold and its settle (a crashed or timed-out function) left
+  its credits held for good. `holdCredits` now first refunds the user's own `HELD` charges older than `STALE_HOLD_MS`
+  (10 minutes, longer than any request can run) inside the same wallet lock, part by part. A live hold is never touched.
+  Vocabulary and Writing Lab stop retrying a provider call once it could outlive the function (`RETRY_BEFORE_MS`).
+- **Refusals say why.** A second AI request while one is running is told to wait a few seconds; only a used-up day says
+  the day's limit is reached (`src/lib/ai-refusal.ts`, used by chat, practice explanations and the tutor).

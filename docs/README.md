@@ -56,7 +56,6 @@ my-exams, ai-credits, reading-lab, speaking-writing-labs and ui-homepage; 8 arch
 
 ## Elsewhere in the repository
 
-- [December 12 Codex review](../december12%20codex%20review.md) covers all 270 forms in the v0.8.2 mock catalogue.
 - `MockExmps/<exam>/` — offline authoring packs, one folder per exam, each with its own README; never deployed.
 - `scripts/` — `check.mjs`; `build/` content builders, `audio/` recording and Whisper scripts, `accounts/`, `maintenance/`, `media/`.
 - `artifacts/` (ignored, local only) — screenshots, logs, backups and design backups; see its own README.

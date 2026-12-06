@@ -103,7 +103,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "It is essential, important, vital that + өгүүлэгдэхүүн + үндсэн хэлбэр.", good: "It is important that she be on time." },
       { rule: "It's (high) time + өгүүлэгдэхүүн + өнгөрсөн цаг: утга нь одоо эсвэл удахгүй.", bad: "It's time we will leave.", good: "It's time we left." },
       { rule: "would rather + өөр хүн + өнгөрсөн цаг; өөрийнхөө тухай бол would rather + үндсэн хэлбэр.", bad: "I'd rather you will stay at home tonight.", good: "I'd rather you stayed at home tonight. / I'd rather stay at home." },
-      { rule: "as if, as though: бодит бус одоод өнгөрсөн цаг, бодит бус өнгөрсөнд had + V3.", good: "He acts as if he owned the place. She looked as if she had seen a ghost." },
+      { rule: "as if, as though: бодит бус одоогийн байдалд өнгөрсөн цаг, бодит бус өнгөрсөн байдалд had + V3.", good: "He acts as if he owned the place. She looked as if she had seen a ghost." },
       { rule: "If I were you албан хэвд бүх биед were; If I was ярианы хэв.", good: "If I were you, I would take the job." },
     ],
     tip: "IELTS Writing Task 2-т “It is essential that the government invest …” гэх мэт хэлбэр албан хэвийг харуулна. IELTS, TOEFL-ийн бичгийн даалгаварт suggest-ийн араас “to + үйл үг” (“suggested him to go”) бичвэл алдаа болно; that-өгүүлбэрт -s, to, -ing-гүй үндсэн хэлбэр сонгоно уу.",
@@ -184,7 +184,7 @@ export const CONTENT: TopicContent[] = [
       ["concerned", "concern (about)", "growing concern about air pollution"],
     ] },
     points: [
-      { rule: "Үйл үг, тэмдэг нэрийг нэр үг болгож өгүүлбэрийн өгүүлэгдэхүүн болгоно.", bad: "Prices rose quickly, and this worried many families.", good: "The rapid rise in prices worried many families." },
+      { rule: "Үйл үг, тэмдэг нэрийг нэр үг болгож өгүүлбэрийн өгүүлэгдэхүүн болгоно.", bad: "Prices rose quickly, and this worried many families. (Дүрмийн алдаагүй ч академик хэв маяг биш.)", good: "The rapid rise in prices worried many families." },
       { rule: "Нэр үгийг дайвар үгээр биш тэмдэг нэрээр тодотгоно.", bad: "The quickly growth of the city caused traffic problems.", good: "The quick growth of the city caused traffic problems." },
       { rule: "Нэр үгийн хэллэгт тохирох угтвар үг: increase/rise/fall in, demand for, reliance on, effect on.", bad: "There was a sharp increase of demand on housing.", good: "There was a sharp increase in demand for housing." },
       { rule: "Нэр үгийн хэллэг өгүүлэгдэхүүн бол үйл үг гол нэр үгтэйгээ (of-ийн өмнөх) нийлнэ.", bad: "The development of new roads have helped trade.", good: "The development of new roads has helped trade." },

@@ -60,7 +60,8 @@ with sync_playwright() as p:
     expect(page.locator(".profile-form .error-message")).to_contain_text("таарахгүй")
     page.get_by_label("Шинэ нууц үг давтах",exact=True).fill(new_password)
     page.get_by_role("button",name="Нууц үг шинэчлэх",exact=True).click()
-    expect(page.locator(".profile-form .error-message")).to_contain_text("Одоогийн нууц үгээ")
+    # A wrong current password gets its own sentence, without the length rule the new password already meets.
+    expect(page.locator(".profile-form .error-message")).to_have_text("Одоогийн нууц үг буруу байна.")
     other = browser.new_context()
     assert other.request.post(BASE+"/api/auth/sign-in/email",headers=ORIGIN,data={"email":email,"password":password}).status == 200
     page.get_by_label("Одоогийн нууц үг",exact=True).fill(password)

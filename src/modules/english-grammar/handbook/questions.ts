@@ -52,13 +52,13 @@ export const CONTENT: TopicContent[] = [
       ["Subject questions", "Who / What + verb", "Who broke the window?"],
       ["Question word + noun", "Which / Whose / What + noun", "Which bus goes to Zaisan?"],
       ["How + adjective / adverb", "How long / How often / How much", "How often do you play basketball?"],
-      ["Preposition at the end", "Wh- … + preposition", "Who are you waiting for?"],
+      ["Preposition at the end", "Wh- … + preposition", "What are you looking at?"],
     ] },
     points: [
       { rule: "Асуух үг + туслах үйл үг + өгүүлэгдэхүүн + гол үйл үг.", bad: "Where you live?", good: "Where do you live?" },
       { rule: "who, what нь өгүүлэгдэхүүнийг асуувал үйл үг шууд араас нь ирнэ; тусагдахууныг асуувал туслах үйл үг орно. Утга өөр болно.", good: "Who called you? (хэн чам руу залгасан бэ) / Who did you call? (чи хэн рүү залгасан бэ)" },
-      { rule: "how-той хослол: how long (хэр удаан), how often (хэр олон удаа), how much (хэдэн төгрөг, хэр их), how many (хэдэн ширхэг), how far (хэр хол).", good: "How long does it take to get to Darkhan by train?" },
-      { rule: "Угтвар үг ихэвчлэн асуултын төгсгөлд үлдэнэ.", bad: "Who are you waiting?", good: "Who are you waiting for? / Where are you from?" },
+      { rule: "how-той хослол: how long (хэр удаан), how often (хэр олон удаа), how much (хэдэн төгрөг, хэр их), how many (хэдэн ширхэг), how far (хэр хол).", good: "How far is Kharkhorin from Ulaanbaatar?" },
+      { rule: "Угтвар үг ихэвчлэн асуултын төгсгөлд үлдэнэ.", bad: "What are you listening?", good: "What are you listening to? / Where are you from?" },
       { rule: "Whose + нэр үг — хэний; Which + нэр үг — цөөн сонголтоос аль нь.", good: "Whose phone is this? / Which bus goes to the airport?" },
     ],
     tip: "TOEFL Build a Sentence-д асуух үг эхэнд, дараа нь туслах үйл үг, өгүүлэгдэхүүн гэсэн дарааллыг шалгана уу. Хариулт нь өгүүлэгдэхүүн (“Our teaching assistant did.”) байвал who-гийн араас do, did ордоггүй.",
@@ -88,7 +88,7 @@ export const CONTENT: TopicContent[] = [
   },
   {
     id: "indirect-questions",
-    summary: "Do you know…?, Could you tell me…?, I wonder… зэргийн араас асуулт өгүүлбэрийн дарааллаар (өгүүлэгдэхүүн + үйл үг) ирж, do, does, did ордоггүй. Тийм/үгүй асуултыг if эсвэл whether-ээр холбоно.",
+    summary: "Do you know…?, Could you tell me…?, I wonder… зэргийн араас асуулт хүүрнэх өгүүлбэрийн дарааллаар (өгүүлэгдэхүүн + үйл үг) ирж, do, does, did ордоггүй. Тийм/үгүй асуултыг if эсвэл whether-ээр холбоно.",
     forms: { head: ["Direct question", "Indirect question"], rows: [
       ["Where is the bank?", "Could you tell me where the bank is?"],
       ["What time does the shop open?", "Do you know what time the shop opens?"],
@@ -142,8 +142,8 @@ export const CONTENT: TopicContent[] = [
       { rule: "Гол өгүүлбэрийн туслах эсвэл модаль үйл үгийг давтана; байхгүй бол do, does, did хэрэглэнэ.", bad: "She lives in Erdenet, isn't she?", good: "She lives in Erdenet, doesn't she?" },
       { rule: "Эерэг өгүүлбэр → үгүйсгэх хавсралт; үгүйсгэх өгүүлбэр → эерэг хавсралт.", good: "You haven't seen my keys, have you?" },
       { rule: "never, hardly, nobody, nothing агуулсан өгүүлбэр үгүйсгэх утгатай тул хавсралт эерэг болно.", bad: "He never eats meat, doesn't he?", good: "He never eats meat, does he?" },
-      { rule: "Хавсралтад нэр үг биш төлөөний үг орно; everyone, nobody → they; nothing, this, that → it.", good: "Everyone enjoyed the concert, didn't they?" },
-      { rule: "Онцгой тохиолдол: I am → aren't I?; Let's → shall we?; тушаал → will you?", good: "Let's take a photo, shall we?" },
+      { rule: "Хавсралтад нэр үг биш төлөөний үг орно; everyone, nobody → they; nothing, this, that → it.", good: "Nobody saw the accident, did they? / That is your bag, isn't it?" },
+      { rule: "Онцгой тохиолдол: I am → aren't I?; Let's → shall we?; тушаал → will you?", good: "Let's start now, shall we?" },
     ],
     tip: "ЭЕШ-д хавсралт асуултыг гурван алхмаар шийднэ үү: туслах үйл үгийг олж, эерэг/үгүйсгэлийг эсрэгээр нь сольж, өгүүлэгдэхүүнийг төлөөний үгээр орлуулна. never, hardly байвал хавсралт эерэг болно.",
     items: [
@@ -185,7 +185,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "Эерэг богино хариултад товчлол хэрэглэдэггүй (Yes, I am); үгүйсгэлд товчлол түгээмэл (No, I'm not).", bad: "A: Are you ready? B: Yes, I'm.", good: "A: Are you ready? B: Yes, I am." },
       { rule: "So + туслах үйл үг + өгүүлэгдэхүүн — эерэг өгүүлбэртэй санал нийлэх (би ч гэсэн).", bad: "A: I live in Darkhan. B: So I do.", good: "A: I live in Darkhan. B: So do I." },
       { rule: "Neither/Nor + туслах үйл үг + өгүүлэгдэхүүн — үгүйсгэх өгүүлбэртэй санал нийлэх. Neither-ийн араас not ордоггүй.", bad: "A: I can't swim. B: Neither can't I.", good: "A: I can't swim. B: Neither can I." },
-      { rule: "Туслах үйл үг эхний өгүүлбэрийнхтэй ижил цагт байна: went → did, has been → has, will → will.", good: "A: Bat has been to Japan. B: So has Saraa." },
+      { rule: "Туслах үйл үг эхний өгүүлбэрийнхтэй ижил цагт байна: went → did, has been → has, will → will.", good: "A: Tuya will be late. B: So will Dorj." },
     ],
     tip: "ЭЕШ-ийн харилцан ярианы даалгаварт эхний өгүүлбэрийн туслах үйл үг ба цагийг олж, хариултад тэр үйл үгийг давтана уу. IELTS Speaking-д “Yes.” гэж дангаар нь хариулахын оронд “Yes, I do. Actually…” гэж үргэлжлүүлнэ үү.",
     items: [
@@ -221,7 +221,7 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "Туслах үйл үг + not: don't, doesn't, didn't, isn't, haven't, can't. not-ийг гол үйл үгийн өмнө шууд тавихгүй.", bad: "I not like cold weather.", good: "I don't like cold weather." },
       { rule: "Нэг өгүүлбэрт хоёр үгүйсгэл орохгүй: not + any/anything/anyone, эсвэл no/nothing/nobody дангаараа.", bad: "I didn't buy nothing at the market.", good: "I didn't buy anything at the market. / I bought nothing at the market." },
-      { rule: "never өөрөө үгүйсгэл тул not-гүй хэрэглэнэ; гол үйл үгийн өмнө, be ба туслах үйл үгийн ард орно.", bad: "She doesn't never drink coffee.", good: "She never drinks coffee. / I have never been to Japan." },
+      { rule: "never өөрөө үгүйсгэл тул not-гүй хэрэглэнэ; гол үйл үгийн өмнө, be ба туслах үйл үгийн ард орно.", bad: "My brother doesn't never eat breakfast.", good: "My brother never eats breakfast. / I have never been to Japan." },
       { rule: "to-инфинитивийн үгүйсгэл: not + to + үйл үг; -ing-ийн үгүйсгэл: not + -ing.", good: "The teacher asked us not to use our phones. / I regret not studying harder." },
       { rule: "“I don't think + эерэг өгүүлбэр” гэж хэлэх нь “I think + үгүйсгэл”-ээс илүү түгээмэл.", good: "I don't think it will rain today." },
     ],

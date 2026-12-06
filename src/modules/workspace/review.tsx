@@ -150,7 +150,7 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
       <span lang={attempt.program === "jlpt" ? "ja" : undefined}>{section.title}</span>
       {section.total ? <><strong>{round(section.earned)} <small>/ {section.points}</small></strong><i className="wsp-bar" aria-hidden="true"><b style={{ width: (section.points ? Math.round((section.earned / section.points) * 100) : 0) + "%" }} /></i><small>{section.correct} / {section.total} зөв</small></>
         : bands[section.title] ? <><strong>{bands[section.title]}</strong><small>{section.pending} хариу · AI үнэлгээ</small></>
-        : <><strong className="wsp-muted">{pendingLabel}</strong><small>{section.pending} хариу · {attempt.program === "topik" ? "жишиг хариутай харьцуулна" : "AI-аас санал авч болно"}</small></>}
+        : <><strong className="wsp-muted">{pendingLabel}</strong><small>{section.pending} хариу · {attempt.program === "topik" ? "жишиг хариутай харьцуулна" : section.title === "Speaking" && !attempt.recordings.length ? "бичлэг хийгээгүй" : "AI-аас санал авч болно"}</small></>}
     </div>)}</section>
 
     <ReviewExtras attempt={attempt} examiner={examiner} self={self} readings={readings} onReadings={setReadings} onBands={setBands} />

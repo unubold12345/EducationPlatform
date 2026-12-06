@@ -2,6 +2,7 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
+import { aiRefusal } from "@/lib/ai-refusal";
 import { ownMock } from "@/modules/exams/service";
 import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import type { ExamState } from "@/modules/exams/types";
@@ -36,7 +37,7 @@ export async function tutorReply(userId:string,body:unknown) {
     await db.rateLimit.upsert({where:{key},create:{id:randomUUID(),key,count:0,lastRequest:BigInt(0)},update:{}});
     // Database CAS enforces a daily budget and one in-flight request across workers.
     const reserved=await db.rateLimit.updateMany({where:{key,count:{lt:30},lastRequest:{lte:BigInt(now)}},data:{count:{increment:1},lastRequest:BigInt(now+90000)}});
-    if(!reserved.count)throw new ApiError(429,"AI хүсэлт боловсруулж байна эсвэл өдрийн 30 хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.");
+    if(!reserved.count)throw new ApiError(429,aiRefusal((await db.rateLimit.findUnique({where:{key},select:{count:true}}))?.count??0,30));
     try {
       const message=await deepseekTutor(body,context,meter);
       // Another tab may start an exam while a provider response is in flight.

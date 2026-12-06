@@ -14,7 +14,7 @@ export type PlanOffer = { program: string; title: string; amountMnt: number; reg
 /** `free`: a free mock (open to every signed-in account). `pick`: the Гадаад хэл plan can open it with this month's pick. */
 export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=false,pick=null,plan=null,pickedUntil=null,boughtUntil=null}:{slug:string;program:ExamProgram;hasAccess:boolean;loggedIn:boolean;examiner?:boolean;free?:boolean;pick?:PickState|null;plan?:PlanOffer|null;pickedUntil?:string|null;boughtUntil?:string|null}) {
   const router=useRouter();const busy=useRef(false);
-  const [pending,setPending]=useState(false),[error,setError]=useState("");
+  const [pending,setPending]=useState(false),[error,setError]=useState(""),[open,setOpen]=useState("");
   const [audioReady,setAudioReady]=useState(false),[micReady,setMicReady]=useState(false),[micBusy,setMicBusy]=useState(false),[agreed,setAgreed]=useState(false),[withExaminer,setWithExaminer]=useState(true);
   async function testMic(){
     setMicBusy(true);setError("");
@@ -22,11 +22,12 @@ export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=f
     catch{setError("Микрофонд хандах эрх өгч, холболтоо шалгана уу. Speaking хэсэгт бичлэг шаардлагатай.");}finally{setMicBusy(false);}
   }
   async function start(){
-    if(busy.current)return;busy.current=true;setPending(true);setError("");
+    if(busy.current)return;busy.current=true;setPending(true);setError("");setOpen("");
     try{
       const response=await fetch("/api/mock-attempts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({slug}),signal:AbortSignal.timeout(15000)});
       if(response.status===401){router.push("/login?next="+encodeURIComponent("/exams/"+slug));return;}
       if(response.status===402){router.push("/checkout/"+slug);return;}
+      if(response.status===409){const refused=await response.json().catch(()=>({})) as {error?:string;open?:string};if(refused.open){setOpen(refused.open);setError(refused.error??"Өөр шалгалт нээлттэй байна.");return;}}
       if(!response.ok)throw Error("start");const data=await response.json();
       // The choice stays in this browser; the Speaking stages read it and it can be changed there.
       if(program==="ielts"&&examiner)setExaminerChoice(slug,withExaminer?"on":"off");
@@ -49,6 +50,6 @@ export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=f
       <li data-done={agreed?"":undefined}><h3>Дүрэм</h3><label className="exam-agreement"><input type="checkbox" checked={agreed} onChange={e=>setAgreed(e.target.checked)}/>Хэсгийн хугацаа дуусахад хариу түгжигдэж, дараагийн хэсэг автоматаар эхлэхийг ойлголоо.</label></li>
     </ol>
     <button className="button preflight-go" onClick={start} disabled={pending||!ready}>{pending?"Нээж байна…":"Шалгалт эхлэх / үргэлжлүүлэх →"}</button>
-    {error?<p className="error-message" role="alert">{error}</p>:null}
+    {error?<p className="error-message" role="alert">{error}{open?<> <Link href={open}>Нээлттэй шалгалт руу очих</Link></>:null}</p>:null}
   </section>;
 }

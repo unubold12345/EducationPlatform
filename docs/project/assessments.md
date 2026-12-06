@@ -148,6 +148,31 @@ SAT, IELTS, TOEFL, HSK and TOPIK sittings (as JLPT), study split for practice in
   (`.equipment-check input`, `.exam-agreement input`) and the button text are unchanged.
 - Backup and restore script: `artifacts/design-backups/design-backup-2026-11-28-exams/`.
 
+## Answers held on the device (owner request 2026-12-06)
+
+Owner: "do 1,2,8", item 8: keep answers safe when the connection drops. Both sitting pages (`exams/runner.tsx`, ЭЕШ
+`entrance/session.tsx`) already save every change at once and retry; now the current stage's answers and flags are also
+written to this browser's `localStorage` on every change (`exams/local-draft.ts`, key `education-exam-held:<attempt id>`)
+and removed as soon as a save is confirmed, the stage closes, or the student stops the sitting. So a reload, a crashed tab,
+a closed laptop lid or an expired sign-in no longer loses what was typed since the last successful save.
+- **Opening a sitting** (`resumeHeld`): held answers for the stage that is still open go back on the page and are sent at
+  once; a small line says «N хариуг энэ төхөөрөмжөөс сэргээлээ» (`exams/held-notice.tsx`). If another tab or device has saved
+  since (the revision moved on), a held answer only fills a question that is still blank there.
+- **The stage closed before they were sent** (the page was open without a connection, or is opened again later): nothing
+  is sent. The page says «Цаг дуусахаас өмнө хадгалагдаж амжаагүй N хариу тооцогдсонгүй» and offers them as a download
+  («Хариугаа татах ↓», `unsentAnswers`); they stay on the device until that line is closed, and a finished sitting's result
+  page waits for it. Before, the same sentence was shown with nothing to download, and ЭЕШ showed nothing. An ЭЕШ paper
+  opened again after it finished just drops them (its result page opens at once).
+- Entries older than 24 hours or damaged are dropped; a browser that refuses storage changes nothing else.
+- **Nothing on the server changed.** The device copy is only resent through the ordinary save, with the same validation,
+  revision check, stage deadline and TOEFL Listening answer windows. It is not a timer bypass and cannot become one.
+- **Pacing near a close** (`closesInMs`, `savePace`): when the stage, or the window of an unsent TOEFL Listening answer, closes
+  in under 30 s, a stalled save is given up after 6 s instead of 15 s and retried after 0.3 s (0.1 s in the last 5 s) instead
+  of 1.5 s. This is the page-side answer to the answers lost in the 2026-12-05 live sittings; the server still refuses a
+  windowed answer that arrives more than 5 s after its window (`exams/window-grace.ts`).
+- Checks: `tests/local-draft.test.mjs`; `tests/exams_smoke.py` (SAT) and `tests/entrance_mocks_smoke.py` (ЭЕШ) block saves,
+  answer, reload, and expect the answer back on the page and then on the server.
+
 ## Stopping an open mock (owner request 2026-11-18)
 
 Owner: "all timed ongoing mocks, users can force end the mocks, forced end mocks will not save in reviews. Can be force end

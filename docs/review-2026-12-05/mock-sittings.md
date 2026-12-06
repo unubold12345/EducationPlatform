@@ -111,6 +111,8 @@ student account, with no skip. All sixteen ended by themselves at the server's d
   seconds later, after the window had closed, and the server dropped them as late: they are blank on the result. The
   server refuses late answers on purpose (the page's clock cannot be trusted), so this is the owner's decision: keep it,
   or accept a windowed answer for some seconds longer when an earlier save of the same sitting failed.
+  *2026-12-06:* the page now gives up a stalled save sooner and retries faster while such a window is closing
+  ([assessments](../project/assessments.md#answers-held-on-the-device-owner-request-2026-12-06)); the server rule is unchanged.
 
 ## Not problems
 

@@ -1,5 +1,7 @@
 import type { ExamDefinition, ExamState, ExamQuestion, ExamReport, ToeflGroup } from "./types.ts";
 import { sameMathValue } from "./math-value.ts";
+import { WINDOW_GRACE_SECONDS } from "./window-grace.ts";
+export { WINDOW_GRACE_SECONDS };
 
 export function createExamState(definition:ExamDefinition, now:number):ExamState {
   return {version:1,definition:structuredClone(definition),stageIndex:0,stageStartedAt:new Date(now).toISOString(),deadline:new Date(now+definition.stages[0].seconds*1000).toISOString(),responses:{},flags:[],routes:{},completed:[],finishedAt:null};
@@ -167,8 +169,6 @@ export function skipStages(state:ExamState,now:number,mode:"stage"|"finish") {
 }
 /** A typed answer box's length for this value: one more when it starts with a minus sign (Digital SAT). */
 export const boxLimit=(chars:number,value:string)=>chars+(/^\s*[-−]/.test(value)?1:0);
-/** Late saves get this many seconds after a question's window closes (TOEFL Listening). */
-export const WINDOW_GRACE_SECONDS=5;
 /** `now`: a question with a `window` accepts a changed answer only inside it (plus the grace); an unchanged value always passes. */
 export function validateExamEdit(state:ExamState,input:unknown,now?:number):input is {revision:number;stageId:string;responses:Record<string,string>;flags:string[]} {
   if (!input || typeof input!=="object") return false;

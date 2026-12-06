@@ -10,11 +10,12 @@ import { examDefinitions } from "@/modules/exams/definitions";
 import { ENTRANCE_SUBJECT_ORDER, entranceCounts, entranceSubjectFormats, entranceSubjectHrefs, entranceSubjectLabels, entranceTotal, entranceYears } from "@/modules/exams/entrance/catalog";
 import { SpeakingInvitation } from "@/components/speaking-invitation";
 import { guidedTasks } from "@/modules/workshops/guided";
+import { pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() { return programs.map(({ slug }) => ({ slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  return { title: findProgram(slug)?.title ?? "Хөтөлбөр олдсонгүй" };
+  return findProgram(slug) ? pageMetadata("/programs/" + slug) : { title: "Хөтөлбөр олдсонгүй" };
 }
 
 export default async function ProgramPage({ params }: { params: Promise<{ slug: string }> }) {

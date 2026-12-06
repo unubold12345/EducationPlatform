@@ -9,7 +9,8 @@ import { hskMocks } from "@/modules/exams/hsk/catalog";
 import { toeflMocks } from "@/modules/exams/toefl/catalog";
 import { topikMocks } from "@/modules/exams/topik/catalog";
 import { totalMocks } from "@/components/home-data";
-export const metadata: Metadata = { title: "Хөтөлбөрүүд" };
+import { pageMetadata } from "@/lib/seo";
+export const metadata: Metadata = pageMetadata("/programs");
 
 const steps = [
   { title: "Хөтөлбөрөө сонго", copy: "Зорилгодоо тохирох шалгалтаа сонго. Хөтөлбөр бүр өөр өөрийн замтай." },

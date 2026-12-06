@@ -90,6 +90,22 @@ with sync_playwright() as p:
     page.reload()
     expect(page.get_by_role("radio").first).to_be_checked()
     assert context.request.get(endpoint).json()["deadline"]==deadline
+    # Answers stay on the device while saves cannot get through (2026-12-06): the save fails, the page is loaded again,
+    # and the unsent answer is back on the page and reaches the server once saving works.
+    saves="**/api/mock-attempts/"+sat_id+"*"
+    page.route(saves,lambda route:route.abort() if route.request.method=="PATCH" else route.continue_())
+    page.get_by_role("radio").nth(1).check()
+    expect(page.locator(":is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]")).to_have_text("Хадгалагдаагүй",timeout=15000)
+    assert context.request.get(endpoint).json()["responses"]==saved["responses"]
+    page.reload()
+    expect(page.get_by_role("radio").nth(1)).to_be_checked()
+    expect(page.locator(".exam-held-notice")).to_contain_text("1 хариуг энэ төхөөрөмжөөс сэргээлээ")
+    page.unroute(saves)
+    expect(page.locator(":is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]")).to_have_text("Хадгалсан",timeout=15000)
+    kept=context.request.get(endpoint).json()
+    assert kept["responses"]!=saved["responses"] and len([v for v in kept["responses"].values() if v])==1,kept["responses"]
+    assert page.evaluate("Object.keys(localStorage).filter(key=>key.startsWith('education-exam-held:')).length")==0
+    saved=kept
     # Changing the client clock does not change a server deadline.
     page.clock.install()
     page.clock.fast_forward(2000000)

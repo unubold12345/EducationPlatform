@@ -14,6 +14,7 @@ const adminIcon: Record<AdminTab, IconName> = {
   overview: "home",
   users: "users",
   attempts: "exam",
+  usage: "trend",
   announcements: "bell",
   subscriptions: "repeat",
   payments: "card",

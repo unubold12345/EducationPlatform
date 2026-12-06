@@ -9,6 +9,8 @@ import { RichText } from "../rich-text";
 import { ExamFigureView } from "../figure";
 import type { ExamGroup, PublicExamAttempt, PublicQuestion } from "../types";
 import { OpenReview } from "../open-review";
+import { deviceStore, heldAnswers, holdAnswers, releaseAnswers, resumeHeld, savePace, unsentAnswers } from "../local-draft";
+import { HeldNotice, type HeldResume } from "../held-notice";
 import { EndMockButton } from "../end-mock";
 import { AdminSkip, requestSkip, type SkipMode } from "../admin-skip";
 import { entranceSubjectLabels, subjectFromSlug } from "./subjects";
@@ -35,6 +37,7 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   const [status, setStatus] = useState("Хадгалсан");
   const [error, setError] = useState("");
   const [conflict, setConflict] = useState(false);
+  const [held, setHeld] = useState<HeldResume | null>(null);
   const [sheet, setSheet] = useState(false);
   const [focusId, setFocusId] = useState<string | undefined>(initial.stage?.questions[0]?.id);  const latest = useRef(initial);
   const draft = useRef({ ...initial.responses });
@@ -88,6 +91,14 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   const activeQuestion = questions.find(question => question.id === activeId);
   const passage = activeQuestion?.passage ? stage.passages?.find(item => item.title === activeQuestion.passage)?.text ?? activeQuestion.passage : "";
 
+  // The paper's answers also stay on this device until the server has them (local-draft.ts).
+  const hold = useCallback(() => {
+    const state = latest.current, current = state.stage;
+    if (!current || state.finishedAt) return;
+    const ids = new Set(current.questions.map(question => question.id));
+    holdAnswers(deviceStore(), state.id, { stageId: current.id, revision: state.revision, responses: Object.fromEntries(Object.entries(draft.current).filter(([id]) => ids.has(id))), flags: flagDraft.current.filter(id => ids.has(id)), at: Date.now() });
+  }, []);
+
   function accept(data: PublicExamAttempt, saved?: number, force = false) {
     const old = latest.current;
     const moved = old.stage?.id !== data.stage?.id;
@@ -103,13 +114,19 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
     // A finished paper no longer returns its question stage; keep the last copy for the results view.
     setAttempt(next);
     if (moved || force) {
+      // The paper closed before the last changes reached the server: the result page waits while they are offered as a download.
+      const unsent = moved && !force && old.stage ? unsentAnswers(old.stage.questions.map(question => question.id), draft.current, data.responses) : {};
+      const late = Object.keys(unsent).length;
+      if (!late) releaseAnswers(deviceStore(), data.id);
+      setHeld(late ? { kind: "late", responses: unsent, count: late } : null);
       draft.current = { ...data.responses }; flagDraft.current = data.flags;
       generation.current++; savedGeneration.current = generation.current;
       setAnswers(data.responses); setFlags(data.flags); setIndex(0); setFocusId(data.stage?.questions[0]?.id);
       paused.current = false; setConflict(false); setError(""); setStatus("Хадгалсан"); setSheet(false);
     } else if (saved !== undefined) {
       savedGeneration.current = saved;
-      if (generation.current === saved) { draft.current = { ...data.responses }; setAnswers(data.responses); }
+      if (generation.current === saved) { draft.current = { ...data.responses }; setAnswers(data.responses); releaseAnswers(deviceStore(), data.id); }
+      else hold();
       setStatus(generation.current === saved ? "Хадгалсан" : "Хадгалж байна…");
     }
   }
@@ -120,6 +137,8 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
     busy.current = true;
     const current = latest.current;
     const snapshot = generation.current;
+    const left = () => Date.parse(latest.current.deadline) - (anchor.current.server + performance.now() - anchor.current.performance);
+    const pace = savePace(left());
     const known = current.stage ? endpoint + "?have=" + encodeURIComponent(current.stage.id) : endpoint;
     try {
       let response: Response;
@@ -129,7 +148,7 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
         response = await fetch(known, {
           method: "PATCH", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ revision: current.revision, stageId: current.stage.id, responses: Object.fromEntries(Object.entries(draft.current).filter(([id]) => ids.has(id))), flags: flagDraft.current.filter(id => ids.has(id)) }),
-          signal: AbortSignal.timeout(15000),
+          signal: AbortSignal.timeout(pace.timeoutMs),
         });
       } else response = await fetch(known, { cache: "no-store", signal: AbortSignal.timeout(15000) });
       if (response.status === 409) { paused.current = true; setConflict(true); throw Error("conflict"); }
@@ -147,13 +166,13 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
       busy.current = false;
       if (generation.current !== savedGeneration.current && !paused.current && !latest.current.finishedAt) {
         clearTimeout(debounce.current);
-        debounce.current = setTimeout(() => void worker.current("save"), 1500);
+        debounce.current = setTimeout(() => void worker.current("save"), savePace(left()).retryMs);
       }
     }
   }
   // Stopping the sitting: autosave halts and leaving the page asks nothing (the answers are discarded anyway).
-  function stopping() { leaving.current = true; paused.current = true; clearTimeout(debounce.current); }
-  function resumeAfterFailedStop() { leaving.current = false; if (!conflict) paused.current = false; }
+  function stopping() { leaving.current = true; paused.current = true; clearTimeout(debounce.current); releaseAnswers(deviceStore(), initial.id); }
+  function resumeAfterFailedStop() { leaving.current = false; if (!conflict) paused.current = false; if (generation.current !== savedGeneration.current) hold(); }
   // Admin testing: waits for an autosave in flight, then sends this stage's answers with the skip and loads the result.
   async function adminSkip(mode: SkipMode) {
     paused.current = true; clearTimeout(debounce.current);
@@ -185,22 +204,34 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
     return () => { clearInterval(tick); clearInterval(poll); clearTimeout(debounce.current); window.removeEventListener("beforeunload", beforeUnload); };
   }, []);
   useEffect(() => { heading.current?.focus(); }, [attempt.stage?.id]);
+  // Answers this device still holds from a save that never got through: back on the page and sent again.
+  const resumed = useRef(false);
+  useEffect(() => {
+    // Once per page load: a later refresh of the server data must not read the page's own unsent typing as "restored".
+    if (resumed.current) return; resumed.current = true;
+    const store = deviceStore(), current = initial.stage;
+    const resume = resumeHeld(heldAnswers(store, initial.id, Date.now()), { stageId: current?.id ?? null, revision: initial.revision, responses: initial.responses, flags: initial.flags, questionIds: current?.questions.map(question => question.id) ?? [] });
+    if (resume.kind !== "restore") { releaseAnswers(store, initial.id); return; }
+    draft.current = { ...draft.current, ...resume.responses }; flagDraft.current = resume.flags; generation.current++;
+    setAnswers(draft.current); setFlags(resume.flags); setStatus("Хадгалж байна…"); hold(); setHeld(resume);
+    clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), 300);
+  }, [initial, hold]);
 
   // After the paper's time is up the server takes no change, so the page takes none; in the last 5 s a change saves at once.
   const changeFor = useCallback((id: string, value: string) => {
     if (paused.current || latest.current.finishedAt || !latest.current.stage?.questions.some(question => question.id === id)) return;
     const left = Date.parse(latest.current.deadline) - (anchor.current.server + performance.now() - anchor.current.performance); if (left <= 0) return;
     draft.current = { ...draft.current, [id]: value };
-    generation.current++; setAnswers(draft.current); setStatus("Хадгалж байна…");
+    generation.current++; setAnswers(draft.current); setStatus("Хадгалж байна…"); hold();
     clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), left < 5000 ? 0 : 500);
-  }, []);
+  }, [hold]);
   const flagFor = useCallback((id: string) => {
     if (paused.current || latest.current.finishedAt || !latest.current.stage?.questions.some(question => question.id === id)) return;
     const left = Date.parse(latest.current.deadline) - (anchor.current.server + performance.now() - anchor.current.performance); if (left <= 0) return;
     flagDraft.current = flagDraft.current.includes(id) ? flagDraft.current.filter(item => item !== id) : [...flagDraft.current, id];
-    generation.current++; setFlags(flagDraft.current); setStatus("Хадгалж байна…");
+    generation.current++; setFlags(flagDraft.current); setStatus("Хадгалж байна…"); hold();
     clearTimeout(debounce.current); debounce.current = setTimeout(() => void worker.current("save"), left < 5000 ? 0 : 500);
-  }, []);
+  }, [hold]);
   const goTo = useCallback((at: number) => {
     setIndex(at);
     const id = questions[at]?.id;
@@ -238,7 +269,8 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   }, [sheet]);
 
   // The result is the Review page; the runner moves there as soon as the paper is scored.
-  if (attempt.report) return <OpenReview attempt={attempt} />;
+  const closeHeld = () => { if (held?.kind === "late") releaseAnswers(deviceStore(), attempt.id); setHeld(null); };
+  if (attempt.report) return <OpenReview attempt={attempt} hold={held?.kind === "late"} holdNote="Илгээгдээгүй хариугаа татаж авсны дараа үр дүнгээ нээнэ үү."><HeldNotice resume={held} onClose={closeHeld} /></OpenReview>;
 
   const timeNotice = remaining <= 60 ? "1 минутаас бага хугацаа үлдлээ. " + (questions.length - answered) + " асуултад хариулаагүй." : remaining <= 300 ? "5 минутаас бага хугацаа үлдлээ." : "";
   const group = page.group;
@@ -263,6 +295,7 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
     <div className="eesh-sit-status"><span role="status">{status}</span><span>{pageIndex + 1} / {pages.length} хуудас</span>{admin ? <AdminSkip attemptId={attempt.id} last={attempt.stageIndex >= attempt.timeline.length - 1} onSkip={adminSkip} className="eesh-end-link" /> : null}<EndMockButton attemptId={attempt.id} title={attempt.title} className="eesh-end-link" onEnding={stopping} onFailed={resumeAfterFailedStop}/></div>
     <p className="sr-only" aria-live="polite">{timeNotice}</p>
     {error ? <div className="eesh-sit-error" role="alert"><p>{error}</p><div>{conflict ? <button type="button" className="button secondary" onClick={() => void network("sync", true)}>Хадгалсан хувилбарыг ачаалах</button> : <button type="button" className="button secondary" onClick={() => void network("save")}>Дахин хадгалах</button>}<a className="text-link" href="/login" target="_blank" rel="noopener noreferrer">Нэвтрэх ↗</a></div></div> : null}
+    <HeldNotice resume={held} onClose={closeHeld} />
 
     <main className="eesh-sit-main">
       <div className={"eesh-page" + (passage ? " has-passage" : "")}>

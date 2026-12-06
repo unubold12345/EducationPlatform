@@ -1,0 +1,4 @@
+/* Answers this device was holding: one line with its action, set in from the page edge like the alert above it. */
+.exam-held-notice{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;width:calc(100% - 48px);max-width:1120px;margin:14px auto 0}
+.exam-held-notice p{margin:0}
+@media (max-width:640px){.exam-held-notice{width:calc(100% - 24px)}}

@@ -6,11 +6,10 @@ Current state, delivery rules and next actions, read every session. **Budget: un
 
 ## 1. Current state
 
-- App version: **0.8.5** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
+- App version: **0.8.6** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
 - Branch and only remote: `codex/education-foundation` on `unubold12345/EducationPlatform` (public; see Open items). Never reuse LawTest's remote.
 - Hosted: <https://education-platform-seven-neon.vercel.app>, Vercel project `prj_MTzsdRQuLeMAjpUnvhScHcYnF37n`, region `sin1`.
-  A push to the branch deploys to production. Latest push: **v0.8.6** (review fixes and live mock sittings, 2026-12-05), on `c2386db9`
-  v0.8.5.
+  A push to the branch deploys to production. Latest push: **v0.8.6** (review fixes and live mock sittings, 2026-12-05).
 - Hosted database: Singapore Neon through its pooled address (migrations too). The old US Neon database is read-only for
   rollback; do not resume writes to it.
 - Hosted flags `true`: `AUTH_HOSTED_PILOT`, `AUTH_HOSTED_DEMO_ACCOUNTS`, `SPEAKING_LAB_ENABLED`, `AUTH_HOSTED_GMAIL`,
@@ -40,6 +39,7 @@ Owner actions:
 8. TOEFL: nobody has listened to the nine forms' synthetic recordings; listen to those `MockExmps/toefl-mocks/AUDIO.md` flags
    and get a teacher's read, above all of the 2026-11-27 rewrite (questions and 25 Lower clips).
 9. Give the hosted site its own DeepSeek key: local and hosted share one, so `/admin?tab=ai` counts the other side's spend as unrecorded.
+10. Search engines: built, switched off. Set `SITE_INDEXABLE=true` in Vercel when the site may be listed ([search-setup](./project/search-setup.md)).
 
 For agents:
 - Not verified on the hosted site: signed-in dashboard, admin, plans, picks, retries, free sittings, or a real sitting.
@@ -121,7 +121,7 @@ npm run admin:grant -- qa-demo-01@example.invalid
 ## 7. Recent
 
 Full entries, with attribution and verification limits, are at the top of [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md).
+- **2026-12-06 · Claude Code (Fable 5.2) · Usage report, search setup, answers held on the device**: owner: "do 1,2,8". `/admin?tab=usage` shows what students do from existing tables ([admin](./project/admin-content.md)). robots.txt, sitemap and page metadata are built but off until `SITE_INDEXABLE=true` ([search-setup](./project/search-setup.md)). Sitting pages keep unsent answers in the browser and resend them; the server rules are unchanged ([assessments](./project/assessments.md)). `npm run check -- core entrance admin toefl jlpt hsk topik free mocks` passed. Committed, not pushed.
 - **2026-12-05 · Claude Code (Fable 5.2) · Every mock sat live** ([notes](./review-2026-12-05/mock-sittings.md)): owner: "Take all mocks in realtime, and note the problems then fix it". 270 key sittings by API, 542 recordings measured, 16 real-clock sittings. Fixed, test first: Listening and practice recordings silent in a new tab; a mock left open blocking AI grading and both labs; a refused grade spinning for ever. Checks: lint, typecheck, unit 631, core, toefl, jlpt, hsk, topik, free, practice, mocks, writing. Open: a TOEFL Listening answer is lost when its save fails. Pushed in v0.8.6.
 - **2026-12-05 · Claude Code (Fable 5.2) · Review fixes, proven findings only** ([list](./review-2026-12-05/README.md)): owner: "fix only the proven problems, test first". Fixed: Cyrillic х in maths answers, late TOEFL Listening answers blocking saves, numbers in words and curly apostrophes, whole-number keys, Pro progress marks, statement questions without statements, the assistant's exam list, `/programs` and homepage counts, security headers. Tests: `tests/review-fixes.test.mjs`. `check:all` passed; three rechecked live. B-01 not browser-tested. Pushed in v0.8.6.
 - **2026-12-05 · Claude Code (Fable 5.2) · Full site review, findings only** ([review](./review-2026-12-05/README.md)): owner: review everything, ten passes, change no code. On 3001 (`70a99805`) and by reading the code: `npm run check` passed; about 1,330 page loads; exam, account and AI flows; three code reviews; about 1,800 questions answered key-covered, no wrong key. 2 High (Cyrillic «х» in ЭЕШ maths marked wrong; TOEFL Listening save stall), 17 Medium. DeepSeek spend about $0.01. Not checked: hosted site, Anthropic and DeepInfra features, audio by ear.
-- **2026-12-04 · Claude Code (Fable 5.2) · Grammar: ЭЕШ plan on the ЭЕШ page only** ([grammar](./project/english-grammar.md)): owner: test2 (ЭЕШ plan) still opened other exams' grammar. The v0.8.3 rule opened 67 of 95 topics everywhere. Now the ЭЕШ plan opens its topics only on `/labs/eesh/english/grammar`; IELTS, TOEFL, SAT and unfiltered pages lock like a free account. Then (owner: "separate them") each exam's grammar page lists only its own topics, with no filter to the other exams. Browser test with an ЭЕШ-plan account. Checks: lint, typecheck, unit 619/619, entrance, sat. Pushed in v0.8.5.

@@ -37,13 +37,33 @@ with sync_playwright() as p:
     page.goto(BASE+"/workspace/profile");page.get_by_role("link",name="Удирдлагын төв",exact=True).click()
     expect(page.get_by_role("heading",name="Удирдлагын төв",exact=False)).to_be_visible()
     page.screenshot(path=str(ART/"admin-overview-light.png"),full_page=True)
-    for tab in ["users","subscriptions","payments","attempts","content","pricing","credits","audit","settings"]:
+    for tab in ["users","subscriptions","payments","attempts","usage","content","pricing","credits","audit","settings"]:
         page.goto(BASE+"/admin?tab="+tab);page.wait_for_load_state("networkidle")
         assert page.locator(".admin-main").count()==1
     # One job per tab: every sub-view has its own address and renders.
-    for view in ["pricing&kind=sales","pricing&kind=credits","pricing&kind=packs","pricing&kind=history","credits&view=ledger","announcements&kind=sent","settings&kind=notes"]:
+    for view in ["pricing&kind=sales","pricing&kind=credits","pricing&kind=packs","pricing&kind=history","credits&view=ledger","announcements&kind=sent","settings&kind=notes","usage&kind=exams","usage&kind=tools","usage&kind=days"]:
         page.goto(BASE+"/admin?tab="+view);page.wait_for_load_state("networkidle")
         assert page.locator(".admin-main").count()==1 and page.locator(".admin-subtabs a[aria-current=page]").count()==1,view
+    # Usage report (2026-12-06): what students do, from existing tables. The account this run just registered is a test
+    # account, so it is in the test-data figures: one more sign-up in the 7-day funnel and in today's row.
+    page.goto(BASE+"/admin?tab=usage&data=test&filter=7")
+    expect(page.locator(".admin-subtabs a[aria-current=page]")).to_have_text("Юүлүүр")
+    expect(page.locator('.admin-data-scope[aria-label="Хугацаа"] a[aria-current=page]')).to_have_text("7 хоног")
+    expect(page.locator(".admin-table-wrap tbody tr")).to_have_count(5)
+    funnel=[int(text.replace(",","")) for text in page.locator(".admin-table-wrap tbody tr td:nth-child(2)").all_inner_texts()]
+    assert funnel[0]>=1 and all(count<=funnel[0] for count in funnel),funnel
+    expect(page.locator(".admin-table-wrap thead th")).to_have_count(3)
+    expect(page.locator(".admin-table-wrap tbody tr").first.locator("td").nth(2)).to_have_text("100%")
+    page.screenshot(path=str(ART/"admin-usage-funnel.png"),full_page=True)
+    page.locator(".admin-subtabs a",has_text="Өдрөөр").click()
+    expect(page.locator(".admin-table-wrap tbody tr")).to_have_count(7)
+    assert int(page.locator(".admin-table-wrap tbody tr").first.locator("td").nth(1).inner_text().replace(",",""))>=1
+    page.goto(BASE+"/admin?tab=usage&kind=days&filter=30");expect(page.locator(".admin-table-wrap tbody tr")).to_have_count(30)
+    page.goto(BASE+"/admin?tab=usage&kind=tools&data=test&filter=90");page.wait_for_load_state("networkidle")
+    page.screenshot(path=str(ART/"admin-usage-tools.png"),full_page=True)
+    page.goto(BASE+"/admin?tab=usage&kind=exams&data=test&filter=90");page.wait_for_load_state("networkidle")
+    page.screenshot(path=str(ART/"admin-usage-exams.png"),full_page=True)
+    member.goto(BASE+"/admin?tab=usage");assert member.locator(".admin-main").count()==0
     assert admin.request.get(BASE+"/api/admin/content/sat-algebra").status==404
     assert page.goto(BASE+"/admin/content/sat-algebra").status==404
     page.goto(BASE+"/admin/content/sat-full-01")

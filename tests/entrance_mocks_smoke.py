@@ -109,6 +109,20 @@ with sync_playwright() as p:
     expect(page.locator(".eesh-question h2")).to_be_visible()
     expect(page.locator(".eesh-choices label")).to_have_count(5)
     page.screenshot(path=str(ART / "eesh-sit-math-desktop.png"), full_page=True)
+    # Answers stay on the device while saves cannot get through (2026-12-06): the save fails, the page is loaded again,
+    # and the unsent answer is back on the page and reaches the server once saving works.
+    saves = "**/api/mock-attempts/" + attempt + "*"
+    page.route(saves, lambda route: route.abort() if route.request.method == "PATCH" else route.continue_())
+    page.locator(".eesh-choices label").nth(1).click()
+    expect(page.locator(".eesh-sit-status [role=status]")).to_have_text("Хадгалагдаагүй", timeout=15000)
+    assert not any(context.request.get(endpoint).json()["responses"].values())
+    page.reload()
+    expect(page.locator(".eesh-choices input").nth(1)).to_be_checked()
+    expect(page.locator(".exam-held-notice")).to_contain_text("1 хариуг энэ төхөөрөмжөөс сэргээлээ")
+    page.unroute(saves)
+    expect(page.locator(".eesh-sit-status [role=status]")).to_have_text("Хадгалсан", timeout=15000)
+    assert len([value for value in context.request.get(endpoint).json()["responses"].values() if value]) == 1
+    assert page.evaluate("Object.keys(localStorage).filter(key=>key.startsWith('education-exam-held:')).length") == 0
     fits(page, "sit-math")
     page.get_by_role("button", name="Хариултын хуудас", exact=False).click()
     expect(page.locator(".eesh-sheet")).to_be_visible()

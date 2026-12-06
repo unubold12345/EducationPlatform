@@ -8,14 +8,14 @@ import { AdminWorkspaceShell } from "./shell";
 const adminFont = Manrope({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-wsp", display: "swap" });
 
 export const adminTabs = [
-  ["overview", "Тойм"], ["users", "Хэрэглэгчид"], ["attempts", "Оролдлого"], ["announcements", "Мэдэгдэл"], ["subscriptions", "Сарын эрх"], ["payments", "Төлбөр"],
+  ["overview", "Тойм"], ["users", "Хэрэглэгчид"], ["attempts", "Оролдлого"], ["usage", "Хэрэглээ"], ["announcements", "Мэдэгдэл"], ["subscriptions", "Сарын эрх"], ["payments", "Төлбөр"],
   ["pricing", "Үнэ"], ["credits", "AI кредит"], ["content", "Контент"], ["ai", "AI зардал"], ["audit", "Үйлдлийн түүх"], ["settings", "Систем"],
 ] as const;
 export type AdminTab = typeof adminTabs[number][0];
 
 // The sidebar groups, plus one plain line saying what each section is for.
 export const adminGroups: readonly { label: string; tabs: readonly AdminTab[] }[] = [
-  { label: "Хүмүүс", tabs: ["users", "attempts", "announcements"] },
+  { label: "Хүмүүс", tabs: ["users", "attempts", "usage", "announcements"] },
   { label: "Орлого", tabs: ["subscriptions", "payments", "pricing", "credits"] },
   { label: "Агуулга", tabs: ["content"] },
   { label: "Хяналт", tabs: ["ai", "audit", "settings"] },
@@ -24,6 +24,7 @@ export const adminTabInfo: Record<AdminTab, string> = {
   overview: "Анхаарах зүйл, гол тоонууд.",
   users: "Бүртгэлтэй хүмүүс. Нэрэн дээр дарж эрх олгох, түр хаах зэрэг үйлдэл хийнэ.",
   attempts: "Суралцагчдын эхлүүлсэн шалгалт. Зөвхөн харна.",
+  usage: "Суралцагчид юу хийж, хаана зогсож байгаа нь.",
   announcements: "Суралцагчдын Workspace дахь мэдэгдлийн хайрцагт мессеж илгээнэ.",
   subscriptions: "Хэрэглэгчдийн багцын мэдээлэл болон хүчинтэй хугацаа.",
   payments: "Багц болон нэг шалгалтын төлбөрийн гүйлгээ.",

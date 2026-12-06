@@ -59,6 +59,15 @@ with sync_playwright() as p:
     for path in ["/", "/programs", "/programs/sat", "/programs/ielts", "/programs/entrance"]:
         page.goto(BASE + path)
         assert page.locator('a[href*="/practice"], a[href*="/exercises"], a[href*="/learn/"]').count() == 0, path
+        # Search setup (2026-12-06): indexing is off on this server, so the public pages keep the noindex tag, carry no
+        # canonical address, and each has its own description.
+        assert "noindex" in page.locator('meta[name="robots"]').get_attribute("content"), path
+        assert page.locator('link[rel="canonical"]').count() == 0, path
+        assert len(page.locator('meta[name="description"]').get_attribute("content")) >= 50, path
+    robots = page.request.get(BASE + "/robots.txt")
+    assert robots.status == 200 and "Allow: /" in robots.text() and "Sitemap" not in robots.text() and "Disallow" not in robots.text(), robots.text()
+    sitemap = page.request.get(BASE + "/sitemap.xml")
+    assert sitemap.status == 200 and "<urlset" in sitemap.text() and "<url>" not in sitemap.text(), sitemap.text()
     page.goto(BASE + "/programs/ielts")
     expect(page.get_by_role("heading", name="Writing & Speaking workshop")).to_be_visible()
     # Guests never enter the Workspace (owner rule 2026-11-23): every address inside it asks for sign-in and no rail

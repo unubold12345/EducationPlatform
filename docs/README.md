@@ -31,6 +31,7 @@ Where every project document lives. Agents start with [AGENTS.md](../AGENTS.md),
 | [sat-workshop](./project/sat-workshop.md), [eesh-workshop](./project/eesh-workshop.md), [pace-trainer](./project/pace-trainer.md), [english-grammar](./project/english-grammar.md), [pro-perks](./project/pro-perks.md) | Workshops and Pro coaching |
 | [language-decks](./project/language-decks.md), [language-reading](./project/language-reading.md) | JLPT/HSK/TOPIK decks, Kana/Pinyin/Hangul, reading, listening and writing practice |
 | [ui-homepage](./project/ui-homepage.md), [homepage-media](./project/homepage-media.md) | Homepage, theme, stylesheets; homepage images and loops |
+| [search-setup](./project/search-setup.md) | robots.txt, sitemap and page metadata for search engines; built, switched off (`SITE_INDEXABLE`) |
 | [architecture](./project/architecture.md), [local-dev](./project/local-dev.md), [troubleshooting](./project/troubleshooting.md) | Code map, data, scaling; local setup and checks; known problems and provider notes |
 | [limits](./project/limits.md), [removed](./project/removed.md), [versioning](./project/versioning.md) | Known limits; removed features and the code or tables they left; version rule and roadmap |
 

@@ -26,12 +26,14 @@ import { AdminAnnouncementForm, AdminAnnouncementWithdraw } from "@/components/a
 import { NOTIFICATION_LIMITS, announcementKey } from "@/modules/notifications/rules";
 import { AI_ACTIONS, CREDIT_USD, DEEPSEEK_PRICE, DEFAULT_CREDIT_PACKS, creditPeriod, creditRangeLabel, defaultAllowances, formatCredits, formatUsd, isAiAction } from "@/modules/credits/pricing";
 import { AiUsagePanel } from "@/modules/ai-usage/admin-panel";
+import { usageDays, usageExams, usageFunnel, usageTools } from "@/modules/admin/usage";
+import { USAGE_PERIODS, USAGE_VIEWS, usagePeriod, usageView } from "@/modules/admin/usage-rules";
 
 export const metadata:Metadata={title:"Удирдлагын төв",robots:{index:false,follow:false}};
 const one=(value:string|string[]|undefined)=>typeof value==="string"?value:"";
 const StatusLabelText=({status}:{status:string})=>statusLabel(status);
 // Sections whose lists can be switched between real members and test accounts.
-const scopedTabs:readonly AdminTab[]=["overview","users","subscriptions","payments","attempts","credits"];
+const scopedTabs:readonly AdminTab[]=["overview","users","subscriptions","payments","attempts","usage","credits"];
 type Filters={name:string;value:string;options:readonly (readonly [string,string])[]};
 
 // Every section is one screen per job: a tab bar under the title, then one toolbar and one table or list.
@@ -172,6 +174,40 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
       {table(["Эхэлсэн","Суралцагч","Материал","Төлөв","Сүүлд"],rows.map(row=><tr key={row.id}><td>{date(row.createdAt)}</td><td>{userLink(row.user)}</td><td>{row.label}<small><code>{row.id}</code></small></td><td><StatusPill status={row.status}/><small>{row.result}</small></td><td>{date(row.updatedAt)}</td></tr>),empty("Оролдлого олдсонгүй."))}
       <Pager info={info} href={page=>link({page})} label="оролдлого"/>
     </>);
+  }
+
+  if(tab==="usage") {
+    // What students do, from tables the site already keeps: no page tracking, nothing sent outside.
+    const current=usageView(kind),days=usagePeriod(filter),scopeOnly=adminUserScope(testData);
+    const period=<div className="admin-data-scope" role="group" aria-label="Хугацаа">{USAGE_PERIODS.map(value=><Link key={value} aria-current={value===days?"page":undefined} href={link({filter:value,q:""})}>{value} хоног</Link>)}</div>;
+    const tabs=<SubTabs items={USAGE_VIEWS} current={current} href={key=>link({kind:key==="funnel"?"":key,q:""})}/>;
+    const number=(value:number)=>value.toLocaleString("en-US");
+    if(current==="exams") {
+      const rows=await usageExams(scopeOnly,now,days);
+      return frame(<>{tabs}
+        {table(["Шалгалт","Эхэлсэн","Дууссан","Зогсоосон","Нээлттэй","Суралцагч","Дуусгасан хувь"],rows.map(row=><tr key={row.key}><td><strong>{row.label}</strong></td><td>{number(row.started)}</td><td>{number(row.finished)}</td><td>{number(row.stopped)}</td><td>{number(row.open)}</td><td>{number(row.students)}</td><td>{row.finishRate}</td></tr>),empty("Энэ хугацаанд эхэлсэн шалгалт алга."))}
+        <How><p>Сүүлийн {days} хоногт эхэлсэн хугацаатай бүтэн mock. «Нээлттэй» нь дуусгаагүй үлдсэн шалгалт.</p></How>
+      </>,period);
+    }
+    if(current==="tools") {
+      const rows=await usageTools(scopeOnly,now,days);
+      return frame(<>{tabs}
+        {table(["Хэрэгсэл","Тоо","Суралцагч"],rows.filter(row=>row.items).map(row=><tr key={row.label}><td><strong>{row.label}</strong></td><td>{number(row.items)}</td><td>{number(row.students)}</td></tr>),empty("Энэ хугацаанд хэрэглээ алга."))}
+        <How><p>Сүүлийн {days} хоногт шинээр үүссэн зүйлс: эхлүүлсэн шалгалт, хадгалсан үг, AI-ийн үйлдэл гэх мэт. «Суралцагч» нь тухайн хэрэгслийг ашигласан өөр өөр хүний тоо.</p></How>
+      </>,period);
+    }
+    if(current==="days") {
+      const rows=await usageDays(scopeOnly,now,days);
+      return frame(<>{tabs}
+        {table(["Өдөр","Шинэ бүртгэл","Нэвтэрсэн хүн","Эхэлсэн шалгалт","Дууссан шалгалт","AI үйлдэл","Төлсөн захиалга"],rows.map(row=><tr key={row.day}><td>{row.day}</td><td>{number(row.signUps)}</td><td>{number(row.signedIn)}</td><td>{number(row.started)}</td><td>{number(row.finished)}</td><td>{number(row.aiActions)}</td><td>{number(row.payments)}</td></tr>),none("Өгөгдөл алга."))}
+        <How><p>Өдөр нь Улаанбаатарын цагаар. «Нэвтэрсэн хүн» нь тэр өдөр шинээр нэвтэрсэн хүний тоо; өмнө нэвтэрсэн хэвээр ашигласан хүн орохгүй.</p></How>
+      </>,period);
+    }
+    const rows=await usageFunnel(scopeOnly,now,days);
+    return frame(<>{tabs}
+      {table(["Алхам","Хүн","Бүртгүүлснээс"],rows.map(row=><tr key={row.label}><td><strong>{row.label}</strong></td><td>{number(row.count)}</td><td>{row.ofAll}</td></tr>),none("Өгөгдөл алга."))}
+      <How><p>Сүүлийн {days} хоногт бүртгүүлсэн хүмүүс өнөөдрийг хүртэл юу хийсэн нь. Алхам бүр бүртгүүлсэн хүний хэдэн хувь болохыг харуулна; алхмууд заавал дараалдаггүй (шалгалт дуусгахаас өмнө багц авч болно).</p></How>
+    </>,period);
   }
 
   if(tab==="announcements") {

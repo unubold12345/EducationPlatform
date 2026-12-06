@@ -6,6 +6,15 @@ Part of the [project guide](../PROJECT.md).
   and latest admin actions), users, attempts (mocks / withdrawn official papers), subscriptions, payments (plan
   orders / single-exam purchases / credit orders), prices, AI credits, content, audit history, CSV exports and a
   system status page (`tab=settings`, labelled "Систем"). Its sidebar groups these by purpose.
+- **Usage report** (`tab=usage`, «Хэрэглээ», owner request 2026-12-06: see what students do). Four tabs (`kind`), each
+  one table, over the last 7, 30 or 90 days (`filter`, 30 by default), following the real / test data switch:
+  «Юүлүүр» (accounts opened in the period: verified email → started a mock or practice → finished a full mock → paid
+  for a plan, mock or credits, each as a share of sign-ups; the steps do not strictly follow one another), «Шалгалтаар» (timed sittings per exam:
+  started, finished, stopped, still open, students, finish rate), «Хэрэгслээр» (what was made in each part of the site and
+  by how many students, AI actions by area) and «Өдрөөр» (per Ulaanbaatar day: sign-ups, people who signed in, sittings
+  started and finished, AI actions, paid orders). It reads tables the site already keeps: no page tracking, no cookie, no
+  outside service, no new table. A paid order counts whether real or simulated. Rules: `admin/usage-rules.ts`
+  (`tests/admin-usage.test.mjs`), queries: `admin/usage.ts`, browser check in `tests/admin_smoke.py`.
 - **Layout (owner choice 2026-11-18: tabs, one job per screen).** The Workspace rail and top bar are unchanged.
   Every screen has the same order: title with a one-line purpose, a tab bar (`SubTabs`, each tab a link with its
   own address), one toolbar (search, a filter, CSV on the right), then one table or list. Lists have numbered

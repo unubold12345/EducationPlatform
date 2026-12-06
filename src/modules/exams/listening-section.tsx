@@ -9,6 +9,7 @@ import { listeningPartInfo, runSegments } from "./listening-prompt";
 import { SharedPassage } from "./listening-shared";
 import { ExamFigureView } from "./figure";
 import styles from "@/modules/listening-lab/listening.module.css";
+import { pausedEarly } from "@/components/audio-player-view";
 
 const LETTERS = "ABCDEFGH";
 const PER_PART = 10;
@@ -60,7 +61,9 @@ export function LockedListeningPlayer({ attemptId, slug, elapsed, version=1 }: {
       <span className={styles.time}>{clock(at)} / {clock(length)}</span>
     </div>
     {!ended && <audio key={part} ref={audio} src={`/api/mock-attempts/${attemptId}${audioPath(slug,version)}?part=${part}`} preload="auto" aria-label={"Listening recording part " + part}
-      onLoadedMetadata={() => void resume()} onError={() => setBlocked(true)} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
+      onLoadedMetadata={() => void resume()} onError={() => setBlocked(true)} onPlay={() => { setPlaying(true); setBlocked(false); }}
+      // Paused from outside the page (a media key, a headset button): the reconnect button carries on from the clock.
+      onPause={event => { setPlaying(false); if (event.currentTarget === audio.current && pausedEarly(event.currentTarget)) setBlocked(true); }}
       onTimeUpdate={event => setShown(event.currentTarget.currentTime)} />}
     {blocked && !ended ? <button className="button secondary small" onClick={() => void resume()}>Дууг одоогийн байрлалаас холбох →</button> : null}
   </div>;

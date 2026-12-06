@@ -13,3 +13,12 @@ export function playerView({ time, start = 0, end, duration, hint }: { time: num
   const at = Math.max(0, known ? Math.min(length, time - start) : time - start);
   return { at, length, known, progress: known ? Math.min(100, at / length * 100) : 0, label: known ? `${clock(at)} / ${clock(length)}` : clock(at) };
 }
+
+/**
+ * A recording that stopped before its end without the page asking: a keyboard's play/pause key, a headset button,
+ * earbuds taken out. The locked players (timed sittings, exam mode) have no pause, so they offer the way back; the
+ * pause a browser reports together with a recording's end does not count.
+ */
+export function pausedEarly(audio: Pick<HTMLMediaElement, "paused" | "ended" | "currentTime" | "duration">) {
+  return audio.paused && !audio.ended && !(Number.isFinite(audio.duration) && audio.currentTime >= audio.duration - 0.25);
+}

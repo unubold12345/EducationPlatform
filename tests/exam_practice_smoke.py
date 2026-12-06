@@ -234,6 +234,21 @@ with sync_playwright() as p:
     expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio/real?part=1")
     expect(page.locator("[data-practice-audio] input[type=range]")).to_be_enabled()
     expect(page.locator("[data-practice-audio]").get_by_role("button",name="Тоглуулах")).to_be_enabled()
+    # A part chosen while another part plays starts clean: its clock, bar and button are not the old part's (2026-12-07).
+    shared=page.locator("[data-practice-audio]");clock=shared.locator("[class*=time]")
+    shared.get_by_role("button",name="Тоглуулах").click()
+    page.wait_for_function("document.querySelector('[data-practice-audio] audio').currentTime>0.3")
+    audio.evaluate("a=>{a.currentTime=95}")
+    expect(clock).to_contain_text("1:3")
+    parts.nth(1).click()
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio/real?part=2")
+    expect(clock).to_contain_text("0:00 / ")
+    expect(shared.get_by_role("button",name="Тоглуулах")).to_be_visible()
+    assert float(shared.locator("input[type=range]").input_value())==0
+    assert audio.evaluate("a=>a.paused&&a.currentTime===0")
+    parts.nth(0).click()
+    expect(audio).to_have_attribute("src","/api/exam-practice/"+slug+"/audio/real?part=1")
+    expect(clock).to_contain_text("0:00 / ")
     ranged=context.request.get(api(slug,"/audio/real?part=1"),headers={"Range":"bytes=0-99"})
     assert ranged.status==206 and ranged.headers["content-type"]=="audio/mpeg" and len(ranged.body())==100
     assert context.request.get(api(slug,"/audio/real?part=9")).status==404

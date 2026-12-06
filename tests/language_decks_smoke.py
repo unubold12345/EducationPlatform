@@ -104,6 +104,14 @@ with sync_playwright() as p:
  # IELTS listening and reading (owner 2026-11-23): only Test 1 and the first sample are free; the rest are listed, locked.
  # The Listening Lab's ten recorded tests (owner 2026-11-30): a locked test sends its part titles, never its script.
  fp.goto(BASE+'/labs/ielts-listening');expect(fp.locator('[data-test]')).to_have_count(10);expect(fp.locator('[data-locked] [data-test]')).to_have_count(9)
+ # Exam mode plays once with no pause or seek. Paused from outside the page (a media key, a headset button) it can be
+ # carried on from where it stopped; it is not called finished and it cannot be replayed (2026-12-07).
+ fp.get_by_role('tab',name='Шалгалт').click();once=fp.locator('[data-exam] button').first;fp.wait_for_function("document.querySelector('audio').readyState>=1");once.click()
+ fp.wait_for_function("(()=>{const a=document.querySelector('audio');return !a.paused&&a.currentTime>0.3;})()",timeout=15000);expect(once).to_be_disabled()
+ stopped=fp.evaluate("(()=>{const a=document.querySelector('audio');a.pause();return a.currentTime;})()")
+ expect(once).to_be_enabled();expect(fp.locator('[data-exam] input[type=range]')).to_be_disabled();expect(fp.get_by_text('Бичлэг дууслаа')).to_have_count(0)
+ once.click();fp.wait_for_function("(at)=>{const a=document.querySelector('audio');return !a.paused&&a.currentTime>=at;}",arg=stopped,timeout=15000);expect(once).to_be_disabled()
+ fp.get_by_role('tab',name='Дадлага').click()
  fp.locator('[data-test="2"]').click();expect(fp.locator('[data-drill-locked]')).to_have_count(4);expect(fp.locator('[data-drill-locked]').first).to_have_attribute('href','/workspace/plans?exam=ielts')
  locked=json.loads((ROOT/'src'/'modules'/'listening-lab'/'tests'/'02.json').read_text(encoding='utf-8'))['parts'][0]
  script=max((line['text'] for line in locked['lines'] if line['speaker']!='Narrator'),key=len)
@@ -376,6 +384,13 @@ with sync_playwright() as p:
  expect(bar).to_be_visible();expect(bar.locator('input[type=range]')).to_be_disabled()
  assert bar.locator('button,select').count()==0 and page.locator('[data-practice-audio]').count()==0 and page.locator('audio[controls]').count()==0
  page.wait_for_function("(()=>{const a=document.querySelector('audio');return !!a&&!a.paused&&a.currentTime>0.3;})()",timeout=15000)
+ # Paused from outside the page (a media key, a headset button), the once-only recording offers a button and carries on
+ # from where it stopped, behind the same locked bar (2026-12-07).
+ page.wait_for_function("document.querySelector('audio').currentTime>1.2",timeout=15000)
+ stopped=page.evaluate("(()=>{const a=document.querySelector('audio');a.pause();return a.currentTime;})()")
+ expect(begin).to_be_visible();expect(begin).to_have_text('Үргэлжлүүлэх');begin.click()
+ page.wait_for_function("(at)=>{const a=document.querySelector('audio');return !!a&&!a.paused&&a.currentTime>=at;}",arg=stopped,timeout=15000)
+ expect(bar).to_be_visible();assert bar.locator('button,select').count()==0
  # HSK Workshop tests (2026-12-02): ten 阅读 and ten 听力 papers behind the HSK plan. Cards on the two workshop pages, a reading
  # paper taken to its marked result, a listening paper whose recordings open at the start, the pinyin switch and the API's guards.
  page.set_viewport_size({'width':1280,'height':900});HT=BASE+'/api/labs/hsk-tests/'

@@ -177,6 +177,16 @@ with sync_playwright() as p:
     context.new_cdp_session(again).send('Emulation.setCPUThrottlingRate',{'rate':6})
     again.goto(BASE+'/exams/attempts/'+attempt)
     again.wait_for_function("(()=>{const a=document.querySelector('.toefl-player audio');return !!a&&(!a.paused||!!document.querySelector('.toefl-player button'));})()",timeout=15000)
+    # Paused from outside the page (a media key, a headset button), the clip offers its play button and carries on (2026-12-07).
+    offer=again.locator('.toefl-player button')
+    if offer.count():offer.click()
+    again.wait_for_function("(()=>{const a=document.querySelector('.toefl-player audio');return !!a&&!a.paused&&a.currentTime>0.2;})()",timeout=15000)
+    expect(offer).to_have_count(0)
+    again.locator('.toefl-player audio').evaluate('a=>a.pause()')
+    expect(offer).to_be_visible(timeout=15000)
+    offer.click()
+    again.wait_for_function("(()=>{const a=document.querySelector('.toefl-player audio');return !!a&&!a.paused;})()",timeout=15000)
+    expect(offer).to_have_count(0)
     again.close()
     fixture('deadline',attempt)
     # 1 of 32 routes Listening Module 2 to the Lower set, with its own length.

@@ -1,0 +1,1316 @@
+{
+ "note": "Written by scripts/audio/level-recordings.py. lufs and peak are the levels after `steps` global_gain steps (1.505 dB each); `from` is the file as it was delivered.",
+ "target": -21.0,
+ "files": {
+  "assets/listening-lab/test-1-part-1.mp3": {
+   "group": "listening-lab test-1",
+   "from": {
+    "sha256": "81fdebf1f93767f42413508e9061d5f59238cb6b70e4cf52c40ea269b771476e",
+    "lufs": -17.4,
+    "peak": -0.9
+   },
+   "steps": -2,
+   "lufs": -20.4,
+   "peak": -3.9,
+   "sha256": "6fd482b02d6f5614c70517ef0a8ae12ac186752f177406a9f68b10385b8ad5c8",
+   "frames": 13953,
+   "restores": false
+  },
+  "assets/listening-lab/test-1-part-2.mp3": {
+   "group": "listening-lab test-1",
+   "from": {
+    "sha256": "80ca50d37c8adb94b20cc11a277956f2d1889cd878ed3811a0559666f5e56178",
+    "lufs": -18.1,
+    "peak": -1.0
+   },
+   "steps": -2,
+   "lufs": -21.1,
+   "peak": -4.0,
+   "sha256": "92713786d9685d26fa0ba11bc281c040f42699226d88932b836d56fdbe4f3b67",
+   "frames": 12964,
+   "restores": false
+  },
+  "assets/listening-lab/test-1-part-3.mp3": {
+   "group": "listening-lab test-1",
+   "from": {
+    "sha256": "14d3f7cdbd014be90fb42cd102e9fb155029a3196d961860c51f3eeeb042a998",
+    "lufs": -17.6,
+    "peak": -2.7
+   },
+   "steps": -2,
+   "lufs": -20.6,
+   "peak": -5.7,
+   "sha256": "e60098bafb2eacaf584a1d2646ecaeee75ac740f15e419686e54dd6326f6fc20",
+   "frames": 12393,
+   "restores": false
+  },
+  "assets/listening-lab/test-1-part-4.mp3": {
+   "group": "listening-lab test-1",
+   "from": {
+    "sha256": "93ecea0fa640fd6650ede6209e9f51b2fbd8b5eaa5ec6e21feee81618cc5cfc3",
+    "lufs": -17.0,
+    "peak": -2.4
+   },
+   "steps": -3,
+   "lufs": -21.5,
+   "peak": -6.9,
+   "sha256": "a5e611dd2bf6a042698b2628be2511e15c0868744942e5bd7285e34206056fc1",
+   "frames": 14277,
+   "restores": false
+  },
+  "assets/listening-lab/test-2-part-1.mp3": {
+   "group": "listening-lab test-2",
+   "from": {
+    "sha256": "a8e1c52687c28d73b6100d2beb505d5268fa6f160447688e4db124154840f347",
+    "lufs": -18.0,
+    "peak": 1.3
+   },
+   "steps": -2,
+   "lufs": -21.0,
+   "peak": -1.7,
+   "sha256": "061aec4c5e21cc773344ca8bbe316a186b7f9d0f24b3fe91180a62723c1c1f18",
+   "frames": 10709,
+   "restores": true
+  },
+  "assets/listening-lab/test-2-part-2.mp3": {
+   "group": "listening-lab test-2",
+   "from": {
+    "sha256": "8c27056c2ce59e621f63051f579aa87233b585a65178ddb8bdd1013ece026178",
+    "lufs": -18.0,
+    "peak": 0.8
+   },
+   "steps": -2,
+   "lufs": -21.0,
+   "peak": -2.2,
+   "sha256": "2890ffec5f1079dd9c4409aecdc65b50e1d123b165b76abe9b9f5238455c6fb5",
+   "frames": 9121,
+   "restores": true
+  },
+  "assets/listening-lab/test-2-part-3.mp3": {
+   "group": "listening-lab test-2",
+   "from": {
+    "sha256": "f7b5b6a7dacf3de9e982fa860e31a61d892a716d7a7a83a765da3128589c4725",
+    "lufs": -17.5,
+    "peak": 0.7
+   },
+   "steps": -2,
+   "lufs": -20.5,
+   "peak": -2.3,
+   "sha256": "9e0376fdab03dae3e99398ffe65b270ccee9e055e87c7911b292a308f0aec390",
+   "frames": 10007,
+   "restores": true
+  },
+  "assets/listening-lab/test-2-part-4.mp3": {
+   "group": "listening-lab test-2",
+   "from": {
+    "sha256": "3805ec3d848ace11d77ed1043fb92d2a28873a0d465224c00a4980dddb707f47",
+    "lufs": -17.9,
+    "peak": 0.5
+   },
+   "steps": -2,
+   "lufs": -20.9,
+   "peak": -2.5,
+   "sha256": "74fbf515afba46389df3547d8ca041620415b97c3be4f57986e3f0a357499b1b",
+   "frames": 11813,
+   "restores": false
+  },
+  "assets/listening-lab/test-3-part-1.mp3": {
+   "group": "listening-lab test-3",
+   "from": {
+    "sha256": "6fbc5b1b8113c8207cff28d708b925a950029ae7fa13c677760bc0a46f3013c4",
+    "lufs": -17.0,
+    "peak": 1.0
+   },
+   "steps": -3,
+   "lufs": -21.5,
+   "peak": -3.5,
+   "sha256": "b40d3e7921db0249270e60f54cb6ecc30a54af85439b8ba79b6e20e17f278286",
+   "frames": 14312,
+   "restores": false
+  },
+  "assets/listening-lab/test-3-part-2.mp3": {
+   "group": "listening-lab test-3",
+   "from": {
+    "sha256": "c921e40855df58446211776c04bc3250788625fa137af260df9f3506c3c04d7b",
+    "lufs": -17.8,
+    "peak": 0.2
+   },
+   "steps": -2,
+   "lufs": -20.8,
+   "peak": -2.8,
+   "sha256": "85cfd02f5ac6afe1c6ea2e067b6292448648761d03a740b1c8748d53db6cebd0",
+   "frames": 16609,
+   "restores": false
+  },
+  "assets/listening-lab/test-3-part-3.mp3": {
+   "group": "listening-lab test-3",
+   "from": {
+    "sha256": "3e4eb11890de1f1c9dd8787c2885f3a3a41c4052a950e002620491b87d4dbfab",
+    "lufs": -18.8,
+    "peak": -0.0
+   },
+   "steps": -1,
+   "lufs": -20.3,
+   "peak": -1.5,
+   "sha256": "9ed0c695482b3aa8dc146dbe17bc72b33a89b9993908f71e2f1d4c96298d5107",
+   "frames": 15755,
+   "restores": false
+  },
+  "assets/listening-lab/test-3-part-4.mp3": {
+   "group": "listening-lab test-3",
+   "from": {
+    "sha256": "4544e2d2ed4a6eef1afb625bc250985c93abdf4f3944708ee103027c594873b0",
+    "lufs": -17.2,
+    "peak": 0.3
+   },
+   "steps": -3,
+   "lufs": -21.7,
+   "peak": -4.2,
+   "sha256": "1ffeb4beabba3e916b84dd00e415ffba2bc782a247eadd87cdee3e58b6a2b20f",
+   "frames": 13351,
+   "restores": false
+  },
+  "assets/listening-lab/test-4-part-1.mp3": {
+   "group": "listening-lab test-4",
+   "from": {
+    "sha256": "e32d434e6305f334ec2b2779947e84530d6f0fce9ba9cba3e89ae52399efeee7",
+    "lufs": -20.4,
+    "peak": 1.2
+   },
+   "steps": 0,
+   "lufs": -20.4,
+   "peak": 1.2,
+   "sha256": "e32d434e6305f334ec2b2779947e84530d6f0fce9ba9cba3e89ae52399efeee7"
+  },
+  "assets/listening-lab/test-4-part-2.mp3": {
+   "group": "listening-lab test-4",
+   "from": {
+    "sha256": "3168e934864452f78bd2b9ca4e9afe5a10f404f97ddb4debc8d3c8b28be62f49",
+    "lufs": -24.7,
+    "peak": -2.9
+   },
+   "steps": 1,
+   "lufs": -23.2,
+   "peak": -1.4,
+   "sha256": "4bdacf9f2607f2daeb322be43f874b6dd68dcab4c8364055c3722caf2fb443e6",
+   "frames": 17144,
+   "restores": true
+  },
+  "assets/listening-lab/test-4-part-3.mp3": {
+   "group": "listening-lab test-4",
+   "from": {
+    "sha256": "7c383df370bdbef7df41bbcb040cd619b0d9e6df60d628ede08e5f319a948fe1",
+    "lufs": -16.0,
+    "peak": 1.2
+   },
+   "steps": -3,
+   "lufs": -20.5,
+   "peak": -3.3,
+   "sha256": "1397f9c00eb5f6bf2017f0d60cfb1a5d2bafc5423dfe1214bd8c3c45f61fbe1f",
+   "frames": 19039,
+   "restores": false
+  },
+  "assets/listening-lab/test-4-part-4.mp3": {
+   "group": "listening-lab test-4",
+   "from": {
+    "sha256": "246fc300c7bc2e6ddd07738f4a08ec60fcbe23cfb82688f620effeb4f89a83f9",
+    "lufs": -19.7,
+    "peak": -0.4
+   },
+   "steps": -1,
+   "lufs": -21.2,
+   "peak": -1.9,
+   "sha256": "e950dae708b428c21bf48697d32c9460fe2753228d1ef77062c68fdb447839e6",
+   "frames": 9968,
+   "restores": false
+  },
+  "assets/listening-lab/test-5-part-1.mp3": {
+   "group": "listening-lab test-5",
+   "from": {
+    "sha256": "17b9645130e4b309bf88389a44c1656e9fcf2e124a953f483f40b3e290337777",
+    "lufs": -10.7,
+    "peak": 5.1
+   },
+   "steps": -7,
+   "lufs": -21.2,
+   "peak": -5.4,
+   "sha256": "629cdfaad3c28f68884a16b4c0e171a12787d19b52920e1a2dc11b44504b706d",
+   "frames": 20367,
+   "restores": false
+  },
+  "assets/listening-lab/test-5-part-2.mp3": {
+   "group": "listening-lab test-5",
+   "from": {
+    "sha256": "5bf5c45d0bb765b3990c81d7409e2f79a24ee0eafae0f10c4b6582e0d1b4ded4",
+    "lufs": -10.6,
+    "peak": 3.9
+   },
+   "steps": -7,
+   "lufs": -21.1,
+   "peak": -6.6,
+   "sha256": "0e71dda76837920fed815093e00f3584735aa927a457eac68ecdd44e8dde1a40",
+   "frames": 14228,
+   "restores": false
+  },
+  "assets/listening-lab/test-5-part-3.mp3": {
+   "group": "listening-lab test-5",
+   "from": {
+    "sha256": "7e33c929115cb74ef7bd4c78b8a2344edd20c646a7bf11629ce496da697f3a1c",
+    "lufs": -10.4,
+    "peak": 5.0
+   },
+   "steps": -7,
+   "lufs": -20.9,
+   "peak": -5.5,
+   "sha256": "6ef0af3007e259b7b0ace5eff7db24328638cd4de933f95c3df3d4907df9a856",
+   "frames": 18636,
+   "restores": false
+  },
+  "assets/listening-lab/test-5-part-4.mp3": {
+   "group": "listening-lab test-5",
+   "from": {
+    "sha256": "e57a5e915018b66ce9d47761514bd1f5f36a4e24443192848b04eafc3d05b182",
+    "lufs": -10.5,
+    "peak": 4.0
+   },
+   "steps": -7,
+   "lufs": -21.0,
+   "peak": -6.5,
+   "sha256": "f9af05d476c959f2d32bdf8a029a0fb96d6f9fe33b604500a0ab7f13042a5820",
+   "frames": 19489,
+   "restores": false
+  },
+  "assets/listening-lab/test-6-part-1.mp3": {
+   "group": "listening-lab test-6",
+   "from": {
+    "sha256": "c838eb13612bdf0d5bf1cb5b38ae5dede7099ec7331c665763f1ab5ce05d3735",
+    "lufs": -10.3,
+    "peak": 3.5
+   },
+   "steps": -7,
+   "lufs": -20.8,
+   "peak": -7.0,
+   "sha256": "42c7b5327b7f6310c48b9c04c32d6e185db80ccf22f7490a565c40ca6a0ba0f6",
+   "frames": 16422,
+   "restores": false
+  },
+  "assets/listening-lab/test-6-part-2.mp3": {
+   "group": "listening-lab test-6",
+   "from": {
+    "sha256": "69f85f95689b07ff88efcc1a0a15435ac1474d70f5e48985765c0b72cc1f9986",
+    "lufs": -12.9,
+    "peak": 3.0
+   },
+   "steps": -5,
+   "lufs": -20.4,
+   "peak": -4.5,
+   "sha256": "df77681386a7ab1430c33c89b7749a44ae45fc1d4d1bb8dcb8bacf0c8769b2ff",
+   "frames": 14985,
+   "restores": false
+  },
+  "assets/listening-lab/test-6-part-3.mp3": {
+   "group": "listening-lab test-6",
+   "from": {
+    "sha256": "25ce8b75b963cfb9489f85e89c441d321504f98b53c673e32906222262fa4efd",
+    "lufs": -10.7,
+    "peak": 2.8
+   },
+   "steps": -7,
+   "lufs": -21.2,
+   "peak": -7.7,
+   "sha256": "254659a12a54f0924be15dcd6f2972ef47b5b8fae9b75b786ac837965ebf48fa",
+   "frames": 18565,
+   "restores": false
+  },
+  "assets/listening-lab/test-6-part-4.mp3": {
+   "group": "listening-lab test-6",
+   "from": {
+    "sha256": "7eb443cd4fc4c6cfdeb89328709d4edf1038f06c01e76fb52eee0ee0f77811c6",
+    "lufs": -13.0,
+    "peak": 3.2
+   },
+   "steps": -5,
+   "lufs": -20.5,
+   "peak": -4.4,
+   "sha256": "dd2bdcbf294ef0d711d86321c2b20e934fcda5415813134bebcb0fff2b38c13f",
+   "frames": 15235,
+   "restores": false
+  },
+  "assets/listening-lab/test-7-part-1.mp3": {
+   "group": "listening-lab test-7",
+   "from": {
+    "sha256": "5a573c67f4e8bed093191aadc074324b6306387f0cf14554eca524c705e86bf0",
+    "lufs": -23.7,
+    "peak": -4.3
+   },
+   "steps": 2,
+   "lufs": -20.7,
+   "peak": -1.3,
+   "sha256": "6d89a811538fea556baee0c01ab3ca4d18587631a6b8804a4f8da14ee57e707f",
+   "frames": 18124,
+   "restores": true
+  },
+  "assets/listening-lab/test-7-part-2.mp3": {
+   "group": "listening-lab test-7",
+   "from": {
+    "sha256": "12096421f207decbb411eed684b8d604b2a692bb26790bb5d27d6b720ec64b4f",
+    "lufs": -25.7,
+    "peak": -8.5
+   },
+   "steps": 3,
+   "lufs": -21.2,
+   "peak": -4.0,
+   "sha256": "3d36d4246b47bbb5b5e22c36e4bcd6d3c1418f38a6948d39b139d5ea941d3aef",
+   "frames": 15807,
+   "restores": true
+  },
+  "assets/listening-lab/test-7-part-3.mp3": {
+   "group": "listening-lab test-7",
+   "from": {
+    "sha256": "cd70a2fdf959324c8e1fe5f63457cb7f33fd7cb8d11165961e3fa8f575e119c7",
+    "lufs": -26.3,
+    "peak": -8.1
+   },
+   "steps": 4,
+   "lufs": -20.3,
+   "peak": -2.1,
+   "sha256": "f42fd82d363c1d390a129eed4fc743eb9cfa4da3b5df84833e76a0e3ae86319a",
+   "frames": 17220,
+   "restores": true
+  },
+  "assets/listening-lab/test-7-part-4.mp3": {
+   "group": "listening-lab test-7",
+   "from": {
+    "sha256": "edafa754596594876490ebcccb8ce0cc6edafd8a5ce944ae03b1b1c129fa6e49",
+    "lufs": -23.2,
+    "peak": -2.9
+   },
+   "steps": 1,
+   "lufs": -21.7,
+   "peak": -1.4,
+   "sha256": "3ebbafeda0ba9c29678548316e12cde8b9407e9e0717f771874e6f6efcc08fcc",
+   "frames": 17902,
+   "restores": true
+  },
+  "assets/listening-lab/test-8-part-1.mp3": {
+   "group": "listening-lab test-8",
+   "from": {
+    "sha256": "fe97a8ba4825b0f2c4c25676ce4741db0bfd81f7ab99332f2a0319f4226e844f",
+    "lufs": -23.2,
+    "peak": -3.9
+   },
+   "steps": 1,
+   "lufs": -21.7,
+   "peak": -2.4,
+   "sha256": "8a612ec17bc6f6e7880f26f55fcf8ae15a71ecac8145167192392aed198f741c",
+   "frames": 18797,
+   "restores": true
+  },
+  "assets/listening-lab/test-8-part-2.mp3": {
+   "group": "listening-lab test-8",
+   "from": {
+    "sha256": "7486516d01fa15e4680bbd708bfc8f11f7230f7c69d68dcf7d5bd1eba8e16525",
+    "lufs": -23.1,
+    "peak": -7.1
+   },
+   "steps": 1,
+   "lufs": -21.6,
+   "peak": -5.6,
+   "sha256": "f8f07e7ff2ca7f75298df8c28a74ac38c1997b4681fc2de2b725d9867ba04241",
+   "frames": 18140,
+   "restores": true
+  },
+  "assets/listening-lab/test-8-part-3.mp3": {
+   "group": "listening-lab test-8",
+   "from": {
+    "sha256": "57e70be6bab1b03a15325633cf9ca6fb2741ba46219aa44f3d0ff00cd5c7b161",
+    "lufs": -24.2,
+    "peak": -7.7
+   },
+   "steps": 2,
+   "lufs": -21.2,
+   "peak": -4.7,
+   "sha256": "49c42210be53f15100270ca8a7a6de32f49157a466bea61238bf17d9a59a5fa1",
+   "frames": 17129,
+   "restores": true
+  },
+  "assets/listening-lab/test-8-part-4.mp3": {
+   "group": "listening-lab test-8",
+   "from": {
+    "sha256": "7277cb0168a12943964d51c98798442e41cba5e0dac4cfb9a6acc9020bfee927",
+    "lufs": -23.7,
+    "peak": -1.6
+   },
+   "steps": 0,
+   "lufs": -23.7,
+   "peak": -1.6,
+   "sha256": "7277cb0168a12943964d51c98798442e41cba5e0dac4cfb9a6acc9020bfee927"
+  },
+  "assets/listening-lab/test-9-part-1.mp3": {
+   "group": "listening-lab test-9",
+   "from": {
+    "sha256": "580c36b6c774da36c013efe8f66d9e2dd05ab86e18ed96f6c2ddbbf04ae16c53",
+    "lufs": -22.5,
+    "peak": -3.8
+   },
+   "steps": 1,
+   "lufs": -21.0,
+   "peak": -2.3,
+   "sha256": "a0f2b70481c0bcdab744662bc4d560c4affb7668ab8a1120cd5963a69e60835b",
+   "frames": 13540,
+   "restores": true
+  },
+  "assets/listening-lab/test-9-part-2.mp3": {
+   "group": "listening-lab test-9",
+   "from": {
+    "sha256": "995fdf43ff68d6b695a0024f3e711782c3e4a7e27839450ac6ab00981132f131",
+    "lufs": -26.1,
+    "peak": -6.0
+   },
+   "steps": 3,
+   "lufs": -21.6,
+   "peak": -1.5,
+   "sha256": "870a952c215bfe2aa96ecf4dda540b4cc3249aad8a216e7b82070b9f6418fbf0",
+   "frames": 17512,
+   "restores": true
+  },
+  "assets/listening-lab/test-9-part-3.mp3": {
+   "group": "listening-lab test-9",
+   "from": {
+    "sha256": "6c3f8dc8876efb42f62069b826c393920ddf0a05eb41b21dc91cda25524dc205",
+    "lufs": -24.1,
+    "peak": -5.0
+   },
+   "steps": 2,
+   "lufs": -21.1,
+   "peak": -2.0,
+   "sha256": "40b034a43a54fe3c6774e026f828a1dd8e409783c7cc5d17c11b5967c52901be",
+   "frames": 12057,
+   "restores": true
+  },
+  "assets/listening-lab/test-9-part-4.mp3": {
+   "group": "listening-lab test-9",
+   "from": {
+    "sha256": "a91e7f661874f0259f5109bd5ffc0c773f4424f100b38a39582e285939517c1b",
+    "lufs": -22.4,
+    "peak": -4.3
+   },
+   "steps": 1,
+   "lufs": -20.9,
+   "peak": -2.7,
+   "sha256": "4efb2cd6d98115827b48aaabf607992b84d4a7ce8e6c5bc6553c485ed412d305",
+   "frames": 15126,
+   "restores": true
+  },
+  "assets/listening-lab/test-10-part-1.mp3": {
+   "group": "listening-lab test-10",
+   "from": {
+    "sha256": "97a5bf310e625b161e9e6bd16370fbde947cc72636f3883b3eeb771eefc75205",
+    "lufs": -22.9,
+    "peak": -2.8
+   },
+   "steps": 1,
+   "lufs": -21.4,
+   "peak": -1.3,
+   "sha256": "cfd9dd12ad6f31594c13d87256b827d44124b15b8bde784ef495417b4406d746",
+   "frames": 16813,
+   "restores": true
+  },
+  "assets/listening-lab/test-10-part-2.mp3": {
+   "group": "listening-lab test-10",
+   "from": {
+    "sha256": "0ab15d6a0742f036564cc3adb18944fcd17578bc408c4af5fd35872e875790ea",
+    "lufs": -22.6,
+    "peak": -1.8
+   },
+   "steps": 0,
+   "lufs": -22.6,
+   "peak": -1.8,
+   "sha256": "0ab15d6a0742f036564cc3adb18944fcd17578bc408c4af5fd35872e875790ea"
+  },
+  "assets/listening-lab/test-10-part-3.mp3": {
+   "group": "listening-lab test-10",
+   "from": {
+    "sha256": "2548623ea62e5097a9f76a2da54593120ddd375a7138a2e1916e96512ad5e547",
+    "lufs": -21.5,
+    "peak": -2.2
+   },
+   "steps": 0,
+   "lufs": -21.5,
+   "peak": -2.2,
+   "sha256": "2548623ea62e5097a9f76a2da54593120ddd375a7138a2e1916e96512ad5e547"
+  },
+  "assets/listening-lab/test-10-part-4.mp3": {
+   "group": "listening-lab test-10",
+   "from": {
+    "sha256": "89b9fb882f3263b494f448fe3a02d1f7694b6d5734384b8bd5242b34b70fd760",
+    "lufs": -23.8,
+    "peak": -2.7
+   },
+   "steps": 1,
+   "lufs": -22.3,
+   "peak": -1.2,
+   "sha256": "9ca95072f80f622acddf4eaf2f5fdbf360536c79cb4186c737d4d33ddd17a536",
+   "frames": 13475,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-01-real-part-1.mp3": {
+   "group": "ielts-mock ielts-01-real",
+   "from": {
+    "sha256": "9cd5cf458897ac7fddebeaef6b6aa4963738985d6a94bc3716555f7f3c32e22c",
+    "lufs": -22.1,
+    "peak": 1.1
+   },
+   "steps": 0,
+   "lufs": -22.1,
+   "peak": 1.1,
+   "sha256": "9cd5cf458897ac7fddebeaef6b6aa4963738985d6a94bc3716555f7f3c32e22c"
+  },
+  "assets/ielts-real-audio/ielts-01-real-part-2.mp3": {
+   "group": "ielts-mock ielts-01-real",
+   "from": {
+    "sha256": "6b2b227aee2a01e46aa8ffac32738a3721689658e2b5f02ee039c25112086d12",
+    "lufs": -24.4,
+    "peak": -2.5
+   },
+   "steps": 1,
+   "lufs": -22.9,
+   "peak": -1.0,
+   "sha256": "eadcba8482af1453a5b46ef849079f14713548731302c2417bea35ce1cc26d51",
+   "frames": 11602,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-01-real-part-3.mp3": {
+   "group": "ielts-mock ielts-01-real",
+   "from": {
+    "sha256": "0797b28da6cc9c3de698d3b0a76849efb62dcd900d38dd85b87b5046a580a317",
+    "lufs": -22.0,
+    "peak": -2.5
+   },
+   "steps": 1,
+   "lufs": -20.5,
+   "peak": -1.0,
+   "sha256": "bb7c7d2057770fb613444f2e448613d26f2b73fa0109c2853ab58db931496756",
+   "frames": 16199,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-01-real-part-4.mp3": {
+   "group": "ielts-mock ielts-01-real",
+   "from": {
+    "sha256": "0ccb2ee957a7b43a8aa5b8bf5216ac033330022c7f1b9a8ba2ab7e233ab24907",
+    "lufs": -16.3,
+    "peak": 1.0
+   },
+   "steps": -3,
+   "lufs": -20.8,
+   "peak": -3.5,
+   "sha256": "808e287a11ce3548b042779365357baf17886735a84db0c19b4016b68c4994c7",
+   "frames": 19140,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-02-real-part-1.mp3": {
+   "group": "ielts-mock ielts-02-real",
+   "from": {
+    "sha256": "90c88db8c86c33cd1b0211da7a63ced5eeb95bf029c833fa981d639a0f9d7361",
+    "lufs": -18.2,
+    "peak": 2.1
+   },
+   "steps": -2,
+   "lufs": -21.2,
+   "peak": -0.9,
+   "sha256": "55bcf7025aa23d5c23aa639de9be792fa70db1c3055ccef1bfea6ecae8ccda28",
+   "frames": 19825,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-02-real-part-2.mp3": {
+   "group": "ielts-mock ielts-02-real",
+   "from": {
+    "sha256": "3765cf23d122a72274212da3882dfd8aa90b3ecfbd558a1aa655fd5eedb89b53",
+    "lufs": -18.5,
+    "peak": 2.3
+   },
+   "steps": -2,
+   "lufs": -21.5,
+   "peak": -0.7,
+   "sha256": "fac8b2f790caf1ed74ec8dcd70807c61e33f6855cf48c966b53d43e1b20db591",
+   "frames": 12612,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-02-real-part-3.mp3": {
+   "group": "ielts-mock ielts-02-real",
+   "from": {
+    "sha256": "6f479332f99687571fc561eabd1ea969060d109a7e059f7c64eaea984b18ae28",
+    "lufs": -21.0,
+    "peak": 0.6
+   },
+   "steps": 0,
+   "lufs": -21.0,
+   "peak": 0.6,
+   "sha256": "6f479332f99687571fc561eabd1ea969060d109a7e059f7c64eaea984b18ae28"
+  },
+  "assets/ielts-real-audio/ielts-02-real-part-4.mp3": {
+   "group": "ielts-mock ielts-02-real",
+   "from": {
+    "sha256": "bae097b1dfec6ccb08dde5e4e49b1c14fb34f0efca29c0d05bfe738c6cb0a9ac",
+    "lufs": -17.6,
+    "peak": 0.5
+   },
+   "steps": -2,
+   "lufs": -20.6,
+   "peak": -2.5,
+   "sha256": "919d15619aa1fb563b8d9108e9194fa24c9bd13e7f90dbd2a3cbc70205bdda46",
+   "frames": 12960,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-03-real-part-1.mp3": {
+   "group": "ielts-mock ielts-03-real",
+   "from": {
+    "sha256": "a4cd86adaa3859d0596a2797cefa810d3455b14a3fe78749928d14fe419a1b22",
+    "lufs": -19.1,
+    "peak": -0.5
+   },
+   "steps": -1,
+   "lufs": -20.6,
+   "peak": -2.0,
+   "sha256": "d739bd8035de94691fde5c3e912b094fb3a2c25806cb19b8fadbf9fbaed0a344",
+   "frames": 14064,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-03-real-part-2.mp3": {
+   "group": "ielts-mock ielts-03-real",
+   "from": {
+    "sha256": "93e072abea50ef5692875f4f32b5c11c23cdb7e56608d2173c968e9c9084ae4c",
+    "lufs": -18.3,
+    "peak": 0.5
+   },
+   "steps": -2,
+   "lufs": -21.3,
+   "peak": -2.5,
+   "sha256": "59c443b7d06c5b7ef2a2354d84ffc10f1182145401cc2b5aa7a7bf403561241c",
+   "frames": 14854,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-03-real-part-3.mp3": {
+   "group": "ielts-mock ielts-03-real",
+   "from": {
+    "sha256": "c55f8a1cede8b35d4255df2259e3dde06eaa54d17fa34dcaaad439fd6ad4be4b",
+    "lufs": -20.1,
+    "peak": 0.1
+   },
+   "steps": -1,
+   "lufs": -21.6,
+   "peak": -1.4,
+   "sha256": "f0cce2f71d319c2c6fd6c87c7abf0c58f75084f0296e5138084104442160717d",
+   "frames": 20532,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-03-real-part-4.mp3": {
+   "group": "ielts-mock ielts-03-real",
+   "from": {
+    "sha256": "3b27a3f4520450a130675c4eaf08c3ad2baa31a515131386aff5c0140f67d65a",
+    "lufs": -15.6,
+    "peak": 0.0
+   },
+   "steps": -4,
+   "lufs": -21.6,
+   "peak": -6.0,
+   "sha256": "d445e6389ae323645bbcf47b111de6f125252a944636784ab2710542cd6dfeeb",
+   "frames": 19990,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-04-real-part-1.mp3": {
+   "group": "ielts-mock ielts-04-real",
+   "from": {
+    "sha256": "e5cad6524d14882a77a45f85501825ab4c1acb25da8f367a15b70e84d696cdfc",
+    "lufs": -15.1,
+    "peak": 1.8
+   },
+   "steps": -4,
+   "lufs": -21.1,
+   "peak": -4.2,
+   "sha256": "94aed51dd85fc28f48be3ca8f8870e14437061997f9ab5d9d17eb4d529de26a3",
+   "frames": 12673,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-04-real-part-2.mp3": {
+   "group": "ielts-mock ielts-04-real",
+   "from": {
+    "sha256": "a113decc4fe53b83985b56ecb7d5213fbf69ff8f266f7592f06a3496671ea25b",
+    "lufs": -10.9,
+    "peak": 4.9
+   },
+   "steps": -7,
+   "lufs": -21.4,
+   "peak": -5.7,
+   "sha256": "ac6d816d2c93613b98fa672d9259b2cd5434f5ec518639da2d0583d8e736983c",
+   "frames": 19473,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-04-real-part-3.mp3": {
+   "group": "ielts-mock ielts-04-real",
+   "from": {
+    "sha256": "688c9cde7c33551d350b45012fc507fd3e0fdfeabf88403e9ee548f74f24b1bd",
+    "lufs": -13.3,
+    "peak": 2.7
+   },
+   "steps": -5,
+   "lufs": -20.8,
+   "peak": -4.9,
+   "sha256": "1654c1af29234fd1eff2fa1ba5161da2f0647a2b9fc1e654468657cd19283a9a",
+   "frames": 14755,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-04-real-part-4.mp3": {
+   "group": "ielts-mock ielts-04-real",
+   "from": {
+    "sha256": "5457b8c0516049b9c3fdb3083f3d4b0ac709355d53976e2bb8ae02d63c1b54c3",
+    "lufs": -12.7,
+    "peak": 2.3
+   },
+   "steps": -6,
+   "lufs": -21.7,
+   "peak": -6.7,
+   "sha256": "3e61b0951057250a272fc2adeee54bba1392ec0335451c5743a46034e6aa6431",
+   "frames": 13329,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-05-real-part-1.mp3": {
+   "group": "ielts-mock ielts-05-real",
+   "from": {
+    "sha256": "404ceca8d652cee69dd19de8113d38ce6f96465c9b23e2e895486fcfb674fb53",
+    "lufs": -19.0,
+    "peak": 1.5
+   },
+   "steps": -1,
+   "lufs": -20.5,
+   "peak": -0.0,
+   "sha256": "def1bdcda0229191bc24850e541df67fd9594118ee2c6b75625c418eb4ee8e8c",
+   "frames": 15508,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-05-real-part-2.mp3": {
+   "group": "ielts-mock ielts-05-real",
+   "from": {
+    "sha256": "34ab45cbfa10adcd716b302e21f6cd2bf6bf316c589f73d13ecf0bdb8601ba61",
+    "lufs": -20.2,
+    "peak": -1.7
+   },
+   "steps": -1,
+   "lufs": -21.7,
+   "peak": -3.2,
+   "sha256": "f2e37ac161c67724231e70222f9c861e4a4fd548ac7be5a8c2830854434db700",
+   "frames": 19168,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-05-real-part-3.mp3": {
+   "group": "ielts-mock ielts-05-real",
+   "from": {
+    "sha256": "743f6f633ec5971f3163e20852a5bcce04b0ed09d1a62edf909115f0bc2d5d87",
+    "lufs": -21.2,
+    "peak": 0.9
+   },
+   "steps": 0,
+   "lufs": -21.2,
+   "peak": 0.9,
+   "sha256": "743f6f633ec5971f3163e20852a5bcce04b0ed09d1a62edf909115f0bc2d5d87"
+  },
+  "assets/ielts-real-audio/ielts-05-real-part-4.mp3": {
+   "group": "ielts-mock ielts-05-real",
+   "from": {
+    "sha256": "cdd60f7bc29142544e79ad1155f0d4039d3b3234ea9c97e129b85ed7567bada7",
+    "lufs": -20.9,
+    "peak": -2.2
+   },
+   "steps": 0,
+   "lufs": -20.9,
+   "peak": -2.2,
+   "sha256": "cdd60f7bc29142544e79ad1155f0d4039d3b3234ea9c97e129b85ed7567bada7"
+  },
+  "assets/ielts-real-audio/ielts-06-real-part-1.mp3": {
+   "group": "ielts-mock ielts-06-real",
+   "from": {
+    "sha256": "1c48f33604e2c025798a76766f5f5de72bb08c01a409a92a8bca3226fc2bf9d7",
+    "lufs": -23.3,
+    "peak": -6.2
+   },
+   "steps": 2,
+   "lufs": -20.3,
+   "peak": -3.2,
+   "sha256": "9fdf9a3959da56bc8feb239da8b2ab04899824acaafa738552780658fdffbaca",
+   "frames": 14149,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-06-real-part-2.mp3": {
+   "group": "ielts-mock ielts-06-real",
+   "from": {
+    "sha256": "9e43be78dbcd69b42b40804ab4da28be91d46bd33f50823ab4681a7011d14997",
+    "lufs": -22.2,
+    "peak": -6.5
+   },
+   "steps": 1,
+   "lufs": -20.7,
+   "peak": -5.0,
+   "sha256": "0855dfe29233358772a853dfdf475fcb3c40b92a1d7b7bfe8464f7d9116f838f",
+   "frames": 17617,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-06-real-part-3.mp3": {
+   "group": "ielts-mock ielts-06-real",
+   "from": {
+    "sha256": "8172249b4d959ed577e8c14aaf8d480aedc4731b6d6ec7afc720a700d544a1de",
+    "lufs": -22.8,
+    "peak": -6.9
+   },
+   "steps": 1,
+   "lufs": -21.3,
+   "peak": -5.4,
+   "sha256": "04145b368ab4b0cf6ba3d1ad52d827b12899aeb98d3837122301603c296d0f7c",
+   "frames": 16302,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-06-real-part-4.mp3": {
+   "group": "ielts-mock ielts-06-real",
+   "from": {
+    "sha256": "973b36bbbde88d0e8bc662bb7e8a6b8e092ebdc5e48ecb55e5f2dc77a9a840a7",
+    "lufs": -22.4,
+    "peak": -6.5
+   },
+   "steps": 1,
+   "lufs": -20.9,
+   "peak": -5.0,
+   "sha256": "37f749311ee544534ea8db055cf2f0b9469c9e931c842a179a9c67b9fa8d7388",
+   "frames": 20051,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-07-real-part-1.mp3": {
+   "group": "ielts-mock ielts-07-real",
+   "from": {
+    "sha256": "e24c7438e256d544a33d090087ff3bbcdf47ce639c9b5322dab14c8e46a59316",
+    "lufs": -22.7,
+    "peak": -5.2
+   },
+   "steps": 1,
+   "lufs": -21.2,
+   "peak": -3.7,
+   "sha256": "4ae293dc18a0625e2d9ca4aff12419b341b8e7ad578fa583354b93f182d4547c",
+   "frames": 14367,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-07-real-part-2.mp3": {
+   "group": "ielts-mock ielts-07-real",
+   "from": {
+    "sha256": "2a7038917a84b4165799d3bf6f6868e7601a6846956f9cc4cc805925a801dbd5",
+    "lufs": -21.4,
+    "peak": -4.1
+   },
+   "steps": 0,
+   "lufs": -21.4,
+   "peak": -4.1,
+   "sha256": "2a7038917a84b4165799d3bf6f6868e7601a6846956f9cc4cc805925a801dbd5"
+  },
+  "assets/ielts-real-audio/ielts-07-real-part-3.mp3": {
+   "group": "ielts-mock ielts-07-real",
+   "from": {
+    "sha256": "ffe5d230adc9f67bceaa025aa741e17cf20de1d57e78cabeeddb1f4af565cb42",
+    "lufs": -22.2,
+    "peak": -3.2
+   },
+   "steps": 1,
+   "lufs": -20.7,
+   "peak": -1.7,
+   "sha256": "fb7329da7de2142f02d553a5fa60885ac0d1d8fa4c6b1104ba30cb26d747ccc1",
+   "frames": 12941,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-07-real-part-4.mp3": {
+   "group": "ielts-mock ielts-07-real",
+   "from": {
+    "sha256": "10dbfaff97d8c4ca01b5e024579999a0e0fff5271686cde413bf60a44e7aea3d",
+    "lufs": -22.2,
+    "peak": -4.7
+   },
+   "steps": 1,
+   "lufs": -20.7,
+   "peak": -3.2,
+   "sha256": "26aa4f649170955d00d5c01debefac3c713203ab6bf81876bc4c439898a70a81",
+   "frames": 18424,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-08-real-part-1.mp3": {
+   "group": "ielts-mock ielts-08-real",
+   "from": {
+    "sha256": "9c117edd916a66ec47983f49cb255013126e4d836c8ca4e8f9a2ad00cfe0dd2f",
+    "lufs": -18.2,
+    "peak": 0.3
+   },
+   "steps": -2,
+   "lufs": -21.2,
+   "peak": -2.7,
+   "sha256": "cd1053b35691dd63b7eaf30692c0ae9df482d06b107162f7766a5163daaf8645",
+   "frames": 15519,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-08-real-part-2.mp3": {
+   "group": "ielts-mock ielts-08-real",
+   "from": {
+    "sha256": "7f2b8831c18bc939f319812565d604cdda5ec86327b3c3d86bb4a456ed6f56bd",
+    "lufs": -16.5,
+    "peak": 0.5
+   },
+   "steps": -3,
+   "lufs": -21.0,
+   "peak": -4.0,
+   "sha256": "65292638dbbb0ad027be61b4bd5869c0f4a43f0599e7942f582633cd4e8162d4",
+   "frames": 15013,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-08-real-part-3.mp3": {
+   "group": "ielts-mock ielts-08-real",
+   "from": {
+    "sha256": "20ce7ab79941419afbfe686b57f05f7be069b7516e9670ef1de480d66730b854",
+    "lufs": -17.9,
+    "peak": 0.1
+   },
+   "steps": -2,
+   "lufs": -20.9,
+   "peak": -2.9,
+   "sha256": "86615b6d5fada8fae3f8f286c42875aec01c0f82f7e36ab187ab5ac7c8cb556b",
+   "frames": 19262,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-08-real-part-4.mp3": {
+   "group": "ielts-mock ielts-08-real",
+   "from": {
+    "sha256": "7989c32fd4d5a9c5e94d6ac5eac34cb834de9319bddb0903ae29cedeff19cb85",
+    "lufs": -18.9,
+    "peak": 0.1
+   },
+   "steps": -1,
+   "lufs": -20.4,
+   "peak": -1.4,
+   "sha256": "541e4cfc17ff32dc36eb6d1d6651a50de6183cb126966bbf6df1bf6a09cadd53",
+   "frames": 17029,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-09-real-part-1.mp3": {
+   "group": "ielts-mock ielts-09-real",
+   "from": {
+    "sha256": "163ff54653326092a2936de7ea8e1a08e897965671420f137b1a1c52d3fc3850",
+    "lufs": -22.6,
+    "peak": 1.5
+   },
+   "steps": 0,
+   "lufs": -22.6,
+   "peak": 1.5,
+   "sha256": "163ff54653326092a2936de7ea8e1a08e897965671420f137b1a1c52d3fc3850"
+  },
+  "assets/ielts-real-audio/ielts-09-real-part-2.mp3": {
+   "group": "ielts-mock ielts-09-real",
+   "from": {
+    "sha256": "1d1eaab2d1b59e368fe6303dc4e8ffe920e1f97e19d8e3f15bcf2330f9fc0fa3",
+    "lufs": -18.8,
+    "peak": 0.8
+   },
+   "steps": -1,
+   "lufs": -20.3,
+   "peak": -0.7,
+   "sha256": "578fdf598633276cf7789b8c1fd2c0543d524ffa58866cc9854619eee5b6af5b",
+   "frames": 18703,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-09-real-part-3.mp3": {
+   "group": "ielts-mock ielts-09-real",
+   "from": {
+    "sha256": "ae86d395321c29d30da05e7a5cfac899856267c5d310d40a44fd21c3be179724",
+    "lufs": -20.4,
+    "peak": 0.5
+   },
+   "steps": 0,
+   "lufs": -20.4,
+   "peak": 0.5,
+   "sha256": "ae86d395321c29d30da05e7a5cfac899856267c5d310d40a44fd21c3be179724"
+  },
+  "assets/ielts-real-audio/ielts-09-real-part-4.mp3": {
+   "group": "ielts-mock ielts-09-real",
+   "from": {
+    "sha256": "2ba99abe6a82ba4bfceb1469ccf021333958b8efb88809ec29ad6fea692f0e20",
+    "lufs": -18.1,
+    "peak": 1.1
+   },
+   "steps": -2,
+   "lufs": -21.1,
+   "peak": -1.9,
+   "sha256": "633d207f27032ff4fbb6f87146c517ca0c2a80aeedebe1bcc088aabcae85ef0b",
+   "frames": 14199,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-10-real-part-1.mp3": {
+   "group": "ielts-mock ielts-10-real",
+   "from": {
+    "sha256": "9b89c1ab0da04beb41996172fdc7e5a15086b7c9b3736e6bc3e0cb4e3987c715",
+    "lufs": -19.3,
+    "peak": 1.7
+   },
+   "steps": -1,
+   "lufs": -20.8,
+   "peak": 0.2,
+   "sha256": "05ded26c1c34c6bc12852e3ed106b8a869a2e4ffe605646b8c80ee46e4cc2133",
+   "frames": 16209,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-10-real-part-2.mp3": {
+   "group": "ielts-mock ielts-10-real",
+   "from": {
+    "sha256": "1dd2edd2f194d77f5a95bd2ffc3bb5778451225a979eac74bb3045179a5533df",
+    "lufs": -20.6,
+    "peak": -0.4
+   },
+   "steps": 0,
+   "lufs": -20.6,
+   "peak": -0.4,
+   "sha256": "1dd2edd2f194d77f5a95bd2ffc3bb5778451225a979eac74bb3045179a5533df"
+  },
+  "assets/ielts-real-audio/ielts-10-real-part-3.mp3": {
+   "group": "ielts-mock ielts-10-real",
+   "from": {
+    "sha256": "346a2dd7f19fb03545dad04993b310baa2b011dcb301ed067c920927b1440acb",
+    "lufs": -19.1,
+    "peak": 1.5
+   },
+   "steps": -1,
+   "lufs": -20.6,
+   "peak": -0.0,
+   "sha256": "18575d60696876212333551cd0f8d6f109b64970f3fc51827d1cad8fc6719a13",
+   "frames": 17154,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-10-real-part-4.mp3": {
+   "group": "ielts-mock ielts-10-real",
+   "from": {
+    "sha256": "c2c0d850a0dfaff33f575549dee179ac3e8f9d70f0b80cf334c7beb800c15487",
+    "lufs": -19.0,
+    "peak": 0.8
+   },
+   "steps": -1,
+   "lufs": -20.5,
+   "peak": -0.7,
+   "sha256": "aa34f9a6f161ddfbb7504c70295424e3bb16c34f29b41feb30fc1e521b85e79b",
+   "frames": 15211,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-11-real-part-1.mp3": {
+   "group": "ielts-mock ielts-11-real",
+   "from": {
+    "sha256": "32430a9c982e700389ed4dc27069363bbf236cd9b1cb6aa318a8f914ffe3cc58",
+    "lufs": -17.4,
+    "peak": 0.0
+   },
+   "steps": -2,
+   "lufs": -20.4,
+   "peak": -3.0,
+   "sha256": "0c16474808506f05293c71a2f25b4206bfc2528bf77db0f9630397770ad73a1d",
+   "frames": 20932,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-11-real-part-2.mp3": {
+   "group": "ielts-mock ielts-11-real",
+   "from": {
+    "sha256": "e738e384a917bec6c320fcf59aaf74781d5f8a7dfa5fa54b6de07d91f1e425dc",
+    "lufs": -18.0,
+    "peak": 0.5
+   },
+   "steps": -2,
+   "lufs": -21.0,
+   "peak": -2.5,
+   "sha256": "4a203452441068e3e5564811d864142512cee6bab09417b9a672e7049865e86b",
+   "frames": 16044,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-11-real-part-3.mp3": {
+   "group": "ielts-mock ielts-11-real",
+   "from": {
+    "sha256": "5904f73800ea08b61e99e619821d56d42bab81acc1eadff46338edc70fb4854d",
+    "lufs": -18.2,
+    "peak": 0.4
+   },
+   "steps": -2,
+   "lufs": -21.2,
+   "peak": -2.6,
+   "sha256": "2646fc746ff339c1b10df6bb379877d01575c680c65b0645649570f54da8f76e",
+   "frames": 14587,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-11-real-part-4.mp3": {
+   "group": "ielts-mock ielts-11-real",
+   "from": {
+    "sha256": "138b93346ea23910d2326db2a8d884d2340ba995d47adb0690c30c98c9cbbd02",
+    "lufs": -16.9,
+    "peak": -0.4
+   },
+   "steps": -3,
+   "lufs": -21.4,
+   "peak": -4.9,
+   "sha256": "ef933026339708d0f1a98dbca7d6dc8e0782a6ee94d2c9976d8b4eacb25cdf2f",
+   "frames": 18116,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-12-real-part-1.mp3": {
+   "group": "ielts-mock ielts-12-real",
+   "from": {
+    "sha256": "5c55bae36ea30d6ad5f8d7971c44349cb32d36878702d98f9bf1a7c6afe82791",
+    "lufs": -17.9,
+    "peak": 1.1
+   },
+   "steps": -2,
+   "lufs": -20.9,
+   "peak": -2.0,
+   "sha256": "0152e3450a884f2bb324302d1c6d710da69852739a559c6c1ab2c559984d5b33",
+   "frames": 14969,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-12-real-part-2.mp3": {
+   "group": "ielts-mock ielts-12-real",
+   "from": {
+    "sha256": "b0ee92ef994f9aa22a44891dd19c7faea0112636b7486a8630304a90d7ad7ba4",
+    "lufs": -19.9,
+    "peak": 0.3
+   },
+   "steps": -1,
+   "lufs": -21.4,
+   "peak": -1.2,
+   "sha256": "43dfdf61b9dfeaf792a2a2e1dbeae923a723a655c62b704b04fa7313244ab9b3",
+   "frames": 14384,
+   "restores": true
+  },
+  "assets/ielts-real-audio/ielts-12-real-part-3.mp3": {
+   "group": "ielts-mock ielts-12-real",
+   "from": {
+    "sha256": "87e890c2c283804a1bd8dbac70afd957202601e050b3847a21f954b410994976",
+    "lufs": -18.7,
+    "peak": 1.1
+   },
+   "steps": -2,
+   "lufs": -21.7,
+   "peak": -2.0,
+   "sha256": "0886f413cffcd4f7425254ad92b43a3a7df6c2700ffb51c9ae982c993da7ee09",
+   "frames": 16682,
+   "restores": false
+  },
+  "assets/ielts-real-audio/ielts-12-real-part-4.mp3": {
+   "group": "ielts-mock ielts-12-real",
+   "from": {
+    "sha256": "821a283a73c11319c29a0bf66a177ebf9bd4f55290d081649c268d01f917e00c",
+    "lufs": -17.7,
+    "peak": -0.8
+   },
+   "steps": -2,
+   "lufs": -20.7,
+   "peak": -3.8,
+   "sha256": "b0d0e7e16994b4245bd7a7b82b65775c1ef5cc5d4383828c8d8d6672392bfbb4",
+   "frames": 20397,
+   "restores": false
+  },
+  "assets/free-audio/jlpt-n5-free-part-1.mp3": {
+   "group": "free jlpt-n5-free",
+   "from": {
+    "sha256": "ad5cfba8d7da905e307e117545893f789f5d1b7d505fa2b3ce65f7bcd26efe77",
+    "lufs": -23.7,
+    "peak": -1.3
+   },
+   "steps": 0,
+   "lufs": -23.7,
+   "peak": -1.3,
+   "sha256": "ad5cfba8d7da905e307e117545893f789f5d1b7d505fa2b3ce65f7bcd26efe77"
+  },
+  "assets/free-audio/jlpt-n5-free-part-2.mp3": {
+   "group": "free jlpt-n5-free",
+   "from": {
+    "sha256": "d66ec6243fdab753b3d84f805da3383a056442039760ef7710105827f67c5ca5",
+    "lufs": -23.0,
+    "peak": -1.5
+   },
+   "steps": 0,
+   "lufs": -23.0,
+   "peak": -1.5,
+   "sha256": "d66ec6243fdab753b3d84f805da3383a056442039760ef7710105827f67c5ca5"
+  },
+  "assets/free-audio/jlpt-n5-free-part-3.mp3": {
+   "group": "free jlpt-n5-free",
+   "from": {
+    "sha256": "6f6663cf3c6ccd8cdd40b4d9800af72bb91a88b757d7df0fbea8104c2f70248f",
+    "lufs": -16.5,
+    "peak": -1.5
+   },
+   "steps": -4,
+   "lufs": -22.5,
+   "peak": -7.5,
+   "sha256": "ce0f427d2663ea38be9f74dfc2b07dfd4a705e06285ab0d83ef2d08bdeb14727",
+   "frames": 2594,
+   "restores": true
+  },
+  "assets/free-audio/jlpt-n5-free-part-4.mp3": {
+   "group": "free jlpt-n5-free",
+   "from": {
+    "sha256": "0626a2e28ec8dd2973cbd7ef9d09be71abed846987e29fd1691af7c34ce282d3",
+    "lufs": -22.0,
+    "peak": -1.4
+   },
+   "steps": 0,
+   "lufs": -22.0,
+   "peak": -1.4,
+   "sha256": "0626a2e28ec8dd2973cbd7ef9d09be71abed846987e29fd1691af7c34ce282d3"
+  },
+  "assets/free-audio/jlpt-n4-free-part-1.mp3": {
+   "group": "free jlpt-n4-free",
+   "from": {
+    "sha256": "d7e9145b8759bd3f491ac20280cb384ca27a11136d214a04b87411dff7175078",
+    "lufs": -23.0,
+    "peak": -1.8
+   },
+   "steps": 0,
+   "lufs": -23.0,
+   "peak": -1.8,
+   "sha256": "d7e9145b8759bd3f491ac20280cb384ca27a11136d214a04b87411dff7175078"
+  },
+  "assets/free-audio/jlpt-n4-free-part-2.mp3": {
+   "group": "free jlpt-n4-free",
+   "from": {
+    "sha256": "b655a06eaf90c7d07612e0e58c10907915358e9898b6654cf9da6ec5f1e48301",
+    "lufs": -22.6,
+    "peak": -1.5
+   },
+   "steps": 0,
+   "lufs": -22.6,
+   "peak": -1.5,
+   "sha256": "b655a06eaf90c7d07612e0e58c10907915358e9898b6654cf9da6ec5f1e48301"
+  },
+  "assets/free-audio/jlpt-n4-free-part-3.mp3": {
+   "group": "free jlpt-n4-free",
+   "from": {
+    "sha256": "07173939acd7ee9ba71d7e81fbba1247750e1b3ffa1e89e52a6174562987b424",
+    "lufs": -16.6,
+    "peak": -1.3
+   },
+   "steps": -4,
+   "lufs": -22.6,
+   "peak": -7.4,
+   "sha256": "b08dca32516b92d7884b4cb0e4750cb3dce27ea372d3158d60d33e7b9d0db807",
+   "frames": 2529,
+   "restores": true
+  },
+  "assets/free-audio/jlpt-n4-free-part-4.mp3": {
+   "group": "free jlpt-n4-free",
+   "from": {
+    "sha256": "4fe0555c9793ed250af44b8f77eb4ee76003af4af5623072275bd70d1c80ff2a",
+    "lufs": -21.0,
+    "peak": -1.6
+   },
+   "steps": -1,
+   "lufs": -22.5,
+   "peak": -3.1,
+   "sha256": "d4853b419b279ba736a1a4b89d1331aba22e5b4362c4d0931d8e55e5cb3e5254",
+   "frames": 3800,
+   "restores": false
+  }
+ }
+}

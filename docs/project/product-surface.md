@@ -57,7 +57,24 @@ tests, the student's Speaking recordings on a result, and the start page's sound
 player pauses the other; a browser recording with no stored length shows the time only; in a narrow column the tools wrap.
 Recordings that play once on the exam's clock stay locked: timed sittings (`LockedListeningPlayer`, already this bar) and
 exam mode of the Workshop tests (`LockedBar`: the same bar as a display, no pause, seek, back or speed). The TOEFL timed
-sitting shows no player, as before. `tests/audio-player.test.mjs` fails if a page uses `<audio controls>` again.
+sitting shows no player, as before. `tests/audio-player.test.mjs` fails if a page uses `<audio controls>` again. A player
+that is handed another recording (the four parts of IELTS practice) starts clean: time, bar and button (2026-12-07).
+A locked recording can still be paused from outside the page (a keyboard's play/pause key, a headset button, earbuds
+taken out). Every locked player then offers the way back (`pausedEarly` in `audio-player-view.ts`, 2026-12-07): timed
+sittings their reconnect button, which carries on from the clock; exam mode of the Workshop tests «Үргэлжлүүлэх», from
+where it stopped; the Listening Lab's exam mode its play button, to carry on only. None of them gained a pause control.
+
+### Recording levels (2026-12-07)
+
+The owner's recorded IELTS Listening files came at very different levels (−26 to −10 LUFS, up to 8.7 units between two
+parts of one test). `scripts/audio/level-recordings.py` brought the 40 Listening Lab and 48 IELTS mock files to about
+−21 LUFS, where the synthetic recordings sit, and Part 3 of the free JLPT N5 and N4 mocks to their other parts' level.
+It changes only the gain field of each MP3 frame (1.5 dB steps), so nothing is re-encoded: length, size and timings stay,
+and a quiet file is raised only as far as its peak allows. `plan` prints what would change, `apply` changes the files,
+checks each by decoding it and writes `scripts/audio/recording-levels.json` (level before and after, steps, both hashes)
+plus the new hashes in the Listening Lab tests and `assets/free-audio/manifest.json`. A recording that is added or
+replaced fails `tests/recording-levels.test.mjs` until `apply` has been run again (it only touches files that are not in
+the record with their hash). The sources in `MockExmps/` are not changed.
 
 The mathematics tutor is offered when reviewing a submitted SAT Math mock; it is sent the question's figure in words
 (its alt text) and the answer choices. Every mock also has

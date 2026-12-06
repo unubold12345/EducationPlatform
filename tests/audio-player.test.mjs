@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 
-const { playerView, clock, PLAYER_SPEEDS } = await import("../src/components/audio-player-view.ts");
+const { playerView, clock, PLAYER_SPEEDS, pausedEarly } = await import("../src/components/audio-player-view.ts");
 const text = path => readFileSync(new URL(path, import.meta.url), "utf8");
 function sources(dir) {
   return readdirSync(new URL(dir, import.meta.url), { withFileTypes: true }).flatMap(entry =>
@@ -83,4 +83,26 @@ test("the once-only player of exam mode shows the same bar and still takes no in
     const source = text(file), once = source.slice(source.indexOf("function OncePlayer"));
     assert.match(once.slice(0, once.indexOf("\n}\n")), /<LockedBar\b/, file);
   }
+});
+
+// A locked recording can be paused from outside the page: a keyboard's play/pause key, a headset button, earbuds taken
+// out. Without a way back it stayed silent while the clock ran (found 2026-12-07 with a pause sent by script).
+test("a recording paused before its end is told apart from one that finished", () => {
+  assert.equal(pausedEarly({ paused: true, ended: false, currentTime: 12, duration: 60 }), true);
+  assert.equal(pausedEarly({ paused: true, ended: false, currentTime: 3, duration: NaN }), true, "length not known yet");
+  assert.equal(pausedEarly({ paused: true, ended: true, currentTime: 60, duration: 60 }), false, "it ended");
+  assert.equal(pausedEarly({ paused: true, ended: false, currentTime: 59.9, duration: 60 }), false, "the pause that comes with the end");
+  assert.equal(pausedEarly({ paused: false, ended: false, currentTime: 12, duration: 60 }), false, "still playing");
+});
+
+test("every locked player offers a way back after such a pause", () => {
+  const sitting = text("../src/modules/exams/listening-section.tsx"), locked = sitting.slice(sitting.indexOf("export function LockedListeningPlayer"));
+  assert.match(locked.slice(0, locked.indexOf("\n}\n")), /onPause=\{[^}]*pausedEarly\([^}]*setBlocked\(true\)/);
+  const toefl = text("../src/modules/exams/toefl/section.tsx"), clip = toefl.slice(toefl.indexOf("function ClipPlayer"));
+  assert.match(clip.slice(0, clip.indexOf("\n}\n")), /onPause=\{[^}]*pausedEarly\([^}]*setBlocked\(true\)/);
+  for (const file of ["../src/modules/jlpt-tests/test-runner.tsx", "../src/modules/hsk-tests/test-runner.tsx", "../src/modules/topik-tests/test-runner.tsx", "../src/modules/toefl-listening/test-runner.tsx"]) {
+    const source = text(file), once = source.slice(source.indexOf("function OncePlayer"));
+    assert.match(once.slice(0, once.indexOf("\n}\n")), /onPause=\{[^}]*pausedEarly\([^}]*"blocked"/, file);
+  }
+  assert.match(text("../src/modules/listening-lab/client.tsx"), /pausedEarly\(/);
 });

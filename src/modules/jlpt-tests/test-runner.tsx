@@ -15,6 +15,7 @@ import frame from "@/modules/reading-lab/toefl-test.module.css";
 import player from "@/modules/toefl-listening/test.module.css";
 import { Icon } from "@/modules/workspace/icons";
 import { LockedBar, QuestionPlayer } from "@/components/audio-player";
+import { pausedEarly } from "@/components/audio-player-view";
 import type { GroupType, JlptTestState, PublicJlptTest, PublicQuestion, PublicSet, ScriptLine, TestAnswers, TestItemResult } from "./tests";
 import styles from "./test.module.css";
 
@@ -364,11 +365,14 @@ function OncePlayer({ src, seconds, heard, onHeard, startAt = 0, onProgress }: {
       if (startAt > 0 && element.currentTime < startAt && startAt < (element.duration || Infinity) - 0.5) element.currentTime = startAt;
       void play();
     }}
-      onTimeUpdate={event => { const time = event.currentTarget.currentTime; setAt(time); if (time - saved.current >= 2) { saved.current = time; onProgress?.(time); } }} onEnded={() => done.current()} onError={() => setPhase("failed")} aria-label="Бичлэг" />
+      onTimeUpdate={event => { const time = event.currentTarget.currentTime; setAt(time); if (time - saved.current >= 2) { saved.current = time; onProgress?.(time); } }} onEnded={() => done.current()} onError={() => setPhase("failed")}
+      // Paused from outside the page (a media key, a headset button): the button below carries on from where it stopped.
+      onPause={event => { if (event.currentTarget === audio.current && pausedEarly(event.currentTarget)) setPhase(current => current === "playing" ? "blocked" : current); }}
+      onPlay={() => setPhase(current => current === "blocked" ? "playing" : current)} aria-label="Бичлэг" />
     {phase === "failed" ? <div className={player.playerRow} role="alert"><span>Бичлэгийг ачаалж чадсангүй.</span>
       <button type="button" className={frame.secondary} onClick={() => { setPhase("loading"); setAt(0); setTries(tries + 1); }}>Дахин оролдох</button>
       {tries > 0 ? <button type="button" className={frame.linkButton} onClick={() => done.current()}>Бичлэггүйгээр үргэлжлүүлэх</button> : null}</div>
-      : phase === "blocked" ? <div className={player.playerRow}><span>Бичлэг нэг удаа тоглоно.</span><button type="button" className={frame.primary} onClick={() => void play()} data-play="">Бичлэгийг эхлүүлэх</button></div>
+      : phase === "blocked" ? <div className={player.playerRow}><span>{at > 0.5 ? "Бичлэг түр зогслоо." : "Бичлэг нэг удаа тоглоно."}</span><button type="button" className={frame.primary} onClick={() => void play()} data-play="">{at > 0.5 ? "Үргэлжлүүлэх" : "Бичлэгийг эхлүүлэх"}</button></div>
         : <LockedBar at={at} length={length} note={phase === "playing" ? "Сонсож байна…" : "Бичлэгийг ачаалж байна…"} live={phase === "playing"} />}
   </div>;
 }

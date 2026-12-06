@@ -117,3 +117,15 @@ test("player phases cover each recording without gaps: the narrator, reading and
   assert.ok(phases.some(p=>p.kind==="talk")&&phases.some(p=>p.kind==="intro")&&(drill.id===CLIPPED||phases.some(p=>p.kind==="break")),drill.id);
  }
 });
+
+// A line that runs across a reading pause hides it: the player shows «Заавар» through the silence and draws no break
+// (Test 10 had four such narrator lines, 2026-12-07). A line may hold less unspoken time than a break is long.
+test("no transcript line is long enough to hide a break",()=>{
+ const SECONDS_PER_WORD=0.6; // slower than any speaker in the ten tests; spelled names and dictated numbers are short lines
+ const hidden=[];
+ for(const drill of listeningDrills)for(const line of drill.lines){
+  const unspoken=line.e-line.t-line.text.trim().split(/\s+/).length*SECONDS_PER_WORD;
+  if(unspoken>=BREAK_GAP)hidden.push(`${drill.id} ${line.t}–${line.e} ${line.speaker}: ${line.text.slice(0,50)}`);
+ }
+ assert.deepEqual(hidden,[]);
+});

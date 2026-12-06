@@ -120,14 +120,14 @@
       "part": 3,
       "seconds": 62.199,
       "bytes": 373772,
-      "sha256": "6f6663cf3c6ccd8cdd40b4d9800af72bb91a88b757d7df0fbea8104c2f70248f",
+      "sha256": "ce0f427d2663ea38be9f74dfc2b07dfd4a705e06285ab0d83ef2d08bdeb14727",
       "scriptSha256": "ade556edfc4b4ac773dfe17851d231eb61d9cad5efae0380e5a7f75ff8d8ba90",
       "voices": {
         "narrator": "jf_alpha"
       },
       "speed": 0.9,
       "generator": "scripts/audio/generate-free-audio.py",
-      "date": "2026-11-14"
+      "date": "2026-12-07"
     },
     "jlpt-n5-free-part-4.mp3": {
       "slug": "jlpt-n5-free",
@@ -182,21 +182,21 @@
       "part": 3,
       "seconds": 60.641,
       "bytes": 364412,
-      "sha256": "07173939acd7ee9ba71d7e81fbba1247750e1b3ffa1e89e52a6174562987b424",
+      "sha256": "b08dca32516b92d7884b4cb0e4750cb3dce27ea372d3158d60d33e7b9d0db807",
       "scriptSha256": "642b00b67c183128979a30b719e59f279deed548a7f2d878b3c7aebd52be59c0",
       "voices": {
         "narrator": "jf_alpha"
       },
       "speed": 1.0,
       "generator": "scripts/audio/generate-free-audio.py",
-      "date": "2026-11-14"
+      "date": "2026-12-07"
     },
     "jlpt-n4-free-part-4.mp3": {
       "slug": "jlpt-n4-free",
       "part": 4,
       "seconds": 91.149,
       "bytes": 547436,
-      "sha256": "4fe0555c9793ed250af44b8f77eb4ee76003af4af5623072275bd70d1c80ff2a",
+      "sha256": "d4853b419b279ba736a1a4b89d1331aba22e5b4362c4d0931d8e55e5cb3e5254",
       "scriptSha256": "05aedd59d2b4ed87690e9f7d7f5c99162898ea316f364d1bfdd06eb6a1e94e9b",
       "voices": {
         "narrator": "jf_alpha",
@@ -205,7 +205,7 @@
       },
       "speed": 1.0,
       "generator": "scripts/audio/generate-free-audio.py",
-      "date": "2026-11-14"
+      "date": "2026-12-07"
     },
     "hsk1-free-part-1.mp3": {
       "slug": "hsk1-free",

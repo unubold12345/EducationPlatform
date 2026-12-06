@@ -36,8 +36,9 @@ stopping): [assessments](../assessments.md).
   caller turns in 02–06 Part 1, repeated Speaking Part 1 openers in 02–06, a two-word limit that rejects "18th of July".
 - Recorded-Listening revision (owner 2026-11-29, "replace all the existing mock exams' Listening"): all twelve forms
   play the owner's recorded sets from `MockExmps/ielts/real-listening` (third-party IELTS practice tests, which the owner cleared for the site on 2026-11-30; the pack stays local;
-  its README covers rights and `mapping.json` the source test of each mock). The 48 part files are copied unchanged into
-  `assets/ielts-real-audio/` (109 MB) with their own reader `audio-response-real.ts`, route segment `/audio/real` and
+  its README covers rights and `mapping.json` the source test of each mock). The 48 part files are copied into
+  `assets/ielts-real-audio/` (109 MB; levelled to about −21 LUFS on 2026-12-07 without re-encoding, see
+  [recording levels](../product-surface.md#recording-levels-2026-12-07)) with their own reader `audio-response-real.ts`, route segment `/audio/real` and
   tracing key (138 MB function bundle after a build; no other audio route traces these files). `audio-files.ts` serves them from audio revision 4 (`IELTS_REAL_AUDIO_REVISION`); attempts and practice
   forms on revisions 1–3 keep their recordings (revision 3, Part 3 of 02–06 below, was committed with revision 4, so new
   attempts go straight to the recorded sets). `ielts-real.ts` runs last in `definitions.ts`: it takes the 40 Listening

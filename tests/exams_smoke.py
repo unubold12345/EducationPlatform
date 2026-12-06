@@ -187,6 +187,17 @@ with sync_playwright() as p:
     if reconnect.is_visible():reconnect.click()
     page.wait_for_function("document.querySelector('[data-listening-player] audio').currentTime > 0.2 && !document.querySelector('[data-listening-player] audio').paused")
     assert page.locator("[data-listening-player] audio").get_attribute("controls") is None
+    # Paused from outside the page (a keyboard's play/pause key, a headset button, earbuds taken out) the recording
+    # offers its reconnect button, which carries on from the clock; playing again by the same key removes it (2026-12-07).
+    page.locator("[data-listening-player] audio").evaluate("a=>a.pause()")
+    expect(reconnect).to_be_visible()
+    reconnect.click()
+    page.wait_for_function("(()=>{const a=document.querySelector('[data-listening-player] audio');return !a.paused&&a.currentTime>0.2;})()")
+    expect(reconnect).to_have_count(0)
+    page.locator("[data-listening-player] audio").evaluate("a=>a.pause()")
+    expect(reconnect).to_be_visible()
+    page.locator("[data-listening-player] audio").evaluate("a=>a.play()")
+    expect(reconnect).to_have_count(0)
     # The sitting opened in a new tab during Listening (a link back, a restored tab, a phone that reloaded the page):
     # the recording carries on from the clock, or the page offers its reconnect button. Such a page arrives with the
     # audio element already in it, and a tab's first load is slow enough for the recording's metadata to be there

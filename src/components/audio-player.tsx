@@ -28,6 +28,10 @@ type PlayerProps = {
 export function PracticePlayer({ src, start = 0, end, label = "Бичлэг", preload = "metadata", seconds, tools = true }: PlayerProps) {
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false), [time, setTime] = useState(start), [duration, setDuration] = useState(0), [speed, setSpeed] = useState(1), [failed, setFailed] = useState(false);
+  // A page that keeps this player and hands it another recording (the four parts of IELTS practice) gets a clean
+  // player: without this the clock, the bar and the pause icon stayed the old recording's until play was pressed.
+  const [track, setTrack] = useState(src);
+  if (track !== src) { setTrack(src); setPlaying(false); setTime(start); setDuration(0); setFailed(false); }
   useEffect(() => { if (audio.current) audio.current.playbackRate = speed; }, [speed, src]);
   // A page that arrives with the audio element already in it (practice opened in a new tab) can have the recording's
   // metadata before React listens for it: `loadedmetadata` has passed, so the length and the slice's start are read

@@ -438,10 +438,16 @@ def build_hsk(engine, definition, examples):
 
 
 # ---- output ----------------------------------------------------------------------------------------------------
+# Part 3 of the two free JLPT mocks is dense speech: at the common peak it came out 6 dB louder than the other three
+# parts (-16.5 against about -22.5 LUFS). The served files were levelled by scripts/audio/level-recordings.py on
+# 2026-12-07 (four gain steps down, a factor of 0.5; N4 Part 4 one step, 0.84); a new run encodes them at that level too.
+PEAKS = {'jlpt-n5-free-part-3.mp3': .445, 'jlpt-n4-free-part-3.mp3': .445, 'jlpt-n4-free-part-4.mp3': .748}
+
+
 def encode(samples, path):
-    """As the paid generators: peak to 0.89, 16-bit PCM, then MP3 48 kbps mono; returns ffprobe's length."""
+    """As the paid generators: peak to 0.89 (PEAKS for a part that needs less), 16-bit PCM, then MP3 48 kbps mono; returns ffprobe's length."""
     peak = max(float(np.max(np.abs(samples))), .001)
-    pcm = (np.clip(samples / peak * .89, -1, 1) * 32767).astype('<i2').tobytes()
+    pcm = (np.clip(samples / peak * PEAKS.get(path.name, .89), -1, 1) * 32767).astype('<i2').tobytes()
     partial = path.with_name(path.stem + '.partial.mp3')
     subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', str(RATE), '-ac', '1', '-i', '-',
                     '-b:a', '48k', '-ac', '1', str(partial)], input=pcm, check=True)

@@ -20,7 +20,8 @@ stopping): [assessments](../assessments.md).
   `public/exam-assets/free/<slug>/*.svg` (own folder, because the ЭЕШ and HSK builds wipe theirs; the HSK worked examples are shared) and
   the client-safe `src/modules/exams/free/catalog.json`.
 - Audio: `scripts/audio/generate-free-audio.py` (setup in its header; same Kokoro voices, pace and per-item structure as the paid IELTS v2,
-  JLPT and HSK generators) writes 14 tracks to `assets/free-audio` (48 kbps mono, 11.8 MB, hashes in its `manifest.json`) and
+  JLPT and HSK generators) writes 14 tracks to `assets/free-audio` (48 kbps mono, 11.8 MB, hashes in its `manifest.json`; Part 3 of
+  the two JLPT mocks is encoded 6 dB lower, see [recording levels](../product-surface.md#recording-levels-2026-12-07)) and
   `src/modules/exams/free/audio-catalog.json`. Recorded lengths leave checking time: IELTS 567 s of 900, N5 444 of 900, N4 561 of
   1,080, HSK 387 of 480. A Whisper-small round trip found every IELTS answer and 0.82–1.00 JLPT kana recall; HSK item 1 (小猫, woman's
   voice) was misheard. Nobody has listened yet.

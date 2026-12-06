@@ -4,6 +4,7 @@ import Link from "next/link";
 import type {LabMock} from "@/modules/exam-practice/lab-mocks";
 import {evidenceOf,NARRATOR,numberedQuestions,questionCorrect,questionMarks,recordingPhases,totalMarks,type ListeningDrill,type ListeningLine,type LockedDrill,type NumberedQuestion} from "./drills";
 import {blankDrillState,getLab,getServerLab,LISTENING_SPEEDS,setLabDrills,subscribeLab,updateLab,type Answer,type DrillState,type ListeningMode} from "./progress";
+import {pausedEarly} from "@/components/audio-player-view";
 import styles from "./listening.module.css";
 
 const LETTERS="ABCDEFGHIJKL";
@@ -64,12 +65,19 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
  useEffect(()=>{if(audio.current)audio.current.playbackRate=exam?1:lab.speed;},[lab.speed,exam,drill.id]);
  useEffect(()=>()=>audio.current?.pause(),[]);
 
+ // Exam mode has no pause, but a media key or a headset button can pause the recording from outside the page: it can
+ // then be carried on from where it stopped (never replayed), instead of being called finished.
+ const stoppedEarly=exam&&used&&time>0&&pausedEarly({paused:!playing,ended:false,currentTime:time,duration});
  const stop=()=>{const a=audio.current;if(a){a.pause();a.currentTime=0;}setPlaying(false);setTime(0);};
  const chooseDrill=(id:string)=>{if(id===drill.id)return;stop();setShowText(false);updateLab(l=>({...l,drill:id}));};
  const chooseMode=(mode:ListeningMode)=>{if(mode===lab.mode)return;stop();setExamUsed(null);setShowText(false);updateLab(l=>({...l,mode}));};
  const toggle=()=>{
   const a=audio.current;if(!a)return;
-  if(exam){if(playing||used)return;a.currentTime=0;a.playbackRate=1;setExamUsed(drill.id);void a.play().catch(()=>setExamUsed(null));return;}
+  if(exam){
+   if(playing)return;
+   if(used){if(stoppedEarly&&!a.ended)void a.play().catch(()=>{});return;}
+   a.currentTime=0;a.playbackRate=1;setExamUsed(drill.id);void a.play().catch(()=>setExamUsed(null));return;
+  }
   if(a.paused)void a.play().catch(()=>{});else a.pause();
  };
  const seek=(seconds:number,play=false)=>{
@@ -190,8 +198,8 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
 
     <div className={styles.player} data-exam={exam?"":undefined}>
      <audio ref={audio} src={`/listening-lab/${drill.id}.mp3`} preload="metadata" key={drill.id}
-      onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onTimeUpdate={e=>setTime(e.currentTarget.currentTime)} onEnded={()=>setPlaying(false)}/>
-     <button type="button" className={styles.play} onClick={toggle} disabled={exam&&(playing||used)} aria-label={playing?"Түр зогсоох":"Тоглуулах"}>
+      onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onTimeUpdate={e=>setTime(e.currentTarget.currentTime)} onEnded={()=>{setPlaying(false);setTime(duration);}}/>
+     <button type="button" className={styles.play} onClick={toggle} disabled={exam&&(playing||(used&&!stoppedEarly))} aria-label={playing?"Түр зогсоох":"Тоглуулах"}>
       {playing?<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
        :<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>}
      </button>
@@ -214,7 +222,7 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
       </select>
      </div>}
     </div>
-    {exam&&<p className={styles.note} role="status">{used&&!playing?"Бичлэг дууслаа. Хариултаа бөглөөд шалгана уу.":playing?"Бичлэг тоглож байна. Шалгалтын горимд зогсоох, буцаах боломжгүй.":"Шалгалтын горим: бичлэг нэг л удаа тоглоно. Асуулт унших хугацаа бичлэгт багтсан байна."}</p>}
+    {exam&&<p className={styles.note} role="status">{stoppedEarly?"Бичлэг түр зогслоо. Тоглуулах товчоор үргэлжлүүлнэ үү; буцааж сонсох боломжгүй.":used&&!playing?"Бичлэг дууслаа. Хариултаа бөглөөд шалгана уу.":playing?"Бичлэг тоглож байна. Шалгалтын горимд зогсоох, буцаах боломжгүй.":"Шалгалтын горим: бичлэг нэг л удаа тоглоно. Асуулт унших хугацаа бичлэгт багтсан байна."}</p>}
 
     <div className={styles.questions}>
      {drill.groups.map((group,g)=>{

@@ -6,6 +6,7 @@ import { SheetSitting, type SheetChrome } from '../sheet';
 import { SpeakingRecorder } from '../speaking-recorder';
 import { toeflListening, toeflSpeaking, type ToeflClip } from './catalog';
 import { BuildTask, GapInput, ToeflText, ToeflWritingTask, playBeep } from './view';
+import { pausedEarly } from '@/components/audio-player-view';
 import './toefl.css';
 
 type Props={stage:PublicStage;slug:string;attemptId:string;elapsed:number;remaining:number;answers:Record<string,string>;flags:string[];disabled:boolean;
@@ -113,7 +114,9 @@ function ClipPlayer({src,offset,active,onEnded}:{src:string;offset:number;active
  },[active,src]);
  if(!active)return null;
  return <div className="toefl-player">
-  <audio ref={audio} src={src} preload="auto" onLoadedMetadata={()=>void play()} onPlaying={event=>follow(event.currentTarget)} onEnded={()=>ended.current?.()} onError={()=>setBlocked(true)} aria-label="Recording"/>
+  <audio ref={audio} src={src} preload="auto" onLoadedMetadata={()=>void play()} onPlaying={event=>{follow(event.currentTarget);setBlocked(false);}} onEnded={()=>ended.current?.()} onError={()=>setBlocked(true)} aria-label="Recording"
+   // Paused from outside the page (a media key, a headset button): the play button carries on from the clock.
+   onPause={event=>{if(event.currentTarget===audio.current&&pausedEarly(event.currentTarget))setBlocked(true);}}/>
   {blocked?<button className="button secondary small" type="button" onClick={()=>void play()}>Дууг тоглуулах →</button>:null}
  </div>;
 }

@@ -118,8 +118,9 @@ Not done: the generators and the packs' drawing instructions still produce the o
 observations above (fonts, generic alt text) and the teacher's-call items were left as they are.
 
 Checks: `npm run check -- entrance` (lint, typecheck, 707 unit tests, build, `entrance_mocks`, `eesh_workshop`) passed.
-The real page was not opened again after the fixes: the figures were checked as rendered files, and the taller limit
-with the page's own stylesheet in a test page.
+After the 3001 rebuild five fixed figures were opened in real sittings on a desktop and a 390 px phone (Chemistry
+2026 task 2.3 forms 1 and 2, Physics 2019-p2 item 13, Chemistry 2022-c1 item 17, Biology 2020-b1 item 40): the new files
+are served, the tall figures are 720 px high on a desktop (0.85–0.90) and the phone link shows on the wide ones.
 
 The two local test accounts (`qa-figures-*@example.invalid`) were deleted afterwards. The ignored artifacts folder named
 above stays on the machine.

@@ -130,6 +130,6 @@ Checked after the fixes:
 
 - The generators and the packs' drawing instructions are not updated, as with the first fixes: a figure generated again
   would lose its fix and the tests would fail.
-- Not committed, and not on the 3001 preview.
+- Not pushed. Committed as `a5c1e85f` and on the 3001 preview since 2026-12-07.
 - The 3001 preview was found stopped during the recheck (no listener, cause unknown, nobody held it). It was started
   again from the same build, without a rebuild.

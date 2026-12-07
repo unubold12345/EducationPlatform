@@ -1124,13 +1124,7 @@
             "E": "1 → 2 → 3 → 4 → 5"
           },
           "answer": "B",
-          "answerText": "4 → 2 → 1 → 3 → 5",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-03/q-44.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "4 → 2 → 1 → 3 → 5"
         },
         {
           "prompt": "Экосистемийн бүрэлдэхүүнийг үүрэгтэй тохируул.\n1. Сапротроф мөөг\n2. Үнэг\n3. Ногоон ургамал\na. Хоёрдогч хэрэглэгч\nb. Задлагч\nc. Бүтээгч",

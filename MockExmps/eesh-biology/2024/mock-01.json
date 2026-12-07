@@ -1119,13 +1119,7 @@
             "E": "3 → 1 → 4 → 2 → 5"
           },
           "answer": "B",
-          "answerText": "4 → 2 → 1 → 3 → 5",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-01/q-43.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "4 → 2 → 1 → 3 → 5"
         },
         {
           "prompt": "Бичил биетнийг үйлдвэрлэлийн хэрэглээтэй тохируул.\n1. Penicillium\n2. Рекомбинант E. coli\n3. Aspergillus niger\na. Хүний уураг нийлэгжүүлэх\nb. Антибиотик үйлдвэрлэх\nc. Нимбэгийн хүчил гаргах",

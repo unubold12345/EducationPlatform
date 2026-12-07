@@ -134,7 +134,7 @@ stopping): [assessments](../assessments.md).
   and their plain files are the `a4364bc` drawings that older results show.
 - Before purchase: the 2018 and 2019 English descriptions say the listening tasks are read as a script; the source note of
   Chemistry 2020–2023 and Biology 2020, 2021 and 2023 says Part II is provisional.
-- Diagrams stored 480 px wide or wider get a link to the full-size file on screens up to 700 px (`figure.tsx`,
+- Diagrams stored 440 px wide or wider get a link to the full-size file on screens up to 700 px (`figure.tsx`,
   `.figure-zoom` in `globals.css`). Until 2026-12-07 only wide, short ones did (700 px and three times as wide as tall).
 
 ## Review notes fixed (2026-12-07)
@@ -170,3 +170,17 @@ list there says what was done for each. `tests/figure-fixes.test.mjs` holds one 
   the canvas width); a test compares the mark with every file.
 - The phone link goes by the stored width, so about 350 Physics and Chemistry uses whose file is narrower than 480 px
   show it too. It opens the same file.
+
+### Recheck fixes (2026-12-07, Claude Code)
+
+The twelve findings of [review-2026-12-07/figures-recheck.md](../../review-2026-12-07/figures-recheck.md) (R1–R12), fixed
+the same way; its last section lists each fix. Tests R1 … R12 are in `tests/figure-fixes.test.mjs`.
+
+- 47 new figure files, 9 figure references removed (the gene-cloning strip of Biology 2021 item 43, 2024 item 43 and
+  2025 item 44, which showed the order the question asks for), 55 built papers and their packs.
+- A chart the question says to read has a grid line at the keyed value: Biology 2022 item 7 has a labelled line every
+  10 (form 1) or fine unlabelled lines every 2 between the labelled ones (forms 2 and 3).
+- The phone link starts at a stored width of 440 (was 480): a narrower drawing keeps 10 px lettering at 7 px or more on
+  a 306 px frame, which a test checks for every ЭЕШ figure.
+- Three of the twelve were side effects of the first fixes (a mark left on the keyed panel only, a number moved beside
+  another segment, a line through tick labels). After changing a figure, look at it with its options and key.

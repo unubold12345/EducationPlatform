@@ -5,9 +5,9 @@ import { MathFigure } from "./math-figure";
 /** Stored SVG diagrams are shown as images: their internal <style> never leaks into the page. */
 type Sized = { src: string; width?: number; height?: number };
 const eesh = (figure: Sized) => /^\/[a-z-]+\/eesh\//.test(figure.src);
-// A phone draws a figure about 306 px wide: one drawn 480 px or wider has its 11 px labels under 7 px there (2026-12-07,
-// figure review B11), so it gets the full-size link the wide diagrams already had.
-const shrunkOnPhone = (figure: Sized) => eesh(figure) && (figure.width ?? 0) >= 480;
+// A phone draws a figure about 306 px wide: one drawn 440 px or wider has its 10 px labels under 7 px there (2026-12-07,
+// figure review B11 and recheck R10), so it gets the full-size link the wide diagrams already had.
+const shrunkOnPhone = (figure: Sized) => eesh(figure) && (figure.width ?? 0) >= 440;
 export function ExamFigureView({ figure, className }: { figure: ExamFigure; className?: string }) {
   if (figure.kind === "image") return <figure className={"exam-figure image-figure " + (className ?? "")}>
     {/* A local, self-contained SVG; next/image would only re-encode it. */}

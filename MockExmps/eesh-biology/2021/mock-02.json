@@ -1108,13 +1108,7 @@
             "E": "1 → 2 → 3 → 4 → 5"
           },
           "answer": "D",
-          "answerText": "4 → 2 → 1 → 3 → 5",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-02/q-43.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "4 → 2 → 1 → 3 → 5"
         },
         {
           "prompt": "Усны эргэлтийн шилжилтийг нэртэй тохируул.\n1. Нуурын гадаргуугаас ус дэгдэх\n2. Уур шингэн дусал болох\n3. Үүлнээс ус газарт буух\na. Хур тунадас\nb. Конденсац\nc. Ууршилт",

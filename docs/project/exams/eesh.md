@@ -134,8 +134,8 @@ stopping): [assessments](../assessments.md).
   and their plain files are the `a4364bc` drawings that older results show.
 - Before purchase: the 2018 and 2019 English descriptions say the listening tasks are read as a script; the source note of
   Chemistry 2020–2023 and Biology 2020, 2021 and 2023 says Part II is provisional.
-- Wide, short diagrams (at least 700 px and three times as wide as tall: 372 in Biology, 51 in Chemistry) get a link to the
-  full-size file on screens up to 700 px (`figure.tsx`, `.figure-zoom` in `globals.css`).
+- Diagrams stored 480 px wide or wider get a link to the full-size file on screens up to 700 px (`figure.tsx`,
+  `.figure-zoom` in `globals.css`). Until 2026-12-07 only wide, short ones did (700 px and three times as wide as tall).
 
 ## Review notes fixed (2026-12-07)
 
@@ -148,3 +148,25 @@ stopping): [assessments](../assessments.md).
   give. All four are corrected in the pack, its generator and the built paper.
 - These were edited in place: `build-entrance-mocks.mjs` rewrites hand-adjusted figure sizes and file names in every
   subject (a run with no subject named changed 154 papers and wrote 1,292 figure files on 2026-12-07; it was undone).
+
+## Figure fixes (2026-12-07, Claude Code)
+
+The findings of [review-2026-12-07/figures.md](../../review-2026-12-07/figures.md) (A1–A18, B1–B11), fixed by hand; the
+list there says what was done for each. `tests/figure-fixes.test.mjs` holds one test per finding, seen failing first.
+
+- 485 figure uses changed (Physics 235, Biology 127, Chemistry 65, Mathematics 58) in 140 built papers; 453 new
+  `<key>.<sha8>.svg` files beside the published ones, none overwritten or deleted. 32 questions lost a figure that showed
+  the answer or belonged to another question (the files stay for old results).
+- The builder was not run. Each change was made to the figure, the built paper and the offline pack together (pack SVG
+  or pack image, or the pack's figure reference removed), so pack and paper agree.
+- Not updated: the generators and the packs' drawing instructions. The Biology chart generator
+  (`MockExmps/eesh-biology/tools/author.py` `plot()`) still writes uneven ticks and a legend without line samples, the
+  Chemistry `figures.py` still places the labels as before, and the Mathematics packs' `objects` of the four redrawn
+  graphs (2017 item 29, 2022 item 31) still describe the old window. A figure generated again would lose its fix; the
+  tests would fail.
+- Display (`src/modules/exams/figure.tsx`): a figure marked `"tall": true` keeps its own height up to 720 px instead of
+  340 px. Only the three Chemistry 2026 task 2.3 figures (470×800) carry the mark, in the built paper. The mark is stored
+  because a figure's stored `width`/`height` is not always the file's size (Mathematics and Physics store it scaled to
+  the canvas width); a test compares the mark with every file.
+- The phone link goes by the stored width, so about 350 Physics and Chemistry uses whose file is narrower than 480 px
+  show it too. It opens the same file.

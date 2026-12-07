@@ -592,13 +592,7 @@
             "E": "Глюкоз сөрөг, уураг сөрөг"
           },
           "answer": "C",
-          "answerText": "Глюкоз эерэг, уураг эерэг",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-01/q-22.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "Глюкоз эерэг, уураг эерэг"
         },
         {
           "prompt": "Нефроны зурагт 1 дугаартай хэсгийн гол үйл явцыг сонго.",
@@ -855,13 +849,7 @@
             "E": "n = 4; хромосом бүр хоёр хроматидтай"
           },
           "answer": "E",
-          "answerText": "n = 4; хромосом бүр хоёр хроматидтай",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-01/q-33.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "n = 4; хромосом бүр хоёр хроматидтай"
         },
         {
           "prompt": "Зохиомол митозын зургуудаас профазыг сонго.",

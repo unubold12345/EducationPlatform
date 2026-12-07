@@ -84,13 +84,7 @@
             "E": "Целлюлоз; цардуул"
           },
           "answer": "A",
-          "answerText": "Хитин; гликоген",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-02/q-02.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "Хитин; гликоген"
         },
         {
           "prompt": "Судалгааны цуглуулгын амьтдыг ангитай нь тохируул.\n1. Аалз\n2. Голын хавч\n3. Царцаа\na. Аалз хэлбэртэн\nb. Шавж\nc. Хавч хэлбэртэн",
@@ -766,13 +760,7 @@
             "E": "n = 7; хромосом бүр хоёр хроматидтай"
           },
           "answer": "B",
-          "answerText": "n = 7; хромосом бүр нэг хроматидтай",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-02/q-29.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "n = 7; хромосом бүр нэг хроматидтай"
         },
         {
           "prompt": "Метафазын эсэд 12 центромер, тус бүр хоёр эгч хроматид байв. Хромосомын тоо хэд вэ?",

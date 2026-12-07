@@ -840,13 +840,7 @@
             "E": "n = 6; хромосом бүр нэг хроматидтай"
           },
           "answer": "E",
-          "answerText": "n = 6; хромосом бүр нэг хроматидтай",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-03/q-32.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "n = 6; хромосом бүр нэг хроматидтай"
         },
         {
           "prompt": "2n=16 биеийн эс хэвийн митозд оров. Төгсгөлд ямар төл эсүүд үүсэх вэ?",
@@ -865,13 +859,7 @@
             "E": "Дөрвөн эс; тус бүр 8 хромосомтой"
           },
           "answer": "C",
-          "answerText": "Хоёр эс; тус бүр 16 хромосомтой",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-03/q-33.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "Хоёр эс; тус бүр 16 хромосомтой"
         },
         {
           "prompt": "Метафазын эсэд 16 центромер, тус бүр хоёр эгч хроматид байв. Хромосомын тоо хэд вэ?",

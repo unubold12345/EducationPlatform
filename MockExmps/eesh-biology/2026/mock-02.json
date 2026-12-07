@@ -511,13 +511,7 @@
             "E": "Зүүн; бага PO₂-д илүү их ханана"
           },
           "answer": "A",
-          "answerText": "Баруун; эдэд O₂ амархан өгнө",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-02/q-20.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "Баруун; эдэд O₂ амархан өгнө"
         },
         {
           "prompt": "Далайн гахайн аминхүчлийн илүүдэл азотыг шээг болгодог эрхтэн аль вэ?",
@@ -711,13 +705,7 @@
             "E": "2n = 24; хромосом бүр хоёр хроматидтай"
           },
           "answer": "B",
-          "answerText": "n = 12; хромосом бүр хоёр хроматидтай",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-02/q-28.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "n = 12; хромосом бүр хоёр хроматидтай"
         },
         {
           "prompt": "G₂/M хяналтын механизм ажиллахгүй болсон эсийн хавдар үүсгэх эрсдэлийг хамгийн зөв тайлбарла.",

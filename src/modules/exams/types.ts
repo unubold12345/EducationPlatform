@@ -46,7 +46,9 @@ export type EntranceSubject = "math" | "physics" | "chemistry" | "biology" | "en
 /** A site-drawn diagram (legacy mock content) or a stored, self-contained SVG diagram. */
 export type ExamFigure =
   | { kind: "piecewise" | "absolute-area" | "isosceles" | "tangents" | "cevians" | "parabola-rectangle" | "open-box" | "circle-line" | "box-net" | "cubic-area" | "triangle-circles"; scale: number }
-  | { kind: "image"; src: string; alt: string; width?: number; height?: number; expandable?: boolean };
+  // tall: the file itself is taller than wide and higher than 340 px, so it keeps its height (up to 720 px) instead of the
+  // usual 340 px limit. width and height are not always the file's own size, so the mark is stored, not worked out.
+  | { kind: "image"; src: string; alt: string; width?: number; height?: number; expandable?: boolean; tall?: boolean };
 /** A numbered part of one paper. Group pages keep a reading text or a multi-part task together. */
 export type ExamGroup = {
   id: string; title: string; section?: string; instructions?: string;

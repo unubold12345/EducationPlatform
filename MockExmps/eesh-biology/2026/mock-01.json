@@ -511,13 +511,7 @@
             "E": "Баруун; афинити нэмэгдэнэ"
           },
           "answer": "D",
-          "answerText": "Зүүн; бага PO₂-д илүү их ханана",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-01/q-20.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "Зүүн; бага PO₂-д илүү их ханана"
         },
         {
           "prompt": "Туулайн аминхүчлийн илүүдэл азотыг шээг болгодог эрхтэн аль вэ?",
@@ -711,13 +705,7 @@
             "E": "2n = 22; хромосом бүр хоёр хроматидтай"
           },
           "answer": "B",
-          "answerText": "n = 11; хромосом бүр нэг хроматидтай",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-01/q-28.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "n = 11; хромосом бүр нэг хроматидтай"
         },
         {
           "prompt": "G₁/S хяналтын механизм ажиллахгүй болсон эсийн хавдар үүсгэх эрсдэлийг хамгийн зөв тайлбарла.",

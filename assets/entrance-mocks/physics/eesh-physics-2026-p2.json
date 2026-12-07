@@ -43,7 +43,7 @@
       "instructions": "Зурагт нэг моль, нэг атомт идеал хий явагдсан 1–2–3 процессыг p–V диаграммаар үзүүлэв. 1-р төлөвийн даралт p1 = 200 кПа, эзлэхүүн V1 = 16.62 л, R = 8.31 Ж/(моль·К).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/t2-2.1aec5086.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/t2-2.b453e308.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -71,7 +71,7 @@
       "instructions": "0.2 кг масстай бие x = 0.5 sin(2πt + π/3) хуулиар хэлбэлзэж байна (СИ).",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/t2-4.5f094b8f.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/t2-4.1af23d2a.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -213,10 +213,10 @@
       "explanation": "x_c = (m1x1 + m2x2 + m3x3)/(m1 + m2 + m3) = (6·0 + 4·1.5 + 2·3)/12 = 1 м.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q4.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q4.3e446ae3.svg",
         "alt": "Физикийн зураг",
         "width": 640,
-        "height": 243
+        "height": 163
       }
     },
     {
@@ -318,7 +318,7 @@
       "explanation": "Графикт хүч 0–3 с хугацаанд 0-ээс 24 Н хүртэл жигд өсөж, 3–5 с хугацаанд 24 Н-д тогтмол, 5–9 с хугацаанд 24 Н-оос 0 хүртэл жигд буурна. t = 6 с үед F = 18 Н.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q7.1ae5e3be.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q7.b3a176f3.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -353,7 +353,7 @@
       "explanation": "Импульс нь F–t графикийн доорх талбай: 0.5·4·25 + (7−4)·25 + 0.5·(11−7)·25 = 175 Н·с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q8.faf03c49.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q8.7e329811.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -388,7 +388,7 @@
       "explanation": "Пүршний потенциал энерги кинетик энергид шилжинэ: ½kx² = ½mv². v = x·√(k/m) = 0.12·√(400/0.16) = 6 м/с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q9.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q9.41ae4a60.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 365
@@ -458,9 +458,9 @@
       "explanation": "Ашигтай ажил A = mgvt = 4000·10·6·3 Ж = 720 кЖ. Бүрэн ажил A_б = A/η = 720/0.6 = 1200 кЖ.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q11.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q11.cca790bc.svg",
         "alt": "Физикийн зураг",
-        "width": 640,
+        "width": 662,
         "height": 391
       }
     },
@@ -962,7 +962,7 @@
       "explanation": "X_C = 1/(2πfC) = 1/(2π·250·(250/π)·10⁻⁶) = 10⁶/(2·250·250) = 8 Ом.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q26.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q26.3fc96146.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 528
@@ -1228,7 +1228,7 @@
       "explanation": "Графикийн шугаман хамаарлаас v ≈ 331 + 0.6T. T = 15 °C үед v ≈ 340 м/с.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q34.8fc28196.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q34.30031178.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 360
@@ -1417,7 +1417,7 @@
       "explanation": "Ойлтын хууль: ойлтын өнцөг = тусах өнцөг. Оптик нягт орчин руу нэвтрэхэд хугарсан туяа нормаль руу ойртоно.",
       "figure": {
         "kind": "image",
-        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q40.f7a62fa0.svg",
+        "src": "/exam-assets/eesh/physics/eesh-physics-2026-p2/q40.584c8a24.svg",
         "alt": "Физикийн зураг",
         "width": 640,
         "height": 366

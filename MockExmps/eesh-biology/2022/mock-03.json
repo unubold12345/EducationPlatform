@@ -84,13 +84,7 @@
             "E": "Ханагүй; гликоген"
           },
           "answer": "B",
-          "answerText": "Хитин; гликоген",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-03/q-02.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "Хитин; гликоген"
         },
         {
           "prompt": "Судалгааны цуглуулгын амьтдыг ангитай нь тохируул.\n1. Голын хавч\n2. Царцаа\n3. Хачиг\na. Хавч хэлбэртэн\nb. Аалз хэлбэртэн\nc. Шавж",
@@ -766,13 +760,7 @@
             "E": "2n = 16; хромосом бүр хоёр хроматидтай"
           },
           "answer": "B",
-          "answerText": "n = 8; хромосом бүр хоёр хроматидтай",
-          "figureRole": "original task diagram or data table",
-          "figure": {
-            "path": "images/mock-03/q-29.svg",
-            "alt": "Даалгаврын зохиомол бүдүүвч / өгөгдлийн зураг",
-            "origin": "Original SVG authored by Codex."
-          }
+          "answerText": "n = 8; хромосом бүр хоёр хроматидтай"
         },
         {
           "prompt": "Метафазын эсэд 16 центромер, тус бүр хоёр эгч хроматид байв. Хромосомын тоо хэд вэ?",

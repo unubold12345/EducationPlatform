@@ -27,7 +27,7 @@ MOCK={
 # The studio's "Бүрэн үнэлгээ": a saved DeepSeek examiner review, as /api/labs/ielts-writing/review returns it.
 def saved_review(body):
  return {'review':{'id':'mockstrongreview00000001','createdAt':1763380000000,'kind':'strong','task':body['task'],'title':'Essay · Education','words':len(body['essay'].split()),
-  'prompt':'Some people believe that online lessons will soon replace traditional classrooms.','essay':body['essay'],'language':body['language'],'model':'deepseek-flash',
+  'prompt':'Some people believe that online lessons will soon replace traditional classrooms. To what extent do you agree or disagree?','essay':body['essay'],'language':body['language'],'model':'deepseek-flash',
   'review':{'summary':'Clear position with relevant support.','bands':{'task':6.5,'coherence':6.5,'lexical':6,'grammar':6},'overall':6.5,
    'criteria':[{'criterion':c,'band':b,'evidence':'Evidence for '+c+'.','next':'Next step for '+c+'.'} for c,b in [('task',6.5),('coherence',6.5),('lexical',6),('grammar',6)]],
    'priorities':['Check agreement','Add one example per body paragraph','Vary linking words'],

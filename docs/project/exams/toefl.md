@@ -5,9 +5,9 @@ stopping): [assessments](../assessments.md).
 
 ## TOEFL iBT (2026-11-18)
 
-- On the site since 2026-11-18: nine forms `toefl-01`…`09` at `/exams/toefl` (Гадаад хэл Basic/Pro, or ₮10,000 for 7 days per
+- On the site since 2026-11-18: twelve forms `toefl-01`…`12` (10–12 since 2026-12-08, below) at `/exams/toefl` (Гадаад хэл Basic/Pro, or ₮10,000 for 7 days per
   mock). `scripts/build/build-toefl-mocks.mjs` turns the pack below into `assets/toefl/toefl-NN.json` (server-only definitions, read
-  lazily by `toefl/content.ts`), `assets/toefl-audio/` (459 MP3s, 64.5 MB, `manifest.json` with hashes) and the client-safe
+  lazily by `toefl/content.ts`), `assets/toefl-audio/` (612 MP3s, 86.6 MB, `manifest.json` with hashes) and the client-safe
   `src/modules/exams/toefl/catalog.json` and `timeline.json`. It is deterministic; rerun it after any pack change
   (`tests/toefl.test.mjs` checks counts, keys, hashes and that client files hold no key or script).
 - Sitting (20 stages): Reading Module 1 20 min, Module 2 9 min routed Upper at 21 of 35; Listening Module 1 runs on a server
@@ -23,7 +23,7 @@ stopping): [assessments](../assessments.md).
   Complete the Words, tap-to-place boxes for Build a Sentence. Results are raw: Reading /50 and Listening /47 with the module
   taken, Build a Sentence /10; the email, discussion and speaking get AI scores (0–5) after the sitting, with model answers.
   Practice lists both routes per module; transcripts and model answers open after a check. Browser suite: `check -- toefl`.
-- The pack: `MockExmps/toefl-mocks` (never deployed; in `.vercelignore`) holds the nine original forms in the format ETS introduced
+- The pack: `MockExmps/toefl-mocks` (never deployed; in `.vercelignore`) holds the twelve original forms in the format ETS introduced
   on 21 January 2026.
 - A form follows ETS's 2026 blueprint: Reading 50 items (Complete the Words, Read in Daily Life, Read an Academic Passage) and
   Listening 47 (Choose a Response, Conversation, Announcement, Academic Talk), each as a 35- or 32-item routing module plus a
@@ -58,6 +58,38 @@ stopping): [assessments](../assessments.md).
   trip (small.en, medium.en second opinion; files over 25 s are cut at sentence pauses first, because long-file
   transcription dropped sentence-initial words), listing recordings that differ from their script, ordinary words before
   name spellings; the pack's `AUDIO.md` is the index. Files hold speech only; pauses come from ADMINISTRATION.md.
+
+## Mocks 10–12 (2026-12-08)
+
+Owner: "Make three more SAT and TOEFL mocks … try using a cosyvoice that different from the other mocks … the other mocks
+should be the difficult like the real exams" (Claude Code, Fable 5.2; Opus 5.5 reviewers, Sonnet 5.5 solvers).
+
+- `_source/form10.py`–`form12.py`, same blueprint, `key_plan.py` and builder rules as forms 01–09 (the cross-form checks
+  now cover twelve forms). New definitions start at `version` 1; forms 01–09 keep version 2 and their site files are
+  byte-identical. Themes: 10 familiar things, citizen science, flamingos, noise-canceling headphones, loss aversion, rain
+  shadows; 11 onions, Dunbar's number, honey, the safety elevator, tip-of-the-tongue states, dunes; 12 daylight saving
+  time, desire paths, leap years, canned food, the hedonic treadmill, satellite navigation.
+- Recordings: CosyVoice 3 (Fun-CosyVoice3-0.5B) clones of eight reference voices that no other mock uses, designed from
+  written descriptions with VoxCPM2 (`_source/design_voices.py`, clips in `voices/`); forms 01–09 stay Kokoro.
+  `_source/generate_audio_cosy.py` makes one take per sentence (cached in `artifacts/voicestudio/toefl-cosy-cache`),
+  `validate_takes_cosy.py --reseed` hears every take with Whisper large-v3 and gives a misheard sentence its next seed
+  (`cosy-seeds.json`), and `validate_audio.py --forms 10 11 12 --merge` adds the forms to the pack report. Result: 742
+  takes, none flagged; the whole-recording check has no word difference in forms 10–12, only six name spellings
+  (Lukas/Lucas, Cobb/Cob …). A few spoken lines were reworded where a voice kept slurring a phrase (for example "zoos"
+  → "zookeepers"), and two hyphenated compounds are respelt for the engine only. Loop and pitfalls: `AUDIO.md`.
+- Checks, repeated until a round found nothing: a keyed adversarial review of each form (no wrong key; 20 smaller findings
+  fixed: a second Build a Sentence order, three items a test-wise reader could answer without the text or recording, an easy Upper Complete the Words
+  paragraph, British wording in printed text, explanations), a question-only guess screen (the new forms are no more
+  guessable than 01–09), a key-free solve (137 of 137 on each form), a recheck of every corrected item, and the weekday,
+  gap-word and overlap scripts. `build.py`'s template now prints "recognizable" (one line of every form's `answers.md`).
+- The Workshop's own builders cross-check the mocks: `MockExmps/toefl-listening-lab/_source/build.py --check` and the
+  Reading one read every `mock-*/mock.json`, so run both after adding or changing a mock. They caught two Mock 10 Choose a
+  Response prompts and a Mock 11 bus announcement that repeated Workshop Listening items; all three were replaced and
+  recorded again (both builders now report no error or warning). The replacements had their own key-free solve and review (30 of 30, nothing found).
+- On the page: `tests/toefl_smoke.py` sits Mock 01; the same suite pointed at Mocks 10, 11 and 12 (scratch copies, not kept)
+  passed on a build, with practice, the timed sitting, the recordings and results.
+- A prompt may quote part of a spoken line, never a whole one (`tests/toefl.test.mjs` treats a whole line in a display
+  field as a script leak): Mock 10 Listening 17 quotes "In ten pages?".
 
 ## Review fixes (2026-12-03)
 

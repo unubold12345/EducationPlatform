@@ -132,7 +132,7 @@ test("Listen and Repeat has five scenes of seven sentences that grow longer", ()
     assert.ok(lengths.slice(1).every((n, i) => n >= lengths[i] - 1), `${set.id}: no sentence much shorter than the one before (${lengths})`);
     for (const sentence of set.sentences) assert.ok(sentence.length <= 700, "within the voice route's limit");
   }
-  // Original practice content: no sentence repeats one of the nine TOEFL mocks.
+  // Original practice content: no sentence repeats one of the TOEFL mocks.
   const mocks = readdirSync(new URL("../assets/toefl/", import.meta.url)).filter(name => name.endsWith(".json")).map(name => text(`assets/toefl/${name}`).toLowerCase()).join("\n");
   for (const set of REPEAT_SETS) for (const sentence of set.sentences) assert.ok(!mocks.includes(sentence.toLowerCase().slice(0, -1)), sentence);
   for (const topic of INTERVIEWS) for (const question of topic.questions) assert.ok(!mocks.includes(question.toLowerCase().slice(0, 60)), question);

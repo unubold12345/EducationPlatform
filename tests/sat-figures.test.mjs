@@ -49,8 +49,9 @@ test("SAT questions with a figure point at their own file, repeat its title as a
     }
   }
   // Mock 01: 7; Mocks 02–09: the slope graph, Pythagoras and parallel lines (first route), rate graph, circle,
-  // isosceles triangle and garden (lower), parabola and 30° triangle (higher).
-  assert.equal(figures, 7 + 8 * 9);
+  // isosceles triangle and garden (lower), parabola and 30° triangle (higher). The hand-written Mocks 10–12 draw their
+  // own: 9, 7 and 8.
+  assert.equal(figures, 7 + 8 * 9 + 9 + 7 + 8);
   assert.deepEqual([...used].sort(), files.filter(file => file.path.startsWith(SAT_FIGURE_DIR)).map(file => file.path).sort());
 });
 

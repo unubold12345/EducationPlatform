@@ -37,4 +37,16 @@ KEY_PLAN = {
         "reading": {"router": "DCDABDABCACDBAC", "lower": "DDCAC", "upper": "ADBBD"},
         "listening": {"router": "AACACADCBCBADCBDBCBCBDBDBCADCBAB", "lower": "ACBACDCBBCDCDAB", "upper": "DACADCCBDBCACBA"},
     },
+    10: {
+        "reading": {"router": "ABBDCDDCACBAADD", "lower": "CBDBB", "upper": "CACDD"},
+        "listening": {"router": "BDDBACBDCCAADCAABCDBBDAADADBDDAC", "lower": "CDABBAACDCBDADC", "upper": "CCDBDCCDBACBABA"},
+    },
+    11: {
+        "reading": {"router": "DABBCCDCCBCDBAA", "lower": "CABAB", "upper": "DADAB"},
+        "listening": {"router": "CBDBCDCBDACACDCBDBCCBBABADCDBDAA", "lower": "ABBCDCADBADCDBD", "upper": "BADAABDCDBCCDCD"},
+    },
+    12: {
+        "reading": {"router": "ACBCBBDDACADCCA", "lower": "BCDAB", "upper": "DCCBA"},
+        "listening": {"router": "ABADDBBACABBDBCACACDDADDBADAACBB", "lower": "DBDACCADCCBBDAA", "upper": "DCACBCDADABDCBA"},
+    },
 }

@@ -27,8 +27,8 @@ function sit(slug,answer){
  return state;
 }
 
-test('nine TOEFL forms load by slug, outside the in-memory list, with 20 stages in the 2026 order',()=>{
- assert.equal(toeflMocks.length,9);
+test('twelve TOEFL forms load by slug, outside the in-memory list, with 20 stages in the 2026 order',()=>{
+ assert.equal(toeflMocks.length,12);
  for(const slug of toeflSlugs()){
   assert.ok(allExamSlugs().includes(slug));assert.ok(!examDefinitions.some(exam=>exam.slug===slug));
   const exam=findExam(slug);assert.equal(exam.program,'toefl');assert.equal(exam.audioRevision,1);
@@ -76,7 +76,7 @@ test('the build is repeatable and copies every recording unchanged',()=>{
  const after=readFileSync('src/modules/exams/toefl/catalog.json','utf8')+readFileSync('src/modules/exams/toefl/timeline.json','utf8')+readFileSync('assets/toefl/toefl-05.json','utf8');
  assert.equal(after,before);
  const manifest=JSON.parse(readFileSync('assets/toefl-audio/manifest.json','utf8'));
- assert.equal(manifest.length,459);assert.equal(readdirSync('assets/toefl-audio').filter(name=>name.endsWith('.mp3')).length,459);
+ assert.equal(manifest.length,612);assert.equal(readdirSync('assets/toefl-audio').filter(name=>name.endsWith('.mp3')).length,612);
  for(const entry of manifest.filter((_,at)=>at%23===0))assert.equal(hash('assets/toefl-audio/'+entry.file),entry.sha256,entry.file);
  for(const slug of toeflSlugs())for(const clip of toeflClips(slug))assert.ok(manifest.some(entry=>entry.file===`${slug}-${clip}.mp3`),clip);
 });

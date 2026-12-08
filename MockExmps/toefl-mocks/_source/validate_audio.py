@@ -1,12 +1,14 @@
 """Validate the TOEFL pack recordings: completeness, manifests, decoding, durations and a Whisper round trip.
 
 Run from the repository root (Python with numpy and faster-whisper; FFmpeg on PATH):
-  python -B MockExmps/toefl-mocks/_source/validate_audio.py [--forms 1 2 ...] [--no-asr]
+  python -B MockExmps/toefl-mocks/_source/validate_audio.py [--forms 1 2 ...] [--merge] [--no-asr]
 Structural problems (a missing, extra, stale or undecodable file, a hash or duration mismatch) fail the run.
 The round trip transcribes every recording with Whisper small.en (long files in pieces cut at sentence pauses); a
 recording whose transcript differs from the script is transcribed again with medium.en, and the recordings still
 differing are listed by name as needing a human ear, ordinary-word differences before name spellings. Writes
-audio-validation.json and refreshes AUDIO.md; transcripts are cached in the system temp folder.
+audio-validation.json and refreshes AUDIO.md; transcripts are cached in the system temp folder. --merge with
+--forms checks only those forms and keeps the other forms' results of the pack's report as they are (new forms
+are added without hearing the old ones again).
 """
 from __future__ import annotations
 
@@ -227,6 +229,8 @@ def pack_names() -> set[str]:
     transcript that spells a name differently is reported apart from word differences."""
     capital, lower = set(), set()
     for form in A.FORMS:
+        if not (A.PACK / f"mock-{form:02d}" / "mock.json").exists():
+            continue  # a form that is still being written
         for item in A.recordings(A.load(form)):
             for segment in item["segments"]:
                 text = segment["text"]
@@ -444,6 +448,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--forms", nargs="+", type=int, default=list(A.FORMS))
     parser.add_argument("--no-asr", action="store_true", help="structural checks only")
+    parser.add_argument("--merge", action="store_true", help="with --forms: keep the report's other forms as they are")
     parser.add_argument("--threads", type=int, default=8)
     parser.add_argument("--show", type=int, default=15, help="how many of the worst recordings to print")
     args = parser.parse_args()
@@ -458,6 +463,12 @@ def main() -> int:
         print(f"Form {form:02d}: {len(done)} recordings checked" + ("" if args.no_asr else f", {flagged} differ from "
                                                                      "the script after the second transcription"),
               flush=True)
+    merged = args.merge and not args.no_asr and (A.PACK / "audio-validation.json").exists()
+    if merged:
+        earlier = json.loads((A.PACK / "audio-validation.json").read_text(encoding="utf-8"))
+        forms = sorted([f for f in earlier["forms"] if f["form"] not in args.forms] + forms, key=lambda f: f["form"])
+        kept = [f"form {f['form']:02d}" for f in forms if f["form"] not in args.forms]
+        problems = [line for line in earlier.get("problems", []) if line.startswith(tuple(kept))] + problems
     rows = [dict(r, form=f["form"]) for f in forms for r in f["recordings"]]
     # Word differences first (they may be audio faults), then name spellings; worst first inside each group.
     review = sorted((r for r in rows if r.get("errors", 0) > ALLOWED_ERRORS),
@@ -501,7 +512,7 @@ def main() -> int:
                   limits="A machine round trip shows the words are recoverable; it does not judge accent, pace, "
                          "stress or naturalness. A person should listen before the recordings are used.")
     # Only a full run (every form, with the round trip) replaces the pack's report; a partial one goes to temp.
-    partial = args.forms != list(A.FORMS) or args.no_asr
+    partial = (args.forms != list(A.FORMS) and not merged) or args.no_asr
     target = (Path(tempfile.gettempdir()) / "education-toefl-audio-validation.partial.json" if partial
               else A.PACK / "audio-validation.json")
     A.write_json(target, report)

@@ -307,7 +307,7 @@ def generate(engine: Engine, form: int, patterns: list[str] | None, force: bool)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--forms", nargs="+", type=int, default=list(A.FORMS))
+    parser.add_argument("--forms", nargs="+", type=int, default=list(A.KOKORO_FORMS))
     parser.add_argument("--items", nargs="+", help="recording ids or shell-style patterns, e.g. 'speaking-*'")
     parser.add_argument("--force", action="store_true", help="make the selected recordings again")
     parser.add_argument("--model-dir", type=Path, default=MODEL_DIR)
@@ -316,7 +316,7 @@ def main() -> None:
     parser.add_argument("--speed", type=float, default=SETTINGS["speed"],
                         help="Kokoro speed for every voice (1.0 = the model's natural pace); a change remakes all")
     args = parser.parse_args()
-    assert set(args.forms) <= set(A.FORMS), args.forms
+    assert set(args.forms) <= set(A.KOKORO_FORMS), f"forms 10-12 are recorded by generate_audio_cosy.py: {args.forms}"
     assert 0.7 <= args.speed <= 1.2, args.speed
     SETTINGS["speed"] = args.speed
     engine = Engine(args.model_dir, args.voice_dir, args.threads)
@@ -326,7 +326,7 @@ def main() -> None:
     print(f"Done: {engine.made} sentences synthesised, {engine.reused} reused from the cache", flush=True)
     print("Phoneme corrections in the selected recordings: " + "; ".join(
         f"{note} x{count}" for note, count in sorted(engine.fixes_used.items())), flush=True)
-    if not args.items and args.forms == list(A.FORMS):
+    if not args.items and args.forms == list(A.KOKORO_FORMS):
         unused = [w for _, _, w in PHONEME_FIXES if w not in engine.fixes_used]
         if unused:
             print(f"Warning: phoneme corrections that matched nothing (stale?): {unused}", flush=True)

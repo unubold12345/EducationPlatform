@@ -8,19 +8,20 @@ import { additionalMath } from "../src/modules/exams/sat-additional.ts";
 import { listeningFile,listeningParts } from "../src/modules/exams/audio-files.ts";
 import { createExamState,stageFor,expireStages,editExam,validateExamEdit,makeReport,isCorrect } from "../src/modules/exams/engine.ts";
 
-// SAT has site-authored Mocks 02–09; IELTS 02–06 are site-authored and 07–12 come from the offline pack.
-const satPapers=[2,3,4,5,6,7,8,9],ieltsPapers=[2,3,4,5,6];
+// SAT has site-authored Mocks 02–09 and hand-written Mocks 10–12 (sat-authored.ts, 2026-12-08); IELTS 02–06 are
+// site-authored and 07–12 come from the offline pack.
+const satPapers=[2,3,4,5,6,7,8,9],satAuthored=[10,11,12],satNew=[...satPapers,...satAuthored],ieltsPapers=[2,3,4,5,6];
 const slug=(program,n)=>`${program==='sat'?'sat-full':'ielts-academic'}-${String(n).padStart(2,'0')}`;
 
-test("SAT keeps nine forms and IELTS twelve; additional mocks preserve existing slugs and timing",()=>{
+test("SAT and IELTS keep twelve forms each; additional mocks preserve existing slugs and timing",()=>{
   // The ten ЭЕШ mocks (program "entrance") are tested in entrance-mocks.test.mjs.
-  assert.equal(examDefinitions.filter(e=>e.program==="sat"||e.program==="ielts").length,21);
+  assert.equal(examDefinitions.filter(e=>e.program==="sat"||e.program==="ielts").length,24);
   assert.equal(new Set(examDefinitions.map(e=>e.slug)).size,examDefinitions.length);
   for(const program of ['sat','ielts']){
     // IELTS 07–12 come from the offline pack and are covered by ielts-forms.test.mjs.
-    assert.equal(examDefinitions.filter(e=>e.program===program).length,program==='sat'?9:12);
+    assert.equal(examDefinitions.filter(e=>e.program===program).length,12);
     const original=findExam(slug(program,1));
-    for(const n of program==='sat'?satPapers:ieltsPapers){
+    for(const n of program==='sat'?satNew:ieltsPapers){
       // IELTS 02–06: version 4 since the recorded-Listening revision (tests/ielts-real-listening.test.mjs).
       const exam=findExam(slug(program,n));assert.ok(exam);assert.equal(exam.version,program==='ielts'?4:1);
       assert.deepEqual(exam.stages.map(s=>[s.id,s.seconds,s.kind]),original.stages.map(s=>[s.id,s.seconds,s.kind]));
@@ -32,7 +33,7 @@ test("SAT keeps nine forms and IELTS twelve; additional mocks preserve existing 
 
 test("new SAT banks have 147 distinct IDs per form, valid options, numeric keys and all four domains",()=>{
   const ids=new Set(),openings=new Set();
-  for(const n of satPapers){
+  for(const n of satNew){
     const exam=findExam(slug('sat',n));
     const rw=[exam.stages[0].questions,...Object.values(exam.stages[1].variants)];
     const math=[exam.stages[3].questions,...Object.values(exam.stages[4].variants)];
@@ -54,12 +55,12 @@ test("new SAT banks have 147 distinct IDs per form, valid options, numeric keys 
       }
     }
   }
-  assert.equal(ids.size,1176);assert.equal(openings.size,satPapers.length);
+  assert.equal(ids.size,147*satNew.length);assert.equal(openings.size,satNew.length);
 });
 
 test("every SAT module keys A–D about equally, never three in a row, each in its own order (balanceKeys, 2026-12-03)",()=>{
   const sequences=new Map();
-  for(let n=1;n<=9;n++){
+  for(let n=1;n<=12;n++){
     const exam=findExam(slug('sat',n));
     for(const bank of [exam.stages[0].questions,...Object.values(exam.stages[1].variants),exam.stages[3].questions,...Object.values(exam.stages[4].variants)]){
       const keys=bank.filter(q=>q.options).map(q=>q.options.indexOf(q.answers[0])),counts=[0,1,2,3].map(k=>keys.filter(key=>key===k).length);
@@ -71,10 +72,10 @@ test("every SAT module keys A–D about equally, never three in a row, each in i
       sequences.set(sequence,bank[0].id);
     }
   }
-  assert.equal(sequences.size,9*6);
+  assert.equal(sequences.size,12*6);
 });
 
-test("SAT Reading and Writing option lengths do not give the key away, in Mocks 01–09 and the free mock (2026-11-30)",()=>{
+test("SAT Reading and Writing option lengths do not give the key away, in Mocks 01–12 and the free mock (2026-11-30)",()=>{
   // Always picking "the k-th longest option" (ties split) scores 25% by chance. Before 2026-11-30 "the second-longest"
   // scored 54–62% in every sitting, and some keys were twice as long as any distractor.
   const odds=q=>{const k=q.answers[0].length,L=q.options.map(o=>o.length),below=L.filter(x=>x<k).length,ties=L.filter(x=>x===k).length;
@@ -87,7 +88,7 @@ test("SAT Reading and Writing option lengths do not give the key away, in Mocks 
     const score=qs.map(odds).reduce((a,b)=>a.map((x,i)=>x+b[i]));
     assert.ok(Math.max(...score)<=0.4*qs.length,`${label}, shortest to longest: ${score.map(x=>Math.round(100*x/qs.length)+'%').join(' ')}`);
   };
-  for(let n=1;n<=9;n++){
+  for(let n=1;n<=12;n++){
     const exam=findExam(slug('sat',n)),first=exam.stages[0].questions.filter(q=>q.options);
     for(const [route,second] of Object.entries(exam.stages[1].variants))check(`${exam.slug} first + ${route}`,[...first,...second.filter(q=>q.options)]);
   }
@@ -97,7 +98,7 @@ test("SAT Reading and Writing option lengths do not give the key away, in Mocks 
 
 test("SAT typed fractions also accept the rounded or truncated decimals that fill the Digital SAT's five spaces",()=>{
   let checked=0;
-  for(let n=1;n<=9;n++){
+  for(let n=1;n<=12;n++){
     const exam=findExam(slug('sat',n));
     const math=[exam.stages[3].questions,...Object.values(exam.stages[4].variants)].flat();
     for(const q of math.filter(q=>q.kind==='number'&&/^\d+\/\d+$/.test(q.answers[0]))){
@@ -120,7 +121,7 @@ test("SAT typed fractions also accept the rounded or truncated decimals that fil
       checked++;
     }
   }
-  assert.equal(checked,11);
+  assert.equal(checked,13);
 });
 
 test("new SAT numeric answers agree with independent arithmetic and reject extraneous radical roots",()=>{
@@ -144,7 +145,7 @@ test("new SAT numeric answers agree with independent arithmetic and reject extra
 });
 
 test("every additional SAT form completes both routes with exactly 98 reviews and 90 operational marks",()=>{
-  for(const p of satPapers)for(const route of ['lower','higher']){
+  for(const p of satNew)for(const route of ['lower','higher']){
     const state=createExamState(findExam(slug('sat',p)),0);
     while(!state.finishedAt){
       const stage=stageFor(state);

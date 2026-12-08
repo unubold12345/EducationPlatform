@@ -81,7 +81,7 @@ with sync_playwright() as p:
  fp.goto(BASE+'/labs/words/jlpt-kanji-n5');expect(fp.get_by_role('heading',name='JLPT N5 ханз')).to_be_visible()
  expect(fp.get_by_text('JLPT багцад багтана').first).to_be_visible();assert fp.get_by_text('イチ').count()==0
  assert free.request.post(REVIEW.format('jlpt-kanji-n5'),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403
- # The TOEFL tab (owner requests 2026-11-19): speaking and writing practice, and the nine mocks' listening and reading labs,
+ # The TOEFL tab (owner requests 2026-11-19): speaking and writing practice, and the mocks' listening and reading labs,
  # in the IELTS tab's order. Every account sees the tiles; speaking and writing open with the TOEFL plan (2026-11-23).
  fp.goto(BASE+'/workspace/workshop?exam=toefl');expect(tabs.get_by_role('link',name='TOEFL')).to_have_attribute('aria-current','page')
  # Then the English word decks (Академик үгс, 2026-11-28), Цагийн менежмент (every exam, 2026-11-24) and the Pro book library
@@ -124,7 +124,7 @@ with sync_playwright() as p:
  fp.goto(BASE+'/labs/ielts-reading');expect(fp.locator('button[data-sample]')).to_have_count(1);expect(fp.locator('a[data-sample-locked]')).to_have_count(14)
  assert free.request.patch(BASE+'/api/labs/ielts-reading/samples/takhi',headers=ORIGIN,data={'action':'retry','attempts':0}).status==403
  # A free account sees the mocks with their briefing links, not the lab pages.
- fp.goto(BASE+'/labs/toefl-listening');expect(fp.locator('a[data-mock^="toefl-"]')).to_have_count(9)
+ fp.goto(BASE+'/labs/toefl-listening');expect(fp.locator('a[data-mock^="toefl-"]')).to_have_count(12)
  assert fp.locator('a[href^="/labs/mock/"]').count()==0,'a locked mock links to its briefing'
  free.close()
 
@@ -136,7 +136,7 @@ with sync_playwright() as p:
  ep.goto(BASE+'/labs/words/hsk-1');expect(ep.get_by_text('HSK багцад багтана').first).to_be_visible()
  for deck in ['hsk-1','jlpt-n5','kana-hiragana']:
   assert english.request.post(REVIEW.format(deck),headers=ORIGIN,data={'results':[{'id':'0123456789','grade':'good'}]}).status==403,deck
- ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[data-mock^="toefl-"]')).to_have_count(9)
+ ep.goto(BASE+'/labs/toefl-reading');expect(ep.locator('a[data-mock^="toefl-"]')).to_have_count(12)
  assert ep.locator('a[href^="/labs/mock/"]').count()==0,'IELTS Basic does not open the TOEFL mocks'
  ep.goto(BASE+'/labs/ielts-reading');expect(ep.locator('a[href^="/labs/mock/reading/ielts-"]').first).to_be_visible()
  expect(ep.locator('button[data-sample]')).to_have_count(15);expect(ep.locator('a[data-sample-locked]')).to_have_count(0)

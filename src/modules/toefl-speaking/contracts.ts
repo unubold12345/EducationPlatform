@@ -1,7 +1,7 @@
 // TOEFL iBT Speaking practice in the Workshop (owner request 2026-11-19): the two 2026 tasks, Listen and Repeat and Take an
 // Interview, on the Speaking Lab's voices, microphone and transcription. Listen and Repeat is scored in the browser by word
 // match (the mock grader's rule); the interview report is one credit-paid AI call. Original content written for the
-// Workshop: no scenario, sentence or question repeats the nine TOEFL mocks.
+// Workshop: no scenario, sentence or question repeats the TOEFL mocks.
 // Pure, dependency-free contracts: Node's test runner imports this file directly, so keep it erasable TypeScript only.
 import {repeatAccuracy,repeatScore,repeatWords} from "../exams/ai-grading/contracts.ts";
 import {speakingVoices,type SpeakingVoice} from "../speaking-lab/contracts.ts";

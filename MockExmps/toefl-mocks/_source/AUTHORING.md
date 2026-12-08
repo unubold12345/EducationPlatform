@@ -264,3 +264,44 @@ authoritative for what each form holds now.
 - Email: you received a campus parking ticket although a valid permit was displayed; write to Mr. Deng at the Parking Office.
 - Discussion: political science - should voting be compulsory?
 - Listen and Repeat: you are assisting the teacher of a cooking class. Interview topic: volunteering and community.
+
+## 7. Content plan for forms 10 to 12 (2026-12-08)
+
+Same rules as section 6. These forms are written at the level of the forms as revised on 2026-11-27 (sections 3.6
+and 3.7 apply from the first draft). Their recordings are CosyVoice clones (`generate_audio_cosy.py`), so a script
+has no digits, symbols or abbreviations other than Dr., Mr., Mrs. and Ms., and every "Weekday, Month D" pair in a
+printed text fits the 2027 calendar (1 January 2027 is a Friday). No topic below repeats one of forms 01 to 09 or of
+the Workshop's TOEFL Listening and Reading tests.
+
+### Form 10
+- Complete the Words: R: metamorphosis (Biology); interest (Economics). L: tsunamis (Earth science). U: socialization (Sociology).
+- Academic passages: R: the mere-exposure effect, why familiar things grow on us (Psychology). U: citizen science, volunteers in research (Science studies).
+- Academic talks: R: why flamingos are pink (Biology); how noise-canceling headphones work (Physics). U: loss aversion (Behavioral economics); rain shadows, why one side of a mountain range is dry (Geography).
+- Conversations: R: campus IT help desk and a laptop that will not join the campus network; two friends planning a day hike; a student asking a professor how to narrow a research paper topic; a florist's shop, ordering flowers for a graduation. L: two coworkers deciding where to have lunch. U: a student and a writing-center tutor about a paper whose argument is weaker than the student thinks (implied criticism).
+- Announcements: R: a campus collection day for old electronics; a professor announcing a class visit to the university archive. L: a fire alarm test in an apartment building; a bakery's end-of-day discount; a community center's new evening pottery class. U: a university library moving to a new interlibrary loan system, with conditions and a deadline.
+- Daily-life texts: R: bulletin-board notice for a pop-up bicycle repair stand (2); a moving company's email confirming a booking (3); text messages about splitting a restaurant bill (2); a public swimming pool's webpage with prices and lane times (3). L: advertisement for a hair salon (2); instructions on a parking payment machine (3).
+- Email: the online system refuses your student ID when you try to reserve a library study room for your study group; write to the room coordinator, Mr. Alvarez.
+- Discussion: urban planning - should cities close their downtown streets to private cars?
+- Listen and Repeat: you are training to work at a campus library's circulation desk. Interview topic: smartphone use.
+
+### Form 11
+- Complete the Words: R: sound waves (Physics); market competition (Economics). L: the Great Wall of China (History). U: natural selection (Biology).
+- Academic passages: R: why onions make us cry (Chemistry). U: Dunbar's number, the limits of a social circle (Anthropology).
+- Academic talks: R: why honey does not spoil (Food science); the safety elevator and the tall building (History of technology). U: the tip-of-the-tongue state (Psychology); how sand dunes move (Geology).
+- Conversations: R: campus gym front desk, signing up for a climbing class; two friends selling furniture before they move out; a student asking a professor for feedback after a practice presentation; a camera shop, renting a lens for a weekend. L: two neighbors arranging to water plants during a trip. U: a student asking a department chair to join a course without its prerequisite.
+- Announcements: R: a dining hall switching to reusable takeout containers; a professor explaining a peer-review day for essay drafts. L: a bus driver announcing a detour; a hotel's breakfast hours; a hardware store's free Saturday workshop. U: a research office's small-grant competition for undergraduates, with eligibility rules.
+- Daily-life texts: R: notice at a bike-share station (2); a language school's email about a placement test (3); social post offering free moving boxes (2); webpage for renting a community garden plot (3). L: text messages about a late delivery (2); flyer for a community choir's open rehearsal (3).
+- Email: you moved out of an apartment a month ago and your security deposit has not been returned; write to the property manager, Ms. Lindgren.
+- Discussion: education - should universities replace final exams with projects?
+- Listen and Repeat: you are learning how to work at a bicycle rental shop. Interview topic: exercise and staying active.
+
+### Form 12
+- Complete the Words: R: gravity (Physics); public goods (Economics). L: the Amazon River (Geography). U: sustainable development (Environmental studies).
+- Academic passages: R: daylight saving time, its origin, benefits and drawbacks (Social history). U: desire paths, what shortcuts teach planners (Urban design).
+- Academic talks: R: why we have leap years (Astronomy); the invention of canned food (Food history). U: the hedonic treadmill (Psychology); how a satellite navigation receiver finds its position (Engineering).
+- Conversations: R: campus mail room and a package with no notification; two friends deciding how to travel to a concert in another city; a student asking a professor about joining a field research trip; a plant nursery, choosing a houseplant for a dark apartment. L: two friends at a station who have just missed their train. U: a student editor and the faculty adviser of a campus newspaper about cutting a long article (implied criticism).
+- Announcements: R: a local radio notice about road closures for a city marathon; a professor moving office hours online. L: a cinema announcement before a film; a gym's new towel policy; a campus bookstore's longer hours in the first week of the semester. U: a university housing office explaining the room-selection lottery.
+- Daily-life texts: R: lobby notice about new package lockers (2); an online course platform's email about a certificate deadline (3); text messages about what to bring to a potluck dinner (2); instruction leaflet for assembling a bookshelf (3). L: notice on a café door about new hours (2); a coach's email about a changed practice schedule (3).
+- Email: after a campus career workshop you want to ask the speaker, Ms. Quintanilla, for advice on your résumé and a short meeting.
+- Discussion: economics - should shops and cities stop accepting cash?
+- Listen and Repeat: you are training to work at a movie theater. Interview topic: managing money and saving.

@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "status": "needs review",
-  "summary": "459 recordings in 9 forms: files, manifests, hashes, source-text hashes, voices, decoding and durations passed. Whisper round trip: 421 recordings match their script word for word after normalisation; 21 differ in ordinary words (28 word errors in 22905 words, 0.12%) and 17 only in the spelling of names (26 name differences in all).",
+  "summary": "612 recordings in 12 forms: files, manifests, hashes, source-text hashes, voices, decoding and durations passed. Whisper round trip: 568 recordings match their script word for word after normalisation; 21 differ in ordinary words (28 word errors in 30851 words, 0.09%) and 23 only in the spelling of names (33 name differences in all).",
   "problems": [],
   "method": {
     "asr": "faster-whisper small.en (int8, CPU, beam 5, no prompt, no context between windows); files longer than 25 s are cut in the middle of sentence pauses into pieces of at most 25 s, transcribed one by one; a recording that differs is transcribed again with medium.en and the result with fewer word errors kept",
@@ -311,6 +311,18 @@
       "heard": "professor aldus do / in cura what"
     },
     {
+      "form": 12,
+      "id": "listening-m1-13-conversation",
+      "file": "mock-12/audio/listening-m1-13-conversation.mp3",
+      "category": "name",
+      "errors": 2,
+      "wordErrors": 0,
+      "nameErrors": 2,
+      "words": 106,
+      "expected": "soraya yildiz",
+      "heard": "soraya yield is"
+    },
+    {
       "form": 1,
       "id": "listening-m1-13-conversation",
       "file": "mock-01/audio/listening-m1-13-conversation.mp3",
@@ -465,6 +477,66 @@
       "words": 118,
       "expected": "professor szabo thanks",
       "heard": "professor sharbo thanks"
+    },
+    {
+      "form": 11,
+      "id": "listening-m1-15-conversation",
+      "file": "mock-11/audio/listening-m1-15-conversation.mp3",
+      "category": "name",
+      "errors": 1,
+      "wordErrors": 0,
+      "nameErrors": 1,
+      "words": 105,
+      "expected": "to nilufar downstairs",
+      "heard": "to nilofar downstairs"
+    },
+    {
+      "form": 11,
+      "id": "listening-m2-lower-46-announcement",
+      "file": "mock-11/audio/listening-m2-lower-46-announcement.mp3",
+      "category": "name",
+      "errors": 1,
+      "wordErrors": 0,
+      "nameErrors": 1,
+      "words": 96,
+      "expected": "visiting cobb and",
+      "heard": "visiting cob and"
+    },
+    {
+      "form": 11,
+      "id": "listening-m2-upper-36-conversation",
+      "file": "mock-11/audio/listening-m2-upper-36-conversation.mp3",
+      "category": "name",
+      "errors": 1,
+      "wordErrors": 0,
+      "nameErrors": 1,
+      "words": 124,
+      "expected": "reason lukas half",
+      "heard": "reason lucas half"
+    },
+    {
+      "form": 11,
+      "id": "listening-m2-upper-40-talk",
+      "file": "mock-11/audio/listening-m2-upper-40-talk.mp3",
+      "category": "name",
+      "errors": 1,
+      "wordErrors": 0,
+      "nameErrors": 1,
+      "words": 251,
+      "expected": "david mcneill read",
+      "heard": "david mcneil read"
+    },
+    {
+      "form": 12,
+      "id": "listening-m1-29-talk",
+      "file": "mock-12/audio/listening-m1-29-talk.mp3",
+      "category": "name",
+      "errors": 1,
+      "wordErrors": 0,
+      "nameErrors": 1,
+      "words": 209,
+      "expected": "though appert had",
+      "heard": "though appet had"
     }
   ],
   "forms": [
@@ -10407,6 +10479,3108 @@
           "totalSeconds": 360.56,
           "blueprintMinutes": 8,
           "ratioToBlueprint": 0.751
+        }
+      }
+    },
+    {
+      "form": 10,
+      "recordings": [
+        {
+          "id": "listening-m1-01-response",
+          "file": "mock-10/audio/listening-m1-01-response.mp3",
+          "seconds": 3.02,
+          "words": 8,
+          "wordsPerMinute": 227,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "How long is the wait for a table?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-02-response",
+          "file": "mock-10/audio/listening-m1-02-response.mp3",
+          "seconds": 3.42,
+          "words": 12,
+          "wordsPerMinute": 286,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Why don't we split the cost of the textbook and share it?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-03-response",
+          "file": "mock-10/audio/listening-m1-03-response.mp3",
+          "seconds": 3.68,
+          "words": 11,
+          "wordsPerMinute": 238,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Would you happen to know where the nearest cash machine is?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-04-response",
+          "file": "mock-10/audio/listening-m1-04-response.mp3",
+          "seconds": 2.27,
+          "words": 8,
+          "wordsPerMinute": 350,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I haven't seen you at the gym lately.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-05-response",
+          "file": "mock-10/audio/listening-m1-05-response.mp3",
+          "seconds": 3.47,
+          "words": 11,
+          "wordsPerMinute": 257,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Shall I take the window seat, or would you like it?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-06-response",
+          "file": "mock-10/audio/listening-m1-06-response.mp3",
+          "seconds": 3.16,
+          "words": 9,
+          "wordsPerMinute": 239,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "That was quite a storm last night, wasn't it?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-07-response",
+          "file": "mock-10/audio/listening-m1-07-response.mp3",
+          "seconds": 3.48,
+          "words": 10,
+          "wordsPerMinute": 233,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "When do you expect to hear back about the internship?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-08-response",
+          "file": "mock-10/audio/listening-m1-08-response.mp3",
+          "seconds": 3.87,
+          "words": 12,
+          "wordsPerMinute": 243,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I'm thinking of getting a bike instead of renewing my bus pass.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-09-response",
+          "file": "mock-10/audio/listening-m1-09-response.mp3",
+          "seconds": 3.69,
+          "words": 10,
+          "wordsPerMinute": 215,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Could you remind me to call the plumber after lunch?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-10-response",
+          "file": "mock-10/audio/listening-m1-10-response.mp3",
+          "seconds": 3.23,
+          "words": 11,
+          "wordsPerMinute": 283,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Don't you find these seminar readings a bit over the top?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-11-response",
+          "file": "mock-10/audio/listening-m1-11-response.mp3",
+          "seconds": 2.49,
+          "words": 6,
+          "wordsPerMinute": 227,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "What happened to your phone screen?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-12-response",
+          "file": "mock-10/audio/listening-m1-12-response.mp3",
+          "seconds": 4.1,
+          "words": 15,
+          "wordsPerMinute": 281,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You wouldn't mind if I skipped the meeting and sent my notes instead, would you?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-13-conversation",
+          "file": "mock-10/audio/listening-m1-13-conversation.mp3",
+          "seconds": 42.36,
+          "words": 129,
+          "wordsPerMinute": 204,
+          "voices": [
+            "F-US-8a346d970840",
+            "M-UK-29d089f64740"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Hi. My laptop won't connect to the campus network. It worked fine at home this morning. Okay, have you used it on campus before or is it new? It's new. I bought it over the break. Ah, that's probably it. Every device has to be registered before the network lets it on. Did you do that on the Help Desk website? No, I didn't know I had to. Can you register it for me now? I can't, I'm afraid. You have to sign in with your own student password. But it only takes two minutes. Use one of the computers over there. And then it'll connect right away? Give it about ten minutes. If it still doesn't work after that, bring it back. And I'll look at the settings.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-15-conversation",
+          "file": "mock-10/audio/listening-m1-15-conversation.mp3",
+          "seconds": 41.78,
+          "words": 109,
+          "wordsPerMinute": 177,
+          "voices": [
+            "F-UK-784de8deaae0",
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "So, are we still on for the hike on Saturday? I was thinking of the Granite Ridge Trail. Isn't that the really steep one? Last time, my knees hurt for days. It's steep, but the view from the top is amazing. Hmm, what about the lake loop? It's longer, but it's flat almost the whole way. Longer? How long are we talking? About 14 kilometers. If we set off by 8, we'd be back at the car by one. Alright, the lake it is. But the forecast says rain after lunch, so let's not start late. Fine by me. I'll bring sandwiches if you bring the map. Deal.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-17-conversation",
+          "file": "mock-10/audio/listening-m1-17-conversation.mp3",
+          "seconds": 45.84,
+          "words": 118,
+          "wordsPerMinute": 171,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Professor Bellamy, do you have a minute? It's about my research paper. My topic is the history of public transportation. All of it? In ten pages? Well, that's the problem. I've got 40 sources already and I don't know where to begin. Then pick one city and one period. What caught your interest while you were reading? Honestly? The streetcars. Lots of cities tore out their tracks in the 1950s, and now some are building them again. There's your paper. Ask why one city removed them, and what changed its mind? So, I should drop the sections on subways and buses? Save them for another paper? A narrow question answered. Well, beats a broad one answered badly.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-19-conversation",
+          "file": "mock-10/audio/listening-m1-19-conversation.mp3",
+          "seconds": 46.85,
+          "words": 123,
+          "wordsPerMinute": 176,
+          "voices": [
+            "F-UK-784de8deaae0",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 3,
+          "model": "small.en",
+          "heard": "Hello, I'd like to order a bouquet for my sister. She graduates next Friday. Congratulations to her. Do you have something in mind? She loves sunflowers. Could you do a big bunch of those? I could, but they're out of season, so they'd be pricey and rather small. For the same money, I could mix yellow roses and daisies. It'd look just as bright. Hmmm, as long as it's yellow, she'll be happy. Let's do that. Lovely. Shall we deliver it, or will you pick it up? The ceremony's at ten, so I'll come by at nine. We don't open until nine thirty on Fridays. Why don't you collect it on Thursday evening? It'll keep overnight in water. That works. Thursday it is.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-21-announcement",
+          "file": "mock-10/audio/listening-m1-21-announcement.mp3",
+          "seconds": 32.57,
+          "words": 94,
+          "wordsPerMinute": 178,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 5,
+          "model": "small.en",
+          "heard": "Good morning, everyone. This Thursday, the recycling office is holding a collection day for old electronics. Bring your broken phones, old laptops, and spare cables to the tent outside the student union between 10 and 4. We can't accept anything with a cracked or swollen battery, so please take those to the city recycling center instead, before you hand over a phone or a laptop. Remember to erase your personal files, because we won't do that for you. Everything we collect will be repaired and donated where possible, and the rest will be recycled.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-23-announcement",
+          "file": "mock-10/audio/listening-m1-23-announcement.mp3",
+          "seconds": 37.53,
+          "words": 102,
+          "wordsPerMinute": 167,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Before we finish a word about next Tuesday, we won't meet here. Instead, we're going to the University Archive on the lower level of the Marsden Library to look at letters from the 1800s. Please be there by ten past two. We begin at a quarter past and the archivist will lock the reading room door once we start. You can't bring pens? food or drinks inside, only pencils and a laptop. Bags go in the lockers by the entrance. And do come with a question in mind about your own project, since you'll each have 20 minutes with the documents.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-25-talk",
+          "file": "mock-10/audio/listening-m1-25-talk.mp3",
+          "seconds": 81.9,
+          "words": 233,
+          "wordsPerMinute": 173,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 5,
+          "model": "small.en",
+          "heard": "Let's start with a question that sounds easy. Why are flamingos pink? Here's a clue. They don't start out that way. A flamingo chick is covered in gray down and it takes a couple of years to turn pink. So the color isn't simply built in. It comes from food. Flamingos feed on tiny algae and on small shrimp that eat those algae and both are full of pigments called carotenoids. That's the same family of pigments that makes carrots orange. The bird's body breaks these pigments down and stores them in its growing feathers and in its skin and legs as well. Now how do we know it's the diet? Well, zookeepers found out the hard way. In the early days, their flamingos slowly faded to a pale, washed-out white because the food they were given had no carotenoids in it. Today, keepers add the pigments to the feed and the birds stay bright. But, here's what I really want you to notice. For a flamingo color is information. A deep pink bird is showing that it's good at finding food. and studies suggest that brighter birds have an easier time attracting a mate. And, uh, raising a chick has a price. Parents feed their young a rich liquid that their own bodies produce and their pigments go into it. By the end of the season, many parents have turned noticeably paler.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-29-talk",
+          "file": "mock-10/audio/listening-m1-29-talk.mp3",
+          "seconds": 76.34,
+          "words": 226,
+          "wordsPerMinute": 180,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 3,
+          "model": "small.en",
+          "heard": "Okay, picture yourself on a long flight. The engines are roaring. You put on a pair of noise cancelling headphones, press a button, and the roar almost disappears. How? You might think the headphones simply block the sound, like earplugs. They do a little of that. But the clever part is that they add sound. Stay with me. Sound is a wave of pressure in the air. with high points and low points a bit like ripples on a pond. Now, inside each ear cup there's a tiny microphone that listens to the noise around you. A chip then produces a second wave that's the exact mirror image of the first. Where the noise has a high point, the new wave has a low point. Play the two together, and they cancel each other out. Physicists call this destructive interference. So, Does it work on everything? No, it works best on steady low sounds like an engine or an air conditioner because the chip can predict what's coming next. So it's no accident that the first headsets like this were made for pilots. A sudden sound, say a dropped plate or someone calling your name, changes too fast and a good part of it gets through. That's why the padding matters. The soft cushions take care of some of the sharp sounds that the electronics miss.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-33-response",
+          "file": "mock-10/audio/listening-m2-lower-33-response.mp3",
+          "seconds": 2.87,
+          "words": 7,
+          "wordsPerMinute": 214,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "What time does your shift start tomorrow?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-34-response",
+          "file": "mock-10/audio/listening-m2-lower-34-response.mp3",
+          "seconds": 2.47,
+          "words": 6,
+          "wordsPerMinute": 229,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Could you close the window, please?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-35-response",
+          "file": "mock-10/audio/listening-m2-lower-35-response.mp3",
+          "seconds": 3.52,
+          "words": 7,
+          "wordsPerMinute": 160,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Have you been to this museum before?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-36-response",
+          "file": "mock-10/audio/listening-m2-lower-36-response.mp3",
+          "seconds": 2.32,
+          "words": 6,
+          "wordsPerMinute": 253,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Where can I find the manager?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-37-response",
+          "file": "mock-10/audio/listening-m2-lower-37-response.mp3",
+          "seconds": 2.43,
+          "words": 7,
+          "wordsPerMinute": 275,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I think I've lost my train ticket.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-38-response",
+          "file": "mock-10/audio/listening-m2-lower-38-response.mp3",
+          "seconds": 2.6,
+          "words": 7,
+          "wordsPerMinute": 248,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Do you need a bag for these?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-39-response",
+          "file": "mock-10/audio/listening-m2-lower-39-response.mp3",
+          "seconds": 3.2,
+          "words": 10,
+          "wordsPerMinute": 261,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "How often do you have to renew your library card?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-40-conversation",
+          "file": "mock-10/audio/listening-m2-lower-40-conversation.mp3",
+          "seconds": 36.27,
+          "words": 99,
+          "wordsPerMinute": 186,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "It's almost twelve. Are you hungry, Pavel? Very. Where do you want to eat? The pizza place? We went there yesterday. And it's always so crowded at noon. True. What about the new taco shop on the corner? I'd like to try it, but it's raining, and I didn't bring an umbrella. Then let's just eat in the staff kitchen. I have some rice at my desk. I don't have any food with me. Wait! The cafe downstairs sells soup. I can buy some and bring it up. Good. I'll warm up my rice and find us a table.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-42-announcement",
+          "file": "mock-10/audio/listening-m2-lower-42-announcement.mp3",
+          "seconds": 24.64,
+          "words": 78,
+          "wordsPerMinute": 197,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Good afternoon residents, this is the building manager. Tomorrow morning, we will test the fire alarms on every floor. The test starts at 10 o'clock and takes about 15 minutes. The alarm will be very loud, but please don't worry. You do not need to leave your apartment or call anyone. The elevators will work as usual. If the alarm in your apartment does not ring during the test, please tell me at the front office. Thank you.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-44-announcement",
+          "file": "mock-10/audio/listening-m2-lower-44-announcement.mp3",
+          "seconds": 26.28,
+          "words": 71,
+          "wordsPerMinute": 168,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Hello, customers, and thank you for visiting Golden Crust Bakery. We close in one hour at seven o'clock. From now until closing time, all bread and cakes made today are 30% cheaper. Just look for the yellow stickers. Sandwiches and drinks are not part of this offer. We bake everything fresh each morning, so we never sell today's bread tomorrow. So take home something nice and have a good evening!",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-46-announcement",
+          "file": "mock-10/audio/listening-m2-lower-46-announcement.mp3",
+          "seconds": 34.4,
+          "words": 97,
+          "wordsPerMinute": 174,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 4,
+          "model": "small.en",
+          "heard": "Good evening and welcome to Rowley Community Center. I have some news for anyone who likes making things. Next month we are starting a pottery class for adults. It meets every Wednesday evening from 6.30 to 8.30 in the art room on the first floor. The class is for beginners, so you don't need any experience. The price is $90 for six weeks. The clay and the tools are included. Please wear old clothes, because you will get dirty. To join, fill in the form on our website before the end of this month.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-33-response",
+          "file": "mock-10/audio/listening-m2-upper-33-response.mp3",
+          "seconds": 4.68,
+          "words": 11,
+          "wordsPerMinute": 175,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I take it, the landlord hasn't budged on the rent increase.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-34-response",
+          "file": "mock-10/audio/listening-m2-upper-34-response.mp3",
+          "seconds": 4.02,
+          "words": 14,
+          "wordsPerMinute": 269,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Had I known the workshop was this basic, I'd have stayed at my desk.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-35-response",
+          "file": "mock-10/audio/listening-m2-upper-35-response.mp3",
+          "seconds": 4.26,
+          "words": 13,
+          "wordsPerMinute": 232,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "It wouldn't hurt to run the numbers again before we submit, would it?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-36-conversation",
+          "file": "mock-10/audio/listening-m2-upper-36-conversation.mp3",
+          "seconds": 54.35,
+          "words": 138,
+          "wordsPerMinute": 169,
+          "voices": [
+            "F-US-8a346d970840",
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 4,
+          "model": "small.en",
+          "heard": "So I mostly need you to check my commas. I think the argument itself is pretty solid Happy to look at the commas before I do can you tell me in one sentence what the paper claims? Sure Remote work is changing how cities are organized changing them how Well in lots of ways office districts housing transport cover all of that. You do, and the research is thorough. I counted nine examples. I just kept waiting for the paragraph that tells me what they add up to. Isn't that obvious from the examples? It might be to you. A reader who hasn't spent a month with your sources may need it spelled out. So you're saying the thesis is too vague. I am saying, your conclusion makes a sharper claim than your introduction does. I'd start there.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "So, I mostly need you to check my commas. I think the argument itself is pretty solid. Happy to look at the commas. Before I do, can you tell me in one sentence what the paper claims? Sure. Remote work is changing how cities are organized. Changing them how? Well, in lots of ways. Office districts, housing, transport. I cover all of that. You do, and the research is thorough. I counted nine examples. I just kept waiting for the paragraph that tells me what they add up to. Isn't that obvious from the examples? It might be to you. A reader who hasn't spent a month with your sources may need it spelled out. So you're saying the thesis is too vague? I'm saying your conclusion makes a sharper claim than your introduction does. I'd start there.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m2-upper-38-announcement",
+          "file": "mock-10/audio/listening-m2-upper-38-announcement.mp3",
+          "seconds": 30.98,
+          "words": 103,
+          "wordsPerMinute": 205,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "A notice for everyone who borrows books from other universities. On the 1st of March, the library will switch to a new interlibrary loan system and the old one will be shut down the same day. Requests still open and the old system will not be carried over, so anything you haven't received by the end of February must be requested again. Your loan history won't transfer either. If you need a record of what you've borrowed, download it before the switch. One improvement, the new system lets you renew alone yourself, provided the lending library hasn't asked for the book back.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "A notice for everyone who borrows books from other universities. On the 1st of March, the library will switch to a new interlibrary loan system and the old one will be shut down the same day. Requests still open in the old system will not be carried over, so anything you haven't received by the end of February must be requested again. Your loan history won't transfer either. If you need a record of what you've borrowed, download it before the switch. One improvement, the new system lets you renew a loan yourself, provided the lending library hasn't asked for the book back.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m2-upper-40-talk",
+          "file": "mock-10/audio/listening-m2-upper-40-talk.mp3",
+          "seconds": 81.29,
+          "words": 222,
+          "wordsPerMinute": 166,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 4,
+          "model": "small.en",
+          "heard": "Let me offer you a bet. I toss a coin. Tails, you give me $100. Heads, I pay you. How much would I have to offer before you'd agree to play? 110? 150? When Daniel Kahneman and Amos Tversky put questions like this to people, the typical answer was around 200. Think about that. On paper, anything over a hundred is a good deal, and still most people walk away. Their conclusion was that a loss simply hurts more than an equal gain pleases, roughly twice as much. That's loss aversion, and once you see it, you see it everywhere. In one classic experiment, half the students in a room were handed a coffee mug and asked what they'd sell it for. The other half were asked what they'd pay for one. The owners wanted about twice what the buyers offered. Same mug, same room. Companies understand this perfectly well, by the way. Why do you think so many subscriptions begin with a free month? It isn't generosity. After 30 days, cancelling no longer feels like declining an offer. It feels like losing something that's already yours. Now, I should add that some researchers think the effect has been oversold, especially when the stakes are small. I'd keep an open mind on that.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-44-talk",
+          "file": "mock-10/audio/listening-m2-upper-44-talk.mp3",
+          "seconds": 74.6,
+          "words": 224,
+          "wordsPerMinute": 182,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Here's a puzzle from the map. In Washington State, on the western side of the Cascade Range, you get thick, dripping forests. Cross the mountains, barely two hours by car, and you're standing in dry, open country where farmers have to irrigate. Same latitude, same ocean nearby. So what's going on? The answer starts with the wind, which there blows mostly from the west, off the Pacific. That air is loaded with moisture. When it meets the mountains, it has nowhere to go but up. And as air rises, it expands and cools. Cool air can't hold as much water vapor, so the vapor condenses into clouds, and down comes the rain, nearly all of it on the western slopes. By the time the air crosses the top, it's been wrung out like a sponge. And then there's the second half of the story, which people tend to forget. The air sinks down the far side, and sinking air is compressed and warms up. Warm, dry air doesn't just fail to bring rain. It actively pulls moisture out of the ground. That dry zone is what we call a rain shadow. And you can turn this reasoning around. Show me a desert sitting right beside a mountain range and I can usually tell you which way the wind blows there without looking it up",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-01-repeat-scenario",
+          "file": "mock-10/audio/speaking-01-repeat-scenario.mp3",
+          "seconds": 11.19,
+          "words": 26,
+          "wordsPerMinute": 152,
+          "voices": [
+            "narrator-M-03a388a1f644"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You are learning how to work at the circulation desk of a campus library. Listen to your supervisor and repeat what she says. Repeat only once.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-01-repeat",
+          "file": "mock-10/audio/speaking-01-repeat.mp3",
+          "seconds": 3.12,
+          "words": 7,
+          "wordsPerMinute": 189,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Scan the barcode on the back cover.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-02-repeat",
+          "file": "mock-10/audio/speaking-02-repeat.mp3",
+          "seconds": 3.43,
+          "words": 9,
+          "wordsPerMinute": 213,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Returned books go on the gray cart behind you.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-03-repeat",
+          "file": "mock-10/audio/speaking-03-repeat.mp3",
+          "seconds": 4.19,
+          "words": 11,
+          "wordsPerMinute": 201,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Always check that the name on the card matches the account.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-04-repeat",
+          "file": "mock-10/audio/speaking-04-repeat.mp3",
+          "seconds": 4.59,
+          "words": 13,
+          "wordsPerMinute": 212,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Books that someone has reserved are kept on the shelf by the window.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-05-repeat",
+          "file": "mock-10/audio/speaking-05-repeat.mp3",
+          "seconds": 4.52,
+          "words": 12,
+          "wordsPerMinute": 199,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "A late fee is charged for each day a book is overdue.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-06-repeat",
+          "file": "mock-10/audio/speaking-06-repeat.mp3",
+          "seconds": 6.06,
+          "words": 18,
+          "wordsPerMinute": 209,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "If the system says a book is missing, write the title down and tell me before you close.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-07-repeat",
+          "file": "mock-10/audio/speaking-07-repeat.mp3",
+          "seconds": 6.11,
+          "words": 17,
+          "wordsPerMinute": 196,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Once the last visitor has gone, empty the return box outside and lock it for the night.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-08-interview-scenario",
+          "file": "mock-10/audio/speaking-08-interview-scenario.mp3",
+          "seconds": 11.74,
+          "words": 30,
+          "wordsPerMinute": 166,
+          "voices": [
+            "narrator-F-5f420cb03b26"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You have agreed to take part in a research study about smartphone use. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-08-interview",
+          "file": "mock-10/audio/speaking-08-interview.mp3",
+          "seconds": 12.31,
+          "words": 38,
+          "wordsPerMinute": 200,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Thank you for joining me today to begin. I'd like to know about your own habits on a typical day What do you use your smartphone for most and about how much time do you spend on it?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-09-interview",
+          "file": "mock-10/audio/speaking-09-interview.mp3",
+          "seconds": 9.15,
+          "words": 25,
+          "wordsPerMinute": 182,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 5,
+          "model": "small.en",
+          "heard": "Some people keep their phone's notifications switched on all day, while others prefer to turn most of them off. Which do you prefer? And why?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-10-interview",
+          "file": "mock-10/audio/speaking-10-interview.mp3",
+          "seconds": 10.85,
+          "words": 34,
+          "wordsPerMinute": 205,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Now, I'd like to hear your opinion. Some people say that smartphones have made it harder for us to concentrate on one thing for a long time. Do you agree? Why or why not?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-11-interview",
+          "file": "mock-10/audio/speaking-11-interview.mp3",
+          "seconds": 13.57,
+          "words": 36,
+          "wordsPerMinute": 170,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Here's my last question. In many jobs, managers can now reach workers on their phones in the evening and at weekends. Should employers be allowed to contact employees outside working hours? Why or why not?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        }
+      ],
+      "timing": {
+        "router": {
+          "recordings": 20,
+          "speechSeconds": 445.03,
+          "pauseSeconds": 740,
+          "totalSeconds": 1185.03,
+          "blueprintMinutes": 18,
+          "ratioToBlueprint": 1.097
+        },
+        "lower": {
+          "recordings": 11,
+          "speechSeconds": 141.0,
+          "pauseSeconds": 340,
+          "totalSeconds": 481.0,
+          "blueprintMinutes": 7,
+          "ratioToBlueprint": 1.145
+        },
+        "upper": {
+          "recordings": 7,
+          "speechSeconds": 254.17,
+          "pauseSeconds": 360,
+          "totalSeconds": 614.17,
+          "blueprintMinutes": 11,
+          "ratioToBlueprint": 0.931
+        },
+        "speaking": {
+          "recordings": 13,
+          "speechSeconds": 100.83,
+          "pauseSeconds": 250,
+          "totalSeconds": 350.83,
+          "blueprintMinutes": 8,
+          "ratioToBlueprint": 0.731
+        }
+      }
+    },
+    {
+      "form": 11,
+      "recordings": [
+        {
+          "id": "listening-m1-01-response",
+          "file": "mock-11/audio/listening-m1-01-response.mp3",
+          "seconds": 3.76,
+          "words": 12,
+          "wordsPerMinute": 252,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Is the copy shop on the corner still open at this hour?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-02-response",
+          "file": "mock-11/audio/listening-m1-02-response.mp3",
+          "seconds": 4.02,
+          "words": 11,
+          "wordsPerMinute": 211,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Which form do I fill in to claim my travel expenses?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-03-response",
+          "file": "mock-11/audio/listening-m1-03-response.mp3",
+          "seconds": 4.31,
+          "words": 12,
+          "wordsPerMinute": 211,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I had no idea the lecture had been switched to the afternoon.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-04-response",
+          "file": "mock-11/audio/listening-m1-04-response.mp3",
+          "seconds": 3.54,
+          "words": 12,
+          "wordsPerMinute": 273,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Could you give me a lift to the airport on Sunday morning?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-05-response",
+          "file": "mock-11/audio/listening-m1-05-response.mp3",
+          "seconds": 2.68,
+          "words": 8,
+          "wordsPerMinute": 270,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "How long is the warranty on this laptop?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-06-response",
+          "file": "mock-11/audio/listening-m1-06-response.mp3",
+          "seconds": 3.4,
+          "words": 9,
+          "wordsPerMinute": 216,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Aren't you coming to the department picnic on Saturday?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-07-response",
+          "file": "mock-11/audio/listening-m1-07-response.mp3",
+          "seconds": 3.01,
+          "words": 8,
+          "wordsPerMinute": 227,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "What's holding up the line at the register?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-08-response",
+          "file": "mock-11/audio/listening-m1-08-response.mp3",
+          "seconds": 3.25,
+          "words": 8,
+          "wordsPerMinute": 205,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "What's the catch with this free delivery offer?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-09-response",
+          "file": "mock-11/audio/listening-m1-09-response.mp3",
+          "seconds": 3.6,
+          "words": 12,
+          "wordsPerMinute": 267,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Do you happen to know if the registrar's office takes walk-ins?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-10-response",
+          "file": "mock-11/audio/listening-m1-10-response.mp3",
+          "seconds": 5.33,
+          "words": 12,
+          "wordsPerMinute": 163,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I heard you got the internship at the design studio. Well done!",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-11-response",
+          "file": "mock-11/audio/listening-m1-11-response.mp3",
+          "seconds": 3.74,
+          "words": 10,
+          "wordsPerMinute": 211,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I'm heading to the cafeteria. Can I bring you anything?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-12-response",
+          "file": "mock-11/audio/listening-m1-12-response.mp3",
+          "seconds": 3.52,
+          "words": 10,
+          "wordsPerMinute": 229,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "It's a pity the rooftop cafe closes for the winter.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-13-conversation",
+          "file": "mock-11/audio/listening-m1-13-conversation.mp3",
+          "seconds": 41.89,
+          "words": 118,
+          "wordsPerMinute": 189,
+          "voices": [
+            "F-UK-784de8deaae0",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Hi, I'd like to sign up for the beginner's climbing class, the one on Wednesday evenings. Let me check. Hmm, Wednesday's full, I'm afraid. I can put you on the waiting list, or there's space on Sunday mornings. On Sunday mornings, I work at a bakery. How long is the waiting list? You'd be third. People do drop out in the first week, but I can't promise anything. I'll take my chances. Do I need to buy climbing shoes? No. Shoes and a harness are included. You will have to finish the online safety course before your first session though. And if I never get a place? Then you aren't charged. We only bill you once you're in.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-15-conversation",
+          "file": "mock-11/audio/listening-m1-15-conversation.mp3",
+          "seconds": 38.98,
+          "words": 105,
+          "wordsPerMinute": 182,
+          "voices": [
+            "F-US-8a346d970840",
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "right the lease ends on the 30th what are we gonna do with all this furniture sell it I guess I put the sofa online last night for $80 but nobody's asked about it 80 we paid 60 for it second hand two years ago fair point I'll drop it to 40 and the bookshelves honestly I'd rather just give them to Nyla far downstairs She's done us so many favors. Fine by me. That leaves the desk. My brother wants it, but he can't pick it up until the weekend after we leave. Then it can sit in my parents' garage until he's ready.",
+          "errors": 1,
+          "wordErrors": 0,
+          "nameErrors": 1,
+          "wer": 0.0091,
+          "diffs": [
+            [
+              "to nilufar downstairs",
+              "to nilofar downstairs",
+              "name"
+            ]
+          ],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Right, the lease ends on the 30th. What are we going to do with all this furniture? Sell it, I guess. I put the sofa online last night for $80, but nobody's asked about it. $80? We paid $60 for it, secondhand, two years ago. Fair point. I'll drop it to $40. And the bookshelves? Honestly, I'd rather just give them to Nilofar downstairs. She's done us so many favors. Fine by me. That leaves the desk. My brother wants it, but he can't pick it up until the weekend after we leave. Then it can sit in my parents' garage until he's ready.",
+            "errors": 1,
+            "wordErrors": 0,
+            "nameErrors": 1,
+            "wer": 0.0091,
+            "diffs": [
+              [
+                "to nilufar downstairs",
+                "to nilofar downstairs",
+                "name"
+              ]
+            ]
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m1-17-conversation",
+          "file": "mock-11/audio/listening-m1-17-conversation.mp3",
+          "seconds": 42.96,
+          "words": 110,
+          "wordsPerMinute": 171,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-UK-29d089f64740"
+          ],
+          "revision": 3,
+          "model": "small.en",
+          "heard": "Professor Zelinski, thanks for staying behind. How did my practice run look from the back of the room? The content is solid, Felix. Your figures on bus passengers are the strongest part. But I timed you. You took 14 minutes, and the limit on Friday is 10. Ouch. And I thought I was talking fast. You were. And talking faster isn't the answer. I'd cut the history section. Nobody in that room needs it. All of it, I spent days on that. I can tell. Keep one sentence and put the rest in your handout. All right. And the slides? Fewer words, bigger charts. Let the numbers speak for themselves.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Professor Zielinski, thanks for staying behind. How did my practice run look from the back of the room? The content is solid, Felix. Your figures on bus passengers are the strongest part. But I timed you. You took 14 minutes and the limit on Friday is 10. Ouch. And I thought I was talking fast. You were. And talking faster isn't the answer. I'd cut the history section. Nobody in that room needs it. All of it? I spent days on that. I can tell. Keep one sentence and put the rest in your handout. All right. And the slides? Fewer words, bigger charts. Let the numbers speak for themselves.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m1-19-conversation",
+          "file": "mock-11/audio/listening-m1-19-conversation.mp3",
+          "seconds": 46.57,
+          "words": 126,
+          "wordsPerMinute": 181,
+          "voices": [
+            "F-UK-784de8deaae0",
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 4,
+          "model": "small.en",
+          "heard": "Hello, I'm going to photograph birds at the wetlands this weekend, and my own lens doesn't reach far enough. Do you rent long lenses? We do this one's $30 a day, or $50 for the whole weekend, Friday afternoon to Monday morning. The weekend rate then. Is there a deposit? $200. Held on your card. You get it back when the lens comes back in one piece. And if it doesn't? For five dollars more we cover any damage. Otherwise repairs come out of the deposit. I'll take the cover. It's heavier than I expected though. Most people put it on a tripod. We rent those too, but any sturdy one will do. I have one at home actually. Just the lens then.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-21-announcement",
+          "file": "mock-11/audio/listening-m1-21-announcement.mp3",
+          "seconds": 36.12,
+          "words": 97,
+          "wordsPerMinute": 165,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Attention, diners! Starting Monday, Quimby Dining Hall will stop using paper takeout boxes. Instead, your meal to go will come in a green reusable container. Here's how it works. The first time, scan your student card at the register, and a container is lent to you at no charge. When you've finished, rinse it and drop it into any green return machine on campus. You must return one container before you can borrow the next. A container that isn't back within seven days is billed to your account at $6. Thanks for helping us cut waste!",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-23-announcement",
+          "file": "mock-11/audio/listening-m1-23-announcement.mp3",
+          "seconds": 37.95,
+          "words": 108,
+          "wordsPerMinute": 175,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Before we finish, a word about Thursday. We won't have a lecture. Instead, it's our peer review day. Bring two printed copies of your essay draft. It doesn't have to be polished, but it does have to be complete, with an introduction, a body, and a conclusion. You'll swap drafts in groups of three and fill in a comment sheet for each partner. Now... I won't be grading the drafts themselves. What I will grade is the quality of your comments, so writing nice work won't earn you anything. Be specific, and if you turn up without a draft, you can't take part and you lose those points.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-25-talk",
+          "file": "mock-11/audio/listening-m1-25-talk.mp3",
+          "seconds": 85.11,
+          "words": 210,
+          "wordsPerMinute": 150,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Here's something to think about over lunch. Archaeologists opening ancient Egyptian tombs have found pots of honey, thousands of years old, that still hadn't spoiled. So what's honey's secret? Well, there isn't one secret. There are three, and they work together. First, honey is mostly sugar and contains very little water. Less than 20 percent. Bacteria and molds need water to grow. And it gets worse for them. Because honey is so concentrated, it actually pulls water out of any microbe that lands in it, and the microbe dries out. Second, honey is acidic. About as acidic as orange juice. And most bacteria can't cope with that. And third, the bees themselves help. When they process nectar, they add an enzyme from their own bodies, and that enzyme produces a little hydrogen peroxide, which is a mild disinfectant. Now, there is a condition. All of this only works if the jar stays sealed. Honey absorbs moisture from the air, and once it has taken in enough water, yeasts can start to grow and the honey ferments. Oh, and one more thing, if your honey turns cloudy and grainy, don't throw it out. That's just sugar-forming crystals. It hasn't gone bad. Warm the jar gently, and it turns clear again.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-29-talk",
+          "file": "mock-11/audio/listening-m1-29-talk.mp3",
+          "seconds": 75.39,
+          "words": 234,
+          "wordsPerMinute": 188,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Let's start with a question. If you'd rented an apartment in a big city around 1850, which floor would have been the cheapest? The top one. And you can guess why. Stairs! Nobody wanted to climb five flights with their groceries, so buildings rarely went higher than five or six stories, and the best rooms were near the ground. Now, lifting platforms did exist. Factories and warehouses used them to raise goods, but they hung from a rope and if the rope broke, the platform fell. So people weren't keen to ride on them. That's the problem Elisha Otis solved. He didn't invent the elevator. What he invented was a brake, a device that locked the platform in place the moment the rope went slack. And he was a bit of a showman. At an exhibition in New York in 1854, he stood on a platform high above the crowd and had the rope cut. The platform dropped a few inches and stopped. A few years later, the first passenger elevator was carrying shoppers in a New York store. Now, the elevator alone didn't give us the skyscraper. Builders also needed the steel frame, which came along in the 1880s. But notice what happened to those top floors. Once nobody had to climb, the view became the attraction and the cheapest rooms in the building turned into the most expensive.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-33-response",
+          "file": "mock-11/audio/listening-m2-lower-33-response.mp3",
+          "seconds": 3.21,
+          "words": 8,
+          "wordsPerMinute": 208,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "How far is the train station from here?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-34-response",
+          "file": "mock-11/audio/listening-m2-lower-34-response.mp3",
+          "seconds": 2.3,
+          "words": 6,
+          "wordsPerMinute": 256,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Can I pay by card here?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-35-response",
+          "file": "mock-11/audio/listening-m2-lower-35-response.mp3",
+          "seconds": 3.21,
+          "words": 7,
+          "wordsPerMinute": 182,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Which floor is the dentist's office on?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-36-response",
+          "file": "mock-11/audio/listening-m2-lower-36-response.mp3",
+          "seconds": 3.62,
+          "words": 8,
+          "wordsPerMinute": 176,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Would you like a bag for your shopping?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-37-response",
+          "file": "mock-11/audio/listening-m2-lower-37-response.mp3",
+          "seconds": 3.33,
+          "words": 7,
+          "wordsPerMinute": 173,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "My phone is almost out of battery.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-38-response",
+          "file": "mock-11/audio/listening-m2-lower-38-response.mp3",
+          "seconds": 3.17,
+          "words": 7,
+          "wordsPerMinute": 185,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "When does your sister arrive from Nairobi?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-39-response",
+          "file": "mock-11/audio/listening-m2-lower-39-response.mp3",
+          "seconds": 2.67,
+          "words": 8,
+          "wordsPerMinute": 271,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Is this the line for the ticket machine?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-40-conversation",
+          "file": "mock-11/audio/listening-m2-lower-40-conversation.mp3",
+          "seconds": 37.52,
+          "words": 98,
+          "wordsPerMinute": 180,
+          "voices": [
+            "F-UK-784de8deaae0",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Hi, Henrik. Can I ask you for a favor? I'm going away next week. Sure. Where are you going? To my sister's house in the mountains. I'll be away for six days. Could you water my plants? No problem. How often? Just twice, on Tuesday and on Friday. The plants on the balcony need a lot of water. The ones in the kitchen need only a little. Okay, and how do I get in? I'll put my key in your mailbox on Sunday night. Great. Have a nice trip. Thanks. I'll bring you some cheese from the mountains.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-42-announcement",
+          "file": "mock-11/audio/listening-m2-lower-42-announcement.mp3",
+          "seconds": 27.28,
+          "words": 85,
+          "wordsPerMinute": 193,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 4,
+          "model": "small.en",
+          "heard": "Good evening everyone and thank you for coming. I'm sorry to say that tonight's concert will start half an hour late at 8 o'clock. The band's truck was stuck on the highway and the musicians have only just arrived. While you wait, the food stands by the lake are open and they are selling hot drinks. Please keep your ticket with you. If you leave the park, you will need to show it at the gate to come back in. Thank you for your patience.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-44-announcement",
+          "file": "mock-11/audio/listening-m2-lower-44-announcement.mp3",
+          "seconds": 32.71,
+          "words": 99,
+          "wordsPerMinute": 187,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Good evening and welcome to the Larch Tree Hotel. Here's some information about breakfast. Breakfast is served in the dining room next to the lobby. On weekdays it is from 7 o'clock to 10 o'clock. On Saturdays and Sundays it starts one hour later at 8 and ends at 11. Breakfast is included in the price of your room so you do not need to pay. Just tell the waiter your room number. If you have an early flight, ask at the front desk tonight, and we will pack a breakfast bag for you. Have a pleasant stay!",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-46-announcement",
+          "file": "mock-11/audio/listening-m2-lower-46-announcement.mp3",
+          "seconds": 27.56,
+          "words": 96,
+          "wordsPerMinute": 216,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 5,
+          "model": "small.en",
+          "heard": "Hello shoppers, and thank you for visiting Cob and Finch Hardware. This Saturday at 10 o'clock we are holding a free workshop in the paint department. Our staff will show you how to paint a room, step by step. You will learn how to choose the right brush and how to keep paint off the floor. The workshop lasts one hour and you do not need to bring anything. There are only 20 places so please sign up today at the customer service desk. Everyone who comes will get 10% off paint on that day.",
+          "errors": 1,
+          "wordErrors": 0,
+          "nameErrors": 1,
+          "wer": 0.0104,
+          "diffs": [
+            [
+              "visiting cobb and",
+              "visiting cob and",
+              "name"
+            ]
+          ],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Hello shoppers, and thank you for visiting Cobb & Finch Hardware. This Saturday at 10 o'clock we are holding a free workshop in the paint department. Our staff will show you how to paint a room, step by step. You will learn how to choose the right brush and how to keep paint off the floor. The workshop lasts one hour and you do not need to bring anything. There are only 20 places so please sign up today at the customer service desk. Everyone who comes will get 10% off paint on that day.",
+            "errors": 1,
+            "wordErrors": 1,
+            "nameErrors": 0,
+            "wer": 0.0104,
+            "diffs": [
+              [
+                "cobb and finch",
+                "cobb finch",
+                "word"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "listening-m2-upper-33-response",
+          "file": "mock-11/audio/listening-m2-upper-33-response.mp3",
+          "seconds": 3.39,
+          "words": 11,
+          "wordsPerMinute": 265,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I wouldn't say no to a second opinion on this draft.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-34-response",
+          "file": "mock-11/audio/listening-m2-upper-34-response.mp3",
+          "seconds": 4.07,
+          "words": 14,
+          "wordsPerMinute": 265,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Between you and me, the new class schedule is a bit of a mess.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-35-response",
+          "file": "mock-11/audio/listening-m2-upper-35-response.mp3",
+          "seconds": 3.86,
+          "words": 11,
+          "wordsPerMinute": 223,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "They might at least have told us the venue had changed.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-36-conversation",
+          "file": "mock-11/audio/listening-m2-upper-36-conversation.mp3",
+          "seconds": 46.87,
+          "words": 124,
+          "wordsPerMinute": 175,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-UK-29d089f64740"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Professor Adeyemi, thanks for seeing me. I'd like to take econometrics this spring, but the system blocks me because I haven't done statistics too. That requirement is there for a reason, Lucas. Half the course assumes regression from week one. I know I worked with regression all last summer on a research internship. I used it every day for ten weeks. Using a tool and understanding why it works aren't always the same thing. That's fair. Would it help if I took last year's statistics two final? Hmm. That's more than most students offer. Alright, Dr Petrov has a copy. Score 70 or above, and I'll sign the waiver. And if I fall short? Then you'll have your answer, and so will I.",
+          "errors": 1,
+          "wordErrors": 0,
+          "nameErrors": 1,
+          "wer": 0.0077,
+          "diffs": [
+            [
+              "reason lukas half",
+              "reason lucas half",
+              "name"
+            ]
+          ],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Professor Adeyemi, thanks for seeing me. I'd like to take econometrics this spring, but the system blocks me because I haven't done statistics too. That requirement is there for a reason, Lucas. Half the course assumes regression from week one. I know. I worked with regression all last summer on a research internship. I used it every day for ten weeks. Using a tool and understanding why it works aren't always the same thing. That's fair. Would it help if I took last year's Statistics 2 final? Hmm. That's more than most students offer. Alright. Dr Petrov has a copy. Score 70 or above and I'll sign the waiver. And if I fall short? Then you'll have your answer and so will I.",
+            "errors": 1,
+            "wordErrors": 0,
+            "nameErrors": 1,
+            "wer": 0.0077,
+            "diffs": [
+              [
+                "reason lukas half",
+                "reason lucas half",
+                "name"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "listening-m2-upper-38-announcement",
+          "file": "mock-11/audio/listening-m2-upper-38-announcement.mp3",
+          "seconds": 39.38,
+          "words": 114,
+          "wordsPerMinute": 178,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "This is a notice from the Office of Undergraduate Research. Applications are now open for this year's small grant competition. Awards of up to $800 are available for projects carried out under a faculty supervisor. To be eligible, you must be enrolled full-time and have completed at least two semesters here, so students in their first year will need to wait. The money may go toward materials, travel, or payments to people who take part in your study. It may not be used to pay yourself a wage. Proposals are limited to two pages, and your supervisor's signed statement must reach us by the same deadline the first Friday in March.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-40-talk",
+          "file": "mock-11/audio/listening-m2-upper-40-talk.mp3",
+          "seconds": 85.04,
+          "words": 251,
+          "wordsPerMinute": 179,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 6,
+          "model": "small.en",
+          "heard": "You're telling a friend about a film, and suddenly the lead actor's name is gone. You know you know it. You can picture the face. You might even be sure it starts with a B, but the name itself won't come. Psychologists call this the tip of the tongue state, and I'd like to persuade you that it's less a failure of memory than a window into how memory is organized. Back in the 1960s, two researchers, Roger Brown and David McNeil, read people the definitions of rare words, words like sextant, and caught some of them in exactly this state. And here's the interesting part. People who couldn't produce the word could often give its first letter or say how many syllables it had, far more often than you'd expect from guessing. So, think about what that implies. A word isn't stored as a single package. Its meaning is in one place, and its sound is in another, and the two are linked. In a tip-of-the-tongue state, you've reached the meaning, but the link to the sound is too weak to carry you all the way. Why weak? because you haven't used the word lately. That's why it happens with rare words and with the names of people we sell to mention. And yes, it becomes more frequent as we get older. But it isn't a sign that something's broken. If anything, it shows how much you still know about a word you can't say.",
+          "errors": 1,
+          "wordErrors": 0,
+          "nameErrors": 1,
+          "wer": 0.0038,
+          "diffs": [
+            [
+              "david mcneill read",
+              "david mcneil read",
+              "name"
+            ]
+          ],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "You're telling a friend about a film, and suddenly the lead actor's name is gone. You know you know it. You can picture the face. You might even be sure it starts with a B, but the name itself won't come. Psychologists call this the tip of the tongue state, and I'd like to persuade you that it's less a failure of memory than a window into how memory is organized. Back in the 1960s, two researchers, Roger Brown and David McNeil, read people the definitions of rare words, words like sextant, and caught some of them in exactly this state. And here's the interesting part. People who couldn't produce the word could often give its first letter or say how many syllables it had, far more often than you'd expect from guessing. So think about what that implies. A word isn't stored as a single package. Its meaning is in one place, and its sound is in another, and the two are linked. In a tip of the tongue state, you've reached the meaning, but the link to the sound is too weak to carry you all the way. Why weak? Usually because you haven't used the word lately. That's why it happens with rare words and with the names of people we seldom mention. And yes, it becomes more frequent as we get older, but it isn't a sign that something's broken. If anything, it shows how much you still know about a word you can't say.",
+            "errors": 1,
+            "wordErrors": 0,
+            "nameErrors": 1,
+            "wer": 0.0038,
+            "diffs": [
+              [
+                "david mcneill read",
+                "david mcneil read",
+                "name"
+              ]
+            ]
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m2-upper-44-talk",
+          "file": "mock-11/audio/listening-m2-upper-44-talk.mp3",
+          "seconds": 83.09,
+          "words": 225,
+          "wordsPerMinute": 164,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Last week, I said that a sand dune is one of the few landforms you can actually watch travel. Today, let's see how it's done. Start with the wind. Wind can't lift sand grains very high. They're too heavy. Instead, it bounces them along in short hops, mostly below knee height. Now picture a dune from the side. The side facing the wind is a long, gentle ramp. The far side is short and steep. Grains hop up the ramp, past the crest, and drop onto the sheltered side, where the air is calm. There they pile up, but loose, dry sand can only be piled so steeply, a little over 30 degrees. Beyond that, the pile gives way and a thin sheet of sand slides down, so the dune keeps losing sand from its back and gaining it at its front. Nothing pushes the dune as a whole. It advances one grain at a time. How fast? That depends on size. A small dune has less sand to shift, so it may cover tens of meters in a year while a giant barely creeps. And this matters to people because dunes can swallow roads and farmland. Fences hold them back for a while. The lasting fix though is plants because stems and leaves calm the wind right at the surface where the hopping starts.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Last week, I said that a sand dune is one of the few landforms you can actually watch travel. Today, let's see how it's done. Start with the wind. Wind can't lift sand grains very high. They're too heavy. Instead, it bounces them along in short hops, mostly below knee height. Now picture a dune from the side. The side facing the wind is a long, gentle ramp. The far side is short and steep. Grains hop up the ramp, pass the crest, and drop onto the sheltered side, where the air is calm. There they pile up. But loose, dry sand can only be piled so steeply, a little over 30 degrees. Beyond that, the pile gives way and a thin sheet of sand slides down, so the dune keeps losing sand from its back and gaining it at its front. Nothing pushes the dune as a whole. It advances one grain at a time. How fast? That depends on size. A small dune has less sand to shift, so it may cover tens of meters in a year while a giant barely creeps. And this matters to people because dunes can swallow roads and farmland. Fences hold them back for a while. The lasting fix though is plants, because stems and leaves calm the wind right at the surface where the hopping starts.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "speaking-01-repeat-scenario",
+          "file": "mock-11/audio/speaking-01-repeat-scenario.mp3",
+          "seconds": 9.81,
+          "words": 23,
+          "wordsPerMinute": 155,
+          "voices": [
+            "narrator-M-03a388a1f644"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You are learning how to work at a bicycle rental shop. Listen to your manager and repeat what she says. Repeat only once.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-01-repeat",
+          "file": "mock-11/audio/speaking-01-repeat.mp3",
+          "seconds": 3.05,
+          "words": 5,
+          "wordsPerMinute": 139,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Every rental includes a helmet.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-02-repeat",
+          "file": "mock-11/audio/speaking-02-repeat.mp3",
+          "seconds": 2.98,
+          "words": 7,
+          "wordsPerMinute": 202,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Please check the brakes before each ride.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-03-repeat",
+          "file": "mock-11/audio/speaking-03-repeat.mp3",
+          "seconds": 3.73,
+          "words": 12,
+          "wordsPerMinute": 254,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Adjust the seat so that it is level with the rider's hip.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-04-repeat",
+          "file": "mock-11/audio/speaking-04-repeat.mp3",
+          "seconds": 3.84,
+          "words": 9,
+          "wordsPerMinute": 184,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Customers must leave a photo ID at the counter.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-05-repeat",
+          "file": "mock-11/audio/speaking-05-repeat.mp3",
+          "seconds": 3.78,
+          "words": 10,
+          "wordsPerMinute": 208,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "The electric bikes are charged overnight in the back room.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-06-repeat",
+          "file": "mock-11/audio/speaking-06-repeat.mp3",
+          "seconds": 5.47,
+          "words": 18,
+          "wordsPerMinute": 237,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "If a bike comes back with a flat tyre, hang a red tag on the handlebars right away.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-07-repeat",
+          "file": "mock-11/audio/speaking-07-repeat.mp3",
+          "seconds": 5.46,
+          "words": 18,
+          "wordsPerMinute": 237,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "When customers return a bike late, charge them for the extra time that is shown on the screen.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-08-interview-scenario",
+          "file": "mock-11/audio/speaking-08-interview-scenario.mp3",
+          "seconds": 12.52,
+          "words": 32,
+          "wordsPerMinute": 165,
+          "voices": [
+            "narrator-F-5f420cb03b26"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You have agreed to take part in a research study about exercise and staying active. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-08-interview",
+          "file": "mock-11/audio/speaking-08-interview.mp3",
+          "seconds": 11.08,
+          "words": 38,
+          "wordsPerMinute": 224,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Thank you for joining me today. I'd like to begin with your own routine. What kinds of physical activity, if any, do you do in a typical week, and when do you usually find the time for them?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-09-interview",
+          "file": "mock-11/audio/speaking-09-interview.mp3",
+          "seconds": 11.44,
+          "words": 32,
+          "wordsPerMinute": 182,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Thanks for that. Some people prefer to exercise alone, for example by running or swimming, while others would rather join a team or a group class. Which do you prefer? And why?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-10-interview",
+          "file": "mock-11/audio/speaking-10-interview.mp3",
+          "seconds": 12.96,
+          "words": 36,
+          "wordsPerMinute": 179,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Now, I'd like your opinion on technology. Some people say that fitness apps and smartwatches, which count steps and record workouts, really do make their users more active. Do you agree or disagree? And why?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-11-interview",
+          "file": "mock-11/audio/speaking-11-interview.mp3",
+          "seconds": 11.3,
+          "words": 31,
+          "wordsPerMinute": 179,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Here is my last question. Do you think employers and universities should give people time during the working day to exercise, for example a longer lunch break? Why or why not?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        }
+      ],
+      "timing": {
+        "router": {
+          "recordings": 20,
+          "speechSeconds": 449.13,
+          "pauseSeconds": 740,
+          "totalSeconds": 1189.13,
+          "blueprintMinutes": 18,
+          "ratioToBlueprint": 1.101
+        },
+        "lower": {
+          "recordings": 11,
+          "speechSeconds": 146.57,
+          "pauseSeconds": 340,
+          "totalSeconds": 486.57,
+          "blueprintMinutes": 7,
+          "ratioToBlueprint": 1.159
+        },
+        "upper": {
+          "recordings": 7,
+          "speechSeconds": 265.7,
+          "pauseSeconds": 360,
+          "totalSeconds": 625.7,
+          "blueprintMinutes": 11,
+          "ratioToBlueprint": 0.948
+        },
+        "speaking": {
+          "recordings": 13,
+          "speechSeconds": 97.42,
+          "pauseSeconds": 250,
+          "totalSeconds": 347.42,
+          "blueprintMinutes": 8,
+          "ratioToBlueprint": 0.724
+        }
+      }
+    },
+    {
+      "form": 12,
+      "recordings": [
+        {
+          "id": "listening-m1-01-response",
+          "file": "mock-12/audio/listening-m1-01-response.mp3",
+          "seconds": 3.0,
+          "words": 7,
+          "wordsPerMinute": 200,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Whose handwriting is this on the whiteboard?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-02-response",
+          "file": "mock-12/audio/listening-m1-02-response.mp3",
+          "seconds": 3.35,
+          "words": 10,
+          "wordsPerMinute": 245,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Has the technician had a look at the dishwasher yet?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-03-response",
+          "file": "mock-12/audio/listening-m1-03-response.mp3",
+          "seconds": 3.71,
+          "words": 11,
+          "wordsPerMinute": 235,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Feel free to use my desk while I'm away next week.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-04-response",
+          "file": "mock-12/audio/listening-m1-04-response.mp3",
+          "seconds": 3.19,
+          "words": 9,
+          "wordsPerMinute": 236,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Why did they move the seminar to the basement?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-05-response",
+          "file": "mock-12/audio/listening-m1-05-response.mp3",
+          "seconds": 4.19,
+          "words": 12,
+          "wordsPerMinute": 219,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I keep getting an error message when I try to pay online.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-06-response",
+          "file": "mock-12/audio/listening-m1-06-response.mp3",
+          "seconds": 2.71,
+          "words": 7,
+          "wordsPerMinute": 232,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "How long is the exhibition on for?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-07-response",
+          "file": "mock-12/audio/listening-m1-07-response.mp3",
+          "seconds": 3.15,
+          "words": 10,
+          "wordsPerMinute": 267,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Should I book the table for seven or half past?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-08-response",
+          "file": "mock-12/audio/listening-m1-08-response.mp3",
+          "seconds": 4.27,
+          "words": 9,
+          "wordsPerMinute": 160,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Apparently, the bakery on the corner has changed owners.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-09-response",
+          "file": "mock-12/audio/listening-m1-09-response.mp3",
+          "seconds": 2.57,
+          "words": 8,
+          "wordsPerMinute": 287,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "What do I owe you for the taxi?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-10-response",
+          "file": "mock-12/audio/listening-m1-10-response.mp3",
+          "seconds": 3.23,
+          "words": 11,
+          "wordsPerMinute": 283,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Weren't you going to hand in your notice at the restaurant?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-11-response",
+          "file": "mock-12/audio/listening-m1-11-response.mp3",
+          "seconds": 3.3,
+          "words": 11,
+          "wordsPerMinute": 275,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Do you think it's worth paying extra for the Express train?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-12-response",
+          "file": "mock-12/audio/listening-m1-12-response.mp3",
+          "seconds": 3.33,
+          "words": 11,
+          "wordsPerMinute": 271,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I could have sworn I left my keys on this shelf.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-13-conversation",
+          "file": "mock-12/audio/listening-m1-13-conversation.mp3",
+          "seconds": 41.68,
+          "words": 106,
+          "wordsPerMinute": 173,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 4,
+          "model": "small.en",
+          "heard": "Hi, the tracking page says my package was delivered here on Monday, but I never got a pickup email Let me look. What's the name? Soraya yield is hmm Nothing under Soraya could the sender have written something else. Oh It's from my grandmother. She only ever calls me by my middle name Delphine Delphine Yildiz. Yes, here it is. The system couldn't match that to a student record, so no email went out. That explains it. Can I take it now? Once I've seen your student card, and you might ask her to put the name that's on your card next time. I'll call her tonight.",
+          "errors": 2,
+          "wordErrors": 0,
+          "nameErrors": 2,
+          "wer": 0.018,
+          "diffs": [
+            [
+              "soraya yildiz",
+              "soraya yield is",
+              "name"
+            ]
+          ],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Hi, the tracking page says my package was delivered here on Monday, but I never got a pickup email Let me look. What's the name? Soraya yield is hmm Nothing under Soraya. Could the sender have written something else? Oh It's from my grandmother. She only ever calls me by my middle name Delphine Delphine Yildiz. Yes, here it is. The system couldn't match that to a student record, so no email went out. That explains it. Can I take it now? Once I've seen your student card, and you might ask her to put the name that's on your card next time. I'll call her tonight.",
+            "errors": 2,
+            "wordErrors": 0,
+            "nameErrors": 2,
+            "wer": 0.018,
+            "diffs": [
+              [
+                "soraya yildiz",
+                "soraya yield is",
+                "name"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "listening-m1-15-conversation",
+          "file": "mock-12/audio/listening-m1-15-conversation.mp3",
+          "seconds": 40.13,
+          "words": 104,
+          "wordsPerMinute": 177,
+          "voices": [
+            "F-US-8a346d970840",
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "So, the concert in Calder Bay is on Saturday, train or bus? Well, the train takes an hour, and the bus takes two, but the bus is half the price. I'm not bothered about the price. What worries me is getting home. The show ends around 11. The last train back leaves at 10.40. We'd have to walk out before the end. No way! What about the bus? There's one at midnight. Then here's an idea. Train there, so we have time for dinner first, and the bus back. Fine, but I'm sleeping the whole way home. Deal. I'll book both tonight.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-17-conversation",
+          "file": "mock-12/audio/listening-m1-17-conversation.mp3",
+          "seconds": 47.86,
+          "words": 130,
+          "wordsPerMinute": 179,
+          "voices": [
+            "F-UK-784de8deaae0",
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 3,
+          "model": "small.en",
+          "heard": "Professor Okonjo, I saw the notice about the river survey trip in June. Is it only open to third year students? Not strictly, Leilani. They get priority. But there are usually a couple of places left over. Have you taken field methods? I'm taking it now. It finishes in May. That's fine. As long as you pass. What I really need is people who will stay the full three weeks. Last year, two students left early, and the rest of us couldn't finish the measurements. I can stay the whole time. Does it cost anything? The department pays for travel and food. You'd bring your own boots and a sleeping bag? Great! How do I apply? Send me a one-page statement by Friday. Tell me why the survey interests you.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-19-conversation",
+          "file": "mock-12/audio/listening-m1-19-conversation.mp3",
+          "seconds": 50.53,
+          "words": 131,
+          "wordsPerMinute": 169,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Excuse me. I'm looking for a plant for my apartment, but it has only one small window and it faces north. Then skip the flowering ones. They'd want far more sun. How about this snake plant? It copes with very little light. It looks tough. How often do I water it? Every two or three weeks. Honestly, most people kill these by watering too much, not too little. That suits me. I travel a lot for work. Is it safe around cats? Ah, not really. It can upset a cat's stomach if the cat chews the leaves. With a cat, I'd go for this parlour palm instead. It's happy in shade too, though it wants water every week. Hmm. My neighbor could do that while I'm away. I'll take the palm.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Excuse me. I'm looking for a plant for my apartment, but it has only one small window and it faces north. Then skip the flowering ones. They'd want far more sun. How about this snake plant? It copes with very little light. It looks tough. How often do I water it? Every two or three weeks. Honestly, most people kill these by watering too much, not too little. That suits me. I travel a lot for work. Is it safe around cats? Ah, not really. It can upset a cat's stomach if the cat chews the leaves. With a cat, I'd go for this parlor palm instead. It's happy in shade too, though it wants water every week. Hmm. My neighbor could do that while I'm away. I'll take the palm.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m1-21-announcement",
+          "file": "mock-12/audio/listening-m1-21-announcement.mp3",
+          "seconds": 31.69,
+          "words": 91,
+          "wordsPerMinute": 177,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "This is a travel notice from Radio Wexcombe. The city marathon takes place this Sunday. From 6 in the morning until 2 in the afternoon, River Road and the whole of the Old Town will be closed to traffic. The two bridges will reopen earlier, at about 11 once the last runners have crossed. Buses will run, but routes 4 and 9 won't stop in the Old Town. If you're driving to the airport on Sunday morning, use the ring road and allow an extra half hour. Trams are not affected.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-23-announcement",
+          "file": "mock-12/audio/listening-m1-23-announcement.mp3",
+          "seconds": 32.85,
+          "words": 101,
+          "wordsPerMinute": 190,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "One announcement before you go. For the rest of this month, my office hours are moving online, my building's being renovated, and frankly, you wouldn't hear me over the drilling. The times stay the same, Tuesdays and Thursdays from 2 to 4, and the link is on the course page. One thing is different though. You can't just drop in. Book a 15-minute slot in advance, so that nobody's left waiting in an empty video room. If none of the slots suits you, email me and we'll find another time. Next month, with luck, I'll be back in my office.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-25-talk",
+          "file": "mock-12/audio/listening-m1-25-talk.mp3",
+          "seconds": 76.54,
+          "words": 207,
+          "wordsPerMinute": 164,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 5,
+          "model": "small.en",
+          "heard": "Quick question, how long is a year? 365 days, right? Well, not quite. The Earth actually needs about 365 and a quarter days to travel once around the Sun. So what do we do with that extra quarter? If we ignored it, the calendar would slip by one day every four years. That doesn't sound like much. But leave it for about 700 years, and the calendar would say June, while the weather outside said December. The Romans, under Julius Caesar, came up with the fix we all know. Every fourth year gets one extra day. Problem solved? Almost. You see, the extra bit isn't exactly a quarter of a day. It's about 11 minutes less. 11 minutes! But those minutes add up, and by the 1500s, the calendar was about 10 days out. So in 1582, a new calendar, the one we use today, did two things. It skipped 10 days to catch up, and it added a rule. A century year, like 1900, is a leap year only if you can divide it by 400. So, 1900 wasn't one. 2000 was, and 2100, I'll let you work that out.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m1-29-talk",
+          "file": "mock-12/audio/listening-m1-29-talk.mp3",
+          "seconds": 72.95,
+          "words": 209,
+          "wordsPerMinute": 174,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 3,
+          "model": "small.en",
+          "heard": "Imagine feeding a ship's crew 200 years ago. No refrigerators. On a long voyage, sailors lived on salted meat and dry biscuits. Month after month. So in the 1790s, the French government offered a large cash prize to anyone who could find a better way to keep food. The man who won it wasn't a scientist. Nicolas Appert was a cook and candy maker in Paris. He experimented for about 14 years and his method was simple. He packed food into glass bottles, sealed them tightly with cork and wax, and then heated the bottles in boiling water. And it worked. Soup, vegetables, even milk stayed good for months. Here's what I find remarkable though. Appet had no idea why it worked. Nobody did. It was another 50 years before Louis Pasteur showed that microbes spoil food and that heat kills them. Now, glass breaks, which isn't ideal on a ship. So around 1810, an Englishman named Peter Durand patented a container made of iron coated with tin, the tin can. And here's a detail I love. Those early cans were so thick that the instructions told you to open them with a hammer and chisel. The can opener didn't appear until almost 50 years later.",
+          "errors": 1,
+          "wordErrors": 0,
+          "nameErrors": 1,
+          "wer": 0.0047,
+          "diffs": [
+            [
+              "though appert had",
+              "though appet had",
+              "name"
+            ]
+          ],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Imagine feeding a ship's crew 200 years ago. No refrigerators. On a long voyage, sailors lived on salted meat and dry biscuits. Month after month. So in the 1790s, the French government offered a large cash prize to anyone who could find a better way to keep food. The man who won it wasn't a scientist. Nicolas Appet was a cook and candy maker in Paris. He experimented for about 14 years and his method was simple. He packed food into glass bottles, sealed them tightly with cork and wax, and then heated the bottles in boiling water. And it worked! Soup, vegetables, even milk stayed good for months. Here's what I find remarkable though. Appet had no idea why it worked. Nobody did. It was another 50 years before Louis Pasteur showed that microbes spoil food and that heat kills them. Now, glass breaks, which isn't ideal on a ship. So, around 1810, an Englishman named Peter Durand patented a container made of iron, coated with tin. The tin can, and here's a detail I love. Those early cans were so thick that the instructions told you to open them with a hammer and chisel. The can opener didn't appear until almost 50 years later.",
+            "errors": 2,
+            "wordErrors": 0,
+            "nameErrors": 2,
+            "wer": 0.0094,
+            "diffs": [
+              [
+                "nicolas appert was",
+                "nicolas appet was",
+                "name"
+              ],
+              [
+                "though appert had",
+                "though appet had",
+                "name"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "listening-m2-lower-33-response",
+          "file": "mock-12/audio/listening-m2-lower-33-response.mp3",
+          "seconds": 2.8,
+          "words": 8,
+          "wordsPerMinute": 252,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "How many stops is it to the airport?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-34-response",
+          "file": "mock-12/audio/listening-m2-lower-34-response.mp3",
+          "seconds": 2.55,
+          "words": 8,
+          "wordsPerMinute": 290,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Could you take a photo of us, please?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-35-response",
+          "file": "mock-12/audio/listening-m2-lower-35-response.mp3",
+          "seconds": 2.19,
+          "words": 5,
+          "wordsPerMinute": 234,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Who gave you those flowers?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-36-response",
+          "file": "mock-12/audio/listening-m2-lower-36-response.mp3",
+          "seconds": 2.84,
+          "words": 7,
+          "wordsPerMinute": 217,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "The soup is too hot to eat.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-37-response",
+          "file": "mock-12/audio/listening-m2-lower-37-response.mp3",
+          "seconds": 2.47,
+          "words": 6,
+          "wordsPerMinute": 229,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Why is the bank closed today?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-38-response",
+          "file": "mock-12/audio/listening-m2-lower-38-response.mp3",
+          "seconds": 3.17,
+          "words": 8,
+          "wordsPerMinute": 212,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Would you like to sit inside or outside?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-39-response",
+          "file": "mock-12/audio/listening-m2-lower-39-response.mp3",
+          "seconds": 4.05,
+          "words": 8,
+          "wordsPerMinute": 152,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Does this jacket come in a bigger size?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-40-conversation",
+          "file": "mock-12/audio/listening-m2-lower-40-conversation.mp3",
+          "seconds": 31.61,
+          "words": 93,
+          "wordsPerMinute": 205,
+          "voices": [
+            "F-AU-4f8d5afb7806",
+            "M-UK-29d089f64740"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Oh no, that was our train, wasn't it? Yes, we missed it by one minute. When is the next one? Let me look at the board. It leaves at 10.15. That's 40 minutes from now. 40 minutes? Will we be late for your cousin's birthday lunch? No. Lunch starts at one, and the trip takes only an hour. Good. Then let's get a coffee while we wait. There's a cafe next to Platform 2. Good idea. But first I'll send my cousin a message, so she knows which train we are on.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-42-announcement",
+          "file": "mock-12/audio/listening-m2-lower-42-announcement.mp3",
+          "seconds": 29.35,
+          "words": 92,
+          "wordsPerMinute": 194,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Good evening and welcome to the Starlight Cinema. Tonight's film will start in five minutes. It is two hours long and there is no break. Please turn off your phones now and do not take photos or videos during the film. You may bring drinks and popcorn from our snack bar to your seat, but hot food must stay in the lobby. The exits are at the front on both sides of the screen. If you need help, please speak to a member of staff in a red shirt. Enjoy the film.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-44-announcement",
+          "file": "mock-12/audio/listening-m2-lower-44-announcement.mp3",
+          "seconds": 32.14,
+          "words": 90,
+          "wordsPerMinute": 173,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Attention, members. From the first of next month, we are changing our towel service. Until now, towels have been free for everyone. From next month, a gym towel will cost $1 each visit. You pay at the front desk when you come in. Of course, you can bring your own towel from home and pay nothing. Please remember that you must use a towel on all the exercise machines. After your visit put used gym towels in the blue bins by the door not in the lockers. Thank you",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-lower-46-announcement",
+          "file": "mock-12/audio/listening-m2-lower-46-announcement.mp3",
+          "seconds": 30.43,
+          "words": 92,
+          "wordsPerMinute": 187,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Hello, students, and welcome back. This is a message from the campus bookstore. During the first week of the semester, from Monday to Friday, we will stay open until 9 in the evening instead of 6. We know that many of you want to buy your course books after class. On Saturday, we are open from 10 until 4 as usual. to save time. You can order your books on our website and pick them up at the desk near the entrance. Please bring your student card when you collect an order.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-33-response",
+          "file": "mock-12/audio/listening-m2-upper-33-response.mp3",
+          "seconds": 4.51,
+          "words": 14,
+          "wordsPerMinute": 232,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "I'd have thought the Dean would jump at the chance to host the conference.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-34-response",
+          "file": "mock-12/audio/listening-m2-upper-34-response.mp3",
+          "seconds": 3.44,
+          "words": 8,
+          "wordsPerMinute": 189,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "It's not like Petra to miss a deadline.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-35-response",
+          "file": "mock-12/audio/listening-m2-upper-35-response.mp3",
+          "seconds": 3.59,
+          "words": 12,
+          "wordsPerMinute": 267,
+          "voices": [
+            "F-AU-4f8d5afb7806"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You couldn't have picked a worse moment to ask for time off.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-36-conversation",
+          "file": "mock-12/audio/listening-m2-upper-36-conversation.mp3",
+          "seconds": 49.08,
+          "words": 127,
+          "wordsPerMinute": 172,
+          "voices": [
+            "F-US-8a346d970840",
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 3,
+          "model": "small.en",
+          "heard": "Dr. Abernathy, did you get a chance to read Bogdan's feature on the campus food pantry? I did. All 2400 words of it. It's long, I know. But he interviewed 11 people, and I didn't want to waste any of that reporting. Reporting isn't wasted just because it doesn't appear in print. Tell me, where does the reader first meet the student who relies on the pantry? Um, around the middle, I think. After the history of the program. And how many readers do you suppose get that far? Fewer than I'd like. So, open with her and trim the history. You're the editor, but I'd be surprised if the piece lost anything at half the length. Heffrite, I'll talk to Bogdan this afternoon.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Dr. Abernathy, did you get a chance to read Bogdan's feature on the campus food pantry? I did. All 2,400 words of it. It's long, I know. But he interviewed 11 people, and I didn't want to waste any of that reporting. Reporting isn't wasted just because it doesn't appear in print. Tell me, where does the reader first meet the student who relies on the pantry? Um, around the middle, I think. After the history of the program. And how many readers do you suppose get that far? Fewer than I'd like. So, open with her and trim the history. You're the editor, but I'd be surprised if the piece lost anything at half the length. Half right. I'll talk to Bogdan this afternoon.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m2-upper-38-announcement",
+          "file": "mock-12/audio/listening-m2-upper-38-announcement.mp3",
+          "seconds": 33.68,
+          "words": 114,
+          "wordsPerMinute": 209,
+          "voices": [
+            "M-UK-29d089f64740"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "This is a message from the housing office about room selection for next year. Every returning student who paid the deposit by the 1st of March has been given a lottery number. The numbers are random, but they're drawn within each year group, so final year students choose first. Your number decides the hour at which the online system opens for you. It doesn't hold a room. If you'd like to live with friends, form a group before selection starts. A group enters at the time of its best number, which is why one lucky draw can help three other people. Miss your slot, and you may still choose afterwards from whatever is left.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "listening-m2-upper-40-talk",
+          "file": "mock-12/audio/listening-m2-upper-40-talk.mp3",
+          "seconds": 80.3,
+          "words": 224,
+          "wordsPerMinute": 169,
+          "voices": [
+            "F-US-8a346d970840"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Think back to the last thing you really really wanted. A new phone maybe or a place at this university? Remember how thrilled you were when you got it? Now be honest. How long did that feeling last? Psychologists have a name for what happened next, the hedonic treadmill. The term goes back to the 1970s and the picture is a person running on a treadmill. You work hard, your legs keep moving, but you stay in the same spot. The idea is that each of us has a kind of baseline level of happiness. Good news lifts us above it, bad news pushes us below it, but before long we adapt and drift back. In one famous study, people who had won large lottery prizes turned out to be not much happier than people who hadn't. What's more, the winners enjoyed small, everyday pleasures like chatting with a friend, less than the others did. Now, that sounds rather gloomy, doesn't it? Why bother improving anything? Well, two points. First, adaptation works in both directions. It's also the reason we get over disappointments faster than we expect to. And, second, later research shows that the return isn't always complete. Losing a job, for example, can lower a person's baseline for years. So the treadmill is a real tendency, but it isn't a loss.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Think back to the last thing you really really wanted. A new phone maybe or a place at this university? Remember how thrilled you were when you got it? Now be honest, how long did that feeling last? Psychologists have a name for what happened next, the hedonic treadmill. The term goes back to the 1970s and the picture is a person running on a treadmill. You work hard, your legs keep moving, but you stay in the same spot. The idea is that each of us has a kind of baseline level of happiness. Good news lifts us above it, bad news pushes us below it, but before long we adapt and drift back. In one famous study, people who had won large lottery prizes turned out to be not much happier than people who hadn't. What's more, the winners enjoyed small, everyday pleasures like chatting with a friend less than the others did. Now, that sounds rather gloomy, doesn't it? Why bother improving anything? Well, two points. First, adaptation works in both directions. It's also the reason we get over disappointments faster than we expect to. And second, later research shows that the return isn't always complete. Losing a job, for example, can lower a person's baseline for years. So the treadmill is a real tendency, but it isn't a law.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "listening-m2-upper-44-talk",
+          "file": "mock-12/audio/listening-m2-upper-44-talk.mp3",
+          "seconds": 74.85,
+          "words": 214,
+          "wordsPerMinute": 174,
+          "voices": [
+            "M-AU-e8526eccebd3"
+          ],
+          "revision": 6,
+          "model": "small.en",
+          "heard": "Here's a common misunderstanding. People imagine that the phone in their pocket sends a signal up to a satellite and the satellite works out where they are. It's the other way around. Your receiver sends nothing at all. It only listens. Each navigation satellite carries an extremely accurate atomic clock and it keeps broadcasting a message that says, in effect, Here is where I am, and here is the exact time I sent this. Your receiver notes when the message arrives. The signal travels at the speed of light, so the delay tells the receiver how far away that satellite is. Now, one distance isn't a position. It only puts you somewhere on a huge imaginary sphere around the satellite. With a second and a third satellite, the spheres meet at just one point that makes sense. So, why does your receiver insist on 4? Because of its own clock. The clock in a phone is cheap, and here timing is everything. Be wrong by a millionth of a second, and your position is off by about 300 meters. The fourth signal gives the receiver enough information to work out its own clock's error and remove it. In other words, I'm not going to do this. I'm not going to do this. I'm not going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. I'm going to do this. An ordinary phone borrows the precision of clocks that are orbiting far overhead.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": [],
+          "recheck": {
+            "model": "medium.en",
+            "heard": "Here's a common misunderstanding People imagine that the phone in their pocket sends a signal up to a satellite and the satellite works out where they are It's the other way around your receiver sends nothing at all. It only listens Each navigation satellite carries an extremely accurate atomic clock and it keeps broadcasting a message that says in effect Here is where I am, and here is the exact time I sent this. Your receiver notes when the message arrives. The signal travels at the speed of light, so the delay tells the receiver how far away that satellite is. Now, one distance isn't a position. It only puts you somewhere on a huge imaginary sphere around the satellite. With a second and a third satellite, the spheres meet at just one point that makes sense. So, why does your receiver insist on four? Because of its own clock. The clock in a phone is cheap, and here timing is everything. Be wrong by a millionth of a second, and your position is off by about 300 meters. The fourth signal gives the receiver enough information to work out its own clock's error and remove it. In other words, An ordinary phone borrows the precision of clocks that are orbiting far overhead.",
+            "errors": 0,
+            "wordErrors": 0,
+            "nameErrors": 0,
+            "wer": 0.0,
+            "diffs": []
+          },
+          "kept": "medium.en"
+        },
+        {
+          "id": "speaking-01-repeat-scenario",
+          "file": "mock-12/audio/speaking-01-repeat-scenario.mp3",
+          "seconds": 8.84,
+          "words": 21,
+          "wordsPerMinute": 159,
+          "voices": [
+            "narrator-F-5f420cb03b26"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You are training to work at a movie theater listen to your manager and repeat what he says repeat only once",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-01-repeat",
+          "file": "mock-12/audio/speaking-01-repeat.mp3",
+          "seconds": 2.97,
+          "words": 7,
+          "wordsPerMinute": 202,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 2,
+          "model": "small.en",
+          "heard": "Tickets are scanned at the main entrance.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-02-repeat",
+          "file": "mock-12/audio/speaking-02-repeat.mp3",
+          "seconds": 3.54,
+          "words": 7,
+          "wordsPerMinute": 159,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "The popcorn machine is cleaned every night.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-03-repeat",
+          "file": "mock-12/audio/speaking-03-repeat.mp3",
+          "seconds": 3.91,
+          "words": 13,
+          "wordsPerMinute": 259,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Please greet each guest as soon as they walk up to the counter.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-04-repeat",
+          "file": "mock-12/audio/speaking-04-repeat.mp3",
+          "seconds": 5.19,
+          "words": 14,
+          "wordsPerMinute": 196,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Screens 1 to 4 are upstairs, just past the snack bar on the right.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-05-repeat",
+          "file": "mock-12/audio/speaking-05-repeat.mp3",
+          "seconds": 4.18,
+          "words": 11,
+          "wordsPerMinute": 201,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Remind guests to switch their phones to silent before the film.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-06-repeat",
+          "file": "mock-12/audio/speaking-06-repeat.mp3",
+          "seconds": 5.64,
+          "words": 16,
+          "wordsPerMinute": 202,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "If the film has already started, walk the guests to their seats with a small flashlight.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-07-repeat",
+          "file": "mock-12/audio/speaking-07-repeat.mp3",
+          "seconds": 5.87,
+          "words": 17,
+          "wordsPerMinute": 205,
+          "voices": [
+            "M-US-6e14bee92bef"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "When the last showing ends, check every row for coats and bags that people have left behind.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-08-interview-scenario",
+          "file": "mock-12/audio/speaking-08-interview-scenario.mp3",
+          "seconds": 13.14,
+          "words": 32,
+          "wordsPerMinute": 157,
+          "voices": [
+            "narrator-M-03a388a1f644"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "You have agreed to take part in a research study about managing money and saving. You will have a short, online interview with a researcher. The researcher will ask you some questions.",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-08-interview",
+          "file": "mock-12/audio/speaking-08-interview.mp3",
+          "seconds": 11.38,
+          "words": 38,
+          "wordsPerMinute": 218,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Thank you for joining me today. I'd like to start with your own habits. How do you keep track of the money you spend in a typical month, and has your way of doing this changed over time?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-09-interview",
+          "file": "mock-12/audio/speaking-09-interview.mp3",
+          "seconds": 13.21,
+          "words": 37,
+          "wordsPerMinute": 180,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Thank you. Some people put a fixed amount into savings as soon as they are paid, while others simply save whatever is left at the end of the month. Which approach is closer to yours, and why?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-10-interview",
+          "file": "mock-12/audio/speaking-10-interview.mp3",
+          "seconds": 12.65,
+          "words": 35,
+          "wordsPerMinute": 179,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Now, I'd like to hear your opinion. Some people say that young adults today find it harder to save money than their parents did at the same age. Do you agree or disagree? And why?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        },
+        {
+          "id": "speaking-11-interview",
+          "file": "mock-12/audio/speaking-11-interview.mp3",
+          "seconds": 15.36,
+          "words": 38,
+          "wordsPerMinute": 158,
+          "voices": [
+            "F-UK-784de8deaae0"
+          ],
+          "revision": 1,
+          "model": "small.en",
+          "heard": "Here is my last question. In some countries, employers automatically place a small part of each worker's pay into a savings plan unless the worker says no. Do you think employers should do this? Why or why not?",
+          "errors": 0,
+          "wordErrors": 0,
+          "nameErrors": 0,
+          "wer": 0.0,
+          "diffs": []
+        }
+      ],
+      "timing": {
+        "router": {
+          "recordings": 20,
+          "speechSeconds": 434.23,
+          "pauseSeconds": 740,
+          "totalSeconds": 1174.23,
+          "blueprintMinutes": 18,
+          "ratioToBlueprint": 1.087
+        },
+        "lower": {
+          "recordings": 11,
+          "speechSeconds": 143.61,
+          "pauseSeconds": 340,
+          "totalSeconds": 483.61,
+          "blueprintMinutes": 7,
+          "ratioToBlueprint": 1.151
+        },
+        "upper": {
+          "recordings": 7,
+          "speechSeconds": 249.45,
+          "pauseSeconds": 360,
+          "totalSeconds": 609.45,
+          "blueprintMinutes": 11,
+          "ratioToBlueprint": 0.923
+        },
+        "speaking": {
+          "recordings": 13,
+          "speechSeconds": 105.88,
+          "pauseSeconds": 250,
+          "totalSeconds": 355.88,
+          "blueprintMinutes": 8,
+          "ratioToBlueprint": 0.741
         }
       }
     }

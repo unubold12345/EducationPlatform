@@ -159,18 +159,18 @@ with sync_playwright() as p:
     page.get_by_role("button",name="Өөрийгөө шалгах",exact=False).click()
     expect(page.locator(".self-review")).to_be_visible()
     page.screenshot(path=str(ART/"subscription-language-workshop.png"),full_page=True)
-    # IELTS Basic opens IELTS only (owner rule 2026-11-20): the TOEFL labs still list their nine mocks, but a TOEFL skill sends
+    # IELTS Basic opens IELTS only (owner rule 2026-11-20): the TOEFL labs still list their mocks, but a TOEFL skill sends
     # the student to the mock page to buy it; SAT, ЭЕШ, JLPT, HSK and TOPIK stay closed, mocks and workshops alike. Checked
     # before any timed sitting opens.
     page.goto(BASE+"/labs/toefl-listening")
     expect(page.locator('.wsp-nav a[href="/workspace/workshop"]')).to_have_attribute("aria-current","page")
-    expect(page.locator('a[data-mock^="toefl-"][data-locked]')).to_have_count(9)
+    expect(page.locator('a[data-mock^="toefl-"][data-locked]')).to_have_count(12)
     expect(page.locator('a[data-mock="toefl-01"]')).to_have_attribute("href","/exams/toefl-01")
     expect(page.locator('a[href^="/labs/mock/listening/toefl-"]')).to_have_count(0)
     page.goto(BASE+"/labs/mock/listening/toefl-01")
     expect(page).to_have_url(BASE+"/exams/toefl-01")
     page.goto(BASE+"/labs/toefl-reading")
-    expect(page.locator('a[data-mock^="toefl-"][data-locked]')).to_have_count(9)
+    expect(page.locator('a[data-mock^="toefl-"][data-locked]')).to_have_count(12)
     expect(page.locator('a[href^="/labs/mock/reading/toefl-"]')).to_have_count(0)
     assert context.request.get(BASE+"/labs/mock/writing/ielts-academic-01").status==404,"IELTS writing is not a lab"
     page.goto(BASE+"/labs/mock/writing/toefl-01")

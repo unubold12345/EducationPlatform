@@ -103,7 +103,7 @@ export default async function WorkspaceWorkshop({ searchParams }: { searchParams
       </div>
     </div>;
   const speaking = speakingLabEnabled(), writing = writingLabEnabled(), listening = listeningLabEnabled(), reading = readingLabEnabled();
-  // TOEFL (owner requests 2026-11-19): speaking and writing practice of the 2026 tasks, and the nine mocks' listening
+  // TOEFL (owner requests 2026-11-19): speaking and writing practice of the 2026 tasks, and the mocks' listening
   // and reading without a clock.
   if (exam === "toefl") {
     const toeflTiles = [speaking, writing, listening, reading].filter(Boolean).length + 4 + (reading ? 1 : 0);

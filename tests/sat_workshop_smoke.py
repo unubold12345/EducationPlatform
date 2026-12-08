@@ -116,8 +116,8 @@ with sync_playwright() as p:
  # The grammar handbook on the SAT page, in the deck layout: the topic path (filtered to SAT) beside the open topic and its tabs.
  gp.goto(BASE+'/labs/sat-grammar');expect(gp.get_by_role('heading',level=1)).to_have_text('Англи хэлний дүрэм')
  tree=gp.get_by_role('navigation',name='Дүрмийн сэдвүүд')
- # Only the SAT topics, with no switch to another exam's grammar (owner 2026-12-04: "separate them").
- expect(tree.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(tree.locator('a')).to_have_count(10)
+ # Only the SAT topics, with no switch to another exam's grammar (owner 2026-12-04: "separate them"). Eleven since Mocks 10–12 added possessive nouns.
+ expect(tree.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(tree.locator('a')).to_have_count(11)
  expect(tree.locator('a[aria-current="page"]')).to_be_visible();expect(tree.get_by_text(LOCKED).first).to_be_attached()
  expect(gp.get_by_role('tablist',name='Сэдвийн хэсэг').get_by_role('tab')).to_have_count(3)
  expect(gp.get_by_role('tab',name=re.compile('^Дасгал'))).to_be_visible();expect(gp.get_by_role('tab',name=re.compile('^Mock-ийн асуулт'))).to_be_visible()

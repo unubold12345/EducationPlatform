@@ -106,7 +106,7 @@ with sync_playwright() as p:
     back.get_by_label("Нууц үг", exact=True).fill(back_password)
     back.get_by_role("button", name="Нэвтрэх", exact=True).click()
     expect(back).to_have_url(BASE + "/exams/sat", timeout=20000)
-    expect(back.locator(".mock-card")).to_have_count(9)
+    expect(back.locator(".mock-card")).to_have_count(12)
     expect(back.locator('.wsp-nav a[href="/exams"]')).to_have_attribute("aria-current", "page")
     # Signing out is a full load too: the sign-in page shows, and the Workspace asks for sign-in again.
     back.goto(BASE + "/workspace/profile")
@@ -129,10 +129,10 @@ with sync_playwright() as p:
     for path in ["/workspace/plans", "/exams"]:
         page.goto(BASE + path)
         assert page.locator('a[href*="/practice"], a[href*="/exercises"], a[href*="/learn/"]').count() == 0, path
-    # The library lists five categories (incl. HSK); SAT collects nine mocks and IELTS twelve.
+    # The library lists five categories (incl. HSK); SAT and IELTS collect twelve mocks each.
     page.goto(BASE + "/exams")
     expect(page.locator(".library-list .exam-card")).to_have_count(7)  # SAT, IELTS, ЭЕШ, JLPT, HSK, TOEFL, TOPIK
-    for program, prefix, last in [("sat", "sat-full", 9), ("ielts", "ielts-academic", 12)]:
+    for program, prefix, last in [("sat", "sat-full", 12), ("ielts", "ielts-academic", 12)]:
         page.goto(BASE + "/exams/" + program)
         expect(page.locator(".mock-card")).to_have_count(last)
         expect(page.locator(f'a[href="/exams/{prefix}-{last:02}"]')).to_have_count(1)

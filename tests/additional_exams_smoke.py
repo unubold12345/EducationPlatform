@@ -17,8 +17,8 @@ def fixture(action,attempt_id,*args):
     return json.loads(subprocess.check_output(["node","tests/mock_fixture.mjs",action,attempt_id,*args],cwd=ROOT,text=True,encoding="utf-8"))
 
 # SAT 02–09 and IELTS 02–06 come from the site's revised authoring; IELTS 07–12 from the offline IELTS pack.
-FORMS=[("sat","sat-full",n) for n in range(2,10)]+[("ielts","ielts-academic",n) for n in range(2,13)]
-LAST={"sat":9,"ielts":12}
+FORMS=[("sat","sat-full",n) for n in range(2,13)]+[("ielts","ielts-academic",n) for n in range(2,13)]
+LAST={"sat":12,"ielts":12}
 # Each audio route bundles only its own recordings (next.config.ts). Since audio revision 4 (2026-11-29) every IELTS
 # mock plays its recorded set on /audio/real; /audio (02–06) and /audio/forms (07–12) keep the synthetic sets for
 # attempts that started on them.

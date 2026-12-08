@@ -1,8 +1,10 @@
 // Every SAT Math figure file and where it is written. scripts/build/build-sat-figures.mjs writes them; tests/sat-figures.test.mjs
-// checks the files on disk still match. Mocks 01–09 are served from public/sat-mocks/. The free half mock's go to
+// checks the files on disk still match. Mocks 01–12 are served from public/sat-mocks/. The free half mock's go to
 // MockExmps/free/_source/sat_figures/, which MockExmps/free/_source/sat.py copies into the offline pack, and from there
 // scripts/build/build-free-mocks.mjs to the free mocks' public folder.
 import { additionalMathFigures } from "./sat-additional.ts";
+import { authoredMathFigures } from "./sat-authored.ts";
+import { SAT_AUTHORED_FORMS } from "./sat-authored-forms.ts";
 import { angleTriangle, lineGraph, rectangle, rightTriangle, type SatFigure } from "./sat-figures.ts";
 import { mathFigures } from "./sat-math.ts";
 
@@ -20,7 +22,9 @@ const freeFigures: { id: string; figure: SatFigure }[] = [
 ];
 
 export function satFigureFiles(): { path: string; svg: string }[] {
-  const site = [...mathFigures(), ...PAPERS.flatMap(paper => (["first", "lower", "higher"] as const).flatMap(route => additionalMathFigures(paper, route)))];
+  const routes = ["first", "lower", "higher"] as const;
+  const site = [...mathFigures(), ...PAPERS.flatMap(paper => routes.flatMap(route => additionalMathFigures(paper, route))),
+    ...SAT_AUTHORED_FORMS.flatMap(form => routes.flatMap(route => authoredMathFigures(form, route)))];
   return [
     ...site.map(({ id, figure }) => ({ path: `${SAT_FIGURE_DIR}/${id}.svg`, svg: figure.svg })),
     ...freeFigures.map(({ id, figure }) => ({ path: `${SAT_FREE_FIGURE_DIR}/${id}.svg`, svg: figure.svg })),

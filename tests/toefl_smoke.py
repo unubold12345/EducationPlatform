@@ -51,7 +51,7 @@ with sync_playwright() as p:
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.toefl')).to_be_visible()
     page.goto(BASE+'/exams/toefl')
-    expect(page.locator('.toefl-card')).to_have_count(9)
+    expect(page.locator('.toefl-card')).to_have_count(12)
     fits(page,'hub')
     practice=BASE+'/api/exam-practice/'+SLUG
     assert context.request.get(practice).status==402
@@ -264,4 +264,4 @@ with sync_playwright() as p:
     other.close()
     assert not errors,errors
     browser.close()
-print(f'TOEFL iBT: library row, 9-card hub, purchase, practice (gaps, Build a Sentence, listening clip and transcript), timed sitting routed Reading Upper / Listening Lower ({lower_seconds}s), answer windows, one-clip allowlist, speaking upload, 50/50 Reading, 1/47 Listening, 10/10 Build and responsive views passed.')
+print(f'TOEFL iBT: library row, 12-card hub, purchase, practice (gaps, Build a Sentence, listening clip and transcript), timed sitting routed Reading Upper / Listening Lower ({lower_seconds}s), answer windows, one-clip allowlist, speaking upload, 50/50 Reading, 1/47 Listening, 10/10 Build and responsive views passed.')

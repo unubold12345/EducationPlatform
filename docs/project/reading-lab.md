@@ -12,7 +12,7 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   files or text. `/labs/ielts-reading` is a Workshop tile, a home lab link and a sign-in return path; it shares the labs' pilot switch
   (`readingLabEnabled`) and is `noindex`. Module: `src/modules/reading-lab`.
 - Mock reading (owner request 2026-11-19): a «Mock-ийн уншлага» section above «Өөрийн дасгал үүсгэх» lists the IELTS mocks' reading
-  (40 questions each; the free half mock too), and the TOEFL tab's `/labs/toefl-reading` lists the nine TOEFL mocks' reading. A card
+  (40 questions each; the free half mock too), and the TOEFL tab's `/labs/toefl-reading` lists the twelve TOEFL mocks' reading. A card
   opens the mock's practice mode narrowed to reading (`/labs/mock/reading/<slug>`); a locked one links to its briefing. See
   [product-surface](./product-surface.md).
 - Samples (`samples.ts`, `sample-sections/`; since 2026-11-30 ten more after them, see "Ten Academic Reading tests"): five original IELTS Academic Reading tests, each with three passages, 2,150–2,750
@@ -138,7 +138,7 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
 ### TOEFL own practices (2026-11-24)
 
 - Owner request: "add reading from files for TOEFL reading". `/labs/toefl-reading` renders the same `ReadingLab` with
-  `exam="toefl"`: the nine TOEFL mocks' reading first, then «Өөрийн дасгал үүсгэх» (file, page photos, pasted text or a topic)
+  `exam="toefl"`: the twelve TOEFL mocks' reading first, then «Өөрийн дасгал үүсгэх» (file, page photos, pasted text or a topic)
   and the student's TOEFL practices. Copy per exam is `COPY` in `client.tsx`. No samples and no browser-slot import for TOEFL.
 - One create route: `POST /api/labs/ielts-reading` takes an optional `exam` form field (`ielts` default, `toefl`; anything else
   400). Credits, the hold and refund, the 15-a-day quota, one generation in flight and the open-sitting rule are the IELTS ones.
@@ -179,12 +179,12 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
 
 - Owner request: "make 10 real full toefl reading test for toefl reading lab, check the tests after you are done. check until
   there are no fixes or problems." `/labs/toefl-reading` now starts with «Бүтэн Reading тестүүд»: ten complete TOEFL iBT
-  Reading sections in the January 2026 format, then the nine mocks' reading and the student's own practices as before
+  Reading sections in the January 2026 format, then the mocks' reading and the student's own practices as before
   (`tests` slot in `ReadingLab`; the mock cards keep `data-mock`, the test cards use `data-toefl-test`).
 - Blueprint (as the mocks): Module 1 routing, 20 minutes, 35 questions (Complete the Words ×2, Read in Daily Life ×4 with
   2/3/2/3 questions, one academic passage with 5); Module 2 Upper from 21 correct answers, else Lower, 9 minutes, 15 questions
   (Lower: Complete the Words + two daily texts; Upper: Complete the Words + a harder passage). New content only: no topic,
-  text or situation of the nine mocks or of another test (`build.py` cross-checks word overlap and the Complete the Words
+  text or situation of the mocks or of another test (`build.py` cross-checks word overlap and the Complete the Words
   subjects). Each choice item has a Mongolian explanation; most quote their evidence from the text.
 - Source: `MockExmps/toefl-reading-lab/_source/testNN.py` (constructors in `parts.py`, brief in `AUTHORING.md`); `build.py`
   validates (blueprint, one-word gaps, Mongolian notes naming the word, key spread 18–33% per letter, the key never the

@@ -15,7 +15,7 @@ export const metadata: Metadata = { title: "TOEFL уншлага · Workshop", r
 
 // Workshop → TOEFL → Reading. Since 2026-11-30 (owner request "make 10 real full toefl reading test") ten full TOEFL
 // Reading sections come first: Module 1 and a routed Module 2 each, the first open to every account and the rest with a
-// plan that opens the TOEFL Workshop (the test page and its API check again). Then the nine TOEFL mocks' reading
+// plan that opens the TOEFL Workshop (the test page and its API check again). Then the TOEFL mocks' reading
 // (2026-11-19), each opened in the lab mock page with the usual access (purchase or the TOEFL plan), and since 2026-11-24
 // (owner request "add reading from files for TOEFL reading") the student's own practices in the TOEFL format: Complete the
 // Words and academic-passage questions made from a file, page photos, pasted text or a topic, with the IELTS Reading

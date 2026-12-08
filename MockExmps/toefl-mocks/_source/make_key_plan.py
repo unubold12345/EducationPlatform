@@ -26,7 +26,7 @@ import random
 from collections import Counter
 from pathlib import Path
 
-FORMS = range(1, 10)
+FORMS = range(1, 13)
 SIZES = {"reading": {"router": 15, "lower": 5, "upper": 5}, "listening": {"router": 32, "lower": 15, "upper": 15}}
 SECTION_SHARE = {"reading": (0.18, 0.33), "listening": (0.19, 0.31)}
 LETTERS = "ABCD"

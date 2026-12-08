@@ -37,7 +37,7 @@ Part of the [project guide](../PROJECT.md).
   700 since 2026-11-27 (owner: "a little bit" heavier than 650).
 - Workshop tabs (2026-11-19; SAT added 2026-11-20): IELTS, TOEFL, SAT, JLPT, HSK, TOPIK, ЭЕШ (`WORKSHOP_EXAMS`). The TOEFL tab starts with four lab tiles (grammar, words, time management, library and progress follow): `/labs/toefl-speaking` and
   `/labs/toefl-writing` (TOEFL tasks on the Speaking Lab and Essay Studio, [labs](./speaking-writing-labs.md)), then
-  `/labs/toefl-listening` and `/labs/toefl-reading`, lists of the nine TOEFL mocks' listening or reading; JLPT/HSK/TOPIK tabs add the reading tile (AI texts plus the
+  `/labs/toefl-listening` and `/labs/toefl-reading`, lists of the twelve TOEFL mocks' listening or reading; JLPT/HSK/TOPIK tabs add the reading tile (AI texts plus the
   mocks' reading) and, for HSK and TOPIK, a writing tile (`/labs/writing/<exam>`). A lab card opens `/labs/mock/<skill>/<slug>`, the
   mock's practice mode narrowed to that skill, with «← <lab>» back to the list. All of these render under the Workshop tab
   (`workspace/paths.ts`). Access follows the plan family; see [pricing-access](./pricing-access.md) and

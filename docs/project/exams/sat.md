@@ -5,7 +5,7 @@ stopping): [assessments](../assessments.md).
 
 ## Digital SAT
 
-- Mocks `sat-full-01` through `sat-full-09` are separately purchasable or picked with the Гадаад хэл plan
+- Mocks `sat-full-01` through `sat-full-12` (10–12 since 2026-12-08, below) are separately purchasable or picked with the Гадаад хэл plan
   (a retired SAT plan includes every SAT mock until it ends). Mocks 02–09 use original parallel practice forms with different contexts and
   numerical values, and separate first/lower/higher question banks (147 authored items per form,
   98 delivered per sitting). Shared question patterns are intentional; these are not calibrated
@@ -83,6 +83,37 @@ stopping): [assessments](../assessments.md).
 - SAT texts show a block of "a | b | c" lines as a table (`PassagePane` `tables`, set for SAT in the runner, practice
   and pace). Other programmes use " | " in ordinary lines, so they keep plain paragraphs.
 - Results are raw scores. There is no 200–800 scaled score.
+
+### Mocks 10–12 (2026-12-08)
+
+Owner: "Make three more SAT and TOEFL mocks … Recheck the mocks until there are no more fixes and problems … the other mocks
+should be the difficult like the real exams" (Claude Code, Fable 5.2; Opus 5.5 writers and reviewers, Sonnet 5.5 solvers).
+
+- Hand-written forms, not template fills: every text and problem is its own (147 items per form, 98 per sitting, same
+  modules, timing, routing, pretest positions and raw scoring as Mocks 01–09). A form is two row files,
+  `sat-form-NN-rw.ts` and `sat-form-NN.ts`; `sat-authored.ts` documents the row format and builds the questions as Mock 01's
+  banks are built (IDs `sat-rw-<paper>-<route>-<n>-v1`, `sat-math-…`; balanced letters; `satGridAnswers`; one SVG per
+  figure through `sat-figure-files.ts`, 9, 7 and 8 figures); `sat-authored-forms.ts` lists the forms and
+  `additional-definitions.ts` turns each into a mock. A fourth form is one more pair of files and one line in the list.
+- Per module: Reading and Writing 7 Craft and Structure, 7 Information and Ideas, 7 Standard English Conventions, 6
+  Expression of Ideas; Math 8 Algebra, 7 Advanced Math, 4 Problem-Solving and Data Analysis, 3 Geometry and Trigonometry,
+  easy to hard, six typed answers. `tests/additional-exams.test.mjs` holds these forms to the same rules as 01–09 (unique
+  IDs and openings, key balance, key at most 1.15 times the longest wrong option, no length rank above 40% in a
+  sitting, typed fractions) and `tests/sat-figures.test.mjs` to their figures.
+- Level: the first drafts were easier than Bluebook (short passages, definitional vocabulary, one-step Math), so each
+  form was rewritten twice against keyed reviews until its modules were judged at level: passages of 50–130 words,
+  vocabulary from the evidence rather than a definition, distractors that fail only on the text, transition and notes
+  items with a real rival, and Math modules that end in multi-step items (parameters, tangency, composition, extraneous roots).
+- Checks, repeated until a round found nothing: key-free solves of all 147 items per form (every difference traced to a
+  solver slip against a clear key, or the item was tightened), keyed adversarial reviews (no wrong key in any round; fixes
+  were facts, explanations, tells and level), a script recomputing every Math key and distractor, every figure viewed
+  against its question, a cross-form scan for repeated passages, and the handbook topic of each grammar item
+  (`english-grammar/classify.ts` reads the explanation: an introductory-clause comma item must not say "fragment").
+  The new forms add possessive-noun items, so the SAT grammar page lists eleven topics (ten before).
+- Facts corrected on the way, as examples of what to check in new items: three-toed sloths,
+  cattle cone cells, steel in seawater, the count of newly found moons, early penicillin. Shared standard Math stems between forms ("the
+  system has no solution", parallel lines, similar triangles) are intended; a repeated passage topic is not.
+- The browser suite `additional_exams` now sits Mocks 02–12 with a full key (50 + 40 raw, 98 reviews).
 
 ### Review fixes (2026-12-03, Claude Code)
 

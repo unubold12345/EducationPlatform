@@ -1,5 +1,5 @@
 // TOEFL Reading Lab: ten full TOEFL iBT Reading sections (owner request 2026-11-30, "make 10 real full toefl reading
-// test for toefl reading lab"), in the format ETS uses since 21 January 2026 and the same blueprint as the nine mocks:
+// test for toefl reading lab"), in the format ETS uses since 21 January 2026 and the same blueprint as the mocks:
 // Module 1 (routing; 2 Complete the Words, 4 Read in Daily Life texts, 1 academic passage = 35 questions, 20 minutes),
 // then Module 2 Upper from 21 correct answers or Lower below that (15 questions, 9 minutes). Both second modules are
 // written; after the test the student may also work through the other one. The content is built from

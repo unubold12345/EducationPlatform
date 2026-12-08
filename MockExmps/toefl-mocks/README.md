@@ -1,13 +1,21 @@
-# Original TOEFL iBT mock exams 01-09 - offline authoring pack
+# Original TOEFL iBT mock exams 01-12 - offline authoring pack
 
-Nine complete practice forms in the TOEFL iBT format that ETS introduced on 21 January 2026 (adaptive Reading and
-Listening, the new task types, shorter test). Written on 2026-11-18 with Claude Code (Fable 5.2). On the website
-since 2026-11-18 as `toefl-01`…`09`: `scripts/build/build-toefl-mocks.mjs` copies them into `assets/toefl*` (rerun it after
+Twelve complete practice forms in the TOEFL iBT format that ETS introduced on 21 January 2026 (adaptive Reading and
+Listening, the new task types, shorter test). Forms 01-09 were written on 2026-11-18 and forms 10-12 on 2026-12-08, with Claude Code (Fable 5.2). On the website
+as `toefl-01`…`12`: `scripts/build/build-toefl-mocks.mjs` copies them into `assets/toefl*` (rerun it after
 any change here); `.vercelignore` still excludes this folder. Start with [ADMINISTRATION.md](ADMINISTRATION.md); format references are in [SOURCES.md](SOURCES.md);
 the offline recordings (synthetic, made 2026-11-18) are listed in [AUDIO.md](AUDIO.md).
 
-Form 01 is the reference form. Forms 02-09 follow its structure exactly with different content, written to
+Form 01 is the reference form. Forms 02-12 follow its structure exactly with different content, written to
 [_source/AUTHORING.md](_source/AUTHORING.md).
+
+**Forms 10-12 (2026-12-08)** were written to the level of the revised forms 01-09 and are recorded with CosyVoice 3
+clones of eight designed voices that no other mock uses ([AUDIO.md](AUDIO.md)). Checked until a round found nothing:
+a keyed adversarial review of each form (no wrong key; 20 smaller findings fixed), a question-only guess screen
+against forms 01-09, a key-free solve (137 of 137 on each form), a recheck of every corrected item, and the weekday,
+gap-word and overlap scripts. Recordings: every sentence take was heard with Whisper large-v3 (742 takes, none
+flagged) and the whole-recording round trip has no word difference in these forms, only six name spellings. Like
+forms 01-09, they have had no teacher review, no trial with learners and no human listening.
 
 **Revised 2026-11-27** after a review of all nine forms (no wrong key was found; the forms were too easy and their
 answers too predictable):

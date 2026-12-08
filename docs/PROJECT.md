@@ -17,7 +17,7 @@ Version **0.8** (`package.json`); next: 0.9 content audit, 1.0 real auth and pay
 
 | Area | Where | What | Detail |
 | --- | --- | --- | --- |
-| Full mocks | `/exams/{sat,ielts,toefl,jlpt,hsk,topik,eesh}` | SAT 01–09, IELTS Academic 01–12, TOEFL iBT 01–09, JLPT N5/N4 ×3 each, HSK 1 and 2 ×6 each, TOPIK Ⅰ and Ⅱ ×6 each, 194 ЭЕШ papers; server timers, immutable attempt snapshots | [assessments](./project/assessments.md), one file per exam in [exams/](./project/exams/) |
+| Full mocks | `/exams/{sat,ielts,toefl,jlpt,hsk,topik,eesh}` | SAT 01–12, IELTS Academic 01–12, TOEFL iBT 01–12, JLPT N5/N4 ×3 each, HSK 1 and 2 ×6 each, TOPIK Ⅰ and Ⅱ ×6 each, 194 ЭЕШ papers; server timers, immutable attempt snapshots | [assessments](./project/assessments.md), one file per exam in [exams/](./project/exams/) |
 | Free mocks | hub tiles | Ten half-length mocks, one per exam, any verified account | [free-mocks](./project/exams/free-mocks.md) |
 | Practice mode | `/exams/<slug>/practice` | Any mock untimed, instant checks, DeepSeek assistant; refused while a timed sitting is open | [exam-tools](./project/exam-tools.md) |
 | Plans and payments | `/workspace/plans`, `/subscribe/*`, `/checkout/*` | One plan per exam at a placeholder ₮29,900, Pro ₮49,900 (SAT, IELTS, TOEFL); 3 months ₮79,900 / ₮133,900; ₮10,000 per mock for 7 days; yellow credit packs; all simulated | [pricing-access](./project/pricing-access.md) |

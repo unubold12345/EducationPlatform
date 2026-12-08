@@ -1,6 +1,6 @@
 // TOEFL Listening Lab: ten full TOEFL iBT Listening sections (owner request 2026-12-01, "make 10 full listenings for
 // toefl listening workshop, make it real test like harder"), in the format ETS uses since 21 January 2026 and the
-// blueprint of the nine mocks: Module 1 (routing; 12 Choose a Response, 4 conversations, 2 announcements, 2 academic
+// blueprint of the mocks: Module 1 (routing; 12 Choose a Response, 4 conversations, 2 announcements, 2 academic
 // talks = 32 questions), then Module 2 Upper from 20 correct answers or Lower below that (15 questions). Both second
 // modules are written; after the test the student may also work through the other one. Each module's clock is its
 // recordings plus the mocks' answer windows (`seconds`, set by the build from the recordings' lengths). The content is

@@ -1,5 +1,5 @@
 // TOEFL iBT Build a Sentence practice for the TOEFL Essay Studio (owner request 2026-11-19). Original items written for the
-// studio (none is taken from the nine TOEFL mocks), checked in the browser with no AI: the placed boxes either rebuild the
+// studio (none is taken from the TOEFL mocks), checked in the browser with no AI: the placed boxes either rebuild the
 // reply or they do not. Pure and dependency-free: Node's test runner imports this file directly.
 import {buildSlots} from "../exams/toefl/slots.ts";
 

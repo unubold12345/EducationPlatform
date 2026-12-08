@@ -15,7 +15,7 @@ const PACK = join("MockExmps", "toefl-mocks");
 const CONTENT = join("assets", "toefl");
 const AUDIO = join("assets", "toefl-audio");
 const MODULE = join("src", "modules", "exams", "toefl");
-const FORMS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+const FORMS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 // Speaking: seconds a stage allows for its clip to load, the beep, and the answer time printed in ADMINISTRATION.md.
 const SLACK = 2, BEEP = 1, INTRO_TAIL = 3;
 const REPEAT_SECONDS = [8, 8, 10, 10, 10, 12, 12], INTERVIEW_SECONDS = 45;
@@ -219,7 +219,8 @@ for (const form of FORMS) {
   ];
   // version 2 (2026-11-27): harder questions, planned answer letters, adult Lower listening. Clips keep their names, so
   // a sitting that was open across that deploy hears the new Lower recordings beside its old snapshot questions.
-  const definition = { slug, version: 2, audioRevision: 1, program: "toefl", title: `TOEFL iBT · Mock ${pad(form)}`,
+  // Forms 10–12 (2026-12-08, CosyVoice recordings) are new, so they start at version 1.
+  const definition = { slug, version: form <= 9 ? 2 : 1, audioRevision: 1, program: "toefl", title: `TOEFL iBT · Mock ${pad(form)}`,
     description: `Original practice form in the January 2026 TOEFL iBT format: adaptive Reading and Listening, Writing and Speaking. Theme: ${pack.theme}.`,
     sources: SOURCES, notes: ["Not ETS material. TOEFL and TOEFL iBT are registered trademarks of ETS.", "Synthetic voices. Raw counts only; no band score."], stages };
 

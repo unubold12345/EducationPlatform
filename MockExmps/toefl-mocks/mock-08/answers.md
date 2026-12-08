@@ -322,7 +322,7 @@ One point for a sentence with every box in the right place; otherwise zero.
 | 4 | Intelligible; the meaning is kept, with one small change (a missing, added or replaced word). |
 | 3 | Mostly intelligible; most of the sentence is repeated, but several words are changed or missing. |
 | 2 | Only part of the sentence is repeated, or much of it is hard to understand. |
-| 1 | A few words are recognisable. |
+| 1 | A few words are recognizable. |
 | 0 | No response, or nothing related to the sentence. |
 
 ## Take an Interview - model responses (score 5)

@@ -29,8 +29,10 @@ from key_plan import KEY_PLAN  # noqa: E402  (answer letters per form; see make_
 
 DATE = "2026-11-18"
 REVISED = "2026-11-27"  # harder items, planned answer letters, balanced option lengths
+# Forms written later carry their own date and no revision date.
+FORM_DATES = {10: "2026-12-08", 11: "2026-12-08", 12: "2026-12-08"}
 LETTERS = "ABCD"
-FORMS = range(1, 10)
+FORMS = range(1, 13)
 
 # ---------------------------------------------------------------------------------------------------------------
 # Blueprint (ETS "TOEFL iBT Test: 2026 Update - Test Blueprint and Specifications"; module split: AUTHORING.md)
@@ -957,7 +959,7 @@ def render_answers(form: dict) -> str:
         "| 4 | Intelligible; the meaning is kept, with one small change (a missing, added or replaced word). |\n"
         "| 3 | Mostly intelligible; most of the sentence is repeated, but several words are changed or missing. |\n"
         "| 2 | Only part of the sentence is repeated, or much of it is hard to understand. |\n"
-        "| 1 | A few words are recognisable. |\n"
+        "| 1 | A few words are recognizable. |\n"
         "| 0 | No response, or nothing related to the sentence. |\n"
     )
     md.append("## Take an Interview - model responses (score 5)\n")
@@ -1067,8 +1069,9 @@ def main() -> int:
             "candidate.md": render_candidate(numbered),
             "answers.md": render_answers(numbered),
             "examiner.md": render_examiner(numbered),
-            "mock.json": json.dumps({"id": f"toefl-ibt-{n:02d}", "format": "TOEFL iBT, January 2026", "date": DATE,
-                                     "revised": REVISED,
+            "mock.json": json.dumps({"id": f"toefl-ibt-{n:02d}", "format": "TOEFL iBT, January 2026",
+                                     **({"date": FORM_DATES[n]} if n in FORM_DATES
+                                        else {"date": DATE, "revised": REVISED}),
                                      "minutes": MINUTES, "routing": ROUTING, **numbered},
                                     ensure_ascii=False, indent=2) + "\n",
         }

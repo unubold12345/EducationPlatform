@@ -185,7 +185,7 @@ section under the studio (`expert-client.tsx`, `expert.module.css`) sends the cu
 Owner request: make the IELTS Workshop's writing and speaking suitable for TOEFL users too. The Workshop's TOEFL tab now has
 four lab tiles first, in the IELTS order: speaking, writing, listening, reading (`workspace/workshop/page.tsx`, `is-four`). Both pages
 share the Speaking Lab pilot switch, sign-in, the open-sitting block and the credit prices. Practice content is original: no
-sentence or question repeats the nine TOEFL mocks.
+sentence or question repeats the TOEFL mocks.
 - Access (owner 2026-11-23, "speaking and writing are free, fix it"): both pages need a plan that opens the TOEFL Workshop
   (TOEFL Basic / Pro; `hasExamWorkshop`). A guest or a free account gets `WorkshopLocked` (`components/workshop-locked.tsx`,
   the decks' locked panel: plans named, sign-in or «Багц харах»). The routes check again before any credit is held

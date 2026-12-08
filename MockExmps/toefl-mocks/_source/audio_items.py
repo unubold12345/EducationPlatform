@@ -12,7 +12,9 @@ import re
 from pathlib import Path
 
 PACK = Path(__file__).resolve().parents[1]
-FORMS = range(1, 10)
+FORMS = range(1, 13)
+KOKORO_FORMS = range(1, 10)  # generate_audio.py
+COSY_FORMS = range(10, 13)  # generate_audio_cosy.py
 MODULES = {"router": "m1", "lower": "m2-lower", "upper": "m2-upper"}
 MODULE_TITLES = {"router": "Module 1 (routing)", "lower": "Module 2 Lower", "upper": "Module 2 Upper"}
 TYPES = {"choose_response": "response", "conversation": "conversation", "announcement": "announcement", "talk": "talk"}
@@ -31,6 +33,23 @@ VOICE_MAP = {
 # The two speaking scenario lines are directions, read by a narrator of the other gender than the supervisor or
 # interviewer who speaks next, so the narrator is never mistaken for that speaker.
 NARRATOR_FOR = {"F": "am_fenrir", "M": "af_bella"}
+# Forms 10-12 are CosyVoice 3 clones of the designed reference clips in voices/ (design_voices.py): eight voices
+# that no other mock uses, with real Australian speakers. A voice is named by its clip, so a new clip is a new voice.
+COSY_NARRATOR_FOR = {"F": "narrator-M", "M": "narrator-F"}
+
+
+def cosy_clips() -> dict:
+    """voices/voices.json: code -> {file, text, design, seed} of each reference clip."""
+    return json.loads((PACK / "voices" / "voices.json").read_text(encoding="utf-8"))
+
+
+def voices_for(form: int) -> tuple[dict, dict]:
+    """(voice of each speaker code, narrator voice by the gender of the speaker who follows) for one form."""
+    if form in KOKORO_FORMS:
+        return VOICE_MAP, NARRATOR_FOR
+    clips = {code: Path(clip["file"]).stem for code, clip in cosy_clips().items()}
+    return ({code: clips[code] for code in VOICE_MAP},
+            {gender_: clips[code] for gender_, code in COSY_NARRATOR_FOR.items()})
 
 # Administration pauses (ADMINISTRATION.md); used only for the sitting-time totals in the manifests.
 RESPONSE_PAUSE = 20
@@ -91,6 +110,7 @@ def recordings(mock: dict) -> list[dict]:
     administrator allows after it) and segments [{speaker, code, voice, text}] in speaking order.
     """
     items = []
+    voice_map, narrators = voices_for(int(mock["id"].rsplit("-", 1)[1]))
     for module, prefix in MODULES.items():
         for task in mock["listening"][module]:
             kind = task["type"]
@@ -112,7 +132,7 @@ def recordings(mock: dict) -> list[dict]:
             items.append(dict(base, source=source, segments=segments, pause=pause))
     repeat, interview = mock["speaking"]["repeat"], mock["speaking"]["interview"]
     for task, kind, first in ((repeat, "repeat", 1), (interview, "interview", 8)):
-        narrator = NARRATOR_FOR[gender(task["voice"])]
+        narrator = narrators[gender(task["voice"])]
         items.append(dict(section="speaking", module=None, type=f"{kind}_scenario", questions=[],
                           id=f"speaking-{first:02d}-{kind}-scenario", source=task["scenario"], pause=0,
                           segments=[dict(speaker="Narrator", code="narrator", voice=narrator, text=task["scenario"])]))
@@ -125,7 +145,7 @@ def recordings(mock: dict) -> list[dict]:
                               segments=[dict(speaker=None, code=task["voice"], text=line)]))
     for item in items:
         for segment in item["segments"]:
-            segment.setdefault("voice", VOICE_MAP.get(segment["code"]))
+            segment.setdefault("voice", voice_map.get(segment["code"]))
             assert segment["voice"], (item["id"], segment["code"])
         item["file"] = f"{item['id']}.mp3"
         item["sourceSha256"] = source_hash(item["source"])
@@ -170,12 +190,15 @@ def render_index() -> None:
             manifests[form] = json.loads(path.read_text(encoding="utf-8"))
     validation_path = PACK / "audio-validation.json"
     validation = json.loads(validation_path.read_text(encoding="utf-8")) if validation_path.exists() else None
-    first = next(iter(manifests.values()), None)
+    first = next((m for form, m in manifests.items() if form in KOKORO_FORMS), None)
+    cosy = next((m for form, m in manifests.items() if form in COSY_FORMS), None)
+    spoken_as = "; ".join("`" + re.sub(r"[\\]b?", "", p).strip() + "` as \"" + r.strip() + "\"" for p, r in RENDERINGS)
     lines = [
-        "# Recordings - TOEFL iBT practice forms 01-09",
+        "# Recordings - TOEFL iBT practice forms 01-12",
         "",
-        "Synthetic recordings of every Listening and Speaking script in this pack, made locally with Kokoro-82M stock "
-        "voices. They are practice audio, not ETS recordings, and no person has listened to them yet. Never play "
+        "Synthetic recordings of every Listening and Speaking script in this pack, made locally: forms 01-09 with "
+        "Kokoro-82M stock voices, forms 10-12 with CosyVoice 3 clones of eight designed voices that no other mock "
+        "uses. They are practice audio, not ETS recordings, and no person has listened to them yet. Never play "
         "them to a test taker before the matching module starts, and never show `examiner.md` or these manifests.",
         "",
         "## Files",
@@ -198,7 +221,7 @@ def render_index() -> None:
         "45 s per interview answer. The set intros (\"Listen to a conversation between...\") are printed on the "
         "candidate paper and are not spoken.",
         "",
-        "## Voices",
+        "## Voices of forms 01-09 (Kokoro)",
         "",
         "| Code | Kokoro voice | Note |",
         "| --- | --- | --- |",
@@ -215,14 +238,35 @@ def render_index() -> None:
         "Australian accent itself is therefore not represented; every conversation still has two clearly "
         "different voices (always a woman and a man).",
         "",
-        "Speech-only renderings (the scripts are unchanged; each manifest records the spoken text next to the "
-        "source): " + "; ".join(f"`{re.sub(r'[\\\\]b?', '', p).strip()}` as \"{r.strip()}\"" for p, r in RENDERINGS)
-        + ".",
+        "Speech-only renderings in every form (the scripts are unchanged; each manifest records the spoken text "
+        "next to the source): " + spoken_as + ".",
         "",
         "Pronunciation corrections: espeak-ng, which turns text into phonemes for Kokoro, reads some words wrongly "
         "in context. The generator corrects those phonemes, never the text: " + (
             "; ".join(f["why"] for f in first.get("phonemeFixes", [])) if first else "none yet") + ". Each "
         "corrected recording lists its corrections in the manifest.",
+        "",
+        "## Voices of forms 10-12 (CosyVoice 3)",
+        "",
+        "Fun-CosyVoice3-0.5B has no built-in speakers: every sentence is a zero-shot clone of a reference clip in "
+        "`voices/`. The clips are synthetic people, designed from a written description with VoxCPM2 "
+        "(`_source/design_voices.py`), so no real person's voice is cloned. The Australian codes have Australian "
+        "voices here.",
+        "",
+        "| Code | Reference clip | Designed as |",
+        "| --- | --- | --- |",
+    ]
+    clips = cosy_clips() if (PACK / "voices" / "voices.json").exists() else {}
+    for code, clip in clips.items():
+        lines.append(f"| {code if code in VOICE_MAP else 'scenario lines, ' + code} | `voices/{clip['file']}` | "
+                     f"{clip['design']} |")
+    lines += [
+        "",
+        "One sentence is one take, generated once per (clip, sentence, seed); the sentences of a recording are joined "
+        "with the same pauses as forms 01-09 and each take is brought to one loudness. "
+        "`_source/validate_takes_cosy.py` hears every take with Whisper large-v3 and gives a take that differs from "
+        "its sentence, or runs on after it, another seed (`_source/cosy-seeds.json`). The scripts of these forms "
+        "have no digits, symbols or abbreviations other than Dr., Mr., Mrs. and Ms.",
         "",
         "## Forms",
         "",
@@ -272,7 +316,7 @@ def render_index() -> None:
         "",
         "## Regenerate",
         "",
-        "The generator needs Python 3.12 with `kokoro-onnx`, `onnxruntime` and `numpy`, plus FFmpeg on PATH; it uses "
+        "Forms 01-09: the generator needs Python 3.12 with `kokoro-onnx`, `onnxruntime` and `numpy`, plus FFmpeg on PATH; it uses "
         "the fp32 `onnx-community/Kokoro-82M-v1.0-ONNX` model cached for the Speaking Lab "
         "(`artifacts/speaking-voice-cache`) and the voice tables in `node_modules/kokoro-js/voices`. No network or "
         "API key is used. The validator needs `faster-whisper` (models `small.en` and `medium.en`) and FFmpeg.",
@@ -293,4 +337,23 @@ def render_index() -> None:
     if model:
         lines += ["", f"Model: `{model['model']}` (SHA-256 `{model['modelSha256'][:16]}...`), "
                       f"kokoro-onnx {model['packages']['kokoro-onnx']}, onnxruntime {model['packages']['onnxruntime']}."]
+    lines += [
+        "",
+        "Forms 10-12: the generator runs in the Python of VoiceStudio's CosyVoice engine and the take check in "
+        "VoiceStudio's runtime Python (faster-whisper large-v3 on the GPU); both work offline. Takes are cached in "
+        "`artifacts/voicestudio/toefl-cosy-cache`. Generate, check the takes, and generate again until the check "
+        "flags nothing new:",
+        "",
+        "```powershell",
+        "& \"$env:APPDATA/OmniVoice/engines/cosyvoice/CosyVoice/.venv/Scripts/python.exe\" -B "
+        "MockExmps/toefl-mocks/_source/generate_audio_cosy.py",
+        "$env:HF_HUB_CACHE=\"$env:LOCALAPPDATA/OmniVoice/hf_cache\"; $env:HF_HUB_OFFLINE=\"1\"",
+        "& \"$env:APPDATA/VoiceStudio/runtime/project/.venv/Scripts/python.exe\" -B "
+        "MockExmps/toefl-mocks/_source/validate_takes_cosy.py --reseed",
+        "python -B MockExmps/toefl-mocks/_source/validate_audio.py --forms 10 11 12 --merge",
+        "python -B MockExmps/toefl-mocks/_source/build.py",
+        "```",
+    ]
+    if cosy:
+        lines += ["", f"Model: `{cosy['engine']['model']}` ({cosy['engine']['url']})."]
     (PACK / "AUDIO.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")

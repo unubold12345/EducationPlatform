@@ -1,4 +1,6 @@
 import { additionalMath, additionalReading } from "./sat-additional.ts";
+import { authoredMath, authoredReading, type SatForm } from "./sat-authored.ts";
+import { SAT_AUTHORED_FORMS } from "./sat-authored-forms.ts";
 import { readingCases } from "./ielts-additional-passages.ts";
 import { additionalListening } from "./ielts-additional-listening.ts";
 import readingReview from "./ielts-reading-review.json" with { type: "json" };
@@ -79,8 +81,21 @@ function satForm(base: ExamDefinition[], paper:number):ExamDefinition {
   return sat;
 }
 
+// Mocks 10 onward are hand-written forms (sat-authored.ts): the same shell and module lengths, their own questions.
+function authoredSatForm(base: ExamDefinition[], form: SatForm):ExamDefinition {
+  const number=String(form.paper).padStart(2,"0");
+  const sat=structuredClone(base.find(e=>e.program==="sat")!);
+  sat.slug=`sat-full-${number}`;sat.title=`Digital SAT · Full Mock ${number}`;
+  sat.description=`Original practice form ${number}: its own texts and problems across all four domains of each section, with separate lower and higher practice routes. 98 delivered questions; standard-time modules.`;
+  sat.stages[0].questions=authoredReading(form,"first");
+  sat.stages[1].variants={lower:authoredReading(form,"lower"),higher:authoredReading(form,"higher")};
+  sat.stages[3].questions=authoredMath(form,"first");
+  sat.stages[4].variants={lower:authoredMath(form,"lower"),higher:authoredMath(form,"higher")};
+  return sat;
+}
+
 // SAT has site-authored Mocks 02–09; IELTS keeps 02–06 here (its 07–12 come from the offline pack in ielts-forms.ts).
-// Mocks 02–06 keep their original order (SAT, IELTS per paper); SAT 07–09 follow them.
+// Mocks 02–06 keep their original order (SAT, IELTS per paper); SAT 07–09 follow them, then the hand-written SAT 10–12.
 export function createAdditionalExams(base: ExamDefinition[]):ExamDefinition[] {
   return [...[2,3,4,5,6].flatMap(paper=>{
     const number=String(paper).padStart(2,"0");
@@ -102,5 +117,5 @@ export function createAdditionalExams(base: ExamDefinition[]):ExamDefinition[] {
     ielts.stages[7].questions=s.follow.map((p,i)=>speak(`part3-${i}`,p));
     ielts.stages[7].instructions="Five minutes. Develop your answers with reasons, examples and qualifications. These broader questions follow your Part 2 topic. The test ends automatically after this part.";
     return [sat,ielts];
-  }),...[7,8,9].map(paper=>satForm(base,paper))];
+  }),...[7,8,9].map(paper=>satForm(base,paper)),...SAT_AUTHORED_FORMS.map(form=>authoredSatForm(base,form))];
 }

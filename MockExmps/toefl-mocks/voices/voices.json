@@ -1,0 +1,50 @@
+{
+ "F-US": {
+  "file": "F-US-8a346d970840.wav",
+  "text": "Hi, thanks for coming in today. I just wanted to go over the schedule for next week before we get started.",
+  "design": "A woman in her late twenties from the American Midwest with a bright, clear, friendly voice, General American accent, natural conversational pace, like a university student talking to a classmate.",
+  "seed": 11
+ },
+ "M-US": {
+  "file": "M-US-6e14bee92bef.wav",
+  "text": "So, let's pick up where we left off last time. Does anyone remember the main point of the reading?",
+  "design": "A man in his forties from California with a warm, steady baritone voice, General American accent, relaxed and clear, like a college lecturer explaining an idea to a class.",
+  "seed": 12
+ },
+ "F-UK": {
+  "file": "F-UK-784de8deaae0.wav",
+  "text": "Good morning, everyone. Before we begin, I'd like to remind you that the library closes early on Fridays.",
+  "design": "A woman in her forties from southern England with a calm, precise, well-spoken voice, standard southern British accent, measured pace, like a radio presenter.",
+  "seed": 13
+ },
+ "M-UK": {
+  "file": "M-UK-29d089f64740.wav",
+  "text": "I'm afraid the earlier train was cancelled, so I caught the next one and got here about half past nine.",
+  "design": "A man in his thirties from London with a deep, low-pitched, clear and friendly male voice, standard British accent, natural pace, like a helpful colleague.",
+  "seed": 36
+ },
+ "F-AU": {
+  "file": "F-AU-4f8d5afb7806.wav",
+  "text": "No worries, I can meet you at the station tomorrow afternoon, and we can walk over to the market together.",
+  "design": "A woman in her thirties from Sydney with a lively, warm voice and a clear Australian accent, natural conversational pace.",
+  "seed": 15
+ },
+ "M-AU": {
+  "file": "M-AU-e8526eccebd3.wav",
+  "text": "We had a great weekend down at the coast. The weather was perfect, and the water was warmer than I expected.",
+  "design": "A man in his fifties from Melbourne with a deep, relaxed, friendly voice and a clear Australian accent, unhurried pace.",
+  "seed": 16
+ },
+ "narrator-F": {
+  "file": "narrator-F-5f420cb03b26.wav",
+  "text": "You will hear a short recording. Listen carefully, and then answer the question that follows.",
+  "design": "A woman in her fifties with a neutral, even, professional voice, General American accent, slow clear pace, reading the instructions of a language test.",
+  "seed": 17
+ },
+ "narrator-M": {
+  "file": "narrator-M-03a388a1f644.wav",
+  "text": "In this part of the test, you will listen to a speaker and then respond. Please begin when you are ready.",
+  "design": "A man in his fifties with a neutral, even, professional voice, General American accent, slow clear pace, reading the instructions of a language test.",
+  "seed": 18
+ }
+}

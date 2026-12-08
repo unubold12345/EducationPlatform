@@ -5,7 +5,7 @@ Part of the [project guide](../PROJECT.md).
 | Area | What exists |
 | --- | --- |
 | IELTS workshops | Four focused workshops with saved work and grading |
-| Full mocks | Nine Digital SAT (01–09) and twelve IELTS Academic mocks (01–12), with server-authoritative timers |
+| Full mocks | Twelve Digital SAT (01–12) and twelve IELTS Academic mocks (01–12), with server-authoritative timers |
 | JLPT | Three N5 and three N4 mocks, 456 original items, Japanese synthetic listening, timed sections and focused practice |
 | HSK 1–2 | Three original HSK 1 mocks (120 items) and three HSK 2 mocks (180 items), picture tasks, pinyin, Mandarin synthetic listening and practice ([hsk](./exams/hsk.md)) |
 | ЭЕШ mocks | 194 imported practice papers: 55 Mathematics, 60 Physics, 18 Chemistry, 21 Biology and 40 English (2015–2026), opened by the ЭЕШ plan |
@@ -34,7 +34,7 @@ Existing purchases and LEGACY grants are preserved.
 
 **Mock skills in the labs (owner request 2026-11-19).** The Listening Lab lists the IELTS mocks' listening under its ten tests
 («IELTS mock-ийн сонсгол»), the Reading Lab the IELTS mocks' reading («Mock-ийн уншлага»), and the Workshop's TOEFL tab has two list pages,
-`/labs/toefl-listening` and `/labs/toefl-reading`, for the nine TOEFL mocks, after its speaking and writing practice pages
+`/labs/toefl-listening` and `/labs/toefl-reading`, for the twelve TOEFL mocks, after its speaking and writing practice pages
 (`/labs/toefl-speaking`, `/labs/toefl-writing`; [labs](./speaking-writing-labs.md)); since 2026-11-24 `/labs/toefl-reading` also makes
 TOEFL-format practices from the student's own material ([reading-lab](./reading-lab.md)), and every exam tab except ЭЕШ has a
 «Цагийн менежмент» tile, `/labs/pace/<exam>` ([pace-trainer](./pace-trainer.md)). JLPT, HSK and TOPIK get the mocks' reading under the AI
@@ -119,7 +119,7 @@ pass and Claude Code finished it. Not yet converted: `src/modules/dashboard/**` 
 
 - Owner request: "make 10 full listenings for toefl listening workshop, make it real test like harder, check it after then
   fix the problem until there is no more". `/labs/toefl-listening` now starts with «Бүтэн Listening тестүүд»: ten complete
-  TOEFL iBT Listening sections in the January 2026 format with their own recordings, then the nine mocks' listening as
+  TOEFL iBT Listening sections in the January 2026 format with their own recordings, then the mocks' listening as
   before (`LabMockPage` took a `before` slot and a `mocksTitle`).
 - Blueprint (as the mocks): Module 1 routing, 32 questions (12 Choose a Response, 4 conversations, 2 announcements, 2
   academic talks); Module 2 Upper from 20 correct answers, else Lower, 15 questions each. Harder than the mocks on purpose:

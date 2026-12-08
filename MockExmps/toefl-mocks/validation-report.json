@@ -333,6 +333,117 @@
         225
       ],
       "listening_script_words": 2342
+    },
+    "10": {
+      "valid": true,
+      "theme": "Familiar things and citizen science; pink flamingos, noise-canceling headphones, loss aversion, rain shadows",
+      "reading_items": {
+        "router": 35,
+        "lower": 15,
+        "upper": 15
+      },
+      "listening_items": {
+        "router": 32,
+        "lower": 15,
+        "upper": 15
+      },
+      "reading_keys": {
+        "A": 5,
+        "B": 6,
+        "D": 8,
+        "C": 6
+      },
+      "listening_keys": {
+        "B": 14,
+        "D": 17,
+        "A": 16,
+        "C": 15
+      },
+      "academic_passage_words": [
+        216,
+        221
+      ],
+      "talk_words": [
+        232,
+        225,
+        222,
+        224
+      ],
+      "listening_script_words": 2375
+    },
+    "11": {
+      "valid": true,
+      "theme": "Onions and Dunbar's number; honey, the safety elevator, tip-of-the-tongue states, sand dunes",
+      "reading_items": {
+        "router": 35,
+        "lower": 15,
+        "upper": 15
+      },
+      "listening_items": {
+        "router": 32,
+        "lower": 15,
+        "upper": 15
+      },
+      "reading_keys": {
+        "D": 5,
+        "A": 7,
+        "B": 7,
+        "C": 6
+      },
+      "listening_keys": {
+        "C": 16,
+        "B": 16,
+        "D": 18,
+        "A": 12
+      },
+      "academic_passage_words": [
+        219,
+        218
+      ],
+      "talk_words": [
+        210,
+        233,
+        244,
+        225
+      ],
+      "listening_script_words": 2400
+    },
+    "12": {
+      "valid": true,
+      "theme": "Daylight saving time and desire paths; leap years, canned food, the hedonic treadmill, satellite navigation",
+      "reading_items": {
+        "router": 35,
+        "lower": 15,
+        "upper": 15
+      },
+      "listening_items": {
+        "router": 32,
+        "lower": 15,
+        "upper": 15
+      },
+      "reading_keys": {
+        "A": 6,
+        "C": 8,
+        "B": 6,
+        "D": 5
+      },
+      "listening_keys": {
+        "A": 18,
+        "B": 15,
+        "D": 16,
+        "C": 13
+      },
+      "academic_passage_words": [
+        215,
+        213
+      ],
+      "talk_words": [
+        203,
+        209,
+        224,
+        214
+      ],
+      "listening_script_words": 2316
     }
   },
   "errors": [],

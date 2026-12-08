@@ -227,6 +227,30 @@ with a studio in the Essay Studio's layout and styles; the mocks' 쓰기 list fo
   reading theme, story and final-pair items; listening interview (16–17), 대담 (22–23) and items 3–10. Findings
   quoted in TOPIK Ⅱ passages and lectures are invented or hedged ("한 조사에 따르면").
 
+### Workshop review (owner request 2026-12-08, Claude Code, Opus 5.5)
+
+Owner: "Check and review all hsk, jlpt, topik, workshops, recheck until there are nothing to fix and problems".
+- Fixed: JLPT N4 문법 test 04 q1 had おじに いただいた, humble いただく toward one's own uncle when speaking to an
+  outsider (the same paper's q14 says 祖父に もらった). The giver is now 父の友だち, the key stays いただいた, the
+  explanation was rewritten. Deck line breaks on phones: [language-decks](./language-decks.md#line-breaks-on-phones-2026-12-08-claude-code).
+- Round 1, key-free solves of all 60 papers by Sonnet subagents: JLPT reading 253/255, JLPT listening 259/260,
+  HSK 449/450, TOPIK reading 250/250, TOPIK listening 225/225; every miss was the solver's own slip, read by hand.
+  Script scan: no duplicate choices, every date and weekday fits a real year, «quotes» in explanations found in their
+  items. The JLPT key is the longest choice in 32% of items (chance 27%), almost all in N5 即時応答, whose choices are
+  heard, not shown.
+- Round 2, keyed reviews (key, explanation, readings in （）, pinyin per syllable, uchi/soto, speaker sex, sums):
+  JLPT 515 items, one fix (the explanation sentence added in round 1 about one's own family did not fit the new
+  giver; removed); HSK 450 items, nothing to fix (这个大车 is spoken Chinese, left); TOPIK 475 items, nothing to fix
+  (2-04 q4 닫을 지경이다 = 닫을 형편이다 is the usual pairing). Round 3, after the fixes: the changed item re-read, the
+  pack rebuilt (only that paper changed), the start pages walked again at 390 and 320 px: nothing left.
+- Site checks on dev3005, signed in with a Basic plan: 175 pages (Workshop tabs, Kana/Pinyin/Hangul, 8 decks, the
+  reading, listening, writing and pace pages, every test and mock lab they link) at 1440 and 390 px, and the 25 start
+  pages at 320 px: all 200, no console errors, no sideways scroll, no broken image. Every clip (610) and picture (308)
+  of the 60 tests exists; no orphan clips. Each test was finished through the API with the keys (full marks) and with
+  wrong answers (0), listening results with scripts, then left ready again. The pace trainer loads and marks all 65
+  open sections of the JLPT, HSK and TOPIK mocks; no keys in its replies (only the worked examples').
+- Not checked: AI calls (writing review, reading generator), Safari, a listener for the recordings.
+
 ### Price
 
 The price follows the length: short 8, medium 10, long 13 (action `language-reading`, sold with a margin). How it is worked

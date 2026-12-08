@@ -205,5 +205,19 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   lecture words), no word in both. The builder lists pronunciations that differ from its rules for review; on 2026-11-18 all
   six were dictionary forms (흰색 [힌색], 댓글 [대끌], plus the four respelled). Mongolian meanings and examples await a
   Korean teacher's review; the page says so.
-- Checks: `tests/topik.test.mjs` (tab, Hangul chart and test, deck romanization, quiz answers). The browser smokes do not
-  open the TOPIK tab yet; it was checked by hand on a dev server (tiles, deck page, signed-out redirects, review API 401).
+- Checks: `tests/topik.test.mjs` (tab, Hangul chart and test, deck romanization, quiz answers). The browser smokes open the
+  locked Hangul page and the TOPIK Workshop tests, not the TOPIK deck pages; those were checked by hand on a dev server
+  (2026-11-18: tiles, deck page, signed-out redirects, review API 401) and in the 2026-12-08 page walk (below).
+
+### Line breaks on phones (2026-12-08, Claude Code)
+
+- At 390 px the deck cards split words badly: Korean inside a word (안녕히 가세 / 요), Japanese with one kana left on its
+  own line (ごめんなさ / い). Now `:lang(ko)` wraps only between words site-wide (`word-break: keep-all` with
+  `overflow-wrap: anywhere`, so a word wider than its box still wraps and nothing grows wider; `globals.css`), and the
+  card term, the quiz prompt and quiz options split into even lines (`text-wrap: balance`: ごめん / なさい, 안녕히 / 가세요).
+  At 320 px a five-syllable word at 24 px is still wider than its card and breaks inside, as before. Pinned in
+  `tests/language-decks.test.mjs`.
+- Same review: the eight decks, the Kana/Hangul charts (208 + 208 romanizations against independent Hepburn and Revised
+  Romanization tables), the Pinyin chart (405 cells) and the tone drill (477 words, every tone against the HSK decks)
+  were scanned by script with nothing to fix. Words in two decks of one exam: only 点 (HSK 1 o'clock, HSK 2 to order),
+  one id in both; progress is kept per deck, so that is harmless.

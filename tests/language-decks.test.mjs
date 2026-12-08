@@ -376,3 +376,13 @@ test("kana test: all letters of both scripts, four distinct romaji with the righ
   const wo = buildKanaTest(every.filter(letter => letter.kana === "を" || letter.kana === "お"), "all", every, seeded());
   assert.ok(wo.every(question => question.options.filter(option => option === "o").length === 1));
 });
+
+test("long words wrap between words, not inside one, on phones", () => {
+  // Korean breaks only at spaces (안녕히 / 가세요, never 안녕히 가세 / 요), site-wide; a word wider than its box still wraps.
+  assert.match(text("src/app/globals.css"), /:lang\(ko\)\s*\{[^}]*word-break:\s*keep-all;[^}]*overflow-wrap:\s*anywhere\b/);
+  // Deck card terms and quiz prompts/options split a long word into even lines (ごめん / なさい, not ごめんなさ / い).
+  assert.match(text("src/modules/language-decks/deck-page.module.css"), /\.term\s*\{[^}]*text-wrap:\s*balance;/);
+  const drill = text("src/modules/language-decks/drill.module.css");
+  assert.match(drill, /\.promptText\s*\{[^}]*text-wrap:\s*balance;/);
+  assert.match(drill, /\.options button\s*\{[^}]*text-wrap:\s*balance;/);
+});

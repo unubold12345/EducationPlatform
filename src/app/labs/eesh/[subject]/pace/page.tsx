@@ -24,11 +24,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function EeshPacePage({ params }: Props) {
   const insights = eeshPageInsights((await params).subject, "pace");
   if (!insights) notFound();
-  const key = `eesh-${insights.subject}` as PaceEeshKey, latest = insights.formats.at(-1)!;
-  const lead = `Mock-оос нэгийг сонгоод бүтэн тестийг бодит хугацаанд нь (${latest.year} он: ${latest.minutes} минут) эхнээс нь дуустал хийнэ. Асуулт, хэсэг бүрт зарцуулсан хугацаагаа харна.`;
+  const key = `eesh-${insights.subject}` as PaceEeshKey;
   const session = await getSession();
   const sitting = session && !practiceDuringMockAllowed() ? await activeTimedSitting(session.user.id) : null;
-  return <EeshFrame insights={insights} current="pace" eyebrow={`ЭЕШ · ${insights.label}`} title="Цагийн менежмент" lead={lead}>
+  return <EeshFrame insights={insights} current="pace" eyebrow={`ЭЕШ · ${insights.label}`} title="Цагийн менежмент">
     {!session ? <p><Link className="button" href={"/login?next=" + encodeURIComponent(pacePath(key))}>Нэвтрэх →</Link></p>
       : sitting ? <SittingNotice href={sitting.href} what="Цагийн менежмент" />
         : <PaceTrainer exam={key} mocks={await paceMocks(session.user.id, key)} />}

@@ -57,7 +57,8 @@ Part of the [project guide](../PROJECT.md).
 - **Caveats shown on the pages**:
   - The figures come from this site's mocks, not official statistics.
   - Physics mocks follow each year's own paper since 2026-11-20 (`MockExmps/eesh-physics/<year>/blueprint.json`), so physics is
-    compared by year like the others. Its note says 2016 follows variant D, 2024 (no paper found) copies 2026, and the
+    compared by year like the others. Its note (each subject's `note` in `insights.json`, no longer shown under the points table
+    since 2026-12-08, owner: hint text) says 2016 follows variant D, 2024 (no paper found) copies 2026, and the
     2015, 2017, 2021 and 2022 Part II tasks copy 2026's. `COPIED` in the build lists 2024: it stays in the charts and the
     drill but not in the forecast.
   - Biology topics cover Part I only.

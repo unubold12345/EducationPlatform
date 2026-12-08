@@ -14,7 +14,7 @@ test("the trainer covers SAT, IELTS, TOEFL, JLPT, HSK and TOPIK at one workspace
   for (const exam of PACE_EXAMS) {
     assert.equal(pacePath(exam), "/labs/pace/" + exam);
     assert.ok(inWorkspace(pacePath(exam)) && workspaceTab(pacePath(exam)) === "workshop", exam);
-    assert.ok(PACE_COPY[exam].lead && PACE_COPY[exam].tile && PACE_COPY[exam].tag, exam);
+    assert.ok(PACE_COPY[exam].tile && PACE_COPY[exam].tag, exam);
   }
   assert.ok(existsSync(new URL("../src/app/labs/pace/[exam]/page.tsx", import.meta.url)));
   assert.match(text("src/lib/return-path.ts"), /\^\\\/labs\\\/pace\\\/\(sat\|ielts\|toefl\|jlpt\|hsk\|topik\)\$/);

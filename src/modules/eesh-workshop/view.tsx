@@ -114,7 +114,6 @@ export function EeshSubjectView({ insights, progress, signedIn }: { insights: Ee
           </tr>;
         })}</tbody>
       </table></div>
-      <p className={styles.note}>{insights.note}</p>
     </section>
 
     <details className={styles.fold}>

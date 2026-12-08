@@ -11,7 +11,10 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
 - The owner asked for a Reading lab in the Workshop with five example practices and credit-paid practices made from the student's own
   files or text. `/labs/ielts-reading` is a Workshop tile, a home lab link and a sign-in return path; it shares the labs' pilot switch
   (`readingLabEnabled`) and is `noindex`. Module: `src/modules/reading-lab`.
-- Mock reading (owner request 2026-11-19): a «Mock-ийн уншлага» section above «Өөрийн дасгал үүсгэх» lists the IELTS mocks' reading
+- Page order (owner 2026-12-08, IELTS and TOEFL): «Өөрийн дасгал үүсгэх» and «Миний дасгалууд» first, then the samples (TOEFL: the
+  ten tests) and «Mock-ийн уншлага». The fine print under «Дасгал үүсгэх» (credits, what is sent to the AI, storage) and the
+  «Номын сан» pointer were removed as hint text; the credit price on the button stays.
+- Mock reading (owner request 2026-11-19): a «Mock-ийн уншлага» section lists the IELTS mocks' reading
   (40 questions each; the free half mock too), and the TOEFL tab's `/labs/toefl-reading` lists the twelve TOEFL mocks' reading. A card
   opens the mock's practice mode narrowed to reading (`/labs/mock/reading/<slug>`); a locked one links to its briefing. See
   [product-surface](./product-surface.md).
@@ -138,8 +141,8 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
 ### TOEFL own practices (2026-11-24)
 
 - Owner request: "add reading from files for TOEFL reading". `/labs/toefl-reading` renders the same `ReadingLab` with
-  `exam="toefl"`: the twelve TOEFL mocks' reading first, then «Өөрийн дасгал үүсгэх» (file, page photos, pasted text or a topic)
-  and the student's TOEFL practices. Copy per exam is `COPY` in `client.tsx`. No samples and no browser-slot import for TOEFL.
+  `exam="toefl"`: «Өөрийн дасгал үүсгэх» (file, page photos, pasted text or a topic) and the student's TOEFL practices, then the
+  tests and the twelve TOEFL mocks' reading (order since 2026-12-08). Copy per exam is `COPY` in `client.tsx`. No samples and no browser-slot import for TOEFL.
 - One create route: `POST /api/labs/ielts-reading` takes an optional `exam` form field (`ielts` default, `toefl`; anything else
   400). Credits, the hold and refund, the 15-a-day quota, one generation in flight and the open-sitting rule are the IELTS ones.
   Like IELTS own practice, it has no plan gate (credits only).
@@ -235,8 +238,8 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   study material, not as an e-reader. Where it lives (owner requests, all 2026-11-23): first the section «Өөрийн ном» on
   `/labs/ielts-reading`, then a Workspace rail tab `/workspace/library`, now a Workshop page. A «Номын сан» tile («Pro · Өөрийн
   ном») ends the IELTS, TOEFL and SAT Workshop tabs, and all three open the same `/labs/library`. The rail marks Workshop, and
-  the back link returns to the last Workshop tab by its cookie. There is no Workspace tab or page any more. The Reading Lab keeps
-  one line linking there. Access is by tier, so a later JLPT, HSK or TOPIK Pro plan opens it with no change. It follows the
+  the back link returns to the last Workshop tab by its cookie. There is no Workspace tab or page any more. The Reading Lab's
+  line linking there was removed 2026-12-08 (owner: hint text). Access is by tier, so a later JLPT, HSK or TOPIK Pro plan opens it with no change. It follows the
   Reading Lab pilot switch (`readingLabEnabled`, 404 when off). This is not the graded-classics Library the owner removed on
   2026-11-22 ([removed](./removed.md)).
 - Pages (owner: "very organized", a page per book, nothing opening inline, like a professional e-library):

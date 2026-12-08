@@ -14,6 +14,8 @@ Code: `src/modules/pace/` (`catalog.ts` client-safe names and maths, `service.ts
   workshops. An open timed sitting shows `SittingNotice` instead of the trainer (`DEV_PRACTICE_DURING_MOCK` applies).
 - Tiles «Цагийн менежмент» in every one of the six Workshop tabs (SAT from `sat-workshop/catalog.ts`, IELTS and TOEFL in
   `workspace/workshop/page.tsx`, JLPT/HSK/TOPIK in `language-decks/workshop.tsx`); copy per exam in `PACE_COPY`.
+- The page head is eyebrow and title only, and the picker card has no hint lines (owner 2026-12-08: the lead, the clock
+  rules and the "not saved" line were removed as hint text; ЭЕШ too).
 - `/labs/sat-pace` now redirects to `/labs/pace/sat`; `GET /api/labs/sat-pace` was removed.
 - ЭЕШ: `/labs/eesh/<subject>/pace` (`src/app/labs/eesh/[subject]/pace/page.tsx`) in the ЭЕШ Workshop frame, key
   `eesh-<subject>` (`PaceEeshKey`, `PACE_EESH`; `isPaceKey` for the API, `pacePath`, `eeshSubjectOf`). Its papers are the

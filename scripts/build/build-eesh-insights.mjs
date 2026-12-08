@@ -23,7 +23,7 @@ const SKILL_LABELS = join("scripts", "build", "eesh-insights", "skills-mn.json")
 const TOPICS = JSON.parse(readFileSync(join("scripts", "build", "eesh-insights", "topics.json"), "utf8"));
 // English shared-text tasks: the drill leaves them out (it shows one question at a time, without the passage).
 const SHARED_ENGLISH = ["Уншиж ойлгох", "Хэсэг II", "Сонсож ойлгох"];
-// Shown under the subject's charts: what the numbers can and cannot say.
+// What the numbers can and cannot say; kept in insights.json, no longer shown on the page (owner 2026-12-08: hint text).
 const NOTES = {
   math: "2020 оны mock байхгүй. 2022–2026 оны mock-ууд албан ёсны хувилбарын хэвлэмэл хуулбар дээр суурилсан.",
   physics: "Физикийн mock бүр тухайн оны албан ёсны хувилбарын сэдвийн дарааллыг дагадаг (2016: D хувилбар). 2024 оны хувилбар олдоогүй тул 2024 оны mock 2026 оны дарааллыг дагадаг, таамагт ороогүй. 2015, 2017, 2021, 2022 оны II хэсгийн даалгавар олдоогүй тул 2026 оныхыг дагадаг.",

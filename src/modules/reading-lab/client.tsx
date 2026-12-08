@@ -333,6 +333,41 @@ export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lock
       </ul>
     </header>
 
+    {/* Practices from the student's own file, photos, text or topic come first (owner 2026-12-08), then their saved ones. */}
+    <section className={styles.section} aria-labelledby="rl-create">
+      <div className={styles.sectionHead}><h2 id="rl-create">Өөрийн дасгал үүсгэх</h2><span>Файл, зураг, текст эсвэл сэдвээс</span></div>
+      {signedIn ? <Creator exam={exam} full={used >= initialLimit} limit={initialLimit} onCreated={(practice, text) => { put(practice); setNotice({ id: practice.id, text }); setView({ kind: "own", id: practice.id }); }} />
+        : <div className={styles.signin}>
+          <span className={styles.signinMark} aria-hidden="true"><Icon name="spark" size={22} /></span>
+          <div><strong>{copy.offer}</strong><p>{copy.offerText}</p></div>
+          <Link className={styles.primary} href={copy.login}>Нэвтрэх</Link>
+        </div>}
+    </section>
+
+    {signedIn && (practices.length || moveNote || listError) ? <section className={styles.section} aria-labelledby="rl-own">
+      <div className={styles.sectionHead}><h2 id="rl-own">Миний дасгалууд</h2><span>{used === practices.length ? `${used} / ${initialLimit} · бүртгэлд` : `${practices.length} энд · бүртгэлд нийт ${used} / ${initialLimit} (IELTS, TOEFL хамт)`}</span></div>
+      {moveNote ? <p className={styles.notice} role="status">{moveNote}</p> : null}
+      {listError ? <p className={styles.error} role="alert">{listError}</p> : null}
+      <div className={styles.ownList}>{practices.map(own => {
+        const total = allQuestions(own.groups).length;
+        return <article key={own.id} className={styles.own}>
+          <button type="button" className={styles.ownOpen} onClick={() => setView({ kind: "own", id: own.id })}>
+            <span className={styles.ownMark} aria-hidden="true"><Icon name="book" size={20} /></span>
+            <span className={styles.ownText}>
+              <strong lang="en">{own.title}</strong>
+              <small>{total} асуулт · {passageWords(own.paragraphs)} үг · {dateLabel(own.createdAt)}</small>
+              <small className={styles.ownSource}>{own.sourceName}</small>
+            </span>
+            {own.state.best != null ? <span className={styles.ownScore}><strong>{own.state.best}/{total}</strong><small>шилдэг</small></span>
+              : <span className={styles.badge}>{Object.values(own.state.answers).some(filled) ? "Үргэлжилж байна" : "Шинэ"}</span>}
+            <Icon name="arrow" size={18} className={styles.ownArrow} />
+          </button>
+          <button type="button" className={styles.ownDelete} title="Устгах" aria-label={`${own.title} дасгалыг устгах`} disabled={deleting !== null} aria-busy={deleting === own.id}
+            onClick={() => void remove(own)}><Icon name="trash" size={17} /></button>
+        </article>;
+      })}</div>
+    </section> : null}
+
     {openSamples.length || lockedSamples.length ? <section className={styles.section} aria-labelledby="rl-samples">
       <div className={styles.sectionHead}><h2 id="rl-samples">Жишээ шалгалтууд</h2><span>{lockedSamples.length ? "Эхнийх нь үнэгүй" : "Бүгд нээлттэй"} · амар хэцүүгийн дарааллаар{signedIn ? "" : " · явц энэ хөтөч дээр"}</span></div>
       <div className={styles.samples}>
@@ -373,42 +408,6 @@ export function ReadingLab({ exam = "ielts", userKey, samples: openSamples, lock
     {mocks.length ? <section className={styles.section} aria-labelledby="rl-mocks">
       <div className={styles.sectionHead}><h2 id="rl-mocks">Mock-ийн уншлага</h2><span>{copy.mocks}</span></div>
       <LabMockList mocks={mocks} />
-    </section> : null}
-
-    <section className={styles.section} aria-labelledby="rl-create">
-      <div className={styles.sectionHead}><h2 id="rl-create">Өөрийн дасгал үүсгэх</h2><span>Файл, зураг, текст эсвэл сэдвээс</span></div>
-      {signedIn ? <Creator exam={exam} full={used >= initialLimit} limit={initialLimit} onCreated={(practice, text) => { put(practice); setNotice({ id: practice.id, text }); setView({ kind: "own", id: practice.id }); }} />
-        : <div className={styles.signin}>
-          <span className={styles.signinMark} aria-hidden="true"><Icon name="spark" size={22} /></span>
-          <div><strong>{copy.offer}</strong><p>{copy.offerText}</p></div>
-          <Link className={styles.primary} href={copy.login}>Нэвтрэх</Link>
-        </div>}
-      {/* Whole books moved to Workshop → Номын сан (owner requests 2026-11-23); only this pointer stays here. */}
-      <p className={styles.lockNote}>Бүтэн номоо (EPUB, PDF) бүлгээр уншиж дасгал хийх бол Workshop-ийн <Link href="/labs/library" prefetch={false} data-library-link="">Номын сан</Link> (Pro багцад).</p>
-    </section>
-
-    {signedIn && (practices.length || moveNote || listError) ? <section className={styles.section} aria-labelledby="rl-own">
-      <div className={styles.sectionHead}><h2 id="rl-own">Миний дасгалууд</h2><span>{used === practices.length ? `${used} / ${initialLimit} · бүртгэлд` : `${practices.length} энд · бүртгэлд нийт ${used} / ${initialLimit} (IELTS, TOEFL хамт)`}</span></div>
-      {moveNote ? <p className={styles.notice} role="status">{moveNote}</p> : null}
-      {listError ? <p className={styles.error} role="alert">{listError}</p> : null}
-      <div className={styles.ownList}>{practices.map(own => {
-        const total = allQuestions(own.groups).length;
-        return <article key={own.id} className={styles.own}>
-          <button type="button" className={styles.ownOpen} onClick={() => setView({ kind: "own", id: own.id })}>
-            <span className={styles.ownMark} aria-hidden="true"><Icon name="book" size={20} /></span>
-            <span className={styles.ownText}>
-              <strong lang="en">{own.title}</strong>
-              <small>{total} асуулт · {passageWords(own.paragraphs)} үг · {dateLabel(own.createdAt)}</small>
-              <small className={styles.ownSource}>{own.sourceName}</small>
-            </span>
-            {own.state.best != null ? <span className={styles.ownScore}><strong>{own.state.best}/{total}</strong><small>шилдэг</small></span>
-              : <span className={styles.badge}>{Object.values(own.state.answers).some(filled) ? "Үргэлжилж байна" : "Шинэ"}</span>}
-            <Icon name="arrow" size={18} className={styles.ownArrow} />
-          </button>
-          <button type="button" className={styles.ownDelete} title="Устгах" aria-label={`${own.title} дасгалыг устгах`} disabled={deleting !== null} aria-busy={deleting === own.id}
-            onClick={() => void remove(own)}><Icon name="trash" size={17} /></button>
-        </article>;
-      })}</div>
     </section> : null}
   </div>;
 }
@@ -550,7 +549,6 @@ function Creator({ exam, full, limit, onCreated }: { exam: ReadingExam; full: bo
       <p className={styles.cost}><CreditCost action="reading-practice" cost={hold} upTo /></p>
       {full ? <p className={styles.error} role="status">{practicesFullMessage(limit)}</p> : null}
       {error ? <p className={styles.error} role="alert">{error}</p> : null}
-      <p className={styles.fine}>Нэг асуулт 2 кредит; маш урт материалд AI-ийн зардлаас хамаарч арай илүү. Ирээгүй асуултын барьсан кредитийг буцаана. Сэдвээр үүсгэхэд AI эх бичвэрийг өөрийн мэдлэгээр бичнэ. Материалын текст эсвэл зураг AI руу илгээгдэнэ. Урт материалын эхний 45,000 тэмдэгтийг ашиглана. Файл, текст серверт хадгалагдахгүй. Дасгал, хариулт, дүн таны бүртгэлд хадгалагдаж, өөр төхөөрөмж дээр ч нээгдэнэ; хариултын түлхүүр шалгах хүртэл серверт үлдэнэ. Бүртгэлд {limit} хүртэл дасгал хадгална (үнэгүй ба Basic 5, Pro 15). Хугацаатай шалгалтын үеэр хаалттай.</p>
     </div>
   </div>;
 }

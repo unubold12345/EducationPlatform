@@ -25,35 +25,29 @@ export const eeshSubjectOf = (key: PaceKey) => key.startsWith("eesh-") ? key.sli
 export const pacePath = (key: PaceKey) => key.startsWith("eesh-") ? `/labs/eesh/${key.slice(5)}/pace` : "/labs/pace/" + key;
 
 /** The page head and the Workshop tile of each exam. */
-export const PACE_COPY: Record<PaceExam, { eyebrow: string; tag: string; lead: string; tile: string }> = {
+export const PACE_COPY: Record<PaceExam, { eyebrow: string; tag: string; tile: string }> = {
   sat: {
     eyebrow: "Pacing · Digital SAT", tag: "Pacing · 32 / 35 мин модуль",
-    lead: "SAT mock-оос нэг модулийг сонгоод бодит хугацаанд нь (R&W 32 мин, Math 35 мин) эхнээс нь дуустал бодно. Асуулт бүрт зарцуулсан хугацаа, хаана цаг алдсанаа харна.",
     tile: "Mock-ийн R&W эсвэл Math модулийг бодит 32, 35 минутад нь бодоод асуулт бүрийн хугацаагаа шалгалтын хурдтай харьцуулна.",
   },
   ielts: {
     eyebrow: "Pacing · IELTS Academic", tag: "Pacing · Reading 60 мин",
-    lead: "IELTS mock-оос Reading (3 текст, 60 мин) эсвэл Writing-ийг (Task 1 · 20 мин, Task 2 · 40 мин) сонгоод бодит хугацаанд нь хийнэ. Текст, асуулт бүрт зарцуулсан хугацаагаа харна.",
     tile: "Mock-ийн Reading-ийг 60 минутад, Writing-ийг 20 + 40 минутад хийж, текст бүрт хэдэн минут зарцуулснаа харна.",
   },
   toefl: {
     eyebrow: "Pacing · TOEFL iBT", tag: "Pacing · Reading, Writing",
-    lead: "TOEFL mock-оос Reading модуль эсвэл Writing даалгаврыг сонгоод бодит хугацаанд нь хийнэ: Complete the Words, Daily Life, Academic Passage, Build a Sentence, Email, Discussion.",
     tile: "Mock-ийн Reading модуль, Writing даалгаврыг бодит хугацаанд нь хийж, даалгавар бүрт зарцуулсан хугацаагаа харна.",
   },
   jlpt: {
     eyebrow: "Pacing · JLPT", tag: "Pacing · 文字・語彙, 文法・読解",
-    lead: "JLPT mock-оос 文字・語彙 эсвэл 文法・読解 хэсгийг сонгоод бодит хугацаанд нь хийнэ. 問題 бүрт зарцуулсан хугацаагаа харна.",
     tile: "Mock-ийн 文字・語彙, 文法・読解 хэсгийг бодит хугацаанд нь хийж, 問題 бүрт хэдэн минут зарцуулснаа харна.",
   },
   hsk: {
     eyebrow: "Pacing · HSK", tag: "Pacing · 阅读, 书写",
-    lead: "HSK mock-оос 阅读 эсвэл 书写 хэсгийг сонгоод бодит хугацаанд нь хийнэ. Хэсэг бүрт зарцуулсан хугацаагаа харна.",
     tile: "Mock-ийн 阅读, 书写 хэсгийг бодит хугацаанд нь хийж, хэсэг бүрт хэдэн минут зарцуулснаа харна.",
   },
   topik: {
     eyebrow: "Pacing · TOPIK", tag: "Pacing · 읽기, 쓰기",
-    lead: "TOPIK mock-оос 읽기 эсвэл 쓰기 хэсгийг сонгоод бодит хугацаанд нь хийнэ. Асуулт, блок бүрт зарцуулсан хугацаагаа харна.",
     tile: "Mock-ийн 읽기, 쓰기 хэсгийг бодит хугацаанд нь хийж, блок бүрт хэдэн минут зарцуулснаа харна.",
   },
 };

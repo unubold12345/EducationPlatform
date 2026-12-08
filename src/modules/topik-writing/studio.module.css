@@ -6,7 +6,6 @@
 .tools { min-width: 0; }
 .tools select { min-width: 0; max-width: 100%; text-overflow: ellipsis; }
 .title { margin: 0; font-size: 20px; letter-spacing: -.01em; }
-.lead { max-width: 620px; margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
 
 .print { margin-top: 14px; }
 .print :global(.topik-instruction) { font-size: 15.5px; }

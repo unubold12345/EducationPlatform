@@ -101,7 +101,8 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
   情報検索; HSK 阅读; TOPIK 읽기), with progress on the ones the student may open. A card opens `/labs/mock/reading/<slug>`.
 - `/labs/writing/hsk|topik` (the Workshop's «Бичих дасгал» tile) lists HSK 2 书写 (10 items) and TOPIK Ⅱ 쓰기 51–54 (4 items); JLPT
   has no writing paper and no tile. Essay answers get AI feedback from the practice assistant («Бичсэнд минь санал өг»);
-  TOPIK also has the Writing Studio below (2026-12-08).
+  TOPIK also has the Writing Studio below (2026-12-08). The page and the studio have no lead under the title (owner 2026-12-08:
+  hint text; `LabMockPage`'s `lead` is optional).
 - Both pages are the practice routes narrowed to one skill (see [product-surface](./product-surface.md)), behind the same Ази хэл
   plan and open-sitting gate (`studyGate`).
 

@@ -181,11 +181,9 @@ export function PaceTrainer({ exam, mocks }: { exam: PaceKey; mocks: PaceMock[] 
             {chosenSection.writing ? null : <div className={styles.fact}><dt>Асуулт бүрт дунджаар</dt><dd>{clockText(chosenSection.seconds / chosenSection.questions)}</dd></div>}
             {lastRun ? <div className={styles.fact}><dt>Сүүлд</dt><dd>{clockText(lastRun.total)}{lastRun.graded ? ` · ${lastRun.correct}/${lastRun.graded}` : ""}</dd></div> : null}
           </dl>
-          <p className={styles.muted}>Цаг «Эхлэх»-ийг дармагц явна, зогсохгүй. Асуулт хооронд чөлөөтэй шилжиж, ⚑ тэмдэглэж болно. Хугацаа дуусахад зогсож эсвэл илүү цагаар үргэлжлүүлж болно.</p>
         </> : <p className={styles.muted}>Танд нээлттэй mock алга. Mock худалдаж авах эсвэл багцаар нээнэ үү.</p>}
         {problem ? <p className={styles.error} role="alert">{problem.message} {problem.href ? <Link href={problem.href}>Шалгалт руу буцах →</Link> : null}</p> : null}
         <button type="button" className="button" disabled={!chosenSection} onClick={() => void start()} data-pace-start="">Эхлэх</button>
-        <p className={styles.fine}>Хариултыг төгсгөлд нь шалгана; дүн бүртгэлд хадгалагдахгүй, mock-ийн дадлагын явцад нөлөөлөхгүй.</p>
       </section>
       <div className={styles.main}>
         {groups.map(group => <section key={group.title} className={styles.level} aria-label={group.title}>

@@ -24,7 +24,7 @@ export default async function PacePage({ params }: { params: Promise<{ exam: str
   const copy = PACE_COPY[exam];
   // During a run the back link returns to this page's picker (owner 2026-11-24).
   const back = { href: "/workspace/workshop?exam=" + exam, label: "Workshop · " + exam.toUpperCase(), run: "Цагийн менежмент" };
-  const head = <FrameHead eyebrow={copy.eyebrow} title="Цагийн менежмент" lead={copy.lead} />;
+  const head = <FrameHead eyebrow={copy.eyebrow} title="Цагийн менежмент" />;
   const session = await getSession();
   if (!session) return <WorkshopFrame back={back} head={head}>
     <p><Link className="button" href={"/login?next=" + encodeURIComponent("/labs/pace/" + exam)}>Нэвтрэх →</Link></p>

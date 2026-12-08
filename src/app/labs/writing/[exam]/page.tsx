@@ -12,8 +12,8 @@ type Props = { params: Promise<{ exam: string }> };
 
 // JLPT has no writing paper, so only HSK and TOPIK have a writing workshop.
 const WRITING = {
-  hsk: { title: "HSK · Бичих", eyebrow: "书写 · HSK 2", lead: "HSK 2 mock-уудын бичих хэсэг: ханзны бүрэлдэхүүн сонгох, pinyin-аар ханз бичих. Хариугаа шалгаж, тайлбарыг нь уншина." },
-  topik: { title: "TOPIK · Бичих", eyebrow: "쓰기 · TOPIK Ⅱ", lead: "쓰기 51–54: өгүүлбэр нөхөх, график тайлбарлах, эссэ. Студид шинэ даалгавар эсвэл өөрийн сэдвээр бичээд AI-аар үнэлүүлнэ; доор mock-уудын бичих хэсэг." },
+  hsk: { title: "HSK · Бичих", eyebrow: "书写 · HSK 2" },
+  topik: { title: "TOPIK · Бичих", eyebrow: "쓰기 · TOPIK Ⅱ" },
 } as const;
 const isWritingExam = (value: string): value is keyof typeof WRITING => Object.hasOwn(WRITING, value);
 
@@ -32,6 +32,6 @@ export default async function WritingWorkshopPage({ params }: Props) {
   const page = WRITING[exam];
   const gate = await studyGate(user.id, exam, page.title);
   if (gate) return gate;
-  return <LabMockPage exam={exam} eyebrow={page.eyebrow} title={page.title} lead={page.lead} mocks={await labMocks(user.id, exam, "writing")}
+  return <LabMockPage exam={exam} eyebrow={page.eyebrow} title={page.title} mocks={await labMocks(user.id, exam, "writing")}
     {...exam === "topik" ? { before: <TopikWritingStudio initial={await topikReviewLibrary(user.id)} />, mocksTitle: "Mock-уудын бичих хэсэг" } : {}} />;
 }

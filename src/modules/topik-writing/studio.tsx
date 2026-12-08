@@ -131,7 +131,7 @@ export function TopikWritingStudio({ initial }: { initial: TopikReviewSummary[] 
 
   return <div className={`${w.root} ${s.root}`}>
     <header className={w.top}>
-      <div><h2 className={s.title}>Бичих студи</h2><p className={s.lead}>Шинэ даалгавар бичээд AI-аар TOPIK-ийн шалгуураар үнэлүүлнэ: алдааны засвар, оноо, жишиг хариулт.</p></div>
+      <div><h2 className={s.title}>Бичих студи</h2></div>
       <div className={w.tasks} role="tablist" aria-label="Даалгавар">
         {TOPIK_STUDIO_TASK_IDS.map(key => <button key={key} type="button" role="tab" aria-selected={task === key} disabled={!!busy} onClick={() => switchTask(key)}>{TOPIK_STUDIO_TASKS[key].label}<small>{NOTE[key]}</small></button>)}
       </div>

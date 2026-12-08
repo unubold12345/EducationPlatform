@@ -218,10 +218,10 @@ test("the library is a Workshop page for every Pro plan: a shelf, a page per boo
   const returns = new RegExp(line.match(/if \(\/(.+)\/\.test\(value\)\)/)[1]);
   for (const path of ["/labs/library", "/labs/library/add", "/labs/library/harry-potter", "/labs/library/harry-potter-2/12", "/labs/library/dune/3/practice"]) assert.ok(returns.test(path), path);
   for (const path of ["/labs/library/", "/labs/library/Dune", "/labs/library/dune/0", "/labs/library/dune/3/quiz", "/labs/library/../admin", "/labs/library//x", "/labs/libraryx"]) assert.ok(!returns.test(path), path);
-  // The Reading Lab keeps only a link to the library.
+  // The Reading Lab has no books and, since 2026-12-08 (owner: hint text), no link to the library either: the Workshop tile is the way in.
   const lab = text("src/modules/reading-lab/client.tsx");
   assert.doesNotMatch(lab, /BookShelfSection|books-client|library-client/);
-  assert.match(lab, /href="\/labs\/library"/);
+  assert.doesNotMatch(lab, /\/labs\/library/);
   assert.doesNotMatch(text("src/app/labs/ielts-reading/page.tsx"), /bookLibrary|books=/);
   // Access is by tier: every Pro plan on sale opens the library, Basic plans do not.
   const pro = allPlans.filter(plan => plan.tier === "pro").map(plan => plan.program);

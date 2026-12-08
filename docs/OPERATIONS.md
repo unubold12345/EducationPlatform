@@ -15,7 +15,9 @@ Current state, delivery rules and next actions, read every session. **Budget: un
 - Hosted flags `true`: `AUTH_HOSTED_PILOT`, `AUTH_HOSTED_DEMO_ACCOUNTS`, `SPEAKING_LAB_ENABLED`, `AUTH_HOSTED_GMAIL`,
   `AUTH_REQUIRE_EMAIL_VERIFICATION`. Payments are simulated. Google, Gmail and `DEEPINFRA_API_KEY` are set in Vercel.
   `.env.vercel.local` is a stale snapshot.
-- Local: PGlite on 51214/51215 (`npm run db:start`); verified build on 3001 (`npm start`); other agents preview on their own
+- Local: PGlite on 51214/51215 (`npm run db:start`); verified build on 3001 (`next start` from the detached tree
+  `.claude/worktrees/preview-3001d` = this branch plus the Edulab rename `70a99805`, last rebuilt 2026-12-08; finished work is
+  cherry-picked into it, then built and restarted); other agents preview on their own
   port (`next dev -p 3005`); `prod3006` in `.claude/launch.json` launches 3006; the check runner uses 3007.
 - Local dev switch: `DEV_PRACTICE_DURING_MOCK=true` in `.env.local` opens practice mode during a timed mock (localhost pilot
   only; refused when hosted; `scripts/check.mjs` forces it off).

@@ -46,7 +46,9 @@ rule and send a locked mock to its briefing. A card's tag is «Үнэгүй», �
 (owner 2026-11-25: "remove багцад badge in everywhere"). That day the word also left the pace picker, the exam hub cards
 («Эрх» reads «Нээлттэй», `hubCardLabel`), the locked Listening tests and Reading samples, and the book path's locked topics
 (lock icon only; screen readers hear «түгжээтэй»). The mobile API's `hubLabel` still sends «Багцад» (the mobile agent's area). In a lab, «Дахин эхлэх» retries only the questions shown, never the whole practice session.
-TOPIK writing and HSK sentence writing get AI feedback from the practice assistant's «Бичсэнд минь санал өг» on essay tasks.
+TOPIK writing and HSK sentence writing get AI feedback from the practice assistant's «Бичсэнд минь санал өг» on essay tasks;
+TOPIK also has the Writing Studio at the top of `/labs/writing/topik` (2026-12-08, [language-reading](./language-reading.md)),
+with free writing on the student's own topic like the IELTS and TOEFL studios.
 
 **One audio player (owner request 2026-12-07: "implement this ielts listening player on everywhere").** Every recording a
 student may replay uses the Listening Lab's player: play/pause, seek bar, time, back 5 s, speed (0.75–1.15×). It is

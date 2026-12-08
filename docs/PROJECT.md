@@ -24,7 +24,7 @@ Version **0.8** (`package.json`); next: 0.9 content audit, 1.0 real auth and pay
 | Accounts | `/login`, `/workspace/profile` | Better Auth email/password, Google OAuth, verification, recovery, five demo accounts | [accounts-auth](./project/accounts-auth.md) |
 | Workspace | `/workspace/*` | Signed-in shell: Home, Dashboard, AI chat, Vocabulary, Exams, Review (AI coach), Workshop, Plans | [workspace](./project/workspace.md) |
 | Language decks | `/labs/words/<deck>`, `/labs/{kana,pinyin,hangul}` | JLPT/HSK/TOPIK word decks, N5/N4 kanji decks, Kana, Pinyin and Hangul workshops; Ази хэл Basic/Pro | [language-decks](./project/language-decks.md) |
-| Language reading, listening, writing | `/labs/{reading,listening}/jlpt\|hsk\|topik`, `/labs/writing/hsk\|topik` | AI short texts (8–13 credits), the mocks' reading, listening and writing by level, 20 full JLPT tests | [language-reading](./project/language-reading.md) |
+| Language reading, listening, writing | `/labs/{reading,listening}/jlpt\|hsk\|topik`, `/labs/writing/hsk\|topik` | AI short texts (8–13 credits), the mocks' reading, listening and writing by level, 20 full JLPT tests, TOPIK Writing Studio (AI review on the TOPIK marking) | [language-reading](./project/language-reading.md) |
 | ЭЕШ Workshop | `/labs/eesh/<subject>`, `…/drill`, `…/forecast` | Format and topic points by year, weak topics, cross-year topic drill, backtested 2027 forecast | [eesh-workshop](./project/eesh-workshop.md) |
 | SAT Workshop | `/labs/sat-*` | R&W and Math labs (441 questions), grammar, transitions, Desmos, score planner | [sat-workshop](./project/sat-workshop.md) |
 | Time management | `/labs/pace/<exam>` | One timed section of a mock against its real time; key-free, unsaved | [pace-trainer](./project/pace-trainer.md) |

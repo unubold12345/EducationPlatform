@@ -2,8 +2,8 @@
 import {useEffect,useRef,useState} from "react";
 import Link from "next/link";
 import {ProcessingOverlay} from "@/modules/workspace/processing";
-import {countWords,type WritingExam,type WritingFix,type WritingKind,type WritingTask} from "./contracts";
-import {EXPERT_LIMITS,criterionLabel,expertMinWords,expertSpentMessage,reviewExam,scoreScale,scoreText,type EssayReviewKind,type ExpertQuota,type ExpertSummary,type SavedExpertReview} from "./expert";
+import {countWords,ownTopic,type WritingExam,type WritingFix,type WritingKind,type WritingTask} from "./contracts";
+import {EXPERT_LIMITS,criterionLabel,expertMinWords,expertSpentMessage,reviewAppliesTo,reviewExam,scoreScale,scoreText,type EssayReviewKind,type ExpertQuota,type ExpertSummary,type SavedExpertReview} from "./expert";
 import styles from "./expert.module.css";
 import {subscriptionPlans} from "@/modules/subscriptions/plans";
 
@@ -50,7 +50,7 @@ export function ExpertPanel({exam="ielts",signedIn,initial,latest=null,draft,onA
  // A review handed over from the studio is shown at once: bring its report into view.
  useEffect(()=>{if(adopted)report.current?.scrollIntoView({behavior:"smooth",block:"start"});},[adopted]);
  const words=countWords(draft.essay);
- const missing=words<least?`Шинжээчийн үнэлгээнд дор хаяж ${least} үг хэрэгтэй (одоо ${words}).`:draft.task==="free"&&!draft.topic.trim()?"Эхлээд сэдвээ бичнэ үү.":"";
+ const missing=words<least?`Шинжээчийн үнэлгээнд дор хаяж ${least} үг хэрэгтэй (одоо ${words}).`:ownTopic(draft.task)&&!draft.topic.trim()?"Эхлээд сэдвээ бичнэ үү.":"";
  const spent=!!quota&&quota.remaining<=0;
  // A free account has no Claude reviews at all: the section offers the plans instead of a counter.
  const none=!!quota&&quota.plan===null&&quota.limit===0;
@@ -121,7 +121,7 @@ export function ExpertPanel({exam="ielts",signedIn,initial,latest=null,draft,onA
    </button></li>)}
   </ol>}
 
-  <div ref={report}>{open&&<ExpertReport saved={open} currentEssay={draft.essay} onApply={onApply} onClose={()=>setOpen(null)}/>}</div>
+  <div ref={report}>{open&&<ExpertReport saved={open} currentEssay={draft.essay} onApply={reviewAppliesTo(open,draft)?onApply:undefined} onClose={()=>setOpen(null)}/>}</div>
   <p className={styles.fine}>Илгээхэд даалгавар, бичвэр тань AI үйлчилгээ рүү очно. {toefl?"Оноо нь албан ёсны TOEFL оноо биш, дадлагын тооцоо.":"Band нь албан ёсны IELTS үнэлгээ биш, дадлагын тооцоо."} Үнэлгээ бүр таны бүртгэлд хадгалагдана. Алдаа, татгалзал, хугацаа хэтэрсэн тохиолдолд үнэлгээ, кредит хасагдахгүй. Шинжээчийн үнэлгээ: IELTS, TOEFL Basic сард {basicReviews}, Pro сард {proReviews}, IELTS ба TOEFL-д нийтдээ.</p>
  </section>;
 }

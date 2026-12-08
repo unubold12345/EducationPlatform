@@ -129,7 +129,8 @@ Claude's and keep Claude as a plan feature.
 - Saved as an `EssayReview` with `kind: "strong"` (migration `20261117210000_essay_review_kind`; existing rows are `expert`).
   Owner rule 2026-11-18: the review never shows in the sidebar. A processing overlay covers the wait, then the report opens
   (and scrolls into view) in the review section, which lists both kinds (DeepSeek / Claude tags); its corrections apply to
-  the draft from there. The band goes to the "Ахиц" history. The sidebar keeps only ideas and the grammar check, and hides a
+  the draft from there, but only while the editor holds the same task and prompt, or the same own topic (`reviewAppliesTo`
+  compares the saved prompt text; titles are not enough, two essay prompts share "Education"; 2026-12-08). The band goes to the "Ахиц" history. The sidebar keeps only ideas and the grammar check, and hides a
   full report saved there before this change.
 - `DEEPSEEK_BASE_URL` (default `https://api.deepseek.com`) is read only here, so `scripts/check.mjs` points it at the
   `writing_expert` suite's mock.
@@ -199,14 +200,21 @@ sentence or question repeats the nine TOEFL mocks.
   so a free account's page holds no item or key; `createExpertReview` still calls `requireExamWorkshop`. TOEFL Speaking and
   the Pace review of a TOEFL essay are unchanged (plan only).
 
-- **`/labs/toefl-writing`** is the same `WritingStudio` with `exam="toefl"` and three tabs (`writing-lab/progress.ts` keeps
-  `toefl: "build" | "email" | "discussion"`):
+- **`/labs/toefl-writing`** is the same `WritingStudio` with `exam="toefl"` and four tabs (`writing-lab/progress.ts` keeps
+  `toefl: "build" | "email" | "discussion" | "toefl-free"`):
   - Build a Sentence (`build-sentence.ts`, `build-client.tsx`): 3 sets of 10 replies built from boxes in the TOEFL mocks' own
     view (`exams/toefl/view.tsx` `BuildTask`), with a fixed shuffle that is never already in order. Checked in the page, no
-    AI; the last score per set is kept in the browser.
+    AI; the last score per set is kept in the browser. Fits a 320 px phone since 2026-12-08 (the view's grid column may
+    shrink, `minmax(0, 1fr)`; set buttons tighten under 380 px).
   - Write an Email (7 min, 8 prompts) and Academic Discussion (10 min, 8 prompts), printed like the mocks
     (`ToeflWritingTask`). Ideas and the grammar check work as for IELTS. `action: "feedback"` (the IELTS band report kept for
     mobile) is refused for TOEFL tasks.
+  - Free writing (owner 2026-12-08: "free writing for toefl and topik like ielts"; task `toefl-free`, exam "toefl"): the
+    IELTS tab's own-topic path (`ownTopic()` replaces the old `task==="free"` checks): the student's topic (≤400), no word
+    target, a stopwatch; ideas and the review need the topic. Open to every signed-in account like Email and Discussion; the
+    expert review keeps the plan. The rater judges Task response as how well the text answers that topic, the model answer
+    is about the student's length. Under 380 px the tab buttons tighten so four tabs fit 320 px. Live check 2026-12-08: an
+    89-word text with three agreement slips got 4/5 (4, 4, 3, 3).
   - The task decides the exam on the server (`writingExam`, `reviewExam`), so the existing routes serve both studios unchanged.
     Бүрэн үнэлгээ and Шинжээчийн үнэлгээ use an ETS rater prompt (`toeflSystem`): four criteria scored 0–5 in whole points
     (Task completion or Contribution; Development & organization; Vocabulary & register; Grammar & accuracy), the overall

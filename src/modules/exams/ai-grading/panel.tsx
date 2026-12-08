@@ -1,7 +1,8 @@
 "use client";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import type { PublicExamAttempt } from "../types";
-import { ieltsOverall, rawBand, type Feedback, type GradePart, type GradeView, type SpeakingGrade, type WritingGrade } from "./contracts";
+import { ieltsOverall, rawBand, type Feedback, type GradePart, type GradeView, type SpeakingGrade, type TopikWritingTaskGrade, type WritingGrade } from "./contracts";
+import { TOPIK_CRITERION_LABEL, type TopikCriterionKey } from "@/modules/topik-writing/contracts";
 import { MockEssayReviews } from "./essay-reviews";
 import styles from "./grade.module.css";
 
@@ -13,12 +14,13 @@ const busy = (view: GradeView | null | undefined) => !view || view.status === "r
 /**
  * AI grades of a finished IELTS or TOEFL mock (2026-11-18). The page asks the server once per part; the grade is saved
  * there, so opening the results again only reads it. Bands and scores are practice estimates, not official scores.
- * The grade is scores and a short note; an IELTS essay's detail is the Essay Studio's paid reviews below it.
+ * The grade is scores and a short note; an IELTS essay's detail is the Essay Studio's paid reviews below it. TOPIK Ⅱ
+ * (2026-12-08): 쓰기 51–54 on the official marking; `onWriting` gives the page the grade for the level total and each question.
  */
 /** A finished grade as the result page's section cards show it: the IELTS band or the TOEFL average out of 5. */
 export type GradeBands = Partial<Record<string, string>>;
 
-export function MockGrades({ attempt, onBands }: { attempt: PublicExamAttempt; onBands?: (bands: GradeBands) => void }) {
+export function MockGrades({ attempt, onBands, onWriting }: { attempt: PublicExamAttempt; onBands?: (bands: GradeBands) => void; onWriting?: (grade: WritingGrade | null) => void }) {
   const endpoint = "/api/mock-attempts/" + attempt.id + "/grade";
   const [data, setData] = useState<Grades | null>(null);
   const [error, setError] = useState("");
@@ -77,23 +79,28 @@ export function MockGrades({ attempt, onBands }: { attempt: PublicExamAttempt; o
   const retry = (part: GradePart) => { void start(part).then(() => load()); };
   // Until the server answers, the parts come from the report (Writing and Speaking are its ungraded sections), so the
   // Listening and Reading tiles show at once and the other two show a spinner.
-  const parts = data?.parts ?? (["writing", "speaking"] as GradePart[]).filter(part => attempt.report?.sections.some(section => section.title === PART_NAME[part] && section.pending > 0));
+  // TOPIK's writing section is «쓰기 · Бичих», its only section with answers to grade.
+  const topik = attempt.program === "topik", writingTitle = topik ? attempt.report?.sections.find(section => section.pending > 0)?.title ?? PART_NAME.writing : PART_NAME.writing;
+  const parts = data?.parts ?? (topik ? (writingTitle !== PART_NAME.writing ? ["writing"] as GradePart[] : [])
+    : (["writing", "speaking"] as GradePart[]).filter(part => attempt.report?.sections.some(section => section.title === PART_NAME[part] && section.pending > 0)));
   const grades = data?.grades ?? {};
   const writing = grades.writing?.status === "done" ? grades.writing.result as WritingGrade : null;
   const speaking = grades.speaking?.status === "done" ? grades.speaking.result as SpeakingGrade : null;
   // Until the first read answers, a saved grade is not known yet: say "loading", not "grading" (owner test run 2026-12-01).
   const state = (part: GradePart) => error && !data ? <p className={styles.failed}>{error}</p> : !data ? <p className={styles.working} role="status"><span aria-hidden="true" />Ачаалж байна…</p> : <PartState view={grades[part]} onRetry={() => retry(part)} />;
   // The page's Writing and Speaking cards above show the band too, by section title.
-  const bandOf = (grade: WritingGrade | SpeakingGrade | null) => !grade ? undefined : grade.program === "ielts" ? String(grade.band) : `${grade.average} / 5`;
+  const bandOf = (grade: WritingGrade | SpeakingGrade | null) => !grade ? undefined : grade.program === "ielts" ? String(grade.band) : grade.program === "topik" ? `${grade.total} / ${grade.max}` : `${grade.average} / 5`;
   const writingBand = bandOf(writing), speakingBand = bandOf(speaking);
-  useEffect(() => { onBands?.({ [PART_NAME.writing]: writingBand, [PART_NAME.speaking]: speakingBand }); }, [onBands, writingBand, speakingBand]);
+  useEffect(() => { onBands?.({ [writingTitle]: writingBand, [PART_NAME.speaking]: speakingBand }); }, [onBands, writingTitle, writingBand, speakingBand]);
+  useEffect(() => { onWriting?.(writing); }, [onWriting, writing]);
   if (!parts.length && attempt.program !== "ielts") return null;
 
   return <section className={styles.panel} aria-labelledby="ai-grade-title">
-    <h2 id="ai-grade-title">{attempt.program === "ielts" ? "Үр дүн ба AI үнэлгээ" : "AI үнэлгээ"}</h2>
+    <h2 id="ai-grade-title">{attempt.program === "ielts" ? "Үр дүн ба AI үнэлгээ" : topik ? "Бичих · AI үнэлгээ" : "AI үнэлгээ"}</h2>
     {attempt.program === "ielts" ? <IeltsTiles attempt={attempt} writing={writing} speaking={speaking} state={state} parts={parts} />
+      : topik ? <TopikTiles writing={writing} speaking={null} state={state} parts={parts} />
       : <ToeflTiles writing={writing} speaking={speaking} state={state} parts={parts} />}
-    {writing ? <WritingDetails grade={writing} /> : null}
+    {writing?.program === "topik" ? <TopikWritingDetails tasks={writing.tasks} /> : writing ? <WritingDetails grade={writing} /> : null}
     {speaking ? <SpeakingDetails grade={speaking} /> : null}
     {attempt.program === "ielts" && parts.includes("writing") ? <MockEssayReviews attemptId={attempt.id} /> : null}
   </section>;
@@ -131,17 +138,35 @@ function ToeflTiles({ writing, speaking, state, parts }: TileProps) {
     {parts.includes("speaking") ? <section><p className="eyebrow">Speaking · AI</p>{speaking?.program === "toefl" ? <><strong>{speaking.average}<span> / 5</span></strong><p>Давтах {avg(speaking.repeat.map(item => item.score))}/5 · Ярилцлага {avg(speaking.interview.map(item => item.score))}/5</p></> : state("speaking")}</section> : null}
   </div>;
 }
+function TopikTiles({ writing, state, parts }: TileProps) {
+  if (!parts.includes("writing")) return null;
+  return <div className="exam-report-grid">
+    <section><p className="eyebrow">쓰기 · AI</p>{writing?.program === "topik" ? <><strong>{writing.total}<span> / {writing.max}</span></strong><p>{writing.tasks.map(task => `${task.label}: ${task.score}/${task.max}`).join(" · ")}</p></> : state("writing")}</section>
+  </div>;
+}
 const avg = (scores: number[]) => scores.length ? Math.round(scores.reduce((sum, score) => sum + score, 0) / scores.length * 10) / 10 : 0;
 
 const IELTS_WRITING_CRITERIA = { task: "Task Achievement / Response", coherence: "Coherence & Cohesion", lexical: "Lexical Resource", grammar: "Grammatical Range & Accuracy" } as const;
 const IELTS_SPEAKING_CRITERIA = { fluency: "Fluency & Coherence", lexical: "Lexical Resource", grammar: "Grammatical Range & Accuracy", pronunciation: "Pronunciation*" } as const;
 
-function WritingDetails({ grade }: { grade: WritingGrade }) {
+function WritingDetails({ grade }: { grade: Exclude<WritingGrade, { program: "topik" }> }) {
   return <details className={styles.details} open>
     <summary>Writing · даалгавар тус бүрийн band</summary>
     {grade.tasks.map(task => <article key={task.id} className={styles.task}>
       <header><h3>{task.label}</h3><span>{task.words} үг{task.minWords ? ` · шаардлага ${task.minWords}+` : ""}</span><strong>{"band" in task ? `Band ${task.band}` : `${task.score} / 5`}</strong></header>
       {"bands" in task ? <Criteria rows={Object.entries(IELTS_WRITING_CRITERIA).map(([key, label]) => [label, task.bands[key as keyof typeof task.bands]])} /> : null}
+      <FeedbackView feedback={task} />
+    </article>)}
+  </details>;
+}
+
+const topikPartLabel = (key: string) => key in TOPIK_CRITERION_LABEL ? TOPIK_CRITERION_LABEL[key as TopikCriterionKey] : key;
+function TopikWritingDetails({ tasks }: { tasks: TopikWritingTaskGrade[] }) {
+  return <details className={styles.details} open>
+    <summary>쓰기 · даалгавар тус бүрийн оноо</summary>
+    {tasks.map(task => <article key={task.id} className={styles.task}>
+      <header><h3>{task.label}</h3><span>{task.parts[0]?.key === "㉠" ? "Хоосон зай бүр 5 оноо" : `${task.chars} тэмдэгт`}</span><strong>{task.score} / {task.max}</strong></header>
+      <Criteria rows={task.parts.map(part => [topikPartLabel(part.key), `${part.score} / ${part.max}`])} />
       <FeedbackView feedback={task} />
     </article>)}
   </details>;
@@ -175,7 +200,7 @@ function SpeakingDetails({ grade }: { grade: SpeakingGrade }) {
   </details>;
 }
 
-function Criteria({ rows }: { rows: [string, number][] }) {
+function Criteria({ rows }: { rows: [string, number | string][] }) {
   return <dl className={styles.criteria}>{rows.map(([label, band]) => <div key={label}><dt>{label}</dt><dd>{band}</dd></div>)}</dl>;
 }
 

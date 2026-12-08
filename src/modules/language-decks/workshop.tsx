@@ -28,10 +28,10 @@ const LISTENING: Record<LanguageExam, { art: string[]; text: string }> = {
   hsk: { art: ["听", "力", "耳"], text: "HSK 1, 2 mock-уудын 听力 хэсэг цаггүй: бичлэгийг давтан сонсоод, шалгасны дараа pinyin-тэй текстийг нь уншина." },
   topik: { art: ["듣", "기", "귀"], text: "TOPIK Ⅰ, Ⅱ mock-уудын 듣기 хэсэг цаггүй: бичлэгийг давтан сонсоод, шалгасны дараа текстийг нь уншина." },
 };
-// Бичих (2026-11-19): the mocks' writing items; JLPT has no writing paper.
+// Бичих (2026-11-19): the mocks' writing items; JLPT has no writing paper. TOPIK adds the AI-reviewed writing studio (2026-12-08).
 const WRITING: Partial<Record<LanguageExam, { art: string[]; text: string }>> = {
   hsk: { art: ["写", "汉", "字"], text: "HSK 2 mock-уудын 书写 хэсэг: ханзны бүрэлдэхүүн сонгох, pinyin-аар ханз бичих." },
-  topik: { art: ["쓰", "기", "글"], text: "TOPIK Ⅱ mock-уудын 쓰기 51–54: өгүүлбэр нөхөх, график тайлбарлах, эссэ бичих." },
+  topik: { art: ["쓰", "기", "글"], text: "쓰기 51–54 ба өөрийн сэдвээр чөлөөт бичвэрийн студи: AI TOPIK-ийн шалгуураар үнэлж, засвар, жишиг хариулт өгнө. Mock-уудын бичих хэсэг ч энд." },
 };
 
 // Цагийн менежмент (2026-11-24): a timed section of a mock, whole, against the real clock.

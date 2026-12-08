@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useRef,useState,useSyncExternalStore} from "react";
 import Link from "next/link";
-import {countParagraphs,countWords,examTasks,findWritingPrompt,MIN_WORDS,writingPrompts,writingTasks,type WritingAction,type WritingExam,type WritingFix,type WritingKind,type WritingPrompt,type WritingReply,type WritingTask} from "./contracts";
+import {countParagraphs,countWords,examTasks,findWritingPrompt,MIN_WORDS,ownTopic,writingPrompts,writingTasks,type WritingAction,type WritingExam,type WritingFix,type WritingKind,type WritingPrompt,type WritingReply,type WritingTask} from "./contracts";
 import {SpellEditor} from "./spell-editor";
 import {blankDraft,getServerStudio,getStudio,subscribeStudio,updateStudio,type Draft,type ToeflView} from "./progress";
 import styles from "./writing.module.css";
@@ -96,13 +96,13 @@ export function WritingStudio({signedIn,expert=null,exam="ielts",build=null}:{si
   if(busy||!signedIn)return;
   const least=action==="feedback"?STRONG_LIMITS.minWords:MIN_WORDS[action];
   if(words<least){setError(`${action==="feedback"?"Бүрэн үнэлгээнд":"Дүрэм шалгахад"} дор хаяж ${least} үг хэрэгтэй.`);return;}
-  if(task==="free"&&action!=="grammar"&&!draft.topic.trim()){setError(action==="ideas"?"Санаа авахын тулд эхлээд сэдвээ бичнэ үү.":"Бүрэн үнэлгээнд эхлээд сэдвээ бичнэ үү.");return;}
+  if(ownTopic(task)&&action!=="grammar"&&!draft.topic.trim()){setError(action==="ideas"?"Санаа авахын тулд эхлээд сэдвээ бичнэ үү.":"Бүрэн үнэлгээнд эхлээд сэдвээ бичнэ үү.");return;}
   setBusy(action);setError("");
   const essay=draft.essay;
   try{
    // The full review is the examiner review on DeepSeek; ideas and grammar stay quick checks.
    const response=await fetch(action==="feedback"?"/api/labs/ielts-writing/review":"/api/labs/ielts-writing",{method:"POST",headers:{"Content-Type":"application/json"},
-    body:JSON.stringify(action==="feedback"?{task,promptId:task==="free"?null:draft.promptId,topic:task==="free"?draft.topic:"",essay,language:studio.language}:{task,promptId:draft.promptId,topic:task==="free"?draft.topic:"",essay,action,language:studio.language}),
+    body:JSON.stringify(action==="feedback"?{task,promptId:ownTopic(task)?null:draft.promptId,topic:ownTopic(task)?draft.topic:"",essay,language:studio.language}:{task,promptId:draft.promptId,topic:ownTopic(task)?draft.topic:"",essay,action,language:studio.language}),
     signal:AbortSignal.timeout(action==="feedback"?235_000:120_000)});
    const data=await response.json().catch(()=>({}));
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Түр алдаа гарлаа. Дахин оролдоно уу.");return;}
@@ -114,7 +114,7 @@ export function WritingStudio({signedIn,expert=null,exam="ielts",build=null}:{si
     setLatest(saved);
     updateStudio(s=>{
      const current=s.drafts[task]??blankDraft(task);
-     const title=task==="free"?(current.topic.trim()||"Free writing").slice(0,80):findWritingPrompt(current.promptId!)?.theme??"Essay";
+     const title=ownTopic(task)?(current.topic.trim()||"Free writing").slice(0,80):findWritingPrompt(current.promptId!)?.theme??"Essay";
      return {...s,history:[...s.history,{date:new Date().toISOString(),task,title,words:countWords(essay),overall:saved.review.overall,bands:saved.review.bands}].slice(-30)};
     });
     return;
@@ -248,7 +248,7 @@ export function WritingStudio({signedIn,expert=null,exam="ielts",build=null}:{si
 
   <ProcessingOverlay open={busy==="feedback"} title="Бүрэн үнэлгээ хийж байна…" detail="AI дөрвөн шалгуур бүрээр үнэлж, засвар, жишээ хариулт бичиж байна. Ихэвчлэн 1 минут орно. Үр дүн доорх хэсэгт нээгдэнэ."/>
   <ExpertPanel exam={exam} signedIn={signedIn} initial={expert} latest={latest} onApply={fix=>{apply(fix);setView("write");}}
-   draft={{task,promptId:task==="free"?null:draft.promptId,topic:task==="free"?draft.topic:"",essay:draft.essay,language:studio.language}}/>
+   draft={{task,promptId:ownTopic(task)?null:draft.promptId,topic:ownTopic(task)?draft.topic:"",essay:draft.essay,language:studio.language}}/>
 
   {history.length>0&&<section className={styles.history} aria-label="Сүүлийн үнэлгээнүүд">
    <h2>Ахиц</h2>

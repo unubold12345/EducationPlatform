@@ -186,7 +186,7 @@
 /* TOEFL studio (2026-11-19): the task card is the mocks' own (toefl.css), and Build a Sentence uses the mocks' boxes. */
 .toeflTask { margin-top: 12px; }
 .toeflTask :global(.toefl-task) { border: 0; padding: 0; background: transparent; font-size: 16px; }
-.build { display: grid; gap: 16px; }
+.build { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .buildHead { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .buildHead h2 { margin: 0 0 6px; font-size: 20px; }
 .buildHead p { max-width: 640px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
@@ -236,4 +236,12 @@
   .buildHead, .buildCard { padding: 16px; }
   .buildSets { width: 100%; }
   .buildSets button { flex: 1; min-width: 0; }
+}
+/* Four TOEFL tabs (Build a Sentence … Free writing, 2026-12-08) and the Build a Sentence sets need tighter buttons to fit a
+   320 px phone. */
+@media (max-width: 380px) {
+  .tasks { gap: 2px; }
+  .tasks button { padding: 8px 6px; font-size: 13px; }
+  /* «Сургуулийн амьдрал», «Хичээл, төлөвлөгөө»: the set names fit three across. */
+  .buildSets button { padding: 7px 6px; font-size: 12px; }
 }

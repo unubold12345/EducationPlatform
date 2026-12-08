@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Icon } from "./icons";
 import type { PublicExamAttempt } from "@/modules/exams/types";
 import { MockGrades, type GradeBands } from "@/modules/exams/ai-grading/panel";
+import type { TopikWritingTaskGrade, WritingGrade } from "@/modules/exams/ai-grading/contracts";
 import { ChineseText, HskImage, HskMaterial, HskQuestion, hskOptionLabels, hskPart, transcriptLines } from "@/modules/exams/hsk/view";
 import { hskLevel } from "@/modules/exams/hsk/catalog";
 import { KoreanText, topikChars } from "@/modules/exams/topik/text";
@@ -21,17 +22,17 @@ const MockSpeakingReport = dynamic(() => import("@/modules/exams/speaking-examin
 
 /**
  * Each programme's own result details inside the Review page (2026-11-19, replacing the separate result pages):
- * HSK's practice score (100 per section), TOPIK's level with the Writing self-check, IELTS/TOEFL AI grades and recordings, and the
- * SAT/ЭЕШ notes. TOPIK Writing self-scores stay on this device (localStorage, review.tsx) and are never sent or graded.
+ * HSK's practice score (100 per section), TOPIK's level with the AI grade of 쓰기 (2026-12-08, replacing the self-scores),
+ * IELTS/TOEFL AI grades and recordings, and the SAT/ЭЕШ notes.
  */
 type Review = NonNullable<PublicExamAttempt["report"]>["reviews"][number];
-export type SelfScores = Record<string, number>;
 
 const hskPerItem = (total: number) => total > 0 ? 100 / total : 0;
 const hskPracticeScore = (correct: number, total: number) => Math.round(correct * hskPerItem(total));
 // 60% of the practice maximum: the 120/200 that HSK 1–2 used; HSK 3.0 thresholds are not published yet.
 const HSK_PRACTICE_PASS_SHARE = 0.6;
 const WRITING_MAX: Record<string, number> = { "51": 10, "52": 10, "53": 30, "54": 50 };
+const TOPIK_PART: Record<string, string> = { content: "Агуулга", structure: "Бүтэц", language: "Хэл" };
 export const isTopikWriting = (review: Review) => review.groupId?.startsWith("topik-w-") ?? false;
 const speakingStages = ["toefl-s-repeat-1", "toefl-s-repeat-2", "toefl-s-repeat-3", "toefl-s-repeat-4", "toefl-s-repeat-5", "toefl-s-repeat-6", "toefl-s-repeat-7", "toefl-s-interview-1", "toefl-s-interview-2", "toefl-s-interview-3", "toefl-s-interview-4"];
 
@@ -56,10 +57,12 @@ function Recordings({ attempt, stages, label }: { attempt: PublicExamAttempt; st
 }
 
 /** The panel under the score: whatever this programme's result shows beyond the shared review. */
-export function ReviewExtras({ attempt, examiner, self, readings, onReadings, onBands }: {
-  attempt: PublicExamAttempt; examiner: boolean; self: SelfScores; readings: boolean; onReadings: (value: boolean) => void;
-  /** IELTS and TOEFL: the AI bands, once graded, for the section cards above. */
+export function ReviewExtras({ attempt, examiner, writing, readings, onReadings, onBands, onWriting }: {
+  attempt: PublicExamAttempt; examiner: boolean; readings: boolean; onReadings: (value: boolean) => void;
+  /** IELTS, TOEFL and TOPIK Ⅱ: the AI bands, once graded, for the section cards above. */
   onBands?: (bands: GradeBands) => void;
+  /** TOPIK Ⅱ: the AI grade of 쓰기, kept by the page for the level total and each question's points. */
+  writing: WritingGrade | null; onWriting?: (grade: WritingGrade | null) => void;
 }) {
   const report = attempt.report!;
   if (attempt.program === "hsk") {
@@ -81,15 +84,16 @@ export function ReviewExtras({ attempt, examiner, self, readings, onReadings, on
   }
   if (attempt.program === "topik") {
     const level = topikLevel(attempt.slug);
-    const writing = report.reviews.filter(isTopikWriting);
-    const writingScore = writing.reduce((sum, review) => sum + (self[review.number ?? ""] ?? 0), 0);
-    const scored = report.points.earned + (level === 2 ? writingScore : 0);
+    const items = level === 2 ? report.reviews.filter(isTopikWriting) : [];
+    const graded = items.length && writing?.program === "topik" ? writing : null;
+    const scored = report.points.earned + (graded?.total ?? 0);
     const total = level === 2 ? 300 : 200;
     const grade = topikGrade(level, scored);
     const next = TOPIK_LEVELS[level].find(step => scored < step.min);
     return <Panel title={`${topikName(level)} түвшин`}>
-      <p className="wsp-extras-line topik-score-line"><strong>{scored}/{total}</strong> оноо{level === 2 ? <> (сонсох, унших {report.points.earned}/200{writing.length ? <> + бичих {writingScore}/100 өөрийн үнэлгээ</> : null})</> : null} · {grade ? <>Дадлагын түвшин <strong>{grade}-р түвшин ({grade}급)</strong></> : <>Түвшин хүрээгүй</>}</p>
-      <p className="wsp-extras-note topik-note">{topikName(level)}-ийн албан босго: {TOPIK_LEVELS[level].map(step => `${step.level}-р түвшин ${step.min}`).join(", ")} ({total}-аас). {next ? `${next.level}-р түвшин хүртэл ${next.min - scored} оноо дутуу.` : "Хамгийн дээд түвшний босгыг давлаа."} Энэ нь эх зохиомжтой mock-ийн дадлагын тооцоо; албан TOPIK оноо, түвшин биш.{level === 2 && writing.length ? " Бичих хэсгийн оноог доорх «Бичих» шүүлтэд жишиг хариу, шалгуураар өөрөө тавина; хадгалагдахгүй." : ""}</p>
+      <p className="wsp-extras-line topik-score-line"><strong>{scored}/{total}</strong> оноо{level === 2 ? <> (сонсох, унших {report.points.earned}/200{items.length ? graded ? <> + бичих {graded.total}/{graded.max} AI үнэлгээ</> : <> + бичих: AI үнэлгээ хүлээгдэж байна</> : null})</> : null} · {grade ? <>Дадлагын түвшин <strong>{grade}-р түвшин ({grade}급)</strong></> : <>Түвшин хүрээгүй</>}</p>
+      {items.length ? <MockGrades attempt={attempt} onBands={onBands} onWriting={onWriting} /> : null}
+      <p className="wsp-extras-note topik-note">{topikName(level)}-ийн албан босго: {TOPIK_LEVELS[level].map(step => `${step.level}-р түвшин ${step.min}`).join(", ")} ({total}-аас). {next ? `${next.level}-р түвшин хүртэл ${next.min - scored} оноо дутуу.` : "Хамгийн дээд түвшний босгыг давлаа."} Энэ нь эх зохиомжтой mock-ийн дадлагын тооцоо; албан TOPIK оноо, түвшин биш.{items.length ? " Бичих хэсгийг AI TOPIK-ийн албан шалгуураар үнэлэв: 51, 52 хоосон зай бүр 5 оноо, 53 нь 30, 54 нь 50 оноо; ойролцоо тооцоо." : ""}</p>
     </Panel>;
   }
   if (attempt.program === "toefl") {
@@ -125,7 +129,7 @@ export function ReviewExtras({ attempt, examiner, self, readings, onReadings, on
  * and TOEFL's Complete the Words, Build a Sentence and writing tasks show what the paper printed (2026-12-03).
  * Returns null for the shared layout. `hideExplanation`: the TOPIK Writing block already shows the rubric.
  */
-export function programQuestion(attempt: PublicExamAttempt, review: Review, state: { self: SelfScores; onSelf: (number: string, value: number) => void; readings: boolean }): { body: ReactNode; transcript?: ReactNode; hideExplanation?: boolean } | null {
+export function programQuestion(attempt: PublicExamAttempt, review: Review, state: { writing: WritingGrade | null; readings: boolean }): { body: ReactNode; transcript?: ReactNode; hideExplanation?: boolean } | null {
   if (attempt.program === "hsk") {
     const part = hskPart(review.groupId, review.hskGroup);
     const transcript = review.transcript ? <details className="wsp-material" open><summary>Бичлэгийн текст</summary><div className="hsk-transcript" lang="zh-CN">{transcriptLines(review.transcript).map((line, i) => <p key={i}><ChineseText line={line} readings={state.readings} /></p>)}</div></details> : undefined;
@@ -138,10 +142,7 @@ export function programQuestion(attempt: PublicExamAttempt, review: Review, stat
   }
   if (attempt.program === "topik") {
     const head = review.topikGroup ? <TopikGroupHead group={review.topikGroup} example={false} /> : null;
-    if (isTopikWriting(review)) {
-      const number = review.number ?? "";
-      return { body: <div className="topik-review wsp-program-question">{head}<WritingReview review={review} score={state.self[number] ?? 0} onScore={value => state.onSelf(number, value)} /></div>, hideExplanation: true };
-    }
+    if (isTopikWriting(review)) return { body: <div className="topik-review wsp-program-question">{head}<WritingReview review={review} grade={topikTaskGrade(state.writing, review)} /></div>, hideExplanation: true };
     const transcript = review.transcript ? <details className="wsp-material" open><summary>Бичлэгийн текст</summary><div className="topik-transcript" lang="ko">{review.transcript.split("\n").map((line, i) => <p key={i}>{line}</p>)}</div></details> : undefined;
     return { body: <div className="topik-review wsp-program-question">{head}
       <TopikQuestion question={{ id: "review-" + review.id, number: review.number, options: [...CIRCLED], topik: review.topik }} value={review.selected} disabled correct={review.answer.split(" ")[0]} onChange={() => {}} />
@@ -196,21 +197,25 @@ function Answers({ review, lang }: { review: Review; lang?: string }) {
   </dl>;
 }
 
-function WritingReview({ review, score, onScore }: { review: Review; score: number; onScore: (value: number) => void }) {
-  const max = WRITING_MAX[review.number ?? ""] ?? 0;
+const topikTaskGrade = (writing: WritingGrade | null, review: Review) => writing?.program === "topik" ? writing.tasks.find(task => task.id === review.id) ?? null : null;
+
+function WritingReview({ review, grade }: { review: Review; grade: TopikWritingTaskGrade | null }) {
   const gaps = review.topik?.gaps;
   return <div className="topik-writing-review">
     <TopikWriting question={{ id: "review-" + review.id, number: review.number, topik: review.topik }} value={review.selected} disabled onChange={() => {}} />
     {gaps ? <p className="sr-only">{gaps.map(gap => `${gap}: ${gapValues(review.selected, gaps)[gap] || "—"}`).join("; ")}</p> : review.selected.trim() ? null : <p>Хариу бичээгүй.</p>}
     <section className="topik-model"><h3>Жишиг хариу</h3><div lang="ko">{review.answer.split("\n").map((line, i) => <p key={i}><KoreanText text={line} inline /></p>)}</div>{gaps ? null : <p className="topik-count">Жишиг: {topikChars(review.answer)} тэмдэгт</p>}</section>
     <section className="topik-rubric"><h3>Үнэлгээний шалгуур</h3><p>{review.explanation}</p></section>
-    <label className="topik-self">Өөрийн оноо: <input type="range" min={0} max={max} step={1} value={score} onChange={event => onScore(Number(event.target.value))} /><strong>{score}/{max}</strong></label>
+    <section className="topik-rubric topik-ai-grade"><h3>AI үнэлгээ</h3>{grade ? <>
+      <p><strong>{grade.score}/{grade.max}</strong> · {grade.parts.map(part => `${TOPIK_PART[part.key] ?? part.key} ${part.score}/${part.max}`).join(" · ")}</p>
+      {grade.summary ? <p>{grade.summary}</p> : null}
+    </> : <p className="wsp-muted">Дээрх «Бичих · AI үнэлгээ» хэсэгт гарахаар энд ч харагдана.</p>}</section>
   </div>;
 }
 
-/** The TOPIK Writing self-score shown on a question's points line. */
-export function selfPoints(attempt: PublicExamAttempt, review: Review, self: SelfScores) {
+/** A TOPIK Writing question's points line: the AI score once graded. */
+export function writingPoints(attempt: PublicExamAttempt, review: Review, writing: WritingGrade | null) {
   if (attempt.program !== "topik" || !isTopikWriting(review)) return null;
-  const number = review.number ?? "";
-  return `${self[number] ?? 0} / ${WRITING_MAX[number] ?? 0} өөрийн`;
+  const grade = topikTaskGrade(writing, review), max = WRITING_MAX[review.number ?? ""] ?? 0;
+  return grade ? `${grade.score} / ${grade.max} AI` : `— / ${max}`;
 }

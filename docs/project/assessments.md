@@ -25,7 +25,7 @@ fit at 290 px minimum (three at full width, two on a laptop, one on a phone); TO
 
 ## AI grading of Writing and Speaking (owner request 2026-11-18)
 
-Owner: "fully automated website", no teacher review. When an IELTS or TOEFL result (Review page) opens, it asks
+Owner: "fully automated website", no teacher review. When an IELTS, TOEFL or TOPIK Ⅱ result (Review page) opens, it asks
 `POST /api/mock-attempts/[id]/grade` (`{part: "writing"|"speaking"}`; same origin, own attempt with its access rule, finished,
 no other open sitting) once per part; `GET` reads the saved grades. Included in the mock's price: no credits.
 - Code: `src/modules/exams/ai-grading/` (`contracts.ts` pure: what is graded, prompts, reply checks, band maths;
@@ -36,6 +36,9 @@ no other open sitting) once per part; `GET` reads the saved grades. Included in 
   transcripts, else DeepInfra Whisper of the stage recording (WebM/MP4 as stored); four criteria, pronunciation estimated from
   the transcript and labelled so. TOEFL: email and discussion 0–5 (ETS rubric); interview answers 0–5 each; Listen and Repeat
   scored on the site by word edit distance against the sentence (no AI). Fewer than 5 written / 8 spoken words = 0 without a call.
+- TOPIK Ⅱ 쓰기 51–54 (2026-12-08): writing only, each task on the TOPIK Writing Studio's marking (51–52 per gap 0–5 against the
+  keyed answers, 53–54 content / structure / language, 30 and 50); the site clamps and adds the parts. An unanswered task is 0
+  without a call. Detail in [topik](./exams/topik.md#writing-ai-grade-owner-request-2026-12-08-claude-code).
 - The grade is scores and a short note only (owner 2026-11-18): criterion bands or 0–5 scores and one or two Mongolian sentences
   per task or part; no lists or corrections (older saved grades with them show only the note). The IELTS prompts tell the model
   not to name a band in the note (the site computes it; a test run's note said 6.5 beside Band 7).
@@ -87,7 +90,7 @@ and the runner's generic result block are gone.
   `exams/open-review.tsx`, which moves there at once, but waits while a speaking recording is uploading or failed (its
   download link stays on screen).
 - `workspace/review-extras.tsx` holds each programme's details: HSK /200 practice score and pinyin toggle; TOPIK level with the
-  Writing self-score (page only, never saved; «Бичих» filter); TOEFL modules, Build a Sentence, `MockGrades`, notes and
+  AI writing grade (`MockGrades`, counted in the /300 total; «Бичих» filter); TOEFL modules, Build a Sentence, `MockGrades`, notes and
   recordings; IELTS `MockGrades`, recordings and the Speaking Lab card when the Lab is on; SAT notes. HSK and TOPIK questions
   keep their printed layout (`HskQuestion`, `TopikQuestion`, Writing grid with model answer and rubric).
 - Weak skills link to that section's practice for JLPT/HSK/TOPIK. «Админ алгассан» and the JSON download moved here.

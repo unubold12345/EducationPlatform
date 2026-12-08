@@ -1,0 +1,43 @@
+/* TOPIK Writing Studio: the Essay Studio's surfaces (writing-lab/writing.module.css, expert.module.css) plus the TOPIK
+   paper's print (exams/topik/topik.css, loaded by its views). Only what those two do not give lives here. */
+
+.root { --topik-accent: var(--blue); --topik-ko: 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Nanum Gothic', sans-serif; margin-bottom: 30px; min-width: 0; }
+/* The prompt select is as wide as its longest title; let it shrink (a 51 title widened the page by 9 px at 320 px). */
+.tools { min-width: 0; }
+.tools select { min-width: 0; max-width: 100%; text-overflow: ellipsis; }
+.title { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+.lead { max-width: 620px; margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+
+.print { margin-top: 14px; }
+.print :global(.topik-instruction) { font-size: 15.5px; }
+.print :global(.topik-passage), .print :global(.topik-doc) { margin-bottom: 0; }
+.print :global(.topik-chart-row) { margin-top: 4px; }
+.print :global(.topik-notes) { margin-top: 0; }
+.print > * + * { margin-top: 12px; }
+
+.paperTitle { padding: 0 6px; color: var(--muted); font-size: 13px; font-weight: 600; }
+.editor { font-family: var(--topik-ko); word-break: keep-all; }
+
+/* Two short lines need less paper than an essay; the sidebar still gets room for its three steps. */
+.root .gapPaper { min-height: 380px; }
+.gaps { display: grid; align-content: start; gap: 14px; flex: 1; padding: 26px 24px; }
+.gap { display: grid; grid-template-columns: 30px minmax(0, 1fr); align-items: center; gap: 12px; }
+.gap > span { font-family: var(--topik-ko); font-size: 22px; font-weight: 700; color: var(--blue); text-align: center; }
+.gap input { width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: transparent; color: var(--ink); font: inherit; font-family: var(--topik-ko); font-size: 17px; }
+.gap input:focus { outline: 2px solid color-mix(in srgb, var(--blue) 60%, transparent); outline-offset: 1px; border-color: var(--blue); }
+.gap input:disabled { opacity: .6; }
+.hint { margin: 4px 0 0 42px; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
+
+.chars[data-state="short"] strong { color: var(--warn); }
+.chars[data-state="long"] strong { color: var(--bad); }
+.chars[data-state="ok"] strong { color: var(--good); }
+
+.yours { display: grid; gap: 2px; padding: 8px 10px; border-radius: 10px; background: var(--soft); }
+.yours small { color: var(--muted); font-size: 11px; font-weight: 600; }
+.original { margin-top: 12px; font-family: var(--topik-ko); font-size: 15px; line-height: 1.8; }
+.original p { margin: 0 0 8px; }
+
+@media (max-width: 640px) {
+  .gaps { padding: 18px 14px; }
+  .hint { margin-left: 0; }
+}

@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { examTasks, findWritingPrompt, promptBody, validWritingInput, writingExam, writingMessages, writingPrompts, writingTasks } from "../src/modules/writing-lab/contracts.ts";
-import { EXPERT_LIMITS, criterionLabel, expertMinWords, expertSystem, normalizeExpertReview, reviewExam, scoreScale, scoreText, toeflScore, validExpertInput } from "../src/modules/writing-lab/expert.ts";
+import { examTasks, findWritingPrompt, ownTopic, promptBody, validWritingInput, writingExam, writingMessages, writingPrompts, writingTasks } from "../src/modules/writing-lab/contracts.ts";
+import { EXPERT_LIMITS, criterionLabel, expertMinWords, expertSystem, expertTitle, normalizeExpertReview, reviewExam, scoreScale, scoreText, subjectOf, toeflScore, validExpertInput } from "../src/modules/writing-lab/expert.ts";
 import { buildCorrect, buildDisplay, buildTask, placedBoxes, rebuiltAnswer } from "../src/modules/writing-lab/build-sentence.ts";
 import { BUILD_SETS, findBuildSet } from "../src/modules/writing-lab/build-sets.ts";
 import {
@@ -19,7 +19,9 @@ const EMAIL = "Dear Professor Lee, I am writing because I missed the study group
 // ---------- Writing: the TOEFL tasks in the Essay Studio ----------
 
 test("the Essay Studio carries the two TOEFL writing tasks next to the IELTS ones", () => {
-  assert.deepEqual(examTasks("toefl"), ["email", "discussion"]);
+  // Free writing on the student's own topic joined both exams' studios (owner 2026-12-08).
+  assert.deepEqual(examTasks("toefl"), ["email", "discussion", "toefl-free"]);
+  assert.deepEqual(examTasks("ielts"), ["essay", "letter", "free"]);
   assert.ok(!examTasks("ielts").includes("email") && examTasks("ielts").includes("essay"));
   assert.equal(writingTasks.email.minutes, 7);
   assert.equal(writingTasks.discussion.minutes, 10);
@@ -306,4 +308,56 @@ test("the Workshop TOEFL tab links all four labs, which sit under the Workshop t
     assert.equal(inWorkspace(path), true, path);
     assert.equal(workspaceTab(path), "workshop", path);
   }
+});
+
+// ---------- Writing: free writing on the student's own topic (owner 2026-12-08: "free writing for toefl and topik like ielts") ----------
+
+test("TOEFL free writing is an own-topic task on the TOEFL scale", () => {
+  assert.equal(writingExam("toefl-free"), "toefl");
+  assert.deepEqual({ ...writingTasks["toefl-free"] }, { label: "Free writing", note: "Өөрийн сэдэв", target: 0, minutes: 0, exam: "toefl" });
+  assert.ok(ownTopic("free") && ownTopic("toefl-free") && !ownTopic("email") && !ownTopic("essay"));
+  assert.ok(!writingPrompts.some(prompt => ownTopic(prompt.task)), "own-topic tasks have no bank prompts");
+  const quick = { task: "toefl-free", promptId: null, topic: "My hometown", essay: EMAIL, action: "grammar", language: "mn" };
+  assert.ok(validWritingInput(quick));
+  assert.ok(validWritingInput({ ...quick, topic: "" }), "a grammar check needs no topic");
+  assert.ok(validWritingInput({ ...quick, action: "ideas", essay: "" }));
+  for (const bad of [
+    { ...quick, promptId: "t-email-job-follow-up" }, { ...quick, action: "ideas", topic: "  " }, { ...quick, action: "feedback" },
+    { ...quick, topic: "t".repeat(401) }, { ...quick, extra: 1 },
+  ]) assert.equal(validWritingInput(bad), false, JSON.stringify(bad).slice(0, 90));
+  const coach = writingMessages({ ...quick, language: "en" })[0].content;
+  assert.match(coach, /TOEFL iBT/);
+  assert.match(coach, /own topic/);
+  assert.doesNotMatch(coach, /IELTS scale/);
+});
+
+test("the TOEFL full review takes free writing with its topic and judges it against that topic", () => {
+  const review = { task: "toefl-free", promptId: null, topic: "  Why I   like rainy days ", essay: EMAIL, language: "en" };
+  assert.ok(validExpertInput(review));
+  assert.equal(validExpertInput({ ...review, topic: " " }), false);
+  assert.equal(validExpertInput({ ...review, promptId: "t-email-job-follow-up" }), false);
+  assert.equal(expertMinWords("toefl-free"), EXPERT_LIMITS.toeflMinWords);
+  assert.equal(validExpertInput({ ...review, essay: "word ".repeat(EXPERT_LIMITS.toeflMinWords - 1) }), false);
+  assert.equal(expertTitle(review), "Why I like rainy days");
+  assert.equal(reviewExam("toefl-free"), "toefl");
+  assert.equal(scoreScale("toefl-free"), 5);
+  assert.equal(scoreText(3.6, "toefl-free"), "4");
+  assert.equal(criterionLabel("task", "toefl-free"), "Task response");
+  const subject = subjectOf(review);
+  assert.equal(subject.promptId, null);
+  assert.equal(subject.prompt, "Why I   like rainy days");
+  assert.match(subject.taskType, /TOEFL iBT/);
+  assert.match(subject.taskType, /own topic/);
+  const system = expertSystem("mn", "toefl");
+  assert.match(system, /Free writing/);
+  assert.match(system, /student's own topic/);
+  assert.match(system, /about the student's length/);
+});
+
+test("the TOEFL studio keeps the free-writing draft and tab in this browser", () => {
+  const progress = text("src/modules/writing-lab/progress.ts");
+  assert.match(progress, /ToeflView="build"\|"email"\|"discussion"\|"toefl-free"/);
+  assert.match(text("src/modules/writing-lab/expert-service.ts"), /"toefl-free"/);
+  for (const file of ["src/modules/writing-lab/client.tsx", "src/modules/writing-lab/expert-client.tsx", "src/modules/writing-lab/progress.ts", "src/modules/writing-lab/expert.ts"])
+    assert.doesNotMatch(text(file), /task==="free"/, `${file} checks own-topic tasks with ownTopic()`);
 });

@@ -26,7 +26,7 @@ const NOT_FOUND="Энэ үнэлгээ олдсонгүй.";
 /** The list's columns: the band is its own column, so listing never reads the review JSON (about 15 KB each). */
 const LIST={id:true,createdAt:true,kind:true,task:true,title:true,words:true,overall:true} as const;
 type Row={id:string;createdAt:Date;kind:string;task:string;title:string;words:number;overall:number};
-const isTask=(value:string):value is ReviewTask=>["essay","letter","free","report","email","discussion"].includes(value);
+const isTask=(value:string):value is ReviewTask=>["essay","letter","free","report","email","discussion","toefl-free"].includes(value);
 /** The tasks one studio lists: its own exam's (IELTS also lists the mocks' Academic Task 1 reports). */
 const listedTasks=(exam:WritingExam):string[]=>exam==="ielts"?[...examTasks("ielts"),"report"]:examTasks(exam);
 

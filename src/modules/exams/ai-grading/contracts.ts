@@ -1,11 +1,15 @@
 // AI grading of a finished mock's Writing and Speaking (owner request 2026-11-18: "fully automated website, no teacher").
 // IELTS: DeepSeek grades each Writing task and the Speaking test on the public band descriptors; the site turns the
 // criteria into bands with IELTS rounding. TOEFL: DeepSeek scores the email, the discussion and the interview answers
-// on ETS-style 0-5 rubrics; Listen and Repeat is scored here by word match against the target sentence.
+// on ETS-style 0-5 rubrics; Listen and Repeat is scored here by word match against the target sentence. TOPIK Ⅱ
+// (2026-12-08): DeepSeek scores 쓰기 51–54 on the official marking (topik-writing/contracts.ts); the site adds the parts up.
 // Pure, dependency-free contracts: Node's test runner imports this file directly, so keep it erasable TypeScript only.
 import type {ExamDefinition,ExamQuestion,ExamState} from "../types.ts";
 import {countWords} from "../../writing-lab/contracts.ts";
 import {speakingPart,transcriptText} from "../speaking-examiner.ts";
+import {topikDescription} from "../topik/describe.ts";
+import {TOPIK_CRITERION_KEYS,TOPIK_CRITERIA,TOPIK_GAPS,TOPIK_TASKS,isGapTask,isTopikTask,readTopikGrade,topikCharCount,topikGapAnswers,
+ type TopikPart,type TopikSubject,type TopikTask} from "../../topik-writing/contracts.ts";
 
 export type GradePart="writing"|"speaking";
 export const GRADE_PARTS:GradePart[]=["writing","speaking"];
@@ -52,11 +56,12 @@ export function ieltsOverall(bands:(number|null)[]) {
 
 // ---- What a mock asks for ----
 
-export type WritingKind="ielts-task1"|"ielts-task2"|"toefl-email"|"toefl-discussion";
-export type WritingItem={id:string;kind:WritingKind;label:string;prompt:string;material:string;minWords:number;response:string;words:number};
+export type WritingKind="ielts-task1"|"ielts-task2"|"toefl-email"|"toefl-discussion"|"topik-51"|"topik-52"|"topik-53"|"topik-54";
+/** `topik`: a TOPIK task as the TOPIK Writing Studio judges it (51–52 with the keyed answers, server-side only). */
+export type WritingItem={id:string;kind:WritingKind;label:string;prompt:string;material:string;minWords:number;response:string;words:number;topik?:TopikSubject};
 const essays=(definition:ExamDefinition)=>definition.stages.filter(stage=>stage.kind==="writing").flatMap(stage=>stage.questions.filter(q=>q.kind==="essay").map(q=>({q,stage})));
 
-/** The Writing tasks of an IELTS or TOEFL mock with the student's answers, in paper order. */
+/** The Writing tasks of an IELTS, TOEFL or TOPIK Ⅱ mock with the student's answers, in paper order. */
 export function writingItems(state:Pick<ExamState,"definition"|"responses">):WritingItem[] {
  const {definition,responses}=state;
  if(definition.program==="ielts")return essays(definition).map(({q},index)=>{
@@ -73,6 +78,13 @@ export function writingItems(state:Pick<ExamState,"definition"|"responses">):Wri
    material:`Course: ${group.course}\n${group.professor.name} (professor): ${group.professor.post}\n${group.students.map(s=>`${s.name}: ${s.post}`).join("\n")}`,minWords:q.minWords??100,response,words:countWords(response)}];
   return [];
  });
+ // TOPIK Ⅱ 쓰기: the printed task in words (the group's instruction, the text, charts, notes or essay questions).
+ if(definition.program==="topik")return definition.stages.filter(stage=>stage.kind==="writing").flatMap(stage=>stage.questions.filter(q=>q.kind==="essay"&&isTopikTask(q.number)).map(q=>{
+  const task=q.number as TopikTask,response=responses[q.id]??"";
+  const description=topikDescription({topik:q.topik,topikGroup:stage.groups?.find(group=>group.id===q.groupId)?.topik});
+  const topik:TopikSubject={task,promptId:null,title:task,description,answer:response,language:"mn",reference:isGapTask(task)?q.answerDisplay??null:null};
+  return {id:q.id,kind:`topik-${task}` as WritingKind,label:task,prompt:description,material:"",minWords:0,response,words:countWords(response),topik};
+ }));
  return [];
 }
 
@@ -99,6 +111,8 @@ export function toeflSpeaking(state:ExamState):ToeflSpeakingItem[] {
 export function gradableParts(state:ExamState):GradePart[] {
  if(state.definition.program==="ielts")return GRADE_PARTS.filter(part=>part==="writing"?writingItems(state).length>0:ieltsSpeaking(state).length>0);
  if(state.definition.program==="toefl")return GRADE_PARTS.filter(part=>part==="writing"?writingItems(state).length>0:toeflSpeaking(state).length>0);
+ // TOPIK Ⅱ has 쓰기 and no speaking; TOPIK Ⅰ has neither.
+ if(state.definition.program==="topik")return writingItems(state).length?["writing"]:[];
  return [];
 }
 
@@ -185,9 +199,12 @@ ${FEEDBACK} ${DATA}`},{role:"user",content:body}];
 export type Feedback={summary:string};
 export type IeltsWritingTaskGrade=Feedback&{id:string;kind:WritingKind;label:string;words:number;minWords:number;bands:{task:number;coherence:number;lexical:number;grammar:number};band:number};
 export type ToeflWritingTaskGrade=Feedback&{id:string;kind:WritingKind;label:string;words:number;minWords:number;score:number};
+export type TopikWritingTaskGrade=Feedback&{id:string;kind:WritingKind;label:string;chars:number;score:number;max:number;parts:TopikPart[]};
 export type WritingGrade=
  |{program:"ielts";tasks:IeltsWritingTaskGrade[];band:number|null}
- |{program:"toefl";tasks:ToeflWritingTaskGrade[];average:number};
+ |{program:"toefl";tasks:ToeflWritingTaskGrade[];average:number}
+ /** `total` of `max` (100 for the four tasks) goes into the TOPIK Ⅱ /300 total and its level. */
+ |{program:"topik";tasks:TopikWritingTaskGrade[];total:number;max:number};
 export type SpeakingGrade=
  |(Feedback&{program:"ielts";bands:{fluency:number;lexical:number;grammar:number;pronunciation:number};band:number;source:"examiner"|"recording"|"mixed"})
  |(Feedback&{program:"toefl";repeat:{id:string;number:string;target:string;transcript:string;accuracy:number;score:number}[];interview:{id:string;number:string;question:string;transcript:string;score:number}[];average:number});
@@ -223,7 +240,29 @@ export function readToeflWriting(json:unknown,item:WritingItem):ToeflWritingTask
 export function blankToeflWriting(item:WritingItem):ToeflWritingTaskGrade {
  return {...blankFeedback(NO_ANSWER),id:item.id,kind:item.kind,label:item.label,words:item.words,minWords:item.minWords,score:0};
 }
-export function writingGrade(program:"ielts"|"toefl",tasks:(IeltsWritingTaskGrade|ToeflWritingTaskGrade)[]):WritingGrade {
+/** A TOPIK task with nothing to judge: 51–52 with every gap empty, 53–54 under `minWords` words. */
+export function topikUnanswered(item:WritingItem,minWords:number) {
+ const task=item.label as TopikTask;
+ return isGapTask(task)?!Object.values(topikGapAnswers(item.response)).some(Boolean):item.words<minWords;
+}
+const topikTask=(item:WritingItem,parts:TopikPart[],score:number,summary:string):TopikWritingTaskGrade=>
+ ({summary,id:item.id,kind:item.kind,label:item.label,chars:topikCharCount(item.response),score,max:TOPIK_TASKS[item.label as TopikTask].max,parts});
+/** An unanswered TOPIK task is 0 in every part without asking anyone. */
+export function blankTopikWriting(item:WritingItem):TopikWritingTaskGrade {
+ const task=item.label as TopikTask;
+ const parts=isGapTask(task)?TOPIK_GAPS.map(key=>({key,score:0,max:5})):TOPIK_CRITERION_KEYS.map(key=>({key,score:0,max:TOPIK_CRITERIA[task as "53"|"54"][key]}));
+ return topikTask(item,parts,0,NO_ANSWER);
+}
+/** One TOPIK task from the model's JSON (the studio's reader: clamped whole points, an empty gap 0); null when unusable. */
+export function readTopikWriting(json:unknown,item:WritingItem):TopikWritingTaskGrade|null {
+ const grade=item.topik?readTopikGrade(json,item.topik):null;
+ return grade?topikTask(item,grade.parts,grade.score,grade.summary):null;
+}
+export function writingGrade(program:"ielts"|"toefl"|"topik",tasks:(IeltsWritingTaskGrade|ToeflWritingTaskGrade|TopikWritingTaskGrade)[]):WritingGrade {
+ if(program==="topik"){
+  const topik=tasks as TopikWritingTaskGrade[];
+  return {program,tasks:topik,total:topik.reduce((sum,t)=>sum+t.score,0),max:topik.reduce((sum,t)=>sum+t.max,0)};
+ }
  if(program==="ielts"){
   const ielts=tasks as IeltsWritingTaskGrade[];
   return {program,tasks:ielts,band:ieltsWritingBand(ielts.find(t=>t.kind==="ielts-task1")?.band??null,ielts.find(t=>t.kind==="ielts-task2")?.band??null)};

@@ -3,8 +3,9 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   EXPERT_CRITERIA, EXPERT_LIMITS, EXPERT_MODEL, EXPERT_SCHEMA, STRONG_LIMITS, STRONG_SHAPE, expertCostUsd, expertPlan, expertSpentMessage, expertSystem, expertTitle, expertUser,
-  normalizeExpertReview, readExpertReview, strongSystem, validExpertInput,
+  normalizeExpertReview, readExpertReview, strongSystem, validExpertInput, reviewAppliesTo, subjectOf,
 } from "../src/modules/writing-lab/expert.ts";
+import { writingPrompts } from "../src/modules/writing-lab/contracts.ts";
 import { subscriptionPlans, legacyPlans } from "../src/modules/subscriptions/plans.ts";
 import { AI_ACTIONS, creditCost } from "../src/modules/credits/pricing.ts";
 
@@ -230,4 +231,27 @@ test("a finished IELTS mock's essays get the studio's reviews, read from the att
   const page = text("src/modules/exams/ai-grading/essay-reviews.tsx");
   assert.match(page, /<CreditCost action="writing-review" compact \/>/);
   assert.doesNotMatch(page, /DeepSeek|Claude|Anthropic|Opus/);
+});
+
+// Leftover of the free-writing review (2026-12-08): a saved review offered «Бичвэрт засах» on any essay that held the
+// correction's words. It now applies only to a draft of the same task and prompt (own topic: the same topic).
+test("a saved review's corrections apply only to a draft of the same task and prompt or topic", () => {
+  const draft = (task, promptId, topic = "") => ({ task, promptId, topic, essay: ESSAY, language: "mn" });
+  const saved = input => ({ task: input.task, prompt: subjectOf(input).prompt });
+  for (const task of ["free", "toefl-free"]) {
+    const review = saved(draft(task, null, "Why I like rainy days"));
+    assert.equal(reviewAppliesTo(review, draft(task, null, "  Why I like rainy days ")), true, task + ": same topic");
+    assert.equal(reviewAppliesTo(review, draft(task, null, "My favourite season")), false, task + ": another topic");
+  }
+  assert.equal(reviewAppliesTo(saved(draft("free", null, "Rain")), draft("toefl-free", null, "Rain")), false, "IELTS free is not TOEFL free");
+  // Two IELTS essay prompts share the theme (and so the title) "Education": the prompt text tells them apart.
+  const [first, second] = writingPrompts.filter(p => p.task === "essay" && p.theme === "Education");
+  assert.ok(first && second, "the shared-theme pair still exists");
+  const review = saved(draft("essay", first.id));
+  assert.equal(reviewAppliesTo(review, draft("essay", first.id)), true);
+  assert.equal(reviewAppliesTo(review, draft("essay", second.id)), false);
+  const email = writingPrompts.find(p => p.task === "email"), discussion = writingPrompts.find(p => p.task === "discussion");
+  assert.equal(reviewAppliesTo(saved(draft("email", email.id)), draft("discussion", discussion.id)), false);
+  assert.equal(reviewAppliesTo(review, draft("essay", "no-such-prompt")), false, "an unknown prompt never matches (and does not throw)");
+  assert.match(text("src/modules/writing-lab/expert-client.tsx"), /reviewAppliesTo\(open,\s*draft\)/, "the studio passes onApply only when the review applies");
 });

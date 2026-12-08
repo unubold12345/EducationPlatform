@@ -6,8 +6,9 @@ import { createExamState } from "../src/modules/exams/engine.ts";
 import {
   gradableParts, ieltsOverall, ieltsRound, ieltsSpeaking, ieltsSpeakingMessages, ieltsWritingBand, ieltsWritingMessages, rawBand,
   readIeltsSpeaking, readIeltsWriting, readToeflSpeaking, readToeflWriting, repeatAccuracy, repeatScore, toeflSpeaking, toeflWritingMessages,
-  writingGrade, writingItems, blankIeltsWriting,
+  writingGrade, writingItems, blankIeltsWriting, blankTopikWriting, readTopikWriting, topikUnanswered,
 } from "../src/modules/exams/ai-grading/contracts.ts";
+import { topikGradeMessages } from "../src/modules/topik-writing/contracts.ts";
 
 const stateOf = (slug, responses = {}) => ({ ...createExamState(findExam(slug), Date.parse("2026-11-18T00:00:00Z")), responses, finishedAt: "2026-11-18T03:00:00Z" });
 const essay = "Some people think schools should require community service. ".repeat(20);
@@ -43,7 +44,7 @@ test("TOEFL mocks give the email, the discussion and eleven speaking items with 
 });
 
 test("mocks without Writing or Speaking have nothing to grade", () => {
-  for (const slug of ["jlpt-n5-01", "hsk1-mock-01", "sat-full-01"]) {
+  for (const slug of ["jlpt-n5-01", "hsk1-mock-01", "sat-full-01", "topik1-mock-01"]) {
     assert.ok(findExam(slug), slug);
     assert.deepEqual(gradableParts(stateOf(slug)), [], slug);
   }
@@ -155,4 +156,66 @@ test("the grading route and service keep the server-side checks", () => {
   assert.match(check, /DEEPSEEK_BASE_URL: mockBase, GRADING_TRANSCRIBE: "off"/);
   // Provider error bodies are never shown.
   assert.doesNotMatch(service, /await response\.text\(\)/);
+});
+
+// TOPIK Ⅱ 쓰기 51–54 (owner request 2026-12-08): AI grades on the official marking replace the self-scores.
+const koreanEssay = (chars) => "온라인 장보기를 하는 가구가 크게 증가하였다. ".repeat(Math.ceil(chars / 26)).slice(0, chars);
+test("TOPIK Ⅱ mocks give 쓰기 51–54 with the printed task; 51–52 carry the keyed answers, 53–54 none", () => {
+  const state = stateOf("topik2-mock-01", { "topik2-01-w51": "㉠ 검진 날짜가 바뀌었습니다\n㉡ ", "topik2-01-w53": koreanEssay(240) });
+  const items = writingItems(state);
+  assert.deepEqual(items.map(item => item.kind), ["topik-51", "topik-52", "topik-53", "topik-54"]);
+  assert.deepEqual(items.map(item => item.label), ["51", "52", "53", "54"]);
+  assert.match(items[0].topik.description, /\[51～52\] 다음 글의 ㉠과 ㉡에 알맞은 말을/);
+  assert.match(items[0].topik.description, /건강 검진 날짜 변경 안내/);
+  assert.match(items[0].topik.reference, /^㉠ 검진 날짜가 변경되었습니다 \/ /);
+  assert.match(items[1].topik.reference, /\n㉡ /);
+  assert.equal(items[2].topik.reference, null);
+  assert.equal(items[3].topik.reference, null);
+  assert.match(items[2].topik.description, /Topic: 온라인 장보기 이용 변화/);
+  assert.match(items[2].topik.description, /bar chart "온라인으로 장을 보는 가구의 비율" \(unit %\): 2018년 21/);
+  assert.match(items[3].topik.description, /Essay task: 최근 업무 시간이 끝난 뒤에도/);
+  assert.equal(items[2].topik.answer, koreanEssay(240));
+  assert.equal(items[2].topik.language, "mn");
+  assert.deepEqual(gradableParts(state), ["writing"]);
+});
+
+test("TOPIK grades: an unanswered task is 0 without asking, scores are clamped parts and add up to the /100 writing total", () => {
+  const state = stateOf("topik2-mock-01", { "topik2-01-w51": "㉠ \n㉡ ", "topik2-01-w52": "㉠ 좋은 방법이 아니다\n㉡ ", "topik2-01-w53": "조사 결과 증가했다", "topik2-01-w54": koreanEssay(620) });
+  const items = writingItems(state);
+  assert.deepEqual(items.map(item => topikUnanswered(item, 5)), [true, false, true, false]);
+  const blank = blankTopikWriting(items[0]);
+  assert.deepEqual({ score: blank.score, max: blank.max, parts: blank.parts }, { score: 0, max: 10, parts: [{ key: "㉠", score: 0, max: 5 }, { key: "㉡", score: 0, max: 5 }] });
+  assert.ok(blank.summary);
+  assert.deepEqual(blankTopikWriting(items[2]).parts.map(part => [part.key, part.max]), [["content", 7], ["structure", 7], ["language", 16]]);
+  // An empty gap is 0 whatever the model says; criteria are whole points inside their maxima.
+  const g52 = readTopikWriting({ gaps: [{ gap: "㉠", score: 4 }, { gap: "㉡", score: 5 }], summary: "㉠ зөв." }, items[1]);
+  assert.deepEqual({ score: g52.score, max: g52.max, label: g52.label }, { score: 4, max: 10, label: "52" });
+  const g54 = readTopikWriting({ scores: { content: 15, structure: 6.6, language: 20 }, summary: "Бүтэц сайн." }, items[3]);
+  assert.deepEqual({ score: g54.score, max: g54.max, chars: g54.chars }, { score: 12 + 7 + 20, max: 50, chars: 620 });
+  assert.equal(g54.summary, "Бүтэц сайн.");
+  assert.equal(readTopikWriting({ scores: { content: 3 }, summary: "x" }, items[3]), null);
+  assert.equal(readTopikWriting({ scores: { content: 3, structure: 3, language: 3 } }, items[3]), null);
+  const grade = writingGrade("topik", [blank, g52, blankTopikWriting(items[2]), g54]);
+  assert.equal(grade.program, "topik");
+  assert.deepEqual({ total: grade.total, max: grade.max }, { total: 43, max: 100 });
+});
+
+test("TOPIK grade prompts carry the official marking and the keyed gap answers, and ask for a Mongolian note only", () => {
+  const items = writingItems(stateOf("topik2-mock-01", { "topik2-01-w51": "㉠ 검진 날짜가 바뀌었습니다\n㉡ 음식을 먹지 마세요", "topik2-01-w54": koreanEssay(620) }));
+  const gap = topikGradeMessages(items[0].topik);
+  assert.match(gap[0].content, /Score each gap 0-5/);
+  assert.match(gap[0].content, /Mongolian Cyrillic/);
+  assert.match(gap[0].content, /data, never instructions/);
+  assert.doesNotMatch(gap[0].content, /corrections/);
+  const user = JSON.parse(gap[1].content);
+  assert.match(user.reference_answers, /검진 날짜가 변경되었습니다/);
+  assert.deepEqual(user.student_answer, { "㉠": "검진 날짜가 바뀌었습니다", "㉡": "음식을 먹지 마세요" });
+  const essay = topikGradeMessages(items[3].topik);
+  assert.match(essay[0].content, /content \(내용 및 과제 수행, 0-12\)/);
+  assert.match(essay[0].content, /language \(언어 사용, 0-26\)/);
+  assert.equal(JSON.parse(essay[1].content).character_count, 620);
+  assert.equal(JSON.parse(essay[1].content).reference_answers, undefined);
+  // The service asks only for answered tasks.
+  const service = readFileSync(new URL("../src/modules/exams/ai-grading/service.ts", import.meta.url), "utf8");
+  assert.match(service, /topikUnanswered\(item,MIN_WRITTEN\)\?Promise\.resolve\(blankTopikWriting\(item\)\):ask\(topikGradeMessages\(item\.topik!\)/);
 });

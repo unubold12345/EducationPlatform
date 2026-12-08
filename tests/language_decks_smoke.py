@@ -92,12 +92,12 @@ with sync_playwright() as p:
  fp.screenshot(path=str(ART/'workshop-toefl-tab.png'),full_page=True)
  # TOEFL speaking needs the TOEFL plan (owner 2026-11-23): a free account gets the locked panel, and the report route
  # refuses it before anything is held. The writing studio gives a free account Email and Discussion only (owner
- # 2026-12-04): no Build a Sentence tab, and none of its sentences in the page.
+ # 2026-12-04) and free writing on an own topic (owner 2026-12-08): no Build a Sentence tab, and none of its sentences.
  fp.goto(BASE+'/labs/toefl-speaking');expect(fp.get_by_role('heading',name='TOEFL ярих дадлага')).to_be_visible()
  expect(fp.get_by_text('TOEFL Basic, TOEFL Pro багцад багтана')).to_be_visible();assert fp.get_by_text('Listen and Repeat').count()==0
  fp.goto(BASE+'/labs/toefl-writing');fp.wait_for_load_state('networkidle')
- tabs=fp.get_by_role('tablist',name='Бичгийн төрөл').get_by_role('tab');expect(tabs).to_have_count(2)
- expect(tabs.nth(0)).to_contain_text('Email');expect(tabs.nth(0)).to_have_attribute('aria-selected','true');expect(tabs.nth(1)).to_contain_text('Discussion')
+ tabs=fp.get_by_role('tablist',name='Бичгийн төрөл').get_by_role('tab');expect(tabs).to_have_count(3)
+ expect(tabs.nth(0)).to_contain_text('Email');expect(tabs.nth(0)).to_have_attribute('aria-selected','true');expect(tabs.nth(1)).to_contain_text('Discussion');expect(tabs.nth(2)).to_contain_text('Free writing')
  assert fp.get_by_text('Build a Sentence').count()==0 and 'I still need to add the final graph' not in fp.content(),'no Build a Sentence for a free account'
  interview={'topic':'commuting','language':'mn','answers':[{'question':1,'transcript':'I usually study at the library because it is quiet and I can focus on my work there for many hours every day.','seconds':30}]}
  assert free.request.post(BASE+'/api/labs/toefl-speaking',headers=ORIGIN,data=interview).status==403

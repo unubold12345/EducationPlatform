@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { PublicExamAttempt } from "@/modules/exams/types";
 import { MathFormula, MathText } from "@/modules/exams/math-text";
 import { RichText } from "@/modules/exams/rich-text";
@@ -16,8 +16,9 @@ import { CreditCost, useCredits } from "@/modules/credits/client";
 import { AttachButton, ImageStrip, SentImages, imageFiles, useImageAttachments } from "@/modules/ai-images/client";
 import { IMAGE_ONLY_REQUEST } from "@/modules/ai-images/contracts";
 import { SkippedNotice } from "@/modules/exams/admin-skip";
-import { ReviewExtras, programQuestion, selfPoints, type SelfScores } from "./review-extras";
+import { ReviewExtras, programQuestion, writingPoints } from "./review-extras";
 import type { GradeBands } from "@/modules/exams/ai-grading/panel";
+import type { WritingGrade } from "@/modules/exams/ai-grading/contracts";
 
 type Review = NonNullable<PublicExamAttempt["report"]>["reviews"][number];
 type Status = "correct" | "wrong" | "blank" | "pending";
@@ -30,19 +31,6 @@ const statusLabels: Record<Status, string> = { correct: "Зөв", wrong: "Алд
 const filterLabels: [Filter, string][] = [["all", "Бүгд"], ["wrong", "Алдсан"], ["blank", "Хоосон"], ["correct", "Зөв"], ["pending", "Хяналт"]];
 const LETTERS = "ABCDEFGHIJ";
 const round = (value: number) => Math.round(value * 100) / 100;
-const SELF_EVENT = "topik-self-change";
-function readSelf(key: string) { try { return window.localStorage.getItem(key) ?? ""; } catch { return ""; } }
-function subscribeSelf(callback: () => void) {
-  window.addEventListener("storage", callback); window.addEventListener(SELF_EVENT, callback);
-  return () => { window.removeEventListener("storage", callback); window.removeEventListener(SELF_EVENT, callback); };
-}
-function parseSelf(raw: string): SelfScores {
-  try {
-    const value = JSON.parse(raw || "{}") as unknown;
-    if (!value || typeof value !== "object" || Array.isArray(value)) return {};
-    return Object.fromEntries(Object.entries(value).filter(([, score]) => Number.isInteger(score) && Number(score) >= 0 && Number(score) <= 50)) as SelfScores;
-  } catch { return {}; }
-}
 
 function Text({ text, kind }: { text: string; kind: TextKind }) {
   if (kind === "math") return <MathText text={text} />;
@@ -87,14 +75,8 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
   const [active, setActive] = useState<string | null>(null);
   const [panelOpen, setPanelOpen] = useState(false);
   const [conversations, setConversations] = useState<Record<string, CoachTurn[]>>({});
-  // TOPIK Writing self-scores (this page only, never saved) and HSK pinyin, shared by the panel and the questions.
-  // TOPIK Writing self-scores stay on this device (2026-12-03: they were lost on reload); they are never sent or graded.
-  const selfKey = "topik-self:" + attempt.id;
-  const selfRaw = useSyncExternalStore(subscribeSelf, () => readSelf(selfKey), () => "");
-  const self = useMemo(() => parseSelf(selfRaw), [selfRaw]);
-  const setSelf = (change: (current: SelfScores) => SelfScores) => {
-    try { localStorage.setItem(selfKey, JSON.stringify(change(parseSelf(readSelf(selfKey))))); window.dispatchEvent(new Event(SELF_EVENT)); } catch { /* storage blocked */ }
-  };
+  // TOPIK Ⅱ 쓰기's AI grade (2026-12-08, replacing the self-scores) and HSK pinyin, shared by the panel and the questions.
+  const [writing, setWriting] = useState<WritingGrade | null>(null);
   const [readings, setReadings] = useState(true);
   // IELTS/TOEFL AI bands by section title, from the grades panel, so a graded Writing or Speaking card shows its band.
   const [bands, setBands] = useState<GradeBands>({});
@@ -150,10 +132,10 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
       <span lang={attempt.program === "jlpt" ? "ja" : undefined}>{section.title}</span>
       {section.total ? <><strong>{round(section.earned)} <small>/ {section.points}</small></strong><i className="wsp-bar" aria-hidden="true"><b style={{ width: (section.points ? Math.round((section.earned / section.points) * 100) : 0) + "%" }} /></i><small>{section.correct} / {section.total} зөв</small></>
         : bands[section.title] ? <><strong>{bands[section.title]}</strong><small>{section.pending} хариу · AI үнэлгээ</small></>
-        : <><strong className="wsp-muted">{pendingLabel}</strong><small>{section.pending} хариу · {attempt.program === "topik" ? "жишиг хариутай харьцуулна" : section.title === "Speaking" && !attempt.recordings.length ? "бичлэг хийгээгүй" : "AI-аас санал авч болно"}</small></>}
+        : <><strong className="wsp-muted">{pendingLabel}</strong><small>{section.pending} хариу · {attempt.program === "topik" ? "AI үнэлгээ хүлээгдэж байна" : section.title === "Speaking" && !attempt.recordings.length ? "бичлэг хийгээгүй" : "AI-аас санал авч болно"}</small></>}
     </div>)}</section>
 
-    <ReviewExtras attempt={attempt} examiner={examiner} self={self} readings={readings} onReadings={setReadings} onBands={setBands} />
+    <ReviewExtras attempt={attempt} examiner={examiner} writing={writing} readings={readings} onReadings={setReadings} onBands={setBands} onWriting={setWriting} />
 
     {weakest.length ? <section className="wsp-section" aria-labelledby="weak-heading">
       <div className="wsp-section-head"><h2 id="weak-heading">Анхаарах чадварууд</h2><span className="wsp-muted">Хамгийн сул нь эхэндээ</span></div>
@@ -187,8 +169,8 @@ export function ReviewView({ attempt, options, labels, finishedLabel, examiner =
           // The keyed option values: the printed key can carry a label ("2. develop") that matches no option.
           const answers = review.answerValues ?? review.answer.split(" / ");
           const figure = questionFigure(review);
-          const special = programQuestion(attempt, review, { self, readings, onSelf: (number, value) => setSelf(current => ({ ...current, [number]: value })) });
-          const own = selfPoints(attempt, review, self);
+          const special = programQuestion(attempt, review, { writing, readings });
+          const own = writingPoints(attempt, review, writing);
           return <li key={review.id} className={"wsp-question" + (active === review.id ? " is-active" : "")} data-status={status} data-question={review.id}>
             <div className="wsp-question-head">
               <span className="wsp-question-number">{review.number ?? index + 1}</span>

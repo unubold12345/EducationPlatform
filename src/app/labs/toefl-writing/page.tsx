@@ -16,7 +16,8 @@ export const metadata:Metadata={title:"TOEFL Essay Studio · Workshop",robots:{i
 // Sentence, Write an Email, Academic Discussion) and the ETS 0-5 scale. Same switch, checks, prices and Claude quota.
 // Since 2026-12-04 (owner; plan-only since 2026-11-23) every signed-in account gets Write an Email and Academic Discussion,
 // paid with AI credits like the IELTS studio. Build a Sentence (no AI) and the expert review stay with a plan that opens the
-// TOEFL Workshop: its sets are sent only then, and the expert route checks the plan again.
+// TOEFL Workshop: its sets are sent only then, and the expert route checks the plan again. Free writing on the student's own
+// topic (owner 2026-12-08, like the IELTS tab) is open like Email and Discussion.
 export default async function ToeflWritingPage(){
  if(!writingLabEnabled())notFound();
  const session=await getSession();

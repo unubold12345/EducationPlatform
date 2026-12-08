@@ -9,10 +9,11 @@ import {ownMock} from "../service";
 import {activeTimedSitting} from "../active-sitting";
 import type {ExamState} from "../types";
 import {
- GRADE_LIMITS,GRADE_PARTS,blankIeltsSpeaking,blankIeltsWriting,blankToeflWriting,gradableParts,ieltsSpeaking,ieltsSpeakingMessages,ieltsWritingMessages,
+ GRADE_LIMITS,GRADE_PARTS,blankIeltsSpeaking,blankIeltsWriting,blankToeflWriting,blankTopikWriting,gradableParts,readTopikWriting,topikUnanswered,ieltsSpeaking,ieltsSpeakingMessages,ieltsWritingMessages,
  readIeltsSpeaking,readIeltsWriting,readToeflSpeaking,readToeflWriting,spokenWords,toeflSpeaking,toeflSpeakingMessages,toeflWritingMessages,writingGrade,writingItems,
  type GradePart,type GradeView,type IeltsWritingTaskGrade,type Message,type MockGradeResult,type ToeflWritingTaskGrade,type WritingItem,
 } from "./contracts";
+import {topikGradeMessages} from "@/modules/topik-writing/contracts";
 import {aiFetch,aiFetcher,withAiContext} from "@/modules/ai-usage/server";
 
 // Grading is part of the mock (owner 2026-11-18): no credits. It runs once per finished attempt and part, is saved on
@@ -61,7 +62,7 @@ export async function mockGrades(id:string,userId:string) {
  return {parts,grades};
 }
 
-/** Grades one part of the student's own finished IELTS or TOEFL mock, or returns the grade already saved or running. */
+/** Grades one part of the student's own finished IELTS, TOEFL or TOPIK Ⅱ mock, or returns the grade already saved or running. */
 export function gradeMock(id:string,userId:string,body:unknown):Promise<GradeView> {
  // Every provider call of this grading is logged for this student (`ai-usage`); an essay review inside sets its own action.
  return withAiContext({userId,source:"mock-grading"},()=>gradeMockNow(id,userId,body));
@@ -148,6 +149,9 @@ async function ask<T>(messages:Message[],read:(json:unknown)=>T|null,usage:Usage
 const MIN_WRITTEN=5,MIN_SPOKEN=8;
 
 async function gradeWriting(state:ExamState,usage:Usage):Promise<MockGradeResult> {
+ // TOPIK Ⅱ 쓰기 51–54 (2026-12-08): the TOPIK Writing Studio's marking, one call per answered task.
+ if(state.definition.program==="topik")return writingGrade("topik",await Promise.all(writingItems(state).map(item=>
+  topikUnanswered(item,MIN_WRITTEN)?Promise.resolve(blankTopikWriting(item)):ask(topikGradeMessages(item.topik!),json=>readTopikWriting(json,item),usage))));
  const program=state.definition.program as "ielts"|"toefl";
  const one=(item:WritingItem):Promise<IeltsWritingTaskGrade|ToeflWritingTaskGrade>=>program==="ielts"
   ?item.words<MIN_WRITTEN?Promise.resolve(blankIeltsWriting(item)):ask(ieltsWritingMessages(item),json=>readIeltsWriting(json,item),usage)

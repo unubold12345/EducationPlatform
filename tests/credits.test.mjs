@@ -490,6 +490,8 @@ test("every DeepSeek call is charged against credits, with its budget from the p
     "src/modules/writing-lab/service.ts": "writingCreditAction(body.action)",
     "src/modules/writing-lab/expert-service.ts": "chargeCredits(userId,\"writing-review\",",
     "src/modules/speaking-lab/service.ts": "speakingCreditAction(body.action)",
+    // TOPIK Writing Studio (2026-12-08): the Essay Studio's two prices, the full one for a 53–54 review.
+    "src/modules/topik-writing/service.ts": "chargeCredits(userId, action,",
     "src/modules/vocabulary/service.ts": "\"vocabulary-import\"",
     "src/modules/my-exams/service.ts": "chargeCredits(userId, \"exam\",",
     "src/modules/reading-lab/service.ts": "\"reading-practice\"",
@@ -517,7 +519,7 @@ test("every DeepSeek call is charged against credits, with its budget from the p
   // tell real calls from stand-in servers and to read the (free) account balance; it makes no feature call of its own.
   const callers = sourceFiles("src").filter(path => !path.startsWith("src/generated/") && !path.startsWith("src/modules/ai-usage/") && /api\.deepseek\.com|deepseekChat\(|deepseekTutor\(/.test(text(path)));
   assert.deepEqual(callers.sort(), [...Object.keys(charged), ...Object.keys(included), "src/modules/tutor/provider.ts"].sort());
-  for (const path of ["src/modules/writing-lab/service.ts", "src/modules/writing-lab/expert-service.ts", "src/modules/vocabulary/service.ts", "src/modules/my-exams/service.ts", "src/modules/reading-lab/service.ts", "src/modules/language-reading/service.ts"]) {
+  for (const path of ["src/modules/writing-lab/service.ts", "src/modules/writing-lab/expert-service.ts", "src/modules/topik-writing/service.ts", "src/modules/vocabulary/service.ts", "src/modules/my-exams/service.ts", "src/modules/reading-lab/service.ts", "src/modules/language-reading/service.ts"]) {
     assert.match(text(path), /AI_ACTIONS\[/, path);
     assert.doesNotMatch(text(path), /max_tokens:\s*\d/, path);
   }

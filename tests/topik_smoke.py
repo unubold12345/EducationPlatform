@@ -155,7 +155,7 @@ with sync_playwright() as p:
     fits(page,'results')
     page.goto(BASE+'/workspace/review/'+attempt)
     expect(page.get_by_text('TOPIK Ⅰ',exact=False).first).to_be_visible()
-    # TOPIK Ⅱ: listening, writing (four written answers, not graded automatically) and reading.
+    # TOPIK Ⅱ: listening, writing (four written answers, graded by AI on the results page, 2026-12-08) and reading.
     practice2=BASE+'/api/exam-practice/'+SLUG2
     assert context.request.get(practice2).status==402
     buy(context,SLUG2)
@@ -190,6 +190,7 @@ with sync_playwright() as p:
     assert done['finishedAt'] and done['report']['points']=={'total':200,'earned':200},done['report']['points']
     page.goto(BASE+'/exams/attempts/'+attempt2)
     expect(page.locator('.topik-score-line')).to_contain_text('бичих')
+    expect(page.locator('#ai-grade-title')).to_have_text('Бичих · AI үнэлгээ')
     page.locator('.wsp-filter button',has_text='Бичих').click()
     expect(page.locator('.topik-writing-review')).to_have_count(4)
     # Only the writing section has questions under this filter; its fold starts closed.

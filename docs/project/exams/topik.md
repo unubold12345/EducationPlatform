@@ -19,10 +19,10 @@ stopping): [assessments](../assessments.md).
   Question ids `topik{1,2}-0N-{l,w,r}NN`; group ids such as `topik-l-15` are also the practice sections.
 - Hub cards show three lines of the topic list; the briefing shows it whole (2026-11-19).
 - Views in `src/modules/exams/topik/` (hub, briefing, booklet-style section with ①–④, picture and chart options, practice
-  audio, results, `topik.css`). Writing 51–54 are essay questions left ungraded: results show the model answers and rubric,
-  and the student may score them for a TOPIK Ⅱ total out of 300 on the page (kept in the page only). Listening and Reading
-  are scored on the server: TOPIK Ⅰ out of 200 with level 1 from 80 and 2 from 140; TOPIK Ⅱ out of 200 plus the self-score,
-  levels 3–6 from 120/150/190/230. The page says it is a practice estimate, not an official score.
+  audio, results, `topik.css`). Writing 51–54 are essay questions the engine leaves ungraded: since 2026-12-08 the results
+  page grades them with AI (below) and shows the model answers and rubric. Listening and Reading are scored on the server:
+  TOPIK Ⅰ out of 200 with level 1 from 80 and 2 from 140; TOPIK Ⅱ out of 200 plus the AI writing score (/100), levels 3–6
+  from 120/150/190/230. The page says it is a practice estimate, not an official score.
 - Audio: `scripts/audio/generate-topik-audio.py` synthesises the paper's administration locally with VoxCPM2 (Apache-2.0,
   through VoiceStudio): a narrator, a woman and a man (designed once, then cloned for each line), the opening, block
   instructions and examples, item numbers, each recording read twice (TOPIK Ⅱ 1–20 once) and the answer time. Four part
@@ -49,8 +49,18 @@ stopping): [assessments](../assessments.md).
   warns when the key is strictly the longest option in more than 30% of text-option items (all twelve forms: 4–26%).
   Awaiting a Korean teacher's review.
 
-### Writing self-scores (2026-12-03, Claude Code)
+### Writing AI grade (owner request 2026-12-08, Claude Code)
 
-- The Writing self-check sliders in the Review keep their values in this browser (`localStorage` `topik-self:<attempt id>`,
-  read with `useSyncExternalStore`) so a reload no longer resets the level estimate. They are still never sent or graded.
+- The self-score sliders (2026-12-03, kept in `localStorage` `topik-self:<attempt id>`) are gone. A finished TOPIK Ⅱ result
+  asks the mock grading route for `writing` (`src/modules/exams/ai-grading/`, free, saved in `MockGrade`, the IELTS/TOEFL
+  rules): 51–54 each get a score and a one- or two-sentence Mongolian note on the TOPIK Writing Studio's marking
+  ([language-reading](../language-reading.md#topik-writing-studio-owner-request-2026-12-08-claude-code)); 51–52 are judged
+  against the form's keyed answers (`answerDisplay`). An unanswered task (every gap empty, or under 5 words) is 0 without a
+  call. The total (/100) joins the /300 score line and the level, the «쓰기 · Бичих» card and each question's points line;
+  each writing question shows its AI score and note under the model answer. TOPIK Ⅰ has no writing and asks nothing.
+- Live check 2026-12-08 (mock 01, `topikGradeMessages`): 52 with ㉠ in -아요 got 3/5 (the rubric's cap) and ㉡ 5/5; a
+  478-character 54 got 7/7/16 = 30/50, the note naming the short length, a spoken word and the spacing errors.
+
+### Briefing timings (2026-12-03, Claude Code)
+
 - The briefing shows the Listening recording length and the minutes left for checking (about 20 of 40 in TOPIK Ⅰ, 12 of 60 in Ⅱ).

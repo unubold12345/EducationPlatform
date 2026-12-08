@@ -100,9 +100,41 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
 - Under the AI texts, «Mock-ийн уншлага» lists the exam's mocks by their reading sections with questions (JLPT 読解: 短文, 中文,
   情報検索; HSK 阅读; TOPIK 읽기), with progress on the ones the student may open. A card opens `/labs/mock/reading/<slug>`.
 - `/labs/writing/hsk|topik` (the Workshop's «Бичих дасгал» tile) lists HSK 2 书写 (10 items) and TOPIK Ⅱ 쓰기 51–54 (4 items); JLPT
-  has no writing paper and no tile. Essay answers get AI feedback from the practice assistant («Бичсэнд минь санал өг»).
+  has no writing paper and no tile. Essay answers get AI feedback from the practice assistant («Бичсэнд минь санал өг»);
+  TOPIK also has the Writing Studio below (2026-12-08).
 - Both pages are the practice routes narrowed to one skill (see [product-surface](./product-surface.md)), behind the same Ази хэл
   plan and open-sitting gate (`studyGate`).
+
+### TOPIK Writing Studio (owner request 2026-12-08, Claude Code)
+
+Owner: "update writing lab like ielts and toefl that can review by ai" (HSK left as it is). `/labs/writing/topik` now opens
+with a studio in the Essay Studio's layout and styles; the mocks' 쓰기 list follows under «Mock-уудын бичих хэсэг».
+- Tabs 51, 52, 53, 54, six original prompts each (`src/modules/topik-writing/bank.ts`, printed with the TOPIK paper views;
+  none repeats a TOPIK Ⅱ mock's situation, passage, chart topic or essay topic, checked by `tests/topik-writing.test.mjs`).
+  51–52 take one line per gap; 53–54 a text with the manuscript count (spaces count, line breaks do not) against 200–300 /
+  600–700, and a soft timer (5 / 5 / 10 / 30 minutes). Drafts stay in this browser (`education-topik-writing-v1`).
+- «Дүрэм шалгах» (53–54, `writing-grammar` credits): errors only, each fix applied with one click. «Бүрэн үнэлгээ»: 51–52 score
+  each gap 0–5 against the keyed answers (`keys.ts`, read only by `service.ts`), at the check's price and without thinking;
+  53–54 score content / structure / language on the official marking (7/7/16 = 30, 12/12/26 = 50) at the `writing-review`
+  price with thinking, with criterion notes, priorities, corrections and a Korean model answer. Explanations in Mongolian or
+  English. The site clamps each part to whole points and adds them up; an empty gap is 0 whatever the model says (or leaves
+  out); a correction whose words are not found exactly once in the answer is dropped, and an applied one is remembered so it
+  cannot be applied twice (책 → 책을) (`contracts.ts`). The gap inputs keep what is typed; only scoring trims.
+  Survey-chart labels stay within 9 characters (the hbar label column), pinned by the test.
+- Free writing (owner 2026-12-08: "free writing for toefl and topik like ielts"): a fifth tab «Чөлөөт · Өөрийн сэдэв».
+  The student's topic (≤200, Korean or Mongolian), a Korean text with a plain character count and a stopwatch; «Дүрэм
+  шалгах» from 20 characters, «Бүрэн үнэлгээ» from 150 and only with a topic, at the 53–54 prices. Marked like 54 (12/12/26 =
+  50), content against the student's own topic; under about 300 characters content and structure stay at 6 or below. Saved
+  as `topik-free` (no bank prompt). The quick check takes the style the topic calls for (-요 is right in a letter or a
+  diary); the model answer is asked for at most 1,500 characters, below the 3,000 stored. The page runs the
+  server's own check before sending (`validTopikInput`) and shows the server's reason (`topikInputError`, also the 400
+  message); both count the trimmed answer (`topikAnswerLength`). Studio-only types (`TopikStudioTask`, `TOPIK_STUDIO_TASKS`) keep the exam's
+  `TopikTask` and the mock grading at 51–54. A saved free review offers its corrections only while the editor holds the
+  same topic (`topikFreeTitle`). Live check 2026-12-08: a 283-character text on 나의 꿈 got 6/6/21 = 33/50.
+- `POST /api/labs/topik-writing` (same origin, verified session, TOPIK plan via `requireExamWorkshop`, no open timed sitting
+  before and after the call, credits held first and refunded on failure, one request in flight and 40 a day) and
+  `GET /api/labs/topik-writing/[id]`. Full reviews are saved as `EssayReview` rows (task `topik-51`…`topik-54`, kind `strong`),
+  listed on the page; no migration.
 
 ### Listening workshop (owner request 2026-11-21)
 

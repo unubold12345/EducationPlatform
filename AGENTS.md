@@ -32,6 +32,11 @@ Non-negotiables:
 - Work on and review current material only. Old material nothing uses (finished reviews, withdrawn papers, retired
   mocks, stale worktrees) is in `../educationplatform-archive/`: never review, fix or rebuild it. Start a worktree from
   the current `codex/education-foundation` tip, not from an older one.
+- The mobile app is on hold (owner 2026-12-08): never touch mobile code. That is the sibling folder
+  `../educationplatform-mobile` and, in this repository, `src/app/api/mobile/**`, `src/lib/mobile-origin.ts` and
+  `tests/mobile-origin.test.mjs`. No edits, fixes, refactors, new routes or updates to match a web change, and no mobile
+  work started or reviewed. If a web change cannot be made without changing one of those files, stop and ask the
+  owner. The owner says when the hold ends.
 - Do not mention the mobile app until the web app is fully published (owner 2026-12-05; the owner says when that is): not
   in site copy, reviews, findings, reports or questions to the owner. Its existing routes and their checks stay as they are.
 - Keep LawTest/Lexlab completely separate; this project only links to <https://lexlab.site/plan>.

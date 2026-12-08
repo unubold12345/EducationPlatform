@@ -40,6 +40,7 @@ Part of the [project guide](../PROJECT.md).
 ## Found, not fixed
 
 - The Reading Lab library scrolls sideways at 320 px with a saved practice.
+- The three mobile items below are not to be fixed: mobile is on hold (owner 2026-12-08, AGENTS.md).
 - The mobile app shows Reading Lab YES/NO groups as TRUE/FALSE and Choose TWO as two questions.
 - The mobile hub route (`api/mobile/exams/programs/[program]`) labels HSK 2 mocks "HSK 1" and counts progress by `hsk1-` ids.
 - The mobile API has no TOEFL or TOPIK program.

@@ -32,7 +32,7 @@ Owner actions:
    JLPT, HSK and TOPIK get a Pro. 7-day mock purchases stay.
 3. Audio and teacher reads: listen to the free mocks, JLPT audio revision 2 and forms
    04–06, all twelve TOPIK mocks and every HSK recording (all CosyVoice since 2026-12-03); each also needs a teacher of the language. The mobile API
-   (`src/app/api/mobile/exams/**`, `home`) still says 3 JLPT mocks per level.
+   (`src/app/api/mobile/exams/**`, `home`) still says 3 JLPT mocks per level; leave it, mobile is on hold (AGENTS.md).
 4. Complete one real Google sign-in with an owner-controlled account (only the authorization start is verified).
 5. Buy a sender domain if wanted, then switch to Resend ([troubleshooting](./project/troubleshooting.md)).
 6. Listen to one Speaking Lab partner on the hosted site from a phone. The DeepInfra key was pasted into a chat; consider replacing it.

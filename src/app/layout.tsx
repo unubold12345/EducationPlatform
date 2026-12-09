@@ -15,23 +15,28 @@ const uiFont = Manrope({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variabl
 const themeScript = `(function(){var t;try{t=localStorage.getItem('education-theme')}catch{}document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';var a;try{a=localStorage.getItem('education-account')}catch{}document.documentElement.dataset.account=a==='member'?'member':'guest';var r;try{r=localStorage.getItem('education-workspace-rail')}catch{}if(r==='collapsed')document.documentElement.dataset.wsRail='collapsed'})()`;
 
 export const metadata: Metadata = {
-  title: { default: "Education — Суралцах дараагийн алхам", template: "%s | Education" },
+  title: { default: "Edulab — Суралцах дараагийн алхам", template: "%s | Edulab" },
   description: "SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK mock шалгалт, цаггүй дадлага, AI туслах, ярих, бичих, сонсох Workshop — нэг Workspace-д.",
   robots: { index: false, follow: false },
+  // The mark is ink on a transparent ground, so each browser theme gets the colourway it can show.
+  icons: { icon: [
+    { url: "/brand/edulab-icon-light.png", type: "image/png", media: "(prefers-color-scheme: light)" },
+    { url: "/brand/edulab-icon-dark.png", type: "image/png", media: "(prefers-color-scheme: dark)" },
+  ] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="mn" className={uiFont.variable} data-scroll-behavior="smooth" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head><body>
     <a className="skip-link" href="#main">Үндсэн агуулга руу</a>
     <header className="site-header"><div className="header-inner">
-      <Link href="/" className="brand" aria-label="Education нүүр хуудас"><span className="brand-mark" aria-hidden="true">e<span>·</span></span><span className="brand-word">{site.name}</span></Link>
+      <Link href="/" className="brand" aria-label="Edulab нүүр хуудас"><span className="brand-mark" aria-hidden="true" /><span className="brand-word">{site.name}</span></Link>
       <MainNavigation />
       <div className="header-actions"><ThemeToggle /><AccountLink /></div>
     </div></header>
     <main id="main">{children}</main>
     <footer className="site-footer"><div className="footer-inner">
-      <div className="footer-brand-block"><Link href="/" className="footer-brand">Education<span>·</span></Link></div>
-      <div className="footer-links" role="navigation" aria-label="Хөлийн цэс"><Link href="/#programs">Хөтөлбөрийн сан</Link><Link href="/exams">Шалгалтын сан</Link><Link href="/workspace/workshop">Workshop</Link><Link href="/workspace">Workspace</Link></div>
+      <div className="footer-brand-block"><Link href="/" className="footer-brand">Edulab<span>·</span></Link></div>
+      <div className="footer-links" role="navigation" aria-label="Хөлийн цэс"><Link href="/#programs">Хөтөлбөрийн сан</Link><Link href="/exams">Шалгалтын сан</Link><Link href="/workspace/workshop">Workshop</Link><Link href="/workspace">Workspace</Link><Link href="/terms">Ашиглах нөхцөл</Link></div>
     </div></footer>
   </body></html>;
 }

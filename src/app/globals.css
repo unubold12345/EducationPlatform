@@ -294,7 +294,7 @@ main{position:relative;isolation:isolate}
 .purchase-row p{font-size: 12px;margin-top:8px}
 .purchase-row>.text-link{font-size:11px;color:var(--blue);white-space:nowrap}
 @media(max-width:760px){.checkout-layout{grid-template-columns:1fr;gap:20px}.checkout-summary,.checkout-panel{padding:23px}.checkout-summary h2{font-size:25px}.mock-payment-notice{padding:19px}.mock-payment-notice h2{font-size:22px}.account-entry.guest>span{position:static;width:auto;height:auto;margin:0;clip:auto;overflow:visible}.account-entry.guest{gap:7px;font-size: 12px;padding:9px}.header-inner .header-actions{gap:6px}}
-@media(max-width:380px){.header-inner .brand{font-size:19px;gap:7px}.header-inner .brand-mark{width:30px;height:31px;font-size:28px}.header-inner .theme-toggle{width:34px;height:34px;padding:0}.header-inner .theme-toggle svg{width:17px;height:17px}.header-inner .header-actions{gap:4px}.account-entry.guest svg{width:15px;height:15px}.account-entry.guest{font-size: 12px;gap:5px;padding:8px}.checkout-pay{font-size:11px;gap:8px}.purchase-row{align-items:start;flex-direction:column;gap:12px}}
+@media(max-width:380px){.header-inner .brand{font-size:19px;gap:7px}.header-inner .brand-mark{width:17px;height:28px}.header-inner .theme-toggle{width:34px;height:34px;padding:0}.header-inner .theme-toggle svg{width:17px;height:17px}.header-inner .header-actions{gap:4px}.account-entry.guest svg{width:15px;height:15px}.account-entry.guest{font-size: 12px;gap:5px;padding:8px}.checkout-pay{font-size:11px;gap:8px}.purchase-row{align-items:start;flex-direction:column;gap:12px}}
 /* Focused learning interface */
 .site-header{background:var(--white)}
 .header-inner{max-width:1240px;padding:18px 32px;gap:28px}

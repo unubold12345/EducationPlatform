@@ -9,7 +9,7 @@ export function authEmailMessage(email: Email, origin: string) {
   const reset = email.kind === "reset";
   return {
     to: email.to,
-    subject: reset ? "Education — Нууц үг сэргээх" : "Education — Имэйлээ баталгаажуулах",
+    subject: reset ? "Edulab — Нууц үг сэргээх" : "Edulab — Имэйлээ баталгаажуулах",
     text: `${reset ? "Нууц үгээ шинэчлэх холбоос (15 минут хүчинтэй):" : "Имэйл хаягаа баталгаажуулах холбоос (1 цаг хүчинтэй):"}\n\n${url.href}\n\nХэрэв та энэ хүсэлтийг гаргаагүй бол имэйлийг үл тоогоорой. Энэ холбоосыг бусдад бүү дамжуулаарай.`,
   };
 }

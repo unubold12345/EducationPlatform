@@ -80,7 +80,7 @@ export function AdminWorkspaceShell({
   return <div className={"wsp ws admin-page " + fontClass} data-open={open ? "" : undefined}>
     <aside ref={side} className="wsp-side" id="wsp-side" aria-label="Админ">
       <div className="wsp-side-head">
-        <Link href="/admin" className="wsp-logo" aria-label="Админ нүүр"><span className="wsp-logo-mark" aria-hidden="true">e<span>·</span></span><span className="wsp-logo-word"><h1>Удирдлагын төв</h1><small>Education</small></span></Link>
+        <Link href="/admin" className="wsp-logo" aria-label="Админ нүүр"><span className="wsp-logo-mark" aria-hidden="true" /><span className="wsp-logo-word"><h1>Удирдлагын төв</h1><small>Edulab</small></span></Link>
         <RailToggle />
         <button type="button" className="wsp-icon-button wsp-drawer-close" onClick={() => { setOpen(false); menuButton.current?.focus(); }} aria-label="Цэс хаах"><Icon name="close" /></button>
       </div>
@@ -106,7 +106,7 @@ export function AdminWorkspaceShell({
     <div className="wsp-body">
       <header className="wsp-topbar">
         <button ref={menuButton} type="button" className="wsp-icon-button" aria-controls="wsp-side" aria-expanded={open} onClick={() => setOpen(true)}><Icon name="menu" /><span className="sr-only">Цэс нээх</span></button>
-        <Link href="/admin" className="wsp-logo is-compact" aria-label="Админ нүүр"><span className="wsp-logo-mark" aria-hidden="true">e<span>·</span></span></Link>
+        <Link href="/admin" className="wsp-logo is-compact" aria-label="Админ нүүр"><span className="wsp-logo-mark" aria-hidden="true" /></Link>
         <span className="wsp-topbar-title">{title}</span>
         <Link className="wsp-top-account" href="/workspace/profile" aria-label="Миний профайл"><span className="wsp-avatar" aria-hidden="true">{initials(name)}</span></Link>
       </header>

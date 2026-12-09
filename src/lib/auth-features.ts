@@ -21,7 +21,7 @@ export function authFeatures(env: Env) {
   const email = emailTransport !== null;
   return {
     email, outbox, emailTransport, gmailUser,
-    emailFrom: gmail ? `EducationPlatform <${gmailUser}>` : sender,
+    emailFrom: gmail ? `Edulab <${gmailUser}>` : sender,
     requireVerification: email && (pilot.hosted || env.AUTH_REQUIRE_EMAIL_VERIFICATION === "true"),
     google: Boolean((pilot.local || pilot.hosted) && env.GOOGLE_CLIENT_ID?.trim() && env.GOOGLE_CLIENT_SECRET?.trim()),
     hostedDemo: pilot.hosted && env.AUTH_HOSTED_DEMO_ACCOUNTS === "true",

@@ -24,7 +24,7 @@ with sync_playwright() as p:
    page.screenshot(path=str(ROOT/'artifacts/hosted-demo-320.png'),full_page=True)
   page.get_by_role('button',name='Нэвтрэх',exact=True).click();expect(page).to_have_url(BASE+'/workspace/profile')
   expect(page.locator('.identity-body h2')).to_have_text(account['name'])
-  expect(page.locator('.identity-badge')).to_have_text('Education суралцагч')
+  expect(page.locator('.identity-badge')).to_have_text('Edulab суралцагч')
   expect(page.locator('.profile-email')).to_contain_text('бодит имэйл хүлээн авахгүй')
   assert context.request.post(BASE+'/api/admin',headers={'Origin':BASE},data={}).status==403
   assert context.request.post(BASE+'/api/auth/update-user',headers={'Origin':BASE},data={'name':'Must not change'}).status==403

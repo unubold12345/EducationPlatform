@@ -104,7 +104,7 @@ export const SUMMARY_HEADINGS: Record<HelpLanguage, { gist: string; events: stri
 export function summaryMessages(input: BookFacts & { text: string; language: HelpLanguage }) {
   const h = SUMMARY_HEADINGS[input.language];
   return [
-    { role: "system" as const, content: `You write a summary of one part of a book a Mongolian student is reading in Education's Workshop library, so they can check what they understood.
+    { role: "system" as const, content: `You write a summary of one part of a book a Mongolian student is reading in Edulab's Workshop library, so they can check what they understood.
 Write in ${replyLanguage(input.language)}. Keep names and short quotations in the book's own language.
 Use exactly these three sections, each starting with a heading line beginning with "### ":
 ### ${h.gist}: two to four sentences on what this part is about.
@@ -134,7 +134,7 @@ export function passageMessages(input: BookFacts & {
   // A button's request reads as its label (and any words the student added); the task itself is in the system message.
   const question = input.mode === "ask" ? input.message : [passageModeLabels[input.mode], input.message].filter(Boolean).join(": ");
   return [
-    { role: "system" as const, content: `You are the reading coach in Education's Workshop library. A Mongolian student is reading their own book and selected a passage they want help with.
+    { role: "system" as const, content: `You are the reading coach in Edulab's Workshop library. A Mongolian student is reading their own book and selected a passage they want help with.
 Task: ${guide}
 Reply in ${replyLanguage(input.language)}, briefly (at most about 200 words). Keep quotations from the book in its own language.
 ${FORMAT}

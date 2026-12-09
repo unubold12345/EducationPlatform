@@ -161,11 +161,10 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-logo { display: inline-flex; align-items: center; gap: 10px; min-width: 0; margin-right: auto; color: var(--wsp-ink); }
 .wsp-logo-mark {
   display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-  width: 32px; height: 32px; border-radius: 9px;
-  background: var(--wsp-ink);
-  color: var(--wsp-card); font-size: 19px; font-weight: 800; line-height: 1;
+  width: 20px; height: 32px;
+  background: url("/brand/edulab-light.png") center / contain no-repeat;
 }
-.wsp-logo-mark span { color: #ffd23f; }
+:root[data-theme="dark"] .wsp-logo-mark { background-image: url("/brand/edulab-dark.png"); }
 .wsp-logo-word { display: flex; flex-direction: column; font-size: 16px; font-weight: 750; line-height: 1.1; letter-spacing: -.02em; white-space: nowrap; }
 .wsp-logo-word small { color: var(--wsp-muted); font-size: 11px; font-weight: 550; letter-spacing: 0; }
 
@@ -899,7 +898,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
   }
   .wsp-topbar .wsp-icon-button { color: var(--wsp-ink); }
   .wsp-logo.is-compact { margin-right: 0; }
-  .wsp-logo.is-compact .wsp-logo-mark { width: 30px; height: 30px; font-size: 17px; }
+  .wsp-logo.is-compact .wsp-logo-mark { width: 18px; height: 30px; }
   .wsp-topbar-title { flex: 1; min-width: 0; overflow: hidden; color: var(--wsp-ink); font-size: 15px; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
   .wsp-top-account { display: inline-flex; }
   .wsp-top-signin { padding: 7px 14px; border-radius: 999px; background: var(--wsp-accent); color: var(--on-accent); font-size: 13.5px; font-weight: 650; }

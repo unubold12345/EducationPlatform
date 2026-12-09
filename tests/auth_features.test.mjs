@@ -4,7 +4,7 @@ import { authFeatures, isDemoEmail, isReservedTestEmail, verificationAllowed } f
 import { authEmailMessage, deliverAuthEmail, deliverGmailEmail, gmailTransportOptions } from "../src/lib/auth-email-transport.ts";
 
 const hosted={BETTER_AUTH_URL:"https://education.example",AUTH_HOSTED_PILOT:"true"};
-const email={...hosted,RESEND_API_KEY:"test-key",AUTH_EMAIL_FROM:"Education <noreply@example.com>"};
+const email={...hosted,RESEND_API_KEY:"test-key",AUTH_EMAIL_FROM:"Edulab <noreply@example.com>"};
 test("auth capabilities require real configuration; outbox never activates on a hosted origin",()=>{
  assert.equal(authFeatures(hosted).email,false);assert.equal(authFeatures(hosted).google,false);
  assert.equal(authFeatures({...email,AUTH_EMAIL_TEST_MODE:"true",VERCEL:"1"}).outbox,false);
@@ -34,7 +34,7 @@ test("Gmail SMTP is local by default, prefers the test outbox and never exposes 
  const gmail={...local,GMAIL_USER:"Learner@Gmail.com",GMAIL_APP_PASSWORD:"abcd efgh ijkl mnop"};
  const config=authFeatures(gmail);
  assert.equal(config.email,true);assert.equal(config.emailTransport,"gmail");
- assert.equal(config.gmailUser,"learner@gmail.com");assert.equal(config.emailFrom,"EducationPlatform <learner@gmail.com>");
+ assert.equal(config.gmailUser,"learner@gmail.com");assert.equal(config.emailFrom,"Edulab <learner@gmail.com>");
  assert.equal(config.requireVerification,false);
  assert.equal(authFeatures({...gmail,AUTH_REQUIRE_EMAIL_VERIFICATION:"true"}).requireVerification,true);
  assert.equal(authFeatures({...gmail,VERCEL:"1"}).email,false);
@@ -43,14 +43,14 @@ test("Gmail SMTP is local by default, prefers the test outbox and never exposes 
  assert.equal(authFeatures({...gmail,BETTER_AUTH_URL:"https://education.example",AUTH_HOSTED_PILOT:"true"}).email,false);
  assert.equal(authFeatures({...gmail,AUTH_EMAIL_TEST_MODE:"true"}).emailTransport,"outbox");
  assert.equal(authFeatures({...gmail,GMAIL_APP_PASSWORD:"not-an-app-password"}).email,false);
- assert.throws(()=>gmailTransportOptions({user:"learner@gmail.com\r\nBcc:x",appPassword:"abcdefghijklmnop",from:"EducationPlatform <learner@gmail.com>"}));
- const options=gmailTransportOptions({user:"learner@gmail.com",appPassword:"abcd efgh ijkl mnop",from:"EducationPlatform <learner@gmail.com>"});
+ assert.throws(()=>gmailTransportOptions({user:"learner@gmail.com\r\nBcc:x",appPassword:"abcdefghijklmnop",from:"Edulab <learner@gmail.com>"}));
+ const options=gmailTransportOptions({user:"learner@gmail.com",appPassword:"abcd efgh ijkl mnop",from:"Edulab <learner@gmail.com>"});
  assert.equal(options.host,"smtp.gmail.com");assert.equal(options.port,465);assert.equal(options.secure,true);
  assert.equal(options.auth.user,"learner@gmail.com");assert.equal(options.auth.pass,"abcdefghijklmnop");
  const message=authEmailMessage({kind:"verify",to:"learner@example.com",url:"http://localhost:3001/api/auth/verify-email"},"http://localhost:3001");
  let sent;
- await deliverGmailEmail(message,{user:"learner@gmail.com",appPassword:"abcdefghijklmnop",from:"EducationPlatform <learner@gmail.com>"},{sendMail:async mail=>{sent=mail;return {};}});
- assert.deepEqual(sent,{from:"EducationPlatform <learner@gmail.com>",to:"learner@example.com",subject:message.subject,text:message.text});
+ await deliverGmailEmail(message,{user:"learner@gmail.com",appPassword:"abcdefghijklmnop",from:"Edulab <learner@gmail.com>"},{sendMail:async mail=>{sent=mail;return {};}});
+ assert.deepEqual(sent,{from:"Edulab <learner@gmail.com>",to:"learner@example.com",subject:message.subject,text:message.text});
 });
 
 test("hosted Gmail requires explicit opt-in, valid credentials and a clean hosted pilot; verification stays mandatory", () => {

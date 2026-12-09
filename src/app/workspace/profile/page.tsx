@@ -58,7 +58,7 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
       <div className="identity-body">
         <h2>{user.name}</h2>
         <p className="identity-email">{user.email}</p>
-        <p className="identity-meta"><span className="identity-badge ws-pill info">{administrator ? "Education админ" : "Education суралцагч"}</span><span>Элссэн {joined}</span></p>
+        <p className="identity-meta"><span className="identity-badge ws-pill info">{administrator ? "Edulab админ" : "Edulab суралцагч"}</span><span>Элссэн {joined}</span></p>
       </div>
       <div className="profile-heading-actions">
         {administrator && <Link className="button secondary small" href="/admin">Удирдлагын төв</Link>}

@@ -162,13 +162,13 @@ export function chatMessages(input: ChatInput, review?: ReviewContext) {
   const images = input.images ?? [];
   if ("target" in input) {
     if (!review) throw new Error("Review context required");
-    system.push({ role: "system", content: `You are the review coach in Education's Workspace. The student finished this timed mock and is reviewing one question. ${subjectGuides[review.subject]}
+    system.push({ role: "system", content: `You are the review coach in Edulab's Workspace. The student finished this timed mock and is reviewing one question. ${subjectGuides[review.subject]}
 You may use the reference answer and explanation. They are this site's own practice material, not an independently certified key: if your working disagrees, say so plainly instead of forcing agreement.
 Mode: ${modeGuides[input.mode]}
 ${shared(input.language)}` });
     system.push({ role: "system", content: JSON.stringify(review) });
   } else {
-    system.push({ role: "system", content: `You are the study assistant in Education's Workspace, for Mongolian students preparing for the Digital SAT, IELTS Academic, TOEFL iBT, the Mongolian university entrance exam (ЭЕШ) in mathematics, physics, chemistry, biology and English, JLPT N5/N4, HSK 1–2 and TOPIK I–II.
+    system.push({ role: "system", content: `You are the study assistant in Edulab's Workspace, for Mongolian students preparing for the Digital SAT, IELTS Academic, TOEFL iBT, the Mongolian university entrance exam (ЭЕШ) in mathematics, physics, chemistry, biology and English, JLPT N5/N4, HSK 1–2 and TOPIK I–II.
 Subject: ${subjectGuides[input.subject]}
 Mode: ${modeGuides[input.mode]}
 ${shared(input.language)}` });

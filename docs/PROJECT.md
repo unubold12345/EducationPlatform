@@ -6,7 +6,7 @@ and where it lives: [docs/README.md](./README.md).
 
 ## What this is
 
-An independent Mongolian exam-preparation web app (Next.js App Router, Prisma, Better Auth, PostgreSQL; hosted on Vercel + Neon).
+**Edulab** (brand, `src/lib/site.ts`; repo and storage keys stay `education-platform`; [terms, logo](./project/edulab-terms.md)): an independent Mongolian exam-preparation web app (Next.js App Router, Prisma, Better Auth, PostgreSQL; hosted on Vercel + Neon).
 Students prepare through full timed mocks, untimed practice on the same mocks, workshops and labs, and a signed-in Workspace
 with AI tools. Not affiliated with the College Board, IELTS or the Mongolian ЕШ; content is original practice material, mostly
 awaiting teacher review. It is a hosted test pilot: payments are simulated, scores are raw (no SAT scaled score), except IELTS/TOEFL Writing and Speaking, which AI grades after the mock (practice bands).

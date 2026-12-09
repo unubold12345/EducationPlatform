@@ -73,7 +73,7 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   return <CreditsProvider initial={credits}><div className={"wsp " + fontClass} data-open={open ? "" : undefined}>
     <aside ref={side} className="wsp-side" id="wsp-side" aria-label="Workspace">
       <div className="wsp-side-head">
-        <Link href="/workspace" className="wsp-logo" aria-label="Workspace нүүр"><span className="wsp-logo-mark" aria-hidden="true">e<span>·</span></span><span className="wsp-logo-word">Education<small>Workspace</small></span></Link>
+        <Link href="/workspace" className="wsp-logo" aria-label="Workspace нүүр"><span className="wsp-logo-mark" aria-hidden="true" /><span className="wsp-logo-word">Edulab<small>Workspace</small></span></Link>
         <RailToggle />
         <button type="button" className="wsp-icon-button wsp-drawer-close" onClick={() => { setOpen(false); menuButton.current?.focus(); }} aria-label="Цэс хаах"><Icon name="close" /></button>
       </div>
@@ -101,7 +101,7 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
     <div className="wsp-body">
       <header className="wsp-topbar">
         <button ref={menuButton} type="button" className="wsp-icon-button" aria-controls="wsp-side" aria-expanded={open} onClick={() => setOpen(true)}><Icon name="menu" /><span className="sr-only">Цэс нээх</span></button>
-        <Link href="/workspace" className="wsp-logo is-compact" aria-label="Workspace нүүр"><span className="wsp-logo-mark" aria-hidden="true">e<span>·</span></span></Link>
+        <Link href="/workspace" className="wsp-logo is-compact" aria-label="Workspace нүүр"><span className="wsp-logo-mark" aria-hidden="true" /></Link>
         <span className="wsp-topbar-title">{title}</span>
         {account ? <NotifyTopButton unread={inbox.unread} open={notifyOpen} buttonRef={topBell} onClick={() => { lastBell.current = topBell; setNotifyOpen(value => !value); }} /> : null}
         {account ? <Link className="wsp-top-account" href="/workspace/profile" aria-label={PROFILE_LABEL} aria-current={onProfile}><span className="wsp-avatar" aria-hidden="true">{initials(account.name)}</span></Link>

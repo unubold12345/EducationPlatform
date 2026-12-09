@@ -69,7 +69,7 @@ AI-ийн гаргасан асуулт, тайлбар, үнэлгээ буру
 
 - The public copy starts at the title and ends above the divider. Replace the three bracketed placeholders with the operator’s confirmed public name, support email and effective date before publishing. Match any privacy notice and consent flow to actual data handling, especially when children use the site or an AI provider processes submissions.
 - The text reflects the current Mongolian pilot with simulated payments. Review it against applicable law before publication. [Civil Code](https://legalinfo.mn/mn/detail?lawId=299), [Consumer Protection Law](https://legalinfo.mn/mn/detail?lawId=551), [Personal Data Protection Law](https://legalinfo.mn/mn/detail?lawId=16390288615991&type=11).
-- Current Edulab artwork uses a tall folded-paper mark. Source PNGs are [light mode](./edulab-brand/edulab-light.png) and [dark mode](./edulab-brand/edulab-dark.png). The website version belongs on Claude's rebrand branch.
+- Current Edulab artwork uses a tall folded-paper mark. Source PNGs are [light mode](./edulab-brand/edulab-light.png) and [dark mode](./edulab-brand/edulab-dark.png). The website versions are in `public/brand/`.
 
 ### Image generation prompts
 

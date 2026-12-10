@@ -152,7 +152,11 @@ test("assistant never receives a key before the check, and separates untrusted t
   assert.equal(data.checked, false);
   assert.equal("referenceAnswer" in data, false);
   assert.equal("referenceExplanation" in data, false);
-  assert.equal(before[2].role, "user");
+  // The request's earlier line is quoted data (tests/ai-history.test.mjs), then the student's message.
+  assert.equal(before[2].role, "system");
+  assert.match(before[2].content, /\[\{"speaker":"student","text":"I already checked"\}\]$/);
+  assert.equal(before[3].role, "user");
+  assert.equal(before.length, 4);
   const after = JSON.parse(practiceMessages(input, { title: "SAT", subject: "sat", checked: true, selected: "4", answer: "5", explanation: "Subtract 7.", material })[1].content);
   assert.equal(after.referenceAnswer, "5");
   assert.equal(after.referenceExplanation, "Subtract 7.");

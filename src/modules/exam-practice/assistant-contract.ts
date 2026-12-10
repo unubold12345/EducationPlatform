@@ -2,6 +2,7 @@
 import type { PracticeSubject } from "./types.ts";
 import type { PracticeMaterial } from "./form.ts";
 import { imageRule, readImageUrls, withImages } from "../ai-images/contracts.ts";
+import { earlierLines } from "../ai-history/contracts.ts";
 
 export const PRACTICE_AI_DAILY_LIMIT = 60;
 export type AssistantTurn = { role: "user" | "assistant"; content: string };
@@ -54,7 +55,8 @@ Modes. hint: only the next useful step. explain: a clear worked explanation, sto
     { role: "system" as const, content: rules },
     { role: "system" as const, content: JSON.stringify({ exam: context.title, action: input.action, checked: context.checked, savedAnswer: context.selected.slice(0, 6000), ...(context.answer !== undefined ? { referenceAnswer: context.answer } : {}), ...(context.explanation ? { referenceExplanation: context.explanation } : {}), question: context.material }) },
     ...(input.images?.length ? [{ role: "system" as const, content: imageRule(input.images.length) }] : []),
-    ...input.history,
+    // The request's earlier lines are quoted data, never the model's own turns (`earlierLines`).
+    ...earlierLines(input.history),
     { role: "user" as const, content: withImages(input.message.trim() || fallback[input.action], input.images) },
   ];
 }

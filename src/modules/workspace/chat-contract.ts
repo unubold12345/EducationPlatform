@@ -1,6 +1,7 @@
 import { aiRefusal } from "../../lib/ai-refusal.ts";
 // Workspace AI chat: request shape, limits and prompts. Pure, so the rules can be tested without a provider.
 import { AI_IMAGE_LIMITS, imageRule, readImageUrls, withImages } from "../ai-images/contracts.ts";
+import { earlierLines } from "../ai-history/contracts.ts";
 
 export const WORKSPACE_AI_DAILY_LIMIT = 50;
 /** Why a chat message was not taken (the day's limit, or only a request in flight or the 3-second pause after a reply). */
@@ -175,7 +176,10 @@ Mode: ${modeGuides[input.mode]}
 ${shared(input.language)}` });
   }
   if (images.length) system.push({ role: "system", content: imageRule(images.length) });
-  return [...system, ...input.history, { role: "user" as const, content: withImages(input.message.trim(), images) }];
+  // A chat's history is its own stored thread, read on the server. The review coach's comes in the request, so it is
+  // quoted data, never the model's own turns (`earlierLines`).
+  const earlier = "target" in input ? earlierLines(input.history) : input.history;
+  return [...system, ...earlier, { role: "user" as const, content: withImages(input.message.trim(), images) }];
 }
 
 /** A thread title from the first message: one line, whole words, at most 80 characters. */

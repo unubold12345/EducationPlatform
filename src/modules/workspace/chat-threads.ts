@@ -6,7 +6,7 @@ import type { Prisma } from "@/generated/prisma/client";
 import { tutorDay } from "@/modules/tutor/contracts";
 import { CHAT_LIMITS, CHAT_STORE_LIMITS, isChatThreadId, threadTitle, type ChatSend, type ChatTurn } from "./chat-contract";
 import {
-  answeredAlready, historyTurns, keepPreviews, readChatImport, readThreadSummary, storedText,
+  answeredAlready, historyTurns, keepPreviews, ownMessages, readChatImport, readThreadSummary, storedText,
   type ChatReply, type ChatThreadSummary, type ChatThreadView, type StoredTurn,
 } from "./chat-storage";
 import { chatImportKey } from "./chat-import-key";
@@ -77,18 +77,21 @@ export async function deleteChatThread(userId: string, id: string) {
  */
 export async function chatThreadContext(userId: string, request: ChatSend): Promise<{ history: ChatTurn[]; replay: ChatReply | null }> {
   if (request.threadId === null) return { history: [], replay: null };
-  const row = await getDb().chatThread.findFirst({
+  const db = getDb();
+  const row = await db.chatThread.findFirst({
     where: { id: request.threadId, userId },
-    select: { ...SUMMARY, messages: { orderBy: { position: "desc" }, take: CHAT_LIMITS.history, select: MESSAGE } },
+    select: { ...SUMMARY, importKey: true, messages: { orderBy: { position: "desc" }, take: CHAT_LIMITS.history, select: { ...MESSAGE, createdAt: true } } },
   });
   const head = row ? summary(row) : null;
   if (!row || !head) throw notFound();
   const recent = [...row.messages].reverse();
+  // A thread moved from a browser: when its lines were written. Only messages saved after that are the chat's own.
+  const moved = row.importKey ? await db.chatMessage.findFirst({ where: { threadId: row.id }, orderBy: { position: "asc" }, select: { createdAt: true } }) : null;
   if (answeredAlready(recent, request.after, request.message)) {
     const turns = recent.slice(-2).flatMap(message => turn(message) ?? []);
     return { history: [], replay: { message: turns[1].content, provider: "DeepSeek", thread: { ...head, next: nextAfter(recent) }, turns, replayed: true } };
   }
-  return { history: historyTurns(recent), replay: null };
+  return { history: historyTurns(ownMessages(recent, moved?.createdAt ?? null)), replay: null };
 }
 
 /**
@@ -156,11 +159,12 @@ export async function importChatThread(userId: string, body: unknown): Promise<{
     return await db.$transaction(async tx => {
       const newest = await tx.chatThread.findMany({ where: { userId }, orderBy: [{ updatedAt: "desc" }, { id: "desc" }], skip: CHAT_STORE_LIMITS.threads - 1, take: 1, select: { updatedAt: true } });
       if (newest[0] && newest[0].updatedAt.getTime() >= thread.updatedAt) return { id: null, skipped: "full" as const };
-      const at = new Date(thread.updatedAt);
+      // Every moved line carries one time, so `ownMessages` can tell them from the answers the chat saves later.
+      const at = new Date(thread.updatedAt), movedAt = new Date();
       const row = await tx.chatThread.create({
         data: {
           userId, importKey, title: thread.title, subject: thread.subject, mode: thread.mode, language: thread.language, createdAt: at, updatedAt: at,
-          messages: { create: thread.turns.map((value, position) => messageData(position, value)) },
+          messages: { create: thread.turns.map((value, position) => ({ ...messageData(position, value), createdAt: movedAt })) },
         },
         select: { id: true },
       });

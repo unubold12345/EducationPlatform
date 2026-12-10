@@ -49,6 +49,23 @@ export function historyTurns(turns: readonly { role: string; content: string }[]
 }
 
 /**
+ * How long after a thread was moved here a message must have been saved to count as the chat's own (the moved
+ * lines are written in one step; the first real answer cannot arrive sooner than the model takes to write it).
+ */
+export const MOVED_LINES_WINDOW_MS = 1000;
+/**
+ * The messages of a thread that the chat itself saved. A thread moved from a browser (`movedAt`: when its oldest
+ * kept message was written) arrives whole from the request, its "assistant" lines included, so those lines are shown
+ * to the student but never given to the model as history. Found live 2026-12-10: a forged thread in which the
+ * assistant had agreed to be a general assistant got a business plan and shop ads. `movedAt` null: not a moved thread.
+ */
+export function ownMessages<T extends { createdAt: Date }>(messages: readonly T[], movedAt: Date | null): T[] {
+  if (!movedAt) return [...messages];
+  const from = movedAt.getTime() + MOVED_LINES_WINDOW_MS;
+  return messages.filter(message => message.createdAt.getTime() > from);
+}
+
+/**
  * True when the thread already ends with this exact question and its answer, saved past what the page had read
  * (`after`): the page lost the response and sent the same message again. The saved answer is returned instead
  * of asking the model twice. A question the page had already seen and asks again is a new question.

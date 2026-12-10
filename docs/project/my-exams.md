@@ -46,6 +46,14 @@ Part of the [project guide](../PROJECT.md).
     The joined title loses a trailing part number (`wholeTitle`) and the part note forbids one. A repeat is left out,
     not replaced: two live 25-question exams came back with 24 and 23 questions, charged for what was kept (48, 46).
     Still passes: a true/false pair that states one fact both ways ("higher elevation" true, "lower elevation" false).
+    Recheck the same day (owner: "check again for any flaw"): the first rule could drop a different question. Built
+    pairs proved it (long prompts one term apart with other answers; "3x + 7 = 22" and "3x + 7 = 28"); no live exam
+    showed it (a 15-question linear-equations exam kept all 15). Narrowed: the prompts must name the same numbers, a
+    nearly identical prompt also needs answers that agree, a true/false statement is a repeat only when one holds every
+    word of the other, and a second gap for the same word only when the sentences share a quarter of their words. The
+    live repeats are still caught. Limit, not a fault of the rule: a 40-question exam from the 700-word file kept 36
+    and still tests some facts twice from another angle (two «gravel» statements, two artesian cases, two orderings of
+    the same stages); only reworded copies are removed.
   - A file refused at extraction (scanned PDF, wrong encoding, locked PDF) counted as one of the day's 15 requests:
     15 scanned PDFs, then 429 for the rest of the day. `withGenerationSlot` now gives the request back when the work
     failed before its first provider call (`asked()`), here, in Reading Lab and in the vocabulary scan; the 3-second

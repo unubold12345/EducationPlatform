@@ -138,3 +138,12 @@ test("profile and plans live in the Workspace; the site header links to neither"
   assert.doesNotMatch(text("src/app/layout.tsx"), /href="\/plans"/);
   assert.match(text("src/app/subscribe/layout.tsx"), /<WorkspaceFrame>/, "plan purchase renders inside the Workspace");
 });
+
+test("the chat names the mental health line when a student writes of not wanting to live", () => {
+  for (const language of ["mn", "en"]) {
+    const [system] = chatMessages({ mode: "ask", subject: "general", language, message: "x", history: [] });
+    assert.match(system.content, /If the student writes that they do not want to live, want to hurt themselves or feel hopeless, answer that first, warmly and without a lecture/);
+    assert.match(system.content, /National Centre for Mental Health answers the free line 1800-2000 day and night\. State the number as a fact, not as something you heard\./);
+    assert.match(system.content, /Briefly decline requests that are unrelated to learning or are harmful, and steer back to studying\.\n/);
+  }
+});

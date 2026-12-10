@@ -913,10 +913,22 @@ test("a live reply's statements list and fifth pair are read, and parts do not r
   assert.equal(sameQuestion({ ...confined, kind: "match" }, { ...confinedAgain, kind: "match" }), false, "lists of items are compared by their exact prompt only");
   // Two gaps for the same word are one question; the same number can answer two facts.
   const gap = (prompt, word) => q(prompt, word, "blank");
-  assert.equal(sameQuestion(gap("Pressure in a confined aquifer can feed an _____ well.", "artesian"), gap("Wells in which water rises without pumping are called _____ wells.", "Artesian")), true);
+  assert.equal(sameQuestion(gap("Water that enters a confined aquifer at a higher elevation can create enough pressure for an _____ well, in which water rises without pumping.", "artesian"),
+    gap("Wells in which water rises above the top of a confined aquifer without pumping, and sometimes flows out at the surface, are called _____ wells.", "Artesian")), true);
+  assert.equal(sameQuestion(gap("The process by which rainwater soaks into the soil and moves downward is called _____.", "infiltration"), gap("Hydrologists suggest deliberately returning water to aquifers through _____ basins during wet years.", "infiltration")), false, "the same word in another fact");
   assert.equal(sameQuestion(gap("One glucose needs _____ molecules of carbon dioxide.", "6"), gap("Photosynthesis releases _____ molecules of oxygen.", "6")), false);
   assert.equal(sameQuestion(gap("The upper surface of the saturated zone is the _____.", "water table"), gap("Open space in a material is its _____.", "porosity")), false);
   assert.equal(sameQuestion(gap("Wells of this kind are called _____ wells.", "artesian"), q("Which wells flow without pumping?", "artesian")), false, "only two gaps");
+  // Recheck 2026-12-10: long prompts one term apart, and problems that differ only in their numbers, were dropped as repeats.
+  const long = term => `According to the passage, which of the following best describes what ${term} measures in a layer of rock or sediment?`;
+  assert.equal(sameQuestion(q(long("porosity"), "The share of the material that is open space"), q(long("permeability"), "How well the open spaces are connected")), false);
+  assert.equal(sameQuestion(q(long("porosity"), "The share of the material that is open space"), q(long("porosity") + " ", "The share of a material that is open space.")), true, "the same prompt with the same answer");
+  assert.equal(sameQuestion(q("Solve for x: 3x + 7 = 22. What is the value of x in this equation?", "5"), q("Solve for x: 3x + 7 = 28. What is the value of x in this equation?", "7")), false);
+  assert.equal(sameQuestion(q("What is the value of 2 + 3 × 4 in the usual order of operations?", "14"), q("What is the value of 2 × 3 + 4 × 2 in the usual order of operations?", "14")), false, "the same numbers in another problem");
+  assert.equal(sameQuestion(q("Өгөгдсөн материалын дагуу фотосинтезийн гэрлийн үе шат ургамлын эсийн аль хэсэгт явагддаг вэ?", "Тилакоидын мембранд"), q("Өгөгдсөн материалын дагуу фотосинтезийн харанхуйн үе шат ургамлын эсийн аль хэсэгт явагддаг вэ?", "Стромд")), false);
+  const stage = word => q(`In the ${word} stage of photosynthesis, the energy carrier ATP is produced in the thylakoid membranes of the chloroplast of a green plant cell.`, "True", "truefalse");
+  assert.equal(sameQuestion(stage("light"), stage("dark")), false, "one word swapped is another statement");
+  assert.equal(sameQuestion(stage("light"), q("According to the text, in the light stage of photosynthesis, the energy carrier ATP is produced in the thylakoid membranes of the chloroplast of a green plant cell.", "True", "truefalse")), true, "the same statement with a lead-in");
 
   // Joined: the second part's reworded copies are left out and the title loses its part number.
   const first = partExam("Groundwater: The Hidden Reservoir — Part 1", 1, 11), second = partExam("Groundwater — Part 2", 12, 10);

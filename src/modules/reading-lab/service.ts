@@ -16,7 +16,7 @@ import { readUploadedSource } from "@/modules/documents/upload";
 import {
   READING_LIMITS, READING_SAMPLE, READING_TOPIC_IDEAS, TOEFL_TOPIC_IDEAS, allQuestions, examRetryCount, isReadingExam, isReadingLanguage, nextQuestionStart, parseGeneratedQuestions,
   parseGeneratedReading, parseToeflQuestions, parseToeflReading, passageWords, promptKey, publicGroups, readReadingCount, readingCountRange, readingMessages,
-  readingQuestionMessages, toeflQuestionMessages, toeflReadingMessages, isEnglishScript,
+  readingQuestionMessages, toeflQuestionMessages, toeflReadingMessages, isEnglishText,
   type ChatMessage, type FullGroup, type ReadingExam, type ReadingLanguage,
 } from "./contracts";
 import { findReadingSample, freeReadingSample } from "./samples";
@@ -288,7 +288,7 @@ async function generatePractice(userId: string, source: Source, language: Readin
       const cleaned = cleanSourceText(extracted.text);
       if (cleaned.text.length < READING_LIMITS.minSourceChars) throw new ApiError(422, "Унших дасгал хийх хангалттай текст олдсонгүй. Илүү урт материал оруулна уу.");
       // Text that is not English is sent with the translation note from the first request.
-      ask = { text: cleaned.text, language, truncated: cleaned.truncated, count, ...(english && !isEnglishScript(cleaned.text) ? { translate: true } : {}) };
+      ask = { text: cleaned.text, language, truncated: cleaned.truncated, count, ...(english && !isEnglishText(cleaned.text) ? { translate: true } : {}) };
       info = {
         name: target.kind === "book" ? target.name : source.kind === "text" ? PASTED : source.name,
         kind: target.kind === "book" ? "book" : source.kind === "text" ? "pasted" : extracted.kind,
@@ -308,7 +308,7 @@ async function generatePractice(userId: string, source: Source, language: Readin
       const parsed = exam === "toefl" ? parseToeflReading(raw, { fallbackTitle: fallback, count, language }) : parseGeneratedReading(raw, { fallbackTitle: fallback, count });
       // A passage left in the material's language (page photos of a Mongolian book, say) is not a practice: the
       // retry asks again with the translation note.
-      if (parsed && english && !isEnglishScript(parsed.paragraphs.join(" "))) { foreign = true; ask = { ...ask, translate: true }; continue; }
+      if (parsed && english && !isEnglishText(parsed.paragraphs.join(" "))) { foreign = true; ask = { ...ask, translate: true }; continue; }
       practice = parsed;
     }
     if (!practice && foreign) throw new ApiError(422, "Материалыг англи хэл рүү хөрвүүлж чадсангүй. Reading Lab-ийн дасгал англи текстээс үүснэ: англи хэл дээрх материал оруулна уу.");

@@ -298,7 +298,7 @@ export function readingMessages(input: {
   text?: string; images?: readonly string[]; language: ReadingLanguage; truncated: boolean; count?: number;
   /** A practice with no material: the passage is written from the model's own knowledge of this topic. */
   topic?: string;
-  /** The material is known not to be English (`isEnglishScript`), or a first reply kept its language: say so again, last. */
+  /** The material is known not to be English (`isEnglishText`), or a first reply kept its language: say so again, last. */
   translate?: boolean;
 }): ChatMessage[] {
   const images = input.images ?? [];
@@ -335,8 +335,21 @@ export function latinShare(text: string) {
   const letters = text.match(/\p{L}/gu)?.length ?? 0;
   return letters ? (text.match(/\p{Script=Latin}/gu)?.length ?? 0) / letters : 1;
 }
-/** Whether a text can be an English passage. A word list with translations beside English prose still passes. */
+/** Whether a text is written in Latin letters. A word list with translations beside English prose still passes. */
 export const isEnglishScript = (text: string) => latinShare(text) >= 0.7;
+// Words that make up a fifth or more of English prose and almost none of German, French, Spanish or Mongolian written
+// in Latin letters. Words those languages share with English ("in", "a", "on", "or", "also", "was", "has") are left out.
+const ENGLISH_WORDS = new Set(["the", "of", "and", "to", "is", "that", "for", "it", "as", "with", "are", "by", "this", "be", "from", "at", "which", "have", "not", "but", "they", "their", "can", "were", "been", "these", "its", "than", "when", "there", "more", "into", "such", "because", "between"]);
+/** The share of a text's words that are common English function words (1 for a text of under 40 words: too short to tell). */
+export function englishWordShare(text: string) {
+  const words = text.toLowerCase().match(/[\p{L}']+/gu) ?? [];
+  return words.length < 40 ? 1 : words.filter(word => ENGLISH_WORDS.has(word)).length / words.length;
+}
+/**
+ * Whether a text reads as English: Latin letters, and English function words among them. Found 2026-12-10: the script
+ * test alone let a German file through, and it made a German "IELTS" practice.
+ */
+export const isEnglishText = (text: string) => isEnglishScript(text) && englishWordShare(text) >= 0.1;
 // Live 2026-12-10: the system rule "if the material is not in English, translate it" was ignored for a Mongolian
 // file, and the practice came back in Mongolian. Said again after the material, the model follows it.
 const TRANSLATE_NOTE = "\n\n[The material is not written in English. This is an English reading practice: translate the material faithfully into clear academic English first, then write everything from that translation. The title, every paragraph of the passage, every question, option, answer and evidence quote must be in English. Never leave any of them in the material's own language.]";

@@ -676,26 +676,34 @@ function wordOverlap(a: ReadonlySet<string>, b: ReadonlySet<string>) {
   return shared / (a.size + b.size - shared);
 }
 const ARRANGED_KINDS: readonly QuestionKind[] = ["match", "statements", "order"];
+/** The numbers a prompt names, in order: "3x + 7 = 22" and "3x + 7 = 28" are two problems, as are "2 + 3 × 4" and "2 × 3 + 4 × 2". */
+const numbersOf = (text: string) => (text.match(/\p{N}+(?:[.,]\p{N}+)*/gu) ?? []).join(" ");
+const within = (a: ReadonlySet<string>, b: ReadonlySet<string>) => { for (const word of a) if (!b.has(word)) return false; return true; };
 /**
  * Whether two questions ask the same thing in other words, as two parts of one exam do when the material is short
  * (live 2026-12-10: "What distinguishes a confined aquifer…" and "According to the material, what distinguishes a
- * confined aquifer…", with the same answer). Deliberately narrow: nearly the same prompt, or a similar prompt whose
- * correct options also say the same thing in a full phrase. Questions that differ in one term ("porosity" and
- * "permeability") or share a short answer ("6") are different questions. Two gap sentences whose missing word is the
- * same term ("artesian" twice) test that word twice; a number may be the answer to two different facts. Match,
- * statements and order questions are lists of items and are compared by their exact prompt only.
+ * confined aquifer…", with the same answer). Deliberately narrow, because a question dropped by mistake is worse than
+ * a repeat that stays: the prompts name the same numbers, and they are nearly the same with answers that agree, or
+ * similar with correct options that say the same thing in a full phrase. Questions that differ in one term ("what
+ * does porosity measure", "what does permeability measure": other answers) or share a short answer ("6") are
+ * different questions. A true/false statement is a repeat only when one statement holds every word of the other; one
+ * word swapped ("light stage", "dark stage") is another statement. Two gap sentences with the same missing word are a
+ * repeat when their sentences also share a quarter of their words (live: "artesian" twice, about one well; kept:
+ * "infiltration" as a process and in "infiltration basins"); a number may be the answer to two different facts.
+ * Match, statements and order questions are lists of items and are compared by their exact prompt only.
  */
 export function sameQuestion(a: FullQuestion, b: FullQuestion) {
   if (ARRANGED_KINDS.includes(kindOf(a)) || ARRANGED_KINDS.includes(kindOf(b))) return false;
-  if (kindOf(a) === "blank" && kindOf(b) === "blank") {
-    const word = promptKey(a.options[a.answer] ?? "");
-    if (word && word === promptKey(b.options[b.answer] ?? "") && !/^[-−+]?\d/.test(word)) return true;
-  }
-  const prompts = wordOverlap(wordsOf(a.prompt), wordsOf(b.prompt));
-  if (prompts >= 0.85) return true;
-  if (prompts < 0.6 || kindOf(a) === "truefalse" || kindOf(b) === "truefalse") return false;
-  const first = wordsOf(a.options[a.answer] ?? ""), second = wordsOf(b.options[b.answer] ?? "");
-  return first.size >= 4 && second.size >= 4 && wordOverlap(first, second) >= 0.5;
+  if (numbersOf(a.prompt) !== numbersOf(b.prompt)) return false;
+  const rightA = a.options[a.answer] ?? "", rightB = b.options[b.answer] ?? "";
+  const sameAnswer = Boolean(promptKey(rightA)) && promptKey(rightA) === promptKey(rightB);
+  const first = wordsOf(a.prompt), second = wordsOf(b.prompt), prompts = wordOverlap(first, second);
+  if (kindOf(a) === "blank" && kindOf(b) === "blank" && sameAnswer && prompts >= 0.25 && !/^[-−+]?\d/.test(promptKey(rightA))) return true;
+  if (kindOf(a) === "truefalse" || kindOf(b) === "truefalse") return prompts >= 0.85 && (within(first, second) || within(second, first));
+  if (prompts < 0.6) return false;
+  const answerA = wordsOf(rightA), answerB = wordsOf(rightB), answers = wordOverlap(answerA, answerB);
+  if (prompts >= 0.85) return sameAnswer || answers >= 0.5;
+  return answerA.size >= 4 && answerB.size >= 4 && answers >= 0.5;
 }
 /** An exam written in parts is named by its first part; a part number the writer put in that title is taken out. */
 const PART_MARK = /[\s\-–—:,(]+(?:part\s*(?:\d+|one|two|i{1,3})|(?:\d+|i{1,3})\s*-?\s*р?\s*хэсэг|хэсэг\s*(?:\d+|i{1,3})|нэгдүгээр\s+хэсэг)\)?\s*$/iu;

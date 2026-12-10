@@ -426,3 +426,9 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   the TOEFL format too; an English DOCX still comes back word for word.
 - A file refused before any AI call (scanned PDF, under 1,000 characters, wrong encoding) no longer uses one of the
   day's 15 requests ([detail](./my-exams.md)).
+- Recheck the same day (owner: "check again for any flaw"). Held live: a file half Mongolian and half English, a
+  Russian file, a topic typed in Mongolian (each an English passage, English questions) and the retry of a practice.
+  Found: a German file is Latin letters all through, passed the script test and made a German practice. `isEnglishText`
+  now also asks for English function words (`englishWordShare` at least 0.1; English texts here measure 0.24 to 0.36,
+  German, French, Spanish and Mongolian in Latin letters under 0.05). Live after it: the German file gave an English
+  passage, the Mongolian DOCX too, and the English DOCX is still word for word.

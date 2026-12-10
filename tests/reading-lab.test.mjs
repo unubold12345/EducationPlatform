@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import {
-  AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, YNNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, inPassage, isEnglishScript, latinShare, matchCount, nextQuestionStart, normaliseGap,
+  AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, YNNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, englishWordShare, inPassage, isEnglishScript, isEnglishText, latinShare, matchCount, nextQuestionStart, normaliseGap,
   parseGeneratedQuestions, parseGeneratedReading, passageWords, promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount, retryMinimum, statementLabels, toeflReadingMessages, wordCount,
 } from "../src/modules/reading-lab/contracts.ts";
 import { findReadingSample, lockedSample, readingSamples } from "../src/modules/reading-lab/samples.ts";
@@ -608,7 +608,21 @@ test("a practice from material in another language is an English passage, or not
 
   const service = text("src/modules/reading-lab/service.ts");
   assert.match(service, /const english = target\.kind === "library";/, "a book part keeps the model's own handling: books may be in any language");
-  assert.match(service, /\.\.\.\(english && !isEnglishScript\(cleaned\.text\) \? \{ translate: true \} : \{\}\)/, "text known not to be English is sent with the note the first time");
-  assert.match(service, /if \(parsed && english && !isEnglishScript\(parsed\.paragraphs\.join\(" "\)\)\) \{ foreign = true; ask = \{ \.\.\.ask, translate: true \}; continue; \}/, "a passage left in another language is asked for once more, never saved");
+  assert.match(service, /\.\.\.\(english && !isEnglishText\(cleaned\.text\) \? \{ translate: true \} : \{\}\)/, "text known not to be English is sent with the note the first time");
+  assert.match(service, /if \(parsed && english && !isEnglishText\(parsed\.paragraphs\.join\(" "\)\)\) \{ foreign = true; ask = \{ \.\.\.ask, translate: true \}; continue; \}/, "a passage left in another language is asked for once more, never saved");
+
+  // Recheck 2026-12-10: a German file is Latin letters all through, and made a German practice.
+  const longEnglish = "Most of the fresh water that people can actually use is not found in rivers or lakes. It lies underground, filling the tiny spaces between grains of sand and gravel and the cracks in solid rock. This water is called groundwater, and the layers of rock that hold enough of it to supply a well are known as aquifers.";
+  const others = {
+    german: "Grundwasser ist Wasser, das sich unter der Erdoberfläche befindet und die Poren zwischen Sand- und Kieskörnern sowie die Risse im Gestein füllt. Gesteinsschichten, die genug Wasser für einen Brunnen enthalten, nennt man Grundwasserleiter. Etwa die Hälfte der Weltbevölkerung bezieht ihr Trinkwasser aus dem Grundwasser, und in trockenen Gebieten ist es oft die einzige Quelle.",
+    french: "Les eaux souterraines sont des eaux qui se trouvent sous la surface de la terre et remplissent les pores entre les grains de sable et de gravier ainsi que les fissures des roches. Les couches de roche qui contiennent assez d'eau pour alimenter un puits sont appelées aquifères. Environ la moitié de la population mondiale tire son eau potable des eaux souterraines.",
+    spanish: "El agua subterránea es el agua que se encuentra bajo la superficie de la tierra y llena los poros entre los granos de arena y grava y las grietas de las rocas. Las capas de roca que contienen suficiente agua para abastecer un pozo se llaman acuíferos. Aproximadamente la mitad de la población mundial obtiene su agua potable de las aguas subterráneas.",
+    "Mongolian in Latin letters": "Gazriin dorh us ni gazriin gadarguugiin door orshij, els hairganii hoorondoh nuh sub bolon chuluulgiin an tsaviig duurgedeg us yum. Hudag tejeeh hemjeenii us aguulsan chuluulgiin davhargiig usnii uy davharga gej nerledeg. Delhiin hun amiin tal orchim huvi ni undnii usaa gazriin dorh usnaas avdag bogood huurai gazar oron nutagt ene ni gants eh uusver bolдог.".replace("дог", "dog"),
+  };
+  assert.ok(englishWordShare(longEnglish) > 0.2 && isEnglishText(longEnglish));
+  for (const [name, sample] of Object.entries(others)) { assert.ok(isEnglishScript(sample), name); assert.ok(englishWordShare(sample) < 0.05, `${name} ${englishWordShare(sample)}`); assert.equal(isEnglishText(sample), false, name); }
+  assert.equal(isEnglishText(mongolian), false);
+  assert.equal(englishWordShare("aquifer, groundwater, porosity"), 1, "too short to tell: left to the script test");
+  assert.equal(isEnglishText("aquifer уст давхарга"), false);
   assert.match(service, /if \(!practice && foreign\) throw new ApiError\(422, "Материалыг англи хэл рүү хөрвүүлж чадсангүй\./);
 });

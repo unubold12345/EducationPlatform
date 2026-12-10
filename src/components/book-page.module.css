@@ -233,4 +233,11 @@
   .hero { padding: 20px; }
   .heroRing { display: none; }
   .heroActions > * { flex: 1; padding: 0 12px; white-space: nowrap; }
+  /* A 22-question set left each jump bar 4px wide beside the counter: on a phone the bars take their own row and each
+     gets a taller touch area. */
+  .segments { order: 3; flex-basis: 100%; gap: 3px; }
+  .segments button { position: relative; }
+  .segments button::after { content: ""; position: absolute; inset: -10px -1px; }
 }
+/* iPhone and iPad Safari only (see globals.css): the 16px field rule must not shrink this larger answer box. */
+@supports (-webkit-touch-callout: none) { .numberField input { font-size: 20px !important; } }

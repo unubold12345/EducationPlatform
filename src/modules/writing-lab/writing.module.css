@@ -226,6 +226,8 @@
   .tasks button { flex: 1; padding: 8px 10px; }
   .tasks button small { display: none; }
   .spell > span { display: none; }
+  .paperBar { flex-wrap: wrap; }
+  .barTools { margin-left: auto; }
   .prompt { padding: 16px; }
   .promptTools { width: 100%; margin-left: 0; }
   .promptTools select { flex: 1; min-width: 0; }

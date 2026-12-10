@@ -262,6 +262,9 @@ with sync_playwright() as p:
         expect(sheet).to_have_count(0)
         # The menu's row opens the same inbox and closes the menu.
         phone_page.locator(".wsp-topbar button[aria-controls='wsp-side']").click()
+        # The open menu fits the phone screen: every row is in view and the menu does not scroll.
+        expect(phone_page.locator(".wsp-side .wsp-account-row")).to_be_in_viewport(ratio=1)
+        assert phone_page.evaluate("(side => side.scrollHeight <= side.clientHeight + 1)(document.querySelector('.wsp-side'))"), width
         phone_page.locator(".wsp-side .wsp-notify-row").click()
         expect(sheet).to_be_visible()
         expect(phone_page.locator(".wsp")).not_to_have_attribute("data-open", "")

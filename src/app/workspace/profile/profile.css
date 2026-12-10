@@ -34,7 +34,7 @@
 /* ---------- Plans and exam access ---------- */
 
 .profile-rows { display: grid; }
-.profile-page .profile-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; margin: 0; padding: 14px 0; border: 0; border-top: 1px solid var(--ws-line); border-radius: 0; background: none; }
+.profile-page .profile-row { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; margin: 0; padding: 14px 0; border: 0; border-top: 1px solid var(--ws-line); border-radius: 0; background: none; }
 .profile-page .profile-row:first-child { padding-top: 0; border-top: 0; }
 .profile-page .profile-row:last-child { padding-bottom: 0; }
 .profile-page .profile-row > div:first-child { flex: 1 1 200px; min-width: 0; }

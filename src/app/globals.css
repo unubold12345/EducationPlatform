@@ -726,3 +726,10 @@ h1,h2,h3{letter-spacing:-.02em;font-weight:600}
 /* ЭЕШ: a link to the full-size wide diagram, on phones only (figure.tsx). */
 .figure-zoom{display:none;margin-top:8px;font-size:13px}.figure-zoom a{color:var(--blue,#1d4ed8)}
 @media (max-width:700px){.figure-zoom{display:block}}
+/* iPhone and iPad Safari zoom the page when a field with text under 16px takes focus, and leave it zoomed. Only those
+   browsers match this test, so fields keep their designed size everywhere else. Fields that inherit a larger size keep it
+   (1em is the parent's size); the three larger boxes with a size of their own restate it in their own files, and :where()
+   keeps this rule weaker than those. */
+@supports (-webkit-touch-callout: none) {
+  :where(input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"], [type="color"], [type="button"], [type="submit"], [type="image"]), select, textarea) { font-size: max(16px, 1em) !important; }
+}

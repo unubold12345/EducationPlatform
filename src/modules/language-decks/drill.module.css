@@ -130,3 +130,5 @@
   .reviewList li span:nth-child(3) { grid-column: 1 / -1; grid-row: 2; }
   .answerBar > .primary, .answerBar > .secondary { flex: 1; }
 }
+/* iPhone and iPad Safari only (see globals.css): the 16px field rule must not shrink the typed answer. */
+@supports (-webkit-touch-callout: none) { .typeInput { font-size: 22px !important; } }

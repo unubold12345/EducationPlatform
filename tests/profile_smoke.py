@@ -79,6 +79,9 @@ with sync_playwright() as p:
     expect(page.locator('[data-stat="open"] strong')).to_have_text("1")
     expect(page.locator(".wsp-resume a")).to_have_attribute("href","/exams/attempts/"+attempt["id"])
     page.screenshot(path=str(ART / "dashboard-polished-dark.png"),full_page=True)
+    # A plan, so the profile has a plan row to measure on a narrow phone.
+    plan = context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"entrance"}).json()
+    assert context.request.post(BASE+"/api/subscriptions/orders/"+plan["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).ok
     for scheme in ["dark","light"]:
         page.emulate_media(color_scheme=scheme)
         for route in ["/workspace/profile","/workspace"]:
@@ -88,6 +91,13 @@ with sync_playwright() as p:
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),(route,scheme,width)
                 # The Workspace has its own account link: in the rail on desktop, in the top bar on phones.
                 expect(page.locator(".wsp-account" if width>960 else ".wsp-top-account")).to_be_visible()
+                if width <= 390 and route == "/workspace":
+                    # The composer's subject and language selects keep their text on a phone (they had shrunk to their arrows).
+                    assert page.evaluate("[...document.querySelectorAll('.wsp-composer-foot .wsp-select select')].every(s=>s.getBoundingClientRect().width>=80)"),(scheme,width)
+                if width == 320 and route == "/workspace/profile":
+                    # Plan rows stay compact under 380px (a column layout had made each one 200px tall).
+                    heights = page.evaluate("[...document.querySelectorAll('.subscription-row.profile-row')].map(r=>r.getBoundingClientRect().height)")
+                    assert heights and max(heights) < 150,(scheme,width,heights)
                 if width == 390:
                     page.screenshot(path=str(ART / (route.strip("/").replace("/","-")+"-"+scheme+"-mobile.png")),full_page=True)
     page.goto(BASE+"/workspace/profile")

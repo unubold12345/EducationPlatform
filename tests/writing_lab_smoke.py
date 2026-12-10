@@ -123,6 +123,11 @@ with sync_playwright() as p:
  coach.locator('[class*="coachBody"]').evaluate('b=>b.scrollTo(0,b.scrollHeight)');page.wait_for_timeout(300)
  expect(coach.get_by_role('button',name=re.compile('Бүгдийг засах'))).to_be_in_viewport()
  coach.locator('[class*="coachBody"]').evaluate('b=>b.scrollTo(0,0)')
+ # On a phone the spell switch and the timer sit under the Write / Marks tabs, inside the bar (the timer was cut off).
+ for width in (390,320):
+  page.set_viewport_size({'width':width,'height':844});page.wait_for_timeout(300)
+  bar=page.evaluate("()=>{const b=document.querySelector('[class*=paperBar]').getBoundingClientRect(),t=document.querySelector('[class*=paperBar] [class*=timer]').getBoundingClientRect();return {left:b.left,right:b.right,timerLeft:t.left,timerRight:t.right}}")
+  assert bar['timerRight']<=bar['right']+1 and bar['timerLeft']>=bar['left'],(width,bar)
  page.set_viewport_size({'width':1440,'height':1000});page.evaluate('window.scrollTo(0,0)');page.wait_for_timeout(300)
  y=page.evaluate('scrollY');marked.locator('mark').last.click();page.wait_for_timeout(700)
  assert page.evaluate('scrollY')==y,'clicking a mark must not scroll the page'

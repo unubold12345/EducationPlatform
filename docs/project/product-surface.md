@@ -106,6 +106,47 @@ Collection URLs cannot be purchased or started as exams. The library, collection
 (`/exams/attempts/*`), results and practice (`/exams/*/practice`) all render inside the Workspace shell
 (`src/app/exams/layout.tsx`); the exam clock stays below the Workspace toolbar on phones.
 
+## Phone-screen review (2026-12-10, Claude Code Fable 5.2; owner: "investigate every problem on mobile, then fix it")
+
+Scope: the website at 390 and 320 px with a touch-phone browser profile, on the 3001 build of `984e25d3`.
+
+- Swept: every page route as a guest (79 pages), with all seven plans (181), with no plan (127), the demo account with
+  history (12 result pages, the book reader, saved practices, chat threads), all 14 admin sections with user pages, and
+  one timed sitting of each exam (SAT, IELTS, TOEFL, JLPT, HSK, TOPIK, ЭЕШ maths and English). Each page was measured
+  for sideways scroll, content cut by a clipping box, fields under 16 px, small touch targets and text under 11 px;
+  about 70 were also read as screenshots. Walked: the menu drawer, a result with every section open, the AI tutor
+  panel, add-word form, word list, review card and quiz, checkout and a plan order.
+- Fixed (CSS only, each seen before and after on a build of the change):
+  1. Chat composer, 420 px and under: the subject and language selects shrank to their arrows (`workspace.css`).
+  2. Writing Lab (IELTS, TOEFL): the timer was cut off under about 480 px, the spelling switch too at 320 px; both now
+     sit under the Write / Marks tabs (`writing.module.css`).
+  3. Profile, 380 px and under: each plan row was 200 px tall (`profile.css`).
+  4. Programme page: the mock count pill was 7.5 px text at every width, now 11.5 px (`programs.css`).
+  5. Reading Lab with a saved practice: a long title made the page 548 px wide at 390 and 320 px. The row now fits, drops
+     its icon and arrow on a phone and gives the title two lines (`reading.module.css`).
+  6. Lesson quizzes (grammar, SAT sets, Desmos): with 22 questions each jump bar was 4 px wide; on a phone the bars take
+     their own row with a taller touch area (`book-page.module.css`).
+  7. iPhone and iPad Safari zoom the page when a field with text under 16 px takes focus. About 30 fields are smaller
+     (sign-in 14 px, composer 13 px, exam answer boxes 14 px, search 12.5 px). `globals.css` raises fields to 16 px for
+     those browsers only (`@supports (-webkit-touch-callout: none)`); three larger boxes restate their size
+     (`book-page`, `hangul`, `drill` modules; the rule sits in `:where()` so they win). **Not reproduced here** (no iPhone): the rule was tried by injecting it
+     into 71 pages in Chromium, where it broke no layout and shrank no field. Four 17 px fields become 16 px there.
+  8. Phone menu (owner: "sidebar on phone becoming scrollable", "contents and fonts can be smaller on phone"): the open
+     menu was 760 px tall with no plan and 960–990 px with plans, so it scrolled on every phone. Inside the 960 px block
+     of `workspace.css` its heights and fonts now scale with the screen's height (`--wsp-u`, one design pixel at 900 px,
+     fonts floored at 10.5–12.5 px), the two credit rows share a row, the plan card's heading hides under 800 px, and a
+     long list of recent chats scrolls inside its own list. Measured on a build at ten sizes from 390×900 to 320×540
+     with no plan, four plans (two and six chats) and seven plans: no scroll from 600 px tall up; at 540–568 px it fits
+     without a plan and scrolls 6–27 px with four or more. Desktop is unchanged (its rail still scrolls under about
+     990 px tall with four plans); a phone on its side still scrolls.
+- Pinned: `tests/notifications_smoke.py` (the open menu does not scroll at 390 and 320 × 800), `tests/profile_smoke.py` (composer selects at 390 and 320 px; a plan row at 320 px, the test account now buys a plan), `tests/writing_lab_smoke.py`
+  (timer inside the bar at 390 and 320 px).
+- Seen and left: text links about 20 px tall (footer, back links); admin tables scroll sideways inside their own box; a
+  cost chip shortens with an ellipsis at 320 px. Not checked: a real phone, Safari, landscape, sending an AI message or
+  a recording (provider calls), the Speaking sessions past their start screen.
+- Method note: a phone profile widens `innerWidth` to fit an overflowing page, so `scrollWidth <= innerWidth` passes on a
+  page that scrolls sideways. Compare with the width that was set, or check the full-page screenshot's width.
+
 ## Interface wording (2026-11-20)
 
 Mongolian interface text uses the polite, formal register. Instructions end in «-на уу / -нэ үү» (шалгана уу, авна уу,

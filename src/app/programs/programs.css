@@ -114,7 +114,7 @@
 .program-facts { position: relative; z-index: 1; min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 22px; background: color-mix(in srgb, var(--surface) 86%, transparent); box-shadow: var(--ring); backdrop-filter: blur(10px); }
 .program-facts-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; margin-bottom: 6px; }
 .program-facts-head .eyebrow { margin: 0; font-size: 11.5px; }
-.program-facts-head .status { max-width: 100%; padding: 3px 6px; font-size: 7.5px; line-height: 1.4; white-space: normal; }
+.program-facts-head .status { max-width: 100%; padding: 3px 6px; font-size: 11.5px; line-height: 1.4; white-space: normal; }
 .program-facts dl { margin: 6px 0 16px; }
 .program-facts dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .program-facts dl > div:last-child { border-bottom: 0; }

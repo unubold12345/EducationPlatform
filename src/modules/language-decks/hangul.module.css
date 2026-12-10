@@ -47,3 +47,5 @@
   .finalRow .words { grid-column: 1 / -1; }
   .triplets > div { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+/* iPhone and iPad Safari only (see globals.css): the 16px field rule must not shrink this larger box. */
+@supports (-webkit-touch-callout: none) { .try input { font-size: 18px !important; } }

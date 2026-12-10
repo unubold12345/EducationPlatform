@@ -187,7 +187,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "For example-ийн араас бүрэн өгүүлбэр, such as-ийн араас нэр үг ирнэ.", bad: "Many cities have parks. For example Ulaanbaatar.", good: "Many cities have large parks. For example, Ulaanbaatar has the National Park." },
       { rule: "Догол мөр бүрт шилжилтийн үгийг хэтрүүлэхгүй: 2–3 нь хангалттай.", good: "Firstly, … In addition, … As a result, …" },
     ],
-    tip: "IELTS Task 2-ийн Coherence and Cohesion шалгуурт шилжилтийн үгийг зөв утгаар, хэтрүүлэлгүй хэрэглэх нь чухал: Moreover ба However-ийг сольж хэрэглэх нь утгын алдаа. TOEFL-д хоосон зайны өмнөх ба араах өгүүлбэрийн утгын харьцааг эхлээд тодорхойлно уу.",
+    tip: "IELTS Task 2-ийн Coherence and Cohesion шалгуурт шилжилтийн үгийг зөв утгаар, хэтрүүлэлгүй хэрэглэх нь чухал: Moreover ба However-ийг сольж хэрэглэх нь утгын алдаа. TOEFL-д хоосон зайны өмнөх ба дараах өгүүлбэрийн утгын харьцааг эхлээд тодорхойлно уу.",
     // Reused unchanged from the old exam books: ielts/linking n3, toefl/linking l1, eesh/linking t5, toefl/linking l4, toefl/linking l5.
     items: [
       { id: "n3", kind: "choice", prompt: CHOOSE, passage: "Some people prefer to live in the city centre. ___, others choose quiet suburbs.",

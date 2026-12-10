@@ -94,12 +94,12 @@ export const CONTENT: TopicContent[] = [
     forms: { head: ["Function", "Neutral", "More polite"], rows: [
       ["Asking for permission", "Can I use your phone?", "Could I / May I use your phone?"],
       ["Requests", "Can you help me?", "Could you help me? / Would you mind helping me?"],
-      ["Offers", "Shall I open the window?", "Would you like me to open the window?"],
+      ["Offers", "Shall I help you with that?", "Would you like me to help you with that?"],
       ["Answers", "Yes, you can. / Sorry, you can't.", "Of course. / I'm afraid not."],
     ] },
     points: [
       { rule: "Can/Could/May + өгүүлэгдэхүүн + to-гүй үндсэн хэлбэр. could ба may нь can-аас эелдэг сонсогдоно.", bad: "Could I to borrow your pen?", good: "Could I borrow your pen?" },
-      { rule: "Would you mind-ийн араас -ing орно. “No, not at all.” гэж хариулвал “огт зүгээр, зөвшөөрч байна” гэсэн утгатай.", bad: "Would you mind to close the door?", good: "Would you mind closing the door? — No, not at all." },
+      { rule: "Would you mind-ийн араас -ing орно. “No, not at all.” гэж хариулвал “огт зүгээр, зөвшөөрч байна” гэсэн утгатай.", bad: "Would you mind to wait a moment?", good: "Would you mind waiting a moment? — No, not at all." },
       { rule: "Shall I…? — өөрөө хийж өгөхийг санал болгох; Shall we…? — хамт хийхийг санал болгох.", good: "Shall I carry your bag? / Shall we meet at the State Department Store?" },
       { rule: "Зөвшөөрөхдөө “Yes, of course.”, “Sure.”; татгалзахдаа “Sorry, you can't.”, “I'm afraid not.” гэнэ.", good: "A: Can I park here? B: Sorry, you can't. It's for buses only." },
       { rule: "Would you like + to-инфинитив — урилга; Would you like me to…? — хийж өгөхийг санал болгох.", good: "Would you like to join us for dinner? / Would you like me to call a taxi?" },

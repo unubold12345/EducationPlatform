@@ -17,7 +17,7 @@ export const CONTENT: TopicContent[] = [
       ["She has left.", "Has she left?"],
     ] },
     points: [
-      { rule: "be ба модаль үйл үгтэй өгүүлбэрт тэр үйл үгийг өгүүлэгдэхүүний өмнө гаргана; do нэмэхгүй.", bad: "Do you are hungry?", good: "Are you hungry? / Can you ride a horse?" },
+      { rule: "be ба модаль үйл үгтэй өгүүлбэрт тэр үйл үгийг өгүүлэгдэхүүний өмнө гаргана; do нэмэхгүй.", bad: "Do you are tired?", good: "Are you tired? / Can you ride a horse?" },
       { rule: "Бусад үйл үгтэй бол Do/Does/Did нэмж, гол үйл үгийг үндсэн хэлбэрээр үлдээнэ.", bad: "Does she likes airag?", good: "Does she like airag?" },
       { rule: "Дараалал: туслах үйл үг + өгүүлэгдэхүүн + гол үйл үг + бусад хэсэг.", bad: "Have finished you the reading?", good: "Have you finished the reading?" },
       { rule: "Богино хариултад асуултын туслах үйл үгийг давтана.", good: "A: Did you watch the match? B: Yes, I did." },

@@ -266,7 +266,7 @@ export const CONTENT: TopicContent[] = [
     summary: "so + тэмдэг нэр ба such (a) + тэмдэг нэр + нэр үг “маш … тул” гэсэн үр дүн заана; too нь “хэтэрхий” (сөрөг утга), enough нь “хангалттай” — тэмдэг нэрийн араас, нэр үгийн өмнө орно.",
     forms: { head: ["Бүтэц", "Жишээ"], rows: [
       ["so + тэмдэг нэр / дайвар үг (+ that)", "It was so cold that the river froze."],
-      ["such (a/an) + тэмдэг нэр + нэр үг", "It was such a cold day that the school closed."],
+      ["such (a/an) + тэмдэг нэр + нэр үг", "It was such a boring lecture that half the class left."],
       ["so many / so much + нэр үг", "There were so many people at Naadam."],
       ["too + тэмдэг нэр (+ for sb) + to-инфинитив", "The tea is too hot to drink."],
       ["тэмдэг нэр + enough + to-инфинитив", "He is old enough to drive."],

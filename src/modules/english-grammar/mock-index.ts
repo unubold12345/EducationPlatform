@@ -37,7 +37,7 @@ function index() {
       const question = authored.get(id);
       if (!question) continue;
       const topic = grammarTopicOf({
-        source: exam, domain: question.domain, prompt: question.prompt, passage: question.passage, options: question.options, answers: question.answers,
+        id, source: exam, domain: question.domain, prompt: question.prompt, passage: question.passage, options: question.options, answers: question.answers,
         answerDisplay: question.answerDisplay, explanation: question.explanation, groupInstructions: question.groupId ? groups.get(question.groupId)?.instructions : undefined,
         build: Boolean(question.toefl?.build), gap: Boolean(question.toefl?.gap),
       });

@@ -81,6 +81,45 @@ test("the mocks' questions are tagged by their own text: ЭЕШ, SAT and TOEFL s
     options: ["coast; it", "coast, it", "coast it", "coast, and, it"], answers: ["coast; it"], answerDisplay: "coast; it",
     explanation: "Two independent clauses need a semicolon or a period; a comma alone creates a comma splice." }));
   assert.ok(sat && known.has(sat), String(sat));
+  // A rule reads the answer and the prompt before the explanation: explanations name the wrong choices' grammar too
+  // (all 1,072 indexed questions were read by topic on 2026-12-10; 60 had sat under the wrong one).
+  const G = "Дүрэм, хэл зүй";
+  const filed = [
+    ["conditional-zero-first", { domain: G, prompt: "If you ___ the bus, you ___ late for school.", answerDisplay: "miss / will be", explanation: "Ирээдүйд бодитоор тохиолдож болох тул 1-р төрлийн нөхцөлт өгүүлбэр: “miss / will be”; “would be” нь бодит бус нөхцөлд (2-р төрөл) ордог." }],
+    ["conditional-second", { domain: G, prompt: "If I ___ enough money, I ___ a bigger flat.", answerDisplay: "had / would rent", explanation: "Одоогийн бодит бус нөхцөл тул 2-р төрөл; 1-р төрлийн “have / will rent” бодит нөхцөлд ордог." }],
+    ["contrast", { domain: G, prompt: "___ she is only twelve, she cooks like a professional.", answerDisplay: "Although", explanation: "Бүтэн өгүүлбэрийг эсрэгцүүлэн холбох тул “Although”; “Unless” нь нөхцөл заадаг." }],
+    ["purpose", { domain: G, prompt: "I wrote the address down ___ I wouldn't forget it.", answerDisplay: "so that", explanation: "Зорилго заасан “so that”; “unless” нөхцөл заадаг." }],
+    ["cause-result", { domain: G, prompt: "It was raining, ___ we took an umbrella.", answerDisplay: "so", explanation: "Бороо орсон нь шалтгаан, шүхэр авсан нь үр дагавар тул “so” орно." }],
+    ["future-continuous-perfect", { domain: G, prompt: "Sorry, I ___ it for my online class then.", answerDisplay: "will be using", explanation: "Тэр үед ашиглаж байх тул ирээдүйн үргэлжилсэн цаг “will be using”; “will be used” нь үйлдэгдэх хэв." }],
+    ["past-perfect", { domain: G, prompt: "By the time the guests ___, we ___ all the decorations.", answerDisplay: "arrived / had put up", explanation: "Өмнөх үйлд өнгөрсөн төгссөн цаг ордог; “put up” нь энд өлгөх гэсэн хэлц үйл үг." }],
+    ["present-simple", { domain: G, prompt: "Every evening my mother ___ dinner while my father ___ the news.", answerDisplay: "cooks / reads", explanation: "Давтагддаг зуршил тул одоо энгийн цаг; үргэлжилж буй цаг яг одоо болж байгаа үйлд ордог." }],
+    ["prepositions-time", { domain: G, prompt: "We arrived home late ___ night.", answerDisplay: "at", explanation: "“night” гэдэг үгтэй “at” угтвар үг тогтвортой хэрэглэгддэг." }],
+    ["dependent-prepositions", { domain: G, prompt: "Our success depends ___ the support of our fans.", answerDisplay: "on", explanation: "“depend” үйл үг “on” угтвар үгтэй хэвшдэг; бидний амжилт гэсэн утгатай." }],
+    ["prepositions-other", { domain: G, prompt: "It's faster to go there ___ foot than by bus.", answerDisplay: "on", explanation: "Явганаар явахыг “on foot” гэж илэрхийлдэг тогтсон хэллэг." }],
+    ["time-clauses", { domain: G, prompt: "Please wait here ___ I come back with the keys.", answerDisplay: "until", explanation: "“until” нь нэг үйл нөгөө үйл болох хүртэл үргэлжлэхийг заадаг." }],
+    ["modals-obligation", { domain: G, prompt: "You ___ wear a uniform at our school. It's a rule.", answerDisplay: "must", explanation: "Заавал биелүүлэх үүргийг заадаг тул модаль үйл үг “must”; “can”, “might” нь зөвшөөрөл, боломжийг илэрхийлнэ." }],
+    ["modals-past", { domain: G, prompt: "You ___ have told me earlier! Now it's too late.", answerDisplay: "should", explanation: "Хийх ёстой байсан ч хийгээгүй үйлийг зэмлэхдээ “should have”; “must have” бол таамаглал." }],
+    ["superlatives", { domain: G, prompt: "This is the ___ film I have ever seen.", answerDisplay: "most interesting", explanation: "The ... I have ever seen — оргил зэрэг. Урт тэмдэг нэрт the most нэмнэ." }],
+    ["comparatives", { domain: G, prompt: "Bataa is ___ at drawing than his brother.", answerDisplay: "much better", explanation: "“than” байгаа тул харьцуулах зэрэг; “the best” нь хамгийн дээд зэрэг." }],
+    ["relative-non-defining", { domain: G, prompt: "The hotel has two pools, one of ___ is on the roof.", answerDisplay: "which", explanation: "“one of” гэсэн угтвар үгийн дараа харьцангуй төлөөний үг “which” орно." }],
+    ["reported-questions", { domain: G, prompt: "\"Have you finished your homework?\" Mum asked me. Mum asked me ___.", answerDisplay: "if I had finished my homework", explanation: "Тийм/үгүй асуултыг “if”-ээр холбож, цагийг ухраана." }],
+    ["short-answers", { domain: G, groupInstructions: "Read the short conversation and choose the appropriate response. There are two extra.", answerDisplay: "Not yet.", explanation: "“Have you unpacked your bags?” гэсэн асуултад “Not yet.” гэж хариулна." }],
+    ["word-formation", { id: "eesh-english-2023-e4-q16", domain: G, prompt: "The judges [A were] [B impressed] by [C the] young chef's [D creative] [E cook].", answerDisplay: "cook", explanation: "Эзэмшлийн дараа нэр үг “cooking” байх ёстой." }],
+    ["possessive-nouns", { source: "sat", domain: "Standard English Conventions", answers: ["birds'"], explanation: "The eggs belong to forty birds, so the plural possessive 'birds'' is correct; 'birds, whose' leaves the clause without a verb." }],
+    ["semicolons-colons", { source: "sat", domain: "Standard English Conventions", answers: ["ingredients:"], explanation: "A colon introduces a list after a complete clause. A semicolon must join two independent clauses, and 'ingredients, they are' is a comma splice." }],
+    ["commas", { source: "sat", domain: "Standard English Conventions", answers: ["—"], explanation: "A phrase opened with a dash must be closed with a dash." }],
+    ["relative-whose-where", { source: "sat", domain: "Standard English Conventions", answers: ["whose"], explanation: "'Whose' marks possession: the wheel's teeth." }],
+    ["wish-if-only", { source: "toefl", build: true, answerDisplay: "Thank you, but I wish I had practiced it more.", explanation: "Grammar focus: perfect. Thank you, but I wish I had practiced it more." }],
+    ["modals-permission", { source: "toefl", build: true, answerDisplay: "Could you mail this letter for me?", explanation: "Grammar focus: modal. Could you mail this letter for me?" }],
+    ["modals-past", { source: "toefl", build: true, answerDisplay: "You should have left the house earlier.", explanation: "Grammar focus: modal. You should have left the house earlier." }],
+    ["verb-object-infinitive", { source: "toefl", build: true, answerDisplay: "Would you like me to take a few?", explanation: "Grammar focus: infinitive. Would you like me to take a few?" }],
+    ["gerund-infinitive", { source: "toefl", build: true, answerDisplay: "I wanted to get a seat near the front.", explanation: "Grammar focus: infinitive. I wanted to get a seat near the front." }],
+    ["unless-provided", { source: "toefl", build: true, answerDisplay: "You will not get a place unless somebody drops out.", explanation: "Grammar focus: conditional. You will not get a place unless somebody drops out." }],
+    ["passive-tenses", { source: "toefl", build: true, answerDisplay: "No, the grades have not been posted yet.", explanation: "Grammar focus: passive. No, the grades have not been posted yet." }],
+    ["relative-whose-where", { source: "toefl", gap: true, answerDisplay: "whose", explanation: "The complete word is \"whose\"." }],
+  ];
+  for (const [topic, fields] of filed) assert.equal(grammarTopicOf(q(fields)), topic, fields.prompt ?? fields.answerDisplay ?? String(fields.answers));
+  for (const [topic] of filed) assert.ok(known.has(topic), topic);
   // Not grammar: a vocabulary question stays untagged.
   assert.equal(grammarTopicOf(q({ domain: "Үгийн сан", prompt: "Choose the synonym of 'huge'.", options: ["tiny", "enormous", "quiet", "late", "early"], answers: ["enormous"], answerDisplay: "enormous", explanation: "huge = маш том." })), null);
 });

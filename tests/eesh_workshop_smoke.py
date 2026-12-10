@@ -102,7 +102,7 @@ with sync_playwright() as p:
  expect(gp.get_by_role('link',name='Англи хэл · ЭЕШ',exact=True)).to_have_attribute('href','/labs/eesh/english')
  tree=gp.get_by_role('navigation',name='Дүрмийн сэдвүүд')
  # Only the ЭЕШ topics, with no switch to another exam's grammar (owner 2026-12-04: "separate them").
- expect(tree.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(tree.locator('a')).to_have_count(67)
+ expect(tree.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(tree.locator('a')).to_have_count(65)
  expect(tree.locator('a').first).to_have_attribute('href',re.compile(r'^/labs/eesh/english/grammar\?topic='))
  expect(gp.get_by_role('tab',name=re.compile('^Mock-ийн асуулт'))).to_be_visible()
  for path in ['/labs/eesh/math/tools','/labs/eesh/math/grammar','/labs/eesh/english/part2','/labs/eesh/english/figures','/labs/eesh/english/formulas','/labs/eesh/math/reading','/labs/eesh/history/part2']:assert gp.goto(BASE+path).status==404,path
@@ -167,7 +167,7 @@ with sync_playwright() as p:
  gq=plan.new_page();LOCK='Дүрмийн тайлбар, жишээ, дасгал нь англи хэлний багцад багтана'
  gq.goto(BASE+'/labs/eesh/english/grammar?topic=present-perfect');expect(gq.get_by_role('heading',level=2,name='Present perfect',exact=False).or_(gq.locator('h2').first)).to_be_visible()
  assert gq.get_by_text(LOCK,exact=False).count()==0,'the ЭЕШ plan opens an ЭЕШ topic on the ЭЕШ page'
- gtree=gq.get_by_role('navigation',name='Дүрмийн сэдвүүд');expect(gtree.locator('a')).to_have_count(67);expect(gtree.get_by_text('түгжээтэй')).to_have_count(0)
+ gtree=gq.get_by_role('navigation',name='Дүрмийн сэдвүүд');expect(gtree.locator('a')).to_have_count(65);expect(gtree.get_by_text('түгжээтэй')).to_have_count(0)
  gq.goto(BASE+'/labs/eesh/english/grammar?topic=stative-verbs');expect(gtree.locator('a[href$="topic=stative-verbs"]')).to_have_count(0);assert gq.get_by_text(LOCK,exact=False).count()==0
  gq.goto(BASE+'/labs/grammar?exam=ielts');expect(gq.get_by_role('group',name='Шалгалтаар шүүх')).to_have_count(0);expect(gq.get_by_role('tab',name=re.compile('^Mock-ийн асуулт'))).to_have_count(0)
  for other in ['/labs/grammar?exam=ielts&topic=present-perfect','/labs/grammar?exam=toefl&topic=present-perfect','/labs/grammar?topic=present-perfect','/labs/sat-grammar?topic=sentence-boundaries']:

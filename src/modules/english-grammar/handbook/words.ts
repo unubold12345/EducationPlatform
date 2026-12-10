@@ -23,11 +23,11 @@ export const CONTENT: TopicContent[] = [
       { rule: "at — цагийн яг мөч болон at night, at noon.", bad: "The lesson starts in 9 o'clock.", good: "The lesson starts at 9 o'clock." },
       { rule: "on — гараг, огноо, тодорхой өдрийн өглөө, орой.", bad: "We have a test in Monday.", good: "We have a test on Monday. / on the evening of 31 December" },
       { rule: "in — сар, жил, улирал, зуун, өдрийн хэсэг.", good: "in March, in 2020, in winter, in the morning" },
-      { rule: "for — хугацааны урт; since — эхэлсэн цэг (ихэвчлэн одоо төгс цагтай).", bad: "I have lived here since five years.", good: "I have lived here for five years. / … since 2020." },
+      { rule: "for — хугацааны урт; since — эхэлсэн цэг (ихэвчлэн одоо төгссөн цагтай).", bad: "I have lived here since five years.", good: "I have lived here for five years. / … since 2020." },
       { rule: "next, last, this, every, tomorrow, yesterday-ийн өмнө угтвар үг тавихгүй.", bad: "We met on last Friday.", good: "We met last Friday." },
       { rule: "by — хамгийн оройтох хугацаа; until — тэр хүртэл үргэлжилнэ.", good: "Please finish it by Friday. The shop is closed until Friday." },
     ],
-    tip: "ЭЕШ-ийн угтвар үгийн даалгаварт “the evening of 1 June” шиг тодорхой өдөртэй хэллэг in биш on авдаг тул хоосон зайны араах хэллэгийг бүтнээр нь уншина уу. IELTS Task 1-д ч “in 2010”, “from 2010 to 2020”, “by 2030” зөв хэрэглэх нь чухал.",
+    tip: "ЭЕШ-ийн угтвар үгийн даалгаварт “the evening of 1 June” шиг тодорхой өдөртэй хэллэг in биш on авдаг тул хоосон зайны дараах хэллэгийг бүтнээр нь уншина уу. IELTS Task 1-д ч “in 2010”, “from 2010 to 2020”, “by 2030” зөв хэрэглэх нь чухал.",
     // Reused unchanged from the old exam books: eesh/prepositions t1, eesh/prepositions t5.
     items: [
       { id: "pt1", kind: "choice", prompt: CHOOSE, passage: "My birthday is ___ March.",
@@ -38,7 +38,7 @@ export const CONTENT: TopicContent[] = [
         why: "“the morning” ганцаараа бол “in the morning” боловч тодорхой өдрийн өглөө (“the morning of 11 July”) бол огноотой адил “on” угтвар үг авна." },
       { id: "pt2", kind: "choice", prompt: CHOOSE, passage: "We have lived in Darkhan ___ 2018.",
         options: ["for", "from", "in", "since"], answer: 3,
-        why: "Одоо төгс цагтай өгүүлбэрт эхэлсэн цэгийг (“2018”) “since” заана; “for” хугацааны уртад (for six years), “from” нь to/until-тай хос болдог, “in 2018” одоо төгс цагтай таарахгүй." },
+        why: "Одоо төгс цагтай өгүүлбэрт эхэлсэн цэгийг (“2018”) “since” заана; “for” хугацааны уртад (for six years), “from” нь to/until-тай хос болдог, “in 2018” одоо төгссөн цагтай таарахгүй." },
       { id: "t5", kind: "choice", prompt: EESH, passage: "The museum is open ___ 10 a.m. to 5 p.m. every day except Monday.",
         options: ["since", "from", "between", "at", "during"], answer: 1,
         why: "Хугацааны эхлэл, төгсгөлийг “from … to …” гэж заадаг тул “from” орно; “between” нь “and”-тай (“between 10 and 5”) хэрэглэгддэг." },
@@ -160,7 +160,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "Үйл үгийн дагавар: -ize/-ise, -en, -ify.", good: "modern → modernize, wide → widen, simple → simplify" },
       { rule: "Хоосон зайн байрлалаар хэлбэрийг тодорхойлно: артикль, тэмдэг нэрийн араас нэр үг; нэр үгийн өмнө тэмдэг нэр; үйл үгийн хажууд дайвар үг; өгүүлэгдэхүүний араас үйл үг.", good: "a successful plan, the production of milk, answered correctly, the road widens" },
     ],
-    tip: "TOEFL-ийн Complete the Words даалгаварт үгийн эхлэл өгөгдсөн тул хоосон зайны өмнөх, араах үгийг хараад нэр, тэмдэг нэр, дайвар, үйл үгийн аль нь хэрэгтэйг эхлээд тодорхойлно уу; ЭЕШ-ийн үг бүтээх даалгаварт ч энэ арга тусална.",
+    tip: "TOEFL-ийн Complete the Words даалгаварт үгийн эхлэл өгөгдсөн тул хоосон зайны өмнөх, дараах үгийг хараад нэр, тэмдэг нэр, дайвар, үйл үгийн аль нь хэрэгтэйг эхлээд тодорхойлно уу; ЭЕШ-ийн үг бүтээх даалгаварт ч энэ арга тусална.",
     // Reused unchanged from the old exam books: toefl/word-forms w1, toefl/word-forms w2, toefl/word-forms w3, toefl/word-forms w4, toefl/word-forms w5.
     items: [
       { id: "w1", kind: "choice", prompt: WORD, passage: "Plants take in several nutr___ from the soil, including nitrogen and potassium.",
@@ -202,7 +202,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "-able, -ible = боломжтой гэсэн утга.", good: "The water from this spring is drinkable." },
       { rule: "Хүн, мэргэжил заах дагавар: -er (teacher), -or (actor), -ist (violinist, scientist), -ian (musician, librarian).", bad: "She is a famous violiner.", good: "She is a famous violinist." },
     ],
-    tip: "ЭЕШ ба TOEFL-д угтвар үгийн буруу хувилбарууд (unpossible, inlegal) жинхэнэ үг шиг харагддаг. im- нь p, m-ийн өмнө, il- нь l-ийн өмнө, ir- нь r-ийн өмнө ордгийг санаж, утгыг нь өгүүлбэртэй тулгана уу.",
+    tip: "ЭЕШ ба TOEFL-д угтварын буруу хувилбарууд (unpossible, inlegal) жинхэнэ үг шиг харагддаг. im- нь p, m-ийн өмнө, il- нь l-ийн өмнө, ir- нь r-ийн өмнө ордгийг санаж, утгыг нь өгүүлбэртэй тулгана уу.",
     items: [
       { id: "ps1", kind: "choice", prompt: CHOOSE, passage: "It is ___ to cross the Gobi on foot in one day.",
         options: ["unpossible", "impossible", "inpossible", "dispossible"], answer: 1,

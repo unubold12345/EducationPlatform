@@ -18,7 +18,7 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "Сөрөг, хязгаарлах дайвар үг өгүүлбэрийн эхэнд ирвэл туслах үйл үг өгүүлэгдэхүүний өмнө орно.", bad: "Rarely we have seen such a cold winter.", good: "Rarely have we seen such a cold winter." },
       { rule: "Туслах үйл үг байхгүй бол do, does, did нэмж, үндсэн үйл үгийг үндсэн хэлбэрт нь үлдээнэ.", bad: "Not only it saves money, but it also reduces pollution.", good: "Not only does it save money, but it also reduces pollution." },
-      { rule: "No sooner … than, Hardly/Scarcely … when хос ихэвчлэн өнгөрсөн төгс цагтай хэрэглэгдэнэ.", bad: "No sooner had we arrived when it started to rain.", good: "No sooner had we arrived than it started to rain." },
+      { rule: "No sooner … than, Hardly/Scarcely … when хос ихэвчлэн өнгөрсөн төгссөн цагтай хэрэглэгдэнэ.", bad: "No sooner had we arrived when it started to rain.", good: "No sooner had we arrived than it started to rain." },
       { rule: "Only after, Only when, Not until-д урвуу дараалал хоёр дахь (гол) өгүүлбэрт орно.", bad: "Only when did the snow melt we saw the road.", good: "Only when the snow melted did we see the road." },
       { rule: "if-гүй нөхцөл: Had, Should, Were өгүүлбэрийн эхэнд ирж if-ийг орлоно.", bad: "If had I known, I would have called you.", good: "Had I known, I would have called you." },
     ],
@@ -115,8 +115,8 @@ export const CONTENT: TopicContent[] = [
         options: ["replaced", "to replace", "will replace", "have replaced"], answer: 0,
         why: "“It's (high) time + өгүүлэгдэхүүн”-ий араас өнгөрсөн цаг ирж, одоо хийх ёстой зүйлийг илэрхийлнэ: “we replaced”; “to replace” нь “It's time to replace” бүтцэд л орно, “will replace”, “have replaced” энэ хэллэгт хэрэглэгдэхгүй." },
       { id: "sj3", kind: "choice", prompt: CHOOSE, passage: "I'd rather you ___ my laptop without asking.",
-        options: ["don't use", "didn't use", "not use", "won't use"], answer: 1,
-        why: "“would rather + өөр хүн”-ий араас өнгөрсөн цаг ирж, одоо эсвэл ирээдүйн хүслийг илэрхийлнэ: “I'd rather you didn't use …”; “don't use”, “won't use” цаг буруу, “not use”-д туслах үйл үг дутуу." },
+        options: ["don't use", "didn't use", "not using", "won't use"], answer: 1,
+        why: "“would rather + өөр хүн”-ий араас өнгөрсөн цаг ирж, одоо эсвэл ирээдүйн хүслийг илэрхийлнэ: “I'd rather you didn't use …”; “don't use”, “won't use” цаг буруу, “not using” нь өгүүлэхүүн болж чадахгүй." },
       { id: "sj4", kind: "choice", prompt: CHOOSE, passage: "If I ___ you, I would apply for the scholarship.",
         options: ["am", "be", "were", "would be"], answer: 2,
         why: "Бодит бус зөвлөгөөний “If I were you” хэллэгт бүх биед “were” хэрэглэнэ; “am” бодит нөхцөлд, “be” энэ бүтцэд орохгүй, “would be” нь if-тэй хэсэгт биш гол өгүүлбэрт ордог." },
@@ -125,7 +125,7 @@ export const CONTENT: TopicContent[] = [
         why: "“It is essential that”-ийн араас үйл үгийн үндсэн хэлбэр ирнэ: “every student read” (-s-гүй); “to read”, “reading” үйл үг болж чадахгүй, “be read” үйлдэгдэх хэв тул сурагч уншдаг утгад таарахгүй." },
       { id: "sj6", kind: "choice", prompt: CHOOSE, passage: "He talks about Paris as if he ___ there many times, but he has never left Mongolia.",
         options: ["will go", "would go", "is going", "had been"], answer: 3,
-        why: "Өгүүлбэрийн төгсгөл энэ нь бодит биш гэдгийг харуулж байгаа тул “as if”-ийн араас өнгөрсөн төгс цаг ирнэ: “as if he had been there”; “will go”, “would go”, “is going” нь бодит бус өнгөрсөн туршлагыг илэрхийлэхгүй." },
+        why: "Өгүүлбэрийн төгсгөл энэ нь бодит биш гэдгийг харуулж байгаа тул “as if”-ийн араас өнгөрсөн төгссөн цаг ирнэ: “as if he had been there”; “will go”, “would go”, “is going” нь бодит бус өнгөрсөн туршлагыг илэрхийлэхгүй." },
     ],
   },
   {

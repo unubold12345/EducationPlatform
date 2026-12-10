@@ -21,7 +21,7 @@ export const CONTENT: TopicContent[] = [
       { rule: "remember/forget + -ing — өмнө хийснээ санах, мартах; remember/forget + to — хийх ёстойгоо санах, мартах.", good: "I remember visiting the museum as a child. / Remember to lock the door." },
       { rule: "stop + -ing — болих; stop + to — өөр юм хийхээр зогсох. try + -ing — туршиж үзэх; try + to — хичээх.", good: "He stopped smoking last year. / On the way to Darkhan, we stopped to buy khuushuur." },
     ],
-    tip: "IELTS Writing Task 2-т avoid, afford, tend, encourage гэх мэт үйл үгийн араах хэлбэрийг зөв бичвэл жижиг алдаа багасна: үйл үгсээ “-ing” ба “to” гэсэн хоёр жагсаалтаар цээжилнэ үү. ЭЕШ-д remember, stop-ийн араах хэлбэр утгаараа ялгагддаг.",
+    tip: "IELTS Writing Task 2-т avoid, afford, tend, encourage гэх мэт үйл үгийн дараах хэлбэрийг зөв бичвэл жижиг алдаа багасна: үйл үгсээ “-ing” ба “to” гэсэн хоёр жагсаалтаар цээжилнэ үү. ЭЕШ-д remember, stop-ийн дараах хэлбэр утгаараа ялгагддаг.",
     items: [
       { id: "v2", kind: "choice", prompt: CHOOSE, passage: "Many drivers avoid ___ through the city centre during rush hour.",
         options: ["to go", "going", "go", "to going"], answer: 1,

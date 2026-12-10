@@ -16,7 +16,7 @@ export const CONTENT: TopicContent[] = [
       ["each, every, everyone, nobody", "ганц тоо", "Everyone was happy."],
       ["One of + олон тоо", "ганц тоо", "One of my friends lives in Erdenet."],
       ["news, mathematics, physics", "ганц тоо", "The news is good."],
-      ["Бутархай, хувь + of + нэр үг", "of-ийн араах нэр үгтэй нийлнэ", "Half of the water is clean. Half of the students are late."],
+      ["Бутархай, хувь + of + нэр үг", "of-ийн дараах нэр үгтэй нийлнэ", "Half of the water is clean. Half of the students are late."],
       ["A and B", "олон тоо", "Bat and Saraa are here."],
     ] },
     points: [
@@ -217,7 +217,7 @@ export const CONTENT: TopicContent[] = [
   },
   {
     id: "modifiers",
-    summary: "Өгүүлбэрийн эхний -ing, V3, to- хэллэг таслалын араах өгүүлэгдэхүүнийг тодотгоно; тодотгол хэллэг тодотгогдох үгийнхээ хажууд байх ёстой бөгөөд харьцуулалтад ижил төрлийн зүйлийг харьцуулна.",
+    summary: "Өгүүлбэрийн эхний -ing, V3, to- хэллэг таслалын дараах өгүүлэгдэхүүнийг тодотгоно; тодотгол хэллэг тодотгогдох үгийнхээ хажууд байх ёстой бөгөөд харьцуулалтад ижил төрлийн зүйлийг харьцуулна.",
     points: [
       { rule: "Эхний тодотгол хэллэгийн араас тэр үйлийг хийсэн хүн, юм шууд ирнэ.", bad: "Trained as a doctor, the hospital in Khovd hired Saraa.", good: "Trained as a doctor, Saraa worked at the hospital in Khovd." },
       { rule: "Үйлдэгдэх хэв ихэвчлэн dangling modifier үүсгэдэг.", bad: "Using a telescope, the comet was seen clearly.", good: "Using a telescope, the students saw the comet clearly." },
@@ -254,7 +254,7 @@ export const CONTENT: TopicContent[] = [
     points: [
       { rule: "Жагсаалтын гишүүд ижил хэлбэртэй байна.", bad: "In the countryside, we rode horses, milking goats, and to sleep in a ger.", good: "In the countryside, we rode horses, milked goats, and slept in a ger." },
       { rule: "-ing ба to-г холихгүй.", bad: "I enjoy reading and to swim.", good: "I enjoy reading and swimming." },
-      { rule: "Хос холбоосын (both … and, not only … but also, either … or) араах хэсгүүд ижил бүтэцтэй.", bad: "The course is not only cheap but also it is useful.", good: "The course is not only cheap but also useful." },
+      { rule: "Хос холбоосын (both … and, not only … but also, either … or) дараах хэсгүүд ижил бүтэцтэй.", bad: "The course is not only cheap but also it is useful.", good: "The course is not only cheap but also useful." },
       { rule: "Харьцуулалтын хоёр тал ижил бүтэцтэй.", bad: "Learning online is cheaper than to study abroad.", good: "Learning online is cheaper than studying abroad." },
       { rule: "Угтвар үг, to, артиклийг бүх гишүүнд давтах эсвэл зөвхөн эхэнд нь тавина; холихгүй.", good: "We travelled by train, by bus, and by horse. / We travelled by train, bus, and horse." },
     ],

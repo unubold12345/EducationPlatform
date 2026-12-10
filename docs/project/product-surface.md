@@ -88,7 +88,9 @@ who the exam is for, with the exam name as the big code, time per level and the 
 stub in its shade of the one blue with the full and free mock counts, the price and «Сонгох →». The whole ticket links to the hub
 (fixed 2026-11-28: `.ticket-body` was the title link's containing block, so the stub and «Сонгох →» were not clickable);
 an eighth navy ticket links to the monthly plans. Notches are cut with a CSS mask. A container query on `.library-page` follows
-the Workspace rail: two tickets across above 900px of canvas, one below, and under 520px the stub tears off at the bottom.
+the Workspace rail: two tickets across above 900px of canvas, one below, and under 520px (phones) the stub tears off at the
+bottom and the tickets go two across again, smaller: no symbol tile, stacked fields, a two-row stub (owner 2026-12-10); under
+330px «Сонгох →» hides because it does not fit beside the price.
 Counts and section lengths come from `src/components/home-data.ts`, like the homepage chart. The tickets keep
 `.library-list .exam-card.<programme>` and `.exam-price` for the browser suites. The footer keeps only its two links; its
 note that the tasks are not official material and give no official score was removed on 2026-11-27 (owner). Restore the row layout:
@@ -139,7 +141,13 @@ Scope: the website at 390 and 320 px with a touch-phone browser profile, on the 
      with no plan, four plans (two and six chats) and seven plans: no scroll from 600 px tall up; at 540–568 px it fits
      without a plan and scrolls 6–27 px with four or more. Desktop is unchanged (its rail still scrolls under about
      990 px tall with four plans); a phone on its side still scrolls.
-- Pinned: `tests/notifications_smoke.py` (the open menu does not scroll at 390 and 320 × 800), `tests/profile_smoke.py` (composer selects at 390 and 320 px; a plan row at 320 px, the test account now buys a plan), `tests/writing_lab_smoke.py`
+  9. Two-column grids on phones (owner: "i hoped that will see two column grid in exams and workshops page"): the `/exams`
+     tickets (`library.css`, see the library note above) and the Workshop tiles (`workspace.css`, 640 px and under: smaller
+     art and title, description cut to three lines, smaller glyph tiles). `/exams` went from 2,578 to 1,493 px tall at
+     390 px and the IELTS Workshop tab from 3,217 to 1,270 px. Seen on a build at 390 and 320 px on every Workshop tab
+     with and without a plan. The exam hubs' mock cards are still one per line.
+- Pinned: `tests/hsk_smoke.py` (two tickets across at 390 and 320 px), `tests/sat_workshop_smoke.py` (two Workshop tiles
+  across), `tests/notifications_smoke.py` (the open menu does not scroll at 390 and 320 × 800), `tests/profile_smoke.py` (composer selects at 390 and 320 px; a plan row at 320 px, the test account now buys a plan), `tests/writing_lab_smoke.py`
   (timer inside the bar at 390 and 320 px).
 - Seen and left: text links about 20 px tall (footer, back links); admin tables scroll sideways inside their own box; a
   cost chip shortens with an ellipsis at 320 px. Not checked: a real phone, Safari, landscape, sending an AI message or

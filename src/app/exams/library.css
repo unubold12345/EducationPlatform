@@ -64,7 +64,8 @@
 .ticket-plans .ticket-go { color: var(--btn-ink); }
 .ticket-plans:hover .ticket-go { color: var(--navy); }
 
-/* One ticket per line on a medium canvas; on a narrow one the stub tears off at the bottom. */
+/* One ticket per line on a medium canvas. On a phone the stub tears off at the bottom and the tickets go two across,
+   smaller (owner 2026-12-10: "i hoped that will see two column grid in exams and workshops page"). */
 @container library (max-width: 900px) {
   .library-list.tickets { grid-template-columns: minmax(0, 1fr); }
 }
@@ -85,10 +86,35 @@
   .ticket-go { margin: 0; justify-self: end; }
   .ticket-fields { gap: 4px 18px; }
   .library-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+
+  /* Two across: a smaller ticket without the symbol tile; the fields stack and the stub takes two rows. */
+  .library-list.tickets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .library-list .ticket { --stub: 88px; --notch: 8px; border-radius: 14px; }
+  .ticket-body { padding: 14px 14px 12px; border-radius: 14px 14px 0 0; }
+  .library-page .ticket-to { padding-right: 0; font-size: 11.5px; }
+  .ticket-to span { font-size: 10.5px; }
+  .ticket-symbol { display: none; }
+  .library-page .ticket h2.ticket-code { margin-top: 10px; font-size: clamp(25px, 9.5cqi, 40px); }
+  .ticket-code a::after { border-radius: 14px; }
+  .ticket-fields { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 12px; }
+  .ticket-fields dt { font-size: 10.5px; line-height: 1.4; }
+  .ticket-fields dd { font-size: 11.5px; line-height: 1.4; }
+  .ticket-fields div + div dt { margin-top: 6px; }
+  .ticket-stub { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 8px; padding: 10px 14px 12px; border-radius: 0 0 14px 14px; }
+  .ticket-plans .ticket-stub { grid-template-columns: minmax(0, 1fr); }
+  .library-page .ticket-count { grid-column: 1 / -1; grid-template-columns: auto minmax(0, 1fr); column-gap: 7px; font-size: 10.5px; }
+  .ticket-count strong { font-size: 26px; }
+  .ticket-count small { font-size: 10.5px; }
+  .library-list .ticket-stub .exam-price strong { font-size: 13px; }
+  .library-list .ticket-stub .exam-price span { display: none; }
+  .ticket-go { padding: 5px 9px; font-size: 11.5px; white-space: nowrap; }
+  .library-page .ticket-plans-copy { padding-top: 12px; font-size: 11.5px; line-height: 1.45; }
 }
 
-@container library (max-width: 360px) {
-  .library-list .ticket-stub .exam-price span { display: none; }
+/* The narrowest phones: the price and «Сонгох» do not fit side by side, and the whole ticket is the link. */
+@container library (max-width: 330px) {
+  .library-list .ticket:not(.ticket-plans) .ticket-go { display: none; }
+  .ticket-body, .ticket-stub { padding-inline: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -806,7 +806,19 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .workshop-listen .play { fill: var(--btn-ink); }
 .wsp-workshop-grid.is-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .wsp-workshop-grid.is-four .workshop-tile-art { aspect-ratio: 21 / 9; }
-@media (max-width: 640px) { .wsp-workshop-grid.is-four { grid-template-columns: 1fr; } }
+/* Phones: Workshop tiles go two across, smaller, with the description cut to three lines (owner 2026-12-10). */
+@media (max-width: 640px) {
+  .wsp .workshop-index-grid, .wsp-workshop-grid.is-four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .wsp .workshop-tile { border-radius: 14px; }
+  .wsp .workshop-tile-art, .wsp-workshop-grid.is-four .workshop-tile-art { aspect-ratio: 16 / 10; padding: 10px 10px 0; }
+  .wsp .workshop-glyphs { gap: 6px; padding: 8px; }
+  .wsp .workshop-glyphs span { border-radius: 12px; font-size: clamp(18px, 6vw, 26px); }
+  .wsp .workshop-glyphs span:nth-child(2) { transform: translateY(-6px); }
+  .wsp .workshop-tile-body { gap: 4px; padding: 10px 12px 12px; }
+  .wsp .workshop-tile-body h2 { font-size: 13px; line-height: 1.25; overflow-wrap: anywhere; }
+  .wsp .workshop-tile-body p { display: -webkit-box; overflow: hidden; font-size: 11.5px; line-height: 1.4; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  .wsp .workshop-tile-body .text-link { font-size: 11.5px; }
+}
 .workshop-read { width: 100%; height: 100%; }
 .workshop-read .page { fill: var(--surface); stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
 .workshop-read .spine { stroke: var(--ink); stroke-width: 3; }

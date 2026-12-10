@@ -46,10 +46,12 @@ with sync_playwright() as p:
     assert context.request.post(BASE+'/api/auth/sign-up/email',headers=ORIGIN,data={'name':'HSK QA','email':email,'password':password}).ok
     page.goto(BASE+'/exams')
     expect(page.locator('.exam-card.hsk')).to_be_visible()
-    # Exam tickets (owner request 2026-11-20): two across on a wide canvas, one per line from a 900px canvas down.
+    # Exam tickets (owner request 2026-11-20): two across on a wide canvas, one per line from a 900px canvas down;
+    # two across again on a phone, smaller (owner request 2026-12-10).
     assert columns(page)==2
     page.set_viewport_size({'width':1024,'height':950});assert columns(page)==1
-    page.set_viewport_size({'width':390,'height':950});assert columns(page)==1
+    for phone in (390,320):
+        page.set_viewport_size({'width':phone,'height':950});assert columns(page)==2,phone
     fits(page,'library',(1440,1280,390,320))
     # One level per tab, as on the JLPT hub (owner 2026-11-28): HSK 1 by default, HSK 2 at ?level=2.
     page.goto(BASE+'/exams/hsk')

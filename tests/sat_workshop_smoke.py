@@ -266,6 +266,8 @@ with sync_playwright() as p:
   pp.set_viewport_size({'width':width,'height':844})
   for path in ['/workspace/workshop?exam=sat','/labs/sat-grammar','/labs/sat-desmos','/labs/sat-score','/labs/pace/sat','/labs/sat-rw','/labs/sat-math','/labs/sat-rw?topic=t3-hard','/labs/sat-math?topic=t2-m1']:
    pp.goto(BASE+path);pp.wait_for_timeout(200);fits(pp)
+   # Workshop tiles go two across on a phone (owner 2026-12-10).
+   if path.startswith('/workspace/workshop'):assert pp.evaluate("getComputedStyle(document.querySelector('.workshop-index-grid')).gridTemplateColumns.split(' ').length")==2,width
    if pp.get_by_role('tab',name=re.compile('^Дасгал')).count():practice(pp);pp.wait_for_timeout(200);fits(pp)
    if path=='/labs/sat-grammar':pp.screenshot(path=str(ART/f'sat-workshop-grammar-{width}.png'),full_page=True)
    if path=='/labs/sat-rw':pp.screenshot(path=str(ART/f'sat-workshop-rw-tests-{width}.png'),full_page=True)

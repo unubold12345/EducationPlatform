@@ -166,8 +166,12 @@ async function writeExam(input: ExamInput, fallbackTitle: string, start: number,
   return exam && { ...exam, questions: spreadAnswers(exam.questions) };
 }
 
-/** The daily budget and the one-request-in-flight lease shared by a new exam and a retry. */
-async function withGenerationSlot<T>(userId: string, work: () => Promise<T>): Promise<T> {
+/**
+ * The daily budget and the one-request-in-flight lease shared by a new exam and a retry. `work` calls `asked` just
+ * before its first provider request. A request that fails before that (a scanned PDF, a file with too little text, a
+ * wrong encoding) used no AI, so its place in the day's budget is given back when the lease is released.
+ */
+async function withGenerationSlot<T>(userId: string, work: (asked: () => void) => Promise<T>): Promise<T> {
   const db = getDb();
   const now = Date.now(), limitKey = `education-my-exams:${userId}:${tutorDay(now)}`, lease = BigInt(now + LEASE_MS);
   await db.rateLimit.upsert({ where: { key: limitKey }, create: { id: randomUUID(), key: limitKey, count: 0, lastRequest: BigInt(0) }, update: {} });
@@ -177,10 +181,11 @@ async function withGenerationSlot<T>(userId: string, work: () => Promise<T>): Pr
     data: { count: { increment: 1 }, lastRequest: lease },
   });
   if (!reserved.count) throw new ApiError(429, `Шалгалт үүсгэж байна эсвэл өдрийн ${DAILY_LIMIT} хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.`);
-  try { return await work(); }
+  let called = false;
+  try { return await work(() => { called = true; }); }
   finally {
     // Only release the lease this request holds; never shorten another request's lease.
-    await db.rateLimit.updateMany({ where: { key: limitKey, lastRequest: lease }, data: { lastRequest: BigInt(Date.now() + 3000) } });
+    await db.rateLimit.updateMany({ where: { key: limitKey, lastRequest: lease }, data: { lastRequest: BigInt(Date.now() + 3000), ...(called ? {} : { count: { decrement: 1 } }) } });
   }
 }
 
@@ -237,7 +242,7 @@ export async function createMyExam(userId: string, request: Request): Promise<Ex
   const pictures = upload?.kind === "images" ? upload.images.length : 0;
   // The most this exam can cost is held first and refunded on any failure, including a file with too
   // little text; on success the charge settles to the questions delivered.
-  return chargeCredits(userId, "exam", meter => withGenerationSlot<ExamReply>(userId, async () => {
+  return chargeCredits(userId, "exam", meter => withGenerationSlot<ExamReply>(userId, async asked => {
     let input: ExamInput;
     let source: ExamReply["source"];
     if (!upload) {
@@ -258,6 +263,8 @@ export async function createMyExam(userId: string, request: Request): Promise<Ex
       source = { name, kind: extracted.kind, pages: extracted.pages ?? null, truncated: cleaned.truncated };
     }
     const fallbackTitle = !upload ? clip(topic ?? "", 80) || "AI шалгалт" : upload.kind === "images" ? "Зурагнаас үүсгэсэн шалгалт" : titleFromFile(name);
+    // Everything above used no AI; from here the request counts in the day's budget.
+    asked();
     const exam = await writeExam(input, fallbackTitle, 1, meter);
     if (!exam) throw new ApiError(503, upload?.kind === "images" ? "Зурагнаас шалгалт үүсгэх хангалттай материал уншиж чадсангүй. Илүү тод, бүрэн хуудасны зураг оруулна уу." : "AI шалгалт үүсгэж чадсангүй. Дахин оролдоно уу.");
     // Another tab may start a timed exam while the provider is answering.
@@ -302,8 +309,9 @@ export async function regenerateMyExam(userId: string, id: string, body: unknown
 
   const count = retryCount(row, questions.length);
   // The kept text and the count are known, so the hold is the retry's price; it settles to the questions delivered.
-  return chargeCredits(userId, "exam-retry", meter => withGenerationSlot(userId, async () => {
+  return chargeCredits(userId, "exam-retry", meter => withGenerationSlot(userId, async asked => {
     const ids = questions.map(question => question.id);
+    asked();
     const exam = await writeExam({
       text, ...(fromTopic ? { topic: text } : {}), count, language, truncated: !fromTopic && text.length >= MY_EXAM_LIMITS.textChars, structure: row.sourceStructure ?? "",
       // The formats the exam already uses: nothing in the request can choose them.

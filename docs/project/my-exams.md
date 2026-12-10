@@ -28,3 +28,26 @@ Part of the [project guide](../PROJECT.md).
   retry writes new questions on the same topic. Hold `examCredits(topic length, count)`, settled to the questions delivered
   (the same 2 a question as a file). Questions are AI-written without material and are not teacher-reviewed; the form says so.
   Live DeepSeek run: 11 of 12 questions in all four chosen formats; a 3001 run with an empty topic saved 9 of 10 for 18 credits.
+- File check (2026-12-10, Claude Code): 40 real files (Word, PowerPoint and PDF made in Office, text encodings, photos,
+  scanned, locked, oversize and wrong-kind files) went through `src/modules/documents` and the three upload routes; text
+  files came out complete and every bad file was refused with the same clear message on all three. Live exams from a PDF,
+  a DOCX, a PPTX, a page photo and (in the page) an MD file were keyed correctly. Proven, then fixed the same day (owner:
+  "Yes, fix 1–4"):
+  - An exam in all seven formats never came back whole (6 of 6: two in the app, four direct requests). The model wrote
+    the «statements» sentences in a separate `statements` array, which `parseGeneratedExam` did not read (dropped in 5
+    of 6), and sometimes five `pairs` for «match» where `builtQuestion` took three or four (dropped in 2 of 4). Now the
+    sample shows the sentences inside the prompt, a list sent apart is written into the prompt with the app's own
+    I–IV labels (`statementsPrompt`), and a fifth pair is left out instead of the question. The four saved replies read
+    10 of 10 again; two new live exams (Mongolian DOCX, English PDF) came back with all seven formats, keys right.
+  - A 25-question exam from a 700-word file (two parts) repeated two questions in other words (`mergeExamParts` dropped
+    only identical prompts) and took the first part's title, "… — Part 1". `sameQuestion` now also drops a question
+    whose prompt shares 85% of its words with an earlier one, or 60% with the same full answer (four words or more), or
+    a second gap sentence for the same word; match, statements and order questions are compared by exact prompt only.
+    The joined title loses a trailing part number (`wholeTitle`) and the part note forbids one. A repeat is left out,
+    not replaced: two live 25-question exams came back with 24 and 23 questions, charged for what was kept (48, 46).
+    Still passes: a true/false pair that states one fact both ways ("higher elevation" true, "lower elevation" false).
+  - A file refused at extraction (scanned PDF, wrong encoding, locked PDF) counted as one of the day's 15 requests:
+    15 scanned PDFs, then 429 for the rest of the day. `withGenerationSlot` now gives the request back when the work
+    failed before its first provider call (`asked()`), here, in Reading Lab and in the vocabulary scan; the 3-second
+    lease is unchanged. Live: 17 scanned PDFs in a row, 422 each, no 429.
+  - Not fixed: in four-option questions the keyed option was the longest in 8 of 10 (PDF exam) and 12 of 19 (PPTX exam).

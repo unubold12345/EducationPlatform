@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   AVOID_PROMPT_CHARS, EXAM_COUNT, EXAM_TOPIC_IDEAS, MY_EXAM_LIMITS, QUESTION_KINDS, TRUE_FALSE, cleanStructureRequest, examCapacity, examKinds, examMessages, examParts, examUpgrade,
-  examsFullMessage, gradeExam, isExamId, kindPlan, mergeExamParts, nextQuestionStart, parseGeneratedExam, promptKey,
+  examsFullMessage, gradeExam, isExamId, kindPlan, mergeExamParts, nextQuestionStart, parseGeneratedExam, promptKey, sameQuestion, wholeTitle,
   publicExam, readBest, readDraft, readExamCount, readExamJson, readExamKinds, readFullQuestions, readGradeRequest, readImportRequest, readResult, readSavedExam,
   readAnswers, readSittingRequest, splitKindPlan, spreadAnswers, suggestedSeconds,
 } from "../src/modules/my-exams/contracts.ts";
@@ -866,4 +866,88 @@ test("the server takes a topic instead of a file, never both, and a topic exam k
   const client = text("src/modules/my-exams/client.tsx");
   assert.match(client, /if \(fromTopic\) form\.append\("topic", topic\.trim\(\)\);\n\s*else material\.append\(form\);/);
   assert.match(client, /Сэдвээр \(AI\)/);
+});
+
+// Found with real files on 2026-12-10: a seven-format exam never came back whole, a 25-question exam asked two
+// questions twice and was titled "… — Part 1", and a refused file used up one of the day's requests.
+test("a live reply's statements list and fifth pair are read, and parts do not repeat each other", () => {
+  const plain = n => ({ prompt: `Энгийн асуулт ${n} юу вэ?`, options: [`a${n}`, `b${n}`, `c${n}`, `d${n}`], answer: 0, explanation: "Тайлбар энд байна." });
+  const combos = ["Зөвхөн I", "I ба II", "II ба III", "I, II ба III"];
+  const read = questions => parseGeneratedExam(JSON.stringify({ title: "t", questions: [...questions, ...[1, 2, 3, 4, 5].map(plain)] }), { count: 6, fallbackTitle: "x" });
+
+  // The model lists the three sentences beside a one-line prompt; the app writes them into the prompt with its labels.
+  const apart = { kind: "statements", prompt: "Дараах мэдэгдлүүдийн аль нь зөв бэ?", statements: ["I. Гэрлийн үе шатанд АТФ нийлэгждэг.", "Кальвины циклд гэрэл шууд шаардлагагүй.", "III) Хүчилтөрөгч нүүрсхүчлийн хийнээс гаралтай."], options: combos, answer: 1, explanation: "Эхний хоёр нь зөв." };
+  const [listed] = read([apart]).questions;
+  assert.equal(listed.kind, "statements");
+  assert.equal(listed.prompt, "Дараах мэдэгдлүүдийн аль нь зөв бэ?\nI. Гэрлийн үе шатанд АТФ нийлэгждэг.\nII. Кальвины циклд гэрэл шууд шаардлагагүй.\nIII. Хүчилтөрөгч нүүрсхүчлийн хийнээс гаралтай.");
+  assert.deepEqual([listed.options, listed.answer], [combos, 1]);
+  // A prompt that already holds the labelled sentences is kept as written, list or no list.
+  const inPrompt = "Аль нь зөв бэ?\nI. Эс хуваагдана.\nII. Эс ургана.\nIII. Эс чулуу.";
+  assert.equal(read([{ ...apart, prompt: inPrompt }]).questions[0].prompt, inPrompt);
+  // A list that cannot carry the options' labels, or is no list, still drops the question.
+  for (const statements of [["Ганц өгүүлбэр."], "I. Нэг. II. Хоёр.", ["Нэг.", 2, "Гурав."], ["Нэг.", "Хоёр.", "Гурав.", "Дөрөв.", "Тав."]]) {
+    assert.ok(read([{ ...apart, statements }]).questions.every(item => item.kind !== "statements"), JSON.stringify(statements));
+  }
+  assert.match(examMessages({ text: "A cell.", count: 10, language: "en", truncated: false, kinds: ["statements"] })[0].content, /"prompt":"<instruction>\\nI\. <statement>\\nII\. <statement>\\nIII\. <statement>"/, "the sample shows the statements inside the prompt");
+
+  // Five pairs: the first four make the question (the options are codes a–d).
+  const pairs = [["Хлоропласт", "фотосинтезийн эрхтэнцэр"], ["Строма", "шингэн орчин"], ["Рубиско", "фермент"], ["Амсар", "хийн солилцооны нүх"], ["Тилакоид", "хавтгай уутанцар"]];
+  const [match] = read([{ kind: "match", prompt: "Ойлголтыг тайлбартай нь харгалзуулна уу.", pairs, explanation: "Тус бүр өөрийн тайлбартай." }]).questions;
+  assert.equal(match.kind, "match");
+  assert.match(match.prompt, /\n4\. Амсар\n/);
+  assert.doesNotMatch(match.prompt, /Тилакоид|хавтгай уутанцар|\n5\. |\ne\) /);
+  assert.ok(match.options.every(option => /^1-[a-d], 2-[a-d], 3-[a-d], 4-[a-d]$/.test(option)));
+
+  // The same question in other words: nearly the same prompt, or a similar prompt with the same full answer.
+  const q = (prompt, right, kind) => ({ id: "q1", prompt, options: [right, "wrong one", "wrong two", "wrong three"], answer: 0, explanation: "Because.", ...(kind ? { kind } : {}) });
+  const confined = q("What distinguishes a confined aquifer from an unconfined one?", "A confined aquifer is bounded by layers of clay or dense rock that water cannot easily cross");
+  const confinedAgain = q("According to the material, what distinguishes a confined aquifer from an unconfined one?", "A confined aquifer lies between layers of clay or dense rock that water cannot easily cross.");
+  const rise = q("Why may water in a confined aquifer rise above the top of the aquifer without pumping?", "The water entered the aquifer at a higher elevation some distance away, so it is under pressure");
+  const riseAgain = q("Why can water in a confined aquifer rise above the top of the aquifer without being pumped?", "Because the water entered the aquifer at a higher elevation and is under pressure");
+  assert.ok(sameQuestion(confined, confinedAgain) && sameQuestion(rise, riseAgain));
+  assert.equal(sameQuestion(confined, rise), false);
+  assert.equal(sameQuestion(q("According to the passage, what does porosity measure?", "How much water a material can hold in its pores"), q("According to the passage, what does permeability measure?", "How fast water can flow through a material's pores")), false, "one term apart is another question");
+  assert.equal(sameQuestion(q("How many molecules of carbon dioxide are needed for one molecule of glucose?", "6"), q("How many molecules of water are needed for one molecule of glucose?", "6")), false, "a short shared answer proves nothing");
+  assert.equal(sameQuestion(q("The water table stays at a fixed depth all year.", "True", "truefalse"), q("The water table stays at a fixed depth all year!", "False", "truefalse")), true, "the same statement twice");
+  assert.equal(sameQuestion(q("The water table rises after wet seasons.", "True", "truefalse"), q("The water table falls during droughts.", "True", "truefalse")), false);
+  assert.equal(sameQuestion({ ...confined, kind: "match" }, { ...confinedAgain, kind: "match" }), false, "lists of items are compared by their exact prompt only");
+  // Two gaps for the same word are one question; the same number can answer two facts.
+  const gap = (prompt, word) => q(prompt, word, "blank");
+  assert.equal(sameQuestion(gap("Pressure in a confined aquifer can feed an _____ well.", "artesian"), gap("Wells in which water rises without pumping are called _____ wells.", "Artesian")), true);
+  assert.equal(sameQuestion(gap("One glucose needs _____ molecules of carbon dioxide.", "6"), gap("Photosynthesis releases _____ molecules of oxygen.", "6")), false);
+  assert.equal(sameQuestion(gap("The upper surface of the saturated zone is the _____.", "water table"), gap("Open space in a material is its _____.", "porosity")), false);
+  assert.equal(sameQuestion(gap("Wells of this kind are called _____ wells.", "artesian"), q("Which wells flow without pumping?", "artesian")), false, "only two gaps");
+
+  // Joined: the second part's reworded copies are left out and the title loses its part number.
+  const first = partExam("Groundwater: The Hidden Reservoir — Part 1", 1, 11), second = partExam("Groundwater — Part 2", 12, 10);
+  first.questions.push(confined, rise); second.questions.push(confinedAgain, riseAgain);
+  const joined = mergeExamParts([first, second], 25);
+  assert.equal(joined.questions.length, 23);
+  assert.deepEqual(joined.questions.filter(item => /confined aquifer/.test(item.prompt)).map(item => item.prompt), [confined.prompt, rise.prompt]);
+  assert.deepEqual(joined.questions.map(item => item.id), Array.from({ length: 23 }, (_, index) => "q" + (index + 1)));
+  assert.equal(joined.title, "Groundwater: The Hidden Reservoir");
+  assert.equal(mergeExamParts([partExam("Biology — Part 1", 1, 10)], 10).title, "Biology — Part 1", "a single reply's title is the model's own");
+  for (const [title, whole] of [["Фотосинтез (1-р хэсэг)", "Фотосинтез"], ["Фотосинтез - Хэсэг 1", "Фотосинтез"], ["Cells: Part I", "Cells"], ["Groundwater, part 2", "Groundwater"],
+    ["World War II", "World War II"], ["The Counterpart", "The Counterpart"], ["Part 1", "Part 1"], ["Эсийн бүтэц", "Эсийн бүтэц"]]) assert.equal(wholeTitle(title), whole, title);
+  const [, partNote] = examMessages({ text: "A cell.", count: 15, language: "en", truncated: false, part: { index: 0, of: 2 } });
+  assert.match(partNote.content, /"title" names the whole exam: never mention a part, portion or subtopic number in it\./);
+});
+
+test("a request refused before the provider is asked gives its place in the day's budget back", () => {
+  for (const file of ["src/modules/my-exams/service.ts", "src/modules/reading-lab/service.ts"]) {
+    const service = text(file);
+    assert.match(service, /async function withGenerationSlot<T>\(userId: string, work: \(asked: \(\) => void\) => Promise<T>\)/, file);
+    assert.match(service, /let called = false;\s+try \{ return await work\(\(\) => \{ called = true; \}\); \}/, file);
+    assert.match(service, /where: \{ key: limitKey, lastRequest: lease \}, data: \{ lastRequest: BigInt\(Date\.now\(\) \+ 3000\), \.\.\.\(called \? \{\} : \{ count: \{ decrement: 1 \} \}\) \}/, file);
+  }
+  const exams = text("src/modules/my-exams/service.ts");
+  // Extraction and the too-little-text check come first; the model is asked after `asked()`.
+  assert.ok(exams.indexOf("await extractDocument(name, upload.bytes)") < exams.indexOf("asked();\n    const exam = await writeExam(input, fallbackTitle, 1, meter);"));
+  assert.match(exams, /asked\(\);\s+const exam = await writeExam\(\{/, "a retry counts too");
+  const reading = text("src/modules/reading-lab/service.ts");
+  assert.ok(reading.indexOf("await extractDocument(source.name, source.bytes)") < reading.indexOf("asked();\n    // One silent retry for a malformed or thin reply"));
+  assert.equal(reading.match(/\n    asked\(\);\n/g)?.length, 2, "a new practice and a retry");
+  const words = text("src/modules/vocabulary/service.ts");
+  assert.ok(words.indexOf("await extractDocument(name, upload.bytes)") < words.indexOf("asked = true;\n    for (let attempt = 0;"));
+  assert.match(words, /where: \{ key: limitKey, lastRequest: lease \}, data: \{ lastRequest: BigInt\(Date\.now\(\) \+ 3000\), \.\.\.\(asked \? \{\} : \{ count: \{ decrement: 1 \} \}\) \}/);
 });

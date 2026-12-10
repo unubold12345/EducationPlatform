@@ -277,7 +277,10 @@ const sampleQuestion = (kind: QuestionKind) => kind === "truefalse"
     ? `{"kind":"match","prompt":"<instruction>","pairs":[["<term>","<what it matches>"],["<term>","<what it matches>"],["<term>","<what it matches>"],["<term>","<what it matches>"]],"explanation":"...","topic":"..."}`
     : kind === "order"
       ? `{"kind":"order","prompt":"<instruction>","steps":["<first step>","<second step>","<third step>","<fourth step>"],"explanation":"...","topic":"..."}`
-      : `{"kind":"${kind}","prompt":"...","options":["...","...","...","..."],"answer":2,"explanation":"...","topic":"..."}`;
+      : kind === "statements"
+        // The three statements belong in the prompt; a reply that lists them apart is still read (`statementsPrompt`).
+        ? `{"kind":"statements","prompt":"<instruction>\\nI. <statement>\\nII. <statement>\\nIII. <statement>","options":["...","...","...","..."],"answer":2,"explanation":"...","topic":"..."}`
+        : `{"kind":"${kind}","prompt":"...","options":["...","...","...","..."],"answer":2,"explanation":"...","topic":"..."}`;
 
 /**
  * Topics for an exam made without a file when the student leaves the request empty (owner request 2026-11-17: "AI will
@@ -364,8 +367,8 @@ Return ONE JSON object only, with no code fences and no text before or after it,
   // Both notes follow the material, so every part of one exam, and a later retry, starts with the same text.
   const part = input.part && input.part.of > 1
     ? topic
-      ? `\n\n[This exam is written in ${input.part.of} parts by separate writers, and the parts must not repeat each other. You write part ${input.part.index + 1} of ${input.part.of}: divide the topic into ${input.part.of} distinct subtopics, in the order a course would teach them, and take your ${input.count} questions from subtopic ${input.part.index + 1}. A structure request describes the whole exam; apply the share of it that falls in your subtopic.]`
-      : `\n\n[This exam is written in ${input.part.of} parts by separate writers, and the parts must not repeat each other. You write part ${input.part.index + 1} of ${input.part.of}: divide the material by position into ${input.part.of} roughly equal portions and take your ${input.count} questions from portion ${input.part.index + 1}. Use the nearest material outside it only when that portion cannot support ${input.count} distinct questions. A structure request describes the whole exam; apply the share of it that falls in your portion.]`
+      ? `\n\n[This exam is written in ${input.part.of} parts by separate writers, and the parts must not repeat each other. You write part ${input.part.index + 1} of ${input.part.of}: divide the topic into ${input.part.of} distinct subtopics, in the order a course would teach them, and take your ${input.count} questions from subtopic ${input.part.index + 1}. A structure request describes the whole exam; apply the share of it that falls in your subtopic. "title" names the whole exam: never mention a part, portion or subtopic number in it.]`
+      : `\n\n[This exam is written in ${input.part.of} parts by separate writers, and the parts must not repeat each other. You write part ${input.part.index + 1} of ${input.part.of}: divide the material by position into ${input.part.of} roughly equal portions and take your ${input.count} questions from portion ${input.part.index + 1}. Use the nearest material outside it only when that portion cannot support ${input.count} distinct questions. A structure request describes the whole exam; apply the share of it that falls in your portion. "title" names the whole exam: never mention a part, portion or subtopic number in it.]`
     : "";
   const earlier = (input.avoid ?? []).map(prompt => clip(oneLine(prompt), AVOID_PROMPT_CHARS)).filter(Boolean).slice(0, MY_EXAM_LIMITS.questions);
   const avoid = earlier.length
@@ -478,6 +481,22 @@ function statementLabels(options: unknown): Set<string> | null {
   }
   return listed >= 2 && combined ? labels : null;
 }
+const STATEMENT_NUMBERS = ["I", "II", "III", "IV"];
+/**
+ * The prompt of a "statements" question whose sentences the model listed apart, in a "statements" array beside a
+ * one-line instruction (live replies do this more often than not, as with a match question's "pairs"): the
+ * instruction, then each statement on its own line with its label. Undefined when the reply has no such list or the
+ * prompt already holds the labelled statements; null when the list is unusable.
+ */
+function statementsPrompt(instruction: string, value: unknown): string | null | undefined {
+  if (value === undefined || (/(^|\s)I[.)]\s/.test(instruction) && /(^|\s)II[.)]\s/.test(instruction))) return undefined;
+  if (!Array.isArray(value) || value.length < 2 || value.length > STATEMENT_NUMBERS.length) return null;
+  // A label the model already wrote ("II. ...", "II) ...") is replaced by the app's own.
+  const texts = value.map(item => typeof item === "string" ? oneLine(clean(item, 400)).replace(/^(?:IV|I{1,3})[.):]\s*/, "") : "");
+  const head = clip(oneLine(instruction), 160);
+  if (!head || texts.some(text => !text || text.length > ITEM_CHARS_MAX * 2)) return null;
+  return [head, ...texts.map((text, index) => `${STATEMENT_NUMBERS[index]}. ${text}`)].join("\n");
+}
 /**
  * The format the model gave a question, or the one its shape shows; a format whose prompt lacks its marks is a plain
  * "choice". Null drops the question: one that cannot be answered as written.
@@ -569,8 +588,10 @@ const LETTER_CODES = ["a", "b", "c", "d"];
 function builtQuestion(kind: QuestionKind, item: Record<string, unknown>, instruction: string, random: Random): { prompt: string; options: string[]; answer: number } | null {
   const head = clip(oneLine(instruction), 160);
   if (kind === "match") {
-    if (!Array.isArray(item.pairs) || item.pairs.length < 3 || item.pairs.length > 4) return null;
-    const pairs = item.pairs.map(pairOf);
+    if (!Array.isArray(item.pairs) || item.pairs.length < 3) return null;
+    // The model sometimes writes a fifth pair; the question shows four (the options are codes a–d), so the first
+    // four are used rather than the whole question dropped.
+    const pairs = item.pairs.slice(0, LETTER_CODES.length).map(pairOf);
     if (pairs.some(pair => !pair)) return null;
     const left = itemTexts(pairs.map(pair => pair![0]), 3, 4), right = itemTexts(pairs.map(pair => pair![1]), 3, 4);
     if (!left || !right || !head) return null;
@@ -614,7 +635,10 @@ export function parseGeneratedExam(raw: string, options: { count: number; fallba
       ? builtQuestion(item.kind, item, item.prompt, random) : undefined;
     // A built prompt that would not fit is dropped rather than cut through its items.
     if (build === null || (build && build.prompt.length > MY_EXAM_LIMITS.prompt)) continue;
-    const cleaned = build ? build.prompt : clean(item.prompt, MY_EXAM_LIMITS.prompt, true);
+    // Statements the model listed apart are written into the prompt, where the student reads them.
+    const listed = item.kind === "statements" ? statementsPrompt(item.prompt, item.statements) : undefined;
+    if (listed === null || (listed && listed.length > MY_EXAM_LIMITS.prompt)) continue;
+    const cleaned = build ? build.prompt : clean(listed ?? item.prompt, MY_EXAM_LIMITS.prompt, true);
     // Any run of underscores is one gap, written the same way in every "blank" question.
     const prompt = item.kind === "blank" ? cleaned.replace(/_{2,}/g, "_____") : cleaned;
     if (!prompt) continue;
@@ -643,9 +667,46 @@ export function parseGeneratedExam(raw: string, options: { count: number; fallba
   return { title: title || options.fallbackTitle, questions };
 }
 
+const wordsOf = (text: string) => new Set(text.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []);
+/** The words two texts share, as a share of all their words (0–1). */
+function wordOverlap(a: ReadonlySet<string>, b: ReadonlySet<string>) {
+  if (!a.size || !b.size) return 0;
+  let shared = 0;
+  for (const word of a) if (b.has(word)) shared++;
+  return shared / (a.size + b.size - shared);
+}
+const ARRANGED_KINDS: readonly QuestionKind[] = ["match", "statements", "order"];
 /**
- * Join the parts of one exam in order: a prompt two parts both wrote is kept once, the questions are numbered
- * from `start`, and the first part's title names the exam. With `group`, the questions are put in format groups in
+ * Whether two questions ask the same thing in other words, as two parts of one exam do when the material is short
+ * (live 2026-12-10: "What distinguishes a confined aquifer…" and "According to the material, what distinguishes a
+ * confined aquifer…", with the same answer). Deliberately narrow: nearly the same prompt, or a similar prompt whose
+ * correct options also say the same thing in a full phrase. Questions that differ in one term ("porosity" and
+ * "permeability") or share a short answer ("6") are different questions. Two gap sentences whose missing word is the
+ * same term ("artesian" twice) test that word twice; a number may be the answer to two different facts. Match,
+ * statements and order questions are lists of items and are compared by their exact prompt only.
+ */
+export function sameQuestion(a: FullQuestion, b: FullQuestion) {
+  if (ARRANGED_KINDS.includes(kindOf(a)) || ARRANGED_KINDS.includes(kindOf(b))) return false;
+  if (kindOf(a) === "blank" && kindOf(b) === "blank") {
+    const word = promptKey(a.options[a.answer] ?? "");
+    if (word && word === promptKey(b.options[b.answer] ?? "") && !/^[-−+]?\d/.test(word)) return true;
+  }
+  const prompts = wordOverlap(wordsOf(a.prompt), wordsOf(b.prompt));
+  if (prompts >= 0.85) return true;
+  if (prompts < 0.6 || kindOf(a) === "truefalse" || kindOf(b) === "truefalse") return false;
+  const first = wordsOf(a.options[a.answer] ?? ""), second = wordsOf(b.options[b.answer] ?? "");
+  return first.size >= 4 && second.size >= 4 && wordOverlap(first, second) >= 0.5;
+}
+/** An exam written in parts is named by its first part; a part number the writer put in that title is taken out. */
+const PART_MARK = /[\s\-–—:,(]+(?:part\s*(?:\d+|one|two|i{1,3})|(?:\d+|i{1,3})\s*-?\s*р?\s*хэсэг|хэсэг\s*(?:\d+|i{1,3})|нэгдүгээр\s+хэсэг)\)?\s*$/iu;
+export function wholeTitle(title: string) {
+  return title.replace(PART_MARK, "").trim() || title;
+}
+
+/**
+ * Join the parts of one exam in order: a prompt two parts both wrote is kept once, and so is a question two parts
+ * asked in other words (`sameQuestion`); the questions are numbered
+ * from `start`, and the first part's title names the exam (without a part number, `wholeTitle`). With `group`, the questions are put in format groups in
  * list order (each group keeps the material's order). Null when too few questions are left, like a short reply.
  */
 export function mergeExamParts(parts: readonly GeneratedExam[], count: number, start = 1, group = false): GeneratedExam | null {
@@ -653,14 +714,14 @@ export function mergeExamParts(parts: readonly GeneratedExam[], count: number, s
   const seen = new Set<string>();
   for (const question of parts.flatMap(part => part.questions)) {
     const key = promptKey(question.prompt);
-    if (seen.has(key) || kept.length >= count) continue;
+    if (seen.has(key) || kept.length >= count || kept.some(earlier => sameQuestion(earlier, question))) continue;
     seen.add(key);
     kept.push(question);
   }
   if (!parts.length || kept.length < Math.max(MY_EXAM_LIMITS.minQuestions, Math.ceil(count * 0.7))) return null;
   // A stable sort: within one format the questions stay in the order the parts wrote them.
   const ordered = group ? [...kept].sort((a, b) => QUESTION_KINDS.indexOf(kindOf(a)) - QUESTION_KINDS.indexOf(kindOf(b))) : kept;
-  return { title: parts[0].title, questions: ordered.map((question, index) => ({ ...question, id: "q" + (start + index) })) };
+  return { title: parts.length > 1 ? wholeTitle(parts[0].title) : parts[0].title, questions: ordered.map((question, index) => ({ ...question, id: "q" + (start + index) })) };
 }
 
 /** Options that are numbers keep the model's order (usually ascending), so the key is not moved in them. */

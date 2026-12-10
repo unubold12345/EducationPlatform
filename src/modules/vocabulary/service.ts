@@ -412,6 +412,9 @@ async function scanVocabulary(userId: string, upload: ScanSource, options: { lan
   });
   if (!reserved.count) throw new ApiError(429, `Үг оруулж байна эсвэл өдрийн ${DAILY_LIMIT} хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.`);
 
+  // A request that fails before the provider is asked (a scanned PDF, too little text, a wrong encoding) used no AI:
+  // its place in the day's budget is given back when the lease is released.
+  let asked = false;
   try {
     let messages: ChatMessage[];
     let source: ImportReply["source"];
@@ -431,6 +434,7 @@ async function scanVocabulary(userId: string, upload: ScanSource, options: { lan
     // One silent retry when the model returns a malformed object; the daily count is charged once.
     // The retry only starts while it can still finish inside the route's 180 seconds (one call may take 120).
     const started = Date.now();
+    asked = true;
     for (let attempt = 0; attempt < 2 && !generated && !(attempt && Date.now() - started > RETRY_BEFORE_MS); attempt++) generated = parseGeneratedWords(await deepseekWords(messages, meter), wanted);
     if (!generated) throw new ApiError(503, pictures ? "Зурагнаас үг уншиж чадсангүй. Илүү тод, ойроос авсан зураг оруулна уу." : "AI үг олж чадсангүй. Дахин оролдоно уу.");
     // Another tab may start a timed exam while the provider is answering.
@@ -456,7 +460,7 @@ async function scanVocabulary(userId: string, upload: ScanSource, options: { lan
     };
   } finally {
     // Only release the lease this request holds; never shorten another request's lease.
-    await db.rateLimit.updateMany({ where: { key: limitKey, lastRequest: lease }, data: { lastRequest: BigInt(Date.now() + 3000) } });
+    await db.rateLimit.updateMany({ where: { key: limitKey, lastRequest: lease }, data: { lastRequest: BigInt(Date.now() + 3000), ...(asked ? {} : { count: { decrement: 1 } }) } });
   }
   }, { hold: vocabularyImportHold(wanted), settle: reply => vocabularyImportCredits(readChars, reply.found, pictures) });
 }

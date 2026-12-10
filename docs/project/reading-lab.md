@@ -37,7 +37,7 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
 - Own practice: `POST /api/labs/ielts-reading` (same origin, verified session) takes pasted `text` (1,000–45,000 characters) or one
   document / up to four page photos (`readUploadedSource`, 4 MB), plus the explanation language (Mongolian or English) and, since
   2026-11-15, how many questions to write (`count`, 8–24 with a slider, default 12; a page that sends none gets 12; owner decision:
-  24, was a fixed 12 with at most 14 kept). Credits (`reading-practice`, 4–17 by length; see "AI credits") are held before DeepSeek is called, settled to the practice delivered and
+  24, was a fixed 12 with at most 14 kept). Credits (`reading-practice`, 2 a question: 12 = 24, 24 = 48; see "AI credits") are held before DeepSeek is called, settled to the practice delivered and
   refunded on any failure; the button shows the most the current material can cost ("хамгийн ихдээ N") and the practice shows what
   was spent; a
   15-per-Ulaanbaatar-day quota with one request in flight and the open-sitting rule (before and after the call) apply. The model writes
@@ -410,3 +410,19 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
 - Key-free sheets (`artifacts/qa/ielts-reading-sheets.py`) solved by two Sonnet subagents: 399/400. The miss (07 Q30) was
   the solver's slip; the flagged items (06 Q12, Q23; 07 Q5, Q9; 09 Q5; 10 Q12) were read against their passages and keep
   their keys, which already accept "counter" beside "vehicle counter".
+
+### Own practice from files: check (2026-12-10, Claude Code)
+
+- Live on dev3008 and 3001: a DOCX (IELTS, 12 questions), a PDF (TOEFL, 20) and two page photos (IELTS, 8) each gave the
+  file's own text as the passage, word for word (705 words, the photos too), with keys and evidence that hold. A phone-width
+  run from a TXT file opened the practice with no sideways scroll.
+- Proven, then fixed the same day: a Mongolian file (`.docx`, 2,309 characters) made an "IELTS" practice whose passage
+  and questions were Mongolian, for 14 credits. The system prompt already said to translate; the model ignored it. Now,
+  for a practice in the student's library (IELTS and TOEFL; book parts are untouched, books may be in any language):
+  text with under 70% Latin letters (`isEnglishScript`) is sent with a translation note after the material; a reply
+  whose passage is not English is never saved, the one retry asks again with the note, and if that fails the answer is
+  422 «Материалыг англи хэл рүү хөрвүүлж чадсангүй…» with the credits refunded. Live: the same DOCX and a photo of
+  the Mongolian page each gave an English passage (432 and 453 words) with English questions and evidence that holds;
+  the TOEFL format too; an English DOCX still comes back word for word.
+- A file refused before any AI call (scanned PDF, under 1,000 characters, wrong encoding) no longer uses one of the
+  day's 15 requests ([detail](./my-exams.md)).

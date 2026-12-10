@@ -2,8 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import {
-  AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, YNNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, inPassage, matchCount, nextQuestionStart, normaliseGap,
-  parseGeneratedQuestions, parseGeneratedReading, passageWords, promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount, retryMinimum, statementLabels, wordCount,
+  AI_GROUPS, GAP, READING_COUNT, READING_LIMITS, READING_TOPIC_IDEAS, TFNG, YNNG, allQuestions, findEvidence, gapCorrect, gradeReading, groupType, inPassage, isEnglishScript, latinShare, matchCount, nextQuestionStart, normaliseGap,
+  parseGeneratedQuestions, parseGeneratedReading, passageWords, promptKey, publicGroups, readReadingCount, readingMessages, readingQuestionMessages, retryCount, retryMinimum, statementLabels, toeflReadingMessages, wordCount,
 } from "../src/modules/reading-lab/contracts.ts";
 import { findReadingSample, lockedSample, readingSamples } from "../src/modules/reading-lab/samples.ts";
 import { READING_TOKEN_TTL_MS, ReadingTokenError, openReading, sealReading, validGroups } from "../src/modules/reading-lab/token.ts";
@@ -510,10 +510,10 @@ test("making a practice is a guarded, credit-charged server action; samples need
   assert.equal(creditCost("reading-practice"), 48, "the listed price is the most one practice can cost");
   const service = text("src/modules/reading-lab/service.ts");
   assert.match(service, /^import "server-only";/);
-  assert.match(service, /chargeCredits\(userId, ACTION, meter => withGenerationSlot\(userId, async \(\) =>/);
+  assert.match(service, /chargeCredits\(userId, ACTION, meter => withGenerationSlot\(userId, async asked =>/);
   assert.match(service, /const ACTION = "reading-practice" as const;/);
   assert.match(service, /max_tokens: Math\.min\(AI_ACTIONS\[ACTION\]\.outputTokens, maxTokens\)/, "the reply budget never passes the listed one");
-  assert.match(service, /deepseekReading\(messages, readingOutputTokens\(count\), meter\)/);
+  assert.match(service, /deepseekReading\(build\(ask\), readingOutputTokens\(count\), meter\)/);
   // The question count is read and bounded on the server before anything is held.
   assert.match(service, /\["file", "text", "topic", "language", "store", "count", "exam"\]\.includes\(key\)/);
   assert.match(service, /const count = form\.getAll\("count"\)\.length > 1 \? null : readReadingCount\(form\.get\("count"\), exam\);\s+if \(count === null\) throw new ApiError\(400,/);
@@ -581,4 +581,34 @@ test("a practice from a topic gets an original passage written from the model's 
   assert.match(service, /source\.kind === "topic" \? readingPracticeHold\(source\.topic\.length, 0, count\)/);
   const client = text("src/modules/reading-lab/client.tsx");
   assert.match(client, /else if \(mode === "topic"\) form\.append\("topic", topic\.trim\(\)\);/);
+});
+
+// Found with a real file on 2026-12-10: a Mongolian .docx made an "IELTS" practice in Mongolian. The system rule to
+// translate was already there and was ignored; it is now said again after the material, and the passage is checked.
+test("a practice from material in another language is an English passage, or nothing", () => {
+  const english = "Most of the fresh water that people can actually use is not found in rivers or lakes. It lies underground.";
+  const mongolian = "Фотосинтез бол ногоон ургамал нарны гэрлийн энергийг ашиглан органик бодис нийлэгжүүлэх үйл явц юм.";
+  assert.equal(latinShare(english), 1);
+  assert.equal(latinShare(mongolian), 0);
+  assert.equal(latinShare("12 345 … !"), 1, "no letters, nothing to object to");
+  assert.ok(isEnglishScript(english) && !isEnglishScript(mongolian));
+  assert.ok(isEnglishScript(english.repeat(8) + " aquifer уст давхарга, groundwater газрын доорх ус, drought ган"), "a word list with translations beside English prose is English material");
+  for (const other of ["Грунтовые воды питают реки и озёра в сухое время года.", "地下水在干旱季节为河流和湖泊补水。", "地下水は乾季に川や湖へ水を供給する。", "지하수는 건기에 강과 호수에 물을 공급한다."]) assert.equal(isEnglishScript(other), false, other);
+  assert.equal(isEnglishScript(mongolian + " " + english), false, "half and half is translated, not copied");
+
+  const note = /\[The material is not written in English\. This is an English reading practice: translate the material faithfully into clear academic English first[^\]]+Never leave any of them in the material's own language\.\]$/;
+  for (const build of [readingMessages, toeflReadingMessages]) {
+    const base = { language: "mn", truncated: false, count: 12 };
+    assert.doesNotMatch(build({ ...base, text: english })[1].content, /not written in English/, "English material is sent as before");
+    assert.match(build({ ...base, text: mongolian, translate: true })[1].content, note);
+    assert.match(build({ ...base, text: mongolian, truncated: true, translate: true })[1].content, /Use the available part only\.\]\n<\/material>\n\n\[The material is not written in English/, "after the material, where it is read last");
+    assert.match(build({ ...base, images: ["data:image/jpeg;base64,AAAA"], translate: true })[1].content.find(item => item.type === "text").text, note);
+    assert.match(build({ ...base, topic: "Монголын түүх", translate: true })[1].content, note);
+  }
+
+  const service = text("src/modules/reading-lab/service.ts");
+  assert.match(service, /const english = target\.kind === "library";/, "a book part keeps the model's own handling: books may be in any language");
+  assert.match(service, /\.\.\.\(english && !isEnglishScript\(cleaned\.text\) \? \{ translate: true \} : \{\}\)/, "text known not to be English is sent with the note the first time");
+  assert.match(service, /if \(parsed && english && !isEnglishScript\(parsed\.paragraphs\.join\(" "\)\)\) \{ foreign = true; ask = \{ \.\.\.ask, translate: true \}; continue; \}/, "a passage left in another language is asked for once more, never saved");
+  assert.match(service, /if \(!practice && foreign\) throw new ApiError\(422, "Материалыг англи хэл рүү хөрвүүлж чадсангүй\./);
 });

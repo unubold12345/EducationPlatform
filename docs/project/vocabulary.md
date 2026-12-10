@@ -18,3 +18,10 @@ Part of the [project guide](../PROJECT.md).
 - AI-generated translations and examples are drafts, not teacher-reviewed material. The browser-stored flashcard decks created by the 2026-11-08 page are not migrated into the vocabulary bank; the old local data is simply unused.
 - Empty state (owner request 2026-11-28): with no words saved yet, the study card shows only a large card icon in a round tile (`study-card.tsx`, `[data-study-empty]`, labelled «Үг карт хоосон»), with no heading or note.
 - Workshop words (2026-11-28): the IELTS, TOEFL and SAT tabs' «Академик үгс» decks add words through `addWords` (exported for them) into the bank decks «Академик үгс · Basic» and «Академик үгс · Pro», source «Workshop · академик үгс», with the translation. Since 2026-11-29 these words also carry the deck's English definition (read from the deck, not stored), and a Монгол / English switch in the list head shows definitions in place of translations in the list, study card and quiz. See [language-decks](./language-decks.md).
+- File check (2026-12-10, Claude Code): live scans of a DOCX, CSV, PDF, PPTX and two page photos returned the file's own
+  word table with its own translations; the page flow (two photos re-encoded in the browser, review list kept over a
+  reload, 12 words saved) worked on 3001. Small, not fixed: a Word text box is read twice (`mc:AlternateContent` holds it
+  twice in `word/document.xml`); Word footnotes and headers are not read; the pickers answer a `.doc` file with the general
+  hint, so the server's "save it as .docx" message is never seen. Fixed the same day: a file refused before any AI call
+  (scanned PDF, too little text, wrong encoding) no longer uses one of the day's 20 scans. Details of the whole check
+  and the fixes are in [my-exams](./my-exams.md).

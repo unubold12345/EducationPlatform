@@ -16,7 +16,7 @@ import { readUploadedSource } from "@/modules/documents/upload";
 import {
   READING_LIMITS, READING_SAMPLE, READING_TOPIC_IDEAS, TOEFL_TOPIC_IDEAS, allQuestions, examRetryCount, isReadingExam, isReadingLanguage, nextQuestionStart, parseGeneratedQuestions,
   parseGeneratedReading, parseToeflQuestions, parseToeflReading, passageWords, promptKey, publicGroups, readReadingCount, readingCountRange, readingMessages,
-  readingQuestionMessages, toeflQuestionMessages, toeflReadingMessages,
+  readingQuestionMessages, toeflQuestionMessages, toeflReadingMessages, isEnglishScript,
   type ChatMessage, type FullGroup, type ReadingExam, type ReadingLanguage,
 } from "./contracts";
 import { findReadingSample, freeReadingSample } from "./samples";
@@ -157,8 +157,12 @@ export async function readingLibrary(userId: string, exam: ReadingExam = "ielts"
 
 type Source = { kind: "text"; text: string } | { kind: "topic"; topic: string } | Awaited<ReturnType<typeof readUploadedSource>>;
 
-/** The daily budget and the one-request-in-flight lease shared by a new practice and a retry. */
-async function withGenerationSlot<T>(userId: string, work: () => Promise<T>): Promise<T> {
+/**
+ * The daily budget and the one-request-in-flight lease shared by a new practice and a retry. `work` calls `asked`
+ * just before its first provider request. A request that fails before that (a scanned PDF, a file too short, a
+ * wrong encoding) used no AI, so its place in the day's budget is given back when the lease is released.
+ */
+async function withGenerationSlot<T>(userId: string, work: (asked: () => void) => Promise<T>): Promise<T> {
   const db = getDb();
   const now = Date.now(), limitKey = `education-reading-lab:${userId}:${tutorDay(now)}`, lease = BigInt(now + LEASE_MS);
   await db.rateLimit.upsert({ where: { key: limitKey }, create: { id: randomUUID(), key: limitKey, count: 0, lastRequest: BigInt(0) }, update: {} });
@@ -168,10 +172,11 @@ async function withGenerationSlot<T>(userId: string, work: () => Promise<T>): Pr
     data: { count: { increment: 1 }, lastRequest: lease },
   });
   if (!reserved.count) throw new ApiError(429, `Дасгал үүсгэж байна эсвэл өдрийн ${READING_LIMITS.daily} хүсэлтийн хязгаарт хүрсэн. Түр хүлээгээд дахин оролдоно уу.`);
-  try { return await work(); }
+  let called = false;
+  try { return await work(() => { called = true; }); }
   finally {
     // Only release the lease this request holds; never shorten another request's lease.
-    await db.rateLimit.updateMany({ where: { key: limitKey, lastRequest: lease }, data: { lastRequest: BigInt(Date.now() + 3000) } });
+    await db.rateLimit.updateMany({ where: { key: limitKey, lastRequest: lease }, data: { lastRequest: BigInt(Date.now() + 3000), ...(called ? {} : { count: { decrement: 1 } }) } });
   }
 }
 
@@ -263,23 +268,27 @@ async function generatePractice(userId: string, source: Source, language: Readin
   // what was read and written.
   const hold = source.kind === "topic" ? readingPracticeHold(source.topic.length, 0, count) : source.kind === "text" ? readingPracticeHold(source.text.length, 0, count) : source.kind === "images" ? readingPracticeHold(0, source.images.length, count) : readingPracticeHold(READING_LIMITS.textChars, 0, count);
   // Credits are held first and refunded on any failure, including material with too little text.
-  return chargeCredits(userId, ACTION, meter => withGenerationSlot(userId, async () => {
-    let messages: ReturnType<typeof readingMessages>;
+  return chargeCredits(userId, ACTION, meter => withGenerationSlot(userId, async asked => {
+    let ask: Parameters<typeof readingMessages>[0];
     let info: ReadingReply["source"];
     // The TOEFL format (2026-11-24) asks for the same passage plus a Complete the Words paragraph and TOEFL question kinds.
     const build = exam === "toefl" ? toeflReadingMessages : readingMessages;
+    // A practice in the student's library is an English passage whatever language the material is in. A book part
+    // keeps the model's own handling: books may be in any language.
+    const english = target.kind === "library";
     if (source.kind === "topic") {
       // No material: the model writes an original passage from its own knowledge of the topic.
-      messages = build({ topic: source.topic, language, truncated: false, count });
+      ask = { topic: source.topic, language, truncated: false, count };
       info = { name: topicName(source.topic), kind: "topic", pages: null, truncated: false, chars: source.topic.length };
     } else if (source.kind === "images") {
-      messages = build({ images: source.images, language, truncated: false, count });
+      ask = { images: source.images, language, truncated: false, count };
       info = { name: source.name, kind: "image", pages: source.images.length, truncated: false, chars: 0 };
     } else {
       const extracted = source.kind === "text" ? { kind: "text", text: source.text, pages: undefined } : await extractDocument(source.name, source.bytes);
       const cleaned = cleanSourceText(extracted.text);
       if (cleaned.text.length < READING_LIMITS.minSourceChars) throw new ApiError(422, "Унших дасгал хийх хангалттай текст олдсонгүй. Илүү урт материал оруулна уу.");
-      messages = build({ text: cleaned.text, language, truncated: cleaned.truncated, count });
+      // Text that is not English is sent with the translation note from the first request.
+      ask = { text: cleaned.text, language, truncated: cleaned.truncated, count, ...(english && !isEnglishScript(cleaned.text) ? { translate: true } : {}) };
       info = {
         name: target.kind === "book" ? target.name : source.kind === "text" ? PASTED : source.name,
         kind: target.kind === "book" ? "book" : source.kind === "text" ? "pasted" : extracted.kind,
@@ -289,12 +298,20 @@ async function generatePractice(userId: string, source: Source, language: Readin
     const fallback = source.kind === "document" ? fallbackTitle(source.name, "Reading practice") : "Reading practice";
     const started = Date.now();
     let practice: ReturnType<typeof parseGeneratedReading> = null;
+    let foreign = false;
+    // Everything above used no AI; from here the request counts in the day's budget.
+    asked();
     // One silent retry for a malformed or thin reply, only while the function still has time for it.
     for (let attempt = 0; attempt < 2 && !practice; attempt++) {
       if (attempt && Date.now() - started > RETRY_BEFORE_MS) break;
-      const raw = await deepseekReading(messages, readingOutputTokens(count), meter);
-      practice = exam === "toefl" ? parseToeflReading(raw, { fallbackTitle: fallback, count, language }) : parseGeneratedReading(raw, { fallbackTitle: fallback, count });
+      const raw = await deepseekReading(build(ask), readingOutputTokens(count), meter);
+      const parsed = exam === "toefl" ? parseToeflReading(raw, { fallbackTitle: fallback, count, language }) : parseGeneratedReading(raw, { fallbackTitle: fallback, count });
+      // A passage left in the material's language (page photos of a Mongolian book, say) is not a practice: the
+      // retry asks again with the translation note.
+      if (parsed && english && !isEnglishScript(parsed.paragraphs.join(" "))) { foreign = true; ask = { ...ask, translate: true }; continue; }
+      practice = parsed;
     }
+    if (!practice && foreign) throw new ApiError(422, "Материалыг англи хэл рүү хөрвүүлж чадсангүй. Reading Lab-ийн дасгал англи текстээс үүснэ: англи хэл дээрх материал оруулна уу.");
     if (!practice) throw new ApiError(503, source.kind === "images" ? "Зурагнаас унших дасгал хийх хангалттай текст уншиж чадсангүй. Илүү тод, бүрэн хуудасны зураг оруулна уу." : "AI унших дасгал үүсгэж чадсангүй. Дахин оролдоно уу.");
     // Another tab may start a timed exam while the provider is answering.
     await ensureNoTimedExam(userId);
@@ -350,7 +367,7 @@ export async function regenerateReadingPractice(userId: string, id: string, body
   const paragraphs = practice.paragraphs;
   const db = getDb();
   // The passage and the count are known, so the hold is the retry's price; it settles to the questions delivered.
-  return chargeCredits(userId, RETRY_ACTION, meter => withGenerationSlot(userId, async () => {
+  return chargeCredits(userId, RETRY_ACTION, meter => withGenerationSlot(userId, async asked => {
     // A TOEFL practice's Complete the Words prompts are pieces of a paragraph, not questions to avoid.
     const avoid = old.flatMap(question => toefl && question.kind === "gap" ? [] : [question.prompt]);
     const messages = toefl ? toeflQuestionMessages({ paragraphs, count, language: practice.language, avoid }) : readingQuestionMessages({ paragraphs, count, language: practice.language, avoid });
@@ -359,6 +376,7 @@ export async function regenerateReadingPractice(userId: string, id: string, body
     const started = Date.now();
     let next: FullGroup[] | null = null;
     // One silent retry for a malformed or thin reply, only while the function still has time for it.
+    asked();
     for (let attempt = 0; attempt < 2 && !next; attempt++) {
       if (attempt && Date.now() - started > RETRY_BEFORE_MS) break;
       const raw = await deepseekReading(messages, readingRetryOutputTokens(count), meter);

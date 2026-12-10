@@ -6,10 +6,10 @@ Current state, delivery rules and next actions, read every session. **Budget: un
 
 ## 1. Current state
 
-- App version: **0.8.8** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
+- App version: **0.8.9** (`package.json`). Every push bumps it; roadmap 0.9 = content audit, 1.0 = real auth and payment ([versioning](./project/versioning.md)).
 - Branch and only remote: `codex/education-foundation` on `unubold12345/EducationPlatform` (public; see Open items). Never reuse LawTest's remote.
 - Hosted: <https://education-platform-seven-neon.vercel.app>, Vercel project `prj_MTzsdRQuLeMAjpUnvhScHcYnF37n`, region `sin1`.
-  A push to the branch deploys to production. Latest push: **v0.8.8** (grammar lesson filing and the phone-screen fixes, 2026-12-10).
+  A push to the branch deploys to production. Latest push: **v0.8.9** (two-column exam and Workshop grids on phones, 2026-12-10).
 - Hosted database: Singapore Neon through its pooled address (migrations too). The old US Neon database is read-only for
   rollback; do not resume writes to it.
 - Hosted flags `true`: `AUTH_HOSTED_PILOT`, `AUTH_HOSTED_DEMO_ACCOUNTS`, `SPEAKING_LAB_ENABLED`, `AUTH_HOSTED_GMAIL`,
@@ -122,7 +122,7 @@ npm run admin:grant -- qa-demo-01@example.invalid
 ## 7. Recent
 
 Full entries, with attribution and verification limits, are at the top of [OPERATIONS_HISTORY.md](./OPERATIONS_HISTORY.md).
-- **2026-12-10 · Claude Code (Fable 5.2) · Two-column card grids on phones** ([note](./project/product-surface.md#phone-screen-review-2026-12-10-claude-code-fable-52-owner-investigate-every-problem-on-mobile-then-fix-it)): owner: "i hoped that will see two column grid in exams and workshops page". The `/exams` tickets and the Workshop tiles go two across at phone width, smaller; `/exams` is 1,493 px tall at 390 px (was 2,578). Exam hub mock cards are still one per line. `npm run check -- hsk sat decks entrance core mocks` passed. Committed, not pushed; on 3001.
+- **2026-12-10 · Claude Code (Fable 5.2) · Two-column card grids on phones** ([note](./project/product-surface.md#phone-screen-review-2026-12-10-claude-code-fable-52-owner-investigate-every-problem-on-mobile-then-fix-it)): owner: "i hoped that will see two column grid in exams and workshops page". The `/exams` tickets and the Workshop tiles go two across at phone width, smaller; `/exams` is 1,493 px tall at 390 px (was 2,578). Exam hub mock cards are still one per line. `npm run check -- hsk sat decks entrance core mocks` passed. Pushed as v0.8.9; on 3001.
 - **2026-12-10 · Claude Code (Fable 5.2) · Phone-screen review, eight layout faults fixed** ([note](./project/product-surface.md#phone-screen-review-2026-12-10-claude-code-fable-52-owner-investigate-every-problem-on-mobile-then-fix-it)): owner: "investigate every problem on mobile, then fix it", "sidebar on phone becoming scrollable". Every page swept at 390/320 px. Fixed: composer selects, Writing Lab timer, profile rows, Reading Lab overflow, quiz bars, iPhone field zoom (untested), phone menu fits. `check -- ui writing account core sat notifications` passed. Pushed as v0.8.8; on 3001.
 - **2026-12-10 · Claude Code (Fable 5.2) · Grammar lessons reviewed; mock questions refiled** ([note](./project/english-grammar.md#review-and-filing-fixes-2026-12-10-claude-code-fable-52-owner-review-grammar-lessons-yes-fix-them)): owner: "review grammar lessons", "Yes, fix them". Lessons: no wrong key or rule; wording fixes. 60 of 1,072 mock questions sat under the wrong topic; `classify.ts` now reads answer and prompt first. ЭЕШ page 67 → 65 topics, TOEFL 30 → 35. Checks: `npm run check -- sat entrance` passed. Pushed in v0.8.8.
 - **2026-12-10 · Claude Code (Fable 5.2) · Workshop word decks and letter lessons reviewed and fixed; pushed as v0.8.7** ([note](./project/language-decks.md#deck-and-letter-lesson-review-and-fixes-2026-12-10-claude-code)): owner: "review workshop word decks and vowel lessons", "Yes, fix and commit", "push everything". «Үг сонгох» and «Сонсох» no longer offer a second right answer. 63 fields corrected in the N5, N4, HSK and TOPIK Ⅰ decks. Hangul vowel hints left for a teacher. **v0.8.7** carries the 25 local commits since v0.8.6. Ran: `check -- decks`, then `check:all` before the push.

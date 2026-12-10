@@ -1,6 +1,5 @@
 /* Workspace: the signed-in study app (home, AI chat, exams, review, workshop).
-   Its own look, separate from the marketing site: a light grey tab rail, a white canvas,
-   one blue accent and Inter. Exam pages rendered inside inherit these tokens. */
+   Same tokens as the site (Geist, the 2026-12-10 dark palette by default; light stays stone and off-white). Exam pages rendered inside inherit these tokens. */
 
 .wsp {
   /* Light palette (owner, 2026-11-25): stone canvas, off-white cards, near-black text, ballpoint-blue accent,
@@ -65,7 +64,8 @@
   --btn-ink: var(--wsp-primary-ink);
   --btn-hover: var(--wsp-primary-hover);
   --font-ui: var(--font-wsp), "Segoe UI", Arial, sans-serif;
-  --font-mono: var(--font-wsp), "Segoe UI", Arial, sans-serif;
+  --font-mono: var(--font-code), ui-monospace, "Cascadia Mono", monospace;
+  --wsp-signal: #d94400;
 
   display: flex;
   min-height: 100vh;
@@ -77,30 +77,31 @@
   line-height: 1.55;
 }
 
-/* Dark palette, near-black since 2026-11-28 (owner: "more black darker color"), the site's dark tokens in theme.css:
-   rail #050505 below the #0a0a0a page, cards #161616, lines #303030 (#262626 before 2026-11-28's "a bit lighter"). Primary buttons are the text colour, and the accent
-   has no hue (off-white, owner 2026-11-26): fills of it carry --on-accent dark ink. --wsp-soft stays above 4.5:1 on the
-   cards. Restore the AI Studio greys: artifacts/design-backups/design-backup-2026-11-28-dark-black/restore.ps1; the warm graphite:
-   artifacts/design-backups/design-backup-2026-11-26-grey/restore.ps1. */
+/* Dark palette since 2026-12-10, the site's dark tokens in theme.css (measured on linear.app, raycast.com, vercel.com):
+   rail and canvas #08090a, cards #0f1011, text #f7f8f8 / #d0d6e0 / #8a8f98 (Linear), lines #2c2e33. Primary buttons
+   are Linear's #e5e5e6, the accent still has no hue (owner 2026-11-26) and --wsp-signal (Cursor's #f54e00) marks the
+   current tab. Semantic colours are unchanged. Restore the 2026-11-28 near-black:
+   artifacts/design-backups/design-backup-2026-12-10-dark-2026/restore.ps1. */
 :root[data-theme="dark"] .wsp {
-  --wsp-side: #050505;
-  --wsp-bg: #0a0a0a;
-  --wsp-card: #161616;
-  --wsp-ink: #eceae4;
-  --wsp-text: #d8d5ce;
-  --wsp-muted: #a29e95;
-  --wsp-soft: #96928a;
-  --wsp-line: #303030;
-  --wsp-line-strong: #404040;
-  --wsp-hover: #1f1f1f;
-  --wsp-chip: #1f1f1f;
-  --wsp-accent: #e4e1da;
+  --wsp-side: #08090a;
+  --wsp-bg: #08090a;
+  --wsp-card: #0f1011;
+  --wsp-ink: #f7f8f8;
+  --wsp-text: #d0d6e0;
+  --wsp-muted: #8a8f98;
+  --wsp-soft: #80858e;
+  --wsp-line: #2c2e33;
+  --wsp-line-strong: #3b3e44;
+  --wsp-hover: #16171a;
+  --wsp-chip: #1a1b1e;
+  --wsp-accent: #e5e5e6;
   --wsp-accent-strong: #ffffff;
-  --wsp-accent-soft: #222222;
-  --wsp-accent-ink: #0a0a0a;
-  --wsp-primary: #eceae4;
-  --wsp-primary-hover: #d3d0c8;
-  --wsp-primary-ink: #1d1c1a;
+  --wsp-accent-soft: #1d1e22;
+  --wsp-accent-ink: #08090a;
+  --wsp-primary: #e5e5e6;
+  --wsp-primary-hover: #ffffff;
+  --wsp-primary-ink: #08090a;
+  --wsp-signal: #f54e00;
   --wsp-good: #7fc99b;
   --wsp-good-soft: #13211a;
   --wsp-warn: #e2b066;
@@ -127,7 +128,7 @@
    Hidden only while the shell is on the page, so a 404 under /exams still shows the site chrome. */
 body:has(.wsp) .site-header, body:has(.wsp) .site-footer { display: none; }
 body:has(.wsp) { background: #ebeae6; }
-:root[data-theme="dark"] body:has(.wsp) { background: #0a0a0a; }
+:root[data-theme="dark"] body:has(.wsp) { background: #08090a; }
 /* Номын сан highlights (2026-11-28), painted with the CSS Custom Highlight API by reading-lab/library-reader.tsx. Global:
    a CSS module would rename the highlight and the browser would never match it. Body text stays above 6:1 on the dark one. */
 ::highlight(book-highlight) { background-color: #fbe39b; }
@@ -188,7 +189,10 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-nav-item svg { flex-shrink: 0; color: var(--wsp-muted); }
 .wsp-nav-item:hover { background: var(--wsp-hover); color: var(--wsp-ink); }
 .wsp-nav-item[aria-current="page"] { background: var(--wsp-card); color: var(--wsp-ink); box-shadow: var(--wsp-shadow-soft), 0 0 0 1px color-mix(in srgb, var(--wsp-line) 70%, transparent); }
-.wsp-nav-item[aria-current="page"] svg { color: var(--wsp-accent); }
+.wsp-nav-item[aria-current="page"] svg { color: var(--wsp-signal); }
+/* Dark: Linear's sidebar marks the current item with a white-6% fill and no card or shadow (2026-12-10). */
+:root[data-theme="dark"] .wsp-nav-item[aria-current="page"] { background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .05); }
+:root[data-theme="dark"] .wsp-nav-item:hover { background: rgba(255, 255, 255, .04); }
 .wsp-nav-badge { margin-left: auto; padding: 1px 7px; border-radius: 999px; background: var(--wsp-accent-soft); color: var(--wsp-accent); font-size: 11px; font-style: normal; font-weight: 650; }
 
 .wsp-recent { margin-top: 22px; min-width: 0; }
@@ -806,6 +810,20 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .workshop-listen .play { fill: var(--btn-ink); }
 .wsp-workshop-grid.is-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .wsp-workshop-grid.is-four .workshop-tile-art { aspect-ratio: 21 / 9; }
+/* The exam marks show only on the phone rail below. */
+.workshop-tab-symbol { display: none; }
+/* Phones: the exam tabs are one rail of seven equal cells, each exam's mark over its name, so nothing scrolls sideways
+   (owner 2026-12-10: "i dont want any slide things, put everything in one page"). The Plans page has the same rail. */
+@media (max-width: 640px) {
+  .wsp .workshop-tabs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; width: 100%; margin-bottom: 14px; overflow: visible; border-radius: 16px; background: color-mix(in srgb, var(--surface) 82%, transparent); }
+  .wsp .workshop-tabs a { display: grid; justify-items: center; gap: 4px; min-width: 0; padding: 6px 0 5px; border-radius: 12px; font-size: 10.5px; font-weight: 700; line-height: 1; letter-spacing: .01em; }
+  .wsp .workshop-tab-symbol { display: grid; place-items: center; width: 28px; height: 22px; border-radius: 8px; background: var(--sky); color: var(--blue); font-size: 12px; }
+  .wsp .workshop-tabs a[aria-current="page"] .workshop-tab-symbol { background: color-mix(in srgb, var(--on-accent) 22%, transparent); color: var(--on-accent); }
+}
+@media (max-width: 340px) {
+  .wsp .workshop-tabs a { font-size: 9.5px; letter-spacing: 0; }
+  .wsp .workshop-tab-symbol { width: 26px; font-size: 11px; }
+}
 /* Phones: Workshop tiles go two across, smaller, with the description cut to three lines (owner 2026-12-10). */
 @media (max-width: 640px) {
   .wsp .workshop-index-grid, .wsp-workshop-grid.is-four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }

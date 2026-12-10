@@ -73,6 +73,8 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
 
 - Owner rule: features for one exam show only to that exam's students. `/workspace/workshop` has tabs IELTS / JLPT / HSK / TOPIK
   (`?exam=`; the last tab is kept in the `workshop-exam` cookie, else IELTS). The shared Vocabulary page has no JLPT/HSK tab.
+  On phones (640 px and under) the seven tabs are one rail of equal cells, each exam's mark (`symbol` in `WORKSHOP_EXAMS`)
+  over its name, instead of a row that scrolled sideways (owner 2026-12-10).
 - Decks: JLPT N5 (791 words, 29 lessons), N4 (688 new words, 24; none repeats N5, so ~1,480 by N4), HSK 1 (300, 12),
   HSK 2 (198, 11), by topic. JLPT grew 2026-11-19 (owner) toward the usual ~800 / ~700-more study targets: the new
   words are lessons N5 l19–l29 and N4 l15–l24 only, so earlier drafts and their fixes stayed untouched (changing a

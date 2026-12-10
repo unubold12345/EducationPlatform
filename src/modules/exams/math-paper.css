@@ -14,7 +14,7 @@
 }
 /* Maths keeps KaTeX's own fonts (owner, 2026-11-25, after a side-by-side with Manrope): KaTeX builds ≠ from a glyph
    only its font has (Manrope showed ≡) and places powers from its own letter metrics. Question and option text stay
-   Manrope; the maths inside both is KaTeX at the same size. */
+   in the UI font (Geist since 2026-12-10); the maths inside both is KaTeX at the same size. */
 .math-inline .katex {
   font-size:1.1em;
   line-height:1.4

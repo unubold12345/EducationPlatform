@@ -7,7 +7,7 @@ Part of the [project guide](../PROJECT.md).
 - The owner asked for the dashboard, Workshop and exams to become one Workspace with its own look (left tabs, AI chat,
   review of finished mocks), modelled on solvely.ai's layout: a 260px light-grey tab rail (collapsible to icons, saved in
   `education-workspace-rail`), a canvas and cards in the site palette (stone rail and canvas, off-white cards, ink primary
-  actions, ballpoint-blue accent; see ui-homepage) and Manrope. Phones get a top bar and a slide-in menu.
+  actions, ballpoint-blue accent; see ui-homepage) and Geist (since 2026-12-10; Manrope before). Phones get a top bar and a slide-in menu.
 - Routes: `/workspace` (home: composer, resume, stats, programmes, recent results, practice), `/workspace/dashboard` (below), `/workspace/chat`,
   `/workspace/vocabulary`, `/workspace/my-exams`, `/workspace/review` and `/workspace/review/[id]`, `/workspace/workshop`, plus the exam
   library pages above. `/dashboard`

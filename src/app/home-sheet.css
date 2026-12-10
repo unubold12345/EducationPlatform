@@ -211,26 +211,110 @@
   .home-hero-facts > div { grid-template-columns: 82px minmax(0, 1fr); gap: 0 12px; }
   .home-hero-facts dd { font-size: 14px; }
 }
+/* Phones (owner 2026-12-10: "the main website home page on phone is horrible, make it good"): the page is about a third
+   shorter. No markup change: the hero copy's box is dropped (display: contents) so its parts can be ordered with the
+   sample question and the exam rail. Before: restore this block and the 360px one from git (v0.8.9). */
 @media (max-width: 620px) {
-  .home-hero-copy { padding-top: 6px; }
-  .home-try { margin-bottom: 30px; padding: 16px; border-radius: 16px; }
+  .home-try { padding: 16px; border-radius: 16px; }
   .home-try-head { flex-direction: column; gap: 2px; }
-  .home-try-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .home-hero-free { display: none; }
-  .home-hero-card > .launch-panel a { grid-template-columns: minmax(0, 1fr); justify-items: center; row-gap: 4px; padding: 12px 4px; text-align: center; }
+  .home-hero-card > .launch-panel a { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
   .home-launch-symbol { grid-row: auto; }
-  .home-hero-card > .launch-panel strong { font-size: 13px; }
   .home-path { display: flex; }
-  .home-path-photo { min-height: 0; height: 190px; }
-  .home-tool-list, .home-lab-grid { grid-template-columns: minmax(0, 1fr); }
-  .home-exam-symbol { width: 36px; height: 36px; font-size: 17px; }
+  .home-path-photo { min-height: 0; }
+  :is(.home-structure, .home-tools, .home-paths, .home-faq) { padding: 36px 0; }
+  .home-head { margin-bottom: 16px; gap: 8px; }
+  .home-head h2, .home-tools-copy > h2 { font-size: 24px; line-height: 1.12; }
+  .home-head p, .home-tools-lead { font-size: 13.5px; line-height: 1.55; }
+
+  /* Hero: headline, the button, the seven exams, then the sample question; the site details follow it. */
+  .home-hero { padding: 4px 0 28px; }
+  .home-hero-card { gap: 0; padding: 20px 0 0; }
+  .home-hero-copy { display: contents; }
+  .home-hero h1 { order: 1; font-size: clamp(28px, 8.4vw, 34px); }
+  .home-hero-actions { order: 2; margin-top: 16px; }
+  .home-hero-actions .button { flex: 1; justify-content: center; }
+  .home-hero-free { order: 3; display: flex; justify-content: center; gap: 4px 20px; margin: 12px 0 0; padding: 0; border: 0; font-size: 12.5px; }
+  .home-hero-free strong { font-size: 15px; }
+  .home-hero-card > .launch-panel { order: 4; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; margin: 18px 0 0; padding: 4px; border-radius: 16px; background: color-mix(in srgb, var(--surface) 82%, transparent); }
+  .home-hero-card > .launch-panel a, .home-hero-card > .launch-panel a:last-child { grid-column: auto; row-gap: 4px; padding: 7px 0 6px; border-radius: 12px; background: none; }
+  .home-launch-symbol { width: 28px; height: 22px; border-radius: 8px; background: var(--sky); color: var(--blue); font-size: 12px; font-weight: 700; }
+  .home-hero-card > .launch-panel strong { font-size: 10.5px; line-height: 1; letter-spacing: .01em; }
+  .home-hero-card > .launch-panel small { font-size: 9px; line-height: 1; }
+  .home-hero-card > .home-try { order: 5; margin: 12px 0 0; }
+  .home-try-tabs { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+  .home-try-tabs button { padding: 7px 0; font-size: 10.5px; font-weight: 700; }
+  .home-hero-facts { order: 6; margin-top: 20px; }
+  .home-hero-facts > div { padding: 8px 0; }
+  .home-hero-facts dt, .home-hero-facts dd { font-size: 13px; }
+  .home-hero-facts dd { color: var(--muted); }
+
+  /* Structure: one compact card per exam; thin bars on the shared minute axis, each part named under its bar. */
+  .home-chart { display: grid; gap: 8px; }
+  .home-exam, .home-exam:last-child { row-gap: 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+  .home-exam-name { gap: 10px; }
+  .home-exam-symbol { width: 30px; height: 30px; border-radius: 9px; font-size: 14px; }
+  .home-exam-name strong { font-size: 15px; }
+  .home-exam-name small { margin-top: 1px; font-size: 11px; }
+  .home-exam-count { font-size: 11px; }
+  .home-exam-count strong { display: inline; margin-right: 4px; font-size: 16px; }
+  .home-exam-count small { margin-top: 2px; font-size: 10.5px; }
+  .home-exam-levels { gap: 10px; padding-top: 0; }
+  .home-level { gap: 4px 10px; }
+  .home-level-name, .home-level-time { font-size: 12px; }
+  .home-level-name small { display: inline; margin-left: 6px; }
+  .home-bar { height: 12px; border-radius: 6px; }
+  .home-bar li { padding: 0; border-right-width: 1.5px; }
+  .home-bar li > span:first-child { display: none; }
+  .home-level-parts { gap: 1px 10px; margin: 0; font-size: 11px; }
+  .home-level-parts li { gap: 5px; }
+  .home-level-parts i { width: 7px; height: 7px; border-radius: 2px; }
+  .home-level-detail { display: none; }
+  .home-legend { gap: 6px 14px; margin-top: 12px; font-size: 11px; }
+  .home-legend i { width: 11px; height: 11px; border-radius: 3px; }
+
+  /* Workspace tools and Workshop: small cards two across. */
+  .home-tool-list, .home-lab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .home-tool-list { margin-top: 16px; }
+  .home-tool-list li { display: grid; align-content: start; gap: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+  .home-tool-mark { width: 30px; height: 30px; border-radius: 9px; font-size: 14px; }
+  .home-tool-list h3 { margin-bottom: 3px; font-size: 13px; }
+  .home-tool-list p { font-size: 11.5px; line-height: 1.45; }
+  .home-tools-sub { margin-top: 26px; font-size: 16px; }
+  .home-lab-grid { margin-top: 10px; }
+  .home-lab-card { align-items: center; gap: 9px; padding: 9px 10px; border-radius: 12px; }
+  .home-lab-card strong { font-size: 12.5px; line-height: 1.25; }
+  .home-lab-card small { display: none; }
+
+  /* Plans by goal: a short picture, and the plans of one goal side by side. */
+  .home-path-grid { gap: 10px; }
+  .home-path { border-radius: 16px; }
+  .home-path-photo { height: 104px; }
+  .home-path-body { padding: 14px; }
+  .home-path-exams { margin-bottom: 8px; }
+  .home-path-exams li { font-size: 10.5px; }
+  .home-path h3 { margin-bottom: 6px; font-size: 18px; }
+  .home-path-body > p { margin-bottom: 12px; font-size: 12.5px; line-height: 1.55; }
+  .home-path-plans { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; border-top: 0; }
+  .home-plan, .home-path-plans .home-plan:last-child { position: relative; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 3px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+  .home-plan-name { font-size: 11px; }
+  .home-plan-price { gap: 0 4px; }
+  .home-plan-price strong { font-size: 15px; }
+  .home-plan-price span { font-size: 10px; }
+  .home-path-plans .home-plan-link { grid-column: auto; margin-top: 3px; font-size: 11.5px; }
+  .home-plan-link::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+  .home-path-plans .home-plan:only-child { grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 4px 12px; }
+  .home-path-plans .home-plan:only-child .home-plan-link { margin-top: 0; }
+
+  .home-faq .home-head { margin-bottom: 10px; }
+  .home-question-list summary { padding: 14px 0; font-size: 13.5px; }
+  .home-question-list summary > span { font-size: 20px; }
 }
-@media (max-width: 360px) {
-  .home-hero-card { padding-inline: 18px; }
-  .home-hero-card > .launch-panel { margin-inline: -18px; }
-  .home-try-tabs button { padding-inline: 6px; font-size: 11px; }
-  .home-plan { grid-template-columns: minmax(0, 1fr) auto; }
-  .home-path-plans .home-plan-link { grid-column: 1 / -1; }
+@media (max-width: 340px) {
+  .home-hero-card > .launch-panel small { display: none; }
+  .home-hero-card > .launch-panel strong, .home-try-tabs button { font-size: 9.5px; letter-spacing: 0; }
+  .home-launch-symbol { width: 26px; font-size: 11px; }
+  .home-plan, .home-path-plans .home-plan:last-child { padding: 8px; }
+  .home-plan-price strong { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-try-options button, .home-lab-card, .home-exam-name strong, .home-hero-card > .launch-panel a { transition: none; }

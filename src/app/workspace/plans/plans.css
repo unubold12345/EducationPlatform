@@ -42,6 +42,7 @@
 .pricing-packs button { display: grid; gap: 2px; min-width: 112px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--surface) 82%, transparent); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
 .pricing-packs button strong { font-size: 15px; font-variant-numeric: tabular-nums; }
 .pricing-packs button span { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.pricing-packs button .pricing-pack-unit { color: inherit; font-size: inherit; }
 .pricing-packs button[aria-pressed="true"] { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); }
 .pricing-packs button:disabled { cursor: default; opacity: .6; }
 .pricing-features { display: grid; gap: 10px; flex: 1; margin: 0; padding: 0; list-style: none; }
@@ -153,12 +154,29 @@
 .pricing-table[data-count="2"] { min-width: 520px; }
 @media (max-width: 700px) {
   .pricing-grid, .pricing-grid[data-count="2"] { grid-template-columns: minmax(0, 1fr); }
-  .pricing-bar { align-items: stretch; flex-direction: column; }
-  .pricing-length { align-self: flex-start; }
-  /* Phones: the seven tabs in one row that scrolls sideways inside itself (the page never does), and the chosen exam's plans
-     before the free account, so they are the first thing under the tabs. The row's own width never widens the page. */
-  .pricing-exams { contain: inline-size; flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 4px; scroll-padding-inline: 16px; scroll-snap-type: x proximity; scrollbar-width: none; }
-  .pricing-exams::-webkit-scrollbar { display: none; }
-  .pricing-exams a { flex-shrink: 0; scroll-snap-align: start; }
+  .pricing-bar { align-items: stretch; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+  /* Phones: the seven exams are one rail of equal cells, each exam's mark over its name, and the 1 / 3 month switch is two
+     halves under it, so nothing scrolls sideways (owner 2026-12-10: "i dont want any slide things, put everything in one
+     page"; the Workshop tabs are the same rail). The chosen exam's plans come before the free account. */
+  .pricing-exams { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; padding: 4px; border: 1px solid var(--line); border-radius: 16px; background: color-mix(in srgb, var(--surface) 82%, transparent); }
+  .pricing-exams a { display: grid; justify-items: center; gap: 4px; min-width: 0; padding: 6px 0 5px; border: 0; border-radius: 12px; background: none; color: var(--muted); font-size: 10.5px; font-weight: 700; line-height: 1; letter-spacing: .01em; }
+  .pricing-exams a[aria-current="page"] { background: var(--blue); color: var(--on-accent); }
+  .pricing-exam-symbol { min-width: 0; width: 28px; height: 22px; padding: 0; border-radius: 8px; font-size: 12px; }
+  .pricing-exams a[data-owned]::after { top: 3px; right: 5px; width: 6px; height: 6px; }
+  .pricing-length { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 3px; border-radius: 14px; }
+  .pricing-length a { justify-content: center; padding: 6px 0; border-radius: 11px; font-size: 13px; }
   .pricing-card[data-program="free"] { order: 1; }
+  /* The credit box: the three packs side by side as equal cards (the amount, «кредит», the price) and the buy button the
+     full width (owner 2026-12-10: "fix credit layout on phone"; they wrapped two and one beside a short button). */
+  .pricing-topup .pricing-topup-buy { justify-items: stretch; }
+  .pricing-packs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .pricing-packs li { display: grid; }
+  .pricing-packs button { align-content: start; min-width: 0; padding: 10px 12px; }
+  .pricing-packs button strong { font-size: 17px; line-height: 1.15; }
+  .pricing-packs button .pricing-pack-unit { display: block; color: var(--muted); font-size: 11px; font-weight: 600; }
+  .pricing-topup-buy .button { justify-content: space-between; }
+}
+@media (max-width: 340px) {
+  .pricing-exams a { font-size: 9.5px; letter-spacing: 0; }
+  .pricing-exam-symbol { width: 26px; font-size: 11px; }
 }

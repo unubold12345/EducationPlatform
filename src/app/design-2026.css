@@ -1,0 +1,98 @@
+/* Edulab dark redesign, 2026-12-10 (owner: "very modern darker themed … Do not guess the design yourself. Do it on
+   only reference websites"). Every value here was read from a live reference site's computed styles that day:
+   - linear.app: page #08090a, text #f7f8f8 / #8a8f98, pill buttons (999px, 40px, 15px / 510, fill #e5e5e6 with
+     page-black text; the second one white 5% with a hairline), a header blurred 20px over the page above a white-8%
+     hairline, headline parts rising in (opacity 0 and 20% lower, 1s, ease .25 .1 .25 1, 30 ms apart), selection in
+     the accent with white text.
+   - raycast.com: keycaps (no fill, a 1px inset ring of white at 20%, radius 6px, 11px, 18-20px tall).
+   - vercel.com: Geist and Geist Mono, pill badges (12px / 500, 2px 10px).
+   - cursor.com: one hue, #f54e00, on small marks only (--signal in theme.css).
+   - partiful.com: an all-caps display headline, which the site already has (owner's ALL CAPS rule, 2026-11-26).
+   Palette tokens live in theme.css and workspace.css. Loaded last from layout.tsx; to go back, run
+   artifacts/design-backups/design-backup-2026-12-10-dark-2026/restore.ps1 (it also deletes this file). */
+
+/* ---------- Headings ---------- */
+
+/* Geist's capitals at Manrope's tracking (-.04 to -.05em) touch each other; Raycast sets its headline at -.02em. One rule
+   for every large heading, page stylesheets included (they load later, hence !important). */
+:is(h1, h2):not(.keep-case) { letter-spacing: -.02em !important; }
+
+/* ---------- Header: the page shows through a 20px blur (Linear) ---------- */
+
+/* The blur sits on a layer behind the header's content, so a fixed menu inside the header still measures from the window. */
+.site-header { background: transparent; border-bottom-color: color-mix(in srgb, var(--ink) 9%, transparent); }
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--page) 74%, transparent);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.header-inner nav a { border-radius: 999px; font-weight: 500; }
+.header-inner nav a:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.header-inner nav a[aria-current="page"] { background: color-mix(in srgb, var(--ink) 8%, transparent); box-shadow: none; }
+.theme-toggle, .profile-link { border-radius: 999px; }
+.profile-link { font-weight: 500; }
+
+/* ---------- Buttons: pills (Linear, Cursor, Opal) ---------- */
+
+.button {
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 500;
+  letter-spacing: -.005em;
+  transition: background .16s ease, border-color .16s ease, color .16s ease;
+}
+.button.small { min-height: 36px; padding: 7px 15px; }
+:root[data-theme="dark"] .button.secondary { background: rgba(255, 255, 255, .05); border-color: var(--line); }
+:root[data-theme="dark"] .button.secondary:hover:not(:disabled) { background: rgba(255, 255, 255, .09); border-color: color-mix(in srgb, var(--ink) 22%, transparent); }
+
+/* ---------- Chips and keycaps ---------- */
+
+/* Status chips are Vercel's pill badges with Cursor's orange dot. */
+.status { padding: 3px 10px; border-radius: 999px; font-size: 12px; }
+.status::before { width: 6px; height: 6px; background: var(--signal); }
+
+/* Raycast's keycaps: for real keys, and for the A-D letters of an exam answer. */
+kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 20%, transparent);
+  color: var(--muted);
+  font: 500 11px/1 var(--font-mono);
+}
+.answer-option .option-letter {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 20%, transparent);
+  color: var(--muted);
+  transition: background .16s, color .16s;
+}
+.answer-option.selected .option-letter { background: var(--blue); color: var(--on-accent); box-shadow: none; }
+
+/* ---------- Fields ---------- */
+
+/* Geist draws a file field's "Choose file / No file chosen" wider than Manrope did, which pushed the admin content
+   editor's import field past a 320 px screen (publishing_smoke). A field never grows past its box. */
+input[type="file"] { min-width: 0; max-width: 100%; }
+
+/* ---------- The one hue ---------- */
+
+::selection { background: color-mix(in srgb, var(--signal) 88%, black); color: #fff; }
+.footer-brand span { color: var(--signal); }
+
+/* ---------- Entrance: Linear's hero words rise from 20% lower, 1s, 30 ms apart (used by home-2026.css) ---------- */
+
+@keyframes edulab-enter { from { opacity: 0; transform: translateY(20%); } }

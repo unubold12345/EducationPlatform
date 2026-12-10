@@ -146,8 +146,28 @@ Scope: the website at 390 and 320 px with a touch-phone browser profile, on the 
      art and title, description cut to three lines, smaller glyph tiles). `/exams` went from 2,578 to 1,493 px tall at
      390 px and the IELTS Workshop tab from 3,217 to 1,270 px. Seen on a build at 390 and 320 px on every Workshop tab
      with and without a plan. The exam hubs' mock cards are still one per line.
+  10. Exam tabs without sideways scroll (owner: "the tabs still big in workshop and plan, i dont want any slide things, put
+      everything in one page"): on the Workshop page and the Plans page the seven exams are one rail of equal cells, each
+      exam's mark over its name, the chosen one filled blue; on Plans the 1 / 3 month switch is two halves under it and the
+      active-plan dot stays on its cell. 57–58 px tall, cells 47 px at 390 px and 37 px at 320 px (labels 10.5 / 9.5 px).
+      `tab-scroll.tsx`, which scrolled the old row to the chosen tab, was removed. Desktop is unchanged.
+  11. Credit box on the Plans page (owner: "fix credit layout on phone"): the three packs wrapped two and one beside a
+      short button. At 700 px and under they are three equal cards side by side (the amount, «кредит», the price) and
+      the buy button is the full width. `purchase-client.tsx` wraps «кредит» in `.pricing-pack-unit` for this; the
+      button text and desktop look are the same.
+  12. Homepage `/` (owner: "the main website home page on phone is horrible, make it good"): 620 px and under only, in
+      `home-sheet.css`, no markup change (`home-sheet.tsx` and `home-try.tsx` untouched; `.home-hero-copy` is
+      `display: contents` so its parts can be ordered). 8,307 → 5,385 px tall at 390 px and 9,193 → 5,862 px at 320 px.
+      - Hero order: headline, a full-width button, the free-account line (it was hidden on phones), the seven exams as
+        one rail, the sample question with its seven tabs in one row, then the four site details.
+      - Exam structure: one compact card per exam, 12 px bars on the shared minute axis without labels inside, each part
+        named under its bar; the per-level detail paragraph is hidden on phones (2,715 → 1,523 px).
+      - Workspace tools and Workshop: cards two across; Workshop cards show the mark and title only (1,498 → 798 px).
+      - Plans by goal: a 104 px picture and the goal's plans side by side as small price cards, each wholly tappable
+        (1,831 → 1,253 px).
+      Desktop and tablet (640, 768, 1440 px) measured the same as before, section by section. Dark mode checked.
 - Pinned: `tests/hsk_smoke.py` (two tickets across at 390 and 320 px), `tests/sat_workshop_smoke.py` (two Workshop tiles
-  across), `tests/notifications_smoke.py` (the open menu does not scroll at 390 and 320 × 800), `tests/profile_smoke.py` (composer selects at 390 and 320 px; a plan row at 320 px, the test account now buys a plan), `tests/writing_lab_smoke.py`
+  across; the tab rail fits and does not scroll), `tests/subscriptions_smoke.py` (the Plans rail fits and does not scroll; three equal credit packs and a full-width button), `tests/homepage_polish_smoke.py` (homepage at 390 and 320 px: exams and sample tabs one row each, the sample question before the details, cards two across, page under 6,600 px), `tests/notifications_smoke.py` (the open menu does not scroll at 390 and 320 × 800), `tests/profile_smoke.py` (composer selects at 390 and 320 px; a plan row at 320 px, the test account now buys a plan), `tests/writing_lab_smoke.py`
   (timer inside the bar at 390 and 320 px).
 - Seen and left: text links about 20 px tall (footer, back links); admin tables scroll sideways inside their own box; a
   cost chip shortens with an ellipsis at 320 px. Not checked: a real phone, Safari, landscape, sending an AI message or

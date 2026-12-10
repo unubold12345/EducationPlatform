@@ -266,6 +266,8 @@ with sync_playwright() as p:
   pp.set_viewport_size({'width':width,'height':844})
   for path in ['/workspace/workshop?exam=sat','/labs/sat-grammar','/labs/sat-desmos','/labs/sat-score','/labs/pace/sat','/labs/sat-rw','/labs/sat-math','/labs/sat-rw?topic=t3-hard','/labs/sat-math?topic=t2-m1']:
    pp.goto(BASE+path);pp.wait_for_timeout(200);fits(pp)
+   # The exam tabs are one rail of seven cells that fits a phone; nothing scrolls sideways (owner 2026-12-10).
+   if path.startswith('/workspace/workshop'):assert pp.evaluate("(sel=>{const n=document.querySelector(sel),r=[...n.querySelectorAll('a')].map(a=>a.getBoundingClientRect());return n.scrollWidth<=n.clientWidth&&r.length===7&&r.every(b=>Math.abs(b.top-r[0].top)<1&&b.left>=0&&b.right<=innerWidth&&b.width>=36)})('.workshop-tabs')"),width
    # Workshop tiles go two across on a phone (owner 2026-12-10).
    if path.startswith('/workspace/workshop'):assert pp.evaluate("getComputedStyle(document.querySelector('.workshop-index-grid')).gridTemplateColumns.split(' ').length")==2,width
    if pp.get_by_role('tab',name=re.compile('^Дасгал')).count():practice(pp);pp.wait_for_timeout(200);fits(pp)

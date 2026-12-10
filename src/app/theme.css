@@ -5,7 +5,10 @@
 :root {
   /* Light palette (owner, 2026-11-25): stone page, off-white surfaces, near-black text, and one ballpoint-blue
      accent for what the learner marks or follows (selected answers, links, focus). Primary buttons are ink. */
-  --font-mono: var(--font-ui), Arial, sans-serif;
+  /* Geist Mono for figures, prices, chips and table heads (Vercel, Linear and Cursor set metadata in a mono). */
+  --font-mono: var(--font-code), ui-monospace, "Cascadia Mono", monospace;
+  /* The one hue: small marks only. Cursor's orange, a step darker on the stone page. */
+  --signal: #d94400;
   --page: #ebeae6;
   --ink: #1d1c1a;
   --muted: #64615a;
@@ -35,33 +38,32 @@
   --qa-size-cjk: 18px;
 }
 
-/* Dark palette: near-black since 2026-11-28 (owner: "more black darker color"): page #0a0a0a, raised #161616, lines
-   #303030 (owner: "a bit lighter", from #262626), with the same off-white text, no accent hue and primary buttons in the text colour, as light mode's are ink.
-   No glows. Restore the AI Studio greys (#1f1f1f page, #2a2a2a cards): artifacts/design-backups/design-backup-2026-11-28-dark-black/restore.ps1;
-   the warm graphite: artifacts/design-backups/design-backup-2026-11-26-grey/restore.ps1; the blue-black palette:
-   artifacts/design-backups/design-backup-2026-11-26-dark/restore.ps1. */
+/* Dark palette since 2026-12-10 (owner: "very modern darker themed … only reference websites"), measured on linear.app,
+   raycast.com and vercel.com: page #08090a (Linear; Raycast #07080a), raised #0f1011 (Linear), text #f7f8f8 and muted
+   #8a8f98 (Linear), lines #2c2e33 (Vercel's #2e2e2e, kept near the owner's "a bit lighter" #303030), primary buttons
+   in Linear's #e5e5e6 with page-black text. The accent keeps no hue (owner 2026-11-26); the one colour is --signal,
+   Cursor's #f54e00, for small marks only (status dots, selection, the current Workspace tab, the footer dot).
+   Restore the 2026-11-28 near-black + Manrope look: artifacts/design-backups/design-backup-2026-12-10-dark-2026/restore.ps1. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --ink: #eceae4;
-  --muted: #a29e95;
-  /* No colour (owner 2026-11-26, after a periwinkle read as purple and a true blue was disliked): the accent is an
-     off-white a step below the text, 12.8:1 on the charcoal cards, with dark ink on accent fills (14:1).
-     Restore the true blue #4d8df5: artifacts/design-backups/design-backup-2026-11-26-dark-ink/restore.ps1. */
-  --blue: #e4e1da;
+  --ink: #f7f8f8;
+  --muted: #8a8f98;
+  --blue: #e5e5e6;
   --blue-dark: #ffffff;
-  --sky: #222222;
-  --on-accent: #0a0a0a;
-  --line: #303030;
-  --white: #161616;
-  --paper: #0a0a0a;
-  --purple: #1d1926;
-  --green: #13211a;
-  --surface: #161616;
-  --surface-hover: #1f1f1f;
-  --page: #0a0a0a;
-  --btn-bg: #eceae4;
-  --btn-ink: #1d1c1a;
-  --btn-hover: #d3d0c8;
+  --sky: #1a1b1e;
+  --on-accent: #08090a;
+  --line: #2c2e33;
+  --white: #0f1011;
+  --paper: #08090a;
+  --purple: #1b1926;
+  --green: #11201a;
+  --surface: #0f1011;
+  --surface-hover: #16171a;
+  --page: #08090a;
+  --btn-bg: #e5e5e6;
+  --btn-ink: #08090a;
+  --btn-hover: #ffffff;
+  --signal: #f54e00;
   --ring: 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent);
   --shadow-lift: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 30px -18px rgba(0, 0, 0, .65);
   --glow: transparent;
@@ -211,7 +213,7 @@ main, .site-footer { position: relative; z-index: 1; }
 
 /* ---------- Type and primitives ---------- */
 
-/* Manrope on a 1.25 step (13 / 16 / 20 / 25 / 31 / 39 / 49 / 61). Headings tight and heavy; body text is not. */
+/* The UI font (Geist since 2026-12-10) on a 1.25 step (13 / 16 / 20 / 25 / 31 / 39 / 49 / 61). Headings tight and heavy; body text is not. */
 h1, h2, h3 { font-weight: 700; letter-spacing: -.03em; line-height: 1.08; }
 h1 { font-size: clamp(39px, 4.6vw, 61px); font-weight: 800; letter-spacing: -.04em; }
 h2 { font-size: clamp(25px, 2.8vw, 39px); }

@@ -52,7 +52,7 @@ export function CreditTopUp({ packs, signedIn, enabled }: { packs: CreditPackOff
   const choices = <ul className="pricing-packs" aria-label="Кредитийн багц">
     {packs.map((item, index) => <li key={item.credits}>
       <button type="button" aria-pressed={index === chosen} disabled={pending} onClick={() => { setChosen(index); orderId.current = null; setError(""); setAdded(null); }}>
-        <strong>{formatCredits(item.credits)} кредит</strong><span>{money(item.amountMnt)}</span>
+        <strong>{formatCredits(item.credits)} <span className="pricing-pack-unit">кредит</span></strong><span>{money(item.amountMnt)}</span>
       </button>
     </li>)}
   </ul>;

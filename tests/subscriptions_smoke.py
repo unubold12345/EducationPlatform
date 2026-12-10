@@ -343,6 +343,10 @@ with sync_playwright() as p:
         for width in [1440,390,320]:
             page.set_viewport_size({"width":width,"height":844});page.goto(BASE+route);page.wait_for_load_state("networkidle")
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(route,width)
+            # Phones (owner 2026-12-10): the seven exam tabs are one rail that fits the screen; nothing scrolls sideways.
+            if width<700 and route.startswith("/workspace/plans"):assert page.evaluate("(sel=>{const n=document.querySelector(sel),r=[...n.querySelectorAll('a')].map(a=>a.getBoundingClientRect());return n.scrollWidth<=n.clientWidth&&r.length===7&&r.every(b=>Math.abs(b.top-r[0].top)<1&&b.left>=0&&b.right<=innerWidth&&b.width>=36)})('.pricing-exams')"),(route,width)
+            # The credit box on a phone: three packs side by side, equal in size, and the buy button the full width.
+            if width<700 and route.startswith("/workspace/plans"):assert page.evaluate("(()=>{const p=[...document.querySelectorAll('#credits .pricing-packs button')].map(b=>b.getBoundingClientRect()),u=document.querySelector('#credits .pricing-packs'),b=document.querySelector('#credits .pricing-topup-buy .button');return p.length===3&&p.every(r=>Math.abs(r.top-p[0].top)<1&&Math.abs(r.height-p[0].height)<1&&Math.abs(r.width-p[0].width)<1)&&(!b||Math.abs(b.getBoundingClientRect().width-u.getBoundingClientRect().width)<1)})()"),(route,width)
             if width==390 and route=="/workspace/plans?exam=ielts&term=3":page.screenshot(path=str(ART/"plans-mobile-dark.png"),full_page=True)
             if width==390 and route=="/exams/sat-full-01":page.screenshot(path=str(ART/"subscription-plan-mobile.png"),full_page=True)
     page.emulate_media(color_scheme="light");page.goto(BASE+"/workspace/plans?exam=ielts");page.wait_for_load_state("networkidle")

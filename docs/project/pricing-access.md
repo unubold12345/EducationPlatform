@@ -49,7 +49,7 @@ follow the code defaults).
 - **Plans page** (`/workspace/plans`, owner pick "pick exam, then tier"): seven exam tabs (a dot marks an exam an active plan opens) and a
   1 / 3 month switch (showing the largest saving), then the free account beside that exam's Basic (and Pro) and that exam's comparison
   table; a retired plan still running marks its exams' tabs (its one-line note was removed on owner request, 2026-11-26). Links only, so it stays server-rendered. A signed-in student starts on the exam
-  of their plan; anything else falls back to ЭЕШ for one month. On phones the tabs are one row that scrolls sideways and the paid cards come
+  of their plan; anything else falls back to ЭЕШ for one month. On phones the tabs are one rail of seven equal cells (each exam's mark over its name) with the month switch as two halves under it, nothing scrolls sideways (owner 2026-12-10; the Workshop tabs are the same rail), and the paid cards come
   before the free one. The old layout is kept in `artifacts/design-backups/design-backup-2026-11-20-plans` (`restore.ps1`).
 - **Plan sales.** `PlanPrice.saleAmountMnt` / `saleEndsAt`: an admin sets a sale price below the regular one (whole hundreds) and an optional last
   day (end of that day in Ulaanbaatar); `chargedPrice` returns the sale price while it runs, never a higher one. `pricedPlans()` / `pricedPlan()`

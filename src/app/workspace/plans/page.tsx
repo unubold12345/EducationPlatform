@@ -22,7 +22,6 @@ import { VOCABULARY_LIMITS } from "@/modules/vocabulary/contracts";
 import { MY_EXAM_LIMITS } from "@/modules/my-exams/contracts";
 import { READING_LIMITS } from "@/modules/reading-lab/contracts";
 import { EXPERT_LIMITS } from "@/modules/writing-lab/expert";
-import { ScrollActiveTab } from "./tab-scroll";
 import "./plans.css";
 
 export const metadata: Metadata = { title: "Багцууд" };
@@ -101,7 +100,6 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
           {opens(item.key) ? <span className="sr-only"> (идэвхтэй)</span> : null}
         </Link>)}
       </nav>
-      <ScrollActiveTab navId="pricing-exams" active={exam.key} />
       <nav className="pricing-length" aria-label="Хугацаа">
         {([1, 3] as const).map(length => <Link key={length} href={href(exam.key, length)} scroll={false} aria-current={length === months ? "page" : undefined} data-term={length}>
           {termLabel(length)}{length === 3 && saving > 0 ? <small>−{saving}%</small> : null}

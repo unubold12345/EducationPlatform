@@ -4,9 +4,28 @@ Part of the [project guide](../PROJECT.md).
 
 ### Homepage, theme and scratchpad
 
-- **Layout since 2026-11-20** (owner: "change the layout, remove the typing title, add more details, keep the colours and
+- **Homepage since 2026-12-10** (owner: "change the main website homepage completely, it can be completely different", with the
+  dark redesign below). `src/app/page.tsx` renders `HomeNext` (`src/components/home-2026.tsx`, styles in `src/app/home-2026.css`),
+  built only from what linear.app, raycast.com, vercel.com and partiful.com showed that day (values in the CSS header):
+  - **Hero**: a pill badge (total mocks, 7 exams → `#programs`); the h1 is the seven exam names in giant capitals (Partiful),
+    each a link to its exams with its mock count as a Geist Mono superscript; the names rise in word by word on load
+    (Linear's `enter` keyframes, 1 s, 30 ms apart, only without reduced motion) and pointing at one dims the others to .22.
+    Then one line of site facts, «Бэлтгэлээ эхлэх» (/workspace) and «Нэг асуулт бодох» (#try), and three free-account facts in mono.
+  - Numbered sections (Linear), label in a sticky left column: **01** `#programs` is an exam explorer
+    (`home-2026-explorer.tsx`, client): a list of seven exams (a seven-cell row on phones) switches one panel at a time,
+    by click, arrow keys, or the keys 1–7 while the explorer is on screen (Raycast keycaps). Every panel stays in the page
+    with `id="program-<program>"`; a link to `/#program-ielts` opens that panel, and without JavaScript all seven show.
+    Panels give mocks, free half mocks, the Basic price and each level's sections as a to-scale bar in Linear's status
+    colours (reading blue, listening teal, writing yellow, speaking orange, maths green, paper grey, breaks hatched) with
+    a labelled list under it. **02** `#try` is the sample question (`home-try.tsx`, unchanged component, restyled).
+    **03** `#workspace`: four tools as tiles split by 1px lines (Vercel) and the eight Workshop links as rows (`#workshop`).
+    **04** `#plans`: one row per exam, Basic and Pro monthly prices from the server (Pro only for SAT, IELTS, TOEFL).
+    **05** `#questions`: the FAQ. No closing call to action, Lexlab card or limits table (still removed).
+  `tests/homepage_polish_smoke.py` pins this page. Restore the previous homepage, theme and font with
+  `artifacts/design-backups/design-backup-2026-12-10-dark-2026/restore.ps1` (it also puts back the three tests for them).
+- **Previous layout, 2026-11-20 to 2026-12-10** (still on disk; owner: "change the layout, remove the typing title, add more details, keep the colours and
   background"; three wireframes were turned down with "think different", so the concept was chosen by the agent).
-  `src/app/page.tsx` renders `HomeSheet` (`src/components/home-sheet.tsx`, styles in `src/app/home-sheet.css`), top to bottom:
+  `src/app/page.tsx` rendered `HomeSheet` (`src/components/home-sheet.tsx`, styles in `src/app/home-sheet.css`), top to bottom:
   - **Hero**: the dark card (graph-paper texture, blue glows; dark in both themes) holds **a sample question to answer** on the
     left (`home-try.tsx`, client) and the site details (below), two links and the free-account
     facts on the right (owner, 2026-11-20: swap them). The copy stays first in the source so the h1 leads; grid placement swaps
@@ -35,6 +54,7 @@ Part of the [project guide](../PROJECT.md).
   - FAQ (`#questions`), a light closing panel and the Lexlab link.
   Restore the 2026-11-16 page: `artifacts/design-backups/design-backup-2026-11-20-home/restore.ps1` (old page files and the two browser
   tests that assert the homepage).
+- **Ten layout previews (2026-12-09), rejected:** answer sheet, metro map, distance chart from Ulaanbaatar, exam clock, sitting screen, catalogue search, periodic table, three goal columns, magazine, bookshelf. Owner: "all of them are so bad. delete them"; the gallery page and files were deleted, so do not offer these concepts again. Unbounded, Wix Madefor Display, Jost, Dela Gothic One, Russo One and Kanit lack Mongolian Ө and Ү; test a new font for them first.
 - No atmosphere layer, backdrop sketches or scroll reveals since 2026-11-25 (owner: "anti AI slop"): `HomeMotion` is a plain
   wrapper, `home-atmosphere.tsx`/`.css` and `education-backdrop.tsx` were deleted on 2026-12-02. The hero sits on the stone page
   (no navy card or glows): sample question left, site details right, the seven exams as a ruled strip below. On 2026-11-26
@@ -53,9 +73,16 @@ Part of the [project guide](../PROJECT.md).
   on disk). The product loops are not shown since 2026-11-27. TOEFL and
   TOPIK have no photo of their own.
 
-- The header theme switch defaults to the browser preference and saves an explicit choice in
-  `education-theme` localStorage. Site, Workspace and admin use self-hosted Manrope (`next/font/google`, latin + cyrillic +
-  cyrillic-ext, so Ө and Ү render in Manrope) everywhere, passages included; the only serif left is KaTeX maths (2026-11-25).
+- The site is dark unless light was chosen (2026-12-10; before, it followed the browser): the header switch saves the
+  choice in `education-theme` localStorage. Site, Workspace and admin use self-hosted Geist, with Geist Mono for counts,
+  prices and labels (`next/font/google`, latin + cyrillic + cyrillic-ext; Ө and Ү checked in a browser), since 2026-12-10,
+  replacing Manrope (2026-11-25). Geist capitals touch at the old -.04em tracking, so h1/h2 use -.02em (`design-2026.css`).
+  The only serif left is KaTeX maths.
+- `src/app/design-2026.css` (2026-12-10, loaded last) holds the reference-led parts used site-wide: a blurred see-through
+  header (Linear), pill buttons 44px (36px small) and pill nav links, Raycast keycaps for `kbd` and the answer letters in
+  every mock (the chosen letter is filled), pill status chips with a signal-orange dot, orange text selection, and the
+  `edulab-enter` keyframes. One hue: signal orange `--signal` (`#f54e00` dark, Cursor's; `#d94400` light) for small marks
+  only (section numbers, badge dot, the current Workspace icon); buttons stay colourless as the owner asked on 2026-11-26.
 - Every heading (h1–h6, site, Workspace and admin) is in capitals since 2026-11-26 (owner picked ALL CAPS over Title Case):
   one `text-transform` rule in `globals.css`, so the source text and accessible names keep their case. Exam content is
   exempt: question-prompt headings carry `.keep-case` (runner, ЭЕШ sitting, TOEFL speaking, practice, pace, the AI
@@ -67,7 +94,11 @@ Part of the [project guide](../PROJECT.md).
   (`--btn-bg`, `--wsp-primary`). Not used: aurora/grid backgrounds, corner glows,
   gradient text, glass header, all-caps tracked micro labels (labels are sentence case, at least 11.5px), coloured second
   headline lines, decorative step numbers.
-- Dark palette: near-black since 2026-11-28 (owner: "more black darker color"), replacing Google AI Studio's neutral
+- Dark palette since 2026-12-10, Linear's measured values: page `#08090a`, cards `#0f1011` (hover `#16171a`, chips
+  `#1a1b1e`), lines `#2c2e33` (strong `#3b3e44`), text `#f7f8f8`, secondary `#8a8f98`, Workspace text `#d0d6e0`; buttons
+  and the colourless accent `#e5e5e6` with `#08090a` type (`--on-accent`), hover white. The theme test checks the page
+  `rgb(8, 9, 10)`, the button colour and its 999px radius. The values below are the earlier palettes.
+- Dark palette 2026-11-28 to 2026-12-10: near-black (owner: "more black darker color"), replacing Google AI Studio's neutral
   greys of 2026-11-26 (page `#1f1f1f`, cards `#2a2a2a`), which had replaced the blue-black `#0b0d11` one with its `#3d95ff`
   buttons and glows. Page `#0a0a0a`, surfaces and cards `#161616` (hover and chips `#1f1f1f`), Workspace rail `#050505`,
   lines `#303030` (strong `#404040`; owner, same day: "make the card borders a bit lighter", from `#262626`/`#363636`);

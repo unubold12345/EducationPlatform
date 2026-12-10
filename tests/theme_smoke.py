@@ -16,14 +16,17 @@ with sync_playwright() as p:
     page.goto(BASE)
     page.wait_for_load_state("networkidle")
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
-    # Near-black page (2026-11-28); primary buttons in the off-white text colour.
-    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(10, 10, 10)"
-    assert page.evaluate("getComputedStyle(document.querySelector('.button')).backgroundColor") == "rgb(236, 234, 228)"
+    # Dark redesign (2026-12-10, measured on linear.app): page #08090a, primary buttons Linear's #e5e5e6 pills, Geist type.
+    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(8, 9, 10)"
+    assert page.evaluate("getComputedStyle(document.querySelector('.button')).backgroundColor") == "rgb(229, 229, 230)"
+    assert page.evaluate("getComputedStyle(document.querySelector('.button')).borderRadius") == "999px"
     page.evaluate("document.fonts.ready")
-    assert "manrope" in page.evaluate("getComputedStyle(document.body).fontFamily").lower()
-    expect(page.locator('.launch-panel a[href="/exams/sat"]')).to_be_visible()
-    expect(page.locator('.launch-panel a[href="/exams/ielts"]')).to_be_visible()
-    expect(page.locator('.launch-panel a[href="/exams/eesh"]')).to_be_visible()
+    assert "geist" in page.evaluate("getComputedStyle(document.body).fontFamily").lower()
+    # Mongolian Ө and Ү come from Geist itself, not a fallback face.
+    assert page.evaluate("document.fonts.check('16px Geist', 'ӨөҮү')")
+    expect(page.locator('.hx-names a[href="/exams/sat"]')).to_be_visible()
+    expect(page.locator('.hx-names a[href="/exams/ielts"]')).to_be_visible()
+    expect(page.locator('.hx-names a[href="/exams/eesh"]')).to_be_visible()
     page.screenshot(path=str(ARTIFACTS / "theme-home-dark.png"), full_page=True)
     page.set_viewport_size({"width": 320, "height": 844})
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
@@ -61,11 +64,15 @@ with sync_playwright() as p:
                 page.screenshot(path=str(ARTIFACTS / "theme-exams-desktop.png"), full_page=True)
         page.screenshot(path=str(ARTIFACTS / ("theme" + route.replace("/", "-") + "-mobile.png")), full_page=True)
     context.close()
+    # Dark is the default since 2026-12-10, also on a light system; only a saved choice turns the site light.
     light = browser.new_context(color_scheme="light")
     page = light.new_page()
     page.goto(BASE)
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    page.evaluate("localStorage.setItem('education-theme', 'light')")
+    page.reload()
     expect(page.locator("html")).to_have_attribute("data-theme", "light")
     light.close()
     assert not errors, errors
     browser.close()
-print("Theme: Workspace palette, Manrope, system default, saved overrides, keyboard toggle, routes and mobile passed")
+print("Theme: dark default palette, Geist, pill buttons, saved overrides, keyboard toggle, routes and mobile passed")

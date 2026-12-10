@@ -1,4 +1,5 @@
 import os
+import re
 from pathlib import Path
 from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
@@ -15,9 +16,11 @@ with sync_playwright() as p:
     response = page.goto(BASE)
     assert response.status == 200
     page.wait_for_load_state("networkidle")
-    # The hero states site details (owner 2026-11-26): the mock count, then one row each for mocks, results, ЭЕШ, Workspace.
-    expect(page.locator("h1#home-hero-title")).to_contain_text("бүтэн mock")
-    expect(page.locator(".home-hero-facts dt")).to_have_text(["Mock", "Дүн", "ЭЕШ", "Workspace"])
+    # The hero states site details (owner 2026-11-26). Since 2026-12-10 the headline is the seven exam names, each with its
+    # mock count, under a badge with the total; three free-account facts sit below.
+    expect(page.locator("h1#hx-title a")).to_have_text([re.compile("^" + name) for name in ["SAT", "IELTS", "TOEFL", "ЭЕШ", "JLPT", "HSK", "TOPIK"]])
+    expect(page.locator(".hx-badge")).to_contain_text("бүтэн mock")
+    expect(page.locator(".hx-meta li")).to_have_count(3)
     assert page.locator("html").get_attribute("lang") == "mn"
     page.screenshot(path=str(artifacts / "homepage-desktop.png"), full_page=True)
     # The Lexlab card left the homepage 2026-12-04 (owner); the programme list keeps it.
@@ -40,9 +43,13 @@ with sync_playwright() as p:
     page.wait_for_load_state("networkidle")
     page.get_by_role("link", name="Хөтөлбөрүүд", exact=True).click()
     expect(page).to_have_url(BASE + "/#programs")
-    expect(page.locator(".home-exam")).to_have_count(7)  # SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK
-    expect(page.locator('#program-sat a')).to_have_attribute("href", "/exams/sat")
-    expect(page.locator('#program-entrance a')).to_have_attribute("href", "/exams/eesh")
+    expect(page.locator("#programs [role=tabpanel]")).to_have_count(7)  # SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK
+    expect(page.locator('#program-sat a').first).to_have_attribute("href", "/exams/sat")
+    expect(page.locator('#program-entrance a').first).to_have_attribute("href", "/exams/eesh")
+    # A link to one exam opens its panel.
+    page.goto(BASE + "/#program-entrance")
+    expect(page.locator("#program-entrance")).to_be_visible()
+    expect(page.locator("#program-sat")).to_be_hidden()
     # Existing public programme addresses remain available for saved links.
     page.goto(BASE + "/programs/sat")
     expect(page.get_by_role("heading", name="SAT", exact=True)).to_be_visible()
@@ -80,7 +87,7 @@ with sync_playwright() as p:
     page.goto(BASE + "/exams/sat")
     expect(page).to_have_url(BASE + "/login?next=%2Fexams%2Fsat")
     page.goto(BASE)
-    page.locator(".home-hero-actions a.button").click()
+    page.locator(".hx-actions a.button:not(.secondary)").click()
     expect(page).to_have_url(BASE + "/login?next=%2Fworkspace")
     # A session cookie that is not a session gets no further than the server's own check.
     forged = browser.new_context()
@@ -100,7 +107,7 @@ with sync_playwright() as p:
     returning.clear_cookies()
     back.goto(BASE)
     back.wait_for_load_state("networkidle")
-    back.locator('.launch-panel a[href="/exams/sat"]').click()
+    back.locator('.hx-names a[href="/exams/sat"]').click()
     expect(back).to_have_url(BASE + "/login?next=%2Fexams%2Fsat")
     back.get_by_label("Имэйл", exact=True).fill(back_email)
     back.get_by_label("Нууц үг", exact=True).fill(back_password)

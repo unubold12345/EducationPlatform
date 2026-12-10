@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Manrope } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import { site } from "@/lib/site";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { MainNavigation } from "@/components/main-navigation";
@@ -8,11 +8,14 @@ import { AccountLink } from "@/components/account-link";
 import "./globals.css";
 import "./theme.css";
 import "./footer-compact.css";
+import "./design-2026.css";
 
-// Mongolian Ө and Ү live in the cyrillic-ext subset, so both Cyrillic subsets are required.
-const uiFont = Manrope({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-ui", display: "swap" });
+// Geist and Geist Mono (Vercel's type, 2026-12-10 dark redesign). Mongolian Ө and Ү live in the cyrillic-ext subset,
+// so both Cyrillic subsets are required; both families draw them.
+const uiFont = Geist({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-ui", display: "swap" });
+const codeFont = Geist_Mono({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-code", display: "swap" });
 
-const themeScript = `(function(){var t;try{t=localStorage.getItem('education-theme')}catch{}document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';var a;try{a=localStorage.getItem('education-account')}catch{}document.documentElement.dataset.account=a==='member'?'member':'guest';var r;try{r=localStorage.getItem('education-workspace-rail')}catch{}if(r==='collapsed')document.documentElement.dataset.wsRail='collapsed'})()`;
+const themeScript = `(function(){var t;try{t=localStorage.getItem('education-theme')}catch{}document.documentElement.dataset.theme=t==='light'?'light':'dark';var a;try{a=localStorage.getItem('education-account')}catch{}document.documentElement.dataset.account=a==='member'?'member':'guest';var r;try{r=localStorage.getItem('education-workspace-rail')}catch{}if(r==='collapsed')document.documentElement.dataset.wsRail='collapsed'})()`;
 
 export const metadata: Metadata = {
   title: { default: "Edulab — Суралцах дараагийн алхам", template: "%s | Edulab" },
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="mn" className={uiFont.variable} data-scroll-behavior="smooth" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head><body>
+  return <html lang="mn" className={`${uiFont.variable} ${codeFont.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head><body>
     <a className="skip-link" href="#main">Үндсэн агуулга руу</a>
     <header className="site-header"><div className="header-inner">
       <Link href="/" className="brand" aria-label="Edulab нүүр хуудас"><span className="brand-mark" aria-hidden="true" /><span className="brand-word">{site.name}</span></Link>

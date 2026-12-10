@@ -511,7 +511,7 @@
      "meaning": "дуудлага",
      "example": "発音をよく練習します。",
      "exampleReading": "はつおんをよくれんしゅうします。",
-     "exampleMeaning": "Дуудлагыг сайн дасгалжуулна.",
+     "exampleMeaning": "Дуудлагаа сайн давтана.",
      "exampleRomaji": "hatsuon o yoku renshuu shimasu."
     },
     {
@@ -1054,10 +1054,10 @@
     {
      "term": "押し入れ",
      "reading": "おしいれ",
-     "meaning": "худгийн шүүгээ",
+     "meaning": "ханын шүүгээ",
      "example": "布団は押し入れの中にあります。",
      "exampleReading": "ふとんはおしいれのなかにあります。",
-     "exampleMeaning": "Хөнжил худгийн шүүгээн дотор байна.",
+     "exampleMeaning": "Хөнжил ханын шүүгээн дотор байна.",
      "exampleRomaji": "futon wa oshiire no naka ni arimasu."
     },
     {
@@ -1081,7 +1081,7 @@
     {
      "term": "畳",
      "reading": "たたみ",
-     "meaning": "татами, шарлагын дэвсгэр",
+     "meaning": "татами (сүрлэн шалны дэвсгэр)",
      "example": "この部屋は畳です。",
      "exampleReading": "このへやはたたみです。",
      "exampleMeaning": "Энэ өрөө татамитай.",
@@ -2055,10 +2055,10 @@
     {
      "term": "遠慮",
      "reading": "えんりょ",
-     "meaning": "цээрлэх; дөхөмдөхгүй байх",
+     "meaning": "биеэ барих; зовох",
      "example": "遠慮しないで食べてください。",
      "exampleReading": "えんりょしないでたべてください。",
-     "exampleMeaning": "Битгий цээрлээд идээрэй.",
+     "exampleMeaning": "Биеэ барилгүй идээрэй.",
      "exampleRomaji": "enryo shinaide tabete kudasai."
     },
     {
@@ -2222,7 +2222,7 @@
     {
      "term": "珍しい",
      "reading": "めずらしい",
-     "meaning": "ховор, гайхалтай",
+     "meaning": "ховор; сонин",
      "example": "この鳥は珍しいです。",
      "exampleReading": "このとりはめずらしいです。",
      "exampleMeaning": "Энэ шувуу ховор.",
@@ -3050,7 +3050,7 @@
      "meaning": "ялангуяа",
      "example": "私は特に日本語が好きです。",
      "exampleReading": "わたしはとくににほんごがすきです。",
-     "exampleMeaning": "Би ялангуяа япон хэл дуртай.",
+     "exampleMeaning": "Би ялангуяа япон хэлэнд дуртай.",
      "exampleRomaji": "watashi wa toku ni nihongo ga suki desu."
     },
     {
@@ -3086,7 +3086,7 @@
      "meaning": "бараг; ихэнхдээ",
      "example": "宿題は殆ど終わりました。",
      "exampleReading": "しゅくだいはほとんどおわりました。",
-     "exampleMeaning": "Гэрийн даалгавар бараг дуусаж байна.",
+     "exampleMeaning": "Гэрийн даалгавар бараг дууссан.",
      "exampleRomaji": "shukudai wa hotondo owarimashita."
     },
     {
@@ -3110,10 +3110,10 @@
     {
      "term": "確か",
      "reading": "たしか",
-     "meaning": "чанх; магадгүй",
+     "meaning": "баттай; миний санахад",
      "example": "確か彼は先生です。",
      "exampleReading": "たしかかれはせんせいです。",
-     "exampleMeaning": "Тэр чанх багш байх.",
+     "exampleMeaning": "Миний санахад тэр багш байх аа.",
      "exampleRomaji": "tashika kare wa sensei desu."
     },
     {
@@ -3176,7 +3176,7 @@
      "meaning": "сүүлд; эцэст",
      "example": "最後に写真を撮りましょう。",
      "exampleReading": "さいごにしゃしんをとりましょう。",
-     "exampleMeaning": "Эцэст нь зураг аваарай.",
+     "exampleMeaning": "Эцэст нь зураг авцгаая.",
      "exampleRomaji": "saigo ni shashin o torimashou."
     },
     {
@@ -3872,10 +3872,10 @@
     {
      "term": "遊園地",
      "reading": "ゆうえんち",
-     "meaning": "цэнгэлдэх хүрээлэн",
+     "meaning": "зугаа цэнгэлийн хүрээлэн",
      "example": "日曜日に遊園地へ行きます。",
      "exampleReading": "にちようびにゆうえんちへいきます。",
-     "exampleMeaning": "Ням гарагт цэнгэлдэх хүрээлэн рүү явна.",
+     "exampleMeaning": "Ням гарагт зугаа цэнгэлийн хүрээлэн рүү явна.",
      "exampleRomaji": "nichiyoubi ni yuuenchi e ikimasu."
     },
     {
@@ -4032,7 +4032,7 @@
      "reading": "しょるい",
      "meaning": "баримт бичиг",
      "example": "この書類に名前を書いてください。",
-     "exampleReading": "このしょるいにないまえをかいてください。",
+     "exampleReading": "このしょるいになまえをかいてください。",
      "exampleMeaning": "Энэ баримт бичигт нэрээ бичнэ үү.",
      "exampleRomaji": "kono shorui ni namae o kaite kudasai."
     },
@@ -4422,7 +4422,7 @@
     {
      "term": "サンダル",
      "reading": "サンダル",
-     "meaning": "шаахай; сандал",
+     "meaning": "шаахай; сандаал",
      "example": "サンダルをはいて出かけます。",
      "exampleReading": "サンダルをはいてでかけます。",
      "exampleMeaning": "Шаахай өмсөж гарна.",
@@ -4560,7 +4560,7 @@
      "meaning": "буцлах",
      "example": "お湯が沸きました。",
      "exampleReading": "おゆがわきました。",
-     "exampleMeaning": "Ус буцалж байна.",
+     "exampleMeaning": "Ус буцаллаа.",
      "exampleRomaji": "oyu ga wakimashita."
     },
     {
@@ -5286,7 +5286,7 @@
      "meaning": "татгалзах",
      "example": "忙しいので、誘いを断るつもりです。",
      "exampleReading": "いそがしいので、さそいをことわるつもりです。",
-     "exampleMeaning": "Завгүй учраас урилгыг татгалзах санаатай.",
+     "exampleMeaning": "Завгүй учраас урилгаас татгалзах санаатай.",
      "exampleRomaji": "isogashii node, sasoi o kotowaru tsumori desu."
     },
     {
@@ -5331,7 +5331,7 @@
      "meaning": "итгэх",
      "example": "私はあなたの話を信じます。",
      "exampleReading": "わたしはあなたのはなしをしんじます。",
-     "exampleMeaning": "Би чиний яриад итгэж байна.",
+     "exampleMeaning": "Би чиний ярианд итгэж байна.",
      "exampleRomaji": "watashi wa anata no hanashi o shinjimasu."
     },
     {
@@ -5797,10 +5797,10 @@
     {
      "term": "揺れる",
      "reading": "ゆれる",
-     "meaning": "сэгсрэх; доргих",
+     "meaning": "доргих; ганхах",
      "example": "地震のとき、家が揺れる。",
      "exampleReading": "じしんのとき、いえがゆれる。",
-     "exampleMeaning": "Газрын хөдөлгөөний үед гэр сэгсэрнэ.",
+     "exampleMeaning": "Газар хөдлөхөд байшин доргино.",
      "exampleRomaji": "jishin no toki, ie ga yureru."
     },
     {
@@ -6138,7 +6138,7 @@
      "meaning": "жишээ нь",
      "example": "例えば、りんごが好きです。",
      "exampleReading": "たとえば、りんごがすきです。",
-     "exampleMeaning": "Жишээ нь, би алим дуртай.",
+     "exampleMeaning": "Жишээ нь, би алиманд дуртай.",
      "exampleRomaji": "tatoeba, ringo ga suki desu."
     },
     {

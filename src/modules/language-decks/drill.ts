@@ -119,8 +119,10 @@ export function buildDrill(targets: readonly DrillItem[], pool: readonly DrillIt
   let serial = 0;
   const key = () => "x" + ++serial;
 
-  // Three wrong answers: same group first (and kana look-alikes), then the whole pool; never a duplicate text.
-  const distractors = (item: DrillItem, text: (candidate: DrillItem) => string) => {
+  // Three wrong answers: same group first (and kana look-alikes), then the whole pool; never a duplicate text, and never
+  // a candidate that answers the prompt as well as the item does (`alsoRight`: 寒い and 冷たい are both «хүйтэн»; 他, 她 and
+  // 它 all sound "tā").
+  const distractors = (item: DrillItem, text: (candidate: DrillItem) => string, alsoRight: (candidate: DrillItem) => boolean = () => false) => {
     const right = text(item);
     const seen = new Set([right]);
     const near = pool.filter(candidate => candidate.id !== item.id && (candidate.group === item.group || (confusable.has(candidate.id) && confusable.has(item.id))));
@@ -128,7 +130,7 @@ export function buildDrill(targets: readonly DrillItem[], pool: readonly DrillIt
     const picked: DrillItem[] = [];
     for (const candidate of [...shuffle(near, random), ...shuffle(far, random)]) {
       const value = text(candidate);
-      if (seen.has(value)) continue;
+      if (seen.has(value) || alsoRight(candidate)) continue;
       seen.add(value); picked.push(candidate);
       if (picked.length === 3) break;
     }
@@ -138,7 +140,11 @@ export function buildDrill(targets: readonly DrillItem[], pool: readonly DrillIt
     const toMeaning = kind === "meaning";
     const label = (candidate: DrillItem): DrillOption => toMeaning ? { text: candidate.meaning, sub: null }
       : { text: candidate.term, sub: options.showReading && candidate.reading && candidate.reading !== candidate.term ? candidate.reading : null };
-    const wrong = distractors(item, candidate => toMeaning ? candidate.meaning : candidate.term);
+    // The prompt is the meaning («Үг сонгох», and the translation under a sentence gap) or the sound («Сонсох»; a kana's
+    // sound is its romaji, so じ and ぢ count as one).
+    const sound = (candidate: DrillItem) => domain === "kana" ? candidate.meaning : candidate.reading ?? candidate.term;
+    const wrong = distractors(item, candidate => toMeaning ? candidate.meaning : candidate.term,
+      candidate => kind === "listen" ? sound(candidate) === sound(item) : !toMeaning && candidate.meaning === item.meaning);
     if (wrong.length < 3) return null;
     const list = shuffle([item, ...wrong], random);
     return { kind, key: key(), itemId: item.id, prompt, sub, speak, options: list.map(label), answer: list.indexOf(item) };

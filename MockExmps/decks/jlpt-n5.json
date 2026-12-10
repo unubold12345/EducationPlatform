@@ -262,7 +262,7 @@
      "reading": "いしゃ",
      "meaning": "эмч",
      "example": "医者は病院で働きます。",
-     "exampleReading": "いしゃはびょういんでたらきます。",
+     "exampleReading": "いしゃはびょういんではたらきます。",
      "exampleMeaning": "Эмч эмнэлэгт ажилладаг.",
      "exampleRomaji": "isha wa byouin de hatarakimasu."
     },
@@ -549,11 +549,11 @@
     {
      "term": "時",
      "reading": "とき",
-     "meaning": "цаг",
-     "example": "今、何時ですか。",
-     "exampleReading": "いま、なんじですか。",
-     "exampleMeaning": "Одоо хэдэн цаг вэ?",
-     "exampleRomaji": "ima, nanji desu ka."
+     "meaning": "цаг; үе",
+     "example": "暇な時、本を読みます。",
+     "exampleReading": "ひまなとき、ほんをよみます。",
+     "exampleMeaning": "Завтай үедээ ном уншдаг.",
+     "exampleRomaji": "hima na toki, hon o yomimasu."
     },
     {
      "term": "分",
@@ -908,7 +908,7 @@
      "meaning": "гурав",
      "example": "三時に会いましょう。",
      "exampleReading": "さんじにあいましょう。",
-     "exampleMeaning": "Гуравн цагт уулзацгаая.",
+     "exampleMeaning": "Гурван цагт уулзацгаая.",
      "exampleRomaji": "sanji ni aimashou."
     },
     {
@@ -1557,7 +1557,7 @@
      "meaning": "элсэн чихэр",
      "example": "砂糖を入れます。",
      "exampleReading": "さとうをいれます。",
-     "exampleMeaning": "Элсэн чихэр хийцгээнэ.",
+     "exampleMeaning": "Элсэн чихэр хийнэ.",
      "exampleRomaji": "satou o iremasu."
     },
     {
@@ -1566,7 +1566,7 @@
      "meaning": "давс",
      "example": "塩を入れます。",
      "exampleReading": "しおをいれます。",
-     "exampleMeaning": "Давс хийцгээнэ.",
+     "exampleMeaning": "Давс хийнэ.",
      "exampleRomaji": "shio o iremasu."
     },
     {
@@ -3231,7 +3231,7 @@
     {
      "term": "暑い",
      "reading": "あつい",
-     "meaning": "халуун",
+     "meaning": "халуун (цаг агаар)",
      "example": "今日は暑いです。",
      "exampleReading": "きょうはあついです。",
      "exampleMeaning": "Өнөөдөр халуун байна.",
@@ -3276,7 +3276,7 @@
     {
      "term": "熱い",
      "reading": "あつい",
-     "meaning": "халуун; ыстық",
+     "meaning": "халуун (юм, хоол)",
      "example": "お茶は熱いです。",
      "exampleReading": "おちゃはあついです。",
      "exampleMeaning": "Цай халуун байна.",
@@ -3374,7 +3374,7 @@
      "meaning": "хөгжим",
      "example": "音楽が好きです。",
      "exampleReading": "おんがくがすきです。",
-     "exampleMeaning": "Хөгжим дуртай.",
+     "exampleMeaning": "Хөгжимд дуртай.",
      "exampleRomaji": "ongaku ga suki desu."
     },
     {
@@ -3401,7 +3401,7 @@
      "meaning": "спорт",
      "example": "スポーツが好きです。",
      "exampleReading": "スポーツがすきです。",
-     "exampleMeaning": "Спорт дуртай.",
+     "exampleMeaning": "Спортод дуртай.",
      "exampleRomaji": "supootsu ga suki desu."
     },
     {
@@ -4011,10 +4011,10 @@
     {
      "term": "狭い",
      "reading": "せまい",
-     "meaning": "нарийн",
+     "meaning": "давчуу; нарийн",
      "example": "この部屋は狭いです。",
      "exampleReading": "このへやはせまいです。",
-     "exampleMeaning": "Энэ өрөө нарийн байна.",
+     "exampleMeaning": "Энэ өрөө давчуу байна.",
      "exampleRomaji": "kono heya wa semai desu."
     },
     {
@@ -4651,10 +4651,10 @@
     {
      "term": "並ぶ",
      "reading": "ならぶ",
-     "meaning": "эрэмбэлэх; дараалах",
+     "meaning": "эгнэх; дараалалд зогсох",
      "example": "人が並ぶ。",
      "exampleReading": "ひとがならぶ。",
-     "exampleMeaning": "Хүмүүс дарааллана.",
+     "exampleMeaning": "Хүмүүс дараалалд зогсоно.",
      "exampleRomaji": "hito ga narabu."
     },
     {
@@ -4884,7 +4884,7 @@
      "meaning": "ямар",
      "example": "どんな食べ物が好きですか。",
      "exampleReading": "どんなたべものがすきですか。",
-     "exampleMeaning": "Та ямар хоол дуртай вэ?",
+     "exampleMeaning": "Та ямар хоолонд дуртай вэ?",
      "exampleRomaji": "donna tabemono ga suki desu ka."
     },
     {
@@ -5096,7 +5096,7 @@
      "meaning": "суши",
      "example": "寿司が好きです。",
      "exampleReading": "すしがすきです。",
-     "exampleMeaning": "Би суши дуртай.",
+     "exampleMeaning": "Би сушид дуртай.",
      "exampleRomaji": "sushi ga suki desu."
     },
     {
@@ -5159,16 +5159,16 @@
      "meaning": "зайрмаг",
      "example": "アイスクリームがすきです。",
      "exampleReading": "アイスクリームがすきです。",
-     "exampleMeaning": "Би зайрмаг дуртай.",
+     "exampleMeaning": "Би зайрмаганд дуртай.",
      "exampleRomaji": "aisukuriimu ga suki desu."
     },
     {
      "term": "ビール",
      "reading": "ビール",
-     "meaning": "пиво",
+     "meaning": "шар айраг",
      "example": "ビールをのみます。",
      "exampleReading": "ビールをのみます。",
-     "exampleMeaning": "Пиво ууна.",
+     "exampleMeaning": "Шар айраг ууна.",
      "exampleRomaji": "biiru o nomimasu."
     },
     {
@@ -5213,7 +5213,7 @@
      "meaning": "гүзээлзгэнэ",
      "example": "いちごがすきです。",
      "exampleReading": "いちごがすきです。",
-     "exampleMeaning": "Би гүзээлзгэнэ дуртай.",
+     "exampleMeaning": "Би гүзээлзгэнэд дуртай.",
      "exampleRomaji": "ichigo ga suki desu."
     },
     {
@@ -5560,7 +5560,7 @@
      "meaning": "шуудангийн хайрцаг",
      "example": "てがみをポストにいれます。",
      "exampleReading": "てがみをポストにいれます。",
-     "exampleMeaning": "Захиаг шуудангийн хайрцагт хийв.",
+     "exampleMeaning": "Захиаг шуудангийн хайрцагт хийнэ.",
      "exampleRomaji": "tegami o posuto ni iremasu."
     },
     {
@@ -6744,7 +6744,7 @@
     {
      "term": "よろしく",
      "reading": "よろしく",
-     "meaning": "сайн байгаарай; танилцъя (мэндчилгээ)",
+     "meaning": "сайн харж хандаарай (танилцах, гуйх үеийн мэндчилгээ)",
      "example": "よろしくお願いします。",
      "exampleReading": "よろしくおねがいします。",
      "exampleMeaning": "Цаашид дэмжээрэй.",

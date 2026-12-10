@@ -221,3 +221,43 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   Romanization tables), the Pinyin chart (405 cells) and the tone drill (477 words, every tone against the HSK decks)
   were scanned by script with nothing to fix. Words in two decks of one exam: only 点 (HSK 1 o'clock, HSK 2 to order),
   one id in both; progress is kept per deck, so that is harmless.
+
+### Deck and letter-lesson review and fixes (2026-12-10, Claude Code)
+
+Owner: "review workshop word decks and vowel lessons", then "Yes, fix and commit".
+
+- **Quiz engine, proven and fixed (`drill.ts` `distractors`)**: wrong options were deduplicated by the shown text only, so
+  «Үг сонгох» could offer a second word with the same Mongolian meaning and «Сонсох» a second word with the same sound;
+  picking it was marked wrong. Seen on 3001 before the fix: «хүйтэн» with 寒い and 冷たい (N5 lesson 13); 他 spoken with 他
+  and 它 offered (HSK 1 lesson 1). Simulated with the real engine (every word asked 300 times per kind): N5 机/テーブル,
+  寒い/冷たい, 一回/一度; N4 贈り物/プレゼント, なるべく/できるだけ; HSK 1 eleven pairs (二/两, 日/天, 这儿/这里, 汉语/中文 …), 7–20%
+  of the asks for those words; same sound: HSK 1 他/她/它 and 他们/她们/它们 (about one ask in five), HSK 2 得/地, N5 暑い/熱い,
+  一回/一階, N4 尋ねる/訪ねる, 亡くなる/無くなる. Now a candidate that answers the prompt as well as the item is never a wrong
+  option: same meaning for «Үг сонгох» and the sentence gap, same sound for «Сонсох» (reading, or the romaji of a kana, so
+  じ and ぢ count as one). Pinned in `tests/language-decks.test.mjs` (six decks, three kinds, eight seeded rounds; it fails
+  without the rule).
+- **Content fixed, 63 fields** in `MockExmps/decks/` (drafts) and rebuilt into `assets/language-decks/` with the plain
+  builders (a rebuild before the edits changed nothing). The rows were found by a second model reading every row; each quote
+  was checked against the deck. They are still drafts for a teacher.
+  - Readings: N5 医者 example (は was missing), N4 書類 example (stray い).
+  - Words that were not Mongolian or mistyped: N5 熱い «ыстық» (Kazakh; now «халуун (юм, хоол)», 暑い «халуун (цаг агаар)»),
+    三 «Гуравн», ビール «пиво» → «шар айраг»; N4 信じる «яриад»; HSK 2 睛 «нүдний цэцэг» → «цөцгий».
+  - «дуртай» with the dative, eight rows (N5 音楽, スポーツ, 寿司, アイスクリーム, いちご, どんな; N4 特に, 例えば).
+  - Meanings: N4 遊園地 (was «цэнгэлдэх хүрээлэн», a stadium), 押し入れ (was «худгийн шүүгээ»), 確か, サンダル (was «сандал»),
+    畳, 遠慮, 珍しい, 揺れる; N5 よろしく, 並ぶ, 狭い; HSK 1 饺子 «банш» and 包子 «бууз» (were swapped; also in the tone
+    drill and the 饺 character), 呢.
+  - Translations brought back to their sentence: N5 ポスト, 砂糖, 塩; N4 殆ど, 沸く, 最後, 発音, 断る; HSK 1 电话, 穿; HSK 2 出国,
+    虽然; TOPIK Ⅰ 설날 (떡국 «будааны бялуутай шөл»).
+  - N5 時 (とき) had the 何時 (なんじ) sentence; now 暇な時、本を読みます。
+  - Reader claims rejected as correct Mongolian or a deck convention: HSK 2 姓 «овог хэн бэ», TOPIK Ⅰ «бал», TOPIK Ⅱ
+    주장하다 «зүтгэх» and 침착하다 «хуумгай», kanji 夕 without セキ (何 and 川 also list no rare on reading).
+  - TOPIK Ⅱ, both kanji decks, the pinyin and every romanization column: nothing found.
+- **Letter lessons, not changed**: data clean by script again (208 Hangul readings against Revised Romanization, 104 + 104
+  kana against Hepburn, 405 pinyin cells with an example each, tone rules read). One open point for a Korean teacher: the
+  Hangul vowel hints follow the Russian values (ㅜ «у», ㅠ «ю»); for a Mongolian reader «у» is [ʊ] and ㅜ [u] is nearer «ү»
+  (Mongolian writes 서울 as «Сөүл»). Not proven, left as it is.
+- **Pages** (3001, a QA account with the three plans, 1280 and 390 px): Kana, Pinyin, Hangul, five deck pages: no console
+  error, no sideways scroll; 21 vowel cards with their hints; the vowel test offers Эгшиг 21.
+- **English decks** (1,500 + 1,500): no empty field, repeated word, Latin in the Mongolian or word inside its own
+  definition; they have no quiz. Their meanings were not read row by row.
+- Checks: `npm run check -- decks` passed after the fixes.

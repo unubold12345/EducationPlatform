@@ -334,6 +334,34 @@ test("quiz engine: every exercise is answerable, options are distinct, and the r
   }
 });
 
+test("quiz engine: no wrong option is also right (same meaning shown, or same sound played)", async () => {
+  // Found 2026-12-10: «хүйтэн» offered both 寒い and 冷たい, and a spoken "tā" offered 他 beside 它; the second one was marked wrong.
+  const { buildDrill } = await import("../src/modules/language-decks/drill.ts");
+  const decks = [["jlpt-n5", "jlpt"], ["jlpt-n4", "jlpt"], ["hsk-1", "hsk"], ["hsk-2", "hsk"], ["topik-1", "topik"], ["kana-hiragana", "kana"]];
+  for (const [id, domain] of decks) {
+    const pool = deckItems(id, domain);
+    const byText = new Map(pool.map(entry => [entry.term, entry]));
+    const sound = entry => domain === "kana" ? entry.meaning : entry.reading ?? entry.term;
+    for (const kind of ["term", "listen", "cloze"]) for (let round = 0; round < 8; round += 1) {
+      for (const exercise of buildDrill(pool, pool, { domain, kinds: [kind], random: seeded(11 + round), showReading: true })) {
+        if (exercise.kind !== kind) continue; // an item the kind does not fit falls back to another one
+        const item = byText.get(exercise.options[exercise.answer].text);
+        for (const [index, option] of exercise.options.entries()) {
+          if (index === exercise.answer) continue;
+          const other = byText.get(option.text);
+          if (kind === "listen") assert.notEqual(sound(other), sound(item), `${id}: ${item.term} is played and ${other.term} sounds the same`);
+          else assert.notEqual(other.meaning, item.meaning, `${id} ${kind}: ${item.term} and ${other.term} both mean ${item.meaning}`);
+        }
+      }
+    }
+  }
+  // The pairs the rule exists for are still in one lesson, so the loop above does test it.
+  const group = (id, domain, term) => deckItems(id, domain).find(entry => entry.term === term);
+  assert.equal(group("jlpt-n5", "jlpt", "寒い").meaning, group("jlpt-n5", "jlpt", "冷たい").meaning);
+  assert.equal(group("jlpt-n5", "jlpt", "寒い").group, group("jlpt-n5", "jlpt", "冷たい").group);
+  assert.equal(group("hsk-1", "hsk", "他").reading, group("hsk-1", "hsk", "她").reading);
+});
+
 test("quiz engine: smart order, kana tiles and lenient typing", async () => {
   const { pickTargets, morae, typedMatches } = await import("../src/modules/language-decks/drill.ts");
   const now = Date.UTC(2026, 10, 18);

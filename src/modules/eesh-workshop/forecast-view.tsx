@@ -66,7 +66,7 @@ export function EeshForecastView({ forecast, insights }: { forecast: EeshForecas
   };
 
   return <EeshFrame insights={insights} current="forecast" eyebrow={`ЭЕШ · ${label} · ${target} оны таамаг`} title={`${target} оны ЭЕШ: ${label} хичээлд юу гарч болох вэ?`}
-    lead={`${forecast.from}–${to} оны ${forecast.years} жилийн ${forecast.papers} mock-оос тооцсон таамаг. Албан ёсны мэдээлэл биш, алдаатай байж болно: давтах сэдвээ сонгох, бэлтгэлээ төлөвлөхөд ашиглаарай.`}>
+    lead={`${forecast.from}–${to} оны ${forecast.years} жилийн ${forecast.papers} mock-оос тооцсон таамаг. Албан ёсны мэдээлэл биш, алдаатай байж болно: давтах сэдвээ сонгох, бэлтгэлээ төлөвлөхөд ашиглана уу.`}>
 
     <dl className={styles.facts}>
       <div className={styles.fact}><dt>{target} оны бүтэц</dt><dd>{format.part1.count} {w.part1} · {format.part2.count} {w.part2}</dd><small>{format.minutes} минут · {format.points} оноо · {stableText}</small></div>

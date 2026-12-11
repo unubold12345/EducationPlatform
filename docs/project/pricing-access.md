@@ -61,7 +61,7 @@ follow the code defaults).
   student and mock) is reset to pending and bought again after it lapses (payment history keeps only the latest purchase). Rows from before the
   rule have a null expiry and stay open for good. A sitting started under a purchase with an expiry is flagged `subscriptionAccess`, so it can be
   finished and reviewed after the 7 days; new sittings and practice close. The profile lists the end and a "Дахин авах" link. The mobile
-  routes `api/mobile/billing/checkout/*` and `api/mobile/profile` still read `status === "PAID"` and are not yet expiry-aware.
+  routes `api/mobile/billing/checkout/*` and `api/mobile/profile` are expiry-aware since 2026-12-11 (`until`, `expired`).
 
 - **Retired plans.** Англи хэл Basic / Pro and Ази хэл Basic / Pro (since 2026-11-20), Гадаад хэл Basic / Pro (since 2026-11-19) and the
   IELTS and SAT plans (60,000 each, since 2026-11-13) are no longer sold, renewed, priced or granted (`legacyPlans` in `subscriptions/plans.ts`;

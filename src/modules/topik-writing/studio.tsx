@@ -181,7 +181,7 @@ export function TopikWritingStudio({ initial }: { initial: TopikReviewSummary[] 
       <aside className={w.coach} aria-label="AI туслах" aria-busy={!!busy}>
         <div className={w.coachHead}>
           <span className={w.spark} aria-hidden="true">✦</span>
-          <div><h2>AI туслах</h2><p>{busy === "check" ? "Дүрэм, зай, хэв маяг шалгаж байна" : stale ? "Хариулт өөрчлөгдсөн · дахин шалгаж болно" : draft.fixes ? "Сүүлийн шалгалтын үр дүн" : gaps ? "Бичээд «Бүрэн үнэлгээ» дарна" : "Бичиж дуусаад шалгуулаарай"}</p></div>
+          <div><h2>AI туслах</h2><p>{busy === "check" ? "Дүрэм, зай, хэв маяг шалгаж байна" : stale ? "Хариулт өөрчлөгдсөн · дахин шалгаж болно" : draft.fixes ? "Сүүлийн шалгалтын үр дүн" : gaps ? "Бичээд «Бүрэн үнэлгээ» дарна" : "Бичиж дуусаад шалгуулна уу"}</p></div>
           <select className={w.language} aria-label="Тайлбарын хэл" value={studio.language} onChange={event => updateTopikStudio(c => ({ ...c, language: event.target.value === "en" ? "en" : "mn" }))}><option value="mn">MN</option><option value="en">EN</option></select>
         </div>
         {error && <p className={w.error} role="alert">{error}</p>}

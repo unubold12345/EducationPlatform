@@ -147,7 +147,7 @@ export function ImportPanel({ userId, decks, room, full, onSaved, onClose, confi
         </div>
         <button type="button" className={styles.rowAction} onClick={onClose} aria-label="Хаах" title="Хаах" disabled={saving}><Icon name="close" size={18} /></button>
       </div>
-      <p className={styles.reviewLead}>Хадгалах үгээ сонгоод, орчуулгыг нь шалгаж засаарай. AI-ийн орчуулга үргэлж зөв байдаггүй.</p>
+      <p className={styles.reviewLead}>Хадгалах үгээ сонгоод, орчуулгыг нь шалгаж засна уу. AI-ийн орчуулга үргэлж зөв байдаггүй.</p>
       <div className={styles.reviewBar}>
         <label className={styles.check}><input type="checkbox" checked={allPicked} onChange={() => keep({ ...draft, items: draft.items.map(item => ({ ...item, picked: !allPicked })) })} /><span>Бүгдийг сонгох</span></label>
         <label className={styles.reviewDeck}><span>Хадгалах багц</span>

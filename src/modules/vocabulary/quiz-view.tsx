@@ -322,7 +322,7 @@ export function Quiz({ userId, words, decks, launch, now, onExit, onStudied, onS
 
       {error ? <p className={styles.error} role="alert">{error}</p> : null}
       <button type="button" className={styles.quizStart} onClick={() => start()} disabled={words.length < QUIZ_MIN_WORDS || !pool.length}><Icon name="bolt" size={18} />Quiz эхлэх · {count} асуулт</button>
-      <p className={styles.fine}>{words.length < QUIZ_MIN_WORDS ? `Дор хаяж ${QUIZ_MIN_WORDS} үг хадгалаад quiz эхлүүлээрэй.` : "Хариулт бүр үгийн түвшинг шинэчилж, дараагийн давталтын цагийг товлоно."}</p>
+      <p className={styles.fine}>{words.length < QUIZ_MIN_WORDS ? `Дор хаяж ${QUIZ_MIN_WORDS} үг хадгалаад quiz эхлүүлнэ үү.` : "Хариулт бүр үгийн түвшинг шинэчилж, дараагийн давталтын цагийг товлоно."}</p>
     </section>
   </div>;
 

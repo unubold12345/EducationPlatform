@@ -85,7 +85,7 @@ export function SpeakingExaminer({base,recordId,stage,remaining=Infinity,answers
   :status==="speaking"?`${name} ярьж байна`
   :listening?(view.hearing?"Сонсож байна…":view.long?"Бэлэн болмогц ярьж эхэлнэ үү":"Хариулна уу — сонсож байна")
   :status==="transcribing"?"Хариуг тань бичиж авч байна"
-  :status==="preparing"?"Нэг минут бэлдээрэй. Тэмдэглэл хийж болно."
+  :status==="preparing"?"Нэг минут бэлдэнэ үү. Тэмдэглэл хийж болно."
   :status==="paused"?"Түр зогссон"
   :status==="stopped"?"Шалгагч зогслоо"
   :!timed?(endsSpeaking(stage)?"Speaking-ийн бүх хэсэг дууслаа.":"Энэ хэсэг дууслаа. Дараагийн хэсгээ дээрээс нээнэ үү.")

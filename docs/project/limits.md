@@ -39,11 +39,6 @@ Part of the [project guide](../PROJECT.md).
 
 ## Found, not fixed
 
-- The three mobile items below are not to be fixed: mobile is on hold (owner 2026-12-08, AGENTS.md).
-- The mobile app shows Reading Lab YES/NO groups as TRUE/FALSE and Choose TWO as two questions.
-- The mobile hub route (`api/mobile/exams/programs/[program]`) labels HSK 2 mocks "HSK 1" and counts progress by `hsk1-` ids.
-- The mobile API has no TOEFL or TOPIK program.
-- Checkout prints the IELTS format line for TOEFL mocks.
 - `tests/language_decks_smoke.py` still expects 5 IELTS Reading samples (1 open, 4 locked for a free account); there are 15
   since 2026-11-30 (1 open, 14 locked).
 - The `admin` and `publishing` suites fail on this PC's database: its newest published `sat-full-01` (version 255,

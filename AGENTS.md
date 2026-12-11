@@ -32,7 +32,7 @@ Non-negotiables:
 - Work on and review current material only. Old material nothing uses (finished reviews, withdrawn papers, retired
   mocks, stale worktrees) is in `../educationplatform-archive/`: never review, fix or rebuild it. Start a worktree from
   the current `codex/education-foundation` tip, not from an older one.
-- The mobile app is on hold (owner 2026-12-08): never touch mobile code. That is the sibling folder
+- The mobile app is on hold until the web app is published (owner 2026-12-08, again 2026-12-11): never touch mobile code. That is the sibling folder
   `../educationplatform-mobile` and, in this repository, `src/app/api/mobile/**`, `src/lib/mobile-origin.ts` and
   `tests/mobile-origin.test.mjs`. No edits, fixes, refactors, new routes or updates to match a web change, and no mobile
   work started or reviewed. If a web change cannot be made without changing one of those files, stop and ask the

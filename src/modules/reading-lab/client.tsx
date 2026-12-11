@@ -811,7 +811,7 @@ function Runner({ practice, state, notice = null, onState, textSize, onTextSize,
         {checked ? <div className={styles.scoreCard} role="status">
           <span className={styles.scoreBig}><strong>{result.correct}</strong>/{result.total}</span>
           <span className={styles.scoreText}><strong>{result.percent}% зөв</strong><small>{state.finishedSeconds !== null ? `${clock(state.finishedSeconds)} зарцуулсан · ` : ""}{state.attempts > 1 && state.best !== null ? `Шилдэг ${state.best}/${result.total}` : "Эхний оролдлого"}</small></span>
-          <span className={styles.scoreHint}>Буруу хариулт бүрийн тайлбарыг уншаад «Текстээс харах»-ыг дарж нотолгоог олоорой.</span>
+          <span className={styles.scoreHint}>Буруу хариулт бүрийн тайлбарыг уншаад «Текстээс харах»-ыг дарж нотолгоог олно уу.</span>
         </div> : null}
         {section.groups.map((group, groupIndex) => {
           const { from, to } = ranges[section.groupStart + groupIndex];

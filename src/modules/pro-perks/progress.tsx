@@ -231,7 +231,7 @@ function Sections({ data }: { data: TrackProgress }) {
     </li>)}</ul>
     {(room && data.parts.length > 1) || slow ? <ul className={styles.facts}>
       {room && data.parts.length > 1 ? <li>Хамгийн их өсөх боломжтой хэсэг: <strong>{room.label}</strong></li> : null}
-      {slow ? <li><strong>{slow.label}</strong>: асуултын {pct(blankRate(slow))} нь хариулаагүй үлдсэн. Цагаа хуваарилж, мэдэхгүй асуултад ч таамаглаж хариулаарай: буруу хариулт оноо хасдаггүй.</li> : null}
+      {slow ? <li><strong>{slow.label}</strong>: асуултын {pct(blankRate(slow))} нь хариулаагүй үлдсэн. Цагаа хуваарилж, мэдэхгүй асуултад ч таамаглаж хариулна уу: буруу хариулт оноо хасдаггүй.</li> : null}
     </ul> : null}
   </section>;
 }

@@ -20,5 +20,5 @@ export function SpeakingRecorder({onComplete}:{onComplete:(blob:Blob)=>void}){
     }
     void begin();return()=>{cancelled=true;if(recorder&&recorder.state!=="inactive")recorder.stop();else stream?.getTracks().forEach(t=>t.stop());};
   },[retry]);
-  return <div className="speaking-recorder">{error?<><p className="error-message" role="alert">{error}</p><button className="button secondary" onClick={()=>setRetry(r=>r+1)}>Микрофон дахин холбох</button></>:<><p role="status"><span className={recording?"recording-dot":""}/> {recording?"Яриа бичигдэж байна · Хэсэг дуусахад автоматаар хадгална":"Микрофон холбож байна…"}</p><p className="fine-print">Энэ хэсгийг дуустал хуудсыг шинэчлэхгүй, хаахгүй байлгаарай. Шинэчлэхэд одоо бичиж буй клип тасарна; цаг дахин эхлэхгүй.</p></>}</div>;
+  return <div className="speaking-recorder">{error?<><p className="error-message" role="alert">{error}</p><button className="button secondary" onClick={()=>setRetry(r=>r+1)}>Микрофон дахин холбох</button></>:<><p role="status"><span className={recording?"recording-dot":""}/> {recording?"Яриа бичигдэж байна · Хэсэг дуусахад автоматаар хадгална":"Микрофон холбож байна…"}</p><p className="fine-print">Энэ хэсгийг дуустал хуудсыг шинэчлэхгүй, хаахгүй байлгана уу. Шинэчлэхэд одоо бичиж буй клип тасарна; цаг дахин эхлэхгүй.</p></>}</div>;
 }

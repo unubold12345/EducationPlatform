@@ -60,7 +60,7 @@ export const modeLabels: Record<ChatMode, { label: string; placeholder: string }
   solve: { label: "Бодлого бодох", placeholder: "Бодлогоо бичнэ үү. Алхам алхмаар хамт бодъё." },
   explain: { label: "Ойлголт тайлбарлах", placeholder: "Ямар сэдэв, ойлголтыг тайлбарлуулах вэ?" },
   quiz: { label: "Дасгал үүсгэх", placeholder: "Ямар сэдвээр дасгал асуулт хэрэгтэй вэ?" },
-  writing: { label: "Бичвэр шалгах", placeholder: "Эссэ, захидал эсвэл догол мөрөө энд буулгаарай." },
+  writing: { label: "Бичвэр шалгах", placeholder: "Эссэ, захидал эсвэл догол мөрөө энд буулгана уу." },
   vocab: { label: "Үгийн сан", placeholder: "Сэдвээ бичнэ үү: environment, 食べ物, хурдатгал…" },
 };
 /** What an image-only message asks for in each mode, so the thread shows a readable request. */

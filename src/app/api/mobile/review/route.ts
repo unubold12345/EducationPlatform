@@ -3,7 +3,7 @@ import { finishedAttempts, openAttempts } from "@/modules/workspace/data";
 import type { ExamProgram } from "@/modules/exams/types";
 
 const PAGE = 12;
-const programs: ExamProgram[] = ["sat", "ielts", "entrance", "jlpt", "hsk"];
+const programs: ExamProgram[] = ["sat", "ielts", "toefl", "entrance", "jlpt", "hsk", "topik"];
 const date = new Intl.DateTimeFormat("mn-MN", { timeZone: "Asia/Ulaanbaatar", dateStyle: "medium" });
 
 // The mobile app's counterpart of /workspace/review: one page of the student's finished mocks with their scores

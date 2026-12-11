@@ -100,7 +100,7 @@ export function PinyinStudy({ chart, drill, initialProgress }: { chart: PinyinCh
         <dl className={styles.rules}>{RULES.map(([rule, text]) => <div key={rule}><dt>{rule}</dt><dd>{text}</dd></div>)}</dl>
       </section>
     </> : <>
-      <p className={styles.chartInfo} aria-live="polite">{selected ? <><b lang={LANG}>{selected.char}</b> {selected.pinyin}{selected.meaning ? ` · ${selected.meaning}` : ""}</> : "Үеийг дарж сонсоорой."}</p>
+      <p className={styles.chartInfo} aria-live="polite">{selected ? <><b lang={LANG}>{selected.char}</b> {selected.pinyin}{selected.meaning ? ` · ${selected.meaning}` : ""}</> : "Үеийг дарж сонсоно уу."}</p>
       <div className={styles.chartWrap}>
         <table className={`${styles.chart} ${styles.pinyinChart}`}>
           <caption className="sr-only">Pinyin: {SECTIONS.find(item => item.id === section)!.label}</caption>

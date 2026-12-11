@@ -290,7 +290,7 @@ function ReviewCoach({ attemptId, review, number, kind, open, onClose, turns, se
           <button type="submit" className="wsp-send is-round" disabled={pending || attachments.busy || (!text.trim() && !attachments.images.length)} aria-label="Илгээх"><Icon name="send" size={18} /></button>
         </form>
         <p className="wsp-fine"><CreditCost action="review-coach" images={attachments.images.length} /></p>
-      </> : <div className="wsp-coach-empty"><Icon name="spark" size={28} /><p>Асуултын доорх <strong>AI-аас асуух</strong> товчийг дарж, алдаагаа задлаарай.</p></div>}
+      </> : <div className="wsp-coach-empty"><Icon name="spark" size={28} /><p>Асуултын доорх <strong>AI-аас асуух</strong> товчийг дарж, алдаагаа задална уу.</p></div>}
     </aside>
   </>;
 }

@@ -147,7 +147,7 @@ export function HangulStudy({ deck, initialProgress }: { deck: LanguageDeck; ini
       <button type="button" className={styles.primaryButton} onClick={() => setSetup(true)}>Шалгалт өгөх</button>
     </div>
 
-    <p className={styles.chartInfo} aria-live="polite">{info ? <><b lang="ko">{info}</b> {romanize(info)}</> : "Үсэг, үеийг дарж сонсоорой."}</p>
+    <p className={styles.chartInfo} aria-live="polite">{info ? <><b lang="ko">{info}</b> {romanize(info)}</> : "Үсэг, үеийг дарж сонсоно уу."}</p>
 
     {section === "letters" ? <>
       <section className={own.block} aria-labelledby="vowels-heading">

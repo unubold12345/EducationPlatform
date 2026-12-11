@@ -134,7 +134,7 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
       try {
         const data = await sendJson<{ deck: VocabularyDeck }>(VOCABULARY_API + "/decks", { name });
         setDecks(current => [...current, data.deck]);
-        ok(`“${data.deck.name}” багц үүслээ. Үгээ сонгоод энэ багц руу зөөгөөрэй.`);
+        ok(`“${data.deck.name}” багц үүслээ. Үгээ сонгоод энэ багц руу зөөнө үү.`);
         return null;
       } catch (reason) {
         return failure(reason, "Багц үүсгэж чадсангүй. Дахин оролдоно уу.");
@@ -257,7 +257,7 @@ function AddPanel({ decks, full, limit, onAdded, onClose }: {
   return <Modal labelledBy="voc-add-heading" onClose={onClose} busy={adding} size="narrow"><section className={styles.panel} aria-labelledby="voc-add-heading" data-panel="add">
     <div className={styles.panelHead}>
       <span className={styles.panelIcon} aria-hidden="true"><Icon name="plus" size={19} /></span>
-      <div><h2 id="voc-add-heading">Шинэ үг</h2><p>Үг, орчуулгаа бичээд сандаа нэмээрэй. Нэмсний дараа дараагийн үгээ шууд бичиж болно.</p></div>
+      <div><h2 id="voc-add-heading">Шинэ үг</h2><p>Үг, орчуулгаа бичээд сандаа нэмнэ үү. Нэмсний дараа дараагийн үгээ шууд бичиж болно.</p></div>
       <button type="button" className={styles.rowAction} onClick={onClose} aria-label="Хаах" title="Хаах" disabled={adding}><Icon name="close" size={18} /></button>
     </div>
     <form className={styles.form} onSubmit={add}>

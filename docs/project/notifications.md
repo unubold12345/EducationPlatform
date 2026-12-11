@@ -66,6 +66,6 @@ Unit: `tests/notifications.test.mjs`. Browser: `npm run check -- notifications` 
 
 ## Limits
 
-- The mobile app can call `GET /api/notifications` like any signed-in client, but it has no screen for it and nothing is pushed.
+- The mobile app has an inbox screen on `GET /api/notifications` (2026-12-11); nothing is pushed to the phone.
 - A student who never opens the Workspace within 30 days of an announcement does not receive it.
 - The "reached / read" figures count inbox copies, so they drop as 90-day-old notices are deleted.

@@ -125,7 +125,7 @@ export function ListeningPracticeView({ audio, questions, currentId, responses, 
             {transcript ? <button type="button" className={styles.link} onClick={() => setShownPart(showText ? null : part)}>{showText ? "Текст нуух" : "Текст харуулах"}</button> : null}
           </div>
           {transcript && showText ? <div className={styles.paragraphs} lang="en">{transcript.split("\n\n").map((line, i) => i === 0 ? <p key={i} className={styles.speaker}>{line}</p> : <p key={i}>{line}</p>)}</div>
-            : <p className={styles.muted}>{transcript ? "Хариугаа шалгасан тул текстийг нээж, алдсан хэсгээ дахин сонсоорой." : "Текст хариултаа шалгасны дараа нээгдэнэ."}</p>}
+            : <p className={styles.muted}>{transcript ? "Хариугаа шалгасан тул текстийг нээж, алдсан хэсгээ дахин сонсоно уу." : "Текст хариултаа шалгасны дараа нээгдэнэ."}</p>}
         </div>
       </section>
     </div>

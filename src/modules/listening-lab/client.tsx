@@ -254,7 +254,7 @@ export function ListeningLab({drills,locked=[],lockedHref="/workspace/plans?exam
       {!state.checked&&lab.mode==="practice"&&<button type="button" className={styles.link} onClick={()=>setShowText(v=>!v)}>{showText?"Текст нуух":"Текст харуулах"}</button>}
      </div>
      {textVisible?<>
-      {state.checked&&<p className={styles.muted}>Тэмдэглэсэн хэсэгт хариулт сонсогдсон. Мөр дээр дарж тэр хэсгээс нь дахин сонсоорой.</p>}
+      {state.checked&&<p className={styles.muted}>Тэмдэглэсэн хэсэгт хариулт сонсогдсон. Мөр дээр дарж тэр хэсгээс нь дахин сонсоно уу.</p>}
       <ol className={styles.lines}>
        {lines.map((line,i)=><li key={i} data-active={(playing||time>0)&&i===active?"":undefined} data-narrator={line.speaker===NARRATOR?"":undefined}>
         <button type="button" onClick={()=>seek(line.t,true)} disabled={exam}>

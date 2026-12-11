@@ -30,6 +30,7 @@ Where every project document lives. Agents start with [AGENTS.md](../AGENTS.md),
 | [eesh-social-studies](./project/eesh-social-studies.md) | Offline ЭЕШ Social Studies practice pack (not on the site) |
 | [sat-workshop](./project/sat-workshop.md), [eesh-workshop](./project/eesh-workshop.md), [pace-trainer](./project/pace-trainer.md), [english-grammar](./project/english-grammar.md), [pro-perks](./project/pro-perks.md) | Workshops and Pro coaching |
 | [language-decks](./project/language-decks.md), [language-reading](./project/language-reading.md) | JLPT/HSK/TOPIK decks, Kana/Pinyin/Hangul, reading, listening and writing practice |
+| [mobile-app](./project/mobile-app.md) | The Expo app in `../educationplatform-mobile`: its `/api/mobile/**` routes, design, what is native and what opens the website |
 | [ui-homepage](./project/ui-homepage.md), [homepage-media](./project/homepage-media.md) | Homepage, theme, stylesheets; homepage images and loops |
 | [edulab-terms](./project/edulab-terms.md) | Mongolian pilot terms (`/terms`) and the Edulab logo files: draft, handoff and what is published |
 | [search-setup](./project/search-setup.md) | robots.txt, sitemap and page metadata for search engines; built, switched off (`SITE_INDEXABLE`) |

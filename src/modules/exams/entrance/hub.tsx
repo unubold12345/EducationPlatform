@@ -21,7 +21,7 @@ export function EntranceHub({ subject }: { subject: EntranceSubject }) {
       <div>
         <p className="eyebrow">ЭЛСЭЛТИЙН ЕРӨНХИЙ ШАЛГАЛТ · {firstYear}–{lastYear}</p>
         <h1>ЭЕШ-ийн бүтэн mock</h1>
-        <p>{entranceSubjectLabels[subject]}: жил, хувилбараар эрэмбэлсэн {total} бүтэн дадлагын шалгалт. Хугацаатай эсвэл цаггүй дадлагаар бэлдээрэй.</p>
+        <p>{entranceSubjectLabels[subject]}: жил, хувилбараар эрэмбэлсэн {total} бүтэн дадлагын шалгалт. Хугацаатай эсвэл цаггүй дадлагаар бэлдэнэ үү.</p>
       </div>
       <dl className="eesh-hub-facts">
         <div><dt>Хөтөлбөр</dt><dd>{ENTRANCE_SUBJECT_ORDER.length}</dd></div>

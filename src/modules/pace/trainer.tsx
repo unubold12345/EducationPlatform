@@ -272,7 +272,7 @@ export function PaceTrainer({ exam, mocks }: { exam: PaceKey; mocks: PaceMock[] 
   const summary = paceSummary(outcomes, set.section.seconds);
   const writing = summary.graded === 0;
   const advice = summary.onTime
-    ? `Хугацаандаа багтлаа: ${clockText(summary.seconds - summary.total)} үлдсэн.${summary.seconds - summary.total > summary.seconds * 0.15 ? " Үлдсэн хугацаагаа ⚑ тэмдэглэсэн асуултаа дахин шалгахад зарцуулаарай." : ""}`
+    ? `Хугацаандаа багтлаа: ${clockText(summary.seconds - summary.total)} үлдсэн.${summary.seconds - summary.total > summary.seconds * 0.15 ? " Үлдсэн хугацаагаа ⚑ тэмдэглэсэн асуултаа дахин шалгахад зарцуулна уу." : ""}`
     : `Хугацаанаас ${clockText(summary.total - summary.seconds)} хэтэрлээ. Хугацаа дуусахад ${summary.inTime}/${set.questions.length} ${writing ? "даалгавар" : "асуулт"} хариулсан байсан.`;
   return <div className={styles.tool}>
     <aside className={`${styles.panel} ${styles.side}`} aria-label="Дүн">
@@ -283,7 +283,7 @@ export function PaceTrainer({ exam, mocks }: { exam: PaceKey; mocks: PaceMock[] 
         {writing ? null : <div className={styles.fact}><dt>Зөв (хугацаанд)</dt><dd>{summary.correctInTime}/{summary.graded}</dd></div>}
         {writing || summary.correct === summary.correctInTime ? null : <div className={styles.fact}><dt>Зөв (илүү цагтай)</dt><dd>{summary.correct}/{summary.graded}</dd></div>}
       </dl>
-      <p className={styles.tip}>{advice}{summary.worst ? ` Хамгийн их цаг алдсан хэсэг: ${summary.worst.part} (${signedClock(summary.worst.target - summary.worst.time)}).` : ""}{summary.slow.length ? ` ${summary.slow.length} асуултад зорилтоос 1.5 дахин удаан зарцуулсан; ийм асуултыг ⚑ тэмдэглээд дараа нь эргэж ирээрэй.` : ""}</p>
+      <p className={styles.tip}>{advice}{summary.worst ? ` Хамгийн их цаг алдсан хэсэг: ${summary.worst.part} (${signedClock(summary.worst.target - summary.worst.time)}).` : ""}{summary.slow.length ? ` ${summary.slow.length} асуултад зорилтоос 1.5 дахин удаан зарцуулсан; ийм асуултыг ⚑ тэмдэглээд дараа нь эргэж ирнэ үү.` : ""}</p>
       <button type="button" className="button" onClick={() => void start()}>Дахин хийх</button>
       <a className="button secondary" href={pathname} onClick={event => { event.preventDefault(); setProblem(null); window.history.back(); }}>Өөр хэсэг сонгох</a>
       <p className={styles.fine}>Хугацааны дараа өгсөн хариулт «Хугацааны дараа» гэж тэмдэглэгдэнэ. Дүн бүртгэлд хадгалагдахгүй.</p>

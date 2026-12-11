@@ -1,7 +1,7 @@
 import { ApiError, apiFailure, apiUser, privateJson } from "@/lib/api";
 import { speakingLabEnabled } from "@/lib/local-pilot";
 import { practiceView, TimedSittingOpen } from "@/modules/exam-practice/service";
-import { audioPath, hskQuestionAudio, jlptQuestionAudio } from "@/modules/exams/audio-files";
+import { audioPath, hskQuestionAudio, jlptQuestionAudio, topikQuestionAudio } from "@/modules/exams/audio-files";
 
 type Context = { params: Promise<{ slug: string }> };
 
@@ -12,7 +12,7 @@ type Context = { params: Promise<{ slug: string }> };
 // Where the page shows "finish your exam first", this answers 403 with `sitting` (the open sitting's path);
 // where the page sends the student back to the exam's briefing, 402 with `exam` (its slug).
 // The website builds the recording addresses from modules in its page bundle; the app has no such bundle, so it
-// gets the audio route of this mock and, for JLPT and HSK, where each question sits in its part's track.
+// gets the audio route of this mock and, for JLPT, HSK and TOPIK, where each question sits in its part's track.
 // Read-only: saves, checks, retries and resets keep their /api/exam-practice routes.
 export async function GET(request: Request, context: Context) {
   try {
@@ -27,10 +27,10 @@ export async function GET(request: Request, context: Context) {
     }
     const subject = view.form.subject;
     const ranges: Record<string, { start: number; end: number }> = {};
-    if (subject === "jlpt" || subject === "hsk") {
+    if (subject === "jlpt" || subject === "hsk" || subject === "topik") {
       for (const question of view.form.questions) {
         if (!question.audioPart) continue;
-        const range = subject === "jlpt" ? jlptQuestionAudio(slug, question.id) : hskQuestionAudio(slug, question.id, view.form.audioRevision ?? 1);
+        const range = subject === "jlpt" ? jlptQuestionAudio(slug, question.id) : subject === "hsk" ? hskQuestionAudio(slug, question.id, view.form.audioRevision ?? 1) : topikQuestionAudio(slug, question.id);
         if (range) ranges[question.id] = { start: range.start, end: range.end };
       }
     }

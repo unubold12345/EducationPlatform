@@ -66,7 +66,7 @@ export function SatDrill({ domain, domains }: { domain: string; domains: readonl
     {problem ? <p className={styles.error} role="alert">{problem.message}{" "}
       {problem.plan ? <Link href="/subscribe/sat_pro">SAT Pro →</Link> : problem.href ? <Link href={problem.href}>Шалгалт руу буцах →</Link> : null}</p> : null}
     {loading && !items ? <p className={styles.muted} role="status">Асуулт ачаалж байна…</p> : null}
-    {items && !items.length ? <p className={styles.empty}>Энэ чадварын бүх асуултыг дадлагаар шалгасан байна. Өөр чадвар сонгоорой.</p> : null}
+    {items && !items.length ? <p className={styles.empty}>Энэ чадварын бүх асуултыг дадлагаар шалгасан байна. Өөр чадвар сонгоно уу.</p> : null}
     {items?.length ? <>
       <div className={styles.drillStatus} role="status"><span><strong>{checked}/{items.length}</strong> шалгасан · <strong>{correct}</strong> зөв</span><span className={styles.meter} aria-hidden="true"><span style={{ width: (checked / items.length) * 100 + "%" }} /></span></div>
       <ol className={styles.drillItems}>{items.map((item, index) => {

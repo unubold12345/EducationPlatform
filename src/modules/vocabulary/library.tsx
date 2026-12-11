@@ -280,7 +280,7 @@ export function Library({ words, decks, now, canSpeak, actions, onAdd, onImport,
         </div> : !filtered.length ? <div className={styles.empty}>
           <span className={styles.emptyMark} aria-hidden="true"><Icon name="search" size={28} /></span>
           <h3>{narrowed ? "Шүүлтэд тохирох үг байхгүй" : "Энд үг байхгүй"}</h3>
-          <p>{narrowed ? "Өөр үгээр хайх эсвэл шүүлтийг цэвэрлээрэй." : scope === "starred" ? "Үгийн одыг дарж онцлоорой." : "Үгээ сонгоод “Багц руу зөөх” цэсээр энд оруулна."}</p>
+          <p>{narrowed ? "Өөр үгээр хайх эсвэл шүүлтийг цэвэрлэнэ үү." : scope === "starred" ? "Үгийн одыг дарж онцолно уу." : "Үгээ сонгоод “Багц руу зөөх” цэсээр энд оруулна."}</p>
           {narrowed ? <button type="button" className={styles.ghost} onClick={() => reframe(() => { setQuery(""); setStatus("all"); })}>Шүүлт цэвэрлэх</button> : null}
         </div> : <>
           <div className={styles.listHead}>

@@ -28,7 +28,7 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   others (four, fourteen since 2026-11-30) need a plan that opens the IELTS Workshop. The page sends only the samples the student may open (with their key, as
   before) and the rest as cards (`lockedSample`: title, topic, level, summary, types, counts; dashed, linking to the plans
   or sign-in). The client no longer imports `samples.ts`. `PATCH …/samples/[id]` refuses a locked sample with 403
-  (`requireExamWorkshop`), for the website and the mobile app; `GET /api/mobile/reading-lab` (the mobile agent's area) still lists all of them.
+  (`requireExamWorkshop`), for the website and the mobile app; `GET /api/mobile/reading-lab` sends the locked ones as cards too (2026-12-11).
 - Runner: passage buttons show each sample's question range. All three passages share one optional 60-minute practice timer, and
   single-passage practices use 20 minutes. The split screen puts lettered paragraphs beside the questions, with separate views
   on phones. After checking, the runner shows a score, explanations and numbered evidence within each passage. A saved short
@@ -62,7 +62,7 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   Since 2026-11-17 the plan sets how many a student keeps (`readingPractices` in `subscriptions/plans.ts`, `practiceCapacity`
   in `state.ts`): free, ЭЕШ and each Basic 5, each Pro (and retired Гадаад хэл Pro, IELTS, SAT) 15; 20 stays the account ceiling for practices
   moved from a browser. Practices already saved above the plan's size are kept; only new ones are refused, with an upgrade hint
-  (`practicesFullMessage`). The page gets the size from `readingLibrary(...).limit`; the mobile app still compares against 20.
+  (`practicesFullMessage`). The page and the mobile app get the size from `readingLibrary(...).limit`.
   `POST …/grade` marks from the stored key by id; `PATCH …/practices/[id]` saves answers and the timer (0.6 s after a change, retried,
   sent on leaving) or clears for a retry; `DELETE` removes one; `PATCH …/samples/[id]` saves, checks (marked on the server) or clears a
   sample. Every request carries the number of checks the page has seen, so a stale tab gets 409 and a repeated check counts once.
@@ -131,8 +131,7 @@ The [offline pack](../../MockExmps/ielts/academic-reading-pack/README.md) contai
   academic-10 key moved to B by swapping two options (the tests are new, so no saved answer indexes change), and one
   academic-07 wrong option ("may never be made reliable") that a solver found partly defensible was replaced. A key-free
   Sonnet solve of the six matched every key. Harper over all fifteen tests and an a/an check before every gap found nothing.
-- Mobile: `GET /api/mobile/reading-lab` lists all fifteen. The app does not read `claims` or `pick`, so YES/NO groups would show
-  TRUE/FALSE labels and Choose TWO would show as two questions. This is the mobile agent's area and was not changed.
+- Mobile (2026-12-11): the app reads `claims` (YES/NO labels) and `pick` (Choose TWO as one item).
 - Checks: `tests/reading-lab.test.mjs` has the ten's rules, Choose TWO grading and YES/NO labels. Hand-run Playwright on this
   worktree's dev 3007 at 1280 and 390 px:
   - a free account sees 1 open and 14 locked cards, and `PATCH` of `academic-10` returns 403;

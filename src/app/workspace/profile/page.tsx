@@ -92,7 +92,7 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
         <h2 id="profile-account-title">Бүртгэл</h2>
         <div className="profile-settings">
           {sharedDemo
-            ? <div className="profile-setting"><span className="profile-setting-label">Нэр</span><div className="profile-setting-value"><strong>{user.name}</strong><p className="profile-setting-hint">Нийтийн туршилтын бүртгэл: нэр, нууц үг өөрчлөхгүй. Хувийн мэдээлэл бүү оруулаарай.</p></div></div>
+            ? <div className="profile-setting"><span className="profile-setting-label">Нэр</span><div className="profile-setting-value"><strong>{user.name}</strong><p className="profile-setting-hint">Нийтийн туршилтын бүртгэл: нэр, нууц үг өөрчлөхгүй. Хувийн мэдээлэл бүү оруулна уу.</p></div></div>
             : <ProfileEditRow label="Нэр" value={<strong>{user.name}</strong>} action="Засах"><ProfileForm name={user.name} /></ProfileEditRow>}
           <div className="profile-setting profile-email"><span className="profile-setting-label">Имэйл</span><div className="profile-setting-value">{emailValue}</div></div>
           {sharedDemo
@@ -102,7 +102,7 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
             <span className="profile-setting-label">Google</span>
             <div className="profile-setting-value"><span className={googleAccount ? "" : "profile-setting-muted"}>{googleAccount ? "Холбогдсон" : "Холбоогүй"}</span></div>
             <ConnectGoogle linked={!!googleAccount} />
-            {query.error && <p role="alert" className="error-message profile-setting-note">Google холбогдсонгүй. Бүртгэлийнхээ имэйлтэй ижил, баталгаажсан Google хаяг сонгоод дахин оролдоорой.</p>}
+            {query.error && <p role="alert" className="error-message profile-setting-note">Google холбогдсонгүй. Бүртгэлийнхээ имэйлтэй ижил, баталгаажсан Google хаяг сонгоод дахин оролдоно уу.</p>}
           </div> : null}
         </div>
       </section>

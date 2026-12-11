@@ -28,8 +28,8 @@ export type PublicPage = { path: string; title?: string; description: string; pr
 /** The pages a guest can read without signing in; only these are ever made indexable. */
 export function publicPages(): PublicPage[] {
   return [
-    { path: "/", description: "SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK шалгалтын бүтэн mock, хугацаатай бэлтгэл, хариу бүрийн тайлбартай үр дүн. Үнэгүй mock-оор эхлээрэй.", priority: 1 },
-    { path: "/programs", title: "Хөтөлбөрүүд", description: "SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK: шалгалт бүрийн бүтэн mock, хугацаатай бэлтгэл, тайлбартай үр дүн. Хөтөлбөрөө сонгоорой.", priority: 0.8 },
+    { path: "/", description: "SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK шалгалтын бүтэн mock, хугацаатай бэлтгэл, хариу бүрийн тайлбартай үр дүн. Үнэгүй mock-оор эхэлнэ үү.", priority: 1 },
+    { path: "/programs", title: "Хөтөлбөрүүд", description: "SAT, IELTS, TOEFL, ЭЕШ, JLPT, HSK, TOPIK: шалгалт бүрийн бүтэн mock, хугацаатай бэлтгэл, тайлбартай үр дүн. Хөтөлбөрөө сонгоно уу.", priority: 0.8 },
     ...programs.map(program => ({ path: "/programs/" + program.slug, title: program.title, description: program.description, priority: 0.7 })),
   ];
 }

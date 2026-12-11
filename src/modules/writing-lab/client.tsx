@@ -204,7 +204,7 @@ export function WritingStudio({signedIn,expert=null,exam="ielts",build=null}:{si
    <aside className={styles.coach} aria-label="AI туслах" aria-busy={!!busy}>
     <div className={styles.coachHead}>
      <span className={styles.spark} aria-hidden="true">✦</span>
-     <div><h2>AI туслах</h2><p>{busy&&busy!=="feedback"?BUSY_LABEL[busy]:stale?"Бичвэр өөрчлөгдсөн · дахин шалгаж болно":reply?"Сүүлийн шалгалтын үр дүн":"Бичиж дуусаад шалгуулаарай"}</p></div>
+     <div><h2>AI туслах</h2><p>{busy&&busy!=="feedback"?BUSY_LABEL[busy]:stale?"Бичвэр өөрчлөгдсөн · дахин шалгаж болно":reply?"Сүүлийн шалгалтын үр дүн":"Бичиж дуусаад шалгуулна уу"}</p></div>
      <select className={styles.language} aria-label="Тайлбарын хэл" value={studio.language} onChange={event=>updateStudio(s=>({...s,language:event.target.value==="en"?"en":"mn"}))}><option value="mn">MN</option><option value="en">EN</option></select>
     </div>
     {error&&<p className={styles.error} role="alert">{error}</p>}

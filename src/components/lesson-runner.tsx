@@ -110,7 +110,7 @@ export function LessonRunner({ book, topicId, items, signedIn, loginHref, checkU
     <div className={styles.done}>
       <span className={styles.doneRing} style={share(correct / items.length)}><span><strong>{correct}/{items.length}</strong><small>зөв</small></span></span>
       <h3>{correct === items.length ? "Бүгд зөв!" : "Сэдвийн дасгал дууслаа"}</h3>
-      <p>{checked < items.length ? `${items.length - checked} дасгалыг алгассан. Дээрх мөрөөс сонгож хийнэ үү.` : correct === items.length ? "Дараагийн сэдэв рүү орж болно." : "Алдсан дасгалаа дахин хийж үзээрэй."}</p>
+      <p>{checked < items.length ? `${items.length - checked} дасгалыг алгассан. Дээрх мөрөөс сонгож хийнэ үү.` : correct === items.length ? "Дараагийн сэдэв рүү орж болно." : "Алдсан дасгалаа дахин хийж үзнэ үү."}</p>
       <div className={styles.panelActions}><button type="button" className={styles.secondary} onClick={restart}>Дахин хийх</button>{after}</div>
     </div>
   </section>;

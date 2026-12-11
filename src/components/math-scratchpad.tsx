@@ -77,7 +77,7 @@ export function MathScratchpad({ attemptId }: { attemptId: string }) {
         {draft.strokes.map((stroke,i)=><path key={i} d={path(stroke)}/>)}{line.length>0&&<path d={path(line)}/>} 
       </svg>
       <label className="scratch-notes">Бичгэн тэмдэглэл<textarea rows={3} maxLength={8000} value={draft.notes} onChange={event=>save({...draft,notes:event.target.value})} placeholder="Томьёо, завсрын бодолт…"/></label>
-      <p className="fine-print">Зөвхөн энэ төхөөрөмжийн хөтөч дээр хадгалагдана. Нийтийн төхөөрөмж ашиглавал дууссаны дараа цэвэрлээрэй.</p>
+      <p className="fine-print">Зөвхөн энэ төхөөрөмжийн хөтөч дээр хадгалагдана. Нийтийн төхөөрөмж ашиглавал дууссаны дараа цэвэрлэнэ үү.</p>
       <p className="fine-print scratch-status" role="status">{message}</p>
     </div>
   </section>;

@@ -2,7 +2,7 @@
 page, real API guards, real server code, credits and quota, with both providers replaced by one local mock: the server is
 started with ANTHROPIC_BASE_URL and DEEPSEEK_BASE_URL pointing at it (see scripts/check.mjs). Checks what is sent to each
 provider, a free account getting the DeepSeek review for 21 credits but no Claude review, a failed review costing nothing,
-Basic's 2 and Pro's 5 Claude reviews a plan month, owner-only reopen and the report at desktop and phone widths.
+Basic's 3 and Pro's 6 Claude reviews a plan month, owner-only reopen and the report at desktop and phone widths.
 No Anthropic or DeepSeek request leaves this machine.
 """
 import os,re,json,threading,time
@@ -112,7 +112,7 @@ try:
   page.reload();page.wait_for_load_state('networkidle')
   section=page.locator('section[aria-labelledby="expert-heading"]')
   expect(section.get_by_role('link',name='Basic, Pro багцад →')).to_have_attribute('href','/workspace/plans')
-  expect(section).to_contain_text('IELTS, TOEFL Basic (сард 2), Pro (сард 5) багцад багтана')
+  expect(section).to_contain_text('IELTS, TOEFL Basic (сард 3), Pro (сард 6) багцад багтана')
   expect(section).not_to_contain_text('үлдсэн');expect(section.get_by_role('button',name='Шинжээчээр үнэлүүлэх')).to_have_count(0)
 
   # The studio's "Бүрэн үнэлгээ" is the same examiner on DeepSeek, for 21 credits, open to a free account.
@@ -140,13 +140,13 @@ try:
   settle();state['ds']='ok';r=context.request.post(STRONG,headers=ORIGIN,data=VALID);assert r.ok,(r.status,r.text()[:200])
   assert r.json()['credits']['balance']==first_balance-21 and r.json()['review']['kind']=='strong',(first_balance,r.json()['credits'])
 
-  # Basic: 2 Claude reviews a plan month. A refusal and an overloaded provider cost nothing and hide provider text.
+  # Basic: 3 Claude reviews a plan month. A refusal and an overloaded provider cost nothing and hide provider text.
   subscribe(context,'ielts_basic');settle()
   state['mode']='refusal';r=context.request.post(API,headers=ORIGIN,data=VALID);assert r.status==422 and 'хасагдаагүй' in r.json()['error'],(r.status,r.text()[:200])
   settle();state['mode']='overloaded';r=context.request.post(API,headers=ORIGIN,data=VALID);assert r.status==503 and 'secret' not in r.text(),(r.status,r.text()[:200])
   claude_before=len(calls('anthropic'));state['mode']='ok';settle()
   page.reload();page.wait_for_load_state('networkidle')
-  expect(section).to_contain_text('2 / 2 үлдсэн');expect(section).to_contain_text('IELTS Basic')
+  expect(section).to_contain_text('3 / 3 үлдсэн');expect(section).to_contain_text('IELTS Basic')
   button=section.get_by_role('button',name='Шинжээчээр үнэлүүлэх')
   editor.fill('Too short for an expert review, but this many words is fine for nothing at all here.');expect(button).to_be_disabled();expect(section).to_contain_text('дор хаяж 100 үг')
   editor.fill(ESSAY);expect(button).to_be_enabled()
@@ -161,7 +161,7 @@ try:
   expect(report.locator('[class*="paragraphs"] li')).to_have_count(4)
   expect(report.locator('[class*="fixes"] li')).to_have_count(4)
   expect(report).to_contain_text('Шинжээчийн үнэлгээ')
-  expect(section).to_contain_text('1 / 2 үлдсэн')
+  expect(section).to_contain_text('2 / 3 үлдсэн')
   # What was sent to Claude: the model, high effort, the schema, the fallback opt-in, the text as data.
   claude=calls('anthropic');call=claude[-1];body=call['body'];assert len(claude)==claude_before+1
   assert call['mockKey'] and call['path'].startswith('/v1/messages'),call['path']
@@ -178,15 +178,17 @@ try:
   expect(report.locator('[class*="fixes"] li',has_text='people thinks')).to_contain_text('Бичвэрт байхгүй')
   report.locator('summary',has_text='Band 8+ жишээ хариулт').click();expect(report).to_contain_text('remarkably flexible')
   page.screenshot(path=str(ART/'writing-expert-report.png'),full_page=True)
-  # The second review spends the month; the third is refused without calling Claude.
+  # The third review spends the month; the fourth is refused without calling Claude.
   settle();r=context.request.post(API,headers=ORIGIN,data=VALID);assert r.ok,(r.status,r.text()[:200])
-  quota=r.json()['quota'];assert quota['plan']=='IELTS Basic' and quota['limit']==2 and quota['used']==2 and quota['remaining']==0,quota
-  settle();r=context.request.post(API,headers=ORIGIN,data=VALID);assert r.status==403 and 'дууссан' in r.json()['error'] and 'Pro багц сард 5' in r.json()['error'],r.text()[:200]
-  assert len(calls('anthropic'))==claude_before+2
+  quota=r.json()['quota'];assert quota['plan']=='IELTS Basic' and quota['limit']==3 and quota['used']==2 and quota['remaining']==1,quota
+  settle();r=context.request.post(API,headers=ORIGIN,data=VALID);assert r.ok,(r.status,r.text()[:200])
+  quota=r.json()['quota'];assert quota['plan']=='IELTS Basic' and quota['limit']==3 and quota['used']==3 and quota['remaining']==0,quota
+  settle();r=context.request.post(API,headers=ORIGIN,data=VALID);assert r.status==403 and 'дууссан' in r.json()['error'] and 'Pro багц сард 6' in r.json()['error'],r.text()[:200]
+  assert len(calls('anthropic'))==claude_before+3
   # Every review of both kinds is on the account: listed after a reload and reopened from the server.
   page.reload();page.wait_for_load_state('networkidle')
-  expect(section).to_contain_text('0 / 2 үлдсэн');expect(section.get_by_role('button',name='Шинжээчээр үнэлүүлэх')).to_be_disabled()
-  past=section.get_by_role('list',name='Хадгалсан үнэлгээнүүд');expect(past.get_by_role('button')).to_have_count(4)
+  expect(section).to_contain_text('0 / 3 үлдсэн');expect(section.get_by_role('button',name='Шинжээчээр үнэлүүлэх')).to_be_disabled()
+  past=section.get_by_role('list',name='Хадгалсан үнэлгээнүүд');expect(past.get_by_role('button')).to_have_count(5)
   expect(past.get_by_role('button').first).to_contain_text('Шинжээч');expect(past.get_by_role('button').last).to_contain_text('Бүрэн')
   with page.expect_response(lambda res:'/api/labs/ielts-writing/expert/' in res.url) as opened:past.get_by_role('button').first.click()
   review_id=opened.value.url.rsplit('/',1)[-1];expect(report).to_be_visible();expect(report).to_contain_text('Coherence & cohesion')
@@ -198,16 +200,16 @@ try:
   page.set_viewport_size({'width':320,'height':700});page.wait_for_timeout(300)
   assert page.evaluate('document.documentElement.scrollWidth<=document.documentElement.clientWidth'),'no horizontal scroll at 320'
 
-  # Another student cannot open it; a Pro plan month gives 5.
+  # Another student cannot open it; a Pro plan month gives 6.
   other=browser.new_context();signup(other,'Expert QA Pro')
   assert other.request.get(API+'/'+review_id).status==404
   assert other.request.get(API+'/not-an-id!').status==400
   subscribe(other,'ielts_pro')
   r=other.request.post(API,headers=ORIGIN,data={**VALID,'language':'en'});assert r.ok,(r.status,r.text()[:200])
-  quota=r.json()['quota'];assert quota['plan']=='IELTS Pro' and quota['limit']==5 and quota['used']==1 and quota['remaining']==4 and quota['resetsAt'],quota
+  quota=r.json()['quota'];assert quota['plan']=='IELTS Pro' and quota['limit']==6 and quota['used']==1 and quota['remaining']==5 and quota['resetsAt'],quota
   assert 'in English' in json.dumps(calls('anthropic')[-1]['body']['system'])
   op=other.new_page();op.goto(BASE+'/labs/ielts-writing');op.wait_for_load_state('networkidle')
-  expect(op.locator('section[aria-labelledby="expert-heading"]')).to_contain_text('4 / 5 үлдсэн')
+  expect(op.locator('section[aria-labelledby="expert-heading"]')).to_contain_text('5 / 6 үлдсэн')
   # No provider or model name anywhere on the page (owner rule 2026-11-18).
   for shown in (page.locator('body').inner_text(),op.locator('body').inner_text()):
    hit=re.search('.{0,40}(Claude|DeepSeek|Anthropic|Opus).{0,40}',shown);assert not hit,hit.group(0)

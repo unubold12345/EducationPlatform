@@ -144,8 +144,8 @@ Claude's and keep Claude as a plan feature.
 
 #### Expert review by Claude Opus (2026-11-17)
 
-Owner request: a stronger essay reviewer on Claude Opus; quota revised the same day to none for free accounts, Basic 2, Pro 5
-(first version: free once, Basic 5, Pro 12). The "Шинжээчийн үнэлгээ"
+Owner request: a stronger essay reviewer on Claude Opus; quota none for free accounts, Basic 3, Pro 6 since 2026-12-15
+(first version: free once, Basic 5, Pro 12; then Basic 2, Pro 5, which the retired plans keep). The "Шинжээчийн үнэлгээ"
 section under the studio (`expert-client.tsx`, `expert.module.css`) sends the current draft (`task`, `promptId`, `topic`,
 `essay`, `language`; at least 100 words, free writing needs its topic) to `POST /api/labs/ielts-writing/expert`
 (same-origin, session, verified email, no timed mock, `maxDuration` 300).
@@ -160,8 +160,8 @@ section under the studio (`expert-client.tsx`, `expert.module.css`) sends the cu
   original is in the text, and applied to the draft with one click); up to 10 vocabulary upgrades; and a band 8–9 model answer
   that keeps the student's ideas. Explanations are in the studio's language, and English stays English. The prompt
   calibrates bands (most learner texts 5.0–6.5; never inflate) and treats the task and the text as data.
-- Quota (server only, `expertQuota`): the largest active plan's `expertReviews` (`plans.ts`: Basic 2, Pro 5, retired IELTS
-  5; ЭЕШ and SAT 0) counted over its current plan month (`planMonth`); without one, `EXPERT_LIMITS.freeReviews` = 0, so a free
+- Quota (server only, `expertQuota`): the largest active plan's `expertReviews` (`plans.ts`: Basic 3, Pro 6, the retired plans 2 and 5;
+  ЭЕШ, SAT, JLPT, HSK and TOPIK 0) counted over its current plan month (`planMonth`); without one, `EXPERT_LIMITS.freeReviews` = 0, so a free
   account sees "Basic, Pro багцад →" instead of a counter. Only `kind: "expert"` rows count. It is read inside a one-at-a-time lease (`RateLimit` key `education-expert-review:<user>`, 1-second
   cool-down), and a review counts only once saved. Plans page row "Claude Opus эссэ шинжээч"; Basic/Pro card lines.
 - Storage: `EssayReview` (migration `20261117200000_essay_reviews`) keeps the prompt, essay, review JSON, the model that

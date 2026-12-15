@@ -82,7 +82,7 @@ with sync_playwright() as p:
     page.goto(BASE + "/workspace/plans")
     # The 1,000-credit pack is the one picked when the plans page opens; its button reads "1,000 кредит" over its price.
     chosen = page.locator('.pricing-packs button[aria-pressed="true"]')
-    figures = [int(re.sub(r"[^0-9]", "", text)) for text in [chosen.locator("span").inner_text(), chosen.locator("strong").inner_text()]]
+    figures = [int(re.sub(r"[^0-9]", "", text)) for text in [chosen.locator(":scope > span").inner_text(), chosen.locator("strong").inner_text()]]
     credit = student.request.post(BASE + "/api/credits/orders", headers=ORIGIN, data={"credits": figures[1], "amountMnt": figures[0]}).json()
     for _ in range(2):
         assert student.request.post(BASE + "/api/credits/orders/" + credit["id"] + "/confirm", headers=ORIGIN, data={"decision": "success"}).json()["status"] == "PAID"
@@ -98,7 +98,7 @@ with sync_playwright() as p:
 
     # Three more months bought before the first ends are a renewal.
     renewal = student.request.post(BASE + "/api/subscriptions/orders", headers=ORIGIN, data={"program": "ielts_pro", "months": 3}).json()
-    assert renewal["amountMnt"] == 133900, renewal
+    assert renewal["amountMnt"] == 149900, renewal
     assert renewal["id"] != order["id"]
     assert student.request.post(BASE + "/api/subscriptions/orders/" + renewal["id"] + "/confirm", headers=ORIGIN, data={"decision": "success"}).json()["status"] == "PAID"
     state = inbox(student)

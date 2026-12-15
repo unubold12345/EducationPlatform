@@ -45,9 +45,9 @@ with sync_playwright() as p:
     expect(page.locator('.pricing-exams a[data-exam="entrance"]')).to_have_attribute("aria-current","page")
     expect(page.locator('.pricing-length a[data-term="1"]')).to_have_attribute("aria-current","page")
     expect(page.locator(".pricing-card h3")).to_have_text(["Үнэгүй","ЭЕШ"])
-    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮29,900"])
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮19,900"])
     expect(page.locator('.pricing-card[data-program="entrance"]')).to_contain_text("Үгсийн санд 500 үг, файлаас 5 шалгалт")
-    expect(page.locator('.pricing-card[data-program="entrance"]')).to_contain_text("1,200")
+    expect(page.locator('.pricing-card[data-program="entrance"]')).to_contain_text("800")
     free=page.locator('.pricing-card[data-program="free"]')
     expect(free.get_by_role("heading",name="Үнэгүй",exact=True)).to_be_visible()
     expect(free).to_contain_text("AI кредит / сар")
@@ -58,43 +58,43 @@ with sync_playwright() as p:
     expect(page).to_have_url(BASE+"/workspace/plans?exam=ielts")
     expect(page.locator('.pricing-exams a[data-exam="ielts"]')).to_have_attribute("aria-current","page")
     expect(page.locator(".pricing-card h3")).to_have_text(["Үнэгүй","IELTS Basic","IELTS Pro"])
-    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮29,900","₮49,900"])
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮39,900","₮59,900"])
     basic=page.locator('.pricing-card[data-program="ielts_basic"]')
     expect(basic).to_have_attribute("data-tier","basic")
-    expect(basic).to_contain_text("1,200")
+    expect(basic).to_contain_text("1,500")
     expect(basic).to_contain_text("IELTS Academic-ийн бүх mock")
     expect(basic).to_contain_text("IELTS workshop")
     expect(basic).to_contain_text("Хязгааргүй өгөх")
-    expect(basic).to_contain_text("Шинжээчийн эссэ үнэлгээ: сард 2")
+    expect(basic).to_contain_text("Шинжээчийн эссэ үнэлгээ: сард 3")
     expect(basic).to_contain_text("Үгсийн санд 1,500 үг, файлаас 5 шалгалт")
     expect(basic.get_by_role("link",name="Багц сонгох",exact=False)).to_have_attribute("href","/subscribe/ielts_basic")
     pro=page.locator('.pricing-card[data-program="ielts_pro"]')
     expect(pro).to_have_attribute("data-featured","")
     expect(pro).to_contain_text("3,000")
     expect(pro).to_contain_text("Онооны таамаг")
-    expect(pro).to_contain_text("Шинжээчийн эссэ үнэлгээ: сард 5")
+    expect(pro).to_contain_text("Шинжээчийн эссэ үнэлгээ: сард 6")
     expect(pro).to_contain_text("Үгсийн санд 3,000 үг, файлаас 15 шалгалт")
     expect(page.locator(".pricing-table thead th")).to_have_text(["Багц","Үнэгүй","IELTS Basic","IELTS Pro"])
     expect(page.locator(".pricing-table tbody th",has_text="Онооны таамаг")).to_have_count(1)
     expect(page.locator(".pricing-table tbody th",has_text="Шинжээчийн эссэ үнэлгээ")).to_have_count(1)
     expect(page.locator("#pricing-compare-heading")).to_have_text("IELTS: харьцуулалт")
     page.screenshot(path=str(ART/"plans-desktop-dark.png"),full_page=True)
-    # Three months: about 11% below three single months (owner answer 2026-11-20), shown with the price a month.
+    # Three months: about 17% below three single months (owner request 2026-12-15), shown with the price a month.
     page.locator('.pricing-length a[data-term="3"]').click()
     expect(page).to_have_url(BASE+"/workspace/plans?exam=ielts&term=3")
     expect(page.locator('.pricing-length a[data-term="3"]')).to_have_attribute("aria-current","page")
-    expect(page.locator('.pricing-length a[data-term="3"]')).to_contain_text("−11%")
-    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮79,900","₮133,900"])
-    expect(page.locator(".pricing-term-note")).to_have_text(["Сард ₮26,600","Сард ₮44,600"])
+    expect(page.locator('.pricing-length a[data-term="3"]')).to_contain_text("−17%")
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮99,900","₮149,900"])
+    expect(page.locator(".pricing-term-note")).to_have_text(["Сард ₮33,300","Сард ₮50,000"])
     expect(basic.get_by_role("link",name="Багц сонгох",exact=False)).to_have_attribute("href","/subscribe/ielts_basic?term=3")
     expect(page.locator(".pricing-table tfoot")).to_contain_text("Үнэ / 3 сар")
-    expect(page.locator(".pricing-table tfoot")).to_contain_text("₮133,900")
+    expect(page.locator(".pricing-table tfoot")).to_contain_text("₮149,900")
     page.screenshot(path=str(ART/"plans-desktop-dark-3m.png"),full_page=True)
     # The length stays when the exam changes; JLPT, HSK and TOPIK have one plan, no Pro, no coaching or expert rows.
     page.locator('.pricing-exams a[data-exam="jlpt"]').click()
     expect(page).to_have_url(BASE+"/workspace/plans?exam=jlpt&term=3")
     expect(page.locator(".pricing-card h3")).to_have_text(["Үнэгүй","JLPT"])
-    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮79,900"])
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮49,900"])
     expect(page.locator('.pricing-card[data-program="jlpt_basic"]')).to_contain_text("JLPT N5, N4-ийн бүх mock")
     expect(page.locator('.pricing-card[data-program="jlpt_basic"]')).to_contain_text("Унших workshop")
     expect(page.locator('.pricing-card[data-tier="pro"]')).to_have_count(0)
@@ -132,7 +132,7 @@ with sync_playwright() as p:
     expect(page.locator(".checkout-summary")).to_contain_text("IELTS Academic-ийн бүх mock")
     expect(page.locator(".subscribe-terms a")).to_have_count(2)
     expect(page.locator('.subscribe-terms a[data-term="1"]')).to_have_attribute("aria-current","page")
-    expect(page.locator(".checkout-total")).to_contain_text("₮29,900")
+    expect(page.locator(".checkout-total")).to_contain_text("₮39,900")
     user_id=context.request.get(BASE+"/api/auth/get-session").json()["user"]["id"]
     page.get_by_role("button",name="Амжилтгүй төлбөр турших",exact=True).click()
     expect(page.locator(".subscription-payment .error-message")).to_contain_text("амжилтгүй")
@@ -222,11 +222,11 @@ with sync_playwright() as p:
     expect(page.locator('.pricing-card[data-program="ielts_basic"] .pricing-picks')).to_have_count(0)
     # Renewal order/confirmation is idempotent and adds exactly one month once.
     orders=page.evaluate("""async()=>Promise.all([1,2].map(async()=>{const r=await fetch('/api/subscriptions/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({program:'ielts_basic'})});return await r.json()}))""")
-    assert orders[0]["id"]==orders[1]["id"] and orders[0]["amountMnt"]==29900
+    assert orders[0]["id"]==orders[1]["id"] and orders[0]["amountMnt"]==39900
     order_id=orders[0]["id"]
     # A three-month order is its own open order at the three-month price; { months: 1 } is the monthly one.
     quarter=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic","months":3}).json()
-    assert quarter["amountMnt"]==79900 and quarter["id"]!=order_id,quarter
+    assert quarter["amountMnt"]==99900 and quarter["id"]!=order_id,quarter
     assert context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic","months":1}).json()["id"]==order_id
     other=browser.new_context()
     assert other.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"name":"Other subscription QA","email":"qa-sub-other-"+uuid4().hex[:10]+"@example.invalid","password":"Local-Test-"+uuid4().hex}).status==200
@@ -241,7 +241,7 @@ with sync_playwright() as p:
     assert repeat["periodEnd"]==receipts[0]["periodEnd"]
     # Paying the three-month order adds three billing months after the current end, once.
     quarter_paid=[context.request.post(BASE+"/api/subscriptions/orders/"+quarter["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).json() for _ in range(2)]
-    assert quarter_paid[0]["status"]=="PAID" and quarter_paid[0]["amountMnt"]==79900 and quarter_paid[0]["periodEnd"]==quarter_paid[1]["periodEnd"],quarter_paid
+    assert quarter_paid[0]["status"]=="PAID" and quarter_paid[0]["amountMnt"]==99900 and quarter_paid[0]["periodEnd"]==quarter_paid[1]["periodEnd"],quarter_paid
     assert quarter_paid[0]["periodStart"]==receipts[0]["periodEnd"],quarter_paid
     days=(datetime.fromisoformat(quarter_paid[0]["periodEnd"].replace("Z","+00:00"))-datetime.fromisoformat(quarter_paid[0]["periodStart"].replace("Z","+00:00"))).days
     assert 88<=days<=92,days
@@ -251,7 +251,7 @@ with sync_playwright() as p:
     assert context.request.get(BASE+"/api/mock-attempts/"+mock_id).status==200
     # The ЭЕШ plan opens every ЭЕШ mock with no picks.
     order=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"entrance"}).json()
-    assert order["amountMnt"]==29900
+    assert order["amountMnt"]==19900
     paid=context.request.post(BASE+"/api/subscriptions/orders/"+order["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"})
     assert paid.status==200 and paid.json()["status"]=="PAID"
     assert opens("eesh-math-2024-m1")
@@ -318,25 +318,25 @@ with sync_playwright() as p:
     page.locator('.subscribe-terms a[data-term="3"]').click()
     expect(page).to_have_url(BASE+"/subscribe/ielts_pro?term=3")
     expect(page.locator('.subscribe-terms a[data-term="3"]')).to_have_attribute("aria-current","page")
-    expect(page.locator('.subscribe-terms a[data-term="3"]')).to_contain_text("сард ₮44,600 · 11% хэмнэнэ")
+    expect(page.locator('.subscribe-terms a[data-term="3"]')).to_contain_text("сард ₮50,000 · 17% хэмнэнэ")
     expect(page.locator(".checkout-total")).to_contain_text("3 календарь сар")
-    expect(page.locator(".checkout-total")).to_contain_text("₮133,900")
+    expect(page.locator(".checkout-total")).to_contain_text("₮149,900")
     page.screenshot(path=str(ART/"subscribe-3-months.png"),full_page=True)
     with page.expect_response(lambda response:"/api/subscriptions/orders/" in response.url and response.url.endswith("/confirm")) as pro_paid:
-        page.get_by_role("button",name="3 сарын эрх нээх · ₮133,900",exact=True).click()
+        page.get_by_role("button",name="3 сарын эрх нээх · ₮149,900",exact=True).click()
     pro_receipt=pro_paid.value.json()
     expect(page.locator(".subscription-receipt h2")).to_have_text("3 сарын эрх нээгдлээ.")
-    expect(page.locator(".subscription-receipt")).to_contain_text("₮133,900")
+    expect(page.locator(".subscription-receipt")).to_contain_text("₮149,900")
     days=(datetime.fromisoformat(pro_receipt["periodEnd"].replace("Z","+00:00"))-datetime.fromisoformat(pro_receipt["periodStart"].replace("Z","+00:00"))).days
-    assert pro_receipt["amountMnt"]==133900 and 88<=days<=92,(pro_receipt,days)
+    assert pro_receipt["amountMnt"]==149900 and 88<=days<=92,(pro_receipt,days)
     # A Basic is not sold on top of an active Pro of its exam, for either length; other exams' plans are.
     for months in [1,3]:
         blocked=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic","months":months})
         assert blocked.status==409 and "IELTS Pro" in blocked.json()["error"],blocked.text()
     toefl_order=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"toefl_basic"})
-    assert toefl_order.status==200 and toefl_order.json()["amountMnt"]==29900,toefl_order.text()
+    assert toefl_order.status==200 and toefl_order.json()["amountMnt"]==39900,toefl_order.text()
     sat_order=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"sat_basic","months":3})
-    assert sat_order.status==200 and sat_order.json()["amountMnt"]==79900,sat_order.text()
+    assert sat_order.status==200 and sat_order.json()["amountMnt"]==74900,sat_order.text()
     page.goto(BASE+"/workshops/ielts-writing-data")
     expect(page.locator(".workshop-response")).to_be_visible()
     for route in ["/workspace/plans","/workspace/plans?exam=ielts&term=3","/workspace/plans?exam=topik","/subscribe/entrance","/subscribe/ielts_basic","/subscribe/ielts_pro?term=3","/labs/toefl-reading","/exams/sat-full-01","/workspace/profile","/workspace"]:

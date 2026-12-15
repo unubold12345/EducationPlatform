@@ -5,30 +5,32 @@ Part of the [project guide](../PROJECT.md).
 Pro coaching (owner rule 2026-11-20): per exam — SAT Pro (plus the SAT drills), IELTS Pro and TOEFL Pro each coach their own exam; the retired Англи хэл / Ази хэл / Гадаад хэл Pro keep theirs until they end: [pro-perks](./pro-perks.md).
 
 Owner rule 2026-11-20 (after 2026-11-13, 2026-11-17 and 2026-11-19): the free account and **one plan per exam** — ЭЕШ, SAT, IELTS, TOEFL,
-JLPT, HSK, TOPIK — each sold for one or three billing months. Only SAT, IELTS and TOEFL have a Pro "for now". Every price below is a
-placeholder ("for now just put all of them in example 29900"): Basic 29,900 a month, Pro 49,900 (owner request 2026-11-22; was 59,900), three months about 11% off
-(79,900, owner answer; Pro 133,900, kept at about 11% off when Pro moved to 49,900). The Англи хэл and Ази хэл family plans of 2026-11-19 are retired.
+JLPT, HSK, TOPIK — each sold for one or three billing months. Only SAT, IELTS and TOEFL have a Pro "for now". Prices and perks follow
+the exam (owner request 2026-12-15, "apply these prices and perks to the code", after an estimate of AI cost per plan; they replace the
+29,900 / 49,900 placeholders): three months cost about 17% less than three single months (was about 11%). Worst-case AI cost is ₮3.6 a
+credit and about ₮530 an expert review, so every plan keeps 72% or more of its price. The Англи хэл and Ази хэл family plans of 2026-11-19 are retired.
 
 | Item | Price (1 month / 3 months) | Access rule |
 | --- | --- | --- |
 | Free account | 0 | The ten free half-length mocks, Workspace tools with 100 AI credits a month, a 100-word vocabulary bank and 5 saved file exams; full mocks by per-exam purchase |
-| ЭЕШ (`entrance`) | 29,900 / 79,900 MNT | All 194 ЭЕШ papers, sittings and practice, no limit; 1,200 AI credits a month, a 500-word bank, 5 saved file exams |
-| SAT Basic (`sat_basic`) | 29,900 / 79,900 MNT | Every SAT mock, sittings and practice, no limit; the SAT Workshop tab (R&W and Math labs, grammar, transitions and Desmos lessons, pacing trainer; [sat-workshop](./sat-workshop.md)); 1,200 AI credits a month, a 1,500-word bank, 5 saved file exams |
-| SAT Pro (`sat_pro`) | 49,900 / 133,900 MNT | SAT Basic plus SAT coaching (forecast and monthly report with the unofficial 200–800 estimate, weak-spot plan, SAT skill drills); 3,000 AI credits, a 3,000-word bank, 15 saved file exams |
-| IELTS Basic (`ielts_basic`) | 29,900 / 79,900 MNT | Every IELTS mock and practice; the IELTS Workshop tab (labs, Writing & Speaking workshops; Listening Lab Tests 2–10 and Reading Lab samples 2–5, since 2026-11-23 the only free ones being the first of each); 2 Essay Studio expert reviews a plan month; Basic limits |
-| IELTS Pro (`ielts_pro`) | 49,900 / 133,900 MNT | IELTS Basic plus IELTS coaching; 5 expert reviews a plan month; Pro limits |
-| TOEFL Basic (`toefl_basic`) | 29,900 / 79,900 MNT | Every TOEFL mock and practice; the TOEFL Workshop tab (speaking studio and Build a Sentence, plan-only since 2026-11-23; the writing studio's Email and Discussion are open to every account with credits since 2026-12-04; the mocks' listening/reading labs); 2 expert reviews; Basic limits |
-| TOEFL Pro (`toefl_pro`) | 49,900 / 133,900 MNT | TOEFL Basic plus TOEFL coaching; 5 expert reviews; Pro limits |
-| JLPT (`jlpt_basic`), HSK (`hsk_basic`), TOPIK (`topik_basic`) | 29,900 / 79,900 MNT each | Every mock of that exam and practice; that exam's Workshop tab only (decks, kana / pinyin / hangul, reading and writing workshops); no expert reviews; Basic limits |
+| ЭЕШ (`entrance`) | 19,900 / 49,900 MNT | All 194 ЭЕШ papers, sittings and practice, no limit; 800 AI credits a month, a 500-word bank, 5 saved file exams |
+| SAT Basic (`sat_basic`) | 29,900 / 74,900 MNT | Every SAT mock, sittings and practice, no limit; the SAT Workshop tab (R&W and Math labs, grammar, transitions and Desmos lessons, pacing trainer; [sat-workshop](./sat-workshop.md)); 1,200 AI credits a month, a 1,500-word bank, 5 saved file exams |
+| SAT Pro (`sat_pro`) | 49,900 / 124,900 MNT | SAT Basic plus SAT coaching (forecast and monthly report with the unofficial 200–800 estimate, weak-spot plan, SAT skill drills); 3,000 AI credits, a 3,000-word bank, 15 saved file exams |
+| IELTS Basic (`ielts_basic`) | 39,900 / 99,900 MNT | Every IELTS mock and practice; the IELTS Workshop tab (labs, Writing & Speaking workshops; Listening Lab Tests 2–10 and Reading Lab samples 2–5, since 2026-11-23 the only free ones being the first of each); 3 Essay Studio expert reviews a plan month; 1,500 AI credits, otherwise Basic limits |
+| IELTS Pro (`ielts_pro`) | 59,900 / 149,900 MNT | IELTS Basic plus IELTS coaching; 6 expert reviews a plan month; Pro limits |
+| TOEFL Basic (`toefl_basic`) | 39,900 / 99,900 MNT | Every TOEFL mock and practice; the TOEFL Workshop tab (speaking studio and Build a Sentence, plan-only since 2026-11-23; the writing studio's Email and Discussion are open to every account with credits since 2026-12-04; the mocks' listening/reading labs); 3 expert reviews; 1,500 AI credits, otherwise Basic limits |
+| TOEFL Pro (`toefl_pro`) | 59,900 / 149,900 MNT | TOEFL Basic plus TOEFL coaching; 6 expert reviews; Pro limits |
+| JLPT (`jlpt_basic`), HSK (`hsk_basic`), TOPIK (`topik_basic`) | 19,900 / 49,900 MNT each | Every mock of that exam and practice; that exam's Workshop tab only (decks, kana / pinyin / hangul, reading and writing workshops); no expert reviews; 800 AI credits, otherwise Basic limits |
 | Full mock | 10,000 MNT per 7 days | One-time purchase of any paid mock: sittings (retakes too) and practice for 7 days from payment, then it is bought again; free mocks are never sold |
 | Yellow credit packs | 200 credits 3,000 MNT, 500 credits 6,000 MNT, 1,000 credits 12,000 MNT (owner rule 2026-11-20: 12 MNT a credit from 500 up, no discount for larger packs; was 5 MNT a credit, 200–5,000) | An admin-edited list of 1–12 packs; purchased ("yellow") credits never expire. A list an admin saved in the Prices tab overrides these defaults until it is reset there |
 | Vocabulary space | 200 yellow credits per 100 words | Permanent bank space, yellow credits only (owner rule 2026-11-13; code constant `VOCABULARY_SPACE`) |
 
 Plan prices (each length) and the credit packs above are the defaults; admins can change them in `/admin?tab=pricing`. Each plan also adds
-AI credits for every month of the plan (ЭЕШ 1,200, each Basic 1,200, each Pro 3,000), kept until the plan ends, on top of 100 free credits a month;
+AI credits for every month of the plan (ЭЕШ, JLPT, HSK and TOPIK 800, SAT Basic 1,200, IELTS and TOEFL Basic 1,500, each Pro 3,000), kept until the plan ends, on top of 100 free credits a month;
 see [ai-credits](./ai-credits.md). A three-month plan adds them at the start of each of its three plan months, like three renewals. Migration
 `20261117100000_basic_plan_sales_and_pack_list` moves any admin-set ЭЕШ / Pro price or ЭЕШ credit row to the new figures (rows that do not exist
-follow the code defaults).
+follow the code defaults). Migration `20261215100000_plan_prices_by_exam` (data only) does the same for the 2026-12-15 figures: a stored
+price or credit row that still held the previous default moves to the new one; a row an admin set to anything else is kept.
 
 - **One plan per exam** (`subscriptions/plans.ts`): every plan on sale has one exam in `exams` and opens that exam's mocks and, with `workshops`,
   its Workshop tab only (`planWorkshopFor`, `hasExamWorkshop` in `mock-access.ts`); `tier` is `basic` or `pro`. `examPlans(exam)` lists an

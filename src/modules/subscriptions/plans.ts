@@ -2,12 +2,13 @@
 // - entrance (ЭЕШ), sat_basic, ielts_basic, toefl_basic, jlpt_basic, hsk_basic, topik_basic: every mock of that one exam and its
 //   practice mode, no limit, and that exam's workshops (IELTS and TOEFL labs; SAT labs, rules and tools since 2026-11-20;
 //   JLPT, HSK and TOPIK decks, reading and writing). ЭЕШ's Workshop is open to everyone and uses mock access instead.
-//   Placeholder price 29,900 a month for every one of them.
+//   Prices follow the exam (owner request 2026-12-15): ЭЕШ, JLPT, HSK and TOPIK 19,900 a month, SAT 29,900, IELTS and TOEFL 39,900.
 // - sat_pro, ielts_pro, toefl_pro: the same exam, plus Pro coaching for it (score forecast, progress report, weak-spot plan;
 //   SAT Pro also the SAT skill drills) and the larger limits. Only these three
 //   exams have a Pro for now.
 // Every plan is sold for one billing month or for three (`PLAN_TERMS`); the three-month price is its own admin-editable row.
-// Basic and Pro differ only in coaching and limits: 1,200 / 3,000 AI credits, a 1,500 / 3,000-word bank, 5 / 15 saved file exams.
+// Basic and Pro differ in coaching and limits: 800 (ЭЕШ, JLPT, HSK, TOPIK), 1,200 (SAT) or 1,500 (IELTS, TOEFL) AI credits against
+// Pro's 3,000, a 1,500 / 3,000-word bank, 5 / 15 saved file exams.
 // The family plans of 2026-11-19 (Англи хэл Basic / Pro for SAT, IELTS, TOEFL; Ази хэл Basic / Pro for JLPT, HSK, TOPIK) and the
 // Гадаад хэл, IELTS and SAT plans before them are retired: no longer sold or renewed, and a subscription bought before the change
 // keeps every mock and workshop it opened, its AI credits and limits until it ends (`legacyPlans`).
@@ -19,8 +20,8 @@
 // plan wins and a free account keeps MY_EXAM_LIMITS.freeExams (see src/modules/my-exams/contracts.ts).
 // readingPractices: how many Reading Lab practices the student keeps (owner rule 2026-11-17: Basic 5, Pro 15); the
 // largest active plan wins and a free account keeps READING_LIMITS.freePractices (see reading-lab/state.ts).
-// expertReviews: Essay Studio expert reviews by Claude Opus a plan month (owner rule 2026-11-17, revised the same day: Basic 2,
-// Pro 5); 0 means the plan adds none, and an account without one gets EXPERT_LIMITS.freeReviews (now 0; see writing-lab/expert.ts).
+// expertReviews: Essay Studio expert reviews by Claude Opus a plan month (owner rule 2026-11-17; since 2026-12-15 Basic 3,
+// Pro 6; the retired plans keep 2 and 5); 0 means the plan adds none, and an account without one gets EXPERT_LIMITS.freeReviews (now 0; see writing-lab/expert.ts).
 // The Essay Studio is IELTS and TOEFL writing, so only those plans add reviews.
 // exams: the exam programmes whose mocks the plan opens. mockPicks: mocks a student may pick per plan month,
 // null when every covered mock is open. workshops: the plan opens the workshops of the exams it covers; see `planWorkshopFor`.
@@ -44,15 +45,24 @@ export type PlanDefinition = {
 export const ENGLISH_EXAMS = ["sat", "ielts", "toefl"] as const satisfies readonly ExamKey[];
 export const ASIAN_EXAMS = ["jlpt", "hsk", "topik"] as const satisfies readonly ExamKey[];
 
-/** Placeholder prices (owner rules 2026-11-20: "for now" 29,900 for every exam's plan; 2026-11-22: every Pro 49,900); admins change them in the Prices tab. */
-const BASIC = { amountMnt:29900, quarterMnt:79900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, mockPicks:null } as const;
-const PRO = { amountMnt:49900, quarterMnt:133900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, mockPicks:null } as const;
+/**
+ * Prices and perks by exam (owner request 2026-12-15, replacing the 29,900 / 49,900 placeholders); admins change prices and
+ * monthly credits in the Prices tab. Three months cost about 17% less than three single months.
+ * - LIGHT (ЭЕШ, JLPT, HSK, TOPIK): 19,900 / 49,900, 800 AI credits.
+ * - BASIC (SAT): 29,900 / 74,900, 1,200 credits. PRO (SAT): 49,900 / 124,900, 3,000 credits.
+ * - ESSAY_BASIC (IELTS, TOEFL): 39,900 / 99,900, 1,500 credits, 3 expert reviews. ESSAY_PRO: 59,900 / 149,900, 3,000 credits, 6.
+ */
+const BASIC = { amountMnt:29900, quarterMnt:74900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, mockPicks:null } as const;
+const LIGHT = { ...BASIC, amountMnt:19900, quarterMnt:49900, aiCredits:800, expertReviews:0 } as const;
+const ESSAY_BASIC = { ...BASIC, amountMnt:39900, quarterMnt:99900, aiCredits:1500, expertReviews:3 } as const;
+const PRO = { amountMnt:49900, quarterMnt:124900, tier:"pro", aiCredits:3000, vocabularyWords:3000, savedExams:15, readingPractices:15, mockPicks:null } as const;
+const ESSAY_PRO = { ...PRO, amountMnt:59900, quarterMnt:149900, expertReviews:6 } as const;
 const PRO_FEATURES = ["Онооны таамаг, сарын ахицын тайлан", "Сул талын төлөвлөгөө"] as const;
 /** SAT Workshop (owner request 2026-11-20): seven workshops, see src/modules/sat-workshop/catalog.ts. */
 const SAT_WORKSHOP_FEATURE = "SAT workshop: R&W, Math лаб, дүрэм, шилжилт, Desmos, цаг, оноо";
 
 export const subscriptionPlans = [
-  { program:"entrance", title:"ЭЕШ", shortTitle:"ЭЕШ", ...BASIC, vocabularyWords:500, expertReviews:0, symbol:"∑", exams:["entrance"], workshops:false,
+  { program:"entrance", title:"ЭЕШ", shortTitle:"ЭЕШ", ...LIGHT, vocabularyWords:500, symbol:"∑", exams:["entrance"], workshops:false,
     description:"ЭЕШ-ийн бүх хичээлийн бүтэн mock шалгалт, дадлага хязгааргүй.",
     features:["Бүх 194 ЭЕШ mock: математик 55, физик 60, хими 18, биологи 21, англи 40", "Хязгааргүй өгөх, цаггүй дадлага", "AI туслах, тайлбартай үр дүн", "Хадгалсан явц, дахин өгөх боломж"] },
   { program:"sat_basic", title:"SAT Basic", shortTitle:"SAT Basic", ...BASIC, expertReviews:0, symbol:"x²", exams:["sat"], workshops:true,
@@ -61,25 +71,25 @@ export const subscriptionPlans = [
   { program:"sat_pro", title:"SAT Pro", shortTitle:"SAT Pro", ...PRO, expertReviews:0, symbol:"x²+", exams:["sat"], workshops:true, coaching:["sat"],
     description:"SAT Basic-ийн бүх боломж, нэмээд албан бус онооны таамаг, сул талын төлөвлөгөө, SAT сэдвийн дасгал.",
     features:["SAT-ийн бүх бүтэн mock", "Хязгааргүй өгөх, цаггүй дадлага", SAT_WORKSHOP_FEATURE, ...PRO_FEATURES, "SAT сэдвийн 10 асуултын дасгал", "AI туслах, тайлбартай үр дүн"] },
-  { program:"ielts_basic", title:"IELTS Basic", shortTitle:"IELTS Basic", ...BASIC, expertReviews:2, symbol:"Aa", exams:["ielts"], workshops:true,
-    description:"IELTS Academic-ийн бүх mock, IELTS workshop, сард 2 шинжээчийн эссэ үнэлгээ.",
-    features:["IELTS Academic-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "IELTS workshop: сонсгол, уншлага, Writing & Speaking", "Шинжээчийн эссэ үнэлгээ: сард 2", "AI туслах, тайлбартай үр дүн"] },
-  { program:"ielts_pro", title:"IELTS Pro", shortTitle:"IELTS Pro", ...PRO, expertReviews:5, symbol:"Aa+", exams:["ielts"], workshops:true, coaching:["ielts"],
-    description:"IELTS Basic-ийн бүх боломж, нэмээд band-ийн таамаг, сул талын төлөвлөгөө, сард 5 эссэ үнэлгээ.",
-    features:["IELTS Academic-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", ...PRO_FEATURES, "IELTS workshop: сонсгол, уншлага, Writing & Speaking", "Шинжээчийн эссэ үнэлгээ: сард 5", "AI туслах, тайлбартай үр дүн"] },
-  { program:"toefl_basic", title:"TOEFL Basic", shortTitle:"TOEFL Basic", ...BASIC, expertReviews:2, symbol:"iBT", exams:["toefl"], workshops:true,
-    description:"TOEFL iBT-ийн бүх mock, TOEFL workshop, сард 2 шинжээчийн эссэ үнэлгээ.",
-    features:["TOEFL iBT-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "TOEFL workshop: сонсгол, уншлага, ярих, бичих", "Шинжээчийн эссэ үнэлгээ: сард 2", "AI туслах, тайлбартай үр дүн"] },
-  { program:"toefl_pro", title:"TOEFL Pro", shortTitle:"TOEFL Pro", ...PRO, expertReviews:5, symbol:"iBT+", exams:["toefl"], workshops:true, coaching:["toefl"],
-    description:"TOEFL Basic-ийн бүх боломж, нэмээд онооны таамаг, сул талын төлөвлөгөө, сард 5 эссэ үнэлгээ.",
-    features:["TOEFL iBT-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", ...PRO_FEATURES, "TOEFL workshop: сонсгол, уншлага, ярих, бичих", "Шинжээчийн эссэ үнэлгээ: сард 5", "AI туслах, тайлбартай үр дүн"] },
-  { program:"jlpt_basic", title:"JLPT", shortTitle:"JLPT", ...BASIC, expertReviews:0, symbol:"あ", exams:["jlpt"], workshops:true,
+  { program:"ielts_basic", title:"IELTS Basic", shortTitle:"IELTS Basic", ...ESSAY_BASIC, symbol:"Aa", exams:["ielts"], workshops:true,
+    description:"IELTS Academic-ийн бүх mock, IELTS workshop, сард 3 шинжээчийн эссэ үнэлгээ.",
+    features:["IELTS Academic-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "IELTS workshop: сонсгол, уншлага, Writing & Speaking", "Шинжээчийн эссэ үнэлгээ: сард 3", "AI туслах, тайлбартай үр дүн"] },
+  { program:"ielts_pro", title:"IELTS Pro", shortTitle:"IELTS Pro", ...ESSAY_PRO, symbol:"Aa+", exams:["ielts"], workshops:true, coaching:["ielts"],
+    description:"IELTS Basic-ийн бүх боломж, нэмээд band-ийн таамаг, сул талын төлөвлөгөө, сард 6 эссэ үнэлгээ.",
+    features:["IELTS Academic-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", ...PRO_FEATURES, "IELTS workshop: сонсгол, уншлага, Writing & Speaking", "Шинжээчийн эссэ үнэлгээ: сард 6", "AI туслах, тайлбартай үр дүн"] },
+  { program:"toefl_basic", title:"TOEFL Basic", shortTitle:"TOEFL Basic", ...ESSAY_BASIC, symbol:"iBT", exams:["toefl"], workshops:true,
+    description:"TOEFL iBT-ийн бүх mock, TOEFL workshop, сард 3 шинжээчийн эссэ үнэлгээ.",
+    features:["TOEFL iBT-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "TOEFL workshop: сонсгол, уншлага, ярих, бичих", "Шинжээчийн эссэ үнэлгээ: сард 3", "AI туслах, тайлбартай үр дүн"] },
+  { program:"toefl_pro", title:"TOEFL Pro", shortTitle:"TOEFL Pro", ...ESSAY_PRO, symbol:"iBT+", exams:["toefl"], workshops:true, coaching:["toefl"],
+    description:"TOEFL Basic-ийн бүх боломж, нэмээд онооны таамаг, сул талын төлөвлөгөө, сард 6 эссэ үнэлгээ.",
+    features:["TOEFL iBT-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", ...PRO_FEATURES, "TOEFL workshop: сонсгол, уншлага, ярих, бичих", "Шинжээчийн эссэ үнэлгээ: сард 6", "AI туслах, тайлбартай үр дүн"] },
+  { program:"jlpt_basic", title:"JLPT", shortTitle:"JLPT", ...LIGHT, symbol:"あ", exams:["jlpt"], workshops:true,
     description:"JLPT N5, N4-ийн бүх mock, үг, ханзны сан, кана, унших workshop.",
     features:["JLPT N5, N4-ийн бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "N5, N4 үг, ханзны сан, хирагана, катакана", "Унших workshop", "AI туслах, тайлбартай үр дүн"] },
-  { program:"hsk_basic", title:"HSK", shortTitle:"HSK", ...BASIC, expertReviews:0, symbol:"汉", exams:["hsk"], workshops:true,
+  { program:"hsk_basic", title:"HSK", shortTitle:"HSK", ...LIGHT, symbol:"汉", exams:["hsk"], workshops:true,
     description:"HSK 1, 2-ын бүх mock, үгсийн сан, pinyin, унших, бичих workshop.",
     features:["HSK 1, 2-ын бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "HSK 1, 2 үгсийн сан, pinyin", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
-  { program:"topik_basic", title:"TOPIK", shortTitle:"TOPIK", ...BASIC, expertReviews:0, symbol:"한", exams:["topik"], workshops:true,
+  { program:"topik_basic", title:"TOPIK", shortTitle:"TOPIK", ...LIGHT, symbol:"한", exams:["topik"], workshops:true,
     description:"TOPIK Ⅰ, Ⅱ-ын бүх mock, үгсийн сан, хангыль, унших, бичих workshop.",
     features:["TOPIK Ⅰ, Ⅱ-ын бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "TOPIK Ⅰ, Ⅱ үгсийн сан, хангыль", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
 ] as const satisfies readonly PlanDefinition[];

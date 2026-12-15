@@ -32,25 +32,25 @@ const REPLY = {
   model_answer: "Many people believe online lessons will replace classrooms. I partly disagree.\n\n\nTeachers notice confusion, schools build social skills, and screens cannot replace this. ".repeat(3),
 };
 
-test("the Claude review is a plan feature: none for free accounts, Basic 2 and Pro 5 a plan month", () => {
+test("the Claude review is a plan feature: none for free accounts, Basic 3 and Pro 6 a plan month", () => {
   assert.equal(EXPERT_MODEL, "claude-opus-5-5");
   assert.equal(EXPERT_LIMITS.freeReviews, 0);
   // The Essay Studio is IELTS and TOEFL writing (owner rule 2026-11-20): only those plans add reviews.
-  assert.deepEqual(subscriptionPlans.map(plan => [plan.program, plan.expertReviews]), [["entrance", 0], ["sat_basic", 0], ["sat_pro", 0], ["ielts_basic", 2], ["ielts_pro", 5], ["toefl_basic", 2], ["toefl_pro", 5], ["jlpt_basic", 0], ["hsk_basic", 0], ["topik_basic", 0]]);
+  assert.deepEqual(subscriptionPlans.map(plan => [plan.program, plan.expertReviews]), [["entrance", 0], ["sat_basic", 0], ["sat_pro", 0], ["ielts_basic", 3], ["ielts_pro", 6], ["toefl_basic", 3], ["toefl_pro", 6], ["jlpt_basic", 0], ["hsk_basic", 0], ["topik_basic", 0]]);
   assert.deepEqual(legacyPlans.map(plan => [plan.program, plan.expertReviews]), [["english_basic", 2], ["english_pro", 5], ["asian_basic", 0], ["asian_pro", 0], ["language_basic", 2], ["language", 5], ["ielts", 5], ["sat", 0]]);
-  for (const program of ["ielts_basic", "toefl_basic"]) assert.match(subscriptionPlans.find(plan => plan.program === program).features.join("|"), /Шинжээчийн эссэ үнэлгээ: сард 2/);
-  for (const program of ["ielts_pro", "toefl_pro"]) assert.match(subscriptionPlans.find(plan => plan.program === program).features.join("|"), /Шинжээчийн эссэ үнэлгээ: сард 5/);
+  for (const program of ["ielts_basic", "toefl_basic"]) assert.match(subscriptionPlans.find(plan => plan.program === program).features.join("|"), /Шинжээчийн эссэ үнэлгээ: сард 3/);
+  for (const program of ["ielts_pro", "toefl_pro"]) assert.match(subscriptionPlans.find(plan => plan.program === program).features.join("|"), /Шинжээчийн эссэ үнэлгээ: сард 6/);
   assert.equal(expertPlan([]), null, "no plan: no Claude review");
   assert.equal(expertPlan(["entrance"]), null, "ЭЕШ adds no reviews");
   assert.equal(expertPlan(["language_basic"]).reviews, 2);
   assert.deepEqual(expertPlan(["language_basic", "language"]), { program: "language", title: "Гадаад хэл Pro (хуучин багц)", reviews: 5 }, "the largest plan wins");
   assert.deepEqual(expertPlan(["english_basic", "english_pro"]), { program: "english_pro", title: "Англи хэл Pro (хуучин багц)", reviews: 5 });
-  assert.deepEqual(expertPlan(["ielts_basic", "toefl_pro"]), { program: "toefl_pro", title: "TOEFL Pro", reviews: 5 });
+  assert.deepEqual(expertPlan(["ielts_basic", "toefl_pro"]), { program: "toefl_pro", title: "TOEFL Pro", reviews: 6 });
   assert.equal(expertPlan(["sat_pro"]), null, "SAT has no essay: SAT plans add no reviews");
   assert.equal(expertPlan(["asian_pro", "jlpt_basic"]), null, "the Essay Studio is English: the Asian plans add no reviews");
   assert.equal(expertPlan(["ielts"]).reviews, 5);
   const free = expertSpentMessage({ plan: null, limit: 0, used: 0, remaining: 0, resetsAt: null, planEnds: false });
-  assert.match(free, /IELTS, TOEFL Basic \(сард 2\), Pro \(сард 5\) багцад багтана\. Бүрэн үнэлгээг кредитээр/);
+  assert.match(free, /IELTS, TOEFL Basic \(сард 3\), Pro \(сард 6\) багцад багтана\. Бүрэн үнэлгээг кредитээр/);
   assert.doesNotMatch(free, /Үнэгүй/);
   // Students never see a provider or model name (owner rule 2026-11-18).
   for (const message of [free, expertSpentMessage({ plan: "Гадаад хэл Basic", limit: 2, used: 2, remaining: 0, resetsAt: 1, planEnds: false })]) assert.doesNotMatch(message, /Claude|DeepSeek|Anthropic|Opus/i);
@@ -60,8 +60,10 @@ test("the Claude review is a plan feature: none for free accounts, Basic 2 and P
   }
   assert.doesNotMatch(JSON.stringify([...subscriptionPlans, ...legacyPlans].map(plan => [plan.title, plan.description, plan.features])), /Claude|DeepSeek|Anthropic|Opus/i);
   const basic = expertSpentMessage({ plan: "Гадаад хэл Basic", limit: 2, used: 2, remaining: 0, resetsAt: Date.UTC(2026, 11, 3, 4), planEnds: false });
-  assert.match(basic, /Энэ сарын 2 шинжээчийн үнэлгээ дууссан\. 2026-12-03-нд шинэчлэгдэнэ\. Pro багц сард 5/);
-  assert.doesNotMatch(expertSpentMessage({ plan: "Гадаад хэл Pro", limit: 5, used: 5, remaining: 0, resetsAt: 1, planEnds: true }), /шинэчлэгдэнэ|Pro багц/);
+  assert.match(basic, /Энэ сарын 2 шинжээчийн үнэлгээ дууссан\. 2026-12-03-нд шинэчлэгдэнэ\. Pro багц сард 6/);
+  // A plan already at Pro's count is not offered Pro; a retired Pro (5 a month) is told what the Pro on sale gives.
+  assert.doesNotMatch(expertSpentMessage({ plan: "IELTS Pro", limit: 6, used: 6, remaining: 0, resetsAt: 1, planEnds: true }), /шинэчлэгдэнэ|Pro багц/);
+  assert.match(expertSpentMessage({ plan: "Гадаад хэл Pro", limit: 5, used: 5, remaining: 0, resetsAt: 1, planEnds: true }), /Pro багц сард 6/);
   assert.ok(Math.abs(expertCostUsd(3_000, 8_000) - 0.172) < 1e-9, "$4 in, $20 out per million tokens");
 });
 

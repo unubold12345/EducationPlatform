@@ -6,12 +6,14 @@ import { MOCK_PURCHASE_DAYS,MOCK_PURCHASE_MS,MOCK_PRICE_TERM } from "../src/modu
 import { DEFAULT_CREDIT_PACKS,validCreditPacks } from "../src/modules/credits/pricing.ts";
 const text=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
 test("one plan per exam (owner rule 2026-11-20): ЭЕШ, SAT, IELTS, TOEFL, JLPT, HSK, TOPIK, and Pro for SAT, IELTS, TOEFL; the family plans are retired",()=>{
-  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",29900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",49900,"pro"],["ielts_basic","IELTS Basic",29900,"basic"],["ielts_pro","IELTS Pro",49900,"pro"],["toefl_basic","TOEFL Basic",29900,"basic"],["toefl_pro","TOEFL Pro",49900,"pro"],["jlpt_basic","JLPT",29900,"basic"],["hsk_basic","HSK",29900,"basic"],["topik_basic","TOPIK",29900,"basic"]]);
+  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",19900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",49900,"pro"],["ielts_basic","IELTS Basic",39900,"basic"],["ielts_pro","IELTS Pro",59900,"pro"],["toefl_basic","TOEFL Basic",39900,"basic"],["toefl_pro","TOEFL Pro",59900,"pro"],["jlpt_basic","JLPT",19900,"basic"],["hsk_basic","HSK",19900,"basic"],["topik_basic","TOPIK",19900,"basic"]]);
   // Only SAT, IELTS and TOEFL have a Pro for now.
   assert.deepEqual(subscriptionPlans.filter(p=>p.tier==="pro").map(p=>p.exams[0]),["sat","ielts","toefl"]);
-  // What each plan includes: monthly AI credits, bank size, saved file exams (Basic and Pro limits as before).
+  // What each plan includes: monthly AI credits (by exam since 2026-12-15: SAT Basic 1,200, IELTS and TOEFL Basic 1,500, the rest 800),
+  // bank size, saved file exams.
+  const basicCredits={sat_basic:1200,ielts_basic:1500,toefl_basic:1500};
   for(const plan of subscriptionPlans){
-    const want=plan.tier==="pro"?[3000,3000,15]:[1200,plan.program==="entrance"?500:1500,5];
+    const want=plan.tier==="pro"?[3000,3000,15]:[basicCredits[plan.program]??800,plan.program==="entrance"?500:1500,5];
     assert.deepEqual([plan.aiCredits,plan.vocabularyWords,plan.savedExams],want,plan.program);
     assert.equal(plan.exams.length,1,plan.program+" covers one exam");
   }
@@ -69,9 +71,11 @@ test("every plan is sold for 1 or 3 billing months; the 3-month price is its own
   assert.deepEqual([...PLAN_TERMS],[1,3]);
   for(const ok of [1,3])assert.ok(isPlanTerm(ok));
   for(const bad of [0,2,4,12,"3",null,undefined,1.5])assert.ok(!isPlanTerm(bad),String(bad));
-  // Default three-month prices: about 11% below three months (owner answer 2026-11-20); every plan has one.
+  // Default three-month prices: about 17% below three months (owner request 2026-12-15; was about 11%); every plan has one.
+  const quarters={entrance:49900,jlpt_basic:49900,hsk_basic:49900,topik_basic:49900,sat_basic:74900,sat_pro:124900,ielts_basic:99900,toefl_basic:99900,ielts_pro:149900,toefl_pro:149900};
   for(const plan of subscriptionPlans){
-    assert.equal(plan.quarterMnt,plan.tier==="pro"?133900:79900,plan.program);
+    assert.equal(plan.quarterMnt,quarters[plan.program],plan.program);
+    const saving=1-plan.quarterMnt/(plan.amountMnt*3);assert.ok(saving>0.16&&saving<0.17,plan.program);
     assert.ok(plan.quarterMnt<plan.amountMnt*3,plan.program);
     assert.equal(defaultTermPrice(plan,1),plan.amountMnt);assert.equal(defaultTermPrice(plan,3),plan.quarterMnt);
   }

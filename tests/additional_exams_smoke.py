@@ -184,7 +184,7 @@ with sync_playwright() as p:
     for program in ["sat","ielts","language","language_basic","english_basic","english_pro","asian_basic","asian_pro"]:
         assert other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program}).status==404
     assert other.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-02"}).status==402,"a plan mock opens only with the plan"
-    for program,amount in [("sat_pro",49900),("ielts_basic",29900)]:
+    for program,amount in [("sat_pro",49900),("ielts_basic",39900)]:
         order=other.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program})
         assert order.status==200 and order.json()["amountMnt"]==amount,order.text()
         assert other.request.post(BASE+"/api/subscriptions/orders/"+order.json()["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).status==200

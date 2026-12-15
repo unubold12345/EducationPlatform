@@ -526,7 +526,7 @@ with sync_playwright() as p:
     assert cap.request.post(SPACE, headers={"Origin": "https://untrusted.invalid"}, data={"packs": 1, "requestId": "qa-space-origin01"}).status == 403
     # Buy the yellow credit pack the plans page shows (simulated payment), then 100 more words for 200 of them.
     chosen = cap_page.locator('.pricing-packs button[aria-pressed="true"]')
-    figures = [int(re.sub(r"[^0-9]", "", text)) for text in [chosen.locator("span").inner_text(), chosen.locator("strong").inner_text()]]
+    figures = [int(re.sub(r"[^0-9]", "", text)) for text in [chosen.locator(":scope > span").inner_text(), chosen.locator("strong").inner_text()]]
     order = cap.request.post(BASE + "/api/credits/orders", headers=ORIGIN, data={"credits": figures[1], "amountMnt": figures[0]})
     assert order.ok, order.text()
     assert cap.request.post(BASE + "/api/credits/orders/" + order.json()["id"] + "/confirm", headers=ORIGIN, data={"decision": "success"}).json()["status"] == "PAID"

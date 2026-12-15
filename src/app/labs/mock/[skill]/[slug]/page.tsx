@@ -13,7 +13,7 @@ export const metadata = { title: "Workshop · Mock", robots: { index: false, fol
 
 // One skill of a mock inside a Workshop lab (owner request 2026-11-19): the listening or reading of an IELTS or TOEFL mock,
 // the listening, reading or writing of a JLPT, HSK or TOPIK mock. It is practice mode narrowed to that skill, so access (free mock,
-// purchase or a covering plan), the open-sitting block, saving, checks, audio and the assistant are the practice routes'
+// purchase or a covering plan), the block on a mock being sat, saving, checks, audio and the assistant are the practice routes'
 // own. JLPT/HSK/TOPIK labs also need that exam's plan, like the rest of their workshops.
 export default async function LabMockPage({ params }: { params: Promise<{ skill: string; slug: string }> }) {
   const { skill, slug } = await params;
@@ -24,7 +24,7 @@ export default async function LabMockPage({ params }: { params: Promise<{ skill:
   catch (error) {
     if (error instanceof TimedSittingOpen) return <div className="container page-space practice-blocked">
       <p className="eyebrow">Workshop</p><h1>Эхлээд шалгалтаа дуусгана уу</h1>
-      <p>Танд хугацаатай шалгалт нээлттэй байна. Шалгалт дуусмагц дасгал нээгдэнэ.</p>
+      <p>Та энэ шалгалтыг одоо хугацаатай өгч байна. Шалгалт дуусмагц түүний дасгал нээгдэнэ. Бусад дасгал нээлттэй.</p>
       <div className="result-actions"><Link className="button" href={error.href}>Шалгалт руу буцах →</Link></div>
     </div>;
     if (error instanceof ApiError && error.status === 402) redirect("/exams/" + slug);

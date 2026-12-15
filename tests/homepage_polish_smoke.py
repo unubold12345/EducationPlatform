@@ -58,10 +58,11 @@ with sync_playwright() as p:
         # Section bars are drawn to scale: SAT's four modules and its break add up to its 2 h 24 min.
         tabs.nth(0).click()
         assert page.evaluate("[...document.querySelectorAll('#program-sat .hx-bar li')].map(li=>+li.style.getPropertyValue('--m')).reduce((a,b)=>a+b,0)")==144
-        # Prices by exam (owner request 2026-12-15): SAT ₮29,900 / ₮49,900, IELTS and TOEFL ₮39,900 / ₮59,900, the rest ₮19,900.
+        # Prices by exam (owner requests 2026-12-15): SAT ₮29,900 / ₮49,900, IELTS and TOEFL ₮39,900 / ₮59,900, ЭЕШ (on sale from
+        # ₮29,900), JLPT and HSK ₮19,900, TOPIK ₮29,900.
         rows=page.locator('.hx-price-row:not(.hx-price-head)')
         expect(rows).to_have_count(7)
-        expect(rows.locator('a strong')).to_have_text(['₮29,900','₮49,900']+['₮39,900','₮59,900']*2+['₮19,900']*4)
+        expect(rows.locator('a strong')).to_have_text(['₮29,900','₮49,900']+['₮39,900','₮59,900']*2+['₮19,900']*3+['₮29,900'])
         expect(rows.first.locator('a').first).to_have_attribute('href','/subscribe/sat_basic')
         expect(rows.nth(3).locator('a').first).to_have_attribute('href','/subscribe/entrance')
         expect(page.locator('.hx-price-none')).to_have_count(4)

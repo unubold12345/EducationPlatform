@@ -4,6 +4,7 @@ import { ApiError } from "@/lib/api";
 import { getExam } from "@/modules/content/published";
 import { allExamSlugs, findExam } from "@/modules/exams/definitions";
 import type { ExamFigure, ExamState } from "@/modules/exams/types";
+import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import { mockPractice } from "@/modules/exam-practice/form";
 import { requirePractice } from "@/modules/exam-practice/service";
 import { COACHING_PROGRAMS, coachingExams, coachingPlansFor, ENGLISH_EXAMS, findAnyPlan, type CoachingExam } from "@/modules/subscriptions/plans";
@@ -197,11 +198,13 @@ function shuffle<T>(list: T[]) {
 /**
  * Ten SAT questions of one skill domain from the full mocks, spread over the forms, skipping questions already checked in
  * practice. Key-free: answers are checked one at a time by the practice check API, which applies the access and sitting rules.
+ * A mock being sat right now is left out (its questions stay closed until the sitting ends).
  */
 export async function satDrill(userId: string, domain: string): Promise<DrillQuestion[]> {
   if (!(SAT_DOMAINS as readonly string[]).includes(domain)) throw new ApiError(400, "Сэдэв буруу байна.");
   await requireCoaching(userId, ["sat"]);
-  const slugs = allExamSlugs().filter(slug => trackOf(slug) === "sat");
+  const sitting = await activeTimedSitting(userId);
+  const slugs = allExamSlugs().filter(slug => trackOf(slug) === "sat" && slug !== sitting?.slug);
   const rows = await getDb().practiceSession.findMany({ where: { userId, slug: { in: slugs } }, select: { slug: true, results: true } });
   const checked = new Map(rows.map(row => [row.slug, new Set(Object.keys((row.results ?? {}) as Record<string, unknown>))]));
   const queues: DrillQuestion[][] = [];
@@ -221,7 +224,7 @@ export async function satDrill(userId: string, domain: string): Promise<DrillQue
   while (picked.length < DRILL_SIZE && queues.some(queue => queue.length)) {
     for (const queue of queues) { const next = queue.shift(); if (next) picked.push(next); if (picked.length >= DRILL_SIZE) break; }
   }
-  // Every form a question comes from is checked again (plan or purchase, and no open timed sitting).
+  // Every form a question comes from is checked again (plan or purchase, and not the mock being sat).
   for (const slug of new Set(picked.map(item => item.slug))) await requirePractice(userId, slug);
   return picked;
 }

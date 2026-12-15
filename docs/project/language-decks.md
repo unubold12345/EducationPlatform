@@ -23,7 +23,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   shown. It opens `/labs/english-words?exam=<tab>` (`&level=pro` for Pro); `exam` only sets the back link.
 - Access (`service.ts`): Basic with any active plan that opens the IELTS, TOEFL or SAT Workshop (the retired English and
   Гадаад хэл plans too, until they end); Pro when one of them is a Pro plan. No free words. A locked level names the plans on
-  sale, and locked Pro links to Basic. Closed during a timed sitting (409), like the other decks.
+  sale, and locked Pro links to Basic. Open during a timed sitting, like the other decks (owner 2026-12-15).
 - Page (`client.tsx`, with the language deck page's styles): Basic/Pro switch, a lesson path showing how many of each lesson's
   words are in the bank, word cards with term, translation, meaning and a speak button (browser voice), «Нэмэх» per word and
   «Хичээлийн үгсийг нэмэх (n)» per lesson. No quiz or cards of its own: the words are studied in Vocabulary.
@@ -113,7 +113,7 @@ usage limit (owner handoff, 2026-11-28). The Workshop reads them since 2026-11-2
   without a vowel-initial later syllable first), and the kanji example panel no longer clips its first letter.
 - Access (owner rule): paid only. A deck opens with an active plan that has workshops and includes the exam (Ази хэл
   Basic and Pro since 2026-11-19, and a retired Гадаад хэл plan until it ends; not free, not ЭЕШ, not Англи хэл, not the retired IELTS
-  plan; `hasExamWorkshop`). Closed during an open timed sitting, like AI help.
+  plan; `hasExamWorkshop`). Open during a timed sitting since 2026-12-15 ([exam-tools](./exam-tools.md)).
   The page (`/labs/words/[deck]`, inside the Workspace frame) and `POST /api/labs/words/[deck]/review` both check.
 - Page: lesson list, reading toggle (ふりがな / Pinyin, kept per browser), today's cards and quiz (the Vocabulary page's own
   `StudyCard` and `Quiz`, given the deck words, a `reviewUrl` and lessons instead of decks), word rows with the example,

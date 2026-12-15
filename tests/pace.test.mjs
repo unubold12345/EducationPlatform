@@ -42,7 +42,8 @@ test("ЭЕШ subjects use the same trainer on their own Workshop page (owner 202
   assert.match(text("src/app/api/labs/pace/route.ts"), /isPaceKey\(/);
   const page = text("src/app/labs/eesh/[subject]/pace/page.tsx");
   assert.match(page, /<PaceTrainer exam=\{key\} mocks=\{await paceMocks\(session\.user\.id, key\)\} \/>/);
-  assert.match(page, /activeTimedSitting\(session\.user\.id\)/);
+  // The page stays open during a timed sitting (owner 2026-12-15); the API refuses only the paper being sat.
+  assert.doesNotMatch(page, /activeTimedSitting/);
   // The old ten-question ЭЕШ pacing set is gone.
   assert.ok(!existsSync(new URL("../src/modules/eesh-workshop/pace.tsx", import.meta.url)));
   assert.deepEqual(paceGroups([{ level: "Үнэгүй туршилт" }, { level: "2025 он" }, { level: "2025 он" }, { level: null }].map((mock, i) => ({ ...mock, slug: "m" + i })))
@@ -147,7 +148,8 @@ test("the pace API gives a whole section by practice mode's access rule and save
   assert.match(route, /TimedSittingOpen/);
   const page = text("src/app/labs/pace/[exam]/page.tsx");
   assert.match(page, /studyGate\(session\.user\.id, exam/);
-  assert.match(page, /activeTimedSitting\(session\.user\.id\)/);
+  assert.doesNotMatch(page, /activeTimedSitting/);
+  assert.match(service, /const source = await requirePractice\(userId, slug\);/, "the mock being sat is refused by the practice rule");
   // The old random 5/10-question SAT set is gone.
   assert.ok(!existsSync(new URL("../src/app/api/labs/sat-pace/route.ts", import.meta.url)));
   assert.doesNotMatch(text("src/modules/pace/trainer.tsx"), /Math\.random|size=/);

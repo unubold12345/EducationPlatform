@@ -1,17 +1,17 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { subscriptionPlans,legacyPlans,allPlans,findSubscriptionPlan,findAnyPlan,planCovers,salePlanFor,examPlans,planMonth,addCalendarMonth,addCalendarMonths,formatBillingDate,chargedPrice,validSalePrice,saleEndFromDate,planHomeHref,planWorkshopFor,workshopPlansFor,PRO_OF,PLAN_TERMS,isPlanTerm,priceKey,parsePriceKey,defaultTermPrice } from "../src/modules/subscriptions/plans.ts";
+import { subscriptionPlans,legacyPlans,allPlans,findSubscriptionPlan,findAnyPlan,planCovers,salePlanFor,examPlans,planMonth,addCalendarMonth,addCalendarMonths,formatBillingDate,chargedPrice,validSalePrice,saleEndFromDate,planHomeHref,planWorkshopFor,workshopPlansFor,PRO_OF,PLAN_TERMS,isPlanTerm,priceKey,parsePriceKey,defaultTermPrice,SEASON_PASSES,SEASON_TERM,isOrderLength,seasonPassFor,seasonOffer,monthsToReach,cheapestCover,priceTargets,findPriceTarget } from "../src/modules/subscriptions/plans.ts";
 import { MOCK_PURCHASE_DAYS,MOCK_PURCHASE_MS,MOCK_PRICE_TERM } from "../src/modules/exams/pricing.ts";
 import { DEFAULT_CREDIT_PACKS,validCreditPacks } from "../src/modules/credits/pricing.ts";
 const text=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
 test("one plan per exam (owner rule 2026-11-20): ЭЕШ, SAT, IELTS, TOEFL, JLPT, HSK, TOPIK, and Pro for SAT, IELTS, TOEFL; the family plans are retired",()=>{
-  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",19900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",49900,"pro"],["ielts_basic","IELTS Basic",39900,"basic"],["ielts_pro","IELTS Pro",59900,"pro"],["toefl_basic","TOEFL Basic",39900,"basic"],["toefl_pro","TOEFL Pro",59900,"pro"],["jlpt_basic","JLPT",19900,"basic"],["hsk_basic","HSK",19900,"basic"],["topik_basic","TOPIK",19900,"basic"]]);
+  assert.deepEqual(subscriptionPlans.map(p=>[p.program,p.title,p.amountMnt,p.tier]),[["entrance","ЭЕШ",29900,"basic"],["sat_basic","SAT Basic",29900,"basic"],["sat_pro","SAT Pro",49900,"pro"],["ielts_basic","IELTS Basic",39900,"basic"],["ielts_pro","IELTS Pro",59900,"pro"],["toefl_basic","TOEFL Basic",39900,"basic"],["toefl_pro","TOEFL Pro",59900,"pro"],["jlpt_basic","JLPT",19900,"basic"],["hsk_basic","HSK",19900,"basic"],["topik_basic","TOPIK",29900,"basic"]]);
   // Only SAT, IELTS and TOEFL have a Pro for now.
   assert.deepEqual(subscriptionPlans.filter(p=>p.tier==="pro").map(p=>p.exams[0]),["sat","ielts","toefl"]);
-  // What each plan includes: monthly AI credits (by exam since 2026-12-15: SAT Basic 1,200, IELTS and TOEFL Basic 1,500, the rest 800),
+  // What each plan includes: monthly AI credits (by exam since 2026-12-15: SAT Basic and TOPIK 1,200, IELTS and TOEFL Basic 1,500, the rest 800),
   // bank size, saved file exams.
-  const basicCredits={sat_basic:1200,ielts_basic:1500,toefl_basic:1500};
+  const basicCredits={sat_basic:1200,topik_basic:1200,ielts_basic:1500,toefl_basic:1500};
   for(const plan of subscriptionPlans){
     const want=plan.tier==="pro"?[3000,3000,15]:[basicCredits[plan.program]??800,plan.program==="entrance"?500:1500,5];
     assert.deepEqual([plan.aiCredits,plan.vocabularyWords,plan.savedExams],want,plan.program);
@@ -72,7 +72,7 @@ test("every plan is sold for 1 or 3 billing months; the 3-month price is its own
   for(const ok of [1,3])assert.ok(isPlanTerm(ok));
   for(const bad of [0,2,4,12,"3",null,undefined,1.5])assert.ok(!isPlanTerm(bad),String(bad));
   // Default three-month prices: about 17% below three months (owner request 2026-12-15; was about 11%); every plan has one.
-  const quarters={entrance:49900,jlpt_basic:49900,hsk_basic:49900,topik_basic:49900,sat_basic:74900,sat_pro:124900,ielts_basic:99900,toefl_basic:99900,ielts_pro:149900,toefl_pro:149900};
+  const quarters={entrance:74900,jlpt_basic:49900,hsk_basic:49900,topik_basic:74900,sat_basic:74900,sat_pro:124900,ielts_basic:99900,toefl_basic:99900,ielts_pro:149900,toefl_pro:149900};
   for(const plan of subscriptionPlans){
     assert.equal(plan.quarterMnt,quarters[plan.program],plan.program);
     const saving=1-plan.quarterMnt/(plan.amountMnt*3);assert.ok(saving>0.16&&saving<0.17,plan.program);
@@ -92,10 +92,11 @@ test("every plan is sold for 1 or 3 billing months; the 3-month price is its own
   // The order API takes { program } or { program, months }; the server prices the length and adds its months on payment.
   const route=text("src/app/api/subscriptions/orders/route.ts"),service=text("src/modules/subscriptions/service.ts");
   assert.match(route,/if\(keys\.some\(key=>key!=="program"&&key!=="months"\)\)throw new ApiError\(400/);
-  assert.match(route,/if\(!isPlanTerm\(months\)\)throw new ApiError\(400/);
-  assert.match(service,/const priced=await pricedTerm\(program,months\);if\(!priced\)throw new ApiError\(404/);
-  assert.match(service,/const end=addCalendarMonths\(start,priced\.term\.months\);/);
-  assert.match(service,/const openKey=\(userId:string,program:string,months:PlanTerm\)=>userId\+":"\+program\+\(months===1\?"":":"\+months\+"m"\);/);
+  assert.match(route,/if\(!isOrderLength\(months\)\)throw new ApiError\(400/);
+  assert.match(service,/term=length===SEASON_TERM\?undefined:await pricedTerm\(program,length\);/);
+  assert.match(service,/if\(!plan\|\|amountMnt===undefined\)throw new ApiError\(404/);
+  assert.match(service,/const end=order\.until\?\?addCalendarMonths\(start,term!\.term\.months\);/);
+  assert.match(service,/const openKey=\(userId:string,program:string,length:OrderLength\)=>userId\+":"\+program\+\(length===1\?"":length===SEASON_TERM\?":season":":"\+length\+"m"\);/);
   assert.match(text("prisma/schema.prisma"),/months Int @default\(1\)/);
 });
 test("a plan month is the subscription's billing month, renewals included, and ends with the plan",()=>{
@@ -207,11 +208,59 @@ test("a plan sale charges the lower price until it ends, and never raises a pric
   for(const bad of ["2026-11-19","2026-13-01","30.11.2026","",null,undefined,5])assert.equal(saleEndFromDate(bad,now),null,String(bad));
   // The server prices every order and checks it again when it is confirmed; the page never sends a price.
   assert.match(text("src/modules/subscriptions/prices.ts"),/const amountMnt = chargedPrice\(regularMnt, row, now\);/);
-  assert.match(text("src/modules/subscriptions/service.ts"),/order\.amountMnt!==priced\.term\.amountMnt/);
+  assert.match(text("src/modules/subscriptions/service.ts"),/if\(!plan\|\|order\.amountMnt!==amountMnt\|\|/);
   const admin=text("src/modules/admin/service.ts");
   assert.match(admin,/"set-price","set-sale",/);
   assert.match(admin,/if\(amount!==null&&!validSalePrice\(amount,regular\)\)throw new ApiError\(400/);
   assert.match(admin,/dropSale/,"a regular price at or below the sale clears the sale");
+});
+test("ЭЕШ is sold as a pass until the summer 2027 exam: one price, a fixed last day, only while it beats the monthly prices",()=>{
+  // Owner request 2026-12-15. The pass is a third length of the ЭЕШ plan with its own price row; no other plan has one.
+  assert.deepEqual(SEASON_PASSES.map(pass=>[pass.program,pass.key,pass.amountMnt,pass.endsAt]),[["entrance","entrance:season",89000,"2027-07-31T23:59:59.999+08:00"]]);
+  assert.equal(seasonPassFor("entrance"),SEASON_PASSES[0]);
+  for(const none of ["topik_basic","ielts_pro","sat","",null,undefined])assert.equal(seasonPassFor(none),undefined,String(none));
+  for(const ok of [1,3,SEASON_TERM])assert.ok(isOrderLength(ok));
+  for(const bad of [0,2,"3","Season","year",null,undefined])assert.ok(!isOrderLength(bad),String(bad));
+  // Billing months to the last day, and the least those months cost with the 1 and 3 month prices.
+  const end=new Date(SEASON_PASSES[0].endsAt);
+  assert.equal(monthsToReach(end,new Date("2026-12-15T04:00:00Z")),8);
+  assert.equal(monthsToReach(end,new Date("2027-04-30T04:00:00Z")),4);
+  assert.equal(monthsToReach(end,new Date("2027-05-01T04:00:00Z")),3);
+  assert.equal(monthsToReach(end,new Date("2027-08-01T04:00:00Z")),0);
+  assert.equal(cheapestCover(8,19900,49900),2*49900+2*19900);
+  assert.equal(cheapestCover(4,29900,74900),74900+29900);
+  assert.equal(cheapestCover(2,29900,74900),59800);
+  assert.equal(cheapestCover(2,29900,49900),49900,"three months may cost less than two");
+  assert.equal(cheapestCover(0,29900,74900),0);
+  // In December, at the launch sale prices, the pass costs 89,000 against 139,600 month by month.
+  const pass=SEASON_PASSES[0],december=new Date("2026-12-15T04:00:00Z");
+  const offer=seasonOffer(pass,null,19900,49900,december);
+  assert.deepEqual([offer.amountMnt,offer.regularMnt,offer.onSale,offer.insteadMnt,offer.endsAt.toISOString()],[89000,89000,false,139600,"2027-07-31T15:59:59.999Z"]);
+  assert.ok(offer.monthsLeft>7.4&&offer.monthsLeft<7.6);
+  // An admin price row and a sale on it are used as for any plan length.
+  const sold=seasonOffer(pass,{amountMnt:99000,saleAmountMnt:79000,saleEndsAt:null},19900,49900,december);
+  assert.deepEqual([sold.amountMnt,sold.regularMnt,sold.onSale],[79000,99000,true]);
+  // It is never sold when the same time costs no more with the monthly prices: from May at list prices, or at once if an
+  // admin prices it too high; and never after its last day.
+  assert.ok(seasonOffer(pass,null,29900,74900,new Date("2027-04-30T04:00:00Z")),"four months left: 104,800 month by month");
+  assert.equal(seasonOffer(pass,null,29900,74900,new Date("2027-05-01T04:00:00Z")),null,"three months left cost 74,900");
+  assert.equal(seasonOffer(pass,{amountMnt:150000,saleAmountMnt:null,saleEndsAt:null},19900,49900,december),null);
+  assert.equal(seasonOffer(pass,null,19900,49900,new Date("2027-08-01T04:00:00Z")),null);
+  // The admin Prices and Sales tabs list it after the plan's 1 and 3 month rows, and accept its key.
+  assert.deepEqual(priceTargets().slice(0,4).map(target=>[target.key,target.months,target.defaultMnt]),[["entrance",1,29900],["entrance:3m",3,74900],["entrance:season","season",89000],["sat_basic",1,29900]]);
+  assert.equal(priceTargets().length,subscriptionPlans.length*2+1);
+  assert.equal(findPriceTarget("entrance:season")?.title,"ЭЕШ · 2027 оны ЭЕШ дуустал");
+  assert.equal(findPriceTarget("ielts_pro:3m")?.defaultMnt,149900);
+  for(const bad of ["topik_basic:season","entrance:2m","english_pro","",null,42,"a".repeat(50)])assert.equal(findPriceTarget(bad),undefined,String(bad));
+  // The order keeps the pass's last day; the server sets it, prices the order by the pass and refuses a pass that adds nothing.
+  const service=text("src/modules/subscriptions/service.ts"),route=text("src/app/api/subscriptions/orders/route.ts");
+  assert.match(text("prisma/schema.prisma"),/\n  until DateTime\?\n/);
+  assert.match(text("prisma/migrations/20261215110000_eesh_season_pass/migration.sql"),/ALTER TABLE "SubscriptionOrder" ADD COLUMN "until" TIMESTAMP\(3\);/);
+  assert.match(service,/create:\{userId,program:plan\.program,months:length===SEASON_TERM\?1:length,until,amountMnt,activeKey\}/);
+  assert.match(service,/const season=order\.until\?await pricedSeason\(order\.program,tx\):undefined/);
+  assert.match(service,/order\.until\.getTime\(\)!==season\?\.season\.endsAt\.getTime\(\)/);
+  assert.equal(service.match(/passUseless\(await /g)?.length,2,"checked when the order is made and again when it is paid");
+  assert.doesNotMatch(route,/until|endsAt|amountMnt/,"the page sends neither a price nor a last day");
 });
 test("a Basic is not sold on top of an active Pro of its exam, or a retired family Pro that covers it",()=>{
   assert.deepEqual(PRO_OF,{sat_basic:["sat_pro","english_pro","language"],ielts_basic:["ielts_pro","english_pro","language"],toefl_basic:["toefl_pro","english_pro","language"]});

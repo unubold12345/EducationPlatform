@@ -124,7 +124,7 @@ test("the mocks' questions are tagged by their own text: ЭЕШ, SAT and TOEFL s
   assert.equal(grammarTopicOf(q({ domain: "Үгийн сан", prompt: "Choose the synonym of 'huge'.", options: ["tiny", "enormous", "quiet", "late", "early"], answers: ["enormous"], answerDisplay: "enormous", explanation: "huge = маш том." })), null);
 });
 
-test("access is the server's: same origin, signed in, an English plan after each group's first topic, no timed sitting", () => {
+test("access is the server's: same origin, signed in, an English plan after each group's first topic, open during a timed sitting", () => {
   const route = text("src/app/api/labs/grammar-lessons/route.ts");
   assert.ok(route.indexOf("checkOrigin(request)") < route.indexOf("apiUser(request)"));
   assert.match(route, /readJson\(request, 1024\)/);
@@ -132,7 +132,8 @@ test("access is the server's: same origin, signed in, an English plan after each
   const check = service.slice(service.indexOf("export async function checkHandbookItem"));
   assert.match(check, /input\.book === HANDBOOK_BOOK/);
   assert.ok(check.indexOf("topicOpen(await handbookScope(userId), found.topic.id, \"eesh\")") < check.indexOf("checkItem("), "plan before grading");
-  assert.ok(check.indexOf("grammarSitting(userId)") < check.indexOf("checkItem("), "sitting before grading");
+  assert.doesNotMatch(check.slice(0, check.indexOf("\n}")), /Sitting/, "the handbook's own exercises stay open during a timed sitting (owner 2026-12-15)");
+  assert.doesNotMatch(text("src/modules/english-grammar/handbook-page.tsx"), /sitting/i);
   assert.match(service, /startsAt: \{ lte: now \}, endsAt: \{ gt: now \}/);
   // The ЭЕШ plan opens only the topics the ЭЕШ papers use (owner 2026-12-04); an IELTS, TOEFL or SAT plan opens them all.
   assert.match(service, /return plans\.some\(plan => planCovers\(plan, "entrance"\)\) \? "eesh" : null;/);

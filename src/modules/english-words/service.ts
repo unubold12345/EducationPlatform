@@ -1,7 +1,6 @@
 import "server-only";
 import { ApiError } from "@/lib/api";
 import { getDb } from "@/lib/db";
-import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import { findAnyPlan, planWorkshopFor, subscriptionPlans, type PlanDefinition } from "@/modules/subscriptions/plans";
 import { termKey } from "@/modules/vocabulary/contracts";
 import { addWords, vocabularyLimit } from "@/modules/vocabulary/service";
@@ -30,10 +29,9 @@ export const englishWordPlans = (level: EnglishWordLevel) =>
 
 const lockedMessage = (level: EnglishWordLevel) => `${findEnglishWordLevel(level).heading} ${englishWordPlans(level).join(", ")} багцад багтана.`;
 
-/** A word list is a dictionary for the exam itself, so it stays closed during a timed sitting, like the other Workshop decks. */
+/** The plan check of a level. The decks stay open during a timed sitting, like the rest of the Workshop (owner 2026-12-15). */
 async function requireLevel(userId: string, level: EnglishWordLevel) {
   if (!(await englishWordAccess(userId))[level]) throw new ApiError(403, lockedMessage(level));
-  if (await activeTimedSitting(userId)) throw new ApiError(409, "Цагтай шалгалт явагдаж байхад үгсийн сан нээгдэхгүй.");
 }
 
 /** The ids of these words that are already in the student's Vocabulary bank (one word is saved once, by its folded term). */

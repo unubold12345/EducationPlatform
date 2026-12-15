@@ -255,13 +255,19 @@ with sync_playwright() as p:
  page.goto(BASE+'/labs/eesh/chemistry/tools');page.screenshot(path=str(ART/'eesh-tools-390.png'),full_page=True)
  page.goto(BASE+'/labs/eesh/english');page.screenshot(path=str(ART/'eesh-english-390.png'),full_page=True)
 
- # An open timed sitting closes the drill, as it closes practice.
+ # An open timed sitting leaves the Workshop open (owner 2026-12-15); only the paper being sat stays closed.
  attempt=plan.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'eesh-math-free'});assert attempt.ok,attempt.status
- blocked=plan.request.get(DRILL+'?subject=math&topic=logarithm');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
- blocked=plan.request.get(TASK+'?subject=math&kind=part2&all=1');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
+ during=plan.request.get(DRILL+'?subject=math&topic=logarithm');assert during.status==200 and len(during.json()['items'])==10,during.status
+ for _ in range(3):
+  during=plan.request.get(DRILL+'?subject=math&domain=Алгебр');assert during.status==200,during.status
+  assert during.json()['items'] and all(item['slug']!='eesh-math-free' for item in during.json()['items']),'the paper being sat is left out of the drill'
+ during=plan.request.get(TASK+'?subject=math&kind=part2&all=1');assert during.status==200 and during.json()['task']['slug']!='eesh-math-free',during.status
+ sat=plan.request.get(BASE+'/api/exam-practice/eesh-math-free');assert sat.status==403 and 'хугацаатай өгч байна' in sat.json()['error'],sat.text()
+ assert plan.request.get(BASE+'/api/exam-practice/eesh-math-2024-m1').status==200,'another paper stays open for practice'
+ page.goto(BASE+'/labs/eesh/math/pace');expect(page.get_by_role('heading',name='Эхлээд шалгалтаа дуусгана уу')).to_have_count(0)
  plan.close();browser.close()
  assert not errors,errors
 print('PASS: Workshop ЭЕШ tab (5 subject tiles), subject pages (hero, format changes folded, topic points by year, recurring topics), drill for a free account '
       '(free paper by domain, 402 for topics) and an ЭЕШ plan (10 across years, no keys, checked ones not repeated, weak-topic card), 400/401 guards, '
-      'open-sitting block, phone layout; 2026-11-20 pages: Workshop grid, Part II and English text tasks, figures, years, pacing, '
+      'open during a timed sitting except the paper being sat, phone layout; 2026-11-20 pages: Workshop grid, Part II and English text tasks, figures, years, pacing, '
       'score planner, formula sheets (KaTeX), chemistry/physics/biology/English tools with vocabulary save')

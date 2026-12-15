@@ -220,7 +220,7 @@ with sync_playwright() as p:
  expect(page.get_by_text('Эхний текстээ үүсгээрэй')).to_be_visible();page.reload();expect(page.get_by_text('Эхний текстээ үүсгээрэй')).to_be_visible()
  page.goto(BASE+'/labs/reading/jlpt');expect(page.locator('#reading-title')).to_have_text(jp['title'])
 
- # A timed sitting closes the page and the route, and nothing is charged.
+ # A timed sitting closes the route (AI help) and nothing is charged; the page itself stays open (owner 2026-12-15).
  before=meter(page)
  started=basic.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'jlpt-n5-01'})
  if started.status==402:
@@ -229,7 +229,7 @@ with sync_playwright() as p:
   started=basic.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'jlpt-n5-01'})
  assert started.ok,started.text()
  blocked=post(body());assert blocked.status==409,blocked.text()
- page.reload();expect(page.get_by_text('Цагтай шалгалт явагдаж байхад энэ хэсэг нээгдэхгүй.')).to_be_visible();assert meter(page)==before
+ page.reload();expect(page.get_by_text('Цагтай шалгалт явагдаж байхад энэ хэсэг нээгдэхгүй.')).to_have_count(0);expect(page.locator('#reading-title')).to_be_visible();assert meter(page)==before
  basic.close()
  # A Next dev-only performance measure can report a negative timestamp; it is not an app error.
  errors=[error for error in errors if 'negative time stamp' not in error]
@@ -240,5 +240,5 @@ print('PASS: reading practice paid only (free: locked tiles/pages, 403), guest r
  'origin/JSON/level/length/topic/custom/unknown-field/size checks without a charge, one real text each for JLPT N5 kanji, '
  'HSK 1 and TOPIK I (8 credits each, receipt and rail meter, kept after reload), furigana/pinyin/romanization and romaji '
  'toggles, word gaps, translation per sentence and for all, sizes, read again, aids remembered, stubbed voice (one, all '
- 'in order, stop, slow, language per exam), history per exam and delete, timed sitting closes page and route, phone '
+ 'in order, stop, slow, language per exam), history per exam and delete, timed sitting closes the route only, phone '
  'layout at 375 px without sideways scroll')

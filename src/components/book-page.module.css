@@ -187,9 +187,6 @@
 .dataTable :is(th, td) { padding: 7px 12px; border-top: 1px solid var(--wsp-line); color: var(--wsp-ink); text-align: right; white-space: nowrap; }
 .dataTable thead th { border-top: 0; background: var(--wsp-chip); color: var(--wsp-muted); font-size: 12.5px; font-weight: 650; }
 .dataTable :is(thead th, tbody th):first-child { text-align: left; }
-.sitting { display: grid; gap: 10px; justify-items: start; padding: 22px 24px; border: 1px solid var(--wsp-line); border-radius: 18px; background: var(--wsp-card); }
-.sitting h2 { margin: 0; font-size: 19px; }
-.sitting p { margin: 0; color: var(--wsp-text); }
 .below { display: grid; gap: 20px; min-width: 0; scroll-margin-top: 76px; }
 
 @container (max-width: 760px) {

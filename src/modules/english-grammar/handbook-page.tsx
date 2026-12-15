@@ -3,13 +3,13 @@ import Link from "next/link";
 import { getSession } from "@/lib/session";
 import { lockedTopic, publicTopic } from "@/modules/sat-workshop/lessons";
 import { Icon } from "@/modules/workspace/icons";
-import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards, SittingNotice, type BookStat } from "@/components/book-page";
+import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards, type BookStat } from "@/components/book-page";
 import { BookDone, BookPath, BookRing, BookTabs, TabButton, type PathFilter, type PathTopic } from "@/components/book-client";
 import { findHandbookTopic, HANDBOOK, type HandbookTopic } from "./handbook";
 import { EXAM_NAMES, HANDBOOK_PROGRESS_STORE as STORE, usedIn, type HandbookExam, type TreeEntry } from "./handbook-shared";
 import { HandbookMock, HandbookPractice } from "./handbook-view";
 import { allMockCounts, mockCounts } from "./mock-index";
-import { grammarSitting, handbookPlans, handbookScope, topicMocks, topicOpen } from "./service";
+import { handbookPlans, handbookScope, topicMocks, topicOpen } from "./service";
 import { grammarGroup, IELTS_USE_LABELS } from "./taxonomy";
 import styles from "@/components/book-page.module.css";
 
@@ -34,7 +34,6 @@ export type HandbookData = Awaited<ReturnType<typeof loadHandbook>>;
 /** Everything one handbook page shows. `exam` presets the path's filter and the Mock tab; `path` is where topic links go. */
 export async function loadHandbook({ topic: asked, exam, path }: { topic: unknown; exam: HandbookExam | null; path: string }) {
   const session = await getSession(), userId = session?.user.id;
-  const sitting = userId ? await grammarSitting(userId) : null;
   const scope = userId ? await handbookScope(userId) : null;
   const counts = allMockCounts();
   // An exam's page holds that exam's topics only (owner 2026-12-04: "separate them, I don't want to see all of them in one
@@ -49,12 +48,12 @@ export async function loadHandbook({ topic: asked, exam, path }: { topic: unknow
   const at = Math.max(0, entries.findIndex(entry => entry.id === asked));
   const entry = entries[at], found = { topic: findHandbookTopic(entry.id)!.topic, index: at };
   const none = { eesh: 0, sat: 0, toefl: 0 };
-  const allMocks = sitting ? { entries: [], locked: none } : await topicMocks(userId, found.topic.id);
+  const allMocks = await topicMocks(userId, found.topic.id);
   const mocks = !exam ? allMocks : exam === "ielts" ? { entries: [], locked: none }
     : { entries: allMocks.entries.filter(item => item.exam === exam), locked: { ...none, [exam]: allMocks.locked[exam] } };
   const query = (id: string) => `${path}?topic=${id}${exam && path === "/labs/grammar" ? `&exam=${exam}` : ""}`;
   return {
-    signedIn: Boolean(session), sitting, entries, topic: found.topic, entry, index: found.index, exam, path,
+    signedIn: Boolean(session), entries, topic: found.topic, entry, index: found.index, exam, path,
     open: entry.open, mocks, plans: handbookPlans(found.topic.id, exam), plansHref: PLANS_HREF[exam ?? "all"],
     loginHref: "/login?next=" + encodeURIComponent(query(found.topic.id)),
     prev: entries[at - 1] ? { href: query(entries[at - 1].id), title: entries[at - 1].title } : null,
@@ -75,7 +74,7 @@ function ExamUse({ topic, only }: { topic: HandbookTopic; only: HandbookExam | n
 /**
  * The whole handbook page: back link, hero (topics, exercises, the mocks' questions, this browser's right answers), the topic
  * path with the exam filter, the topic with its tabs, the previous and next topic. A locked topic shows its summary, where the
- * exams use it and what the plan opens; a timed sitting closes the page. `filterLink` carries the filter into topic links
+ * exams use it and what the plan opens. `filterLink` carries the filter into topic links
  * (the standalone page only).
  */
 export function HandbookBook({ data, back, eyebrow, lead, filterLink = true }: {
@@ -90,11 +89,10 @@ export function HandbookBook({ data, back, eyebrow, lead, filterLink = true }: {
   const hero = <BookHero eyebrow={eyebrow} title="Англи хэлний дүрэм"
     lead={lead ?? "A1-ээс C1 хүртэлх англи хэлний дүрэм. Сэдэв бүр аль шалгалтад гардгийг харуулж, mock-уудын асуултаар давтуулна."}
     stats={[{ label: "Сэдэв", value: data.entries.length }, { label: "Дасгал", value: items }, mockStat, { label: "Зөв", value: <BookDone store={STORE} prefix="grammar/" topics={ids} /> }]}
-    actions={data.sitting ? undefined : <>
+    actions={<>
       <TabButton to="practice" className={bookButton.primary}><Icon name="bolt" size={17} />Дасгал хийх</TabButton>
       {exam === "ielts" ? null : <TabButton to="mock" className={bookButton.secondary}>Mock-ийн асуулт</TabButton>}</>}
     ring={<BookRing store={STORE} prefix="grammar/" total={items} topics={ids} />} />;
-  if (data.sitting) return <BookPage back={back} hero={hero}><SittingNotice href={data.sitting.href} what="дүрмийн хэсэг" /></BookPage>;
 
   const shown = data.open ? publicTopic(topic) : null;
   const lockedMocks = mocks.locked.eesh + mocks.locked.sat + mocks.locked.toefl;

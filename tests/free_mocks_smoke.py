@@ -68,7 +68,7 @@ with sync_playwright() as p:
     # A paid mock is still closed to this account.
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-01"}).status==402
 
-    # Practice first (practice closes while a timed sitting is open): HSK pictures and its own audio route.
+    # Practice first: HSK pictures and its own audio route.
     practice=BASE+"/api/exam-practice/hsk1-free"
     view=context.request.get(practice)
     assert view.status==200,view.text()
@@ -102,7 +102,8 @@ with sync_playwright() as p:
     assert context.request.get(endpoint+"/audio/free?part=1",headers={"Range":"bytes=0-127"}).status==206
     assert context.request.get(endpoint+"/audio/free?part=2").status==403
     assert context.request.get(endpoint+"/audio?part=1").status==404
-    assert context.request.get(practice).status==403,"practice closes while a timed sitting is open"
+    assert context.request.get(ielts_practice).status==403,"the practice of the mock being sat closes while its sitting is open"
+    assert context.request.get(practice).status==200,"practice on another mock stays open during a sitting"
     page.goto(BASE+"/exams/attempts/"+ielts.json()["id"])
     expect(page.locator("[data-listening-player]")).to_contain_text("Part 1 / 2")
     fits(page,"ielts-sitting",(1440,390))

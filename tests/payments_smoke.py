@@ -99,9 +99,10 @@ with sync_playwright() as p:
     user_id=context.request.get(BASE+"/api/auth/get-session").json()["user"]["id"]
     def expire(slug):
         subprocess.check_output(["node","tests/subscription_fixture.mjs","expire-purchase",user_id,slug],cwd=ROOT)
-    # Practice access passes while the purchase runs; the open SAT sitting only keeps practice closed for now (403).
-    running=context.request.get(BASE+"/api/exam-practice/ielts-academic-01")
-    assert running.status==403 and "Хугацаатай шалгалт нээлттэй" in running.json()["error"],running.text()
+    # Practice access passes while the purchase runs. The open SAT sitting closes only that mock's own practice (403).
+    assert context.request.get(BASE+"/api/exam-practice/ielts-academic-01").status==200
+    running=context.request.get(BASE+"/api/exam-practice/sat-full-01")
+    assert running.status==403 and "хугацаатай өгч байна" in running.json()["error"],running.text()
     expire("ielts-academic-01")
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==402,"a lapsed purchase opens no new sitting"
     assert context.request.get(BASE+"/api/exam-practice/ielts-academic-01").status==402,"nor practice"
@@ -117,8 +118,7 @@ with sync_playwright() as p:
     assert again["status"]=="PENDING" and again["amountMnt"]==10000 and again["expiresAt"] is None,again
     bought=context.request.post(BASE+"/api/mock-payments/"+again["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).json()
     assert bought["status"]=="PAID" and bought["expiresAt"] is not None,bought
-    reopened=context.request.get(BASE+"/api/exam-practice/ielts-academic-01")
-    assert reopened.status==403 and "Хугацаатай шалгалт нээлттэй" in reopened.json()["error"],"bought again: access passes, the open SAT sitting still closes practice"
+    assert context.request.get(BASE+"/api/exam-practice/ielts-academic-01").status==200,"bought again: practice opens, the open SAT sitting does not close it"
     assert context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"ielts-academic-01"}).json()["id"]==again["id"] and context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"ielts-academic-01"}).json()["status"]=="PAID","an open purchase is not sold twice"
     page.goto(BASE+"/workspace/profile")
     expect(page.locator(".purchase-row")).to_have_count(2)

@@ -94,7 +94,7 @@ test("the page path keeps the tab it came from; other tabs are not English", () 
   assert.ok(!["jlpt", "eesh", ""].some(isEnglishWordExam));
 });
 
-test("server rules: same origin, plan per level, no timed sitting, the server's own words into the bank", () => {
+test("server rules: same origin, plan per level, open during a timed sitting, the server's own words into the bank", () => {
   const route = text("src/app/api/labs/english-words/route.ts");
   assert.match(route, /checkOrigin\(request\);\s+const user = await apiUser\(request\);/);
   assert.match(route, /readJson\(request, ENGLISH_WORDS_BODY_BYTES\)/);
@@ -105,17 +105,18 @@ test("server rules: same origin, plan per level, no timed sitting, the server's 
   assert.match(service, /startsAt: \{ lte: now \}, endsAt: \{ gt: now \}/, "only active plans");
   const require = service.slice(service.indexOf("async function requireLevel"), service.indexOf("async function savedIds"));
   assert.match(require, /ApiError\(403/);
-  assert.match(require, /activeTimedSitting\(userId\)\) throw new ApiError\(409/);
+  // The decks stay open during a timed sitting (owner 2026-12-15).
+  assert.doesNotMatch(service, /activeTimedSitting/);
   const add = service.slice(service.indexOf("export async function addEnglishWords"));
   assert.match(add, /readEnglishAdd\(body\)[\s\S]*await requireLevel\(userId, input\.level\)[\s\S]*englishWords\(input\.level, input\.ids\)/);
   assert.match(add, /words\.length !== input\.ids\.length\) throw new ApiError\(400/);
   assert.match(add, /term: word\.term, translation: word\.translation, example: null/, "the words come from the server's deck");
   assert.match(add, /await addWords\(userId,/, "the bank's own duplicate and size rules");
   assert.match(text("src/modules/vocabulary/service.ts"), /export async function addWords\(userId: string, input:/);
-  // The page checks the plan and the timed sitting before it reads the deck.
+  // The page checks the plan before it reads the deck; a timed sitting does not close it.
   const page = text("src/app/labs/english-words/page.tsx");
-  assert.ok(page.indexOf("englishWordAccess(user.id)") < page.indexOf("activeTimedSitting(user.id)"));
-  assert.ok(page.indexOf("activeTimedSitting(user.id)") < page.indexOf("openEnglishWords(user.id, level)"));
+  assert.ok(page.indexOf("englishWordAccess(user.id)") < page.indexOf("openEnglishWords(user.id, level)"));
+  assert.doesNotMatch(page, /activeTimedSitting/);
   assert.match(page, /export const dynamic = "force-dynamic"/);
   // The browser never loads the deck files or the server code.
   const client = text("src/modules/english-words/client.tsx");

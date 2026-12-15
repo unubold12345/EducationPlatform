@@ -19,8 +19,8 @@ Version **0.8** (`package.json`); next: 0.9 content audit, 1.0 real auth and pay
 | --- | --- | --- | --- |
 | Full mocks | `/exams/{sat,ielts,toefl,jlpt,hsk,topik,eesh}` | SAT 01–12, IELTS Academic 01–12, TOEFL iBT 01–12, JLPT N5/N4 ×3 each, HSK 1 and 2 ×6 each, TOPIK Ⅰ and Ⅱ ×6 each, 194 ЭЕШ papers; server timers, immutable attempt snapshots | [assessments](./project/assessments.md), one file per exam in [exams/](./project/exams/) |
 | Free mocks | hub tiles | Ten half-length mocks, one per exam, any verified account | [free-mocks](./project/exams/free-mocks.md) |
-| Practice mode | `/exams/<slug>/practice` | Any mock untimed, instant checks, DeepSeek assistant; refused while a timed sitting is open | [exam-tools](./project/exam-tools.md) |
-| Plans and payments | `/workspace/plans`, `/subscribe/*`, `/checkout/*` | Per-exam plans: ЭЕШ, JLPT, HSK, TOPIK ₮19,900; SAT ₮29,900 / Pro ₮49,900; IELTS, TOEFL ₮39,900 / ₮59,900; 3 months −17%; ₮10,000 per mock for 7 days; yellow credit packs; all simulated | [pricing-access](./project/pricing-access.md) |
+| Practice mode | `/exams/<slug>/practice` | Any mock untimed, instant checks, DeepSeek assistant; the mock being sat is refused | [exam-tools](./project/exam-tools.md) |
+| Plans and payments | `/workspace/plans`, `/subscribe/*`, `/checkout/*` | JLPT, HSK ₮19,900; ЭЕШ, SAT, TOPIK ₮29,900 (ЭЕШ sale ₮19,900, 2027 pass ₮89,000); SAT Pro ₮49,900; IELTS, TOEFL ₮39,900 / ₮59,900; 3 months −17%; mock ₮10,000 / 7 days; credit packs; simulated | [pricing-access](./project/pricing-access.md) |
 | Accounts | `/login`, `/workspace/profile` | Better Auth email/password, Google OAuth, verification, recovery, five demo accounts | [accounts-auth](./project/accounts-auth.md) |
 | Workspace | `/workspace/*` | Signed-in shell: Home, Dashboard, AI chat, Vocabulary, Exams, Review (AI coach), Workshop, Plans | [workspace](./project/workspace.md) |
 | Language decks | `/labs/words/<deck>`, `/labs/{kana,pinyin,hangul}` | JLPT/HSK/TOPIK word decks, N5/N4 kanji decks, Kana, Pinyin and Hangul workshops; Ази хэл Basic/Pro | [language-decks](./project/language-decks.md) |

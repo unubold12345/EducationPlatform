@@ -40,7 +40,7 @@ TOEFL-format practices from the student's own material ([reading-lab](./reading-
 «Цагийн менежмент» tile, `/labs/pace/<exam>` ([pace-trainer](./pace-trainer.md)). JLPT, HSK and TOPIK get the mocks' reading under the AI
 reading texts (`/labs/reading/<exam>`), the mocks' listening by level (`/labs/listening/<exam>`, 2026-11-21) and, for HSK 2 and TOPIK Ⅱ, a writing page `/labs/writing/hsk|topik` (JLPT has no writing paper).
 A card opens `/labs/mock/<skill>/<slug>`: practice mode narrowed to that skill's sections (`exam-practice/skills.ts`: `sectionSkill`,
-`labView`, `labFor`), so access (`mayUseMock`), the open-sitting block, saves, checks, audio and the assistant are the practice routes'
+`labView`, `labFor`), so access (`mayUseMock`), the block on a mock being sat, saves, checks, audio and the assistant are the practice routes'
 own; the JLPT/HSK/TOPIK pages also need that exam's plan (`studyGate`). The lists (`exam-practice/lab-mocks.ts`) read access from the hub
 rule and send a locked mock to its briefing. A card's tag is «Үнэгүй», «Нээлттэй» or the price; a mock the plan includes has none
 (owner 2026-11-25: "remove багцад badge in everywhere"). That day the word also left the pace picker, the exam hub cards

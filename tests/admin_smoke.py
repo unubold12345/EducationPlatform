@@ -178,6 +178,10 @@ with sync_playwright() as p:
     price(45500,"Local price change verification")
     page.goto(BASE+"/workspace/plans?exam=ielts");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price strong')).to_have_text("₮45,500")
     page.goto(BASE+"/admin?tab=pricing");expect(page.locator(".admin-rows")).to_contain_text("₮45,500")
+    # The ЭЕШ pass to the summer 2027 exam is a price row of its own after ЭЕШ's one and three months; only ЭЕШ has one.
+    expect(page.locator(".admin-rows .admin-cell-title").nth(2)).to_have_text("ЭЕШ · 2027 оны ЭЕШ дуустал")
+    expect(page.locator(".admin-rows .admin-row").nth(2)).to_contain_text("₮89,000")
+    assert admin.request.post(BASE+"/api/admin",headers=ORIGIN,data={"action":"set-price","target":"topik_basic:season","amount":50000,"reason":"No such pass"}).status==400
     page.locator(".admin-rows .admin-row").filter(has=page.locator(".admin-cell-title",has_text=re.compile(r"^IELTS Pro$"))).get_by_role("button",name="Засах").click()
     expect(page.locator(".admin-row-form input[name=amount]")).to_have_value("45500")
     page.goto(BASE+"/admin?tab=pricing&kind=history");expect(page.locator(".admin-table-wrap tbody tr").first).to_contain_text("₮45,500")
@@ -214,8 +218,10 @@ with sync_playwright() as p:
     page.screenshot(path=str(ART/"plans-sale.png"),full_page=True)
     # A sale is per length: the three-month price stays regular.
     page.goto(BASE+"/workspace/plans?exam=ielts&term=3");expect(page.locator('.pricing-card[data-program="ielts_pro"] .pricing-price s')).to_have_count(0)
-    page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]")).to_have_count(1)
-    expect(page.locator(".admin-sale[data-live]")).to_contain_text("Хямдарсан ₮39,900")
+    page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]").filter(has=page.locator(".admin-cell-title",has_text="IELTS Pro"))).to_have_count(1)
+    # The ЭЕШ launch sale written by the 15 December migration: both lengths, ₮19,900 and ₮49,900.
+    expect(page.locator(".admin-sale[data-live]").filter(has=page.locator(".admin-cell-title",has_text=re.compile(r"^ЭЕШ")))).to_have_text([re.compile(r"Хямдарсан ₮19,900"),re.compile(r"Хямдарсан ₮49,900")])
+    expect(page.locator(".admin-sale[data-live]").filter(has=page.locator(".admin-cell-title",has_text="IELTS Pro"))).to_contain_text("Хямдарсан ₮39,900")
     # A new order is charged the sale price; once the sale is cancelled that order no longer matches and is refused.
     sale_order=student.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_pro"})
     assert sale_order.ok and sale_order.json()["amountMnt"]==39900,sale_order.text()
@@ -227,7 +233,7 @@ with sync_playwright() as p:
     fresh_order=student.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_pro"}).json()
     assert fresh_order["amountMnt"]==59900 and fresh_order["id"]==sale_order.json()["id"],fresh_order
     student.request.post(BASE+"/api/subscriptions/orders/"+fresh_order["id"]+"/confirm",headers=ORIGIN,data={"decision":"decline"})
-    page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]")).to_have_count(0)
+    page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]").filter(has=page.locator(".admin-cell-title",has_text="IELTS Pro"))).to_have_count(0)
     expect(page.locator("main")).to_contain_text("Хямдралын түүх")
     # A three-month sale shows on the three-month view only, and is cancelled again.
     assert sale(129900,"Local three-month sale verification",target="ielts_pro:3m").ok
@@ -238,7 +244,7 @@ with sync_playwright() as p:
     assert sale(None,"Local three-month sale cancelled",target="ielts_pro:3m").ok
     # A regular price at or below the sale clears the sale with it.
     assert sale(39900,"Local sale for the price change check").ok
-    price(35000,"Local price below the sale");page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]")).to_have_count(0)
+    price(35000,"Local price below the sale");page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]").filter(has=page.locator(".admin-cell-title",has_text="IELTS Pro"))).to_have_count(0)
     price(59900,"Local price restored after the sale check")
     # Credit packs: the whole list is validated and saved at once, shown on the plans page, and reset to the defaults.
     def packs(value,reason="Local credit pack list verification",target="packs"):

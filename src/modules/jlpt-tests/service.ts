@@ -2,7 +2,6 @@ import "server-only";
 import { getDb } from "@/lib/db";
 import { ApiError } from "@/lib/api";
 import type { Prisma } from "@/generated/prisma/client";
-import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import { hasLanguageStudy, languageStudyPlans } from "@/modules/language-decks/service";
 import {
   applyTestRequest, cardState, clipFile, findJlptTest, jlptTests, readTestRequest, readTestState, recordingsOpen, reviewOf, testMinutes, testQuestionCount, testSlug, testsOf,
@@ -45,8 +44,6 @@ async function requireTest(userId: string, id: string) {
   const test = findJlptTest(id);
   if (!test) throw new ApiError(404, "Энэ тест олдсонгүй.");
   if (!await hasLanguageStudy(userId, "jlpt")) throw new ApiError(403, `Энэ тест ${languageStudyPlans("jlpt").join(", ")} багцад багтана.`);
-  // 403, not 409: the page reads a 409 as "changed in another tab".
-  if (await activeTimedSitting(userId)) throw new ApiError(403, "Цагтай шалгалт явагдаж байхад Workshop-ын тест нээгдэхгүй.");
   return test;
 }
 

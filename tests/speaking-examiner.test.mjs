@@ -223,7 +223,7 @@ test("practice mode runs the same script per Speaking section, behind practice m
 
   const practice = text("src/modules/exam-practice/speaking.ts");
   assert.match(practice, /speakingLabEnabled\(\)/);
-  assert.match(practice, /await requirePractice\(userId, slug\)/);
+  assert.match(practice, /await requirePracticeAi\(userId, slug\)/);
   assert.match(practice, /definition\.program !== "ielts"/);
   assert.match(practice, /item\.id === body\.stageId && item\.kind === "speaking"/);
   assert.match(practice, /examinerSpeech\(stage, body\.say, voice\)/);
@@ -231,8 +231,8 @@ test("practice mode runs the same script per Speaking section, behind practice m
   assert.match(practice, /mockSpeakingTurns\(definition\.stages, await practiceResponses\(userId, slug\)\)/);
   assert.match(practice, /recheck: async \(\) => \{ await practiceSpeaking\(userId, slug\); \}/);
   assert.doesNotMatch(practice, /deepseek|fetch\(/i);
-  // requirePractice is the entitlement and open-sitting check used by every other practice request.
-  assert.match(text("src/modules/exam-practice/service.ts"), /export async function requirePractice[\s\S]{0,700}activeTimedSitting\(userId\)/);
+  // requirePracticeAi is the entitlement check plus "no open timed sitting on any exam", as for every AI help in practice.
+  assert.match(text("src/modules/exam-practice/service.ts"), /export async function requirePracticeAi[\s\S]{0,200}await requireNoSittingForAi\(userId\)/);
   for (const route of ["voice", "transcribe", "report"]) {
     assert.match(text(`src/app/api/exam-practice/[slug]/speaking/${route}/route.ts`), /checkOrigin\(request\);const user=await apiUser\(request\)/, route);
   }

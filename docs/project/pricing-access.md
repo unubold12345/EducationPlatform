@@ -9,28 +9,34 @@ JLPT, HSK, TOPIK — each sold for one or three billing months. Only SAT, IELTS 
 the exam (owner request 2026-12-15, "apply these prices and perks to the code", after an estimate of AI cost per plan; they replace the
 29,900 / 49,900 placeholders): three months cost about 17% less than three single months (was about 11%). Worst-case AI cost is ₮3.6 a
 credit and about ₮530 an expert review, so every plan keeps 72% or more of its price. The Англи хэл and Ази хэл family plans of 2026-11-19 are retired.
+The same day the owner approved two changes ("yes, apply the two price changes"): ЭЕШ lists at 29,900 / 74,900 and is charged 19,900 / 49,900
+through a stored sale, and TOPIK moves to 29,900 / 74,900 with 1,200 credits; and asked for an ЭЕШ plan "to 2027 summer" (the season pass below).
 
 | Item | Price (1 month / 3 months) | Access rule |
 | --- | --- | --- |
 | Free account | 0 | The ten free half-length mocks, Workspace tools with 100 AI credits a month, a 100-word vocabulary bank and 5 saved file exams; full mocks by per-exam purchase |
-| ЭЕШ (`entrance`) | 19,900 / 49,900 MNT | All 194 ЭЕШ papers, sittings and practice, no limit; 800 AI credits a month, a 500-word bank, 5 saved file exams |
+| ЭЕШ (`entrance`) | 29,900 / 74,900 MNT, on sale at 19,900 / 49,900; pass until the 2027 exam 89,000 | All 194 ЭЕШ papers, sittings and practice, no limit; 800 AI credits a month, a 500-word bank, 5 saved file exams |
 | SAT Basic (`sat_basic`) | 29,900 / 74,900 MNT | Every SAT mock, sittings and practice, no limit; the SAT Workshop tab (R&W and Math labs, grammar, transitions and Desmos lessons, pacing trainer; [sat-workshop](./sat-workshop.md)); 1,200 AI credits a month, a 1,500-word bank, 5 saved file exams |
 | SAT Pro (`sat_pro`) | 49,900 / 124,900 MNT | SAT Basic plus SAT coaching (forecast and monthly report with the unofficial 200–800 estimate, weak-spot plan, SAT skill drills); 3,000 AI credits, a 3,000-word bank, 15 saved file exams |
 | IELTS Basic (`ielts_basic`) | 39,900 / 99,900 MNT | Every IELTS mock and practice; the IELTS Workshop tab (labs, Writing & Speaking workshops; Listening Lab Tests 2–10 and Reading Lab samples 2–5, since 2026-11-23 the only free ones being the first of each); 3 Essay Studio expert reviews a plan month; 1,500 AI credits, otherwise Basic limits |
 | IELTS Pro (`ielts_pro`) | 59,900 / 149,900 MNT | IELTS Basic plus IELTS coaching; 6 expert reviews a plan month; Pro limits |
 | TOEFL Basic (`toefl_basic`) | 39,900 / 99,900 MNT | Every TOEFL mock and practice; the TOEFL Workshop tab (speaking studio and Build a Sentence, plan-only since 2026-11-23; the writing studio's Email and Discussion are open to every account with credits since 2026-12-04; the mocks' listening/reading labs); 3 expert reviews; 1,500 AI credits, otherwise Basic limits |
 | TOEFL Pro (`toefl_pro`) | 59,900 / 149,900 MNT | TOEFL Basic plus TOEFL coaching; 6 expert reviews; Pro limits |
-| JLPT (`jlpt_basic`), HSK (`hsk_basic`), TOPIK (`topik_basic`) | 19,900 / 49,900 MNT each | Every mock of that exam and practice; that exam's Workshop tab only (decks, kana / pinyin / hangul, reading and writing workshops); no expert reviews; 800 AI credits, otherwise Basic limits |
+| JLPT (`jlpt_basic`), HSK (`hsk_basic`) | 19,900 / 49,900 MNT each | Every mock of that exam and practice; that exam's Workshop tab only (decks, kana / pinyin, reading and writing workshops); no expert reviews; 800 AI credits, otherwise Basic limits |
+| TOPIK (`topik_basic`) | 29,900 / 74,900 MNT | The same for TOPIK (hangul, reading and writing workshops); 1,200 AI credits |
 | Full mock | 10,000 MNT per 7 days | One-time purchase of any paid mock: sittings (retakes too) and practice for 7 days from payment, then it is bought again; free mocks are never sold |
 | Yellow credit packs | 200 credits 3,000 MNT, 500 credits 6,000 MNT, 1,000 credits 12,000 MNT (owner rule 2026-11-20: 12 MNT a credit from 500 up, no discount for larger packs; was 5 MNT a credit, 200–5,000) | An admin-edited list of 1–12 packs; purchased ("yellow") credits never expire. A list an admin saved in the Prices tab overrides these defaults until it is reset there |
 | Vocabulary space | 200 yellow credits per 100 words | Permanent bank space, yellow credits only (owner rule 2026-11-13; code constant `VOCABULARY_SPACE`) |
 
 Plan prices (each length) and the credit packs above are the defaults; admins can change them in `/admin?tab=pricing`. Each plan also adds
-AI credits for every month of the plan (ЭЕШ, JLPT, HSK and TOPIK 800, SAT Basic 1,200, IELTS and TOEFL Basic 1,500, each Pro 3,000), kept until the plan ends, on top of 100 free credits a month;
+AI credits for every month of the plan (ЭЕШ, JLPT and HSK 800, SAT Basic and TOPIK 1,200, IELTS and TOEFL Basic 1,500, each Pro 3,000), kept until the plan ends, on top of 100 free credits a month;
 see [ai-credits](./ai-credits.md). A three-month plan adds them at the start of each of its three plan months, like three renewals. Migration
 `20261117100000_basic_plan_sales_and_pack_list` moves any admin-set ЭЕШ / Pro price or ЭЕШ credit row to the new figures (rows that do not exist
 follow the code defaults). Migration `20261215100000_plan_prices_by_exam` (data only) does the same for the 2026-12-15 figures: a stored
-price or credit row that still held the previous default moves to the new one; a row an admin set to anything else is kept.
+price or credit row that still held the previous default moves to the new one; a row an admin set to anything else is kept. Migration
+`20261215110000_eesh_season_pass` adds the nullable `SubscriptionOrder.until`, writes the ЭЕШ sale rows (list 29,900 / 74,900, sale 19,900 /
+49,900, no end day: an admin ends it in the Sales tab; a row with another price or its own sale is left alone) and moves TOPIK rows still at
+19,900 / 49,900 / 800 to 29,900 / 74,900 / 1,200.
 
 - **One plan per exam** (`subscriptions/plans.ts`): every plan on sale has one exam in `exams` and opens that exam's mocks and, with `workshops`,
   its Workshop tab only (`planWorkshopFor`, `hasExamWorkshop` in `mock-access.ts`); `tier` is `basic` or `pro`. `examPlans(exam)` lists an
@@ -42,6 +48,16 @@ price or credit row that still held the previous default moves to the new one; a
   `plan` for every covered mock and picking an open mock is a no-op. Limits take the largest active plan (plans never stack). A Basic is
   not sold while its exam's Pro, or a retired family Pro covering that exam (Англи хэл Pro, Гадаад хэл Pro), is active (`PRO_OF`, 409 in
   `createSubscriptionOrder`, for either length); other exams' plans still are.
+- **ЭЕШ season pass** (`SEASON_PASSES` in `plans.ts`, owner request 2026-12-15). A third length of the ЭЕШ plan: ₮89,000 from the day it is
+  paid until 31 July 2027, 23:59 Ulaanbaatar (after the summer exam, whose 2027 day is not announced; change `endsAt` when it is). Price key
+  `entrance:season` (admin Prices and Sales tabs, `priceTargets` / `findPriceTarget`), order body `{ program, months: "season" }`, open order
+  `userId:entrance:season`. The order stores the last day in `until` (its `months` stays 1 and is not used); the server sets it, prices the
+  order by the pass again when it is paid, and ends the subscription on that day: an active month is extended to it, later months are added
+  after it. A pass that would add nothing (the plan already runs to that day) is refused with 409 when ordered and when paid. It is sold only
+  while it costs less than the same time with the plan's current one- and three-month prices (`seasonOffer`: `monthsToReach`,
+  `cheapestCover`), so it leaves `/workspace/plans` (third choice of the length switch, `?term=season`), `/subscribe/entrance?term=season` and
+  the ЭЕШ programme page by itself: from 1 May 2027 at list prices, at once if priced too high. Credits are added each plan month as usual
+  (800 × about 8 months at most ₮23,000 of AI cost). Next year's pass is a new entry in `SEASON_PASSES`.
 - **Plan lengths** (`PLAN_TERMS = [1, 3]`). `POST /api/subscriptions/orders` takes `{ program }` or `{ program, months: 1 | 3 }` (anything else
   400); the server prices the length. Each length has its own `PlanPrice` row and sale: the plan's own key for a month (the rows admins had
   already saved) and `<program>:3m` for three months (`priceKey` / `parsePriceKey`; admin `set-price` / `set-sale` take either key, audited

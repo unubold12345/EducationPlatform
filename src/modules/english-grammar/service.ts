@@ -4,7 +4,7 @@ import { getDb } from "@/lib/db";
 import { practiceDuringMockAllowed } from "@/lib/local-pilot";
 import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import { isFreeMock } from "@/modules/exams/free/catalog";
-import { requirePractice, TimedSittingOpen } from "@/modules/exam-practice/service";
+import { requirePractice } from "@/modules/exam-practice/service";
 import type { PracticeQuestion, PracticeReveal } from "@/modules/exam-practice/types";
 import { checkItem } from "@/modules/sat-workshop/lessons";
 import { hubAccess } from "@/modules/subscriptions/mock-access";
@@ -41,20 +41,21 @@ export function handbookPlans(topic: string, page: string | null) {
   return [...WORKSHOP_EXAMS.map(exam => cheapest(workshopPlansFor(exam))), ...(page === "eesh" && mockCounts(topic).eesh > 0 ? [cheapest(examPlans("entrance"))] : [])].filter(Boolean).map(plan => plan.title);
 }
 
-/** A timed sitting closes the rule sheets, like the SAT lessons and the word decks. Null when nothing blocks. */
+/** The student's open timed sitting, if any. The handbook's own page and check no longer ask; other callers still do. */
 export async function grammarSitting(userId: string) {
   return practiceDuringMockAllowed() ? null : await activeTimedSitting(userId);
 }
 
-/** Grades one handbook item ({ book: "grammar", topic, item, response }). The first topic of each group is open to everyone signed in. */
+/**
+ * Grades one handbook item ({ book: "grammar", topic, item, response }). The first topic of each group is open to everyone
+ * signed in. The handbook stays open during a timed sitting (owner 2026-12-15); its own exercises are not a mock's questions.
+ */
 export async function checkHandbookItem(userId: string, body: unknown) {
   const input = body && typeof body === "object" ? body as Record<string, unknown> : {};
   const found = input.book === HANDBOOK_BOOK ? findHandbookTopic(input.topic) : undefined;
   if (!found) throw new ApiError(400, "Сэдэв олдсонгүй.");
   // The check route does not know the page: an ЭЕШ plan may check the topics its own page opens.
   if (!topicOpen(await handbookScope(userId), found.topic.id, "eesh")) throw new ApiError(403, `Энэ сэдэв англи хэлний багцад багтана: ${handbookPlans(found.topic.id, "eesh").join(", ")}.`);
-  const sitting = await grammarSitting(userId);
-  if (sitting) throw new TimedSittingOpen(sitting.href);
   const result = checkItem(found.topic, input.item, input.response);
   if (!result) throw new ApiError(400, "Хариултын бүтэц буруу байна.");
   return result;
@@ -89,7 +90,7 @@ export async function topicMocks(userId: string | undefined, topic: string): Pro
 }
 
 export type MockQuestionView = { slug: string; title: string; question: PracticeQuestion; response: string; reveal: PracticeReveal | null };
-/** One of the topic's mock questions, key-free until checked; the mock's own access and the open-sitting block apply. */
+/** One of the topic's mock questions, key-free until checked; the mock's own access applies, and a mock being sat is refused. */
 export async function topicMockQuestion(userId: string, topic: unknown, slug: unknown, id: unknown): Promise<MockQuestionView> {
   if (typeof topic !== "string" || typeof slug !== "string" || typeof id !== "string" || !topicHasRef(topic, slug, id)) throw new ApiError(404, "Асуулт олдсонгүй.");
   const source = await requirePractice(userId, slug);

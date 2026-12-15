@@ -1,13 +1,11 @@
 import "server-only";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { practiceDuringMockAllowed } from "@/lib/local-pilot";
 import { getSession } from "@/lib/session";
-import { BookHero, BookPage, bookButton, SittingNotice } from "@/components/book-page";
+import { BookHero, BookPage, bookButton } from "@/components/book-page";
 import { BookDone, BookRing } from "@/components/book-client";
 import { LessonRunner } from "@/components/lesson-runner";
 import styles from "@/components/book-page.module.css";
-import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import type { LabMock } from "@/modules/exam-practice/lab-mocks";
 import { LabMockPage } from "@/modules/exam-practice/lab-mock-page";
 import { SAT_LESSON_STORE } from "./lesson-page";
@@ -27,23 +25,18 @@ const TYPES = {
  * practice tests as cards (one a module: Module 1 and both Module 2 routes), then the mocks' modules. `?topic=` opens one
  * module full width, its questions at once, no rules tab and no topic path; Math has the Desmos button (`tool`, closed at
  * first when `toolOpen` is false). Every signed-in student gets the first module; the SAT plan opens the rest. Only an open
- * module's questions reach the browser, never an answer. A timed sitting closes the page.
+ * module's questions reach the browser, never an answer.
  */
 export async function SatTestsPage({ book: bookId, path, topic: asked, tool, toolOpen, mocksTitle, mocks }: {
   book: "rw" | "math"; path: string; topic: unknown; tool?: ReactNode; toolOpen?: boolean; mocksTitle: string; mocks: LabMock[];
 }) {
   const book = lessonBook(bookId), session = await getSession();
-  const sitting = session && !practiceDuringMockAllowed() ? await activeTimedSitting(session.user.id) : null;
   const plan = session ? await hasSatWorkshop(session.user.id) : false;
   const unit = bookId === "math" ? "бодлого" : "асуулт", Unit = bookId === "math" ? "Бодлого" : "Асуулт";
   const index = book.topics.findIndex(topic => topic.id === asked);
   const plans = satWorkshopPlans().join(", ");
 
-  if (sitting || index < 0) {
-    const total = book.topics.reduce((sum, topic) => sum + topic.items.length, 0);
-    if (sitting) return <BookPage back={{ href: "/workspace/workshop?exam=sat", label: "Workshop" }}
-      hero={<BookHero eyebrow={`SAT · ${book.eyebrow}`} title={book.title} stats={[{ label: "Тест", value: 3 }, { label: Unit, value: total }]} />}>
-      <SittingNotice href={sitting.href} what="SAT workshop" /></BookPage>;
+  if (index < 0) {
     const cards = book.topics.map((topic, at) => ({ id: topic.id, test: Number(topic.id.slice(1, topic.id.indexOf("-"))), tag: topic.tag,
       route: ROUTE[topic.id.slice(topic.id.indexOf("-") + 1)] ?? "", count: topic.items.length, open: freeTopic(at) || plan }));
     return <LabMockPage exam="sat" eyebrow={`SAT · ${book.eyebrow}`} title={book.title} lead={book.lead} mocksTitle={mocksTitle} mocks={mocks}

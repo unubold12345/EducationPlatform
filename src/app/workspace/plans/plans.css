@@ -164,6 +164,7 @@
   .pricing-exam-symbol { min-width: 0; width: 28px; height: 22px; padding: 0; border-radius: 8px; font-size: 12px; }
   .pricing-exams a[data-owned]::after { top: 3px; right: 5px; width: 6px; height: 6px; }
   .pricing-length { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 3px; border-radius: 14px; }
+  .pricing-length[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .pricing-length a { justify-content: center; padding: 6px 0; border-radius: 11px; font-size: 13px; }
   .pricing-card[data-program="free"] { order: 1; }
   /* The credit box: the three packs side by side as equal cards (the amount, «кредит», the price) and the buy button the

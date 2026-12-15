@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getSession } from "@/lib/session";
 import { getDb } from "@/lib/db";
 import { pricedPlans, type PricedPlan } from "@/modules/subscriptions/prices";
-import { findAnyPlan, planCovers, termLabel, type ExamKey, type PlanTerm } from "@/modules/subscriptions/plans";
+import { findAnyPlan, planCovers, SEASON_TERM, termLabel, type ExamKey, type OrderLength } from "@/modules/subscriptions/plans";
 import { examDefinitions } from "@/modules/exams/definitions";
 import { entranceTotal } from "@/modules/exams/entrance/catalog";
 import { jlptMocks } from "@/modules/exams/jlpt/catalog";
@@ -42,7 +42,8 @@ const findTab = (value: unknown) => EXAMS.find(exam => exam.key === value);
 const money = (value: number) => "₮" + value.toLocaleString("en-US");
 const words = (value: number) => value.toLocaleString("en-US");
 
-// /workspace/plans?exam=<exam>&term=3 (owner pick 2026-11-20, "pick exam, then tier"): exam tabs, a 1 / 3 month switch, then
+// /workspace/plans?exam=<exam>&term=3 (owner pick 2026-11-20, "pick exam, then tier"): exam tabs, a 1 / 3 month switch (with
+// a third choice, ?term=season, on an exam whose plan sells a season pass now: ЭЕШ until the summer 2027 exam), then
 // the free account beside that exam's Basic and Pro, and that exam's comparison. Guests can compare plans too; every price,
 // order and access decision is made again on the server.
 export default async function PlansPage({ searchParams }: { searchParams: Promise<{ exam?: string; term?: string }> }) {
@@ -55,13 +56,19 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
   const credits = session ? await creditSummary(session.user.id, now).catch(() => null) : null;
   const date = new Intl.DateTimeFormat("mn-MN", { timeZone: "Asia/Ulaanbaatar", dateStyle: "medium" });
 
-  const months: PlanTerm = query.term === "3" ? 3 : 1;
   // The asked exam, else the exam of the student's first active plan, else ЭЕШ.
   const ownedExam = active.map(row => findAnyPlan(row.program)?.exams).find(exams => exams?.length === 1)?.[0];
   const exam = findTab(query.exam) ?? findTab(ownedExam) ?? EXAMS[0];
-  const href = (key: string, length: PlanTerm) => `/workspace/plans?exam=${key}${length === 1 ? "" : "&term=" + length}`;
+  const href = (key: string, length: OrderLength) => `/workspace/plans?exam=${key}${length === 1 ? "" : "&term=" + length}`;
   const opens = (key: ExamKey) => active.some(row => { const plan = findAnyPlan(row.program); return plan ? planCovers(plan, key) : false; });
   const tiers = plans.filter(plan => plan.exams.length === 1 && plan.exams[0] === exam.key).sort((a, b) => a.amountMnt - b.amountMnt);
+  // The season pass of this exam's plans, when one is sold now and adds time (not to a plan that already runs to its last
+  // day: the server refuses that order); on another exam ?term=season shows one month.
+  const passOf = (plan: PricedPlan) => plan.season && !((owned.get(plan.program)?.endsAt.getTime() ?? 0) >= plan.season.endsAt.getTime()) ? plan.season : null;
+  const pass = tiers.map(passOf).find(Boolean) ?? null;
+  const months: OrderLength = query.term === "3" ? 3 : query.term === SEASON_TERM && pass ? SEASON_TERM : 1;
+  const lengths: OrderLength[] = pass ? [1, 3, SEASON_TERM] : [1, 3];
+  const lengthName = (length: OrderLength, short = false) => length === SEASON_TERM ? (short ? pass!.short : pass!.label) : termLabel(length);
   // The three-month saving shown on the switch: the largest among this exam's plans.
   const saving = Math.max(0, ...tiers.map(plan => { const [month, quarter] = plan.terms; return Math.round((1 - quarter.amountMnt / (month.amountMnt * 3)) * 100); }));
 
@@ -72,7 +79,8 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
     `Үгсийн санд ${words(VOCABULARY_LIMITS.freeWords)} үг, файлаас ${MY_EXAM_LIMITS.freeExams} шалгалт`,
     `Бүтэн mock-ийг нэг бүрчлэн ${MOCK_PRICE_LABEL}-өөр ${MOCK_PURCHASE_DAYS} хоногоор авна`,
   ];
-  const termOf = (plan: PricedPlan) => plan.terms.find(item => item.months === months) ?? plan.terms[0];
+  // What a card shows for the chosen length: a plan length, or the plan's season pass (one month where it has none).
+  const termOf = (plan: PricedPlan) => { const season = months === SEASON_TERM ? passOf(plan) : null; return season ? { ...season, months: SEASON_TERM as OrderLength } : plan.terms.find(item => item.months === months) ?? plan.terms[0]; };
   const freeExpert = EXPERT_LIMITS.freeReviews ? `${EXPERT_LIMITS.freeReviews} удаа` : "—";
   const hasPro = tiers.some(plan => plan.coaching?.length);
   const comparison: { label: string; values: string[] }[] = [
@@ -100,9 +108,9 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
           {opens(item.key) ? <span className="sr-only"> (идэвхтэй)</span> : null}
         </Link>)}
       </nav>
-      <nav className="pricing-length" aria-label="Хугацаа">
-        {([1, 3] as const).map(length => <Link key={length} href={href(exam.key, length)} scroll={false} aria-current={length === months ? "page" : undefined} data-term={length}>
-          {termLabel(length)}{length === 3 && saving > 0 ? <small>−{saving}%</small> : null}
+      <nav className="pricing-length" aria-label="Хугацаа" data-count={lengths.length}>
+        {lengths.map(length => <Link key={length} href={href(exam.key, length)} scroll={false} aria-current={length === months ? "page" : undefined} data-term={length}>
+          {lengthName(length, true)}{length === 3 && saving > 0 ? <small>−{saving}%</small> : null}
         </Link>)}
       </nav>
     </div>
@@ -126,7 +134,8 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
         </article>
         {tiers.map(plan => {
           const current = owned.get(plan.program), term = termOf(plan);
-          const perMonth = Math.round(term.amountMnt / term.months / 100) * 100;
+          const season = term.months === SEASON_TERM ? passOf(plan) : null;
+          const perMonth = Math.round(term.amountMnt / (season ? season.monthsLeft : Number(term.months)) / 100) * 100;
           return <article key={plan.program} className="pricing-card" data-program={plan.program} data-tier={plan.tier} data-featured={plan.tier === "pro" ? "" : undefined} data-active={current ? "" : undefined}>
             <header className="pricing-card-top">
               <span className="pricing-symbol" aria-hidden="true">{plan.symbol}</span>
@@ -135,8 +144,8 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
             <h3>{plan.title}</h3>
             <div className="pricing-price" data-sale={term.onSale ? "" : undefined}>
               {term.onSale ? <s aria-label="Энгийн үнэ">{money(term.regularMnt)}</s> : null}
-              <strong>{money(term.amountMnt)}</strong><span>/ {term.months === 1 ? "сар" : termLabel(term.months)}</span>
-              {term.months > 1 ? <p className="pricing-term-note">Сард {money(perMonth)}</p> : null}
+              <strong>{money(term.amountMnt)}</strong><span>/ {term.months === 1 ? "сар" : lengthName(term.months)}</span>
+              {season ? <p className="pricing-term-note">{date.format(season.endsAt)} хүртэл · сард ойролцоогоор {money(perMonth)}</p> : term.months !== 1 ? <p className="pricing-term-note">Сард {money(perMonth)}</p> : null}
               {term.onSale ? <p className="pricing-sale-note">Хямдарсан үнэ{term.saleEndsAt ? ` · ${date.format(term.saleEndsAt)} хүртэл` : ""}</p> : null}
             </div>
             <p className="pricing-credits"><Bolt /><strong>{formatCredits(allowances[plan.program])}</strong> AI кредит / сар</p>
@@ -147,7 +156,7 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
             </ul>
             <div className="pricing-card-foot">
               {current ? <p className="pricing-expiry">{date.format(current.endsAt)} хүртэл</p> : null}
-              <Link className="button" href={"/subscribe/" + plan.program + (term.months === 1 ? "" : "?term=" + term.months)}>{current ? `${termLabel(term.months)} сунгах` : "Багц сонгох"} <span aria-hidden="true">→</span></Link>
+              <Link className="button" href={"/subscribe/" + plan.program + (term.months === 1 ? "" : "?term=" + term.months)}>{current ? (season ? `${date.format(season.endsAt)} хүртэл сунгах` : `${lengthName(term.months)} сунгах`) : "Багц сонгох"} <span aria-hidden="true">→</span></Link>
             </div>
           </article>;
         })}
@@ -161,7 +170,7 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
           <caption className="sr-only">Үнэгүй бүртгэл болон {exam.name}-ийн багцуудын харьцуулалт</caption>
           <thead><tr><th scope="col">Багц</th><th scope="col">Үнэгүй</th>{tiers.map(plan => <th scope="col" key={plan.program}>{plan.shortTitle}</th>)}</tr></thead>
           <tbody>{comparison.map(row => <tr key={row.label}><th scope="row">{row.label}</th>{row.values.map((value, index) => <td key={index} data-out={value === "—" ? "" : undefined}>{value === "✓" ? <span className="pricing-check" aria-label="Багтсан">✓</span> : value}</td>)}</tr>)}</tbody>
-          <tfoot><tr><th scope="row">Үнэ / {months === 1 ? "сар" : termLabel(months)}</th><td><strong>₮0</strong></td>{tiers.map(plan => { const term = termOf(plan); return <td key={plan.program}>{term.onSale ? <s className="plan-was">{money(term.regularMnt)}</s> : null} <strong>{money(term.amountMnt)}</strong></td>; })}</tr></tfoot>
+          <tfoot><tr><th scope="row">Үнэ / {months === 1 ? "сар" : lengthName(months)}</th><td><strong>₮0</strong></td>{tiers.map(plan => { const term = termOf(plan); return <td key={plan.program}>{term.onSale ? <s className="plan-was">{money(term.regularMnt)}</s> : null} <strong>{money(term.amountMnt)}</strong></td>; })}</tr></tfoot>
         </table>
       </div>
     </section>

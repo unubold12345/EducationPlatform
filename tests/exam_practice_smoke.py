@@ -148,18 +148,28 @@ with sync_playwright() as p:
     page.get_by_role("button",name="Тооны машин / томьёо",exact=True).click()
     fits(page,"sat-math")
 
-    # An open timed sitting closes practice, answers and AI everywhere, on any exam.
+    # An open timed sitting closes the practice of the mock being sat (its answers and key) and AI help on every exam.
+    # Practice on any other mock stays open (owner 2026-12-15).
     attempt=context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":SAT}).json()["id"]
     endpoint=BASE+"/api/mock-attempts/"+attempt
-    page.goto(BASE+"/exams/ielts-academic-02/practice")
+    page.goto(BASE+"/exams/"+SAT+"/practice")
     expect(page.get_by_role("heading",name="Эхлээд шалгалтаа дуусгана уу",exact=True)).to_be_visible()
     expect(page.locator(".practice-session")).to_have_count(0)
+    page.goto(BASE+"/exams/ielts-academic-02/practice")
+    expect(page.get_by_role("heading",name="Эхлээд шалгалтаа дуусгана уу",exact=True)).to_have_count(0)
+    expect(page.locator(".practice-session")).to_be_visible()
+    closed=context.request.get(api(SAT))
+    assert closed.status==403 and "хугацаатай өгч байна" in closed.json()["error"],closed.text()
+    assert context.request.post(api(SAT,"/check"),headers=ORIGIN,data={"questionId":question_id,"response":""}).status==403
+    assert context.request.patch(api(SAT),headers=ORIGIN,data={"responses":{}}).status==403
+    assert context.request.delete(api(SAT),headers=ORIGIN).status==403
     for slug,question in [(SAT,question_id),("eesh-math-2024-m1","eesh-math-2024-m1-q1")]:
-        assert context.request.post(api(slug,"/check"),headers=ORIGIN,data={"questionId":question,"response":""}).status==403
-        assert context.request.post(api(slug,"/assistant"),headers=ORIGIN,data={**good,"questionId":question}).status==403
-        assert context.request.patch(api(slug),headers=ORIGIN,data={"responses":{}}).status==403
-        assert context.request.delete(api(slug),headers=ORIGIN).status==403
-    assert context.request.get(api("ielts-academic-02","/audio/real?part=1")).status==403
+        refused=context.request.post(api(slug,"/assistant"),headers=ORIGIN,data={**good,"questionId":question})
+        assert refused.status==403,(slug,refused.status)
+    assert "AI туслахыг" in refused.json()["error"],refused.text()
+    assert context.request.get(api("eesh-math-2024-m1")).status==200
+    assert context.request.patch(api("eesh-math-2024-m1"),headers=ORIGIN,data={"responses":{}}).status!=403
+    assert context.request.get(api("ielts-academic-02","/audio/real?part=1"),headers={"Range":"bytes=0-99"}).status==206
     # The Workspace AI chat is closed too, before any provider call.
     assert context.request.post(BASE+"/api/workspace/chat",headers=ORIGIN,data={"mode":"ask","subject":"general","language":"mn","message":"Тусална уу","threadId":None,"after":0}).status==403
 

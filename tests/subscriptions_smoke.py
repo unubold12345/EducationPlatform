@@ -1,4 +1,5 @@
 import os
+import re
 import subprocess
 from datetime import datetime
 from pathlib import Path
@@ -48,6 +49,28 @@ with sync_playwright() as p:
     expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮19,900"])
     expect(page.locator('.pricing-card[data-program="entrance"]')).to_contain_text("Үгсийн санд 500 үг, файлаас 5 шалгалт")
     expect(page.locator('.pricing-card[data-program="entrance"]')).to_contain_text("800")
+    # ЭЕШ list price ₮29,900 with the ₮19,900 launch sale (owner 2026-12-15), and a third length: the pass until the summer
+    # 2027 exam, one price whatever day it is bought.
+    expect(page.locator('.pricing-card[data-program="entrance"] .pricing-price s')).to_have_text("₮29,900")
+    expect(page.locator(".pricing-length a")).to_have_text(["1 сар",re.compile(r"^3 сар"),"2027 ЭЕШ"])
+    page.locator('.pricing-length a[data-term="season"]').click()
+    expect(page).to_have_url(BASE+"/workspace/plans?exam=entrance&term=season")
+    expect(page.locator('.pricing-length a[data-term="season"]')).to_have_attribute("aria-current","page")
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮89,000"])
+    season_card=page.locator('.pricing-card[data-program="entrance"]')
+    expect(season_card.locator(".pricing-price")).to_contain_text("/ 2027 оны ЭЕШ дуустал")
+    expect(season_card.locator(".pricing-term-note")).to_have_text(re.compile(r"^2027.*хүртэл · сард ойролцоогоор ₮\d{1,2},\d00$"))
+    expect(season_card.locator(".pricing-price s")).to_have_count(0)
+    expect(season_card.get_by_role("link",name="Багц сонгох",exact=False)).to_have_attribute("href","/subscribe/entrance?term=season")
+    expect(page.locator(".pricing-table tfoot")).to_contain_text("Үнэ / 2027 оны ЭЕШ дуустал")
+    page.screenshot(path=str(ART/"plans-desktop-dark-season.png"),full_page=True)
+    # Only ЭЕШ has a pass: on another exam the address falls back to one month and the switch has two lengths.
+    page.goto(BASE+"/workspace/plans?exam=topik&term=season")
+    expect(page.locator(".pricing-length a")).to_have_count(2)
+    expect(page.locator('.pricing-length a[data-term="1"]')).to_have_attribute("aria-current","page")
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮29,900"])
+    expect(page.locator('.pricing-card[data-program="topik_basic"]')).to_contain_text("1,200")
+    page.goto(BASE+"/workspace/plans")
     free=page.locator('.pricing-card[data-program="free"]')
     expect(free.get_by_role("heading",name="Үнэгүй",exact=True)).to_be_visible()
     expect(free).to_contain_text("AI кредит / сар")
@@ -255,9 +278,59 @@ with sync_playwright() as p:
     paid=context.request.post(BASE+"/api/subscriptions/orders/"+order["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"})
     assert paid.status==200 and paid.json()["status"]=="PAID"
     assert opens("eesh-math-2024-m1")
-    # Practice access passes (no 402); only the open timed sitting keeps practice closed for now (403).
-    open_sitting=context.request.get(BASE+"/api/exam-practice/eesh-physics-2024-p1")
-    assert open_sitting.status==403 and "Хугацаатай шалгалт нээлттэй" in open_sitting.json()["error"],open_sitting.text()
+    # The ЭЕШ pass: the server prices it and sets its last day (31 July 2027, Ulaanbaatar); an active month is extended to
+    # that day, and a second pass, which would add nothing, is refused. No other plan has one; the page sends no date.
+    for bad in [{"program":"entrance","months":"season","until":"2030-01-01T00:00:00.000Z"},{"program":"entrance","months":"season","amountMnt":100},{"program":"entrance","months":"year"}]:
+        assert context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data=bad).status==400,bad
+    for none in ["topik_basic","ielts_pro","language"]:
+        assert context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":none,"months":"season"}).status==404,none
+    page.goto(BASE+"/subscribe/entrance?term=season")
+    expect(page.locator('.subscribe-terms a')).to_have_count(3)
+    expect(page.locator('.subscribe-terms a[data-term="season"]')).to_have_attribute("aria-current","page")
+    expect(page.locator('.subscribe-terms a[data-term="season"]')).to_contain_text("₮89,000")
+    expect(page.locator('.subscribe-terms a[data-term="season"]')).to_contain_text(re.compile(r"сараар авахаас ₮\d{2,3},\d00 хямд"))
+    expect(page.locator(".subscribe-terms a").first).to_contain_text("₮29,900")
+    expect(page.locator(".subscribe-terms a").first).to_contain_text("₮19,900")
+    expect(page.locator(".checkout-total")).to_contain_text("2027 оны ЭЕШ дуустал")
+    expect(page.locator(".checkout-total strong")).to_contain_text("₮89,000")
+    expect(page.locator(".checkout-pay")).to_have_text(re.compile(r"^2027.* хүртэл сунгах · ₮89,000$"))
+    page.screenshot(path=str(ART/"subscribe-season.png"),full_page=True)
+    # Phones: the pass fits the checkout and the plans page, where it is the third choice of the length switch.
+    desktop=page.viewport_size
+    for width in [390,320]:
+        for route in ["/subscribe/entrance?term=season","/workspace/plans?exam=entrance&term=season"]:
+            page.set_viewport_size({"width":width,"height":844});page.goto(BASE+route);page.wait_for_load_state("networkidle")
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(route,width)
+            if route.startswith("/workspace"):
+                expect(page.locator('.pricing-length a[data-term="season"]')).to_have_attribute("aria-current","page")
+                assert page.evaluate("(()=>{const r=[...document.querySelectorAll('.pricing-length a')].map(a=>a.getBoundingClientRect());return r.length===3&&r.every(b=>Math.abs(b.top-r[0].top)<1&&b.height<40)})()"),(route,width)
+                expect(page.get_by_role("link",name=re.compile(r"^2027.* хүртэл сунгах"))).to_have_attribute("href","/subscribe/entrance?term=season")
+            if width==390:page.screenshot(path=str(ART/("subscribe-season-mobile.png" if route.startswith("/subscribe") else "plans-mobile-dark-season.png")),full_page=True)
+    page.set_viewport_size(desktop);page.goto(BASE+"/subscribe/entrance?term=season")
+    page.locator(".checkout-pay").click()
+    expect(page.locator(".subscription-receipt h2")).to_have_text(re.compile(r"^2027.* хүртэлх эрх нээгдлээ\.$"))
+    expect(page.locator(".subscription-receipt")).to_contain_text("₮89,000")
+    expect(page.locator(".subscription-receipt")).to_contain_text("2027.07.31 · 23:59")
+    expect(page.locator(".subscription-receipt .renew-again")).to_have_count(0)
+    again=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"entrance","months":"season"})
+    assert again.status==409 and "шаардлагагүй" in again.json()["error"],again.text()
+    # So the pages stop offering it: the checkout and the plans page fall back to one month.
+    page.goto(BASE+"/subscribe/entrance?term=season")
+    expect(page.locator('.subscribe-terms a')).to_have_count(2)
+    expect(page.locator(".checkout-total strong")).to_contain_text("₮19,900")
+    page.goto(BASE+"/workspace/plans?exam=entrance&term=season")
+    expect(page.locator(".pricing-length a")).to_have_count(2)
+    expect(page.locator(".pricing-price strong")).to_have_text(["₮0","₮19,900"])
+    assert opens("eesh-math-2024-m1")
+    # A month bought after the pass is added after its last day, as for any renewal.
+    after=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"entrance"}).json()
+    assert after["amountMnt"]==19900 and after["until"] is None,after
+    after_paid=context.request.post(BASE+"/api/subscriptions/orders/"+after["id"]+"/confirm",headers=ORIGIN,data={"decision":"success"}).json()
+    assert after_paid["periodStart"]=="2027-07-31T15:59:59.999Z" and after_paid["periodEnd"].startswith("2027-08-31T15:59:59"),after_paid
+    # Practice access passes (no 402). The open IELTS sitting closes only that mock's own practice (403).
+    assert context.request.get(BASE+"/api/exam-practice/eesh-physics-2024-p1").status==200
+    open_sitting=context.request.get(BASE+"/api/exam-practice/ielts-academic-01")
+    assert open_sitting.status==403 and "хугацаатай өгч байна" in open_sitting.json()["error"],open_sitting.text()
     page.goto(BASE+"/workspace/profile")
     expect(page.locator(".subscription-row")).to_have_count(2)
     page.screenshot(path=str(ART/"profile-subscriptions.png"),full_page=True)
@@ -272,8 +345,7 @@ with sync_playwright() as p:
     # A plan of a retired kind bought before 2026-11-13 keeps its rules until it ends: every IELTS mock, the workshops, no picks.
     fixture("legacy",user_id,"ielts")
     assert opens("ielts-academic-05")
-    legacy_practice=context.request.get(BASE+"/api/exam-practice/ielts-academic-07")
-    assert legacy_practice.status==403 and "Хугацаатай шалгалт нээлттэй" in legacy_practice.json()["error"],legacy_practice.text()
+    assert context.request.get(BASE+"/api/exam-practice/ielts-academic-07").status==200
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-02"}).status==402
     page.goto(BASE+"/workshops/ielts-writing-data")
     expect(page.locator(".workshop-response")).to_be_visible()
@@ -286,8 +358,10 @@ with sync_playwright() as p:
     fixture("legacy",user_id,"language")
     assert opens("jlpt-n5-02"),"a retired Гадаад хэл plan still opens JLPT"
     page.goto(BASE+"/labs/reading/jlpt")
-    # The plan passes; only the open timed sittings keep the workshop closed now.
-    expect(page.get_by_text("Цагтай шалгалт явагдаж байхад",exact=False)).to_be_visible()
+    # The plan passes, and the open timed sitting does not close the workshop (owner 2026-12-15).
+    expect(page.get_by_role("heading",level=1)).to_be_visible()
+    expect(page.get_by_text("багцад багтана",exact=False)).to_have_count(0)
+    expect(page.get_by_text("Цагтай шалгалт явагдаж байхад",exact=False)).to_have_count(0)
     over_legacy=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic"})
     assert over_legacy.status==409 and "Гадаад хэл Pro" in over_legacy.json()["error"],over_legacy.text()
     page.goto(BASE+"/workspace/profile")
@@ -353,4 +427,4 @@ with sync_playwright() as p:
     page.screenshot(path=str(ART/"plans-mobile-light.png"),full_page=True)
     assert not errors,errors
     browser.close()
-print("PASS: plans per exam (free, ЭЕШ, SAT/IELTS/TOEFL Basic and Pro, JLPT, HSK, TOPIK) picked by exam tab then tier, 1 and 3 month prices, retired IELTS/SAT/Гадаад хэл/Англи хэл plans honoured until they end and never sold, IELTS Basic opening every IELTS mock, its practice and workshops with no picks while TOEFL, SAT, ЭЕШ, JLPT/HSK/TOPIK stay closed, Basic refused on top of its Pro for either length, decline, tamper/origin/owner/length checks, idempotent one- and three-month renewal, a three-month Pro bought on the page, expiry/restoration, saved-attempt continuation and mobile plans/profile")
+print("PASS: plans per exam (free, ЭЕШ, SAT/IELTS/TOEFL Basic and Pro, JLPT, HSK, TOPIK) picked by exam tab then tier, 1 and 3 month prices, the ЭЕШ pass to the summer 2027 exam, retired IELTS/SAT/Гадаад хэл/Англи хэл plans honoured until they end and never sold, IELTS Basic opening every IELTS mock, its practice and workshops with no picks while TOEFL, SAT, ЭЕШ, JLPT/HSK/TOPIK stay closed, Basic refused on top of its Pro for either length, decline, tamper/origin/owner/length checks, idempotent one- and three-month renewal, a three-month Pro bought on the page, expiry/restoration, saved-attempt continuation and mobile plans/profile")

@@ -1,14 +1,12 @@
 import "server-only";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { practiceDuringMockAllowed } from "@/lib/local-pilot";
 import { getSession } from "@/lib/session";
 import { Icon } from "@/modules/workspace/icons";
-import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards, SittingNotice } from "@/components/book-page";
+import { BookHero, BookPage, bookButton, LessonHead, LessonNav, RuleCards } from "@/components/book-page";
 import { BookDone, BookPath, BookRing, BookTabs, TabButton, type PathTopic } from "@/components/book-client";
 import { LessonRunner } from "@/components/lesson-runner";
 import styles from "@/components/book-page.module.css";
-import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import { freeTopic, lessonBook, publicTopic, type LessonBookId } from "./lessons";
 import { hasSatWorkshop, satWorkshopPlans } from "./service";
 
@@ -21,23 +19,21 @@ export const SAT_LESSON_STORE = "sat-lessons-v1";
  * question, open at first unless `toolOpen` is false (then only after its button is clicked). The R&W and Math labs left
  * this layout on 2026-12-01 for test cards (test-page.tsx). Guests and every signed-in student see the first topic; the SAT
  * plan opens the rest. Only open topics' rules and questions reach the
- * browser, never an answer. A timed sitting closes the page.
+ * browser, never an answer.
  */
 export async function SatLessonPage({ book: bookId, path, topic: asked, tool, toolOpen, below, belowLabel }: {
   book: LessonBookId; path: string; topic: unknown; tool?: ReactNode; toolOpen?: boolean; below?: ReactNode; belowLabel?: string;
 }) {
   const book = lessonBook(bookId), session = await getSession();
-  const sitting = session && !practiceDuringMockAllowed() ? await activeTimedSitting(session.user.id) : null;
   const plan = session ? await hasSatWorkshop(session.user.id) : false;
   const total = book.topics.reduce((sum, topic) => sum + topic.items.length, 0), prefix = `${bookId}/`;
   const back = { href: "/workspace/workshop?exam=sat", label: "Workshop" };
   const hero = <BookHero eyebrow={`SAT · ${book.eyebrow}`} title={book.title} lead={book.lead}
     stats={[{ label: "Сэдэв", value: book.topics.length }, { label: "Дасгал", value: total }, { label: "Зөв", value: <BookDone store={SAT_LESSON_STORE} prefix={prefix} /> }]}
-    actions={sitting ? undefined : <>
+    actions={<>
       <TabButton to="practice" className={bookButton.primary}><Icon name="bolt" size={17} />Дасгал хийх</TabButton>
       {below && belowLabel ? <a className={bookButton.secondary} href="#book-below">{belowLabel}</a> : null}</>}
     ring={<BookRing store={SAT_LESSON_STORE} prefix={prefix} total={total} />} />;
-  if (sitting) return <BookPage back={back} hero={hero}><SittingNotice href={sitting.href} what="SAT workshop" /></BookPage>;
 
   const topics: PathTopic[] = book.topics.map((topic, index) => ({ id: topic.id, title: topic.title, sub: topic.tag, count: topic.items.length, group: topic.group, open: freeTopic(index) || plan }));
   const index = Math.max(0, book.topics.findIndex(topic => topic.id === asked));

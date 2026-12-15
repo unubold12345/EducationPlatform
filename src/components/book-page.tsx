@@ -12,7 +12,7 @@ import styles from "./book-page.module.css";
 export type BookStat = { label: string; value: ReactNode };
 export type PagerLink = { href: string; title: string } | null;
 
-/** The page: back link, hero, then the path beside the lesson (or `children` alone, e.g. during a timed sitting). */
+/** The page: back link, hero, then the path beside the lesson (or `children` alone). */
 export function BookPage({ back, hero, path, children, below }: {
   back: { href: string; label: string }; hero: ReactNode; path?: ReactNode; children: ReactNode; below?: ReactNode;
 }) {
@@ -92,13 +92,6 @@ export function LessonNav({ prev, next }: { prev?: PagerLink; next?: PagerLink }
 
 export function Fine({ children }: { children: ReactNode }) {
   return <p className={styles.fine}>{children}</p>;
-}
-
-/** Shown instead of the study help during a timed sitting. */
-export function SittingNotice({ href, what = "Энэ хэсэг" }: { href: string; what?: string }) {
-  return <section className={styles.sitting}><h2>Эхлээд шалгалтаа дуусгана уу</h2>
-    <p>Цагтай шалгалт явагдаж байхад {what} нээгдэхгүй. Шалгалт дуусмагц үргэлжлүүлнэ үү.</p>
-    <Link className={styles.primary} href={href}>Шалгалт руу буцах →</Link></section>;
 }
 
 /** Button and link looks for the pages that use these pieces. */

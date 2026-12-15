@@ -1,7 +1,6 @@
 import "server-only";
 import { ApiError } from "@/lib/api";
 import { getDb } from "@/lib/db";
-import { activeTimedSitting } from "@/modules/exams/active-sitting";
 import { workshopPlansFor } from "@/modules/subscriptions/plans";
 import { hasExamWorkshop } from "@/modules/subscriptions/mock-access";
 import { isDue, isStudyGrade, nextStudy, STUDY_BOX_MAX, type StudyGrade } from "@/modules/vocabulary/study";
@@ -26,10 +25,9 @@ export async function hasLanguageStudy(userId: string, exam: LanguageExam, now =
 /** The plans to name on a locked tile, from the plan list so a price or plan change shows here too. */
 export const languageStudyPlans = (exam: LanguageExam) => workshopPlansFor(exam).map(plan => plan.title);
 
-/** A word list is a dictionary for the exam itself, so it stays closed during a timed sitting, like AI help. */
+/** The plan check of the decks. They stay open during a timed sitting, like the rest of the Workshop (owner 2026-12-15). */
 async function requireStudy(userId: string, exam: LanguageExam) {
   if (!await hasLanguageStudy(userId, exam)) throw new ApiError(403, `Энэ үгсийн сан ${languageStudyPlans(exam).join(", ")} багцад багтана.`);
-  if (await activeTimedSitting(userId)) throw new ApiError(409, "Цагтай шалгалт явагдаж байхад үгсийн сан нээгдэхгүй.");
 }
 
 const toProgress = (row: { box: number; correct: number; wrong: number; reviewedAt: Date | null; dueAt: Date | null }): DeckProgress => ({

@@ -9,7 +9,7 @@ import { hskMocks } from "@/modules/exams/hsk/catalog";
 import { topikMocks } from "@/modules/exams/topik/catalog";
 import { toeflMocks } from "@/modules/exams/toefl/catalog";
 import { guidedTasks } from "@/modules/workshops/guided";
-import { addCalendarMonth, defaultTermPrice, findAnyPlan, findSubscriptionPlan, parsePriceKey, PLAN_SALE_MIN, saleEndFromDate, validPlanPrice, validSalePrice } from "@/modules/subscriptions/plans";
+import { addCalendarMonth, findAnyPlan, findPriceTarget, findSubscriptionPlan, PLAN_SALE_MIN, saleEndFromDate, validPlanPrice, validSalePrice } from "@/modules/subscriptions/plans";
 import { revalidatePath } from "next/cache";
 import { adminEmailAllowed } from "./demo-rule";
 import { CREDIT_ALLOWANCE_LIMITS, CREDIT_GRANT_LIMITS, CREDIT_PACK_COUNT, CREDIT_PACK_LIMITS, defaultAllowances, isAllowanceKey, validAllowance, validCreditPacks, validGrant } from "@/modules/credits/pricing";
@@ -52,8 +52,8 @@ export async function adminMutation(actorId:string, input:unknown) {
   if(action==="set-credit-packs"&&(target!=="packs"||!Array.isArray(packs)||(packs.length>0&&!validCreditPacks(packs))))throw new ApiError(400,`${CREDIT_PACK_COUNT.min}–${CREDIT_PACK_COUNT.max} багц, тус бүр кредит ${CREDIT_PACK_LIMITS.credits.min}–${CREDIT_PACK_LIMITS.credits.max.toLocaleString("en-US")} (давтагдахгүй), үнэ ₮${CREDIT_PACK_LIMITS.amountMnt.min.toLocaleString("en-US")}–₮${CREDIT_PACK_LIMITS.amountMnt.max.toLocaleString("en-US")} (100-д хуваагдах) бүхэл тоо байна.`);
   if(action!=="set-credit-packs"&&packs!==undefined)throw new ApiError(400,"Танигдаагүй талбар.");
   if(action!=="set-sale"&&saleEndsAt!==undefined)throw new ApiError(400,"Танигдаагүй талбар.");
-  if(action==="set-sale"&&(!parsePriceKey(target)||(amount!==null&&typeof amount!=="number")||(amount===null&&saleEndsAt!==undefined&&saleEndsAt!==null)||(saleEndsAt!==undefined&&saleEndsAt!==null&&!saleEndFromDate(saleEndsAt))))throw new ApiError(400,"Хямдралын үнэ, дуусах өдрийг зөв оруулна уу (дуусах өдөр ирээдүйд байна).");
-  if(action==="set-price"&&(!parsePriceKey(target)||!validPlanPrice(amount)))throw new ApiError(400,"Үнэ ₮1,000–₮1,000,000 хооронд, 100-д хуваагдах бүхэл тоо байна.");
+  if(action==="set-sale"&&(!findPriceTarget(target)||(amount!==null&&typeof amount!=="number")||(amount===null&&saleEndsAt!==undefined&&saleEndsAt!==null)||(saleEndsAt!==undefined&&saleEndsAt!==null&&!saleEndFromDate(saleEndsAt))))throw new ApiError(400,"Хямдралын үнэ, дуусах өдрийг зөв оруулна уу (дуусах өдөр ирээдүйд байна).");
+  if(action==="set-price"&&(!findPriceTarget(target)||!validPlanPrice(amount)))throw new ApiError(400,"Үнэ ₮1,000–₮1,000,000 хооронд, 100-д хуваагдах бүхэл тоо байна.");
   if(action==="review-content" && (!contentCatalog().some(item=>item.key===target)||!["PENDING","IN_REVIEW","REVIEWED","CHANGES_NEEDED"].includes(String(status))))throw new ApiError(400,"Контент эсвэл төлөв буруу.");
   // A month is granted only on a plan that is on sale; a retired plan (IELTS, SAT) can still be ended early.
   if(action==="grant-month"&&!findSubscriptionPlan(program))throw new ApiError(400,"Багц буруу.");
@@ -63,18 +63,19 @@ export async function adminMutation(actorId:string, input:unknown) {
     const membership = await tx.adminMembership.findUnique({where:{userId:actorId},select:{userId:true,user:{select:{email:true}}}});
     if(!membership || !adminEmailAllowed(membership.user.email, process.env))throw new ApiError(403,"Админ эрх шаардлагатай.");
     let details:Record<string,unknown>={};
-    // Prices are kept per plan length: the target is a price key (the program for a month, "<program>:3m" for three months).
+    // Prices are kept per plan length: the target is a price key (the program for a month, "<program>:3m" for three months,
+    // a season pass under its own key).
     if(action==="set-price") {
-      const {plan,months}=parsePriceKey(target)!,key=target;
+      const {months,defaultMnt}=findPriceTarget(target)!,key=target;
       const before=await tx.planPrice.findUnique({where:{program:key}});
       // A sale that is no longer below the new regular price would never apply; clear it with the change.
       const dropSale=before?.saleAmountMnt!=null&&before.saleAmountMnt>=Number(amount);
       await tx.planPrice.upsert({where:{program:key},create:{program:key,amountMnt:Number(amount),updatedBy:actorId},update:{amountMnt:Number(amount),updatedBy:actorId,...(dropSale?{saleAmountMnt:null,saleEndsAt:null}:{})}});
-      details={program:key,months,before:before?.amountMnt??defaultTermPrice(plan,months),after:amount,paidOrdersChanged:false,...(dropSale?{saleCleared:true}:{})};
+      details={program:key,months,before:before?.amountMnt??defaultMnt,after:amount,paidOrdersChanged:false,...(dropSale?{saleCleared:true}:{})};
     } else if(action==="set-sale") {
-      const {plan,months}=parsePriceKey(target)!,key=target;
+      const {months,defaultMnt}=findPriceTarget(target)!,key=target;
       const before=await tx.planPrice.findUnique({where:{program:key}});
-      const regular=before?.amountMnt??defaultTermPrice(plan,months);
+      const regular=before?.amountMnt??defaultMnt;
       if(amount!==null&&!validSalePrice(amount,regular))throw new ApiError(400,`Хямдралын үнэ ₮${PLAN_SALE_MIN.toLocaleString("en-US")}-аас дээш, энгийн үнэ ₮${regular.toLocaleString("en-US")}-аас бага, 100-д хуваагдах бүхэл тоо байна.`);
       const endsAt=amount===null||saleEndsAt==null?null:saleEndFromDate(saleEndsAt);
       const data={saleAmountMnt:amount===null?null:Number(amount),saleEndsAt:endsAt};

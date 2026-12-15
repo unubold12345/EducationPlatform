@@ -70,10 +70,11 @@ nothing beyond the free topics (owner's second report, 2026-12-04: the first rul
 topics). The check route does not know the page, so it accepts the topics the ЭЕШ page opens. Until 2026-12-04 the ЭЕШ plan opened the
 whole handbook (owner: an ЭЕШ-only account "has access to all grammar tabs"). The locked note names the ЭЕШ plan only on a
 topic it opens. Locked topics send title, tag,
-summary and counts only. `POST /api/labs/grammar-lessons` checks origin, session, body size, the book key `grammar`, the plan
-and an open timed sitting before grading one item; keys and explanations never reach a page. `GET /api/labs/grammar-mock`
-serves only questions the index lists for the topic, under the mock's own access (free, bought or in a plan) and the
-open-sitting block, key-free until checked. A timed sitting closes the page.
+summary and counts only. `POST /api/labs/grammar-lessons` checks origin, session, body size, the book key `grammar` and the plan
+before grading one item; keys and explanations never reach a page. `GET /api/labs/grammar-mock`
+serves only questions the index lists for the topic, under the mock's own access (free, bought or in a plan),
+key-free until checked. The handbook stays open during a timed sitting (owner 2026-12-15); only the questions of the mock
+being sat are refused ([exam-tools](./exam-tools.md)).
 
 ## Content status
 

@@ -11,7 +11,7 @@ Code: `src/modules/pace/` (`catalog.ts` client-safe names and maths, `service.ts
 
 - `/labs/pace/<exam>` (`src/app/labs/pace/[exam]/page.tsx`), inside the Workspace under the Workshop tab, a sign-in return
   path. A guest sees a sign-in link. JLPT, HSK and TOPIK pass `studyGate` first (the exam's Ази хэл plan), like their other
-  workshops. An open timed sitting shows `SittingNotice` instead of the trainer (`DEV_PRACTICE_DURING_MOCK` applies).
+  workshops. The page stays open during a timed sitting (owner 2026-12-15).
 - Tiles «Цагийн менежмент» in every one of the six Workshop tabs (SAT from `sat-workshop/catalog.ts`, IELTS and TOEFL in
   `workspace/workshop/page.tsx`, JLPT/HSK/TOPIK in `language-decks/workshop.tsx`); copy per exam in `PACE_COPY`.
 - The page head is eyebrow and title only, and the picker card has no hint lines (owner 2026-12-08: the lead, the clock
@@ -59,7 +59,8 @@ Code: `src/modules/pace/` (`catalog.ts` client-safe names and maths, `service.ts
   script). `POST /api/labs/pace?exam=` with `{ slug, section, answers }` (`checkOrigin`, 200 KB body, exact keys, each answer
   must belong to the section and pass `validPracticeCheck`) marks the whole run, a blank as wrong.
 - Both run `requirePractice` (the free mock, a purchase, a covering plan or this month's pick; 404 unknown, 402 locked) and
-  refuse an open timed sitting (403 with `href`); JLPT, HSK and TOPIK also need the exam's plan (403 naming the plans).
+  refuse the mock being sat (403 with `href`; other mocks run during a sitting); JLPT, HSK and TOPIK also need the exam's
+  plan (403 naming the plans). The essay review is AI help: closed during any open sitting.
 - Nothing is stored: a run neither fills nor overwrites the mock's practice progress and is not a practice check.
 - `POST /api/labs/pace/review?exam=ielts|toefl` with exactly `{ slug, section, questionId, essay }` (`checkOrigin`, 40 KB):
   `openSection` (the rules above), the question must be an essay of that section, and the task text is rebuilt on the server
@@ -72,7 +73,7 @@ Code: `src/modules/pace/` (`catalog.ts` client-safe names and maths, `service.ts
 `tests/pace.test.mjs` (exams, paths, tiles, section ids, clocks, targets, lead, summary, key-free service and route, no
 `db.` writes or random sets, old route gone); browser suite `tests/sat_workshop_smoke.py` (check group `sat`): the free
 account runs the free mock's Math Module 1 (22 questions) to the results table, API guards for guest, free and plan accounts,
-the `/labs/sat-pace` redirect, phone layout and the open-sitting block; `tests/writing_expert_smoke.py` (group `writing`, mocked
+the `/labs/sat-pace` redirect, phone layout and the sitting rule (the mock being sat is refused, another runs); `tests/writing_expert_smoke.py` (group `writing`, mocked
 DeepSeek) runs a free IELTS Writing run to the review: guards with no provider call, TOEFL and SAT refused, the run's task reviewed
 for 21 credits with the mock's task in the request, the report modal (2026-11-28); `tests/language_decks_smoke.py` (group `decks`)
 expects the TOEFL tab's tile. Passed on the production build in `npm run check -- sat` and `-- decks` on 2026-11-24. The

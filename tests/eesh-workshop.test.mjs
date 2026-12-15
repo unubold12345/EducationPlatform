@@ -187,9 +187,11 @@ test("ЭЕШ is a Workshop tab whose subject pages sit in the Workspace, and the
   const route = text("src/app/api/labs/eesh-drill/route.ts"), service = text("src/modules/eesh-workshop/service.ts");
   assert.match(route, /apiUser\(request\)/);
   assert.match(route, /drillFilter\(insights, params\)/);
-  // The hub lookup only narrows; each paper used is checked again (access and open sitting), then answers go to the practice check.
+  // The hub lookup only narrows; each paper used is checked again (access, and not the paper being sat), then answers go to
+  // the practice check. During a timed sitting the drill stays open without that one paper (owner 2026-12-15).
   assert.match(service, /await requirePractice\(userId, slug\)/);
-  assert.match(service, /activeTimedSitting\(userId\)/);
+  assert.match(service, /sources\.filter\(source => source\.slug !== sitting\.slug\)/);
+  assert.match(service, /if \(sitting && !usable\.length\) throw new TimedSittingOpen\(sitting\.href\)/);
   assert.match(text("src/modules/eesh-workshop/drill.tsx"), /\/api\/exam-practice\/\$\{item\.slug\}\/check/);
 });
 

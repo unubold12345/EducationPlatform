@@ -16,8 +16,17 @@ Part of the [project guide](../PROJECT.md).
   it never appears in exam history, reports or admin scores. **Дахин эхлэх** deletes only that row.
 - Answers, explanations, keys and transcripts stay on the server (`exam-practice/form.ts`) until the student checks that question.
   The first check is recorded and the answer locks until the student retries it. Writing and speaking stay editable.
-- While the student has an open timed sitting, on any exam, practice pages, answers, audio and AI are all refused
-  (`exams/active-sitting.ts`, also used by the tutor). Sittings whose deadline passed while closed are settled first and do not block.
+- **Open timed sitting** (owner 2026-12-15: "make the users can access to workshops, even though there is a ongoing exams").
+  Practice and the Workshop stay open during a sitting. Two things stay closed, on the server:
+  - the mock being sat: its practice pages, saves, checks and audio are refused (`requirePractice` → `sittingOnMock`, 403), so
+    its questions cannot be checked for their key beside the clock. The Workshop pages built on practice follow the same
+    rule: the pace trainer, the mock labs (`/labs/mock/...`), the handbook's mock questions; the ЭЕШ drill and the Progress
+    SAT drill leave that mock out;
+  - AI help on every exam: the practice assistant and the AI examiner (`requirePracticeAi`), the pace trainer's essay review
+    (`requireNoSittingForAi`), the tutor, Workspace AI, the Writing and Speaking Labs, generated reading and mock grading
+    (`activeTimedSitting`). Owner, asked the same day whether the Workshop's AI tools should open too: "Keep AI closed".
+  Before this date any open sitting closed practice and every Workshop page (decks, handbook, SAT lessons, language tests,
+  pace). Sittings whose deadline passed while closed are settled first and do not block (`exams/active-sitting.ts`).
 - Assistant: `POST /api/exam-practice/<slug>/assistant`, 60 requests per student per Ulaanbaatar day with one in flight, sharing the
   tutor's provider code. The page sends only the question id and the student's words; the server adds the question, the saved
   answer and, only after a check, the key, explanation and transcript. Before a check the prompt forbids stating or confirming the answer.

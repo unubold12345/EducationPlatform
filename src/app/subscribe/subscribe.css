@@ -38,7 +38,9 @@
 
 /* Plan length (owner rule 2026-11-20): two links, one per length, the chosen one outlined in the accent colour. */
 .subscribe-page .subscribe-terms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 4px 0 18px; }
-.subscribe-page .subscribe-terms a { display: grid; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); text-decoration: none; }
+/* The season pass sits under the one- and three-month choices, across both columns. */
+.subscribe-page .subscribe-terms a[data-term="season"] { grid-column: 1 / -1; }
+.subscribe-page .subscribe-terms a { display: grid; align-content: start; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); text-decoration: none; }
 .subscribe-page .subscribe-terms a:hover { border-color: var(--blue); }
 .subscribe-page .subscribe-terms a[aria-current="page"] { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); background: var(--surface); }
 .subscribe-page .subscribe-terms strong { font-size: 14px; font-weight: 700; }

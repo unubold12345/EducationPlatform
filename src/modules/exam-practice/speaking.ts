@@ -7,16 +7,16 @@ import { normalizeSpeakingReply } from "@/modules/speaking-lab/contracts";
 import { reportTokens, speakingCompletion } from "@/modules/speaking-lab/service";
 import { transcribeSpeaking } from "@/modules/speaking-lab/transcribe";
 import { speakingVoiceStream } from "@/modules/speaking-lab/voice";
-import { practiceResponses, requirePractice } from "./service";
+import { practiceResponses, requirePracticeAi } from "./service";
 
 // The Speaking Lab's AI examiner in practice mode's IELTS Speaking sections. It is the scripted examiner of the
-// timed mock (exams/speaking-examiner.ts) without a clock. Every request passes practice mode's own checks:
-// entitlement to this exam and no open timed sitting.
+// timed mock (exams/speaking-examiner.ts) without a clock. Every request passes practice mode's AI checks:
+// entitlement to this exam and no open timed sitting, on any exam.
 
 /** The published IELTS exam this student may practise right now, with the Speaking Lab switched on. */
 async function practiceSpeaking(userId: string, slug: string) {
   if (!speakingLabEnabled()) throw new ApiError(404, "AI шалгагч идэвхгүй байна.");
-  await requirePractice(userId, slug);
+  await requirePracticeAi(userId, slug);
   const definition = await getExam(slug);
   if (!definition || definition.program !== "ielts") throw new ApiError(404, "AI шалгагч зөвхөн IELTS-д ажиллана.");
   return definition;

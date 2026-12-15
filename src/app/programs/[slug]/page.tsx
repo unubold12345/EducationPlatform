@@ -64,6 +64,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ slug: 
           <div><dt>Бүтэн mock</dt><dd>{mockCount}</dd></div>
           {slug === "ielts" ? <div><dt>Workshop</dt><dd>{workshops.length}</dd></div> : null}
           <div><dt>{plan.title} багц</dt><dd>{plan.onSale ? <s className="plan-was">₮{plan.regularMnt.toLocaleString("en-US")}</s> : null} ₮{plan.amountMnt.toLocaleString("en-US")}{plan.mockPicks ? <small> · сард {plan.mockPicks} mock</small> : null}</dd></div>
+          {plan.season ? <div><dt>{plan.season.label}</dt><dd>{plan.season.onSale ? <s className="plan-was">₮{plan.season.regularMnt.toLocaleString("en-US")}</s> : null} ₮{plan.season.amountMnt.toLocaleString("en-US")}</dd></div> : null}
         </dl>
         <Link className="button" href={mock?.href ?? "/exams/eesh"}>Шалгалт эхлэх <span aria-hidden="true">→</span></Link>
       </aside>

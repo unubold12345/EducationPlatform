@@ -1,5 +1,6 @@
 import "server-only";
 import { ApiError } from "@/lib/api";
+import { requireNoSittingForAi } from "@/modules/exam-practice/service";
 import { writingItems } from "@/modules/exams/ai-grading/contracts";
 import { requireExamWorkshop } from "@/modules/subscriptions/mock-access";
 import { ESSAY_LIMIT, countWords } from "@/modules/writing-lab/contracts";
@@ -12,7 +13,8 @@ import { openSection } from "./service";
 // writing lab"). A finished IELTS or TOEFL Writing run can send each task to the Essay Studio's full review
 // («Бүрэн үнэлгээ», DeepSeek, paid with credits): the studio's price, daily cap, refunds and saving apply unchanged.
 // A run is not saved, so the essay comes from the request, as in the studio; the task is read here from the mock the
-// student may practise (`openSection`: access, the exam plan and no open timed sitting), never from the request.
+// student may practise (`openSection`: access and the exam plan), never from the request. Like all AI help it is closed
+// during any open timed sitting (`requireNoSittingForAi`), though the trainer itself stays open.
 
 const KEYS = ["slug", "section", "questionId", "essay"];
 const TASKS = { "ielts-task1": "report", "ielts-task2": "essay", "toefl-email": "email", "toefl-discussion": "discussion" } as const satisfies Record<string, ReviewTask>;
@@ -27,6 +29,7 @@ export async function paceEssayReview(userId: string, exam: PaceKey, body: unkno
   if (words < STRONG_LIMITS.minWords) throw new ApiError(400, `Энэ үнэлгээнд дор хаяж ${STRONG_LIMITS.minWords} үг хэрэгтэй. Таны хариулт ${words} үгтэй.`);
 
   const { questions, definition } = await openSection(userId, exam, input.slug, input.section);
+  await requireNoSittingForAi(userId);
   const question = questions.find(item => item.id === input.questionId && item.kind === "essay");
   const item = question ? writingItems({ definition, responses: { [question.id]: essay } }).find(entry => entry.id === question.id) : undefined;
   if (!item || !(item.kind in TASKS)) throw new ApiError(404, "Энэ хэсэгт ийм Writing даалгавар олдсонгүй.");

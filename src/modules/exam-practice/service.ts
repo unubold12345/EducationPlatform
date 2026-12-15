@@ -5,7 +5,7 @@ import { ApiError } from "@/lib/api";
 import { aiRefusal } from "@/lib/ai-refusal";
 import { Prisma } from "@/generated/prisma/client";
 import { getExam } from "@/modules/content/published";
-import { activeTimedSitting } from "@/modules/exams/active-sitting";
+import { activeTimedSitting, sittingOnMock } from "@/modules/exams/active-sitting";
 import { practiceDuringMockAllowed } from "@/lib/local-pilot";
 import { mayUseMock } from "@/modules/subscriptions/mock-access";
 import { deepseekChat } from "@/modules/tutor/provider";
@@ -17,8 +17,9 @@ import { applyPracticeCheck, applyPracticeEdit, currentProgress, mockPractice, p
 import type { PracticeProgress, PracticeResult, PracticeView } from "./types";
 
 export class TimedSittingOpen extends ApiError {
-  constructor(public href: string) { super(403, "Хугацаатай шалгалт нээлттэй байна. Шалгалтаа дуусгасны дараа дадлагын горимыг ашиглана уу."); }
+  constructor(public href: string, message = "Та энэ шалгалтыг одоо хугацаатай өгч байна. Шалгалтаа дуусгасны дараа дадлага нээгдэнэ.") { super(403, message); }
 }
+const AI_CLOSED = "Хугацаатай шалгалт нээлттэй байна. Шалгалтаа дуусгасны дараа AI туслахыг ашиглана уу.";
 const json = (value: unknown): Prisma.InputJsonValue => JSON.parse(JSON.stringify(value));
 
 async function sourceFor(slug: string): Promise<PracticeSource | null> {
@@ -31,14 +32,27 @@ export async function practiceAllowed(userId: string, slug: string) {
   // Free, bought, an unlimited plan, or picked this Гадаад хэл plan month (mock-access.ts).
   return mayUseMock(userId, slug, definition.program);
 }
-// Entitlement and the open-sitting block are checked on every read, save, check, audio and AI request.
+// Entitlement and the open-sitting block are checked on every read, save, check and audio request. Practice and the
+// Workshop pages built on it stay open during a timed sitting (owner 2026-12-15); only the mock being sat is refused,
+// so its questions cannot be checked for their key beside the clock. AI help has the stricter `requirePracticeAi`.
 export async function requirePractice(userId: string, slug: string): Promise<PracticeSource> {
   const source = await sourceFor(slug);
   if (!source) throw new ApiError(404, "Шалгалт олдсонгүй.");
   if (!await practiceAllowed(userId, slug)) throw new ApiError(402, "Энэ шалгалтын эрх, сарын багц эсвэл энэ сарын сонголт шаардлагатай.");
   // A local developer can switch this block off (DEV_PRACTICE_DURING_MOCK); a hosted server never can.
-  const sitting = practiceDuringMockAllowed() ? null : await activeTimedSitting(userId);
+  const sitting = practiceDuringMockAllowed() ? null : await sittingOnMock(userId, slug);
   if (sitting) throw new TimedSittingOpen(sitting.href);
+  return source;
+}
+/** Throws while any timed sitting is open: AI help is closed during a sitting, on every exam. */
+export async function requireNoSittingForAi(userId: string) {
+  const sitting = practiceDuringMockAllowed() ? null : await activeTimedSitting(userId);
+  if (sitting) throw new TimedSittingOpen(sitting.href, AI_CLOSED);
+}
+/** `requirePractice` for an AI request (assistant, examiner, essay review): closed during any open timed sitting. */
+export async function requirePracticeAi(userId: string, slug: string): Promise<PracticeSource> {
+  const source = await requirePractice(userId, slug);
+  await requireNoSittingForAi(userId);
   return source;
 }
 
@@ -112,7 +126,7 @@ export async function practiceSummaries(userId: string) {
 const ASSISTANT_LEASE_MS = 90000;
 export async function practiceAssistantReply(userId: string, slug: string, body: unknown) {
   if (!validAssistantInput(body)) throw new ApiError(400, "AI хүсэлтийн бүтэц буруу байна.");
-  const source = await requirePractice(userId, slug);
+  const source = await requirePracticeAi(userId, slug);
   if (!source.form.questions.some(question => question.id === body.questionId)) throw new ApiError(404, "Даалгавар олдсонгүй.");
   if (!process.env.DEEPSEEK_API_KEY?.trim()) throw new ApiError(503, "AI туслах одоогоор холбогдоогүй байна.");
   const db = getDb(), now = Date.now();
@@ -137,8 +151,7 @@ export async function practiceAssistantReply(userId: string, slug: string, body:
     try {
       const message = await deepseekChat(practiceMessages(body, context), AI_ACTIONS["practice-assistant"].outputTokens, meter);
       // Another tab may have started a timed exam while the provider was answering.
-      const sitting = practiceDuringMockAllowed() ? null : await activeTimedSitting(userId);
-      if (sitting) throw new TimedSittingOpen(sitting.href);
+      await requireNoSittingForAi(userId);
       return { message, provider: "DeepSeek" };
     } finally {
       await db.rateLimit.update({ where: { key }, data: { lastRequest: BigInt(Date.now() + 3000) } });

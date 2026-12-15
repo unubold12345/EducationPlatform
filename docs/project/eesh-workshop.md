@@ -74,8 +74,9 @@ Part of the [project guide](../PROJECT.md).
     compares both.
 - **Access**:
   - `hubAccess` narrows the papers: an ЭЕШ plan opens all of them, and a bought mock opens itself.
-  - Every paper a drawn question comes from is checked again by `requirePractice` (access plus the open-sitting block).
-    An open timed sitting returns 403 with its link.
+  - Every paper a drawn question comes from is checked again by `requirePractice` (access, and not the paper being sat).
+    During a timed sitting the drill and tasks stay open without the paper being sat (owner 2026-12-15); 403 with the
+    sitting's link only when that paper is the student's one source ([exam-tools](./exam-tools.md)).
   - Answers go through the existing `/api/exam-practice/<slug>/check`, so they are graded on the server and saved in that
     mock's practice record. The drill never offers them again, and they feed the weak topics.
   - A free account gets a domain drill from the subject's free paper. Topic drills answer 402 and link to the plans.
@@ -85,7 +86,7 @@ Part of the [project guide](../PROJECT.md).
   - `tests/eesh-workshop.test.mjs`: build current, no question text, format facts, sums to 100, index coverage, drill rule
     and counts, spread, no repeats, filters, progress.
   - `tests/eesh_workshop_smoke.py` (check group `entrance`): tab and tiles, the overview hero and folded format table,
-    pages, free versus plan drill, guards, sitting block, the drill page (addresses, old links, sign-in return, free-account
+    pages, free versus plan drill, guards, the drill during a sitting (open, without the paper being sat), the drill page (addresses, old links, sign-in return, free-account
     notice), 390 px with figures loaded. 2026-11-21 on `next dev` 3011: 4 of 6 runs passed; 2 stopped at the pacing
     trainer's «Алгасах →» (Playwright: "element is not stable" for 30 s). 70 more pace clicks (3 isolated runs, 4 instrumented runs)
     did not repeat it; cause not found. 2026-11-22 it passed in `npm run check:all` on a production build. That trainer was
@@ -198,4 +199,4 @@ Part of the [project guide](../PROJECT.md).
   English data against the bank's validation; every formula through KaTeX with `strict: "error"`; pages, 404s, sign-in
   return and server checks). Smoke: the grid, 404s, guest sign-in links and API 401, the formula sheet typeset, the planner,
   each tool, free-account tasks and guards, a Part II task checked and saved then the next one, an English text with tips,
-  figures and years, a shared-trainer run and its back link, a saved vocabulary word, the open-sitting block and 390 px for the new pages.
+  figures and years, a shared-trainer run and its back link, a saved vocabulary word, the open-sitting rule and 390 px for the new pages.

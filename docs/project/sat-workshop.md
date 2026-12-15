@@ -66,13 +66,13 @@ list (labs). Sign-in returns to these exact paths (`return-path.ts`).
 - **Lesson keys stay on the server.** `lessons-data.ts` holds the answers and explanations; `lesson-page.tsx` sends
   `publicTopic` (no `answer`, `answers`, `why`) and only for open topics; a locked topic sends its title and count only.
   `POST /api/labs/sat-lessons` (`checkOrigin`, `apiUser`, 1 KB body) looks up the topic, refuses a non-first topic without the
-  plan (403 naming the plans), refuses during a timed sitting (403 with `href`), then grades one item. Number items accept
+  plan (403 naming the plans), then grades one item. Number items accept
   integers, decimals, fractions and a Unicode minus. Items may carry a small `table` (sent with the question). Client files
   may import `lessons.ts` types only (unit test).
 - **Pacing** moved to the shared trainer on 2026-11-24 (`GET` / `POST /api/labs/pace`, `requirePractice`, key-free, marked at
   the end without saving; [pace-trainer](./pace-trainer.md)). `GET /api/labs/sat-pace` was removed.
-- **Timed sittings** close the lab, lesson, Desmos and pacing pages and their APIs (`TimedSittingOpen`), as practice does; the local
-  `DEV_PRACTICE_DURING_MOCK` override applies.
+- **Timed sittings** no longer close the lab, lesson, Desmos and pacing pages or the lesson check (owner 2026-12-15). The
+  pacing trainer refuses only the mock being sat ([exam-tools](./exam-tools.md)).
 - **Score curve.** The planner uses `satSectionScore` from `pro-perks/scores.ts` (the progress page's unofficial curve; the
   easier route is scaled by 0.75, so it tops out at 650 a section) and the engine's 65% routing cut. It is labelled
   «Албан бус тооцоо».

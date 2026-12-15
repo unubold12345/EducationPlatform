@@ -274,16 +274,19 @@ with sync_playwright() as p:
    if path=='/labs/sat-grammar':pp.screenshot(path=str(ART/f'sat-workshop-grammar-{width}.png'),full_page=True)
    if path=='/labs/sat-rw':pp.screenshot(path=str(ART/f'sat-workshop-rw-tests-{width}.png'),full_page=True)
    if path=='/labs/sat-rw?topic=t3-hard':expect(dots(pp)).to_have_count(27);pp.screenshot(path=str(ART/f'sat-workshop-rw-test-{width}.png'))
- # An open timed sitting closes the lesson pages, the handbook, the pacing trainer and their APIs.
+ # An open timed sitting leaves the lesson pages, the handbook, the pacing trainer and their APIs open (owner 2026-12-15).
+ # Only the mock being sat stays closed: the trainer does not run its sections.
  attempt=plan.request.post(BASE+'/api/mock-attempts',headers=ORIGIN,data={'slug':'sat-free'});assert attempt.ok,attempt.status
- blocked=check(plan,'expression','contrast','t1','Nevertheless,');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
- blocked=grammar(plan,'subject-verb-agreement','a1','is');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
+ during=check(plan,'expression','contrast','t1','Nevertheless,');assert during.status==200,during.status
+ during=grammar(plan,'subject-verb-agreement','a1','is');assert during.status==200,during.status
  blocked=plan.request.get(PACE+'?exam=sat&slug=sat-free&section=sat-rw-1');assert blocked.status==403 and blocked.json()['href'].startswith('/exams/attempts/'),blocked.status
+ assert len(plan.request.get(PACE+'?exam=sat&slug=sat-full-01&section=sat-math-1').json()['questions'])==22,'another mock runs in the trainer during a sitting'
  pp.set_viewport_size({'width':1440,'height':950})
  for path in ['/labs/sat-grammar','/labs/sat-desmos','/labs/pace/sat','/labs/sat-rw','/labs/sat-math']:
-  pp.goto(BASE+path);expect(pp.get_by_role('heading',name='Эхлээд шалгалтаа дуусгана уу')).to_be_visible()
+  pp.goto(BASE+path);expect(pp.get_by_role('heading',level=1)).to_be_visible()
+  expect(pp.get_by_role('heading',name='Эхлээд шалгалтаа дуусгана уу')).to_have_count(0)
  browser.close()
  assert not errors,errors
 print('SAT Workshop smoke passed: tab and tiles, back link only, labs (test cards, a module full width), lesson books (deck layout: path, rules tab, one question at a time) '
       'and keys, grammar handbook (SAT filter, free group topic, plan, Mock tab), time management (a whole module of the free mock / plan, key-free API, old address redirect), score planner, Desmos, API guards, '
-      'open-sitting block, phone layout.')
+      'open during a timed sitting except the mock being sat, phone layout.')

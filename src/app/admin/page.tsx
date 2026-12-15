@@ -10,7 +10,7 @@ import type { Prisma } from "@/generated/prisma/client";
 import { getSession } from "@/lib/session";
 import { getDb } from "@/lib/db";
 import { isAdmin,contentCatalog,databaseLatency } from "@/modules/admin/service";
-import { allPlans, defaultTermPrice, findAnyPlan, parsePriceKey, PLAN_TERMS, priceKey, subscriptionPlans, termLabel } from "@/modules/subscriptions/plans";
+import { allPlans, findAnyPlan, findPriceTarget, priceTargets, subscriptionPlans } from "@/modules/subscriptions/plans";
 import { planPrices, planSales } from "@/modules/subscriptions/prices";
 import { pageInfo,parsePage } from "@/modules/admin/paging";
 import { AdminShell,How,Metrics,Pager,StatusPill,SubTabs,adminTabInfo,adminTabs,auditActions,auditLabel,adminDate as date,money,statusLabel,type AdminTab } from "@/modules/admin/ui";
@@ -261,7 +261,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
     const tabs=<SubTabs items={views} current={current} href={key=>link({kind:key,q:"",filter:""})}/>;
     // The four kinds of price change, described the same way in the History tab and under each list.
     const changeKinds:Record<string,string>={"set-price":"Багцын үнэ","set-sale":"Хямдрал","set-credits":"AI кредит","set-credit-packs":"Кредит багц","set-credit-pack":"Кредит багц"};
-    const planName=(program:unknown)=>{const term=parsePriceKey(program);return term&&term.months!==1?`${term.plan.title} · ${termLabel(term.months)}`:findAnyPlan(program)?.title??String(program??"—");};
+    const planName=(program:unknown)=>findPriceTarget(program)?.title??findAnyPlan(program)?.title??String(program??"—");
     const packText=(value:unknown)=>{const pack=value as {credits?:number;amountMnt?:number}|null;return `${formatCredits(pack?.credits??0)} кредит · ${money(pack?.amountMnt??0)}`;};
     const packList=(value:unknown)=>Array.isArray(value)?value.map(item=>`${formatCredits((item as {credits?:number}).credits??0)} / ${money((item as {amountMnt?:number}).amountMnt??0)}`).join(", "):value==="default"?"анхны багцууд":"—";
     const change=(row:{action:string;details:unknown}):[what:string,text:string]=>{
@@ -284,11 +284,11 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
       return frame(<>{tabs}
         <ul className="admin-rows">
           <li className="admin-row-head" aria-hidden="true"><span>Багц</span><span>Одоогийн үнэ</span><span>Хямдрал</span><span/></li>
-          {subscriptionPlans.flatMap(plan=>PLAN_TERMS.map(months=>{const key=priceKey(plan.program,months);return <AdminPriceForm key={key} program={key} title={months===1?plan.title:`${plan.title} · ${termLabel(months)}`} unit={months===1?"сар":termLabel(months)} amount={prices[key]} fallback={defaultTermPrice(plan,months)} sale={saleCell(key)}/>;}))}
+          {priceTargets().map(({key,title,unit,defaultMnt})=><AdminPriceForm key={key} program={key} title={title} unit={unit} amount={prices[key]} fallback={defaultMnt} sale={saleCell(key)}/>)}
           <li className="admin-row"><div className="admin-row-main"><strong className="admin-cell-title">Нэг mock шалгалт</strong><span className="admin-cell" data-label="Одоогийн үнэ"><b>{MOCK_PRICE_LABEL}</b> / {MOCK_PURCHASE_DAYS} хоног</span><span className="admin-cell" data-label="Хямдрал">—</span><span className="admin-row-locked">Кодонд тогтмол</span></div></li>
         </ul>
         {last}
-        <How><p>Шинэ болон төлөгдөөгүй захиалгад шууд үйлчилнэ. Төлөгдсөн захиалга анхны дүнгээрээ үлдэнэ.</p><p>Нэг mock шалгалт төлсөн мөчөөс {MOCK_PURCHASE_DAYS} хоногийн турш нээлттэй, дараа нь дахин авна. 2026-11-17-ноос өмнөх худалдан авалт хугацаагүй хэвээр.</p></How>
+        <How><p>Шинэ болон төлөгдөөгүй захиалгад шууд үйлчилнэ. Төлөгдсөн захиалга анхны дүнгээрээ үлдэнэ.</p><p>«ЭЕШ дуустал» эрх нь авсан өдрөөс үл хамааран тогтсон өдөр дуусна. Үлдсэн хугацааг 1, 3 сарын үнээр авахаас хямд байх үед л сурагчдад харагдаж, зарагдана.</p><p>Нэг mock шалгалт төлсөн мөчөөс {MOCK_PURCHASE_DAYS} хоногийн турш нээлттэй, дараа нь дахин авна. 2026-11-17-ноос өмнөх худалдан авалт хугацаагүй хэвээр.</p></How>
       </>);
     }
 
@@ -297,7 +297,7 @@ export default async function AdminPage({searchParams}:{searchParams:Promise<Rec
       return frame(<>{tabs}
         <ul className="admin-rows">
           <li className="admin-row-head" aria-hidden="true"><span>Багц</span><span>Энгийн үнэ</span><span>Хямдрал</span><span/></li>
-          {subscriptionPlans.flatMap(plan=>PLAN_TERMS.map(months=>{const key=priceKey(plan.program,months),sale=sales[key];return <AdminSaleForm key={key} program={key} title={months===1?plan.title:`${plan.title} · ${termLabel(months)}`} regular={prices[key]} sale={sale?.saleAmountMnt??null} saleEndsAt={sale?.saleEndsAt?.toISOString()??null} ended={Boolean(sale?.saleEndsAt&&sale.saleEndsAt.getTime()<=now.getTime())}/>;}))}
+          {priceTargets().map(({key,title})=>{const sale=sales[key];return <AdminSaleForm key={key} program={key} title={title} regular={prices[key]} sale={sale?.saleAmountMnt??null} saleEndsAt={sale?.saleEndsAt?.toISOString()??null} ended={Boolean(sale?.saleEndsAt&&sale.saleEndsAt.getTime()<=now.getTime())}/>;})}
         </ul>
         {last}
         <How><p>Хямдралтай үнийг Багцууд хуудас, шалгалтын хуудас, нүүр хуудсанд энгийн үнийн хажууд (зураастай) харуулж, шинэ захиалгад хямдралтай үнээр авна.</p><p>Дуусах өдрийг (Улаанбаатарын цагаар, тэр өдрийн төгсгөл хүртэл) заавал өгөх албагүй; өгөөгүй бол «Хямдрал цуцлах» хүртэл үргэлжилнэ. Төлөгдсөн захиалга анхны дүнгээрээ үлдэнэ.</p></How>

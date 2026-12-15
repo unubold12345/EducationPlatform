@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { FrameHead, WorkshopFrame } from "@/components/workshop-frame";
-import { SittingNotice } from "@/components/book-page";
 
 /**
  * A SAT Workshop tool page (pacing, score planner), laid out like the TOEFL and JLPT reading Workshop pages (owner
@@ -11,9 +10,4 @@ export function SatPage({ eyebrow, title, lead, children }: { current?: string; 
   return <WorkshopFrame back={{ href: "/workspace/workshop?exam=sat", label: "Workshop · SAT" }} head={<FrameHead eyebrow={eyebrow} title={title} lead={lead} />}>
     {children}
   </WorkshopFrame>;
-}
-
-/** Shown instead of a page that would help during a timed sitting (rules, pacing, Desmos). */
-export function SittingPanel({ href }: { href: string }) {
-  return <SittingNotice href={href} what="SAT workshop" />;
 }

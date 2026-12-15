@@ -19,7 +19,7 @@ import { eeshSubjectOf, isPaceSectionId, paceTargets, type PaceExam, type PaceKe
 
 // Workshop → Цагийн менежмент on the server (owner requests 2026-11-24). The trainer runs one timed section of a mock the
 // student may practise, whole and in order, against that section's real time. Access is practice mode's own rule
-// (`requirePractice`: the free mock, a purchase, a covering plan or this month's pick, and no open timed sitting), checked
+// (`requirePractice`: the free mock, a purchase, a covering plan or this month's pick, and not the mock being sat), checked
 // on every request; JLPT, HSK and TOPIK also need that exam's plan, like the rest of their workshops. Answers are marked
 // here at the end of a run and are not saved: a run neither fills nor overwrites the mock's practice progress.
 // ЭЕШ (2026-11-24) lists one subject's papers, the free one first and then by year, newest first; a paper is one timed stage.
@@ -95,7 +95,7 @@ async function requireExamPlan(userId: string, exam: PaceKey) {
   if (isLanguageExam(exam) && !await hasLanguageStudy(userId, exam)) throw new ApiError(403, `Цагийн менежмент ${languageStudyPlans(exam).join(", ")} багцад багтана.`);
 }
 
-/** The mock's practice source (access and no open sitting) and the asked section's questions in the mock's order. */
+/** The mock's practice source (access, and not the mock being sat) and the asked section's questions in the mock's order. */
 export async function openSection(userId: string, exam: PaceKey, slug: unknown, sectionId: unknown) {
   if (typeof slug !== "string" || !/^[a-z0-9-]{1,80}$/.test(slug) || !isPaceSectionId(sectionId)) throw new ApiError(400, "Mock эсвэл хэсэг буруу байна.");
   if (!paceCatalog(exam).some(mock => mock.slug === slug)) throw new ApiError(404, "Шалгалт олдсонгүй.");

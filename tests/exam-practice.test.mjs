@@ -176,11 +176,25 @@ test("assistant guidance matches each subject's limits", () => {
 
 test("every practice request re-checks entitlement and the open-sitting block on the server", () => {
   const service = text("src/modules/exam-practice/service.ts");
-  for (const name of ["practiceView", "savePractice", "checkPractice", "resetPractice", "authorizePracticeAudio", "practiceAssistantReply"]) {
-    const body = service.slice(service.indexOf("export async function " + name));
-    assert.ok(body.slice(0, body.indexOf("\n}")).includes("requirePractice(userId, slug)"), name);
+  const bodyOf = name => { const body = service.slice(service.indexOf("export async function " + name)); return body.slice(0, body.indexOf("\n}")); };
+  for (const name of ["practiceView", "savePractice", "checkPractice", "resetPractice", "authorizePracticeAudio"]) {
+    assert.ok(bodyOf(name).includes("requirePractice(userId, slug)"), name);
   }
-  assert.match(service, /practiceAllowed[\s\S]*activeTimedSitting/);
+  // Owner 2026-12-15: practice and the Workshop pages built on it stay open during a timed sitting; only the mock being
+  // sat is refused. AI help keeps the stricter rule: closed during any open sitting, before and after the provider call.
+  assert.match(bodyOf("requirePractice"), /practiceAllowed\(userId, slug\)[\s\S]*sittingOnMock\(userId, slug\)[\s\S]*throw new TimedSittingOpen/);
+  assert.doesNotMatch(bodyOf("requirePractice"), /activeTimedSitting/);
+  assert.match(bodyOf("requireNoSittingForAi"), /activeTimedSitting\(userId\)[\s\S]*throw new TimedSittingOpen/);
+  assert.match(bodyOf("requirePracticeAi"), /await requirePractice\(userId, slug\);\s+await requireNoSittingForAi\(userId\);/);
+  const assistant = bodyOf("practiceAssistantReply");
+  assert.ok(assistant.indexOf("requirePracticeAi(userId, slug)") < assistant.indexOf("deepseekChat("), "closed before the provider call");
+  assert.ok(assistant.indexOf("deepseekChat(") < assistant.lastIndexOf("requireNoSittingForAi(userId)"), "and checked again after it");
+  const sitting = text("src/modules/exams/active-sitting.ts");
+  assert.match(sitting, /where: \{ userId, status: "IN_PROGRESS", \.\.\.\(slug === undefined \? \{\} : \{ slug \}\) \}/);
+  assert.match(sitting, /export const sittingOnMock = \(userId: string, slug: string\) => activeTimedSitting\(userId, slug\)/);
+  // The essay review of the pace trainer is AI help too.
+  const review = text("src/modules/pace/essay-review.ts");
+  assert.ok(review.indexOf("await requireNoSittingForAi(userId)") < review.indexOf("strongReview(userId, subject)"));
   for (const route of ["route.ts", "check/route.ts", "assistant/route.ts"]) assert.match(text("src/app/api/exam-practice/[slug]/" + route), /checkOrigin\(request\)/);
   assert.match(text("next.config.ts"), /api\/exam-practice\/\*\/audio/);
 });

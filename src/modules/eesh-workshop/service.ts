@@ -25,7 +25,7 @@ function shuffle<T>(list: T[]) {
 /**
  * Ten questions of one topic (or domain) from the papers this student may practise, spread over the years. The hub's
  * batch lookup only narrows the papers; every paper a question comes from is checked again by `requirePractice`
- * (plan, purchase or free paper, and no open timed sitting), and answers go through the practice check API.
+ * (plan, purchase or free paper, and not the paper being sat), and answers go through the practice check API.
  */
 /** The papers a student may practise for a Workshop page: open papers, plus the free paper where a topic is not needed. */
 async function practiceSources(userId: string, insights: EeshInsights, filter: DrillFilter, freeAllowed: boolean) {
@@ -36,9 +36,12 @@ async function practiceSources(userId: string, insights: EeshInsights, filter: D
   const sources = [...openPapers.map(paper => ({ slug: paper.slug, year: paper.year as number | null, form: paper.form })),
     ...(freeAllowed && !("topic" in filter) && isFreeMock(insights.free.slug) ? [{ slug: insights.free.slug, year: null, form: "Үнэгүй" }] : [])];
   if (!sources.length) throw new ApiError(402, "Сэдвийн дасгал ЭЕШ багц эсвэл худалдаж авсан mock-уудын асуултаас бүрдэнэ.");
+  // The Workshop stays open during a timed sitting (owner 2026-12-15). Only the paper being sat is left out, so its own
+  // questions cannot be checked for their key beside the clock.
   const sitting = practiceDuringMockAllowed() ? null : await activeTimedSitting(userId);
-  if (sitting) throw new TimedSittingOpen(sitting.href);
-  return { papers, openPapers, sources };
+  const usable = sitting ? sources.filter(source => source.slug !== sitting.slug) : sources;
+  if (sitting && !usable.length) throw new TimedSittingOpen(sitting.href);
+  return { papers, openPapers, sources: usable };
 }
 
 export async function eeshDrill(userId: string, insights: EeshInsights, filter: DrillFilter, mode: DrillMode = "topic"): Promise<DrillSet> {

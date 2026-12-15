@@ -162,19 +162,20 @@ test("only plans with workshops and the exam open a deck: that exam's own plan (
   const service = text("src/modules/language-decks/service.ts");
   assert.match(service, /export async function hasLanguageStudy[^}]*return hasExamWorkshop\(userId, exam, now\);/);
   assert.match(text("src/modules/subscriptions/mock-access.ts"), /rows\.some\(row => planWorkshopFor\(findAnyPlan\(row\.program\), exam\)\)/);
-  // The plan and the timed sitting are checked before any deck word or progress is read or written.
+  // The plan is checked before any deck word or progress is read or written. A timed sitting does not close the decks (owner 2026-12-15).
   const open = service.slice(service.indexOf("export async function openLanguageDeck"));
   assert.ok(open.indexOf("await requireStudy(") < open.indexOf("languageDeckProgress.findMany"));
   const review = service.slice(service.indexOf("export async function recordDeckReview"));
   assert.ok(review.indexOf("readResults(body)") < review.indexOf("await requireStudy("));
   assert.ok(review.indexOf("await requireStudy(") < review.indexOf("$transaction"));
   assert.match(service, /results\.some\(item => !known\.has\(item\.id\)\)/);
-  assert.match(service, /activeTimedSitting\(userId\)/);
+  assert.doesNotMatch(service, /activeTimedSitting/);
   const route = text("src/app/api/labs/words/[deck]/review/route.ts");
   assert.ok(route.indexOf("checkOrigin(request)") < route.indexOf("apiUser(request)"));
-  // Every study page (decks, Kana, Pinyin) passes the shared gate (plan, then timed sitting) before reading progress.
+  // Every study page (decks, Kana, Pinyin) passes the shared gate (the plan) before reading progress.
   const gate = text("src/modules/language-decks/gate.tsx");
-  assert.ok(gate.indexOf("await hasLanguageStudy(") < gate.indexOf("await activeTimedSitting("));
+  assert.match(gate, /if \(!await hasLanguageStudy\(userId, exam\)\)/);
+  assert.doesNotMatch(gate, /activeTimedSitting/);
   for (const [path, exam] of [["src/app/labs/words/[deck]/page.tsx", "info.exam"], ["src/app/labs/kana/page.tsx", '"jlpt"'], ["src/app/labs/pinyin/page.tsx", '"hsk"']]) {
     const page = text(path);
     assert.ok(page.includes(`studyGate(user.id, ${exam},`), path);

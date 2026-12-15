@@ -15,7 +15,7 @@ function Blocked({ href }: { href: string }): ReactNode {
   return <div className="container page-space practice-blocked">
     <p className="eyebrow">Дадлагын горим</p>
     <h1>Эхлээд шалгалтаа дуусгана уу</h1>
-    <p>Танд хугацаатай шалгалт нээлттэй байна. Шалгалтын үеэр хариу, тайлбар болон AI туслах хаалттай байдаг. Шалгалт дуусмагц дадлагын горим нээгдэнэ.</p>
+    <p>Та энэ шалгалтыг одоо хугацаатай өгч байна. Шалгалтын үеэр түүний хариу, тайлбар хаалттай байдаг. Шалгалт дуусмагц дадлагын горим нээгдэнэ.</p>
     <div className="result-actions"><Link className="button" href={href}>Шалгалт руу буцах →</Link><Link className="text-link" href="/workspace">Workspace</Link></div>
   </div>;
 }

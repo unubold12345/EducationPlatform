@@ -96,14 +96,14 @@ test("a page gets a topic without keys; the checker grades one item, fractions a
   assert.deepEqual([numberValue("0.5"), numberValue(".5"), numberValue("1/0"), numberValue("2/4")].map(value => Number.isNaN(value) ? "NaN" : value), [0.5, 0.5, "NaN", 0.5]);
 });
 
-test("the lesson check is the server's: same origin, signed in, the plan after the first topic, no timed sitting", () => {
+test("the lesson check is the server's: same origin, signed in, the plan after the first topic, open during a timed sitting", () => {
   const route = text("src/app/api/labs/sat-lessons/route.ts");
   assert.ok(route.indexOf("checkOrigin(request)") < route.indexOf("apiUser(request)"));
   assert.match(route, /readJson\(request, 1024\)/);
   const service = text("src/modules/sat-workshop/service.ts");
   const check = service.slice(service.indexOf("export async function checkLessonItem"), service.indexOf("// ---------- Pacing"));
   assert.ok(check.indexOf("freeTopic(found.index)") < check.indexOf("checkItem("), "access before grading");
-  assert.ok(check.indexOf("await requireNoSitting(userId)") < check.indexOf("checkItem("), "sitting before grading");
+  assert.doesNotMatch(service, /activeTimedSitting|TimedSittingOpen/, "the lessons stay open during a timed sitting (owner 2026-12-15)");
   assert.match(check, /!freeTopic\(found\.index\) && !await hasSatWorkshop\(userId\)/);
   // The page sends rules and questions of open topics only, and keys never: no client file imports the key file.
   const page = text("src/modules/sat-workshop/lesson-page.tsx");

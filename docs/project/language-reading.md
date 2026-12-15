@@ -9,7 +9,7 @@ Part of the [project guide](../PROJECT.md). Word decks, Kana, Pinyin and Hangul:
   The topic is one of 12 chips, or the student's own topic (up to 60 characters). DeepSeek writes a short text on the
   server, and the student reads it. There are no questions, no grading, and nothing is stored on the server.
 - Access is the same as the decks: Ази хэл Basic or Pro, or a retired Гадаад хэл plan until it ends (`hasLanguageStudy`), never
-  free or Англи хэл, and closed while a timed sitting is open. A free account sees a locked tile linking to `/workspace/plans` and a locked page (`studyGate`).
+  free or Англи хэл. Generating a text is closed while a timed sitting is open (409); the page and saved texts are not. A free account sees a locked tile linking to `/workspace/plans` and a locked page (`studyGate`).
 
 | Level id | Exam | The text may use |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ from the price list and an 85 s timeout. Before delivering, the service checks f
   TOPIK also has the Writing Studio below (2026-12-08). The page and the studio have no lead under the title (owner 2026-12-08:
   hint text; `LabMockPage`'s `lead` is optional).
 - Both pages are the practice routes narrowed to one skill (see [product-surface](./product-surface.md)), behind the same Ази хэл
-  plan and open-sitting gate (`studyGate`).
+  plan gate (`studyGate`).
 
 ### TOPIK Writing Studio (owner request 2026-12-08, Claude Code)
 
@@ -157,7 +157,7 @@ with a studio in the Essay Studio's layout and styles; the mocks' 쓰기 list fo
 - Cards sit on `/labs/reading/jlpt` (between the AI reader and «Mock-ийн уншлага», `#tests`) and at the top of
   `/labs/listening/jlpt`; a card opens `/labs/reading/jlpt/n5-01` or `/labs/listening/jlpt/n4-03`
   (`src/app/labs/{reading,listening}/[exam]/[test]/page.tsx`). All twenty need the JLPT plan (`studyGate`; no free
-  test, like the rest of the JLPT Workshop) and are closed during a timed mock.
+  test, like the rest of the JLPT Workshop) and stay open during a timed mock (owner 2026-12-15).
 - Module `src/modules/jlpt-tests`: `tests.ts` (pure rules, unit tested: `publicJlptTest`, `applyTestRequest`,
   `gradeTest`), `service.ts` (state in `ReadingSampleState` under the test id, optimistic retry; no migration),
   `test-runner.tsx` (types only from `tests.ts`), `test-list.tsx`. API: `PATCH /api/labs/jlpt-tests/[id]`
@@ -211,7 +211,7 @@ with a studio in the Essay Studio's layout and styles; the mocks' 쓰기 list fo
   speakers; one recording per question or paired set (`assets/topik-tests`, 185 files, 46 MB).
 - Cards sit on `/labs/reading/topik` and `/labs/listening/topik`; a card opens `/labs/reading/topik/topik1-01` or
   `/labs/listening/topik/topik2-03` (the same `[exam]/[test]` pages as JLPT and HSK). All twenty need the TOPIK plan
-  (`studyGate`; no free test) and are closed during a timed mock.
+  (`studyGate`; no free test) and stay open during a timed mock (owner 2026-12-15).
 - Module `src/modules/topik-tests`, a sibling of `hsk-tests` with the same sitting rules over the TOPIK paper's
   shape (four choices, picture or chart options, docs, paired sets): `tests.ts`, `service.ts` (state in
   `ReadingSampleState`, no migration), `test-runner.tsx` (TOPIK mock question styles), `test-list.tsx`. API:

@@ -2,12 +2,13 @@
 // - entrance (ЭЕШ), sat_basic, ielts_basic, toefl_basic, jlpt_basic, hsk_basic, topik_basic: every mock of that one exam and its
 //   practice mode, no limit, and that exam's workshops (IELTS and TOEFL labs; SAT labs, rules and tools since 2026-11-20;
 //   JLPT, HSK and TOPIK decks, reading and writing). ЭЕШ's Workshop is open to everyone and uses mock access instead.
-//   Prices follow the exam (owner request 2026-12-15): ЭЕШ, JLPT, HSK and TOPIK 19,900 a month, SAT 29,900, IELTS and TOEFL 39,900.
+//   Prices follow the exam (owner requests 2026-12-15): JLPT and HSK 19,900 a month, ЭЕШ, SAT and TOPIK 29,900, IELTS and TOEFL 39,900.
+//   ЭЕШ is sold at 19,900 through a stored sale (migration 20261215110000), and as a pass until the summer 2027 exam (`SEASON_PASSES`).
 // - sat_pro, ielts_pro, toefl_pro: the same exam, plus Pro coaching for it (score forecast, progress report, weak-spot plan;
 //   SAT Pro also the SAT skill drills) and the larger limits. Only these three
 //   exams have a Pro for now.
 // Every plan is sold for one billing month or for three (`PLAN_TERMS`); the three-month price is its own admin-editable row.
-// Basic and Pro differ in coaching and limits: 800 (ЭЕШ, JLPT, HSK, TOPIK), 1,200 (SAT) or 1,500 (IELTS, TOEFL) AI credits against
+// Basic and Pro differ in coaching and limits: 800 (ЭЕШ, JLPT, HSK), 1,200 (SAT, TOPIK) or 1,500 (IELTS, TOEFL) AI credits against
 // Pro's 3,000, a 1,500 / 3,000-word bank, 5 / 15 saved file exams.
 // The family plans of 2026-11-19 (Англи хэл Basic / Pro for SAT, IELTS, TOEFL; Ази хэл Basic / Pro for JLPT, HSK, TOPIK) and the
 // Гадаад хэл, IELTS and SAT plans before them are retired: no longer sold or renewed, and a subscription bought before the change
@@ -46,10 +47,11 @@ export const ENGLISH_EXAMS = ["sat", "ielts", "toefl"] as const satisfies readon
 export const ASIAN_EXAMS = ["jlpt", "hsk", "topik"] as const satisfies readonly ExamKey[];
 
 /**
- * Prices and perks by exam (owner request 2026-12-15, replacing the 29,900 / 49,900 placeholders); admins change prices and
+ * Prices and perks by exam (owner requests 2026-12-15, replacing the 29,900 / 49,900 placeholders); admins change prices and
  * monthly credits in the Prices tab. Three months cost about 17% less than three single months.
- * - LIGHT (ЭЕШ, JLPT, HSK, TOPIK): 19,900 / 49,900, 800 AI credits.
- * - BASIC (SAT): 29,900 / 74,900, 1,200 credits. PRO (SAT): 49,900 / 124,900, 3,000 credits.
+ * - LIGHT (JLPT, HSK): 19,900 / 49,900, 800 AI credits. ЭЕШ keeps LIGHT's 800 credits at BASIC's list price (29,900 / 74,900),
+ *   with a launch sale of 19,900 / 49,900 stored as price rows, so the pages show the list price struck through.
+ * - BASIC (SAT, TOPIK): 29,900 / 74,900, 1,200 credits. PRO (SAT): 49,900 / 124,900, 3,000 credits.
  * - ESSAY_BASIC (IELTS, TOEFL): 39,900 / 99,900, 1,500 credits, 3 expert reviews. ESSAY_PRO: 59,900 / 149,900, 3,000 credits, 6.
  */
 const BASIC = { amountMnt:29900, quarterMnt:74900, tier:"basic", aiCredits:1200, vocabularyWords:1500, savedExams:5, readingPractices:5, mockPicks:null } as const;
@@ -62,7 +64,7 @@ const PRO_FEATURES = ["Онооны таамаг, сарын ахицын тай
 const SAT_WORKSHOP_FEATURE = "SAT workshop: R&W, Math лаб, дүрэм, шилжилт, Desmos, цаг, оноо";
 
 export const subscriptionPlans = [
-  { program:"entrance", title:"ЭЕШ", shortTitle:"ЭЕШ", ...LIGHT, vocabularyWords:500, symbol:"∑", exams:["entrance"], workshops:false,
+  { program:"entrance", title:"ЭЕШ", shortTitle:"ЭЕШ", ...LIGHT, amountMnt:BASIC.amountMnt, quarterMnt:BASIC.quarterMnt, vocabularyWords:500, symbol:"∑", exams:["entrance"], workshops:false,
     description:"ЭЕШ-ийн бүх хичээлийн бүтэн mock шалгалт, дадлага хязгааргүй.",
     features:["Бүх 194 ЭЕШ mock: математик 55, физик 60, хими 18, биологи 21, англи 40", "Хязгааргүй өгөх, цаггүй дадлага", "AI туслах, тайлбартай үр дүн", "Хадгалсан явц, дахин өгөх боломж"] },
   { program:"sat_basic", title:"SAT Basic", shortTitle:"SAT Basic", ...BASIC, expertReviews:0, symbol:"x²", exams:["sat"], workshops:true,
@@ -89,7 +91,7 @@ export const subscriptionPlans = [
   { program:"hsk_basic", title:"HSK", shortTitle:"HSK", ...LIGHT, symbol:"汉", exams:["hsk"], workshops:true,
     description:"HSK 1, 2-ын бүх mock, үгсийн сан, pinyin, унших, бичих workshop.",
     features:["HSK 1, 2-ын бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "HSK 1, 2 үгсийн сан, pinyin", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
-  { program:"topik_basic", title:"TOPIK", shortTitle:"TOPIK", ...LIGHT, symbol:"한", exams:["topik"], workshops:true,
+  { program:"topik_basic", title:"TOPIK", shortTitle:"TOPIK", ...BASIC, expertReviews:0, symbol:"한", exams:["topik"], workshops:true,
     description:"TOPIK Ⅰ, Ⅱ-ын бүх mock, үгсийн сан, хангыль, унших, бичих workshop.",
     features:["TOPIK Ⅰ, Ⅱ-ын бүх mock", "Хязгааргүй өгөх, цаггүй дадлага", "TOPIK Ⅰ, Ⅱ үгсийн сан, хангыль", "Унших, бичих workshop", "AI туслах, тайлбартай үр дүн"] },
 ] as const satisfies readonly PlanDefinition[];
@@ -169,6 +171,7 @@ export function parsePriceKey(key: unknown): { plan: SalePlan; months: PlanTerm 
 }
 /** A plan length's code default: the monthly price, or the plan's three-month price. */
 export const defaultTermPrice = (plan: Pick<PlanDefinition, "amountMnt" | "quarterMnt">, months: PlanTerm) => months === 1 ? plan.amountMnt : plan.quarterMnt;
+
 /** Plan names for an upgrade hint: "A", "A эсвэл B", "A, B эсвэл C". */
 export const orList = (items: readonly string[]) => items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} эсвэл ${items[items.length - 1]}`;
 /** "1 сар" / "3 сар". */
@@ -201,6 +204,61 @@ export function planMonth(startsAt:number, endsAt:number, now:number): { start:n
   }
   return null;
 }
+// ---------- Season pass (owner request 2026-12-15: "next ЭЕШ exam is 2027 summer, make plan to 2027 summer"): the plan
+// from payment until a fixed day, for one price. It is a third length of that plan, kept apart from `PLAN_TERMS` (whose
+// lengths are counted in months): its own price row (`key`), its own open order, and `SubscriptionOrder.until` in place of
+// a month count. `endsAt` is the end of July 2027 in Ulaanbaatar: after the summer exam, whose 2027 day is not announced.
+// The pass is sold only while it costs less than the same time bought with the plan's one- and three-month prices
+// (`seasonPriceOf` in prices.ts), so late in the season it leaves the pages by itself. Next year's pass is a new entry.
+export type SeasonPass = { program: SubscriptionProgram; key: string; label: string; short: string; endsAt: string; amountMnt: number };
+export const SEASON_PASSES: readonly SeasonPass[] = [
+  { program:"entrance", key:"entrance:season", label:"2027 оны ЭЕШ дуустал", short:"2027 ЭЕШ", endsAt:"2027-07-31T23:59:59.999+08:00", amountMnt:89000 },
+];
+export const SEASON_TERM = "season";
+/** What a student buys: one or three billing months, or the plan's season pass. */
+export type OrderLength = PlanTerm | typeof SEASON_TERM;
+export const isOrderLength = (value: unknown): value is OrderLength => value === SEASON_TERM || isPlanTerm(value);
+export const seasonPassFor = (program: unknown) => SEASON_PASSES.find(pass => pass.program === program);
+/** Billing months needed to reach `end` from `now`: the fewest calendar steps that land on or after it. */
+export function monthsToReach(end: Date, now = new Date()) {
+  let months = 0, at = now;
+  while (at.getTime() < end.getTime() && months < MAX_PLAN_MONTHS) { at = addCalendarMonth(at); months++; }
+  return months;
+}
+/** The least a student pays for `months` billing months with the one- and three-month prices. */
+export function cheapestCover(months: number, monthMnt: number, quarterMnt: number) {
+  let best = Infinity;
+  for (let quarters = 0; quarters <= Math.ceil(months / 3); quarters++) best = Math.min(best, quarters * quarterMnt + Math.max(0, months - quarters * 3) * monthMnt);
+  return best;
+}
+/**
+ * A season pass priced now. Null when it has ended, or when the same time costs no more with the plan's one- and
+ * three-month prices (`insteadMnt`): the pass is never sold at a loss to the student. `row` is its stored price row,
+ * `monthMnt` / `quarterMnt` what the plan's one and three months are charged now.
+ */
+export type SeasonOffer = { key: string; label: string; short: string; endsAt: Date; amountMnt: number; regularMnt: number; onSale: boolean; saleEndsAt: Date | null; monthsLeft: number; insteadMnt: number };
+export function seasonOffer(pass: SeasonPass, row: ({ amountMnt: number } & PlanSale) | null | undefined, monthMnt: number, quarterMnt: number, now = new Date()): SeasonOffer | null {
+  const endsAt = new Date(pass.endsAt);
+  if (endsAt.getTime() <= now.getTime()) return null;
+  const regularMnt = row?.amountMnt ?? pass.amountMnt, amountMnt = chargedPrice(regularMnt, row, now);
+  const insteadMnt = cheapestCover(monthsToReach(endsAt, now), monthMnt, quarterMnt);
+  if (amountMnt >= insteadMnt) return null;
+  // About how many months the pass lasts from now, for the "a month" figure beside its price.
+  const monthsLeft = Math.max(1, (endsAt.getTime() - now.getTime()) / (30.44 * 86_400_000));
+  return { key: pass.key, label: pass.label, short: pass.short, endsAt, amountMnt, regularMnt, onSale: amountMnt < regularMnt, saleEndsAt: amountMnt < regularMnt ? row?.saleEndsAt ?? null : null, monthsLeft, insteadMnt };
+}
+
+/** Every price an admin can set: each plan on sale at each length, then its season pass. */
+export type PriceTarget = { plan: SalePlan; months: OrderLength; key: string; title: string; unit: string; defaultMnt: number };
+export function priceTargets(): PriceTarget[] {
+  return subscriptionPlans.flatMap(plan => {
+    const terms: PriceTarget[] = PLAN_TERMS.map(months => ({ plan, months, key: priceKey(plan.program, months), title: months === 1 ? plan.title : `${plan.title} · ${termLabel(months)}`, unit: months === 1 ? "сар" : termLabel(months), defaultMnt: defaultTermPrice(plan, months) }));
+    const pass = seasonPassFor(plan.program);
+    return pass ? [...terms, { plan, months: SEASON_TERM, key: pass.key, title: `${plan.title} · ${pass.label}`, unit: pass.label, defaultMnt: pass.amountMnt }] : terms;
+  });
+}
+/** A PlanPrice key back to what it prices; undefined for a retired plan or anything else. */
+export const findPriceTarget = (key: unknown) => typeof key === "string" && key.length <= 40 ? priceTargets().find(target => target.key === key) : undefined;
 export function formatBillingDate(value:string) {
   const parts=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Ulaanbaatar",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date(value)).map(part=>[part.type,part.value]));
   return `${parts.year}.${parts.month}.${parts.day} · ${parts.hour}:${parts.minute}`;

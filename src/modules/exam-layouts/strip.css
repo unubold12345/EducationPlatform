@@ -1,0 +1,90 @@
+/* Layout 2 · Хэсгийн мөр: slim bar / part instruction / two scrolling panes / footer listing every part (IELTS on computer). */
+.xl-strip { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
+.xl-strip > * { flex: none; }
+.xl-strip > .xs-body { flex: 1; }
+.xl-strip[data-size="1"] { --xl-text: 18px; }
+.xl-strip[data-size="2"] { --xl-text: 20px; }
+
+.xs-top { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px; height: 48px; padding: 0 20px; background: var(--xl-card); border-bottom: 1px solid var(--xl-line); }
+.xs-who { display: flex; align-items: baseline; gap: 12px; margin: 0; min-width: 0; font-size: 13px; }
+.xs-who b { font-weight: 700; letter-spacing: -.01em; }
+.xs-who span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--xl-muted); }
+.xs-time { margin: 0; font-size: 14px; font-weight: 600; }
+.xs-time[data-urgent] { color: var(--xl-flag); font-family: var(--font-mono); }
+.xs-icons { display: flex; justify-content: flex-end; align-items: center; gap: 10px; }
+.xs-icons > button { width: 30px; height: 30px; border: 0; border-radius: 8px; background: none; font-size: 16px; }
+.xs-icons > button:hover { background: var(--xl-soft); }
+.xs-size { display: flex; border: 1px solid var(--xl-line); border-radius: 8px; overflow: hidden; }
+.xs-size button { height: 28px; padding: 0 9px; border: 0; background: none; font-size: 12px; font-weight: 600; color: var(--xl-muted) !important; }
+.xs-size button + button { border-left: 1px solid var(--xl-line); }
+.xs-size button[aria-pressed="true"] { background: var(--xl-soft); color: var(--xl-ink) !important; }
+
+.xs-band { display: flex; align-items: baseline; gap: 14px; padding: 12px 24px; border-bottom: 1px solid var(--xl-line); background: color-mix(in srgb, var(--xl-ink) 4%, var(--xl-bg)); font-size: 14px; }
+.xs-band b { font-weight: 700; }
+.xs-band span { color: var(--xl-muted); }
+.xs-tabs { display: none; }
+
+.xs-body { display: grid; grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.xs-body[data-split] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.xs-passage, .xs-questions { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.xs-passage { padding: 28px 36px 48px; border-right: 1px solid var(--xl-line); }
+.xs-passage h2 { margin: 0 0 16px; font-size: 18px; }
+.xs-questions { padding: 20px 28px 64px; }
+.xs-body:not([data-split]) .xs-questions { width: 100%; max-width: 860px; justify-self: center; }
+
+.xs-q { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; padding: 18px 16px 20px 12px; border: 1px solid transparent; border-radius: 14px; scroll-margin: 16px; }
+.xs-q + .xs-q { margin-top: 6px; }
+.xs-q[data-active] { border-color: var(--xl-line); background: var(--xl-card); }
+.xs-qnum { display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--xl-line); border-radius: 8px; font: 600 14px/1 var(--font-mono); }
+.xs-q[data-active] .xs-qnum { border-color: var(--xl-ink); background: var(--xl-ink); color: var(--xl-bg); }
+/* Inline radio rows, as in the paper-like IELTS screen: no cards, a ring and the text. */
+.xl-strip .xl-opts { gap: 2px; margin-top: 10px; }
+.xl-strip .xl-opt-main { gap: 12px; padding: 8px 10px; border-color: transparent; background: none; border-radius: 8px; }
+.xl-strip .xl-opt-main:hover { background: var(--xl-soft); border-color: transparent; }
+.xl-strip .xl-opt-letter { width: 24px; height: 24px; font-size: 12px; }
+.xl-strip .xl-opt[data-selected] .xl-opt-main { background: var(--xl-chosen); box-shadow: none; border-color: transparent; }
+
+/* Footer: Part 1 [1 2 3 4 5]   Part 2 1 / 5        ☐ Дараа харах   ← → ✓ */
+.xs-foot { display: flex; align-items: center; gap: 16px; min-height: 62px; padding: 8px 16px 8px 20px; border-top: 1px solid var(--xl-line); background: var(--xl-card); }
+.xs-parts { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.xs-part { display: flex; align-items: center; gap: 10px; flex: none; height: 44px; padding: 0 12px; border: 1px solid var(--xl-line); border-radius: 12px; }
+.xs-part[data-current] { border-color: color-mix(in srgb, var(--xl-ink) 40%, transparent); }
+.xs-part-name { padding: 0; border: 0; background: none; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.xs-count { font: 500 12px var(--font-mono); color: var(--xl-muted); white-space: nowrap; }
+.xs-nums { display: flex; gap: 4px; }
+.xs-nums button { position: relative; width: 30px; height: 30px; border: 0; border-bottom: 3px solid transparent; border-radius: 6px 6px 2px 2px; background: none; font: 600 13px var(--font-mono); color: var(--xl-muted) !important; }
+.xs-nums button:hover { background: var(--xl-soft); }
+.xs-nums button[data-answered] { border-bottom-color: var(--xl-ink); color: var(--xl-ink) !important; }
+.xs-nums button[aria-current="true"] { background: var(--xl-ink); color: var(--xl-bg) !important; border-bottom-color: var(--xl-ink); }
+.xs-nums button[data-flagged]::after { content: ""; position: absolute; top: 2px; right: 2px; width: 7px; height: 7px; border-radius: 50%; background: var(--xl-flag); }
+.xs-review { display: inline-flex; align-items: center; gap: 8px; flex: none; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.xs-review input { width: 16px; height: 16px; accent-color: var(--xl-flag); }
+.xs-arrows { display: flex; gap: 6px; flex: none; }
+.xs-arrows button { width: 44px; height: 44px; border: 1px solid var(--xl-line); border-radius: 12px; background: none; font-size: 18px; }
+.xs-arrows button:hover:not(:disabled) { background: var(--xl-soft); }
+.xs-arrows .xs-submit { background: var(--btn-bg); border-color: var(--btn-bg); color: var(--btn-ink) !important; }
+
+/* Phones: Text / Questions tabs switch the two panes; the footer scrolls sideways. */
+@media (max-width: 760px) {
+  .xs-top { grid-template-columns: minmax(0, 1fr) auto; padding: 0 12px; }
+  .xs-who span { display: none; }
+  .xs-time { order: 3; }
+  .xs-icons { display: contents; }
+  .xs-size { display: none; }
+  .xs-icons > button { order: 2; }
+  .xs-top { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .xs-band { padding: 10px 16px; font-size: 13px; }
+  .xs-tabs { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--xl-line); }
+  .xs-tabs button { height: 42px; border: 0; border-bottom: 2px solid transparent; background: none; font-size: 13px; font-weight: 600; color: var(--xl-muted) !important; }
+  .xs-tabs button[aria-selected="true"] { border-bottom-color: var(--xl-ink); color: var(--xl-ink) !important; }
+  .xs-body[data-split] { grid-template-columns: minmax(0, 1fr); }
+  .xs-body[data-split][data-pane="questions"] .xs-passage, .xs-body[data-split][data-pane="text"] .xs-questions { display: none; }
+  .xs-passage { padding: 20px 16px 40px; border: 0; }
+  .xs-questions { padding: 12px 8px 40px; }
+  .xs-q { grid-template-columns: 30px minmax(0, 1fr); gap: 10px; padding: 14px 10px 16px 8px; }
+  .xs-foot { flex-wrap: wrap; gap: 8px 10px; padding: 8px 12px; }
+  .xs-parts { order: 1; flex-basis: 100%; }
+  .xs-review { order: 2; }
+  .xs-arrows { order: 3; margin-left: auto; }
+  .xs-arrows button { width: 40px; height: 40px; }
+}

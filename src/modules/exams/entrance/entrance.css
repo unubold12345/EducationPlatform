@@ -68,33 +68,11 @@
 .eesh-rail-note { margin: 14px 0 0; font-size: 12px; color: var(--muted); line-height: 1.7; }
 .eesh-brief-source { max-width: 100%; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); line-height: 1.9; }
 
-/* ---------- Sitting shell ---------- */
-body:has(.eesh-sit) .site-header,
-body:has(.eesh-sit) .site-footer { display: none; }
-.eesh-sit { min-height: 100vh; background: var(--white); }
-.eesh-sit-bar { position: sticky; top: 0; z-index: 30; display: grid; grid-template-columns: 38px minmax(0, 1fr) auto auto; align-items: center; gap: 16px; padding: 10px max(18px, calc((100vw - 1120px) / 2)); border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--white) 86%, transparent); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); }
-.eesh-sit-back { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); font-size: 15px; }
-.eesh-sit-back:hover { border-color: var(--blue); color: var(--ink); }
-.eesh-sit-title p { margin: 0 0 2px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0;  color: var(--muted); }
-.eesh-sit-title h1 { margin: 0; font-size: 16px; line-height: 1.2; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.eesh-sit-timer { display: grid; justify-items: center; min-width: 112px; padding: 5px 14px; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--surface) 72%, transparent); }
-.eesh-sit-timer span { font-family: var(--font-mono); font-size: 25px; font-weight: 600; line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.eesh-sit-timer span.urgent { color: #ff9a9f; }
-.eesh-sit-timer small { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0;  color: var(--muted); }
-.eesh-sheet-open { display: inline-flex; align-items: center; gap: 10px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 11px; background: transparent; color: var(--ink); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
-.eesh-sheet-open span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
-.eesh-sheet-open:hover { border-color: var(--blue); }
-.eesh-sit-progress { height: 2px; background: color-mix(in srgb, var(--ink) 9%, transparent); }
-.eesh-sit-progress i { display: block; height: 100%; background: var(--blue); transition: width .25s; }
-.eesh-sit-status { display: flex; justify-content: space-between; gap: 20px; max-width: 1120px; margin: 0 auto; padding: 9px 18px 0; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0;  color: var(--muted); }
-.eesh-sit-status .eesh-end-link { margin-left: auto; padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; text-transform: inherit; color: #9c2424; text-decoration: underline; cursor: pointer; }
-:root[data-theme="dark"] .eesh-sit-status .eesh-end-link { color: #ffb8be; }
-.eesh-sit-error { max-width: 1120px; margin: 14px auto 0; padding: 14px 18px; border: 1px solid color-mix(in srgb, #d9534f 55%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #d9534f 8%, var(--surface)); }
+/* ---------- Sitting: the shared list layout (sheet.tsx, 2026-12-17) draws the bar, list and clock; the page is below ---------- */
+.eesh-sit-error { max-width: 1120px; margin: 10px 16px; padding: 14px 18px; border: 1px solid color-mix(in srgb, #d9534f 55%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #d9534f 8%, var(--surface)); }
 .eesh-sit-error p { margin: 0 0 10px; font-size: 12.5px; }
 .eesh-sit-error > div { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-.eesh-sit-main { max-width: 1120px; margin: 0 auto; padding: 22px 18px 40px; }
 .eesh-page { display: grid; gap: 26px; }
-.eesh-page.has-passage { grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: start; }
 .eesh-page-body { min-width: 0; display: grid; gap: 22px; }
 
 /* ---------- Passage ---------- */
@@ -187,37 +165,7 @@ body:has(.eesh-sit) .site-footer { display: none; }
 .exam-figure.image-figure { padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; width: 100%; max-width: 560px; }
 .exam-figure.image-figure img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: contain; }
 
-/* ---------- Page nav ---------- */
-.eesh-page-nav { display: flex; justify-content: space-between; gap: 12px; }
-.eesh-page-prev, .eesh-page-next { min-height: 46px; padding: 12px 20px; border: 1px solid var(--line); border-radius: 12px; background: transparent; color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
-.eesh-page-prev:disabled { opacity: .35; cursor: default; }
-.eesh-page-next { margin-left: auto; border-color: var(--ink); background: var(--btn-bg); color: var(--btn-ink); }
-.eesh-page-prev:hover:not(:disabled) { border-color: var(--blue); }
-.eesh-page-next:hover { filter: brightness(1.08); }
-.eesh-sit .math-scratchpad { max-width: 1120px; margin: 18px auto 0; padding: 0 18px; }
 
-/* ---------- Answer sheet ---------- */
-.eesh-sheet-backdrop { position: fixed; inset: 0; z-index: 80; background: #05050bcc; backdrop-filter: blur(5px); display: flex; justify-content: flex-end; animation: eesh-fade .16s ease-out; }
-.eesh-sheet { width: min(430px, 100%); height: 100%; overflow: auto; padding: 24px 22px 30px; border-left: 1px solid var(--line); background: var(--white); box-shadow: -30px 0 90px -50px #000; animation: eesh-slide .22s ease-out; }
-.eesh-sheet header { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
-.eesh-sheet header h2 { margin: 6px 0 0; font-size: 19px; }
-.eesh-sheet header button { width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 9px; background: transparent; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; }
-.eesh-sheet-legend { display: flex; gap: 16px; margin: 14px 0 6px; font-size: 12px; color: var(--muted); }
-.eesh-sheet-legend span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 5px; border: 1px solid var(--line); border-radius: 3px; vertical-align: baseline; }
-.eesh-sheet-legend span:first-child::before { background: color-mix(in srgb, var(--blue) 35%, transparent); border-color: var(--blue); }
-.eesh-sheet-legend span:nth-child(2)::before { background: #e6a23c; border-color: #e6a23c; }
-.eesh-sheet-legend span:last-child::before { border-color: var(--ink); }
-.eesh-sheet-groups { display: grid; gap: 17px; margin-top: 10px; }
-.eesh-sheet-group h3 { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 8px; font-size: 11.5px; font-weight: 600; letter-spacing: .01em; color: var(--muted); }
-.eesh-sheet-group h3 span { font-family: var(--font-mono); font-size: 11.5px; }
-.eesh-sheet-buttons { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; }
-.eesh-sheet-buttons button { position: relative; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--muted); font-family: var(--font-mono); font-size: 12px; cursor: pointer; overflow: hidden; }
-.eesh-sheet-buttons button[data-answered] { border-color: color-mix(in srgb, var(--blue) 45%, var(--line)); background: color-mix(in srgb, var(--blue) 16%, transparent); color: var(--ink); }
-.eesh-sheet-buttons button[data-flagged]::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: #e6a23c; }
-.eesh-sheet-buttons button[data-current] { outline: 2px solid var(--blue); outline-offset: 0; color: var(--ink); }
-.eesh-sheet-note { margin-top: 20px; font-size: 11px; color: var(--muted); line-height: 1.7; }
-@keyframes eesh-fade { from { opacity: 0; } }
-@keyframes eesh-slide { from { transform: translateX(24px); opacity: .5; } }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
@@ -227,7 +175,6 @@ body:has(.eesh-sit) .site-footer { display: none; }
   .eesh-form-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .eesh-brief-layout { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .eesh-brief-rail { position: static; }
-  .eesh-page.has-passage { grid-template-columns: minmax(0, 1fr); }
   .eesh-passage { position: static; max-height: 34vh; }
 }
 @media (max-width: 720px) {
@@ -244,26 +191,12 @@ body:has(.eesh-sit) .site-footer { display: none; }
   .eesh-brief-main h1 { font-size: clamp(42px, 13vw, 62px); }
   .eesh-brief-main { padding-top: 0; }
   .eesh-brief-rail { padding: 18px; }
-  .eesh-sit-bar { grid-template-columns: 30px minmax(0, 1fr) auto auto; gap: 8px; padding: 7px 10px; }
-  .eesh-sit-title p { font-size: 11.5px; }
-  .eesh-sit-title h1 { font-size: 12px; }
-  .eesh-sit-timer { min-width: 74px; padding: 3px 8px; }
-  .eesh-sit-timer span { font-size: 18px; }
-  .eesh-sit-timer small { font-size: 7px; }
-  .eesh-sit-actions { grid-column: auto; }
-  .eesh-sheet-open { grid-column: auto; width: auto; padding: 7px 9px; gap: 0; }
-  .eesh-sheet-label { display: none; }
-  .eesh-sit-main { padding: 16px 12px 84px; }
   .eesh-question, .eesh-group { padding: 20px 16px; border-radius: 17px; }
   .eesh-question > h2 { font-size: 18px; }
-  .eesh-page-nav { position: sticky; bottom: 8px; padding: 6px; border: 1px solid var(--line); border-radius: 13px; background: color-mix(in srgb, var(--white) 88%, transparent); backdrop-filter: blur(10px); }
   .eesh-part > header { grid-template-columns: auto minmax(0, 1fr) auto; }
   .eesh-part > header small { grid-column: 3; grid-row: 1; }
   .eesh-part > header .eesh-flag { grid-column: 1 / -1; grid-row: 2; justify-self: start; }
   .eesh-bank ol { grid-template-columns: minmax(0, 1fr); }
-  .eesh-sheet { width: 100%; padding: 18px 14px 26px; }
-  .eesh-sheet-buttons { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .eesh-sit .math-scratchpad { padding: 0 12px; }
 }
 @media (max-width: 360px) {
   .eesh-form-grid { grid-template-columns: minmax(0, 1fr); }
@@ -273,9 +206,4 @@ body:has(.eesh-sit) .site-footer { display: none; }
   .eesh-form > span:last-of-type { grid-column: 1 / -1; }
   .eesh-form-open { display: none; }
   .eesh-chips { gap: 6px; }
-  .eesh-sit-timer span { font-size: 19px; }
-  .eesh-sheet-buttons { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .eesh-sheet, .eesh-sheet-backdrop { animation: none; }
 }

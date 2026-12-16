@@ -94,12 +94,13 @@ with sync_playwright() as p:
         attempt=page.url.rsplit('/',1)[1]
         endpoint=BASE+'/api/mock-attempts/'+attempt
         expect(page.locator('.jlpt-item')).to_have_count(1)
-        # Answer-sheet sidebar: one row per question of the section; a chosen answer fills its bubble.
-        expect(page.locator('.jlpt-sheet-row')).to_have_count(stage_counts[0])
+        # The question list: one row per question of the section; a chosen answer shows its number on the row.
+        expect(page.locator('.sit-row')).to_have_count(stage_counts[0])
         page.get_by_role('radio').first.check()
-        expect(page.locator('.jlpt-sheet [role=status]')).to_have_text('Хадгалсан')
-        expect(page.locator('.jlpt-sheet-row').first.locator('i[data-on]')).to_have_count(1)
-        page.locator('.jlpt-sheet-row').nth(2).click()
+        expect(page.locator('.sit-top [role=status]')).to_have_text('Хадгалсан')
+        expect(page.locator('.sit-row').first).to_have_attribute('data-state','answered')
+        expect(page.locator('.sit-row').first.locator('.sit-row-ans')).to_have_text('1')
+        page.locator('.sit-row').nth(2).click()
         expect(page.locator('.jlpt-item>header>strong')).to_have_text('V03')
         saved=context.request.get(endpoint).json()
         deadline=saved['deadline']
@@ -115,7 +116,7 @@ with sync_playwright() as p:
             assert all(not any(field in q for field in ['answers','answerDisplay','explanation','listening','script']) for q in data['stage']['questions'])
             if stage_id=='jlpt-g':
                 page.goto(BASE+'/exams/attempts/'+attempt)
-                page.locator('.jlpt-sheet-group').nth(2).locator('.jlpt-sheet-row').first.click()
+                page.locator('.sit-group').nth(2).locator('.sit-row').first.click()
                 expect(page.locator('.jlpt-passage')).to_be_visible()
                 expect(page.locator('.jlpt-item')).to_have_count(4)
                 if level=='N4':

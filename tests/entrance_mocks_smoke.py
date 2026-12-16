@@ -2,6 +2,7 @@
 Covers the hub and subject tabs, access, a bought Mathematics paper marked out of 100, University Prep
 access to Physics and English, the reading/part layout, and the retired old route and booklet."""
 import json
+import re
 import os
 import subprocess
 from pathlib import Path
@@ -29,13 +30,18 @@ def buy(context, slug):
     assert paid.ok, (slug, paid.status, paid.text())
 
 
+def jump(page, label):
+    """Opens a question from the question list beside the page (the list is always open on a laptop)."""
+    page.locator(".sit-list .sit-row").filter(has=page.locator(".sit-row-n", has_text=re.compile("^" + re.escape(label) + "$"))).first.click()
+
+
 def fits(page, label):
     previous = page.viewport_size
     for width in [390, 320]:
         page.set_viewport_size({"width": width, "height": 844})
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"), (label, width)
         if label == "sit-english-reading":
-            assert page.locator(".eesh-passage").bounding_box()["height"] <= 844 * .35, (label, width, "passage should leave room for the question")
+            assert page.locator(".sit-passage").bounding_box()["height"] <= 844 * .35, (label, width, "passage should leave room for the question")
         page.screenshot(path=str(ART / ("eesh-" + label + "-" + str(width) + ".png")), full_page=True)
     page.set_viewport_size(previous)
 
@@ -104,8 +110,9 @@ with sync_playwright() as p:
     attempt = start.json()["id"]
     endpoint = BASE + "/api/mock-attempts/" + attempt
     page.goto(BASE + "/exams/attempts/" + attempt)
-    expect(page.locator(".eesh-sit")).to_be_visible()
-    expect(page.locator(".eesh-sit-timer")).to_be_visible()
+    expect(page.locator(".eesh-session .sit")).to_be_visible()
+    expect(page.locator(".wsp-side, .wsp-topbar")).to_have_count(0)
+    expect(page.locator(".sit-clock [role=timer]")).to_be_visible()
     expect(page.locator(".eesh-question h2")).to_be_visible()
     expect(page.locator(".eesh-choices label")).to_have_count(5)
     page.screenshot(path=str(ART / "eesh-sit-math-desktop.png"), full_page=True)
@@ -114,21 +121,20 @@ with sync_playwright() as p:
     saves = "**/api/mock-attempts/" + attempt + "*"
     page.route(saves, lambda route: route.abort() if route.request.method == "PATCH" else route.continue_())
     page.locator(".eesh-choices label").nth(1).click()
-    expect(page.locator(".eesh-sit-status [role=status]")).to_have_text("Хадгалагдаагүй", timeout=15000)
+    expect(page.locator(".sit-top [role=status]")).to_have_text("Хадгалагдаагүй", timeout=15000)
     assert not any(context.request.get(endpoint).json()["responses"].values())
     page.reload()
     expect(page.locator(".eesh-choices input").nth(1)).to_be_checked()
     expect(page.locator(".exam-held-notice")).to_contain_text("1 хариуг энэ төхөөрөмжөөс сэргээлээ")
     page.unroute(saves)
-    expect(page.locator(".eesh-sit-status [role=status]")).to_have_text("Хадгалсан", timeout=15000)
+    expect(page.locator(".sit-top [role=status]")).to_have_text("Хадгалсан", timeout=15000)
     assert len([value for value in context.request.get(endpoint).json()["responses"].values() if value]) == 1
     assert page.evaluate("Object.keys(localStorage).filter(key=>key.startsWith('education-exam-held:')).length") == 0
     fits(page, "sit-math")
-    page.get_by_role("button", name="Хариултын хуудас", exact=False).click()
-    expect(page.locator(".eesh-sheet")).to_be_visible()
-    expect(page.locator(".eesh-sheet-group")).to_have_count(2)
+    expect(page.locator(".sit-list")).to_be_visible()
+    expect(page.locator(".sit-group")).to_have_count(2)
     page.screenshot(path=str(ART / "eesh-sheet-math-desktop.png"), full_page=False)
-    page.get_by_role("button", name="2.1a", exact=True).click()
+    jump(page, "2.1a")
     expect(page.locator(".eesh-group h2")).to_contain_text("2.1")
     expect(page.locator(".eesh-part")).to_have_count(5)
     expect(page.locator(".eesh-figure img, .eesh-group img").first).to_be_visible()
@@ -167,14 +173,12 @@ with sync_playwright() as p:
     assert english.ok, (english.status, english.text())
     page.goto(BASE + "/exams/attempts/" + english.json()["id"])
     expect(page.locator(".eesh-question h2")).to_contain_text("advice")
-    page.get_by_role("button", name="Хариултын хуудас", exact=False).click()
-    page.get_by_role("button", name="39", exact=True).click()
+    jump(page, "39")
     expect(page.locator(".eesh-passage h2")).to_contain_text("Lost Wallet")
     expect(page.locator(".eesh-choices label")).to_have_count(5)
     page.screenshot(path=str(ART / "eesh-sit-english-reading-desktop.png"), full_page=True)
     fits(page, "sit-english-reading")
-    page.get_by_role("button", name="Хариултын хуудас", exact=False).click()
-    page.get_by_role("button", name="2.1a", exact=True).click()
+    jump(page, "2.1a")
     expect(page.locator(".eesh-group")).to_be_visible()
     expect(page.locator(".eesh-context")).to_contain_text("sea level")
     expect(page.locator(".eesh-part")).to_have_count(6)
@@ -189,8 +193,7 @@ with sync_playwright() as p:
     page.goto(BASE + "/exams/attempts/" + chemistry.json()["id"])
     expect(page.locator(".eesh-question h2")).to_have_attribute("lang", "mn")
     expect(page.locator(".scratchpad, .math-scratchpad").first).to_be_visible()
-    page.get_by_role("button", name="Хариултын хуудас", exact=False).click()
-    page.get_by_role("button", name="2.1a", exact=True).click()
+    jump(page, "2.1a")
     expect(page.locator(".eesh-part")).to_have_count(8)
     page.screenshot(path=str(ART / "eesh-sit-chemistry-part2-desktop.png"), full_page=True)
     fits(page, "sit-chemistry-part2")
@@ -199,8 +202,7 @@ with sync_playwright() as p:
     biology = context.request.post(BASE + "/api/mock-attempts", headers=ORIGIN, data={"slug": "eesh-biology-2026-b1"})
     assert biology.ok, (biology.status, biology.text())
     page.goto(BASE + "/exams/attempts/" + biology.json()["id"])
-    page.get_by_role("button", name="Хариултын хуудас", exact=False).click()
-    page.get_by_role("button", name="4", exact=True).click()
+    jump(page, "4")
     expect(page.locator(".eesh-question .exam-figure img, .eesh-question img").first).to_be_visible()
     fits(page, "sit-biology")
 

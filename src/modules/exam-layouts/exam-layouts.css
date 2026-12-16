@@ -1,0 +1,106 @@
+/* Exam-layout previews (/exam-layouts, 2026-12-16): shared base. Each layout adds its own file (booth, strip, focus,
+   booklet, inbox). Colours and type come from the site tokens in theme.css, so dark and light both work. The previews
+   take the whole window like a real sitting: the site header and footer are hidden while one is open. */
+
+body:has(.xl) .site-header, body:has(.xl) .site-footer { display: none; }
+body:has(.xl)::before, body:has(.xl)::after { display: none; }
+body:has(.xl) { background: var(--page); }
+
+.xl, .xl-pill {
+  --xl-bg: var(--page);
+  --xl-card: var(--surface);
+  --xl-hover: var(--surface-hover);
+  --xl-ink: var(--ink);
+  --xl-muted: var(--muted);
+  --xl-line: var(--line);
+  --xl-accent: var(--blue);
+  --xl-on-accent: var(--on-accent);
+  --xl-flag: var(--signal);
+  --xl-soft: color-mix(in srgb, var(--xl-ink) 6%, transparent);
+  --xl-chosen: color-mix(in srgb, var(--xl-accent) 9%, var(--xl-card));
+  --xl-text: 16px;
+}
+.xl {
+  min-height: 100dvh;
+  background: var(--xl-bg);
+  color: var(--xl-ink);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.xl p { color: inherit; }
+.xl button { color: inherit; }
+.xl kbd { text-transform: none; }
+
+/* Question text and answers share one size (owner rule: question text matches answer text). */
+.xl-prompt { margin: 0; font-size: var(--xl-text); font-weight: 500; line-height: 1.6; color: var(--xl-ink); }
+.xl-statement { margin: 0 0 14px; padding: 12px 16px; border-left: 2px solid var(--xl-ink); background: var(--xl-soft); border-radius: 0 10px 10px 0; }
+.xl-statement p { margin: 0; font-size: var(--xl-text); line-height: 1.6; }
+
+.xl-passage-body { font-size: var(--xl-text); line-height: 1.8; }
+.xl-passage-body p { margin: 0 0 1em; color: var(--xl-ink); }
+.xl-passage-body p:last-child { margin-bottom: 0; }
+.xl-passage-body ul { margin: .4em 0 0; padding-left: 1.2em; }
+.xl-passage-body li { margin: .25em 0; }
+.xl-mark { background: color-mix(in srgb, #f5c400 42%, transparent); color: inherit; border-radius: 2px; padding: 0 1px; }
+.xl-mark-button { position: fixed; z-index: 60; transform: translate(-50%, calc(-100% - 8px)); padding: 6px 12px; border: 0; border-radius: 999px; background: var(--btn-bg); color: var(--btn-ink) !important; font-size: 13px; font-weight: 600; box-shadow: var(--shadow-lift); }
+
+/* Answer choices: the base row; layouts restyle it. */
+.xl-opts { display: grid; gap: 10px; margin-top: 18px; }
+.xl-opt { position: relative; display: flex; align-items: stretch; gap: 8px; }
+.xl-opt-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; padding: 12px 14px; border: 1px solid var(--xl-line); border-radius: 12px; background: var(--xl-card); text-align: left; font-size: var(--xl-text); line-height: 1.5; transition: border-color .14s, background .14s; }
+.xl-opt-main:hover { border-color: color-mix(in srgb, var(--xl-ink) 30%, transparent); }
+.xl-opt-letter { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--xl-ink) 30%, transparent); font: 600 13px/1 var(--font-mono); color: var(--xl-muted); }
+kbd.xl-opt-letter { border-radius: 6px; width: 26px; height: 26px; min-width: 0; padding: 0; font-size: 12px; }
+.xl-opt[data-selected] .xl-opt-main { border-color: var(--xl-accent); background: var(--xl-chosen); box-shadow: inset 0 0 0 1px var(--xl-accent); }
+.xl-opt[data-selected] .xl-opt-letter { background: var(--xl-accent); color: var(--xl-on-accent); box-shadow: none; }
+.xl-opt[data-struck] .xl-opt-text { text-decoration: line-through; text-decoration-thickness: 1.5px; color: var(--xl-muted); }
+.xl-opt[data-struck] .xl-opt-main { opacity: .7; }
+.xl-opt-strike { flex: none; min-width: 64px; border: 1px solid var(--xl-line); border-radius: 12px; background: transparent; font-size: 12px; color: var(--xl-muted) !important; }
+.xl-opt-strike s { font: 600 13px var(--font-mono); }
+.xl-opt-strike:hover { border-color: color-mix(in srgb, var(--xl-ink) 30%, transparent); color: var(--xl-ink) !important; }
+
+.xl-num { margin-top: 18px; display: grid; gap: 8px; max-width: 360px; }
+.xl-num label { font-size: 13px; color: var(--xl-muted); }
+.xl-num input { height: 52px; padding: 0 16px; border: 1px solid var(--xl-line); border-radius: 12px; background: var(--xl-card); color: var(--xl-ink); font: 500 20px var(--font-mono); }
+.xl-num input:focus { outline: none; border-color: var(--xl-accent); box-shadow: inset 0 0 0 1px var(--xl-accent); }
+.xl-num-preview { margin: 0; font-size: 13px; color: var(--xl-muted) !important; }
+.xl-num-preview b { font: 600 15px var(--font-mono); color: var(--xl-ink); }
+
+.xl-time { font: 600 20px/1 var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.xl-time[data-urgent] { color: var(--xl-flag); }
+
+/* Small round icon-ish buttons and chips used across layouts. */
+.xl-chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1px solid var(--xl-line); border-radius: 999px; background: transparent; font-size: 13px; font-weight: 500; white-space: nowrap; }
+.xl-chip:hover { background: var(--xl-soft); }
+.xl-chip[aria-pressed="true"] { border-color: var(--xl-ink); background: var(--xl-soft); }
+.xl-flag-mark { color: var(--xl-flag); }
+
+/* ---------- Preview switcher (not part of the designs) ---------- */
+/* Each layout keeps its own bottom bar clear: the pill sits above it. */
+.xl-pill { position: fixed; z-index: 80; left: 14px; bottom: 62px; font-size: 13px; }
+body:has(.xl-booth) .xl-pill { bottom: 84px; }
+body:has(.xl-strip) .xl-pill { bottom: 76px; }
+body:has(.xl-focus) .xl-pill, body:has(.xl-booklet) .xl-pill { bottom: 54px; }
+body:has(.xl-inbox) .xl-pill { left: 374px; bottom: 76px; }
+@media (max-width: 1100px) { body:has(.xl-inbox) .xl-pill { left: 314px; } }
+@media (max-width: 760px) {
+  body:has(.xl-booth) .xl-pill { bottom: 74px; }
+  body:has(.xl-strip) .xl-pill { bottom: 124px; }
+  body:has(.xl-focus) .xl-pill, body:has(.xl-inbox) .xl-pill { left: 14px; bottom: 72px; }
+}
+.xl-pill-toggle { height: 32px; padding: 0 14px; border: 1px dashed color-mix(in srgb, var(--xl-ink) 35%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--xl-bg) 82%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font-size: 12px; font-weight: 500; color: var(--xl-muted) !important; }
+.xl-pill-toggle:hover, .xl-pill[data-open] .xl-pill-toggle { color: var(--xl-ink) !important; }
+.xl-pill-menu { position: absolute; left: 0; bottom: 40px; width: 230px; padding: 8px; border: 1px solid var(--xl-line); border-radius: 14px; background: var(--xl-card); box-shadow: var(--shadow-lift); }
+.xl-pill-menu nav { display: grid; }
+.xl-pill-menu a { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: var(--xl-muted); }
+.xl-pill-menu a:hover { background: var(--xl-soft); color: var(--xl-ink); }
+.xl-pill-menu a[aria-current="page"] { color: var(--xl-ink); background: var(--xl-soft); }
+.xl-pill-menu nav b { width: 18px; font: 600 12px var(--font-mono); }
+.xl-pill-sections { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 6px 0; padding: 6px 0; border-block: 1px solid var(--xl-line); }
+.xl-pill-sections a { justify-content: center; }
+.xl-pill-all { font-size: 12px; }
+
+@media (max-width: 760px) {
+  .xl { --xl-text: 15px; }
+  .xl-opt-strike { min-width: 54px; }
+}

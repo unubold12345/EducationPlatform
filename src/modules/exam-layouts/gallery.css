@@ -1,0 +1,74 @@
+/* /exam-layouts: the five sitting layouts side by side, each with a schematic (2026-12-16). */
+.xg { max-width: 1120px; margin: 0 auto; padding: 56px 24px 96px; }
+.xg-head { max-width: 680px; margin-bottom: 40px; }
+.xg-kicker { margin: 0 0 10px; font: 500 12px var(--font-mono); color: var(--muted); }
+.xg-head h1 { margin: 0; font-size: clamp(34px, 5vw, 56px); }
+.xg-lead { margin: 14px 0 0; font-size: 16px; line-height: 1.65; }
+.xg-list { list-style: none; display: grid; gap: 16px; margin: 0; padding: 0; }
+.xg-card { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 32px; align-items: center; padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.xg-text h2 { margin: 2px 0 8px; font-size: 24px; }
+.xg-n { margin: 0; font: 600 13px var(--font-mono); color: var(--signal); }
+.xg-idea { margin: 0; font-size: 15px; line-height: 1.65; color: var(--ink); }
+.xg-ref { margin: 8px 0 0; font-size: 13px; }
+.xg-links { display: flex; gap: 8px; margin: 18px 0 0; }
+
+/* Schematics: boxes and bars only. */
+.xg-wire { display: block; aspect-ratio: 16 / 10; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--page); transition: border-color .15s; }
+.xg-wire:hover { border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
+.w { display: flex; flex-direction: column; gap: 5px; height: 100%; --w-ink: color-mix(in srgb, var(--ink) 22%, transparent); --w-strong: color-mix(in srgb, var(--ink) 70%, transparent); }
+.w i, .w b, .w span { display: block; }
+.w-bar { height: 12px; border-radius: 4px; background: var(--w-ink); }
+.w-bar-b { position: relative; }
+.w-bar-b b { position: absolute; left: 40%; right: 40%; top: 2px; bottom: 2px; border-radius: 999px; background: var(--w-strong); }
+.w-thin { height: 7px; border-radius: 3px; background: var(--w-ink); }
+.w-band { height: 9px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 12%, transparent); }
+.w-split { flex: 1; display: flex; gap: 6px; min-height: 0; }
+.w-pane { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 6px; border-radius: 6px; background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.w-rule { width: 2px; border-radius: 2px; background: var(--w-strong); }
+.w-line { height: 4px; border-radius: 2px; background: var(--w-ink); }
+.w-line:nth-child(3n) { width: 70%; }
+.w-chip { width: 22px; height: 8px; border-radius: 2px; background: var(--w-strong); }
+.w-opts { display: grid; gap: 3px; margin-top: 3px; }
+.w-opts i { height: 7px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--w-ink); }
+.w-opts i:nth-child(2) { background: var(--w-strong); box-shadow: none; }
+.w2 .w-qs { gap: 6px; }
+.w2 .w-q { display: grid; grid-template-columns: 8px 1fr; gap: 2px 4px; }
+.w2 .w-q .w-opts, .w2 .w-q .w-line { grid-column: 2; }
+.w-dot { width: 8px; height: 8px; border-radius: 2px; background: var(--w-strong); }
+.w2 .w-q .w-opts i { height: 4px; }
+.w-foot { display: flex; gap: 4px; height: 12px; }
+.w-foot b { flex: 2; border-radius: 4px; background: var(--w-strong); }
+.w-foot i { flex: 1; border-radius: 4px; background: var(--w-ink); }
+.w-seg { display: flex; gap: 2px; }
+.w-seg i { flex: 1; height: 3px; border-radius: 2px; background: var(--w-ink); }
+.w-seg i[data-on] { background: var(--w-strong); }
+.w-center { flex: 1; display: flex; flex-direction: column; gap: 5px; width: 54%; margin: 8px auto 0; }
+.w-card { height: 26px; border-radius: 5px; box-shadow: inset 0 0 0 1px var(--w-ink); }
+.w-next { align-self: flex-end; width: 34px; height: 9px; margin-top: 4px; border-radius: 999px; background: var(--w-strong); }
+.w-bubbles { display: flex; justify-content: center; gap: 4px; padding: 3px 0 5px; border-bottom: 1px solid var(--w-ink); }
+.w-bubbles i { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--w-strong); }
+.w-bubbles i[data-on] { background: var(--w-strong); }
+.w-paper { flex: 1; display: flex; flex-direction: column; gap: 4px; width: 66%; margin: 0 auto; padding: 8px 10px; border-radius: 6px 6px 0 0; background: color-mix(in srgb, var(--ink) 6%, transparent); overflow: hidden; }
+.w4 .w-q { display: flex; flex-direction: column; gap: 3px; margin-top: 4px; padding-top: 4px; border-top: 1px dashed var(--w-ink); }
+.w4 .w-opts i { width: 60%; height: 5px; }
+.w5 .w-split > .w-pane:first-child { flex: 0 0 36%; }
+.w-rows { gap: 3px; }
+.w-rows i { height: 9px; border-radius: 3px; background: var(--w-ink); }
+.w-rows i[data-on] { background: var(--w-strong); }
+
+@media (max-width: 760px) {
+  .xg { padding: 32px 16px 72px; }
+  .xg-card { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 14px; }
+}
+
+/* Real mocks in layouts 1 and 5: one row per mock with a link per layout. */
+.xg-real { max-width: 1080px; margin: 72px auto 0; }
+.xg-real h2 { margin: 0 0 8px; font-size: 26px; }
+.xg-exams { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin: 24px 0 0; padding: 0; }
+.xg-exams > li { padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.xg-exam-name { margin: 0 0 10px; font-weight: 600; color: var(--ink) !important; }
+.xg-exams ul { list-style: none; display: grid; gap: 6px; margin: 0; padding: 0; }
+.xg-exams ul li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; }
+.xg-exams ul li span { min-width: 92px; color: var(--muted); }
+.xg-open { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; color: var(--ink) !important; }
+.xg-open:hover { border-color: var(--ink); }

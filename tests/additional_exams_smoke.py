@@ -98,7 +98,7 @@ with sync_playwright() as p:
             assert context.request.patch(endpoint,headers=ORIGIN,data=edit).status==409
             page.goto(BASE+"/exams/attempts/"+attempt_id)
             page.reload()
-            expect(page.locator(":is(.exam-toolbar,.study-head,.sheet-head) .eyebrow")).to_contain_text(f"Full Mock {n:02}")
+            expect(page.locator(".sit-title p")).to_contain_text(f"Full Mock {n:02}")
             current=state(context,endpoint)
             assert current["responses"][first["id"]]==selected and current["deadline"]==initial["deadline"]
             if program=="ielts":
@@ -134,7 +134,7 @@ with sync_playwright() as p:
                         expect(page.locator("#listening-part-title")).to_contain_text("A new Australian group tour")
                         expect(page.locator('img[src="/ielts-mocks/mock-07-listening-plan.svg"]')).to_have_count(0)
                     if n==7 and stage["id"]=="ielts-reading":
-                        page.locator(".exam-question-map button, .question-strip button").filter(has_text="27").first.click()
+                        page.locator(".sit-row").filter(has=page.locator(".sit-row-n",has_text="27")).first.click()
                         expect(page.locator(".option-letter").first).to_have_text("i")
                     if n==7 and stage["id"]=="ielts-writing":
                         expect(page.get_by_role("table")).to_contain_text("65 and over")

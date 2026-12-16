@@ -1,0 +1,66 @@
+/* Real mocks in layouts 1 and 5 (/exam-layouts/1|5/<mock>): the frames around the real stage pages. The pages keep
+   their own styles; these rules only fit them into the frame. */
+.xr-session { min-height: 0; padding: 0; background: none; }
+.xr .exam-clock { min-width: 0; }
+.xr .exam-clock > span { font: 600 22px/1.1 var(--font-mono); letter-spacing: 0; }
+.xr .exam-clock > button { margin-top: 1px; color: var(--xl-muted) !important; text-decoration: none; }
+.xr-toggles { display: flex; align-items: center; gap: 6px; }
+.xr-toggles button { height: 32px; padding: 0 12px; border: 1px solid var(--xl-line); border-radius: 999px; background: none; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.xr-toggles button[aria-pressed="true"] { background: var(--xl-soft); }
+.xr-note { margin: 0 0 16px !important; padding: 10px 14px; border: 1px solid var(--xl-line); border-radius: 10px; background: var(--xl-card); font-size: 13px; color: var(--xl-muted) !important; }
+.xr-directions { white-space: pre-line; }
+.xr-more { width: 300px; gap: 10px; padding: 14px; }
+.xr-status { margin: 0; font-size: 12px; color: var(--xl-muted) !important; }
+.xr-stage-list { list-style: none; display: grid; gap: 2px; margin: 0; padding: 0; max-height: 300px; overflow: auto; }
+.xr-stage-list li { display: flex; align-items: center; gap: 8px; padding: 5px 6px; border-radius: 8px; font-size: 13px; color: var(--xl-muted); }
+.xr-stage-list li span { display: grid; place-items: center; flex: none; width: 20px; height: 20px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--xl-line); font: 600 10px/1 var(--font-mono); }
+.xr-stage-list li[data-state="current"] { background: var(--xl-soft); color: var(--xl-ink); }
+.xr-stage-list li[data-state="current"] span { background: var(--xl-ink); color: var(--xl-bg); box-shadow: none; }
+.xr-end { display: flex; align-items: center; }
+.xr-end .text-link { font-size: 13px; }
+
+/* Layout 1: the page scrolls between the two bars; a reading text stays beside the question. */
+.xr-body { min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 28px clamp(16px, 3vw, 44px) 40px; }
+.xr-body > * { max-width: 1320px; margin-inline: auto; }
+.xr-body .exam-workspace { padding-top: 0; }
+.xb-counter small { margin-left: 6px; font: 500 12px var(--font-mono); opacity: .7; }
+.xb-counter:disabled { opacity: .7; cursor: default; }
+.xr-map { width: min(560px, calc(100vw - 24px)); }
+.xr-map-groups { display: grid; gap: 12px; max-height: min(52vh, 460px); overflow: auto; padding: 2px 2px 4px; }
+.xr-map-group { margin: 0 0 6px !important; font-size: 12px; font-weight: 600; color: var(--xl-muted) !important; }
+.xr-map-count { margin: 12px 0 0 !important; font-size: 12px; color: var(--xl-muted) !important; }
+.xb-grid button:disabled { cursor: default; }
+
+.xr-split { display: grid; grid-template-columns: minmax(0, var(--xb-left, 50%)) 14px minmax(0, 1fr); align-items: start; }
+.xr-left { position: sticky; top: 0; max-height: calc(100dvh - 210px); overflow: auto; overscroll-behavior: contain; padding-right: 8px; }
+.xr-split > .xb-divider { position: sticky; top: 0; height: calc(100dvh - 210px); }
+.xr-right { min-width: 0; padding-left: 8px; }
+.xr-left > .exam-passage, .xr-left > .jlpt-passage, .xr-left > .eesh-passage { max-height: none; margin: 0; }
+
+/* Layout 5 is the sitting itself (sheet.tsx); the passage card there needs no help. */
+.xr-stack > .sit-passage { margin-bottom: 20px; }
+
+/* The frame's bars already move between questions: the pages' own Previous/Next rows go. */
+.xr .hsk-next, .xr .topik-next, .xr .toefl-next, .xr .jlpt-next, .xr .eesh-page-nav, .xr .question-actions { display: none; }
+
+/* The preview switcher: wider, with stages and mocks. */
+.xr-pill .xl-pill-toggle { max-width: min(520px, calc(100vw - 28px)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.xr-pill-menu { width: min(440px, calc(100vw - 28px)); max-height: min(72vh, 640px); overflow: auto; }
+.xr-pill-label { margin: 10px 4px 4px !important; font-size: 11px; font-weight: 600; letter-spacing: .04em; color: var(--xl-muted) !important; }
+.xr-pill-stages, .xr-pill-layouts { display: grid; gap: 2px; }
+.xr-pill-exams { display: grid; gap: 6px; }
+.xr-pill-exams div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.xr-pill-exams span { min-width: 110px; font-size: 12px; color: var(--xl-muted); }
+.xr-pill-exams a { padding: 3px 9px; border: 1px solid var(--xl-line); border-radius: 999px; font-size: 12px; }
+.xr-pill-exams a[aria-current="page"] { background: var(--xl-ink); color: var(--xl-bg) !important; border-color: var(--xl-ink); }
+
+@media (max-width: 760px) {
+  .xr-body { padding: 16px 12px 28px; }
+  .xr-split { grid-template-columns: minmax(0, 1fr); }
+  .xr-split > .xb-divider { display: none; }
+  .xr-left { position: static; max-height: 38vh; margin-bottom: 16px; padding-right: 0; border-bottom: 1px solid var(--xl-line); }
+  .xr-right { padding-left: 0; }
+  .xr .exam-clock > span { font-size: 18px; }
+  .xr-booth .xb-tools .xr-toggles button { padding: 0 8px; }
+  .xr-more { width: min(300px, calc(100vw - 24px)); }
+}

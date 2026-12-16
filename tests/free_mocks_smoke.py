@@ -139,7 +139,7 @@ with sync_playwright() as p:
     expect(page.locator(".eesh-brief-main h1")).to_have_text("Үнэгүй · хагас хэмжээ")
     page.get_by_role("button",name="Шалгалт эхлэх",exact=False).click()
     page.wait_for_url("**/exams/attempts/*")
-    expect(page.locator(".eesh-sit")).to_be_visible()
+    expect(page.locator(".eesh-session .sit")).to_be_visible()
     fits(page,"eesh-sitting",(1440,390))
     # The open ЭЕШ sitting is stopped before the JLPT one is started (one timed sitting at a time).
     assert context.request.post(BASE+"/api/mock-attempts/"+page.url.rsplit("/",1)[1]+"/end",headers=ORIGIN).status==200

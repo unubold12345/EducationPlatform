@@ -67,7 +67,7 @@ no other open sitting) once per part; `GET` reads the saved grades. Included in 
 
 Owner: "make admins can skip through parts during timed mock exam and can finish it to see result." The owner approved
 this as the one exception to the no-timer-bypass rule. On an open sitting, admins see «Дараагийн хэсэг →» (not on the last
-part) and «Дуусгаж дүн харах» beside «Шалгалтыг зогсоох» (shared status row, JLPT answer sheet, ЭЕШ status line), each with
+part) and «Дуусгаж дүн харах» beside «Шалгалтыг зогсоох» (in the sitting's top bar since 2026-12-17), each with
 a confirm (`exams/admin-skip.tsx`). The attempt page passes `admin` from `isAdmin`; that only shows the buttons.
 - `POST /api/mock-attempts/[id]/skip` (same origin, body `{mode:"stage"|"finish", revision, stageId, responses, flags}`)
   runs `skipMock`: `isAdmin` first (403 otherwise; hosted demo accounts never count), own sitting only, the usual 410 and
@@ -100,7 +100,7 @@ and the runner's generic result block are gone.
 
 Owner: "change other exams design and layout also, and practice mode". Picks from wireframes: answer-sheet sidebar for the
 SAT, IELTS, TOEFL, HSK and TOPIK sittings (as JLPT), study split for practice in every programme including JLPT, ЭЕШ unchanged.
-- Sitting: `exams/sheet.tsx` (`SheetSitting`, `sheet.css`). The runner passes a `chrome` (title, stage list, directions,
+- Sitting (replaced on 2026-12-17 by the list sitting, below): `exams/sheet.tsx` (`SheetSitting`, `sheet.css`). The runner passes a `chrome` (title, stage list, directions,
   clock, save status, stop/admin skip buttons); SAT/IELTS render it in the runner, HSK/TOPIK/TOEFL sections render it
   themselves. Left: stage heading and page. Right, sticky: clock, save state, Pinyin (HSK), stages, numbered answer sheet per
   part/task (HSK parts, TOEFL Reading tasks, TOPIK one 답안지 row, SAT/IELTS the stage) that jumps to a question; Listening
@@ -207,3 +207,58 @@ offers «Зогсоох» beside each open sitting (beside the link, not in it).
   a mixed number); a letter-bank answer used twice in one group is wrong the second time in practice too
   (`repeatedLetter`, shared by the timed and practice graders).
 - **AI grading:** the message after the day's limit names tomorrow and the «Дахин оролдох» button.
+
+## Sitting layout previews (owner request 2026-12-16)
+
+Owner: "Make an 5 different design and layout of exam taking". Five structurally different sitting layouts, built as
+previews to choose from. The owner kept 1 and 5 ("1, 5 are good, but i want to preview all exams"), so those two also
+open real mocks of every exam (below).
+
+- **Where.** `/exam-layouts` is the gallery (a wireframe card per layout); `/exam-layouts/1`–`5` open a layout, `?s=math`
+  switches to the Math sample. Both pages call `notFound()` when `VERCEL` is set, so they exist only on local servers. They
+  sit outside the proxy matcher and need no sign-in. Nothing is saved: answers, flags and the clock live in the page.
+- **Content.** `src/modules/exam-layouts/sample.ts` holds original sample items (a Reading passage with five questions,
+  five short texts, six Math items with two typed answers), not mock content or keys.
+- **Layouts.** 1 Бүхээг: top bar, passage | draggable divider | question, bottom bar with a question map and a review
+  screen (Bluebook, Pearson VUE). 2 Хэсгийн мөр: part band, two scrolling panes with every question of the part, footer
+  listing all parts (IELTS on computer). 3 Нэг асуулт: one centred question, folding passage, keyboard first (A–D, Enter,
+  F, G) and a full-screen map. 4 Товхимол: one scrolling paper with a sticky bubble row showing chosen letters. 5 Жагсаалт:
+  filterable question list beside a detail pane, J/K/F keys. Shared parts: `parts.tsx` (choices, strike-out, highlighter,
+  preview switcher), state in `use-sitting.ts`, styles prefixed `xb-`, `xs-`, `xf-`, `xk-`, `xi-` beside `exam-layouts.css`.
+- **Real mocks in 1 and 5.** `/exam-layouts/1|5/<mock>?stage=N` (local only, same `VERCEL` 404) renders one stage of a
+  real mock inside layout 1 or 5. The mocks are listed in `src/modules/exam-layouts/real/catalog.ts` (SAT, IELTS
+  Academic, TOEFL, five ЭЕШ subjects, JLPT N5/N4, HSK 1/2, TOPIK Ⅰ/Ⅱ); `load.ts` builds the answer-free stage the way
+  `service.ts` `publicMock` does. The stage pages are the real ones: HSK, TOPIK and TOEFL sections render as they do in a
+  sitting; SAT/IELTS, JLPT and ЭЕШ use small ports in `real/pages.tsx` (ЭЕШ reuses the exported `SinglePage` and
+  `GroupPage` from `entrance/session.tsx`). The frames (`real/frames.tsx`) take over through `SittingFrame`, a context
+  in `sheet.tsx`: when it is set, `SheetSitting` hands its props to the frame; the sitting never sets it, so it renders
+  as before. The frames hide the pages' own Previous/Next rows and move with their own bars (layout 5: J/K/F keys).
+  Answers, flags and the clock live in the page; recordings do not play (the audio routes serve a real attempt only) and
+  the microphone is not used.
+- **Applied.** Layout 5 became every timed sitting on 2026-12-17 (next section). Its preview now renders the real sitting
+  (`real/frames.tsx` keeps only layout 1's booth frame; JLPT uses the real `JlptSection`, so its port in `pages.tsx` is gone).
+
+## List sitting for every timed exam (owner request 2026-12-17)
+
+Owner: "apply layout 5". SAT, IELTS, TOEFL, HSK, TOPIK, JLPT and ЭЕШ sittings all use layout 5 «Жагсаалт».
+- **Code.** `exams/sheet.tsx` (`SheetSitting` → `ListSitting`, `PassageCard`) and `sheet.css` (`sit-` prefix). The runner
+  wraps every stage in `SittingRows` (rows from `sheetRows`: skill, a plain line of the prompt, the chosen answer) and
+  passes the same `chrome` as before; ЭЕШ (`entrance/session.tsx`) does the same, and JLPT's `section.tsx` now renders
+  `SheetSitting` like HSK, TOPIK and TOEFL. Saving, timers, polling and audio are unchanged.
+- **Screen.** It fills the window under the Workspace bar and only the list and the page scroll. Top bar: exam and stage,
+  the parts (only the current one, as «N / total», when a paper has more than five or the bar is narrow), save state,
+  ふりがな/Pinyin, admin skip, stop, clock. Left: the question list (Бүгд / Хариулаагүй / Тэмдэгтэй filters, one group per
+  part or 問題, each row: number, skill, a line of the prompt, ⚑, the chosen answer). Right: a breadcrumb with the tools
+  (calculator, «Заавар»), the stage page, and a bar with «Тэмдэглэх» (F), «Өмнөх» (K), «Дараах» (J). Reading texts sit in a
+  folding card above their questions. The pages' own Previous/Next rows are hidden.
+- **Keys.** J/K/F act only when the list can (no typing field focused, no dialog open); the pages' arrows, A–E/1–5 and F
+  keep working. Listening that follows the recording (IELTS, TOEFL) shows the list without jumps or the bottom bar.
+- **Whole window.** The Workspace rail, phone top bar and inbox are not shown during a sitting (owner: "Make sure that
+  left sidebar will not show during exam"; [workspace](./workspace.md)), so the sitting starts at the window's corner.
+- **Widths.** Container queries on `.sit`: up to 1100 px the list narrows and only the current part shows; up to 900 px
+  one pane at a time («☰ Жагсаалт» opens the list, a row goes back to the page); up to 600 px the top bar takes two rows.
+  Two-column pages (IELTS Listening parts, TOEFL splits) stack by the page pane's own width (`sitpage` container).
+- **Removed.** The answer-sheet column (`.exam-sheet*`), JLPT's `.jlpt-sheet*` sidebar and ЭЕШ's slide-over sheet and
+  page bar (`.eesh-sit*`, `.eesh-sheet*`, `.eesh-page-nav`). Browser tests now look for `.sit-*`.
+- **Restore.** `artifacts/design-backups/design-backup-2026-12-17-list-sitting/restore.ps1` copies back the committed
+  versions of every file the change touched, tests included.

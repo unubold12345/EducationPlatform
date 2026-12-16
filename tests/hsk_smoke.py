@@ -117,7 +117,7 @@ with sync_playwright() as p:
     assert context.request.get(endpoint+'/audio?part=1').status==404
     if not PRACTICE_DURING_MOCK:assert context.request.get(practice).status==403
     page.locator('.hsk-options-pictures label').first.click()
-    expect(page.locator(':is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]')).to_have_text('Хадгалсан')
+    expect(page.locator('.sit-top [role=status]')).to_have_text('Хадгалсан')
     page.reload()
     expect(page.locator('.hsk-options-pictures input').first).to_be_checked()
     for stage_id in ['hsk-l','hsk-r']:
@@ -127,7 +127,7 @@ with sync_playwright() as p:
         for private in ['"answers":','"answerDisplay":','"explanation":','"listening": {','"script"','他今天坐出租车上班。']:assert private not in stage,private
         page.goto(BASE+'/exams/attempts/'+attempt)
         expect(page.locator('.hsk-item')).to_have_count(5)
-        page.locator('.exam-sheet-group').nth(2 if stage_id=='hsk-l' else 0).locator('button').first.click()
+        page.locator('.sit-group').nth(2 if stage_id=='hsk-l' else 0).locator('button').first.click()
         expect(page.locator('.hsk-picture-grid figure')).to_have_count(6)
         fits(page,'timed-'+stage_id)
         answers=fixture('answers',attempt)
@@ -203,11 +203,11 @@ with sync_playwright() as p:
     page.wait_for_url('**/exams/attempts/*')
     attempt2=page.url.rsplit('/',1)[1]
     endpoint2=BASE+'/api/mock-attempts/'+attempt2
-    expect(page.locator('.exam-sheet-group')).to_have_count(4)
+    expect(page.locator('.sit-group')).to_have_count(4)
     expect(page.locator('.hsk-item')).to_have_count(5)
     assert page.locator('[data-listening-player] audio').get_attribute('src').endswith('/audio/hsk-v2?part=1')
     fits(page,'level2-timed-l1')
-    page.locator('.exam-sheet-group').nth(1).locator('button').first.click()
+    page.locator('.sit-group').nth(1).locator('button').first.click()
     expect(page.locator('.hsk-picture-grid figure')).to_have_count(6)
     expect(page.locator('.hsk-item')).to_have_count(5)
     for stage_id,count in [('hsk-l',25),('hsk-r',25),('hsk-w',10)]:
@@ -217,13 +217,13 @@ with sync_playwright() as p:
         for private in ['"answers":','"answerDisplay":','"explanation":','"script"','我早上吃了两个鸡蛋。']:assert private not in stage,private
         if stage_id=='hsk-r':
             page.goto(BASE+'/exams/attempts/'+attempt2)
-            page.locator('.exam-sheet-group').nth(4).locator('button').first.click()
+            page.locator('.sit-group').nth(4).locator('button').first.click()
             expect(page.locator('.hsk-item .hsk-statement')).to_have_count(5)
             fits(page,'level2-timed-r4')
         if stage_id=='hsk-w':
             page.goto(BASE+'/exams/attempts/'+attempt2)
             expect(page.locator('.hsk-item .hsk-compose')).to_have_count(5)
-            page.locator('.exam-sheet-group').nth(1).locator('button').first.click()
+            page.locator('.sit-group').nth(1).locator('button').first.click()
             expect(page.locator('.hsk-item .hsk-blank-input')).to_have_count(5)
             fits(page,'level2-timed-w2')
         answers=fixture('answers',attempt2)

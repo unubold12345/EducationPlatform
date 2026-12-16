@@ -1,9 +1,9 @@
 "use client";
-import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { useRouter } from "next/navigation";
 import { MathScratchpad } from "@/components/math-scratchpad";
 import { useQuestionShortcuts } from "../session-tools";
+import { PassageCard, SheetSitting, SittingRows, sheetRows, type SheetChrome } from "../sheet";
 import { MathText, MathFormula } from "../math-text";
 import { RichText } from "../rich-text";
 import { ExamFigureView } from "../figure";
@@ -38,8 +38,8 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   const [error, setError] = useState("");
   const [conflict, setConflict] = useState(false);
   const [held, setHeld] = useState<HeldResume | null>(null);
-  const [sheet, setSheet] = useState(false);
-  const [focusId, setFocusId] = useState<string | undefined>(initial.stage?.questions[0]?.id);  const latest = useRef(initial);
+  const [focusId, setFocusId] = useState<string | undefined>(initial.stage?.questions[0]?.id);
+  const latest = useRef(initial);
   const draft = useRef({ ...initial.responses });
   const flagDraft = useRef(initial.flags);
   const generation = useRef(0);
@@ -122,7 +122,7 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
       draft.current = { ...data.responses }; flagDraft.current = data.flags;
       generation.current++; savedGeneration.current = generation.current;
       setAnswers(data.responses); setFlags(data.flags); setIndex(0); setFocusId(data.stage?.questions[0]?.id);
-      paused.current = false; setConflict(false); setError(""); setStatus("Хадгалсан"); setSheet(false);
+      paused.current = false; setConflict(false); setError(""); setStatus("Хадгалсан");
     } else if (saved !== undefined) {
       savedGeneration.current = saved;
       if (generation.current === saved) { draft.current = { ...data.responses }; setAnswers(data.responses); releaseAnswers(deviceStore(), data.id); }
@@ -236,12 +236,17 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
     setIndex(at);
     const id = questions[at]?.id;
     if (id) setFocusId(id);
+    // A page's first question opens the page from its top (its reading text and heading show); a later part of a
+    // task page is scrolled to.
+    const first = pages.some(entry => entry.indexes[0] === at);
     requestAnimationFrame(() => {
       const target = id ? document.getElementById("eesh-q-" + id) : null;
-      target?.scrollIntoView({ block: "nearest" });
+      const pane = target?.closest(".sit-sheet");
+      if (first && pane) pane.scrollTop = 0;
+      else target?.scrollIntoView({ block: "nearest" });
       target?.focus({ preventScroll: true });
     });
-  }, [questions]);
+  }, [questions, pages]);
   const goPage = useCallback((delta: number) => {
     const target = pages[pageIndex + delta];
     if (!target) return;
@@ -250,23 +255,15 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   }, [pages, pageIndex, answers, questions, goTo]);
 
   useQuestionShortcuts({
-    onPrevious: () => { if (!sheet) goPage(-1); },
-    onNext: () => { if (!sheet) goPage(1); },
-    onFlag: () => { if (!sheet && activeId) flagFor(activeId); },
+    onPrevious: () => goPage(-1),
+    onNext: () => goPage(1),
+    onFlag: () => { if (activeId) flagFor(activeId); },
     onOption: option => {
-      if (sheet || !activeQuestion || activeQuestion.kind !== "choice" || paused.current) return;
+      if (!activeQuestion || activeQuestion.kind !== "choice" || paused.current) return;
       const value = activeQuestion.options?.[option];
       if (value) changeFor(activeQuestion.id, value);
     },
   });
-  useEffect(() => {
-    if (!sheet) return;
-    const previous = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    function escape(event: KeyboardEvent) { if (event.key === "Escape") setSheet(false); }
-    document.addEventListener("keydown", escape);
-    return () => { document.body.style.overflow = previous; document.removeEventListener("keydown", escape); };
-  }, [sheet]);
 
   // The result is the Review page; the runner moves there as soon as the paper is scored.
   const closeHeld = () => { if (held?.kind === "late") releaseAnswers(deviceStore(), attempt.id); setHeld(null); };
@@ -279,58 +276,32 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   const stageParts = stage.title.split(" · ");
   const headTitle = stageParts[0] || subjectText;
   const headMeta = stageParts.slice(1).join(" · ") || subjectText;
-  return <div className="eesh-sit" lang={subject === "english" ? "en" : "mn"}>
-    <header className="eesh-sit-bar">
-      <Link className="eesh-sit-back" href={"/exams/" + attempt.slug} aria-label="Шалгалтын танилцуулга руу буцах">←</Link>
-      <div className="eesh-sit-title">
-        <p>ЭЕШ · {headMeta}</p>
-        <h1>{headTitle}</h1>
-      </div>
-      <div className="eesh-sit-timer" role="timer" aria-label="Үлдсэн хугацаа"><span className={remaining <= 300 ? "urgent" : ""}>{time(remaining)}</span><small>үлдсэн</small></div>
-      <div className="eesh-sit-actions">
-        <button type="button" className="eesh-sheet-open" onClick={() => setSheet(true)} aria-label="Хариултын хуудас"><span className="eesh-sheet-label">Хариултын хуудас</span> <span>{answered}/{questions.length}</span></button>
-      </div>
-    </header>
-    <div className="eesh-sit-progress" aria-hidden="true"><i style={{ width: Math.round((answered / Math.max(1, questions.length)) * 100) + "%" }} /></div>
-    <div className="eesh-sit-status"><span role="status">{status}</span><span>{pageIndex + 1} / {pages.length} хуудас</span>{admin ? <AdminSkip attemptId={attempt.id} last={attempt.stageIndex >= attempt.timeline.length - 1} onSkip={adminSkip} className="eesh-end-link" /> : null}<EndMockButton attemptId={attempt.id} title={attempt.title} className="eesh-end-link" onEnding={stopping} onFailed={resumeAfterFailedStop}/></div>
+  // The shared list sitting (sheet.tsx, 2026-12-17): the paper's sections in the list, one page (a question or a group) open.
+  const clock = <div className="exam-clock"><span role="timer" aria-label="Үлдсэн хугацаа" className={remaining <= 300 ? "urgent" : ""}>{time(remaining)}</span></div>;
+  const chrome: SheetChrome = {
+    title: "ЭЕШ · " + headMeta, stageIndex: attempt.stageIndex, timeline: attempt.timeline, instructions: stage.instructions, clock, status,
+    end: <EndMockButton attemptId={attempt.id} title={attempt.title} className="text-link exam-end-link" onEnding={stopping} onFailed={resumeAfterFailedStop}/>,
+    admin: admin ? <AdminSkip attemptId={attempt.id} last={attempt.stageIndex >= attempt.timeline.length - 1} onSkip={adminSkip} className="text-link" /> : undefined,
+  };
+  const groups = sheetSections.filter(section => section.items.length).map(section => ({ id: section.title, title: section.title, items: section.items.map(({ question }) => ({ id: question.id, label: question.number ?? "", state: answers[question.id]?.trim() ? "answered" as const : undefined, flagged: flags.includes(question.id) })) }));
+  return <div className="exam-session sheet-session eesh-session" lang={langOf(subject)}>
     <p className="sr-only" aria-live="polite">{timeNotice}</p>
     {error ? <div className="eesh-sit-error" role="alert"><p>{error}</p><div>{conflict ? <button type="button" className="button secondary" onClick={() => void network("sync", true)}>Хадгалсан хувилбарыг ачаалах</button> : <button type="button" className="button secondary" onClick={() => void network("save")}>Дахин хадгалах</button>}<a className="text-link" href="/login" target="_blank" rel="noopener noreferrer">Нэвтрэх ↗</a></div></div> : null}
     <HeldNotice resume={held} onClose={closeHeld} />
-
-    <main className="eesh-sit-main">
-      <div className={"eesh-page" + (passage ? " has-passage" : "")}>
-        {passage ? <aside className="eesh-passage" aria-label="Унших эх">
-          <header><p className="eyebrow">ЭХ ТЕКСТ</p><h2>{activeQuestion?.passage}</h2></header>
-          <div className="eesh-passage-text"><RichText text={passage} /></div>
-        </aside> : null}
-        <div className="eesh-page-body">
-          {page.indexes.length > 1 || group?.pageMode === "group" ? <GroupPage group={group} items={pageQuestions} answers={answers} flags={flags} conflict={conflict} subject={subject} onChange={changeFor} onFlag={flagFor} onFocus={setFocusId} /> : pageQuestions[0] ? <SinglePage question={pageQuestions[0].question} group={group} answers={answers} flags={flags} conflict={conflict} subject={subject} onChange={changeFor} onFlag={flagFor} onFocus={setFocusId} heading={heading} /> : null}
-          <nav className="eesh-page-nav" aria-label="Хуудас шилжүүлэх">
-            <button type="button" className="eesh-page-prev" disabled={pageIndex === 0} onClick={() => goPage(-1)}>← Өмнөх</button>
-            {pageIndex < pages.length - 1 ? <button type="button" className="eesh-page-next" onClick={() => goPage(1)}>Дараах →</button> : <button type="button" className="eesh-page-next" onClick={() => setSheet(true)}>Хариултаа шалгах →</button>}
-          </nav>
+    <SittingRows.Provider value={{ rows: sheetRows(questions, answers), onFlag: conflict ? undefined : flagFor }}>
+      <SheetSitting chrome={chrome} heading={headTitle} groups={groups} current={activeId} onJump={id => goTo(questions.findIndex(question => question.id === id))}>
+        <div className="eesh-page">
+          {passage ? <PassageCard label="Эх текст"><aside className="eesh-passage" aria-label="Унших эх">
+            <header><h2>{activeQuestion?.passage}</h2></header>
+            <div className="eesh-passage-text"><RichText text={passage} /></div>
+          </aside></PassageCard> : null}
+          <div className="eesh-page-body">
+            {page.indexes.length > 1 || group?.pageMode === "group" ? <GroupPage group={group} items={pageQuestions} answers={answers} flags={flags} conflict={conflict} subject={subject} onChange={changeFor} onFlag={flagFor} onFocus={setFocusId} /> : pageQuestions[0] ? <SinglePage question={pageQuestions[0].question} group={group} answers={answers} flags={flags} conflict={conflict} subject={subject} onChange={changeFor} onFlag={flagFor} onFocus={setFocusId} heading={heading} /> : null}
+          </div>
         </div>
-      </div>
-      {subject !== "english" ? <MathScratchpad key={attempt.id + ":" + stage.id} attemptId={attempt.id} /> : null}
-    </main>
-
-    {sheet ? <div className="eesh-sheet-backdrop" role="presentation" onClick={() => setSheet(false)}>
-      <aside className="eesh-sheet" role="dialog" aria-modal="true" aria-label="Хариултын хуудас" onClick={event => event.stopPropagation()}>
-        <header><div><p className="eyebrow">ХАРИУЛТЫН ХУУДАС</p><h2>{answered} / {questions.length} хариулсан</h2></div><button type="button" aria-label="Хаах" onClick={() => setSheet(false)}>×</button></header>
-        <div className="eesh-sheet-legend"><span>Хариулсан</span><span>Тэмдэгтэй</span><span>Одоо</span></div>
-        <div className="eesh-sheet-groups">
-          {sheetSections.map(sheetGroup => {
-            const items = sheetGroup.items;
-            if (!items.length) return null;
-            return <section key={sheetGroup.title} className="eesh-sheet-group">
-              <h3>{sheetGroup.title}<span>{items.filter(item => answers[item.question.id]?.trim()).length} / {items.length}</span></h3>
-              <div className="eesh-sheet-buttons">{items.map(({ question, at }) => <button key={question.id} type="button" data-current={at === index ? "" : undefined} data-answered={answers[question.id]?.trim() ? "" : undefined} data-flagged={flags.includes(question.id) ? "" : undefined} onClick={() => { goTo(at); setSheet(false); }} aria-label={question.number + (answers[question.id]?.trim() ? ", хариулсан" : "") + (flags.includes(question.id) ? ", тэмдэгтэй" : "")}>{question.number}</button>)}</div>
-            </section>;
-          })}
-        </div>
-        <p className="eesh-sheet-note">Тэмдэгтэй асуултыг дараа нь эргэж харна. Хариу автоматаар хадгалагдана.</p>
-      </aside>
-    </div> : null}
+        {subject !== "english" ? <MathScratchpad key={attempt.id + ":" + stage.id} attemptId={attempt.id} /> : null}
+      </SheetSitting>
+    </SittingRows.Provider>
   </div>;
 }
 
@@ -398,7 +369,7 @@ function WordBank({ bank }: { bank: NonNullable<ExamGroup["wordBank"]> }) {
   </section>;
 }
 
-function SinglePage({ question, group, answers, flags, conflict, subject, onChange, onFlag, onFocus, heading }: { question: PublicQuestion; group?: ExamGroup; answers: Record<string, string>; flags: string[]; conflict: boolean; subject: PublicExamAttempt["subject"]; onChange: (id: string, value: string) => void; onFlag: (id: string) => void; onFocus: (id: string) => void; heading: RefObject<HTMLHeadingElement | null> }) {
+export function SinglePage({ question, group, answers, flags, conflict, subject, onChange, onFlag, onFocus, heading }: { question: PublicQuestion; group?: ExamGroup; answers: Record<string, string>; flags: string[]; conflict: boolean; subject: PublicExamAttempt["subject"]; onChange: (id: string, value: string) => void; onFlag: (id: string) => void; onFocus: (id: string) => void; heading: RefObject<HTMLHeadingElement | null> }) {
   const math = mathSubject(subject);
   return <section className="eesh-question" id={"eesh-q-" + question.id} tabIndex={-1} onFocus={() => onFocus(question.id)}>
     <header className="eesh-question-head">
@@ -414,7 +385,7 @@ function SinglePage({ question, group, answers, flags, conflict, subject, onChan
   </section>;
 }
 
-function GroupPage({ group, items, answers, flags, conflict, subject, onChange, onFlag, onFocus }: { group?: ExamGroup; items: { question: PublicQuestion; at: number }[]; answers: Record<string, string>; flags: string[]; conflict: boolean; subject: PublicExamAttempt["subject"]; onChange: (id: string, value: string) => void; onFlag: (id: string) => void; onFocus: (id: string) => void }) {
+export function GroupPage({ group, items, answers, flags, conflict, subject, onChange, onFlag, onFocus }: { group?: ExamGroup; items: { question: PublicQuestion; at: number }[]; answers: Record<string, string>; flags: string[]; conflict: boolean; subject: PublicExamAttempt["subject"]; onChange: (id: string, value: string) => void; onFlag: (id: string) => void; onFocus: (id: string) => void }) {
   const math = mathSubject(subject);
   return <section className="eesh-group" id={"eesh-g-" + (group?.id ?? "group")}>
     <header className="eesh-group-head">

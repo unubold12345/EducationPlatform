@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { MathScratchpad } from "@/components/math-scratchpad";
 import "./speaking-examiner.css";
-import { useCallback,useEffect,useRef,useState,useSyncExternalStore } from "react";
+import { useCallback,useEffect,useRef,useState,useSyncExternalStore,type ReactNode } from "react";
 import { examinerChoice,setExaminerChoice,subscribeExaminer } from "./speaking-examiner-store";
 import type { PublicExamAttempt } from "./types";
 import { SpeakingRecorder } from "./speaking-recorder";
@@ -16,7 +16,7 @@ import { TopikSection } from "./topik/section";
 import { EntranceRunner } from "./entrance/session";
 import { EndMockButton } from "./end-mock";
 import { AdminSkip, requestSkip, type SkipMode } from "./admin-skip";
-import { SheetSitting, type SheetChrome } from "./sheet";
+import { PassageCard, SheetSitting, SittingRows, sheetRows, type SheetChrome } from "./sheet";
 import { OpenReview } from "./open-review";
 import { closesInMs, deviceStore, heldAnswers, holdAnswers, releaseAnswers, resumeHeld, savePace, unsentAnswers } from "./local-draft";
 import { HeldNotice, type HeldResume } from "./held-notice";
@@ -228,20 +228,19 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
   const endButton=<EndMockButton attemptId={attempt.id} title={attempt.title} className="text-link exam-end-link" onEnding={stopping} onFailed={resumeAfterFailedStop}/>;
   const alerts=<>{error?<div className="container error-message" role="alert"><p>{error}</p><div className="result-actions">{conflict?<button className="button secondary" onClick={()=>void network("sync",true)}>Хадгалсан хувилбарыг ачаалах</button>:<button className="button secondary" onClick={()=>void network("save")}>Дахин хадгалах</button>}<a className="text-link" href="/login" target="_blank" rel="noopener noreferrer">Нэвтрэх ↗</a><button className="text-link" onClick={()=>downloadText("unsent-exam-answers.json",JSON.stringify(draft.current,null,2),"application/json")}>Хариугаа татах ↓</button></div></div>:null}{recovery}{heldNotice}
     <p className="sr-only" aria-live="polite">{timeNotice}</p></>;
-  // JLPT draws the whole sitting itself (answer-sheet sidebar with the clock); the shared toolbar and meta row stay off.
-  if(attempt.program==="jlpt")return <div className="exam-session jlpt-session">{alerts}
-    <JlptSection key={stage.id} stage={stage} slug={attempt.slug} attemptId={attempt.id} version={attempt.audioRevision??1} elapsed={Math.max(0,elapsed)} answers={answers} flags={flags} disabled={conflict} onChange={changeFor} onFlag={flagFor} title={attempt.title} stageIndex={attempt.stageIndex} timeline={attempt.timeline} instructions={stage.instructions} clock={clock} status={status} end={<>{skipButtons}{endButton}</>}/>
-  </div>;
-  // Every timed programme but ЭЕШ now sits in the answer-sheet layout; JLPT, HSK, TOPIK and TOEFL draw their own pages in it.
+  // Every timed programme sits in the list layout (sheet.tsx); JLPT, HSK, TOPIK and TOEFL draw their own pages in it.
   const chrome:SheetChrome={title:attempt.title,stageIndex:attempt.stageIndex,timeline:attempt.timeline,instructions:stage.instructions,clock,status,end:endButton,admin:skipButtons};
   const shared={stage,slug:attempt.slug,attemptId:attempt.id,elapsed:Math.max(0,elapsed),answers,flags,disabled:conflict,onChange:changeFor,onFlag:flagFor,chrome};
-  if(hsk)return <div className="exam-session sheet-session">{alerts}<HskSection key={stage.id} {...shared} version={attempt.audioRevision??1}/></div>;
-  if(topik)return <div className="exam-session sheet-session">{alerts}<TopikSection key={stage.id} {...shared}/></div>;
-  if(toefl)return <div className="exam-session sheet-session">{alerts}<ToeflSection key={stage.id} {...shared} remaining={remaining} onRecording={blob=>void uploadRecording(blob,stage.id)}/></div>;
-  // SAT and IELTS: one sheet row for the stage; Listening follows the recording, so its sheet only shows progress.
+  const numbered=hsk||topik||attempt.program==="jlpt";
+  const sit=(page:ReactNode)=><div className="exam-session sheet-session">{alerts}<SittingRows.Provider value={{rows:sheetRows(stage.questions,answers,numbered),onFlag:conflict?undefined:flagFor}}>{page}</SittingRows.Provider></div>;
+  if(attempt.program==="jlpt")return sit(<JlptSection key={stage.id} {...shared} version={attempt.audioRevision??1}/>);
+  if(hsk)return sit(<HskSection key={stage.id} {...shared} version={attempt.audioRevision??1}/>);
+  if(topik)return sit(<TopikSection key={stage.id} {...shared}/>);
+  if(toefl)return sit(<ToeflSection key={stage.id} {...shared} remaining={remaining} onRecording={blob=>void uploadRecording(blob,stage.id)}/>);
+  // SAT and IELTS: one list section for the stage; Listening follows the recording, so its list only shows progress.
   const items=stage.questions.map((q,i)=>({id:q.id,label:String(i+1),state:answers[q.id]?.trim()?"answered" as const:undefined,flagged:flags.includes(q.id)}));
   const groups=stage.kind==="break"||examining||stage.questions.length<2?[]:[{id:stage.id,title:stage.title,items}];
-  return <div className="exam-session sheet-session">{alerts}
+  return sit(
     <SheetSitting chrome={chrome} heading={stage.title} groups={groups} current={listening?undefined:question?.id} onJump={listening?undefined:id=>navigate(stage.questions.findIndex(q=>q.id===id))}
       tools={calculator?<button type="button" aria-pressed={tools} onClick={()=>setTools(v=>!v)}>Тооны машин / томьёо</button>:null}
       note={listening?"Хуудас бичлэгийг дагана. Хариулсан асуулт энд тэмдэглэгдэнэ.":undefined}>
@@ -254,17 +253,15 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
       {examining?<SpeakingExaminer base={endpoint} recordId={attempt.id} stage={stage} remaining={remaining} answers={answers} disabled={conflict} onChange={changeFor} onLeave={()=>setExaminerChoice(attempt.slug,"off")}/>:null}
       {math&&<MathScratchpad key={attempt.id} attemptId={attempt.id}/>}
       {tools&&calculator?<MathTools/>:null}
-      {listening||examining?null:stage.kind==="break"?<section className="exam-break"><p className="eyebrow">Scheduled break · 10 minutes</p><h2>Амраад, Math хэсэгт бэлдээрэй.</h2><p>Завсарлага дуусмагц дараагийн хэсэг эхэлнэ. Энэ цагийг урагшлуулах эсвэл дахин эхлүүлэх боломжгүй.</p><strong>{time(remaining)}</strong></section>:question?<div className={"exam-question-layout "+(passage?"with-passage":"")}>
-        {passage?<PassagePane title={stage.passages?question.passage!:"Passage / Information"} text={passage} caption={question.kind==="essay"?"Academic Writing · Task 1 data":undefined} tables={attempt.program==="sat"} controls={passageControls} scale={scale}/>:null}
-        <section className="exam-answer-panel"><div className="exam-question-number"><strong>{question.kind==="essay"?"Task":questionLang==="mn"?"Даалгавар":"Question"} {index+1} {questionLang==="mn"?"/":"of"} {stage.questions.length}</strong><button aria-pressed={flags.includes(question.id)} onClick={flag} disabled={conflict}>⚑ {flags.includes(question.id)?"Тэмдэглэсэн":"Дараа харах"}</button></div><h2 className="keep-case" lang={questionLang} ref={questionHeading} tabIndex={-1}>{question.prompt}</h2>
+      {listening||examining?null:stage.kind==="break"?<section className="exam-break"><p className="eyebrow">Scheduled break · 10 minutes</p><h2>Амраад, Math хэсэгт бэлдээрэй.</h2><p>Завсарлага дуусмагц дараагийн хэсэг эхэлнэ. Энэ цагийг урагшлуулах эсвэл дахин эхлүүлэх боломжгүй.</p><strong>{time(remaining)}</strong></section>:question?<div className="exam-question-layout">
+        {passage?<PassageCard><PassagePane title={stage.passages?question.passage!:"Passage / Information"} text={passage} caption={question.kind==="essay"?"Academic Writing · Task 1 data":undefined} tables={attempt.program==="sat"} controls={passageControls} scale={scale}/></PassageCard>:null}
+        <section className="exam-answer-panel"><div className="exam-question-number"><strong>{question.kind==="essay"?"Task":questionLang==="mn"?"Даалгавар":"Question"} {index+1} {questionLang==="mn"?"/":"of"} {stage.questions.length}</strong></div><h2 className="keep-case" lang={questionLang} ref={questionHeading} tabIndex={-1}>{question.prompt}</h2>
           {question.figure?<MathFigure figure={question.figure}/>:null}
           {question.kind==="choice"?<AnswerOptions name={question.id} selected={answers[question.id]} disabled={conflict} onSelect={change} lang={questionLang} struck={struck[question.id]} onStrike={option=>strike(question.id,option)} labels={question.optionLabels} options={question.options!.map(option=>({value:option,content:option}))}/>:
           question.kind==="essay"||question.kind==="speaking"?<div className="exam-written-response"><label htmlFor="exam-text">{stage.kind==="speaking"?"Туслах тэмдэглэл (үнэлгээ нь ярианы бичлэгээр хийгдэнэ)":stage.kind==="preparation"?"Нэг минутын төлөвлөгөө":"Your response"}</label><textarea id="exam-text" lang="en" rows={question.kind==="essay"?17:5} maxLength={question.kind==="essay"?16000:4000} value={answers[question.id]??""} onChange={e=>change(e.target.value)} disabled={conflict}/><p className="fine-print">{(answers[question.id]??"").trim().split(/\s+/).filter(Boolean).length} words{question.minWords?" · Minimum "+question.minWords:""}</p></div>:
           <div className="exam-short-response"><label htmlFor="exam-short">{question.kind==="number"?(attempt.program==="entrance"?"Хариу: бүхэл тоо эсвэл энгийн бутархай (жишээ нь −3, 9/2)":"Numerical response — integer, decimal or fraction"):"Your answer — follow the word/number limit above"}</label><input id="exam-short" lang="en" autoComplete="off" maxLength={question.kind==="number"?(question.maxChars?question.maxChars+(/^\s*[-−]/.test(answers[question.id]??"")?1:0):32):120} value={answers[question.id]??""} onChange={e=>change(e.target.value)} disabled={conflict}/></div>}
-          <div className="question-actions"><button className="button secondary" disabled={index===0} onClick={()=>navigate(index-1)}>← Өмнөх</button>{index<stage.questions.length-1?<button className="button" onClick={()=>navigate(index+1)}>Дараах →</button>:<span className="fine-print exam-last-note">Сүүлийн асуулт · хариугаа хуудаснаас шалгана уу</span>}</div>
         </section></div>:null}
     </div>
-    </SheetSitting>
-  </div>;
+    </SheetSitting>);
 }
 

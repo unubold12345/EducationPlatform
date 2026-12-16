@@ -15,6 +15,9 @@ Part of the [project guide](../PROJECT.md).
   (2026-11-08) replace `/profile` and `/plans`, which redirect (`/profile?error=` keeps its Google link error). The owner
   asked that the site header link only to Programmes and the Workspace: no Exams, Plans or profile button for members;
   guests still see Нэвтрэх. The rail's account row and the phone top-bar avatar open the profile; Plans is a rail tab.
+  A timed sitting (`/exams/attempts/<id>`, owner 2026-12-17) gets the whole window: `shell.tsx` renders no rail, phone top
+  bar, menu or inbox there (`.wsp.is-sitting` keeps the fonts and page styles); «Шалгалтыг зогсоох» or the browser's back
+  leaves it.
 - Profile layout since 2026-11-26 (owner picked "overview board" over a settings list and a member card): one screen, no
   tabs. A name strip (initials, name, email, role, join date, Удирдлагын төв and Гарах) with three counts: finished exams,
   active plans, open single-exam access. Below, «Багц ба эрх» (plan rows, then «Нэг шалгалтын эрх» only when there are

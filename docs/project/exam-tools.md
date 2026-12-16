@@ -35,10 +35,10 @@ Part of the [project guide](../PROJECT.md).
 
 ### Timed sitting tools
 
-SAT and IELTS keep the always-visible question strip, keyboard shortcuts (arrows, A–E or 1–5, F), option elimination,
-passage text size and time notices. The ЭЕШ workspace is intentionally leaner: a stacked header with timer and
-answer-sheet count, a slide-over sheet grouped by printed section, keyboard next/previous and A–E, a flag per item,
-and a shared task page for constructed or Part II tasks. The booklet, bubble sheet and separate answer-sheet buttons
+Every timed sitting is the list sitting since 2026-12-17 ([assessments](./assessments.md)): the question list beside
+the page, J/K/F keys and a flag per item, beside the pages' own keys (arrows, A–E or 1–5, F). SAT and IELTS keep option
+elimination, passage text size and time notices; ЭЕШ keeps keyboard A–E and a shared task page for constructed or Part II
+tasks. The booklet, bubble sheet and separate answer-sheet buttons
 of the retired Mathematics design are gone. Polls and saves send `?have=<stageId>` so the server omits stage text the
 page already holds. Results add per-skill totals, review filters and a link to practice.
 

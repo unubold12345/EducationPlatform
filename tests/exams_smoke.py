@@ -70,7 +70,8 @@ with sync_playwright() as p:
     page.locator(".exam-agreement input").check()
     page.get_by_role("button",name="Шалгалт эхлэх / үргэлжлүүлэх",exact=False).click()
     page.wait_for_url("**/exams/attempts/*")
-    expect(page.locator('.wsp-nav a[href="/exams"]')).to_have_attribute("aria-current","page")
+    # A timed sitting has the whole window: no Workspace rail, phone top bar or menu (owner 2026-12-17).
+    expect(page.locator(".wsp-side, .wsp-topbar")).to_have_count(0)
     expect(page.locator(".site-header")).to_be_hidden()
     expect(page.locator(".site-footer")).to_be_hidden()
     sat_id=page.url.rsplit("/",1)[1]
@@ -84,7 +85,7 @@ with sync_playwright() as p:
     repeats=page.evaluate("""async () => Promise.all([1,2].map(async()=>{const r=await fetch('/api/mock-attempts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:'sat-full-01'})});return r.json()}))""")
     assert all(r["id"]==sat_id for r in repeats)
     page.get_by_role("radio").first.check()
-    expect(page.locator(":is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]")).to_have_text("Хадгалсан")
+    expect(page.locator(".sit-top [role=status]")).to_have_text("Хадгалсан")
     saved=context.request.get(endpoint).json()
     deadline=saved["deadline"]
     page.reload()
@@ -92,24 +93,24 @@ with sync_playwright() as p:
     assert context.request.get(endpoint).json()["deadline"]==deadline
     # The question the student was on survives a reload as well (2026-12-07): the page used to go back to question 1.
     place=page.locator(".exam-question-number strong")
-    for _ in range(2):page.get_by_role("button",name="Дараах →",exact=True).click()
+    for _ in range(2):page.locator(".sit-actions").get_by_role("button",name="Дараах",exact=True).click()
     expect(place).to_have_text("Question 3 of 27")
     page.reload()
     expect(place).to_have_text("Question 3 of 27")
-    for _ in range(2):page.get_by_role("button",name="← Өмнөх",exact=True).click()
+    for _ in range(2):page.locator(".sit-actions").get_by_role("button",name="Өмнөх",exact=True).click()
     expect(place).to_have_text("Question 1 of 27")
     # Answers stay on the device while saves cannot get through (2026-12-06): the save fails, the page is loaded again,
     # and the unsent answer is back on the page and reaches the server once saving works.
     saves="**/api/mock-attempts/"+sat_id+"*"
     page.route(saves,lambda route:route.abort() if route.request.method=="PATCH" else route.continue_())
     page.get_by_role("radio").nth(1).check()
-    expect(page.locator(":is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]")).to_have_text("Хадгалагдаагүй",timeout=15000)
+    expect(page.locator(".sit-top [role=status]")).to_have_text("Хадгалагдаагүй",timeout=15000)
     assert context.request.get(endpoint).json()["responses"]==saved["responses"]
     page.reload()
     expect(page.get_by_role("radio").nth(1)).to_be_checked()
     expect(page.locator(".exam-held-notice")).to_contain_text("1 хариуг энэ төхөөрөмжөөс сэргээлээ")
     page.unroute(saves)
-    expect(page.locator(":is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]")).to_have_text("Хадгалсан",timeout=15000)
+    expect(page.locator(".sit-top [role=status]")).to_have_text("Хадгалсан",timeout=15000)
     kept=context.request.get(endpoint).json()
     assert kept["responses"]!=saved["responses"] and len([v for v in kept["responses"].values() if v])==1,kept["responses"]
     assert page.evaluate("Object.keys(localStorage).filter(key=>key.startsWith('education-exam-held:')).length")==0
@@ -149,7 +150,7 @@ with sync_playwright() as p:
             active_mobile(page,stage_id)
         fixture("deadline",sat_id,1500)
         page.reload()
-        expect(page.locator(":is(.exam-toolbar,.study-head,.sheet-head) h1")).not_to_have_text(data["stage"]["title"],timeout=15000) if stage_id!="sat-math-2" else expect(page.locator(".wsp-review")).to_be_visible(timeout=15000)
+        expect(page.locator(".sit-title h1")).not_to_have_text(data["stage"]["title"],timeout=15000) if stage_id!="sat-math-2" else expect(page.locator(".wsp-review")).to_be_visible(timeout=15000)
     report=context.request.get(endpoint).json()
     assert report["finishedAt"] and len(report["report"]["reviews"])==98
     assert [(s["correct"],s["total"]) for s in report["report"]["sections"]]==[(50,50),(40,40)]
@@ -239,7 +240,7 @@ with sync_playwright() as p:
             expect(page.locator(".speaking-recorder")).to_contain_text("Яриа бичигдэж байна",timeout=10000)
             if stage_id=="ielts-speaking-2":page.screenshot(path=str(ART/"ielts-speaking-desktop.png"),full_page=True)
             if stage_id=="ielts-speaking-3":expect(page.locator(".wsp-review")).to_be_visible(timeout=20000)
-            else:expect(page.locator(":is(.exam-toolbar,.study-head,.sheet-head) h1")).not_to_have_text(data["stage"]["title"],timeout=15000)
+            else:expect(page.locator(".sit-title h1")).not_to_have_text(data["stage"]["title"],timeout=15000)
             page.wait_for_timeout(1500)
         else:
             fixture("deadline",ielts_id)

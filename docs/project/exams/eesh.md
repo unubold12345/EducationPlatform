@@ -53,8 +53,9 @@ stopping): [assessments](../assessments.md).
   where possible, with a text matcher for the one direction answer.
 - Presentation: the ЭЕШ sitting is the compact `entrance/session.tsx` workspace, not the retired paper
   booklet. It has one page per multiple-choice item, one page per constructed task or Part II task,
-  a slide-over answer sheet grouped by printed section, a per-question flag, a collapsible scratchpad
-  for Mathematics and Physics, and a side passage pane for English reading. Stored SVG diagrams render
+  the question list beside the page grouped by printed section (the list sitting, 2026-12-17), a
+  per-question flag, a collapsible scratchpad for Mathematics and Physics, and a folding passage card
+  above English reading questions. Stored SVG diagrams render
   as images, so their internal styles never leak into the page. KaTeX typesets short pure formulas and
   all Mathematics options; longer Mongolian prose stays as text, except powers and subscripts inside it (…талст
   3×10^(−7) мг…, N_A, C_экв·U), which are typeset in place (powers 2026-11-25, subscripts 2026-11-26). The sources

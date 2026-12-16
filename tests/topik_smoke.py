@@ -110,7 +110,7 @@ with sync_playwright() as p:
     page.wait_for_url('**/exams/attempts/*')
     attempt=page.url.rsplit('/',1)[1]
     endpoint=BASE+'/api/mock-attempts/'+attempt
-    expect(page.locator('.exam-sheet')).to_be_visible()
+    expect(page.locator('.sit-list')).to_be_visible()
     expect(page.locator('.topik-item').first).to_be_visible()
     source=page.locator('[data-listening-player] audio').get_attribute('src')
     assert source.endswith('/audio/topik?part=1'),source
@@ -120,7 +120,7 @@ with sync_playwright() as p:
     assert context.request.get(endpoint+'/audio?part=1').status==404
     if not PRACTICE_DURING_MOCK:assert context.request.get(practice).status==403
     page.locator('.topik-options label').first.click()
-    expect(page.locator(':is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]')).to_have_text('Хадгалсан')
+    expect(page.locator('.sit-top [role=status]')).to_have_text('Хадгалсан')
     page.reload()
     expect(page.locator('.topik-options input').first).to_be_checked()
     fits(page,'timed-l')

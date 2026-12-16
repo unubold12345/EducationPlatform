@@ -47,7 +47,8 @@ stopping): [assessments](../assessments.md).
   N5 02 «おもい かばんを もって あげたい») are mapped back for revision 1 by `rev1Wording` in `tests/jlpt.test.mjs`;
   revision 2 manifests got new script hashes only. Workshop N5 listening 02 showed the raw `{１ぴき=いっぴき}` speech
   markup (the built JSON keeps markup; `speech.py` already reads `１ぴき`), so the markup was removed.
-- Timed sitting layout (2026-11-19, owner-picked "answer-sheet sidebar"; `jlpt/section.tsx`, `jlpt.css`): the runner hands
+- Timed sitting layout (2026-11-19, owner-picked "answer-sheet sidebar"; replaced on 2026-12-17 by the list sitting in
+  [assessments](../assessments.md), with 解答用紙 as the list's name and ふりがな in its top bar): the runner hands
   JLPT its clock, save status and stop button and drops the shared toolbar, meta row and footer. Left: section title,
   問題N heading with instructions, the question page (reading passages sticky beside their questions when the column is
   760 px+), options in two columns when the longest fits half the width. Right, sticky: clock, ふりがな, the three

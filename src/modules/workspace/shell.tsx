@@ -39,6 +39,8 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   const side = useRef<HTMLElement>(null);
   const menuButton = useRef<HTMLButtonElement>(null);
   const shown = inWorkspace(pathname);
+  // A timed sitting has the whole window (owner 2026-12-17): no rail, no phone top bar or menu, no inbox.
+  const sitting = /^\/exams\/attempts\/[^/]+\/?$/.test(pathname);
 
   // The inbox opens from the rail row (desktop, phone menu) or the phone top bar.
   const [notifyOpen, setNotifyOpen] = useState(false);
@@ -46,7 +48,7 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   const topBell = useRef<HTMLButtonElement>(null);
   const [bells] = useState(() => [railBell, topBell]);
   const lastBell = useRef(railBell);
-  const inbox = useInbox(account?.unread ?? 0, Boolean(account) && shown);
+  const inbox = useInbox(account?.unread ?? 0, Boolean(account) && shown && !sitting);
   const closeNotify = useCallback((restoreFocus: boolean) => { setNotifyOpen(false); if (restoreFocus) lastBell.current.current?.focus(); }, []);
 
   // Close the phone menu and the inbox whenever the route changes.
@@ -68,6 +70,8 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   const guestRedirect = !account && (active === "home" || active === "dashboard" || active === "chat" || active === "vocabulary" || active === "myexams" || active === "review" || active === "profile");
   const credits = account?.credits ?? null;
   if (!shown || guestRedirect) return <CreditsProvider initial={credits}>{children}</CreditsProvider>;
+  // The sitting keeps the frame's fonts and styles, only without its navigation.
+  if (sitting) return <CreditsProvider initial={credits}><div className={"wsp is-sitting " + fontClass}><div className="wsp-body"><div className="wsp-content">{children}</div></div></div></CreditsProvider>;
   const title = active === "profile" ? PROFILE_LABEL : tabs.find(tab => tab.id === active)?.label ?? "Workspace";
   const onProfile = active === "profile" ? "page" as const : undefined;
   return <CreditsProvider initial={credits}><div className={"wsp " + fontClass} data-open={open ? "" : undefined}>

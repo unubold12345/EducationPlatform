@@ -779,9 +779,9 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 .wsp-content > .container { width: min(1120px, calc(100% - 80px)); }
 .wsp-content > .page-space { padding-top: 40px; min-height: 0; }
 /* Activity screens fill the canvas beside the rail. Keep the exam clock below the phone bar. */
-.wsp .exam-session, .wsp .eesh-sit { min-height: calc(100dvh - var(--wsp-top)); }
-.wsp .exam-toolbar, .wsp .exam-session-meta, .wsp .eesh-sit-bar { padding-inline: 24px; }
-.wsp .exam-toolbar, .wsp .eesh-sit-bar { top: var(--wsp-top); z-index: 20; }
+.wsp .exam-session { min-height: calc(100dvh - var(--wsp-top)); }
+.wsp .exam-toolbar, .wsp .exam-session-meta { padding-inline: 24px; }
+.wsp .exam-toolbar { top: var(--wsp-top); z-index: 20; }
 .wsp .exam-workspace { width: calc(100% - 48px); }
 .wsp .eesh-passage { top: calc(var(--wsp-top) + 92px); max-height: calc(100dvh - var(--wsp-top) - 120px); }
 .wsp .workshop-page { padding-block: 32px 60px; }
@@ -972,7 +972,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
   .wsp-plan-card p:first-of-type { margin-top: 0; }
 }
 @media (max-width: 720px) {
-  .wsp .exam-toolbar, .wsp .exam-session-meta, .wsp .eesh-sit-bar { padding-inline: 16px; }
+  .wsp .exam-toolbar, .wsp .exam-session-meta { padding-inline: 16px; }
   .wsp .exam-workspace { width: calc(100% - 32px); }
   .wsp-page { padding: 26px 18px 64px; }
   .wsp-hero { margin-top: 16px; }
@@ -1016,3 +1016,7 @@ p.wsp-extras-note.wsp-section { padding: 14px 18px; border: 1px solid var(--wsp-
 
 /* An open page modal (data-modal) stops the page behind it from scrolling. */
 html:has(dialog[data-modal][open]) { overflow: hidden; }
+
+/* A timed sitting (shell.tsx, owner 2026-12-17): the frame renders no rail or top bar, so nothing is reserved for them. */
+:root .wsp.is-sitting, :root[data-ws-rail] .wsp.is-sitting { --wsp-rail: 0px; --wsp-top: 0px; }
+.wsp.is-sitting .wsp-body { margin-left: 0; }

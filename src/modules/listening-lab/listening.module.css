@@ -263,3 +263,10 @@ li[data-result="part"] .num { background: #c27a1a; color: #fff; }
   .rail { flex-basis: 100%; }
   .phase { min-width: 0; margin-right: auto; }
 }
+/* Inside a timed sitting the page pane sits beside the question list (exams/sheet.css names it "sitpage"), so the
+   parts list stacks above the questions by the pane's width, not the window's. */
+@container sitpage (max-width: 720px) {
+  .mock .layout { grid-template-columns: minmax(0, 1fr); }
+  .mock .drills { position: static; display: flex; gap: 8px; margin: 0; padding: 0 0 4px; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .mock .drills button { flex: 0 0 170px; scroll-snap-align: start; }
+}

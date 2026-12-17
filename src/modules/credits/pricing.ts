@@ -6,6 +6,7 @@
  */
 import { addCalendarMonth, allPlans, planMonth, type SubscriptionProgram } from "../subscriptions/plans.ts";
 import { VOCABULARY_LIMITS } from "../vocabulary/contracts.ts";
+import { INBOX_LIMITS } from "../vocabulary/inbox.ts";
 import { AI_IMAGE_LIMITS } from "../ai-images/contracts.ts";
 import { READING_LIMITS, passageWords } from "../reading-lab/contracts.ts";
 import { MY_EXAM_LIMITS } from "../my-exams/contracts.ts";
@@ -43,7 +44,7 @@ export type AiAction =
   | "chat" | "review-coach" | "practice-assistant" | "math-tutor"
   | "writing-ideas" | "writing-grammar" | "writing-feedback" | "writing-review"
   | "speaking-turn" | "speaking-report"
-  | "vocabulary-import" | "exam" | "exam-retry" | "exam-10" | "exam-20" | "reading-practice" | "reading-retry"
+  | "vocabulary-import" | "vocabulary-translate" | "exam" | "exam-retry" | "exam-10" | "exam-20" | "reading-practice" | "reading-retry"
   | "language-reading" | "book-extra-words" | "book-summary" | "book-passage";
 
 /**
@@ -79,6 +80,13 @@ export const AI_ACTIONS: Record<AiAction, ActionBudget> = {
   "speaking-turn": { label: "Ярилцагчийн нэг хариулт", area: "Speaking Lab", inputTokens: 5000, outputTokens: 900 },
   "speaking-report": { label: "Эцсийн тайлан", area: "Speaking Lab", inputTokens: 14000, outputTokens: 3200 },
   "vocabulary-import": { label: "Файлаас үг оруулах", area: "Үгсийн сан", inputTokens: 24000, outputTokens: 8000 },
+  // Pending words translated by AI (2026-12-17; `vocabularyTranslateCredits` below): the most words one request carries,
+  // each at the bank's longest term, and a short translation for each.
+  "vocabulary-translate": {
+    label: "AI орчуулга", area: "Үгсийн сан",
+    inputTokens: 700 + INBOX_LIMITS.translateWords * (VOCABULARY_LIMITS.term / 2),
+    outputTokens: 100 + INBOX_LIMITS.translateWords * 60,
+  },
   // Priced by its questions (`examCredits` below); this budget is the largest exam from a full-length file:
   // 40 questions written as two parallel replies of 20, each reading the whole file.
   "exam": { label: "Шалгалт үүсгэх", area: "Файлаас шалгалт", inputTokens: 48000, outputTokens: 16000 },
@@ -174,6 +182,48 @@ export function vocabularyImportCredits(textChars: number, words: number, images
 /** The most a scan for up to `words` new words can cost (a full-length document); held before the call. */
 export function vocabularyImportHold(words: number) {
   return vocabularyImportCredits(VOCABULARY_LIMITS.textChars, words);
+}
+
+/**
+ * Pending words translated by AI (owner request 2026-12-17: "use ai for translation with credits"). DeepSeek reads the
+ * rules and the terms and writes one short translation per word. The rates fill the action's budget above.
+ */
+export const VOCABULARY_TRANSLATE_RATE = {
+  /** The translation rules and the JSON shape. */
+  promptTokens: 700,
+  /** Terms: one token per two characters, generous for every script the student meets. */
+  charsPerToken: 2,
+  /** The JSON around the reply. */
+  replyTokens: 100,
+  /** One entry: its number and a translation of at most about 80 characters. */
+  tokensPerWord: 60,
+} as const;
+/**
+ * What a student pays for it: like the file scan, sold by what they receive (a base fee plus a fee per word translated)
+ * and never below `floorMargin` times the DeepSeek peak list cost. 1 word = 2 credits, 10 = 4, 20 = 7, 40 = 13.
+ * The owner named no figure; these are code constants.
+ */
+export const VOCABULARY_TRANSLATE_PRICE = { base: 1, tenthsPerWord: 3, floorMargin: 2 } as const;
+/** The reply budget, and the provider's `max_tokens`, of a request with `words` terms. */
+export function vocabularyTranslateOutputTokens(words: number) {
+  return VOCABULARY_TRANSLATE_RATE.replyTokens + Math.max(1, bounded(words, INBOX_LIMITS.translateWords)) * VOCABULARY_TRANSLATE_RATE.tokensPerWord;
+}
+/** DeepSeek peak list cost, in nano-dollars, of reading `termChars` characters of terms and writing `words` translations. */
+export function vocabularyTranslateCostNano(termChars: number, words: number) {
+  const chars = bounded(termChars, INBOX_LIMITS.translateWords * VOCABULARY_LIMITS.term);
+  return costNanoUsd(
+    VOCABULARY_TRANSLATE_RATE.promptTokens + Math.ceil(chars / VOCABULARY_TRANSLATE_RATE.charsPerToken),
+    VOCABULARY_TRANSLATE_RATE.replyTokens + bounded(words, INBOX_LIMITS.translateWords) * VOCABULARY_TRANSLATE_RATE.tokensPerWord,
+  );
+}
+/**
+ * Credits for translating `words` pending words whose terms are `termChars` characters together. The terms are known
+ * before the call, so this is the hold; the charge settles to the words that came back translated.
+ */
+export function vocabularyTranslateCredits(termChars: number, words: number) {
+  const value = VOCABULARY_TRANSLATE_PRICE.base + Math.ceil(bounded(words, INBOX_LIMITS.translateWords) * VOCABULARY_TRANSLATE_PRICE.tenthsPerWord / 10);
+  const floor = Math.ceil(VOCABULARY_TRANSLATE_PRICE.floorMargin * vocabularyTranslateCostNano(termChars, words) / NANO_PER_CREDIT);
+  return Math.max(value, floor);
 }
 
 /**
@@ -397,7 +447,7 @@ export function bookPassageCredits() {
  * Actions sold above their DeepSeek cost; every other action's price is its token budget's cost, except the two
  * retries (`RETRY_ACTIONS`), which are a share of the first generation's price.
  */
-export const MARGIN_ACTIONS: readonly AiAction[] = ["vocabulary-import", "exam", "reading-practice", "language-reading", "book-summary", "book-passage"];
+export const MARGIN_ACTIONS: readonly AiAction[] = ["vocabulary-import", "vocabulary-translate", "exam", "reading-practice", "language-reading", "book-summary", "book-passage"];
 export const RETRY_ACTIONS: readonly AiAction[] = ["exam-retry", "reading-retry"];
 /** Charges that call no AI and are priced by their own rule, not a token budget. */
 export const FEE_ACTIONS: readonly AiAction[] = ["book-extra-words"];
@@ -406,6 +456,7 @@ const READING_PASSAGE_CHARS = READING_LIMITS.paragraphs.max * READING_LIMITS.par
 export const CREDIT_COSTS = {
   ...Object.fromEntries(AI_ACTION_IDS.map(action => [action, creditsForTokens(AI_ACTIONS[action].inputTokens, AI_ACTIONS[action].outputTokens)])),
   "vocabulary-import": vocabularyImportHold(VOCABULARY_LIMITS.importWords),
+  "vocabulary-translate": vocabularyTranslateCredits(INBOX_LIMITS.translateWords * VOCABULARY_LIMITS.term, INBOX_LIMITS.translateWords),
   "exam": examHold(MY_EXAM_LIMITS.questions),
   "exam-retry": examRetryCredits(MY_EXAM_LIMITS.textChars, MY_EXAM_LIMITS.questions),
   "reading-practice": readingPracticeHold(READING_LIMITS.textChars),
@@ -443,6 +494,7 @@ export function isAiAction(value: unknown): value is AiAction {
 export function creditRange(action: AiAction) {
   const max = CREDIT_COSTS[action];
   if (action === "vocabulary-import") return { min: vocabularyImportCredits(0, 1), max };
+  if (action === "vocabulary-translate") return { min: vocabularyTranslateCredits(0, 1), max };
   if (action === "exam") return { min: examCredits(0, MY_EXAM_LIMITS.minQuestions), max };
   if (action === "exam-retry") return { min: examRetryCredits(0, MY_EXAM_LIMITS.minQuestions), max };
   if (action === "reading-practice") return { min: readingPracticeCredits(READING_LIMITS.minSourceChars, READING_LIMITS.passageWords.min, READING_LIMITS.questions.min), max };

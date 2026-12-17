@@ -271,7 +271,8 @@ export async function deleteDeck(userId: string, id: string, withWords: boolean)
  * the bank size is enforced, and the words can go straight into an owned deck or a new one.
  */
 // Exported for the Workshop's English word decks (english-words/service.ts), which add server-side deck words.
-export async function addWords(userId: string, input: { words: WordFields[]; deckId: string | null; deckName: string | null; sourceName: string | null }) {
+// A word may carry its own source (a pending word keeps the place it was caught); otherwise the list's source applies.
+export async function addWords(userId: string, input: { words: (WordFields & { sourceName?: string | null })[]; deckId: string | null; deckName: string | null; sourceName: string | null }) {
   const db = getDb();
   const [total, limit] = await Promise.all([db.vocabularyWord.count({ where: { userId } }), vocabularyLimit(userId)]);
   if (total >= limit) throw new ApiError(409, bankFullMessage(limit));
@@ -293,7 +294,7 @@ export async function addWords(userId: string, input: { words: WordFields[]; dec
   await db.vocabularyWord.createMany({
     data: chosen.map(word => ({
       userId, term: word.term, translation: word.translation, example: word.example,
-      termKey: termKey(word.term), sourceName: input.sourceName, deckId: deck?.id ?? null,
+      termKey: termKey(word.term), sourceName: word.sourceName !== undefined ? word.sourceName : input.sourceName, deckId: deck?.id ?? null,
     })),
     skipDuplicates: true,
   });
@@ -465,8 +466,11 @@ async function scanVocabulary(userId: string, upload: ScanSource, options: { lan
   }, { hold: vocabularyImportHold(wanted), settle: reply => vocabularyImportCredits(readChars, reply.found, pictures) });
 }
 
-/** DeepSeek JSON mode with a bounded vocabulary-list reply. */
-async function deepseekWords(messages: ChatMessage[], meter: UsageMeter) {
+/**
+ * DeepSeek JSON mode with a bounded vocabulary reply: a file scan's word list, or (`maxTokens` from the price list) the
+ * pending words' translations (inbox-service.ts).
+ */
+export async function deepseekWords(messages: ChatMessage[], meter: UsageMeter, maxTokens: number = AI_ACTIONS["vocabulary-import"].outputTokens, timeoutMs = 120_000) {
   const key = process.env.DEEPSEEK_API_KEY?.trim();
   if (!key) throw new ApiError(503, "AI үг оруулагч одоогоор холбогдоогүй байна.");
   let response: Response;
@@ -478,12 +482,12 @@ async function deepseekWords(messages: ChatMessage[], meter: UsageMeter) {
         model: process.env.DEEPSEEK_MODEL || "deepseek-flash",
         messages,
         thinking: { type: "disabled" },
-        max_tokens: AI_ACTIONS["vocabulary-import"].outputTokens,
+        max_tokens: maxTokens,
         temperature: 0.2,
         response_format: { type: "json_object" },
         stream: false,
       }),
-      signal: AbortSignal.timeout(120_000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
   } catch {
     throw new ApiError(503, "AI үг оруулагчтай холбогдож чадсангүй. Түр хүлээгээд дахин оролдоно уу.");

@@ -28,12 +28,12 @@ test("credit prices follow the DeepSeek peak list price", () => {
     "chat": 5, "review-coach": 6, "practice-assistant": 5, "math-tutor": 3,
     "writing-ideas": 3, "writing-grammar": 5, "writing-feedback": 6, "writing-review": 21,
     "speaking-turn": 3, "speaking-report": 9,
-    "vocabulary-import": 47, "exam": 80, "exam-retry": 40, "exam-10": 13, "exam-20": 17, "reading-practice": 48, "reading-retry": 24,
+    "vocabulary-import": 47, "vocabulary-translate": 13, "exam": 80, "exam-retry": 40, "exam-10": 13, "exam-20": 17, "reading-practice": 48, "reading-retry": 24,
     "language-reading": 13, "book-extra-words": 250, "book-summary": 32, "book-passage": 5,
   });
   assert.deepEqual(FEE_ACTIONS, ["book-extra-words"]);
   assert.deepEqual(RETRY_ACTIONS, ["exam-retry", "reading-retry"]);
-  assert.deepEqual(MARGIN_ACTIONS, ["vocabulary-import", "exam", "reading-practice", "language-reading", "book-summary", "book-passage"]);
+  assert.deepEqual(MARGIN_ACTIONS, ["vocabulary-import", "vocabulary-translate", "exam", "reading-practice", "language-reading", "book-summary", "book-passage"]);
   for (const action of AI_ACTION_IDS) {
     const { inputTokens, outputTokens } = AI_ACTIONS[action];
     const usd = (inputTokens * DEEPSEEK_PRICE.inputCacheMiss + outputTokens * DEEPSEEK_PRICE.output) / 1e6;
@@ -504,6 +504,10 @@ test("every DeepSeek call is charged against credits, with its budget from the p
     assert.ok(source.includes(action), path);
     assert.match(source, /meter/, path);
   }
+  // Pending words' AI translation (2026-12-17) reuses the vocabulary service's DeepSeek call with its own action and budget.
+  const inbox = text("src/modules/vocabulary/inbox-service.ts");
+  assert.ok(inbox.includes("chargeCredits(userId, \"vocabulary-translate\", async meter =>"));
+  assert.ok(inbox.includes("deepseekWords(messages, meter, vocabularyTranslateOutputTokens(terms.length), PROVIDER_MS)"));
   // The book's second help, a passage answer, is charged in the same file, its reply budget from the price list.
   const books = text("src/modules/reading-lab/books-service.ts");
   assert.ok(books.includes("chargeCredits(userId, \"book-passage\","));

@@ -42,6 +42,7 @@ model User {
   mockPurchases MockPurchase[]
   mockPicks MockPick[]
   vocabularyExpansions VocabularyExpansion[]
+  vocabularyInbox VocabularyInboxWord[]
   subscriptions Subscription[]
   subscriptionOrders SubscriptionOrder[]
   adminMembership AdminMembership?
@@ -359,6 +360,25 @@ model VocabularyWord {
   @@unique([userId, termKey])
   @@index([userId, createdAt])
   @@index([userId, deckId])
+}
+
+// A word the student caught in a timed sitting, practice or a Workshop page (2026-12-17). It waits here, outside the
+// bank and its size, until the student gives it a translation (by hand, or with AI for credits) and saves it to the bank.
+model VocabularyInboxWord {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  term String
+  // Case- and width-folded term (as VocabularyWord.termKey), unique per student, so a word waits once.
+  termKey String
+  // Where it was caught: the mock's or the page's name, shown with the word and kept as the bank word's source.
+  sourceName String?
+  // A translation written by AI on request; the student can change it before saving. Typed translations stay in the page.
+  translation String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@unique([userId, termKey])
+  @@index([userId, createdAt])
 }
 
 // A student's own collection of vocabulary words ("багц"), unique by a folded name.

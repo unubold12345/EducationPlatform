@@ -9,7 +9,7 @@ Part of the [project guide](../PROJECT.md).
   checked 2026-11-09 on the official pricing page) and 1 credit = USD 0.001. Each action has a token budget (output = the
   provider `max_tokens` the service sends; input = a generous prompt estimate, all priced as cache misses); its fixed cost is
   the budget's cost rounded up: chat 5, review coach 6, practice assistant 5, SAT math tutor 3, Essay Studio ideas 3 /
-  grammar 5 / feedback 6, Speaking Lab reply 3 / report 9, vocabulary import 4–47 (sold with a margin, below), file-to-exam 10–80 (two credits a question, sold with a margin, below) and its retry 5–40,
+  grammar 5 / feedback 6, Speaking Lab reply 3 / report 9, vocabulary import 4–47 (sold with a margin, below), pending-word translation 2–13 (margin, below), file-to-exam 10–80 (two credits a question, sold with a margin, below) and its retry 5–40,
   Reading Lab practice 4–17 (priced by length, below) and its retry 2–8.
   Changing a price or budget there changes the charge, the badges and the plans page together.
 - Vocabulary import is sold with a margin (owner rule 2026-11-11: an AI action should earn, not only cover its DeepSeek cost),
@@ -31,6 +31,12 @@ Part of the [project guide](../PROJECT.md).
   20 → 40, 21 → 51, 30 → 60, 40 → 80; page photos by their number: 10 → 20, 40 → 80) and the charge settles to the questions
   delivered and the text read. The 2 and the margin are code constants (`EXAM_PRICE`); the owner did not name a figure.
   The retired `exam-10`/`exam-20` ids stay in the price list only so earlier charges keep their name in admin reports.
+- Pending-word translation (`vocabulary-translate`, 2026-12-17, in `MARGIN_ACTIONS`; [vocabulary](./vocabulary.md)): the owner
+  asked for AI translation "with credits" and named no figure, so the price is a code constant (`VOCABULARY_TRANSLATE_PRICE`):
+  1 credit + 0.3 per word translated, rounded up (1 word = 2, 10 = 4, 20 = 7, 40 = 13, the listed maximum), never less
+  than twice the DeepSeek peak list cost (`vocabularyTranslateCostNano`: 700 prompt tokens + one token per two characters of
+  terms, 100 + 60 output tokens per word, which is also the reply's `max_tokens`). The price for the chosen words is held and
+  settles to the words that came back translated.
 - Reading Lab price since 2026-11-17 (owner request to raise it): like an exam from a file, `READING_PRICE` = 2 credits per
   question delivered, never below 2× the practice's DeepSeek peak cost (`readingPracticeCostNano`, the token rates below);
   "reading-practice" joined `MARGIN_ACTIONS`. 12 questions = 24 (28 from a full 45,000-character file), 24 = 48; listed

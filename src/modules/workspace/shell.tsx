@@ -10,6 +10,7 @@ import type { ShellAccount } from "./data";
 import { CreditsProvider, normalCredits, useCredits } from "@/modules/credits/client";
 import { formatCredits } from "@/modules/credits/pricing";
 import { NotifyPanel, NotifyRailButton, NotifyTopButton, useInbox } from "@/modules/notifications/client";
+import { WordCatch } from "@/modules/vocabulary/word-catch";
 
 const tabs: { id: WorkspaceTab; href: string; label: string; icon: IconName }[] = [
   { id: "home", href: "/workspace", label: "Нүүр", icon: "home" },
@@ -72,6 +73,8 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   if (!shown || guestRedirect) return <CreditsProvider initial={credits}>{children}</CreditsProvider>;
   // The sitting keeps the frame's fonts and styles, only without its navigation.
   if (sitting) return <CreditsProvider initial={credits}><div className={"wsp is-sitting " + fontClass}><div className="wsp-body"><div className="wsp-content">{children}</div></div></div></CreditsProvider>;
+  // The add-word box (owner request 2026-12-17) on practice and Workshop pages; a timed sitting has it in its own bar.
+  const catchWords = Boolean(account) && (/^\/exams\/[^/]+\/practice\/?$/.test(pathname) || (active === "workshop" && pathname !== "/workspace/workshop"));
   const title = active === "profile" ? PROFILE_LABEL : tabs.find(tab => tab.id === active)?.label ?? "Workspace";
   const onProfile = active === "profile" ? "page" as const : undefined;
   return <CreditsProvider initial={credits}><div className={"wsp " + fontClass} data-open={open ? "" : undefined}>
@@ -112,6 +115,7 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
           : <Link className="wsp-top-signin" href="/login?next=%2Fworkspace">Нэвтрэх</Link>}
       </header>
       <div className="wsp-content">{children}</div>
+      {catchWords ? <WordCatch variant="float" /> : null}
     </div>
   </div></CreditsProvider>;
 }

@@ -30,7 +30,7 @@ Version **0.8** (`package.json`); next: 0.9 content audit, 1.0 real auth and pay
 | Time management | `/labs/pace/<exam>` | One timed section of a mock against its real time; key-free, unsaved | [pace-trainer](./project/pace-trainer.md) |
 | English grammar | `/labs/grammar`, `/labs/sat-grammar`, `/labs/eesh/english/grammar` | 95 topics A1–C1, 624 items, the mocks' questions per topic | [english-grammar](./project/english-grammar.md) |
 | Pro coaching | `/labs/progress`, `/labs/progress/drill` | Forecast, section trends, pass marks, weak-spot plan, study calendar; SAT skill drills | [pro-perks](./project/pro-perks.md) |
-| Vocabulary | `/workspace/vocabulary` | Word bank, decks, AI file scan, Leitner progress, quiz | [vocabulary](./project/vocabulary.md) |
+| Vocabulary | `/workspace/vocabulary` | Word bank, decks, AI file scan, pending words added from sittings, practice and Workshop, Leitner progress, quiz | [vocabulary](./project/vocabulary.md) |
 | Exam from file | `/workspace/my-exams` | AI multiple-choice exam (5–40 questions) from a document or page photos; half-price retry | [my-exams](./project/my-exams.md) |
 | Notifications | rail **Мэдэгдэл**, `/admin?tab=announcements` | In-app inbox; no email or push | [notifications](./project/notifications.md) |
 | AI credits | rail meter, every AI button | One price list; free, plan and purchased buckets; hold-settle-refund ledger | [ai-credits](./project/ai-credits.md) |

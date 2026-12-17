@@ -247,7 +247,9 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
   </div>;
 
   // ЭЕШ keeps its own practice layout (the owner's pick, 2026-11-19).
-  if(entrance)return <div className="exam-session practice-session">
+  // The add-word box names the mock a caught word came from (vocabulary/word-catch.tsx).
+  const wordSource=(lab?"Workshop · "+lab.title:"Дадлага")+" · "+form.title;
+  if(entrance)return <div className="exam-session practice-session" data-word-source={wordSource}>
     <div className="exam-toolbar">
       <div><p className="eyebrow">Дадлагын горим · Цаггүй · {form.title}</p><h1>{section.title}</h1></div>
       <div className="practice-score">{entrance?<><strong>{summary.earned}<span> / {summary.points} оноо</span></strong><small>{summary.correct} / {summary.graded} зөв · {summary.checked} / {form.questions.length} шалгасан</small></>:<><strong>{summary.correct}<span> / {summary.graded}</span></strong><small>зөв · {summary.checked} / {form.questions.length} шалгасан</small></>}</div>
@@ -324,7 +326,7 @@ export function PracticeWorkspace({initial,speakingLab,initialSection,lab}:{init
   // height, and a passage and its question card scroll side by side at that height (owner 2026-11-24).
   const results=sectionQuestions.filter(item=>reveals[item.id]).length;
   const split=Boolean(passage)&&!listening&&!examining;
-  return <div className="exam-session practice-session study-session">
+  return <div className="exam-session practice-session study-session" data-word-source={wordSource}>
     {error?<div className="error-message study-error" role="alert"><p>{error}</p></div>:null}
     <div className="study-split">
       <aside className="study-rail" aria-label="Дадлагын явц">

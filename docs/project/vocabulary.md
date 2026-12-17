@@ -25,3 +25,36 @@ Part of the [project guide](../PROJECT.md).
   hint, so the server's "save it as .docx" message is never seen. Fixed the same day: a file refused before any AI call
   (scanned PDF, too little text, wrong encoding) no longer uses one of the day's 20 scans. Details of the whole check
   and the fixes are in [my-exams](./my-exams.md).
+
+### Pending words (owner request 2026-12-17, Claude Code)
+
+- Owner: "add word to vocabulary option during exam, practice exam, workshop exercises. very simple small input option. The
+  added words do not immediately added to word bank … another section in vocabulary … asks translation, students can give
+  the translation manually or use ai for translation with credits and upload to word bank".
+- Add box (`word-catch.tsx`): a small "+ Үг" button that opens one input. In a timed sitting it is a pill in the sitting's
+  top bar after «Заавар» (`sheet.tsx`); on practice (`/exams/<slug>/practice`) and Workshop pages (`/labs/*`, not the
+  Workshop hub) it is a corner button (`WorkspaceShell`, signed-in only). Text selected on the page fills the input.
+  Keys typed in the box never reach the sitting (J/K/F), Escape or a press outside closes it. The word's source is the
+  page's `data-word-source` (practice: «Дадлага · …», Workshop: «Workshop · …», a sitting: mock and section) or the page
+  title. Edge punctuation is trimmed (`cleanCaughtTerm`); a word already in the bank is refused (409), one already waiting
+  is reported, not doubled. Adding uses no AI and no credits, so it stays open during a timed sitting.
+- Waiting list: `VocabularyInboxWord` (term, folded `termKey` unique per student, source, translation), at most 200 per
+  student, kept apart from the bank and its size. Migration `20261217100000_vocabulary_inbox` is additive (one table).
+- Vocabulary page: «Хүлээгдэж буй үгс» (`pending.tsx`, `#pending`) appears above the library while words wait. Each row has
+  a checkbox, the term and a translation field (both editable), its source and a delete (confirm modal); drafts are kept in
+  this browser (`education-vocabulary-pending-v1:<userId>`). «AI орчуулга (n)» translates the picked words without a
+  translation (at most 40 a request, Монгол or English) and fills the fields for the student to check. Saving needs a
+  translation on every picked word and a target (no deck, an existing deck or a new one); saved words, and words the bank
+  already has, leave the list; a word the bank has no room for keeps waiting.
+- API (same origin, verified session, exact bounded shapes in `inbox.ts`, every query scoped by `userId`):
+  `POST /api/workspace/vocabulary/inbox` (add; 4 KB body), `…/inbox/translate`, `…/inbox/save` (both 384 KB),
+  `…/inbox/delete`. Saving goes through `addWords`, so the bank size, deck checks and duplicate rule are the bank's own.
+- AI translation (`vocabulary-translate`): DeepSeek gets the terms as JSON data and returns `{words:[{i,translation}]}`; a
+  term it cannot translate stays empty and is not charged. Closed while a timed sitting is open (checked before and after the
+  provider call; typing a translation stays open). 30 requests per student per Ulaanbaatar day, one in flight (shared
+  `RateLimit` compare-and-set); one silent retry on a malformed reply. Price: "AI credits" in
+  [ai-credits](./ai-credits.md).
+- Checked locally on 3001 (2026-12-17): adds from a Workshop page, a practice page and a real SAT sitting (J/K/F untouched,
+  translation refused 403 in the sitting), guest and cross-origin adds refused, the pending list (AI reply stubbed in the
+  browser, a typed translation kept over a reload, 3 of 4 saved), desktop and 390 px phone. Not run: a live DeepSeek
+  translation (no key in that environment).

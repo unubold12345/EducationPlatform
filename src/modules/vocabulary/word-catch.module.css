@@ -1,0 +1,53 @@
+/* The add-word box (2026-12-17): a pill in the timed sitting's bar, or a corner button on practice and Workshop pages. */
+.catch { position: relative; flex: none; font-family: var(--font-wsp, inherit); }
+.trigger {
+  display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--wsp-line); background: var(--wsp-card);
+  color: var(--wsp-ink); font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.trigger:hover, .trigger[aria-expanded="true"] { border-color: var(--wsp-line-strong); background: var(--wsp-hover); }
+.trigger:focus-visible { outline: 2px solid var(--wsp-accent); outline-offset: 2px; }
+
+/* In the sitting's bar, after its tools: the same pill as «Заавар». */
+.inline .trigger { height: 30px; padding: 0 11px 0 8px; border-color: var(--sit-line, var(--wsp-line)); border-radius: 999px; background: none; font-size: 12px; font-weight: 500; }
+.inline .trigger:hover, .inline .trigger[aria-expanded="true"] { background: var(--sit-soft, var(--wsp-hover)); }
+.inline .box { top: calc(100% + 8px); right: 0; }
+
+/* Practice and the Workshop: bottom right corner. */
+.float { position: fixed; right: 18px; bottom: 18px; z-index: 30; }
+.float .trigger { height: 40px; padding: 0 15px 0 11px; border-radius: 999px; font-size: 13px; box-shadow: var(--wsp-shadow-card); }
+.float .box { right: 0; bottom: calc(100% + 10px); }
+/* Room at the end of the page so the corner button never covers the last buttons. Not on a desktop practice card, which
+   already fits the screen above the button. */
+:global(.wsp-content):has(+ .float)::after { content: ""; display: block; height: 64px; }
+@media (min-width: 901px) and (min-height: 600px) {
+  :global(.wsp-content:has(.study-split)):has(+ .float)::after { content: none; }
+}
+
+.box {
+  position: absolute; z-index: 40; display: grid; gap: 8px; width: min(300px, calc(100vw - 32px)); padding: 10px;
+  border: 1px solid var(--wsp-line); border-radius: 14px; background: var(--wsp-card); color: var(--wsp-ink);
+  box-shadow: 0 1px 2px rgba(29, 28, 26, .06), 0 16px 36px -18px rgba(29, 28, 26, .35);
+}
+.form { display: flex; gap: 6px; }
+.form input {
+  flex: 1; min-width: 0; height: 36px; padding: 0 10px; border: 1px solid var(--wsp-line); border-radius: 9px;
+  background: var(--wsp-bg); color: var(--wsp-ink); font: inherit; font-size: 14px;
+}
+.form input:focus { outline: 0; border-color: var(--wsp-accent); box-shadow: 0 0 0 3px var(--wsp-accent-soft); }
+.add {
+  height: 36px; padding: 0 12px; border: 0; border-radius: 9px; background: var(--wsp-primary); color: var(--wsp-primary-ink);
+  font: inherit; font-size: 13px; font-weight: 650; cursor: pointer;
+}
+.add:disabled { opacity: .5; cursor: not-allowed; }
+.ok, .bad { margin: 0; font-size: 12px; line-height: 1.45; }
+.ok { color: var(--wsp-good); }
+.bad { color: var(--wsp-bad); }
+.more { justify-self: start; color: var(--wsp-accent); font-size: 12px; font-weight: 600; text-decoration: none; }
+.more:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .float { right: 12px; bottom: 12px; }
+  .float .trigger { height: 38px; }
+}
+@media print { .catch { display: none; } }

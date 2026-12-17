@@ -12,6 +12,8 @@ import { failure, readStored, request, sendJson, VOCABULARY_API, type Notice } f
 import { useVoices } from "./speech";
 import { Library, type LibraryActions, type QuizLaunch, type WordEdit } from "./library";
 import { ImportPanel, scanKey, type SavedImport } from "./import-panel";
+import { PendingPanel } from "./pending";
+import type { InboxSaveReply, InboxTranslateReply, InboxWord } from "./inbox";
 import { Quiz } from "./quiz-view";
 import { StudyCard } from "./study-card";
 import { useGloss } from "./gloss";
@@ -21,10 +23,12 @@ import styles from "./vocabulary.module.css";
 const UPGRADE = vocabularyUpgrade();
 const number = (value: number) => value.toLocaleString("en-US");
 
-export function Vocabulary({ userId, initialWords, initialDecks, space: initialSpace, now: loadedAt }: {
-  userId: string; initialWords: VocabularyWord[]; initialDecks: VocabularyDeck[]; space: VocabularySpace; now: number;
+export function Vocabulary({ userId, initialWords, initialDecks, initialInbox, space: initialSpace, now: loadedAt }: {
+  userId: string; initialWords: VocabularyWord[]; initialDecks: VocabularyDeck[]; initialInbox: InboxWord[]; space: VocabularySpace; now: number;
 }) {
   const [words, setWords] = useState(initialWords);
+  // Words caught in a sitting, practice or the Workshop, waiting for a translation (2026-12-17).
+  const [inbox, setInbox] = useState(initialInbox);
   const [decks, setDecks] = useState(initialDecks);
   const [now, setNow] = useState(loadedAt);
   // The bank size (free or plan bank plus permanent space bought with yellow credits); it grows after a purchase.
@@ -173,6 +177,16 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
     ok(`${saved.added} үг ${saved.deck ? `“${saved.deck.name}” багцад ` : "таны санд "}нэмэгдлээ.${extra ? " " + extra : ""}`);
   }
 
+  function pendingTranslated(reply: InboxTranslateReply) {
+    const done = new Map(reply.translations.map(item => [item.id, item.translation]));
+    setInbox(current => current.map(word => done.has(word.id) ? { ...word, translation: done.get(word.id)! } : word));
+  }
+  function pendingSaved(reply: InboxSaveReply) {
+    const removed = new Set(reply.removed);
+    setInbox(current => current.filter(word => !removed.has(word.id)));
+    imported({ words: reply.words, added: reply.added, duplicates: reply.duplicates, skipped: reply.skipped, total: reply.total, deck: reply.deck });
+  }
+
   if (quiz) return <Quiz userId={userId} words={glossed} decks={decks} launch={quiz} now={now}
     onExit={() => { setQuiz(null); setNow(Date.now()); }} onStudied={applyStudy} onStar={ids => actions.star(ids, true)} />;
 
@@ -216,6 +230,10 @@ export function Vocabulary({ userId, initialWords, initialDecks, space: initialS
     {panel === "space" ? <SpacePanel space={space} onClose={() => setPanel(null)}
       onBought={(next, added) => { setSpace(next); setPanel(null); ok(added ? `Үгсийн сангийн багтаамж ${number(added)} үгээр нэмэгдлээ. Одоо ${number(next.limit)} үг хадгална.` : `Энэ худалдан авалт аль хэдийн хийгдсэн. Багтаамж ${number(next.limit)} үг.`); }} /> : null}
     {asking ? <ConfirmModal request={asking.request} onAnswer={value => { asking.answer(value); setAsking(null); }} /> : null}
+
+    {inbox.length ? <PendingPanel userId={userId} words={inbox} decks={decks} room={room} full={full} confirm={confirm}
+      onTranslated={pendingTranslated} onSaved={pendingSaved}
+      onRemoved={ids => { const gone = new Set(ids); setInbox(current => current.filter(word => !gone.has(word.id))); ok(`${ids.length} үг жагсаалтаас устлаа.`); }} /> : null}
 
     <Library words={words} decks={decks} now={now} canSpeak={canSpeak} actions={actions} onAdd={() => toggle("add")} onImport={() => toggle("import")}
       gloss={gloss} onGloss={setGloss} />

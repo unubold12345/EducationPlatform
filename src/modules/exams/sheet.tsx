@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { SittingPause } from "./sitting-cover";
 import type { StripItem } from "./session-tools";
-import { WordCatch } from "@/modules/vocabulary/word-catch";
 import type { PublicStage } from "./types";
 import "./sheet.css";
 
@@ -119,7 +119,10 @@ function ListSitting({ chrome, heading, groups, current = "", onJump, toggles, t
   }, []);
   const pick = (id: string) => { jump(id); setView("detail"); };
 
-  return <div className={"sit " + className} data-view={list ? view : "detail"} data-list={list ? "" : undefined}>
+  // The add-word key (vocabulary/word-catch.tsx) names the mock and part a caught word came from.
+  return <div className={"sit " + className} data-view={list ? view : "detail"} data-list={list ? "" : undefined} data-word-source={`${chrome.title} · ${heading}`}>
+    {/* Leaving the tab or window covers the questions until «Үргэлжлүүлэх»; the clock keeps running (sitting-cover.tsx). */}
+    <SittingPause clock={chrome.clock} />
     <header className="sit-top">
       <div className="sit-title"><p>{chrome.title}</p><h1 title={heading}>{heading}</h1></div>
       {/* A long paper (IELTS, TOEFL) or a narrow bar shows only the part it is on, with its place in the paper. */}
@@ -178,8 +181,6 @@ function ListSitting({ chrome, heading, groups, current = "", onJump, toggles, t
             {tools}
             {chrome.instructions ? <button type="button" aria-expanded={directions} aria-controls="sit-directions" onClick={() => setDirections(!directions)}>Заавар</button> : null}
           </div>
-          {/* A word the student does not know waits in Vocabulary for a translation (owner request 2026-12-17). */}
-          <WordCatch variant="inline" source={`${chrome.title} · ${heading}`} />
         </div>
         <div className="sit-sheet">
           {directions ? <div className="sit-directions" id="sit-directions"><p>{chrome.instructions}</p><button type="button" className="text-link" onClick={() => setDirections(false)}>Хаах</button></div> : null}

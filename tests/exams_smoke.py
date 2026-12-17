@@ -8,6 +8,7 @@ import subprocess
 from pathlib import Path
 from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
+import smoke_context  # noqa: F401  New contexts start with the add-word tip set aside.
 ROOT=Path(__file__).resolve().parent.parent
 BASE=os.environ.get("TEST_BASE_URL","http://localhost:3001").rstrip("/")
 ORIGIN={"Origin":BASE}
@@ -69,6 +70,7 @@ with sync_playwright() as p:
     assert context.request.post(BASE+"/api/mock-attempts",headers={"Origin":"https://untrusted.invalid"},data={"slug":"sat-full-01"}).status==403
     page.locator(".exam-agreement input").check()
     page.get_by_role("button",name="Шалгалт эхлэх / үргэлжлүүлэх",exact=False).click()
+    page.get_by_role("button",name="Одоо эхлэх",exact=True).click()
     page.wait_for_url("**/exams/attempts/*")
     # A timed sitting has the whole window: no Workspace rail, phone top bar or menu (owner 2026-12-17).
     expect(page.locator(".wsp-side, .wsp-topbar")).to_have_count(0)
@@ -178,6 +180,7 @@ with sync_playwright() as p:
     expect(page.get_by_role("button",name="Микрофон бэлэн ✓",exact=True)).to_be_visible()
     page.locator(".exam-agreement input").check()
     page.get_by_role("button",name="Шалгалт эхлэх / үргэлжлүүлэх",exact=False).click()
+    page.get_by_role("button",name="Одоо эхлэх",exact=True).click()
     page.wait_for_url("**/exams/attempts/*")
     ielts_id=page.url.rsplit("/",1)[1]
     endpoint=BASE+"/api/mock-attempts/"+ielts_id
@@ -339,11 +342,13 @@ with sync_playwright() as p:
     gate.locator(".exam-preflight li").filter(has_text="Чихэвч").locator("input[type=checkbox]").check()
     gate.locator(".exam-agreement input").check()
     gate.get_by_role("button",name="Шалгалт эхлэх / үргэлжлүүлэх",exact=False).click()
+    gate.get_by_role("button",name="Одоо эхлэх",exact=True).click()
     expect(gate.get_by_role("alert").filter(has_text="Өөр шалгалт нээлттэй байна")).to_be_visible()
     expect(gate.get_by_role("link",name="Нээлттэй шалгалт руу очих")).to_have_attribute("href","/exams/attempts/"+open_id)
     # The ЭЕШ start page has its own button and shows the same way back.
     gate.goto(BASE+"/exams/eesh-math-free")
     gate.locator(".eesh-start-button").click()
+    gate.get_by_role("button",name="Одоо эхлэх",exact=True).click()
     expect(gate.get_by_role("alert").filter(has_text="Өөр шалгалт нээлттэй байна")).to_be_visible()
     expect(gate.get_by_role("link",name="Нээлттэй шалгалт руу очих")).to_have_attribute("href","/exams/attempts/"+open_id)
     gate.close()

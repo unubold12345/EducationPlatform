@@ -141,20 +141,41 @@ test("pending words stay behind the server's checks, and AI stays closed during 
   assert.doesNotMatch(migration, /\bDROP\b|^\s*(?:DELETE|UPDATE)\b|\bALTER TABLE "(?!VocabularyInboxWord)/m);
 });
 
-test("the add box sits in every timed sitting, on practice and Workshop pages, and keeps its keys to itself", () => {
+test("the add-word key floats over every timed sitting, practice and Workshop page, and keeps its keys to itself", () => {
+  // The sitting names the mock and part a word came from; the key itself is drawn by the Workspace frame, outside
+  // the sitting's sheet (whose containers would pin a fixed key to the sheet and restyle its buttons).
   const sheet = text("src/modules/exams/sheet.tsx");
-  assert.match(sheet, /<WordCatch variant="inline" source=\{`\$\{chrome\.title\} · \$\{heading\}`\} \/>/);
+  assert.match(sheet, /data-word-source=\{`\$\{chrome\.title\} · \$\{heading\}`\}/);
+  assert.doesNotMatch(sheet, /<WordCatch/);
   const shell = text("src/modules/workspace/shell.tsx");
+  assert.match(shell, /<div className="wsp-content">\{children\}<\/div><\/div>\{account \? <WordCatch sitting \/> : null\}/);
   assert.match(shell, /\/\^\\\/exams\\\/\[\^\/\]\+\\\/practice\\\/\?\$\/\.test\(pathname\)/);
   assert.match(shell, /active === "workshop" && pathname !== "\/workspace\/workshop"/);
-  assert.match(shell, /\{catchWords \? <WordCatch variant="float" \/> : null\}/);
+  assert.match(shell, /\{catchWords \? <WordCatch \/> : null\}/);
+  assert.match(shell, /\{account \? <WordCatchSwitch \/> : null\}/, "the rail can turn the key off");
   const box = text("src/modules/vocabulary/word-catch.tsx");
   assert.match(box, /event\.stopPropagation\(\)/, "typing never reaches the sitting's J/K/F or A–E keys");
   assert.match(box, /role="dialog"/, "the page's shortcuts pause while it is open");
   assert.match(box, /VOCABULARY_API \+ "\/inbox"/);
   assert.doesNotMatch(box, /\/inbox\/translate|CreditCost|chargeCredits/, "the add box never translates");
   // A sitting's box links nowhere: the student stays on the timed page.
-  assert.match(box, /variant === "float" \? <Link/);
+  assert.match(box, /\{!sitting \? <Link/);
+  // The tip explains the key on every sitting, practice and Workshop page until «Дахиж харуулахгүй» is ticked, and is
+  // forced (owner 2026-12-17): a modal over a dark layer that only «Ойлголоо» closes, holding every key meanwhile.
+  assert.match(box, /export const WORD_CATCH_TIP_KEY = "education-word-catch-tip";/);
+  assert.match(box, /const tip = on && !tipHidden && tipClosedOn !== pathname && closedPage !== pathname && !open && !dragging;/);
+  assert.match(box, /if \(never\) hideTipForGood\(\);\s+setTipClosedOn\(pathname\);\s+onTipClose\?\.\(\);/);
+  assert.match(box, /<section ref=\{tipRef\} className=\{styles\.tip\} role="dialog" aria-modal="true"/);
+  assert.match(box, /window\.addEventListener\("keydown", blocked, true\)/);
+  assert.match(box, /if \(event\.key === "Escape"\) \{ event\.preventDefault\(\); return; \}/, "Escape does not close the tip");
+  assert.match(box, />Дахиж харуулахгүй<\/label>/);
+  assert.match(text("src/modules/vocabulary/word-catch.module.css"), /\.dock\[data-tip\] \{ z-index: 70; \}/, "the dark layer covers the rail too");
+  // Off and the key's place are this browser's, set before paint by the root layout's head script.
+  const layout = text("src/app/layout.tsx");
+  assert.match(layout, /localStorage\.getItem\('education-word-catch'\)/);
+  assert.match(layout, /dataset\.wordKey='off'/);
+  assert.match(layout, /setProperty\('--wc-x',m\[1\]\)/);
+  assert.match(text("src/modules/vocabulary/word-catch.module.css"), /:global\(:root\[data-word-key="off"\]\) \.dock \{ display: none; \}/);
   assert.match(text("src/modules/exam-practice/workspace.tsx"), /data-word-source=\{wordSource\}/);
   const pending = text("src/modules/vocabulary/pending.tsx");
   assert.match(pending, /<CreditCost action="vocabulary-translate" cost=\{price\} compact \/>/);

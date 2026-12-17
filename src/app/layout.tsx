@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { MainNavigation } from "@/components/main-navigation";
 import { AccountLink } from "@/components/account-link";
+import { BackGuardRoot } from "@/modules/exams/back-guard";
 import "./globals.css";
 import "./theme.css";
 import "./footer-compact.css";
@@ -15,7 +16,7 @@ import "./design-2026.css";
 const uiFont = Geist({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-ui", display: "swap" });
 const codeFont = Geist_Mono({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-code", display: "swap" });
 
-const themeScript = `(function(){var t;try{t=localStorage.getItem('education-theme')}catch{}document.documentElement.dataset.theme=t==='light'?'light':'dark';var a;try{a=localStorage.getItem('education-account')}catch{}document.documentElement.dataset.account=a==='member'?'member':'guest';var r;try{r=localStorage.getItem('education-workspace-rail')}catch{}if(r==='collapsed')document.documentElement.dataset.wsRail='collapsed'})()`;
+const themeScript = `(function(){var t;try{t=localStorage.getItem('education-theme')}catch{}document.documentElement.dataset.theme=t==='light'?'light':'dark';var a;try{a=localStorage.getItem('education-account')}catch{}document.documentElement.dataset.account=a==='member'?'member':'guest';var r;try{r=localStorage.getItem('education-workspace-rail')}catch{}if(r==='collapsed')document.documentElement.dataset.wsRail='collapsed';var w,p;try{w=localStorage.getItem('education-word-catch');p=localStorage.getItem('education-word-catch-pos')}catch{}if(w==='off')document.documentElement.dataset.wordKey='off';var m=/^(0(?:\\.\\d+)?|1(?:\\.0+)?),(0(?:\\.\\d+)?|1(?:\\.0+)?)$/.exec(p||'');if(m){document.documentElement.style.setProperty('--wc-x',m[1]);document.documentElement.style.setProperty('--wc-y',m[2])}})()`;
 
 export const metadata: Metadata = {
   title: { default: "Edulab — Суралцах дараагийн алхам", template: "%s | Edulab" },
@@ -37,6 +38,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <div className="header-actions"><ThemeToggle /><AccountLink /></div>
     </div></header>
     <main id="main">{children}</main>
+    {/* Loads the Back guard of timed sittings before the router starts (back-guard.tsx). */}
+    <BackGuardRoot />
     <footer className="site-footer"><div className="footer-inner">
       <div className="footer-brand-block"><Link href="/" className="footer-brand">Edulab<span>·</span></Link></div>
       <div className="footer-links" role="navigation" aria-label="Хөлийн цэс"><Link href="/#programs">Хөтөлбөрийн сан</Link><Link href="/exams">Шалгалтын сан</Link><Link href="/workspace/workshop">Workshop</Link><Link href="/workspace">Workspace</Link><Link href="/terms">Ашиглах нөхцөл</Link></div>

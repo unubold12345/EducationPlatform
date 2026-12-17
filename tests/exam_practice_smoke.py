@@ -8,6 +8,7 @@ import subprocess
 from pathlib import Path
 from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
+import smoke_context  # noqa: F401  New contexts start with the add-word tip set aside.
 ROOT=Path(__file__).resolve().parent.parent
 BASE=os.environ.get("TEST_BASE_URL","http://localhost:3001").rstrip("/")
 ORIGIN={"Origin":BASE}
@@ -173,24 +174,24 @@ with sync_playwright() as p:
     # The Workspace AI chat is closed too, before any provider call.
     assert context.request.post(BASE+"/api/workspace/chat",headers=ORIGIN,data={"mode":"ask","subject":"general","language":"mn","message":"Тусална уу","threadId":None,"after":0}).status==403
 
-    # The timed sitting's new tools: visible strip, keyboard, elimination, text size, lighter polling.
+    # The timed sitting's tools: the question list (layout 5, 2026-12-17), keyboard, elimination, text size, lighter polling.
     page.goto(BASE+"/exams/attempts/"+attempt)
-    expect(page.locator(".question-strip button")).to_have_count(27)
+    expect(page.locator(".sit-row")).to_have_count(27)
     page.locator("body").click(position={"x":5,"y":5})
     page.keyboard.press("a")
     expect(page.get_by_role("radio").first).to_be_checked()
-    expect(page.locator(".question-strip button").first).to_have_attribute("data-state","answered")
+    expect(page.locator(".sit-row").first).to_have_attribute("data-state","answered")
     page.keyboard.press("ArrowRight")
-    expect(page.locator(".question-strip button").nth(1)).to_have_attribute("aria-current","true")
+    expect(page.locator(".sit-row").nth(1)).to_have_attribute("aria-current","true")
     strike=page.locator(".answer-strike").nth(2)
     strike.click()
     expect(strike).to_have_attribute("aria-pressed","true")
     page.locator(".passage-scale button").nth(1).click()
     expect(page.locator(".exam-passage")).to_have_attribute("data-scaled","")
-    expect(page.locator(":is(.exam-session-meta,.exam-sheet,.study-rail) [role=status]")).to_have_text("Хадгалсан")
+    expect(page.locator(".sit-top [role=status]")).to_have_text("Хадгалсан")
     page.screenshot(path=str(ART/"sat-sitting-tools-desktop.png"),full_page=True)
     page.reload()
-    page.locator(".question-strip button").nth(1).click()
+    page.locator(".sit-row").nth(1).click()
     expect(page.locator(".answer-strike").nth(2)).to_have_attribute("aria-pressed","true")
     fits(page,"sat-sitting")
     full=context.request.get(endpoint).json()

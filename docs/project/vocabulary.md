@@ -31,10 +31,31 @@ Part of the [project guide](../PROJECT.md).
 - Owner: "add word to vocabulary option during exam, practice exam, workshop exercises. very simple small input option. The
   added words do not immediately added to word bank … another section in vocabulary … asks translation, students can give
   the translation manually or use ai for translation with credits and upload to word bank".
-- Add box (`word-catch.tsx`): a small "+ Үг" button that opens one input. In a timed sitting it is a pill in the sitting's
-  top bar after «Заавар» (`sheet.tsx`); on practice (`/exams/<slug>/practice`) and Workshop pages (`/labs/*`, not the
-  Workshop hub) it is a corner button (`WorkspaceShell`, signed-in only). Text selected on the page fills the input.
-  Keys typed in the box never reach the sitting (J/K/F), Escape or a press outside closes it. The word's source is the
+- Add-word key (`word-catch.tsx`; owner the same day: "nobody will see this +ҮГ, make an 3d like cool widget. can drag
+  anywhere in the page. Can disabled in the workshop sidebar"): one extruded keycap («Аа» and a small plus, the site's
+  keycap look) that floats over every timed sitting, practice (`/exams/<slug>/practice`) and Workshop pages (`/labs/*`, not
+  the Workshop hub). `WorkspaceShell` draws it, signed-in only, outside the sitting's sheet (whose containers would pin a
+  fixed element to the sheet). It leans toward the mouse, presses down, and its lamp lights signal orange with a rising
+  "+1" when a word is added. Dragged anywhere (pointer captured from the press, 5 px before a drag starts, 12 px from the
+  window's edges, never under the rail or the phone's top bar); the place is kept per browser as fractions of the window (`education-word-catch-pos`, root CSS
+  `--wc-x`/`--wc-y`, applied before paint by the head script in `app/layout.tsx`), default the right edge at 64 % height.
+  The rail's «Үг нэмэх товч» switch (`WordCatchSwitch`) turns it off everywhere in this browser (`education-word-catch`,
+  root `data-word-key="off"`). Pressing it opens one input beside the key (above or below it on a phone); text selected
+  on the page fills it. Keys typed in the box never reach the sitting (J/K/F), Escape or a press outside closes it.
+  Restore the first box: `artifacts/design-backups/design-backup-2026-12-17-word-key/restore.ps1`.
+- Tip (owner the same day: "pop up instruction … with check button with do not show it again then close. If student will
+  not check … it will show up everytime in workshop, exams, practices"): a card beside the key with an arrow to it
+  («Үг нэмэх товч», what it does, where the words go, drag and off). «Ойлголоо» closes it for that page; it comes back on
+  the next sitting, practice or Workshop page (or a reload) until «Дахиж харуулахгүй» is ticked
+  (`education-word-catch-tip` = "hidden", per browser). The key's lamp breathes while it is shown. The server draws no tip.
+  Forced since the same day ("darkens the other screen that user cannot do anything untill presses the close button"):
+  a modal (`role="dialog"`) over a dark layer with a lit hole and an orange ring on the key; the dock rises to z 70 over
+  the rail and notices. Presses land on the layer, keys outside the tip are dropped (J/K/F, A–E included), Escape does
+  nothing, Tab stays on the tick and «Ойлголоо». Before a sitting it shows on the 30-second countdown (see
+  [assessments](./assessments.md#sitting-start-and-leaving-the-window-owner-request-2026-12-17)); closed there, it stays
+  closed in that sitting (`sessionStorage` `education-word-catch-tip-page`). Browser suites start with the tip ticked
+  away (`tests/smoke_context.py`); `tests/sitting_start_smoke.py` tests it.
+- The word's source is the
   page's `data-word-source` (practice: «Дадлага · …», Workshop: «Workshop · …», a sitting: mock and section) or the page
   title. Edge punctuation is trimmed (`cleanCaughtTerm`); a word already in the bank is refused (409), one already waiting
   is reported, not doubled. Adding uses no AI and no credits, so it stays open during a timed sitting.

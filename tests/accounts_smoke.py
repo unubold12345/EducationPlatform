@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
+import smoke_context  # noqa: F401  New contexts start with the add-word tip set aside.
 
 BASE = os.environ.get("TEST_BASE_URL", "http://localhost:3001").rstrip("/")
 ORIGIN = {"Origin": BASE}

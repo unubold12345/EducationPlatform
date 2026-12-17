@@ -262,3 +262,32 @@ Owner: "apply layout 5". SAT, IELTS, TOEFL, HSK, TOPIK, JLPT and ЭЕШ sittings
   page bar (`.eesh-sit*`, `.eesh-sheet*`, `.eesh-page-nav`). Browser tests now look for `.sit-*`.
 - **Restore.** `artifacts/design-backups/design-backup-2026-12-17-list-sitting/restore.ps1` copies back the committed
   versions of every file the change touched, tests included.
+
+## Sitting start and leaving the window (owner request 2026-12-17)
+
+Owner: "Add 30 Second timer before exam begins with start now button … Also make whole screen pause with resume button
+if user goes to other page tab or desktop apps or something." Then: "prevent students accidently exit the exam clicking
+back button or refresh the page, so it asks confirmation". Code: `exams/sitting-cover.tsx` and `.module.css`,
+`exams/back-guard.tsx`.
+- **Countdown.** The start button of a new sitting (`ExamStart`, ЭЕШ `EntranceStart`) opens a full-window countdown
+  (`StartCountdown`, 30 s dial, «Одоо эхлэх», «Болих», Escape cancels). The sitting is created only at «Одоо эхлэх» or at
+  zero, by the same `POST /api/mock-attempts`, so the server's clock starts then and the 30 seconds take no exam time. A
+  mock with a sitting open (`resume`, from the briefing's `activeAttemptId`) goes straight back: its clock is running.
+  The add-word key and its forced tip show on the countdown where the sitting will have them.
+- **Leaving.** `SittingPause` in `ListSitting` covers the sitting when the tab is hidden, the window loses focus (blur,
+  and a 1-second `document.hasFocus()` check for focus that left from the Desmos frame), until «Үргэлжлүүлэх». It is a
+  screen cover only: the sitting's clock is the server's and keeps running (AGENTS.md: no timer bypasses), so the cover
+  shows it. No key reaches the sitting while it is up. Focus inside the page's own frame is not leaving.
+- **Leaving by accident.** `SittingLeaveGuard` (rendered by `ExamRunner` and the ЭЕШ `EntranceSession` while the sitting
+  runs, not by the `/exam-layouts` previews) asks «Шалгалтаас гарах уу?» with the running clock before Back or Forward
+  (buttons, Alt+arrows, mouse side buttons, a phone's back gesture) or a same-tab link leaves, and «Хуудсыг дахин ачаалах
+  уу?» on F5 / Ctrl+R. «Шалгалтад үлдэх» and Escape stay; «Гарах» / «Дахин ачаалах» go without a second question. Back is
+  caught after the browser moved: listeners on `window` run in the order they were added and the App Router unmounts
+  the page inside its own `popstate` listener, so `back-guard.tsx` adds the first listener when the root layout loads
+  (`BackGuardRoot`); the guard stops the router's listener and steps back to the sitting's entry (direction from the
+  Navigation API where there is one, else taken as Back). The browser's reload button, closing the tab and a typed
+  address cannot show a page dialog: the runners' `beforeunload` now asks the browser's question whenever the sitting
+  runs (before, only with unsent answers or in Speaking). Leaving changes nothing on the server.
+- **Tests.** `tests/sitting_start_smoke.py` (core group) and `tests/sitting-cover.test.mjs`; the six suites that start
+  sittings press «Одоо эхлэх». Playwright accepts a `beforeunload` question by itself when a page has no dialog handler,
+  so suites that leave a running sitting by `page.goto` still pass; a handler that dismisses it would block them. Restore: `artifacts/design-backups/design-backup-2026-12-17-word-key/restore.ps1`.

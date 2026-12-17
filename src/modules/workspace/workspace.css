@@ -240,6 +240,17 @@ main:has(> .wsp) { isolation: auto; }
 .wsp-notify-row { position: relative; width: 100%; border: 0; background: transparent; text-align: left; cursor: pointer; }
 .wsp-notify-row[aria-expanded="true"] { background: var(--wsp-hover); color: var(--wsp-ink); }
 .wsp-notify-row[aria-expanded="true"] svg { color: var(--wsp-accent); }
+/* The add-word key's switch (vocabulary/word-catch.tsx, owner 2026-12-17): a rail row with a small track; off hides the
+   key on every page of this browser, timed sittings included. */
+.wsp-word-switch { width: 100%; border: 0; background: transparent; font: inherit; text-align: left; cursor: pointer; }
+.wsp-word-switch > span { flex: 1; }
+.wsp-word-switch > i { position: relative; flex: none; width: 28px; height: 16px; border-radius: 999px; background: var(--wsp-line-strong); transition: background .15s; }
+.wsp-word-switch > i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--wsp-card); box-shadow: 0 1px 2px rgba(0, 0, 0, .3); transition: transform .15s; }
+.wsp-word-switch[aria-checked="true"] > i { background: var(--wsp-primary); }
+.wsp-word-switch[aria-checked="true"] > i::after { background: var(--wsp-primary-ink); transform: translateX(12px); }
+.wsp-word-switch[aria-checked="false"] svg { opacity: .45; }
+.wsp-word-switch:focus-visible { outline: 2px solid var(--wsp-accent); outline-offset: -2px; }
+:root[data-ws-rail="collapsed"] .wsp-word-switch > i { display: none; }
 .wsp-notify-count { min-width: 20px; margin-left: auto; padding: 1px 6px; border-radius: 999px; background: var(--wsp-accent); color: var(--wsp-accent-ink); font-size: 11px; font-style: normal; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 18px; text-align: center; }
 .wsp-notify-top { position: relative; display: none; }
 .wsp-notify-top .wsp-notify-count { position: absolute; top: -2px; right: -4px; min-width: 16px; padding: 0 4px; font-size: 12px; line-height: 16px; }

@@ -1,0 +1,71 @@
+/* The countdown before a timed sitting and the cover over a sitting the student has left (owner 2026-12-17), from
+   sitting-cover.tsx. Both fill the window from the Workspace root, in its palette and Geist. The countdown sits under
+   the add-word key, which it places as a sitting does (no rail, no phone top bar). */
+.cover {
+  --wsp-rail: 0px; --wsp-top: 0px;
+  position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 32px 16px; overflow-y: auto;
+  background: var(--wsp-bg); color: var(--wsp-ink);
+  animation: cover-in .2s ease-out both;
+}
+/* Over the add-word tip (z 70) as well. */
+.pause { z-index: 80; }
+.panel { display: grid; justify-items: center; gap: 20px; width: min(440px, 100%); text-align: center; }
+.eyebrow { margin: 0; color: var(--wsp-text); font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+/* The dial empties in the 30 seconds; its last five turn signal orange. */
+.dial { position: relative; display: grid; place-items: center; width: 184px; height: 184px; }
+.dial svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.track { fill: none; stroke: var(--wsp-line); stroke-width: 3; }
+.drain {
+  fill: none; stroke: var(--wsp-ink); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 100;
+  animation: drain 30s linear forwards;
+}
+.count { font-size: 68px; font-weight: 600; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.unit { position: absolute; top: calc(50% + 42px); color: var(--wsp-muted); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; }
+.dial[data-soon] .count { color: var(--wsp-signal); }
+.dial[data-soon] .drain { stroke: var(--wsp-signal); }
+
+.text { max-width: 40ch; margin: 0; color: var(--wsp-text); font-size: 14.5px; line-height: 1.55; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.go, .cancel { height: 44px; border-radius: 999px; font: inherit; font-size: 14.5px; cursor: pointer; }
+.go { padding: 0 24px; border: 0; background: var(--wsp-primary); color: var(--wsp-primary-ink); font-weight: 650; }
+.go:disabled { opacity: .65; cursor: progress; }
+.cancel { padding: 0 18px; border: 1px solid var(--wsp-line); background: transparent; color: var(--wsp-ink); }
+.cancel:hover:not(:disabled) { border-color: var(--wsp-line-strong, var(--wsp-line)); }
+.cancel:disabled { opacity: .5; cursor: default; }
+.go:focus-visible, .cancel:focus-visible { outline: 2px solid var(--wsp-signal); outline-offset: 3px; }
+
+/* The sitting's own clock, large, without its hide button: the time is what the student needs to see here. */
+.clock :global(.exam-clock) { display: block; border: 0; background: none; padding: 0; }
+.clock :global(.exam-clock) span { font-size: 44px; font-weight: 600; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.clock :global(.exam-clock) span:global(.urgent) { color: var(--wsp-signal); }
+.clock button { display: none; }
+
+/* The question before leaving a running sitting: a card over the sitting, above the add-word tip and the pause cover. */
+.veil {
+  position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 24px 16px; overflow-y: auto;
+  background: color-mix(in srgb, var(--wsp-bg) 78%, transparent); backdrop-filter: blur(6px);
+  animation: cover-in .15s ease-out both;
+}
+.ask {
+  display: grid; justify-items: center; gap: 16px; width: min(420px, 100%); padding: 28px 24px 24px; text-align: center;
+  border: 1px solid var(--wsp-line); border-radius: 16px; background: var(--wsp-card, var(--wsp-bg)); color: var(--wsp-ink);
+  box-shadow: 0 24px 64px -24px rgba(0, 0, 0, .45);
+  animation: ask-in .2s cubic-bezier(.2, .8, .2, 1) both;
+}
+.ask h2 { color: var(--wsp-ink); }
+.small :global(.exam-clock) span { font-size: 30px; }
+
+@keyframes ask-in { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes drain { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 100; } }
+@keyframes cover-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .cover, .veil, .ask { animation: none; }
+  .drain { animation-timing-function: steps(30, end); }
+}
+@media (max-width: 560px) {
+  .dial { width: 156px; height: 156px; }
+  .count { font-size: 56px; }
+  .unit { top: calc(50% + 36px); }
+}
+@media print { .cover, .veil { display: none; } }

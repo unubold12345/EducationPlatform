@@ -7,6 +7,7 @@ import json, os, re, sys
 from pathlib import Path
 from uuid import uuid4
 from playwright.sync_api import sync_playwright, expect
+import smoke_context  # noqa: F401  New contexts start with the add-word tip set aside.
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent

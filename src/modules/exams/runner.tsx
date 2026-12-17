@@ -18,6 +18,7 @@ import { EndMockButton } from "./end-mock";
 import { AdminSkip, requestSkip, type SkipMode } from "./admin-skip";
 import { PassageCard, SheetSitting, SittingRows, sheetRows, type SheetChrome } from "./sheet";
 import { OpenReview } from "./open-review";
+import { SittingLeaveGuard } from "./sitting-cover";
 import { closesInMs, deviceStore, heldAnswers, holdAnswers, releaseAnswers, resumeHeld, savePace, unsentAnswers } from "./local-draft";
 import { HeldNotice, type HeldResume } from "./held-notice";
 import { WINDOW_GRACE_SECONDS } from "./window-grace";
@@ -149,7 +150,9 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
       else if(seconds<=2&&generation.current!==savedGeneration.current)void worker.current("save");
     },250);
     const poll=setInterval(()=>{if(!latest.current.finishedAt)void worker.current(generation.current!==savedGeneration.current?"save":"sync");},10000);
-    function beforeUnload(event:BeforeUnloadEvent){if(leaving.current)return;if(generation.current!==savedGeneration.current||latest.current.stage?.kind==="speaking")event.preventDefault();}
+    // A running sitting always asks before the page is reloaded or closed (owner 2026-12-17); a finished one only while
+    // answers wait to be sent.
+    function beforeUnload(event:BeforeUnloadEvent){if(leaving.current)return;if(!latest.current.finishedAt||generation.current!==savedGeneration.current)event.preventDefault();}
     window.addEventListener("beforeunload",beforeUnload);
     return()=>{clearInterval(tick);clearInterval(poll);clearTimeout(debounce.current);window.removeEventListener("beforeunload",beforeUnload);};
   },[]);
@@ -226,7 +229,8 @@ function StandardExamRunner({initial,examiner,admin}:{initial:PublicExamAttempt;
   const clock=<div className="exam-clock"><span role="timer" aria-label="Үлдсэн хугацаа" className={remaining<=300?"urgent":""}>{hiddenTimer&&remaining>300?"Цаг нуугдсан":time(remaining)}</span>{remaining>300?<button onClick={()=>setHiddenTimer(v=>!v)}>{hiddenTimer?"Харуулах":"Нуух"}</button>:null}</div>;
   const skipButtons=admin?<AdminSkip attemptId={attempt.id} last={attempt.stageIndex>=attempt.timeline.length-1} onSkip={adminSkip} className="text-link"/>:null;
   const endButton=<EndMockButton attemptId={attempt.id} title={attempt.title} className="text-link exam-end-link" onEnding={stopping} onFailed={resumeAfterFailedStop}/>;
-  const alerts=<>{error?<div className="container error-message" role="alert"><p>{error}</p><div className="result-actions">{conflict?<button className="button secondary" onClick={()=>void network("sync",true)}>Хадгалсан хувилбарыг ачаалах</button>:<button className="button secondary" onClick={()=>void network("save")}>Дахин хадгалах</button>}<a className="text-link" href="/login" target="_blank" rel="noopener noreferrer">Нэвтрэх ↗</a><button className="text-link" onClick={()=>downloadText("unsent-exam-answers.json",JSON.stringify(draft.current,null,2),"application/json")}>Хариугаа татах ↓</button></div></div>:null}{recovery}{heldNotice}
+  // Back, F5 and links ask first (sitting-cover.tsx); a leave they confirm skips the browser's own question.
+  const alerts=<><SittingLeaveGuard clock={clock} onLeave={going=>{leaving.current=going;}}/>{error?<div className="container error-message" role="alert"><p>{error}</p><div className="result-actions">{conflict?<button className="button secondary" onClick={()=>void network("sync",true)}>Хадгалсан хувилбарыг ачаалах</button>:<button className="button secondary" onClick={()=>void network("save")}>Дахин хадгалах</button>}<a className="text-link" href="/login" target="_blank" rel="noopener noreferrer">Нэвтрэх ↗</a><button className="text-link" onClick={()=>downloadText("unsent-exam-answers.json",JSON.stringify(draft.current,null,2),"application/json")}>Хариугаа татах ↓</button></div></div>:null}{recovery}{heldNotice}
     <p className="sr-only" aria-live="polite">{timeNotice}</p></>;
   // Every timed programme sits in the list layout (sheet.tsx); JLPT, HSK, TOPIK and TOEFL draw their own pages in it.
   const chrome:SheetChrome={title:attempt.title,stageIndex:attempt.stageIndex,timeline:attempt.timeline,instructions:stage.instructions,clock,status,end:endButton,admin:skipButtons};

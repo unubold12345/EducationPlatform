@@ -8,12 +8,17 @@ import type { ExamProgram } from "./types";
 import { ExaminerPicker } from "./speaking-examiner-picker";
 import { setExaminerChoice } from "./speaking-examiner-store";
 import { MockPick, ubMonthDay, type PickState } from "@/modules/subscriptions/pick-client";
+import { tipClosedFor } from "@/modules/vocabulary/word-catch";
+import { StartCountdown } from "./sitting-cover";
 /** The plan on sale that opens this programme's mocks, for the "or take the plan" link. */
 export type PlanOffer = { program: string; title: string; amountMnt: number; regularMnt?: number; picks: number | null };
 /** `examiner`: the AI examiner is enabled, so an IELTS mock offers it for the Speaking stages. */
 /** `free`: a free mock (open to every signed-in account). `pick`: the Гадаад хэл plan can open it with this month's pick. */
-export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=false,pick=null,plan=null,pickedUntil=null,boughtUntil=null}:{slug:string;program:ExamProgram;hasAccess:boolean;loggedIn:boolean;examiner?:boolean;free?:boolean;pick?:PickState|null;plan?:PlanOffer|null;pickedUntil?:string|null;boughtUntil?:string|null}) {
+/** `resume`: this mock has a sitting open, so its clock is running and the button goes straight back without the countdown. */
+export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=false,pick=null,plan=null,pickedUntil=null,boughtUntil=null,resume=false}:{slug:string;program:ExamProgram;hasAccess:boolean;loggedIn:boolean;examiner?:boolean;free?:boolean;pick?:PickState|null;plan?:PlanOffer|null;pickedUntil?:string|null;boughtUntil?:string|null;resume?:boolean}) {
   const router=useRouter();const busy=useRef(false);
+  // The 30 seconds before a new sitting (sitting-cover.tsx); the add-word tip closed there stays closed in the sitting.
+  const [counting,setCounting]=useState(false);const tipRead=useRef(false);
   const [pending,setPending]=useState(false),[error,setError]=useState(""),[open,setOpen]=useState("");
   const [audioReady,setAudioReady]=useState(false),[micReady,setMicReady]=useState(false),[micBusy,setMicBusy]=useState(false),[agreed,setAgreed]=useState(false),[withExaminer,setWithExaminer]=useState(true);
   async function testMic(){
@@ -27,12 +32,17 @@ export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=f
       const response=await fetch("/api/mock-attempts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({slug}),signal:AbortSignal.timeout(15000)});
       if(response.status===401){router.push("/login?next="+encodeURIComponent("/exams/"+slug));return;}
       if(response.status===402){router.push("/checkout/"+slug);return;}
-      if(response.status===409){const refused=await response.json().catch(()=>({})) as {error?:string;open?:string};if(refused.open){setOpen(refused.open);setError(refused.error??"Өөр шалгалт нээлттэй байна.");return;}}
+      if(response.status===409){const refused=await response.json().catch(()=>({})) as {error?:string;open?:string};if(refused.open){setCounting(false);setOpen(refused.open);setError(refused.error??"Өөр шалгалт нээлттэй байна.");return;}}
       if(!response.ok)throw Error("start");const data=await response.json();
       // The choice stays in this browser; the Speaking stages read it and it can be changed there.
       if(program==="ielts"&&examiner)setExaminerChoice(slug,withExaminer?"on":"off");
+      if(tipRead.current)tipClosedFor("/exams/attempts/"+data.id);
       router.push("/exams/attempts/"+data.id);
-    }catch{setError("Шалгалт нээгдсэнгүй. Холболтоо шалгаад дахин оролдоно уу.");}finally{busy.current=false;setPending(false);}
+    }catch{setCounting(false);setError("Шалгалт нээгдсэнгүй. Холболтоо шалгаад дахин оролдоно уу.");}finally{busy.current=false;setPending(false);}
+  }
+  function begin(){
+    if(resume){void start();return;}
+    setError("");setOpen("");setCounting(true);
   }
   if(!hasAccess&&free)return <section className="exam-preflight exam-free-gate"><span className="status access-unlocked">Үнэгүй mock</span><h2>Бүртгэлтэй бүх хүнд үнэгүй.</h2><p>Нэвтэрч ороод шууд эхлүүлнэ. Хэдэн ч удаа дахин өгч, цаггүй дадлагын горимд ажиллаж болно.</p><button className="button" onClick={()=>router.push("/login?next="+encodeURIComponent("/exams/"+slug))}>Нэвтэрч эхлэх →</button></section>;
   if(!hasAccess&&pick&&loggedIn)return <MockPick slug={slug} state={pick} checkoutHref={"/checkout/"+slug}/>;
@@ -49,7 +59,8 @@ export function ExamStart({slug,program,hasAccess,loggedIn,examiner=false,free=f
       {speaks&&examiner?<li><h3>Speaking · AI шалгагч</h3><p>AI шалгагч асуултуудыг чанга уншиж, таны хариуг сонсоно. Хариуг бичвэр болгохын тулд дууг манай сервер рүү илгээх (тэндээс яриа таних үйлчилгээнд дамжиж болно) бөгөөд бичвэр нь хариулт болж хадгалагдана.</p><label><input type="checkbox" checked={withExaminer} onChange={e=>setWithExaminer(e.target.checked)}/>Speaking-ийг AI шалгагчтай өгөх</label>{withExaminer?<><p>Шалгагчаа сонгоно уу:</p><ExaminerPicker/></>:null}</li>:null}
       <li data-done={agreed?"":undefined}><h3>Дүрэм</h3><label className="exam-agreement"><input type="checkbox" checked={agreed} onChange={e=>setAgreed(e.target.checked)}/>Хэсгийн хугацаа дуусахад хариу түгжигдэж, дараагийн хэсэг автоматаар эхлэхийг ойлголоо.</label></li>
     </ol>
-    <button className="button preflight-go" onClick={start} disabled={pending||!ready}>{pending?"Нээж байна…":"Шалгалт эхлэх / үргэлжлүүлэх →"}</button>
+    <button className="button preflight-go" onClick={begin} disabled={pending||counting||!ready}>{pending&&!counting?"Нээж байна…":"Шалгалт эхлэх / үргэлжлүүлэх →"}</button>
     {error?<p className="error-message" role="alert">{error}{open?<> <Link href={open}>Нээлттэй шалгалт руу очих</Link></>:null}</p>:null}
+    {counting?<StartCountdown onStart={()=>void start()} onCancel={()=>setCounting(false)} onTipClose={()=>{tipRead.current=true;}}/>:null}
   </section>;
 }

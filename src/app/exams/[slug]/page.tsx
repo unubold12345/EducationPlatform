@@ -65,7 +65,7 @@ export default async function ExamPage({params}:{params:Promise<{slug:string}>})
           <p className="briefing-price">{summary.priceNote}</p>
           {activeAttemptId ? <Link className="briefing-resume" href={"/exams/attempts/" + activeAttemptId}>Нээлттэй оролдлого · үргэлжлүүлэх <span aria-hidden="true">→</span></Link> : null}
         </div>
-        <div className="briefing-start"><ExamStart slug={exam.slug} program={exam.program} hasAccess={hasAccess} loggedIn={Boolean(session)} examiner={exam.program==="ielts"&&speakingLabEnabled()} free={gate.free} pick={gate.pick} plan={gate.plan} pickedUntil={gate.pickedUntil} boughtUntil={gate.boughtUntil}/><PracticeEntry slug={exam.slug} hasAccess={gate.practice} locked={gate.locked}/></div>
+        <div className="briefing-start"><ExamStart slug={exam.slug} program={exam.program} hasAccess={hasAccess} loggedIn={Boolean(session)} examiner={exam.program==="ielts"&&speakingLabEnabled()} free={gate.free} pick={gate.pick} plan={gate.plan} pickedUntil={gate.pickedUntil} boughtUntil={gate.boughtUntil} resume={Boolean(activeAttemptId)}/><PracticeEntry slug={exam.slug} hasAccess={gate.practice} locked={gate.locked}/></div>
       </aside>
 
       <section className="briefing-section exam-stages" aria-labelledby="exam-stages-heading">

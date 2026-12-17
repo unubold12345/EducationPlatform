@@ -9,7 +9,7 @@ import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const groups = {
-  core: ["browser", "accounts", "exams"],
+  core: ["browser", "accounts", "exams", "sitting_start"],
   vocabulary: ["vocabulary"],
   decks: ["language_decks"],
   myexams: ["my_exams"],

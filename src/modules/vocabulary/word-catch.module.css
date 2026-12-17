@@ -1,53 +1,169 @@
-/* The add-word box (2026-12-17): a pill in the timed sitting's bar, or a corner button on practice and Workshop pages. */
-.catch { position: relative; flex: none; font-family: var(--font-wsp, inherit); }
-.trigger {
-  display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--wsp-line); background: var(--wsp-card);
-  color: var(--wsp-ink); font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer;
-  transition: background .15s, border-color .15s;
+/* The add-word key (owner 2026-12-17: "make an 3d like cool widget. can drag anywhere in the page"): one extruded
+   keycap in the site's own keycap language (Raycast's keycaps, design-2026.css), floating over a timed sitting,
+   practice and the Workshop. Its place is two custom properties on the page root, --wc-x and --wc-y (0–1 across the
+   room it can move in), set before paint by the root layout's head script and while it is dragged; with none saved it
+   sits on the right edge, a little below the middle, clear of the bottom bars. The room starts beside the Workspace rail
+   and below the phone's top bar (--left, --top), so the key never hides under them. The rail's switch hides it. */
+.dock {
+  --size: 56px; --wall: 7px; --gap: 12px; --radius: 15px; --left: var(--wsp-rail, 0px); --top: var(--wsp-top, 0px);
+  --cap-top: #ffffff; --cap-bottom: #ebe9e4; --cap-rim: rgba(255, 255, 255, .95); --cap-line: #d3d0c8;
+  --wall-top: #cfcbc2; --wall-bottom: #b6b1a6; --glyph: #1d1c1a; --mark: #74716a; --lamp: #d3d0c8;
+  --shade: rgba(29, 28, 26, .3);
+  position: fixed; z-index: 30;
+  left: calc(var(--left) + var(--gap) + (100% - var(--left) - var(--size) - 2 * var(--gap)) * var(--wc-x, 1));
+  top: calc(var(--top) + var(--gap) + (100% - var(--top) - var(--size) - var(--wall) - 2 * var(--gap)) * var(--wc-y, .64));
+  width: var(--size); height: calc(var(--size) + var(--wall));
+  font-family: var(--font-wsp, inherit);
 }
-.trigger:hover, .trigger[aria-expanded="true"] { border-color: var(--wsp-line-strong); background: var(--wsp-hover); }
-.trigger:focus-visible { outline: 2px solid var(--wsp-accent); outline-offset: 2px; }
-
-/* In the sitting's bar, after its tools: the same pill as «Заавар». */
-.inline .trigger { height: 30px; padding: 0 11px 0 8px; border-color: var(--sit-line, var(--wsp-line)); border-radius: 999px; background: none; font-size: 12px; font-weight: 500; }
-.inline .trigger:hover, .inline .trigger[aria-expanded="true"] { background: var(--sit-soft, var(--wsp-hover)); }
-.inline .box { top: calc(100% + 8px); right: 0; }
-
-/* Practice and the Workshop: bottom right corner. */
-.float { position: fixed; right: 18px; bottom: 18px; z-index: 30; }
-.float .trigger { height: 40px; padding: 0 15px 0 11px; border-radius: 999px; font-size: 13px; box-shadow: var(--wsp-shadow-card); }
-.float .box { right: 0; bottom: calc(100% + 10px); }
-/* Room at the end of the page so the corner button never covers the last buttons. Not on a desktop practice card, which
-   already fits the screen above the button. */
-:global(.wsp-content):has(+ .float)::after { content: ""; display: block; height: 64px; }
-@media (min-width: 901px) and (min-height: 600px) {
-  :global(.wsp-content:has(.study-split)):has(+ .float)::after { content: none; }
+:global(:root[data-theme="dark"]) .dock {
+  --cap-top: #2b2c31; --cap-bottom: #17181b; --cap-rim: rgba(255, 255, 255, .17); --cap-line: #34363c;
+  --wall-top: #1d1e22; --wall-bottom: #111215; --glyph: #f7f8f8; --mark: #8a8f98; --lamp: #3b3e44;
+  --shade: rgba(0, 0, 0, .7);
 }
+/* Off in this browser (the rail's switch); the head script sets this before the page paints. */
+:global(:root[data-word-key="off"]) .dock { display: none; }
+
+.key {
+  --lift: 0px;
+  position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none;
+  color: var(--glyph); font: inherit; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transform: perspective(360px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(var(--lift));
+  transition: transform .2s cubic-bezier(.2, .8, .2, 1);
+}
+/* The key's body: the whole block, darker, with the shadow it throws on the page. The top face sits on it a little
+   narrower, so the sides show as on a real keycap. */
+.wall {
+  position: absolute; inset: 0; border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--wall-top), var(--wall-bottom));
+  box-shadow: 0 0 0 1px var(--cap-line), inset 0 -1px 0 rgba(255, 255, 255, .06), 0 16px 28px -12px var(--shade), 0 5px 10px -6px var(--shade);
+  transition: box-shadow .2s;
+}
+/* The top: a slightly dished face with a lit rim, pushed down to the wall when pressed. */
+.cap {
+  position: absolute; top: 1px; left: 4px; right: 4px; height: calc(var(--size) - 3px); border-radius: calc(var(--radius) - 3px);
+  display: grid; place-items: center;
+  background:
+    radial-gradient(ellipse 72% 58% at 50% 36%, rgba(255, 255, 255, .08), transparent 72%),
+    linear-gradient(180deg, var(--cap-top), var(--cap-bottom));
+  box-shadow: inset 0 1px 0 var(--cap-rim), inset 0 -2px 0 rgba(0, 0, 0, .16), 0 1px 0 1px rgba(0, 0, 0, .12);
+  transition: transform .09s ease-out;
+}
+.glyph { font-size: 19px; font-weight: 650; letter-spacing: -.03em; line-height: 1; transform: translateY(1px); }
+.plus { position: absolute; top: 5px; right: 5px; display: grid; color: var(--mark); }
+/* A keyboard's indicator light: it glows in the site's one signal colour when a word is added. */
+.lamp {
+  position: absolute; top: 8px; left: 8px; width: 5px; height: 5px; border-radius: 50%; background: var(--lamp);
+  transition: background .2s, box-shadow .2s;
+}
+.dock[data-lit] .lamp { background: var(--wsp-signal, #f54e00); box-shadow: 0 0 8px 1px var(--wsp-signal, #f54e00); }
+.pop {
+  position: absolute; left: 50%; top: -4px; translate: -50% 0; color: var(--glyph); font-size: 12px; font-weight: 650;
+  pointer-events: none; animation: rise 1s cubic-bezier(.2, .8, .2, 1) forwards;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  20% { opacity: 1; }
+  to { opacity: 0; transform: translateY(-22px); }
+}
+
+@media (hover: hover) {
+  .key:hover { --lift: -2px; }
+  .key:hover .wall { box-shadow: 0 0 0 1px var(--cap-line), 0 20px 32px -12px var(--shade), 0 6px 12px -6px var(--shade); }
+}
+.key:active .cap { transform: translateY(calc(var(--wall) - 2px)); }
+.key:active .wall { box-shadow: 0 0 0 1px var(--cap-line), 0 6px 12px -8px var(--shade); }
+.key:focus-visible { outline: none; }
+.key:focus-visible .cap { outline: 2px solid var(--wsp-accent, currentColor); outline-offset: 3px; }
+/* Picked up: the key rises off the page and its shadow spreads until it is put down. */
+.dock[data-dragging] .key { --lift: -7px; cursor: grabbing; }
+.dock[data-dragging] .cap { transform: none; }
+.dock[data-dragging] .wall { box-shadow: 0 0 0 1px var(--cap-line), 0 30px 44px -14px var(--shade), 0 10px 18px -8px var(--shade); }
 
 .box {
-  position: absolute; z-index: 40; display: grid; gap: 8px; width: min(300px, calc(100vw - 32px)); padding: 10px;
-  border: 1px solid var(--wsp-line); border-radius: 14px; background: var(--wsp-card); color: var(--wsp-ink);
-  box-shadow: 0 1px 2px rgba(29, 28, 26, .06), 0 16px 36px -18px rgba(29, 28, 26, .35);
+  position: fixed; z-index: 31; display: grid; gap: 8px; padding: 12px;
+  border: 1px solid var(--wsp-line); border-radius: 16px; background: var(--wsp-card); color: var(--wsp-ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .08), 0 24px 48px -20px var(--shade);
 }
 .form { display: flex; gap: 6px; }
 .form input {
-  flex: 1; min-width: 0; height: 36px; padding: 0 10px; border: 1px solid var(--wsp-line); border-radius: 9px;
+  flex: 1; min-width: 0; height: 38px; padding: 0 11px; border: 1px solid var(--wsp-line); border-radius: 10px;
   background: var(--wsp-bg); color: var(--wsp-ink); font: inherit; font-size: 14px;
 }
 .form input:focus { outline: 0; border-color: var(--wsp-accent); box-shadow: 0 0 0 3px var(--wsp-accent-soft); }
 .add {
-  height: 36px; padding: 0 12px; border: 0; border-radius: 9px; background: var(--wsp-primary); color: var(--wsp-primary-ink);
+  height: 38px; padding: 0 14px; border: 0; border-radius: 999px; background: var(--wsp-primary); color: var(--wsp-primary-ink);
   font: inherit; font-size: 13px; font-weight: 650; cursor: pointer;
 }
 .add:disabled { opacity: .5; cursor: not-allowed; }
-.ok, .bad { margin: 0; font-size: 12px; line-height: 1.45; }
+.ok, .bad, .hint { margin: 0; font-size: 12px; line-height: 1.45; }
 .ok { color: var(--wsp-good); }
 .bad { color: var(--wsp-bad); }
-.more { justify-self: start; color: var(--wsp-accent); font-size: 12px; font-weight: 600; text-decoration: none; }
-.more:hover { text-decoration: underline; }
-
-@media (max-width: 640px) {
-  .float { right: 12px; bottom: 12px; }
-  .float .trigger { height: 38px; }
+.hint { color: var(--wsp-muted); }
+/* The tip (owner 2026-12-17): on every sitting, practice and Workshop page until «Дахиж харуулахгүй» is ticked, and
+   forced: the page goes dark except a lit hole over the key, nothing under the dark layer answers, and only «Ойлголоо»
+   closes it. The dock rises over the rail (z 40) and the notices panel (z 50) while it is up. */
+.dock[data-tip] { z-index: 70; }
+.spot { position: fixed; inset: 0; z-index: 2; cursor: default; overscroll-behavior: contain; animation: appear .22s ease-out both; }
+.hole {
+  position: fixed; border-radius: calc(var(--radius) + 6px); pointer-events: none;
+  box-shadow: 0 0 0 2px var(--wsp-signal, #f54e00), 0 0 0 max(200vw, 200vh) rgba(3, 4, 6, .84);
 }
-@media print { .catch { display: none; } }
+/* A ring keeps leaving the key, so the eye lands on it first. */
+.hole::after {
+  content: ""; position: absolute; inset: -2px; border: 2px solid var(--wsp-signal, #f54e00); border-radius: inherit;
+  animation: ring 1.6s cubic-bezier(.2, .7, .3, 1) infinite;
+}
+@keyframes ring { from { transform: scale(1); opacity: .9; } to { transform: scale(1.45); opacity: 0; } }
+.tip {
+  position: fixed; z-index: 1; display: grid; gap: 8px; padding: 16px 16px 14px;
+  border: 1px solid var(--wsp-signal, #f54e00); border-radius: 16px; background: var(--wsp-card); color: var(--wsp-ink);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--wsp-signal, #f54e00) 24%, transparent), 0 30px 60px -22px rgba(0, 0, 0, .7);
+  font-size: 14px; line-height: 1.5;
+  animation: tip-in .3s .12s cubic-bezier(.2, .8, .2, 1) both;
+}
+.tip p { margin: 0; }
+.tip::before {
+  content: ""; position: absolute; width: 12px; height: 12px; background: var(--wsp-card);
+  border: 1px solid var(--wsp-signal, #f54e00); transform: rotate(45deg);
+}
+.tip[data-side="left"]::before { right: -7px; top: calc(var(--arrow-y, 28px) - 6px); border-left: 0; border-bottom: 0; }
+.tip[data-side="right"]::before { left: -7px; top: calc(var(--arrow-y, 28px) - 6px); border-right: 0; border-top: 0; }
+.tip[data-side="below"]::before { top: -7px; left: calc(var(--arrow-x, 28px) - 6px); border-right: 0; border-bottom: 0; }
+.tip[data-side="above"]::before { bottom: -7px; left: calc(var(--arrow-x, 28px) - 6px); border-left: 0; border-top: 0; }
+.tipTitle { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.tipTitle::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--wsp-signal, #f54e00); box-shadow: 0 0 8px 1px var(--wsp-signal, #f54e00); }
+.tipFoot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 3px; }
+.tipFoot label { display: flex; align-items: center; gap: 8px; color: var(--wsp-text); font-size: 12.5px; cursor: pointer; }
+.tipFoot input { width: 15px; height: 15px; margin: 0; accent-color: var(--wsp-primary); cursor: pointer; }
+.tipFoot .add { height: 36px; padding: 0 16px; }
+.tipFoot .add:focus-visible { outline: 2px solid var(--wsp-signal, #f54e00); outline-offset: 2px; }
+.dock[data-tip] .lamp { animation: breathe 1.8s ease-in-out infinite; }
+@keyframes tip-in {
+  from { opacity: 0; transform: translateY(6px) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes breathe {
+  0%, 100% { background: var(--lamp); box-shadow: none; }
+  50% { background: var(--wsp-signal, #f54e00); box-shadow: 0 0 8px 1px var(--wsp-signal, #f54e00); }
+}
+
+.more { justify-self: start; color: var(--wsp-ink); font-size: 12.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.more:hover { color: var(--wsp-accent); }
+
+/* Below 960 px the rail is a slide-in menu over the page (workspace.css), not a column beside it. */
+@media (max-width: 960px) { .dock { --left: 0px; } }
+@media (max-width: 640px) {
+  .dock { --size: 50px; --wall: 6px; --radius: 14px; }
+  .glyph { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .key { transform: translateY(var(--lift)); transition: none; }
+  .cap, .wall, .lamp { transition: none; }
+  .pop { animation-name: fade; }
+  .tip { animation-name: appear; }
+  .dock[data-tip] .lamp, .hole::after { animation: none; }
+}
+@keyframes fade { from { opacity: 1; } to { opacity: 0; } }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+@media print { .dock { display: none; } }

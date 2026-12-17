@@ -10,7 +10,7 @@ import type { ShellAccount } from "./data";
 import { CreditsProvider, normalCredits, useCredits } from "@/modules/credits/client";
 import { formatCredits } from "@/modules/credits/pricing";
 import { NotifyPanel, NotifyRailButton, NotifyTopButton, useInbox } from "@/modules/notifications/client";
-import { WordCatch } from "@/modules/vocabulary/word-catch";
+import { WordCatch, WordCatchSwitch } from "@/modules/vocabulary/word-catch";
 
 const tabs: { id: WorkspaceTab; href: string; label: string; icon: IconName }[] = [
   { id: "home", href: "/workspace", label: "Нүүр", icon: "home" },
@@ -72,8 +72,9 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
   const credits = account?.credits ?? null;
   if (!shown || guestRedirect) return <CreditsProvider initial={credits}>{children}</CreditsProvider>;
   // The sitting keeps the frame's fonts and styles, only without its navigation.
-  if (sitting) return <CreditsProvider initial={credits}><div className={"wsp is-sitting " + fontClass}><div className="wsp-body"><div className="wsp-content">{children}</div></div></div></CreditsProvider>;
-  // The add-word box (owner request 2026-12-17) on practice and Workshop pages; a timed sitting has it in its own bar.
+  // The add-word key floats over it too (no AI, no credits), unless the rail's switch turned it off.
+  if (sitting) return <CreditsProvider initial={credits}><div className={"wsp is-sitting " + fontClass}><div className="wsp-body"><div className="wsp-content">{children}</div></div>{account ? <WordCatch sitting /> : null}</div></CreditsProvider>;
+  // The add-word key (owner requests 2026-12-17) on practice and Workshop pages, as in a timed sitting.
   const catchWords = Boolean(account) && (/^\/exams\/[^/]+\/practice\/?$/.test(pathname) || (active === "workshop" && pathname !== "/workspace/workshop"));
   const title = active === "profile" ? PROFILE_LABEL : tabs.find(tab => tab.id === active)?.label ?? "Workspace";
   const onProfile = active === "profile" ? "page" as const : undefined;
@@ -95,6 +96,7 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
         {account ? account.plans.length ? <div className="wsp-plan-card"><span>Идэвхтэй багц</span>{account.plans.map(plan => <p key={plan.title}><strong>{plan.title}</strong><em className={plan.daysLeft <= 5 ? "is-warn" : undefined}>{plan.daysLeft} хоног</em></p>)}</div>
           : <Link className="wsp-cta" href="/workspace/plans"><Icon name="bolt" />Багц сонгох</Link>
           : <Link className="wsp-cta" href="/login?next=%2Fworkspace"><Icon name="profile" />Нэвтрэх</Link>}
+        {account ? <WordCatchSwitch /> : null}
         {account ? <NotifyRailButton unread={inbox.unread} open={notifyOpen} buttonRef={railBell} onClick={() => { lastBell.current = railBell; setOpen(false); setNotifyOpen(value => !value); }} /> : null}
         <div className="wsp-account-row">
           {account ? <Link className="wsp-account" href="/workspace/profile" title={account.name} aria-current={onProfile}><span className="wsp-avatar" aria-hidden="true">{initials(account.name)}</span><span className="wsp-account-text"><strong>{account.name}</strong><small>{account.email}</small></span></Link>
@@ -115,8 +117,8 @@ export function WorkspaceShell({ account, fontClass, children }: { account: Shel
           : <Link className="wsp-top-signin" href="/login?next=%2Fworkspace">Нэвтрэх</Link>}
       </header>
       <div className="wsp-content">{children}</div>
-      {catchWords ? <WordCatch variant="float" /> : null}
     </div>
+    {catchWords ? <WordCatch /> : null}
   </div></CreditsProvider>;
 }
 

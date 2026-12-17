@@ -9,6 +9,7 @@ import { RichText } from "../rich-text";
 import { ExamFigureView } from "../figure";
 import type { ExamGroup, PublicExamAttempt, PublicQuestion } from "../types";
 import { OpenReview } from "../open-review";
+import { SittingLeaveGuard } from "../sitting-cover";
 import { deviceStore, heldAnswers, holdAnswers, releaseAnswers, resumeHeld, savePace, unsentAnswers } from "../local-draft";
 import { HeldNotice, type HeldResume } from "../held-notice";
 import { EndMockButton } from "../end-mock";
@@ -199,7 +200,9 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
       else if (seconds <= 2 && generation.current !== savedGeneration.current) void worker.current("save");
     }, 250);
     const poll = setInterval(() => { if (!latest.current.finishedAt) void worker.current(generation.current !== savedGeneration.current ? "save" : "sync"); }, 10000);
-    function beforeUnload(event: BeforeUnloadEvent) { if (leaving.current) return; if (generation.current !== savedGeneration.current) event.preventDefault(); }
+    // A running sitting always asks before the page is reloaded or closed (owner 2026-12-17); a finished one only while
+    // answers wait to be sent.
+    function beforeUnload(event: BeforeUnloadEvent) { if (leaving.current) return; if (!latest.current.finishedAt || generation.current !== savedGeneration.current) event.preventDefault(); }
     window.addEventListener("beforeunload", beforeUnload);
     return () => { clearInterval(tick); clearInterval(poll); clearTimeout(debounce.current); window.removeEventListener("beforeunload", beforeUnload); };
   }, []);
@@ -286,6 +289,8 @@ function EntranceSession({ initial, admin }: { initial: PublicExamAttempt; admin
   const groups = sheetSections.filter(section => section.items.length).map(section => ({ id: section.title, title: section.title, items: section.items.map(({ question }) => ({ id: question.id, label: question.number ?? "", state: answers[question.id]?.trim() ? "answered" as const : undefined, flagged: flags.includes(question.id) })) }));
   return <div className="exam-session sheet-session eesh-session" lang={langOf(subject)}>
     <p className="sr-only" aria-live="polite">{timeNotice}</p>
+    {/* Back, F5 and links ask first (sitting-cover.tsx); a leave they confirm skips the browser's own question. */}
+    <SittingLeaveGuard clock={clock} onLeave={going => { leaving.current = going; }} />
     {error ? <div className="eesh-sit-error" role="alert"><p>{error}</p><div>{conflict ? <button type="button" className="button secondary" onClick={() => void network("sync", true)}>Хадгалсан хувилбарыг ачаалах</button> : <button type="button" className="button secondary" onClick={() => void network("save")}>Дахин хадгалах</button>}<a className="text-link" href="/login" target="_blank" rel="noopener noreferrer">Нэвтрэх ↗</a></div></div> : null}
     <HeldNotice resume={held} onClose={closeHeld} />
     <SittingRows.Provider value={{ rows: sheetRows(questions, answers), onFlag: conflict ? undefined : flagFor }}>

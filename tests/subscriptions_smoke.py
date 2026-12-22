@@ -164,8 +164,12 @@ with sync_playwright() as p:
     assert context.request.post(BASE+"/api/mock-picks",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==402,"no plan, no pick"
     # The server prices the order; a client amount, owner, status or any length but 1 or 3 months is refused.
     for payload in [{"program":"ielts_basic","amountMnt":1},{"program":"ielts_basic","userId":"other"},{"program":"ielts_basic","status":"PAID"},
-                    {"program":"ielts_basic","months":2},{"program":"ielts_basic","months":"3"},{"program":"ielts_basic","months":12},{"program":"ielts_basic","months":None},{"program":"ielts_basic","months":3.0001}]:
+                    {"program":"ielts_basic","months":2},{"program":"ielts_basic","months":"3"},{"program":"ielts_basic","months":12},{"program":"ielts_basic","months":None},{"program":"ielts_basic","months":3.0001},
+                    {"program":"ielts_basic","shownMnt":"39900"},{"program":"ielts_basic","shownMnt":-1},{"program":"ielts_basic","shownMnt":39900.5},{"program":"ielts_basic","shownMnt":None}]:
         assert context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data=payload).status==400,payload
+    # The price on the page is only compared: another price now stops the order and names the amount charged now.
+    old_page=context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":"ielts_basic","shownMnt":1})
+    assert old_page.status==409 and old_page.json()["amountMnt"]==39900,old_page.text()
     assert context.request.post(BASE+"/api/subscriptions/orders",headers={"Origin":"https://untrusted.invalid"},data={"program":"ielts_basic"}).status==403
     for program in ["all","ielts","sat","language_basic","language","english_basic","english_pro","asian_basic","asian_pro"]:
         assert context.request.post(BASE+"/api/subscriptions/orders",headers=ORIGIN,data={"program":program}).status==404,program
@@ -309,6 +313,8 @@ with sync_playwright() as p:
             if width==390:page.screenshot(path=str(ART/("subscribe-season-mobile.png" if route.startswith("/subscribe") else "plans-mobile-dark-season.png")),full_page=True)
     page.set_viewport_size(desktop);page.goto(BASE+"/subscribe/entrance?term=season")
     page.locator(".checkout-pay").click()
+    # The page is drawn again without the pass, which is now owned; the receipt stays and still names it.
+    expect(page.locator(".subscribe-terms a")).to_have_count(2)
     expect(page.locator(".subscription-receipt h2")).to_have_text(re.compile(r"^2027.* хүртэлх эрх нээгдлээ\.$"))
     expect(page.locator(".subscription-receipt")).to_contain_text("₮89,000")
     expect(page.locator(".subscription-receipt")).to_contain_text("2027.07.31 · 23:59")

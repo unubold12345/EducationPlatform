@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { subscriptionPlans,legacyPlans,allPlans,findSubscriptionPlan,findAnyPlan,planCovers,salePlanFor,examPlans,planMonth,addCalendarMonth,addCalendarMonths,formatBillingDate,chargedPrice,validSalePrice,saleEndFromDate,planHomeHref,planWorkshopFor,workshopPlansFor,PRO_OF,PLAN_TERMS,isPlanTerm,priceKey,parsePriceKey,defaultTermPrice,SEASON_PASSES,SEASON_TERM,isOrderLength,seasonPassFor,seasonOffer,monthsToReach,cheapestCover,priceTargets,findPriceTarget } from "../src/modules/subscriptions/plans.ts";
-import { MOCK_PURCHASE_DAYS,MOCK_PURCHASE_MS,MOCK_PRICE_TERM } from "../src/modules/exams/pricing.ts";
+import { MOCK_PURCHASE_DAYS,MOCK_PURCHASE_MS,MOCK_PRICE_LABEL,MOCK_PRICE_MNT,MOCK_PRICE_TERM } from "../src/modules/exams/pricing.ts";
+import { readPriceWas } from "../src/modules/subscriptions/price-was.ts";
 import { DEFAULT_CREDIT_PACKS,validCreditPacks } from "../src/modules/credits/pricing.ts";
 const text=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
 test("one plan per exam (owner rule 2026-11-20): ЭЕШ, SAT, IELTS, TOEFL, JLPT, HSK, TOPIK, and Pro for SAT, IELTS, TOEFL; the family plans are retired",()=>{
@@ -91,7 +92,7 @@ test("every plan is sold for 1 or 3 billing months; the 3-month price is its own
   assert.equal(addCalendarMonths(start,3).toISOString(),"2026-04-28T02:00:00.000Z","30 January -> 28 February -> 28 March -> 28 April");
   // The order API takes { program } or { program, months }; the server prices the length and adds its months on payment.
   const route=text("src/app/api/subscriptions/orders/route.ts"),service=text("src/modules/subscriptions/service.ts");
-  assert.match(route,/if\(keys\.some\(key=>key!=="program"&&key!=="months"\)\)throw new ApiError\(400/);
+  assert.match(route,/if\(keys\.some\(key=>key!=="program"&&key!=="months"&&key!=="shownMnt"\)\)throw new ApiError\(400/);
   assert.match(route,/if\(!isOrderLength\(months\)\)throw new ApiError\(400/);
   assert.match(service,/term=length===SEASON_TERM\?undefined:await pricedTerm\(program,length\);/);
   assert.match(service,/if\(!plan\|\|amountMnt===undefined\)throw new ApiError\(404/);
@@ -184,12 +185,34 @@ test("a one-time mock purchase lasts 7 days from payment and is bought again aft
   // Payment sets the end; the create step reuses the one row per student and mock, and a lapsed purchase goes back to pending.
   assert.match(payments,/expiresAt=new Date\(paidAt\.getTime\(\)\+MOCK_PURCHASE_MS\)/);
   assert.match(payments,/data:decision==="success"\?\{status:"PAID",paidAt,expiresAt\}/);
-  assert.match(payments,/if\(purchaseActive\(old\)\)return old;/);
+  assert.match(payments,/if\(old&&purchaseActive\(old\)\)return old;/);
   assert.match(payments,/if\(old\.status==="PAID"\)return tx\.mockPurchase\.update\(\{where:\{id:old\.id\},data:\{status:"PENDING",paidAt:null,expiresAt:null/);
   assert.match(payments,/mockPaidNotice\(.*,id,expiresAt\)\)/);
   // The schema column is nullable (earlier purchases never expire) and added by the newest migration.
   assert.match(text("prisma/schema.prisma"),/expiresAt DateTime\?\r?\n  @@unique\(\[userId, examSlug\]\)/);
   assert.match(text("prisma/migrations/20261117100000_basic_plan_sales_and_pack_list/migration.sql"),/ALTER TABLE "MockPurchase" ADD COLUMN "expiresAt" TIMESTAMP\(3\);/);
+});
+test("a checkout left open is never charged a price it did not show",()=>{
+  const service=text("src/modules/subscriptions/service.ts"),payments=text("src/modules/exams/payments.ts");
+  // Both sides compare the page's price when the order is made and again when it is paid; it never becomes the amount.
+  assert.equal(service.match(/checkShownPrice\(shownMnt,amountMnt\);/g)?.length,2);
+  assert.equal(payments.match(/checkShownPrice\(shownMnt,MOCK_PRICE_MNT\);/g)?.length,2);
+  for(const source of [service,payments])assert.doesNotMatch(source,/amountMnt:shownMnt/);
+  // An already open purchase is returned before the price is compared, and an unpaid mock order follows the current price.
+  assert.ok(payments.indexOf("if(old&&purchaseActive(old))return old;")<payments.indexOf("checkShownPrice("));
+  assert.match(payments,/updateMany\(\{where:\{id:old\.id,status:\{not:"PAID"\}\},data:\{amountMnt:MOCK_PRICE_MNT\}\}\)/);
+  assert.equal(MOCK_PRICE_LABEL,"₮"+MOCK_PRICE_MNT.toLocaleString("en-US"),"the label follows the price");
+  for(const route of ["subscriptions/orders","subscriptions/orders/[id]/confirm","mock-payments","mock-payments/[id]/confirm"]){
+    const source=text("src/app/api/"+route+"/route.ts");
+    assert.match(source,/readShownPrice\(input\)/,route);assert.match(source,/return paymentFailure\(error\);/,route);
+  }
+  for(const client of ["src/modules/subscriptions/checkout-client.tsx","src/modules/exams/checkout-client.tsx"]){
+    assert.equal(text(client).match(/shownMnt:amountMnt/g)?.length,2,client);
+    assert.match(text(client),/startMove\(\(\)=>router\.replace\(changedPriceHref\(/,client);
+    assert.match(text(client),/clearPriceWas\([^;]+,was\);router\.refresh\(\);/,client);
+  }
+  assert.equal(readPriceWas("19900"),19900);
+  for(const bad of [undefined,"","-1","1.5","abc","9".repeat(10),["19900","1"]])assert.equal(readPriceWas(bad),undefined,String(bad));
 });
 test("a plan sale charges the lower price until it ends, and never raises a price",()=>{
   const day=24*3600_000,now=new Date("2026-11-20T00:00:00Z");
@@ -206,9 +229,9 @@ test("a plan sale charges the lower price until it ends, and never raises a pric
   // The last sale day is the end of that day in Ulaanbaatar; a past day or a malformed date is refused.
   assert.equal(saleEndFromDate("2026-11-30",now)?.toISOString(),"2026-11-30T15:59:59.999Z");
   for(const bad of ["2026-11-19","2026-13-01","30.11.2026","",null,undefined,5])assert.equal(saleEndFromDate(bad,now),null,String(bad));
-  // The server prices every order and checks it again when it is confirmed; the page never sends a price.
+  // The server prices every order and checks it again when it is confirmed; the price a page sends is only compared.
   assert.match(text("src/modules/subscriptions/prices.ts"),/const amountMnt = chargedPrice\(regularMnt, row, now\);/);
-  assert.match(text("src/modules/subscriptions/service.ts"),/if\(!plan\|\|order\.amountMnt!==amountMnt\|\|/);
+  assert.match(text("src/modules/subscriptions/service.ts"),/if\(order\.amountMnt!==amountMnt\)throw new PriceChanged\(amountMnt\);/);
   const admin=text("src/modules/admin/service.ts");
   assert.match(admin,/"set-price","set-sale",/);
   assert.match(admin,/if\(amount!==null&&!validSalePrice\(amount,regular\)\)throw new ApiError\(400/);
@@ -260,7 +283,7 @@ test("ЭЕШ is sold as a pass until the summer 2027 exam: one price, a fixed la
   assert.match(service,/const season=order\.until\?await pricedSeason\(order\.program,tx\):undefined/);
   assert.match(service,/order\.until\.getTime\(\)!==season\?\.season\.endsAt\.getTime\(\)/);
   assert.equal(service.match(/passUseless\(await /g)?.length,2,"checked when the order is made and again when it is paid");
-  assert.doesNotMatch(route,/until|endsAt|amountMnt/,"the page sends neither a price nor a last day");
+  assert.doesNotMatch(route,/until|endsAt|amountMnt/,"the page sends no last day, and the price it showed is only compared");
 });
 test("a Basic is not sold on top of an active Pro of its exam, or a retired family Pro that covers it",()=>{
   assert.deepEqual(PRO_OF,{sat_basic:["sat_pro","english_pro","language"],ielts_basic:["ielts_pro","english_pro","language"],toefl_basic:["toefl_pro","english_pro","language"]});

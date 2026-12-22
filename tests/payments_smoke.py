@@ -55,6 +55,20 @@ with sync_playwright() as p:
     expect(page.locator(".mock-checkout-actions .error-message")).to_contain_text("Эрх нээгдээгүй")
     assert context.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"sat-full-01"}).status==402
     page.screenshot(path=str(ART/"mock-checkout-declined.png"),full_page=True)
+    # An unpaid order from before a price change (owner 2026-12-23): it is refused as it stands, follows the current price when
+    # it is opened again, and a page that shows another price is told the price now instead of paying.
+    payer=context.request.get(BASE+"/api/auth/get-session").json()["user"]["id"]
+    subprocess.check_output(["node","tests/subscription_fixture.mjs","reprice-order",payer,"sat-full-01","9000"],cwd=ROOT)
+    for url,data in [("/api/mock-payments/"+order_id+"/confirm",{"decision":"success"}),("/api/mock-payments",{"slug":"sat-full-01","shownMnt":9000})]:
+        moved=context.request.post(BASE+url,headers=ORIGIN,data=data);assert moved.status==409 and moved.json()["amountMnt"]==10000,(url,moved.text())
+    reopened=context.request.post(BASE+"/api/mock-payments",headers=ORIGIN,data={"slug":"sat-full-01","shownMnt":10000}).json()
+    assert reopened["id"]==order_id and reopened["amountMnt"]==10000,reopened
+    assert context.request.post(BASE+"/api/mock-payments/"+order_id+"/confirm",headers=ORIGIN,data={"decision":"success","shownMnt":9000}).status==409
+    page.goto(BASE+"/checkout/sat-full-01?was=9000")
+    expect(page.locator("[data-price-changed]")).to_contain_text("₮9,000 → ₮10,000")
+    page.screenshot(path=str(ART/"mock-checkout-price-changed.png"),full_page=True)
+    page.goto(BASE+"/checkout/sat-full-01?was=10000");expect(page.locator(".checkout-pay")).to_contain_text("₮10,000")
+    expect(page.locator("[data-price-changed]")).to_have_count(0)
     page.get_by_role("link",name="Цуцлах",exact=False).click()
     expect(page.locator(".exam-purchase-gate")).to_be_visible()
     # Another account cannot confirm or receive the first account's order/access.

@@ -247,6 +247,31 @@ with sync_playwright() as p:
     assert sale(39900,"Local sale for the price change check").ok
     price(35000,"Local price below the sale");page.goto(BASE+"/admin?tab=pricing&kind=sales");expect(page.locator(".admin-sale[data-live]").filter(has=page.locator(".admin-cell-title",has_text="IELTS Pro"))).to_have_count(0)
     price(59900,"Local price restored after the sale check")
+    # A checkout left open while the price moves (owner 2026-12-23): the button never charges a price it did not show.
+    buyer=browser.new_context()
+    assert buyer.request.post(BASE+"/api/auth/sign-up/email",headers=ORIGIN,data={"email":"qa-admin-buyer-"+uuid4().hex[:12]+"@example.invalid","name":"Open checkout QA","password":"Admin-QA-"+uuid4().hex}).ok
+    left_open=buyer.new_page();left_open.goto(BASE+"/subscribe/ielts_pro")
+    pay=left_open.locator(".checkout-pay");notice=left_open.locator("[data-price-changed]")
+    expect(pay).to_contain_text("₮59,900");expect(notice).to_have_count(0)
+    price(65000,"Local price change under an open checkout")
+    pay.click()
+    expect(notice).to_contain_text("₮59,900 → ₮65,000");expect(notice).to_contain_text("Төлбөр хийгдээгүй")
+    expect(pay).to_contain_text("₮65,000");expect(left_open.locator(".checkout-total strong")).to_have_text("₮65,000")
+    left_open.screenshot(path=str(ART/"subscribe-price-changed.png"),full_page=True)
+    assert left_open.locator(".subscription-receipt").count()==0
+    assert buyer.request.post(BASE+"/api/mock-attempts",headers=ORIGIN,data={"slug":"ielts-academic-01"}).status==402,"nothing was paid"
+    # The order exists now (a declined try) and the price moves again before it is paid: asked again, then charged what is shown.
+    left_open.get_by_role("button",name="Амжилтгүй төлбөр турших",exact=True).click()
+    expect(left_open.locator(".subscription-payment .error-message")).to_contain_text("амжилтгүй")
+    price(59900,"Local price restored under an open checkout")
+    pay.click()
+    expect(notice).to_contain_text("₮65,000 → ₮59,900");expect(pay).to_contain_text("₮59,900")
+    pay.click()
+    expect(left_open.locator(".subscription-receipt")).to_contain_text("₮59,900")
+    # Paid: the address no longer carries the old price, so a reload does not say that nothing was paid.
+    expect(left_open).to_have_url(BASE+"/subscribe/ielts_pro");left_open.reload()
+    expect(left_open.locator(".checkout-pay")).to_contain_text("₮59,900");expect(notice).to_have_count(0)
+    buyer.close()
     # Credit packs: the whole list is validated and saved at once, shown on the plans page, and reset to the defaults.
     def packs(value,reason="Local credit pack list verification",target="packs"):
         return admin.request.post(BASE+"/api/admin",headers=ORIGIN,data={"action":"set-credit-packs","target":target,"packs":value,"reason":reason})

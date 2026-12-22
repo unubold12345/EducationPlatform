@@ -72,9 +72,17 @@ price or credit row that still held the previous default moves to the new one; a
 - **Plan sales.** `PlanPrice.saleAmountMnt` / `saleEndsAt`: an admin sets a sale price below the regular one (whole hundreds) and an optional last
   day (end of that day in Ulaanbaatar); `chargedPrice` returns the sale price while it runs, never a higher one. `pricedPlans()` / `pricedPlan()`
   return `amountMnt` (what is charged), `regularMnt` and `onSale`; orders store the charged amount and confirmation compares it again (a sale
-  that ended or was cancelled meanwhile gives 409; the next order follows the current price). The plans page, subscribe page, programme pages and
+  that ended or was cancelled meanwhile gives 409; the next order follows the current price; see the next bullet). The plans page, subscribe page, programme pages and
   homepage show the regular price struck through beside the sale price. Changing the regular price to or below the sale clears the sale.
   Admin: `set-sale` in `/admin?tab=pricing` (audited with a reason; `amount: null` cancels).
+- **A price that changes under an open checkout** (owner request 2026-12-23). `/subscribe/<program>` and `/checkout/<slug>` send the price on
+  their pay button as `shownMnt` with the order and again with the payment. It is optional and only compared (`src/lib/shown-price.ts`); the amount
+  charged is always the server's, and a request that sends `amountMnt` is still a 400. When it differs, or the order itself is at an earlier price,
+  the reply is 409 with the current `amountMnt` and nothing is paid. The page is then drawn again at `?was=<old price>`: «Үнэ өөрчлөгдсөн: ₮59,900 →
+  ₮65,000. Төлбөр хийгдээгүй…», the new price on the button, and a second press pays it. The notice comes from the address, so it survives the full page
+  load after a release (the single-mock price is a constant and changes only with one); a payment clears it. An unpaid single-mock order now follows the current price;
+  before, it kept its first amount and could never be paid. Other 404/409 refusals show the server's own words. Credit packs already refused a changed price.
+  The receipt keeps the length it was bought for: the page refreshes after a payment, and a bought season pass is no longer offered on it.
 - **Mock purchases last 7 days** (`MockPurchase.expiresAt`, `MOCK_PURCHASE_DAYS`). Payment sets `expiresAt = paidAt + 7 days`; the same row (one per
   student and mock) is reset to pending and bought again after it lapses (payment history keeps only the latest purchase). Rows from before the
   rule have a null expiry and stay open for good. A sitting started under a purchase with an expiry is flagged `subscriptionAccess`, so it can be
